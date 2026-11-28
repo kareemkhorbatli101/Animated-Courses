@@ -1345,6 +1345,8 @@ ICON_FOR = {
  'hold': 'hand', 'part': 'tabletpill',
  'imperative': 'plabel', 'dose': 'tabletpill', 'how often': 'clock',
  'instruction': 'plabel', 'swallow': 'pillbottle', 'apply': 'creamtube',
+ 'message': 'envelope', 'spell': 'pen', 'busy': 'clock',
+ 'read back': 'ear', 'call back': 'phone',
 
 }
 
