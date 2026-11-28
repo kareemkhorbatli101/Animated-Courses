@@ -134,6 +134,7 @@ chemist chemists
 van vans supervision route routes extract extracts daily
 lung lungs shaken pill pills chew chews chewed crush crushes crushed
 ink pen pens crease creases
+powder powders grind grinds grinding ground beaker beakers mixture mixtures residue
 """
 
 DOMAIN = DOMAIN.split()

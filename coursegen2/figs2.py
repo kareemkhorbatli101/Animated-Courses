@@ -1339,7 +1339,8 @@ ICON_FOR = {
  'directions': 'plabel', 'sticker': 'flash', 'match': 'tick',
  'hand over': 'pbag', 'handover': 'pbag', 'show': 'hand',
  'together': 'person', 'clear': 'tick', 'first time': 'star',
- 'tell-back': 'speech', 'own words': 'speech',
+ 'tell-back': 'speech', 'own words': 'speech', 'accurate': 'tick',
+ 'weigh': 'balance', 'measure': 'cylinder', 'count': 'counttriangle',
 
 }
 
