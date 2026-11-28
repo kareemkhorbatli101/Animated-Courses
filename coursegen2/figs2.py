@@ -1347,6 +1347,9 @@ ICON_FOR = {
  'instruction': 'plabel', 'swallow': 'pillbottle', 'apply': 'creamtube',
  'message': 'envelope', 'spell': 'pen', 'busy': 'clock',
  'read back': 'ear', 'call back': 'phone',
+ 'storage': 'shelfunit', 'cold chain': 'fridge', 'sealed': 'card',
+ 'expiry date': 'calendar', 'expire': 'calendar', 'cool': 'shelfunit',
+ 'original': 'card',
 
 }
 
