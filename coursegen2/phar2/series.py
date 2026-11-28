@@ -133,6 +133,7 @@ sticker stickers
 chemist chemists
 van vans
 strength strengths quantity quantities entry entries
+plaster plasters vitamin vitamins crack cracked cracks
 """
 
 DOMAIN = DOMAIN.split()
