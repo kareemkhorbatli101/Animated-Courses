@@ -1335,7 +1335,7 @@ ICON_FOR = {
  'query desk': 'counterdesk',
  'pass on': 'send', 'herbal': 'liquidbottle', 'be sure': 'tick',
  'new': 'star', 'rash': 'hand', 'leaflet': 'leaflet',
- 'copy': 'prescription', 'exact': 'tick', 'warning': 'flash',
+ 'copy': 'prescription', 'exact': 'tick', 'warning': 'flash', 'plain': 'star',
  'directions': 'plabel', 'sticker': 'flash', 'match': 'tick',
  'hand over': 'pbag', 'handover': 'pbag', 'show': 'hand',
  'together': 'person', 'clear': 'tick', 'first time': 'star',
@@ -1343,6 +1343,8 @@ ICON_FOR = {
  'weigh': 'balance', 'measure': 'cylinder', 'count': 'counttriangle',
  'order': 'screen', 'choice': 'card', 'honest': 'tick', 'promise': 'tick',
  'hold': 'hand', 'part': 'tabletpill',
+ 'imperative': 'plabel', 'dose': 'tabletpill', 'how often': 'clock',
+ 'instruction': 'plabel', 'swallow': 'pillbottle', 'apply': 'creamtube',
 
 }
 
