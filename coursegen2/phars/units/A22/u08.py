@@ -15,7 +15,7 @@ can_do=['count tablets in fives on the triangle, and record the number at once',
         'write a check record that says what was done, by which two people, and that it agreed'],
 recycles='the bench and its tools from Unit 5; the second check from Unit 5 and from the practitioner book’s last gate',
 allow=['discrepancy', 'discrepancies', 'tally', 'tallies', 'zero', 'loop', 'spine', 'invisible'],
-prepares='Unit 9, where the whole dispensing is run from start to signed finish',
+prepares='Unit 9, where the reference shelf is opened and a look-up is\n         recorded with its source',
 
 warm=['Who counts, and who checks the count, in a pharmacy you know?',
       'Why is a number read by two people safer than a number read twice by one?',

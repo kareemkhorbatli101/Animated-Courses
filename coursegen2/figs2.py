@@ -1354,6 +1354,9 @@ ICON_FOR = {
  'mistake': 'cross', 'catch': 'hand', 'quiet': 'person',
  'expiry date': 'calendar', 'expire': 'calendar', 'cool': 'shelfunit',
  'original': 'card',
+ 'worried': 'person', 'at night': 'clock',
+ 'index': 'card', 'contents page': 'form', 'edition': 'calendar',
+ 'source': 'book',
 
 }
 

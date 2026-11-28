@@ -11,8 +11,9 @@ aims=['Count in fives and measure at eye level, the right way, and record the '
       'Write process sentences, a check record and a discrepancy note that '
       'stand without their writer.'],
 recycles='the bench and its tools from Unit 5; the second check from Unit 5',
-prepares='Unit 9 runs the whole dispensing from the door to the signature. Do '
-         'not move on until the passive and the two-person rule are automatic.',
+prepares='Unit 9 opens the reference shelf, where the recording habit built '
+         'here becomes a source line. Do not move on until the passive and '
+         'the two-person rule are automatic.',
 core_route='Ninety minutes: warm-up (5), preview (20), vocabulary 3.1 and 3.4 '
            '(10), grammar rule and 4.1 (10), listening 2 only (15), speaking 1 '
            'and 3 (15), reading 2 only (10), review (5). Set writing 8.2 and '
