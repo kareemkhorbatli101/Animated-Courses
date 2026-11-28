@@ -1348,6 +1348,8 @@ ICON_FOR = {
  'message': 'envelope', 'spell': 'pen', 'busy': 'clock',
  'read back': 'ear', 'call back': 'phone',
  'storage': 'shelfunit', 'cold chain': 'fridge', 'sealed': 'card',
+ 'fresh eyes': 'person', 'seal': 'pbag', 'final check': 'form',
+ 'mistake': 'cross', 'catch': 'hand', 'quiet': 'person',
  'expiry date': 'calendar', 'expire': 'calendar', 'cool': 'shelfunit',
  'original': 'card',
 
