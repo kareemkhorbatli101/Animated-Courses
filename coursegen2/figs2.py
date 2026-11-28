@@ -1341,6 +1341,8 @@ ICON_FOR = {
  'together': 'person', 'clear': 'tick', 'first time': 'star',
  'tell-back': 'speech', 'own words': 'speech', 'accurate': 'tick',
  'weigh': 'balance', 'measure': 'cylinder', 'count': 'counttriangle',
+ 'order': 'screen', 'choice': 'card', 'honest': 'tick', 'promise': 'tick',
+ 'hold': 'hand', 'part': 'tabletpill',
 
 }
 
