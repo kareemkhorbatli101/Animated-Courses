@@ -1337,6 +1337,9 @@ ICON_FOR = {
  'new': 'star', 'rash': 'hand', 'leaflet': 'leaflet',
  'copy': 'prescription', 'exact': 'tick', 'warning': 'flash',
  'directions': 'plabel', 'sticker': 'flash', 'match': 'tick',
+ 'hand over': 'pbag', 'handover': 'pbag', 'show': 'hand',
+ 'together': 'person', 'clear': 'tick', 'first time': 'star',
+ 'tell-back': 'speech', 'own words': 'speech',
 
 }
 
