@@ -1349,6 +1349,8 @@ ICON_FOR = {
  'read back': 'ear', 'call back': 'phone',
  'storage': 'shelfunit', 'cold chain': 'fridge', 'sealed': 'card',
  'fresh eyes': 'person', 'seal': 'pbag', 'final check': 'form',
+ 'sign': 'pen', 'discrepancy': 'cross', 'witness': 'ear',
+ 'record': 'pen', 'second check': 'tick',
  'mistake': 'cross', 'catch': 'hand', 'quiet': 'person',
  'expiry date': 'calendar', 'expire': 'calendar', 'cool': 'shelfunit',
  'original': 'card',

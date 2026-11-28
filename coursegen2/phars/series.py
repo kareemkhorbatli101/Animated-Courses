@@ -136,6 +136,7 @@ lung lungs shaken pill pills chew chews chewed crush crushes crushed
 ink pen pens crease creases
 powder powders grind grinds grinding ground beaker beakers mixture mixtures residue
 storage store stores stored expiry expire expires expired seal seals sealed unsealed warehouse warehouses
+tally tallies initial initials witness witnesses deduct deducts discrepancy discrepancies
 """
 
 DOMAIN = DOMAIN.split()
