@@ -1355,6 +1355,9 @@ ICON_FOR = {
  'expiry date': 'calendar', 'expire': 'calendar', 'cool': 'shelfunit',
  'original': 'card',
  'worried': 'person', 'at night': 'clock',
+ 'note': 'pen', 'empty-handed': 'hand', 'not today': 'calendar',
+ 'assemble': 'tray', 'in turn': 'card', 'stage': 'form', 'cycle': 'clock',
+ 'take in': 'counterdesk',
  'index': 'card', 'contents page': 'form', 'edition': 'calendar',
  'source': 'book',
 
