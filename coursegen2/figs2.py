@@ -1045,6 +1045,13 @@ def icon(name, cx, cy, s=1.0, col=None):
         o.append(R(-62, -40, 124, 22, c, r=6))
         for gy in (0, 18):
             o.append(L(-48, gy, 48, gy, '#9AA7B2', 5))
+    elif name == 'leaflet':
+        # The leaflet: a folded sheet, one panel forward, lines of small print.
+        o.append(R(-56, -50, 60, 100, '#E6EDF2', r=3))
+        o.append(R(-10, -56, 64, 106, '#FFFFFF', r=3))
+        o.append(L(-10, -56, -10, 50, LEAD, 4))
+        for gy in (-36, -20, -4, 12, 28):
+            o.append(L(-2, gy, 44, gy, '#9AA7B2', 4))
     elif name == 'pillbottle':
         # A medicine bottle with its cap and its label band.
         o.append(R(-28, -28, 56, 88, '#FFFFFF'))
@@ -1221,6 +1228,7 @@ tick tooth tray tweezers water xray envelope send
 counterdesk benchtop shelfunit fridge cdcabinet prescription plabel pillbottle
 tabletpill capsule liquidbottle dropper inhaler creamtube patch spoon5
 oralsyringe cylinder counttriangle mortar balance pbag basket van screen signature
+leaflet
 '''.split())
 
 
@@ -1325,6 +1333,10 @@ ICON_FOR = {
  'stock room': 'door', 'query': 'speech', 'answer': 'tick',
  'line': 'form', 'valid': 'tick', 'strength': 'pillbottle',
  'query desk': 'counterdesk',
+ 'pass on': 'send', 'herbal': 'liquidbottle', 'be sure': 'tick',
+ 'new': 'star', 'rash': 'hand', 'leaflet': 'leaflet',
+ 'copy': 'prescription', 'exact': 'tick', 'warning': 'flash',
+ 'directions': 'plabel', 'sticker': 'flash', 'match': 'tick',
 
 }
 

@@ -364,7 +364,7 @@ listening=[
           example='The answers travel in   a) tidy words   b) the person’s words   c) numbers.   Answer: b',
           bank=['her words', 'the unknowns', 'the basket note', 'whose they become'],
           bank_head='The four marks of a clean handover',
-          pics=['speech', 'a query', 'card', 'the pharmacist'],
+          pics=['ear', 'a query', 'card', 'the pharmacist'],
           pairs=[('The answers are passed on in   a) Grace’s words   b) her words   c) short words', 'b'),
                  ('The herbal medicine’s name is   a) known   b) unknown   c) secret', 'b'),
                  ('The unknowns now belong to   a) Grace   b) Petra   c) nobody', 'b')]),
