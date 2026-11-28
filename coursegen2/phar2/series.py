@@ -132,6 +132,7 @@ collect collects collected collection collecting
 sticker stickers
 chemist chemists
 van vans
+strength strengths quantity quantities entry entries
 """
 
 DOMAIN = DOMAIN.split()
