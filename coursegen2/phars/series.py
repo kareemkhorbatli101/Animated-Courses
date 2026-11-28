@@ -133,6 +133,7 @@ sticker stickers
 chemist chemists
 van vans supervision route routes extract extracts daily
 lung lungs shaken pill pills chew chews chewed crush crushes crushed
+ink pen pens crease creases
 """
 
 DOMAIN = DOMAIN.split()

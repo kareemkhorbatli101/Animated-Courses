@@ -1322,7 +1322,9 @@ ICON_FOR = {
  'repeat': 'form', 'item': 'pillbottle', 'date': 'calendar',
  'signature': 'signature', 'prescriber': 'person', 'wait': 'clock',
  'note': 'card', 'ticket': 'card', 'address': 'door',
- 'stock room': 'door',
+ 'stock room': 'door', 'query': 'speech', 'answer': 'tick',
+ 'line': 'form', 'valid': 'tick', 'strength': 'pillbottle',
+ 'query desk': 'counterdesk',
 
 }
 

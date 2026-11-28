@@ -928,7 +928,7 @@ review=[
    example='Is there a date on your copy?  —  Q',
    bank=['waits for a person', 'one answerable line', 'fills the gap itself', 'sounds confident'],
    bank_head='The marks of the two kinds',
-   pics=['a query', 'speech', 'cross', 'tick'],
+   pics=['a query', 'phone', 'cross', 'tick'],
    pairs=[('Is there a date on your copy?', 'Q'),
           ('It is clearly this week’s. Date it Monday.', 'G'),
           ('Can you confirm the second item’s strength?', 'Q'),
