@@ -1359,6 +1359,8 @@ ICON_FOR = {
  'assemble': 'tray', 'in turn': 'card', 'stage': 'form', 'cycle': 'clock',
  'take in': 'counterdesk',
  'pass': 'hand', 'complete': 'tick', 'mid-procedure': 'clock',
+ 'crystal': 'demin', 'cell': 'person', 'brittle': 'cross',
+ 'dissolve': 'drop', 'junction': 'dentine', 'prism': 'enamel',
  'lay out': 'tray', 'drawer': 'shelfunit',
  'index': 'card', 'contents page': 'form', 'edition': 'calendar',
  'source': 'book',

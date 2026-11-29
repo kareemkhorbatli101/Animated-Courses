@@ -163,6 +163,11 @@ sound unsound bite bites biting keratin keratinise keratinised ligament
 millimetre millimetres moist muscle muscles opening openings receptor receptors
 seal seals sealed tender tough firm firmer stiff crush crushes crushing
 grind grinds grinding oral curve curves lip lips
+calcium phosphate chemistry biology biological pathology operative
+preventive prevention intervention subsurface facet facets cuspal optics
+porous fluid vessels grain shield property properties mechanical
+concession concessions semicolon prose rod rods lattice packed packing
+stain stains stained steel cement shiny shine dull dullness
 """.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
