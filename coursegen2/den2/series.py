@@ -126,6 +126,10 @@ appointment record notation laboratory prescription referral consent
 odont odontics endodontics orthodontics prosthodontics periodontics
 interdental interproximal preoperative sublingual orofacial masticatory
 palpate palpation bimanual inspection identification examination
+shelve shelved shelving urgent urgently expired expire expires loan loans
+lend lent sample samples senior seniors debrief debriefs evidence blame
+blamed blaming torn spare signature signatures trace traced chase chased
+recommend recommends recommended
 hygiene hygienic occlusally interdentally sterile
 finding findings swelling swollen toothpaste toothbrush notation
 quadrants surfaces dentures implants braces radiographs
@@ -176,6 +180,9 @@ ICON_FOR = {
     'store': 'shelfunit', 'gloves': 'gloves',
     'appointment': 'calendar', 'diary': 'book', 'book': 'pen',
     'cancel': 'cross', 'move': 'send', 'gap': 'star',
+    'enough': 'tick', 'stock': 'shelfunit', 'shelf': 'shelfunit',
+    'count': 'counttriangle', 'delivery': 'basket', 'minimum': 'counttriangle',
+    'run out': 'cross', 'supplier': 'send', 'bin': 'basket',
     'reminder': 'phone', 'on time': 'clock', 'waiting list': 'card',
     'no-show': 'door', 'estimate': 'form', 'price': 'plabel',
     'cost': 'balance', 'total': 'counttriangle', 'item': 'card',
