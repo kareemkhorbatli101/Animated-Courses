@@ -156,3 +156,17 @@ CAST_ROLE.update({'Thandiwe Mabaso': 'patient', 'Marco Alvarez': 'patient',
 for _n, _r in CAST_ROLE.items():
     CAST_LOOK.setdefault(_n, dict(skin='3', hair='black', style='short', tunic='teal'))
     CAST_LOOK[_n]['role'] = _r
+
+# Per-series icon choices: dental meanings that must beat the shared map.
+ICON_FOR = {
+    'isolate': 'tooth', 'suction': 'cylinder', 'dam': 'patch',
+    'cotton roll': 'capsule', 'spray': 'water', 'seal': 'lips',
+    'throat': 'mouth', 'swallow': 'drop', 'island': 'enamel',
+    'pool': 'bowl', 'gag reflex': 'person', 'upright': 'chair',
+    'gauze guard': 'mask', 'pause signal': 'hand',
+    'set-up card': 'card', 'need': 'basket', 'missing': 'cross',
+    'lay out': 'benchtop', 'decay': 'cavity', 'place': 'tweezers',
+    'shape': 'bur', 'layer': 'superimposed', 'warn': 'flash',
+    'calm': 'balance', 'high spot': 'occlusal', 'tomorrow': 'calendar',
+    'blue paper': 'patch',
+}

@@ -1371,8 +1371,16 @@ ICON_FOR = {
 }
 
 
+ICON_FOR_LOCAL = {}   # per-series overrides, set by make2/teacher2 from series.py
+
+
 def pick_icon(term):
-    k = re.sub(r'^(a|an|the|to)\s+', '', str(term).lower()).strip()
+    full = str(term).lower().strip()
+    k = re.sub(r'^(a|an|the|to)\s+', '', full).strip()
+    if full in ICON_FOR_LOCAL:
+        return ICON_FOR_LOCAL[full]
+    if k in ICON_FOR_LOCAL:
+        return ICON_FOR_LOCAL[k]
     if k in ICON_FOR:
         return ICON_FOR[k]
     if k in ICON_NAMES:

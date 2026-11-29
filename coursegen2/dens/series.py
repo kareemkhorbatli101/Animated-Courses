@@ -170,7 +170,7 @@ concession concessions semicolon prose rod rods lattice packed packing
 stain stains stained steel cement shiny shine dull dullness junction junctions prism prisms vessel
 channel channels corridor corridors machinery sensitivity defence defences
 growth recovery spontaneous lingering lingers irritated comma commas
-punctuation brittleness permanence verdict logic physics protocol puzzle
+punctuation brittleness permanence verdict logic physics protocol puzzle pocket pockets socket sockets fibre fibres collar collars anchor anchors anchored mobility recession probing sensor sensors resorbed resorption suspension suspended blanch splint splints graft grafts inflamed inflammation reversible margin margins
 jolt jolts
 """.split()
 
@@ -179,3 +179,13 @@ CAST_ROLE.update({'Mrs Patel': 'patient', 'Thandiwe Mabaso': 'patient'})
 for _n, _r in CAST_ROLE.items():
     CAST_LOOK.setdefault(_n, dict(skin='3', hair='black', style='short', tunic='teal'))
     CAST_LOOK[_n]['role'] = _r
+
+# Per-series icon choices: histology meanings that must beat the shared map.
+ICON_FOR = {
+    'hardness': 'bone', 'repair': 'remin', 'wear': 'occlusal',
+    'crystal': 'star', 'white spot': 'demin', 'sensitive': 'flash',
+    'respond': 'hand', 'blood supply': 'drop', 'lay down': 'superimposed',
+    'story': 'book', 'irreversible': 'cross',
+    'socket': 'root', 'attach': 'attachment', 'probe': 'perioprobe',
+    'cuff': 'gum', 'recession': 'root', 'sling': 'ligament',
+}

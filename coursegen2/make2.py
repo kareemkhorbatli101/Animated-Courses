@@ -11,6 +11,7 @@ if '--units' in sys.argv:
 sys.path.insert(0, os.path.join(HERE, PKG))
 import series
 import render as R, art, art2, figs, figs2 as F2, build2, gates2
+F2.ICON_FOR_LOCAL = getattr(series, 'ICON_FOR', {})
 
 B = series.BOOKS[CODE]
 R.set_accent(B['level'])
