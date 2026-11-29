@@ -167,7 +167,11 @@ calcium phosphate chemistry biology biological pathology operative
 preventive prevention intervention subsurface facet facets cuspal optics
 porous fluid vessels grain shield property properties mechanical
 concession concessions semicolon prose rod rods lattice packed packing
-stain stains stained steel cement shiny shine dull dullness
+stain stains stained steel cement shiny shine dull dullness junction junctions prism prisms vessel
+channel channels corridor corridors machinery sensitivity defence defences
+growth recovery spontaneous lingering lingers irritated comma commas
+punctuation brittleness permanence verdict logic physics protocol puzzle
+jolt jolts
 """.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
