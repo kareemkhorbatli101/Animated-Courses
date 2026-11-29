@@ -175,6 +175,7 @@ vocab_tasks=[
 ],
 
 g_point='the rules: must, never, and not until',
+g_source='the ten sentences on the preview page',
 g_rule=['A rule at this bench uses must: you must check each instrument before it goes into a pouch.',
         'The hardest rules use never: the dirty gloves never touch the clean side. Never has no small print and no good days.',
         'Not until holds the order of the journey: nothing is safe until the cycle has finished and proved itself.',

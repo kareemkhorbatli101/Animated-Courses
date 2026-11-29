@@ -170,7 +170,7 @@ concession concessions semicolon prose rod rods lattice packed packing
 stain stains stained steel cement shiny shine dull dullness junction junctions prism prisms vessel
 channel channels corridor corridors machinery sensitivity defence defences
 growth recovery spontaneous lingering lingers irritated comma commas
-punctuation brittleness permanence verdict logic physics protocol puzzle pocket pockets socket sockets fibre fibres collar collars anchor anchors anchored mobility recession probing sensor sensors resorbed resorption suspension suspended blanch splint splints graft grafts inflamed inflammation reversible margin margins cushion cushions skull forehead chin cheek cheeks filter filters glide glides glided bulge bulges clench clenches clenching duct ducts territory territories drainage radiate radiates referred symmetry symmetrical tender tenderness swelling node nodes gland glands yawn yawns tingle tingling swell swells infection infections temple temples hinge hinges pea pea-sized proof prove proves proved
+punctuation brittleness permanence verdict logic physics protocol puzzle pocket pockets socket sockets fibre fibres collar collars anchor anchors anchored mobility recession probing sensor sensors resorbed resorption suspension suspended blanch splint splints graft grafts inflamed inflammation reversible margin margins cushion cushions skull forehead chin cheek cheeks filter filters glide glides glided bulge bulges clench clenches clenching duct ducts territory territories drainage radiate radiates referred symmetry symmetrical tender tenderness swelling node nodes gland glands yawn yawns tingle tingling swell swells infection infections temple temples hinge hinges pea pea-sized proof prove proves proved conditional conditionals zero zeros unless forecast forecasts viva snack snacks snacking tablet tablets dip dips gram grams lubrication molecule molecules isotonic trigeminal athlete athletes coach coaches thirst protection protections kit kits nerve nerves squash flashcard flashcards
 jolt jolts
 """.split()
 
@@ -192,4 +192,8 @@ ICON_FOR = {
     'gland': 'bowl', 'node': 'gum', 'artery': 'drop', 'supply': 'send',
     'referred pain': 'cross', 'territory': 'card', 'maxilla': 'tooth',
     'mandible': 'bone', 'drainage': 'drop', 'duct': 'cylinder',
+    'saliva': 'drop', 'flow': 'water', 'lubricate': 'lips',
+    'acid': 'demin', 'neutralise': 'balance', 'minerals': 'remin',
+    'dry': 'cross', 'protect': 'tick', 'frequency': 'clock',
+    'curve': 'counttriangle', 'medication list': 'form',
 }
