@@ -147,6 +147,7 @@ sound unsound bite bites biting keratin keratinise keratinised ligament
 millimetre millimetres moist muscle muscles opening openings receptor receptors
 seal seals sealed tender tough firm firmer stiff crush crushes crushing
 grind grinds grinding oral curve curves lip lips
+bench benches stock stocks restock restocks restocked procedure procedures
 """.split()
 
 CAST_ROLE = {n: r for n, r in CAST}

@@ -1358,6 +1358,8 @@ ICON_FOR = {
  'note': 'pen', 'empty-handed': 'hand', 'not today': 'calendar',
  'assemble': 'tray', 'in turn': 'card', 'stage': 'form', 'cycle': 'clock',
  'take in': 'counterdesk',
+ 'pass': 'hand', 'complete': 'tick', 'mid-procedure': 'clock',
+ 'lay out': 'tray', 'drawer': 'shelfunit',
  'index': 'card', 'contents page': 'form', 'edition': 'calendar',
  'source': 'book',
 
