@@ -139,6 +139,11 @@ label labels labelled labelling policy policies handle handled handles
 handling honour honoured honours reassure reassured reassures reassuring
 schedule scheduled schedules suggestion suggestions act acts acted hide
 hidden erasure entry entries
+confirm confirmed confirms confirming slot slots steer steered steers
+steering propose proposes proposed due deferred defer buffer arrival
+arrivals rebalance rebalancing rebalanced continuous visible realistic
+correction corrections fail fails failed failure failures skip skipped
+skipping
 hygiene hygienic occlusally interdentally sterile
 finding findings swelling swollen toothpaste toothbrush notation
 quadrants surfaces dentures implants braces radiographs
@@ -203,4 +208,9 @@ ICON_FOR = {
     'cost': 'balance', 'total': 'counttriangle', 'item': 'card',
     'agree': 'tick', 'in writing': 'pen', 'sign': 'signature', 'valid until': 'calendar',
     'deposit': 'pbag', 'receipt': 'form',
+    'week ahead': 'calendar', 'week': 'calendar', 'prepare': 'hand',
+    'expect': 'clock', 'summary': 'form', 'look-back': 'book',
+    'is coming': 'clock', 'coming': 'clock', 'going to': 'send',
+    'going': 'send', 'will': 'star', 'plan': 'card', 'confirm': 'tick',
+    'slot': 'calendar', 'steer': 'hand', 'buffer': 'balance',
 }

@@ -200,6 +200,12 @@ bluffs scroll scrolling mild minority location locations suspicion weaken
 weakens weakened twin twins steer steers steered rank ranks ranked danger
 dangers loop loops horror
 jolt jolts
+cohesive cohesively cohere coherence binder binders bind binds binding bound capstone pivot pivots
+integration integrate integrates integrated interruption interruptions
+bond bonded bonding fracture fractured fractures medication medications
+preventability investigation investigations jargon latter discussion
+discussions bare wards ward seam seams self frame frames
+throughline callback callbacks transition transitions signpost signposted
 """.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
@@ -232,4 +238,9 @@ ICON_FOR = {
     'crack': 'patch', 'chain': 'superimposed', 'night grinder': 'person',
     'grinder': 'person', 'secondary decay': 'demin', 'failure': 'cross',
     'cause': 'root', 'history': 'form', 'leak': 'drop',
+    'presentation': 'form', 'thread': 'superimposed', 'cohesion': 'send',
+    'reference': 'book', 'discourse marker': 'flash', 'marker': 'flash',
+    'summarise': 'tick', 'performance': 'star', 'integrate': 'superimposed',
+    'substitution': 'send', 'coherence': 'superimposed', 'transition': 'send',
+    'callback': 'book', 'throughline': 'superimposed',
 }
