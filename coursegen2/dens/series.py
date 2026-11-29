@@ -171,6 +171,7 @@ stain stains stained steel cement shiny shine dull dullness junction junctions p
 channel channels corridor corridors machinery sensitivity defence defences
 growth recovery spontaneous lingering lingers irritated comma commas
 punctuation brittleness permanence verdict logic physics protocol puzzle pocket pockets socket sockets fibre fibres collar collars anchor anchors anchored mobility recession probing sensor sensors resorbed resorption suspension suspended blanch splint splints graft grafts inflamed inflammation reversible margin margins cushion cushions skull forehead chin cheek cheeks filter filters glide glides glided bulge bulges clench clenches clenching duct ducts territory territories drainage radiate radiates referred symmetry symmetrical tender tenderness swelling node nodes gland glands yawn yawns tingle tingling swell swells infection infections temple temples hinge hinges pea pea-sized proof prove proves proved conditional conditionals zero zeros unless forecast forecasts viva snack snacks snacking tablet tablets dip dips gram grams lubrication molecule molecules isotonic trigeminal athlete athletes coach coaches thirst protection protections kit kits nerve nerves squash flashcard flashcards
+appraise appraisal appraiser appraisers appraises appraised axes axis bench carve carved carving carves comparator comparators comparative comparatives conference conferences conservation conserve conserves conserved damp environmental etch etched etching flow flows fund funded funding funds graph graphs lab labs mercury mixture mixtures proven removal repairability representative representatives slogan slogans superlative superlatives survival unproven
 jolt jolts
 """.split()
 
@@ -196,4 +197,9 @@ ICON_FOR = {
     'acid': 'demin', 'neutralise': 'balance', 'minerals': 'remin',
     'dry': 'cross', 'protect': 'tick', 'frequency': 'clock',
     'curve': 'counttriangle', 'medication list': 'form',
+    'material': 'cylinder', 'property': 'counttriangle', 'strength': 'occlusal',
+    'wear': 'demin', 'bond': 'superimposed', 'shrink': 'cavity',
+    'trade-off': 'balance', 'conditions': 'drop', 'composite': 'restoration',
+    'amalgam': 'patch', 'evidence': 'book', 'sinus': 'root',
+    'slogan': 'plabel', 'graph': 'counttriangle', 'load': 'occlusal',
 }

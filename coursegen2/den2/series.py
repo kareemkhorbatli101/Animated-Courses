@@ -177,5 +177,8 @@ ICON_FOR = {
     'appointment': 'calendar', 'diary': 'book', 'book': 'pen',
     'cancel': 'cross', 'move': 'send', 'gap': 'star',
     'reminder': 'phone', 'on time': 'clock', 'waiting list': 'card',
-    'no-show': 'door',
+    'no-show': 'door', 'estimate': 'form', 'price': 'plabel',
+    'cost': 'balance', 'total': 'counttriangle', 'item': 'card',
+    'agree': 'tick', 'in writing': 'pen', 'sign': 'signature', 'valid until': 'calendar',
+    'deposit': 'pbag', 'receipt': 'form',
 }
