@@ -12,6 +12,27 @@ DENT.page("u1-s04", {
   "title": "Vocabulary 2"
  },
  "objective": "This screen carries the book's own Part 3 — VOCABULARY — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 3 of Unit 1, Vocabulary. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "3.3",
+    "what": "Put the word that goes with it: type the missing word in each gap"
+   },
+   {
+    "ref": "3.4",
+    "what": "Say these out loud to your partner. Then write them: type a short answer to each question"
+   }
+  ],
+  "marking": [
+   "2 cards here are marked against the answer key printed in the teacher's edition of this book.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+  "minutes": "Part 3 takes about 8 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c1",
@@ -43,7 +64,7 @@ DENT.page("u1-s04", {
    "bookRef": "Unit 1 · 3.4",
    "type": "shortanswer",
    "title": "Say these out loud to your partner. Then write them.",
-   "instruction": "Use the sentences from the preview page. Say the sentence OUT LOUD first, then type what you said. (0 is done for you: Say your own name and your nurse’s name.   (My name is … This is …))",
+   "instruction": "Use the sentences from <a href=\"s02-preview.html\">the preview page (&sect;2)</a>. Say the sentence OUT LOUD first, then type what you said. (0 is done for you: Say your own name and your nurse’s name.   (My name is … This is …))",
    "items": [
     {
      "accept": "Can you tell me your name, please?",
@@ -93,7 +114,8 @@ DENT.page("u1-s04", {
      "accept": "Is that comfortable?",
      "q": "Ask about the chair."
     }
-   ]
+   ],
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
   }
  ]
 });

@@ -1,0 +1,167 @@
+/* English for Dentists A2-1 — this course's own additions on top of the lifted
+   app.css + dent.css. Kept in a SEPARATE file so a re-lift of the donor styles
+   cannot drop them and so nothing here can reach another course.
+
+   Source of truth: tools/dent/assets/dent-ext.css in the engine repo. */
+
+/* ------------------------------------------------------------------
+   1. TAP TARGETS. Measured before this file existed: the per-line speaker
+   buttons were 24x24, "Say it" 76x29, and Check / Try again / Show me / Hint
+   38px high, all under the 44px floor. Height is set with min-height rather
+   than height so a wrapped label still grows.
+   ------------------------------------------------------------------ */
+.btn, .btn-sm, button.chip-say, button.para-say, button.ord-say,
+.ord-block, .chip, select, .pick button {
+  min-height: 44px;
+}
+/* a chip holding a three-letter word was 43px wide: one pixel under the floor */
+.chip, .pick button { min-width: 44px; justify-content: center; }
+/* an icon-only button is as narrow as its icon: 38px for the print and theme
+   tools, 24 for the line speakers, 28 for the ones on an ordering block */
+button.para-say, button.chip-say, button.ord-say,
+.tb-tools .btn, .tb-tools button, .tb-tools a {
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+/* the self-tick boxes: 16x16 before, and they are the whole verdict on a
+   spoken card */
+.rubric input[type="checkbox"] {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+}
+.rubric .rub-row {
+  min-height: 44px;
+  align-items: center;
+  gap: 10px;
+}
+/* a chip is a word, not a button-shaped word: padding, not a tall box */
+.chip { display: inline-flex; align-items: center; }
+
+/* ------------------------------------------------------------------
+   2. THE HEADER ON A PHONE. The course name wrapped to three lines and the
+   bar stood 161px tall against 59px on the desktop, so the first card began
+   475px down. The brand keeps one line and ellipses instead.
+   ------------------------------------------------------------------ */
+@media (max-width: 640px) {
+  .topbar .brand span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 42vw;
+  }
+  /* The breadcrumb repeats the Unit map button and the page title that sits two
+     centimetres below it. On a phone it cost a whole line of a 161px bar, and
+     forcing it onto one line with nowrap pushed the page 73px wide - measured, as
+     a sideways scroll on seven screens. It goes instead. */
+  .topbar .crumbs { display: none; }
+  /* FIVE 44px TOOLS DO NOT FIT BESIDE THE BRAND ON A 360px PHONE. Letting them
+     wrap inside their own box stacked them one per line and made the header
+     250px tall - worse than the 161px it replaced, and invisible to a gate that
+     only asks about sideways scroll. They take a full-width line of their own
+     instead, in one row: brand on top, tools under it, about 110px in all. */
+  .topbar .wrap {
+    flex-wrap: wrap;
+    max-width: 100%;
+    overflow-x: clip;
+    row-gap: 4px;
+  }
+  .topbar .tb-tools {
+    flex: 1 0 100%;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+  .topbar .spacer, .topbar .grow { display: none; }
+}
+
+/* ------------------------------------------------------------------
+   3. "HOW TO USE THIS PAGE"
+   ------------------------------------------------------------------ */
+.dent-guide-row { margin: 14px 0 6px; display: flex; gap: 10px; flex-wrap: wrap; }
+.dent-guide-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 8px 16px;
+  border: 1px solid var(--accent, #0e5a63);
+  border-radius: 10px;
+  background: var(--card, #fff);
+  color: var(--accent, #0e5a63);
+  font: 600 15px/1.3 inherit;
+  cursor: pointer;
+}
+.dent-guide-btn:hover { background: rgba(14, 90, 99, .07); }
+.dent-guide-btn:focus-visible { outline: 3px solid var(--accent, #0e5a63); outline-offset: 2px; }
+@media (max-width: 640px) { .dent-guide-btn { width: 100%; justify-content: center; } }
+
+.dent-guide h4 { margin: 16px 0 6px; font-size: 15px; }
+.dent-guide h4:first-child { margin-top: 0; }
+.dent-guide ol, .dent-guide ul { margin: 0; padding-left: 20px; }
+.dent-guide li { margin: 5px 0; line-height: 1.5; }
+.dent-guide .ref {
+  display: inline-block; min-width: 34px;
+  font-weight: 700; color: var(--accent, #0e5a63);
+}
+.dent-guide .note { margin-top: 6px; color: var(--ink-2, #555); font-size: 14px; }
+
+/* a one-time nudge, on the unit's first screen only */
+.dent-nudge {
+  margin-left: 8px; font-size: 13px; font-weight: 600;
+  color: var(--accent, #0e5a63); align-self: center;
+}
+
+/* ------------------------------------------------------------------
+   4. THE LOCKED SCRIPT. The paragraphs are REMOVED from the DOM, not hidden:
+   a learner can read hidden text in two taps and a gate cannot tell CSS
+   "collapsed" from "absent".
+   ------------------------------------------------------------------ */
+.dent-locked {
+  border: 1px dashed var(--line, #cfd8dc);
+  border-radius: 10px;
+  padding: 14px 16px;
+  background: rgba(14, 90, 99, .04);
+  margin: 10px 0;
+}
+.dent-locked p { margin: 0 0 10px; color: var(--ink-2, #555); }
+.dent-locked .dent-unlock { min-height: 44px; }
+.dent-locked .dent-unlock[disabled] { opacity: .55; cursor: not-allowed; }
+
+/* ------------------------------------------------------------------
+   5. THE FLUENCY CLOCK
+   ------------------------------------------------------------------ */
+.dent-timer { margin: 12px 0; }
+.dent-timer .rounds { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.dent-timer .round {
+  border: 1px solid var(--line, #cfd8dc); border-radius: 999px;
+  padding: 6px 14px; min-height: 44px; display: inline-flex; align-items: center;
+  font-weight: 600;
+}
+.dent-timer .round.on { background: var(--accent, #0e5a63); color: #fff; border-color: transparent; }
+.dent-timer .round.done { opacity: .6; }
+.dent-timer .clock {
+  font: 700 34px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 1px; margin: 6px 0 10px;
+}
+
+/* ------------------------------------------------------------------
+   6. THE SOLO PATH note — the book's words stay, this sits beside them
+   ------------------------------------------------------------------ */
+.dent-solo {
+  border-left: 3px solid var(--accent, #0e5a63);
+  background: rgba(14, 90, 99, .05);
+  border-radius: 0 10px 10px 0;
+  padding: 10px 14px; margin: 10px 0;
+  font-size: 15px; line-height: 1.5;
+}
+.dent-solo b { color: var(--accent, #0e5a63); }
+
+/* ------------------------------------------------------------------
+   7. ARABIC
+   ------------------------------------------------------------------ */
+.dent-ar-table { width: 100%; border-collapse: collapse; }
+.dent-ar-table td { padding: 9px 6px; border-top: 1px solid var(--line, #cfd8dc); vertical-align: top; }
+.dent-ar-table .en { font-weight: 600; }
+.dent-ar-table .ar { direction: rtl; text-align: right; font-size: 17px; }
+.dent-ar-table .note { color: var(--ink-2, #555); font-size: 14px; }

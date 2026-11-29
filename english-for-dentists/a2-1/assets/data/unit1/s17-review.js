@@ -12,6 +12,45 @@ DENT.page("u1-s17", {
   "title": "Review and Can-Do"
  },
  "objective": "This screen carries the book's own Part 10 — REVIEW — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 10 of Unit 1, Review. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "10.1",
+    "what": "Put the six lines of one appointment in the order they happen: click a line, then click the slot it belongs in"
+   },
+   {
+    "ref": "10.2",
+    "what": "LISTENING  ·  Four things from 5.1 that you did not write down: choose one option for each question"
+   },
+   {
+    "ref": "10.3",
+    "what": "SPEAKING  ·  A patient who answers before you ask: read it, and press a speaker to hear any line"
+   },
+   {
+    "ref": "10.4",
+    "what": "WRITING  ·  The same visit, written for somebody else: write into the frame, one box per line"
+   },
+   {
+    "ref": "10.5",
+    "what": "READING  ·  Which of these is a record, and which is a story?: click a line, then click the column it belongs to"
+   },
+   {
+    "ref": "can-do",
+    "what": "CAN YOU DO THESE NOW?: answer in your own words in the boxes — then tick, honestly, what you actually said"
+   }
+  ],
+  "marking": [
+   "3 cards here are marked against the answer key printed in the teacher's edition of this book.",
+   "The tick lists are your own honest mark on your own speaking. Nothing here heard you.",
+   "The writing and discussion boxes are saved, not scored; where the teacher's book has a model answer, Show me gives you it to compare against.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "Student B is the patient, and here the patient already has a voice: press the speaker on each of the patient’s lines in the model and answer it out loud before you press the next one. You still have to get both identifiers.",
+  "minutes": "Part 10 takes about 2 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c1",
@@ -19,6 +58,7 @@ DENT.page("u1-s17", {
    "bookRef": "Unit 1 · 10.1",
    "type": "order",
    "title": "Put the six lines of one appointment in the order they happen.",
+   "instruction": "Put the six lines of one appointment in the order they happen, from calling the patient through to writing the record.",
    "say": {
     "key": "course"
    },
@@ -156,6 +196,7 @@ DENT.page("u1-s17", {
    "type": "study",
    "title": "SPEAKING  ·  A patient who answers before you ask",
    "instruction": "Run an opening in which the patient gives the name before you ask for it. Student B walks in and says “Thandiwe Mabaso, nine o’clock.” Student A still has to get both identifiers and still has to say every move first. Three minutes, then swap. Use your own practice and your own nurse’s name.",
+   "solo": "Student B is the patient, and here the patient already has a voice: press the speaker on each of the patient’s lines in the model and answer it out loud before you press the next one. You still have to get both identifiers.",
    "visual": [
     {
      "img": "../assets/figures/fig-1-121.png",

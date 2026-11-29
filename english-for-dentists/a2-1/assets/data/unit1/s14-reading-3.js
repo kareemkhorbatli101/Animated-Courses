@@ -12,6 +12,36 @@ DENT.page("u1-s14", {
   "title": "Reading 3 — Checking who the patient is"
  },
  "objective": "This screen carries the book's own Part 7 — READING — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 7 of Unit 1, Reading. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "7.3a",
+    "what": "Answer from what you do now: answer in your own words in the boxes"
+   },
+   {
+    "ref": "7.3",
+    "what": "Checking who the patient is: read it, and press a speaker to hear any line"
+   },
+   {
+    "ref": "7.3b",
+    "what": "Answer with a few words: type a short answer to each question"
+   },
+   {
+    "ref": "7.3c",
+    "what": "True or false? If it is false, write the correction in six words or fe: choose one option for each question"
+   }
+  ],
+  "marking": [
+   "2 cards here are marked against the answer key printed in the teacher's edition of this book.",
+   "The writing and discussion boxes are saved, not scored; where the teacher's book has a model answer, Show me gives you it to compare against.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "A scanning task, and it works alone: give yourself the seconds the book asks for, find the two or three things, and only then open the text below.",
+  "minutes": "Part 7 takes about 10 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c1",
@@ -20,6 +50,7 @@ DENT.page("u1-s14", {
    "type": "discuss",
    "title": "Answer from what you do now.",
    "instruction": "One minute with your partner.",
+   "solo": "A scanning task, and it works alone: give yourself the seconds the book asks for, find the two or three things, and only then open the text below.",
    "visual": [
     {
      "img": "../assets/figures/fig-1-87.png",
@@ -98,7 +129,7 @@ DENT.page("u1-s14", {
    "bookRef": "Unit 1 · 7.3b",
    "type": "shortanswer",
    "title": "Answer with a few words.",
-   "instruction": "Example:  How many things do you check?  (two) (0 is done for you: How many things do you check?   (two))",
+   "instruction": "Example:  How many things do you check?  (two)",
    "items": [
     {
      "accept": "the patient",

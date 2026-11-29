@@ -12,6 +12,27 @@ DENT.page("u1-s05", {
   "title": "Grammar — the rules and 4.1"
  },
  "objective": "This screen carries the book's own Part 4 — GRAMMAR  ·  asking and offering: can you, would you, I am going to — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 4 of Unit 1, Grammar  ·  Asking And Offering: Can You, Would You, I Am Going To. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "rule",
+    "what": "GRAMMAR  ·  asking and offering: can you, would you, I am going to: read it, and press a speaker to hear any line"
+   },
+   {
+    "ref": "4.1",
+    "what": "Write can you, would you like or I am going to: tap the right word inside each sentence"
+   }
+  ],
+  "marking": [
+   "1 card here is marked against the answer key printed in the teacher's edition of this book.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "",
+  "minutes": "Part 4 takes about 8 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c1",
@@ -69,7 +90,7 @@ DENT.page("u1-s05", {
    "bookRef": "Unit 1 · 4.1",
    "type": "choiceinline",
    "title": "Write can you, would you like or I am going to.",
-   "instruction": "Example:  Can you tell me your name, please? (Example: Can you tell me your name, please?)",
+   "instruction": "Example:  Can you tell me your name, please?",
    "items": [
     {
      "text": "{{Can you|Would you like|I am going to}} put the chair back now.",

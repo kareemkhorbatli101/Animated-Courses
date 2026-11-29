@@ -12,6 +12,35 @@ DENT.page("u1-s08", {
   "title": "Listening 2 — The nurse tells you about the morning"
  },
  "objective": "This screen carries the book's own Part 5 — LISTENING — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 5 of Unit 1, Listening. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "5.2a",
+    "what": "Before you listen, choose what you expect from the list of the morning: choose one option for each question"
+   },
+   {
+    "ref": "5.2",
+    "what": "The nurse tells you about the morning: read it, and press a speaker to hear any line — the script opens once you have tried the gap-fill"
+   },
+   {
+    "ref": "5.2b",
+    "what": "Listen. Write the time or the number: type the missing word in each gap"
+   },
+   {
+    "ref": "5.2c",
+    "what": "Answer in one or two words: type a short answer to each question"
+   }
+  ],
+  "marking": [
+   "3 cards here are marked against the answer key printed in the teacher's edition of this book.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "",
+  "minutes": "Part 5 takes about 14 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c1",
@@ -100,7 +129,7 @@ DENT.page("u1-s08", {
    "bookRef": "Unit 1 · 5.2 · script",
    "type": "study",
    "title": "The nurse tells you about the morning",
-   "instruction": "You will hear: a dental nurse and a dentist, before the first patient Press play and LISTEN first; read along only when you need to. Each person speaks in their own voice.",
+   "instruction": "You will hear: a dental nurse and a dentist, before the first patient. Press play and listen. Each person speaks in their own voice. The script stays shut until you have tried the task below — that is the book's own rule.",
    "passage": {
     "title": "The recording",
     "listenLabel": "Play the whole recording",
@@ -317,6 +346,10 @@ DENT.page("u1-s08", {
      }
     ]
    },
+   "lockScript": {
+    "untilCard": "c3",
+    "why": "The words you need are in the recording. Play it as many times as you like — the script opens as soon as you have tried the gap-fill below, which is the order the book asks for."
+   },
    "doneLabel": "I listened to the whole recording"
   },
   {
@@ -333,8 +366,7 @@ DENT.page("u1-s08", {
     "3": "ten",
     "4": "ten",
     "5": "filling"
-   },
-   "before": "0 is done for you: Mrs Mabaso is first, at nine o’clock."
+   }
   },
   {
    "id": "c4",
@@ -342,7 +374,7 @@ DENT.page("u1-s08", {
    "bookRef": "Unit 1 · 5.2c",
    "type": "shortanswer",
    "title": "Answer in one or two words.",
-   "instruction": "Example:  Who is running late?  (Mr Alvarez) (0 is done for you: Who is running late?   (Mr Alvarez))",
+   "instruction": "Example:  Who is running late?  (Mr Alvarez)",
    "items": [
     {
      "accept": "it is a first visit",

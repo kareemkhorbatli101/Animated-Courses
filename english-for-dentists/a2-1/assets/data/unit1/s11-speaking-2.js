@@ -12,6 +12,32 @@ DENT.page("u1-s11", {
   "title": "Speaking — 6.3 and the fluency runs"
  },
  "objective": "This screen carries the book's own Part 6 — SPEAKING — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 6 of Unit 1, Speaking. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "6.3",
+    "what": "The whole two minutes: read it, and press a speaker to hear any line"
+   },
+   {
+    "ref": "6.3 cards",
+    "what": "The two patient cards: answer in your own words in the boxes — then tick, honestly, what you actually said"
+   },
+   {
+    "ref": "6.4",
+    "what": "FLUENCY  ·  The first two minutes, three times: do it away from the screen, then write what happened — start the clock and say the same thing three times"
+   }
+  ],
+  "marking": [
+   "The tick lists are your own honest mark on your own speaking. Nothing here heard you.",
+   "The writing and discussion boxes are saved, not scored; where the teacher's book has a model answer, Show me gives you it to compare against.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "This page was written for a classroom, and more than one task on it asks for a partner. Each of those carries its own 'On your own' line — the short version is: say it aloud anyway, record it, and play it back against the model.",
+  "minutes": "Part 6 takes about 17 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c1",
@@ -76,6 +102,7 @@ DENT.page("u1-s11", {
    "type": "discuss",
    "title": "The two patient cards",
    "instruction": "Run the whole two minutes out loud. You are the dentist; the card is your patient. Then swap cards and run it again. Tick what your run had, honestly.",
+   "solo": "No second person needed: the patient’s lines are on the model above, each with its own speaker button in the patient’s voice. Press the patient’s line, answer it out loud, press the next one. Record the whole run and play it back against the checklist.",
    "notes": [
     {
      "title": "Patient card 1",
@@ -132,6 +159,12 @@ DENT.page("u1-s11", {
      "caption": "The falling clock. The content does not change; the time does."
     }
    ],
+   "rounds": [
+    4,
+    3,
+    2
+   ],
+   "solo": "The three partners are three runs, not three people. Start the clock, say the whole two minutes to the empty chair, and when it stops, start the next turn and say the SAME thing in less time. Nothing new goes in — only the speed changes.",
    "placeholder": "After the third run: which line still slows you down?"
   }
  ]

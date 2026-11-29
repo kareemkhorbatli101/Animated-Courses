@@ -12,6 +12,27 @@ DENT.page("u1-s02", {
   "title": "The Words and the Sentences"
  },
  "objective": "This screen carries the book's own Part 2 — THE WORDS AND THE SENTENCES OF THIS UNIT — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 2 of Unit 1, The Words And The Sentences Of This Unit. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "preview",
+    "what": "The Words And The Sentences Of This Unit: read it, and press a speaker to hear any line"
+   },
+   {
+    "ref": "2.1",
+    "what": "Match each word with what it means: click a meaning, then click the word it belongs to"
+   }
+  ],
+  "marking": [
+   "1 card here is marked against the answer key printed in the teacher's edition of this book.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "",
+  "minutes": "Part 2 takes about 18 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c1",

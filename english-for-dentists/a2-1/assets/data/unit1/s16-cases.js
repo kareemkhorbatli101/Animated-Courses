@@ -12,6 +12,35 @@ DENT.page("u1-s16", {
   "title": "Cases to Talk About"
  },
  "objective": "This screen carries the book's own Part 9 — CASES TO TALK ABOUT — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 9 of Unit 1, Cases To Talk About. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "9",
+    "what": "Cases To Talk About: read it, and press a speaker to hear any line"
+   },
+   {
+    "ref": "9.1",
+    "what": "CASE 1  ·  Two patients, one family name: answer in your own words in the boxes"
+   },
+   {
+    "ref": "9.2",
+    "what": "CASE 2  ·  The patient who did not hear you: answer in your own words in the boxes"
+   },
+   {
+    "ref": "9.3",
+    "what": "CASE 3  ·  The chair that went back too early: answer in your own words in the boxes"
+   }
+  ],
+  "marking": [
+   "The writing and discussion boxes are saved, not scored; where the teacher's book has a model answer, Show me gives you it to compare against.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "This page was written for a classroom, and more than one task on it asks for a partner. Each of those carries its own 'On your own' line — the short version is: say it aloud anyway, record it, and play it back against the model.",
+  "minutes": "Part 9 takes about 8 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c0",
@@ -19,7 +48,8 @@ DENT.page("u1-s16", {
    "bookRef": "Unit 1 · part 9",
    "type": "study",
    "title": "Cases To Talk About",
-   "instruction": "",
+   "instruction": "Read how the cases work before you start them. Each one has more than one good answer, and the reason you give matters more than the answer you pick.",
+   "solo": "The book works these in threes. On your own, the discussion partner on each case below is your second and third voice: it argues from the positions the teacher’s edition says can be defended. Say your answer out loud first, then let it push back.",
    "passage": {
     "title": "How to work the cases",
     "listenLabel": "Hear it",
@@ -40,6 +70,7 @@ DENT.page("u1-s16", {
    "type": "discuss",
    "title": "CASE 1  ·  Two patients, one family name",
    "instruction": "Talk about these three questions. Give a reason every time.",
+   "solo": "The book puts three of you round this case. Here your third voice is the discussion partner at the foot of this card: it holds the positions the teacher’s edition says can be defended, and it pushes where the book says to push. Answer first in your own words, then argue with it.",
    "visual": [
     {
      "img": "../assets/figures/fig-1-106.png",
@@ -101,6 +132,7 @@ DENT.page("u1-s16", {
    "type": "discuss",
    "title": "CASE 2  ·  The patient who did not hear you",
    "instruction": "Talk about these three questions. Give a reason every time.",
+   "solo": "The book puts three of you round this case. Here your third voice is the discussion partner at the foot of this card: it holds the positions the teacher’s edition says can be defended, and it pushes where the book says to push. Answer first in your own words, then argue with it.",
    "visual": [
     {
      "img": "../assets/figures/fig-1-109.png",
@@ -159,6 +191,7 @@ DENT.page("u1-s16", {
    "type": "discuss",
    "title": "CASE 3  ·  The chair that went back too early",
    "instruction": "Talk about these three questions. Give a reason every time.",
+   "solo": "The book puts three of you round this case. Here your third voice is the discussion partner at the foot of this card: it holds the positions the teacher’s edition says can be defended, and it pushes where the book says to push. Answer first in your own words, then argue with it.",
    "visual": [
     {
      "img": "../assets/figures/fig-1-112.png",

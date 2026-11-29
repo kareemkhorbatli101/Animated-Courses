@@ -12,6 +12,35 @@ DENT.page("u1-s07", {
   "title": "Listening 1 — Two minutes at the start"
  },
  "objective": "This screen carries the book's own Part 5 — LISTENING — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 5 of Unit 1, Listening. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "5.1a",
+    "what": "Before you listen, choose what you expect to hear: choose one option for each question"
+   },
+   {
+    "ref": "5.1",
+    "what": "Two minutes at the start: read it, and press a speaker to hear any line — the script opens once you have tried the gap-fill"
+   },
+   {
+    "ref": "5.1b",
+    "what": "Listen. Write the missing word: type the missing word in each gap"
+   },
+   {
+    "ref": "5.1c",
+    "what": "Answer in one or two words: type a short answer to each question"
+   }
+  ],
+  "marking": [
+   "3 cards here are marked against the answer key printed in the teacher's edition of this book.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "",
+  "minutes": "Part 5 takes about 14 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c1",
@@ -100,7 +129,7 @@ DENT.page("u1-s07", {
    "bookRef": "Unit 1 · 5.1 · script",
    "type": "study",
    "title": "Two minutes at the start",
-   "instruction": "You will hear: a dentist and a patient, at the start of an appointment Press play and LISTEN first; read along only when you need to. Each person speaks in their own voice.",
+   "instruction": "You will hear: a dentist and a patient, at the start of an appointment. Press play and listen. Each person speaks in their own voice. The script stays shut until you have tried the task below — that is the book's own rule.",
    "passage": {
     "title": "The recording",
     "listenLabel": "Play the whole recording",
@@ -305,6 +334,10 @@ DENT.page("u1-s07", {
      }
     ]
    },
+   "lockScript": {
+    "untilCard": "c3",
+    "why": "The words you need are in the recording. Play it as many times as you like — the script opens as soon as you have tried the gap-fill below, which is the order the book asks for."
+   },
    "doneLabel": "I listened to the whole recording"
   },
   {
@@ -321,8 +354,7 @@ DENT.page("u1-s07", {
     "3": "chair",
     "4": "headrest",
     "5": "look"
-   },
-   "before": "0 is done for you: My name is Nadia Haddad."
+   }
   },
   {
    "id": "c4",
@@ -330,7 +362,7 @@ DENT.page("u1-s07", {
    "bookRef": "Unit 1 · 5.1c",
    "type": "shortanswer",
    "title": "Answer in one or two words.",
-   "instruction": "Example:  What is the patient’s family name?  (Mabaso) (0 is done for you: What is the patient’s family name?   (Mabaso))",
+   "instruction": "Example:  What is the patient’s family name?  (Mabaso)",
    "items": [
     {
      "accept": "no",

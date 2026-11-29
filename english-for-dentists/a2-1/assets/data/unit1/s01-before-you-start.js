@@ -12,6 +12,27 @@ DENT.page("u1-s01", {
   "title": "Before You Start"
  },
  "objective": "This screen carries the book's own Part 1 — BEFORE YOU START — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 1 of Unit 1, Before You Start. By the end of this unit you will be able to greet a patient and give your own name and your nurse’s name",
+  "steps": [
+   {
+    "ref": "opener",
+    "what": "Good Morning. My Name Is: read it, and press a speaker to hear any line"
+   },
+   {
+    "ref": "1.1",
+    "what": "Answer these three questions about your own work: answer in your own words in the boxes"
+   }
+  ],
+  "marking": [
+   "The writing and discussion boxes are saved, not scored; where the teacher's book has a model answer, Show me gives you it to compare against.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "The book puts you with a partner for two minutes each. On your own, answer in the boxes — then press <b>Show me</b> to read what an experienced dentist said to the same three questions, from the teacher’s edition of this book.",
+  "minutes": "Part 1 takes about 5 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": true
+ },
  "cards": [
   {
    "id": "c1",
@@ -70,6 +91,7 @@ DENT.page("u1-s01", {
    "type": "discuss",
    "title": "Answer these three questions about your own work.",
    "instruction": "Work with a partner. Two minutes each.",
+   "solo": "The book puts you with a partner for two minutes each. On your own, answer in the boxes — then press <b>Show me</b> to read what an experienced dentist said to the same three questions, from the teacher’s edition of this book.",
    "questions": [
     {
      "q": "Who is the first person a patient speaks to in your practice?",

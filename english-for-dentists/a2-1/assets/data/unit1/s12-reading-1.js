@@ -12,6 +12,36 @@ DENT.page("u1-s12", {
   "title": "Reading 1 — A notice in the waiting room"
  },
  "objective": "This screen carries the book's own Part 7 — READING — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 7 of Unit 1, Reading. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "7.1a",
+    "what": "Look at the notice. Find two things before you read: answer in your own words in the boxes"
+   },
+   {
+    "ref": "7.1",
+    "what": "A notice in the waiting room: read it, and press a speaker to hear any line"
+   },
+   {
+    "ref": "7.1b",
+    "what": "Answer with a number or a few words: type a short answer to each question"
+   },
+   {
+    "ref": "7.1c",
+    "what": "Why does the practice do this? Answer in a few words: type a short answer to each question"
+   }
+  ],
+  "marking": [
+   "2 cards here are marked against the answer key printed in the teacher's edition of this book.",
+   "The writing and discussion boxes are saved, not scored; where the teacher's book has a model answer, Show me gives you it to compare against.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "A scanning task, and it works alone: give yourself the seconds the book asks for, find the two or three things, and only then open the text below.",
+  "minutes": "Part 7 takes about 10 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c1",
@@ -20,6 +50,7 @@ DENT.page("u1-s12", {
    "type": "discuss",
    "title": "Look at the notice. Find two things before you read.",
    "instruction": "Thirty seconds. Do not read every word yet.",
+   "solo": "A scanning task, and it works alone: give yourself the seconds the book asks for, find the two or three things, and only then open the text below.",
    "visual": [
     {
      "img": "../assets/figures/fig-1-73.png",
@@ -103,7 +134,7 @@ DENT.page("u1-s12", {
    "bookRef": "Unit 1 · 7.1b",
    "type": "shortanswer",
    "title": "Answer with a number or a few words.",
-   "instruction": "Example:  What time does the practice open?  (half past eight) (0 is done for you: What time does the practice open?   (half past eight))",
+   "instruction": "Example:  What time does the practice open?  (half past eight)",
    "items": [
     {
      "accept": "the day before",
@@ -154,7 +185,7 @@ DENT.page("u1-s12", {
    "bookRef": "Unit 1 · 7.1c",
    "type": "shortanswer",
    "title": "Why does the practice do this? Answer in a few words.",
-   "instruction": "Example:  Why does the desk ask for the date of birth?  (two people can have the same name) (0 is done for you: Why does the desk ask for the date of birth?   (two people can have the same name))",
+   "instruction": "Example:  Why does the desk ask for the date of birth?  (two people can have the same name)",
    "items": [
     {
      "accept": "so somebody else can have the time",

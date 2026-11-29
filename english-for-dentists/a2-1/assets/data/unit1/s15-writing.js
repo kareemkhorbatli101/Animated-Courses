@@ -12,6 +12,31 @@ DENT.page("u1-s15", {
   "title": "Writing — the three frames"
  },
  "objective": "This screen carries the book's own Part 8 — WRITING — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 8 of Unit 1, Writing. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "8.1",
+    "what": "Three lines in the record: write into the frame, one box per line"
+   },
+   {
+    "ref": "8.2",
+    "what": "A message for reception: write into the frame, one box per line"
+   },
+   {
+    "ref": "8.3",
+    "what": "A card for the patient to take away: write into the frame, one box per line"
+   }
+  ],
+  "marking": [
+   "The writing and discussion boxes are saved, not scored; where the teacher's book has a model answer, Show me gives you it to compare against.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "",
+  "minutes": "Part 8 takes about 15 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c1",

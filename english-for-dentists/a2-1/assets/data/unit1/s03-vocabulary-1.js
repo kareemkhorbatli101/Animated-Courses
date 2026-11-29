@@ -12,6 +12,27 @@ DENT.page("u1-s03", {
   "title": "Vocabulary 1"
  },
  "objective": "This screen carries the book's own Part 3 — VOCABULARY — of Unit 1, with the book's answers behind every marked task.",
+ "guide": {
+  "purpose": "Part 3 of Unit 1, Vocabulary. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "steps": [
+   {
+    "ref": "3.1",
+    "what": "Write the missing word. Each word is used once: type the missing word in each gap"
+   },
+   {
+    "ref": "3.2",
+    "what": "Three of the four belong together. Circle the one that does not, and s: choose one option for each question"
+   }
+  ],
+  "marking": [
+   "2 cards here are marked against the answer key printed in the teacher's edition of this book.",
+   "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
+  ],
+  "solo": "Nobody is listening, so say your reason to the screen and then press Check. The reason matters more than the choice: if you can say why the odd one is odd, you have the words this part teaches.",
+  "minutes": "Part 3 takes about 8 minutes on the teacher's own core route through this unit.",
+  "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
+  "first": false
+ },
  "cards": [
   {
    "id": "c1",
@@ -19,7 +40,7 @@ DENT.page("u1-s03", {
    "bookRef": "Unit 1 · 3.1",
    "type": "cloze",
    "title": "Write the missing word. Each word is used once.",
-   "instruction": "The eight words are on the preview page.",
+   "instruction": "The eight words are on <a href=\"s02-preview.html\">the preview page (&sect;2)</a>.",
    "text": "<div style=\"font-size:16px;line-height:2.4\"><span class=\"qn\">1.</span> Please sit in the [[1]].<br><span class=\"qn\">2.</span> I am going to move the [[2]].<br><span class=\"qn\">3.</span> This is Mei-Ling, my dental [[3]].<br><span class=\"qn\">4.</span> Your [[4]] is at ten past nine.<br><span class=\"qn\">5.</span> Can you [[5]] back for me?<br><span class=\"qn\">6.</span> Is that [[6]]?<br><span class=\"qn\">7.</span> Mr Alvarez is in [[7]] two.</div>",
    "answers": {
     "1": "chair",
@@ -175,7 +196,8 @@ DENT.page("u1-s03", {
       }
      ]
     }
-   ]
+   ],
+   "solo": "Nobody is listening, so say your reason to the screen and then press Check. The reason matters more than the choice: if you can say why the odd one is odd, you have the words this part teaches."
   }
  ]
 });
