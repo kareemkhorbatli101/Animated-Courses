@@ -133,6 +133,12 @@ recommend recommends recommended
 account accounts adjust adjusts adjusted alternative alternatives decline
 declines declining demand demands privacy routine routinely staff tone tones
 voluntary settle settles grant grants action actions reminder reminders
+arrange arranged arrangement arrangements delivery deliveries owed owing
+initialled initialling error errors document documents quote quoted quotes
+label labels labelled labelling policy policies handle handled handles
+handling honour honoured honours reassure reassured reassures reassuring
+schedule scheduled schedules suggestion suggestions act acts acted hide
+hidden erasure entry entries
 hygiene hygienic occlusally interdentally sterile
 finding findings swelling swollen toothpaste toothbrush notation
 quadrants surfaces dentures implants braces radiographs
@@ -184,6 +190,9 @@ ICON_FOR = {
     'appointment': 'calendar', 'diary': 'book', 'book': 'pen',
     'cancel': 'cross', 'move': 'send', 'gap': 'star',
     'enough': 'tick', 'stock': 'shelfunit', 'shelf': 'shelfunit',
+    'entry': 'form', 'write up': 'card', 'look up': 'book',
+    'correction': 'pen', 'same day': 'clock', 'detail': 'star',
+    'complete': 'tick', 'late entry': 'calendar',
     'offer': 'speech', 'payment': 'card', 'arrangement': 'form',
     'dignity': 'person', 'owe': 'balance', 'parts': 'counttriangle',
     'wait': 'clock', 'fair': 'tick',

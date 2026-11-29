@@ -134,7 +134,7 @@ figures=[
  ('FIG 8.10 the two columns', 'Cover the formal column after grammar '
   'and have the class rebuild it from the wrong-register side.'),
  ('FIG 8.21 the method on one page', 'The summary, and the book’s '
-  'last figure. On the wall beside Unit 7’s page, and the checklist '
+  'spine figure. On the wall beside Unit 7’s page, and the checklist '
   'for the fluency walk.')],
 domain_notes=[
  ('Is the five-section structure universal?', 'The names vary — '
@@ -168,7 +168,7 @@ extension=[
  'verdict without caving — the review 10.3 skill.']
 ,
 homework='Writing 8.1 and 8.2; reading 3 with its while-task. This is '
-         'the last unit of the book: the report is the form in which '
+         'the written half of the finish: the report is the form in which '
          'everything they have learned finally travels. Say so, and '
          'mean it.',
 defects=[
@@ -633,6 +633,6 @@ photocopiable=dict(
     stop_points=[3],
     note='The marked line is where marks are won or lost: a '
          'conclusion that suggests and does not decide.'),
- fig_cap='The report as a card, and the book’s last figure: photocopy '
+ fig_cap='The report as a card: photocopy '
          'this page and keep it inside the front cover of your notes.'),
 )

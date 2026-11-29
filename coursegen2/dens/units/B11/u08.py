@@ -19,7 +19,7 @@ can_do=['name the sections of a laboratory or clinical report and what each hold
 recycles='the chain of Unit 7; the fair comparison of Unit 6; the suggests-never-is discipline of the whole book',
 allow=['debond', 'micro-gap', 'overload', 'specimen', 'specimens',
        'sessile', 'proforma', 'appendix'],
-prepares='the move from student to colleague: the report is the form in which your reading finally travels without you in the room',
+prepares='Unit 9, the viva answer: the same five sections and the same hedges, spoken under questioning',
 
 warm=['A spoken chain dies in the corridor. A written one travels to people you will never meet. What changes when it goes on paper?',
       'Why does a report say the specimen was examined rather than I examined the specimen? What is gained, and what is lost?',
@@ -1007,7 +1007,7 @@ p4_recap=['The passive foregrounds the work; the nominal style compresses the ar
 p4_ask='Which feature would you use to say what was done, and which to match a claim to weak evidence?',
 p10_recap=['You can build the five sections, write in the impersonal register, and hedge every finding to its evidence.',
            'You can write the limit as a real section — addressee, separation, attached evidence, signature — and refer the verdict upward.',
-           'This is where the book leaves you: able to put your reading on a page that works in a room you have already left.'],
+           'Unit 9 takes the same discipline into the air: the viva answer — the report, spoken under questioning.'],
 p10_ask='Build a whole short report aloud for the person next to you, on a failure you invent — and do not forget the limit.',
 )
 
