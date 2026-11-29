@@ -147,7 +147,7 @@ sound unsound bite bites biting keratin keratinise keratinised ligament
 millimetre millimetres moist muscle muscles opening openings receptor receptors
 seal seals sealed tender tough firm firmer stiff crush crushes crushing
 grind grinds grinding oral curve curves lip lips
-bench benches stock stocks restock restocks restocked procedure procedures
+bench benches stock stocks restock restocks restocked procedure procedures indicator indicators ultrasonic batch batches log logs sharps wipe wipes wiped initials packet packets damp bin bins prove proves proved proof shiny shine
 """.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
@@ -168,5 +168,10 @@ ICON_FOR = {
     'lay out': 'benchtop', 'decay': 'cavity', 'place': 'tweezers',
     'shape': 'bur', 'layer': 'superimposed', 'warn': 'flash',
     'calm': 'balance', 'high spot': 'occlusal', 'tomorrow': 'calendar',
-    'blue paper': 'patch',
+    'blue paper': 'patch', 'dirty': 'cross', 'clean': 'tick',
+    'wash': 'bowl', 'check': 'mirror', 'pouch': 'pbag',
+    'autoclave': 'fridge', 'cycle': 'clock', 'date': 'calendar',
+    'indicator': 'flash', 'batch': 'tray', 'load': 'tray',
+    'single-use': 'cross', 'sharps box': 'cylinder', 'log': 'form',
+    'store': 'shelfunit', 'gloves': 'gloves',
 }
