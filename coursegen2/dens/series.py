@@ -176,6 +176,18 @@ shrinkage led plus diagnostic diagnostics humidity batch batches frequency
 suggestion suggestions genre genres emphasis identical possibility possibilities
 responsibility responsibilities licensed licence license antihypertensive
 antihypertensives defensive bin bins
+report reports heading headings method methods finding findings observe
+observes observed observation conclusion conclusions refer refers referred
+referral register registers passive nominal hedge hedges hedged hedging
+specimen specimens proforma appendix turnaround legible addressee verbatim
+impersonal impersonally foregrounds foreground compress compressed compresses
+dense denser antagonist mesiodistal mesiodistally microscope magnification
+defect defects secondary contribution contributions file filed filing
+retrieved author authors addition certainty uncertainty competence resistance
+rigour senior seniors junior juniors outrank outranks systemic template
+templates restorative evasive honesty formality omit omits omitted versus
+reasonably cautious exclusive behalf usability banished adopt adopts
+convicted convicts signature signatures sin
 jolt jolts
 """.split()
 

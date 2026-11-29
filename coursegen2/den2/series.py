@@ -130,6 +130,9 @@ shelve shelved shelving urgent urgently expired expire expires loan loans
 lend lent sample samples senior seniors debrief debriefs evidence blame
 blamed blaming torn spare signature signatures trace traced chase chased
 recommend recommends recommended
+account accounts adjust adjusts adjusted alternative alternatives decline
+declines declining demand demands privacy routine routinely staff tone tones
+voluntary settle settles grant grants action actions reminder reminders
 hygiene hygienic occlusally interdentally sterile
 finding findings swelling swollen toothpaste toothbrush notation
 quadrants surfaces dentures implants braces radiographs
@@ -181,6 +184,9 @@ ICON_FOR = {
     'appointment': 'calendar', 'diary': 'book', 'book': 'pen',
     'cancel': 'cross', 'move': 'send', 'gap': 'star',
     'enough': 'tick', 'stock': 'shelfunit', 'shelf': 'shelfunit',
+    'offer': 'speech', 'payment': 'card', 'arrangement': 'form',
+    'dignity': 'person', 'owe': 'balance', 'parts': 'counttriangle',
+    'wait': 'clock', 'fair': 'tick',
     'count': 'counttriangle', 'delivery': 'basket', 'minimum': 'counttriangle',
     'run out': 'cross', 'supplier': 'send', 'bin': 'basket',
     'reminder': 'phone', 'on time': 'clock', 'waiting list': 'card',
