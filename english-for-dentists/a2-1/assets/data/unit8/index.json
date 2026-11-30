@@ -1,0 +1,138 @@
+[
+ {
+  "ord": 1,
+  "sid": "s01-before-you-start",
+  "part": 1,
+  "title": "Before You Start",
+  "label": "Part 1 · Before You Start",
+  "n": 2
+ },
+ {
+  "ord": 2,
+  "sid": "s02-preview",
+  "part": 2,
+  "title": "The Words and the Sentences",
+  "label": "Part 2 · The Words and the Sentences",
+  "n": 2
+ },
+ {
+  "ord": 3,
+  "sid": "s03-vocabulary-1",
+  "part": 3,
+  "title": "Vocabulary 1",
+  "label": "Part 3 · Vocabulary 1",
+  "n": 2
+ },
+ {
+  "ord": 4,
+  "sid": "s04-vocabulary-2",
+  "part": 3,
+  "title": "Vocabulary 2",
+  "label": "Part 3 · Vocabulary 2",
+  "n": 2
+ },
+ {
+  "ord": 5,
+  "sid": "s05-grammar-1",
+  "part": 4,
+  "title": "Grammar — the rules and 4.1",
+  "label": "Part 4 · Grammar — the rules and 4.1",
+  "n": 2
+ },
+ {
+  "ord": 6,
+  "sid": "s06-grammar-2",
+  "part": 4,
+  "title": "Grammar — 4.2 to 4.4",
+  "label": "Part 4 · Grammar — 4.2 to 4.4",
+  "n": 3
+ },
+ {
+  "ord": 7,
+  "sid": "s07-listening-1",
+  "part": 5,
+  "title": "Listening 1 — A patient who has not been for nine years",
+  "label": "Part 5 · Listening 1 — A patient who has not been for nine years",
+  "n": 4
+ },
+ {
+  "ord": 8,
+  "sid": "s08-listening-2",
+  "part": 5,
+  "title": "Listening 2 — The nurse and the appointment book",
+  "label": "Part 5 · Listening 2 — The nurse and the appointment book",
+  "n": 4
+ },
+ {
+  "ord": 9,
+  "sid": "s09-listening-3",
+  "part": 5,
+  "title": "Listening 3 — A patient who telephones to cancel",
+  "label": "Part 5 · Listening 3 — A patient who telephones to cancel",
+  "n": 4
+ },
+ {
+  "ord": 10,
+  "sid": "s10-speaking-1",
+  "part": 6,
+  "title": "Speaking — 6.1 and 6.2",
+  "label": "Part 6 · Speaking — 6.1 and 6.2",
+  "n": 4
+ },
+ {
+  "ord": 11,
+  "sid": "s11-speaking-2",
+  "part": 6,
+  "title": "Speaking — 6.3 and the fluency runs",
+  "label": "Part 6 · Speaking — 6.3 and the fluency runs",
+  "n": 3
+ },
+ {
+  "ord": 12,
+  "sid": "s12-reading-1",
+  "part": 7,
+  "title": "Reading 1 — A letter from a patient who stopped coming",
+  "label": "Part 7 · Reading 1 — A letter from a patient who stopped coming",
+  "n": 4
+ },
+ {
+  "ord": 13,
+  "sid": "s13-reading-2",
+  "part": 7,
+  "title": "Reading 2 — What goes on the card, and what does not",
+  "label": "Part 7 · Reading 2 — What goes on the card, and what does not",
+  "n": 4
+ },
+ {
+  "ord": 14,
+  "sid": "s14-reading-3",
+  "part": 7,
+  "title": "Reading 3 — Why “it will not hurt” makes things worse",
+  "label": "Part 7 · Reading 3 — Why “it will not hurt” makes things worse",
+  "n": 4
+ },
+ {
+  "ord": 15,
+  "sid": "s15-writing",
+  "part": 8,
+  "title": "Writing — the three frames",
+  "label": "Part 8 · Writing — the three frames",
+  "n": 3
+ },
+ {
+  "ord": 16,
+  "sid": "s16-cases",
+  "part": 9,
+  "title": "Cases to Talk About",
+  "label": "Part 9 · Cases to Talk About",
+  "n": 4
+ },
+ {
+  "ord": 17,
+  "sid": "s17-review",
+  "part": 10,
+  "title": "Review and Can-Do",
+  "label": "Part 10 · Review and Can-Do",
+  "n": 6
+ }
+]
