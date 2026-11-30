@@ -2195,12 +2195,12 @@
     var b = def.book || {};
     var L = [];
 
-    L.push('You are an experienced ESL teacher marking a piece of work at CEFR level B1.');
-    L.push('The learner is studying English through accounting and financial management, in an NGO finance office. Their first language is usually Arabic, so expect L1 interference in articles, prepositions and word order, and explain corrections simply.');
+    L.push('You are an experienced ESL teacher marking a piece of work at CEFR level A2.');
+    L.push('The learner is a dentist, dental student or dental nurse, learning the English of the chair and the front desk. Their first language is usually Arabic, so expect L1 interference in articles, prepositions and word order, and explain corrections simply.');
     L.push('');
     L.push('WHERE THIS SITS');
     L.push('  Course  : ' + courseName());
-    L.push('  Unit    : Unit 1 — Learning Together');
+    L.push('  Unit    : ' + unitName(api));
     L.push('  Lesson  : ' + (b.lesson || '—') + ', section ' + (b.section === undefined ? '—' : b.section) + ', exercise ' + (card.ref || '—'));
     L.push('  Lesson objective: ' + (def.objective || '—'));
     L.push('');

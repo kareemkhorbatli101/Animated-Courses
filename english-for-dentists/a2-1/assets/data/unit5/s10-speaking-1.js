@@ -152,10 +152,11 @@ DENT.page("u5-s10", {
     "listenLabel": "Hear the model",
     "paras": [
      {
-      "h": "<b>Patient:</b> (lifts a hand)",
-      "say": "(lifts a hand)",
+      "h": "<b>Patient:</b> <i>(lifts a hand)</i>",
+      "say": "",
       "role": "patient",
-      "who": "Patient"
+      "who": "Patient",
+      "speak": false
      },
      {
       "h": "<b>Dentist:</b> I am stopping. Let me take this out of your mouth first.",
@@ -183,16 +184,6 @@ DENT.page("u5-s10", {
      {
       "h": "Are you all right for me to carry on?",
       "say": "Are you all right for me to carry on?",
-      "role": "nadia"
-     },
-     {
-      "h": "Student A — the dentist. You may not carry on until the patient has told you what it was.",
-      "say": "Student A — the dentist. You may not carry on until the patient has told you what it was.",
-      "role": "nadia"
-     },
-     {
-      "h": "Student B — the patient. The first stop is the cold water. The second is your back.",
-      "say": "Student B — the patient. The first stop is the cold water. The second is your back.",
       "role": "nadia"
      }
     ]
@@ -234,7 +225,13 @@ DENT.page("u5-s10", {
      "you asked what they felt, not whether it was bad",
      "you asked before carrying on"
     ]
-   }
+   },
+   "notes": [
+    {
+     "title": "How the book splits the two parts",
+     "body": "Student A — the dentist. You may not carry on until the patient has told you what it was.<br><br>Student B — the patient. The first stop is the cold water. The second is your back."
+    }
+   ]
   }
  ]
 });

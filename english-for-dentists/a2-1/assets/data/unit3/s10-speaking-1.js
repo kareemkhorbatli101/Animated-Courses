@@ -214,16 +214,6 @@ DENT.page("u3-s10", {
       "say": "Yes, I can do that.",
       "role": "patient",
       "who": "Patient"
-     },
-     {
-      "h": "Student A — the dentist. You may not say “never mind”.",
-      "say": "Student A — the dentist. You may not say “never mind”.",
-      "role": "patient"
-     },
-     {
-      "h": "Student B — the patient. You know what it is for, and nothing else about it.",
-      "say": "Student B — the patient. You know what it is for, and nothing else about it.",
-      "role": "patient"
      }
     ]
    },
@@ -264,7 +254,13 @@ DENT.page("u3-s10", {
      "you asked for the box",
      "you wrote something down"
     ]
-   }
+   },
+   "notes": [
+    {
+     "title": "How the book splits the two parts",
+     "body": "Student A — the dentist. You may not say “never mind”.<br><br>Student B — the patient. You know what it is for, and nothing else about it."
+    }
+   ]
   }
  ]
 });

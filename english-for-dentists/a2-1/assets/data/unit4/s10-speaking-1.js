@@ -186,16 +186,6 @@ DENT.page("u4-s10", {
       "say": "If anything changes I will stop and tell you before I go on.",
       "role": "nadia",
       "who": "Dentist"
-     },
-     {
-      "h": "Student A — the dentist. You may not say “not very much”.",
-      "say": "Student A — the dentist. You may not say “not very much”.",
-      "role": "nadia"
-     },
-     {
-      "h": "Student B — the patient. You have been surprised by a bill before, and you say so.",
-      "say": "Student B — the patient. You have been surprised by a bill before, and you say so.",
-      "role": "nadia"
      }
     ]
    },
@@ -236,7 +226,13 @@ DENT.page("u4-s10", {
      "you said what happens if the cost changes",
      "you did not say “do not worry”"
     ]
-   }
+   },
+   "notes": [
+    {
+     "title": "How the book splits the two parts",
+     "body": "Student A — the dentist. You may not say “not very much”.<br><br>Student B — the patient. You have been surprised by a bill before, and you say so."
+    }
+   ]
   }
  ]
 });
