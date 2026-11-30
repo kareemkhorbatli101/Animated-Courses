@@ -61,6 +61,24 @@ button.para-say, button.chip-say, button.ord-say,
 .chip { display: inline-flex; align-items: center; }
 
 /* ------------------------------------------------------------------
+   1b. THE CARD BADGE holds a task code in the donor course - "3.1", "10.5" -
+   and is a fixed 34x34 square. This book's cards are named for what they are
+   where the book gives them no code: "6.1 check", "6.2 check", "6.3 cards",
+   "opener", "preview", "rule". Those wrap inside the square and spill the last
+   letter outside the orange, so seventy cards across the ten units showed
+   "6.2 chec" and "opene". The badge keeps its height and its minimum width and
+   grows sideways instead.
+   ------------------------------------------------------------------ */
+.card-letter {
+  width: auto;
+  min-width: 34px;
+  padding: 0 8px;
+  white-space: nowrap;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+}
+
+/* ------------------------------------------------------------------
    2. THE HEADER ON A PHONE. The course name wrapped to three lines and the
    bar stood 161px tall against 59px on the desktop, so the first card began
    475px down. The brand keeps one line and ellipses instead.
