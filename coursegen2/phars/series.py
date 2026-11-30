@@ -193,4 +193,9 @@ ICON_FOR = {
  'process': 'counttriangle', 'receive': 'send', 'step': 'send',
  'stage': 'clock', 'checkpoint': 'tick', 'release': 'door', 'record': 'book',
  'first, then, finally': 'counttriangle', 'once / after / until': 'clock',
+ 'question': 'book', 'point': 'tick', 'example': 'counttriangle',
+ 'state': 'tick', 'support': 'counttriangle', 'explain': 'person',
+ 'conclude': 'send',
+ 'for example…': 'counttriangle', 'this matters because…': 'balance',
+ 'in short…': 'send',
 }

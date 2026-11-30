@@ -177,4 +177,9 @@ ICON_FOR = {
  'note': 'pen', 'trap': 'superimposed',
  'was / were + -ing': 'clock', 'the past simple': 'flash',
  'when': 'tick', 'nearly / almost': 'cross',
+ 'summary': 'pen', 'week': 'calendar', 'total': 'counttriangle',
+ 'main point': 'tick', 'sum up': 'tick', 'add up': 'counttriangle',
+ 'list': 'form', 'leave out': 'cross',
+ 'first, then, finally': 'counttriangle', 'in all, the total': 'counttriangle',
+ 'next week': 'send',
 }
