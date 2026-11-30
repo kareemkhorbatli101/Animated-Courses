@@ -159,7 +159,7 @@ DENT.page("u1-s02", {
    "bookRef": "Unit 1 · 2.1",
    "type": "dragmatch",
    "title": "Match each word with what it means.",
-   "instruction": "Use the picture above. Do this before you read anything else in this unit. Match 1–6 with a–f. The answers are not in order.",
+   "instruction": "Use the picture above. Do this before you read anything else in this unit. Match 1-6 with a-f. The answers are not in order.",
    "poolLabel": "Click a meaning, then click the word it belongs to.",
    "cols": 3,
    "say": true,

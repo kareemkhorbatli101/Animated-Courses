@@ -87,7 +87,6 @@
     name: 'English for Dentists',
     full: 'English for Dentists · In the Chair',
     book: 'In the Chair A2-1',
-    liveUnits: [1],
     totalUnits: 10
   };
   DENT.unitOf = function (pageId) {

@@ -21,7 +21,7 @@ DENT.page("u1-s08", {
    },
    {
     "ref": "5.2",
-    "what": "The nurse tells you about the morning: read it, and press a speaker to hear any line — the script opens once you have tried the gap-fill"
+    "what": "The nurse tells you about the morning: read it, and press a speaker to hear any line — the script opens once you have tried the task below it"
    },
    {
     "ref": "5.2b",
@@ -348,7 +348,7 @@ DENT.page("u1-s08", {
    },
    "lockScript": {
     "untilCard": "c3",
-    "why": "The words you need are in the recording. Play it as many times as you like — the script opens as soon as you have tried the gap-fill below, which is the order the book asks for."
+    "why": "What you need is in the recording. Play it as many times as you like — the script opens as soon as you have tried the task below, which is the order the book asks for."
    },
    "doneLabel": "I listened to the whole recording"
   },
@@ -358,7 +358,7 @@ DENT.page("u1-s08", {
    "bookRef": "Unit 1 · 5.2b",
    "type": "cloze",
    "title": "Listen. Write the time or the number.",
-   "instruction": "Example:  Mrs Mabaso is first, at nine o’clock. Listen again and write the missing word.",
+   "instruction": "Example:  Mrs Mabaso is first, at nine o’clock. Play the recording again as many times as you like — the book asks you to listen more than once.",
    "text": "<div style=\"font-size:16px;line-height:2.4\"><span class=\"qn\">1.</span> Mr Alvarez at [[1]] thirty.<br><span class=\"qn\">2.</span> He is [[2]] minutes late.<br><span class=\"qn\">3.</span> A child at [[3]], with a parent.<br><span class=\"qn\">4.</span> There is a space at [[4]] thirty.<br><span class=\"qn\">5.</span> Mr Alvarez is here for one [[5]].</div>",
    "answers": {
     "1": "nine",

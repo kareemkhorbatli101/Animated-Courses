@@ -40,7 +40,7 @@ DENT.page("u1-s05", {
    "bookRef": "Unit 1 · part 4 rules",
    "type": "study",
    "title": "GRAMMAR  ·  asking and offering: can you, would you, I am going to",
-   "instruction": "Read the three jobs these sentences do. Then look hard at the second picture — it is about your own language.",
+   "instruction": "Read what these sentences do, and read the caption under each picture — the second one is the whole point of this part.",
    "visual": [
     {
      "img": "../assets/figures/fig-1-19.png",
@@ -82,7 +82,7 @@ DENT.page("u1-s05", {
      }
     ]
    },
-   "doneLabel": "I know which of the three asks, which offers, which warns"
+   "doneLabel": "I know what each of these sentences is for"
   },
   {
    "id": "c2",

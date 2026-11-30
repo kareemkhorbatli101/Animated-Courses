@@ -21,7 +21,7 @@ DENT.page("u1-s07", {
    },
    {
     "ref": "5.1",
-    "what": "Two minutes at the start: read it, and press a speaker to hear any line — the script opens once you have tried the gap-fill"
+    "what": "Two minutes at the start: read it, and press a speaker to hear any line — the script opens once you have tried the task below it"
    },
    {
     "ref": "5.1b",
@@ -336,7 +336,7 @@ DENT.page("u1-s07", {
    },
    "lockScript": {
     "untilCard": "c3",
-    "why": "The words you need are in the recording. Play it as many times as you like — the script opens as soon as you have tried the gap-fill below, which is the order the book asks for."
+    "why": "What you need is in the recording. Play it as many times as you like — the script opens as soon as you have tried the task below, which is the order the book asks for."
    },
    "doneLabel": "I listened to the whole recording"
   },
@@ -346,7 +346,7 @@ DENT.page("u1-s07", {
    "bookRef": "Unit 1 · 5.1b",
    "type": "cloze",
    "title": "Listen. Write the missing word.",
-   "instruction": "Example:  My name is Nadia Haddad. Listen again and write the missing word.",
+   "instruction": "Example:  My name is Nadia Haddad. Play the recording again as many times as you like — the book asks you to listen more than once.",
    "text": "<div style=\"font-size:16px;line-height:2.4\"><span class=\"qn\">1.</span> This is Mei-Ling, who is [[1]] with me.<br><span class=\"qn\">2.</span> And your [[2]] of birth?<br><span class=\"qn\">3.</span> Please sit down in the [[3]].<br><span class=\"qn\">4.</span> I am going to move the [[4]].<br><span class=\"qn\">5.</span> I am just going to [[5]] first.</div>",
    "answers": {
     "1": "working",

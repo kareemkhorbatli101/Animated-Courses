@@ -93,7 +93,7 @@ DENT.page("u1-s11", {
      }
     ]
    },
-   "doneLabel": "I ran it once with each card"
+   "doneLabel": "I ran it the whole way through"
   },
   {
    "id": "c2",
@@ -101,7 +101,7 @@ DENT.page("u1-s11", {
    "bookRef": "Unit 1 · 6.3 cards",
    "type": "discuss",
    "title": "The two patient cards",
-   "instruction": "Run the whole two minutes out loud. You are the dentist; the card is your patient. Then swap cards and run it again. Tick what your run had, honestly.",
+   "instruction": "Run the whole thing out loud. You are the dentist; the card is your patient. Then swap cards and run it again. Tick what your run had, honestly.",
    "solo": "No second person needed: the patient’s lines are on the model above, each with its own speaker button in the patient’s voice. Press the patient’s line, answer it out loud, press the next one. Record the whole run and play it back against the checklist.",
    "notes": [
     {
@@ -121,20 +121,20 @@ DENT.page("u1-s11", {
     "you dealt with what the patient told you"
    ],
    "authored": [
-    "Write the two minutes you said, or the lines you got stuck on:"
+    "Write what you said, or the lines you got stuck on:"
    ],
    "questions": [
     {
-     "q": "Write the two minutes you said, or the lines you got stuck on:",
+     "q": "Write what you said, or the lines you got stuck on:",
      "minWords": 10,
      "rows": 4,
      "evidence": "The model above is the shape; your own practice and your own nurse go in it."
     }
    ],
    "aiCheck": {
-    "task": "The first two minutes of a dental appointment, from the door to the first look: Run the first two minutes of an appointment, from the door to the first look.",
+    "task": "Unit 1 of this book, Good Morning. My Name Is. The whole two minutes. Run the first two minutes of an appointment, from the door to the first look.",
     "grammar": "can you / would you like / I am going to",
-    "reader": "a patient (one of the two cards: Thandiwe Mabaso or Marco Alvarez)",
+    "reader": "a patient, from one of the two role cards the book prints for this task",
     "must": [
      "you gave two names: yours and your nurse’s",
      "you checked the name and the date of birth",

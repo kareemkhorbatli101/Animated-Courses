@@ -28,7 +28,7 @@ DENT.page("u1-s01", {
    "The writing and discussion boxes are saved, not scored; where the teacher's book has a model answer, Show me gives you it to compare against.",
    "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
   ],
-  "solo": "The book puts you with a partner for two minutes each. On your own, answer in the boxes — then press <b>Show me</b> to read what an experienced dentist said to the same three questions, from the teacher’s edition of this book.",
+  "solo": "The book puts you with a partner for two minutes each. On your own, answer in the boxes — then press <b>Show me</b>, where there is one, to read what an experienced dentist said to the same question, from the teacher’s edition of this book.",
   "minutes": "Part 1 takes about 5 minutes on the teacher's own core route through this unit.",
   "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
   "first": true
@@ -91,7 +91,7 @@ DENT.page("u1-s01", {
    "type": "discuss",
    "title": "Answer these three questions about your own work.",
    "instruction": "Work with a partner. Two minutes each.",
-   "solo": "The book puts you with a partner for two minutes each. On your own, answer in the boxes — then press <b>Show me</b> to read what an experienced dentist said to the same three questions, from the teacher’s edition of this book.",
+   "solo": "The book puts you with a partner for two minutes each. On your own, answer in the boxes — then press <b>Show me</b>, where there is one, to read what an experienced dentist said to the same question, from the teacher’s edition of this book.",
    "questions": [
     {
      "q": "Who is the first person a patient speaks to in your practice?",
@@ -115,12 +115,11 @@ DENT.page("u1-s01", {
     }
    ],
    "aiCheck": {
-    "task": "Three questions about the learner's own dental practice: who a patient speaks to first, what is said in the first ten seconds, and how they know the right patient is in the chair.",
+    "task": "three questions about the learner's own dental practice, opening Unit 1 of this book (Good Morning. My Name Is): Who is the first person a patient speaks to in your practice? / What do you say to a patient in the first ten seconds? / How do you know the patient in your chair is the right patient?",
     "grammar": "simple present statements; can you / would you like / I am going to",
     "reader": "the learner's own reflection, A2 level, dentistry workplace",
     "must": [
-     "an answer to each of the three questions",
-     "the two identifiers (name and date of birth) somewhere in the third answer"
+     "an answer to each of the three questions"
     ]
    }
   }

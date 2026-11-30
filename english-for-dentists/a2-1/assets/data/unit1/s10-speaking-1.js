@@ -131,7 +131,7 @@ DENT.page("u1-s10", {
     }
    ],
    "aiCheck": {
-    "task": "The learner says the opening of a dental appointment: Your name, and your nurse’s name. The book's checklist: you gave your own name; you gave your nurse’s name; you asked for the name and the date of birth; you said thank you after the answer",
+    "task": "Unit 1 of this book, Good Morning. My Name Is. The learner speaks to a patient: Your name, and your nurse’s name. The book's checklist: you gave your own name; you gave your nurse’s name; you asked for the name and the date of birth; you said thank you after the answer",
     "grammar": "can you / would you like / I am going to",
     "reader": "a patient in the chair, A2 level",
     "must": [
@@ -230,7 +230,7 @@ DENT.page("u1-s10", {
     }
    ],
    "aiCheck": {
-    "task": "The learner says the opening of a dental appointment: Putting the chair back. The book's checklist: you said what you were going to do before you did it; you waited for the answer; you asked whether the chair was comfortable; you did something about the answer",
+    "task": "Unit 1 of this book, Good Morning. My Name Is. The learner speaks to a patient: Putting the chair back. The book's checklist: you said what you were going to do before you did it; you waited for the answer; you asked whether the chair was comfortable; you did something about the answer",
     "grammar": "can you / would you like / I am going to",
     "reader": "a patient in the chair, A2 level",
     "must": [

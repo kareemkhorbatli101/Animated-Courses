@@ -174,7 +174,7 @@ DENT.page("u1-s06", {
    "bookRef": "Unit 1 · 4.4",
    "type": "shortanswer",
    "title": "One word is wrong in each line. Write the right word.",
-   "instruction": "One word is wrong in each line. Type the RIGHT word only. Example:  Can you tell me your name, please? — correct",
+   "instruction": "Example:  Can you tell me your name, please? — correct",
    "items": [
     {
      "accept": "sit",

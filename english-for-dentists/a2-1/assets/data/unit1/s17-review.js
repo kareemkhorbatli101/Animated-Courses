@@ -17,7 +17,7 @@ DENT.page("u1-s17", {
   "steps": [
    {
     "ref": "10.1",
-    "what": "Put the six lines of one appointment in the order they happen: click a line, then click the slot it belongs in"
+    "what": "READING  ·  The morning, in order: click a line, then click the slot it belongs in"
    },
    {
     "ref": "10.2",
@@ -46,7 +46,7 @@ DENT.page("u1-s17", {
    "The writing and discussion boxes are saved, not scored; where the teacher's book has a model answer, Show me gives you it to compare against.",
    "Show me reveals the answer and is never counted as a right answer — it is there for after you have tried."
   ],
-  "solo": "Student B is the patient, and here the patient already has a voice: press the speaker on each of the patient’s lines in the model and answer it out loud before you press the next one. You still have to get both identifiers.",
+  "solo": "Student B is the patient, and here the patient already has a voice: press the speaker on each of the patient’s lines in the model and answer it out loud before you press the next one. Say the whole thing, not just the hard line.",
   "minutes": "Part 10 takes about 2 minutes on the teacher's own core route through this unit.",
   "arabic": "The العربية button at the top of this page opens the author's own Arabic for this unit, with the notes he wrote for Syrian teachers.",
   "first": false
@@ -57,8 +57,8 @@ DENT.page("u1-s17", {
    "ref": "10.1",
    "bookRef": "Unit 1 · 10.1",
    "type": "order",
-   "title": "Put the six lines of one appointment in the order they happen.",
-   "instruction": "Put the six lines of one appointment in the order they happen, from calling the patient through to writing the record.",
+   "title": "READING  ·  The morning, in order",
+   "instruction": "Put the six lines of one appointment in the order they happen. Then say which line your own practice does differently, and why. The book gives you the first one: Greet the patient and give your name.",
    "say": {
     "key": "course"
    },
@@ -196,7 +196,7 @@ DENT.page("u1-s17", {
    "type": "study",
    "title": "SPEAKING  ·  A patient who answers before you ask",
    "instruction": "Run an opening in which the patient gives the name before you ask for it. Student B walks in and says “Thandiwe Mabaso, nine o’clock.” Student A still has to get both identifiers and still has to say every move first. Three minutes, then swap. Use your own practice and your own nurse’s name.",
-   "solo": "Student B is the patient, and here the patient already has a voice: press the speaker on each of the patient’s lines in the model and answer it out loud before you press the next one. You still have to get both identifiers.",
+   "solo": "Student B is the patient, and here the patient already has a voice: press the speaker on each of the patient’s lines in the model and answer it out loud before you press the next one. Say the whole thing, not just the hard line.",
    "visual": [
     {
      "img": "../assets/figures/fig-1-121.png",
@@ -244,7 +244,7 @@ DENT.page("u1-s17", {
      }
     ]
    },
-   "doneLabel": "I ran it, and I still asked for both identifiers"
+   "doneLabel": "I ran it the whole way through, out loud"
   },
   {
    "id": "c4",
@@ -300,7 +300,7 @@ DENT.page("u1-s17", {
    "poolLabel": "Click a line, then click the column it belongs to.",
    "cols": [
     {
-     "label": "R — a record",
+     "label": "R — a record line",
      "seed": []
     },
     {
@@ -324,7 +324,7 @@ DENT.page("u1-s17", {
     "Lovely lady, very easy to treat.": 1,
     "Nothing much wrong as far as I could tell.": 1
    },
-   "whyTitle": "The difference is whether a second person can check it"
+   "whyTitle": "Why each line belongs where it does"
   },
   {
    "id": "c6",

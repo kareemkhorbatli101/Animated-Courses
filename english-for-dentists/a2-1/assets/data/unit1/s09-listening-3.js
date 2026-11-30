@@ -21,7 +21,7 @@ DENT.page("u1-s09", {
    },
    {
     "ref": "5.3",
-    "what": "Reception telephones the surgery: read it, and press a speaker to hear any line — the script opens once you have tried the gap-fill"
+    "what": "Reception telephones the surgery: read it, and press a speaker to hear any line — the script opens once you have tried the task below it"
    },
    {
     "ref": "5.3b",
@@ -348,7 +348,7 @@ DENT.page("u1-s09", {
    },
    "lockScript": {
     "untilCard": "c3",
-    "why": "The words you need are in the recording. Play it as many times as you like — the script opens as soon as you have tried the gap-fill below, which is the order the book asks for."
+    "why": "What you need is in the recording. Play it as many times as you like — the script opens as soon as you have tried the task below, which is the order the book asks for."
    },
    "doneLabel": "I listened to the whole recording"
   },
@@ -358,7 +358,7 @@ DENT.page("u1-s09", {
    "bookRef": "Unit 1 · 5.3b",
    "type": "cloze",
    "title": "Listen. Write the missing word.",
-   "instruction": "Example:  It is Amara at reception. Listen again and write the missing word.",
+   "instruction": "Example:  It is Amara at reception. Play the recording again as many times as you like — the book asks you to listen more than once.",
    "text": "<div style=\"font-size:16px;line-height:2.4\"><span class=\"qn\">1.</span> Can I take a [[1]]?<br><span class=\"qn\">2.</span> He is in the [[2]] park now.<br><span class=\"qn\">3.</span> He will be here at twenty to [[3]].<br><span class=\"qn\">4.</span> The child at ten has arrived [[4]].<br><span class=\"qn\">5.</span> Put them in the [[5]] room.</div>",
    "answers": {
     "1": "message",
