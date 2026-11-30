@@ -190,4 +190,7 @@ ICON_FOR = {
  'liver': 'balance', 'kidneys': 'drop', 'gut': 'send', 'remove': 'send',
  'double up': 'superimposed', 'separate': 'clock', 'flag': 'flash', 'block': 'cross', 'bind': 'superimposed',
  'interaction': 'superimposed', 'interact': 'superimposed', 'medicines list': 'form',
+ 'process': 'counttriangle', 'receive': 'send', 'step': 'send',
+ 'stage': 'clock', 'checkpoint': 'tick', 'release': 'door', 'record': 'book',
+ 'first, then, finally': 'counttriangle', 'once / after / until': 'clock',
 }

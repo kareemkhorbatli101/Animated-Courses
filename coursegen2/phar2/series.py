@@ -173,4 +173,8 @@ ICON_FOR = {
  'arrive': 'tick', 'missing': 'cross', 'send back': 'van', 'wholesaler': 'van',
  'report': 'form', 'stock': 'shelfunit', 'count': 'counttriangle',
  'difference': 'balance', 'match': 'tick', 'too few': 'cross', 'enough': 'tick',
+ 'near miss': 'cross', 'catch': 'tick', 'notice': 'flash', 'prevent': 'shelfunit',
+ 'note': 'pen', 'trap': 'superimposed',
+ 'was / were + -ing': 'clock', 'the past simple': 'flash',
+ 'when': 'tick', 'nearly / almost': 'cross',
 }
