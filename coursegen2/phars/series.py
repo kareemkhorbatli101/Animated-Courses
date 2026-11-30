@@ -158,6 +158,11 @@ for _n, _r in CAST_ROLE.items():
     CAST_LOOK[_n]['role'] = _r
 
 ICON_FOR = {
+ 'dose': 'pill', 'range': 'balance', 'window': 'counttriangle',
+ 'group': 'person', 'compare': 'superimposed', 'differ': 'balance',
+ 'reason': 'flash', 'look up': 'book',
+ 'as … as': 'balance', 'not as … as': 'counttriangle',
+ 'twice as / half as': 'superimposed', 'the more … the more': 'send',
  'binder': 'superimposed', 'coating': 'tabletpill', 'excipient': 'mortar',
  'formulation': 'form', 'filler': 'mortar', 'active substance': 'pill',
  'dissolve': 'send', 'break down': 'send', 'level': 'counttriangle',
