@@ -142,6 +142,10 @@ disintegrant disintegrants clinician clinicians licensed licence licences
 stomach swell swells swelling blend blended blending spray sprayed spraying
 starch starches starchy stearate flow flows flowing chemistry
 regulation regulations regulated damp
+gut liver kidney kidneys bloodstream absorb absorbs absorbed absorption
+urine circulate circulates circulation acidic acid acids intestine intestines
+injected injection injections removal solution solutions steadily curve curves
+granule granules filter filters filtered vessel vessels anatomy physiology cough coughs
 """
 
 DOMAIN = DOMAIN.split()
@@ -154,5 +158,7 @@ for _n, _r in CAST_ROLE.items():
 ICON_FOR = {
  'binder': 'superimposed', 'coating': 'tabletpill', 'excipient': 'mortar',
  'formulation': 'form', 'filler': 'mortar', 'active substance': 'pill',
- 'dissolve': 'send', 'break down': 'send',
+ 'dissolve': 'send', 'break down': 'send', 'level': 'counttriangle',
+ 'wear off': 'clock', 'absorb': 'send', 'bloodstream': 'drop',
+ 'liver': 'balance', 'kidneys': 'drop', 'gut': 'send', 'remove': 'send',
 }
