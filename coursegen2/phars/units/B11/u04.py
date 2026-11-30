@@ -310,15 +310,15 @@ listen_intro='Three recordings. Each one is under three minutes. Do the task '
 listening=[
  dict(title='Where a dose row comes from', genre='lecture extract',
       what='the lecturer explaining why the dose row is the longest row',
-      speakers=['Dr Sofia Ricci'],
-      conv_lines=[('L', 'The dose row is the longest row in the entry. Why?'),
+      speakers=['Dr Sofia Ricci', 'Lina Petrova'],
+      conv_lines=[('R', 'Why is the dose row the longest row in the entry?'),
                   ('L', 'Because it is the window, written as words.'),
                   ('L', 'The usual amount is where most of a group start.'),
                   ('L', 'The range is there because patients differ.'),
                   ('L', 'And the groups have their own rows, with named '
                         'reasons.'),
                   ('L', 'Nothing in the row is a guess. That is the point.')],
-      conv_note='One voice, six moves: a row unpacked.',
+      conv_note='A student’s why, then five moves of answer: a row unpacked.',
       conv_cap='The lecturer, unpacking the longest row on the page.',
       fig=F.step_sequence('THE LECTURE, MOVE BY MOVE',
             ['The question: why is the dose row so long?',

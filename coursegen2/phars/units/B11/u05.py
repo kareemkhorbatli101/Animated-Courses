@@ -327,17 +327,17 @@ listen_intro='Three recordings. Each one is under three minutes. Do the '
 listening=[
  dict(title='The anatomy of an entry', genre='lecture extract',
       what='the lecturer walking the class through the six sections',
-      speakers=['Dr Sofia Ricci'],
+      speakers=['Dr Sofia Ricci', 'Lina Petrova'],
       conv_lines=[('L', 'Nobody reads an entry. You visit it.'),
                   ('L', 'The headings are the corridor; the sections are '
                         'the rooms.'),
-                  ('L', 'A question knocks, and one room answers it.'),
+                  ('R', 'So a question knocks, and one room answers it?'),
                   ('L', 'The room that answers dose questions you met '
                         'last week.'),
                   ('L', 'Today you get the keys to the other five.'),
                   ('L', 'And the rule of the house: cite the room you '
                         'were in.')],
-      conv_note='One voice, six moves: a house with six rooms.',
+      conv_note='A lecture with one student echo: a house with six rooms.',
       conv_cap='The lecturer, handing out the keys to the entry.',
       fig=F.step_sequence('THE LECTURE, MOVE BY MOVE',
             ['The claim: you visit an entry; you do not read it.',
