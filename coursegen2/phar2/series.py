@@ -144,3 +144,8 @@ CAST_ROLE.update({'Mrs Ayse Demir': 'patient', 'Viktor Petrov': 'patient',
 for _n, _r in CAST_ROLE.items():
     CAST_LOOK.setdefault(_n, dict(skin='3', hair='black', style='short', tunic='teal'))
     CAST_LOOK[_n]['role'] = _r
+
+ICON_FOR = {
+ 'swap': 'send', 'on duty': 'tick', 'duty': 'tick',
+ 'cover': 'person', 'rota': 'calendar', 'handover': 'send', 'shift': 'clock',
+}

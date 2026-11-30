@@ -137,6 +137,11 @@ ink pen pens crease creases
 powder powders grind grinds grinding ground beaker beakers mixture mixtures residue
 storage store stores stored expiry expire expires expired seal seals sealed unsealed warehouse warehouses
 tally tallies initial initials witness witnesses deduct deducts discrepancy discrepancies
+ingredient ingredients milligram milligrams micrometre micrometres
+disintegrant disintegrants clinician clinicians licensed licence licences
+stomach swell swells swelling blend blended blending spray sprayed spraying
+starch starches starchy stearate flow flows flowing chemistry
+regulation regulations regulated damp
 """
 
 DOMAIN = DOMAIN.split()
@@ -145,3 +150,9 @@ CAST_ROLE = {n: r for n, r in CAST}
 for _n, _r in CAST_ROLE.items():
     CAST_LOOK.setdefault(_n, dict(skin='3', hair='black', style='short', tunic='teal'))
     CAST_LOOK[_n]['role'] = _r
+
+ICON_FOR = {
+ 'binder': 'superimposed', 'coating': 'tabletpill', 'excipient': 'mortar',
+ 'formulation': 'form', 'filler': 'mortar', 'active substance': 'pill',
+ 'dissolve': 'send', 'break down': 'send',
+}
