@@ -13,11 +13,11 @@ DENT.page("u1-s02", {
  },
  "objective": "This screen carries the book's own Part 2 — THE WORDS AND THE SENTENCES OF THIS UNIT — of Unit 1, with the book's answers behind every marked task.",
  "guide": {
-  "purpose": "Part 2 of Unit 1, The Words And The Sentences Of This Unit. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "purpose": "Part 2 of Unit 1, The Words and the Sentences of This Unit. Every task on this page is the book's own, and so is every answer it marks you against.",
   "steps": [
    {
     "ref": "preview",
-    "what": "The Words And The Sentences Of This Unit: read it, and press a speaker to hear any line"
+    "what": "The Words and the Sentences of This Unit: read it, and press a speaker to hear any line"
    },
    {
     "ref": "2.1",
@@ -39,7 +39,7 @@ DENT.page("u1-s02", {
    "ref": "preview",
    "bookRef": "Unit 1 · preview",
    "type": "study",
-   "title": "The Words And The Sentences Of This Unit",
+   "title": "The Words and the Sentences of This Unit",
    "instruction": "Press the small speaker on any line to hear it. Say each word out loud before you go on — the book's own rule.",
    "visual": [
     {

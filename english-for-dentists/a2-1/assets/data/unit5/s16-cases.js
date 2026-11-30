@@ -13,11 +13,11 @@ DENT.page("u5-s16", {
  },
  "objective": "This screen carries the book's own Part 9 — CASES TO TALK ABOUT — of Unit 5, with the book's answers behind every marked task.",
  "guide": {
-  "purpose": "Part 9 of Unit 5, Cases To Talk About. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "purpose": "Part 9 of Unit 5, Cases to Talk About. Every task on this page is the book's own, and so is every answer it marks you against.",
   "steps": [
    {
     "ref": "9",
-    "what": "Cases To Talk About: read it, and press a speaker to hear any line"
+    "what": "Cases to Talk About: read it, and press a speaker to hear any line"
    },
    {
     "ref": "9.1",
@@ -47,7 +47,7 @@ DENT.page("u5-s16", {
    "ref": "9",
    "bookRef": "Unit 5 · part 9",
    "type": "study",
-   "title": "Cases To Talk About",
+   "title": "Cases to Talk About",
    "instruction": "Read how the cases work before you start them. Each one has more than one good answer, and the reason you give matters more than the answer you pick.",
    "solo": "The book works these in threes. On your own, the discussion partner on each case below is your second and third voice: it argues from the positions the teacher’s edition says can be defended. Say your answer out loud first, then let it push back.",
    "passage": {

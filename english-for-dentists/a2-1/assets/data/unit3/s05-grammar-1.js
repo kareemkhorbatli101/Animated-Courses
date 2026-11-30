@@ -13,7 +13,7 @@ DENT.page("u3-s05", {
  },
  "objective": "This screen carries the book's own Part 4 — GRAMMAR  ·  asking about the past: when did it start, did it hurt, how long — of Unit 3, with the book's answers behind every marked task.",
  "guide": {
-  "purpose": "Part 4 of Unit 3, Grammar  ·  Asking About The Past: When Did It Start, Did It Hurt, How Long. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "purpose": "Part 4 of Unit 3, Grammar  ·  Asking About the Past: When Did It Start, Did It Hurt, How Long. Every task on this page is the book's own, and so is every answer it marks you against.",
   "steps": [
    {
     "ref": "rule",

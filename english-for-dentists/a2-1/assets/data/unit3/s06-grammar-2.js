@@ -13,7 +13,7 @@ DENT.page("u3-s06", {
  },
  "objective": "This screen carries the book's own Part 4 — GRAMMAR  ·  asking about the past: when did it start, did it hurt, how long — of Unit 3, with the book's answers behind every marked task.",
  "guide": {
-  "purpose": "Part 4 of Unit 3, Grammar  ·  Asking About The Past: When Did It Start, Did It Hurt, How Long. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "purpose": "Part 4 of Unit 3, Grammar  ·  Asking About the Past: When Did It Start, Did It Hurt, How Long. Every task on this page is the book's own, and so is every answer it marks you against.",
   "steps": [
    {
     "ref": "4.2",
@@ -40,7 +40,7 @@ DENT.page("u3-s06", {
    "bookRef": "Unit 3 · 4.2",
    "type": "dragmatch",
    "title": "Match the question with the answer it asks for.",
-   "instruction": "Example:  When did it start?  —  a time in the past Match 1-6 with a-f. The answers are not in order.",
+   "instruction": "Example:  When did it start?  —  a time in the past. Match 1-6 with a-f. The answers are not in order.",
    "poolLabel": "Click a meaning, then click the word it belongs to.",
    "cols": 2,
    "say": false,

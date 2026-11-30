@@ -13,7 +13,7 @@ DENT.page("u1-s06", {
  },
  "objective": "This screen carries the book's own Part 4 — GRAMMAR  ·  asking and offering: can you, would you, I am going to — of Unit 1, with the book's answers behind every marked task.",
  "guide": {
-  "purpose": "Part 4 of Unit 1, Grammar  ·  Asking And Offering: Can You, Would You, I Am Going To. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "purpose": "Part 4 of Unit 1, Grammar  ·  Asking and Offering: Can You, Would You, I Am Going To. Every task on this page is the book's own, and so is every answer it marks you against.",
   "steps": [
    {
     "ref": "4.2",

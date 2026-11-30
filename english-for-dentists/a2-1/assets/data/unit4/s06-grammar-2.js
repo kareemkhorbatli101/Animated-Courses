@@ -13,7 +13,7 @@ DENT.page("u4-s06", {
  },
  "objective": "This screen carries the book's own Part 4 — GRAMMAR  ·  the order and the length: first, then, after that, it will take — of Unit 4, with the book's answers behind every marked task.",
  "guide": {
-  "purpose": "Part 4 of Unit 4, Grammar  ·  The Order And The Length: First, Then, After That, It Will Take. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "purpose": "Part 4 of Unit 4, Grammar  ·  The Order and the Length: First, Then, After That, It Will Take. Every task on this page is the book's own, and so is every answer it marks you against.",
   "steps": [
    {
     "ref": "4.2",

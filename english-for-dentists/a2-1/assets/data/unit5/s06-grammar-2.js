@@ -13,7 +13,7 @@ DENT.page("u5-s06", {
  },
  "objective": "This screen carries the book's own Part 4 — GRAMMAR  ·  agreeing a signal: if it hurts, lift your hand; I will stop — of Unit 5, with the book's answers behind every marked task.",
  "guide": {
-  "purpose": "Part 4 of Unit 5, Grammar  ·  Agreeing A Signal: If It Hurts, Lift Your Hand; I Will Stop. Every task on this page is the book's own, and so is every answer it marks you against.",
+  "purpose": "Part 4 of Unit 5, Grammar  ·  Agreeing a Signal: If It Hurts, Lift Your Hand; I Will Stop. Every task on this page is the book's own, and so is every answer it marks you against.",
   "steps": [
    {
     "ref": "4.2",
