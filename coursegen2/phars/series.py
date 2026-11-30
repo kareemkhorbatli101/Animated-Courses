@@ -158,6 +158,11 @@ for _n, _r in CAST_ROLE.items():
     CAST_LOOK[_n]['role'] = _r
 
 ICON_FOR = {
+ 'sample': 'drop', 'test': 'counttriangle', 'release': 'send',
+ 'interpret': 'person', 'result': 'form', 'range': 'balance',
+ 'flag': 'cross', 'measure': 'counttriangle',
+ 'is tested': 'counttriangle', 'was measured': 'form',
+ 'were found': 'cross', 'by the lab': 'send',
  'failure': 'cross', 'cause': 'flash', 'result': 'send',
  'damp': 'drop', 'crumble': 'mortar', 'report': 'send',
  'seal': 'pillbottle', 'separate': 'clock',
