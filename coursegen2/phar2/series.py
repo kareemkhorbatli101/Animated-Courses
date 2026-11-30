@@ -136,7 +136,7 @@ strength strengths quantity quantities entry entries
 plaster plasters vitamin vitamins crack cracked cracks
 """
 
-DOMAIN = DOMAIN + ' due insulin confirm confirmed procedure procedures process processes routed loop loops'
+DOMAIN = DOMAIN + ' due insulin confirm confirmed procedure procedures process processes routed loop loops millilitre millilitres milligram milligrams plus minus recount recounts recounted scan scans scanned'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
@@ -151,4 +151,6 @@ ICON_FOR = {
  'cover': 'person', 'rota': 'calendar', 'handover': 'send', 'shift': 'clock',
  'chase': 'phone', 'follow': 'van', 'order': 'form', 'delivery': 'van',
  'arrive': 'tick', 'missing': 'cross', 'send back': 'van', 'wholesaler': 'van',
+ 'report': 'form', 'stock': 'shelfunit', 'count': 'counttriangle',
+ 'difference': 'balance', 'match': 'tick', 'too few': 'cross', 'enough': 'tick',
 }
