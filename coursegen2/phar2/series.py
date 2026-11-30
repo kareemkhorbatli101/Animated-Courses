@@ -147,6 +147,11 @@ for _n, _r in CAST_ROLE.items():
     CAST_LOOK[_n]['role'] = _r
 
 ICON_FOR = {
+ 'mentor': 'person', 'walk': 'door', 'question': 'pen',
+ 'watch': 'person', 'ask': 'phone', 'welcome': 'tick',
+ 'round': 'clock', 'show': 'person',
+ 'always': 'tick', 'usually / often': 'clock',
+ 'sometimes': 'calendar', 'never': 'cross',
  'register': 'book', 'entry': 'pen', 'lock': 'door',
  'have to': 'book', 'need to': 'counttriangle',
  'allowed to': 'tick', 'not allowed to': 'cross',
