@@ -77,13 +77,21 @@ DENT.page("u7-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "every block has a number or a day in it",
-     "the not-normal block names three things",
-     "both telephone numbers are there",
-     "the last line gives them permission to call"
-    ],
-    "task": "The card for one treatment"
+    "task": "The card for one treatment",
+    "criteria": [
+     {
+      "t": "every block has a number or a day in it"
+     },
+     {
+      "t": "the not-normal block names three things"
+     },
+     {
+      "t": "both telephone numbers are there"
+     },
+     {
+      "t": "the last line gives them permission to call"
+     }
+    ]
    },
    "aiCheck": {
     "task": "The card for one treatment. Write the five blocks of a card for a treatment you do often.",
@@ -141,13 +149,21 @@ DENT.page("u7-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line two is in their own words, with marks round them",
-     "line three answers all three questions",
-     "line four has a number in it",
-     "line six exists"
-    ],
-    "task": "The record of an evening call"
+    "task": "The record of an evening call",
+    "criteria": [
+     {
+      "t": "line two is in their own words, with marks round them"
+     },
+     {
+      "t": "line three answers all three questions"
+     },
+     {
+      "t": "line four has a number in it"
+     },
+     {
+      "t": "line six exists"
+     }
+    ]
    },
    "aiCheck": {
     "task": "The record of an evening call. Write the six lines that record one evening telephone call.",
@@ -195,13 +211,21 @@ DENT.page("u7-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one names a real event",
-     "line two gives the words that are actually said now",
-     "line three gives the exact replacement words",
-     "line four gives a cost that can be agreed in a meeting"
-    ],
-    "task": "A note to the practice about one thing to change"
+    "task": "A note to the practice about one thing to change",
+    "criteria": [
+     {
+      "t": "line one names a real event"
+     },
+     {
+      "t": "line two gives the words that are actually said now"
+     },
+     {
+      "t": "line three gives the exact replacement words"
+     },
+     {
+      "t": "line four gives a cost that can be agreed in a meeting"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A note to the practice about one thing to change. Write the four-line note asking for one change to what patients are told.",

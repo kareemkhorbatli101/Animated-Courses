@@ -266,10 +266,23 @@ DENT.page("u2-s17", {
    "model": "For the record: upper left six, occlusal, small filling present, margins sound.\nFor the patient: there is a small filling in one of your back teeth on the top left, and the edge of it is still fine.",
    "minWords": 10,
    "coach": {
-    "title": "CHECK YOUR OWN WORK",
+    "title": "CHECK YOUR OWN WORK · the same checklist as 8.1",
     "minWords": 10,
-    "taught": [],
-    "task": "WRITING  ·  One line a patient will read"
+    "task": "WRITING  ·  One line a patient will read",
+    "criteria": [
+     {
+      "t": "every finding has a tooth number"
+     },
+     {
+      "t": "every finding says how big, or says sound"
+     },
+     {
+      "t": "the gums line says where"
+     },
+     {
+      "t": "you did not write a word like “some” on its own"
+     }
+    ]
    },
    "aiCheck": {
     "task": "WRITING  ·  One line a patient will read. Not the record line you wrote in part 8. This one has to work twice: once for the next dentist, and once for the patient sitting in front of you.",

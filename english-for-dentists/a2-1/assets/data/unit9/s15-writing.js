@@ -67,13 +67,21 @@ DENT.page("u9-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one names an activity, not a quality",
-     "line two says what she chose, so it can be offered again",
-     "line three says why, not only what",
-     "nothing in the three lines describes the child herself"
-    ],
-    "task": "Three lines on a child’s card"
+    "task": "Three lines on a child’s card",
+    "criteria": [
+     {
+      "t": "line one names an activity, not a quality"
+     },
+     {
+      "t": "line two says what she chose, so it can be offered again"
+     },
+     {
+      "t": "line three says why, not only what"
+     },
+     {
+      "t": "nothing in the three lines describes the child herself"
+     }
+    ]
    },
    "aiCheck": {
     "task": "Three lines on a child’s card. Write the three lines that record a child’s visit.",
@@ -116,13 +124,21 @@ DENT.page("u9-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "sentence one says what will happen",
-     "sentence two gives the child a job",
-     "neither contains hurt, needle, drill or brave",
-     "the note says when to say them"
-    ],
-    "task": "Two sentences for a parent to use at home"
+    "task": "Two sentences for a parent to use at home",
+    "criteria": [
+     {
+      "t": "sentence one says what will happen"
+     },
+     {
+      "t": "sentence two gives the child a job"
+     },
+     {
+      "t": "neither contains hurt, needle, drill or brave"
+     },
+     {
+      "t": "the note says when to say them"
+     }
+    ]
    },
    "aiCheck": {
     "task": "Two sentences for a parent to use at home. Write the two sentences a parent should say to a child the day before.",
@@ -165,13 +181,21 @@ DENT.page("u9-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "each line names who it is for",
-     "each line tells them what to do",
-     "the third line names the one thing that works",
-     "nothing in it describes the child as difficult"
-    ],
-    "task": "A note to the practice about one child"
+    "task": "A note to the practice about one child",
+    "criteria": [
+     {
+      "t": "each line names who it is for"
+     },
+     {
+      "t": "each line tells them what to do"
+     },
+     {
+      "t": "the third line names the one thing that works"
+     },
+     {
+      "t": "nothing in it describes the child as difficult"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A note to the practice about one child. Write the three-line note that goes to everybody about this child.",

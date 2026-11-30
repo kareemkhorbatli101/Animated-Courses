@@ -288,10 +288,23 @@ DENT.page("u5-s17", {
    "model": "Signal agreed: left hand. Practised once before treatment.\nUsed three times: at four, nine and fourteen minutes.\nReasons given: “the cold water”, “my back”, “I needed a minute”.\nWhat I did each time: stopped, removed instruments, patient rinsed or sat up.\nTreatment completed. Total time thirty-two minutes against twenty given.\nCarried on each time with the patient’s agreement.",
    "minWords": 10,
    "coach": {
-    "title": "CHECK YOUR OWN WORK",
+    "title": "CHECK YOUR OWN WORK · the same checklist as 8.1",
     "minWords": 10,
-    "taught": [],
-    "task": "WRITING  ·  The signal that was used three times"
+    "task": "WRITING  ·  The signal that was used three times",
+    "criteria": [
+     {
+      "t": "line one names the signal, not that there was one"
+     },
+     {
+      "t": "line two says whether it was practised"
+     },
+     {
+      "t": "line five uses the patient’s own words"
+     },
+     {
+      "t": "line six says the patient agreed before you started again"
+     }
+    ]
    },
    "aiCheck": {
     "task": "WRITING  ·  The signal that was used three times. Not the record you wrote in part 8. Here it was used three times, for three different reasons, and the treatment still finished.",

@@ -288,10 +288,23 @@ DENT.page("u10-s17", {
    "model": "BEFORE: “Dear colleague, please look at LR8 and write back. Thank you.”\nAFTER, line 1: M. Alvarez, date of birth 4 March 1981.\nAFTER, line 2: lower right eight, curved root on radiograph, needs sectioning.\nAFTER, line 3: anaesthetic given today; pain taken away; no extraction tried.\nAFTER, line 4: awake at night three times this week; painkillers not holding.\nAFTER, line 5: asking for surgical extraction. He travelled two hours to us.",
    "minWords": 10,
    "coach": {
-    "title": "CHECK YOUR OWN WORK",
+    "title": "CHECK YOUR OWN WORK · the same checklist as 8.1",
     "minWords": 10,
-    "taught": [],
-    "task": "WRITING  ·  The letter you would not want to receive"
+    "task": "WRITING  ·  The letter you would not want to receive",
+    "criteria": [
+     {
+      "t": "line three says what you did and did not do"
+     },
+     {
+      "t": "line four has a number in it"
+     },
+     {
+      "t": "line five names a treatment, not “please look and write back”"
+     },
+     {
+      "t": "line six exists"
+     }
+    ]
    },
    "aiCheck": {
     "task": "WRITING  ·  The letter you would not want to receive. Not the letter you wrote in part 8. Here is the bad one: rewrite it.",

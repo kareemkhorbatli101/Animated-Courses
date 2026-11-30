@@ -288,10 +288,23 @@ DENT.page("u6-s17", {
    "model": "Told at start: nod once for yes, twice for no; hand up to stop.\nChecked at four minutes: sharp or pressure? Patient said “pressure”.\nChecked at nine minutes: sharp or pressure? Patient said “nothing at all”.\nChecked at thirteen minutes, before finishing: “nothing”.\nNo change to anaesthetic. No stop. Treatment completed in sixteen minutes.\nLip numb on the left at the end, as expected. Patient told two to three hours.",
    "minWords": 10,
    "coach": {
-    "title": "CHECK YOUR OWN WORK",
+    "title": "CHECK YOUR OWN WORK · the same checklist as 8.1",
     "minWords": 10,
-    "taught": [],
-    "task": "WRITING  ·  The treatment where nothing happened"
+    "task": "WRITING  ·  The treatment where nothing happened",
+    "criteria": [
+     {
+      "t": "line one gives a time and the question"
+     },
+     {
+      "t": "line two uses the patient’s own words"
+     },
+     {
+      "t": "line three says what changed"
+     },
+     {
+      "t": "the last check after the change is in line three"
+     }
+    ]
    },
    "aiCheck": {
     "task": "WRITING  ·  The treatment where nothing happened. Not the record you wrote in part 8. Here there were three checks and no change to anything.",

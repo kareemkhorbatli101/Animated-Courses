@@ -288,10 +288,23 @@ DENT.page("u4-s17", {
    "model": "Found: occlusal cavity, upper left six, deeper than it appeared.\nPlan given: filling, one visit, about twenty minutes.\nChanged during treatment: a temporary dressing today; permanent filling at a second visit.\nTold: patient told at the half-way point, before the dressing was placed.\nCost: no extra cost for the second visit; told today.\nAgreed: yes, patient agreed to the change before it was made.",
    "minWords": 10,
    "coach": {
-    "title": "CHECK YOUR OWN WORK",
+    "title": "CHECK YOUR OWN WORK · the same checklist as 8.1",
     "minWords": 10,
-    "taught": [],
-    "task": "WRITING  ·  The plan that changed in the middle"
+    "task": "WRITING  ·  The plan that changed in the middle",
+    "criteria": [
+     {
+      "t": "line three says what you actually said"
+     },
+     {
+      "t": "line four has a number with about in front of it"
+     },
+     {
+      "t": "line five says the cost was given, not only what it was"
+     },
+     {
+      "t": "line six has the word before in it"
+     }
+    ]
    },
    "aiCheck": {
     "task": "WRITING  ·  The plan that changed in the middle. Not the plan you wrote in part 8. Here the tooth needed more than one visit, and the patient was told so during the treatment.",

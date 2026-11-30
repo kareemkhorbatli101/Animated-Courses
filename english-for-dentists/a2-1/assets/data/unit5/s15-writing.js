@@ -82,13 +82,21 @@ DENT.page("u5-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one names the signal, not that there was one",
-     "line two says whether it was practised",
-     "line five uses the patient’s own words",
-     "line six says the patient agreed before you started again"
-    ],
-    "task": "One line that records the signal"
+    "task": "One line that records the signal",
+    "criteria": [
+     {
+      "t": "line one names the signal, not that there was one"
+     },
+     {
+      "t": "line two says whether it was practised"
+     },
+     {
+      "t": "line five uses the patient’s own words"
+     },
+     {
+      "t": "line six says the patient agreed before you started again"
+     }
+    ]
    },
    "aiCheck": {
     "task": "One line that records the signal. Write the six short lines that record a signal from agreement to carrying on.",
@@ -131,13 +139,21 @@ DENT.page("u5-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "you named which hand",
-     "you said what the nurse should do, in words she can use",
-     "you said not to wait",
-     "the third line asks for more than the signal"
-    ],
-    "task": "A note telling the nurse what the patient may do"
+    "task": "A note telling the nurse what the patient may do",
+    "criteria": [
+     {
+      "t": "you named which hand"
+     },
+     {
+      "t": "you said what the nurse should do, in words she can use"
+     },
+     {
+      "t": "you said not to wait"
+     },
+     {
+      "t": "the third line asks for more than the signal"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A note telling the nurse what the patient may do. Write the three-line note that tells your nurse what was agreed.",
@@ -185,13 +201,21 @@ DENT.page("u5-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one thanks her without being heavy about it",
-     "line two says what changes, not what you feel",
-     "line three names the signal exactly",
-     "line four removes both of the things that stopped her last time"
-    ],
-    "task": "A card for a patient who was uncomfortable last time"
+    "task": "A card for a patient who was uncomfortable last time",
+    "criteria": [
+     {
+      "t": "line one thanks her without being heavy about it"
+     },
+     {
+      "t": "line two says what changes, not what you feel"
+     },
+     {
+      "t": "line three names the signal exactly"
+     },
+     {
+      "t": "line four removes both of the things that stopped her last time"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A card for a patient who was uncomfortable last time. Write the four-line card for a patient who said nothing last visit.",

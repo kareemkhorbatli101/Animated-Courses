@@ -67,13 +67,21 @@ DENT.page("u1-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "your line one has two names on it",
-     "your line two says what was done, even if it was nothing",
-     "your line three has a date, not a word like “soon”",
-     "you wrote it on the same day"
-    ],
-    "task": "Three lines in the record"
+    "task": "Three lines in the record",
+    "criteria": [
+     {
+      "t": "your line one has two names on it"
+     },
+     {
+      "t": "your line two says what was done, even if it was nothing"
+     },
+     {
+      "t": "your line three has a date, not a word like “soon”"
+     },
+     {
+      "t": "you wrote it on the same day"
+     }
+    ]
    },
    "aiCheck": {
     "task": "Three lines in the record. Write the three lines of the record for one appointment.",
@@ -121,13 +129,21 @@ DENT.page("u1-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "you wrote who it is for and who it is from",
-     "you wrote the time of the call",
-     "you wrote what changed in one line",
-     "you wrote what the desk must do, or “none”"
-    ],
-    "task": "A message for reception"
+    "task": "A message for reception",
+    "criteria": [
+     {
+      "t": "you wrote who it is for and who it is from"
+     },
+     {
+      "t": "you wrote the time of the call"
+     },
+     {
+      "t": "you wrote what changed in one line"
+     },
+     {
+      "t": "you wrote what the desk must do, or “none”"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A message for reception. Write a message of four lines for the desk.",
@@ -175,13 +191,21 @@ DENT.page("u1-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "you wrote the day and the date",
-     "you wrote the time",
-     "you wrote what the appointment is for",
-     "you told the patient what to do if they cannot come"
-    ],
-    "task": "A card for the patient to take away"
+    "task": "A card for the patient to take away",
+    "criteria": [
+     {
+      "t": "you wrote the day and the date"
+     },
+     {
+      "t": "you wrote the time"
+     },
+     {
+      "t": "you wrote what the appointment is for"
+     },
+     {
+      "t": "you told the patient what to do if they cannot come"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A card for the patient to take away. Write an appointment card a patient can read at home.",

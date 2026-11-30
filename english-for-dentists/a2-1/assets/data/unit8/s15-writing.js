@@ -72,13 +72,21 @@ DENT.page("u8-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one is in her words, with marks round them",
-     "line two says the promise and that it was kept",
-     "line three says what was not done as well as what was",
-     "line four tells them what to do"
-    ],
-    "task": "Four lines on the card"
+    "task": "Four lines on the card",
+    "criteria": [
+     {
+      "t": "line one is in her words, with marks round them"
+     },
+     {
+      "t": "line two says the promise and that it was kept"
+     },
+     {
+      "t": "line three says what was not done as well as what was"
+     },
+     {
+      "t": "line four tells them what to do"
+     }
+    ]
    },
    "aiCheck": {
     "task": "Four lines on the card. Write the four lines that record a frightened patient.",
@@ -126,13 +134,21 @@ DENT.page("u8-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one says the letter is on the record",
-     "line two uses her own words back to her",
-     "line three agrees to the harder request in plain words",
-     "line four says what will not happen as well as what will"
-    ],
-    "task": "A reply to the letter"
+    "task": "A reply to the letter",
+    "criteria": [
+     {
+      "t": "line one says the letter is on the record"
+     },
+     {
+      "t": "line two uses her own words back to her"
+     },
+     {
+      "t": "line three agrees to the harder request in plain words"
+     },
+     {
+      "t": "line four says what will not happen as well as what will"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A reply to the letter. Write the four-line reply to the patient who wrote before her appointment.",
@@ -175,13 +191,21 @@ DENT.page("u8-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "each line names who it is for",
-     "each line is an instruction, not a warning",
-     "the third line carries her own words",
-     "nothing in it says only that she is nervous"
-    ],
-    "task": "A note for everybody in the practice"
+    "task": "A note for everybody in the practice",
+    "criteria": [
+     {
+      "t": "each line names who it is for"
+     },
+     {
+      "t": "each line is an instruction, not a warning"
+     },
+     {
+      "t": "the third line carries her own words"
+     },
+     {
+      "t": "nothing in it says only that she is nervous"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A note for everybody in the practice. Write the three-line note that goes to the whole team about this patient.",

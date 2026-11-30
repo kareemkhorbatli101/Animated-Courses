@@ -72,13 +72,21 @@ DENT.page("u3-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line two has a day on it",
-     "line three has a length of time",
-     "line four names the allergy",
-     "you wrote it the same day"
-    ],
-    "task": "Four lines of history in the record"
+    "task": "Four lines of history in the record",
+    "criteria": [
+     {
+      "t": "line two has a day on it"
+     },
+     {
+      "t": "line three has a length of time"
+     },
+     {
+      "t": "line four names the allergy"
+     },
+     {
+      "t": "you wrote it the same day"
+     }
+    ]
    },
    "aiCheck": {
     "task": "Four lines of history in the record. Write the four lines of history for the patient you just heard.",
@@ -121,13 +129,21 @@ DENT.page("u3-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "the word allergy is first",
-     "you said where the name is",
-     "you signed it",
-     "you put a date on it"
-    ],
-    "task": "A note to the dentist about an allergy"
+    "task": "A note to the dentist about an allergy",
+    "criteria": [
+     {
+      "t": "the word allergy is first"
+     },
+     {
+      "t": "you said where the name is"
+     },
+     {
+      "t": "you signed it"
+     },
+     {
+      "t": "you put a date on it"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A note to the dentist about an allergy. Write the note the desk puts on the dentist’s record before the appointment.",
@@ -175,13 +191,21 @@ DENT.page("u3-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "the patient’s name is on it",
-     "the day and the time are on it",
-     "you said what to bring",
-     "you said what to do if they cannot"
-    ],
-    "task": "A card asking the patient to bring their medicines"
+    "task": "A card asking the patient to bring their medicines",
+    "criteria": [
+     {
+      "t": "the patient’s name is on it"
+     },
+     {
+      "t": "the day and the time are on it"
+     },
+     {
+      "t": "you said what to bring"
+     },
+     {
+      "t": "you said what to do if they cannot"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A card asking the patient to bring their medicines. Write the card the desk gives a patient before their next appointment.",

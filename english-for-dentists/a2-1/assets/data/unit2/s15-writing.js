@@ -72,13 +72,21 @@ DENT.page("u2-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "every finding has a tooth number",
-     "every finding says how big, or says sound",
-     "the gums line says where",
-     "you did not write a word like “some” on its own"
-    ],
-    "task": "One line about what you found"
+    "task": "One line about what you found",
+    "criteria": [
+     {
+      "t": "every finding has a tooth number"
+     },
+     {
+      "t": "every finding says how big, or says sound"
+     },
+     {
+      "t": "the gums line says where"
+     },
+     {
+      "t": "you did not write a word like “some” on its own"
+     }
+    ]
    },
    "aiCheck": {
     "task": "One line about what you found. Write the finding line of a record, for one patient.",
@@ -121,13 +129,21 @@ DENT.page("u2-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "the record line has a tooth number and a visit",
-     "the patient sentence has a place in it",
-     "the patient sentence says when",
-     "you did not write “keep an eye on it”"
-    ],
-    "task": "A plan line the patient can be told"
+    "task": "A plan line the patient can be told",
+    "criteria": [
+     {
+      "t": "the record line has a tooth number and a visit"
+     },
+     {
+      "t": "the patient sentence has a place in it"
+     },
+     {
+      "t": "the patient sentence says when"
+     },
+     {
+      "t": "you did not write “keep an eye on it”"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A plan line the patient can be told. Write the plan line, and then the sentence you say to the patient.",
@@ -175,13 +191,21 @@ DENT.page("u2-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "you gave the tooth number",
-     "you said what the patient already knows",
-     "you said what has already been done",
-     "you wrote what the patient is worried about"
-    ],
-    "task": "A note for the next appointment"
+    "task": "A note for the next appointment",
+    "criteria": [
+     {
+      "t": "you gave the tooth number"
+     },
+     {
+      "t": "you said what the patient already knows"
+     },
+     {
+      "t": "you said what has already been done"
+     },
+     {
+      "t": "you wrote what the patient is worried about"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A note for the next appointment. Write four lines for the colleague who will see this patient next time.",

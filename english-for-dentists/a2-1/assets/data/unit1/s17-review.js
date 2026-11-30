@@ -273,10 +273,23 @@ DENT.page("u1-s17", {
    "model": "14 September. Seen by N. Haddad with M. Chen, dental nurse. Patient arrived twelve minutes late.\nOne filling, upper left. Patient comfortable throughout.\nNext appointment: not booked today. Patient to telephone the desk this week.",
    "minWords": 10,
    "coach": {
-    "title": "CHECK YOUR OWN WORK",
+    "title": "CHECK YOUR OWN WORK · the same checklist as 8.1",
     "minWords": 10,
-    "taught": [],
-    "task": "WRITING  ·  The same visit, written for somebody else"
+    "task": "WRITING  ·  The same visit, written for somebody else",
+    "criteria": [
+     {
+      "t": "your line one has two names on it"
+     },
+     {
+      "t": "your line two says what was done, even if it was nothing"
+     },
+     {
+      "t": "your line three has a date, not a word like “soon”"
+     },
+     {
+      "t": "you wrote it on the same day"
+     }
+    ]
    },
    "aiCheck": {
     "task": "WRITING  ·  The same visit, written for somebody else. Not the examination you wrote in part 8. This time a filling was placed, the patient was late, and the next appointment is not yet booked.",

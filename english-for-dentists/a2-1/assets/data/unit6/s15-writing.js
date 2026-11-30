@@ -67,13 +67,21 @@ DENT.page("u6-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one gives a time and the question",
-     "line two uses the patient’s own words",
-     "line three says what changed",
-     "the last check after the change is in line three"
-    ],
-    "task": "Three lines that record a check"
+    "task": "Three lines that record a check",
+    "criteria": [
+     {
+      "t": "line one gives a time and the question"
+     },
+     {
+      "t": "line two uses the patient’s own words"
+     },
+     {
+      "t": "line three says what changed"
+     },
+     {
+      "t": "the last check after the change is in line three"
+     }
+    ]
    },
    "aiCheck": {
     "task": "Three lines that record a check. Write the three lines that record one check during a treatment.",
@@ -116,13 +124,21 @@ DENT.page("u6-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one names two things to watch",
-     "line two covers what is not the signal",
-     "line three gives her the words themselves",
-     "nothing in it asks her to decide whether it matters"
-    ],
-    "task": "A note to the nurse about watching the face"
+    "task": "A note to the nurse about watching the face",
+    "criteria": [
+     {
+      "t": "line one names two things to watch"
+     },
+     {
+      "t": "line two covers what is not the signal"
+     },
+     {
+      "t": "line three gives her the words themselves"
+     },
+     {
+      "t": "nothing in it asks her to decide whether it matters"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A note to the nurse about watching the face. Write the three-line note that tells your nurse what to watch and when to speak.",
@@ -170,13 +186,21 @@ DENT.page("u6-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one thanks him plainly",
-     "line two gives a number",
-     "line three names what would be different",
-     "line four gives a time and a promise"
-    ],
-    "task": "A card for a patient who is still numb"
+    "task": "A card for a patient who is still numb",
+    "criteria": [
+     {
+      "t": "line one thanks him plainly"
+     },
+     {
+      "t": "line two gives a number"
+     },
+     {
+      "t": "line three names what would be different"
+     },
+     {
+      "t": "line four gives a time and a promise"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A card for a patient who is still numb. Write the four-line card for a patient who is still numb hours later.",

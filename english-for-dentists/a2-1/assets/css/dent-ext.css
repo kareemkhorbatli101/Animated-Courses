@@ -38,6 +38,25 @@ button.para-say, button.chip-say, button.ord-say,
   align-items: center;
   gap: 10px;
 }
+/* ...and the same boxes on a WRITING card, which are a different control in a
+   different panel: 21x21 buttons with role=checkbox. They had never been
+   measured because the panel drew no rows at all - the builder filled `taught`
+   where the runtime reads `criteria`, so "CHECK YOUR OWN WORK" was a heading
+   over an empty list on all forty writer cards, and a control that is not
+   drawn is a control the reach floor cannot fail. */
+.coach-list .coach-tick {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 44px;
+}
+.coach-list .coach-item {
+  min-height: 44px;
+  align-items: center;
+  gap: 10px;
+}
 /* a chip is a word, not a button-shaped word: padding, not a tall box */
 .chip { display: inline-flex; align-items: center; }
 

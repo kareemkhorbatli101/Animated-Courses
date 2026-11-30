@@ -278,10 +278,23 @@ DENT.page("u8-s17", {
    "model": "She says: nothing. We have never spoken to her beyond the booking.\nPattern: three appointments booked, three cancelled, two on the morning.\nWhat we have tried: nothing different each time. Same slot, same letter.\nNext time: telephone rather than write; offer first thing on a quiet morning; ask one question — is it the day, or is it coming at all?",
    "minWords": 10,
    "coach": {
-    "title": "CHECK YOUR OWN WORK",
+    "title": "CHECK YOUR OWN WORK · the same checklist as 8.1",
     "minWords": 10,
-    "taught": [],
-    "task": "WRITING  ·  The card for a patient who did not come"
+    "task": "WRITING  ·  The card for a patient who did not come",
+    "criteria": [
+     {
+      "t": "line one is in her words, with marks round them"
+     },
+     {
+      "t": "line two says the promise and that it was kept"
+     },
+     {
+      "t": "line three says what was not done as well as what was"
+     },
+     {
+      "t": "line four tells them what to do"
+     }
+    ]
    },
    "aiCheck": {
     "task": "WRITING  ·  The card for a patient who did not come. Not the card you wrote in part 8. Here you have never met her, and she has cancelled three times.",

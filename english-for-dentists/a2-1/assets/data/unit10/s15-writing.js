@@ -82,13 +82,21 @@ DENT.page("u10-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line three says what you did and did not do",
-     "line four has a number in it",
-     "line five names a treatment, not “please look and write back”",
-     "line six exists"
-    ],
-    "task": "The referral letter, in six lines"
+    "task": "The referral letter, in six lines",
+    "criteria": [
+     {
+      "t": "line three says what you did and did not do"
+     },
+     {
+      "t": "line four has a number in it"
+     },
+     {
+      "t": "line five names a treatment, not “please look and write back”"
+     },
+     {
+      "t": "line six exists"
+     }
+    ]
    },
    "aiCheck": {
     "task": "The referral letter, in six lines. Write the six lines of a referral letter.",
@@ -131,13 +139,21 @@ DENT.page("u10-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one gives a clinical reason, not “no time”",
-     "line two says what was done and that it worked",
-     "line three names who chases and by when",
-     "nothing in it says that the practice was busy"
-    ],
-    "task": "The three lines on the card"
+    "task": "The three lines on the card",
+    "criteria": [
+     {
+      "t": "line one gives a clinical reason, not “no time”"
+     },
+     {
+      "t": "line two says what was done and that it worked"
+     },
+     {
+      "t": "line three names who chases and by when"
+     },
+     {
+      "t": "nothing in it says that the practice was busy"
+     }
+    ]
    },
    "aiCheck": {
     "task": "The three lines on the card. Write the three lines that record an appointment with no treatment in it.",
@@ -185,13 +201,21 @@ DENT.page("u10-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one says what was actually done today",
-     "line two says the letter has gone, not that it will",
-     "line three gives a date and says who to telephone",
-     "line four gives permission in words they can repeat"
-    ],
-    "task": "A note to the patient, to take away"
+    "task": "A note to the patient, to take away",
+    "criteria": [
+     {
+      "t": "line one says what was actually done today"
+     },
+     {
+      "t": "line two says the letter has gone, not that it will"
+     },
+     {
+      "t": "line three gives a date and says who to telephone"
+     },
+     {
+      "t": "line four gives permission in words they can repeat"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A note to the patient, to take away. Write the four lines the patient takes home.",

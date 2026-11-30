@@ -279,10 +279,23 @@ DENT.page("u3-s17", {
    "model": "Trouble: lower right, hurts when biting, in her own words.\nStarted: about ten days ago. No exact day given; asked three times.\nWorse with: biting. Lasts a few seconds each time.\nMedicines and allergy: one small white tablet, name not known — patient to bring the box. No allergy known.",
    "minWords": 10,
    "coach": {
-    "title": "CHECK YOUR OWN WORK",
+    "title": "CHECK YOUR OWN WORK · the same checklist as 8.1",
     "minWords": 10,
-    "taught": [],
-    "task": "WRITING  ·  The history line that is still empty"
+    "task": "WRITING  ·  The history line that is still empty",
+    "criteria": [
+     {
+      "t": "line two has a day on it"
+     },
+     {
+      "t": "line three has a length of time"
+     },
+     {
+      "t": "line four names the allergy"
+     },
+     {
+      "t": "you wrote it the same day"
+     }
+    ]
    },
    "aiCheck": {
     "task": "WRITING  ·  The history line that is still empty. Not the history you wrote in part 8. This patient does not know the name of one medicine, and the number of painkillers is a guess.",

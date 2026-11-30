@@ -82,13 +82,21 @@ DENT.page("u4-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line three says what you actually said",
-     "line four has a number with about in front of it",
-     "line five says the cost was given, not only what it was",
-     "line six has the word before in it"
-    ],
-    "task": "A plan line the patient can be told"
+    "task": "A plan line the patient can be told",
+    "criteria": [
+     {
+      "t": "line three says what you actually said"
+     },
+     {
+      "t": "line four has a number with about in front of it"
+     },
+     {
+      "t": "line five says the cost was given, not only what it was"
+     },
+     {
+      "t": "line six has the word before in it"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A plan line the patient can be told. Write the plan lines of a record for one treatment.",
@@ -131,13 +139,21 @@ DENT.page("u4-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "the time you booked is longer than the time you gave",
-     "everything on the tray is named",
-     "the third line says what the patient has already been told",
-     "nothing in it would be new to the patient"
-    ],
-    "task": "A note for the nurse about time"
+    "task": "A note for the nurse about time",
+    "criteria": [
+     {
+      "t": "the time you booked is longer than the time you gave"
+     },
+     {
+      "t": "everything on the tray is named"
+     },
+     {
+      "t": "the third line says what the patient has already been told"
+     },
+     {
+      "t": "nothing in it would be new to the patient"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A note for the nurse about time. Write the three-line note that tells the nurse what to book and lay out.",
@@ -185,13 +201,21 @@ DENT.page("u4-s15", {
    "coach": {
     "title": "CHECK YOUR OWN WORK",
     "minWords": 10,
-    "taught": [
-     "line one says what was done, in words the patient will use",
-     "line two has a length of time in it",
-     "line three does not leave the cost to be guessed",
-     "line four says when not to wait"
-    ],
-    "task": "A card telling the patient what happens next visit"
+    "task": "A card telling the patient what happens next visit",
+    "criteria": [
+     {
+      "t": "line one says what was done, in words the patient will use"
+     },
+     {
+      "t": "line two has a length of time in it"
+     },
+     {
+      "t": "line three does not leave the cost to be guessed"
+     },
+     {
+      "t": "line four says when not to wait"
+     }
+    ]
    },
    "aiCheck": {
     "task": "A card telling the patient what happens next visit. Write the card the patient takes home after today’s treatment.",

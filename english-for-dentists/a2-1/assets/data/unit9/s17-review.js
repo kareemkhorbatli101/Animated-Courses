@@ -273,10 +273,23 @@ DENT.page("u9-s17", {
    "model": "What worked: counting his fingers; he did that with me. He held the mirror for the last two minutes.\nHe chose: to stay sitting up, and not to lie back at all.\nNot done today: everything. He did not open, and I did not ask twice. Next time: fingers first, then front teeth only.",
    "minWords": 10,
    "coach": {
-    "title": "CHECK YOUR OWN WORK",
+    "title": "CHECK YOUR OWN WORK · the same checklist as 8.1",
     "minWords": 10,
-    "taught": [],
-    "task": "WRITING  ·  The card for a child who did nothing"
+    "task": "WRITING  ·  The card for a child who did nothing",
+    "criteria": [
+     {
+      "t": "line one names an activity, not a quality"
+     },
+     {
+      "t": "line two says what she chose, so it can be offered again"
+     },
+     {
+      "t": "line three says why, not only what"
+     },
+     {
+      "t": "nothing in the three lines describes the child herself"
+     }
+    ]
    },
    "aiCheck": {
     "task": "WRITING  ·  The card for a child who did nothing. Not the card you wrote in part 8. Here the child did not open his mouth at all.",

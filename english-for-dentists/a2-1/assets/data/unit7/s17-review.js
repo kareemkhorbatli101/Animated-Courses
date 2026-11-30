@@ -283,10 +283,23 @@ DENT.page("u7-s17", {
    "model": "Tonight: the tooth may feel odd when you bite. That settles in a day or two.\nDo not: chew anything hard on that side today.\nTomorrow: it may be sensitive to cold. That is normal after a deep filling.\nNot normal: pain that wakes you at night; pain that is worse on Friday than on Wednesday; a filling that feels high when you bite.\nTelephone: 01 234 5678. A filling that feels high takes two minutes to put right.",
    "minWords": 10,
    "coach": {
-    "title": "CHECK YOUR OWN WORK",
+    "title": "CHECK YOUR OWN WORK · the same checklist as 8.1",
     "minWords": 10,
-    "taught": [],
-    "task": "WRITING  ·  The card for a treatment with no bleeding in it"
+    "task": "WRITING  ·  The card for a treatment with no bleeding in it",
+    "criteria": [
+     {
+      "t": "every block has a number or a day in it"
+     },
+     {
+      "t": "the not-normal block names three things"
+     },
+     {
+      "t": "both telephone numbers are there"
+     },
+     {
+      "t": "the last line gives them permission to call"
+     }
+    ]
    },
    "aiCheck": {
     "task": "WRITING  ·  The card for a treatment with no bleeding in it. Not the card you wrote in part 8. Here it is a filling with a deep cavity, and the thing to tell them about is cold.",
