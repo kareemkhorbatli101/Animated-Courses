@@ -2175,6 +2175,13 @@
     if (!text) return [];
     return [{ label: label, text: text }];
   }
+  /* The same pairs, as the blocks the copied prompt joins. The prompt called
+     this and nobody wrote it, so the button threw instead of opening. */
+  function sourceBlock(src, api) {
+    return sourceParts(src, api).map(function (p) {
+      return p.label + ':\n' + p.text;
+    });
+  }
 
   /* Said once, read by both prompts - the one the learner copies and the one the page sends.
      Functions rather than constants because a multi-unit course names its unit from the page. */
