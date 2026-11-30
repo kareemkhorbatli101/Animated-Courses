@@ -158,6 +158,11 @@ for _n, _r in CAST_ROLE.items():
     CAST_LOOK[_n]['role'] = _r
 
 ICON_FOR = {
+ 'suit': 'tick', 'contrast': 'superimposed', 'share': 'superimposed',
+ 'strength': 'counttriangle', 'storage': 'fridge', 'liquid': 'liquidbottle',
+ 'label': 'form', 'tablet': 'tabletpill',
+ 'whereas …': 'superimposed', '… while …': 'fridge',
+ 'both … and': 'tick', 'neither … nor': 'cross',
  'use': 'tick', 'caution': 'flash', 'side effect': 'cross',
  'scan': 'flash', 'entry': 'book', 'section': 'form',
  'heading': 'pen', 'form': 'form',
