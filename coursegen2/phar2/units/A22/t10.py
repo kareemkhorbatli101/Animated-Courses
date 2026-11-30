@@ -374,6 +374,29 @@ sample_answers=[
   'العنوان: الأسبوع كله في سطر يُقرأ بنظرة.'),
 ],
 
+cases_intro='Part 9 is three cases, and this unit’s three sit on the '
+            'same edge the whole unit draws: between the long record '
+            'nobody reads and the one page the team acts on. The '
+            'grammar of the unit — first, then, finally, and the '
+            'total in one line — is exactly what each case needs: '
+            'keep the main point, and end by looking forward.',
+
+marking=[
+ ['The total given as a number',
+  'in all, forty, none wrong — a feeling in place of a figure '
+  'loses the line'],
+ ['One main point, the rest left out',
+  'the fridge, fixed Tuesday — twenty equal lines lose the '
+  'move'],
+ ['The order carried by linkers',
+  'first, then, finally — a heap of events loses the line'],
+ ['The last line looks forward',
+  'next week: move the boxes — a backward-only summary loses '
+  'the task'],
+ ['The carry-forward line is doable',
+  'a what, with a name and a day — “be careful” loses the '
+  'task']],
+
 case_notes=[
  dict(first='The class agrees the ten-page report is thorough and '
             'assumes thorough is good. The case is built to break '

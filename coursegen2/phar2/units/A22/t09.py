@@ -391,6 +391,26 @@ sample_answers=[
   'اطلب علامةً عند المسح: الباركود يمسك ما كاد أن يفوت العين.'),
 ],
 
+cases_intro='Part 9 is three cases, and this unit’s three sit on the '
+            'same edge: the moment a near miss is caught but not yet '
+            'written, named, or fixed. The grammar of the unit — the '
+            'two pasts, and the trap as the cause — is exactly what '
+            'each case needs: write the trap, not the person.',
+
+marking=[
+ ['The background in was + -ing',
+  'I was checking the bag — a plain past in place of the '
+  'background loses the line'],
+ ['The catch in the past simple',
+  'then I noticed — a present-tense catch loses the line'],
+ ['The cause named as a trap',
+  'two look-alikes on one shelf — a person named as the cause '
+  'loses the task'],
+ ['The note ending in a fix',
+  'move one box by Friday — a note with no fix loses the task'],
+ ['No blame in the writing',
+  'the shelf, not the person — a blamed name loses the task']],
+
 case_notes=[
  dict(first='The class wants to let the colleague off — nothing '
             'went out, why make a fuss? The case is built to '
