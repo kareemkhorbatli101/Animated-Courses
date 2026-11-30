@@ -146,6 +146,8 @@ gut liver kidney kidneys bloodstream absorb absorbs absorbed absorption
 urine circulate circulates circulation acidic acid acids intestine intestines
 injected injection injections removal solution solutions steadily curve curves
 granule granules filter filters filtered vessel vessels anatomy physiology cough coughs
+herb herbs conditional conditionals zero frequency frequencies verdict verdicts
+sum sums fizzy arithmetic brew brews brewed brewing drunk
 """
 
 DOMAIN = DOMAIN.split()
@@ -161,4 +163,6 @@ ICON_FOR = {
  'dissolve': 'send', 'break down': 'send', 'level': 'counttriangle',
  'wear off': 'clock', 'absorb': 'send', 'bloodstream': 'drop',
  'liver': 'balance', 'kidneys': 'drop', 'gut': 'send', 'remove': 'send',
+ 'double up': 'superimposed', 'separate': 'clock', 'flag': 'flash', 'block': 'cross', 'bind': 'superimposed',
+ 'interaction': 'superimposed', 'interact': 'superimposed', 'medicines list': 'form',
 }

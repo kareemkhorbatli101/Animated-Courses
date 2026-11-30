@@ -136,6 +136,7 @@ strength strengths quantity quantities entry entries
 plaster plasters vitamin vitamins crack cracked cracks
 """
 
+DOMAIN = DOMAIN + ' due insulin confirm confirmed procedure procedures process processes routed loop loops'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
@@ -148,4 +149,6 @@ for _n, _r in CAST_ROLE.items():
 ICON_FOR = {
  'swap': 'send', 'on duty': 'tick', 'duty': 'tick',
  'cover': 'person', 'rota': 'calendar', 'handover': 'send', 'shift': 'clock',
+ 'chase': 'phone', 'follow': 'van', 'order': 'form', 'delivery': 'van',
+ 'arrive': 'tick', 'missing': 'cross', 'send back': 'van', 'wholesaler': 'van',
 }
