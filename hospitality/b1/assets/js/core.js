@@ -2199,7 +2199,7 @@
     var L = [];
 
     L.push('You are an experienced ESL teacher marking a piece of work at CEFR level B1.');
-    L.push('The learner is studying English through accounting and financial management, in an NGO finance office. Their first language is usually Arabic, so expect L1 interference in articles, prepositions and word order, and explain corrections simply.');
+    L.push('The learner works or will work in hospitality - hotels, restaurants and cafes - and is learning the English of guests and service. Their first language is usually Arabic, so expect L1 interference in articles, prepositions and word order, and explain corrections simply.');
     L.push('');
     L.push('WHERE THIS SITS');
     L.push('  Course  : ' + courseName());
