@@ -2175,11 +2175,15 @@
     if (!text) return [];
     return [{ label: label, text: text }];
   }
-  /* The same pairs, as the blocks the copied prompt joins. The prompt called
-     this and nobody wrote it, so the button threw instead of opening. */
+  /* The same pairs, as the blocks the copied prompt joins. The prompt called this
+     and nobody wrote it, so "Copy the prompt instead" threw a ReferenceError before
+     the dialog was built and opened nothing, on every coached card since the course
+     shipped. Fenced as cybersecurity/b1 wrote it: the source goes to a model beside
+     the prompt's own headings, and an unfenced passage containing a line in that
+     shape cannot be told from one of them. */
   function sourceBlock(src, api) {
-    return sourceParts(src, api).map(function (p) {
-      return p.label + ':\n' + p.text;
+    return sourceParts(src, api).map(function (s) {
+      return s.label + ':\n"""\n' + s.text + '\n"""';
     });
   }
 
