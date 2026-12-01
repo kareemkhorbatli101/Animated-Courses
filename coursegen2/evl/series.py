@@ -63,6 +63,12 @@ ICON_FOR = {
  'I am …': 'badge', 'i am …': 'badge',
  'you are …': 'person', 'this is …': 'send',
  'is this …?': 'book',
+ 'the till': 'desk', 'the price': 'coin', 'to pay': 'send',
+ 'to ask for': 'star', 'to look for': 'book',
+ 'to cost': 'coin', 'the change': 'coin', 'the bag': 'basket',
+ 'can I have …?': 'basket', 'can i have …?': 'basket',
+ 'could you …?': 'person', 'how much …?': 'coin',
+ 'here you are': 'send',
 }
 
 BOOKS = {

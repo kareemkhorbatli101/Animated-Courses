@@ -48,6 +48,8 @@ tasks project projects budget budgets total totals net gross unit units
 reference references item items form forms process processes update
 updates schedule schedules shift shifts site visits daily
 receptionist receptionists staffed clash clashes chart charts advance
+introduction introductions nickname nicknames org route routes seniors
+mail thread threads coordinator coordinators corridor corridors
 """
 DOMAIN = DOMAIN.split()
 
@@ -67,6 +69,12 @@ ICON_FOR = {
  'the department': 'person',
  'there is …': 'house', 'there are …': 'form',
  'is there …?': 'book', 'there is no …': 'cross',
+ 'the job title': 'badge', 'the team': 'person',
+ 'the manager': 'star', 'the colleague': 'person',
+ 'to be called': 'badge', 'to belong to': 'person',
+ 'to introduce': 'send', 'to stand for': 'book',
+ 'is a …': 'badge', 'is the …': 'star',
+ 'is called …': 'badge', 'stands for …': 'book',
 }
 
 BOOKS = {
