@@ -59,6 +59,8 @@ scrolling induction inductions
 instruction instructions checklist checklists step steps
 senior seniority template templates exception exceptions
 amount amounts handover handovers
+security salary salaries lent visitor visitors escort escorts
+confidential policy policies badge badges
 """
 DOMAIN = DOMAIN.split()
 
@@ -103,6 +105,11 @@ ICON_FOR = {
  'to number': 'form', 'the checklist': 'tick', 'the gap': 'cross',
  'check …': 'form', '… the may list': 'book',
  '… all twelve lines': 'chart', '… by thursday noon': 'clock',
+ 'the rule': 'form', 'the password': 'key', 'the visitor': 'person',
+ 'to lock': 'key', 'to sign in': 'pen', 'to report': 'send',
+ 'to allow': 'tick',
+ 'if …, …': 'form', 'when …, …': 'clock',
+ '… if …': 'balance', 'because …': 'book',
 }
 
 BOOKS = {
