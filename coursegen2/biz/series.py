@@ -65,12 +65,18 @@ approval approvals approve approves approved international
 staff pavement dispatch dispatched quantity quantities
 velda retention archive archives keyword keywords default
 shorthand tidiness vague
+invisible owe owes owed reasonably sensibly telephoned
+unfinished secretive
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # unit 10
+    'the task': 'form', 'the owner': 'badge', 'to block': 'cross',
+    'to chase': 'clock', 'to close': 'tick',
+    'before …': 'form', 'after …': 'send', 'once …': 'tick', 'until …': 'clock',
  'the office': 'desk', 'the desk': 'desk', 'the laptop': 'laptop',
  'the email': 'envelope', 'the inbox': 'envelope', 'the meeting': 'person',
  'the calendar': 'calendar', 'the deadline': 'clock', 'the invoice': 'form',
