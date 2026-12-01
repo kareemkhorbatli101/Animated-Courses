@@ -74,6 +74,16 @@ informal investigation investigations joint necessarily neutral
 obey obeys obeying operations performance political removal
 variation variations hierarchy hierarchies interface interfaces
 awkward awkwardly sum sums asymmetry
+absorb absorbs absorbed actual alter alters altering anecdote anecdotes
+arithmetic author authors casually culprit culprits
+dependency dependencies deputy deputies despatch despatched
+discouraging drift drifts drifted enthusiastic faintly
+frequency frequencies humiliating idle layout layouts
+location locations necessity negligence opposed prone
+quantification quantify racking refusal refusals remarkably
+sensible sensibly signatory signatories tends expedite expedites
+expedited expediting batch batches batched batching sponsor sponsors
+restock constraint constraints downstream upstream property properties controversial irrational dull
 overlap overlaps span spans spanned centralise centralises duplicate
 duplicates duplicated ratify ratifies ratified unreachable layer layers
 invisible owe owes owed reasonably sensibly telephoned
@@ -84,6 +94,10 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 2
+    'the queue': 'clock', 'the hand-over': 'hand', 'the delay': 'cross',
+    'the capacity': 'balance', 'to trigger': 'flash', 'in parallel': 'balance',
+    'as …': 'balance', 'by the time …': 'form',
     # B11 unit 1
     'the function': 'key', 'the process': 'send', 'the role': 'badge',
     'the structure': 'chart', 'the purpose': 'star',
