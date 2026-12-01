@@ -84,6 +84,14 @@ quantification quantify racking refusal refusals remarkably
 sensible sensibly signatory signatories tends expedite expedites
 expedited expediting batch batches batched batching sponsor sponsors
 restock constraint constraints downstream upstream property properties controversial irrational dull
+apology apologies autumn autumns cautious cautiously cluster clusters
+competence depot depots forbid forbids forbidding fortnight fortnights
+hedge hedges hedging indirect inflation invisibly logic misfortune
+northern southern padding pad plus presumably puzzle puzzles
+rang reality recurring recur reliably sincere stake stakes
+strip strips stripped theoretically variety varieties
+concrete conversationally evasive gracefully occasional
+slippery uncertainty uncertainties
 overlap overlaps span spans spanned centralise centralises duplicate
 duplicates duplicated ratify ratifies ratified unreachable layer layers
 invisible owe owes owed reasonably sensibly telephoned
@@ -94,6 +102,12 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 3
+    'the clash': 'cross', 'the priority': 'star', 'the trade-off': 'balance',
+    'the commitment': 'signature', 'the slack': 'clock',
+    'the consequence': 'send', 'to commit': 'signature', 'to renegotiate': 'phone',
+    'if …, will …': 'send', 'unless …': 'cross',
+    'will have to …': 'balance', 'may …': 'star',
     # B11 unit 2
     'the queue': 'clock', 'the hand-over': 'hand', 'the delay': 'cross',
     'the capacity': 'balance', 'to trigger': 'flash', 'in parallel': 'balance',
