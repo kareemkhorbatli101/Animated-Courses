@@ -60,6 +60,10 @@ assume assumes assumed attach attaches attached bare brick bricks
 caution cautions committee committees concrete decline declines declined
 property properties quote quotes quoted relieved simply tolerated
 trick tricks whose blame blames blaming ambulance ambulances
+actual alarm alarms anger awful battery batteries beyond enormous
+entire extinguisher extinguishers gown gowns indoors involve involves
+negative negatives odd plumbing rang ridiculous skip skips skipped
+torch torches whom woken dialled dial dials
 exception exceptions option options forbidden obvious obviously
 sensible sensibly politeness argument arguments invisible glad
 freezer freezers mend mends mended mending fortnight fortnights
@@ -73,6 +77,11 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # A22 unit 3
+    'the night': 'clock', 'the cold': 'water', 'the repair': 'hand',
+    'the heating': 'water', 'to fix': 'tick', 'to wake up': 'clock',
+    'to knock': 'hand', 'was / were': 'water', 'knocked': 'hand',
+    'went': 'send', 'did not': 'cross',
     # A22 unit 2
     'the rule': 'form', 'the notice': 'leaflet', 'allowed': 'tick',
     'broken': 'cross', 'to report': 'send', 'to be in charge of': 'badge',
