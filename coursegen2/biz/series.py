@@ -63,6 +63,8 @@ security salary salaries lent visitor visitors escort escorts
 confidential policy policies badge badges
 approval approvals approve approves approved international
 staff pavement dispatch dispatched quantity quantities
+velda retention archive archives keyword keywords default
+shorthand tidiness vague
 """
 DOMAIN = DOMAIN.split()
 
@@ -117,6 +119,11 @@ ICON_FOR = {
  'to hold': 'clock',
  'is checked': 'form', 'are dispatched': 'parcel',
  'is approved by …': 'badge', 'was signed': 'pen',
+ 'the system': 'laptop', 'the search': 'star', 'the date': 'calendar',
+ 'to name': 'badge', 'to sort': 'balance', 'to find': 'star',
+ 'to point to': 'send',
+ '… where …': 'book', '… which …': 'chart',
+ '… that …': 'form', '… who …': 'person',
 }
 
 BOOKS = {
