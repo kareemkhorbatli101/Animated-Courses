@@ -356,7 +356,7 @@ listening=[
  dict(title='Three voices on one page', genre='lecture extract',
       what='Dr Ricci’s lecture: the prescription as a contract '
            'between three people who may never meet',
-      speakers=['Dr Sofia Ricci'],
+      speakers=['Dr Sofia Ricci', 'Lina Petrova'],
       conv_lines=[('L', 'A prescription is a contract with '
                         'three voices.'),
                   ('L', 'The prescriber speaks: give this, '

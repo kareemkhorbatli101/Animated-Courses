@@ -365,7 +365,7 @@ listening=[
             'extract',
       what='Dr Ricci’s lecture: the bench as a set of answers to '
            'things a hand cannot do well',
-      speakers=['Dr Sofia Ricci'],
+      speakers=['Dr Sofia Ricci', 'Lina Petrova'],
       conv_lines=[('L', 'A hand can do most things on a bench — '
                         'badly.'),
                   ('L', 'It can count tablets, and leave warmth '

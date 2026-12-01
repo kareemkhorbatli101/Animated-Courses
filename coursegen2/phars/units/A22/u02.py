@@ -341,7 +341,7 @@ listening=[
             'extract',
       what='Dr Ricci’s lecture: why one medicine is made in many '
            'forms, and what each form answers',
-      speakers=['Dr Sofia Ricci'],
+      speakers=['Dr Sofia Ricci', 'Lina Petrova'],
       conv_lines=[('L', 'Why does one medicine come in four '
                         'shapes?'),
                   ('L', 'Because bodies ask four different '

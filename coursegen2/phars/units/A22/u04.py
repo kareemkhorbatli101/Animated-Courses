@@ -362,7 +362,7 @@ listening=[
  dict(title='The label reads itself', genre='lecture extract',
       what='Dr Ricci’s lecture: the label as the one part of the '
            'visit that must work with nobody present',
-      speakers=['Dr Sofia Ricci'],
+      speakers=['Dr Sofia Ricci', 'Lina Petrova'],
       conv_lines=[('L', 'Everything in the pharmacy has '
                         'somebody beside it.'),
                   ('L', 'The prescription has the prescriber; '
