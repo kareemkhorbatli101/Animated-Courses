@@ -1,0 +1,263 @@
+{
+  "id": "u9conv1",
+  "kind": "dialogue",
+  "mode": "phone",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 9 · Problems",
+  "number": "Conversation 1",
+  "title": "I am calling before you ask",
+  "titleAr": "أتصل بك قبل أن تسأل",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "by telephone · Damascus ↔ East Africa · the morning the storm began",
+  "settingAr": "عبر الهاتف · دمشق ↔ شرق أفريقيا · صباح بدء العاصفة",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "rami": {
+      "name": "Rami",
+      "role": "Import Manager, Bashak",
+      "roleAr": "مدير الاستيراد، بشاك",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "damascus",
+      "side": "left",
+      "look": "rami",
+      "color": "#2bb3a3",
+      "voice": "en-US-GuyNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    },
+    "kamau": {
+      "name": "Mr. Kamau",
+      "role": "Savanna Build",
+      "roleAr": "سافانا بيلد",
+      "place": "East Africa",
+      "placeAr": "شرق أفريقيا",
+      "backdrop": "port",
+      "side": "right",
+      "look": "kamau",
+      "color": "#d98b3a",
+      "voice": "en-US-SteffanNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A storm has closed Mombasa port. The customer does not know yet.",
+        "ar": "عاصفة أغلقت ميناء مومباسا. والعميل لا يعلم بعد.",
+        "icon": "freeze"
+      },
+      {
+        "en": "Rami telephones anyway, on the first morning.",
+        "ar": "ومع ذلك يتصل رامي، في الصباح الأول.",
+        "icon": "phone_call"
+      },
+      {
+        "en": "Listen for how he gives facts rather than comfort — and leaves with the next call agreed.",
+        "ar": "استمع كيف يقدّم الحقائق لا الطمأنة — وينهي المكالمة وقد حُدِّد موعد المكالمة التالية.",
+        "icon": "countdown"
+      }
+    ],
+    "teaser": {
+      "en": "A storm is nobody's fault. How late you hear about it is entirely mine.",
+      "ar": "العاصفة ليست ذنب أحد. أما تأخّر وصول الخبر إليك فذنبي وحدي."
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Nothing has gone wrong — but I have news.",
+        "def": "opening bad news without alarming the listener",
+        "ar": "لم يحدث خطأ — لكن لديّ خبر.",
+        "arDef": "بدء الخبر السيئ دون إفزاع المستمع",
+        "icon": "phone_call"
+      },
+      {
+        "term": "I would rather you heard it from me.",
+        "def": "explaining why you called before being asked",
+        "ar": "أفضّل أن تسمعه مني.",
+        "arDef": "تفسير سبب الاتصال قبل أن تُسأل",
+        "icon": "thanks"
+      },
+      {
+        "term": "Is that a guess or a calculation?",
+        "def": "asking how reliable a number really is",
+        "ar": "هل هذا تخمين أم حساب؟",
+        "arDef": "السؤال عن مدى موثوقية الرقم",
+        "icon": "question"
+      },
+      {
+        "term": "I will telephone you whether there is news or not.",
+        "def": "promising contact, not just results",
+        "ar": "سأتصل بك سواء وُجد جديد أم لا.",
+        "arDef": "الوعد بالتواصل لا بالنتائج فقط",
+        "icon": "broadcast"
+      },
+      {
+        "term": "while we still have time to move",
+        "def": "looking at the deadline early enough to change it",
+        "ar": "بينما ما زال أمامنا وقت للتحرك",
+        "arDef": "النظر في الموعد النهائي مبكراً بما يكفي لتغييره",
+        "icon": "countdown"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "rami",
+      "en": "Mr. Kamau, good morning. Nothing has gone wrong with your account — but I have news about your shipment and I would rather you heard it from me.",
+      "ar": "صباح الخير سيد كاماو. لم يحدث أي خطأ في حسابكم — لكن لديّ خبر عن شحنتكم، وأفضّل أن تسمعه مني.",
+      "mood": "brisk",
+      "phrase": "Nothing has gone wrong — but I have news.",
+      "cues": [
+        { "at": "news", "icon": "phone_call", "label": "calling before being asked", "tone": "key", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "kamau",
+      "en": "That is a careful way to begin. Go on.",
+      "ar": "هذه طريقة حذرة للبدء. تفضّل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rami",
+      "en": "There is a storm at Mombasa and the port is closed. Your cement is on a vessel waiting outside the harbour. I expect about four days.",
+      "ar": "هناك عاصفة في مومباسا والميناء مغلق. وإسمنتكم على سفينة تنتظر خارج المرفأ. وأتوقع نحو أربعة أيام.",
+      "mood": "concerned",
+      "cues": [
+        { "at": "storm", "icon": "freeze", "label": "Mombasa closed", "tone": "bad" },
+        { "at": "four", "icon": "clock_late", "label": "about 4 days", "tone": "warn", "big": true }
+      ]
+    },
+    {
+      "sp": "kamau",
+      "en": "Four days. Is that a guess or a calculation?",
+      "ar": "أربعة أيام. هل هذا تخمين أم حساب؟",
+      "mood": "firm",
+      "phrase": "Is that a guess or a calculation?",
+      "cues": [
+        { "at": "guess", "icon": "question", "label": "guess, or calculation?", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "It is a calculation, and it could be wrong. Three days of closure is what the port authority is saying, plus one day to clear the queue of ships ahead of ours. If the storm lasts longer, I will call you again.",
+      "ar": "إنه حساب، وقد يكون خاطئاً. ثلاثة أيام إغلاق حسب سلطة الميناء، ويوم إضافي لتصريف طابور السفن التي تسبقنا. وإن طالت العاصفة، سأتصل بك مجدداً.",
+      "mood": "brisk",
+      "cues": [
+        {
+          "at": "calculation", "kind": "doc", "tone": "key", "docType": "how the four days are counted",
+          "title": "not a guess",
+          "rows": [
+            ["Port authority closure", "3 days"],
+            ["Clearing the queue ahead of us", "1 day"]
+          ],
+          "totalLabel": "Expected delay", "total": "≈ 4 days"
+        }
+      ]
+    },
+    {
+      "sp": "kamau",
+      "en": "I appreciate that. My concrete pour is scheduled for the fourteenth.",
+      "ar": "أقدّر لك ذلك. صبّ الخرسانة لدينا مقرر في الرابع عشر.",
+      "mood": "concerned",
+      "cues": [
+        { "at": "fourteenth", "icon": "calendar_fri", "label": "concrete pour · the 14th", "tone": "warn", "big": true }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "Then let us look at the fourteenth now, while we still have time to move. If the ship docks on the eleventh, does the fourteenth still work?",
+      "ar": "إذن لننظر في الرابع عشر الآن، بينما ما زال أمامنا وقت للتحرك. إن رست السفينة في الحادي عشر، فهل يبقى الرابع عشر ممكناً؟",
+      "mood": "brisk",
+      "phrase": "while we still have time to move",
+      "cues": [
+        { "at": "now", "icon": "countdown", "label": "look at the deadline early", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "kamau",
+      "en": "It works, but with nothing to spare.",
+      "ar": "يبقى ممكناً، لكن دون أي هامش.",
+      "mood": "concerned",
+      "cues": [
+        { "at": "spare", "icon": "cash_tight", "label": "no margin at all", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "Then I will send you the tracking link, and I will telephone you on Wednesday whether there is news or not. If it slips past the eleventh, we should talk about air freight for part of the load — enough to start the pour.",
+      "ar": "إذن سأرسل لك رابط التتبّع، وسأتصل بك يوم الأربعاء سواء وُجد جديد أم لا. وإن تجاوز الأمر الحادي عشر، فعلينا بحث الشحن الجوي لجزء من الحمولة — بما يكفي لبدء الصبّ.",
+      "mood": "firm",
+      "phrase": "I will telephone you whether there is news or not.",
+      "cues": [
+        { "at": "tracking", "icon": "globe_scan", "label": "① tracking link", "tone": "good" },
+        { "at": "Wednesday", "icon": "broadcast", "label": "② call Wednesday regardless", "tone": "good", "term": true },
+        { "at": "air", "icon": "video_meet", "label": "③ air freight for part, if it slips", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "kamau",
+      "en": "You have already thought about my schedule.",
+      "ar": "لقد فكّرت في جدولي سلفاً.",
+      "mood": "warm",
+      "cues": [
+        { "at": "schedule", "icon": "handshake", "label": "he notices", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "It is your schedule that makes the cement useful. A storm is nobody's fault, Mr. Kamau, but how late you hear about it is entirely mine.",
+      "ar": "فجدولك هو ما يجعل الإسمنت نافعاً. العاصفة ليست ذنب أحد يا سيد كاماو، أما تأخّر وصول الخبر إليك فذنبي وحدي.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "fault", "kind": "compare",
+          "a": { "label": "The storm", "value": "nobody's fault", "tone": "warn" },
+          "b": { "label": "A late call", "value": "entirely mine", "tone": "key" },
+          "note": "only one of them is a choice"
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Call before the customer asks, give a calculation rather than a guess, and agree the next call before you hang up — even if it will contain no news.",
+    "ar": "اتصل قبل أن يسأل العميل، وقدّم حساباً لا تخميناً، واتفق على المكالمة التالية قبل أن تغلق الخط — حتى لو لم تحمل جديداً.",
+    "icon": "phone_call"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "How does Rami open the call, and why does he open it that way?", "ar": "كيف يفتتح رامي المكالمة، ولماذا بهذه الطريقة؟" },
+      { "en": "What does Rami say has happened, and how long does he expect the delay to be?", "ar": "ماذا يقول رامي إنه حدث، وكم يتوقع أن يكون التأخير؟" },
+      { "en": "When Mr. Kamau asks if four days is a guess, how does Rami answer?", "ar": "حين يسأل السيد كاماو إن كانت الأربعة أيام تخميناً، بماذا يجيب رامي؟" },
+      { "en": "Why does Rami ask about the fourteenth?", "ar": "لماذا يسأل رامي عن الرابع عشر؟" },
+      { "en": "What three things does Rami promise to do?", "ar": "ما الأمور الثلاثة التي يعد رامي بفعلها؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A must tell a customer that an order will be a week late, before the customer has noticed. Student B is the customer, who has a deadline of their own. Student A must give facts, not comfort, and leave with a next call agreed.",
+    "ar": "على الطالب (أ) إبلاغ عميل بأن طلبيته ستتأخر أسبوعاً، قبل أن يلاحظ العميل ذلك. والطالب (ب) هو العميل، ولديه موعد نهائي خاص به. على الطالب (أ) تقديم الحقائق لا الطمأنة، وإنهاء المكالمة بموعد اتصال تالٍ متفق عليه."
+  }
+}

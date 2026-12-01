@@ -1,0 +1,304 @@
+{
+  "id": "u9conv3",
+  "kind": "dialogue",
+  "mode": "inPerson",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 9 · Problems",
+  "number": "Conversation 3",
+  "title": "Why did it happen?",
+  "titleAr": "لماذا حدث ذلك؟",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "face to face · the Damascus office, after the third missing certificate",
+  "settingAr": "وجهاً لوجه · مكتب دمشق، بعد الشهادة المفقودة الثالثة",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "karim": {
+      "name": "Karim",
+      "role": "Finance & Accounts",
+      "roleAr": "المالية والحسابات",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "bank",
+      "side": "left",
+      "look": "omar",
+      "color": "#2bb3a3",
+      "voice": "en-US-EricNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    },
+    "huda": {
+      "name": "Huda",
+      "role": "Accountant, head office",
+      "roleAr": "محاسبة، الإدارة العامة",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "damascus",
+      "side": "right",
+      "look": "huda",
+      "color": "#8a6bbf",
+      "voice": "en-US-JennyNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-AmanyNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The same certificate has gone missing three times since February.",
+        "ar": "الشهادة نفسها فُقدت ثلاث مرات منذ شباط.",
+        "icon": "no_name"
+      },
+      {
+        "en": "Each time, the fix took twenty minutes.",
+        "ar": "وفي كل مرة، استغرق الإصلاح عشرين دقيقة.",
+        "icon": "clock_fast"
+      },
+      {
+        "en": "Listen for four questions, each one deeper than the last.",
+        "ar": "استمع إلى أربعة أسئلة، كل واحد أعمق من سابقه.",
+        "icon": "auditor"
+      }
+    ],
+    "teaser": {
+      "en": "Nobody was careless. We just kept answering 'who can fix it today?' instead of 'why is it broken?'",
+      "ar": "لم يكن أحد مهملاً. لكننا ظللنا نجيب عن «من يصلحها اليوم؟» بدل «لماذا هي معطلة؟»"
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "How long did it take you?",
+        "def": "measuring the cost of a repeated fix",
+        "ar": "كم استغرقت منك؟",
+        "arDef": "قياس كلفة الإصلاح المتكرر",
+        "icon": "countdown"
+      },
+      {
+        "term": "That is what worries me.",
+        "def": "treating a cheap fix as a warning sign",
+        "ar": "هذا بالضبط ما يقلقني.",
+        "arDef": "اعتبار الإصلاح الرخيص إشارة إنذار",
+        "icon": "question"
+      },
+      {
+        "term": "And why was it not …?",
+        "def": "the follow-up question that goes one level deeper",
+        "ar": "ولماذا لم تكن …؟",
+        "arDef": "السؤال التالي الذي ينزل مستوى أعمق",
+        "icon": "auditor"
+      },
+      {
+        "term": "Four questions deep.",
+        "def": "naming how far you had to dig to find the cause",
+        "ar": "على عمق أربعة أسئلة.",
+        "arDef": "تحديد مدى العمق الذي بلغته للوصول إلى السبب",
+        "icon": "split"
+      },
+      {
+        "term": "Nobody was careless.",
+        "def": "separating a bad system from bad people",
+        "ar": "لم يكن أحد مهملاً.",
+        "arDef": "التمييز بين نظام سيئ وأشخاص سيئين",
+        "icon": "thanks"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "karim",
+      "en": "Huda, you fixed the Shanghai certificate again this morning. How long did it take you?",
+      "ar": "هدى، أصلحتِ شهادة شنغهاي مجدداً هذا الصباح. كم استغرقت منكِ؟",
+      "mood": "neutral",
+      "phrase": "How long did it take you?",
+      "cues": [
+        { "at": "again", "icon": "duplicate", "label": "fixed again — the third time", "tone": "warn", "term": true }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "Twenty minutes. I have the template saved now, so it is quick.",
+      "ar": "عشرون دقيقة. فالنموذج محفوظ لديّ الآن، لذا الأمر سريع.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "Twenty", "icon": "clock_fast", "label": "20 minutes, template saved", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "That is what worries me. Twenty minutes is cheap enough that we will never stop paying it. This is the third time since February.",
+      "ar": "هذا بالضبط ما يقلقني. فعشرون دقيقة رخيصة بما يكفي لئلا نتوقف عن دفعها أبداً. وهذه المرة الثالثة منذ شباط.",
+      "mood": "firm",
+      "phrase": "That is what worries me.",
+      "cues": [
+        {
+          "at": "cheap", "kind": "compare", "term": true,
+          "a": { "label": "Cost each time", "value": "20 min", "tone": "good" },
+          "b": { "label": "Cost of never fixing it", "value": "forever", "tone": "bad" },
+          "note": "cheap problems are the ones that stay"
+        }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "I had not counted.",
+      "ar": "لم أكن قد أحصيت.",
+      "mood": "concerned",
+      "cues": [
+        { "at": "counted", "icon": "ledger", "label": "nobody was counting", "tone": "bad" }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "Neither had I, until today. So — why was the certificate missing?",
+      "ar": "ولا أنا، حتى اليوم. إذن — لماذا كانت الشهادة مفقودة؟",
+      "mood": "brisk",
+      "cues": [
+        { "at": "why", "icon": "auditor", "label": "question 1 · why missing?", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "Because it was not in the shipping file when Mr. Samir reached the port.",
+      "ar": "لأنها لم تكن في ملف الشحن حين وصل السيد سمير إلى الميناء.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "file", "icon": "pouch", "label": "not in the shipping file", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "And why was it not in the file?",
+      "ar": "ولماذا لم تكن في الملف؟",
+      "mood": "brisk",
+      "phrase": "And why was it not …?",
+      "cues": [
+        { "at": "why", "icon": "auditor", "label": "question 2 · why not in the file?", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "Because the plant sends it by internal mail to Damascus, with the other papers.",
+      "ar": "لأن المصنع يرسلها بالبريد الداخلي إلى دمشق، مع بقية الأوراق.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "Damascus", "icon": "pouch", "label": "papers go to Damascus", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "And why does that fail for NorthBridge and not for anyone else?",
+      "ar": "ولماذا يفشل ذلك مع نورثبريدج دون غيرها؟",
+      "mood": "brisk",
+      "cues": [
+        { "at": "fail", "icon": "auditor", "label": "question 3 · why only NorthBridge?", "tone": "key", "big": true }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "Oh. Because Mr. Samir collects NorthBridge shipments straight from the plant and goes to Lattakia. The goods never pass through Damascus. The papers do.",
+      "ar": "آه. لأن السيد سمير يستلم شحنات نورثبريدج مباشرة من المصنع ويذهب إلى اللاذقية. فالبضاعة لا تمر بدمشق أبداً. أما الأوراق فتمر.",
+      "mood": "concerned",
+      "cues": [
+        {
+          "at": "Lattakia", "kind": "compare", "term": true,
+          "a": { "label": "The papers go to", "value": "Damascus", "tone": "warn" },
+          "b": { "label": "The goods go to", "value": "Lattakia", "tone": "bad" },
+          "note": "the route changed; the paperwork did not"
+        }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "There it is. Four questions deep. How long has that route been in place?",
+      "ar": "ها هو. على عمق أربعة أسئلة. ومنذ متى وهذا المسار معتمد؟",
+      "mood": "firm",
+      "phrase": "Four questions deep.",
+      "cues": [
+        { "at": "Four", "icon": "split", "label": "four questions to the root cause", "tone": "good", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "Eighteen months, I think.",
+      "ar": "ثمانية عشر شهراً، على ما أظن.",
+      "mood": "concerned",
+      "cues": [
+        { "at": "Eighteen", "icon": "calendar10", "label": "18 months", "tone": "bad", "big": true }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "Eighteen months, and the paperwork was never told. Nobody was careless, Huda — we just kept answering 'who can fix it today?' instead of 'why is it broken?'",
+      "ar": "ثمانية عشر شهراً، ولم يُبلَّغ نظام الأوراق قط. لم يكن أحد مهملاً يا هدى — لكننا ظللنا نجيب عن «من يصلحها اليوم؟» بدل «لماذا هي معطلة؟»",
+      "mood": "warm",
+      "phrase": "Nobody was careless.",
+      "cues": [
+        { "at": "careless", "icon": "thanks", "label": "a bad system, not bad people", "tone": "good", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "So the plant should scan the certificate into the file when the lorry is loaded, whichever way it goes.",
+      "ar": "إذن على المصنع أن يمسح الشهادة ضوئياً في الملف لحظة تحميل الشاحنة، أياً كان المسار.",
+      "mood": "brisk",
+      "cues": [
+        { "at": "scan", "icon": "stamp_ok", "label": "scan at loading, every route", "tone": "good", "big": true }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "Write that down and send it to the plant today. And write the four questions down too — that is the part I want the next person to copy.",
+      "ar": "اكتبي ذلك وأرسليه إلى المصنع اليوم. واكتبي الأسئلة الأربعة أيضاً — فهذا هو الجزء الذي أريد أن ينسخه من يأتي بعدنا.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "questions", "kind": "doc", "tone": "key", "docType": "what goes in the quality file",
+          "title": "two things",
+          "rows": [
+            ["The new instruction for the plant", "sent today"],
+            ["The four questions themselves", "the method"]
+          ],
+          "totalLabel": "What the next person copies", "total": "the method"
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Count how often a small problem returns, then ask why four times. The answer is usually a change somewhere else that nobody told the paperwork about.",
+    "ar": "أحصِ كم مرة تعود المشكلة الصغيرة، ثم اسأل «لماذا» أربع مرات. فالجواب عادةً تغييرٌ في مكان آخر لم يُبلَّغ به نظام الأوراق.",
+    "icon": "auditor"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "How long does Huda's fix take, and why does that worry Karim?", "ar": "كم يستغرق إصلاح هدى، ولماذا يقلق ذلك كريم؟" },
+      { "en": "How many times has the problem happened, and had anyone counted?", "ar": "كم مرة تكررت المشكلة، وهل أحصاها أحد؟" },
+      { "en": "Write out the chain of why questions Karim asks and the answers he gets.", "ar": "اكتب سلسلة أسئلة «لماذا» التي طرحها كريم والأجوبة التي حصل عليها." },
+      { "en": "What is the real cause, and how long had it existed?", "ar": "ما السبب الحقيقي، ومنذ متى وهو قائم؟" },
+      { "en": "What two things does Karim ask Huda to write down, and why the second one?", "ar": "ما الأمران اللذان يطلب كريم من هدى كتابتهما، ولماذا الثاني؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A keeps fixing the same small problem every week and is proud of being fast. Student B must ask why repeatedly, without sounding like an interrogation, until the real cause appears.",
+    "ar": "الطالب (أ) يصلح المشكلة الصغيرة نفسها كل أسبوع ويفخر بسرعته. وعلى الطالب (ب) أن يسأل «لماذا» مراراً، دون أن يبدو الأمر استجواباً، حتى يظهر السبب الحقيقي."
+  }
+}

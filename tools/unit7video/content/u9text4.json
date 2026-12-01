@@ -1,0 +1,237 @@
+{
+  "id": "u9text4",
+  "kind": "reading",
+  "unit": "Unit 9 · Problems",
+  "number": "Text 4",
+  "title": "The fast fix that cost a week",
+  "titleAr": "الإصلاح السريع الذي كلّف أسبوعاً",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A customer is short of a hundred bags. You can send a replacement lorry this afternoon.",
+        "ar": "ينقص العميل مئة كيس. وتستطيع إرسال شاحنة بديلة بعد الظهر.",
+        "icon": "lorry"
+      },
+      {
+        "en": "Everyone wants speed, and the loading has already started.",
+        "ar": "الجميع يريد السرعة، والتحميل قد بدأ فعلاً.",
+        "icon": "clock_fast"
+      },
+      {
+        "en": "What does a ten-minute check cost you?",
+        "ar": "فكم يكلّفك تحقّقٌ مدته عشر دقائق؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "The fast fix was right. It just needed ten minutes of knowing what we were moving, and whose it was.",
+      "ar": "كان الإصلاح السريع صائباً. لكنه احتاج عشر دقائق لنعرف ما الذي ننقله، ولمن هو."
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "a shortage",
+        "ipa": "/ˈʃɔː.tɪdʒ/",
+        "def": "when there is less than the right amount",
+        "ar": "نقص",
+        "arDef": "وجود كمية أقل من المطلوب",
+        "icon": "deduct"
+      },
+      {
+        "term": "a packing list",
+        "ipa": "/ˈpæk.ɪŋ lɪst/",
+        "def": "a list of what is inside a shipment",
+        "ar": "قائمة التعبئة",
+        "arDef": "قائمة بما تحتويه الشحنة",
+        "icon": "log_list"
+      },
+      {
+        "term": "a shift change",
+        "ipa": "/ʃɪft tʃeɪndʒ/",
+        "def": "the time when one team of workers replaces another",
+        "ar": "تبديل الورديات",
+        "arDef": "وقت استبدال فريق عمل بفريق آخر",
+        "icon": "two_clocks"
+      },
+      {
+        "term": "reserved",
+        "ipa": "/rɪˈzɜːvd/",
+        "def": "kept for a particular customer",
+        "ar": "محجوز",
+        "arDef": "محفوظ لعميل بعينه",
+        "icon": "crate"
+      },
+      {
+        "term": "to allocate",
+        "ipa": "/ˈæl.ə.keɪt/",
+        "def": "to decide officially which customer gets which stock",
+        "ar": "يخصّص",
+        "arDef": "تحديد أي عميل يحصل على أي بضاعة رسمياً",
+        "icon": "schedule"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "office_damascus",
+      "chapter": "A good plan, quickly",
+      "chapterAr": "خطة جيدة وسريعة",
+      "lines": [
+        {
+          "en": "Alten IL had received nine hundred bags instead of a thousand. Ms. Maya telephoned at ten in the morning.",
+          "ar": "استلمت ألتِن تسعمئة كيس بدلاً من ألف. واتصلت السيدة مايا في العاشرة صباحاً.",
+          "cues": [
+            {
+              "at": "hundred", "kind": "compare", "term": true,
+              "a": { "label": "Ordered", "value": "1,000 bags", "tone": "good" },
+              "b": { "label": "Received", "value": "900 bags", "tone": "bad" },
+              "note": "a shortage of 100"
+            }
+          ]
+        },
+        {
+          "en": "By half past ten the Damascus office had a plan: load a hundred bags onto the afternoon lorry and the shortage would be gone by evening.",
+          "ar": "وبحلول العاشرة والنصف كان لدى مكتب دمشق خطة: تحميل مئة كيس على شاحنة بعد الظهر فيزول النقص مساءً.",
+          "cues": [
+            { "at": "lorry", "icon": "lorry", "label": "afternoon lorry · 100 bags", "tone": "good" },
+            { "at": "evening", "icon": "clock_fast", "label": "fixed by evening", "tone": "good" }
+          ]
+        },
+        {
+          "en": "It was a good plan, and everybody liked it. Rami approved it in a minute. The warehouse began loading.",
+          "ar": "كانت خطة جيدة، وأعجبت الجميع. اعتمدها رامي في دقيقة. وبدأ المستودع التحميل.",
+          "cues": [
+            { "at": "approved", "icon": "approve", "label": "approved in a minute", "tone": "warn" }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "Ten minutes, please",
+      "chapterAr": "عشر دقائق من فضلكم",
+      "lines": [
+        {
+          "en": "Huda asked for ten minutes before the lorry left. She wanted to know one thing: why were there nine hundred bags and not a thousand? Not to blame anybody — simply to know.",
+          "ar": "طلبت هدى عشر دقائق قبل مغادرة الشاحنة. أرادت أن تعرف شيئاً واحداً: لماذا كانت هناك تسعمئة كيس لا ألف؟ لا لتلوم أحداً — بل لتعرف فحسب.",
+          "cues": [
+            { "at": "ten", "icon": "countdown", "label": "ten minutes, before it leaves", "tone": "key", "big": true },
+            { "at": "blame", "icon": "thanks", "label": "to know, not to blame", "tone": "good" }
+          ]
+        },
+        {
+          "en": "Nobody was pleased about the delay, but she got her ten minutes.",
+          "ar": "لم يسرّ أحدٌ بالتأخير، لكنها حصلت على دقائقها العشر.",
+          "cues": [
+            { "at": "pleased", "icon": "hold_back", "label": "the pause nobody wanted", "tone": "warn" }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "plant",
+      "chapter": "Under another label",
+      "chapterAr": "تحت ملصقٍ آخر",
+      "lines": [
+        {
+          "en": "What she found changed the afternoon. The packing list said a thousand. The warehouse record said a thousand. But the pallets had been counted by eye, in a hurry, during a shift change.",
+          "ar": "ما وجدته غيّر مجرى اليوم. قائمة التعبئة تقول ألفاً. وسجل المستودع يقول ألفاً. لكن المنصات عُدّت بالنظر، على عجل، أثناء تبديل الورديات.",
+          "cues": [
+            { "at": "eye", "icon": "no_stamp", "label": "counted by eye, in a hurry", "tone": "bad" },
+            { "at": "shift", "icon": "two_clocks", "label": "during a shift change", "tone": "bad", "term": true }
+          ]
+        },
+        {
+          "en": "The hundred missing bags had never been loaded, and they were still in the Aleppo warehouse — sitting under a different order's label.",
+          "ar": "لم تُحمَّل الأكياس المئة المفقودة قط، وكانت ما تزال في مستودع حلب — تحت ملصق طلبية أخرى.",
+          "cues": [
+            { "at": "label", "icon": "crate", "label": "still in Aleppo, another label", "tone": "bad", "big": true }
+          ]
+        },
+        {
+          "en": "That label mattered. Those hundred bags were already promised to Gulf Star, whose lorry was coming on Saturday.",
+          "ar": "كان ذلك الملصق مهماً. فتلك الأكياس المئة كانت موعودة لغلف ستار، التي ستأتي شاحنتها يوم السبت.",
+          "cues": [
+            {
+              "at": "promised", "kind": "doc", "tone": "bad", "docType": "the same 100 bags",
+              "title": "two owners",
+              "rows": [
+                ["Needed today by", "Alten IL"],
+                ["Already reserved for", "Gulf Star · Saturday"]
+              ],
+              "totalLabel": "Bags available", "total": "100"
+            }
+          ]
+        },
+        {
+          "en": "If the afternoon lorry had taken them, Alten IL's problem would have been solved and Gulf Star's would have been created, with nobody knowing until Saturday.",
+          "ar": "لو أخذتها شاحنة بعد الظهر، لحُلّت مشكلة ألتِن ولنشأت مشكلة غلف ستار، دون أن يعلم أحد حتى السبت.",
+          "cues": [
+            { "at": "created", "icon": "duplicate", "label": "one problem moved, not solved", "tone": "bad", "big": true, "term": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "plant",
+      "chapter": "Ten cheap minutes",
+      "chapterAr": "عشر دقائق رخيصة",
+      "lines": [
+        {
+          "en": "Instead the plant released a hundred bags from new production, Alten IL was supplied by evening as planned, and Gulf Star never knew there had been a question.",
+          "ar": "وبدلاً من ذلك، أفرج المصنع عن مئة كيس من الإنتاج الجديد، وزُوّدت ألتِن مساءً كما خُطط، ولم تعلم غلف ستار قط أن ثمة سؤالاً كان مطروحاً.",
+          "cues": [
+            { "at": "production", "icon": "factory", "label": "100 bags from new production", "tone": "good" },
+            { "at": "supplied", "icon": "paid", "label": "both customers whole", "tone": "good", "big": true }
+          ]
+        },
+        {
+          "en": "\"The fast fix was right,\" Rami told the team afterwards. \"It just needed ten minutes of knowing what we were moving, and whose it was.\"",
+          "ar": "قال رامي للفريق بعد ذلك: «كان الإصلاح السريع صائباً. لكنه احتاج عشر دقائق لنعرف ما الذي ننقله، ولمن هو.»",
+          "cues": [
+            { "at": "whose", "icon": "approve", "label": "know what you move, and whose it is", "tone": "good", "big": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Speed is usually right. But before you move stock to fix one customer, check whose stock it already is — or you have only moved the problem to a later day.",
+    "ar": "السرعة صائبة في الغالب. لكن قبل أن تنقل بضاعة لإصلاح وضع عميل، تحقّق لمن هي أصلاً — وإلا تكون قد نقلت المشكلة إلى يوم لاحق فقط.",
+    "icon": "crate"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What was Alten IL's problem, and what plan did the office make?", "ar": "ما مشكلة ألتِن، وما الخطة التي وضعها المكتب؟" },
+      { "en": "What did Huda ask for, and what did she want to know?", "ar": "ماذا طلبت هدى، وما الذي أرادت معرفته؟" },
+      { "en": "Why were there only nine hundred bags on the delivery?", "ar": "لماذا كانت هناك تسعمئة كيس فقط في التسليم؟" },
+      { "en": "Where were the hundred missing bags, and what was the problem with them?", "ar": "أين كانت الأكياس المئة المفقودة، وما المشكلة فيها؟" },
+      { "en": "What would have happened if the afternoon lorry had taken those bags?", "ar": "ماذا كان سيحدث لو أخذت شاحنة بعد الظهر تلك الأكياس؟" },
+      { "en": "How was the problem finally solved, and what did Rami conclude?", "ar": "كيف حُلّت المشكلة في النهاية، وما الذي خلص إليه رامي؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Huda's ten minutes nearly did not happen, because everybody wanted speed. In your work, who is allowed to slow down a fix that everyone has already agreed to? Should anybody be allowed to?",
+    "ar": "كادت دقائق هدى العشر ألا تحدث، لأن الجميع أراد السرعة. في عملك، من يُسمح له بإبطاء إصلاح اتفق عليه الجميع بالفعل؟ وهل ينبغي السماح لأحد بذلك؟"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "id": "u9text2",
+  "kind": "reading",
+  "unit": "Unit 9 · Problems",
+  "number": "Text 2",
+  "title": "Sorry is not a signature",
+  "titleAr": "الاعتذار ليس توقيعاً",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A customer's goods arrive damaged. You feel sorry for them, and you say so.",
+        "ar": "تصل بضاعة العميل تالفة. تشعر بالأسف تجاهه، فتقول ذلك.",
+        "icon": "bottle_bad"
+      },
+      {
+        "en": "Six weeks later, your words appear in a legal claim.",
+        "ar": "وبعد ستة أسابيع، تظهر كلماتك في مطالبة قانونية.",
+        "icon": "contract"
+      },
+      {
+        "en": "Should you have stayed silent?",
+        "ar": "فهل كان عليك أن تصمت؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Say the first sentence immediately. Say the second one only when you know it is true.",
+      "ar": "قل الجملة الأولى فوراً. ولا تقل الثانية إلا حين تعرف أنها صحيحة."
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "an admission",
+        "ipa": "/ədˈmɪʃ.ən/",
+        "def": "saying officially that something was your fault",
+        "ar": "إقرار بالمسؤولية",
+        "arDef": "القول رسمياً إن الخطأ كان خطأك",
+        "icon": "stamp_ok"
+      },
+      {
+        "term": "an insurer",
+        "ipa": "/ɪnˈʃɔː.rər/",
+        "def": "a company that pays when something is damaged or lost",
+        "ar": "شركة تأمين",
+        "arDef": "شركة تدفع عند تلف شيء أو فقدانه",
+        "icon": "shield"
+      },
+      {
+        "term": "a pallet",
+        "ipa": "/ˈpæl.ət/",
+        "def": "a flat wooden base that goods are stacked on",
+        "ar": "منصة نقل",
+        "arDef": "قاعدة خشبية مسطحة تُرصّ عليها البضائع",
+        "icon": "crate"
+      },
+      {
+        "term": "an inspection",
+        "ipa": "/ɪnˈspek.ʃən/",
+        "def": "an official examination to find out what happened",
+        "ar": "معاينة / فحص",
+        "arDef": "فحص رسمي لمعرفة ما حدث",
+        "icon": "inspect"
+      },
+      {
+        "term": "liability",
+        "ipa": "/ˌlaɪ.əˈbɪl.ɪ.ti/",
+        "def": "legal responsibility for paying the cost of a problem",
+        "ar": "المسؤولية القانونية",
+        "arDef": "المسؤولية القانونية عن دفع تكلفة المشكلة",
+        "icon": "contract"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "plant",
+      "chapter": "A kind sentence",
+      "chapterAr": "جملةٌ طيبة",
+      "lines": [
+        {
+          "en": "Ms. Maya telephoned from Alten IL on a Thursday. A pallet of industrial cleaner had arrived with six broken containers, and the retail shelves were leaking.",
+          "ar": "اتصلت السيدة مايا من ألتِن يوم الخميس. وصلت منصة من المنظّف الصناعي وفيها ست عبوات مكسورة، وكانت رفوف المتجر تسرّب.",
+          "cues": [
+            { "at": "broken", "icon": "bottle_bad", "label": "6 containers crushed", "tone": "bad", "big": true },
+            { "at": "pallet", "icon": "crate", "label": "one pallet", "term": true }
+          ]
+        },
+        {
+          "en": "She was upset, and she had every right to be. Fadi answered the call. He was sorry, and he said so warmly.",
+          "ar": "كانت منزعجة، ولها كل الحق في ذلك. أجاب فادي على المكالمة. كان آسفاً، وقال ذلك بدفء.",
+          "cues": [
+            { "at": "sorry", "icon": "thanks", "label": "Fadi is genuinely sorry", "tone": "good" }
+          ]
+        },
+        {
+          "en": "\"I am very sorry, Ms. Maya. This is our mistake and we will pay for all of it.\"",
+          "ar": "«أنا آسف جداً سيدة مايا. هذا خطؤنا وسندفع ثمنه كاملاً.»",
+          "cues": [
+            { "at": "mistake", "icon": "stamp_ok", "label": "\"our mistake · we will pay\"", "tone": "bad", "big": true, "term": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "port",
+      "chapter": "What the inspection found",
+      "chapterAr": "ما كشفته المعاينة",
+      "lines": [
+        {
+          "en": "He meant it kindly. But when the inspection was finished, the picture was different from the one he had imagined.",
+          "ar": "قالها بنيّة طيبة. لكن حين انتهت المعاينة، كانت الصورة مختلفة عمّا تخيّله.",
+          "cues": [
+            { "at": "inspection", "icon": "inspect", "label": "the inspection report", "term": true }
+          ]
+        },
+        {
+          "en": "The containers had not been damaged in the Al-Hasan warehouse. They had been crushed in the transport company's lorry, by a load that the driver had stacked wrongly.",
+          "ar": "لم تتلف العبوات في مستودع الحسن. بل سُحقت في شاحنة شركة النقل، بسبب حمولة رصّها السائق بطريقة خاطئة.",
+          "cues": [
+            {
+              "at": "crushed", "kind": "compare", "term": true,
+              "a": { "label": "What Fadi assumed", "value": "our warehouse", "tone": "bad" },
+              "b": { "label": "What the inspection found", "value": "the lorry", "tone": "good" },
+              "note": "a wrongly stacked load"
+            }
+          ]
+        },
+        {
+          "en": "By then, Fadi's sentence had travelled. Alten IL's insurer had a written note of it: the supplier says it is our mistake and will pay for all of it.",
+          "ar": "وبحلول ذلك الوقت، كانت جملة فادي قد انتقلت. فلدى شركة تأمين ألتِن ملاحظة مكتوبة بها: المورّد يقول إنه خطؤه وسيدفع ثمنه كاملاً.",
+          "cues": [
+            { "at": "insurer", "icon": "shield", "label": "the insurer wrote it down", "tone": "bad", "big": true, "term": true }
+          ]
+        },
+        {
+          "en": "The transport company, reading the same note, saw no reason to accept anything.",
+          "ar": "أما شركة النقل، إذ قرأت الملاحظة نفسها، فلم تجد سبباً لقبول أي شيء.",
+          "cues": [
+            { "at": "transport", "icon": "lorry", "label": "transport company declines", "tone": "bad" }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "bank",
+      "chapter": "Three weeks of untangling",
+      "chapterAr": "ثلاثة أسابيع من فك العقدة",
+      "lines": [
+        {
+          "en": "Lina spent three weeks untangling it. In the end Al-Hasan paid part of a bill that was not really its own, because taking the sentence back would have cost more trust than the money was worth.",
+          "ar": "أمضت لينا ثلاثة أسابيع في فك العقدة. وفي النهاية دفع الحسن جزءاً من فاتورة لم تكن فاتورته حقاً، لأن سحب الجملة كان سيكلّف من الثقة أكثر مما يساويه المال.",
+          "cues": [
+            { "at": "three", "icon": "clock_late", "label": "3 weeks of untangling", "tone": "bad" },
+            { "at": "paid", "icon": "profit_loss", "label": "paid a bill not its own", "tone": "bad", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "Two different sentences",
+      "chapterAr": "جملتان مختلفتان",
+      "lines": [
+        {
+          "en": "Afterwards she taught the team a distinction that takes one minute to learn and saves years of trouble. There are two different sentences, and they are not the same.",
+          "ar": "بعد ذلك علّمت الفريق تمييزاً يُتعلَّم في دقيقة ويوفّر سنوات من المتاعب. هناك جملتان مختلفتان، وليستا الشيء نفسه.",
+          "cues": [
+            { "at": "two", "icon": "two_docs", "label": "two sentences, not one", "tone": "key" }
+          ]
+        },
+        {
+          "en": "The first is sorry for the situation: I am very sorry this happened to you, and I will find out exactly what went wrong. That sentence costs nothing and gives comfort.",
+          "ar": "الأولى أسفٌ على الموقف: يؤسفني جداً أن هذا حدث لك، وسأعرف بالضبط ما الذي جرى. هذه الجملة لا تكلّف شيئاً وتمنح الطمأنينة.",
+          "cues": [
+            {
+              "at": "comfort", "kind": "doc", "tone": "good", "docType": "sentence one",
+              "title": "sorry for the situation",
+              "rows": [
+                ["I am very sorry this happened to you", "say it now"],
+                ["I will find out exactly what went wrong", "say it now"]
+              ],
+              "totalLabel": "Costs", "total": "nothing"
+            }
+          ]
+        },
+        {
+          "en": "The second is an admission: this is our mistake and we will pay. That sentence is a promise about facts you may not have yet.",
+          "ar": "والثانية إقرار: هذا خطؤنا وسندفع. هذه الجملة وعدٌ بشأن وقائع قد لا تكون بين يديك بعد.",
+          "cues": [
+            {
+              "at": "promise", "kind": "doc", "tone": "bad", "docType": "sentence two",
+              "title": "an admission",
+              "rows": [
+                ["This is our mistake", "a fact you may not have"],
+                ["We will pay for all of it", "a promise about money"]
+              ],
+              "totalLabel": "Costs", "total": "possibly everything"
+            }
+          ]
+        },
+        {
+          "en": "\"Say the first one immediately,\" Lina told them. \"Say the second one only when you know it is true.\"",
+          "ar": "قالت لينا: «قولوا الأولى فوراً. ولا تقولوا الثانية إلا حين تعرفون أنها صحيحة.»",
+          "cues": [
+            { "at": "immediately", "icon": "approve", "label": "sympathy now, liability later", "tone": "good", "big": true, "term": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Sympathy and liability are two different things. Give the first one in the first minute; give the second one only after the evidence is in.",
+    "ar": "التعاطف والمسؤولية القانونية شيئان مختلفان. امنح الأول في الدقيقة الأولى، ولا تمنح الثاني إلا بعد اكتمال الأدلة.",
+    "icon": "thanks"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What was the problem Ms. Maya telephoned about?", "ar": "ما المشكلة التي اتصلت السيدة مايا بشأنها؟" },
+      { "en": "What exactly did Fadi say to her, and why did he say it?", "ar": "ماذا قال لها فادي بالضبط، ولماذا قاله؟" },
+      { "en": "What did the inspection discover about the damage?", "ar": "ماذا اكتشفت المعاينة بشأن التلف؟" },
+      { "en": "How did Fadi's sentence reach the insurer and the transport company?", "ar": "كيف وصلت جملة فادي إلى شركة التأمين وشركة النقل؟" },
+      { "en": "What did Al-Hasan have to do in the end, and why?", "ar": "ماذا اضطر الحسن أن يفعل في النهاية، ولماذا؟" },
+      { "en": "Explain the difference between the two sentences Lina taught the team.", "ar": "اشرح الفرق بين الجملتين اللتين علّمتهما لينا للفريق." }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Fadi's instinct was kind, and kindness is good for business. But his sentence cost the company money. How can a team stay warm with customers without promising things it does not yet know?",
+    "ar": "كانت بديهة فادي طيبة، والطيبة مفيدة للعمل. لكن جملته كلّفت الشركة مالاً. فكيف يبقى الفريق دافئاً مع العملاء دون أن يَعِد بأمور لا يعرفها بعد؟"
+  }
+}

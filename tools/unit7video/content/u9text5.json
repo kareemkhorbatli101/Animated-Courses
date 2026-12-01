@@ -1,0 +1,249 @@
+{
+  "id": "u9text5",
+  "kind": "reading",
+  "unit": "Unit 9 · Problems",
+  "number": "Text 5",
+  "title": "Four departments, no owner",
+  "titleAr": "أربع دوائر بلا مسؤول",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A customer emails about a problem. The email is forwarded four times in nine days.",
+        "ar": "يراسل عميل بشأن مشكلة. ويُحال البريد أربع مرات خلال تسعة أيام.",
+        "icon": "email_doc"
+      },
+      {
+        "en": "Every forward is polite, and every one is correct.",
+        "ar": "كل إحالة مهذبة، وكل واحدة منها صحيحة.",
+        "icon": "approve"
+      },
+      {
+        "en": "What does the customer experience?",
+        "ar": "فما الذي يعيشه العميل؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "A complaint can be investigated by many people. It can only be owned by one.",
+      "ar": "الشكوى يمكن أن يحقق فيها كثيرون. لكن لا يملكها إلا واحد."
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "a complaint",
+        "ipa": "/kəmˈpleɪnt/",
+        "def": "when a customer writes to say they are not satisfied",
+        "ar": "شكوى",
+        "arDef": "رسالة من عميل يقول فيها إنه غير راضٍ",
+        "icon": "alert_mail"
+      },
+      {
+        "term": "to forward",
+        "ipa": "/ˈfɔː.wəd/",
+        "def": "to send an email on to somebody else",
+        "ar": "يُحيل / يعيد الإرسال",
+        "arDef": "إرسال البريد إلى شخص آخر",
+        "icon": "split"
+      },
+      {
+        "term": "a specification",
+        "ipa": "/ˌspes.ɪ.fɪˈkeɪ.ʃən/",
+        "def": "the written description of exactly what a product must be",
+        "ar": "مواصفة",
+        "arDef": "الوصف المكتوب لما يجب أن يكون عليه المنتج بالضبط",
+        "icon": "statement"
+      },
+      {
+        "term": "the owner",
+        "ipa": "/ˈəʊ.nər/",
+        "def": "the person who keeps responsibility until the end",
+        "ar": "المسؤول",
+        "arDef": "الشخص الذي يحتفظ بالمسؤولية حتى النهاية",
+        "icon": "clerk"
+      },
+      {
+        "term": "a variant",
+        "ipa": "/ˈveə.ri.ənt/",
+        "def": "a version of a product made for a particular market",
+        "ar": "نسخة / إصدار",
+        "arDef": "صيغة من المنتج مخصصة لسوق معينة",
+        "icon": "two_docs"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "shanghai",
+      "chapter": "A calm email",
+      "chapterAr": "بريدٌ هادئ",
+      "lines": [
+        {
+          "en": "Mr. Mansour wrote a short, calm email on the first of the month. A pallet of industrial cleaner he had received was labelled in the wrong language for Gulf retail, and he could not put it on his shelves.",
+          "ar": "كتب السيد منصور بريداً قصيراً وهادئاً في أول الشهر. فمنصة المنظّف الصناعي التي استلمها كانت مُلصقة بلغة خاطئة لتجزئة الخليج، ولم يستطع وضعها على رفوفه.",
+          "cues": [
+            { "at": "calm", "icon": "alert_mail", "label": "a short, calm complaint", "term": true },
+            { "at": "labelled", "icon": "no_stamp", "label": "wrong language on the label", "tone": "bad", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "Four correct forwards",
+      "chapterAr": "أربع إحالات صحيحة",
+      "lines": [
+        {
+          "en": "The email reached sales. Sales read it carefully and forwarded it to the warehouse, because labelling is done at the warehouse. That was correct.",
+          "ar": "وصل البريد إلى المبيعات. قرأته المبيعات بعناية وأحالته إلى المستودع، لأن اللصق يتم في المستودع. وكان ذلك صحيحاً.",
+          "cues": [
+            { "at": "warehouse", "icon": "split", "label": "① sales → warehouse", "tone": "warn", "term": true }
+          ]
+        },
+        {
+          "en": "The warehouse checked and found that these labels had come from the printing supplier, so they forwarded it to purchasing. That was also correct.",
+          "ar": "تحقق المستودع فوجد أن هذه الملصقات جاءت من مورّد الطباعة، فأحالها إلى المشتريات. وكان ذلك صحيحاً أيضاً.",
+          "cues": [
+            { "at": "purchasing", "icon": "split", "label": "② warehouse → purchasing", "tone": "warn" }
+          ]
+        },
+        {
+          "en": "Purchasing confirmed the printing order had been placed as written, and forwarded it to quality, who owned the label specification. Correct again.",
+          "ar": "أكدت المشتريات أن أمر الطباعة نُفّذ كما كُتب، وأحالته إلى الجودة التي تملك مواصفة الملصق. وكان ذلك صحيحاً مجدداً.",
+          "cues": [
+            { "at": "quality", "icon": "split", "label": "③ purchasing → quality", "tone": "warn" }
+          ]
+        },
+        {
+          "en": "Quality found that the specification had been updated but the Gulf variant had never been added, and forwarded it to sales, who owned the customer relationship. Every single forward was the right thing to do.",
+          "ar": "وجدت الجودة أن المواصفة حُدِّثت لكن نسخة الخليج لم تُضَف قط، فأحالتها إلى المبيعات التي تملك علاقة العميل. وكل إحالة منها كانت التصرف الصحيح.",
+          "cues": [
+            {
+              "at": "sales", "kind": "doc", "tone": "bad", "docType": "nine days",
+              "title": "the email's journey",
+              "rows": [
+                ["Sales → warehouse", "correct"],
+                ["Warehouse → purchasing", "correct"],
+                ["Purchasing → quality", "correct"],
+                ["Quality → sales", "correct"]
+              ],
+              "totalLabel": "Calls to the customer", "total": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "shanghai",
+      "chapter": "The second email",
+      "chapterAr": "البريد الثاني",
+      "lines": [
+        {
+          "en": "On the ninth day, Mr. Mansour wrote a second email. It was two lines long.",
+          "ar": "في اليوم التاسع، كتب السيد منصور بريداً ثانياً. كان من سطرين.",
+          "cues": [
+            { "at": "ninth", "icon": "calendar10", "label": "day nine", "tone": "bad" }
+          ]
+        },
+        {
+          "en": "\"I do not need to know which department is responsible. I need to know who is going to call me.\"",
+          "ar": "«لا أحتاج أن أعرف أي دائرة هي المسؤولة. أحتاج أن أعرف من سيتصل بي.»",
+          "cues": [
+            {
+              "at": "department", "kind": "compare", "term": true,
+              "a": { "label": "What he was told", "value": "which department", "tone": "bad" },
+              "b": { "label": "What he wanted", "value": "who will call me", "tone": "good" },
+              "note": "structure is not an answer"
+            }
+          ]
+        },
+        {
+          "en": "Lina read it and understood the complaint behind the complaint. In nine days, four competent departments had handled the problem correctly, and not one person had spoken to the customer.",
+          "ar": "قرأته لينا وفهمت الشكوى الكامنة خلف الشكوى. ففي تسعة أيام، عالجت أربع دوائر كفؤة المشكلة بشكل صحيح، ولم يتحدث شخص واحد إلى العميل.",
+          "cues": [
+            { "at": "spoken", "icon": "phone_off", "label": "nobody telephoned him", "tone": "bad", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "One name on it",
+      "chapterAr": "اسمٌ واحد عليها",
+      "lines": [
+        {
+          "en": "She changed one rule. Whoever receives a customer complaint keeps it until it is closed.",
+          "ar": "غيّرت قاعدة واحدة. من يستلم شكوى عميل يحتفظ بها حتى تُغلق.",
+          "cues": [
+            { "at": "keeps", "icon": "clerk", "label": "the receiver keeps it", "tone": "good", "big": true, "term": true }
+          ]
+        },
+        {
+          "en": "They may send the work anywhere in the company, but the complaint does not move.",
+          "ar": "يمكنهم إرسال العمل إلى أي مكان في الشركة، لكن الشكوى لا تتحرك.",
+          "cues": [
+            {
+              "at": "move", "kind": "compare",
+              "a": { "label": "The work", "value": "goes anywhere", "tone": "key" },
+              "b": { "label": "The complaint", "value": "does not move", "tone": "good" },
+              "note": "investigate widely, own singly"
+            }
+          ]
+        },
+        {
+          "en": "They telephone the customer within one working day, and again every three days until it is finished, even when there is nothing new to report.",
+          "ar": "ويتصلون بالعميل خلال يوم عمل واحد، ثم كل ثلاثة أيام حتى تنتهي، حتى لو لم يكن هناك جديد.",
+          "cues": [
+            { "at": "telephone", "icon": "phone_call", "label": "call within 1 day, then every 3", "tone": "good", "big": true },
+            { "at": "nothing", "icon": "broadcast", "label": "call even with no news", "tone": "key" }
+          ]
+        },
+        {
+          "en": "\"A complaint can be investigated by many people,\" she said. \"It can only be owned by one.\"",
+          "ar": "قالت: «الشكوى يمكن أن يحقق فيها كثيرون. لكن لا يملكها إلا واحد.»",
+          "cues": [
+            { "at": "owned", "icon": "approve", "label": "many investigate · one owns", "tone": "good", "big": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "A company of careful people can still fail a customer, if the problem keeps moving and nobody holds it. Let the work travel; keep the complaint still.",
+    "ar": "شركةٌ من أناس دقيقين قد تُخذل عميلاً، إذا ظلّت المشكلة تتنقل ولم يمسك بها أحد. دع العمل يسافر، وأبقِ الشكوى ثابتة.",
+    "icon": "clerk"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What was Mr. Mansour's original problem?", "ar": "ما المشكلة الأصلية للسيد منصور؟" },
+      { "en": "List the four departments the email travelled through, in order.", "ar": "اذكر الدوائر الأربع التي مرّ بها البريد، بالترتيب." },
+      { "en": "Why does the text say every forward was correct?", "ar": "لماذا يقول النص إن كل إحالة كانت صحيحة؟" },
+      { "en": "What did Mr. Mansour's second email say, and what did he actually want?", "ar": "ماذا قال بريد السيد منصور الثاني، وما الذي أراده فعلاً؟" },
+      { "en": "What had not happened in nine days?", "ar": "ما الذي لم يحدث خلال تسعة أيام؟" },
+      { "en": "What is Lina's new rule, and what must the owner do even when there is no news?", "ar": "ما قاعدة لينا الجديدة، وما الذي على المسؤول فعله حتى لو لم يكن هناك جديد؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Every person in this story did their job correctly, and the customer was still failed. Can a company be made of good people and still work badly? What does that say about rules versus effort?",
+    "ar": "كل شخص في هذه القصة أدى عمله بشكل صحيح، ومع ذلك خُذل العميل. فهل يمكن لشركة مؤلفة من أناس جيدين أن تعمل بشكل سيئ؟ وماذا يقول ذلك عن القواعد مقابل الجهد؟"
+  }
+}

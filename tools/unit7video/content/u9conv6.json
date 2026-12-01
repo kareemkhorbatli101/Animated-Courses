@@ -1,0 +1,273 @@
+{
+  "id": "u9conv6",
+  "kind": "dialogue",
+  "mode": "video",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 9 · Problems",
+  "number": "Conversation 6",
+  "title": "Thank you for the complaint",
+  "titleAr": "شكراً على الشكوى",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "by video call · Damascus ↔ Shanghai · a fortnight after the letter",
+  "settingAr": "عبر مكالمة مرئية · دمشق ↔ شنغهاي · بعد أسبوعين من الرسالة",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "tarek": {
+      "name": "Mr. Tarek",
+      "role": "General Manager, Al-Hasan",
+      "roleAr": "المدير العام، الحسن",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "damascus",
+      "side": "left",
+      "look": "tarek",
+      "color": "#2bb3a3",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    },
+    "chen": {
+      "name": "Ms. Chen",
+      "role": "NorthBridge Industrial Trading",
+      "roleAr": "نورثبريدج للتجارة الصناعية",
+      "place": "Shanghai",
+      "placeAr": "شنغهاي",
+      "backdrop": "shanghai",
+      "side": "right",
+      "look": "chen",
+      "color": "#e0943a",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-6%",
+      "arVoice": "ar-LB-LaylaNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Two weeks ago, Ms. Chen sent a two-page letter listing three faults.",
+        "ar": "قبل أسبوعين، أرسلت السيدة تشين رسالة من صفحتين تعدّد ثلاثة عيوب.",
+        "icon": "alert_mail"
+      },
+      {
+        "en": "None of them had ever cost anybody money.",
+        "ar": "ولم يكلّف أيٌّ منها أحداً مالاً قط.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for a reply that answers each point with a date.",
+        "ar": "استمع إلى ردٍّ يجيب عن كل نقطة بتاريخ.",
+        "icon": "calendar_fri"
+      }
+    ],
+    "teaser": {
+      "en": "In eleven years, you are the first supplier who answered my complaints with dates.",
+      "ar": "في إحدى عشرة سنة، أنتم أول مورّد يردّ على شكاواي بالتواريخ."
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I imagine you expected silence or an argument.",
+        "def": "naming the low expectation before beating it",
+        "ar": "أتصور أنك توقعت صمتاً أو جدالاً.",
+        "arDef": "تسمية التوقع المنخفض قبل تجاوزه",
+        "icon": "question"
+      },
+      {
+        "term": "I would like to go through them with dates.",
+        "def": "promising specifics instead of goodwill",
+        "ar": "أودّ أن أستعرضها معك بالتواريخ.",
+        "arDef": "الوعد بتفاصيل محددة بدل النوايا الطيبة",
+        "icon": "calendar_fri"
+      },
+      {
+        "term": "It took effect on the fourteenth.",
+        "def": "the sentence that proves a change is real",
+        "ar": "بدأ العمل به في الرابع عشر.",
+        "arDef": "الجملة التي تثبت أن التغيير حقيقي",
+        "icon": "stamp_ok"
+      },
+      {
+        "term": "the most useful document we received this year",
+        "def": "treating a complaint as an asset",
+        "ar": "أنفع مستند تلقّيناه هذا العام",
+        "arDef": "التعامل مع الشكوى بوصفها مكسباً",
+        "icon": "ledger"
+      },
+      {
+        "term": "please write the same letter again",
+        "def": "inviting the next complaint",
+        "ar": "أرجو أن تكتبي الرسالة نفسها مجدداً",
+        "arDef": "دعوة إلى الشكوى التالية",
+        "icon": "handshake"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "tarek",
+      "en": "Ms. Chen, I am telephoning about your letter of the third. I imagine you expected either silence or an argument.",
+      "ar": "سيدة تشين، أتصل بشأن رسالتك المؤرخة في الثالث. أتصور أنك توقعت إما صمتاً وإما جدالاً.",
+      "mood": "warm",
+      "phrase": "I imagine you expected silence or an argument.",
+      "cues": [
+        { "at": "silence", "icon": "question", "label": "silence, or an argument", "tone": "warn", "term": true }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "I expected a polite paragraph saying my points had been noted.",
+      "ar": "توقعت فقرة مهذبة تقول إن ملاحظاتي سُجّلت.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "noted", "icon": "email_doc", "label": "\"your points have been noted\"", "tone": "bad" }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "You made three points. I would like to go through them with dates, if you have four minutes.",
+      "ar": "طرحت ثلاث نقاط. وأودّ أن أستعرضها معك بالتواريخ، إن كان لديك أربع دقائق.",
+      "mood": "brisk",
+      "phrase": "I would like to go through them with dates.",
+      "cues": [
+        { "at": "dates", "icon": "calendar_fri", "label": "three points, with dates", "tone": "key", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "Go ahead.",
+      "ar": "تفضّل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "tarek",
+      "en": "One: the purchase order number buried at the bottom of our invoices. The template was changed on the eleventh. It is now the first line under the invoice number.",
+      "ar": "أولاً: رقم أمر الشراء المدفون في أسفل فواتيرنا. غُيّر النموذج في الحادي عشر. وصار الآن أول سطر تحت رقم الفاتورة.",
+      "mood": "brisk",
+      "cues": [
+        { "at": "eleventh", "icon": "invoice_new", "label": "① PO number moved · the 11th", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "I did see it. I assumed it was a coincidence.",
+      "ar": "رأيت ذلك فعلاً. وظننته مصادفة.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "coincidence", "icon": "question", "label": "she assumed coincidence", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "Two: shipping documents arriving in three emails. From the ninth, they go out as one email with one attachment. Mr. Samir disliked it for two days and now prefers it.",
+      "ar": "ثانياً: مستندات الشحن التي تصل في ثلاث رسائل. من التاسع، صارت تُرسل في بريد واحد بمرفق واحد. ولم يعجب ذلك السيد سمير يومين، وهو الآن يفضّله.",
+      "mood": "brisk",
+      "cues": [
+        { "at": "ninth", "icon": "email_confirm", "label": "② one email, one attachment · the 9th", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "And the font?",
+      "ar": "وماذا عن الخط؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "tarek",
+      "en": "Three: the delivery note your scanner could not read. We tested four fonts against the scanner model your warehouse uses, and changed to the one that scanned cleanest. That took effect on the fourteenth.",
+      "ar": "ثالثاً: إشعار التسليم الذي لم يستطع ماسحك قراءته. اختبرنا أربعة خطوط على طراز الماسح الذي يستخدمه مستودعك، وغيّرنا إلى الأنظف مسحاً. وبدأ العمل به في الرابع عشر.",
+      "mood": "brisk",
+      "phrase": "It took effect on the fourteenth.",
+      "cues": [
+        {
+          "at": "tested", "kind": "doc", "tone": "good", "docType": "all three points",
+          "title": "answered with dates",
+          "rows": [
+            ["PO number at the top of the invoice", "the 11th"],
+            ["Shipping docs in one email", "the 9th"],
+            ["Delivery note font changed", "the 14th"]
+          ],
+          "totalLabel": "Tested against", "total": "your scanner model"
+        }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "You tested it against my scanner.",
+      "ar": "لقد اختبرتموه على ماسحي أنا.",
+      "mood": "concerned",
+      "cues": [
+        { "at": "my", "icon": "inspect", "label": "against her actual model", "tone": "good", "big": true }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "It seemed the only honest way to know it was fixed. Ms. Chen, may I say the real reason I am calling? That letter was unpleasant to read and it was the most useful document we received this year.",
+      "ar": "بدت الطريقة الصادقة الوحيدة لنعرف أنه أُصلح. سيدة تشين، هل لي أن أقول السبب الحقيقي لاتصالي؟ تلك الرسالة كانت مزعجة القراءة، وكانت أنفع مستند تلقّيناه هذا العام.",
+      "mood": "warm",
+      "phrase": "the most useful document we received this year",
+      "cues": [
+        { "at": "useful", "icon": "ledger", "label": "the year's most useful document", "tone": "good", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "Nobody has ever thanked me for complaining.",
+      "ar": "لم يشكرني أحد قط على الشكوى.",
+      "mood": "warm",
+      "cues": [
+        { "at": "thanked", "icon": "thanks", "label": "nobody had thanked her before", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "Then more people should. If there is a fourth thing, please write the same letter again.",
+      "ar": "إذن ينبغي أن يفعل ذلك المزيد. وإن كان هناك أمر رابع، فأرجو أن تكتبي الرسالة نفسها مجدداً.",
+      "mood": "warm",
+      "phrase": "please write the same letter again",
+      "cues": [
+        { "at": "fourth", "icon": "handshake", "label": "inviting the next complaint", "tone": "good", "big": true, "term": true }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Answer a complaint point by point, with the date each change took effect — then thank the customer specifically and ask for the next one.",
+    "ar": "أجب عن الشكوى نقطةً نقطة، وبتاريخ سريان كل تغيير — ثم اشكر العميل بالتحديد واطلب الشكوى التالية.",
+    "icon": "calendar_fri"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What did Ms. Chen expect in reply to her letter?", "ar": "ماذا توقعت السيدة تشين رداً على رسالتها؟" },
+      { "en": "What does Mr. Tarek offer to do, and how long does he say it will take?", "ar": "ماذا يعرض السيد طارق أن يفعل، وكم يقول إنه سيستغرق؟" },
+      { "en": "Describe the three changes and the date each one took effect.", "ar": "صف التغييرات الثلاثة وتاريخ سريان كل منها." },
+      { "en": "Why did Al-Hasan test four fonts against the scanner model in her warehouse?", "ar": "لماذا اختبر الحسن أربعة خطوط على طراز الماسح في مستودعها؟" },
+      { "en": "What does Mr. Tarek say is the real reason for his call?", "ar": "ما السبب الحقيقي لاتصال السيد طارق كما يقول؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is a customer who has complained about several small things and expects to be ignored. Student B must answer each point with a specific change and a date, and thank the customer sincerely.",
+    "ar": "الطالب (أ) عميل اشتكى من عدة أمور صغيرة ويتوقع أن يُتجاهل. وعلى الطالب (ب) أن يجيب عن كل نقطة بتغيير محدد وتاريخ، وأن يشكر العميل بصدق."
+  }
+}
