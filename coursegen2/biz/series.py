@@ -82,6 +82,10 @@ ICON_FOR = {
  'to forward': 'send', 'to scan': 'book',
  'each … has': 'form', 'every … has': 'envelope',
  'each of … has': 'book', 'all … have': 'person',
+ 'the slot': 'form', 'to move': 'send', 'to run over': 'clock',
+ 'to remind': 'star', 'to fit in': 'tick',
+ 'at …': 'clock', 'on …': 'calendar',
+ 'from … until …': 'form', 'by …': 'cross',
 }
 
 BOOKS = {

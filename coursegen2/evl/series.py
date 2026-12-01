@@ -74,7 +74,7 @@ ICON_FOR = {
  'the street': 'door', 'the flat': 'house',
  'there is …': 'house', 'there are …': 'cup',
  'there is no …': 'cross', 'is there …?': 'book',
- 'the weekend': 'calendar', 'the small talk': 'speech',
+ 'the weekend': 'calendar', 'the small talk': 'cup',
  'the question': 'book', 'to chat': 'person', 'to ask': 'send',
  'to answer': 'tick', 'to agree': 'star', 'the weather': 'umbrella',
  'do you …?': 'person', 'does it …?': 'bus',
