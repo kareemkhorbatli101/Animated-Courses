@@ -50,6 +50,9 @@ dial dials dialled accent accents
 arrange arranges arranged arrangement arrangements apron aprons
 tip tips bill bills starter starters main mains dish dishes
 dessert desserts spicy allergy allergies nut nuts service
+kettle kettles label labels drill drills noon cupboard cupboards
+bicycle bicycles lend lends lent borrow borrows borrowed
+cousin cousins aunt aunts uncle uncles colleague colleagues
 """
 DOMAIN = DOMAIN.split()
 
@@ -107,6 +110,11 @@ ICON_FOR = {
  'to meet': 'person', 'to be late': 'clock',
  'at …': 'clock', 'on …': 'calendar', 'in …': 'house',
  'before / after': 'send',
+ 'the family': 'person', 'the friend': 'star', 'the neighbour': 'house',
+ 'the cousin': 'person', 'to belong to': 'key', 'to borrow': 'send',
+ 'to lend': 'send', 'to give back': 'door',
+ 'amal’s key': 'key', 'my key': 'badge', 'it is mine': 'star',
+ 'for mei': 'send',
 }
 
 BOOKS = {
