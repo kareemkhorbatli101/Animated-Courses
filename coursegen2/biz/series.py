@@ -124,12 +124,29 @@ evaluate evaluates evaluated award awards awarded normalise normalises
 normalised normalising disqualify disqualifies disqualified incumbent
 incumbents weighting weighted caveat caveats exclusion exclusions
 analysis analyses analyst analysts analytical
+breach breaches circulate circulates circulated classic classics
+compression concealed concealing conceal contractor contractors
+delegation duck ducking duration durations elapsed embarrass embarrasses
+grown hid hide independent independently mechanics optimistic optimism
+rational rationally rig rigs severity suggestion suggestions
+milestone milestones dependency dependencies consequence consequences
+flag flags flagged flagging absorb absorbs absorbed float floats
+contingency contingencies compress compresses concurrent concurrently
+handover handovers slippage knock-on
+blunt bluntly flood floods suspicion suspicions suspicious
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 7 - why a project slips
+    'milestone': 'star', 'dependency': 'key', 'delay': 'clock',
+    'cause': 'flash', 'consequence': 'send', 'slip': 'chart',
+    'flag': 'send', 'absorb': 'water',
+    'because of': 'flash', 'due to': 'form', 'because': 'pen',
+    'as a result': 'send',
+
     # B11 unit 6 - comparing two offers
     'quotation': 'leaflet', 'specification': 'form', 'lead time': 'clock',
     'warranty': 'badge', 'shortlist': 'book', 'tender': 'send',
