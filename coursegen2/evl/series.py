@@ -77,12 +77,25 @@ shift shifts confirm confirms confirmed confirmation
 differ differs defend defends defended refusal refusals
 propose proposes proposed genuinely easily firm undo
 alternative alternatives apologise apologises apologised
+freedom generous generously genuine genuineness necessity necessities
+offence offences paragraph paragraphs prop props propped solution solutions
+sought specific specifics specifically urgent urgently rota rotas
+priority priorities swap swaps swapped swapping cancel cancels cancelled
+cancelling manage manages managed managing childcare overtime flexible
+advance advances ban bans banned clash clashes clause clauses defence defences evidence fraction fractions
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # A22 unit 6 - what I have to do this week
+    'priority': 'star', 'priorities': 'star',
+    'swap': 'balance', 'cancel': 'cross',
+    'be allowed to': 'badge', 'allowed to': 'badge',
+    'manage': 'hand',
+    'have to': 'clock', 'need to': 'calendar', 'do not have to': 'tick',
+
     # A22 unit 5
     'the list': 'book', 'the errand': 'send', 'done': 'tick',
     'to tick off': 'tick', 'to hand in': 'form', 'to pick up': 'parcel',
