@@ -110,12 +110,33 @@ overlap overlaps span spans spanned centralise centralises duplicate
 duplicates duplicated ratify ratifies ratified unreachable layer layers
 invisible owe owes owed reasonably sensibly telephoned
 unfinished secretive
+arithmetically bracket brackets chase chases chased collection collections
+collocation collocations comma commas commission commissioning compressor
+compressors compulsory consistency consistently durable durability
+evaluation evaluations favour favours favoured habitual habitually
+improper improperly incomparable invalidate invalidates invalidated
+lean leaning mandatory mechanical mechanically negotiation negotiations
+preference preferences presumption quirk quirks receipt receipts
+reversal reversals sought unglamorous validity verbal verbally
+quotation quotations specification specifications warranty warranties
+shortlist shortlists shortlisted tender tenders tendered tendering
+evaluate evaluates evaluated award awards awarded normalise normalises
+normalised normalising disqualify disqualifies disqualified incumbent
+incumbents weighting weighted caveat caveats exclusion exclusions
+analysis analyses analyst analysts analytical
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 6 - comparing two offers
+    'quotation': 'leaflet', 'specification': 'form', 'lead time': 'clock',
+    'warranty': 'badge', 'shortlist': 'book', 'tender': 'send',
+    'evaluate': 'balance', 'award': 'signature',
+    'whereas': 'balance', 'while': 'clock',
+    'both … and': 'tick', 'neither … nor': 'cross',
+
     # B11 unit 5
     'the clause': 'form', 'the term': 'pen', 'the notice period': 'calendar',
     'the exception': 'cross', 'to require': 'signature',
