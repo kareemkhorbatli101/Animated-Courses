@@ -209,4 +209,8 @@ ICON_FOR = {
  'prescriber': 'pen', 'heading': 'form', 'particular': 'tick', 'state': 'pen', 'complete': 'tick',
  'each … has': 'tick', 'every … has': 'counttriangle',
  'each of … has': 'form', 'all … have': 'superimposed',
+ 'label': 'form', 'direction line': 'pen', 'warning': 'flash', 'quantity': 'counttriangle',
+ 'tell': 'send', 'show': 'tick', 'follow': 'person', 'leave out': 'cross',
+ 'tells you how much': 'counttriangle', 'says how often': 'clock',
+ 'shows how': 'tick', 'does the label say …?': 'book',
 }

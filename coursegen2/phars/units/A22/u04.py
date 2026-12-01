@@ -4,974 +4,1713 @@ import figs2 as F
 U = dict(
 num=4,
 level='A2.2',
+allow=['dispensing', 'teaspoon', 'teaspoons', 'rash', 'drowsiness', 'tab'],
 title='The Label, and What Each Line Does',
-strap='CEFR A2.2  ·  Grammar: is copied from, matches: two papers in agreement  ·  The label as the prescription’s public voice',
-threads={'domain': ['the label', 'its lines', 'the leaflet'],
-         'function': ['copying exactly', 'matching', 'speaking to the patient']},
-can_do=['name the lines of a dispensing label and say what each one does',
-        'say what is copied from the prescription, and what the pharmacy adds',
-        'check that a label matches its paper, line against line',
-        'explain who each line speaks to, and why its words are plain',
-        'write label lines a stranger could follow at home'],
-recycles='the item line and its four parts, the directions, valid, from Unit 3',
-prepares='Unit 5, where the equipment that fills the labelled pack gets its names',
-allow=['verdict','verdicts','torn','messenger','editor','midnight'],
+strap='CEFR A2.2  ·  Grammar: the label verbs — tells you, says, '
+      'shows, with the question words  ·  The direction becomes the '
+      'label, and every line must work alone',
+threads={'domain': ['the label', 'the line', 'the warning'],
+         'function': ['saying what each line does', 'writing for '
+                      'somebody not here', 'leaving no room for '
+                      'guessing']},
+can_do=['name the lines of a label and say what each one does',
+        'turn a prescription direction into a label line',
+        'use tells you, says and shows with question words',
+        'write a line a patient can follow with nobody to ask',
+        'know which label lines are required and which are kind'],
+recycles='Unit 3’s direction line. On the prescription it was one '
+         'particular among many; now it leaves the paper and becomes '
+         'the label the patient keeps.',
+prepares='Unit 6, where the whole instruction is written in one '
+         'sentence, and Unit 8, where the counting and measuring '
+         'behind a quantity is checked.',
 
-warm=['What is written on a medicine label in your country, from the top line to the bottom?',
-      'Who reads a label — and in which room of their home do they read it?',
-      'Which line of a label would be most dangerous to get wrong, and why?'],
-warm_fig=F.form_annotated('A LABEL, BEFORE THE NAMES', 'THE DISPENSING LABEL',
-    [('?', 'the patient’s name, first and largest'),
-     ('?', 'the medicine and its form, as the paper ordered'),
-     ('?', 'the directions, in plain words'),
-     ('?', 'a warning line, when one is needed'),
-     ('?', 'the pharmacy’s own line: name, address, date')],
-    callouts=[(2, 'the line the patient reads most often'),
-              (4, 'the line that says who answers questions')]),
-warm_fig_cap='The label with its names removed. By the end of the unit, every question mark has a name and a listener.',
-warm_fig2=F.icon_cards('THE LABEL’S LINES, AS PICTURES',
-    [('the patient line','person'),('the medicine line','pillbottle'),
-     ('the directions','plabel'),('the warning','flash')], cols=4,
-    note='Four of the lines. The unit adds the rest, and the listeners.'),
-warm_fig2_cap='Four lines as pictures to point at.',
-warm_fig_alt='A dispensing label drawn with question marks instead of its lines: the patient, the medicine, the directions, a warning and the pharmacy line, with two callouts.',
+warm=['Think of a medicine label you have read at home. What did '
+      'it tell you, and what did you still have to guess?',
+      'A label is read by one person, alone, often tired, with '
+      'nobody to ask. What does that do to how it must be '
+      'written?',
+      'In your language, what is always printed on a medicine '
+      'box? What is sometimes missing?'],
+warm_fig=F.mini_table('THE LINES OF A LABEL',
+    ['Line', 'What it tells you'],
+    [['the patient’s name', 'who this medicine is for'],
+     ['the medicine and strength', 'what it is, and how strong'],
+     ['the direction', 'how much, how often, and how'],
+     ['the warning', 'what to watch, or what to avoid'],
+     ['the date and the pharmacy', 'when, and from who']],
+    highlight=[2]),
+warm_fig_cap='Five lines, read alone. The direction line is the one '
+             'the patient acts on, so it must leave nothing to '
+             'guess.',
+warm_fig2=F.icon_cards('FIVE WORDS OF THE LABEL',
+    [('the label','form'),('the line','pen'),
+     ('the warning','flash'),('to tell','speech'),
+     ('to show','tick')], cols=5,
+    note='Five words. You will read and write a whole label with '
+         'them by the end of this unit.'),
+warm_fig2_cap='The same five words, as pictures to point at.',
+warm_fig_alt='A table of the five lines of a label and what each '
+             'one tells the reader, with the direction line '
+             'highlighted.',
 
-preview_intro='Everything in this unit uses these eight terms and these ten sentences. Read this page first, and say each term out loud as you meet it. The label is the one page of writing every patient actually reads.',
+preview_intro='Everything in this unit uses these eight terms and '
+              'these ten sentences. Read this page first. Say each '
+              'term out loud. Then come back whenever a task stops '
+              'making sense.',
 set_fig_title='THE EIGHT TERMS OF UNIT 4',
-set_fig_cap='The eight terms you will be able to define by the end of this unit.',
+set_fig_cap='The eight terms you will be able to use by the end of '
+            'this unit.',
 set=[
- dict(term='a label', pos='noun', thread='domain',
-      definition='the printed slip on a pack that tells this patient how to use it',
-      example='The label turns a box of medicine into this patient’s medicine.',
-      collocation='the dispensing label  ·  on the label', recycle=[4, 5, 10]),
- dict(term='the directions', pos='noun', thread='domain',
-      definition='the label’s words that say how the medicine is taken',
-      example='The directions are copied from the prescription, word for word.',
-      collocation='the directions line  ·  follow the directions', recycle=[4, 6, 8]),
- dict(term='a warning', pos='noun', thread='domain',
-      definition='a label line that says what the patient must know or avoid',
-      example='A warning is short, plain and impossible to miss.',
-      collocation='a warning line  ·  carry a warning', recycle=[4, 6, 9]),
- dict(term='the leaflet', pos='noun', thread='domain',
-      definition='the folded paper inside the pack, written for every patient',
-      example='The leaflet speaks to everybody; the label speaks to this patient.',
-      collocation='the patient leaflet  ·  inside the leaflet', recycle=[4, 6, 10]),
- dict(term='to copy', pos='verb', thread='function',
-      definition='to write something again, exactly as it stands',
-      example='The directions are copied, never improved.',
-      collocation='copy word for word  ·  copied from the paper', recycle=[4, 5, 8]),
- dict(term='to match', pos='verb', thread='function',
-      definition='to be the same as something, when the two are compared',
-      example='Every label line must match its line on the paper.',
-      collocation='match the paper  ·  a matching pair', recycle=[4, 5, 8]),
- dict(term='exact', pos='adjective', thread='function',
-      definition='right in every detail, with nothing changed',
-      example='A label is exact or it is wrong; there is nothing in between.',
-      collocation='an exact copy  ·  the exact words', recycle=[4, 7, 10]),
- dict(term='plain', pos='adjective', thread='function',
-      definition='simple and clear, with no hard words',
-      example='The directions are written in plain words a tired reader can follow.',
-      collocation='plain words  ·  in plain English', recycle=[4, 6, 9]),
+ dict(term='the label', pos='noun', thread='domain',
+      definition='the printed slip on the medicine, read by the '
+                 'patient at home',
+      example='The label is the only part of the visit the patient '
+              'takes home.',
+      collocation='print the label  ·  read the label aloud', recycle=[6, 8]),
+ dict(term='the direction line', pos='noun', thread='domain',
+      definition='the line that says how much, how often and how '
+                 'to take it',
+      example='The direction line is the one the patient acts on.',
+      collocation='the direction line  ·  a clear direction', recycle=[5, 6]),
+ dict(term='the warning', pos='noun', thread='domain',
+      definition='a line that says what to watch for or what to '
+                 'avoid',
+      example='A warning tells you what the direction cannot.',
+      collocation='the warning line  ·  a drowsiness warning', recycle=[5, 7]),
+ dict(term='the quantity', pos='noun', thread='domain',
+      definition='how much the label says to take each time',
+      example='The quantity answers the question how much?',
+      collocation='the quantity per dose  ·  two at a time', recycle=[6, 8]),
+ dict(term='to tell', pos='verb', thread='function',
+      definition='to give the reader a piece of information',
+      example='Each line tells the reader exactly one thing.',
+      collocation='the label tells you  ·  tells you how often', recycle=[5, 7]),
+ dict(term='to show', pos='verb', thread='function',
+      definition='to make something plain by the way it is written',
+      example='Bold shows the warning; spacing shows the dose.',
+      collocation='shows the dose  ·  clearly shown', recycle=[6, 9]),
+ dict(term='to follow', pos='verb', thread='function',
+      definition='to do what the label says, without further help',
+      example='A good label can be followed by somebody with '
+              'nobody to ask.',
+      collocation='follow the label  ·  easy to follow', recycle=[7, 10]),
+ dict(term='to leave out', pos='verb', thread='function',
+      definition='to miss a needed piece, so the reader must guess',
+      example='Leave out the how, and the patient invents one.',
+      collocation='leave out the time  ·  nothing left out', recycle=[8, 10]),
 ],
-set_note='Eight terms. Say each one out loud twice before you go on.',
+set_note='Eight terms. Say each one out loud twice before you go '
+         'on.',
 receptive=[
- dict(term='the patient line', definition='the label’s first line: whose medicine this is',
-      example='The patient line is printed first and largest.'),
- dict(term='the medicine line', definition='the label line naming the medicine and its form',
-      example='The medicine line repeats the paper’s own words.'),
- dict(term='the pharmacy line', definition='the line with the pharmacy’s name, address and the date',
-      example='The pharmacy line says who answers questions, and from when.'),
- dict(term='the date of dispensing', definition='the day the label was printed and the pack supplied',
-      example='The date of dispensing starts the label’s own clock.'),
- dict(term='keep out of reach', definition='the standing warning about children, on every label',
-      example='Keep out of reach of children stands on every label, every time.'),
- dict(term='a sticker', definition='a small added label carrying one extra warning',
-      example='A sticker carries one warning, in one colour, by itself.'),
- dict(term='to print', definition='to put words on paper by machine',
-      example='A label is printed, checked, and only then stuck on.'),
- dict(term='to stick on', definition='to fix the label onto the pack',
-      example='The label is stuck on straight, where no words are covered.'),
- dict(term='the public voice', definition='what the label is: the prescription, speaking to the patient',
-      example='The label is the paper’s public voice, in plain words.'),
- dict(term='a tired reader', definition='the person the label is really written for',
-      example='Every label is written for a tired reader at midnight.'),
+ dict(term='how much', definition='the quantity question a label '
+      'must answer',
+      example='How much is the first question a direction '
+              'answers.'),
+ dict(term='how often', definition='the frequency question a '
+      'label must answer',
+      example='How often decides the gaps between doses.'),
+ dict(term='how', definition='the way the medicine is taken — with '
+      'food, with water, on the skin',
+      example='The how is the line most often left out.'),
+ dict(term='the instruction', definition='the whole of what the '
+      'patient is told to do',
+      example='The instruction is the direction plus any '
+              'warning.'),
+ dict(term='plain language', definition='everyday words a patient '
+      'will understand',
+      example='Plain language beats correct Latin on a label.'),
+ dict(term='the dose', definition='one amount, taken at one time',
+      example='One dose is two tablets; four doses are a day.'),
+ dict(term='the pictogram', definition='a small picture that '
+      'carries a warning',
+      example='A pictogram helps a reader who reads little.'),
+ dict(term='ambiguous', definition='able to be read in more than '
+      'one way',
+      example='“Take as needed” is ambiguous; a good label is '
+              'not.'),
+ dict(term='the leaflet', definition='the folded paper inside the '
+      'box, longer than the label',
+      example='The leaflet explains; the label instructs.'),
+ dict(term='legible', definition='clear enough to read without '
+      'effort',
+      example='A legible label is read correctly at night.'),
 ],
 
-phrase_fig_title='HOW THE TWO PAPERS AGREE',
-phrase_fig_cap='Ten sentence frames. The label and the paper, held together by them.',
+phrase_fig_title='WHAT YOU SAY, AND WHEN',
+phrase_fig_cap='Ten sentences. They say what each label line does '
+               'and turn a direction into words a patient can '
+               'follow.',
 phrases=[
- ('Saying where a line comes from',
-  ['The directions are copied from the prescription.',
-   'The medicine line repeats the paper’s words.',
-   'The pharmacy adds its own line, and only its own line.']),
- ('Saying that they agree',
-  ['Every label line must match its line on the paper.',
-   'This label matches: line against line, word against word.']),
- ('Saying what the label is for',
-  ['The label speaks to this patient; the leaflet speaks to everybody.',
-   'The directions are written in plain words.']),
- ('Naming the failure',
-  ['This line does not match the paper.',
-   'A label is exact or it is wrong.',
-   'An unclear direction is queried, never improved.']),
+ ('Saying what a line does',
+  ['This line tells you how much to take.',
+   'This line shows you how often, and this one how.']),
+ ('Asking the label’s questions',
+  ['Does the label say how much?',
+   'Does it tell you how often, and with food or without?']),
+ ('Turning a direction into a label',
+  ['“One tablet twice daily” becomes: take one tablet twice a '
+   'day.',
+   'Add the how: take it with food, morning and evening.']),
+ ('Finding what is left out',
+  ['The quantity is here, but the how is left out.',
+   'A patient would have to guess — so we do not leave it '
+   'out.']),
 ],
-phrase_note='Say the whole frame. The matching is the safety.',
+phrase_note='Tells you, says and shows are the label verbs, and '
+            'they live with the question words: how much, how '
+            'often, how. A label answers all three, or it is not '
+            'finished.',
 
 preview_task=dict(kind='match',
   rubric='Match each term with what it means.',
-  how='Use the figure above. Do this before you read anything else in this unit.',
-  pairs=[('a label', 'the printed slip that speaks to this patient'),
-         ('the directions', 'the words that say how the medicine is taken'),
-         ('a warning', 'the line that says what to know or avoid'),
-         ('the leaflet', 'the folded paper written for every patient'),
-         ('to match', 'to be the same, when the two are compared'),
-         ('plain', 'simple and clear, with no hard words')]),
+  how='Use the lines-of-a-label table above. Do this before you '
+      'read anything else in this unit.',
+  pairs=[('the label', 'the printed slip the patient takes '
+          'home'),
+         ('the direction line', 'how much, how often, and how'),
+         ('the warning', 'what to watch for or avoid'),
+         ('to tell', 'to give the reader one piece of '
+          'information'),
+         ('to follow', 'to do what the label says, with nobody '
+          'to ask'),
+         ('to leave out', 'to miss a needed piece, so the '
+          'reader guesses')]),
 
 vocab_tasks=[
- dict(kind='gap', rubric='Write the missing term. Each term is used once.',
-      example='The directions are copied from the prescription.',
+ dict(kind='gap', rubric='Write the missing term. Each term is '
+                         'used once.',
+      example='The label is the only part of the visit the patient '
+              'takes home.',
       how='The eight terms are on the preview page.',
-      pairs=[('The ____________ are copied from the prescription.', 'directions'),
-             ('A ____________ is short, plain and impossible to miss.', 'warning'),
-             ('The ____________ speaks to everybody; the label to this patient.', 'leaflet'),
-             ('Every label line must ____________ its line on the paper.', 'match'),
-             ('The directions are ____________, never improved.', 'copied'),
-             ('A label is ____________ or it is wrong.', 'exact'),
-             ('The directions are written in ____________ words.', 'plain'),
-             ('The ____________ turns a box into this patient’s medicine.', 'label')]),
+      pairs=[('The ____________ is the only part of the visit the '
+              'patient takes home.', 'label'),
+             ('The ____________ ____________ is the one the '
+              'patient acts on.', 'direction line'),
+             ('A ____________ tells you what the direction '
+              'cannot.', 'warning'),
+             ('The ____________ answers the question how '
+              'much?', 'quantity'),
+             ('Each line ____________s the reader exactly one '
+              'thing.', 'tell'),
+             ('Bold ____________s the warning; spacing shows the '
+              'dose.', 'show'),
+             ('A good label can be ____________ed by somebody '
+              'with nobody to ask.', 'follow'),
+             ('____________ ____________ the how, and the patient '
+              'invents one.', 'Leave out')]),
  dict(kind='odd',
-      rubric='Three of the four belong together. Circle the one that does not, and say why.',
-      how='There is more than one good reason in some lines. Say yours out loud.',
-      example='the patient line / the medicine line / the directions / the leaflet  —  the leaflet is not a label line',
-      bank=['a label line', 'a paper in the pack', 'an action', 'a word about quality'],
+      rubric='Three of the four belong together. Circle the one '
+             'that does not, and say why.',
+      how='Say your reason out loud. More than one reason can be '
+          'right.',
+      example='the label / the direction line / the warning / to '
+              'tell  —  to tell is a verb, the others are on the '
+              'label',
+      bank=['a line on the label', 'a verb', 'a label question',
+            'a quality of a line'],
       bank_head='The four groups these words fall into',
-      pics=['a label', 'the leaflet', 'to copy', 'exact'],
-      pairs=[('the patient line / the medicine line / the directions / the leaflet', 'the leaflet'),
-             ('to copy / to match / to print / plain', 'plain'),
-             ('exact / plain / clear / a sticker', 'a sticker'),
-             ('a warning / keep out of reach / a sticker / the date of dispensing', 'the date of dispensing'),
-             ('the pharmacy line / the patient line / a warning / to stick on', 'to stick on')]),
- dict(kind='gap', rubric='Put the word that goes with it, and say why the two live together.',
-      example='an exact copy',
-      how='These are the pairs the dispensary speaks in. Learn them together.',
-      pairs=[('an ____________ copy', 'exact'),
-             ('copy word for ____________', 'word'),
-             ('____________ the paper', 'match'),
-             ('in ____________ words', 'plain'),
-             ('a ____________ line', 'warning'),
-             ('follow the ____________', 'directions')]),
- dict(kind='short', rubric='Define it in one sentence, out loud, then in writing.',
-      example='a label  (A label is the printed slip that tells this patient how to use the pack.)',
-      how='Use the frames from the preview page. A definition needs a verb.',
-      pairs=[('a label', 'the printed slip that tells this patient how to use the pack'),
-             ('the directions', 'the label’s words that say how the medicine is taken'),
-             ('a warning', 'a label line that says what to know or avoid'),
-             ('the leaflet', 'the folded paper inside the pack, written for every patient'),
-             ('exact', 'right in every detail, with nothing changed'),
-             ('plain', 'simple and clear, with no hard words')]),
+      pics=['form', 'tick', 'book', 'flash'],
+      pairs=[('the label / the direction line / the warning / to '
+              'tell', 'to tell'),
+             ('to tell / to show / to follow / the '
+              'warning', 'the warning'),
+             ('how much / how often / how / the label', 'the '
+              'label'),
+             ('plain / legible / clear / ambiguous', 'ambiguous'),
+             ('the dose / the quantity / the warning / the '
+              'leaflet', 'the leaflet')]),
+ dict(kind='gap', rubric='Put the word that goes with it.',
+      example='read the label aloud',
+      how='These are the words that live together. Learn them in '
+          'pairs.',
+      pairs=[('read the ____________ aloud', 'label'),
+             ('a clear direction ____________', 'line'),
+             ('a drowsiness ____________', 'warning'),
+             ('two at a ____________', 'time'),
+             ('tells you how ____________', 'often'),
+             ('nothing ____________ out', 'left')]),
+ dict(kind='short', rubric='Say these out loud to your partner. '
+                           'Then write them.',
+      example='Say what the direction line does.  (It tells you '
+              'how much, how often, and how.)',
+      how='Use the sentences from the preview page. Then, in your '
+          'own words, read a label line to your partner and say '
+          'what it does.',
+      pairs=[('Say what the direction line does.',
+              'It tells you how much, how often, and how.'),
+             ('Say what a warning does.',
+              'A warning tells you what to watch for or avoid.'),
+             ('Turn a direction into a label line.',
+              '“One tablet twice daily” becomes: take one '
+              'tablet twice a day.'),
+             ('Add the how.',
+              'Take it with food, morning and evening.'),
+             ('Name what is left out.',
+              'The quantity is here, but the how is left '
+              'out.'),
+             ('Say the rule about guessing.',
+              'A patient would have to guess, so we do not '
+              'leave it out.')]),
 ],
 
-g_point='is copied from, matches: two papers in agreement',
-g_source='the agreement frames on the preview page',
-g_rule=['Is copied from says where a line was born: the directions are copied from the prescription.',
-        'Matches says the two agree now: every label line matches its line on the paper.',
-        'The negative is the alarm: this line does not match.',
-        'Copying keeps the writer’s words; matching checks them. A label needs both, in that order.'],
-g_mnemonic_title='TWO VERBS, TWO MOMENTS',
-g_mnemonic=[('is copied from', 'the making: the words travel over',
-             'The directions are copied from the paper.', 'form'),
-            ('matches', 'the checking: the two agree',
-             'The label matches, line against line.', 'tick'),
-            ('does not match', 'the alarm: stop and look',
-             'This line does not match the paper.', 'cross')],
-g_mnemonic_cap='Making, checking, alarm. Two verbs carry the label’s whole life.',
-g_mnemonic_note='If the two disagree, the paper wins, and the label is printed again.',
-g_fig=('TWO WAYS TO MAKE A LABEL', 'IMPROVING',
-       ['I made the direction clearer.', 'I shortened the long line.',
-        'I used the usual wording.', 'I fixed the odd phrase.'],
-       'COPYING',
-       ['The directions are copied from the paper, word for word.',
-        'A long line stays long; the paper wrote it.',
-        'The usual wording is not this paper’s wording.',
-        'An odd phrase is queried, never fixed at the printer.'],
-       'four kindnesses that change the order',
-       'four copies that keep the prescriber’s voice'),
-g_fig_cap='The left column means well. The right column is the one the law can check.',
+g_point='the label verbs: tells you, says, shows, with the '
+        'question words',
+g_source='the saying-what-a-line-does sentences on the preview '
+         'page',
+g_rule=['Tells you gives information to the reader: this line '
+        'tells you how much.',
+        'Says reports what is written: the label says twice a '
+        'day.',
+        'Shows makes it plain by how it looks: bold shows the '
+        'warning.',
+        'The question words follow: how much, how often, how, '
+        'when, with what.',
+        'All three verbs are singular here: the line tells, the '
+        'label says, bold shows.'],
+g_mnemonic_title='FOUR SHAPES OF A LABEL LINE',
+g_mnemonic=[('tells you how much', 'the quantity, given plainly',
+             'This line tells you how much to take.', 'counttriangle'),
+            ('says how often', 'the frequency, reported',
+             'The label says twice a day.', 'clock'),
+            ('shows how', 'the way, made plain',
+             'With food — shown on its own line.', 'tick'),
+            ('does the label say …?', 'the checking question',
+             'Does the label say how often?', 'book')],
+g_mnemonic_cap='How much, how often, how, and the question that '
+               'checks them: four shapes read and write any label '
+               'line.',
+g_mnemonic_note='If you only learn one thing, learn the three '
+                'questions a direction must answer: how much, how '
+                'often, how.',
+g_fig=('TWO WAYS TO WRITE A DIRECTION', 'THE LINE THAT HIDES',
+       ['Take as directed.',
+        'Use as needed.',
+        'The usual dose.',
+        'Follow the doctor’s advice.'],
+       'THE LINE THAT TELLS',
+       ['Take one tablet twice a day.',
+        'Take it with food, morning and evening.',
+        'Do not take more than four in one day.',
+        'Finish the whole course, even if you feel better.'],
+       'sends the patient back to guess', 'answers the question '
+       'where they stand'),
+g_fig_cap='The same direction, written two ways. Only one can be '
+          'followed by a tired person at home.',
 g_tasks=[
- dict(kind='gap', rubric='Write is copied from, matches or does not match.',
-      example='The label matches, line against line.',
-      pairs=[('The directions line ____________ the prescription.', 'is copied from'),
-             ('Every label line ____________ its line on the paper.', 'matches'),
-             ('This line ____________ the paper. Stop and look.', 'does not match'),
-             ('The medicine line ____________ the paper’s own words.', 'is copied from'),
-             ('The finished label ____________, word against word.', 'matches'),
-             ('One word ____________. The label is printed again.', 'does not match')]),
- dict(kind='short', rubric='Turn the improvement into a copy.',
-      example='I made the direction clearer.  →  The directions are copied from the paper, word for word.',
-      pairs=[('I made the direction clearer.', 'The directions are copied from the paper, word for word.'),
-             ('I shortened the long line.', 'A long line stays long; the paper wrote it.'),
-             ('I used the usual wording.', 'The usual wording is not this paper’s wording.'),
-             ('I fixed the odd phrase.', 'An odd phrase is queried, never fixed at the printer.'),
-             ('I tidied the directions.', 'The directions are copied, never improved.'),
-             ('I wrote it the better way.', 'The paper’s way is the only way the label knows.')]),
- dict(kind='short', rubric='Answer the question with the right frame.',
-      example='Where are the directions born?  →  They are copied from the prescription.',
-      pairs=[('Where are the directions born?', 'They are copied from the prescription.'),
-             ('How do you know the label is right?', 'It matches the paper, line against line.'),
-             ('What does the alarm sound like?', 'This line does not match the paper.'),
-             ('What wins when the two disagree?', 'The paper wins, and the label is printed again.'),
-             ('What does the pharmacy add?', 'Its own line, and only its own line.'),
-             ('What happens to an unclear direction?', 'It is queried, never improved.')]),
- dict(kind='gap', rubric='One word is wrong in each line. Write the right word.',
-      example='The label matches the paper. — correct',
-      pairs=[('The directions is copied from the paper.', 'are'),
-             ('Every line must matches the paper.', 'match'),
-             ('The label are exact or it is wrong.', 'is'),
-             ('The directions are wrote in plain words.', 'written'),
-             ('This line do not match the paper.', 'does'),
-             ('An unclear direction is query, never improved.', 'queried')]),
+ dict(kind='gap', rubric='Write tells, says, or shows.',
+      example='This line ____________ you how much to take.  →  '
+              'tells',
+      pairs=[('This line ____________ you how much to take.', 'tells'),
+             ('The label ____________ twice a day.', 'says'),
+             ('Bold ____________ the warning.', 'shows'),
+             ('This line ____________ you how often.', 'tells'),
+             ('The direction ____________ “with food”.', 'says'),
+             ('Spacing ____________ the dose clearly.', 'shows')]),
+ dict(kind='short', rubric='Turn the hiding line into a telling '
+                           'line.',
+      example='Take as directed.  →  Take one tablet twice a '
+              'day.',
+      pairs=[('Take as directed.',
+              'Take one tablet twice a day.'),
+             ('Use as needed.',
+              'Take one when the pain comes, up to four a '
+              'day.'),
+             ('The usual dose.',
+              'Take two tablets at night.'),
+             ('With water.',
+              'Swallow whole with a full glass of water.'),
+             ('Apply sparingly.',
+              'Rub a thin layer on the rash, twice a day.'),
+             ('Finish them.',
+              'Finish the whole course, even if you feel '
+              'better.')]),
+ dict(kind='short', rubric='Answer from the lines-of-a-label '
+                           'table at the start of this unit.',
+      example='Which line does the patient act on?  (the '
+              'direction line)',
+      pairs=[('Which line does the patient act on?',
+              'the direction line'),
+             ('What does the warning tell you?',
+              'what to watch for, or what to avoid'),
+             ('What three questions must the direction answer?',
+              'how much, how often, and how'),
+             ('Which question is most often left out?',
+              'the how'),
+             ('What does the top line tell you?',
+              'who the medicine is for'),
+             ('Who reads the label, and when?',
+              'the patient, alone, often with nobody to '
+              'ask')]),
+ dict(kind='gap', rubric='Find what is wrong in each line and '
+                         'write the right word.',
+      example='This line tell you how much.  →  tells',
+      pairs=[('This line tell you how much.', 'tells'),
+             ('The label say twice a day.', 'says'),
+             ('Bold show the warning.', 'shows'),
+             ('Take as direct.', 'directed'),
+             ('A patient would has to guess.', 'have'),
+             ('Leave out the how, and the patient invent '
+              'one.', 'invents')]),
 ],
 
-listen_intro='Three recordings. Each one is two minutes or less. Do the task before you listen, then the task while you listen, then the task after. The transcripts are at the back of this book, but do not read them first.',
+listen_intro='Three recordings. Each one is short. Do the task '
+             'before you listen, then the task while you listen, '
+             'then the task after. The transcripts are at the back '
+             'of this book, but do not read them first.',
 listening=[
- dict(title='Lecture: the paper’s public voice', genre='lecture extract',
-      what='a lecturer presenting the label as the prescription speaking to the patient',
-      speakers=['Dr Sofia Ricci', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'The prescription speaks to the pharmacy.'),
-                  ('L', 'The label is the same order, speaking to the patient.'),
-                  ('R', 'Then why not just copy the whole paper onto the label?'),
-                  ('L', 'Good question. The patient needs five lines, not the whole letter.'),
-                  ('L', 'Choosing those five is the label’s whole art.')],
-      conv_note='A lecture with one question from the floor, and the question maps the unit.',
-      conv_cap='The lecturer, and the five sentences the extract hangs on.',
-      fig=F.step_sequence('THE LABEL’S FIVE LINES, IN ORDER',
-            ['The patient line: whose medicine this is.',
-             'The medicine line: what it is, and its form.',
-             'The directions: how it is taken, in plain words.',
-             'The warnings: what to know, short and loud.',
-             'The pharmacy line: who answers questions, and from when.'],
-            note='Five lines. The lecture visits them top to bottom.'),
-      fig_cap='The route, before you hear it.',
-      script=[('Dr Ricci', 'Last week, the prescription. Today, its public voice.'),
-              ('Dr Ricci', 'The prescription speaks to the pharmacy, in its own language.'),
-              ('Dr Ricci', 'The label is the same order, speaking to the patient.'),
-              ('Dr Ricci', 'Same order, new listener. That changes the words.'),
-              ('Dr Ricci', 'Take the five lines in reading order.'),
-              ('Dr Ricci', 'First, the patient line: whose medicine this is.'),
-              ('Dr Ricci', 'It is printed first and largest, because the wrong hands reach for packs.'),
-              ('Dr Ricci', 'Second, the medicine line: the name and the form, as the paper wrote them.'),
-              ('Dr Ricci', 'Third, the directions. Copied from the paper, word for word.'),
-              ('Dr Ricci', 'Copied, not improved. The prescriber chose those words.'),
-              ('Marcus', 'Then why not just copy the whole paper onto the label?'),
-              ('Dr Ricci', 'Good question. The patient needs five lines, not the whole letter.'),
-              ('Dr Ricci', 'The heading, the signature, the quantity — those speak to us, not to them.'),
-              ('Dr Ricci', 'Choosing what the patient needs is the label’s whole art.'),
-              ('Dr Ricci', 'Fourth, the warnings. Short, plain, impossible to miss.'),
-              ('Dr Ricci', 'One standing warning is on every label: keep out of reach of children.'),
-              ('Dr Ricci', 'Fifth, the pharmacy line: our name, our address, the date.'),
-              ('Dr Ricci', 'That line says who answers questions, and from when.'),
-              ('Dr Ricci', 'Now the rule under all five.'),
-              ('Dr Ricci', 'Every line the paper gave us must match the paper.'),
-              ('Dr Ricci', 'The label adds nothing of its own except the pharmacy line.'),
-              ('Dr Ricci', 'And it is written for a tired reader, at midnight, in a kitchen.'),
-              ('Dr Ricci', 'Plain words are not a style. They are the dose arriving safely.'),
-              ('Dr Ricci', 'Next week: the bench, and the tools that fill the labelled pack.')],
+ dict(title='The label reads itself', genre='lecture extract',
+      what='Dr Ricci’s lecture: the label as the one part of the '
+           'visit that must work with nobody present',
+      speakers=['Dr Sofia Ricci'],
+      conv_lines=[('L', 'Everything in the pharmacy has '
+                        'somebody beside it.'),
+                  ('L', 'The prescription has the prescriber; '
+                        'the bench has you.'),
+                  ('L', 'The label has nobody. It goes home '
+                        'alone.'),
+                  ('L', 'So it must answer, by itself, three '
+                        'questions.'),
+                  ('L', 'How much, how often, how — with '
+                        'nobody to ask.')],
+      conv_note='A lecture, so one voice. The five lines above '
+                'are its skeleton.',
+      conv_cap='The one part of the visit that travels home '
+               'alone — and must speak for itself.',
+      fig=F.mini_table('WHO IS BESIDE EACH THING',
+            ['The thing', 'Who is beside it'],
+            [['the prescription', 'the prescriber who wrote '
+              'it'],
+             ['the bench', 'you, checking as you work'],
+             ['the counter', 'the pharmacist, a step away'],
+             ['the label at home', 'nobody at all'],
+             ['so the label', 'must answer every question '
+              'itself']],
+            highlight=[3]),
+      fig_cap='Everything has a helper beside it — except the '
+              'label. Listen for what that one fact demands.',
+      script=[('Dr Ricci', 'Walk through a pharmacy in your '
+               'mind and notice something. Almost everything '
+               'has a person beside it. The prescription has '
+               'its prescriber, reachable by telephone. The '
+               'bench has you, checking as you go. The counter '
+               'has the pharmacist, one step away.'),
+              ('Dr Ricci', 'Now follow one thing out of the '
+               'door: the label. It leaves with the patient, '
+               'and every helper stays behind. At eight in '
+               'the evening, in a kitchen, with a headache or '
+               'a crying child, the label is alone with the '
+               'one person it was written for.'),
+              ('Dr Ricci', 'That is the whole design problem of a label. It must '
+               'answer, by itself and ahead of time, every '
+               'question the patient will have. How much? How '
+               'often? With food, or without? Each unanswered '
+               'question becomes a guess, and a guess about '
+               'medicine is exactly what the whole building '
+               'exists to prevent.'),
+              ('Dr Ricci', 'This is why we are strict about '
+               'three small words — how much, how often, how. '
+               'A direction that answers all three can be '
+               'followed. A direction that answers two sends '
+               'the patient into the third as a guess. And the '
+               'one most often missing is the quiet one: how.'),
+              ('Dr Ricci', 'So when Unit 4 asks you to write '
+               'a label line — and it will — do not write it '
+               'for me, here, where you can explain yourself. '
+               'Write it for a tired person you will never '
+               'meet, who has only your words and no way to '
+               'ask you what you meant.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect the lecture to say.',
-          how='Look at the route figure. Decide, then listen.',
-          example='The label speaks to   a) the pharmacy   b) the patient   c) the law.   Answer: b',
-          bank=['the patient line', 'the directions', 'the warnings', 'the pharmacy line'],
-          bank_head='The four stops the lecture spends longest on',
-          pics=['person', 'plabel', 'flash', 'counterdesk'],
-          pairs=[('The label is the prescription speaking to   a) the pharmacy   b) the patient   c) the maker', 'b'),
-                 ('The directions are   a) improved   b) copied word for word   c) shortened', 'b'),
-                 ('The label’s only new line is   a) the warning   b) the pharmacy line   c) the name', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='The label is the same order, speaking to the patient.',
-               pairs=[('Same order, new ____________. That changes the words.', 'listener'),
-                      ('It is printed first and ____________.', 'largest'),
-                      ('Copied, not ____________. The prescriber chose those words.', 'improved'),
-                      ('The patient needs five lines, not the whole ____________.', 'letter'),
-                      ('Short, plain, impossible to ____________.', 'miss'),
-                      ('Plain words are not a style. They are the dose arriving ____________.', 'safely')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Who does the prescription speak to?  (the pharmacy)',
-               pairs=[('Who does the prescription speak to?', 'the pharmacy'),
-                      ('Why is the patient line largest?', 'wrong hands reach for packs'),
-                      ('Which lines speak to us, not to them?', 'the heading, the signature, the quantity'),
-                      ('What is on every label, every time?', 'keep out of reach of children'),
-                      ('What is next week about?', 'the bench')])),
- dict(title='Tutorial: the label or the leaflet?', genre='tutorial',
-      what='a tutorial group splitting two papers that look like rivals',
-      speakers=['Dr Sofia Ricci', 'Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'The pack holds two papers. Why not one?'),
-                  ('R', 'The leaflet is for everybody; the label is for this patient.'),
-                  ('L', 'Go on. What can each do that the other cannot?'),
-                  ('R', 'The leaflet can be long. The label can say your name.'),
-                  ('L', 'Good. Now say which one wins when they disagree.')],
-      conv_cap='The tutor and two students, splitting one pack into two voices.',
-      fig=F.mini_table('LABEL AND LEAFLET, SIDE BY SIDE',
-            ['', 'The label', 'The leaflet'],
-            [['Written for', 'this patient', 'every patient'],
-             ['Written by', 'the pharmacy, from the paper', 'the maker'],
-             ['Length', 'five lines', 'as long as it needs'],
-             ['When they disagree', 'the label wins for this patient', '—']],
-            highlight=[0]),
-      fig_cap='The table the tutorial builds, row by row.',
-      script=[('Dr Ricci', 'A small question before you go.'),
-              ('Dr Ricci', 'The pack holds two papers: the label and the leaflet. Why not one?'),
-              ('Marcus', 'The leaflet is for everybody. The label is for this patient.'),
-              ('Dr Ricci', 'Go on. What can each do that the other cannot?'),
-              ('Lina', 'The leaflet can be long. It can explain everything.'),
-              ('Marcus', 'And the label can say your name. The leaflet never can.'),
-              ('Dr Ricci', 'Good. Who writes each one?'),
-              ('Lina', 'The maker writes the leaflet, once, for the whole country.'),
-              ('Marcus', 'The pharmacy prints the label, today, for this person.'),
-              ('Dr Ricci', 'So the leaflet is a book, and the label is a letter.'),
-              ('Dr Ricci', 'Now the hard question. They can disagree.'),
-              ('Dr Ricci', 'The leaflet says one thing in general. The label says another, for you.'),
-              ('Lina', 'The label wins for this patient.'),
-              ('Dr Ricci', 'Why?'),
-              ('Lina', 'Because the label carries the prescriber’s order for this person.'),
-              ('Marcus', 'The leaflet was written before this patient was known.'),
-              ('Dr Ricci', 'Exactly. The leaflet describes; the label orders.'),
-              ('Dr Ricci', 'And when a patient sees the disagreement and worries?'),
-              ('Marcus', 'They ask the pharmacy. The pharmacy line says where.'),
-              ('Dr Ricci', 'Good. That worry is healthy, and the question is free.'),
-              ('Dr Ricci', 'Write the pair in your notebooks as two sentences.'),
-              ('Lina', 'The leaflet speaks to everybody, and describes.'),
-              ('Marcus', 'The label speaks to this patient, and orders.'),
-              ('Dr Ricci', 'Both would earn the mark. Off you go.')],
+          rubric='Before you listen, choose what is special '
+                 'about the label.',
+          how='Use the who-is-beside table. Decide, then '
+              'listen.',
+          example='The label is special because it   a) is '
+                  'printed   b) goes home alone   c) is '
+                  'small.   Answer: b',
+          bank=['the prescription', 'the bench', 'the counter',
+                'the label'],
+          bank_head='The things and their helpers',
+          pics=['pen', 'shelfunit', 'person', 'form'],
+          pairs=[('The prescription has   a) nobody   b) its '
+                  'prescriber   c) the patient', 'b'),
+                 ('The label at home has   a) the pharmacist   '
+                  'b) the leaflet   c) nobody', 'c'),
+                 ('The question most often missing is   a) how '
+                  'much   b) how often   c) how', 'c')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Almost everything has a person beside '
+                       'it.',
+               pairs=[('The prescription has its prescriber, '
+                       'reachable by ____________.', 'telephone'),
+                      ('It leaves with the patient, and every '
+                       'helper stays ____________.', 'behind'),
+                      ('Each unanswered question becomes a '
+                       '____________.', 'guess'),
+                      ('The one most often missing is the '
+                       'quiet one: ____________.', 'how'),
+                      ('Write it for a tired person you will '
+                       'never ____________.', 'meet'),
+                      ('Who has only your words and no way to '
+                       '____________ you.', 'ask')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What does everything in the pharmacy '
+                       'have?  (a person beside it)',
+               pairs=[('What does almost everything in the '
+                       'pharmacy have?',
+                       'a person beside it — a helper'),
+                      ('What leaves with the patient?',
+                       'the label, with every helper left '
+                       'behind'),
+                      ('What does each unanswered question '
+                       'become?',
+                       'a guess — the thing the building '
+                       'exists to prevent'),
+                      ('What are the three small words?',
+                       'how much, how often, how'),
+                      ('Who should you write the label for?',
+                       'a tired person you will never meet, '
+                       'with no way to ask')])),
+ dict(title='A direction, turned into a label', genre='bench '
+            'tutorial',
+      what='Petra and Lina turning a prescription direction into '
+           'a label line a patient can follow',
+      speakers=['Petra Horakova', 'Lina Petrova'],
+      conv_lines=[('L', 'The direction says: one tab bd pc. '
+                        'Make it a label.'),
+                  ('R', 'One tablet twice a day, after '
+                        'food.'),
+                  ('L', 'Good. What did pc give you?'),
+                  ('R', 'The how — after food. Easy to '
+                        'leave out.'),
+                  ('L', 'And bd?'),
+                  ('R', 'How often. Twice a day, in plain '
+                        'words.')],
+      conv_cap='A short Latin direction, opened into plain '
+               'words a patient can act on.',
+      fig=F.step_sequence('FROM DIRECTION TO LABEL',
+            ['Read the direction, short forms and all.',
+             'Find the how much: the quantity per dose.',
+             'Find the how often: the frequency, in plain '
+             'words.',
+             'Find the how: food, water, time of day.',
+             'Write all three as one line a patient can '
+             'follow.'],
+            note='Four questions in, one clear line out. '
+                 'Listen for the one Lina nearly leaves out.'),
+      fig_cap='The turn from direction to label, before you '
+              'hear it.',
+      script=[('Petra', 'Here is a direction as the '
+               'prescriber wrote it: one tab bd pc. Turn it '
+               'into a label.'),
+              ('Lina', 'One tablet… twice a day… after '
+               'food.'),
+              ('Petra', 'Slowly. Build it from the '
+               'questions. How much?'),
+              ('Lina', 'One tablet. That is the quantity per '
+               'dose.'),
+              ('Petra', 'How often?'),
+              ('Lina', 'bd — twice a day. In plain words, '
+               'not the short form.'),
+              ('Petra', 'Why not leave bd on the label?'),
+              ('Lina', 'Because the patient is not a '
+               'pharmacist. bd means nothing in a kitchen.'),
+              ('Petra', 'Good. And the how?'),
+              ('Lina', 'pc — after food. The one I nearly '
+               'skipped.'),
+              ('Petra', 'You did skip it, the first time.'),
+              ('Lina', 'I did. It felt like a detail.'),
+              ('Petra', 'It is the whole point for this '
+               'medicine. After food, or it upsets the '
+               'stomach.'),
+              ('Lina', 'So the how is not a detail. It is '
+               'half the safety.'),
+              ('Petra', 'Now read me the finished line.'),
+              ('Lina', 'Take one tablet twice a day, after '
+               'food.'),
+              ('Petra', 'Could a tired person follow that '
+               'with nobody to ask?'),
+              ('Lina', 'Yes. How much, how often, how — all '
+               'three answered.'),
+              ('Petra', 'That is the test. Three questions, '
+               'one line, no short forms.'),
+              ('Lina', 'And nothing left out.'),
+              ('Petra', 'Nothing left out. The short form '
+               'stays on the prescription; the plain words '
+               'go home.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect the question to be.',
-          how='Look at the table. Decide, then listen.',
-          example='The pack holds   a) one paper   b) two papers   c) none.   Answer: b',
-          bank=['for everybody', 'for this patient', 'describes', 'orders'],
-          bank_head='The four ideas the answer needs',
-          pics=['the leaflet', 'a label', 'book', 'tick'],
-          pairs=[('The leaflet is written by   a) the pharmacy   b) the maker   c) the prescriber', 'b'),
-                 ('The label can do what the leaflet cannot:   a) be long   b) say your name   c) list everything', 'b'),
-                 ('When they disagree, for this patient,   a) the leaflet wins   b) the label wins   c) neither', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='The pack holds two papers.',
-               pairs=[('The leaflet can be long. It can explain ____________.', 'everything'),
-                      ('And the label can say your ____________.', 'name'),
-                      ('The maker writes the leaflet, once, for the whole ____________.', 'country'),
-                      ('So the leaflet is a book, and the label is a ____________.', 'letter'),
-                      ('The leaflet ____________; the label orders.', 'describes'),
-                      ('That worry is healthy, and the question is ____________.', 'free')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Who writes the leaflet?  (the maker)',
-               pairs=[('Who writes the leaflet?', 'the maker'),
-                      ('What can only the label do?', 'say your name'),
-                      ('What does the leaflet do, in one verb?', 'describes'),
-                      ('What does the label do, in one verb?', 'orders'),
-                      ('Where does a worried patient ask?', 'the pharmacy')])),
- dict(title='In the teaching dispensary: the matching round', genre='clinical supervision',
-      what='a teaching pharmacist checking printed labels against their papers',
-      speakers=['Petra Horakova', 'Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'Label and paper, side by side. Read both aloud.'),
-                  ('R', 'Paper says… label says… they match.'),
-                  ('L', 'Line by line, not feeling by feeling.'),
-                  ('R', 'Second line… one word is different.'),
-                  ('L', 'Then the label is wrong. What happens to it?')],
-      conv_cap='The pharmacist, two students, and labels made to be checked.',
-      fig=F.exchange('THE MATCHING ROUND', 'THE PHARMACIST',
-            ['Read both aloud, line by line.', 'Do they match, word against word?',
-             'What is different?', 'What happens to a wrong label?'],
-            'THE STUDENTS',
-            ['Paper first, label second.', 'Match, or the one word that differs.',
-             'Name the word, not the feeling.', 'Printed again. Never corrected by pen.'],
-            note='Four questions per label. The reading is aloud, always.'),
-      fig_cap='The shape of the round: two papers, one voice, every line.',
-      script=[('Petra', 'Good afternoon. Three labels, three papers.'),
-              ('Petra', 'The printer made them this morning. One of them is wrong.'),
-              ('Petra', 'Lina. Label one. Paper and label, side by side.'),
-              ('Lina', 'How do I check them — read both?'),
-              ('Petra', 'Aloud. Paper first, label second, line by line.'),
-              ('Lina', 'Paper: the patient’s name. Label: the same name. Match.'),
-              ('Lina', 'Paper: the medicine and its form. Label: the same words. Match.'),
-              ('Lina', 'The directions… the same, word for word. Match.'),
-              ('Petra', 'Verdict?'),
-              ('Lina', 'This label matches its paper. It can be stuck on.'),
-              ('Petra', 'Marcus. Label two.'),
-              ('Marcus', 'Patient line… match. Medicine line… match.'),
-              ('Marcus', 'Directions… wait. One word is different.'),
-              ('Petra', 'Name the word, not the feeling.'),
-              ('Marcus', 'The paper says one word here. The label says another.'),
-              ('Petra', 'So what is this label?'),
-              ('Marcus', 'Wrong. Even if the meaning feels close.'),
-              ('Petra', 'And what happens to it?'),
-              ('Marcus', 'It is printed again, from the paper. Never corrected by pen.'),
-              ('Petra', 'Why not a small pen correction? It would take a second.'),
-              ('Lina', 'A label with handwriting on it stops being the printer’s word.'),
-              ('Lina', 'Nobody later can tell whose pen it was.'),
-              ('Petra', 'Exactly. The label is reprinted, and the wrong one is torn.'),
-              ('Petra', 'Torn, not thrown away whole — so it can never reach a pack.'),
-              ('Petra', 'Thursday: the bench itself. Bring your eyes.')],
+          rubric='Before you listen, choose what a label line '
+                 'must answer.',
+          how='Use the direction-to-label figure. Decide, then '
+              'listen.',
+          example='A label line must answer   a) one question   '
+                  'b) three questions   c) none.   Answer: b',
+          bank=['how much', 'how often', 'how', 'the short '
+                'form'],
+          bank_head='The questions a direction answers',
+          pics=['counttriangle', 'clock', 'tick', 'cross'],
+          pairs=[('“bd” means   a) after food   b) twice a day   '
+                  'c) one tablet', 'b'),
+                 ('“pc” gives the   a) how much   b) how often   '
+                  'c) how', 'c'),
+                 ('The short form stays on   a) the label   b) '
+                  'the prescription   c) the box', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Here is a direction: one tab bd pc.',
+               pairs=[('One tablet. That is the quantity per '
+                       '____________.', 'dose'),
+                      ('bd means nothing in a '
+                       '____________.', 'kitchen'),
+                      ('pc — after food. The one I nearly '
+                       '____________.', 'skipped'),
+                      ('After food, or it upsets the '
+                       '____________.', 'stomach'),
+                      ('How much, how often, how — all three '
+                       '____________.', 'answered'),
+                      ('The plain words go '
+                       '____________.', 'home')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What does “bd” become on the label?  '
+                       '(twice a day, in plain words)',
+               pairs=[('What does “bd” become on the label?',
+                       'twice a day, in plain words'),
+                      ('Why not leave the short form on the '
+                       'label?',
+                       'the patient is not a pharmacist; it '
+                       'means nothing at home'),
+                      ('Which question did Lina nearly leave '
+                       'out?',
+                       'the how — after food'),
+                      ('Why does the how matter here?',
+                       'after food, or the medicine upsets '
+                       'the stomach'),
+                      ('What is the test for a label line?',
+                       'a tired person could follow it, with '
+                       'nobody to ask')])),
+ dict(title='The line that meant two things', genre='student '
+            'discussion',
+      what='Lina and Marcus arguing about a label line that two '
+           'readers understood two different ways',
+      speakers=['Lina Petrova', 'Marcus Oyelaran'],
+      conv_lines=[('L', '“Take two tablets daily” — simple, '
+                        'isn’t it?'),
+                  ('R', 'Two at once? Or one, twice?'),
+                  ('L', 'Exactly. One line, two readings.'),
+                  ('R', 'And both readers thought they were '
+                        'sure.'),
+                  ('L', 'That is the risk. A guess does '
+                        'not feel like a guess.'),
+                  ('R', 'So the label must close the second '
+                        'door.')],
+      conv_cap='One ordinary line, read two ways — and neither '
+               'reader knew they were guessing.',
+      fig=F.contrast('ONE LINE, TWO READINGS',
+            'WHAT IT SAYS', ['“Take two tablets daily.”',
+                             'Four words.',
+                             'Looks complete.',
+                             'Passes a quick glance.'],
+            'WHAT IT DOES NOT SAY', ['Two together, or two '
+                                     'across the day?',
+                                     'Morning and night, or '
+                                     'both at breakfast?',
+                                     'With food, or '
+                                     'without?',
+                                     'The reader fills the '
+                                     'gaps — differently.'],
+            'one tidy line', 'two different medicines '
+            'taken'),
+      fig_cap='The same four words become two different '
+              'treatments, depending who reads them.',
+      script=[('Marcus', 'I found a label line that keeps me '
+               'up at night. “Take two tablets daily.”'),
+              ('Lina', 'That looks fine. Where is the '
+               'problem?'),
+              ('Marcus', 'Read it again. Two tablets at '
+               'once? Or two in a day — one morning, one '
+               'night?'),
+              ('Lina', 'Oh. Both, honestly.'),
+              ('Marcus', 'Both. And for some medicines the '
+               'difference is everything.'),
+              ('Lina', 'The worst part is how sure each '
+               'reader feels.'),
+              ('Marcus', 'That is it exactly. A guess does '
+               'not feel like a guess.'),
+              ('Lina', 'The person who reads “two at once” '
+               'is certain. The person who reads “one, '
+               'twice” is just as certain.'),
+              ('Marcus', 'And the label let them both be '
+               'certain, wrongly.'),
+              ('Lina', 'So the line’s job is to close the '
+               'second door. Leave only one reading '
+               'open.'),
+              ('Marcus', 'Take two tablets together, each '
+               'morning. Now there is one door.'),
+              ('Lina', 'Or: take one tablet twice a day, '
+               'morning and night. A different door, but '
+               'only one.'),
+              ('Marcus', 'The fault was not being wrong. It '
+               'was being open.'),
+              ('Lina', 'An ambiguous label is not a small '
+               'fault. It is a trap that springs '
+               'politely.'),
+              ('Marcus', 'So we read our own lines twice — '
+               'once as ourselves, once as a stranger.'),
+              ('Lina', 'And if the stranger could read it '
+               'the other way, we have not finished.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what a matching round asks for.',
-          how='Look at the exchange figure. Decide, then listen.',
-          example='The reading is done   a) silently   b) aloud   c) later.   Answer: b',
-          bank=['aloud', 'line by line', 'the word, named', 'reprinted'],
-          bank_head='The four rules of the round',
-          pics=['plabel', 'a prescription', 'ear', 'cross'],
-          pairs=[('The papers are read   a) silently   b) aloud   c) from memory', 'b'),
-                 ('A wrong label is   a) corrected by pen   b) printed again   c) used anyway', 'b'),
-                 ('The wrong label is   a) kept   b) torn   c) filed', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Paper first, label second, line by line.',
-               pairs=[('Aloud. Paper first, label second, line by ____________.', 'line'),
-                      ('This label matches its paper. It can be stuck ____________.', 'on'),
-                      ('Name the word, not the ____________.', 'feeling'),
-                      ('Wrong. Even if the meaning feels ____________.', 'close'),
-                      ('It is printed again, from the ____________.', 'paper'),
-                      ('The label is reprinted, and the wrong one is ____________.', 'torn')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='How many labels are checked?  (three)',
-               pairs=[('How many labels are checked?', 'three'),
-                      ('How are the two papers read?', 'aloud, line by line'),
-                      ('What is named, instead of a feeling?', 'the word'),
-                      ('Why no pen corrections?', 'nobody can tell whose pen it was'),
-                      ('Why is the wrong label torn?', 'so it can never reach a pack')])),
+          rubric='Before you listen, choose the problem with '
+                 'the line.',
+          how='Look at the two-readings figure. Decide, then '
+              'listen.',
+          example='The line can be read   a) one way   b) two '
+                  'ways   c) not at all.   Answer: b',
+          bank=['the four words', 'the two readings', 'the '
+                'being sure', 'the second door'],
+          bank_head='The four pieces of the problem',
+          pics=['form', 'superimposed', 'person', 'door'],
+          pairs=[('“Take two tablets daily” can mean two at '
+                  '  a) night   b) once   c) the weekend', 'b'),
+                 ('Each reader feels   a) unsure   b) certain   '
+                  'c) confused', 'b'),
+                 ('The label’s job is to close   a) the box   '
+                  'b) the second door   c) the leaflet', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='“Take two tablets daily.”',
+               pairs=[('Two tablets at once? Or two in a '
+                       '____________?', 'day'),
+                      ('For some medicines the difference is '
+                       '____________.', 'everything'),
+                      ('A guess does not feel like a '
+                       '____________.', 'guess'),
+                      ('The line’s job is to close the second '
+                       '____________.', 'door'),
+                      ('The fault was not being wrong. It was '
+                       'being ____________.', 'open'),
+                      ('Once as ourselves, once as a '
+                       '____________.', 'stranger')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What is wrong with the line?  (it can '
+                       'be read two ways)',
+               pairs=[('What is wrong with the line?',
+                       'it can be read two ways, and both '
+                       'feel certain'),
+                      ('Why is the being sure dangerous?',
+                       'a guess does not feel like a guess'),
+                      ('What is the line’s real job?',
+                       'to close the second door — leave one '
+                       'reading'),
+                      ('What was the “fault” of the line?',
+                       'not being wrong, but being open'),
+                      ('How do you test your own line?',
+                       'read it as a stranger; if it reads '
+                       'two ways, it is not finished')])),
 ],
 
 speaking=[
- dict(title='Present a line in thirty seconds', genre='present a structure',
-      rubric='Present one line of the label to your group in thirty seconds.',
-      how='Choose one of the five lines. Name it, say who it speaks to, where its words come from, and what goes wrong without it. Thirty seconds, timed. Then the group asks one question.',
-      model=[('You', 'This is the directions line.'),
-             ('You', 'It speaks to the patient, at home, tired.'),
-             ('You', 'Its words are copied from the prescription, word for word.'),
-             ('You', 'Without it, the pack is a box with a name on it.'),
-             ('A listener', 'May the pharmacy make the words clearer?'),
-             ('You', 'No. An unclear direction is queried, never improved.')],
+ dict(title='Reading the label aloud', genre='scripted model',
+      rubric='Read a label line by line and say what each line '
+             'does.',
+      how='Work in pairs. Read the model twice. Then read your '
+          'partner’s label card line by line, saying what each '
+          'one tells the reader.',
+      model=[('You', 'The top line tells you who it is for.'),
+             ('You', 'This line tells you the medicine and '
+              'strength.'),
+             ('You', 'The direction line tells you how much '
+              'and how often.'),
+             ('You', 'And this part tells you how — with '
+              'food.'),
+             ('You', 'The warning shows you what to avoid.'),
+             ('You', 'The last line says when, and from '
+              'who.')],
       conv=['Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'This is the directions line.'),
-                  ('L', 'Its words are copied from the prescription.'),
-                  ('L', 'Without it, the pack is a box with a name on it.'),
-                  ('R', 'May the pharmacy make the words clearer?')],
+      conv_lines=[('L', 'The direction line tells you how '
+                        'much.'),
+                  ('R', 'And how often?'),
+                  ('L', 'Twice a day — it says so here.'),
+                  ('R', 'And the how?')],
       frame=[['Change this', 'To this'],
-             ['the directions line', 'any of the five lines'],
-             ['copied from the prescription', 'where your line’s words come from'],
-             ['May the pharmacy…?', 'any one question'],
-             ['thirty seconds', 'twenty, once it is easy']],
-      fig=F.phrase_box('THE THIRTY-SECOND SHAPE', [
-          ('Name it', ['This is the … line.']),
-          ('Its listener and its source', ['It speaks to …',
-                                           'Its words come from …']),
-          ('Its failure', ['Without it, …'])]),
-      fig_cap='Four moves. A line is known when its listener can be named.',
-      checklist=['you named the line and its listener',
-                 'you said where its words come from',
-                 'you said what goes wrong without it',
-                 'you answered the question without the book']),
- dict(title='Explain the copying rule with because', genre='explain a process',
-      rubric='Explain to a partner why the directions are copied, never improved.',
-      how='Your partner asks why after every sentence. Use because at least three times. Then swap and explain why a wrong label is reprinted, never corrected by pen.',
-      model=[('You', 'The directions are copied from the paper, word for word.'),
-             ('Partner', 'Why word for word?'),
-             ('You', 'Because the prescriber chose those words for this patient.'),
-             ('You', 'Even a clearer word is a changed word.'),
-             ('Partner', 'Why does that matter?'),
-             ('You', 'Because a changed word is a changed order, and the order is not ours.'),
-             ('You', 'So an unclear direction is queried.'),
-             ('Partner', 'Why queried?'),
-             ('You', 'Because the writer is one call away, and the guess is forever.')],
+             ['who it is for', 'your card’s top line'],
+             ['with food', 'your card’s how'],
+             ['what to avoid', 'your card’s warning'],
+             ['when, and from who', 'your card’s last '
+              'line']],
+      fig=F.phrase_box('WHAT EACH LINE DOES', [
+          ('Top', ['tells you who it is for']),
+          ('Medicine', ['tells you what, and how strong']),
+          ('Direction', ['tells you how much and how often']),
+          ('The how', ['shows you with food, or with '
+                       'water']),
+          ('Warning', ['shows you what to watch or avoid'])]),
+      fig_cap='Five lines, five jobs. If a line does no job, '
+              'ask why it is there.',
+      checklist=['every line was given a job',
+                 'tells, says and shows were all used',
+                 'the how was named, not skipped',
+                 'the warning was read as a warning']),
+ dict(title='The hiding line, opened', genre='register shift',
+      rubric='A partner reads a hiding direction; you write the '
+             'telling version aloud.',
+      how='Your partner reads the hiding column from the grammar '
+          'figure. You give a telling line that answers how '
+          'much, how often and how. Then swap.',
+      model=[('Partner', 'Take as directed.'),
+             ('You', 'Take one tablet twice a day, with '
+              'food.'),
+             ('Partner', 'Use as needed.'),
+             ('You', 'Take one when the pain comes, up to four '
+              'a day.'),
+             ('Partner', 'Apply sparingly.'),
+             ('You', 'Rub a thin layer on the rash, twice a '
+              'day.')],
       frame=[['Change this', 'To this'],
-             ['the copying rule', 'the reprint rule'],
-             ['three whys', 'five whys, for a strong pair'],
-             ['the prescriber chose', 'the pen cannot be traced'],
-             ['one call away', 'torn so it never reaches a pack']],
-      fig=F.step_sequence('THE COPYING RULE, WITH ITS REASONS',
-            ['The words are the prescriber’s, chosen for this patient.',
-             'A clearer word is still a changed word.',
-             'A changed word is a changed order, and the order is not ours.',
-             'So the unclear is queried, and the clear is copied.'],
-            stop_points=[3],
-            note='The marked line is the one examiners ask for.'),
-      fig_cap='Each step with its because. The reasons are the lesson.',
-      checklist=['you gave a reason, not only a rule',
-                 'you used because at least three times',
-                 'your reasons were about the order, not about style',
-                 'you could still do it with the book closed']),
- dict(title='The matching round, run by you', genre='be questioned',
-      rubric='Run the matching round from listening 5.3 with your partner.',
-      how='Draw two quick label-and-paper pairs: one that matches, one with a single different word. Your partner checks each aloud, line by line, names the word, and gives the verdict with its reason. Then swap. The third round, use the labels of pharmacies in your own country and say which of the five lines they share.',
-      model=[('Partner', 'Label and paper, side by side. Read both aloud.'),
-             ('You', 'Paper: the name. Label: the same. Match.'),
-             ('You', 'Directions… one word is different.'),
-             ('Partner', 'Name the word, not the feeling.'),
-             ('You', 'The paper’s word is not the label’s word, here.'),
-             ('You', 'The label is wrong. It is printed again, and the wrong one is torn.')],
+             ['as directed', 'how much, how often, how'],
+             ['as needed', 'when, and the daily limit'],
+             ['sparingly', 'how much, and where'],
+             ['the usual', 'the actual dose and time']],
+      fig=F.contrast('HIDING AND TELLING',
+            'HIDING', ['take as directed',
+                       'use as needed',
+                       'apply sparingly'],
+            'TELLING', ['take one tablet twice a day, with '
+                        'food',
+                        'take one when pain comes, up to '
+                        'four a day',
+                        'rub a thin layer on the rash, twice '
+                        'a day'],
+            'sends the reader back to guess', 'answers where '
+            'they stand'),
+      fig_cap='A hiding line is polite and useless. A telling '
+              'line does the work.',
+      checklist=['every hiding line got a telling version',
+                 'how much, how often and how all appeared',
+                 'no short forms survived into the label',
+                 'the line could be followed with nobody to '
+                 'ask']),
+ dict(title='Closing the second door', genre='role-play with a '
+            'task',
+      rubric='Catch an ambiguous line on a card and rewrite it '
+             'so only one reading is left.',
+      how='Student A reads the ambiguous line and the two '
+          'readings; Student B rewrites it to leave one door '
+          'open. Then swap.',
+      model=[('Partner', '“Take two tablets daily.” Two at '
+              'once, or one twice?'),
+             ('You', 'Which did the prescriber mean? I check '
+              'before I write.'),
+             ('Partner', 'The prescriber meant one in the '
+              'morning, one at night.'),
+             ('You', 'Then: take one tablet twice a day, '
+              'morning and night.'),
+             ('Partner', 'One door only now.'),
+             ('You', 'And if I were not sure, I would not '
+              'guess — I would ask.')],
       conv=['Marcus Oyelaran', 'Lina Petrova'],
-      conv_lines=[('L', 'Read both aloud, line by line.'),
-                  ('R', 'Patient line… match. Medicine line… match.'),
-                  ('L', 'And the directions?'),
-                  ('R', 'One word is different.'),
-                  ('L', 'Verdict?'),
-                  ('R', 'Wrong label. Reprint, and tear the old one.')],
-      conv_cap='Question, answer, next. The round does not wait.',
-      cards=[dict(who='Questioner card', brief='Four questions per label: read both aloud; do they match; what is different; what happens now. If a verdict comes without a reason, say: and because?'),
-             dict(who='Answerer card', brief='Read aloud, always. Name the word, not the feeling. The verdict always carries its next step: stuck on, or reprinted and torn.')],
-      fig=F.exchange('TWO LABELS, FOUR QUESTIONS EACH', 'THE QUESTIONER',
-            ['Read both aloud.', 'Do they match?', 'What is different?',
-             'What happens now?'],
-            'YOU',
-            ['Paper first, label second.', 'Match, or the word that differs.',
-             'The word, named.', 'Stuck on — or reprinted, and torn.'],
-            note='The verdict without its next step is half a verdict.'),
-      fig_cap='What each side does. The reading aloud is the method.',
-      checklist=['you read both papers aloud, paper first',
-                 'you named the differing word, not a feeling',
-                 'every verdict carried its next step',
-                 'you kept the speed: two labels inside four minutes']),
+      conv_lines=[('L', '“Apply to the eye.” Which eye?'),
+                  ('R', 'The right one, the prescriber '
+                        'says.'),
+                  ('L', 'Then: put one drop in the right eye, '
+                        'twice a day.'),
+                  ('R', 'One door. Good.')],
+      cards=[dict(who='Label card 1', brief='“Take two '
+                  'tablets daily.” Two readings: two together, '
+                  'or one twice. The prescriber meant one '
+                  'twice. Rewrite so only that reading is '
+                  'left.'),
+             dict(who='Label card 2', brief='“Use morning and '
+                  'night.” For a cream, but it does not say '
+                  'where or how much. Add the where and the '
+                  'how much so one reading remains — checking '
+                  'with the pharmacist if the card does not '
+                  'say.')],
+      fig=F.step_sequence('CLOSING THE SECOND DOOR',
+            ['Read your own line as a stranger would.',
+             'Ask: could this be read another way?',
+             'If yes, find out which reading is meant — never '
+             'guess.',
+             'Rewrite so only the true reading is left.',
+             'Read it once more as a stranger, to be sure.'],
+            stop_points=[2],
+            note='The marked step is the rule: when a line has '
+                 'two doors, the counter never picks one — it '
+                 'finds out which the prescriber meant.'),
+      fig_cap='Five moves to a single-door line. Guessing which '
+              'door is not one of them.',
+      checklist=['the two readings were both named',
+                 'the true reading was found, not guessed',
+                 'the rewrite left only one door open',
+                 'the new line was re-read as a stranger']),
 ],
 
 reading=[
- dict(title='Textbook: the five lines, and who each one speaks to', genre='textbook passage',
-      fig=F.form_annotated('THE LABEL, FULLY NAMED', 'THE DISPENSING LABEL',
-            [('The patient line', 'whose medicine this is — first and largest'),
-             ('The medicine line', 'the name and form, as the paper wrote them'),
-             ('The directions', 'how it is taken — copied word for word'),
-             ('The warnings', 'short, plain, impossible to miss'),
-             ('The pharmacy line', 'who answers questions, and from when')],
-            callouts=[(2, 'the line the law reads against the paper'),
-                      (4, 'the label’s only line of its own')]),
-      fig_cap='The warm-up figure again, with every question mark answered.',
-      pre=dict(rubric='Look at the figure. Find two things before you read.',
-               how='Thirty seconds. Do not read every word yet.',
-               items=['Which line is the label’s only line of its own?',
-                      'Which line is copied word for word?']),
+ dict(title='Why the label must work alone',
+      genre='textbook extract',
+      fig=F.mini_table('THE THREE QUESTIONS A DIRECTION '
+                       'ANSWERS',
+            ['Question', 'What a guess here costs'],
+            [['how much?', 'too little to work, or too much to '
+              'be safe'],
+             ['how often?', 'doses too close, or gaps too '
+              'long'],
+             ['how?', 'the wrong route, the wrong time, an '
+              'upset stomach'],
+             ['all three, answered', 'a patient who can act '
+              'without asking'],
+             ['one left out', 'a guess that feels like '
+              'being sure']],
+            highlight=[2]),
+      fig_cap='Three questions, three guesses waiting. A label '
+              'answers all three, or it hands the patient one '
+              'to make.',
+      pre=dict(rubric='Look at the table. Find two things '
+                      'before you read.',
+               how='Thirty seconds. Do not read every word '
+                   'yet.',
+               items=['Which question, left out, upsets the '
+                      'stomach?',
+                      'What does answering all three give the '
+                      'patient?']),
       text=[
-       'A label is easy to underestimate, because it is small and it is everywhere. But look at what it does. A box leaves the maker speaking to nobody in particular. The label lands on it, and the box becomes one person’s medicine, with their name, their directions and a pharmacy that will answer their questions. No other slip of paper in the building does that much work per line.',
-       'The patient line comes first and is printed largest, because homes hold more than one person and bathroom shelves hold more than one pack. A name in big letters is the cheapest safety ever invented against the wrong hands at midnight. It costs nothing to print, and it works on a dark shelf as well as at the counter.',
-       'The medicine line names the medicine and its form, in the paper’s own words. It lets the patient check the pack against what they were told. It also lets any later reader — a doctor, another pharmacy, a family member — know what is inside without opening anything.',
-       'The directions line is the reason the label exists. It is copied from the prescription word for word, because those words are the prescriber’s order for this patient. The pharmacy’s job is to carry the order, in plain words, to a tired reader in a kitchen. If the order is unclear, it is queried — Unit 3 taught that road — and the label waits for the answer. Improving the words at the printer feels kind and is not allowed: a clearer word is still a changed word, and the order is not ours to change.',
-       'The warnings are short and loud. One of them stands on every label in this book’s world: keep out of reach of children. Others arrive as stickers, one warning per sticker, because a warning that shares a line gets half-read. Which warnings a medicine needs is decided by reference and rule, not at the printer — a later unit returns to this. The label warns; the leaflet explains. A reader who wants the reasons behind a warning finds them there, in the longer paper.',
-       'The pharmacy line closes the label: the pharmacy’s name, its address, and the date of dispensing. It looks like small print and it is a promise: questions about this pack have an address, and the label’s own clock started on this date. It is also the only line the pharmacy writes for itself. Everything above it belongs to the paper. Questions do not often come on the first day. They come in week three, when the pack is half used, and the line is still there.',
-       'Five lines, one listener each, and one rule over all of them: what the paper gave must match the paper, exactly. The next reading watches that rule survive its hardest moment — the moment a label is wrong.'],
-      source=('Dispensing label content, as commonly taught.',
-              'General professional guidance, 2025–2026.'),
-      source_tier='A',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What does the label turn a box into?  (one person’s medicine)',
-               pairs=[('What does the label turn a box into?', 'one person’s medicine'),
-                      ('Why is the patient line largest?', 'homes hold more than one person'),
-                      ('Why is improving the words forbidden?', 'a clearer word is still a changed word'),
-                      ('How many warnings go on one sticker?', 'one'),
-                      ('What is the pharmacy line, really?', 'a promise'),
-                      ('What is the one rule over all five lines?', 'match the paper, exactly')])},
-      post=dict(kind='short', rubric='Why is it built this way? Answer in a few words.',
-               example='Why one warning per sticker?  (a shared line gets half-read)',
-               pairs=[('Why one warning per sticker?',
-                       'a warning that shares a line gets half-read'),
-                      ('Why does the medicine line help later readers?',
-                       'they know what is inside without opening anything'),
-                      ('Who is the directions line really written for?',
-                       'a tired reader in a kitchen'),
-                      ('Why does the label wait when the order is unclear?',
-                       'the query road from Unit 3 runs first')])),
- dict(title='A case: the label that was kinder than the paper', genre='case',
-      fig=F.form_annotated('WHAT THE PRINTER CHANGED', 'THE TEACHING DISPENSARY, 14.50',
-            [('The paper’s direction', 'one phrase, odd but clear to its writer'),
-             ('The label as printed', 'the same phrase, in smoother words'),
-             ('Who changed it', 'a student, meaning only kindness'),
-             ('Found by', 'the matching round, read aloud, line by line'),
-             ('The two words', 'close in meaning — and not the same'),
-             ('Harm done', 'none — the case is about why not')],
-            callouts=[(2, 'kindness is the honest reason, and still the fault'),
-                      (3, 'the round caught what the kindness hid')]),
-      fig_cap='The change and its catching, laid out as a record.',
-      pre=dict(rubric='Look at the record. Find two things before you read.',
-               how='Twenty seconds. The case turns on both of them.',
-               items=['What was the student’s reason?',
-                      'What caught the change?']),
-      text=[
-       'On a Thursday afternoon, a student typed a label from a practice paper. The paper’s direction used an odd phrase — correct, but strange, the kind of wording a careful writer sometimes produces. The student read it, understood it, and typed something smoother that meant, she felt, the same thing. Nothing about the afternoon looked like trouble.',
-       'The label came out clean and friendly. It would have been easy to love. In the matching round, read aloud against the paper, it lasted eleven seconds. The reader’s voice said the paper’s phrase, then the label’s phrase. The room heard the gap between two things that had felt the same on the screen.',
-       'The tutor asked the student why she had changed it, and the answer was the honest one: to help. The phrase was odd; patients need plain words; she had made it plainer. Every piece of that is true, and the label was still wrong — because plain is the pharmacy’s duty inside the order, never a licence to redraft it.',
-       'The class split, at first, exactly as any counter would. Half the room felt the label was better than the paper, and said so. The other half felt the change was wrong, and could not yet say why. The tutor let both halves speak, because the answer the students build themselves is the one they keep. What ended it was one question from the back of the room: whose words are these? Not: are they good words. Whose. The room went quiet, and the case turned.',
-       'The distinction took the class a while, and it is the case’s whole lesson. The pharmacy chooses plain words wherever the paper leaves a choice: in the warnings it adds, in what it says at handover. The directions leave no choice. They are the prescriber’s sentence, and the label is its messenger, not its editor.',
-       'And the odd phrase? It went where oddness goes: to the query road. The surgery was telephoned — was this wording meant? — and the answer came back that it was, and for a reason the student could not have seen from the words alone. The writer knew this patient. The phrase was odd because the person was particular, and the smoother words would have dropped the part that was for them.',
-       'The case ends with the room’s rule, written on the board: when a direction seems wrong, the pen queries and the printer waits. Kindness goes into the question, not into the copy. The student who typed the smoother label is the one who wrote the rule up. As in every good near-miss, she is also the one who now teaches it first. That is the quiet gift of such an afternoon: it costs nothing, and it buys a teacher.'],
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What did the student type?  (something smoother)',
-               pairs=[('What did the student type?', 'something smoother'),
-                      ('How long did the label last in the round?', 'eleven seconds'),
-                      ('What was the student’s honest answer?', 'to help'),
-                      ('What are the directions, to the label?', 'the prescriber’s sentence'),
-                      ('What did the surgery say about the phrase?', 'it was meant'),
-                      ('Where does kindness go?', 'into the question, not the copy')])},
-      post=dict(kind='short', rubric='What does the case teach? Answer in a few words.',
-               example='What is the label, to the directions?  (its messenger, not its editor)',
-               pairs=[('What is the label, to the directions?',
-                       'its messenger, not its editor'),
-                      ('Where does the pharmacy choose plain words?',
-                       'wherever the paper leaves a choice'),
-                      ('Why was the odd phrase odd?',
-                       'the writer knew this patient'),
-                      ('What is the board rule?',
-                       'the pen queries and the printer waits')])),
- dict(title='Procedure: from printer to pack', genre='procedure',
-      fig=F.step_sequence('THE LABEL’S SHORT JOURNEY',
-            ['The label is typed from the paper, eyes on the paper.',
-             'It is printed, and laid beside its paper — never on the pack yet.',
-             'The matching round: both read aloud, line by line.',
-             'A match is stuck on, straight, covering no words.',
-             'A miss is reprinted from the paper, and the wrong label is torn.'],
-            stop_points=[3],
-            note='The marked step is the unit: the reading aloud is the method.'),
-      fig_cap='Five steps from printer to pack. The third carries the safety.',
-      pre=dict(rubric='Answer from what you already know.',
-               how='One minute with your partner. The passage will check you.',
-               items=['When is a label allowed onto the pack?',
-                      'What happens to a wrong label, and why that way?']),
-      text=[
-       'A label’s journey is short — a metre of bench, a minute of time — and every step of it exists because somewhere, sometime, the step below it failed. This passage walks the journey and gives each step its reason, because a step whose reason you know is a step you will not skip on a busy day.',
-       'The label is typed from the paper, with the paper in sight. Not from memory, however short the walk from the bench; not from the screen’s last patient, however similar the order. Eyes on the paper is the first habit, and it costs nothing.',
-       'The printed label is laid beside its paper — and not on the pack. A label on a pack looks finished, and looking finished is a kind of permission. The bench keeps the label loose until it has earned its place, so that nothing half-checked can walk away.',
-       'Then the matching round. Paper and label are read aloud, line by line, paper first. Aloud matters: the voice finds gaps the eye slides over, and a second person at the bench can catch what the reader misses. The verdict is yes or no. The label matches, word against word, or it does not. Close is not a verdict.',
-       'A matching label is stuck on straight, where it covers no printed words the patient may need — not the name on the box, not the maker’s markings. A wrong label is reprinted from the paper, and the wrong copy is torn as it leaves the bench. Torn, because a whole label thrown away can still find a pack; a torn one never will.',
-       'Nothing in the journey is corrected by pen. A handwritten word on a printed label cannot be told, later, from anybody’s pen, and a label must always answer the question every record answers: who says so? The printer says so, from the paper — or the label is made again.',
-       'A busy day attacks the journey at its slowest step, which is the reading aloud. The shop is full, the phone is ringing, and a silent look would be so much faster. This is the moment the habit was built for. A habit is what a rule becomes when nobody has time to think about it. The bench that reads aloud on the worst afternoon is the bench that can trust its own packs. On a quiet day, the round takes a minute. On a loud day, it earns that minute back many times over.',
-       'The journey’s details — who types, who checks, what is kept — are set by each pharmacy’s written rules. The shape is everywhere: from the paper, beside the paper, aloud against the paper, and onto the pack only after the match.'],
-      source=('Label production and checking, as commonly taught.',
-              'General professional guidance, 2025–2026.'),
+       'Of everything that happens in a pharmacy, only one '
+       'thing goes home with the patient: the label. The '
+       'prescriber stays at the surgery. The pharmacist '
+       'stays at the counter. The careful checking of the '
+       'bench stays on the bench. All that travels into the patient’s kitchen is a printed slip a few centimetres wide. For the days or weeks of the treatment, that slip is the whole of the pharmacy, standing in for everyone who made it. Think for a moment about how strange that is. A pharmacy is a building full of checks: the prescriber checks, the counter checks, the pharmacist checks, the bench checks again. Then the one object that carries all that care into the patient’s life carries it with no checker beside it.',
+       'This changes how the direction line must be written. '
+       'At the counter you can explain; at home the patient '
+       'cannot ask. So every question the patient will have '
+       'must be answered on the label, ahead of time, by '
+       'somebody imagining that kitchen. There are three '
+       'such questions, and they are small enough to '
+       'remember for a career: how much, how often, how.',
+       'How much is the quantity of one dose: one tablet, '
+       'two, five millilitres, a thin layer. Get it wrong '
+       'and the treatment is too weak to work or strong '
+       'enough to harm. How often is the spacing: twice a '
+       'day, every four hours, once at night. Get it wrong '
+       'and doses pile up or fall apart. These two are '
+       'usually remembered, because they feel like the '
+       'important ones.',
+       'The third question is the one that hides, and it is '
+       'often the one that matters most: how. With food or '
+       'without. With a full glass of water. In the affected '
+       'ear, not the good one. Before driving, or never '
+       'before driving. The how is easy to leave off because it feels like a detail. And for the particular medicine in front of you, it is often the difference between a medicine that helps and one that harms.',
+       'Behind all three sits a single rule: a label must '
+       'leave only one reading open. “Take two tablets '
+       'daily” is a famous trap, not because it is wrong but '
+       'because it is two instructions wearing one coat — '
+       'two together, or one twice? The reader chooses, '
+       'feels certain, and may be certainly wrong. A '
+       'finished label has closed every door but the right '
+       'one, so that being sure and correctness point the '
+       'same way.',
+       'So write every label line for the person who is not '
+       'there: tired, alone, at night, with your words and '
+       'nothing else. Answer how much, how often, and how. '
+       'Leave one door open, not two. Do that, and the label '
+       'becomes what it is meant to be — the pharmacy’s voice '
+       'in a room the pharmacy will never enter.'],
+      source=('Dispensing labels must carry clear, '
+              'unambiguous directions covering dose, '
+              'frequency and method, in language the patient '
+              'understands.',
+              'Standard dispensing practice, 2025–2026.'),
       source_tier='B',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What is the first habit?  (eyes on the paper)',
-               pairs=[('What is the first habit?', 'eyes on the paper'),
-                      ('Why is the label kept off the pack at first?', 'looking finished is a kind of permission'),
-                      ('Why is the reading done aloud?', 'the voice finds gaps the eye slides over'),
-                      ('What is not a verdict?', 'close'),
-                      ('Why is the wrong label torn?', 'a whole label can still find a pack'),
-                      ('What question must a label answer?', 'who says so')])},
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What goes home with the patient?  (only '
+                       'the label)',
+               pairs=[('What goes home with the patient?',
+                       'only the label — everyone else stays '
+                       'behind'),
+                      ('Why must every question be answered '
+                       'in time?',
+                       'at home the patient cannot ask'),
+                      ('What is “how much”?',
+                       'the quantity of one dose'),
+                      ('What is “how often”?',
+                       'the spacing between doses'),
+                      ('Why does the “how” hide?',
+                       'it feels like a detail, but often '
+                       'matters most'),
+                      ('What is the single rule behind all '
+                       'three?',
+                       'leave only one reading open')])},
+      post=dict(kind='short', rubric='Why is it built this '
+                                     'way? Answer in a few '
+                                     'words.',
+               example='Why answer every question in time?  '
+                       '(the patient cannot ask at home)',
+               pairs=[('Why answer every question in '
+                       'time?',
+                       'the patient is alone and cannot ask'),
+                      ('Why is the “how” the dangerous '
+                       'omission?',
+                       'it feels like a detail but often '
+                       'decides help or harm'),
+                      ('Why is “take two tablets daily” a '
+                       'trap?',
+                       'it is two instructions in one coat, '
+                       'and the reader chooses'),
+                      ('Why must being sure and correctness '
+                       'point the same way?',
+                       'a confident wrong reading is the most '
+                       'dangerous one')])),
+ dict(title='The same box, two kitchens', genre='annotated '
+            'scene',
+      fig=F.contrast('ONE LABEL, TWO READERS AT HOME',
+            'THE HIDING LABEL', ['“Take as directed.”',
+                                 'The reader does not '
+                                 'remember being directed.',
+                                 'They invent a dose that '
+                                 'seems careful.',
+                                 'Two kitchens invent two '
+                                 'different doses.'],
+            'THE TELLING LABEL', ['“Take one tablet twice a '
+                                  'day, with food.”',
+                                  'The reader knows exactly '
+                                  'what to do.',
+                                  'No invention is needed.',
+                                  'Two kitchens do the same, '
+                                  'correct thing.'],
+            'the label sent the work home', 'the label did '
+            'the work first'),
+      fig_cap='The same medicine in two kitchens. The label '
+              'decides whether they match.',
+      pre=dict(rubric='Look at the two labels. Find three '
+                      'things.',
+               how='Twenty seconds. You will read about each '
+                   'one next.',
+               items=['what the hiding label asks the reader '
+                      'to do',
+                      'what the telling label has already '
+                      'done',
+                      'why two kitchens matter']),
+      text=[
+       'Imagine the same medicine, in the same box, carried '
+       'into two different kitchens by two different '
+       'patients. The only thing that differs is the label, and we are going to watch what each one does once the pharmacy is far away and the door is shut. Nothing dramatic will happen in either kitchen. That is the point: the whole difference is quiet, and quiet is exactly what makes it dangerous.',
+       'The first box carries a hiding label: take as '
+       'directed. In the first kitchen, the patient half '
+       'remembers a conversation and settles on two tablets '
+       'in the morning. In the second kitchen, a different '
+       'patient, just as careful, settles on one tablet '
+       'three times a day. Neither is being careless. Both '
+       'are doing their honest best with a label that handed '
+       'them the hardest part of the job and then went '
+       'quiet. The hiding label did not save work; it posted '
+       'the work to people who could not do it.',
+       'The second box carries a telling label: take one '
+       'tablet twice a day, with food. In both kitchens, the '
+       'reader does the same thing, because the label left '
+       'nothing to invent. The quantity is there, the '
+       'spacing is there, and the how — with food — is there, '
+       'doing its quiet work of keeping the stomach calm. '
+       'The two kitchens match, not because the patients are '
+       'cleverer, but because the label was finished before '
+       'it left the building.',
+       'This is the deep reason a label is written for the '
+       'reader who is not there. A conversation can repair '
+       'itself: a confused look invites another sentence. A '
+       'label cannot. It says its piece once, to a room full '
+       'of nobody, and then it is read — correctly or '
+       'wrongly — in kitchens the writer will never see. '
+       'Every ambiguity you leave is not one mistake; it is '
+       'as many mistakes as there are readers who read it '
+       'the other way.',
+       'Think about how a conversation would have gone instead. A confused patient asks, the pharmacist answers, and the misunderstanding dies in ten seconds. The label has no such repair. It cannot see the confused face, so it cannot offer the saving sentence. And the cost falls where it is hardest to see. The '
+       'patient who invented the wrong dose does not phone '
+       'to complain; they simply get less better, or more '
+       'ill, and often blame the medicine rather than the '
+       'label. The pharmacy never learns. That silence is exactly why the standard is so strict. The errors a label causes are the quietest in medicine, and quiet errors are the ones that go on happening.',
+       'So when you write the line, picture both kitchens at '
+       'once. Picture the careful patient who will do '
+       'exactly what your words allow — not what you meant, '
+       'what you wrote. Give them a line that can only be '
+       'done one way, and you have reached into two kitchens '
+       'you will never enter and made them agree.'],
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What is the only difference between the '
+                       'two boxes?  (the label)',
+               pairs=[('What is the only difference between '
+                       'the boxes?',
+                       'the label — everything else is the '
+                       'same'),
+                      ('What did the hiding label do with the '
+                       'work?',
+                       'posted it to people who could not do '
+                       'it'),
+                      ('Why do the telling kitchens match?',
+                       'the label left nothing to invent'),
+                      ('Why can a label not repair itself?',
+                       'it says its piece once, to nobody, '
+                       'and cannot answer back'),
+                      ('Why does the pharmacy never learn?',
+                       'the patient blames the medicine, not '
+                       'the label'),
+                      ('What should you picture when you '
+                       'write?',
+                       'both kitchens, and the careful '
+                       'patient doing what your words allow')])},
+      post=dict(kind='short', rubric='What is missing? Write '
+                                     'what the telling label '
+                                     'does instead.',
+               example='“Take as directed.”  (take one tablet '
+                       'twice a day, with food)',
+               pairs=[('“Take as directed.”',
+                       'take one tablet twice a day, with '
+                       'food'),
+                      ('“The reader invents a dose.”',
+                       'the reader does exactly what the '
+                       'label says'),
+                      ('“Two kitchens, two doses.”',
+                       'two kitchens, the same correct '
+                       'thing'),
+                      ('“The pharmacy never learns.”',
+                       'the label was finished before it '
+                       'left the building')])),
+ dict(title='Plain words beat clever ones', genre='explainer',
+      fig=F.step_sequence('WHAT MAKES A LABEL LINE EASY TO '
+                          'OBEY',
+            ['Everyday words: take, not give out.',
+             'One idea a line: how much here, how often '
+             'there.',
+             'Numbers, not unclear words: two tablets, not some.',
+             'The how made visible: with food, on its own '
+             'line.',
+             'One reading only: close the second door.'],
+            note='Five habits that make a label followable. None '
+                 'of them is about sounding professional.'),
+      fig_cap='A label is judged by whether a tired stranger '
+              'can follow it, not by how expert it sounds.',
+      pre=dict(rubric='Before you read: one minute with your '
+                      'partner.',
+               how='Answer in your own words. Then read, and '
+                   'compare with the plainest and the most '
+                   'confusing labels you have met in your own '
+                   'country.',
+               items=['When did a clever or official word make '
+                      'something harder to understand?',
+                      'What everyday word would have worked '
+                      'better?']),
+      text=[
+       'There is a temptation, learning a profession, to '
+       'show that you have learned it. The new vocabulary is '
+       'satisfying: you can say give out instead of give, '
+       'twice daily instead of twice a day, topical instead '
+       'of on the skin. On the bench and in the record, that '
+       'vocabulary is exactly right, because it is precise '
+       'and your readers are trained. On the label, the same '
+       'words can quietly fail, because the reader is not '
+       'trained and cannot ask what they mean.',
+       'The first rule of a label, then, is the simplest: '
+       'use the words the patient uses. Take, not give out. '
+       'Mouth, not oral route. Twice a day, not bd and not '
+       'twice daily if twice a day is plainer. This is not '
+       'making it too simple; it is aiming correctly. The label’s '
+       'target is understanding in a kitchen, and a word the '
+       'reader must work out has already added a step where '
+       'the reader was most likely to slip.',
+       'The second rule is one idea per line. A line that '
+       'carries the quantity, the frequency, the how and a '
+       'warning all at once is a line the eye slides off. '
+       'Break them apart: the dose on its line, the timing '
+       'on its line, the how where it cannot be missed, the '
+       'warning marked as a warning. White space is not '
+       'wasted paper; it is how the eye finds one thing at a '
+       'time.',
+       'The third rule is numbers over unclear words. Some, a '
+       'little, sparingly, as needed — these feel gentle and '
+       'are actually unkind, because they hand the reader a '
+       'measurement to invent. Two tablets is kind. A thin '
+       'layer the size of your fingertip is kind. Up to four '
+       'times a day, but not within four hours is kind. The '
+       'kindness of a label is precision, because precision '
+       'is what lets the reader stop worrying and simply '
+       'act.',
+       'The fourth rule brings back the how, because it is '
+       'the rule most often broken. The how is where plain language earns its keep. With food protects a stomach; with a full glass of water carries a tablet safely down; in the affected ear stops a patient treating the wrong side. Put the how on the '
+       'label as plainly as the dose, and never let it hide '
+       'inside a longer sentence where a tired eye will '
+       'miss it.',
+       'None of this is about writing badly or writing down '
+       'to people. It is about remembering who the reader '
+       'is. The cleverest label is not the one that uses the most professional words. It is the one a stranger follows correctly at eight in the evening, without once needing to guess. On the bench, be precise and '
+       'technical. On the label, be plain — because plain, '
+       'for a reader who cannot ask, is the most precise '
+       'thing of all.'],
+      source=('Patient-facing instructions should use plain, '
+              'everyday language and explicit quantities; '
+              'readability predicts correct use.',
+              'Standard health-literacy practice, 2025–2026.'),
+      source_tier='A',
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='Where is professional vocabulary right?  '
+                       '(on the bench and in the record)',
+               pairs=[('Where is professional vocabulary '
+                       'right?',
+                       'on the bench and in the record, for '
+                       'trained readers'),
+                      ('What is the simplest rule of a '
+                       'label?',
+                       'use the words the patient uses'),
+                      ('Why is one idea per line better?',
+                       'a crowded line is one the eye slides '
+                       'off'),
+                      ('Why are unclear words unkind?',
+                       'they hand the reader a measurement to '
+                       'invent'),
+                      ('Where must the “how” never hide?',
+                       'inside a longer sentence a tired eye '
+                       'will miss'),
+                      ('What is the cleverest label?',
+                       'the one a stranger follows correctly '
+                       'without guessing')])},
       post=dict(kind='tf',
-          rubric='True or false? If it is false, write the correction in six words or fewer.',
-          how='Then say which step the pharmacies in your own country do differently.',
-          example='The label is typed from memory.  —  false (from the paper, in sight)',
-          bank=['eyes on the paper', 'loose until checked', 'aloud, paper first',
-                'close is not a verdict', 'torn, never thrown away whole'],
-          bank_head='The five rules, in five phrases',
-          pics=['plabel', 'a prescription', 'ear', 'cross'],
-          pairs=[('The label is typed from memory when the order is familiar.',
-                  'false — eyes on the paper, always'),
-                 ('The label stays off the pack until it has matched.', 'true'),
-                 ('A silent careful read is as good as reading aloud.',
-                  'false — the voice finds what the eye slides over'),
-                 ('A close match can pass on a busy day.', 'false — close is not a verdict'),
-                 ('The wrong label is torn as it leaves the bench.', 'true')])),
+          rubric='True or false? If it is false, write the '
+                 'correction in ten words or fewer.',
+          how='Then say the plain-is-precise idea in your own '
+              'words.',
+          example='Professional words are wrong everywhere.  —  '
+                  'false: they are right on the bench and in '
+                  'records',
+          bank=['plain words', 'one idea a line', 'numbers',
+                'the how'],
+          bank_head='The four rules of the reading',
+          pics=['speech', 'pen', 'counttriangle', 'tick'],
+          pairs=[('On the label, “take” beats '
+                  '“give out”.', 'true'),
+                 ('A line should carry dose, timing, how and '
+                  'a warning together.',
+                  'false — one idea a line'),
+                 ('Vague words like “sparingly” are kind to '
+                  'the reader.',
+                  'false — they hand the reader a '
+                  'measurement to invent'),
+                 ('The “how” is the rule most often '
+                  'broken.', 'true'),
+                 ('Plain language is making it too simple.',
+                  'false — for a reader who cannot ask, '
+                  'plain is most precise')])),
 ],
 
 writing=[
- dict(title='Three label lines, written plainly', genre='label lines',
-      rubric='Write the patient line, the medicine line and the pharmacy line for one labelled pack.',
-      how='Use the model. Invent the patient and the pharmacy; the medicine line names a form from Unit 2 and no medicine name — write THE MEDICINE in its place, as the model does.',
-      fig=F.mini_table('WHAT THE THREE LINES CARRY', ['Line', 'Carries'],
-            [['the patient line', 'the full name, first and largest'],
-             ['the medicine line', 'THE MEDICINE + its form, the paper’s words'],
-             ['the pharmacy line', 'name, address, date of dispensing']],
-            highlight=[0]),
-      fig_cap='Three lines of the five. The directions wait for the next task.',
-      model=['MRS AYSE DEMIR',
-             'THE MEDICINE — oral liquid',
-             'Millbrook Pharmacy, 4 Bridge Street · dispensed 28 March'],
-      scaffold=['The patient line, largest', 'THE MEDICINE + the form',
-                'Pharmacy, address, date'],
-      checklist=['the patient line is first and largest',
-                 'the medicine line carries a form, not an invented name',
-                 'the pharmacy line has name, address and date',
-                 'a stranger could tell whose pack this is at arm’s length']),
- dict(title='A warning, written to be read', genre='warning line',
-      rubric='Write two warning lines: the standing one, and one sticker.',
-      how='The standing warning is fixed; write it exactly. Then write one sticker warning of your own in eight words or fewer, plain enough for a tired reader, about keeping the medicine in its box, away from heat.',
-      fig=F.form_annotated('A WARNING THAT WORKS', 'THE WARNING LINES',
-            [('The standing line', 'keep out of reach of children — every label'),
-             ('A sticker', 'one warning, one sticker, one colour'),
-             ('Length', 'eight words or fewer'),
-             ('Voice', 'plain, direct, no please'),
-             ('The test', 'readable at midnight, by a tired reader'),
-             ('Not the place for', 'reasons, politeness, or two ideas at once')],
-            callouts=[(3, 'warnings do not say please; they say what to do'),
-                      (5, 'a warning that explains has stopped warning')]),
-      fig_cap='The warning’s craft: short, single, plain, and loud.',
-      model=['KEEP OUT OF REACH OF CHILDREN',
-             'KEEP IN THE BOX. KEEP AWAY FROM HEAT.'],
-      scaffold=['The standing warning, exactly', 'Your sticker: eight words or fewer, one idea per sentence'],
-      checklist=['the standing warning is word-perfect',
-                 'your sticker is eight words or fewer',
-                 'no please, no reasons — only what to do',
-                 'a tired reader could follow it at arm’s length']),
- dict(title='The matching report', genre='check report',
-      rubric='Write the four-line report of one matching round.',
-      how='Use the model. Report a round where one word differed: name the line, say the verdict with its reason, and say what happened to the wrong label. Do not write the differing words themselves — write where they lived.',
-      fig=F.form_annotated('A ROUND, REPORTED', 'MATCHING REPORT',
-            [('Checked', 'label against paper, aloud, line by line'),
-             ('Result', 'one word differed, in the directions line'),
-             ('Verdict', 'label wrong — close is not a verdict'),
-             ('Action', 'reprinted from the paper; wrong label torn'),
-             ('By', 'L. Petrova, checked with M. Oyelaran, 15.10'),
-             ('The pack', 'left the bench only with the matching label')],
-            callouts=[(2, 'the verdict carries its rule'),
-                      (4, 'two names: the reader and the listener')]),
-      fig_cap='Four lines and two names. The report is the round, written down.',
-      model=['Checked label against paper, aloud, line by line.',
-             'One word differed, in the directions line.',
-             'Label wrong — reprinted from the paper; the wrong copy torn.',
-             'L. Petrova, checked with M. Oyelaran, 15.10.'],
-      scaffold=['What was checked, and how', 'What differed, and where',
-                'The verdict and the action', 'Who read, who listened, when'],
-      checklist=['the method is named: aloud, line by line',
-                 'the differing word’s line is named, not the word',
-                 'the action covers both labels: the new and the torn',
-                 'two names and a time close the report']),
+ dict(title='The direction-to-label card', genre='reference '
+            'card',
+      rubric='Write the card that turns any direction into a '
+             'label line: the four questions in, one line out.',
+      how='Four question-lines, then the finished line '
+          'underneath.',
+      fig=F.form_annotated('THE CARD, LINE BY LINE', 'FOUR '
+            'QUESTIONS',
+            [('How much?', 'the quantity per dose'),
+             ('How often?', 'the spacing, in plain words'),
+             ('How?', 'food, water, time, place'),
+             ('One reading?', 'close the second door'),
+             ('The line', 'all three answered, plainly')],
+            callouts=[(2, 'the how is the question most often '
+                       'left out'),
+                      (3, 'read it as a stranger before you '
+                       'finish')]),
+      fig_cap='Four questions in, one followable line out. The '
+              'how and the second-door check are the two most '
+              'skipped.',
+      model=['How much? — one tablet.',
+             'How often? — twice a day.',
+             'How? — with food.',
+             'One reading only? — yes.',
+             'The line: take one tablet twice a day, with '
+             'food.'],
+      scaffold=['The how much', 'The how often', 'The how',
+                'The second-door check', 'The finished line'],
+      checklist=['all three questions were answered',
+                 'the how was present, not skipped',
+                 'the finished line had one reading only',
+                 'no short forms survived into the line']),
+ dict(title='The label, rewritten plainly', genre='rewrite',
+      rubric='Take three hiding or ambiguous lines and rewrite '
+             'each as a telling line.',
+      how='For each, write the original, then the plain line '
+          'that answers how much, how often and how.',
+      fig=F.contrast('THREE LINES, BEFORE AND AFTER',
+            'BEFORE', ['Take as directed.',
+                       'Use sparingly as needed.',
+                       'Two tablets daily.'],
+            'AFTER', ['Take one tablet twice a day, with '
+                      'food.',
+                      'Rub a thin layer on the rash, up to '
+                      'twice a day.',
+                      'Take one tablet twice a day, morning '
+                      'and night.'],
+            'polite and unusable', 'plain and followable'),
+      fig_cap='Three everyday failures, each repaired by '
+              'answering the three questions.',
+      model=['“Take as directed” → Take one tablet twice a '
+             'day, with food.',
+             '“Use sparingly as needed” → Rub a thin layer '
+             'on the rash, up to twice a day.',
+             '“Two tablets daily” → Take one tablet twice a '
+             'day, morning and night.'],
+      scaffold=['Line one, before and after', 'Line two, '
+                'before and after', 'Line three, before and '
+                'after'],
+      checklist=['each after-line answered all three '
+                 'questions',
+                 'no unclear word survived into an after-line',
+                 'the ambiguous line was given one reading',
+                 'every after-line used plain words']),
+ dict(title='The how, on its own line', genre='focused task',
+      rubric='Write five “how” lines — the quiet question, '
+             'made visible.',
+      how='Five medicines, five hows, each as a plain line a '
+          'patient could not miss.',
+      fig=F.mini_table('FIVE QUIET HOWS',
+            ['Medicine type', 'The how, made plain'],
+            [['a stomach-upsetting tablet', 'take it with '
+              'food'],
+             ['a large tablet', 'swallow whole with a full '
+              'glass of water'],
+             ['ear drops', 'put the drops in the affected '
+              'ear only'],
+             ['a drowsy medicine', 'do not drive after '
+              'taking it'],
+             ['a course of tablets', 'finish them all, even '
+              'if you feel better']],
+            highlight=[2]),
+      fig_cap='Five hows that change everything, each worth '
+              'its own clear line.',
+      model=['Take it with food.',
+             'Swallow whole with a full glass of water.',
+             'Put the drops in the affected ear only.',
+             'Do not drive after taking it.',
+             'Finish the whole course, even if you feel '
+             'better.'],
+      scaffold=['The food how', 'The water how', 'The place '
+                'how', 'The warning how', 'The course how'],
+      checklist=['each how was a plain, separate line',
+                 'the place how named which side',
+                 'the warning how told the patient what not '
+                 'to do',
+                 'none was buried inside a longer sentence']),
 ],
 
-review_intro='Five activities, one for each skill. None of them repeats a task you have already done: the terms are the same, the sentences are new. Do them in order. They take twenty minutes.',
+review_intro='Five activities, one for each skill. None of them '
+             'repeats a task you have already done: the terms are '
+             'the same, the sentences are new. Do them in order. '
+             'They take twenty-five minutes.',
 review=[
- dict(skill='reading', title='The label’s journey, in order',
-   kind='order', rubric='Put the five steps of the label’s journey in order.',
-   how='Then say which step the busiest pharmacy you know would be most tempted to shorten.',
-   example='Typed from the paper, eyes on the paper.  —  1',
-   bank=['typed', 'laid beside', 'read aloud', 'stuck on', 'reprinted and torn'],
-   bank_head='The five steps these lines name',
-   pics=['plabel', 'a prescription', 'ear', 'tick'],
-   pairs=[('Typed from the paper, eyes on the paper.', '1'),
-          ('Printed, and laid beside its paper — off the pack.', '2'),
-          ('Read aloud against the paper, line by line.', '3'),
-          ('A match is stuck on straight, covering no words.', '4'),
-          ('A miss is reprinted, and the wrong label torn.', '5')],
-   fig=F.step_sequence('THE JOURNEY, ONCE IT IS IN ORDER',
-     ['From the paper.', 'Beside the paper.', 'Aloud against the paper.',
-      'Onto the pack — after the match.', 'Or reprinted, and the wrong one torn.'],
-     stop_points=[3],
-     note='The marked step is the one the matching round lives in.'),
-   fig_cap='The journey, once it is in the right order.'),
- dict(skill='listening', title='Four things from 5.2 that you did not write down',
-   kind='choice', rubric='Listen to 5.2 once more and circle a, b or c.',
-   how='You do not need the transcript. One listening is enough. These are not the questions you answered in part 5.',
-   example='The pack holds   a) one paper   b) two papers   c) three.   Answer: b',
-   bank=['the book', 'the letter', 'the healthy worry', 'the free question'],
-   bank_head='The four small things to listen for this time',
-   pics=['book', 'plabel', 'person', 'speech'],
-   pairs=[('The leaflet is called   a) a letter   b) a book   c) a list', 'b'),
-          ('The label is called   a) a book   b) a letter   c) a note', 'b'),
-          ('The patient’s worry at a disagreement is called   a) a problem   b) healthy   c) rare', 'b'),
-          ('The question at the pharmacy is   a) expensive   b) free   c) slow', 'b')],
-   fig=F.mini_table('WHAT YOU ARE LISTENING FOR THIS TIME',
+ dict(skill='reading', title='What does this line do?',
+   kind='sort', rubric='Sort the lines: write D for one that '
+                       'belongs to the direction and W for one '
+                       'that is a warning.',
+   columns=('D', 'W'),
+   how='The test: does it tell you what to do, or what to '
+       'watch? Then name the missing third question for two D '
+       'lines.',
+   example='Take one tablet twice a day.  —  D',
+   bank=['tells you what to do', 'tells you what to watch',
+         'how much or how often', 'what to avoid'],
+   bank_head='What each kind of line does',
+   pics=['pill', 'flash', 'counttriangle', 'cross'],
+   pairs=[('Take one tablet twice a day.', 'D'),
+          ('May cause drowsiness.', 'W'),
+          ('Swallow whole with water.', 'D'),
+          ('Do not drink alcohol with this medicine.', 'W'),
+          ('Use morning and night.', 'D'),
+          ('Keep out of the reach of children.', 'W')],
+   fig=F.mini_table('DIRECTION OR WARNING',
      ['Not this', 'But this'],
-     [['who writes each paper', 'what each paper is called'],
-      ['who wins', 'what the worry is called'],
-      ['the two voices', 'what the question costs']]),
-   fig_cap='The same recording, listened to for different things.'),
- dict(skill='speaking', title='The label, presented from its listeners',
-   rubric='Present the whole label by naming only who each line speaks to.',
-   how='Thirty seconds: do not define any line — instead say, for each one, who reads it and when. Your group guesses which line each listener belongs to. Two minutes to prepare, then run it from memory.',
-   model=['This line speaks to the wrong hands at midnight: the patient line.',
-          'This line speaks to the doctor who was never here: the medicine line.',
-          'This line speaks to a tired reader in a kitchen: the directions.',
-          'This line speaks to everyone before they even think: the warning.',
-          'This line speaks to the worried, a week later: the pharmacy line.'],
-   checklist=['every listener pointed at exactly one line',
-              'the group could name each line from its listener',
-              'the directions got the tired reader',
-              'you kept the label’s order, top to bottom'],
-   fig=F.conversation('THE LISTENER ROUND',
-     dict(name='You', role='naming the listeners', skin='1', hair='brown',
-          style='tied', tunic='teal'),
-     dict(name='Your group', role='guessing the lines', skin='5', hair='black',
-          style='short', tunic='blue'),
-     [('L', 'This line speaks to the wrong hands at midnight.'),
-      ('R', 'The patient line.'),
-      ('L', 'This line speaks to a tired reader in a kitchen.'),
-      ('R', 'The directions.'),
-      ('L', 'This line speaks to the worried, a week later.'),
-      ('R', 'The pharmacy line.')],
-     note='A line is truly known when its listener can be named.'),
-   fig_cap='The label, taught backwards: listeners first, lines second.'),
- dict(skill='writing', title='Two definitions and one difference',
-   rubric='Define the label and the leaflet, then write one sentence on how they differ.',
-   how='Use the tutorial from listening 5.2. The difference sentence must use describes and orders. Ten minutes.',
-   model=['The label is the printed slip the pharmacy makes today, for this patient, from their paper.',
-          'The leaflet is the folded paper the maker wrote once, for every patient in the country.',
-          'The leaflet describes; the label orders; and for this patient, the label wins.'],
-   scaffold=['The label is …', 'The leaflet is …',
-             'The ____ describes; the ____ orders; and …'],
-   checklist=['both definitions carry who writes it, when, and for whom',
-              'the third sentence uses describes and orders',
-              'the sentence says which wins, and for whom',
-              'an examiner could mark it without asking you anything'],
-   fig=F.mini_table('THE PAIR, SIDE BY SIDE',
-     ['', 'The label', 'The leaflet'],
-     [['Verb', 'orders', 'describes'],
-      ['Written', 'today, here', 'once, far away'],
-      ['For', 'this patient', 'every patient']],
-     highlight=[0]),
-   fig_cap='The table to write from. The contrast line is the first row.'),
- dict(skill='reading', title='Which of these is a copy, and which is an improvement?',
-   kind='sort', rubric='Write C for a copy and I for an improvement.',
-   columns=('C', 'I'),
-   how='A copy keeps the paper’s words, odd ones included. An improvement has been kind to the words and changed the order. Then say the improvement a well-meaning printer is most tempted by, and what the copy rule says to it.',
-   example='The paper’s odd phrase, kept odd.  —  C',
-   bank=['the paper’s words kept', 'odd stays odd', 'kinder and changed', 'smoother and wrong'],
-   bank_head='The marks of the two kinds',
-   pics=['form', 'tick', 'cross', 'speech'],
-   pairs=[('The paper’s odd phrase, kept odd.', 'C'),
-          ('The long direction, shortened to fit.', 'I'),
-          ('The same words, word for word, long line and all.', 'C'),
-          ('The usual wording, used because it is usual.', 'I'),
-          ('The unclear phrase, queried and then copied as confirmed.', 'C'),
-          ('The clearer word, swapped in to help.', 'I')],
-   fig=F.contrast('TWO LABELS FROM THE SAME PAPER',
-     'IMPROVED', ['Shortened to fit.', 'The usual wording.', 'A clearer word, to help.'],
-     'COPIED', ['Word for word, long line and all.', 'Odd stays odd — or is queried.',
-                'Confirmed first, then copied.'],
-     'Kinder, smoother — and a changed order.', 'The prescriber’s voice, carried whole.'),
-   fig_cap='Both columns mean well. Only one of them is the messenger’s job.'),
+     [['is it important?', 'does it say do, or watch?'],
+      ['is it long?', 'is it an instruction or a caution?'],
+      ['is it first?', 'which job does the line hold?']]),
+   fig_cap='Sort by the job the line does, not by where it '
+           'sits.'),
+ dict(skill='listening', title='Four small things from 5.3',
+   kind='choice', rubric='Listen to 5.3 once more and circle a, '
+                         'b or c.',
+   how='You do not need the transcript. One listening is '
+       'enough. These are not the questions from part 5.',
+   example='The line they argue about is   a) four words   b) '
+           'six words   c) ten words.   Answer: a',
+   bank=['the line', 'the readings', 'the being sure', 'the '
+         'door'],
+   bank_head='The four small things to listen for this time',
+   pics=['form', 'superimposed', 'person', 'door'],
+   pairs=[('The line is   a) “take as directed”   b) “take two '
+           'tablets daily”   c) “use as needed”', 'b'),
+          ('Marcus says a guess does not feel like   a) a '
+           'mistake   b) a guess   c) a choice', 'b'),
+          ('The label’s job is to close the   a) box   b) '
+           'second door   c) leaflet', 'b'),
+          ('They decide to read their own lines   a) once   b) '
+           'twice   c) aloud only', 'b')],
+   fig=F.mini_table('LISTENING FOR THE SMALL THINGS',
+     ['Not this', 'But this'],
+     [['the lesson', 'how many words the line had'],
+      ['the rule', 'what a guess does not feel like'],
+      ['the moral', 'how many times to read your own '
+       'line']]),
+   fig_cap='The same discussion, listened to for different '
+           'things.'),
+ dict(skill='speaking', title='The patient who reads it back '
+                              'wrong',
+   rubric='A patient reads your label line back — and reads it '
+          'the wrong way. Hear the wrong reading and fix the '
+          'line, kindly.',
+   how='Student B reads the line back with the wrong meaning. '
+       'You must notice, not argue, and rewrite. Three '
+       'minutes, then swap.',
+   model=[('You', 'Take two tablets daily.'),
+          ('Patient', 'Right — both at bedtime, then.'),
+          ('You', 'Ah — I can see why. Let me make it '
+           'clearer.'),
+          ('You', 'Take one tablet in the morning and one at '
+           'night.'),
+          ('Patient', 'Oh, one at a time. That is '
+           'different.'),
+          ('You', 'It is — and now the line can only mean '
+           'that.')],
+   checklist=['the wrong reading was heard, not corrected '
+              'crossly',
+              'the fix changed the line, not the patient',
+              'the new line had one reading only',
+              'the patient left understanding, not scolded'],
+   fig=F.conversation('THE READ-BACK THAT CATCHES IT',
+     dict(name='You', role='hearing the wrong door open', skin='1',
+          hair='brown', style='tied', tunic='teal'),
+     dict(name='The patient', role='reading it honestly', skin='3',
+          hair='grey', style='short', tunic='plum'),
+     [('L', 'Take two tablets daily.'),
+      ('R', 'Both at bedtime, then.'),
+      ('L', 'I can see why. Let me make it clearer.'),
+      ('L', 'One in the morning, one at night.')],
+     note='The read-back is a free test of your line. A wrong '
+          'reading is the line’s fault, not the patient’s.'),
+   fig_cap='The patient’s read-back is the last and best test '
+           'of a label line.'),
+ dict(skill='writing', title='The three-question line',
+   rubric='Write one label line that answers all three '
+          'questions, for a medicine of your choice.',
+   how='One line, plain words, how much and how often and how '
+       '— and only one reading.',
+   model=['Take one 5 ml spoonful three times a day, after '
+          'meals.'],
+   scaffold=['The how much', 'The how often', 'The how', 'The '
+             'one-reading check'],
+   checklist=['the line answered all three questions',
+              'the how was present and plain',
+              'the line had exactly one reading',
+              'no short form or unclear word appeared'],
+   fig=F.mini_table('THE LINE, CHECKED',
+     ['Question', 'In the line?'],
+     [['how much', 'one 5 ml spoonful'],
+      ['how often', 'three times a day'],
+      ['how', 'after meals']],
+     highlight=[2]),
+   fig_cap='A finished line answers every row. A blank row is '
+           'a guess you have left for the patient.'),
+ dict(skill='reading', title='Plain or clever?',
+   kind='sort', rubric='Sort the words: write P for a plain '
+                       'word that belongs on a label and C for '
+                       'a clever one that belongs on the bench.',
+   columns=('P', 'C'),
+   how='The test: would a tired patient understand it without '
+       'asking? Then give the plain word for two C words.',
+   example='take  —  P',
+   bank=['a patient understands it', 'a professional '
+         'understands it', 'belongs on the label', 'belongs on '
+         'the bench'],
+   bank_head='Who each word is for',
+   pics=['person', 'book', 'form', 'shelfunit'],
+   pairs=[('take', 'P'),
+          ('give out', 'C'),
+          ('twice a day', 'P'),
+          ('topical', 'C'),
+          ('with food', 'P'),
+          ('oral route', 'C')],
+   fig=F.contrast('PLAIN AND CLEVER',
+     'PLAIN (LABEL)', ['take', 'twice a day', 'on the skin'],
+     'CLEVER (BENCH)', ['give out', 'bd', 'topical'],
+     'a patient follows it', 'a professional reads it'),
+   fig_cap='Clever words are right on the bench and wrong on '
+           'the label. Aim the word at its reader.'),
 ],
 
 fluency=dict(
-  title='The label in forty-five seconds, three times',
-  rubric='Walk the five lines with their listeners, faster each time.',
-  how='Forty-five seconds with the first partner, forty with the second, thirty-five with the third. Say the same walk every time. Nothing new goes in.',
-  content=['The patient line: whose medicine this is — first and largest.',
-           'The medicine line: the name and the form, the paper’s words.',
-           'The directions: copied word for word, for a tired reader.',
-           'The warnings: short, plain, one per sticker — and keep out of reach of children on every label.',
-           'The pharmacy line: who answers questions, and from when.',
-           'The rule over all: match the paper, exactly — or print again.'],
-  words=['a label', 'the directions', 'a warning', 'the leaflet', 'to copy',
-         'to match', 'exact', 'plain'],
-  fig_title='FORTY-FIVE, THEN FORTY, THEN THIRTY-FIVE',
-  point='You can walk the label in one breath, with every line’s listener attached, which is what an examiner and a bench both hear as knowing it.',
-  ask='Which line still slows you down on the third run, and who is its listener?',
-  icons=['speech', 'clock', 'plabel', 'tick']),
+  title='Direction into label, three times',
+  rubric='Turn a direction into a label line out loud, with '
+         'three different partners.',
+  how='Three minutes with the first partner, two with the '
+      'second, one with the third. The same turn every time. '
+      'Nothing new goes in.',
+  content=['The direction says: one tablet twice a day, after '
+           'food.',
+           'How much? One tablet.',
+           'How often? Twice a day.',
+           'How? After food.',
+           'The label line: take one tablet twice a day, after '
+           'food.',
+           'One reading only — a tired person could follow '
+           'it.'],
+  words=['the label', 'the direction line', 'the warning', 'the '
+         'quantity', 'to tell', 'to show', 'to follow', 'to '
+         'leave out'],
+  fig_title='THREE MINUTES, THEN TWO, THEN ONE',
+  point='You can turn any direction into a label line that '
+        'answers how much, how often and how, in plain words, '
+        'with only one reading left open.',
+  ask='Which question dropped out of your line first when you '
+      'spoke faster — and what would a tired reader invent in '
+      'its place?',
+  icons=['form', 'counttriangle', 'clock', 'tick']),
 
-cases_intro='Three short cases from the school and the teaching dispensary. Each one can be answered in more than one way. Work in threes. Say what you would do, and give a reason every time. The words you need are under each case.',
+cases_intro='Three short cases from the school and the teaching '
+            'dispensary. Each one can be answered in more than '
+            'one way. Work in threes. Say what you would do, and '
+            'give a reason every time. The words you need are '
+            'under each case.',
 cases=[
- dict(tier='B', title='Two students, two answers on the label’s job',
-  situation=['Dr Ricci asks what a label is for. Lina says: to tell the patient how to take the medicine. Marcus says: to carry the prescriber’s order to the patient, unchanged.',
-             'Dr Ricci writes both on the board and sets beside them the case of the kinder label — the smoother words that meant, surely, the same thing.'],
+ dict(tier='B', title='The label with no “how”',
+  situation=['A teaching label reads: take one tablet twice a '
+             'day. The quantity is there and the frequency is '
+             'there — but the prescription behind it says this '
+             'medicine must be taken with food, and the label '
+             'does not say so.',
+             'Lina must decide whether a label that answers two '
+             'questions out of three is finished.'],
   who=['Lina Petrova', 'Marcus Oyelaran'],
-  facts=['Lina’s answer is about helping the patient.',
-         'Marcus’s answer is about carrying the order.',
-         'The kinder label helped the patient and changed the order.',
-         'Both answers sound right until the kinder label arrives.'],
-  question='What does the kinder label do to each answer, and what survives it?',
-  questions=['Which answer would have allowed the smoother words, and why?',
-             'What does unchanged add that how to take it lacks?',
-             'How would you join the two answers into one that survives?'],
-  words=['a label', 'the directions', 'to copy', 'exact', 'the prescriber'],
-  language=[('Testing with the case', ['Does it survive the kinder label?',
-                                       'Helping allowed the change; carrying does not allow it.']),
-            ('Joining the answers', ['The label helps the patient by carrying the order unchanged.'])],
-  how='In threes. Five minutes. One person writes the surviving answer down.',
-  point='You can test a definition against the case that was built to break it.',
-  ask='Read out the joined answer, and name the word that does the work.',
-  note='Both students are right about something. Say what each is right about.',
-  icons=['plabel', 'person', 'book', 'tick'],
-  guidance=('Examination practice', 'A definition must survive its counter-examples',
-            'General academic guidance, 2025–2026.')),
- dict(tier='C', title='The sticker that covered a word',
-  situation=['A student sticks a warning sticker onto a finished pack — the right sticker, the right pack — and it lands across the last word of the maker’s own printing.',
-             'The pack looks neat. The covered word might matter to somebody, or might not; nobody at the bench can say. The sticker will not come off cleanly.'],
-  who=['Petra Horakova'],
-  facts=['The sticker is right; only its place is wrong.',
-         'It covers one word of the maker’s printing.',
-         'Nobody at the bench knows if the word matters.',
-         'The sticker will not come off cleanly.'],
-  question='What does the bench do with a pack nobody can read in full?',
-  questions=['Why does not knowing whether the word matters decide the case?',
-             'What are the honest ways out, and what does each one cost?',
-             'What habit would have cost one second and saved the pack?'],
-  words=['a sticker', 'to stick on', 'to cover', 'the pack', 'plain'],
-  language=[('Naming the fault exactly', ['The sticker is right; its place is wrong.',
-                                          'A pack nobody can read in full is not a finished pack.']),
-            ('Choosing the way out', ['A new pack, and the sticker placed clear.',
-                                      'The second of looking before sticking.'])],
-  how='In threes. Five minutes. Try the cheap answer out loud before the right one.',
-  point='You can argue from not knowing: the covered word decides because nobody can weigh it.',
-  ask='Say the one-second habit, as a rule the bench could repeat.',
-  note='The tempting answer is that the word probably does not matter. Say what probably costs here.',
-  icons=['plabel', 'card', 'cross', 'tick']),
- dict(tier='C', title='The patient who trusts the leaflet more',
-  situation=['At the practice counter, a patient-player holds the leaflet and the labelled pack. The leaflet’s general words and the label’s directions differ, and she says: the printed book must know better than your little sticker.',
-             'The student knows the rule — the label carries her prescriber’s order — but the sentence has to be said kindly, to a person who is not wrong to trust print.'],
+  facts=['How much and how often are both present and clear.',
+         'The how — with food — is required for this medicine.',
+         'The patient at home has no way to know it is '
+         'missing.',
+         'Adding the how is not a guess: the prescription '
+         'states it.'],
+  question='Is a two-out-of-three label finished, or sent '
+           'back?',
+  questions=['Why does the missing how matter more than it '
+             'looks?',
+             'Where does the how come from — guess, or '
+             'prescription?',
+             'What would the patient most likely do without '
+             'it?'],
+  words=['the direction line', 'to leave out', 'to follow',
+         'the quantity', 'to tell'],
+  language=[('Naming the gap', ['How much and how often are '
+                                'here; the how is left out.',
+                                'With food is not a detail — '
+                                'it is half the safety.']),
+            ('Fixing it rightly', ['The prescription states '
+                                   'it, so we add it — no '
+                                   'guess.',
+                                   'Take one tablet twice a '
+                                   'day, with food.'])],
+  how='In threes. Five minutes. One person argues “it is '
+      'mostly fine”; the missing how must win.',
+  point='You can see that a label answering two questions out of three is not finished. The how is added from the prescription, never guessed, and never left for the patient to invent.',
+  ask='Say the sentence that names the missing how, and the '
+      'finished line that includes it.',
+  note='Nothing here is wrong on purpose. The case teaches '
+       'that “mostly complete” is a dangerous verdict for a '
+       'label.',
+  icons=['form', 'pill', 'tick', 'flash'],
+  guidance=('Common practice', 'Dispensing labels carry the '
+            'method of administration where the medicine '
+            'requires it',
+            'Standard dispensing practice, 2025–2026.')),
+ dict(tier='C', title='The line that reads two ways',
+  situation=['A teaching label says: take two tablets daily. '
+             'Two students read it: one says two together each '
+             'morning, the other says one in the morning and '
+             'one at night. Both are certain. The prescription '
+             'is at the other bench.',
+             'Marcus must decide what to do when a finished-'
+             'looking line turns out to have two doors.'],
+  who=['Marcus Oyelaran', 'Petra Horakova'],
+  facts=['The line is in grammar fine and looks complete.',
+         'It carries two genuine readings, each reasonable.',
+         'The prescriber meant exactly one of them.',
+         'Guessing which is exactly what a label must never '
+         'make a reader do.'],
+  question='What does Marcus do with a line that has two '
+           'readings?',
+  questions=['Why is “both are certain” the dangerous part?',
+             'Who settles which reading is meant — and how?',
+             'What does the fixed line look like, for each '
+             'possible meaning?'],
+  words=['the direction line', 'ambiguous', 'to follow', 'to '
+         'show', 'to leave out'],
+  language=[('Seeing the two doors', ['Two tablets daily — '
+                                      'together, or one '
+                                      'twice?',
+                                      'It looks finished and '
+                                      'it is not.']),
+            ('Closing one door', ['Check the prescription; '
+                                  'never pick a door by '
+                                  'feel.',
+                                  'Take one tablet twice a '
+                                  'day, morning and '
+                                  'night.'])],
+  how='In threes. Five minutes. Two people hold the two '
+      'certain readings; the third must close one door '
+      'without guessing.',
+  point='You can treat an ambiguous line as unfinished: find '
+        'which reading the prescriber meant, close the other '
+        'door, and read the line once more as a stranger.',
+  ask='Say the two readings aloud, then the single-door line '
+      'for the meaning the prescription gives.',
+  note='The line broke no grammar rule, which is the lesson: '
+       'correctness is not the same as a single reading.',
+  icons=['form', 'superimposed', 'tick', 'door'],
+  ),
+ dict(tier='C', title='The clever label nobody could follow',
+  situation=['Proud of new vocabulary, a classmate writes: '
+             'give out two tablets bd per oral route, '
+             'topical warnings as per leaflet. Every word is '
+             'correct. No patient could follow a line of it.',
+             'Lina must keep the classmate’s pride and still '
+             'say that a label the reader cannot follow has '
+             'failed, however expert it sounds.'],
   who=['Lina Petrova'],
-  facts=['The leaflet and the label genuinely differ.',
-         'The patient trusts the maker’s book over the pharmacy’s slip.',
-         'The label carries the prescriber’s order for her.',
-         'Her trust in print is reasonable, and aimed at the wrong paper.'],
-  question='How does the student keep her trust whole and move it to the right paper?',
-  questions=['What is the leaflet right about, and what does saying so buy?',
-             'What sentence moves her trust without calling her wrong?',
-             'Where does she go if the worry stays, and who says so?'],
-  words=['the leaflet', 'a label', 'the prescriber', 'to match', 'plain'],
-  language=[('Keeping the trust before moving it', ['The book is right — for everybody.',
-                                         'Your label is right for you: your doctor wrote this for you.']),
-            ('Leaving the door open', ['If the worry stays, ask us — the label says where.'])],
-  how='In threes. Five minutes. One person is the patient and says how it felt.',
-  point='You can move trust from one paper to another without breaking it.',
-  ask='Say the two sentences in order: the keeping, then the moving.',
-  note='The case is won when the patient keeps her trust in print — all of it — and aims it right.',
-  icons=['book', 'plabel', 'person', 'speech']),
+  facts=['The clever words are accurate and well learned.',
+         'The reader is a patient, untrained, with nobody to '
+         'ask.',
+         'Plain language on a label is aiming correctly, not '
+         'making it too simple.',
+         'The same student’s bench notes should keep the '
+         'clever words.'],
+  question='How does Lina move the line from clever to '
+           'followable without crushing the pride behind it?',
+  questions=['Where do the clever words belong, if not on the '
+             'label?',
+             'What does “aiming correctly” mean for a label’s '
+             'words?',
+             'What is the plain version of this whole line?'],
+  words=['the label', 'plain language', 'to follow', 'to '
+         'tell', 'to leave out'],
+  language=[('Honouring the learning', ['Those words are '
+                                        'right — on the bench '
+                                        'and in the record.',
+                                        'The label has a '
+                                        'different reader, '
+                                        'that is all.']),
+            ('Aiming at the patient', ['Take two tablets '
+                                       'twice a day, by '
+                                       'mouth.',
+                                       'Plain here is more '
+                                       'precise, not '
+                                       'less.'])],
+  how='In threes. Five minutes. One person is the proud '
+      'classmate; the plain version must win without losing '
+      'them.',
+  point='You can separate the two readers: clever, precise words for the bench and the record; plain, followable words for the patient. That is aiming, not making it too simple.',
+  ask='Say the sentence that respects the learning, and the '
+      'plain line that a patient could actually follow.',
+  note='The classmate is not wrong to know the words; they '
+       'are wrong about the reader. The case fixes the aim, '
+       'not the knowledge.',
+  icons=['form', 'speech', 'person', 'tick'],
+  ),
 ],
 
-end_fig_title='THE LABEL, ON ONE PAGE',
-end_fig_steps=['The label is the prescription’s public voice: same order, new listener.',
-               'Five lines: patient, medicine, directions, warnings, pharmacy.',
-               'The directions are copied word for word — the messenger, not the editor.',
-               'Warnings are short, plain, one per sticker, impossible to miss.',
-               'Every given line must match the paper. Close is not a verdict.',
-               'Wrong labels are reprinted and torn. Kindness goes into the query.'],
-end_fig_note='Six lines. The third is the one the kinder-label case tested.',
+end_fig_title='THE LABEL, IN ONE PICTURE',
+end_fig_steps=['The label is the one part of the visit that '
+               'goes home — and it goes alone.',
+               'Each line does one job: tells you, says, '
+               'shows.',
+               'The direction answers three questions: how '
+               'much, how often, how.',
+               'The how is the quiet one, and often the one '
+               'that matters most.',
+               'A finished line leaves only one reading open.',
+               'Plain words beat clever ones, because the '
+               'reader cannot ask.'],
+end_fig_note='Six lines. If you only remember one, remember: '
+             'write for a tired stranger with nobody to ask — '
+             'answer how much, how often and how.',
 end_fig_cap='The whole of Unit 4 on one page.',
 
-p1_recap=['You have said, in English, what a label carries in your own country and who reads each line.',
-          'You have met the label’s job: turning a box into one person’s medicine.'],
-p1_ask='Which of the three questions was hardest to answer in English?',
-p1_icons=['person', 'pillbottle', 'plabel', 'flash'],
-p2_recap=['Eight terms you can now define: a label, the directions, a warning, the leaflet, to copy, to match, exact, plain.',
-          'The frames that carry the rules: is copied from, matches, does not match.',
-          'One rule to keep: the directions are copied, never improved.'],
-p2_ask='Which three of the eight terms name things, and which name what we do to them?',
-p3_recap=['You have gone from knowing a term when you see it to defining it yourself.',
-          'Every term in this part comes back in the listening, so say them out loud now.'],
-p3_ask='Define four of the eight terms without looking at the page.',
-p3_icons=['plabel', 'flash', 'book', 'tick'],
-p4_recap=['Is copied from names the birth. Matches names the check. Does not match is the alarm.',
-          'When the two disagree, the paper wins, and the label is printed again.'],
-p4_ask='Which verb belongs to the making, and which to the checking — and why that order?',
-p10_recap=['You can name the label’s five lines, their listeners and their sources, and check a label against its paper aloud.',
-           'You can write label lines a stranger could follow, and report a matching round with its verdict and its names.',
-           'Unit 5 opens the bench: the tools that fill the labelled pack. The label you learned here is what they all work towards.'],
-p10_ask='Walk the five lines with their listeners, from memory, to the person next to you.',
+p1_recap=['You have met the lines of a label and the job each '
+          'one does.',
+          'You have met the idea under it all: the label goes '
+          'home alone and must speak for itself.'],
+p1_ask='Which of the three warm-up questions was hardest to '
+       'answer in English?',
+p1_icons=['form', 'pen', 'flash', 'tick'],
+p2_recap=['Eight terms you can now use: the label, the '
+          'direction line, the warning, the quantity, to tell, '
+          'to show, to follow, to leave out.',
+          'Ten sentences that read a label and turn a direction '
+          'into words a patient can follow.'],
+p2_ask='Which three of the eight terms would you need to '
+       'describe one direction line?',
+p3_recap=['You have gone from knowing a term when you see it to '
+          'using it yourself.',
+          'Every term in this part comes back in the listening, '
+          'so say them out loud now.'],
+p3_ask='Say four of the eight terms without looking at the '
+       'page.',
+p4_recap=['Tells you, says and shows are the label verbs, and '
+          'they live with how much, how often, how.',
+          'A direction answers all three questions, or it sends '
+          'the patient into one as a guess.'],
+p4_ask='Say what each line of the nearest label does, using '
+       'tells, says or shows.',
+p10_recap=['You can read a label line by line and turn a '
+           'direction into one a patient can follow.',
+           'You can write the card, the plain rewrite, and the '
+           'quiet-how lines.',
+           'Unit 6 writes the whole instruction in one '
+           'sentence; Unit 8 checks the counting and measuring '
+           'behind the quantity.'],
+p10_ask='Turn the direction on your partner’s card into a '
+        'label line from memory, answering all three '
+        'questions.',
 )
 
 for _i, _pt in enumerate([
-    'You now know what the label is: the same order as the paper, speaking to a new listener in plain words.',
-    'You now know how the label and the leaflet divide the work: the book describes for everybody; the letter orders for you.',
-    'You now know how a label earns its pack: read aloud against the paper, line by line, with close refused as a verdict.']):
+    'You now know what makes the label special: it goes home '
+    'alone, and must answer every question in time.',
+    'You now know the turn from direction to label — and the '
+    'how, the question most easily left out.',
+    'You now know the risk of the line that reads two ways, '
+    'where both readers feel sure.']):
     U['listening'][_i]['point'] = _pt
-U['listening'][0]['ask'] = 'Why does the patient get five lines and not the whole letter?'
-U['listening'][1]['ask'] = 'Which paper wins for this patient, and in whose words did Lina say why?'
-U['listening'][2]['ask'] = 'Why is a wrong label torn rather than thrown away whole?'
+U['listening'][0]['ask'] = 'What is the one thing with nobody '\
+                           'beside it, and what must it do?'
+U['listening'][1]['ask'] = 'What three questions must a label '\
+                           'line answer, and which is skipped?'
+U['listening'][2]['ask'] = 'How can one correct line still be '\
+                           'read two ways, and whose fault is it?'
 
 for _i, _pt in enumerate([
-    'You can present a label line in four moves: name, listener, source, failure.',
-    'You can give the copying rule its reasons, which is what separates a rule from a habit.',
-    'You can run a matching round aloud, with verdicts that carry their next step.']):
+    'You can read a label line by line and give each line its '
+    'job.',
+    'You can open a hiding line into one that answers all '
+    'three questions.',
+    'You can catch an ambiguous line and close the second '
+    'door, without guessing.']):
     U['speaking'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'The five lines each speak to one listener, and the pharmacy writes only the last of them.',
-    'Kindness that changes the order is the fault the matching round exists to catch — and the kindness belongs in the query.',
-    'The label’s journey is a metre long, and every step exists because the one below it once failed.']):
+    'The label must work alone: answer how much, how often and '
+    'how, and leave one reading open.',
+    'The same label in two kitchens matches only if it was '
+    'finished before it left the building.',
+    'Plain words beat clever ones on a label, because the '
+    'reader cannot ask what they mean.']):
     U['reading'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'Three plain lines put a name, a form and an answerable address on a box.',
-    'A warning is one idea, eight words, no please — loud enough for midnight.',
-    'A matching report names the line, not the word, and closes with two names and a time.']):
+    'The card turns four questions into one followable line, and '
+    'the how is the one most skipped.',
+    'A plain rewrite answers all three questions and leaves no '
+    'unclear word standing.',
+    'The quiet how, given its own line, is where a label is '
+    'most often saved or lost.']):
     U['writing'][_i]['point'] = _pt

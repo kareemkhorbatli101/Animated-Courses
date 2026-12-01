@@ -194,4 +194,9 @@ ICON_FOR = {
  'quantity': 'balance', 'read through': 'form', 'find': 'flash', 'mark': 'pen',
  'there is …': 'tick', 'there are …': 'counttriangle',
  'there is no …': 'cross', 'is there …?': 'book',
+ 'ask about': 'book', 'listen': 'person', 'tell': 'send', 'bring in': 'door',
+ 'allergy': 'cross', 'answer': 'form', 'note': 'pen', 'pharmacist': 'person',
+ 'do you …?': 'book', 'does she …?': 'person',
+ 'have you had …?': 'clock', 'yes, I do / no, I have not': 'tick',
+ 'yes, i do / no, i have not': 'tick',
 }

@@ -4,1141 +4,1614 @@ import figs2 as F
 U = dict(
 num=4,
 level='A2.1',
+allow=['allergy', 'allergies', 'evidence', 'bare'],
 title='The Three Questions at the Counter',
-strap='CEFR A2.1  ·  Grammar: have you … before?: asking about what has happened  '
-      '·  Three questions, asked without frightening anybody',
-threads={'domain': ['the three questions', 'allergies', 'what else is taken'],
-         'function': ['asking about experience', 'listening to the answer', 'passing it on']},
-can_do=['ask whether a person has taken a medicine before',
-        'ask what else a person takes, in words that invite a full answer',
-        'ask about allergies, and hear the answer all the way to its end',
-        'pass an answer to the pharmacist in the words it was said in',
-        'write the three answers down so a colleague can use them'],
-recycles='missing and complete, a query and an answer, safe, from Unit 3',
-allow=['shrink', 'shrinks'],
-prepares='Unit 5, where the medicine goes over the counter and comes back in the '
-         'patient’s own words',
+strap='CEFR A2.1  ·  Grammar: questions with do, does and have — do '
+      'you take…? have you had…?  ·  Three small questions, asked for '
+      'the pharmacist, every time',
+threads={'domain': ['the pharmacist', 'the allergy', 'the note'],
+         'function': ['asking the three questions', 'listening to the '
+                      'whole answer', 'bringing the pharmacist in']},
+can_do=['ask the three counter questions with do, does and have',
+        'listen to the whole answer before writing anything',
+        'note down answers in the person’s own words',
+        'bring the pharmacist in with one warm sentence',
+        'never turn an answer into advice at the counter'],
+recycles='Unit 2’s polite asking and Unit 3’s honest reading. The '
+         'same care now turns to the person’s answers.',
+prepares='Unit 5, where the medicine is handed over and the person '
+         'says the plan back to you.',
 
-warm=['What do you ask a person at the counter before a medicine is handed over, '
-      'in your own pharmacy?',
-      'Why do you think the questions are asked at the counter, and not read '
-      'from the record?',
-      'What do you do when an answer surprises you?'],
-warm_fig=F.icon_cards('THE THREE QUESTIONS',
-    [('taken it before?','clock'),('anything else you take?','pillbottle'),
-     ('any allergies?','cross')], cols=3,
-    note='Three questions. By the end of this unit each one has its words and its reason.'),
-warm_fig_cap='The three questions, as pictures. The words come next.',
-warm_fig2=F.step_sequence('WHY THE COUNTER ASKS, THOUGH THE RECORD KNOWS',
-    ['The record shows the past. The person carries the present.',
-     'A new medicine since last month lives in the answer, not the file.',
-     'An allergy found last week is news the screen has not heard.',
-     'So the counter asks, every time, and listens to the end.'],
-    stop_points=[4],
-    note='The marked line is the skill: the answer is only safe when it is finished.'),
-warm_fig2_cap='The reason under the habit: the person knows things the record does not.',
-warm_fig_alt='Three cards showing a clock, a medicine bottle and a cross for the '
-             'three questions, then a four-step figure on why the counter asks '
-             'although the record exists.',
+warm=['Somebody buys a simple medicine from a shelf. What could the '
+      'counter usefully ask before the money moves?',
+      'Who should hear the answers to health questions — the person '
+      'who asks them, or somebody else?',
+      'Why might a person give a short answer to a big question? '
+      'What helps them say more?'],
+warm_fig=F.mini_table('THE THREE QUESTIONS, AND WHY',
+    ['Question', 'What the answer tells the pharmacist'],
+    [['Have you had it before?', 'whether this is old ground or '
+      'new'],
+     ['Do you take any other medicines?', 'what else is in the '
+      'picture'],
+     ['Do you have any allergies?', 'what must be kept away from '
+      'this person'],
+     ['— and every answer goes', 'to the pharmacist, in the '
+      'person’s own words'],
+     ['— and no answer becomes', 'advice from the counter']],
+    highlight=[3]),
+warm_fig_cap='Three questions, one destination. The counter asks and '
+             'carries; the pharmacist weighs and decides.',
+warm_fig2=F.icon_cards('FIVE WORDS OF THE THREE QUESTIONS',
+    [('the pharmacist','person'),('the allergy','cross'),
+     ('the note','pen'),('to listen','book'),
+     ('to bring in','door')], cols=5,
+    note='Five words. You will run the whole three-question habit '
+         'with them by the end of this unit.'),
+warm_fig2_cap='The same five words, as pictures to point at.',
+warm_fig_alt='A table of the three counter questions and where every '
+             'answer goes: to the pharmacist, never into advice.',
 
-preview_intro='Everything in this unit uses these eight words and these ten sentences. '
-              'Read this page first. Say each word out loud. Then come back to this page '
-              'whenever a task stops making sense.',
-set_fig_title='THE EIGHT WORDS OF UNIT 4',
-set_fig_cap='The eight words you will be able to say by the end of this unit.',
+preview_intro='Everything in this unit uses these eight terms and '
+              'these ten sentences. Read this page first. Say each '
+              'term out loud. Then come back to this page whenever a '
+              'task stops making sense.',
+set_fig_title='THE EIGHT TERMS OF UNIT 4',
+set_fig_cap='The eight terms you will be able to use by the end of '
+            'this unit.',
 set=[
- dict(term='an allergy', pos='noun', thread='domain',
-      definition='a body’s strong bad answer to something, remembered for life',
-      example='Do you have any allergies?',
-      collocation='any allergies  ·  a known allergy', recycle=[4, 5, 9]),
- dict(term='allergic', pos='adjective', thread='domain',
-      definition='having an allergy to something',
-      example='She is allergic to one kind of plaster.',
-      collocation='allergic to  ·  not allergic', recycle=[4, 5, 9]),
- dict(term='to take', pos='verb', thread='domain',
-      definition='to use a medicine, of any form',
-      example='Have you taken this before?',
-      collocation='take a medicine  ·  taken before', recycle=[4, 5, 6]),
- dict(term='before', pos='adverb', thread='function',
-      definition='at some time in the past, up to now',
-      example='Have you had it before, or is it new to you?',
-      collocation='before now  ·  taken it before', recycle=[4, 6, 10]),
- dict(term='anything else', pos='phrase', thread='function',
-      definition='any other thing, besides what was already said',
-      example='Is there anything else you take, from anywhere?',
-      collocation='anything else at all  ·  nothing else', recycle=[4, 7, 10]),
- dict(term='to be sure', pos='phrase', thread='function',
-      definition='to know something so well that no doubt is left',
-      example='I ask everybody, to be sure.',
-      collocation='to be sure  ·  are you sure?', recycle=[4, 8, 10]),
- dict(term='to pass on', pos='verb', thread='domain',
-      definition='to give an answer to the next person, unchanged',
-      example='I will pass that on to the pharmacist now.',
-      collocation='pass it on  ·  passed on in the same words', recycle=[4, 7, 8]),
- dict(term='new', pos='adjective', thread='function',
-      definition='never met before',
-      example='So this one is new to you.',
-      collocation='new to you  ·  something new', recycle=[4, 5, 6]),
+ dict(term='the pharmacist', pos='noun', thread='domain',
+      definition='the person in the building who weighs answers and '
+                 'decides',
+      example='The pharmacist decides; the counter asks and '
+              'carries.',
+      collocation='bring the pharmacist in  ·  ask the pharmacist', recycle=[5, 7]),
+ dict(term='the allergy', pos='noun', thread='domain',
+      definition='a thing this person’s body must be kept away from',
+      example='An allergy answer goes straight to the pharmacist.',
+      collocation='a known allergy  ·  any allergies?', recycle=[5, 9]),
+ dict(term='the answer', pos='noun', thread='domain',
+      definition='what the person says back, whole and in their own '
+                 'words',
+      example='The answer belongs to the pharmacist, not to the '
+              'counter.',
+      collocation='the whole answer  ·  note the answer', recycle=[6, 8]),
+ dict(term='the note', pos='noun', thread='domain',
+      definition='the person’s answers, written short and true',
+      example='The note carries the answers across the room.',
+      collocation='a counter note  ·  in their own words', recycle=[6, 8]),
+ dict(term='to ask about', pos='verb', thread='function',
+      definition='to put one of the three questions, warmly',
+      example='Ask about other medicines the same way every time.',
+      collocation='ask about allergies  ·  asked about it first', recycle=[5, 10]),
+ dict(term='to listen', pos='verb', thread='function',
+      definition='to hear the whole answer before doing anything',
+      example='Listen to the end; the last words often matter '
+              'most.',
+      collocation='listen to the whole answer  ·  listened first', recycle=[6, 9]),
+ dict(term='to tell', pos='verb', thread='function',
+      definition='to give the answers onward, exactly as they were '
+                 'said',
+      example='Tell the pharmacist what was said, not what you '
+              'think.',
+      collocation='tell the pharmacist  ·  told in their words', recycle=[7, 10]),
+ dict(term='to bring in', pos='verb', thread='function',
+      definition='to invite the pharmacist to the counter, warmly',
+      example='Bring the pharmacist in before any advice is '
+              'needed.',
+      collocation='bring her in now  ·  brought in early', recycle=[7, 9]),
 ],
-set_note='Eight words. Say each one out loud twice before you go on.',
+set_note='Eight terms. Say each one out loud twice before you go '
+         'on.',
 receptive=[
- dict(term='a reaction', definition='what the body did when it met the thing',
-      example='She had a reaction to it years ago.'),
- dict(term='a rash', definition='red, sore skin, often the body’s first loud word',
-      example='A rash after a new medicine is an answer to pass on.'),
- dict(term='swelling', definition='a part of the body growing bigger than it should',
-      example='Swelling of the lips or the mouth is never waited out.'),
- dict(term='from the shop', definition='bought without a prescription, anywhere at all',
-      example='Medicines from the shop count too.'),
- dict(term='herbal', definition='made from plants, and still a medicine to us',
-      example='Herbal teas and drops belong in the answer.'),
- dict(term='the three answers', definition='what the person said, written as three short lines',
-      example='The three answers travel with the basket.'),
- dict(term='to interrupt', definition='to speak before the other person has finished',
-      example='Do not interrupt the answer, even a slow one.'),
- dict(term='to double-check', definition='to ask again, in other words, to be sure',
-      example='Petra double-checked the allergy answer at the bench.'),
- dict(term='a surprise', definition='a thing you did not expect',
-      example='A surprise in an answer is a reason to slow down.'),
- dict(term='it depends', definition='the answer when one answer will not do',
-      example='“Can I take it with food?” — it depends, so ask the pharmacist.'),
+ dict(term='the three questions', definition='had it before? other '
+      'medicines? any allergies?',
+      example='The three questions are asked in the same order '
+              'every time.'),
+ dict(term='the shelf medicine', definition='a medicine sold without '
+      'a prescription',
+      example='Even a shelf medicine gets the three questions.'),
+ dict(term='in their own words', definition='exactly as the person '
+      'said it, not improved',
+      example='Write the answer in their own words, even when it is '
+              'long.'),
+ dict(term='the whole answer', definition='everything the person '
+      'says, to the end',
+      example='The whole answer includes the quiet part at the '
+              'end.'),
+ dict(term='the counter decision', definition='the decision the '
+      'counter never makes',
+      example='There is no counter decision about medicines — only '
+              'the pharmacist’s.'),
+ dict(term='every time', definition='for everyone, on every visit, '
+      'without choosing',
+      example='The questions are for every time, not for '
+              'strangers.'),
+ dict(term='the short answer', definition='the quick reply that may '
+      'hide a longer one',
+      example='A short answer is an invitation to listen, not to '
+              'move on.'),
+ dict(term='warmly', definition='with a kind voice and real '
+      'attention',
+      example='Asked warmly, a big question gets a true answer.'),
+ dict(term='the regular', definition='a person the counter knows '
+      'well',
+      example='A regular gets the three questions too — that is the '
+              'habit.'),
+ dict(term='the counter’s job', definition='ask, listen, note, '
+      'tell, bring in',
+      example='Five verbs are the counter’s whole job here.'),
 ],
 
 phrase_fig_title='WHAT YOU SAY, AND WHEN',
-phrase_fig_cap='Ten sentences. They carry the three questions and their answers.',
+phrase_fig_cap='Ten sentences. They ask the three questions and carry '
+               'the answers to the right person.',
 phrases=[
- ('The first question',
-  ['Have you taken this before?',
-   'Is it new to you, or have you had it before?']),
- ('The second question',
-  ['Is there anything else you take, from anywhere?',
-   'Medicines from the shop count too. And herbal ones.']),
- ('The third question',
+ ('Asking the three',
+  ['Have you had this one before?',
+   'Do you take any other medicines — anything at all?']),
+ ('Asking the third',
   ['Do you have any allergies?',
-   'Has any medicine ever disagreed with you?']),
- ('Hearing and passing on',
-  ['Thank you. Tell me a little more about that.',
-   'I will pass that on to the pharmacist now.',
-   'I ask everybody, to be sure.']),
+   'And does the doctor know about this one?']),
+ ('Listening and noting',
+  ['Thank you — let me note that in your own words.',
+   'Anything else, even something small?']),
+ ('Bringing the pharmacist in',
+  ['One moment, please — our pharmacist will want to hear '
+   'this.',
+   'This is a good question for her, not for me.']),
 ],
-phrase_note='Say the whole sentence. Do not say half of it.',
+phrase_note='Do and does open the habit questions; have you had opens '
+            'the history question. And the counter’s last line is '
+            'always a door: the pharmacist comes in, warmly, '
+            'early.',
 
 preview_task=dict(kind='match',
-  rubric='Match each word with what it means.',
-  how='Use the pictures above. Do this before you read anything else in this unit.',
-  pairs=[('an allergy', 'a body’s strong bad answer, remembered for life'),
-         ('allergic', 'having an allergy to something'),
-         ('anything else', 'any other thing, besides what was said'),
-         ('to be sure', 'to know something with no doubt left'),
-         ('to pass on', 'to give an answer to the next person, unchanged'),
-         ('new', 'never met before')]),
+  rubric='Match each term with what it means.',
+  how='Use the three-questions table above. Do this before you read '
+      'anything else in this unit.',
+  pairs=[('the pharmacist', 'the person who weighs answers and '
+          'decides'),
+         ('the allergy', 'a thing this body must be kept away '
+          'from'),
+         ('the note', 'the answers, written short and true'),
+         ('to listen', 'to hear the whole answer first'),
+         ('to tell', 'to give the answers onward, as said'),
+         ('to bring in', 'to invite the pharmacist to the '
+          'counter')]),
 
 vocab_tasks=[
- dict(kind='gap', rubric='Write the missing word. Each word is used once.',
-      example='Have you taken this before?',
-      how='The eight words are on the preview page.',
-      pairs=[('Have you ____________ this before?', 'taken'),
-             ('Do you have any ____________?', 'allergies'),
-             ('She is ____________ to one kind of plaster.', 'allergic'),
-             ('Is there ____________ else you take?', 'anything'),
-             ('I ask everybody, to be ____________.', 'sure'),
-             ('I will ____________ that on to the pharmacist now.', 'pass'),
-             ('So this one is ____________ to you.', 'new'),
-             ('Have you had it ____________, or is it new?', 'before')]),
+ dict(kind='gap', rubric='Write the missing term. Each term is used '
+                         'once.',
+      example='The pharmacist decides; the counter asks and '
+              'carries.',
+      how='The eight terms are on the preview page.',
+      pairs=[('The ____________ decides; the counter asks and '
+              'carries.', 'pharmacist'),
+             ('An ____________ answer goes straight to the '
+              'pharmacist.', 'allergy'),
+             ('The ____________ belongs to the pharmacist, not to '
+              'the counter.', 'answer'),
+             ('The ____________ carries the answers across the '
+              'room.', 'note'),
+             ('____________ other medicines the same way every '
+              'time.', 'Ask about'),
+             ('____________ to the end; the last words often '
+              'matter most.', 'Listen'),
+             ('____________ the pharmacist what was said, not what '
+              'you think.', 'Tell'),
+             ('____________ the pharmacist ____________ before any '
+              'advice is needed.', 'Bring … in')]),
  dict(kind='odd',
-      rubric='Three of the four belong together. Circle the one that does not, and say why.',
-      how='There is more than one good reason in some lines. Say yours out loud.',
-      example='a rash / swelling / a reaction / the counter  —  the counter is a place, not a body’s answer',
-      bank=['a body’s answer', 'a question word', 'an action', 'a kind of medicine'],
+      rubric='Three of the four belong together. Circle the one '
+             'that does not, and say why.',
+      how='Say your reason out loud. More than one reason can be '
+          'right.',
+      example='the pharmacist / the allergy / the note / to listen  '
+              '—  to listen is a verb, the others are nouns',
+      bank=['a person', 'a thing on paper', 'something the counter '
+            'does', 'an answer'],
       bank_head='The four groups these words fall into',
-      pics=['an allergy', 'anything else', 'to pass on', 'herbal'],
-      pairs=[('a rash / swelling / a reaction / the three answers', 'the three answers'),
-             ('before / anything else / new / to interrupt', 'to interrupt'),
-             ('to take / to pass on / to double-check / allergic', 'allergic'),
-             ('herbal / from the shop / on prescription / a surprise', 'a surprise'),
-             ('to be sure / to double-check / to ask again / the rash', 'the rash')]),
- dict(kind='gap', rubric='Put the word that goes with it, and say why the two live together.',
-      example='any allergies',
-      how='These are the words that live together. Learn them in pairs.',
-      pairs=[('any ____________', 'allergies'),
-             ('____________ to', 'allergic'),
-             ('taken it ____________', 'before'),
-             ('____________ else at all', 'anything'),
-             ('____________ it on', 'pass'),
-             ('____________ to you', 'new')]),
- dict(kind='short', rubric='Say these out loud to your partner. Then write them.',
-      example='Ask the first question.  (Have you taken this before?)',
-      how='Use the sentences from the preview page.',
-      pairs=[('Ask the first question.', 'Have you taken this before?'),
-             ('Ask the second question, in full.', 'Is there anything else you take, from anywhere?'),
-             ('Ask the third question.', 'Do you have any allergies?'),
-             ('Invite more, after a surprise.', 'Thank you. Tell me a little more about that.'),
-             ('Say why you ask everybody.', 'I ask everybody, to be sure.'),
-             ('Say what happens to the answer.', 'I will pass that on to the pharmacist now.')]),
+      pics=['person', 'pen', 'book', 'speech'],
+      pairs=[('the pharmacist / the allergy / the note / to '
+              'listen', 'to listen'),
+             ('to ask about / to listen / to tell / the '
+              'answer', 'the answer'),
+             ('the whole answer / the short answer / in their own '
+              'words / the pharmacist', 'the pharmacist'),
+             ('the regular / the pharmacist / the person / the '
+              'note', 'the note'),
+             ('warmly / every time / to bring in / in their own '
+              'words', 'to bring in')]),
+ dict(kind='gap', rubric='Put the word that goes with it.',
+      example='bring the pharmacist in',
+      how='These are the words that live together. Learn them in '
+          'pairs.',
+      pairs=[('bring the pharmacist ____________', 'in'),
+             ('any ____________?', 'allergies'),
+             ('the ____________ answer', 'whole'),
+             ('in their own ____________', 'words'),
+             ('ask ____________ other medicines', 'about'),
+             ('____________ the pharmacist what was said', 'tell')]),
+ dict(kind='short', rubric='Say these out loud to your partner. '
+                           'Then write them.',
+      example='Ask the first question.  (Have you had this one '
+              'before?)',
+      how='Use the sentences from the preview page. Then ask your '
+          'partner the three questions, in your own words, in '
+          'order.',
+      pairs=[('Ask the first question.',
+              'Have you had this one before?'),
+             ('Ask the second question.',
+              'Do you take any other medicines — anything at '
+              'all?'),
+             ('Ask the third question.',
+              'Do you have any allergies?'),
+             ('Invite more.',
+              'Anything else, even something small?'),
+             ('Note it.',
+              'Thank you — let me note that in your own words.'),
+             ('Bring the pharmacist in.',
+              'One moment, please — our pharmacist will want to '
+              'hear this.')]),
 ],
 
-g_point='have you … before?: asking about what has happened',
-g_source='the three questions on the preview page',
-g_rule=['Have you taken this before? asks about any time up to now, without asking '
-        'for a date.',
-        'Make it with have you and the third form: taken, had, used.',
-        'The answer is yes, I have or no, I have not — and then the real '
-        'answer follows, and you wait for it.',
-        'When did you take it? comes later, and only if it matters. The first '
-        'question opens the door; it does not search the house.'],
-g_mnemonic_title='THREE QUESTIONS, THREE DOORS OPENED',
-g_mnemonic=[('Have you taken this before?', 'opens the past, without a date',
-             'No — it is new to me.', 'clock'),
-            ('Is there anything else you take?', 'opens the whole shelf at home',
-             'Only something herbal, for sleep.', 'pillbottle'),
-            ('Do you have any allergies?', 'opens the body’s memory',
-             'One plaster brings me out in a rash.', 'cross')],
-g_mnemonic_cap='Three questions, three doors. Each answer is bigger than yes or no.',
-g_mnemonic_note='If you only learn one form, learn have you taken: it carries all three.',
-g_fig=('TWO WAYS TO ASK THE SAME THING', 'SHUT QUESTIONS',
-       ['Taken it before, yes?', 'Nothing else, right?', 'No allergies?',
-        'All fine?'],
-       'OPEN QUESTIONS',
-       ['Have you taken this before, or is it new to you?',
-        'Is there anything else you take, from anywhere?',
-        'Do you have any allergies? Has anything ever disagreed with you?',
-        'Is there anything you want to ask me?'],
-       'four questions that invite a yes',
-       'four questions that invite the truth'),
-g_fig_cap='The left column is faster. The right column is the one that finds things.',
+g_point='questions with do, does and have: do you take…? have you '
+        'had…?',
+g_source='the asking sentences on the preview page',
+g_rule=['Do opens a question about you or they: do you take any '
+        'other medicines?',
+        'Does opens a question about he, she or it: does the doctor '
+        'know?',
+        'Have you had asks about before now: have you had this one '
+        'before?',
+        'The verb after do and does is bare: do you take, not do '
+        'you takes.',
+        'Short answers keep the opener: yes, I do; no, she does '
+        'not; yes, I have.'],
+g_mnemonic_title='FOUR SHAPES OF THE COUNTER QUESTION',
+g_mnemonic=[('do you …?', 'a habit, asked about you',
+             'Do you take any other medicines?', 'book'),
+            ('does she …?', 'a habit, asked about another',
+             'Does the doctor know about this one?', 'person'),
+            ('have you had …?', 'before now, up to today',
+             'Have you had this one before?', 'clock'),
+            ('yes, I do / no, I have not', 'the short answer',
+             'Yes, I do — two things, actually.', 'tick')],
+g_mnemonic_cap='Two habit openers, one history opener, and the short '
+               'answers that keep their shape.',
+g_mnemonic_note='If you only learn one thing, learn the bare verb: do '
+                'you take, does she know — never do you takes.',
+g_fig=('TWO WAYS TO ASK THE THREE', 'THE CHECKLIST VOICE',
+       ['Other medicines?', 'Allergies?', 'Had it before?',
+        'Next, please.'],
+       'THE LISTENING VOICE',
+       ['Do you take any other medicines — anything at all?',
+        'Do you have any allergies?',
+        'Have you had this one before?',
+        'Anything else, even something small?'],
+       'answers shrink to yes and no', 'answers open up and get '
+       'true'),
+g_fig_cap='The same three questions, asked two ways. Only one way '
+          'gets the whole answer.',
 g_tasks=[
- dict(kind='gap', rubric='Write have you, has or have.',
-      example='Have you taken this before?',
-      pairs=[('____________ taken this before?', 'Have you'),
-             ('____________ anything ever disagreed with you?', 'Has'),
-             ('No, I ____________ not. It is new to me.', 'have'),
-             ('____________ had it before, or is it new?', 'Have you'),
-             ('____________ she taken it before?', 'Has'),
-             ('Yes, I ____________. For years.', 'have')]),
- dict(kind='short', rubric='Make the shut question open.',
-      example='No allergies?  →  Do you have any allergies?',
-      pairs=[('No allergies?', 'Do you have any allergies?'),
-             ('Taken it before, yes?', 'Have you taken this before, or is it new to you?'),
-             ('Nothing else, right?', 'Is there anything else you take, from anywhere?'),
-             ('All fine?', 'Is there anything you want to ask me?'),
-             ('Just the one medicine?', 'Is there anything else you take — from the shop too?'),
-             ('Never had a problem?', 'Has any medicine ever disagreed with you?')]),
- dict(kind='short', rubric='What do you ask? Write the question.',
-      example='You want to know about the past, with no date.  →  Have you taken this before?',
-      pairs=[('You want to know about the past, with no date.', 'Have you taken this before?'),
-             ('You want the whole shelf at home.', 'Is there anything else you take, from anywhere?'),
-             ('You want the body’s memory.', 'Do you have any allergies?'),
-             ('The answer surprised you.', 'Thank you. Tell me a little more about that.'),
-             ('The person asks why you ask.', 'I ask everybody, to be sure.'),
-             ('You want to check it is new.', 'So this one is new to you?')]),
- dict(kind='gap', rubric='One word is wrong in each line. Write the right word.',
-      example='Have you taken this before? — correct',
-      pairs=[('Have you took this before?', 'taken'),
-             ('Do you has any allergies?', 'have'),
-             ('Is there anything other you take?', 'else'),
-             ('She is allergic of one plaster.', 'to'),
-             ('I will pass that on at the pharmacist.', 'to'),
-             ('Has any medicine ever disagree with you?', 'disagreed')]),
+ dict(kind='gap', rubric='Write do, does, or have.',
+      example='____________ you take any other medicines?  →  Do',
+      pairs=[('____________ you take any other medicines?', 'Do'),
+             ('____________ you had this one before?', 'Have'),
+             ('____________ the doctor know about this one?', 'Does'),
+             ('____________ you have any allergies?', 'Do'),
+             ('____________ she take it every day?', 'Does'),
+             ('____________ you had it as a child?', 'Have')]),
+ dict(kind='short', rubric='Rewrite the checklist question as a '
+                           'listening question.',
+      example='Other medicines?  →  Do you take any other medicines '
+              '— anything at all?',
+      pairs=[('Other medicines?',
+              'Do you take any other medicines — anything at '
+              'all?'),
+             ('Allergies?',
+              'Do you have any allergies?'),
+             ('Had it before?',
+              'Have you had this one before?'),
+             ('Doctor knows?',
+              'Does the doctor know about this one?'),
+             ('Anything else?',
+              'Anything else, even something small?'),
+             ('Sure?',
+              'Take a moment — anything at all, even from long '
+              'ago?')]),
+ dict(kind='short', rubric='Answer from the three-questions table at '
+                           'the start of this unit.',
+      example='What does the first question tell the pharmacist?  '
+              '(whether this is old ground or new)',
+      pairs=[('What does the first question tell the pharmacist?',
+              'whether this is old ground or new'),
+             ('What does the second question tell her?',
+              'what else is in the picture'),
+             ('What does the third question tell her?',
+              'what must be kept away from this person'),
+             ('Where does every answer go?',
+              'to the pharmacist, in the person’s own words'),
+             ('What does no answer ever become?',
+              'advice from the counter'),
+             ('Who weighs and decides?',
+              'the pharmacist')]),
+ dict(kind='gap', rubric='Find what is wrong in each line and write '
+                         'the right word.',
+      example='Do you takes any other medicines?  →  take',
+      pairs=[('Do you takes any other medicines?', 'take'),
+             ('Does you have any allergies?', 'Do'),
+             ('Have you have it before?', 'had'),
+             ('Yes, I does.', 'do'),
+             ('The counter decides; the pharmacist asks.', 'asks; '
+              'the pharmacist decides'),
+             ('Tell the pharmacist what you think was said.', 'what '
+              'was said')]),
 ],
 
-listen_intro='Three recordings. Each one is two minutes or less. Do the task before you '
-             'listen, then the task while you listen, then the task after. The transcripts '
-             'are at the back of this book, but do not read them first.',
+listen_intro='Three recordings. Each one is short. Do the task '
+             'before you listen, then the task while you listen, '
+             'then the task after. The transcripts are at the back '
+             'of this book, but do not read them first.',
 listening=[
- dict(title='The three questions, asked well', genre='patient exchange',
-      what='a pharmacist asking the three questions before a first supply',
-      speakers=['Rosa Almeida', 'Mrs Ayse Demir'],
-      conv_lines=[('L', 'Before this goes home with you — three small questions.'),
-                  ('R', 'Of course.'),
-                  ('L', 'Have you taken this before?'),
-                  ('R', 'No. It is new to me.'),
-                  ('L', 'Is there anything else you take, from anywhere?'),
-                  ('R', 'Only something herbal, for sleep.')],
-      conv_note='Three questions, three real answers, and one of them is news.',
-      conv_cap='The two people, and the question that finds something.',
-      fig=F.exchange('WHO SAYS WHAT, AND WHEN', 'THE PHARMACIST',
-            ['Three small questions first.', 'Have you taken this before?',
-             'Anything else, from anywhere?', 'Do you have any allergies?'],
-            'THE PATIENT',
-            ['Of course.', 'No — it is new to me.', 'Something herbal, for sleep.',
-             'None that I know of.'],
-            note='The second answer is the one the pharmacist writes down.'),
-      fig_cap='The shape of the exchange, before you hear it.',
-      script=[('Rosa', 'Mrs Demir, your bag is nearly ready.'),
-              ('Patient', 'Lovely.'),
-              ('Rosa', 'Before this goes home with you — three small questions.'),
-              ('Patient', 'Of course.'),
-              ('Rosa', 'Have you taken this one before?'),
-              ('Patient', 'No. It is new to me.'),
-              ('Rosa', 'Then I will say a little more when I hand it over.'),
-              ('Rosa', 'Second question. Is there anything else you take?'),
-              ('Patient', 'Only my usual one, from here.'),
-              ('Rosa', 'Anything from the shop? Herbal things count too.'),
-              ('Patient', 'Well — something herbal, for sleep.'),
-              ('Rosa', 'Thank you. That is useful. What is it called?'),
-              ('Patient', 'I forget. A small brown bottle.'),
-              ('Rosa', 'Could you bring it next time, or telephone us the name?'),
-              ('Patient', 'I will bring it. I live two streets away.'),
-              ('Rosa', 'Perfect. Last question. Do you have any allergies?'),
-              ('Patient', 'None that I know of.'),
-              ('Rosa', 'Has any medicine ever disagreed with you?'),
-              ('Patient', 'Once, years ago. A rash, after one kind of tablet.'),
-              ('Rosa', 'Thank you for that. Do you know which kind?'),
-              ('Patient', 'My old doctor wrote it down somewhere.'),
-              ('Rosa', 'Then I will pass both things on to the pharmacist.'),
-              ('Patient', 'Is something wrong?'),
-              ('Rosa', 'Nothing is wrong. I ask everybody, to be sure.'),
-              ('Patient', 'You and your careful sentences again.'),
-              ('Rosa', 'Always, Mrs Demir. They are free, and they work.')],
+ dict(title='The three questions, asked whole', genre='counter '
+            'exchange',
+      what='Rosa asking Mr Novak the three questions about a '
+           'shelf medicine, and bringing the pharmacist in',
+      speakers=['Rosa Almeida', 'Mr Novak'],
+      conv_lines=[('L', 'Have you had this one before?'),
+                  ('R', 'Never. It is for my shoulder.'),
+                  ('L', 'Do you take any other medicines?'),
+                  ('R', 'Two, every morning.'),
+                  ('L', 'Thank you. One moment, please.'),
+                  ('R', 'You are getting the pharmacist? '
+                        'Good.')],
+      conv_note='Six turns: two questions, one true answer, and '
+                'the door opening.',
+      conv_cap='A shelf medicine, three questions, and a '
+               'pharmacist brought in early.',
+      fig=F.step_sequence('THE HABIT, MOVE BY MOVE',
+            ['Question one: have you had it before?',
+             'Question two: do you take any other medicines?',
+             'Question three: do you have any allergies?',
+             'The note: answers in their own words.',
+             'The door: the pharmacist, brought in warmly.'],
+            note='Five moves. Listen for which answer opens the '
+                 'door.'),
+      fig_cap='The shape of the habit, before you hear it.',
+      script=[('Mr Novak', 'Just this one, please. For my '
+               'shoulder.'),
+              ('Rosa', 'Of course. Three quick questions '
+               'first.'),
+              ('Rosa', 'Have you had this one before?'),
+              ('Mr Novak', 'Never. My neighbour said it is '
+               'good.'),
+              ('Rosa', 'Thank you. Do you take any other '
+               'medicines?'),
+              ('Mr Novak', 'Two, every morning. For my '
+               'heart.'),
+              ('Rosa', 'Two every morning — I will note that '
+               'down.'),
+              ('Rosa', 'And do you have any allergies?'),
+              ('Mr Novak', 'Not that I know of.'),
+              ('Rosa', 'Nothing from plasters, or creams, or foods?'),
+              ('Mr Novak', 'Nothing. My skin never minds anything.'),
+              ('Rosa', 'Thank you. One moment, please.'),
+              ('Mr Novak', 'Is something wrong?'),
+              ('Rosa', 'Nothing is wrong. New medicine, two '
+               'others in the picture.'),
+              ('Rosa', 'Our pharmacist will want to say '
+               'hello. She is just here.'),
+              ('Mr Novak', 'That is good service, actually.'),
+              ('Rosa', 'She is quick, too. Half a minute, most days.'),
+              ('Mr Novak', 'Then the wait is fine with me.'),
+              ('Rosa', 'Thank you. It is the safest minute we sell.'),
+              ('Rosa', 'It is the habit. Every new one, the '
+               'same three questions.'),
+              ('Mr Novak', 'And the questions go to her?'),
+              ('Rosa', 'In your own words. “Two every '
+               'morning, for my heart.”'),
+              ('Mr Novak', 'Word for word, then.'),
+              ('Mr Novak', 'My neighbour never mentioned questions.'),
+              ('Rosa', 'Different shop, maybe. Here it is every new one.'),
+              ('Rosa', 'Word for word. That is the whole job.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect to hear.',
-          how='You have not heard it yet. Guess from the picture, then listen and find out.',
-          example='The questions come   a) after the handover   b) before   c) by letter.   Answer: b',
-          bank=['new to her', 'the herbal bottle', 'the old rash', 'nothing wrong'],
-          bank_head='The four things the answers carry',
-          pics=['new', 'herbal', 'a rash', 'to be sure'],
-          pairs=[('The medicine is   a) her usual one   b) new to her   c) from the shop', 'b'),
-                 ('The second question finds   a) nothing   b) something herbal   c) an allergy', 'b'),
-                 ('The rash was   a) last week   b) years ago   c) never', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Have you taken this one before?',
-               pairs=[('Have you ____________ this one before?', 'taken'),
-                      ('Anything from the shop? ____________ things count too.', 'Herbal'),
-                      ('A small brown ____________.', 'bottle'),
-                      ('Do you have any ____________?', 'allergies'),
-                      ('Once, years ago. A ____________, after one kind of tablet.', 'rash'),
-                      ('I ask everybody, to be ____________.', 'sure')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Is the medicine new to her?  (yes)',
-               pairs=[('Is the medicine new to her?', 'yes'),
-                      ('What does she take for sleep?', 'something herbal'),
-                      ('What will she bring next time?', 'the bottle'),
-                      ('What happened years ago?', 'a rash'),
-                      ('Who gets both answers?', 'the pharmacist')])),
- dict(title='Passing the answers on', genre='colleague handover',
-      what='the counter passing the three answers to the pharmacist, word for word',
-      speakers=['Grace Mensah', 'Petra Horakova'],
-      conv_lines=[('L', 'Three answers on the Demir basket.'),
-                  ('R', 'Go on. In her words, please.'),
-                  ('L', 'New to her. Something herbal for sleep, name unknown.'),
-                  ('R', 'And the third?'),
-                  ('L', 'A rash after one kind of tablet, years ago. Which kind, unknown.'),
-                  ('R', 'Good passing-on. Both unknowns are mine now.')],
-      conv_cap='The handover of answers: short, exact, and in the person’s own words.',
-      fig=F.mini_table('THE THREE ANSWERS, AS THEY TRAVEL',
-            ['Question', 'Her words', 'What is unknown'],
-            [['taken before?', 'no — new to me', 'nothing'],
-             ['anything else?', 'something herbal, for sleep', 'the name — she will bring it'],
-             ['allergies?', 'a rash after one kind of tablet, years ago', 'which tablets']],
-            highlight=[1]),
-      fig_cap='The answers with their unknowns attached. The unknowns are the work.',
-      script=[('Grace', 'Petra, one minute. Three answers on the Demir basket.'),
-              ('Petra', 'Go on. In her words, please.'),
-              ('Grace', 'First: the new item is new to her.'),
-              ('Petra', 'So the handover talk is the long one. Good.'),
-              ('Grace', 'Second: something herbal, for sleep.'),
-              ('Petra', 'Which one?'),
-              ('Grace', 'Name unknown. A small brown bottle, she says.'),
-              ('Petra', 'Did we leave it there?'),
-              ('Grace', 'No. She will bring the bottle in. She lives close.'),
-              ('Petra', 'Well done. And the third answer?'),
-              ('Grace', 'A rash after one kind of tablet, years ago.'),
-              ('Petra', 'Which kind?'),
-              ('Grace', 'Unknown. Her old doctor wrote it down somewhere.'),
-              ('Petra', 'Then that is a question for her record, and maybe her surgery.'),
-              ('Grace', 'I wrote all three on the basket note.'),
-              ('Petra', 'In her words?'),
-              ('Grace', 'In her words. Rosa taught me that.'),
-              ('Petra', 'Why her words, Grace? Tell me back.'),
-              ('Grace', 'Because my words might shrink her answer.'),
-              ('Petra', 'Exactly. A tidy answer can lose the one thing that mattered.'),
-              ('Grace', 'So both unknowns go to you now?'),
-              ('Petra', 'Both unknowns are mine. That is what passing on means.'),
-              ('Grace', 'Then the basket is yours too.'),
-              ('Petra', 'Thank you. This was a clean handover.'),
-              ('Grace', 'I will tell Rosa you said so.'),
-              ('Petra', 'Do. Praise travels well in her words too.')],
+          rubric='Before you listen, choose where the answers '
+                 'go.',
+          how='Use the habit figure. Decide, then listen.',
+          example='The answers go to   a) the till   b) the '
+                  'pharmacist   c) nobody.   Answer: b',
+          bank=['question one', 'question two', 'question '
+                'three', 'the door'],
+          bank_head='The moves of the habit',
+          pics=['clock', 'pill', 'cross', 'door'],
+          pairs=[('Mr Novak’s medicine is   a) a prescription   '
+                  'b) from the shelf   c) for a child', 'b'),
+                 ('He has had it   a) never   b) once   c) for '
+                  'years', 'a'),
+                 ('He takes   a) nothing else   b) two other '
+                  'medicines   c) one other', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Of course. Three quick questions first.',
+               pairs=[('Never. My ____________ said it is '
+                       'good.', 'neighbour'),
+                      ('Two, every morning. For my '
+                       '____________.', 'heart'),
+                      ('Two every morning — I will note that '
+                       '____________.', 'down'),
+                      ('New medicine, two others in the '
+                       '____________.', 'picture'),
+                      ('It is the ____________.', 'habit'),
+                      ('Word for ____________.', 'word')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='Why does Rosa bring the pharmacist in?  '
+                       '(a new medicine, with two others in the '
+                       'picture)',
+               pairs=[('Why does Rosa bring the pharmacist '
+                       'in?',
+                       'a new medicine, with two other '
+                       'medicines in the picture'),
+                      ('What does Rosa note down?',
+                       'the answers, in Mr Novak’s own words'),
+                      ('What does she say when he worries?',
+                       'nothing is wrong — the pharmacist will '
+                       'want to say hello'),
+                      ('How do the answers travel?',
+                       'word for word, to the pharmacist'),
+                      ('What is “the whole job” at the '
+                       'counter?',
+                       'ask, listen, note, tell — and bring '
+                       'her in')])),
+ dict(title='Why three, and why everyone', genre='colleague '
+            'coaching',
+      what='Petra explaining to Rosa what each question is for, '
+           'and why the counter never weighs the answers',
+      speakers=['Petra Horakova', 'Rosa Almeida'],
+      conv_lines=[('L', 'Each question opens one drawer for '
+                        'the pharmacist.'),
+                  ('R', 'Before, other medicines, '
+                        'allergies.'),
+                  ('L', 'And the counter never looks inside '
+                        'the drawers.'),
+                  ('R', 'We just carry them to her desk.'),
+                  ('L', 'Whole, and in the person’s own '
+                        'words.'),
+                  ('R', 'Ask, listen, note, tell, bring '
+                        'in.')],
+      conv_cap='Three drawers, carried whole to the one person '
+               'who may open them.',
+      fig=F.mini_table('WHAT EACH QUESTION IS FOR',
+            ['The question', 'The drawer it opens'],
+            [['had it before?', 'the person’s history with this '
+              'medicine'],
+             ['other medicines?', 'the rest of the picture'],
+             ['any allergies?', 'the things to keep away'],
+             ['the counter’s part', 'open nothing — carry '
+              'everything'],
+             ['the pharmacist’s part', 'weigh it all, and '
+              'decide']],
+            highlight=[3]),
+      fig_cap='Three drawers, two jobs. The counter carries; the '
+              'pharmacist weighs.',
+      script=[('Rosa', 'Why these three questions? Why not '
+               'five, or one?'),
+              ('Petra', 'Each one opens a drawer the '
+               'pharmacist needs.'),
+              ('Petra', 'Had it before — the person’s history '
+               'with it.'),
+              ('Rosa', 'Other medicines — the rest of the '
+               'picture.'),
+              ('Petra', 'And allergies — the things to keep '
+               'away.'),
+              ('Rosa', 'And we ask them for every new '
+               'medicine. Even the small ones.'),
+              ('Petra', 'Even the small ones. Shelf medicines are still medicines.'),
+              ('Rosa', 'Nobody taught me that before.'),
+              ('Petra', 'Most shops never learn it.'),
+              ('Rosa', 'What do I do with the answers?'),
+              ('Petra', 'Nothing. That is the hard part.'),
+              ('Petra', 'You do not weigh them. You carry '
+               'them.'),
+              ('Rosa', 'Whole, and in their own words.'),
+              ('Petra', 'Word for word. “Two every morning, '
+               'for my heart” — exactly that.'),
+              ('Rosa', 'Not “he takes heart tablets”?'),
+              ('Petra', 'No. Your words are one step away '
+               'from the person.'),
+              ('Petra', 'Her decision should stand on their '
+               'words, not yours.'),
+              ('Rosa', 'And if an answer sounds important to '
+               'me?'),
+              ('Petra', 'Then the door opens sooner. That is '
+               'all it changes.'),
+              ('Rosa', 'The counter never decides what '
+               'matters.'),
+              ('Petra', 'It decides one thing: when to bring her in.'),
+              ('Petra', 'And the answer is early.'),
+              ('Rosa', 'Ask, listen, note, tell, bring in.'),
+              ('Petra', 'Five verbs. Write them over the '
+               'counter.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what a good passing-on carries.',
-          how='Look at the table. Decide, then listen.',
-          example='The answers travel in   a) tidy words   b) the person’s words   c) numbers.   Answer: b',
-          bank=['her words', 'the unknowns', 'the basket note', 'whose they become'],
-          bank_head='The four marks of a clean handover',
-          pics=['ear', 'a query', 'card', 'the pharmacist'],
-          pairs=[('The answers are passed on in   a) Grace’s words   b) her words   c) short words', 'b'),
-                 ('The herbal medicine’s name is   a) known   b) unknown   c) secret', 'b'),
-                 ('The unknowns now belong to   a) Grace   b) Petra   c) nobody', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Three answers on the Demir basket.',
-               pairs=[('Go on. In her ____________, please.', 'words'),
-                      ('Name ____________. A small brown bottle, she says.', 'unknown'),
-                      ('A rash after one kind of tablet, years ____________.', 'ago'),
-                      ('I wrote all three on the basket ____________.', 'note'),
-                      ('Because my words might ____________ her answer.', 'shrink'),
-                      ('Both unknowns are ____________.', 'mine')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='How many answers travel?  (three)',
-               pairs=[('How many answers travel?', 'three'),
-                      ('Why her words and not Grace’s?', 'tidy words can shrink the answer'),
-                      ('Where are the three answers written?', 'on the basket note'),
-                      ('Who owns the unknowns now?', 'Petra'),
-                      ('Who taught Grace the words rule?', 'Rosa')])),
- dict(title='The answer that changed the afternoon', genre='telephone',
-      what='a patient telephoning back with the name from the brown bottle',
-      speakers=['Mrs Ayse Demir', 'Rosa Almeida'],
-      conv_lines=[('L', 'I found the bottle. Shall I read you the name?'),
-                  ('R', 'Yes, please. Slowly, letter by letter.'),
-                  ('L', 'I will spell it from the label.'),
-                  ('R', 'Thank you. And I will read it back to you.'),
-                  ('L', 'You and your read-backs.'),
-                  ('R', 'They caught a wrong letter last month. Go ahead.')],
-      conv_cap='The call that fills an unknown, spelled and read back.',
-      fig=F.form_annotated('THE UNKNOWN, FILLED IN', 'THE BASKET NOTE, UPDATED',
-            [('Was', 'anything else: something herbal — name unknown'),
-             ('Now', 'name given by telephone, spelled from the label'),
-             ('Read back', 'yes — letter by letter, before the call ended'),
-             ('Time', '15.20, taken by R. Almeida'),
-             ('Passed on', 'to P. Horakova, with the basket'),
-             ('Still unknown', 'the old tablets behind the rash — with the surgery')],
-            callouts=[(1, 'spelled from the label, not from memory'),
-                      (5, 'one unknown filled; the other named and placed')]),
-      fig_cap='The note after the call: one gap closed, one still open and owned.',
-      script=[('Patient', 'Hello, it is Mrs Demir. From this morning.'),
-              ('Rosa', 'Mrs Demir, hello. Did you find the bottle?'),
-              ('Patient', 'I found it. Shall I read you the name?'),
-              ('Rosa', 'Yes, please. Slowly, letter by letter, from the label.'),
-              ('Patient', 'Not from my memory?'),
-              ('Rosa', 'Labels are better than memories. Mine too.'),
-              ('Patient', 'All right. I will spell it from the label.'),
-              ('Rosa', 'Thank you. I am writing as you speak.'),
-              ('Patient', 'There. That is the whole name.'),
-              ('Rosa', 'Now I will read it back to you, letter by letter.'),
-              ('Patient', 'You and your read-backs.'),
-              ('Rosa', 'They caught a wrong letter last month. May I?'),
-              ('Patient', 'Go ahead.'),
-              ('Rosa', 'Did I have every letter right?'),
-              ('Patient', 'Every letter. You are quicker than my own family.'),
-              ('Rosa', 'Then the name goes on your note, with the time.'),
-              ('Patient', 'Does it change anything?'),
-              ('Rosa', 'That is for the pharmacist to say. She has it all now.'),
-              ('Patient', 'And the old tablets? The rash ones?'),
-              ('Rosa', 'Still unknown. We will ask your surgery, with your leave.'),
-              ('Patient', 'You have it. Ask away.'),
-              ('Rosa', 'Thank you for telephoning, Mrs Demir.'),
-              ('Patient', 'Thank you for asking this morning. Nobody ever had.'),
-              ('Rosa', 'That sentence will keep me warm all week.')],
+          rubric='Before you listen, choose the counter’s part.',
+          how='Use the drawers table. Decide, then listen.',
+          example='The counter   a) weighs the answers   b) carries '
+                  'the answers   c) hides the answers.   Answer: b',
+          bank=['the history', 'the picture', 'the things to '
+                'keep away', 'the decision'],
+          bank_head='The three drawers and the one desk',
+          pics=['clock', 'pill', 'cross', 'person'],
+          pairs=[('The questions are for   a) strangers only   b) '
+                  'every new medicine   c) big medicines '
+                  'only', 'b'),
+                 ('The answers travel   a) in your words   b) in '
+                  'their words   c) from memory', 'b'),
+                 ('An important-sounding answer changes   a) the '
+                  'advice   b) when the door opens   c) '
+                  'nothing', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Each one opens a drawer the pharmacist '
+                       'needs.',
+               pairs=[('Shelf medicines are still '
+                       '____________.', 'medicines'),
+                      ('You do not weigh them. You '
+                       '____________ them.', 'carry'),
+                      ('Your words are one step away from the '
+                       '____________.', 'person'),
+                      ('Her decision should stand on their '
+                       '____________, not yours.', 'words'),
+                      ('Then the door opens '
+                       '____________.', 'sooner'),
+                      ('Five ____________.', 'verbs')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What does each question open?  (a drawer '
+                       'the pharmacist needs)',
+               pairs=[('What does each question open?',
+                       'a drawer the pharmacist needs'),
+                      ('Why answers in their own words?',
+                       'your words are one step away from the '
+                       'person'),
+                      ('What is the hard part of the counter’s '
+                       'job?',
+                       'doing nothing with the answers except '
+                       'carrying them'),
+                      ('What does the counter decide?',
+                       'only when to bring the pharmacist in — '
+                       'and the answer is early'),
+                      ('What are the five verbs?',
+                       'ask, listen, note, tell, bring in')])),
+ dict(title='The quiet second answer', genre='told experience',
+      what='Grace telling the story of a short answer, a pause, '
+           'and the question that waited for it',
+      speakers=['Grace Mensah', 'Samir Haddad'],
+      conv_lines=[('L', 'He said “nothing else” — and then he '
+                        'paused.'),
+                  ('R', 'And you waited.'),
+                  ('L', 'I said: anything at all, even '
+                        'something small?'),
+                  ('R', 'And the pause answered.'),
+                  ('L', '“Well — only the ones from the other '
+                        'pharmacy.”'),
+                  ('R', 'The whole picture, in the second '
+                        'answer.')],
+      conv_cap='A short answer, a kind pause, and the second '
+               'answer that mattered.',
+      fig=F.contrast('TWO WAYS TO HEAR “NOTHING ELSE”',
+            'MOVING ON', ['“Nothing else.” — Fine.',
+                          'The question is ticked.',
+                          'The second answer stays inside.',
+                          'The picture reaches the pharmacist '
+                          'half-drawn.'],
+            'WAITING ONE BREATH', ['“Nothing else.” — a small '
+                                   'pause.',
+                                   '“Anything at all, even '
+                                   'something small?”',
+                                   '“Well — only the ones '
+                                   'from the other '
+                                   'pharmacy.”',
+                                   'The picture reaches her '
+                                   'whole.'],
+            'the tick ends the question', 'the pause finishes '
+            'it'),
+      fig_cap='The same question, finished two ways. The second '
+              'way costs one breath.',
+      script=[('Samir', 'Tell Rosa about the quiet second '
+               'answer. The one from the spring.'),
+              ('Grace', 'A gentleman, new medicine, the three '
+               'questions.'),
+              ('Grace', 'Had it before? No. Allergies? '
+               'None.'),
+              ('Samir', 'And other medicines?'),
+              ('Grace', '“Nothing else.” Quick, like closing '
+               'a door.'),
+              ('Samir', 'But you heard something.'),
+              ('Grace', 'A pause. The smallest one. So I did '
+               'not move on.'),
+              ('Grace', 'I said: anything at all, even '
+               'something small?'),
+              ('Samir', 'And he thought about it.'),
+              ('Grace', 'He said: well — only the ones from '
+               'the other pharmacy.'),
+              ('Samir', 'Only. My favourite word.'),
+              ('Grace', 'Three medicines, from a pharmacy in '
+               'his old town.'),
+              ('Samir', 'Which our pharmacist knew nothing '
+               'about.'),
+              ('Grace', 'Nobody here did. They were not in '
+               'any drawer of ours.'),
+              ('Samir', 'So what did you do with it?'),
+              ('Grace', 'Noted it in his words. Brought her in. Told her exactly.'),
+              ('Samir', 'And the man? Was he cross about the extra minute?'),
+              ('Grace', 'He was pleased. Somebody had finally asked properly.'),
+              ('Samir', 'And she took it from there.'),
+              ('Grace', 'That part is her part. Mine ended '
+               'at the telling.'),
+              ('Samir', 'What would moving on have cost?'),
+              ('Grace', 'The picture. She would have decided '
+               'on half of it.'),
+              ('Samir', 'One breath of waiting.'),
+              ('Grace', 'The cheapest thing I did all '
+               'year.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose how a name travels safely by telephone.',
-          how='Three of these make the call safe. One does not. Decide first.',
-          example='The name is read from   a) memory   b) the label   c) a guess.   Answer: b',
-          bank=['from the label', 'letter by letter', 'read back', 'from memory'],
-          bank_head='The four ways a name can travel',
-          pics=['phone', 'plabel', 'ear', 'cross'],
-          pairs=[('The name is read from   a) memory   b) the label   c) the record', 'b'),
-                 ('It is spelled   a) quickly   b) letter by letter   c) not at all', 'b'),
-                 ('Before the call ends, Rosa   a) guesses   b) reads it back   c) hangs up', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Slowly, letter by letter, from the label.',
-               pairs=[('Slowly, letter by letter, from the ____________.', 'label'),
-                      ('Labels are better than ____________.', 'memories'),
-                      ('Now I will read it ____________ to you.', 'back'),
-                      ('They caught a wrong ____________ last month.', 'letter'),
-                      ('Then the name goes on your note, with the ____________.', 'time'),
-                      ('We will ask your surgery, with your ____________.', 'leave')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='What did Mrs Demir find?  (the bottle)',
-               pairs=[('What did Mrs Demir find?', 'the bottle'),
-                      ('How was the name spelled?', 'letter by letter'),
-                      ('What did the read-backs catch last month?', 'a wrong letter'),
-                      ('Who decides if the name changes anything?', 'the pharmacist'),
-                      ('What is still unknown?', 'the old tablets')])),
+          rubric='Before you listen, choose what the pause did.',
+          how='Look at the two-ways figure. Decide, then listen.',
+          example='The pause   a) wasted time   b) finished the '
+                  'question   c) upset the man.   Answer: b',
+          bank=['the short answer', 'the pause', 'the second '
+                'answer', 'the telling'],
+          bank_head='The four pieces of the story',
+          pics=['speech', 'clock', 'book', 'send'],
+          pairs=[('The man’s first answer was   a) a long list   '
+                  'b) “nothing else”   c) silence', 'b'),
+                 ('The extra medicines came from   a) a cupboard '
+                  '  b) another pharmacy   c) a neighbour', 'b'),
+                 ('Grace’s part ended at   a) the advice   b) '
+                  'the telling   c) the till', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='A gentleman, new medicine, the three '
+                       'questions.',
+               pairs=[('Quick, like closing a '
+                       '____________.', 'door'),
+                      ('A pause. The ____________ one.', 'smallest'),
+                      ('Only. My favourite ____________.', 'word'),
+                      ('They were not in any ____________ of '
+                       'ours.', 'drawer'),
+                      ('That part is her part. Mine ended at '
+                       'the ____________.', 'telling'),
+                      ('The ____________ thing I did all '
+                       'year.', 'cheapest')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What came after “nothing else”?  (the '
+                       'smallest pause)',
+               pairs=[('What came after “nothing else”?',
+                       'the smallest pause'),
+                      ('What question finished the pause?',
+                       'anything at all, even something '
+                       'small?'),
+                      ('What did the second answer hold?',
+                       'three medicines from another '
+                       'pharmacy'),
+                      ('Where did Grace’s part end?',
+                       'at the telling — the rest was the '
+                       'pharmacist’s'),
+                      ('What would moving on have cost?',
+                       'the whole picture — a decision made on '
+                       'half of it')])),
 ],
 
 speaking=[
- dict(title='The three questions, in order', genre='scripted model',
-      rubric='Ask the three questions, and wait for each answer to finish.',
-      how='Work in pairs. One of you is the pharmacist, one is the patient. Read the '
-          'model twice. Then close the book and say it again.',
-      model=[('You', 'Before this goes home with you — three small questions.'),
-             ('You', 'Have you taken this before?'),
-             ('Patient', 'No. It is new to me.'),
-             ('You', 'Is there anything else you take, from anywhere?'),
-             ('Patient', 'Only something herbal, for sleep.'),
-             ('You', 'Thank you. And do you have any allergies?')],
-      conv=['Rosa Almeida', 'Mrs Ayse Demir'],
-      conv_lines=[('L', 'Have you taken this before?'),
-                  ('R', 'No. It is new to me.'),
-                  ('L', 'Is there anything else you take, from anywhere?'),
-                  ('R', 'Only something herbal, for sleep.')],
+ dict(title='The three questions, run whole', genre='scripted '
+            'model',
+      rubric='Ask the three questions, note one answer, and bring '
+             'the pharmacist in.',
+      how='Work in pairs. Read the model twice. Then close the '
+          'book and run the habit on your partner’s card in your '
+          'own words.',
+      model=[('You', 'Three quick questions first.'),
+             ('You', 'Have you had this one before?'),
+             ('Person', 'Never.'),
+             ('You', 'Do you take any other medicines?'),
+             ('Person', 'Two, every morning.'),
+             ('You', 'Thank you — one moment, please. Our '
+              'pharmacist will want to hear this.')],
+      conv=['Rosa Almeida', 'Mr Novak'],
+      conv_lines=[('L', 'Do you take any other medicines?'),
+                  ('R', 'Two, every morning.'),
+                  ('L', 'Two every morning — noted in your '
+                        'words.'),
+                  ('R', 'And now the pharmacist?')],
       frame=[['Change this', 'To this'],
-             ['three small questions', 'the three questions we always ask'],
-             ['something herbal', 'something from the shop'],
-             ['It is new to me', 'I have had it for years'],
-             ['any allergies', 'has anything ever disagreed with you']],
-      fig=F.phrase_box('THE THREE QUESTIONS', [
-          ('The past', ['Have you taken this before?']),
-          ('The shelf at home', ['Is there anything else you take, from anywhere?']),
-          ('The body’s memory', ['Do you have any allergies?',
-                                      'Has any medicine ever disagreed with you?'])]),
-      fig_cap='Three questions, in this order, every time. The order is part of the habit.',
-      checklist=['you asked all three, in order',
-                 'you let every answer finish',
-                 'you followed the surprise with tell me more',
-                 'you said who the answers go to next']),
- dict(title='Opening a shut answer', genre='substitution drill',
-      rubric='Turn a too-quick answer into a full one, kindly.',
-      how='Your partner answers every question with one word. You open each answer '
-          'with a follow-up. Do it four times, changing the words in bold.',
-      model=[('You', 'Is there anything else you take, from anywhere?'),
-             ('Patient', 'No.'),
-             ('You', 'Nothing from the shop? Herbal things count too.'),
-             ('Patient', 'Well — a vitamin, most mornings.'),
-             ('You', 'Thank you. That is exactly the kind of thing I mean.'),
-             ('You', 'I will pass it on, to be sure.')],
-      frame=[['Change this', 'To this'],
-             ['from the shop', 'from any other doctor'],
-             ['a vitamin', 'drops for my eyes'],
-             ['most mornings', 'now and then'],
-             ['Herbal things count too', 'Creams and drops count too']],
-      fig=F.step_sequence('OPENING AN ANSWER, GENTLY',
-            ['Take the no, and thank it.',
-             'Name what people forget: the shop, the herbal, the drops.',
-             'Wait. The real answer often comes on the second breath.',
-             'Thank the late answer louder than the quick one.'],
-            stop_points=[3],
-            note='The marked step is the skill: the wait, not the words.'),
-      fig_cap='Four moves. The silence in the middle does the work.',
-      checklist=['you thanked the first answer before opening it',
-                 'you named the forgotten places',
-                 'you waited, and the wait was real',
-                 'you thanked the late answer warmly']),
- dict(title='The whole counter moment', genre='role-play with a task',
-      rubric='Run the three questions, the surprise, and the passing-on.',
-      how='Student A is the pharmacist. Student B takes a role card. Run it once. '
-          'Then swap and run it with the other card. The third time, run it as '
-          'it would go in your own pharmacy: your names, your counter, your words for the '
-          'shop medicines people forget.',
-      model=[('You', 'Three small questions before this goes home with you.'),
-             ('You', 'Have you taken this before?'),
-             ('You', 'Is there anything else you take, from anywhere?'),
+             ['never', 'your card’s first answer'],
+             ['two, every morning', 'your card’s second answer'],
+             ['the shoulder medicine', 'your card’s medicine'],
+             ['one moment, please', 'your own door line']],
+      fig=F.phrase_box('THE HABIT, IN FIVE LINES', [
+          ('Open', ['Three quick questions first.']),
+          ('History', ['Have you had this one before?']),
+          ('Picture', ['Do you take any other medicines?']),
+          ('Keep-away', ['Do you have any allergies?']),
+          ('Door', ['One moment, please — our pharmacist will '
+                    'want to hear this.'])]),
+      fig_cap='The whole habit in five spoken lines, ending at the '
+              'door.',
+      checklist=['the three questions came in order',
+                 'do, does and have opened them correctly',
+                 'one answer was noted in the person’s words',
+                 'the door line was warm, not worrying']),
+ dict(title='The checklist voice, warmed up', genre='register '
+            'shift',
+      rubric='A partner asks the three questions coldly, like a '
+             'form. Ask the same three so the answers open up.',
+      how='Your partner reads the checklist column from the '
+          'grammar figure. You give the listening version, with '
+          'the invitation line added. Then swap.',
+      model=[('Partner', 'Other medicines?'),
+             ('You', 'Do you take any other medicines — anything '
+              'at all?'),
+             ('Partner', 'Allergies?'),
              ('You', 'Do you have any allergies?'),
-             ('You', 'Thank you. Tell me a little more about that.'),
-             ('You', 'I will pass all of that on to the pharmacist now.')],
-      conv=['Rosa Almeida', 'Viktor Petrov'],
-      conv_lines=[('L', 'Have you taken this before?'),
-                  ('R', 'For years. Same thing every month.'),
-                  ('L', 'Is there anything else you take, from anywhere?'),
-                  ('R', 'My wife’s cream, when my hands crack.'),
-                  ('L', 'Thank you — that is exactly what I mean.'),
-                  ('L', 'I will pass that on, to be sure.')],
-      conv_cap='The whole moment, with the second patient.',
-      cards=[dict(who='Patient card 1', brief='You are Mrs Demir. The medicine is new '
-                  'to you. You take something herbal for sleep but forget its name. '
-                  'Years ago one kind of tablet gave you a rash.'),
-             dict(who='Patient card 2', brief='You are Mr Petrov. You answer every '
-                  'question with one word until the pharmacist opens it. You use '
-                  'your wife’s cream when your hands crack, and you do not '
-                  'think it counts.')],
-      fig=F.exchange('THE COUNTER MOMENT', 'YOU',
-            ['Ask the three, in order.', 'Open the shut answers.',
-             'Follow the surprise.', 'Pass it on, in their words.'],
-            'THE PATIENT',
-            ['Answers, quickly or slowly.', 'Remembers the forgotten thing.',
-             'Tells the story.', 'Hears where it goes next.'],
-            note='Four moves each. The surprise is the moment the unit exists for.'),
-      fig_cap='What each person does, in order.',
-      checklist=['you asked all three, in order, and let them finish',
-                 'you opened at least one shut answer',
-                 'you followed the surprise with tell me more',
-                 'you passed it on in the person’s own words',
-                 'nobody was made to feel they had done something wrong']),
+             ('Partner', 'Had it before?'),
+             ('You', 'Have you had this one before — even long '
+              'ago?')],
+      frame=[['Change this', 'To this'],
+             ['Other medicines?', 'do you take, with anything at '
+              'all'],
+             ['Allergies?', 'do you have, warmly'],
+             ['Had it before?', 'have you had, with even long '
+              'ago'],
+             ['Next, please.', 'anything else, even something '
+              'small?']],
+      fig=F.contrast('THE SAME THREE, TWO VOICES',
+            'THE FORM', ['Other medicines?', 'Allergies?',
+                         'Had it before?'],
+            'THE PERSON', ['Do you take any other medicines — '
+                           'anything at all?',
+                           'Do you have any allergies?',
+                           'Have you had this one before — '
+                           'even long ago?'],
+            'answers shrink', 'answers open'),
+      fig_cap='Grammar does half the warming; the added '
+              'invitation does the rest.',
+      checklist=['every cold question got a full opener',
+                 'the bare verb stayed bare: do you take',
+                 'one invitation line was added',
+                 'the voice stayed warm at speed']),
+ dict(title='Answers from the cards', genre='role-play with a '
+            'task',
+      rubric='Run the three questions on a card — and catch the '
+             'short answer that hides a second one.',
+      how='Student A plays the person from the card, with a pause '
+          'built in; Student B asks, waits one breath, and '
+          'invites the rest. Then swap.',
+      model=[('You', 'Do you take any other medicines?'),
+             ('Person', 'Nothing else.'),
+             ('You', '(one breath) Anything at all, even '
+              'something small?'),
+             ('Person', 'Well — only my morning tablets.'),
+             ('You', 'Thank you. “Only my morning tablets” — '
+              'noted.'),
+             ('You', 'One moment, please — our pharmacist will '
+              'want to hear this.')],
+      conv=['Grace Mensah', 'a visitor'],
+      conv_lines=[('L', 'Anything at all, even something '
+                        'small?'),
+                  ('R', 'Well — only the ones from the other '
+                        'pharmacy.'),
+                  ('L', 'Thank you — in your words, exactly '
+                        'that.'),
+                  ('R', 'You write what I say? Good.')],
+      cards=[dict(who='Person card 1', brief='New shelf medicine for a cold. First answer: “nothing else”. '
+                  'After the invitation: “only my morning '
+                  'tablets, two kinds”. The answers go onward in '
+                  'these words.'),
+             dict(who='Person card 2', brief='New medicine for '
+                  'dry skin. First answer about allergies: “not '
+                  'really”. After the invitation: “plasters make '
+                  'my skin angry, if that counts”. It counts — '
+                  'it goes to the pharmacist, as said.')],
+      fig=F.step_sequence('WHEN THE ANSWER IS SHORT',
+            ['Hear the short answer without ticking it.',
+             'Wait one breath. Pauses carry second answers.',
+             'Invite: anything at all, even something small?',
+             'Note what comes, in their words — “if that '
+             'counts” included.',
+             'Let the pharmacist decide what counts.'],
+            stop_points=[4],
+            note='The marked step is the rule: the counter never '
+                 'decides what counts. “If that counts” goes to '
+                 'the pharmacist exactly as it was said.'),
+      fig_cap='Five moves for a short answer. Deciding what '
+              'counts is not one of them.',
+      checklist=['the short answer was not ticked and passed',
+                 'one breath of waiting happened',
+                 'the invitation was warm and did not push',
+                 'the second answer travelled word for word']),
 ],
 
 reading=[
- dict(title='Why the counter asks, every time', genre='guide',
-      fig=F.mini_table('THE THREE QUESTIONS, AND WHAT EACH ONE FINDS',
-            ['The question', 'What it opens', 'What it has found'],
-            [['taken it before?', 'the past, without a date', 'the first-time patient who needs the talk'],
-             ['anything else?', 'the shelf at home', 'the shop medicine nobody mentioned'],
-             ['any allergies?', 'the body’s memory', 'the rash from years ago']],
-            highlight=[1]),
-      fig_cap='Three questions, three doors. The middle one finds the most.',
-      pre=dict(rubric='Look at the table. Find two things before you read.',
+ dict(title='Why the counter asks but never gives advice',
+      genre='textbook extract',
+      fig=F.mini_table('TWO JOBS, CLEANLY CUT',
+            ['The counter', 'The pharmacist'],
+            [['asks the three questions', 'hears the answers, '
+              'whole'],
+             ['listens to the end', 'weighs them together'],
+             ['notes the words as said', 'asks the deeper '
+              'questions'],
+             ['brings her in early', 'decides, and gives the advice'],
+             ['never gives advice', 'answers for the decision']],
+            highlight=[4]),
+      fig_cap='Two jobs on one floor. The cut between them is the '
+              'safest line in the building.',
+      pre=dict(rubric='Look at the table. Find two things before '
+                      'you read.',
                how='Thirty seconds. Do not read every word yet.',
-               items=['Which question opens the shelf at home?',
-                      'Which question needs no date in its answer?']),
+               items=['Which job notes the words as said?',
+                      'Who answers for the decision?']),
       text=[
-       'The record on the screen is good, and it is not enough. It shows what '
-       'this pharmacy supplied, on the days it supplied it. It does not show '
-       'the shop two streets away, the herbal bottle by the bed, or the rash '
-       'from another town, years ago. The person carries all of that. So the '
-       'counter asks the person, every time.',
-       'The first question opens the past: have you taken this before? It asks '
-       'for no date and no story. '
-       'A yes means the handover can be short. A no means this is a first '
-       'time, and first times get the longer talk.',
-       'The second question opens the shelf at home: is there anything else '
-       'you take, from anywhere? The last two words are the working part. '
-       'People answer for prescriptions and forget the shop, the herbal, the '
-       'drops, the creams. So the question names them, kindly, and then '
-       'waits. The real answer often comes on the second breath.',
-       'The third question opens the body’s memory: do you have any '
-       'allergies? Many people say none. The follow-up catches more: has any '
-       'medicine ever disagreed with you? A rash, a swelling, a bad night '
-       '— these are answers, even old ones, and they are passed on, not '
-       'judged at the counter.',
-       'Every answer travels in the person’s own words. A tidy short version '
-       'can lose the one thing that mattered. The counter’s job is to '
-       'carry, not to cut. What an answer means belongs to the pharmacist, '
-       'every time.',
-       'And when a person asks why you want to know, the answer is one '
-       'sentence, said warmly: I ask everybody, to be sure. It is true, it '
-       'points at nobody, and it turns a strange moment into a safe one.',
-       'Who asks, and what is done with the answers, is set by local law and '
-       'each pharmacy’s written rules. The three questions themselves '
-       'are common practice — the floor, not the ceiling.'],
-      source=('Counter questioning before supply, as commonly taught.',
-              'General professional guidance, 2025–2026.'),
-      source_tier='A',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What does the record not show?  (the shop, the herbal bottle, the old rash)',
-               pairs=[('What does the record show?', 'what this pharmacy supplied'),
-                      ('What does a no to the first question mean?', 'a first time, and the longer talk'),
-                      ('Which words are the working part of the second question?', 'from anywhere'),
-                      ('What catches more than any allergies?', 'has any medicine ever disagreed with you'),
-                      ('Whose words carry the answer?', 'the person’s own'),
-                      ('What is the one-sentence answer to why?', 'I ask everybody, to be sure')])},
-      post=dict(kind='short', rubric='Why is it done this way? Answer in a few words.',
-               example='Why ask the person when the record exists?  (the person carries what the record cannot)',
-               pairs=[('Why ask the person when the record exists?',
-                       'the person carries what the record cannot'),
-                      ('Why does the second question name the shop and the herbal?',
-                       'people forget them'),
-                      ('Why do answers travel in the person’s words?',
-                       'a tidy short version can lose the thing that mattered'),
-                      ('Why does meaning belong to the pharmacist?',
-                       'the counter carries, it does not cut')])),
- dict(title='The three answers, written down', genre='record',
-      fig=F.form_annotated('THE ANSWERS ON THE BASKET NOTE', 'DEMIR · THE THREE ANSWERS',
-            [('Taken before?', '“No — new to me.”'),
-             ('Anything else?', '“Something herbal, for sleep.” Name unknown; she will bring the bottle.'),
-             ('Allergies?', '“A rash after one kind of tablet, years ago.” Which kind: unknown.'),
-             ('Asked by', 'R. Almeida, 10.40'),
-             ('Passed to', 'P. Horakova, with the basket'),
-             ('Unknowns', 'two — both named, both owned')],
-            callouts=[(1, 'her words, in speech marks, with the unknown beside them'),
-                      (5, 'an unknown that is named and owned is work, not worry')]),
-      fig_cap='The three answers as they travel: quoted, timed, owned.',
-      pre=dict(rubric='Look at the note. Find three things.',
-               how='Twenty seconds. You will read about them next.',
-               items=['which answer has speech marks and an unknown',
-                      'who asked, and at what time', 'how many unknowns there are']),
-      text=[
-       'An answer that is not written down lasts until lunchtime. The three '
-       'answers are written the moment they are given, on the basket note, '
-       'The way they are written has three rules.',
-       'The first rule: the person’s words, in speech marks. Not '
-       '“takes herbal sleep medicine” but “something herbal, '
-       'for sleep”. The second version is what she said. The first is '
-       'what a tired reader guessed she meant, and the guess has already '
-       'thrown away the doubt — which was the information.',
-       'The second rule: the unknown stands beside the answer, named. Name '
-       'unknown; she will bring the bottle. Which tablets: unknown. An '
-       'unknown that is written down is a job with a next step. An unknown '
-       'that is not written down comes back at five o’clock as a '
-       'surprise, and five o’clock surprises are how corners get cut.',
-       'The third rule: the answers are signed and timed, and passed to a '
-       'named person. Asked by R. Almeida at 10.40; passed to P. Horakova. '
-       'The same rule as the query book, for the same reason. Next '
-       'week, somebody who was not there must be able to stand on this.',
-       'Three short lines, two named unknowns, a time and two names. It '
-       'takes under a minute. It is the difference between questions '
-       'that were asked and questions that were used. The asking is the '
-       'counter’s half. The writing is how the asking reaches the '
-       'pharmacist whole.',
-       'There is one more habit worth copying from the best counters: read '
-       'the three lines back to the person before the basket moves. It '
-       'takes ten seconds. It catches the wrongly heard word while the person '
-       'is still there. And it tells them their answers were worth writing '
-       'down — so they will answer just as well next time.'],
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='How long does an unwritten answer last?  (until lunchtime)',
-               pairs=[('How long does an unwritten answer last?', 'until lunchtime'),
-                      ('What goes in speech marks?', 'the person’s words'),
-                      ('What did the tidy version throw away?', 'the doubt'),
-                      ('What stands beside the answer, named?', 'the unknown'),
-                      ('What is an unwritten unknown at five o’clock?', 'a surprise'),
-                      ('What is read back before the basket moves?', 'the three lines')])},
-      post=dict(kind='short', rubric='What is wrong with each line? Write the better one.',
-               example='Note says: takes herbal sleep aid.  (write her words: “something herbal, for sleep”)',
-               pairs=[('Note says: takes herbal sleep aid.',
-                       'write her words, in speech marks'),
-                      ('Note says: allergy sorted.',
-                       'write the answer and its unknown, named'),
-                      ('Note has answers but no time or names.',
-                       'asked by whom, when, passed to whom'),
-                      ('Note written at the end of the day.',
-                       'write the moment the answers are given')])),
- dict(title='When an answer surprises you', genre='professional guidance',
-      fig=F.step_sequence('THE SURPRISE, HANDLED',
-            ['Keep your face kind. The surprise is information, not trouble.',
-             'Say thank you first. The answer cost the person something.',
-             'Open it: tell me a little more about that.',
-             'Write it in their words, with its unknowns.',
-             'Pass it on now — a surprise does not wait for a quiet moment.'],
-            stop_points=[1],
-            note='The marked step is first because the face answers before the mouth does.'),
-      fig_cap='Five moves. The first happens before any words at all.',
-      pre=dict(rubric='Answer from what you do now.',
-               how='One minute with your partner. Then compare with your own '
-                   'pharmacy’s habit.',
-               items=['What was the last answer at a counter that surprised you?',
-                      'What does your face do before your words do anything?']),
-      text=[
-       'Sooner or later an answer surprises you. The person takes something '
-       'nobody knew about. The rash was not years ago — it was last '
-       'week. The medicine that is new to the record is old to them, from '
-       'another country. The surprise is the system working: the question '
-       'found the thing it exists to find.',
-       'The first move is not a sentence. It is a face. A person who sees '
-       'fear cross a counter learns to give smaller answers, and the next '
-       'pharmacy gets the silence. So the face stays kind. The '
-       'voice stays level. The body says what the words will say next: '
-       'this is information, and I am happy to have it.',
-       'The second move is thanks. The answer cost the person something '
-       '— a memory, a red face, a worry said out loud. Thank you '
-       'for telling me that is not politeness. It is payment, and it is '
-       'what buys the rest of the answer.',
-       'The third move opens the door the rest of the way: tell me a '
-       'little more about that. Not twenty questions — one invitation. '
-       'The person decides what more means. The counter listens to the '
-       'end, even when the end is slow in coming.',
-       'Then the three rules from the last reading: the surprise is written in '
-       'their words, its unknowns named, and it is passed on now. A '
-       'surprise is the one answer that does not queue. It goes to the '
-       'pharmacist while the person is still in the shop, because the '
-       'question it raises may need the person to answer it.',
-       'What the surprise means — whether it changes the bag, the '
-       'day, or nothing at all — is the pharmacist’s judgement, '
-       'inside local rules. The counter’s whole job is to receive it '
-       'well and move it fast. Done that way, a surprise is just the '
-       'system finding what it was built to find, one question at a time.'],
-      source=('On receiving unexpected answers at the counter.',
-              'General professional guidance, 2025–2026.'),
+       'Every day, at every counter, people ask the assistant '
+       'for advice. Which one is better? Can I take this with '
+       'my tablets?  The questions are natural, and the assistant often has an opinion. '
+       'This reading is about why the opinion stays inside, '
+       'and what the counter gives instead.',
+       'Start with what the counter does give: the three '
+       'questions, asked warmly, every time. Each question opens a drawer the '
+       'pharmacist needs. None of the answers means anything '
+       'at the counter — and that is not a weakness. The counter gathers; it does not judge. It carries the picture whole, word for word, to the one person trained to weigh it.',
+       'Why so strict about the weighing? Because answers work together. One medicine is one fact; two medicines are '
+       'three facts — each one, and the pair. The pharmacist '
+       'has spent years learning what pairs mean. The counter '
+       'has not, and a half-trained weighing is more dangerous '
+       'than none, because it sounds like knowledge and '
+       'travels like it too.',
+       'The second rule follows from the first: answers move '
+       'in the person’s own words. “Two every morning, for my '
+       'heart” is evidence. “He takes heart tablets” is already an opinion about evidence. The counter '
+       'that writes the words as said gives the pharmacist '
+       'the ground floor of the truth.',
+       'And the opinion the assistant keeps inside? It is not '
+       'wasted. It has exactly one lawful use: timing. An '
+       'answer that sounds important does not change what the '
+       'counter says — it changes when the pharmacist is brought in: sooner. The door is the '
+       'counter’s one decision, and the safe answer is always '
+       'early.',
+       'So the person who asked for advice gets something better. Three good questions, a listener, a true note, and the right expert, early. '
+       'That is not less than advice. It is how advice is '
+       'made safe.'],
+      source=('Counter staff gather information using structured '
+              'questions and refer to the pharmacist; advice on '
+              'medicines is given by the pharmacist.',
+              'Common pharmacy practice, 2025–2026.'),
       source_tier='B',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What is a surprise, to the system?  (the question finding what it exists to find)',
-               pairs=[('What is a surprise, to the system?', 'the system working'),
-                      ('What is the first move?', 'a kind face'),
-                      ('What does a person learn from fear?', 'to give smaller answers'),
-                      ('What does thank you buy?', 'the rest of the answer'),
-                      ('Which answer does not queue?', 'the surprise'),
-                      ('Whose judgement is the meaning?', 'the pharmacist’s')])},
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What do people ask the assistant for?  '
+                       '(advice — which one is better?)',
+               pairs=[('What do people ask the assistant '
+                       'for?',
+                       'advice — which is better, can I take '
+                       'this'),
+                      ('What does the counter do, if not judge?',
+                       'it gathers — the whole picture, word for word'),
+                      ('Why do answers need trained '
+                       'weighing?',
+                       'answers work together — two medicines are three facts'),
+                      ('Why move answers in their own words?',
+                       '“he takes heart tablets” is already an '
+                       'opinion'),
+                      ('What is the opinion’s one lawful use?',
+                       'timing — the door opens sooner'),
+                      ('What does the asker get instead of an '
+                       'opinion?',
+                       'three questions, a true note, and the '
+                       'right expert, early')])},
+      post=dict(kind='short', rubric='Why is it built this way? '
+                                     'Answer in a few words.',
+               example='Why is half-trained weighing worse than '
+                       'none?  (it sounds like knowledge and '
+                       'travels like it)',
+               pairs=[('Why is half-trained weighing worse '
+                       'than none?',
+                       'it sounds like knowledge and travels '
+                       'like it'),
+                      ('Why is the counter’s collecting not a '
+                       'weakness?',
+                       'the whole picture, carried word for '
+                       'word, is what the expert needs'),
+                      ('Why is the door the counter’s one '
+                       'decision?',
+                       'timing is the only thing an opinion '
+                       'may change'),
+                      ('Why is this better than quick '
+                       'advice?',
+                       'it is how advice is made safe')])),
+ dict(title='One “nothing else”, two counters', genre='annotated '
+            'scene',
+      fig=F.contrast('THE SAME SHORT ANSWER, TWICE',
+            'COUNTER ONE', ['“Nothing else.” — ticked.',
+                            'The questions finish in twenty '
+                            'seconds.',
+                            'The picture travels half-drawn.',
+                            'The pharmacist weighs half a '
+                            'person.'],
+            'COUNTER TWO', ['“Nothing else.” — one breath.',
+                            '“Anything at all, even something '
+                            'small?”',
+                            '“Only the ones from the other '
+                            'pharmacy.”',
+                            'The pharmacist weighs the whole '
+                            'person.'],
+            'fast, and half', 'one breath slower, and whole'),
+      fig_cap='The same words at two counters. One breath is the '
+              'whole difference.',
+      pre=dict(rubric='Look at the two counters. Find three '
+                      'things.',
+               how='Twenty seconds. You will read about each one '
+                   'next.',
+               items=['what each counter does with the short '
+                      'answer',
+                      'what travels to each pharmacist',
+                      'what the one breath costs and buys']),
+      text=[
+       'Here is one short answer — nothing else — heard at two '
+       'counters. The person is the same, the medicines in his '
+       'coat pocket are the same, and both assistants are '
+       'kind. The difference is one breath, and what each '
+       'counter believes a question is for.',
+       'Counter one believes a question is a box. Ask it, '
+       'hear something, tick it, move on. “Nothing else” fits the box perfectly; the queue moves. Notice what the tick does: it closes the question at the '
+       'first answer, and first answers are famously short. '
+       'People answer quickly to be helpful, and to save your time. And the medicines from the other pharmacy, old and ordinary and hardly counted, stay in the coat pocket.',
+       'Counter two believes a question is a door, and that '
+       'doors take a moment to walk through. The assistant '
+       'hears “nothing else”, hears the small pause after '
+       'it, and does not tick. One breath. Then the '
+       'invitation, kind and small: anything at all, even '
+       'something small? The word that comes back — well, or '
+       'only, or actually — is the sound of the door '
+       'opening. Only the ones from the other pharmacy.',
+       'What happens next is Unit 4 in one line each. The '
+       'answer is noted in his words. The pharmacist is brought in early, warmly. And the weighing happens at the right desk, on the whole picture instead of half of it.',
+       'The cost of the breath is almost nothing: a second, maybe two, and being a little brave when moving on was easy. The price of the tick cannot be seen on the day it is paid — which is what '
+       'makes it expensive. Counter one will never know what stayed in the pocket.',
+       'So when a big question gets a small answer, wait one breath. Invite once. And '
+       'let the only person trained for it decide what the '
+       'second answer means.'],
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What does counter one believe a question '
+                       'is?  (a box to tick)',
+               pairs=[('What does counter one believe a '
+                       'question is?',
+                       'a box — ask, tick, move on'),
+                      ('Why are first answers famously '
+                       'short?',
+                       'people answer quickly to be helpful '
+                       'and save time'),
+                      ('What does counter two believe a '
+                       'question is?',
+                       'a door that takes a moment to walk '
+                       'through'),
+                      ('What is the sound of the door '
+                       'opening?',
+                       'well, only, actually'),
+                      ('What does the breath cost?',
+                       'a second, and being a little brave'),
+                      ('Why is the tick expensive?',
+                       'its price is invisible on the day it '
+                       'is paid')])},
+      post=dict(kind='short', rubric='What is missing? Write what '
+                                     'counter two does instead.',
+               example='“Ticked, and moved on.”  (one breath, '
+                       'then the invitation)',
+               pairs=[('“Ticked, and moved on.”',
+                       'one breath, then: anything at all, '
+                       'even something small?'),
+                      ('“The picture travels half-drawn.”',
+                       'the second answer joins it, in his own '
+                       'words'),
+                      ('“The pharmacist weighs half a '
+                       'person.”',
+                       'she weighs the whole picture, at the '
+                       'right desk'),
+                      ('“Nobody knows what stayed in the '
+                       'pocket.”',
+                       'the coat-pocket medicines reach the '
+                       'counter')])),
+ dict(title='Asking big questions kindly', genre='explainer',
+      fig=F.step_sequence('WHAT MAKES A BIG QUESTION EASY TO '
+                          'ANSWER',
+            ['Said the same to everyone: nobody feels picked '
+             'out.',
+             'Opened wide: anything at all beats a narrow '
+             'list.',
+             'Asked without hurry: the voice leaves room for '
+             'thinking.',
+             'Met without surprise: every answer is received '
+             'the same way.',
+             'Sent onward respectfully: your words will reach '
+             'her exactly.'],
+            note='Five habits that make true answers easy. None '
+                 'of them is about the words alone.'),
+      fig_cap='Big questions get true answers where answering is '
+              'easy. The counter builds that easy feeling.',
+      pre=dict(rubric='Before you read: one minute with your '
+                      'partner.',
+               how='Answer in your own words. Then read, and '
+                   'compare with how personal questions are '
+                   'asked in shops and clinics in your own '
+                   'country.',
+               items=['When is it easy to answer a personal '
+                      'question honestly?',
+                      'What makes it hard, even when nobody is '
+                      'unkind?']),
+      text=[
+       'The three questions are small to ask and big to '
+       'answer. Have you had it before sounds like small '
+       'talk; do you take any other medicines asks a person to open a cupboard of their days. This reading is about the '
+       'gap between the asking and the answering — and how '
+       'the counter closes it.',
+       'The first tool is sameness. The questions are asked of everyone, the same way. Sameness is kindness here: when everybody is asked, nobody is singled out. The person with the long answer is protected, because the person before them was asked exactly the same way.',
+       'The second tool is the wide-open door. Do you take any other medicines invites a list. Anything at all, even something small invites the things people do not count — the old, the ordinary, the ones from the other pharmacy. People are not hiding '
+       'these. They are sorting, helpfully, and sorting '
+       'wrongly. The wide door tells them: bring everything; the sorting is our job.',
+       'The third tool is the unsurprised face. The moment '
+       'an answer is met with a surprised face, the counter '
+       'has taught the whole queue a lesson: interesting '
+       'answers are expensive here. Every answer is received in the same boring way: thank you; noted; in your words. A boring welcome for every answer is what makes honest answering cheap.',
+       'And the fourth tool is the promise of exactness. '
+       'People find it easier to tell the truth when they trust '
+       'what will happen to it. Your words will reach the '
+       'pharmacist exactly — not a shorter version. The note in their own words is not just good evidence. It is also a reason to speak.',
+       'None of these tools is grammar, and all of them need it: the same do-you shapes, every time. Grammar is the floor; the easy feeling is the room. Build both, and the big questions become three small doors a person walks through willingly.'],
+      source=('Consistent, open, non-judgemental questioning '
+              'improves the completeness of medication '
+              'histories.',
+              'Common practice, 2025–2026.'),
+      source_tier='A',
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What is the gap this reading is about?  '
+                       '(between small asking and big '
+                       'answering)',
+               pairs=[('What is the gap this reading is '
+                       'about?',
+                       'between the small asking and the big '
+                       'answering'),
+                      ('Why is sameness kindness?',
+                       'when everybody is asked, nobody is '
+                       'singled out'),
+                      ('What does the wide door invite?',
+                       'the things people do not count — old, '
+                       'ordinary, elsewhere'),
+                      ('What does a surprised face teach the '
+                       'queue?',
+                       'that interesting answers are expensive '
+                       'here'),
+                      ('What is the promise of exactness?',
+                       'your words will reach the pharmacist '
+                       'exactly'),
+                      ('What is grammar, in the last image?',
+                       'the floor — and the ease is the '
+                       'room')])},
       post=dict(kind='tf',
-          rubric='True or false? If it is false, write the correction in six words or fewer.',
-          how='Then say which of the five moves your own counter finds hardest.',
-          example='The first move is a sentence.  —  false (it is a face)',
-          bank=['the kind face', 'thanks first', 'one invitation', 'their words',
-                'passed on now'],
-          bank_head='The five moves, in five phrases',
-          pics=['person', 'speech', 'card', 'clock'],
-          pairs=[('The first move is a sentence.', 'false — it is a face'),
-                 ('Thank you is payment, not politeness.', 'true'),
-                 ('The follow-up is twenty careful questions.', 'false — one invitation'),
-                 ('A surprise can wait for a quiet moment.', 'false — it goes now'),
-                 ('The meaning of the surprise belongs to the pharmacist.', 'true')])),
+          rubric='True or false? If it is false, write the '
+                 'correction in ten words or fewer.',
+          how='Then say the sameness-is-kindness idea in your own '
+              'words.',
+          example='People hide their old medicines on purpose.  —  '
+                  'false: they sort helpfully, and sort wrongly',
+          bank=['sameness', 'the wide door', 'the unsurprised '
+                'face', 'exactness'],
+          bank_head='The four tools of the reading',
+          pics=['balance', 'door', 'person', 'pen'],
+          pairs=[('Asking everyone the same way protects the long answer.', 'true'),
+                 ('People hide their ordinary medicines on '
+                  'purpose.',
+                  'false — they sort helpfully, and sort '
+                  'wrongly'),
+                 ('Interesting answers should be met with '
+                  'interest.',
+                  'false — warm, boring reception keeps honesty '
+                  'cheap'),
+                 ('The exact note is also a reason to speak.',
+                  'true'),
+                 ('Grammar alone builds the ease.',
+                  'false — grammar is the floor; the ease is '
+                  'the room')])),
 ],
 
 writing=[
- dict(title='The three answers, on the note', genre='answers note',
-      rubric='Write the three answers of one counter moment, as they should travel.',
-      how='Use the model. Then write your own with the facts in the frame: a '
-          'patient from an ordinary morning in your own pharmacy.',
-      fig=F.mini_table('WHAT THE THREE LINES CARRY', ['Line', 'Carries'],
-            [['taken before?', 'their words, in speech marks'],
-             ['anything else?', 'their words + the unknown, named'],
-             ['allergies?', 'their words + the unknown, named'],
-             ['the frame', 'asked by, at, passed to']],
-            highlight=[1]),
-      fig_cap='Three lines in speech marks, in a signed frame. The speech marks are the rule.',
-      model=['Taken before? “No — new to me.”',
-             'Anything else? “Something herbal, for sleep.” Name unknown; '
-             'she will bring the bottle.',
-             'Allergies? “A rash after one kind of tablet, years ago.” Which '
-             'ones: unknown.',
-             'Asked by R. Almeida, 10.40. Passed to P. Horakova.'],
-      scaffold=['Taken before? “…”', 'Anything else? “…” + unknown',
-                'Allergies? “…” + unknown', 'Asked by, at, passed to'],
-      checklist=['every answer is in their words, in speech marks',
-                 'every unknown is named, not left out',
-                 'the frame has who asked, when, and who receives',
-                 'a colleague could use it without meeting the person']),
- dict(title='A message that moves a surprise', genre='message',
-      rubric='Write the four-line message that takes a surprise to the pharmacist now.',
-      how='The person is still in the shop. Write what the pharmacist needs to '
-          'decide whether to come to the counter.',
-      fig=F.form_annotated('A SURPRISE THAT TRAVELS WELL', 'TO THE PHARMACIST · NOW',
-            [('Who', 'Mrs Demir — still in the shop, by the window'),
-             ('The surprise', '“the rash was last week, not years ago”'),
-             ('Around it', 'new item in her bag today; answers on the note'),
-             ('The ask', 'do you want to speak to her before the bag moves?'),
-             ('From', 'R. Almeida, at the counter, 10.55'),
-             ('The bag', 'held at the counter until you answer')],
-            callouts=[(1, 'the surprise in her words, nothing added'),
-                      (5, 'the bag holds — the message says so')]),
-      fig_cap='Five lines and a held bag. The question at the centre is the message.',
-      model=['Mrs Demir is still in the shop, by the window.',
-             'Her words just now: “the rash was last week, not years ago.”',
-             'Her new item is bagged; the three answers are on the note.',
-             'Do you want to speak to her before the bag moves? It is held at '
-             'the counter. — R. Almeida, 10.55.'],
-      scaffold=['Who, and where they are now', 'The surprise, in their words',
-                'What is around it', 'The ask, and what is held meanwhile'],
-      checklist=['the surprise is in her words, not in yours',
-                 'the message says the person is still here',
-                 'the bag is held, and the message says so',
-                 'the ask is one question the pharmacist can answer fast']),
- dict(title='The line for the record', genre='record line',
-      rubric='Write the one-line record of an allergy answer, built to last years.',
-      how='Use the model. The line must carry the words, the unknown, the date '
-          'and the next step — because the next reader may be years away.',
-      fig=F.form_annotated('A LINE THE FUTURE CAN STAND ON', 'THE RECORD',
-            [('The words', '“a rash after one kind of tablet, years ago”'),
-             ('The unknown', 'which tablets — not known to the patient'),
-             ('The next step', 'surgery to be asked, with her leave, for the old name'),
-             ('Dated', 'told to us 28 March; recorded the same day'),
-             ('Not written', 'any guess at which tablets they were'),
-             ('Why', 'a guessed name in a record becomes a fact by Friday')],
-            callouts=[(4, 'what is not written is part of the craft'),
-                      (5, 'the reason, worth reading twice')]),
-      fig_cap='One line, built for a reader years away. What is left out protects them.',
-      model=['Patient reports “a rash after one kind of tablet, years ago”; '
-             'which kind not known to her. Surgery to be asked, with her '
-             'leave, for the old name. Told to us and recorded 28 March.'],
-      scaffold=['Their words, in speech marks', 'The unknown, named',
-                'The next step, and with her leave', 'The date it was told and recorded'],
-      checklist=['the words are in speech marks, the unknown named',
-                 'the next step says who will be asked, and with her leave',
-                 'the date of telling is there',
-                 'no guess appears anywhere in the line']),
+ dict(title='The three-questions card', genre='script card',
+      rubric='Write the five lines of the habit on a card for a '
+             'new starter.',
+      how='One line per move: open, history, picture, keep-away, '
+          'door.',
+      fig=F.form_annotated('THE CARD, LINE BY LINE', 'FIVE '
+            'LINES',
+            [('Open', 'three quick questions first'),
+             ('History', 'have you had this one before?'),
+             ('Picture', 'do you take any other medicines — '
+              'anything at all?'),
+             ('Keep-away', 'do you have any allergies?'),
+             ('Door', 'one moment, please — our pharmacist will '
+              'want to hear this')],
+            callouts=[(2, 'anything at all — the wide-open '
+                       'door'),
+                      (4, 'the door line is warm, and it comes '
+                       'early')]),
+      fig_cap='Five lines on one card. The wide-open door is the '
+              'line new starters trim first — and must not.',
+      model=['Three quick questions first.',
+             'Have you had this one before?',
+             'Do you take any other medicines — anything at '
+             'all?',
+             'Do you have any allergies?',
+             'One moment, please — our pharmacist will want to '
+             'hear this.'],
+      scaffold=['The opener', 'The history question', 'The '
+                'picture question, wide open', 'The keep-away '
+                'question', 'The door line'],
+      checklist=['do, does and have sat in the right openers',
+                 'anything at all survived onto the card',
+                 'the door line was warm and worried nobody',
+                 'the card fits on one small page']),
+ dict(title='The counter note', genre='note',
+      rubric='Write the note that carries three answers to the '
+             'pharmacist.',
+      how='Three lines, each in the person’s own words, plus one '
+          'line saying where the person is.',
+      fig=F.contrast('TWO NOTES TO THE PHARMACIST',
+            'THE SUMMARY NOTE', ['Takes heart tablets.',
+                                 'No allergies, probably.',
+                                 'Seems fine to me.'],
+            'THE OWN-WORDS NOTE', ['“Two every morning, for my '
+                                   'heart.”',
+                                   '“Not that I know of.”',
+                                   '“Never had it — my '
+                                   'neighbour said it is '
+                                   'good.”'],
+            'opinions about evidence', 'the evidence itself'),
+      fig_cap='The own-words note gives the pharmacist the ground '
+              'floor of the truth.',
+      model=['“Never had it — my neighbour said it is good.”',
+             '“Two every morning, for my heart.”',
+             '“Not that I know of.” (allergies)',
+             'He is at the counter now, happy to wait two '
+             'minutes.'],
+      scaffold=['Answer one, as said', 'Answer two, as said',
+                'Answer three, as said', 'Where the person is'],
+      checklist=['every answer kept the person’s own words',
+                 'speech marks showed what was said',
+                 'no line weighed or improved an answer',
+                 'the last line placed the person']),
+ dict(title='The door lines, in your pocket', genre='pocket '
+            'lines',
+      rubric='Write the three door lines you will actually say, '
+             'for three temperatures of moment.',
+      how='Your own words: the everyday door, the '
+          'sounds-important door, and the person-asks-for-advice '
+          'door.',
+      fig=F.mini_table('THE POCKET LINES',
+            ['Moment', 'The line'],
+            [['everyday', 'one moment, please — our pharmacist '
+              'likes to say hello with a new one'],
+             ['sounds important', 'thank you for telling me — '
+              'she will want to hear this now'],
+             ['asked for advice', 'that is a good question for '
+              'her, not for me — one moment'],
+             ['the rule under all three', 'the door opens '
+              'early, and it opens warmly']],
+            highlight=[3]),
+      fig_cap='Three doors and one rule. The advice question gets '
+              'a door, never an answer.',
+      model=['One moment, please — our pharmacist likes to say '
+             'hello with a new one.',
+             'Thank you for telling me — she will want to hear '
+             'this now.',
+             'That is a good question for her, not for me. One '
+             'moment, please.'],
+      scaffold=['The everyday door', 'The sounds-important '
+                'door', 'The advice door'],
+      checklist=['each line opened a door instead of giving an '
+                 'answer',
+                 'the important-sounding line stayed calm',
+                 'the advice line was kind to the asker',
+                 'every line sounded like you']),
 ],
 
-review_intro='Five activities, one for each skill. None of them repeats a task you have '
-             'already done: the words are the same, the sentences are new. Do them in '
-             'order. They take twenty minutes.',
+review_intro='Five activities, one for each skill. None of them '
+             'repeats a task you have already done: the terms are '
+             'the same, the sentences are new. Do them in order. '
+             'They take twenty-five minutes.',
 review=[
- dict(skill='reading', title='The counter moment, in order',
-   kind='order', rubric='Put the six moves of one counter moment in the order they happen.',
-   how='Then say which move your own pharmacy does best, and which it leaves out.',
-   example='Ask the first question.  —  1',
-   bank=['the first question', 'the second', 'the third', 'the surprise opened',
-         'written in their words', 'passed on now'],
-   bank_head='The six moves these lines name',
-   pics=['clock', 'pillbottle', 'cross', 'speech'],
-   pairs=[('Ask: have you taken this before?', '1'),
-          ('Ask: is there anything else, from anywhere?', '2'),
-          ('Ask: do you have any allergies?', '3'),
-          ('Open the surprise: tell me a little more.', '4'),
-          ('Write the answers in their words, unknowns named.', '5'),
-          ('Pass them on now, to a named person.', '6')],
-   fig=F.step_sequence('THE MOMENT, ONCE IT IS IN ORDER',
-     ['The past, without a date.', 'The shelf at home, from anywhere.',
-      'The body’s memory.', 'The surprise, opened with one invitation.',
-      'Their words, their unknowns.', 'Passed on, while they are still here.'],
+ dict(skill='reading', title='The habit, rebuilt',
+   kind='order', rubric='Put the five moves of the habit in '
+                        'order.',
+   how='Then say why the door comes last in the order and matters most.',
+   example='Three quick questions first.  —  1',
+   bank=['the opener', 'the history', 'the picture', 'the '
+         'keep-away', 'the door'],
+   bank_head='The five moves these lines belong to',
+   pics=['speech', 'clock', 'pill', 'door'],
+   pairs=[('Three quick questions first.', '1'),
+          ('Have you had this one before?', '2'),
+          ('Do you take any other medicines?', '3'),
+          ('Do you have any allergies?', '4'),
+          ('One moment, please — she will want to hear '
+           'this.', '5')],
+   fig=F.step_sequence('THE HABIT, IN ORDER',
+     ['Open.', 'History.', 'Picture.', 'Keep-away.', 'Door.'],
      stop_points=[4],
-     note='The marked move is the one this unit added to what you knew.'),
-   fig_cap='The six moves, once they are in the right order.'),
- dict(skill='listening', title='Four things from 5.1 that you did not write down',
-   kind='choice', rubric='Listen to 5.1 once more and circle a, b or c.',
-   how='You do not need the transcript. One listening is enough. These are not the '
-       'questions you answered in part 5.',
-   example='The bag is   a) ready   b) nearly ready   c) lost.   Answer: b',
-   bank=['the brown bottle', 'two streets', 'the old doctor', 'free sentences'],
+     note='The marked move is the door — last in the order, the biggest in weight, and always early.'),
+   fig_cap='Five moves, once they are in the right order.'),
+ dict(skill='listening', title='Four small things from 5.3',
+   kind='choice', rubric='Listen to 5.3 once more and circle a, '
+                         'b or c.',
+   how='You do not need the transcript. One listening is '
+       'enough. These are not the questions from part 5.',
+   example='The story happened in   a) the spring   b) the winter '
+           '  c) the summer.   Answer: a',
+   bank=['the season', 'the word', 'the count', 'the ending'],
    bank_head='The four small things to listen for this time',
-   pics=['pillbottle', 'door', 'person', 'speech'],
-   pairs=[('The herbal bottle is   a) green   b) small and brown   c) large', 'b'),
-          ('Mrs Demir lives   a) far away   b) two streets away   c) upstairs', 'b'),
-          ('The rash tablets were written down by   a) Rosa   b) her old doctor   c) nobody', 'b'),
-          ('Rosa says her careful sentences are   a) slow   b) free, and they work   c) new', 'b')],
-   fig=F.mini_table('WHAT YOU ARE LISTENING FOR THIS TIME',
+   pics=['calendar', 'speech', 'counttriangle', 'tick'],
+   pairs=[('Samir’s favourite word is   a) well   b) only   c) '
+           'actually', 'b'),
+          ('The other pharmacy was in   a) his old town   b) the '
+           'next street   c) another country', 'a'),
+          ('The extra medicines numbered   a) two   b) three   '
+           'c) five', 'b'),
+          ('Grace calls the breath   a) the hardest thing   b) '
+           'the cheapest thing   c) the slowest thing', 'b')],
+   fig=F.mini_table('LISTENING FOR THE SMALL THINGS',
      ['Not this', 'But this'],
-     [['the three questions', 'what the bottle looks like'],
-      ['the answers', 'where she lives, and why it helps'],
-      ['the rash', 'who wrote the old tablets down']]),
-   fig_cap='The same recording, listened to for different things.'),
- dict(skill='speaking', title='The person who asks why you ask',
-   rubric='Hold the three questions against a person who finds them strange.',
-   how='Student B answers the first question with a question: why do you need to '
-       'know? Student A answers warmly and continues. Three minutes, then swap. '
-       'Then say how the same moment would go at a counter in your own country.',
-   model=[('Patient', 'Why do you need to know all this?'),
-          ('You', 'I ask everybody, to be sure.'),
-          ('You', 'The record shows what we gave you. You know the rest.'),
-          ('Patient', 'Nobody asked me these things before.'),
-          ('You', 'Then I am happy to be the first. Shall we carry on?'),
-          ('Patient', 'Go on, then.')],
-   checklist=['you answered the why warmly, in one sentence',
-              'you did not apologise for asking',
-              'you carried on with the questions after the answer',
-              'the person ended friendlier than they started'],
-   fig=F.conversation('THE WHY, ANSWERED',
-     dict(name='You', role='the pharmacist', skin='3', hair='brown', style='tied',
-          tunic='teal'),
-     dict(name='Your partner', role='a person who finds it strange', skin='1',
-          hair='grey', style='bald', tunic='sand'),
-     [('R', 'Why do you need to know all this?'),
-      ('L', 'I ask everybody, to be sure.'),
-      ('R', 'Nobody asked me these things before.'),
-      ('L', 'Then I am happy to be the first.'),
-      ('L', 'Shall we carry on?'),
-      ('R', 'Go on, then.')],
-     note='One warm sentence, no apology, and the questions continue.'),
-   fig_cap='The exchange where the habit explains itself.'),
- dict(skill='writing', title='The same answers, after the telephone call',
-   rubric='Rewrite the three-answer note after Mrs Demir telephones with the name.',
-   how='Not the note from part 8. The herbal name is now known, spelled from the '
-       'label and read back; the old tablets are still unknown, and the surgery '
-       'will be asked. Update all the unknowns honestly.',
-   model=['Anything else? “Something herbal, for sleep” — name now '
-          'given by telephone, spelled from the label, read back. 15.20, taken '
-          'by R. Almeida.',
-          'Allergies? “A rash after one kind of tablet, years ago.” Still '
-          'unknown which; surgery to be asked, with her leave.',
-          'Both updates passed to P. Horakova with the basket.'],
-   scaffold=['The filled unknown: how the name arrived, and its read-back',
-             'The open unknown: still named, with its next step',
-             'Who the updates passed to'],
-   checklist=['the filled unknown says how the name travelled',
-              'the open unknown is still named, not forgotten',
-              'times and names frame both updates',
-              'nothing that was her words has been tidied away'],
-   fig=F.mini_table('THE SAME NOTE, AFTER THE CALL',
-     ['Line', 'In part 8 it carried', 'Now it carries'],
-     [['anything else', 'name unknown', 'name given, spelled, read back'],
-      ['allergies', 'which tablets unknown', 'still unknown — surgery to be asked'],
-      ['the frame', 'asked by, passed to', 'updated times, same owners']],
-     highlight=[0]),
-   fig_cap='Why an updated note shows its history instead of overwriting it.'),
- dict(skill='reading', title='Which of these carries the answer, and which shrinks it?',
-   kind='sort', rubric='Write C for carries and S for shrinks.',
-   columns=('C', 'S'),
-   how='A line carries when it keeps the person’s words and the doubt. It '
-       'shrinks when being tidy has decided the meaning. Then find the short '
-       'version a tired counter most often writes, and repair it.',
-   example='“Something herbal, for sleep.” Name unknown.  —  C',
-   bank=['their words kept', 'the doubt kept', 'meaning decided early', 'tidy and thin'],
-   bank_head='The marks of the two kinds',
-   pics=['speech', 'card', 'cross', 'tick'],
-   pairs=[('“Something herbal, for sleep.” Name unknown.', 'C'),
-          ('Takes herbal sleep medicine.', 'S'),
-          ('“A rash after one kind of tablet, years ago.” Which: unknown.', 'C'),
-          ('Mild old reaction, nothing now.', 'S'),
-          ('“No — new to me.”', 'C'),
-          ('Knows the medicine.', 'S')],
-   fig=F.contrast('TWO NOTES ABOUT THE SAME ANSWERS',
-     'SHRUNK', ['Takes herbal sleep medicine.', 'Mild old reaction.', 'Knows the medicine.'],
-     'CARRIED', ['“Something herbal, for sleep.” Name unknown.',
-                 '“A rash after one kind of tablet, years ago.”',
-                 '“No — new to me.”'],
-     'Shorter, and the doubt is gone.', 'Longer by a breath, and the doubt survives.'),
-   fig_cap='The doubt is the information. The carried column keeps it alive.'),
+     [['the lesson', 'the word that opened the door'],
+      ['the rule', 'where the other pharmacy was'],
+      ['the moral', 'what Grace called the breath']]),
+   fig_cap='The same story, listened to for different things.'),
+ dict(skill='speaking', title='The advice question, turned into '
+                              'a door',
+   rubric='A person asks you directly: “Which of these two is '
+          'better?” Turn the advice question into a warm door, '
+          'twice.',
+   how='Student B plays the person, friendly and direct. You may '
+       'not answer the question and may not be cold. Three '
+       'minutes, then swap.',
+   model=[('Person', 'Which of these two is better, do you '
+           'think?'),
+          ('You', 'That is a good question for our pharmacist, '
+           'not for me.'),
+          ('You', 'She compares them all day. One moment, '
+           'please.'),
+          ('Person', 'You must have an opinion, though.'),
+          ('You', 'I have a pharmacist — much more useful.'),
+          ('Person', 'Fair enough. Bring her over.')],
+   checklist=['no opinion escaped, even a hinted one',
+              'the refusal praised the question',
+              'the door opened in the same breath',
+              'the person stayed warm to the end'],
+   fig=F.conversation('THE ADVICE QUESTION',
+     dict(name='You', role='opening the door, not answering', skin='4',
+          hair='black', style='short', tunic='teal'),
+     dict(name='The person', role='friendly, and direct', skin='1',
+          hair='brown', style='short', tunic='plum'),
+     [('R', 'Which of these two is better?'),
+      ('L', 'That is a good question for our pharmacist.'),
+      ('L', 'She compares them all day. One moment.'),
+      ('R', 'Go on then — bring her over.')],
+     note='The question is praised, the door opens, and no '
+          'opinion escapes. All three at once.'),
+   fig_cap='The hardest discipline of the unit: having an '
+           'opinion and opening a door instead.'),
+ dict(skill='writing', title='The second-answer line',
+   rubric='Write the two lines around a pause: the invitation, '
+          'and the note of what came after it.',
+   how='The first answer was “nothing else”. Write your '
+       'invitation, then the second answer as noted words, in speech marks.',
+   model=['Invitation: anything at all, even something small?',
+          'Noted: “Well — only my eye drops, but they are '
+          'nothing.” (his words; to the pharmacist as '
+          'said)'],
+   scaffold=['The invitation, after one breath', 'The second '
+             'answer, quoted and sent onward'],
+   checklist=['the invitation was small and warm',
+              'the second answer kept “but they are nothing”',
+              'nothing was weighed at the counter',
+              'the note said where the words were going'],
+   fig=F.mini_table('AROUND THE PAUSE',
+     ['Moment', 'The line'],
+     [['the short answer', '“nothing else” — not ticked'],
+      ['one breath', 'the pause does its work'],
+      ['the invitation', 'anything at all, even something '
+       'small?'],
+      ['the note', 'the second answer, word for word']],
+     highlight=[1]),
+   fig_cap='The breath is a line with no words in it — and it is '
+           'still the counter’s best line.'),
+ dict(skill='reading', title='Carry or weigh?',
+   kind='sort', rubric='Sort the sentences: write C for one the '
+                       'counter may say and W for one that '
+                       'weighs — and so belongs to the '
+                       'pharmacist.',
+   columns=('C', 'W'),
+   how='The test: does the sentence carry words, or judge them? '
+       'Then fix one W sentence into a C sentence out loud.',
+   example='“Two every morning, for my heart” — noted.  —  C',
+   bank=['carries the words', 'judges the words', 'opens the '
+         'door', 'gives advice'],
+   bank_head='What each sentence really does',
+   pics=['pen', 'balance', 'door', 'cross'],
+   pairs=[('“Two every morning, for my heart” — noted.', 'C'),
+          ('Those two will be fine together.', 'W'),
+          ('Our pharmacist will want to hear this.', 'C'),
+          ('That allergy is probably nothing.', 'W'),
+          ('Anything at all, even something small?', 'C'),
+          ('You can take this one safely.', 'W')],
+   fig=F.contrast('CARRYING AND WEIGHING',
+     'THE COUNTER CARRIES', ['the words, as said',
+                             'the note, exact',
+                             'the person, to the door'],
+     'THE PHARMACIST WEIGHS', ['what the answers mean',
+                               'what goes with what',
+                               'what to advise'],
+     'every carrying sentence is allowed', 'every weighing '
+     'sentence waits for her'),
+   fig_cap='Carry or weigh: the fastest test for any sentence '
+           'said over a counter.'),
 ],
 
 fluency=dict(
   title='The three questions, three times',
-  rubric='Run the whole counter moment with three different partners.',
-  how='Four minutes with the first partner, three with the second, two with the '
-      'third. Say the same thing every time. Nothing new goes in.',
-  content=['Open: three small questions before this goes home with you.',
-           'The past: have you taken this before?',
-           'The shelf: is there anything else, from anywhere? Name the shop and '
-           'the herbal.',
-           'The body: any allergies? Has anything ever disagreed with you?',
-           'The surprise: thank you — tell me a little more about that.',
-           'The close: I will pass all of that on to the pharmacist now.'],
-  words=['an allergy', 'allergic', 'to take', 'before', 'anything else',
-         'to be sure', 'to pass on', 'new'],
-  fig_title='FOUR MINUTES, THEN THREE, THEN TWO',
-  point='You can run the three questions without stopping to think, which leaves '
-        'your whole mind free for the answers.',
-  ask='Which question came out fastest the third time, and which answer still '
-      'surprised you?',
-  icons=['speech', 'clock', 'cross', 'tick']),
+  rubric='Run the whole habit out loud, with three different '
+         'partners.',
+  how='Three minutes with the first partner, two with the '
+      'second, one with the third. The same habit every time. '
+      'Nothing new goes in.',
+  content=['Three quick questions first.',
+           'Have you had this one before?',
+           'Do you take any other medicines — anything at all?',
+           'Do you have any allergies?',
+           'Thank you — noted in your own words.',
+           'One moment, please — our pharmacist will want to '
+           'hear this.'],
+  words=['the pharmacist', 'the allergy', 'the answer', 'the '
+         'note', 'to ask about', 'to listen', 'to tell', 'to '
+         'bring in'],
+  fig_title='THREE MINUTES, THEN TWO, THEN ONE',
+  point='You can run the three-question habit whole: ask with do, does and have, and listen past the short answer. Note the words as said, and open the door early.',
+  ask='Which question lost its wide-open ending first when you '
+      'spoke faster — and what hides when that ending goes?',
+  icons=['clock', 'pill', 'cross', 'door']),
 
-cases_intro='Three short cases from one morning at the pharmacy. Each one can be '
-            'answered in more than one way. Work in threes. Say what you would do, '
-            'and give a reason every time. The words you need are under each case.',
+cases_intro='Three short cases from real counters. Each one can be '
+            'answered in more than one way. Work in threes. Say '
+            'what you would do, and give a reason every time. The '
+            'words you need are under each case.',
 cases=[
- dict(tier='B', title='The queue and the questions',
-  situation=['It is Saturday morning and six people are waiting. Grace begins '
-             'the three questions with each handover. The man '
-             'at the back speaks loudly: he has been coming here for ten years and '
-             'nobody needs to ask him anything.',
-             'Grace knows him. His record is long and clean. The queue is '
-             'watching to see what the pharmacy does.'],
+ dict(tier='B', title='The regular with last month’s answers',
+  situation=['Mrs Abadi waves the questions away kindly: “You have all my answers from last month, dear.” It is true. And last month is not today, and the questions are for every time.',
+             'Grace must ask all three anyway, warmly, without making the kind wave feel wrong.'],
   who=['Grace Mensah'],
-  facts=['Six people are waiting and the queue is watching.',
-         'The man is a known patient with a long, clean record.',
-         'The three questions are asked at every handover, by the written rule.',
-         'He has objected loudly, for the whole shop to hear.'],
-  question='What does Grace say to him, and what does the queue need to hear in it?',
-  questions=['What is the one sentence that holds the rule and the man together?',
-             'Why does the queue listen to the answer too?',
-             'What would ten years of records still not tell the counter today?'],
-  words=['to be sure', 'anything else', 'before', 'to ask', 'the record'],
-  language=[('Holding the rule warmly', ['I ask everybody, to be sure.',
-                                         'Ten years means I know your record — '
-                                         'not your week.']),
-            ('Keeping the room with you', ['It takes half a minute, and it is '
-                                           'yours.'])],
-  how='In threes. Five minutes. One person writes the decision down in one sentence.',
-  point='You can hold a safety habit in public, warmly, with the queue watching.',
-  ask='Say your group’s sentence to the man, at the volume you would use.',
-  note='More than one answer works here. Say which one you would take, and why.',
-  icons=['person', 'clock', 'speech', 'tick'],
-  guidance=('Common practice', 'The counter questions are asked at every supply',
-            'General professional guidance, 2025–2026.')),
- dict(tier='C', title='The answer given for somebody else',
-  situation=['A woman is collecting for her old father. Grace asks the three '
-             'questions. The woman answers all three quickly and confidently: '
-             'nothing new, nothing else, no allergies.',
-             'Then she adds something. “Well — he takes a thing his '
-             'neighbour gives him. It is only small.” The father is at '
-             'home, two bus stops away. He has a telephone.'],
+  facts=['The old answers exist and were true last month.',
+         'Medicines and bodies change between visits.',
+         'The habit is for everyone, every time — that is what '
+         'makes it kind.',
+         'Mrs Abadi is being helpful, not difficult.'],
+  question='How does Grace keep the habit without hurting the friendship?',
+  questions=['What might have changed since last month?',
+             'How is “we ask every time” said to a friend of '
+             'the counter?',
+             'Which of the three questions matters most after a '
+             'month, and why might you not know?'],
+  words=['to ask about', 'every time', 'the answer', 'the '
+         'regular', 'warmly'],
+  language=[('Keeping the habit warm', ['Last month’s answers '
+                                        'were perfect — and '
+                                        'today gets its own.',
+                                        'It is thirty seconds, and it keeps what we know about you true.']),
+            ('Honouring the wave', ['You are right that we '
+                                    'know you — that is why it '
+                                    'is quick.',
+                                    'The questions are the '
+                                    'same for everyone; that '
+                                    'is the kindness of '
+                                    'them.'])],
+  how='In threes. Five minutes. One person is Mrs Abadi, warm '
+      'and waving; the questions must land anyway.',
+  point='You can re-ask known questions warmly by making time '
+        'the reason: last month was true then; today gets its '
+        'own answers.',
+  ask='Say the sentence that is kind to the wave and still asks '
+      'the first question.',
+  note='Nothing here is a fight. The case is about keeping a habit strong inside a friendship.',
+  icons=['person', 'calendar', 'tick', 'speech'],
+  guidance=('Common practice', 'Medication and allergy questions '
+            'are revisited at each supply, including for known '
+            'patients',
+            'Common pharmacy practice, 2025–2026.')),
+ dict(tier='C', title='The person in a hurry who waves the '
+                      'questions off',
+  situation=['A man puts a shelf medicine and the exact money '
+             'on the counter: “No questions, thanks — I know '
+             'what I am doing. I am parked on the line.” He is polite, sure of himself, and already half-turned to go.',
+             'Rosa can neither push questions at him nor hand '
+             'the medicine over as if the habit did not '
+             'exist.'],
+  who=['Rosa Almeida', 'Petra Horakova'],
+  facts=['He has the right to say no to a conversation.',
+         'The counter still has its own duties before a sale.',
+         'The pharmacist can be brought in faster than an '
+         'argument can finish.',
+         'His hurry is real, and so is the habit.'],
+  question='What can Rosa do in fifteen seconds that respects '
+           'both?',
+  questions=['Which single question would you keep if you could '
+             'keep only one — and would you decide that '
+             'yourself?',
+             'How does the pharmacist get brought in without a '
+             'fight?',
+             'What does the counter never do, even under “I '
+             'know what I am doing”?'],
+  words=['to bring in', 'the pharmacist', 'to ask about', 'the '
+         'answer', 'warmly'],
+  language=[('Respecting the hurry', ['Fifteen seconds — I will '
+                                      'be quick, I promise.',
+                                      'Two questions while I '
+                                      'bag it; we can do both '
+                                      'at once.']),
+            ('Holding the floor', ['The quick questions are '
+                                   'how we sell it safely.',
+                                   'One moment — the '
+                                   'pharmacist can walk with '
+                                   'you to the door.'])],
+  how='In threes. Five minutes. One person is the car on the '
+      'line; the habit must survive in fifteen seconds or go '
+      'upward.',
+  point='You can meet a real hurry with speed instead of giving up: ask while bagging, and keep the questions short. When even that fails, the pharmacist — not the counter — decides what happens to the sale.',
+  ask='Say the two-questions-while-I-bag-it line, and the line '
+      'that brings the pharmacist in without a fight.',
+  note='He is not a bad man; he is a person with a parking problem. The case is about speed as a form of respect — '
+       'and about where the decision goes when speed is not '
+       'enough.',
+  icons=['clock', 'person', 'door', 'tick'],
+  ),
+ dict(tier='C', title='The parent asking for a child',
+  situation=['A mother asks for a shelf medicine “for my '
+             'daughter, she is seven”. The three questions now '
+             'have a new shape: the person answering is not the '
+             'person who will take the medicine.',
+             'Grace must ask the questions about the child, '
+             'note who said the words — and bring the '
+             'pharmacist in, because a child changes the '
+             'picture.'],
   who=['Grace Mensah'],
-  facts=['The answers came from the daughter, not the patient.',
-         'The confident answers contained one surprise after all.',
-         'The father is at home and can be telephoned.',
-         'The neighbour’s something is unnamed and “only small”.'],
-  question='Whose answers are these, and what can the counter do with them?',
-  questions=['What can a collector’s answers carry, and what can they not?',
-             'What would you say about the neighbour’s something, without '
-             'fear?',
-             'What is the fastest honest way to the father’s own answers?'],
-  words=['anything else', 'to pass on', 'a surprise', 'to telephone', 'to be sure'],
-  language=[('Weighing second-hand answers', ['Thank you — and these are your '
-                                              'answers about him.',
-                                              'His own answer may know more.']),
-            ('Reaching the patient', ['Could we telephone him now, while you are '
-                                      'here?',
-                                      'The neighbour’s something has a name, '
-                                      'and he will know it.'])],
-  how='In threes. Five minutes. Try the words out loud before you choose.',
-  point='You can take second-hand answers kindly and still reach for the real ones.',
-  ask='Say the sentence that asks for the telephone call, warmly.',
-  note='The case turns on who the answers belong to, not on anybody being honest.',
-  icons=['person', 'phone', 'pillbottle', 'speech']),
- dict(tier='C', title='The allergy the record disagrees with',
-  situation=['A man answers the third question. “I am allergic to the one '
-             'in the blue box — it brings me out in a rash.” The '
-             'record says otherwise. It shows that same medicine supplied to '
-             'him twice last year. There is no note of any trouble.',
-             'The man is certain. The record is clear. They cannot both be '
-             'whole truths, and the bag on the counter contains the blue box.'],
-  who=['Rosa Almeida'],
-  facts=['The man reports an allergy, and what it did, confidently.',
-         'The record shows the medicine supplied twice, without a note.',
-         'The bag on the counter contains that medicine.',
-         'Both the man and the record could be partly right.'],
-  question='What does Rosa do with a bag the answers have just put in doubt?',
-  questions=['Why does the man’s answer come first, before the record, for this '
-             'bag today?',
-             'What might explain both the answer and the record being honest?',
-             'What exactly is written down, whichever way it resolves?'],
-  words=['allergic', 'a reaction', 'the record', 'to pass on', 'to hold'],
-  language=[('Taking the answer seriously', ['Thank you — the bag waits '
-                                             'while we look at this.',
-                                             'Your answer comes first; the '
-                                             'record comes second.']),
-            ('Keeping both truths open', ['Records miss things. Memories mix '
-                                          'things. We check.'])],
-  how='In threes. Five minutes. One person is the man and says how it felt.',
-  point='You can let a person’s answer stop a bag the record had said yes to.',
-  ask='Say the first sentence to the man, with the bag still on the counter.',
-  note='The case is not about who is wrong. It is about which doubt holds the bag.',
-  icons=['cross', 'screen', 'pbag', 'person']),
+  facts=['The answers come from the mother, about the '
+         'daughter.',
+         'A child’s age changes what the pharmacist needs to '
+         'know.',
+         'The note must say who answered: “mother says…”.',
+         'Children’s questions go to the pharmacist earlier, '
+         'not later.'],
+  question='How do the three questions change when the taker is '
+           'seven?',
+  questions=['Whose name do the questions ask about now?',
+             'Why does the note say “mother says” instead of '
+             'just the answer?',
+             'Why does the door open earlier for a child?'],
+  words=['to ask about', 'the note', 'to tell', 'to bring in',
+         'the answer'],
+  language=[('Asking through a parent', ['Has she had this one '
+                                         'before?',
+                                         'Does she take '
+                                         'anything else — '
+                                         'anything at all?']),
+            ('Noting it honestly', ['Mother says: “nothing '
+                                    'else, just vitamins.”',
+                                    'She is seven — our '
+                                    'pharmacist sees all the '
+                                    'children’s ones. One '
+                                    'moment.'])],
+  how='In threes. Five minutes. Play it twice: once where the '
+      'answers are simple, once where the mother is unsure of '
+      'one.',
+  point='You can run the habit through a parent: does she, has she, and the note marked “mother says”. The door opens earlier, because the taker is seven.',
+  ask='Say the three questions in their does-she shape, and the '
+      'door line for a child.',
+  note='Nothing is wrong in this case. A child moves every threshold earlier. That part is the pharmacist’s, and the handing over is the counter’s.',
+  icons=['person', 'pill', 'pen', 'door'],
+  ),
 ],
 
-end_fig_title='THE THREE QUESTIONS, ON ONE PAGE',
-end_fig_steps=['The record shows the past this pharmacy saw. The person carries the rest.',
-               'Have you taken this before? — the past, without a date.',
-               'Anything else, from anywhere? — the shop and the herbal count.',
-               'Any allergies? Has anything ever disagreed with you?',
-               'Answers travel in their words, unknowns named, passed on now.',
-               'Why do you ask? — I ask everybody, to be sure.'],
-end_fig_note='Six lines. If you only remember one, remember the last.',
+end_fig_title='THE THREE QUESTIONS, IN ONE PICTURE',
+end_fig_steps=['The three: had it before? other medicines? any '
+               'allergies?',
+               'The openers: do you, does she, have you had — '
+               'with the bare verb.',
+               'The listening: one breath past the short answer; '
+               'anything at all.',
+               'The note: their words, exactly, with quotation '
+               'marks.',
+               'The telling: word for word, to the pharmacist.',
+               'The rule under it all: the counter carries; the '
+               'pharmacist weighs.'],
+end_fig_note='Six lines. If you only remember one, remember: no '
+             'answer ever becomes advice at the counter — it '
+             'becomes a door, opened early.',
 end_fig_cap='The whole of Unit 4 on one page.',
 
-p1_recap=['You have said, in English, what your own counter asks before a '
-          'medicine goes home.',
-          'You have seen why the counter asks although the record exists: the '
-          'person carries the present.'],
-p1_ask='Which of the three questions was hardest to answer in English?',
-p1_icons=['clock', 'pillbottle', 'cross', 'speech'],
-p2_recap=['Eight words you can now say: an allergy, allergic, to take, before, '
-          'anything else, to be sure, to pass on, new.',
-          'The sentence that answers every why: I ask everybody, to be sure.',
-          'One rule to keep: the body’s strong bad answer is an allergy; '
-          'the person who has it is allergic.'],
-p2_ask='Which three of the eight words appear inside the three questions themselves?',
-p3_recap=['You have gone from knowing a word when you see it to saying it '
-          'yourself.',
-          'Every word in this part comes back in the listening, so say them '
-          'out loud now.'],
-p3_ask='Say four of the eight words without looking at the page.',
-p3_icons=['cross', 'pillbottle', 'clock', 'tick'],
-p4_recap=['Have you taken this before? opens any time up to now, and asks for '
-          'no date.',
-          'The answer starts with yes I have or no I have not — and the '
-          'real answer follows, if you wait for it.'],
-p4_ask='Which question would you make with have you had, and which with has '
-       'anything ever?',
-p10_recap=['You can ask the three questions in order, open the shut answers, '
-           'and let every answer finish.',
-           'You can write the answers in the person’s own words, name the '
-           'unknowns, and pass them on now.',
-           'Unit 5 is the handover itself: the medicine goes over the counter '
-           'and comes back in the patient’s own words. The listening you '
-           'practised here is the first half of it.'],
-p10_ask='Run the three questions from memory, with one surprise, to the person '
-        'next to you.',
+p1_recap=['You have met the three questions and the drawer each '
+          'one opens for the pharmacist.',
+          'You have met the cut between the two jobs: the counter '
+          'carries; the pharmacist weighs.'],
+p1_ask='Which of the three warm-up questions was hardest to '
+       'answer in English?',
+p1_icons=['clock', 'pill', 'cross', 'door'],
+p2_recap=['Eight terms you can now use: the pharmacist, the '
+          'allergy, the answer, the note, to ask about, to '
+          'listen, to tell, to bring in.',
+          'Ten sentences that ask the three questions and carry '
+          'the answers to the right desk.'],
+p2_ask='Which three of the eight terms would you need for one short answer that kept a longer one inside?',
+p3_recap=['You have gone from knowing a term when you see it to '
+          'using it yourself.',
+          'Every term in this part comes back in the listening, '
+          'so say them out loud now.'],
+p3_ask='Say four of the eight terms without looking at the '
+       'page.',
+p4_recap=['Do and does open habit questions; have you had opens '
+          'the history one.',
+          'The verb after do and does stays bare, and the short '
+          'answer keeps the opener.'],
+p4_ask='Ask the person next to you three do/does/have questions '
+       'about their week.',
+p10_recap=['You can run the whole habit: ask, listen, note, '
+           'tell, bring in.',
+           'You can write the card, the own-words note, and the '
+           'three door lines.',
+           'Unit 5 hands the medicine over — and the person says '
+           'the plan back to you.'],
+p10_ask='Run the three questions on the person next to you, '
+        'ending with a warm door line.',
 )
 
 for _i, _pt in enumerate([
-    'You now know what the three questions sound like when they work: three '
-    'doors opened, one real answer found, and nobody frightened.',
-    'You now know how answers travel to the pharmacist: in the person’s '
-    'words, with the unknowns named and owned.',
-    'You now know how an unknown gets filled by telephone: from the label, '
-    'letter by letter, read back before the call ends.']):
+    'You now know the whole habit at a real counter — and the '
+    'door that opens before advice is needed.',
+    'You now know what each question is for, and the hard part: '
+    'carrying answers without weighing them.',
+    'You now know what one breath of waiting can carry: the half '
+    'of the picture that almost stayed in a coat pocket.']):
     U['listening'][_i]['point'] = _pt
-U['listening'][0]['ask'] = 'What did the second question find, and what stayed unknown?'
-U['listening'][1]['ask'] = 'Why her words and not Grace’s — in the words Grace used?'
-U['listening'][2]['ask'] = 'What did the read-backs catch last month, and why does Rosa tell her?'
+U['listening'][0]['ask'] = 'Which answer opened the door, and how '\
+                           'did Rosa keep Mr Novak calm?'
+U['listening'][1]['ask'] = 'What are the three drawers, and who '\
+                           'may open them?'
+U['listening'][2]['ask'] = 'What did the pause carry, and where '\
+                           'did Grace’s part end?'
 
 for _i, _pt in enumerate([
-    'You can ask the three questions in an order that is also a habit, and '
-    'wait for every answer to finish.',
-    'You can open a shut answer kindly, and the silence you hold is the part '
-    'that works.',
-    'You can run the whole counter moment, surprise included, which is the '
-    'only version a Saturday ever allows.']):
+    'You can run the three questions in order, with the right '
+    'openers, ending at the door.',
+    'You can warm the checklist voice until answers open instead of getting smaller.',
+    'You can wait one breath, invite the second answer, and '
+    'send it onward untouched.']):
     U['speaking'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'The record shows what this pharmacy saw; the person carries the rest, '
-    'and the three questions are how the rest arrives.',
-    'Answers travel in the person’s words with their unknowns named, '
-    'because the doubt is the information.',
-    'A surprise is the system working, and the counter’s job is a kind '
-    'face, thanks, one invitation, and speed.']):
+    'The counter gathers and never judges — and that is what makes its work valuable.',
+    'A question is a door, not a box: one breath of waiting '
+    'brings the whole picture.',
+    'Sameness, the wide door, the unsurprised face and '
+    'exactness make big questions easy to answer.']):
     U['reading'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'Three lines in speech marks, in a signed frame carry a whole conversation to '
-    'somebody who was not there.',
-    'A surprise message holds the bag, keeps their words, and asks one '
-    'question the pharmacist can answer fast.',
-    'A record line built for a reader years away keeps the words, names the '
-    'unknown, and refuses to guess.']):
+    'The card holds the habit in five lines, and the wide-open '
+    'ending must survive on it.',
+    'The counter note carries the person’s words, not your retelling — the ground floor of the truth.',
+    'Three door lines cover three temperatures, and none of '
+    'them is an answer.']):
     U['writing'][_i]['point'] = _pt
