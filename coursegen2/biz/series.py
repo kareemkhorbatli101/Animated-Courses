@@ -56,6 +56,9 @@ desktop desktops headset headsets shortcut shortcuts login logins
 drawer drawers sticker stickers label labels labelled labelling
 version versions audit audits auditor auditors scroll scrolls
 scrolling induction inductions
+instruction instructions checklist checklists step steps
+senior seniority template templates exception exceptions
+amount amounts handover handovers
 """
 DOMAIN = DOMAIN.split()
 
@@ -96,6 +99,10 @@ ICON_FOR = {
  'to back up': 'parcel',
  'is for …ing': 'book', 'is used to …': 'form',
  'you use it to …': 'person', 'not for …': 'cross',
+ 'the amount': 'chart', 'to confirm': 'star', 'to repeat back': 'person',
+ 'to number': 'form', 'the checklist': 'tick', 'the gap': 'cross',
+ 'check …': 'form', '… the may list': 'book',
+ '… all twelve lines': 'chart', '… by thursday noon': 'clock',
 }
 
 BOOKS = {
