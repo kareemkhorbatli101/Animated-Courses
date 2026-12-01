@@ -1,0 +1,28 @@
+/* Unit 5 — device-voice casting. ZERO recordings (free-first): each role is a device-voice PROFILE {v, rate, pitch} spoken on the learner's own machine. Only the roles this unit speaks are here: coordinator, course, manager1, manager2, narrator. */
+NGOC.voices({
+ "coordinator": {
+  "v": "m",
+  "rate": 1.01,
+  "pitch": 1.04
+ },
+ "course": {
+  "v": "f",
+  "rate": 1.0,
+  "pitch": 1.0
+ },
+ "manager1": {
+  "v": "f",
+  "rate": 0.98,
+  "pitch": 1.08
+ },
+ "manager2": {
+  "v": "m",
+  "rate": 0.99,
+  "pitch": 0.95
+ },
+ "narrator": {
+  "v": "f",
+  "rate": 0.99,
+  "pitch": 0.97
+ }
+});
