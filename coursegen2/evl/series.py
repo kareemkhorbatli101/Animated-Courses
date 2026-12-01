@@ -67,6 +67,9 @@ torch torches whom woken dialled dial dials
 admit admits admitted arithmetic awkward burst bursts chase chases chased
 cough coughs culture cultures identical plumber plumbers
 reasonably slightly tempting tempt obstacle obstacles
+assumption assumptions bet bets correction corrections cure cures
+curiosity defensible extremely failure failures hardware laziness
+mechanical mechanically metre metres plus split splits
 exception exceptions option options forbidden obvious obviously
 sensible sensibly politeness argument arguments invisible glad
 freezer freezers mend mends mended mending fortnight fortnights
@@ -80,6 +83,11 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # A22 unit 5
+    'the list': 'book', 'the errand': 'send', 'done': 'tick',
+    'to tick off': 'tick', 'to hand in': 'form', 'to pick up': 'parcel',
+    'to put off': 'clock', 'i have paid it': 'tick',
+    'i paid it on tuesday': 'calendar', 'not … yet': 'cross',
     # A22 unit 4
     'the rent': 'house', 'enough': 'tick', 'to owe': 'cross',
     'to afford': 'coin', 'to split': 'balance', 'to put aside': 'calendar',
