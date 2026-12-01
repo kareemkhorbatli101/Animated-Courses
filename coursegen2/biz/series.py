@@ -50,6 +50,7 @@ updates schedule schedules shift shifts site visits daily
 receptionist receptionists staffed clash clashes chart charts advance
 introduction introductions nickname nicknames org route routes seniors
 mail thread threads coordinator coordinators corridor corridors
+envelope envelopes delete deletes deleted click clicks clicked
 """
 DOMAIN = DOMAIN.split()
 
@@ -75,6 +76,12 @@ ICON_FOR = {
  'to introduce': 'send', 'to stand for': 'book',
  'is a …': 'badge', 'is the …': 'star',
  'is called …': 'badge', 'stands for …': 'book',
+ 'the subject line': 'envelope', 'the greeting': 'star',
+ 'the body': 'form', 'the sign-off': 'pen',
+ 'to attach': 'parcel', 'to reply': 'send',
+ 'to forward': 'send', 'to scan': 'book',
+ 'each … has': 'form', 'every … has': 'envelope',
+ 'each of … has': 'book', 'all … have': 'person',
 }
 
 BOOKS = {
