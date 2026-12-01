@@ -65,6 +65,17 @@ approval approvals approve approves approved international
 staff pavement dispatch dispatched quantity quantities
 velda retention archive archives keyword keywords default
 shorthand tidiness vague
+whom bypass bypasses bypassed caution cautions competent consequential
+consultant consultants criticism criticisms defence defences defensively
+dependent discussion discussions dismantle dismantled dismantling
+employee employees escalate escalates escalated escalation
+generalise generalises generously identical ignorance
+informal investigation investigations joint necessarily neutral
+obey obeys obeying operations performance political removal
+variation variations hierarchy hierarchies interface interfaces
+awkward awkwardly sum sums asymmetry
+overlap overlaps span spans spanned centralise centralises duplicate
+duplicates duplicated ratify ratifies ratified unreachable layer layers
 invisible owe owes owed reasonably sensibly telephoned
 unfinished secretive
 """
@@ -73,6 +84,12 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 1
+    'the function': 'key', 'the process': 'send', 'the role': 'badge',
+    'the structure': 'chart', 'the purpose': 'star',
+    'to consist of': 'desk', 'to report to': 'person',
+    'is made up of …': 'desk', 'consists of …': 'form',
+    'is divided into …': 'chart', 'is added so that …': 'star',
     # unit 10
     'the task': 'form', 'the owner': 'badge', 'to block': 'cross',
     'to chase': 'clock', 'to close': 'tick',
