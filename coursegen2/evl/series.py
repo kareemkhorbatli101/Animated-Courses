@@ -55,6 +55,13 @@ bicycle bicycles lend lends lent borrow borrows borrowed
 cousin cousins aunt aunts uncle uncles colleague colleagues
 calendar calendars danger apology apologies cancel cancels
 cancelled midnight invitation invitations favour favours
+fox foxes pan pans pram prams tenant tenants caretaker caretakers
+assume assumes assumed attach attaches attached bare brick bricks
+caution cautions committee committees concrete decline declines declined
+property properties quote quotes quoted relieved simply tolerated
+trick tricks whose blame blames blaming ambulance ambulances
+exception exceptions option options forbidden obvious obviously
+sensible sensibly politeness argument arguments invisible glad
 freezer freezers mend mends mended mending fortnight fortnights
 shift shifts confirm confirms confirmed confirmation
 differ differs defend defends defended refusal refusals
@@ -66,6 +73,11 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # A22 unit 2
+    'the rule': 'form', 'the notice': 'leaflet', 'allowed': 'tick',
+    'broken': 'cross', 'to report': 'send', 'to be in charge of': 'badge',
+    'must …': 'form', 'must not …': 'cross', 'never …': 'flash',
+    'not until …': 'clock',
     # A22 unit 1
     'the day': 'calendar', 'the hour': 'clock', 'free': 'tick',
     'to fit in': 'balance', 'to move': 'send',
