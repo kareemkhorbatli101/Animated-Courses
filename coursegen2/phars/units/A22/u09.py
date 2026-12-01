@@ -150,7 +150,7 @@ vocab_tasks=[
       example='the index / the contents page / the glossary / the bench  —  the bench is furniture, not part of a book',
       bank=['part of a book', 'a way in', 'about time', 'about where it came from'],
       bank_head='The four groups these words fall into',
-      pics=['the index', 'the contents page', 'the edition', 'the source'],
+      pics=['book', 'form', 'calendar', 'tick'],
       pairs=[('the index / the contents page / the glossary / the bench', 'the bench'),
              ('the entry / the heading / the footnote / the shelf', 'the shelf'),
              ('the edition / the date / out of date / the margin', 'the margin'),

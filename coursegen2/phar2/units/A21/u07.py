@@ -13,7 +13,7 @@ can_do=['open a call to the surgery with who, where from and why, in one breath'
         'leave a message that can work while you are not on the line',
         'take a call-back, read the answer back, and write it down at once',
         'spell a name letter by letter, and check it the same way'],
-recycles='the query road from Unit 3, the read-back from Unit 4, and the right-sized promise from Unit 6',
+recycles='the find-and-pass from Unit 3, the say-back from Unit 5, and the right-sized promise from Unit 6',
 allow=['receptionist', 'receptionists', 'dialled', 'dial', 'rang', 'rung', 'scrap', 'kettle'],
 prepares='Unit 8, where the answer that came by telephone meets the label and the second check',
 
@@ -143,7 +143,7 @@ vocab_tasks=[
       example='to spell / to read back / to repeat / the receptionist  —  the receptionist is a person, not a thing you do',
       bank=['something you do on the line', 'a person', 'a part of the message', 'about time'],
       bank_head='The four groups these words fall into',
-      pics=['the receptionist', 'a message', 'to spell', 'busy'],
+      pics=['person', 'form', 'pen', 'clock'],
       pairs=[('to spell / to read back / to repeat / the receptionist', 'the receptionist'),
              ('the question / the name / the number / engaged', 'engaged'),
              ('busy / engaged / before closing / to put through', 'to put through'),
@@ -542,7 +542,7 @@ reading=[
                items=['Which piece makes the surgery pick up a pen?',
                       'Which piece tells them the size of the job?']),
       text=[
-       'The counter rings the surgery for one reason: a paper holds a question only its writer can answer. The call is the query road from Unit 3, travelling by voice. A call, done well, is the fastest road there is.',
+       'The counter rings the surgery for one reason: a paper holds a question only its writer can answer. The call is the find-and-pass from Unit 3, travelling by voice. A call, done well, is the fastest road there is.',
        'The first breath carries four pieces: who you are, where from, the subject, the purpose. This is Grace Mensah, from Millbrook Pharmacy. I am calling about a paper. I am calling to ask one question. Four pieces, three sentences, ten seconds. The surgery now knows your name, your place, what to reach for and how long this will take.',
        'The one-question rule does quiet work. One call with one question gets answered today, often on the spot. A call with three questions becomes a message, and a message with three questions waits for a quiet hour that Friday may not bring. If a paper holds two questions, that is still one call. Say so in the first breath, and let the surgery choose how to take them.',
        'Names are never just said down a line. A name goes down a line spelled, letter by letter, from the paper — never from memory — and it comes back the same way. One wrong letter is one wrong person, and everything after a wrong person is wasted work.',
@@ -552,7 +552,7 @@ reading=[
               'General professional guidance, 2025–2026.'),
       source_tier='A',
       **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What is the call, from Unit 3?  (the query road, by voice)',
+               example='What is the call, from Unit 3?  (the find-and-pass, by voice)',
                pairs=[('Why does the counter ring?', 'a question only the writer can answer'),
                       ('How long does the first breath take?', 'ten seconds'),
                       ('What does one question get?', 'answered today'),
@@ -965,7 +965,7 @@ for _i, _pt in enumerate([
     U['speaking'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'The call is the query road by voice, and the first breath is the price it pays: who, where from, subject, purpose.',
+    'The call is the find-and-pass by voice, and the first breath is the price it pays: who, where from, subject, purpose.',
     'A perfect answer can still be lost at the landing: written warm, in the book, or written twice.',
     'The receptionist is the door, not the wall, and her promise has a size: the passing-on, never the answer’s hour.']):
     U['reading'][_i]['point'] = _pt

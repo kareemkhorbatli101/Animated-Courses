@@ -218,4 +218,9 @@ ICON_FOR = {
  'choose': 'balance', 'clean': 'drop',
  'is for + -ing': 'tick', 'is used to + verb': 'person',
  'what is it for?': 'book', 'the right tool': 'balance',
+    '… two, twice a day': 'clock', '… with food, before bed': 'tick',
+    'to store': 'shelfunit', 'if + present …': 'book',
+    '… present': 'clock', 'no will, no would': 'cross',
+    'where': 'door', 'which': 'balance', 'that': 'tick',
+    'before / after': 'clock', 'once': 'tick', 'until': 'calendar',
 }

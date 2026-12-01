@@ -13,7 +13,7 @@ can_do=['lay out the paper, the label and the pack for the final check, in order
         'keep the quiet around a final check, and say why it is kept',
         'seal a checked bag, and send an opened one back kindly',
         'thank the person who catches a mistake, out loud, every time'],
-recycles='the label from this counter’s own work, the query road from Unit 3, and the phoned answer from Unit 7',
+recycles='the label from this counter’s own work, the find-and-pass from Unit 3, and the phoned answer from Unit 7',
 allow=['seal', 'seals', 'sealed', 'unsealed', 'blame', 'blamed', 'interrupted', 'interrupt'],
 prepares='Unit 9, where a child’s medicine brings the most careful counter of all',
 
@@ -144,7 +144,7 @@ vocab_tasks=[
       example='to check / to match / to catch / the shelf  —  the shelf is a place, not a thing you do',
       bank=['something you do', 'a place', 'a state a bag can be in', 'about people'],
       bank_head='The four groups these words fall into',
-      pics=['the final check', 'fresh eyes', 'to seal', 'ready'],
+      pics=['tick', 'person', 'send', 'balance'],
       pairs=[('to check / to match / to catch / the shelf', 'the shelf'),
              ('checked / sealed / ready / to lay out', 'to lay out'),
              ('fresh eyes / to own up / good catch / the ready shelf', 'the ready shelf'),

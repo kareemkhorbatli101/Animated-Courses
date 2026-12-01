@@ -4,983 +4,1674 @@ import figs2 as F
 U = dict(
 num=6,
 level='A2.1',
+allow=['bare', 'bet', 'boundary', 'patience'],
 title='We Do Not Have It Today',
-strap='CEFR A2.1  ·  Grammar: will: promising only what is yours to promise  ·  The shelf says no, and the person still leaves served',
-threads={'domain': ['the empty shelf', 'the order and the van', 'the choices'],
-         'function': ['saying it straight', 'offering choices', 'promising carefully']},
-can_do=['say we do not have it today, straight and warm, in the first sentence',
-        'offer the real choices: the van tomorrow, another pharmacy today, part now',
-        'promise only what is yours to promise, and name what is not',
-        'order the medicine and write the note that makes the promise safe',
-        'telephone when it arrives, and say how long it will be kept'],
-recycles='the handover and the tell-back, from Unit 5; the basket note, from Unit 4',
-allow=['wholesaler', 'wholesalers', 'stockroom', 'whose', 'shrug'],
-prepares='Unit 7, where the telephone call goes the other way: the counter rings the surgery',
+strap='CEFR A2.1  ·  Grammar: we do not have, and can offers — we '
+      'can order it in  ·  The medicine is not on the shelf, and the '
+      'kind no comes with choices',
+threads={'domain': ['the delivery', 'the other pharmacy', 'the '
+                    'promise'],
+         'function': ['saying the no plainly', 'laying out the '
+                      'choices', 'making a promise you can keep']},
+can_do=['say we do not have it today, plainly and kindly',
+        'offer the real choices with can: we can order it in',
+        'make a promise with a time you can stand behind',
+        'put a medicine by for a person, and let them know',
+        'send nobody away with only a no'],
+recycles='Unit 1’s true times and Unit 3’s honest reading. The sign '
+         'promised; now the shelf is empty, and the words must still '
+         'be true.',
+prepares='Unit 7, where the telephone chases what is missing, and '
+         'Unit 10, where today’s no is about rules, not shelves.',
 
-warm=['What do you say first when the medicine is not on the shelf, in your own pharmacy?',
-      'What can a counter still give a person when it cannot give the medicine?',
-      'What is the difference between a promise and a hope, at a counter?'],
-warm_fig=F.icon_cards('THE NO-MOMENT, IN FOUR MOVES',
-    [('say it straight','speech'),('offer the choices','card'),
-     ('promise carefully','tick'),('write it down','pen')], cols=4,
-    note='Four moves. By the end of this unit each one has its words.'),
-warm_fig_cap='The four moves, as pictures. The words come next.',
-warm_fig2=F.step_sequence('WHY THE FIRST SENTENCE DOES THE WORK',
-    ['A person hears we do not have it and fears being turned away.',
-     'So the first sentence carries the second half too: and here is what we can do.',
-     'The choices are real: the van tomorrow, another pharmacy today, part now.',
-     'A person with a real choice has been served, even by an empty shelf.'],
-    stop_points=[2],
-    note='The marked line is the skill: the no and the offer travel in one breath.'),
-warm_fig2_cap='The reason under the habit: a no with choices is still service.',
-warm_fig_alt='Four cards showing a speech mark, a card, a tick and a pen for the four moves of the no-moment, then a four-step figure on why the no and the offer travel together.',
+warm=['A shop does not have what you came for. What did the good '
+      'shops say to you, and what did the bad ones say?',
+      'A no with nothing after it feels like a door closing. What '
+      'can come after a no to keep the door open?',
+      'Why is a promise about tomorrow dangerous — and when is it '
+      'safe to make one?'],
+warm_fig=F.mini_table('THE KIND NO, STEP BY STEP',
+    ['Step', 'What you say'],
+    [['the fact', 'we do not have it today — said plainly'],
+     ['the reason', 'the delivery comes tomorrow morning'],
+     ['the choices', 'we can order it in, or try the other '
+      'pharmacy'],
+     ['the promise', 'a time you can stand behind: after ten'],
+     ['the door', 'we will let you know the moment it '
+      'arrives']],
+    highlight=[2]),
+warm_fig_cap='Five steps. The choices are the heart of it: nobody '
+             'leaves with only a no.',
+warm_fig2=F.icon_cards('FIVE WORDS OF THE EMPTY SHELF',
+    [('the delivery','van'),('the other pharmacy','door'),
+     ('the promise','tick'),('to offer','send'),
+     ('to put by','shelfunit')], cols=5,
+    note='Five words. You will say a whole kind no with them by the '
+         'end of this unit.'),
+warm_fig2_cap='The same five words, as pictures to point at.',
+warm_fig_alt='A table of the five steps of the kind no: the fact, '
+             'the reason, the choices, the promise, and the open '
+             'door.',
 
-preview_intro='Everything in this unit uses these eight words and these ten sentences. Read this page first. Say each word out loud. Then come back to this page whenever a task stops making sense.',
-set_fig_title='THE EIGHT WORDS OF UNIT 6',
-set_fig_cap='The eight words you will be able to say by the end of this unit.',
+preview_intro='Everything in this unit uses these eight terms and '
+              'these ten sentences. Read this page first. Say each '
+              'term out loud. Then come back to this page whenever a '
+              'task stops making sense.',
+set_fig_title='THE EIGHT TERMS OF UNIT 6',
+set_fig_cap='The eight terms you will be able to use by the end of '
+            'this unit.',
 set=[
- dict(term='to order', pos='verb', thread='domain',
-      definition='to ask the wholesaler to send it',
-      example='I can order it now. The order goes tonight.',
-      collocation='order it now  ·  on order', recycle=[6, 7, 10]),
- dict(term='the wholesaler', pos='noun', thread='domain',
-      definition='the company whose van brings the pharmacy its stock',
-      example='The wholesaler’s van comes most mornings.',
-      collocation='the wholesaler’s van  ·  ask the wholesaler', recycle=[6, 7, 10]),
- dict(term='tomorrow', pos='adverb', thread='function',
-      definition='the day after today',
-      example='It can be here tomorrow, with the morning van.',
-      collocation='tomorrow morning  ·  by tomorrow', recycle=[6, 7, 9]),
- dict(term='to hold', pos='verb', thread='domain',
-      definition='to keep something safely at the counter while it is decided',
-      example='We can hold your paper here, or you can take it with you.',
-      collocation='hold the paper  ·  held at the counter', recycle=[6, 8, 10]),
- dict(term='a choice', pos='noun', thread='function',
-      definition='one of the real ways forward, offered out loud',
-      example='You have three choices, and all three are fine.',
-      collocation='a real choice  ·  your choice', recycle=[6, 9, 10]),
- dict(term='to promise', pos='verb', thread='function',
-      definition='to say a thing will happen, so that somebody can build on it',
-      example='I can promise the order. I cannot promise the hour.',
-      collocation='promise carefully  ·  a kept promise', recycle=[6, 7, 9]),
- dict(term='honest', pos='adjective', thread='function',
-      definition='saying what is true, even when it is not what they hoped',
-      example='An honest no beats a soft maybe.',
-      collocation='an honest answer  ·  honest about today', recycle=[6, 8, 10]),
- dict(term='part', pos='noun', thread='domain',
-      definition='some of it now, with the rest to follow',
-      example='We can give you part today and the rest tomorrow.',
-      collocation='part today  ·  the rest tomorrow', recycle=[6, 8, 9]),
+ dict(term='the delivery', pos='noun', thread='domain',
+      definition='the van that brings new medicines, usually each '
+                 'morning',
+      example='The delivery comes tomorrow before ten.',
+      collocation='the morning delivery  ·  on the next delivery', recycle=[7, 10]),
+ dict(term='the other pharmacy', pos='noun', thread='domain',
+      definition='the pharmacy nearby that may have what we do not',
+      example='We can phone the other pharmacy for you.',
+      collocation='try the other pharmacy  ·  phone the other '
+                  'pharmacy', recycle=[7, 9]),
+ dict(term='the promise', pos='noun', thread='domain',
+      definition='a time or an action you can truly stand behind',
+      example='Make no promise the delivery cannot keep.',
+      collocation='a safe promise  ·  keep the promise', recycle=[8, 10]),
+ dict(term='the choice', pos='noun', thread='domain',
+      definition='one of the real ways forward you lay out',
+      example='Give the person the choices, and let them choose.',
+      collocation='two choices  ·  the person’s choice', recycle=[8, 9]),
+ dict(term='to run out', pos='verb', thread='function',
+      definition='to have no more left on the shelf',
+      example='We have run out of the small size.',
+      collocation='run out of it  ·  nearly run out', recycle=[7, 9]),
+ dict(term='to offer', pos='verb', thread='function',
+      definition='to say what you can do, with can',
+      example='Offer what is real: we can order it in.',
+      collocation='offer a choice  ·  offer to phone', recycle=[7, 10]),
+ dict(term='to put by', pos='verb', thread='function',
+      definition='to keep one back for a person, with their name on '
+                 'it',
+      example='I can put one by for you from the delivery.',
+      collocation='put one by  ·  put by with your name', recycle=[8, 10]),
+ dict(term='to let know', pos='verb', thread='function',
+      definition='to tell the person the moment something changes',
+      example='We will let you know when it arrives.',
+      collocation='let you know  ·  let them know by phone', recycle=[9, 10]),
 ],
-set_note='Eight words. Say each one out loud twice before you go on.',
+set_note='Eight terms. Say each one out loud twice before you go '
+         'on.',
 receptive=[
- dict(term='out of it', definition='having none left on the shelf today',
-      example='We are out of it today. Here is what we can do.'),
- dict(term='in stock', definition='on the shelf, ready to be supplied',
-      example='The screen says what is in stock, and the shelf has the last word.'),
- dict(term='the morning van', definition='the wholesaler’s delivery, most days',
-      example='The morning van usually comes by ten.'),
- dict(term='another pharmacy', definition='a different pharmacy that may have it today',
-      example='Another pharmacy may have it on the shelf right now.'),
- dict(term='to owe the rest', definition='to still have part of the supply to give',
-      example='We owe the rest, and the note says so.'),
- dict(term='to let somebody down', definition='to break what they were building on',
-      example='A big promise lets people down bigger.'),
- dict(term='to keep a promise', definition='to do the thing you said',
-      example='Small promises are easy to keep.'),
- dict(term='to check the screen', definition='to look at the stock record before answering',
-      example='Check the screen, then check the shelf.'),
- dict(term='the day after tomorrow', definition='two days from now',
-      example='If the van is full, it may be the day after tomorrow.'),
- dict(term='to turn somebody away', definition='to send them off with nothing, not even a plan',
-      example='Nobody is turned away with nothing. There is always a choice.'),
+ dict(term='out of stock', definition='not on the shelf today',
+      example='Out of stock is a fact, not a failure.'),
+ dict(term='in stock', definition='on the shelf, ready to supply',
+      example='The other pharmacy has it in stock.'),
+ dict(term='the wholesaler', definition='the company with the van that '
+      'brings the deliveries',
+      example='The wholesaler delivers every morning but Sunday.'),
+ dict(term='the next van', definition='the delivery after this '
+      'one',
+      example='It can be here on the next van.'),
+ dict(term='to order it in', definition='to ask the wholesaler to '
+      'send it',
+      example='We can order it in today for tomorrow.'),
+ dict(term='the name on it', definition='the person’s name on the '
+      'put-by medicine',
+      example='Your name is on it; nobody else can take it.'),
+ dict(term='plainly', definition='clearly and simply, without '
+      'hiding',
+      example='Say the no plainly, then the choices.'),
+ dict(term='the moment it arrives', definition='as soon as the '
+      'delivery brings it',
+      example='We will phone you the moment it arrives.'),
+ dict(term='nothing after it', definition='a no with no choice and '
+      'no door',
+      example='A no with nothing after it closes the door.'),
+ dict(term='to stand behind', definition='to be able to keep what '
+      'you said',
+      example='Promise only what you can stand behind.'),
 ],
 
 phrase_fig_title='WHAT YOU SAY, AND WHEN',
-phrase_fig_cap='Ten sentences. They carry the no, the choices and the promise.',
+phrase_fig_cap='Ten sentences. They say a kind no and send nobody '
+               'away with nothing.',
 phrases=[
- ('Saying it straight',
-  ['We do not have it today — and here is what we can do.',
-   'I checked the screen and the shelf. It is not here.']),
- ('Offering the choices',
-  ['I can order it now. It can be here tomorrow, with the morning van.',
-   'Another pharmacy may have it today. I can telephone and ask.',
-   'We can give you part today and the rest tomorrow.']),
- ('Promising carefully',
-  ['I can promise the order. I cannot promise the hour.',
-   'The van usually comes by ten. We will telephone you when it is here.']),
- ('Closing served',
-  ['Which of these is best for you?',
-   'We can hold your paper here, or you can take it with you.',
-   'You will not leave with nothing. That is the rule here.']),
+ ('Saying the fact',
+  ['I am sorry — we do not have it today.',
+   'We have run out of that one this week.']),
+ ('Laying out the choices',
+  ['We can order it in for tomorrow morning.',
+   'Or we can phone the other pharmacy for you now.']),
+ ('Making the safe promise',
+  ['The delivery comes before ten — it can be here after ten.',
+   'I can put one by with your name on it.']),
+ ('Keeping the door open',
+  ['We will let you know the moment it arrives.',
+   'Is tomorrow after ten all right for you?']),
 ],
-phrase_note='Say the whole sentence. Do not say half of it.',
+phrase_note='We do not have carries the fact; can carries every '
+            'choice. The promise takes a time you can stand behind '
+            '— the delivery’s time, not a hope.',
 
 preview_task=dict(kind='match',
-  rubric='Match each word with what it means.',
-  how='Use the pictures above. Do this before you read anything else in this unit.',
-  pairs=[('to order', 'to ask the wholesaler to send it'),
-         ('the wholesaler', 'the company whose van brings the stock'),
-         ('to hold', 'to keep something safely while it is decided'),
-         ('a choice', 'one of the real ways forward, offered out loud'),
-         ('to promise', 'to say a thing will happen, to be built on'),
-         ('honest', 'saying what is true, even when it is not hoped for')]),
+  rubric='Match each term with what it means.',
+  how='Use the kind-no table above. Do this before you read '
+      'anything else in this unit.',
+  pairs=[('the delivery', 'the van that brings new medicines'),
+         ('the other pharmacy', 'the pharmacy nearby that may '
+          'have it'),
+         ('the promise', 'a time you can truly stand behind'),
+         ('to run out', 'to have no more left on the shelf'),
+         ('to put by', 'to keep one back with a name on it'),
+         ('to let know', 'to tell the person the moment it '
+          'changes')]),
 
 vocab_tasks=[
- dict(kind='gap', rubric='Write the missing word. Each word is used once.',
-      example='I can order it now. The order goes tonight.',
-      how='The eight words are on the preview page.',
-      pairs=[('I can ____________ it now. The order goes tonight.', 'order'),
-             ('The ____________’s van comes most mornings.', 'wholesaler'),
-             ('It can be here ____________, with the morning van.', 'tomorrow'),
-             ('We can ____________ your paper here at the counter.', 'hold'),
-             ('You have three ____________, and all three are fine.', 'choices'),
-             ('I can ____________ the order. I cannot promise the hour.', 'promise'),
-             ('An ____________ no beats a soft maybe.', 'honest'),
-             ('We can give you ____________ today and the rest tomorrow.', 'part')]),
+ dict(kind='gap', rubric='Write the missing term. Each term is used '
+                         'once.',
+      example='The delivery comes tomorrow before ten.',
+      how='The eight terms are on the preview page.',
+      pairs=[('The ____________ comes tomorrow before ten.', 'delivery'),
+             ('We can phone the ____________ ____________ for '
+              'you.', 'other pharmacy'),
+             ('Make no ____________ the delivery cannot '
+              'keep.', 'promise'),
+             ('Give the person the ____________s, and let them '
+              'choose.', 'choice'),
+             ('We have ____________ ____________ of the small '
+              'size.', 'run out'),
+             ('____________ what is real: we can order it '
+              'in.', 'Offer'),
+             ('I can ____________ one ____________ for you from '
+              'the delivery.', 'put … by'),
+             ('We will ____________ you ____________ when it '
+              'arrives.', 'let … know')]),
  dict(kind='odd',
-      rubric='Three of the four belong together. Circle the one that does not, and say why.',
-      how='There is more than one good reason in some lines. Say yours out loud.',
-      example='the van / the wholesaler / the order / honest  —  honest is not part of the ordering',
-      bank=['about ordering', 'a time word', 'something you say', 'something you keep'],
+      rubric='Three of the four belong together. Circle the one '
+             'that does not, and say why.',
+      how='Say your reason out loud. More than one reason can be '
+          'right.',
+      example='the delivery / the promise / the choice / to offer  '
+              '—  to offer is a verb, the others are nouns',
+      bank=['a thing or place', 'something you do', 'a time '
+            'word', 'a promise word'],
       bank_head='The four groups these words fall into',
-      pics=['to order', 'the wholesaler', 'a choice', 'honest'],
-      pairs=[('the van / the wholesaler / the order / honest', 'honest'),
-             ('tomorrow / the day after tomorrow / the morning / a choice', 'a choice'),
-             ('to promise / to hold / to order / out of it', 'out of it'),
-             ('part today / the rest tomorrow / to owe / the screen', 'the screen'),
-             ('an honest no / a kept promise / a real choice / the stockroom', 'the stockroom')]),
- dict(kind='gap', rubric='Put the word that goes with it, and say why the two live together.',
-      example='the morning van',
-      how='These are the words that live together. Learn them in pairs.',
-      pairs=[('the morning ____________', 'van'),
-             ('____________ it now', 'order'),
-             ('____________ the paper', 'hold'),
-             ('a real ____________', 'choice'),
-             ('a kept ____________', 'promise'),
-             ('part today, the ____________ tomorrow', 'rest')]),
- dict(kind='short', rubric='Say these out loud to your partner. Then write them.',
-      example='Say the no with its offer.  (We do not have it today — and here is what we can do.)',
-      how='Use the sentences from the preview page.',
-      pairs=[('Say the no with its offer.', 'We do not have it today — and here is what we can do.'),
-             ('Offer the van.', 'I can order it now. It can be here tomorrow, with the morning van.'),
-             ('Offer another pharmacy.', 'Another pharmacy may have it today. I can telephone and ask.'),
-             ('Promise carefully.', 'I can promise the order. I cannot promise the hour.'),
-             ('Hand the choice over.', 'Which of these is best for you?'),
-             ('Say the rule of the counter.', 'You will not leave with nothing. That is the rule here.')]),
+      pics=['van', 'send', 'clock', 'tick'],
+      pairs=[('the delivery / the promise / the choice / to '
+              'offer', 'to offer'),
+             ('to run out / to offer / to put by / the other '
+              'pharmacy', 'the other pharmacy'),
+             ('tomorrow / after ten / the moment it arrives / '
+              'the wholesaler', 'the wholesaler'),
+             ('keep / stand behind / let know / run out', 'run out'),
+             ('in stock / out of stock / on the next van / the '
+              'choice', 'the choice')]),
+ dict(kind='gap', rubric='Put the word that goes with it.',
+      example='the morning delivery',
+      how='These are the words that live together. Learn them in '
+          'pairs.',
+      pairs=[('the morning ____________', 'delivery'),
+             ('phone the ____________ pharmacy', 'other'),
+             ('keep the ____________', 'promise'),
+             ('put one ____________', 'by'),
+             ('let you ____________', 'know'),
+             ('run ____________ of it', 'out')]),
+ dict(kind='short', rubric='Say these out loud to your partner. '
+                           'Then write them.',
+      example='Say the fact.  (I am sorry — we do not have it '
+              'today.)',
+      how='Use the sentences from the preview page. Then, in your '
+          'own words, say a kind no for a thing your own shop or '
+          'school ran out of.',
+      pairs=[('Say the fact.',
+              'I am sorry — we do not have it today.'),
+             ('Give the first choice.',
+              'We can order it in for tomorrow morning.'),
+             ('Give the second choice.',
+              'Or we can phone the other pharmacy for you '
+              'now.'),
+             ('Make the safe promise.',
+              'The delivery comes before ten — it can be here '
+              'after ten.'),
+             ('Put one by.',
+              'I can put one by with your name on it.'),
+             ('Keep the door open.',
+              'We will let you know the moment it '
+              'arrives.')]),
 ],
 
-g_point='will: promising only what is yours to promise',
-g_source='the promise sentences on the preview page',
-g_rule=['Will makes a promise: we will telephone you when it is here.',
-        'Promise only what is yours. The order is ours. The hour belongs to the van.',
-        'For the van’s part, say usually: the van usually comes by ten.',
-        'Will not is the honest limit: I will not guess. I will find out.'],
-g_mnemonic_title='THREE SENTENCES, THREE SIZES OF PROMISE',
-g_mnemonic=[('we will telephone you', 'ours — promise it with will',
-             'We will telephone you when it is here.', 'phone'),
-            ('the van usually comes by ten', 'the van’s — say usually',
-             'The van usually comes by ten.', 'van'),
-            ('I will not guess', 'the limit — will not, said warmly',
-             'I will not guess. I will find out.', 'tick')],
-g_mnemonic_cap='Ours with will, theirs with usually, and the limit with will not.',
-g_mnemonic_note='If you only learn one form, learn we will telephone you: it closes every no-moment.',
-g_fig=('TWO WAYS TO PROMISE THE SAME VAN', 'TOO BIG',
-       ['It will be here by nine, for sure.', 'No problem at all.',
-        'The van never lets us down.', 'Come early, it will be waiting.'],
-       'YOURS TO KEEP',
-       ['The order goes tonight. That part is certain.',
-        'The van usually comes by ten.',
-        'We will telephone you the moment it is here.',
-        'If anything changes, we will telephone you first.'],
-       'four promises that belong to the van',
-       'four promises that belong to you'),
-g_fig_cap='The left column feels kind today. The right column is still true tomorrow.',
+g_point='we do not have, and offers with can',
+g_source='the kind-no sentences on the preview page',
+g_rule=['The fact takes do not: we do not have it today.',
+        'He and she take does not: the wholesaler does not deliver '
+        'on Sunday.',
+        'Every choice takes can: we can order it in.',
+        'The offer question turns can round: can I put one by for '
+        'you?',
+        'Short answers keep the shape: no, we do not; yes, we '
+        'can.'],
+g_mnemonic_title='FOUR SHAPES OF THE KIND NO',
+g_mnemonic=[('we do not have …', 'the fact, said plainly',
+             'We do not have it today.', 'cross'),
+            ('we can …', 'a real choice',
+             'We can order it in for tomorrow.', 'tick'),
+            ('can I …?', 'the offer as a question',
+             'Can I put one by for you?', 'book'),
+            ('we will …', 'the open door',
+             'We will let you know the moment it arrives.', 'send')],
+g_mnemonic_cap='The fact, the choice, the offer, and the open door: '
+               'four shapes carry any empty shelf.',
+g_mnemonic_note='If you only learn one thing, learn that can comes '
+                'straight after the no — the choices are what make '
+                'the no kind.',
+g_fig=('TWO WAYS TO SAY AN EMPTY SHELF', 'THE CLOSED DOOR',
+       ['No, we do not have it.',
+        'Try somewhere else.',
+        'Maybe next week.',
+        'Next, please.'],
+       'THE OPEN DOOR',
+       ['We do not have it today — the delivery comes at ten.',
+        'We can order it in, or phone the other pharmacy.',
+        'I can put one by with your name on it.',
+        'We will let you know the moment it arrives.'],
+       'a no with nothing after it', 'a no with three doors in '
+       'it'),
+g_fig_cap='The same empty shelf, said two ways. Only one sends the '
+          'person away with a plan.',
 g_tasks=[
- dict(kind='gap', rubric='Write will, will not or usually.',
-      example='We will telephone you when it is here.',
-      pairs=[('We ____________ telephone you when it is here.', 'will'),
-             ('The van ____________ comes by ten.', 'usually'),
-             ('I ____________ guess. I will find out.', 'will not'),
-             ('The order ____________ go tonight. That part is certain.', 'will'),
-             ('The morning van ____________ carries it. Most days it does.', 'usually'),
-             ('I ____________ promise the hour. It is not mine.', 'will not')]),
- dict(kind='short', rubric='Make the too-big promise yours to keep.',
-      example='It will be here by nine, for sure.  →  The van usually comes by ten. We will telephone you.',
-      pairs=[('It will be here by nine, for sure.', 'The van usually comes by ten. We will telephone you.'),
-             ('No problem at all.', 'The order goes tonight. That part is certain.'),
-             ('The van never lets us down.', 'The van usually comes by ten. The order is ours to promise.'),
-             ('Come early, it will be waiting.', 'We will telephone you the moment it is here.'),
-             ('It is surely in stock somewhere.', 'Another pharmacy may have it. I can telephone and ask.'),
-             ('Trust me, tomorrow for sure.', 'If anything changes, we will telephone you first.')]),
- dict(kind='short', rubric='What do you say? Write the sentence.',
-      example='You want to promise the call.  →  We will telephone you when it is here.',
-      pairs=[('You want to promise the call.', 'We will telephone you when it is here.'),
-             ('You want to be honest about the hour.', 'The van usually comes by ten.'),
-             ('You want to refuse a guess, warmly.', 'I will not guess. I will find out.'),
-             ('You want to promise the order.', 'The order goes tonight. That part is certain.'),
-             ('You want to name what changes.', 'If anything changes, we will telephone you first.'),
-             ('You want to close the no-moment.', 'You will not leave with nothing. That is the rule here.')]),
- dict(kind='gap', rubric='One word is wrong in each line. Write the right word.',
-      example='We will telephone you when it is here. — correct',
-      pairs=[('We will to telephone you when it is here.', 'will'),
-             ('The van usually come by ten.', 'comes'),
-             ('I will not to guess.', 'not'),
-             ('It can be here tomorrow, with the morning vans.', 'van'),
-             ('You will not leave with anything.', 'nothing'),
-             ('I can promise the order. I cannot promise the hours.', 'hour')]),
+ dict(kind='gap', rubric='Write do not, does not, or can.',
+      example='We ____________ have it today.  →  do not',
+      pairs=[('We ____________ have it today.', 'do not'),
+             ('The wholesaler ____________ deliver on '
+              'Sunday.', 'does not'),
+             ('We ____________ order it in for tomorrow.', 'can'),
+             ('She ____________ take that size.', 'does not'),
+             ('____________ I put one by for you?', 'Can'),
+             ('We ____________ phone the other pharmacy '
+              'now.', 'can')]),
+ dict(kind='short', rubric='Rewrite the closed-door line as an '
+                           'open-door line.',
+      example='No, we do not have it.  →  We do not have it today — '
+              'and we can order it in for tomorrow.',
+      pairs=[('No, we do not have it.',
+              'We do not have it today — and we can order it in '
+              'for tomorrow.'),
+             ('Try somewhere else.',
+              'We can phone the other pharmacy for you now.'),
+             ('Maybe next week.',
+              'The delivery comes tomorrow before ten.'),
+             ('Come back later.',
+              'I can put one by with your name on it.'),
+             ('That is all I can do.',
+              'We will let you know the moment it arrives.'),
+             ('Next, please.',
+              'Is tomorrow after ten all right for you?')]),
+ dict(kind='short', rubric='Answer from the kind-no table at the '
+                           'start of this unit.',
+      example='What comes first?  (the fact, said plainly)',
+      pairs=[('What comes first?', 'the fact, said plainly'),
+             ('What comes straight after the fact?', 'the reason '
+              '— the delivery comes tomorrow'),
+             ('What is the heart of the kind no?', 'the choices '
+              '— nobody leaves with only a no'),
+             ('What makes a promise safe?', 'a time you can '
+              'stand behind'),
+             ('What keeps the door open?', 'we will let you know '
+              'the moment it arrives'),
+             ('Who chooses between the choices?', 'the person, '
+              'not the counter')]),
+ dict(kind='gap', rubric='Find what is wrong in each line and write '
+                         'the right word.',
+      example='We does not have it today.  →  do',
+      pairs=[('We does not have it today.', 'do'),
+             ('The wholesaler do not deliver on Sunday.', 'does'),
+             ('We can to order it in.', 'order'),
+             ('I can put one by for she.', 'her'),
+             ('Promise the time you hope for.', 'can stand '
+              'behind'),
+             ('A no with nothing after it opens the door.', 'closes')]),
 ],
 
-listen_intro='Three recordings. Each one is two minutes or less. Do the task before you listen, then the task while you listen, then the task after. The transcripts are at the back of this book, but do not read them first.',
+listen_intro='Three recordings. Each one is short. Do the task '
+             'before you listen, then the task while you listen, '
+             'then the task after. The transcripts are at the back '
+             'of this book, but do not read them first.',
 listening=[
- dict(title='The no with three choices', genre='counter exchange',
-      what='a pharmacist saying we do not have it today, with the choices in the same breath',
-      speakers=['Rosa Almeida', 'Mr Khalil'],
-      conv_lines=[('L', 'Mr Khalil, I checked the screen and the shelf.'),
-                  ('L', 'We do not have it today. Here is what we can do.'),
-                  ('R', 'Go on.'),
-                  ('L', 'I can order it. It can be here tomorrow morning.'),
-                  ('R', 'And if I cannot wait?'),
-                  ('L', 'Another pharmacy may have it today. I can telephone.')],
-      conv_note='The no arrives with its choices in the same breath.',
-      conv_cap='The two people, and the no that still serves.',
-      fig=F.exchange('WHO SAYS WHAT, AND WHEN', 'THE PHARMACIST',
-            ['The no, said straight.', 'Choice one: the van tomorrow.',
-             'Choice two: another pharmacy today.', 'The promise: we will telephone.'],
-            'MR KHALIL',
-            ['Hears it with the offer attached.', 'Asks: and if I cannot wait?',
-             'Weighs the two.', 'Chooses, and leaves served.'],
-            note='The choice is handed over, never made for him.'),
-      fig_cap='The shape of the exchange, before you hear it.',
-      script=[('Rosa', 'Mr Khalil, one moment before the bag.'),
-              ('Patient', 'Is something wrong?'),
-              ('Rosa', 'I checked the screen and the shelf.'),
-              ('Rosa', 'One of your items is not here today.'),
-              ('Patient', 'Not here? It is the one I came for.'),
-              ('Rosa', 'I know. So here is what we can do.'),
-              ('Rosa', 'I can order it now. The order goes tonight.'),
-              ('Rosa', 'It can be here tomorrow, with the morning van.'),
-              ('Patient', 'And if I cannot wait until tomorrow?'),
-              ('Rosa', 'Then another pharmacy may have it today.'),
-              ('Rosa', 'I can telephone and ask. Two minutes.'),
-              ('Patient', 'You would send me to another pharmacy?'),
-              ('Rosa', 'I would send you to your medicine, Mr Khalil.'),
-              ('Patient', 'Ha. Well said. And tomorrow, what time?'),
-              ('Rosa', 'The van usually comes by ten.'),
-              ('Rosa', 'I can promise the order. I cannot promise the hour.'),
-              ('Patient', 'Honest, as always. Then order it.'),
-              ('Rosa', 'Done. We will telephone you when it is here.'),
-              ('Patient', 'And my paper? Do I take it home?'),
-              ('Rosa', 'We can hold it here, or you can take it.'),
-              ('Patient', 'Hold it. I lose papers.'),
-              ('Rosa', 'Held at the counter, with a note on it.'),
-              ('Patient', 'So I came for a medicine and leave with a plan.'),
-              ('Rosa', 'That is the rule here. Nobody leaves with nothing.')],
+ dict(title='An empty shelf, said whole', genre='counter '
+            'exchange',
+      what='Grace telling Mrs Abadi the medicine is out, with the '
+           'choices and a safe promise',
+      speakers=['Grace Mensah', 'Mrs Abadi'],
+      conv_lines=[('L', 'I am sorry — we do not have it '
+                        'today.'),
+                  ('R', 'Oh no. I take it every day.'),
+                  ('L', 'Two choices. We can order it in for '
+                        'tomorrow.'),
+                  ('R', 'And the other?'),
+                  ('L', 'We can phone the other pharmacy '
+                        'now.'),
+                  ('R', 'Tomorrow is fine — put one by for '
+                        'me.')],
+      conv_note='Six turns: the fact, the worry, the choices, '
+                'the choosing.',
+      conv_cap='A whole kind no, ending in a plan the person '
+               'chose.',
+      fig=F.step_sequence('THE KIND NO, MOVE BY MOVE',
+            ['The fact: we do not have it today.',
+             'The reason: the delivery comes before ten.',
+             'The choices: order it in, or phone the other '
+             'pharmacy.',
+             'The person chooses.',
+             'The promise and the door: put by, and we will '
+             'let you know.'],
+            note='Five moves. Listen for who makes the choice.'),
+      fig_cap='The shape of the kind no, before you hear it.',
+      script=[('Mrs Abadi', 'Just my usual one, please, '
+               'Grace.'),
+              ('Grace', 'Let me check the shelf for you.'),
+              ('Grace', 'I am sorry — we do not have it '
+               'today.'),
+              ('Mrs Abadi', 'Oh no. I take it every day, you '
+               'know.'),
+              ('Grace', 'I know. How many days do you have '
+               'left at home?'),
+              ('Mrs Abadi', 'Three days, I think. Maybe '
+               'four.'),
+              ('Grace', 'Good — then we have time. Two '
+               'choices.'),
+              ('Grace', 'We can order it in. The delivery '
+               'comes tomorrow before ten.'),
+              ('Mrs Abadi', 'And the second choice?'),
+              ('Grace', 'We can phone the other pharmacy '
+               'now. They may have it today.'),
+              ('Mrs Abadi', 'Tomorrow is fine, if it is '
+               'sure.'),
+              ('Grace', 'The van comes every morning. After '
+               'ten is a safe time.'),
+              ('Mrs Abadi', 'Then order it in, please.'),
+              ('Grace', 'Done. And I will put one by with '
+               'your name on it.'),
+              ('Mrs Abadi', 'So nobody else takes it.'),
+              ('Grace', 'Nobody else. We will let you know '
+               'the moment it arrives.'),
+              ('Mrs Abadi', 'And if the van is late '
+               'tomorrow?'),
+              ('Grace', 'Then we phone you first, before '
+               'you set out.'),
+              ('Mrs Abadi', 'So I never travel for '
+               'nothing.'),
+              ('Grace', 'That is the idea. After ten is '
+               'still the safe time.'),
+              ('Mrs Abadi', 'You make an empty shelf feel '
+               'very small, Grace.'),
+              ('Grace', 'That is the whole job on days like '
+               'this.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect to hear.',
-          how='You have not heard it yet. Guess from the picture, then listen and find out.',
-          example='The no comes with   a) nothing   b) choices   c) a price.   Answer: b',
-          bank=['the screen and the shelf', 'the van tomorrow', 'another pharmacy', 'the held paper'],
-          bank_head='The four things the exchange carries',
-          pics=['screen', 'van', 'door', 'form'],
-          pairs=[('Rosa checked   a) only the screen   b) the screen and the shelf   c) nothing', 'b'),
-                 ('The order can arrive   a) tonight   b) tomorrow, with the van   c) next week', 'b'),
-                 ('The paper is   a) thrown away   b) held at the counter   c) posted', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='I checked the screen and the shelf.',
-               pairs=[('One of your items is not here ____________.', 'today'),
-                      ('I can order it now. The order goes ____________.', 'tonight'),
-                      ('I would send you to your ____________, Mr Khalil.', 'medicine'),
-                      ('The van ____________ comes by ten.', 'usually'),
-                      ('We will ____________ you when it is here.', 'telephone'),
-                      ('So I came for a medicine and leave with a ____________.', 'plan')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='What did Rosa check?  (the screen and the shelf)',
-               pairs=[('What did Rosa check?', 'the screen and the shelf'),
-                      ('When does the order go?', 'tonight'),
-                      ('What can Rosa not promise?', 'the hour'),
-                      ('Where is the paper kept?', 'at the counter'),
-                      ('What does nobody leave with?', 'nothing')])),
- dict(title='Ordering it, and the size of the promise', genre='colleague exchange',
-      what='a technician learning what may be promised when the shelf says no',
-      speakers=['Samir Haddad', 'Petra Horakova'],
-      conv_lines=[('L', 'Petra, the shelf says no. What do I promise?'),
-                  ('R', 'Promise what is ours. The order, and the call.'),
-                  ('L', 'Not the morning? The van always comes.'),
-                  ('R', 'Usually comes. The van is not ours to promise.'),
-                  ('L', 'Ours, theirs. I see it now.'),
-                  ('R', 'Then say both, and say them warmly.')],
-      conv_cap='The lesson: promises are sorted by owner before they are made.',
-      fig=F.mini_table('THE PROMISE, SORTED BY OWNER',
-            ['What', 'Whose', 'What you say'],
-            [['the order tonight', 'ours', 'the order goes tonight — certain'],
-             ['the van’s hour', 'the van’s', 'it usually comes by ten'],
-             ['the telephone call', 'ours', 'we will telephone you when it is here'],
-             ['tomorrow itself', 'nobody’s', 'if anything changes, we call first']],
-            highlight=[1]),
-      fig_cap='Four pieces of one promise, each with its owner.',
-      script=[('Samir', 'Petra, a minute. The shelf says no.'),
-              ('Petra', 'Which item?'),
-              ('Samir', 'The second one on the Haddad paper. None left.'),
-              ('Petra', 'Did you check the stockroom shelf too?'),
-              ('Samir', 'Screen, shelf, stockroom. It is out.'),
-              ('Petra', 'Good checking. So, the order screen. Watch.'),
-              ('Samir', 'That is all? Three lines and send?'),
-              ('Petra', 'That is all. The order goes tonight.'),
-              ('Samir', 'And what do I promise the person?'),
-              ('Petra', 'Promise what is ours. The order, and the call.'),
-              ('Samir', 'Not the morning? The van always comes.'),
-              ('Petra', 'Usually comes. Last winter it came at four.'),
-              ('Samir', 'So the hour is the van’s, not ours.'),
-              ('Petra', 'Exactly. Ours with will. Theirs with usually.'),
-              ('Samir', 'We will telephone you. The van usually comes by ten.'),
-              ('Petra', 'That is the whole lesson. Now the note.'),
-              ('Samir', 'What goes on it?'),
-              ('Petra', 'Who waits, what is owed, and who promised the call.'),
-              ('Samir', 'And if the van is full tomorrow?'),
-              ('Petra', 'Then we telephone first, before they come to us.'),
-              ('Samir', 'The bad news travels first. I like that rule.'),
-              ('Petra', 'Rosa wrote that rule on the wall years ago.'),
-              ('Samir', 'Then the wall and I agree.'),
-              ('Petra', 'It is the cheapest rule we have. It costs one call.')],
+          rubric='Before you listen, choose who makes the '
+                 'choice.',
+          how='Use the move-by-move figure. Decide, then '
+              'listen.',
+          example='The choice is made by   a) Grace   b) Mrs Abadi '
+                  '  c) the wholesaler.   Answer: b',
+          bank=['the fact', 'the choices', 'the promise', 'the '
+                'door'],
+          bank_head='The moves of the kind no',
+          pics=['cross', 'tick', 'clock', 'send'],
+          pairs=[('Mrs Abadi has medicine at home for   a) no '
+                  'days   b) three or four days   c) two '
+                  'weeks', 'b'),
+                 ('The delivery comes   a) tonight   b) tomorrow '
+                  'before ten   c) next week', 'b'),
+                 ('Grace puts one by with   a) a note   b) her '
+                  'name on it   c) no mark', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Let me check the shelf for you.',
+               pairs=[('How many days do you have left at '
+                       '____________?', 'home'),
+                      ('Good — then we have ____________.', 'time'),
+                      ('The delivery comes tomorrow before '
+                       '____________.', 'ten'),
+                      ('They may have it ____________.', 'today'),
+                      ('And I will put one by with your '
+                       '____________ on it.', 'name'),
+                      ('You make an empty shelf feel very '
+                       '____________.', 'small')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What does Grace ask before the choices?  '
+                       '(how many days are left at home)',
+               pairs=[('What does Grace ask before the '
+                       'choices?',
+                       'how many days Mrs Abadi has left at '
+                       'home'),
+                      ('Why does that question matter?',
+                       'it shows whether there is time to '
+                       'wait'),
+                      ('What are the two choices?',
+                       'order it in for tomorrow, or phone the '
+                       'other pharmacy'),
+                      ('Who decides between them?',
+                       'Mrs Abadi — the person, not the '
+                       'counter'),
+                      ('What two things close the visit?',
+                       'one put by with her name, and we will '
+                       'let you know')])),
+ dict(title='Why the no needs choices', genre='colleague '
+            'coaching',
+      what='Petra teaching Rosa the three parts of the kind no, '
+           'and the promise rule',
+      speakers=['Petra Horakova', 'Rosa Almeida'],
+      conv_lines=[('L', 'A no with nothing after it closes a '
+                        'door.'),
+                  ('R', 'So the choices come straight '
+                        'after.'),
+                  ('L', 'Fact, choices, promise. In that '
+                        'order.'),
+                  ('R', 'And the promise?'),
+                  ('L', 'Only a time the delivery can keep. '
+                        'Never a hope.'),
+                  ('R', 'Promise the van, not the wish.')],
+      conv_cap='Fact, choices, promise — and the rule that keeps '
+               'promises true.',
+      fig=F.mini_table('THE THREE PARTS, AND THE RULE',
+            ['Part', 'What it does'],
+            [['the fact', 'tells the truth at once, with no '
+              'hiding'],
+             ['the choices', 'turns the no into two or three '
+              'doors'],
+             ['the promise', 'gives a time the delivery can '
+              'keep'],
+             ['the rule', 'promise the van, not the wish'],
+             ['the door', 'we will let you know — it never '
+              'closes']],
+            highlight=[3]),
+      fig_cap='Three parts and one rule. The rule is what makes '
+              'tomorrow’s words still true.',
+      script=[('Rosa', 'Why do you always give choices '
+               'after a no?'),
+              ('Rosa', 'The shelf is empty either way.'),
+              ('Petra', 'Because the person is not asking '
+               'about the shelf.'),
+              ('Petra', 'They are asking: what happens to me '
+               'now?'),
+              ('Rosa', 'And a bare no does not answer '
+               'that.'),
+              ('Petra', 'A bare no says: that is your '
+               'problem.'),
+              ('Petra', 'The choices say: it is ours.'),
+              ('Rosa', 'So the order is fact, then choices.'),
+              ('Petra', 'Fact first, always. No hiding, no '
+               'long sorry story.'),
+              ('Petra', 'Then two real choices. Order it in, '
+               'or the other pharmacy.'),
+              ('Rosa', 'Why two? Why not just the best '
+               'one?'),
+              ('Petra', 'Because choosing gives the person '
+               'their day back.'),
+              ('Petra', 'They lost the medicine. They should '
+               'not lose the choice too.'),
+              ('Rosa', 'And then the promise.'),
+              ('Petra', 'The promise is the dangerous part. '
+               'Say it carefully.'),
+              ('Rosa', 'Why dangerous?'),
+              ('Petra', 'Because hope talks. “It should come '
+               'tomorrow.” “It usually does.”'),
+              ('Petra', 'Promise only the van. The van comes '
+               'before ten. That is real.'),
+              ('Rosa', 'Promise the van, not the wish.'),
+              ('Petra', 'And if the van fails, we phone '
+               'them first.'),
+              ('Petra', 'The door never closes.'),
+              ('Rosa', 'Fact, choices, promise, door.'),
+              ('Petra', 'Four small things.'),
+              ('Petra', 'They are the difference between a '
+               'bad day and a bad pharmacy.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what a careful promise sounds like.',
-          how='Look at the table. Decide, then listen.',
-          example='The order is   a) the van’s   b) ours   c) nobody’s.   Answer: b',
-          bank=['ours with will', 'theirs with usually', 'the note', 'bad news first'],
-          bank_head='The four rules of the promise',
-          pics=['tick', 'van', 'pen', 'phone'],
-          pairs=[('Samir checked   a) the screen only   b) screen, shelf and stockroom   c) nothing', 'b'),
-                 ('The hour belongs to   a) Samir   b) the van   c) the patient', 'b'),
-                 ('If the van is full,   a) we wait   b) we telephone first   c) we hope', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='The shelf says no.',
-               pairs=[('Screen, shelf, stockroom. It is ____________.', 'out'),
-                      ('That is all. The order goes ____________.', 'tonight'),
-                      ('Promise what is ours. The order, and the ____________.', 'call'),
-                      ('Usually comes. Last winter it came at ____________.', 'four'),
-                      ('Ours with will. Theirs with ____________.', 'usually'),
-                      ('It is the cheapest rule we have. It costs one ____________.', 'call')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='How many places did Samir check?  (three)',
-               pairs=[('How many places did Samir check?', 'three'),
-                      ('When does the order go?', 'tonight'),
-                      ('What came at four last winter?', 'the van'),
-                      ('What goes on the note?', 'who waits, what is owed, who promised'),
-                      ('What travels first?', 'the bad news')])),
- dict(title='The call when it arrives', genre='telephone',
-      what='the counter telephoning to say the ordered medicine is here',
-      speakers=['Grace Mensah', 'Mrs Ayse Demir'],
-      conv_lines=[('L', 'Mrs Demir? Good news from the pharmacy.'),
-                  ('R', 'My missing one has arrived?'),
-                  ('L', 'It came with the morning van. It is here.'),
-                  ('R', 'And you really telephoned. You promised, and you did.'),
-                  ('L', 'We will keep it for you at the counter.'),
-                  ('R', 'I will come today. Thank you, dear.')],
-      conv_cap='The promised call, kept. Thirty seconds that build a year of trust.',
-      fig=F.form_annotated('THE CALL, AS A LITTLE FORM', 'THE ARRIVAL CALL',
-            [('Who is calling', 'the pharmacy, named, and the person named too'),
-             ('The news', 'it came with the morning van — it is here'),
-             ('Where it waits', 'at the counter, with her held paper'),
-             ('How long', 'we will keep it for you — the counter’s own rule'),
-             ('If plans change', 'telephone us; the number is on the label'),
-             ('The close', 'thank you for waiting — said first, by us')],
-            callouts=[(1, 'the news in the first breath, not the third'),
-                      (5, 'the thanks goes from the counter to her')]),
-      fig_cap='Six lines of a thirty-second call. The first breath carries the news.',
-      script=[('Grace', 'Good morning. Is that Mrs Demir?'),
-              ('Patient', 'Speaking. Who is this?'),
-              ('Grace', 'It is Grace, from Millbrook Pharmacy. Good news for you.'),
-              ('Patient', 'My missing one has arrived?'),
-              ('Grace', 'It came with the morning van. It is here.'),
-              ('Patient', 'Well now. You promised a call, and here it is.'),
-              ('Grace', 'A kept promise, Mrs Demir. The cheap kind.'),
-              ('Patient', 'Cheap? It is the dearest thing you sell.'),
-              ('Grace', 'Then we are both rich this morning.'),
-              ('Patient', 'When can I collect it?'),
-              ('Grace', 'Whenever suits you. We will keep it at the counter.'),
-              ('Patient', 'With my paper? You held my paper.'),
-              ('Grace', 'With your paper. The two wait together.'),
-              ('Patient', 'I will come after lunch. Is that fine?'),
-              ('Grace', 'After lunch is perfect. Ask for me or Rosa.'),
-              ('Patient', 'And if my daughter comes instead?'),
-              ('Grace', 'Then she asks at the counter, and we take it from there.'),
-              ('Patient', 'You and your careful sentences.'),
-              ('Grace', 'They cost nothing, and they work.'),
-              ('Patient', 'Where have I heard that before?'),
-              ('Grace', 'From Rosa, I expect. She says it often.'),
-              ('Patient', 'Often sounds right. Give her my best.'),
-              ('Grace', 'Rosa trained me. Thank you for waiting, Mrs Demir.'),
-              ('Patient', 'Thank you for the call, dear. Until lunch.'),
-              ('Grace', 'Until lunch. Goodbye now.')],
+          rubric='Before you listen, choose what the person is '
+                 'really asking.',
+          how='Use the three-parts table. Decide, then listen.',
+          example='The person is asking   a) about the shelf   b) '
+                  'what happens to me now   c) about the van.   '
+                  'Answer: b',
+          bank=['the fact', 'the choices', 'the promise', 'the '
+                'rule'],
+          bank_head='The parts of the kind no',
+          pics=['cross', 'tick', 'clock', 'balance'],
+          pairs=[('A bare no says   a) it is ours   b) that is '
+                  'your problem   c) come back', 'b'),
+                 ('The choices give the person back   a) their '
+                  'money   b) their choice   c) their '
+                  'medicine', 'b'),
+                 ('The promise rule is: promise   a) the wish   '
+                  'b) the van   c) nothing', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Because the person is not asking about '
+                       'the shelf.',
+               pairs=[('They are asking: what happens to me '
+                       '____________?', 'now'),
+                      ('A bare no says: that is your '
+                       '____________.', 'problem'),
+                      ('Because choosing gives the person '
+                       'their day ____________.', 'back'),
+                      ('The promise is the ____________ '
+                       'part.', 'dangerous'),
+                      ('Promise only the ____________.', 'van'),
+                      ('And if the van fails, we phone them '
+                       '____________.', 'first')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What is the person really asking?  (what '
+                       'happens to me now?)',
+               pairs=[('What is the person really asking?',
+                       'what happens to me now?'),
+                      ('What does a bare no say?',
+                       'that is your problem'),
+                      ('Why two choices and not one?',
+                       'choosing gives the person their day '
+                       'back'),
+                      ('Why is the promise dangerous?',
+                       'hope talks — “it should come '
+                       'tomorrow”'),
+                      ('What happens if the van fails?',
+                       'we phone them first; the door never '
+                       'closes')])),
+ dict(title='The morning the van was late', genre='told '
+            'experience',
+      what='Samir telling the story of a failed delivery, and '
+           'what the first phone calls did',
+      speakers=['Samir Haddad', 'Rosa Almeida'],
+      conv_lines=[('L', 'One morning the van did not come at '
+                        'ten.'),
+                  ('R', 'And people had been promised '
+                        'ten.'),
+                  ('L', 'Six people. All promised “after '
+                        'ten”.'),
+                  ('R', 'So what did you do at five past '
+                        'ten?'),
+                  ('L', 'We phoned all six, before they set '
+                        'out.'),
+                  ('R', 'The door stayed open.')],
+      conv_cap='A failed promise, caught by six phone calls '
+               'before it broke.',
+      fig=F.contrast('ONE LATE VAN, TWO MORNINGS',
+            'WAIT AND HOPE', ['The van is late; say '
+                              'nothing.',
+                              'Six people arrive after '
+                              'ten.',
+                              'Six people hear a second '
+                              'no.',
+                              'The promise is now worth '
+                              'nothing.'],
+            'PHONE FIRST', ['The van is late; phone all '
+                            'six now.',
+                            'Nobody sets out for '
+                            'nothing.',
+                            'The new time is a new, true '
+                            'promise.',
+                            'The promise is worth more '
+                            'than before.'],
+            'a broken promise, found at the counter', 'a promise fixed, sent ahead'),
+      fig_cap='The same late van, two mornings. Phoning first '
+              'turns a broken promise into a kept one.',
+      script=[('Rosa', 'Tell me about the morning the van '
+               'was late. Grace mentioned it.'),
+              ('Samir', 'Last winter. Snow on the roads, '
+               'and the van stuck in it.'),
+              ('Rosa', 'How many people were waiting on '
+               'that delivery?'),
+              ('Samir', 'Six had medicines put by. All '
+               'promised “after ten”.'),
+              ('Rosa', 'And at ten there was no van.'),
+              ('Samir', 'At five past ten, Petra made the '
+               'call.'),
+              ('Rosa', 'To the wholesaler?'),
+              ('Samir', 'First to the wholesaler. New time: '
+               'two o’clock.'),
+              ('Samir', 'Then to all six people, one by '
+               'one.'),
+              ('Rosa', 'Before they set out.'),
+              ('Samir', 'That was the point. Nobody walks '
+               'through snow for a second no.'),
+              ('Rosa', 'What did you say on the phone?'),
+              ('Samir', 'The van is late — snow. The new '
+               'time is two o’clock.'),
+              ('Samir', 'Your medicine is still put by, '
+               'your name still on it.'),
+              ('Rosa', 'And they were angry?'),
+              ('Samir', 'One was cross for a minute. Five '
+               'thanked us for phoning.'),
+              ('Rosa', 'Because the promise broke, but you '
+               'caught it.'),
+              ('Samir', 'A promise that breaks quietly '
+               'kills trust.'),
+              ('Samir', 'A promise that phones first can '
+               'grow it.'),
+              ('Rosa', 'And the one who was cross?'),
+              ('Samir', 'He came at two, and his medicine '
+               'was ready.'),
+              ('Samir', 'His name was on it, as promised.'),
+              ('Samir', 'He has come back every month '
+               'since.'),
+              ('Rosa', 'So the door never closes.'),
+              ('Samir', 'Not while we hold the phone, '
+               'no.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what the arrival call carries.',
-          how='Look at the little form. Decide, then listen.',
-          example='The news comes   a) first   b) last   c) never.   Answer: a',
-          bank=['the news first', 'where it waits', 'the held paper', 'the thanks'],
-          bank_head='The four parts of the call',
-          pics=['phone', 'counterdesk', 'form', 'tick'],
-          pairs=[('The news arrives in the   a) first breath   b) middle   c) goodbye', 'a'),
-                 ('The medicine waits   a) in the stockroom   b) at the counter, with her paper   c) in the van', 'b'),
-                 ('The thanks goes   a) from her to Grace   b) from Grace to her, first   c) nowhere', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Grace, from Millbrook Pharmacy. Good news.',
-               pairs=[('It came with the morning ____________. It is here.', 'van'),
-                      ('A kept promise, Mrs Demir. The ____________ kind.', 'cheap'),
-                      ('It is the ____________ thing you sell.', 'dearest'),
-                      ('With your paper. The two wait ____________.', 'together'),
-                      ('Then she asks at the ____________, and we take it from there.', 'counter'),
-                      ('Thank you for ____________, Mrs Demir.', 'waiting')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='What came with the van?  (her missing medicine)',
-               pairs=[('Who telephones?', 'Grace'),
-                      ('What does Mrs Demir call the kept promise?', 'the dearest thing you sell'),
-                      ('What waits with the medicine?', 'her paper'),
-                      ('When will she come?', 'after lunch'),
-                      ('Who thanks whom first?', 'Grace thanks her')])),
+          rubric='Before you listen, choose what saved the '
+                 'morning.',
+          how='Look at the two-mornings figure. Decide, then '
+              'listen.',
+          example='The morning was saved by   a) the van   b) '
+                  'phoning first   c) luck.   Answer: b',
+          bank=['the snow', 'the six people', 'the calls',
+                'the new time'],
+          bank_head='The four pieces of the story',
+          pics=['van', 'person', 'phone', 'clock'],
+          pairs=[('The van was late because of   a) snow   b) a '
+                  'strike   c) a mistake', 'a'),
+                 ('The people put by numbered   a) two   b) six '
+                  '  c) ten', 'b'),
+                 ('The new time was   a) noon   b) two o’clock '
+                  '  c) the next day', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Last winter. Snow on the roads.',
+               pairs=[('All promised “after '
+                       '____________”.', 'ten'),
+                      ('At five past ten, Petra made the '
+                       '____________.', 'call'),
+                      ('Then to all six people, one by '
+                       '____________.', 'one'),
+                      ('Nobody walks through snow for a '
+                       'second ____________.', 'no'),
+                      ('Your medicine is still put by, your '
+                       'name still on ____________.', 'it'),
+                      ('A promise that breaks quietly kills '
+                       '____________.', 'trust')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='Why was the van late?  (snow on the '
+                       'roads)',
+               pairs=[('Why was the van late?',
+                       'snow on the roads'),
+                      ('What was the first call, and the '
+                       'next six?',
+                       'the wholesaler for a new time, then '
+                       'the six people'),
+                      ('Why phone before they set out?',
+                       'nobody should walk through snow for a '
+                       'second no'),
+                      ('How did the six people take it?',
+                       'one cross for a minute; five thanked '
+                       'the pharmacy'),
+                      ('What kills trust, and what grows '
+                       'it?',
+                       'a promise that breaks quietly kills '
+                       'it; one that phones first grows '
+                       'it')])),
 ],
 
 speaking=[
- dict(title='The no with its choices, in order', genre='scripted model',
-      rubric='Say the no straight, and give the three choices in the same breath.',
-      how='Work in pairs. One of you is the counter, one is the person. Read the model twice. Then close the book and say it again.',
-      model=[('You', 'I checked the screen and the shelf.'),
-             ('You', 'We do not have it today. Here is what we can do.'),
-             ('You', 'I can order it. It can be here tomorrow, with the morning van.'),
-             ('You', 'Or another pharmacy may have it today. I can telephone.'),
-             ('Patient', 'And if I only need some of it now?'),
-             ('You', 'Then part today and the rest tomorrow. Which is best for you?')],
-      conv=['Rosa Almeida', 'Mr Khalil'],
-      conv_lines=[('L', 'We do not have it today. Here is what we can do.'),
-                  ('R', 'Go on.'),
-                  ('L', 'The van tomorrow, another pharmacy today, or part now.'),
-                  ('R', 'Order it. I can wait a day.')],
+ dict(title='The kind no, said whole', genre='scripted model',
+      rubric='Say a whole kind no: fact, reason, choices, '
+             'promise, door.',
+      how='Work in pairs. Read the model twice. Then close the '
+          'book and say the kind no for your partner’s card in '
+          'your own words.',
+      model=[('You', 'I am sorry — we do not have it today.'),
+             ('You', 'The delivery comes tomorrow before '
+              'ten.'),
+             ('You', 'We can order it in, or phone the other '
+              'pharmacy now.'),
+             ('Person', 'Tomorrow is fine.'),
+             ('You', 'Then I will put one by with your name on '
+              'it.'),
+             ('You', 'And we will let you know the moment it '
+              'arrives.')],
+      conv=['Grace Mensah', 'Mrs Abadi'],
+      conv_lines=[('L', 'We can order it in, or phone the '
+                        'other pharmacy.'),
+                  ('R', 'Tomorrow is fine, if it is sure.'),
+                  ('L', 'The van comes before ten. After ten '
+                        'is safe.'),
+                  ('R', 'Then put one by for me.')],
       frame=[['Change this', 'To this'],
-             ['the screen and the shelf', 'the screen, the shelf and the stockroom'],
-             ['tomorrow, with the morning van', 'the day after tomorrow, if the van is full'],
-             ['I can telephone', 'I can telephone while you wait'],
-             ['Which is best for you?', 'Take a moment. There is no wrong choice.']],
-      fig=F.phrase_box('THE NO-MOMENT', [
-          ('The no, straight', ['We do not have it today — and here is what we can do.']),
-          ('The three choices', ['The van tomorrow.', 'Another pharmacy today.',
-                                 'Part now, the rest tomorrow.']),
-          ('The handover of the choice', ['Which of these is best for you?'])]),
-      fig_cap='The no, the choices, and the handing over. One breath, three parts.',
-      checklist=['the no and the offer travelled in one breath',
-                 'all three choices were real and said out loud',
-                 'the choice was handed over, not made for them',
-                 'nobody left with nothing']),
- dict(title='Promising only what is yours', genre='substitution drill',
-      rubric='Sort every promise by owner before you make it.',
-      how='Your partner pushes for a bigger promise each time. You give the ours-with-will, theirs-with-usually answer. Do it four times, changing the words in bold.',
-      model=[('Patient', 'So it will be here at nine sharp?'),
-             ('You', 'The order goes tonight. That part is certain.'),
-             ('You', 'The van usually comes by ten.'),
-             ('Patient', 'Usually? I need better than usually.'),
-             ('You', 'Then here is what is mine to give.'),
-             ('You', 'We will telephone you the moment it is here.')],
+             ['tomorrow before ten', 'your card’s delivery '
+              'time'],
+             ['order it in', 'your card’s first choice'],
+             ['the other pharmacy', 'your card’s second '
+              'choice'],
+             ['put one by', 'your own promise']],
+      fig=F.phrase_box('THE KIND NO, IN FIVE LINES', [
+          ('Fact', ['I am sorry — we do not have it today.']),
+          ('Reason', ['The delivery comes tomorrow before '
+                      'ten.']),
+          ('Choices', ['We can order it in, or phone the other '
+                       'pharmacy.']),
+          ('Promise', ['I will put one by with your name on '
+                       'it.']),
+          ('Door', ['We will let you know the moment it '
+                    'arrives.'])]),
+      fig_cap='A whole kind no in five spoken lines, ending with '
+              'an open door.',
+      checklist=['the fact came first, plainly',
+                 'two real choices were offered with can',
+                 'the person made the choice, not you',
+                 'the promise was a time the van can keep']),
+ dict(title='The closed door, opened', genre='register shift',
+      rubric='A partner says the closed-door lines; you open each '
+             'one with a can.',
+      how='Your partner reads the closed column from the grammar '
+          'figure. You answer each line with a choice or a '
+          'promise. Then swap.',
+      model=[('Partner', 'No, we do not have it.'),
+             ('You', 'We do not have it today — and we can '
+              'order it in for tomorrow.'),
+             ('Partner', 'Try somewhere else.'),
+             ('You', 'We can phone the other pharmacy for you '
+              'now.'),
+             ('Partner', 'Maybe next week.'),
+             ('You', 'The delivery comes tomorrow before '
+              'ten.')],
       frame=[['Change this', 'To this'],
-             ['at nine sharp', 'first thing in the morning'],
-             ['the order goes tonight', 'the order went while you stood here'],
-             ['by ten', 'by the middle of the morning'],
-             ['the moment it is here', 'before you have finished breakfast']],
-      fig=F.step_sequence('SORTING A PROMISE, FAST',
-            ['Hear the push for the big promise, and do not fight it.',
-             'Give what is yours with will: the order, the call.',
-             'Give the van’s part with usually, and keep it honest.',
-             'Close with the call promise. The call answers every usually.'],
-            stop_points=[3],
-            note='The marked step is the skill: the call is the promise that covers the rest.'),
-      fig_cap='Four moves. The call at the end is what makes usually bearable.',
-      checklist=['you did not fight the push, and you did not give in to it',
-                 'yours came with will, the van’s with usually',
-                 'the call promise closed the exchange',
-                 'the person ended with something certain in hand']),
- dict(title='The whole no-moment, with a difficult minute in it', genre='role-play with a task',
-      rubric='Run the no, the choices and the promise against a real push-back.',
-      how='Student A is the counter. Student B takes a role card. Run it once. Then swap and run it with the other card. The third time, run it as it would go in your own pharmacy: your names, your van times, and the choice people in your own country most often take.',
-      model=[('You', 'We do not have it today. Here is what we can do.'),
-             ('You', 'The van tomorrow, another pharmacy today, or part now.'),
-             ('You', 'I can promise the order. I cannot promise the hour.'),
-             ('You', 'The van usually comes by ten.'),
-             ('You', 'We will telephone you the moment it is here.'),
-             ('You', 'And we can hold your paper, or you take it. Your choice.')],
-      conv=['Grace Mensah', 'Viktor Petrov'],
-      conv_lines=[('L', 'We do not have it today. Here is what we can do.'),
-                  ('R', 'Not again. Last month it was the same.'),
-                  ('L', 'Then let me make this month smaller than last.'),
-                  ('R', 'Go on. Impress me.'),
-                  ('L', 'Order tonight, van by ten usually, and we telephone you.'),
-                  ('R', 'Telephone me. Fine. You have one more month of me.')],
-      conv_cap='The whole moment, against last month’s memory.',
-      cards=[dict(who='Patient card 1', brief='You are Mr Petrov. This happened last month too, and you say so. You warm up only if the promise is small, exact and ends with the call.'),
-             dict(who='Patient card 2', brief='You are collecting for your neighbour, who leaves town early tomorrow. The van is too late. You need the another-pharmacy choice, done warmly and fast.')],
-      fig=F.exchange('THE NO-MOMENT', 'YOU',
-            ['Say the no with the offer.', 'Lay out the three choices.',
-             'Sort the promise by owner.', 'Close with the call and the held paper.'],
-            'THE PERSON',
-            ['Pushes back, fairly.', 'Weighs the choices out loud.',
-             'Tests the promise’s size.', 'Chooses, and leaves served.'],
-            note='The push-back is not rudeness. It is last month, remembered.'),
-      fig_cap='What each person does, in order.',
-      checklist=['the no arrived with the offer in the same breath',
-                 'the push-back was heard, not argued with',
-                 'every promise was sorted by owner before it was made',
-                 'the person chose; the counter did not choose for them',
-                 'the exchange ended with the call promise, said exactly']),
+             ['no, full stop', 'the no plus a can'],
+             ['somewhere else', 'we phone them for you'],
+             ['maybe', 'the van’s real time'],
+             ['come back later', 'put by, with a name on '
+              'it']],
+      fig=F.contrast('THE SAME SHELF, TWO VOICES',
+            'CLOSED', ['No, we do not have it.',
+                       'Try somewhere else.',
+                       'Maybe next week.'],
+            'OPEN', ['We do not have it — and we can order it '
+                     'in.',
+                     'We can phone the other pharmacy for '
+                     'you.',
+                     'The van comes tomorrow before ten.'],
+            'the person leaves with nothing', 'the person '
+            'leaves with a plan'),
+      fig_cap='Every closed line has an open answer. The can is the '
+              'hinge of the door.',
+      checklist=['every closed line got an open answer',
+                 'can appeared in every answer',
+                 'no promise went past what the van can keep',
+                 'the voice stayed warm at speed']),
+ dict(title='Empty shelves from the cards', genre='role-play '
+            'with a task',
+      rubric='Run a kind no from a card — and keep the promise '
+             'safe when the person pushes for more.',
+      how='Student A plays the person, who pushes: “can you be '
+          'sure?” Student B holds the line: promise the van, '
+          'not the wish. Then swap.',
+      model=[('You', 'We do not have it today. The delivery '
+              'comes before ten tomorrow.'),
+             ('Person', 'Can you promise it will be here at '
+              'ten?'),
+             ('You', 'I can promise the van comes before '
+              'ten.'),
+             ('You', 'After ten is a safe time to come in.'),
+             ('Person', 'And if the van is late?'),
+             ('You', 'Then we phone you first, before you set '
+              'out.')],
+      conv=['Rosa Almeida', 'Mr Novak'],
+      conv_lines=[('L', 'After ten is a safe time to '
+                        'come in.'),
+                  ('R', 'Can you be completely sure?'),
+                  ('L', 'I can promise the van, not the '
+                        'weather.'),
+                  ('R', 'And if it is late, you phone me. '
+                        'Good.')],
+      cards=[dict(who='Person card 1', brief='Your usual '
+                  'medicine is out. You have five days left at '
+                  'home, but you are a worrier: you push for a '
+                  'promise of “exactly ten o’clock”. The '
+                  'student promises the van’s real time and '
+                  'the phone-first rule, nothing more.'),
+             dict(who='Person card 2', brief='You need it '
+                  'sooner than tomorrow. The student offers '
+                  'the other-pharmacy call now — and if that '
+                  'fails, brings the pharmacist in to decide '
+                  'what else can be done.')],
+      fig=F.step_sequence('WHEN THE PERSON PUSHES THE PROMISE',
+            ['Hear the worry under the push.',
+             'Say what you can promise: the van’s time.',
+             'Say what you cannot: the weather, the roads.',
+             'Add the phone-first rule: we call you before '
+             'you set out.',
+             'If they need more than the van can give, bring '
+             'the pharmacist in.'],
+            stop_points=[4],
+            note='The marked step is the boundary: what can be '
+                 'done past the shelf and the van is the '
+                 'pharmacist’s to decide.'),
+      fig_cap='Five moves when a promise is pushed. The promise '
+              'bends to the truth, never past it.',
+      checklist=['the worry was heard, not argued with',
+                 'the promise stayed at the van’s real time',
+                 'the phone-first rule was offered',
+                 'anything more than the shelf went to the pharmacist']),
 ],
 
 reading=[
- dict(title='Why a shelf says no, and what the counter still gives', genre='guide',
-      fig=F.mini_table('THE THREE CHOICES, AND WHAT EACH ONE COSTS',
-            ['The choice', 'What it gives', 'What it asks'],
-            [['the van tomorrow', 'the same pharmacy, the held paper', 'a day of waiting'],
-             ['another pharmacy today', 'the medicine today', 'a walk, and our pride'],
-             ['part now, rest tomorrow', 'a start today', 'a second visit']],
-            highlight=[1]),
-      fig_cap='Three choices, honestly priced. The middle one costs the pharmacy its pride.',
-      pre=dict(rubric='Look at the table. Find two things before you read.',
-               how='Thirty seconds. Do not read every word yet.',
-               items=['Which choice gives the medicine today?',
-                      'Which choice asks for a second visit?']),
+ dict(title='Why the no comes with choices',
+      genre='textbook extract',
+      fig=F.mini_table('WHAT EACH PART OF THE KIND NO DOES',
+            ['Part', 'What it does'],
+            [['the fact, first', 'tells the truth before '
+              'anything else'],
+             ['the reason', 'shows the no is about a shelf, '
+              'not about them'],
+             ['the choices', 'turns one closed door into two '
+              'open ones'],
+             ['the safe promise', 'gives a time that will '
+              'still be true tomorrow'],
+             ['the open door', 'keeps the pharmacy holding '
+              'the problem']],
+            highlight=[2]),
+      fig_cap='Five parts, one job: nobody leaves an empty shelf '
+              'with empty hands.',
+      pre=dict(rubric='Look at the table. Find two things before '
+                      'you read.',
+               how='Thirty seconds. Do not read every word '
+                   'yet.',
+               items=['Which part turns one closed door into '
+                      'two open ones?',
+                      'What does the open door keep the '
+                      'pharmacy doing?']),
       text=[
-       'Every shelf says no sometimes. The wholesaler ran short. Or three people needed the same thing by Thursday. The no does not mean the pharmacy failed. What the counter does with the no — that is where a pharmacy shows what it is.',
-       'The first move is the checking. The screen, then the shelf, then the stockroom. The shelf has the last word. A wrong no costs more trust than an empty shelf.',
-       'The second move is the sentence. We do not have it today — and here is what we can do. The two parts travel together, always. A person who hears only the first half has already started walking. The offer must be in the air before the no has finished landing.',
-       'Then the choices, and they must be real. The van tomorrow: the order goes tonight, the paper can be held, the call is promised. Another pharmacy today: yes, really — the counter telephones and asks, because the person’s medicine matters more than the pharmacy’s pride. Part now, where the pack allows it: a start today, and a note that says what is owed.',
-       'One choice is never on the list: something similar instead. Whether anything else could serve is a medicine question, for the pharmacist and the prescriber, not the counter. The counter’s sentence is short and kind: that is a question for the pharmacist. Shall I ask her now?',
-       'And the close. The person chooses — the counter lays out, never chooses for them. The promise is sorted by owner: ours with will, the van’s hour with usually. Nobody leaves with nothing. A plan is not a medicine, but it is service. People remember who served them on an empty-shelf day.',
-       'What may be ordered, held or owed is set by local law and each pharmacy’s written rules.'],
-      source=('Managing an out-of-stock moment at the counter, as commonly taught.',
-              'General professional guidance, 2025–2026.'),
-      source_tier='A',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What has the last word?  (the shelf)',
-               pairs=[('What has the last word?', 'the shelf'),
-                      ('What travels with the no, always?', 'the offer'),
-                      ('What matters more than the pharmacy’s pride?', 'the person’s medicine'),
-                      ('Which choice is never on the list?', 'something similar instead'),
-                      ('Who lays out, and who chooses?', 'the counter lays out; the person chooses'),
-                      ('What does nobody leave with?', 'nothing')])},
-      post=dict(kind='short', rubric='Why is it done this way? Answer in a few words.',
-               example='Why check the shelf after the screen?  (the shelf has the last word)',
-               pairs=[('Why check the shelf after the screen?',
-                       'a wrong no costs more trust than an empty shelf'),
-                      ('Why must the offer be in the air before the no lands?',
-                       'a person who hears only the no starts walking'),
-                      ('Why is something similar never offered at the counter?',
-                       'it is a clinical question for the pharmacist'),
-                      ('Why does a plan count as service?',
-                       'people remember who served them when the shelf was empty')])),
- dict(title='The promise that was one hour too big', genre='case',
-      fig=F.form_annotated('WHAT THE BIG PROMISE COST', 'TUESDAY, WRITTEN UP',
-            [('Monday, 17.40', 'the shelf said no; the order went; all correct'),
-             ('The promise', '“it will be here by nine, no problem”'),
-             ('Tuesday, 9.00', 'the man arrived. The van had not.'),
-             ('Tuesday, 10.10', 'the van came, as it usually does, by ten'),
-             ('The cost', 'seventy minutes of his morning, and a year of his trust'),
-             ('The repair', 'the call rule: ours with will, the van’s with usually')],
-            callouts=[(1, 'every word of the order was right; one word of the promise was not'),
-                      (4, 'the medicine arrived on time. The promise did not.')]),
-      fig_cap='The promise and its price, laid out as a record.',
-      pre=dict(rubric='Look at the record. Find two things before you read.',
-               how='Twenty seconds. The case turns on both of them.',
-               items=['What was done correctly on Monday?',
-                      'What exactly arrived late — the van or the promise?']),
-      text=[
-       'A shelf said no on a Monday evening. The checking was right: screen, shelf, stockroom. The order was sent the same evening, three lines and done. Up to here, a perfect no-moment.',
-       'Then came the promise. The man asked when, and the counter said, kindly: it will be here by nine, no problem. The sentence felt warm to say. Every word of the order was right, and one word of the promise was not: nine belonged to nobody behind that counter.',
-       'On Tuesday the man planned his morning around nine. He was there when the doors opened. The van was not. The van came a little after ten, as it usually does. The medicine was on the shelf well before lunch. By the clock of the order, nothing went wrong at all. By the clock of the promise, the pharmacy was more than an hour late. He stood there watching it be late.',
-       'Here is the part worth reading twice: the man lost seventy minutes, and the pharmacy lost more. He had built on the promise, the way people do. When it broke, what broke with it was not his morning. It was his wish to believe the counter next time. Trust comes back slowly, and it comes back smaller.',
-       'The repair cost one sentence, learned by the whole team. Ours with will: the order goes tonight, and we will telephone you. The van’s part with usually: it usually comes by ten. Said that way on Monday, Tuesday is a quiet day: he waits for the call, and the call comes before lunch. The promise is kept because it was the right size when it was made.',
-       'The counter that says by nine, no problem is not lying. It is being kind one day too early. Kindness at a counter is a promise the right size, and then the telephone call that makes the waiting easy.'],
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='When did the order go?  (the same evening)',
-               pairs=[('What was right on Monday?', 'the checking and the order'),
-                      ('What did the counter say when asked when?', 'by nine, no problem'),
-                      ('When did the van come?', 'a little after ten'),
-                      ('What broke with the promise?', 'his wish to believe the counter'),
-                      ('What did the repair cost?', 'one sentence'),
-                      ('What is kindness at a counter?', 'a promise the right size')])},
-      post=dict(kind='short', rubric='What does the case teach? Answer in a few words.',
-               example='Whose was nine o’clock?  (nobody’s behind the counter)',
-               pairs=[('Whose was nine o’clock?',
-                       'nobody’s behind that counter'),
-                      ('By which clock did nothing go wrong?',
-                       'the clock of the order'),
-                      ('Why does trust mend crooked?',
-                       'he built on the promise, and it broke'),
-                      ('What makes Tuesday a quiet day?',
-                       'a right-sized promise and the telephone call')])),
- dict(title='Nobody leaves with nothing', genre='professional guidance',
-      fig=F.step_sequence('THE NO-MOMENT, HELD TO ITS RULE',
-            ['Check before you say it: screen, shelf, stockroom.',
-             'Say the no and the offer in one breath.',
-             'Lay out the real choices. Never choose for them.',
-             'Sort the promise by owner: ours with will, the van’s with usually.',
-             'Close with the call, the held paper, and a plan in their hand.'],
-            stop_points=[2],
-            note='The marked move is the craft: the choices make the no into service.'),
-      fig_cap='Five moves. The third is where the person becomes the decider.',
-      pre=dict(rubric='Answer from what you do now.',
-               how='One minute with your partner. Then compare with your own pharmacy’s habit.',
-               items=['What happens at your counter when the shelf says no?',
-                      'Has a too-big promise ever been made to you? What did it cost?']),
-      text=[
-       'A counter is judged on good days by its speed. On empty-shelf days it is judged by something slower: whether the person still felt served. The rule that holds those days together is five words long: nobody leaves with nothing.',
-       'Nothing here means no plan. A person can leave without the medicine and still leave well served. An order placed, a paper held, a call promised, a choice made. What a person cannot leave with is a shrug. A shrug sends them to stand in a second queue angry, and it teaches them that this counter gives up fast.',
-       'The choices carry the rule. The van tomorrow suits the person with time. Another pharmacy today suits the person without it. Offering it is not losing a customer. It shows them their health comes before the till — and that story travels all over town. Part now, where the pack allows it, suits the person who needs a start today. The owing note makes it safe.',
-       'One door stays closed, kindly. When somebody asks for something similar instead, the counter does not answer it, because it is a medicine question. Whether anything else could serve belongs to the pharmacist and the prescriber. The counter’s line is warm and short: that is a question for the pharmacist, and I can ask her right now.',
-       'When the person has chosen, the promise is made at its right size, and the call comes last, because the call covers all the others. A counter that telephones when the van comes can say usually all day. A counter that telephones first when it does not is trusted with anything.',
-       'What may be ordered, owed or held is set by local law and the pharmacy’s own written rules. The five-word rule above them is practice, not law — and the pharmacies people come back to for years are the ones that keep it.'],
-      source=('Service at the counter when stock is short.',
-              'General professional guidance, 2025–2026.'),
+       'Every pharmacy runs out of something, every week. The '
+       'van is late. The maker is short. A sudden cold '
+       'empties a shelf in two days. The empty shelf is '
+       'normal. What is not normal is the sentence after we '
+       'do not have it. That sentence separates pharmacies.',
+       'Think about what the person hears in a bare no. They '
+       'did not ask about your shelf. Under the words, they '
+       'asked: what happens to me now? A no with nothing '
+       'after it answers: that is your problem. The person '
+       'walks out with the whole weight. They must find '
+       'another pharmacy. They must start again as a '
+       'stranger.',
+       'The kind no moves that weight. The fact comes first, '
+       'plainly: we do not have it today. No long sorry '
+       'story. Then the reason, in one line: the delivery '
+       'comes tomorrow before ten. The reason matters. It '
+       'shows the no is about a shelf and a van — not about '
+       'the person.',
+       'Then the heart: the choices. We can order it in. We '
+       'can phone the other pharmacy for you now. Two doors, '
+       'offered with can. The person — not the counter — '
+       'picks one. Choosing is the one thing the person can '
+       'still do. So the kind no hands the choosing back.',
+       'Last, the promise and the door. The promise takes '
+       'the van’s real time, never a hope: after ten is '
+       'safe, because the van comes before ten. Then one is '
+       'put by with their name on it. We will let you know '
+       'the moment it arrives. From that moment the pharmacy '
+       'holds the problem, not the person. The shelf stays '
+       'empty, but the person is carried.',
+       'So learn the five parts in order: fact, reason, '
+       'choices, promise, door. Say them on every empty '
+       'shelf. The shops people love are not the ones '
+       'that never run out. '
+       'They are the ones that run out well.'],
+      source=('Where an item is unavailable, staff offer '
+              'alternatives such as ordering in or signposting, '
+              'and give realistic timescales.',
+              'Common pharmacy practice, 2025–2026.'),
       source_tier='B',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='How is a counter judged on empty-shelf days?  (whether the person still felt served)',
-               pairs=[('What does nothing mean here?', 'no plan'),
-                      ('What can a person not leave with?', 'a shrug'),
-                      ('What story travels all over town?', 'their health comes before the till'),
-                      ('Why does the counter not answer the similar question?', 'it is a medicine question'),
-                      ('Which promise covers all the others?', 'the call'),
-                      ('What is the five-word rule?', 'nobody leaves with nothing')])},
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What is normal, every week?  (the empty '
+                       'shelf)',
+               pairs=[('What is normal, every week?',
+                       'the empty shelf — every pharmacy runs '
+                       'out'),
+                      ('What is the person really asking?',
+                       'what happens to me now?'),
+                      ('What does a bare no answer?',
+                       'that is your problem'),
+                      ('Why does the reason matter?',
+                       'it shows the no is about a shelf, not the person'),
+                      ('Why hand the choosing back?',
+                       'choosing is the one thing the person '
+                       'can still do'),
+                      ('Who holds the problem after the kind '
+                       'no?',
+                       'the pharmacy, not the person')])},
+      post=dict(kind='short', rubric='Why is it built this way? '
+                                     'Answer in a few words.',
+               example='Why does the fact come first?  (the truth '
+                       'before anything else)',
+               pairs=[('Why does the fact come first?',
+                       'the truth comes before anything else, '
+                       'with no hiding'),
+                      ('Why two choices instead of the best '
+                       'one?',
+                       'the person keeps the choosing'),
+                      ('Why must the promise take the van’s '
+                       'time?',
+                       'so tomorrow’s words are still true'),
+                      ('What separates pharmacies?',
+                       'not running out — running out '
+                       'well')])),
+ dict(title='One empty shelf, two counters', genre='annotated '
+            'scene',
+      fig=F.contrast('THE SAME EMPTY SHELF, TWICE',
+            'COUNTER ONE', ['“No, we do not have it.”',
+                            'The person asks where to try.',
+                            '“Maybe the big one in town.”',
+                            'The person leaves, carrying '
+                            'everything.'],
+            'COUNTER TWO', ['“We do not have it today — the '
+                            'van comes at ten tomorrow.”',
+                            '“We can order it in, or phone '
+                            'the other pharmacy now.”',
+                            'The person picks tomorrow; one '
+                            'is put by.',
+                            'The person leaves, carrying '
+                            'nothing.'],
+            'the problem walks out with them', 'the problem '
+            'stays behind the counter'),
+      fig_cap='The same shelf at two counters. The difference is '
+              'who carries the problem home.',
+      pre=dict(rubric='Look at the two counters. Find three '
+                      'things.',
+               how='Twenty seconds. You will read about each '
+                   'one next.',
+               items=['what each counter says first',
+                      'who carries the problem at each',
+                      'what “maybe the big one in town” '
+                      'really offers']),
+      text=[
+       'Here is one empty shelf, met at two counters. The '
+       'medicine is the same. The van is the same. Both '
+       'assistants are sorry. The difference is a handful of '
+       'sentences — and who carries the problem home.',
+       'Counter one is honest and bare. No, we do not have '
+       'it. The person asks where to try. Maybe the big one '
+       'in town, says the counter. That sounds like help and '
+       'is really nothing. Nobody phones. Nobody checks. The '
+       'person leaves with a guess, a bus ride, and the real '
+       'chance of a second no at the other end. The counter '
+       'said nothing unkind. It just did nothing, politely.',
+       'Counter two says the same fact and then keeps '
+       'talking. The van comes at ten tomorrow. We can '
+       'order it in — or we can phone the other pharmacy '
+       'right now, so you do not travel for nothing. One '
+       'phone call from behind the counter does the work of '
+       'the person’s bus ride and hour. If the answer there '
+       'is yes, the person goes with a sure answer, not a '
+       'guess. If it is no, tomorrow’s van is ordered and '
+       'one is put by.',
+       'Look at what moved between the two counters. Not '
+       'the medicine — neither counter has it. What moved '
+       'is the work. At counter one, the person does the '
+       'phoning, the travelling and the worrying. At '
+       'counter two, the pharmacy does it. The pharmacy has '
+       'tools the person does not have: the numbers, the '
+       'put-by shelf, and a promise people believe.',
+       'So the kind no is not extra politeness. It is the '
+       'day’s real work, moved to the right side of the '
+       'counter. The pharmacy can do in four minutes what '
+       'costs the person an afternoon. Say the fact, and '
+       'then keep talking. Offer the call. Offer the van. '
+       'Put one by. The medicine is missing either way. The '
+       'only question is who carries the missing.'],
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What is the difference between the '
+                       'counters?  (a handful of sentences)',
+               pairs=[('What is the difference between the '
+                       'counters?',
+                       'a handful of sentences — and who '
+                       'carries the problem'),
+                      ('What is “maybe the big one in town”?',
+                       'it sounds like help and is really nothing'),
+                      ('What does counter two’s phone call '
+                       'replace?',
+                       'the person’s bus ride, hour, and possible second no'),
+                      ('What actually moved between the '
+                       'counters?',
+                       'the work — not the medicine'),
+                      ('What tools does the pharmacy have '
+                       'that the person does not?',
+                       'the numbers, the put-by shelf, and a promise people believe'),
+                      ('What is the only question when a '
+                       'shelf fails?',
+                       'who carries the missing')])},
+      post=dict(kind='short', rubric='What is missing? Write what '
+                                     'counter two does instead.',
+               example='“Maybe the big one in town.”  (we can '
+                       'phone the other pharmacy for you '
+                       'now)',
+               pairs=[('“Maybe the big one in town.”',
+                       'we can phone the other pharmacy for '
+                       'you now'),
+                      ('“The person leaves with a guess.”',
+                       'the person leaves with a sure answer or a put-by'),
+                      ('“Nobody phones. Nobody checks.”',
+                       'one call from behind the counter '
+                       'does the person’s afternoon'),
+                      ('“The problem walks out with them.”',
+                       'the problem stays behind the '
+                       'counter')])),
+ dict(title='The promise that must not break', genre='explainer',
+      fig=F.step_sequence('HOW A PROMISE STAYS TRUE',
+            ['Promise the van, not the wish: its real time '
+             'only.',
+             'Add room: the van comes before ten, so say '
+             '“after ten”.',
+             'Write the person’s name on what is put by.',
+             'If the van fails, phone first — before they set '
+             'out.',
+             'Never let a promise break quietly.'],
+            note='Five habits that keep tomorrow’s words true. '
+                 'The last one is the one people remember.'),
+      fig_cap='A promise is a thing you will have to stand '
+              'behind tomorrow. Build it to survive.',
+      pre=dict(rubric='Before you read: one minute with your '
+                      'partner.',
+               how='Answer in your own words. Then read, and '
+                   'compare with how shops in your own country '
+                   'handle a promise that fails.',
+               items=['When did a broken promise cost a shop '
+                      'your trust?',
+                      'What could they have done when it '
+                      'broke?']),
+      text=[
+       'The most dangerous sentence on an empty-shelf day is '
+       'not the no. It is the promise that follows the no. '
+       'The no is about today, and today is known. The '
+       'promise is about tomorrow. Tomorrow belongs to vans, '
+       'roads and weather.',
+       'The first rule is the one Petra gives every new '
+       'starter: promise the van, not the wish. Hope has a '
+       'voice, and it is a friendly one: it should be here '
+       'by nine; it usually comes early. But the person '
+       'builds their morning on them. They come at nine. '
+       'The van comes at ten. The pharmacy broke its word '
+       'without touching the medicine.',
+       'So the safe promise starts from a fact: the van '
+       'comes before ten. Then it adds room: come after '
+       'ten, and it will be waiting. The room is not '
+       'weakness. It is the difference between a promise '
+       'and a bet. A person told “by nine” who waits an '
+       'hour thinks the pharmacy is careless. A person told '
+       '“after ten” thinks it is exact.',
+       'The second rule covers the day the van truly fails. '
+       'Some morning — snow, a breakdown — the fact itself '
+       'will break. The rule is simple: phone first, before '
+       'the person sets out. The pharmacy knows the van is '
+       'late an hour before the person would find out. That '
+       'hour is a gift. Used well, the broken fact becomes '
+       'a kept promise. Because the real promise was never '
+       '“ten o’clock”. It was: we are holding your problem, '
+       'and you will never be surprised.',
+       'A promise kept quietly earns a customer. A promise '
+       'fixed loudly — phoned, explained — earns something '
+       'better: a person who saw what the pharmacy does '
+       'when things go wrong. So make few promises. Make '
+       'them from the van’s real time, and leave room. Put '
+       'names on things. And when the morning breaks the '
+       'fact, reach for the phone before the person reaches '
+       'for their coat.'],
+      source=('Realistic timescales and proactive contact when '
+              'supply fails are standard good practice in '
+              'community pharmacy.',
+              'Common pharmacy practice, 2025–2026.'),
+      source_tier='A',
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What is the most dangerous sentence?  '
+                       '(the promise after the no)',
+               pairs=[('What is the most dangerous sentence?',
+                       'the promise that follows the no'),
+                      ('What voice does hope have?',
+                       'a friendly one — “it should be here '
+                       'by nine”'),
+                      ('What is the room in a promise?',
+                       'the difference between a promise and '
+                       'a bet'),
+                      ('What is the rule when the van truly '
+                       'fails?',
+                       'phone first, before the person sets '
+                       'out'),
+                      ('What was the real promise all along?',
+                       'we are holding your problem; you will '
+                       'never be surprised'),
+                      ('What does a loudly fixed promise '
+                       'earn?',
+                       'a person who saw what the pharmacy '
+                       'does when things go wrong')])},
       post=dict(kind='tf',
-          rubric='True or false? If it is false, write the correction in six words or fewer.',
-          how='Then say which of the five moves is hardest at a counter in your own country, and why.',
-          example='A person without the medicine cannot leave served.  —  false (a plan is service)',
-          bank=['no plan is the real nothing', 'the offer rides with the no',
-                'another pharmacy is allowed', 'the similar door stays shut',
-                'the call covers the rest'],
-          bank_head='The five rules, in five phrases',
-          pics=['card', 'speech', 'door', 'phone'],
-          pairs=[('A shrug is a kind of answer.', 'false — a shrug is giving up'),
-                 ('Sending somebody to another pharmacy loses a customer.',
-                  'false — it earns one'),
-                 ('The counter may suggest something similar if it is sure.',
-                  'false — that question is the pharmacist’s'),
-                 ('The call is promised last.', 'true'),
-                 ('The five-word rule is set by law.', 'false — practice, not law')])),
+          rubric='True or false? If it is false, write the '
+                 'correction in ten words or fewer.',
+          how='Then say the promise-the-van idea in your own '
+              'words.',
+          example='The room in a promise is weakness.  —  false: '
+                  'it is what makes it a promise, not a bet',
+          bank=['the van', 'the room', 'phone first', 'the '
+                'name'],
+          bank_head='The four ideas of the reading',
+          pics=['van', 'clock', 'phone', 'pen'],
+          pairs=[('Hope’s sentences feel kind and cost nothing '
+                  'today.', 'true'),
+                 ('“By nine” and “after ten” describe '
+                  'different vans.',
+                  'false — the same van; only the room '
+                  'differs'),
+                 ('The pharmacy learns a van is late after '
+                  'the person does.',
+                  'false — a full hour before; that hour is a '
+                  'gift'),
+                 ('Phoning first can make a broken fact into '
+                  'a kept promise.', 'true'),
+                 ('The put-by shelf is mostly about '
+                  'medicine.',
+                  'false — it lets a worried person stop '
+                  'thinking')])),
 ],
 
 writing=[
- dict(title='The choices card', genre='counter card',
-      rubric='Write the card that sits by the till for empty-shelf moments.',
-      how='Use the model. Four lines, each one sayable as written: the no with its offer, then the three choices. No medicine names, no amounts.',
-      fig=F.mini_table('WHAT THE FOUR LINES CARRY', ['Line', 'Carries'],
-            [['the no + offer', 'both halves, one breath'],
-             ['choice one', 'the van tomorrow, order tonight'],
-             ['choice two', 'another pharmacy today, we telephone'],
-             ['choice three', 'part now, the rest owed and noted']],
-            highlight=[0]),
-      fig_cap='Four sayable lines. The first one carries the whole moment.',
-      model=['We do not have it today — and here is what we can do.',
-             'I can order it now. It can be here tomorrow, with the morning van.',
-             'Another pharmacy may have it today. I can telephone and ask.',
-             'Or part today and the rest tomorrow, with a note that says what is owed.'],
-      scaffold=['The no with the offer', 'The van choice', 'The other-pharmacy choice', 'The part-now choice'],
-      checklist=['every line can be said out loud as written',
-                 'the no and the offer share the first line',
-                 'all three choices are real, not just words',
-                 'no medicine name or amount appears anywhere']),
- dict(title='The owing note', genre='owing note',
-      rubric='Write the note that makes a part-supply safe for everybody.',
-      how='Use the model. The note must say who waits, which line of their paper is owed, what was given, what is promised, and who promised it — without one medicine name or number on it.',
-      fig=F.form_annotated('WHAT IS OWED, WRITTEN DOWN', 'THE OWING NOTE',
-            [('Who waits', 'the person, named, with a telephone number on file'),
-             ('What is owed', 'the rest of the second item on her paper'),
-             ('What was given', 'part today, handed over with its words'),
-             ('The promise', 'order tonight; we telephone when it arrives'),
-             ('The paper', 'held at the counter, with this note'),
-             ('By', 'S. Haddad, 17.40, checked by P. Horakova')],
-            callouts=[(1, 'the item is named by its line, never by a medicine name'),
-                      (3, 'the promise on the note is the one that was said out loud')]),
-      fig_cap='Six lines that let tomorrow’s shift keep today’s promise.',
-      model=['Mrs Demir waits on the rest of the second item on her paper.',
-             'Part given today, handed over with its words.',
-             'Order goes tonight. We telephone her when it arrives.',
-             'Paper held at the counter, with this note.',
-             'S. Haddad, 17.40. Checked by P. Horakova.'],
-      scaffold=['Who waits, and on which line of the paper', 'What was given today',
-                'The order and the call, as promised', 'The held paper, the names, the time'],
-      checklist=['the owed item is named by its line, not by any medicine name',
-                 'the note repeats the promise exactly as it was said',
-                 'the held paper and the note travel together',
-                 'tomorrow’s team could keep the promise from the note alone']),
- dict(title='The it-is-here message', genre='call-back note',
-      rubric='Write the three-line note the caller works from when it arrives.',
-      how='Use the model. The note is read down the telephone, so every line must speak well: the news, where it waits, and the door left open.',
-      fig=F.form_annotated('A CALL, READY TO MAKE', 'THE IT-IS-HERE MESSAGE',
-            [('Line one', 'the news, first breath: it came with the morning van'),
-             ('Line two', 'where it waits: at the counter, with the held paper'),
-             ('Line three', 'the open door: come when it suits; ask for a name'),
-             ('Not on it', 'any hour promised for anything still to come'),
-             ('Voice', 'warm, short, and glad to be making the call'),
-             ('The close', 'thank you for waiting — from us, first')],
-            callouts=[(0, 'the news before the name of the caller, if need be'),
-                      (3, 'the note promises nothing that is not already here')]),
-      fig_cap='Three lines that keep a promise out loud.',
-      model=['Good news: it came with the morning van. It is here.',
-             'It waits at the counter, with your paper. The two are together.',
-             'Come whenever it suits you, and ask for Grace or Rosa. Thank you for waiting.'],
-      scaffold=['The news, in the first breath', 'Where it waits, and with what',
-                'The open door, a name, and the thanks'],
-      checklist=['the news is the first thing said',
-                 'the note says where it waits and with what',
-                 'a name is given, so the counter has a face',
-                 'the thanks goes from the pharmacy to the person']),
+ dict(title='The kind-no card', genre='script card',
+      rubric='Write the five lines of the kind no on a card for '
+             'a new starter.',
+      how='One line per part: fact, reason, choices, promise, '
+          'door.',
+      fig=F.form_annotated('THE CARD, LINE BY LINE', 'FIVE '
+            'LINES',
+            [('Fact', 'I am sorry — we do not have it today'),
+             ('Reason', 'the delivery comes tomorrow before '
+              'ten'),
+             ('Choices', 'we can order it in, or phone the '
+              'other pharmacy'),
+             ('Promise', 'put by, with your name on it — safe '
+              'after ten'),
+             ('Door', 'we will let you know the moment it '
+              'arrives')],
+            callouts=[(2, 'two choices, both with can'),
+                      (3, 'the van’s real time, with room')]),
+      fig_cap='Five lines on one card. The choices line is the '
+              'one that makes the no kind.',
+      model=['I am sorry — we do not have it today.',
+             'The delivery comes tomorrow before ten.',
+             'We can order it in, or phone the other pharmacy '
+             'for you now.',
+             'I can put one by with your name on it — safe '
+             'after ten.',
+             'We will let you know the moment it arrives.'],
+      scaffold=['The fact', 'The reason', 'The two choices',
+                'The safe promise', 'The open door'],
+      checklist=['the fact came first, with no long story',
+                 'both choices used can',
+                 'the promise took the van’s time, with room',
+                 'the door line ended the card']),
+ dict(title='The put-by note', genre='note',
+      rubric='Write the note that goes on a put-by medicine.',
+      how='Four short lines: who it is for, what was promised, when it is safe to collect, and what happens if the '
+          'van fails.',
+      fig=F.contrast('TWO PUT-BY NOTES',
+            'THE BARE NOTE', ['Abadi.',
+                              'Came in asking.',
+                              'Give when it arrives.'],
+            'THE WORKING NOTE', ['Mrs M. Abadi — ordered in '
+                                 '30 Nov.',
+                                 'Promised: safe after ten, '
+                                 '1 Dec.',
+                                 'Phone 0770… the moment it '
+                                 'arrives.',
+                                 'If the van fails: phone '
+                                 'FIRST, before ten.'],
+            'a name and a hope', 'a promise anyone on the '
+            'team can keep'),
+      fig_cap='The working note lets any colleague keep your '
+              'promise exactly.',
+      model=['Mrs M. Abadi — ordered in, 30 November.',
+             'Promised: safe to collect after ten, 1 '
+             'December.',
+             'Phone her the moment it arrives.',
+             'If the van fails: phone first, before ten.'],
+      scaffold=['Who it is for, and when ordered', 'What was '
+                'promised', 'The let-know line', 'The '
+                'van-fails line'],
+      checklist=['the name and the order date were there',
+                 'the promise was written as said',
+                 'the let-know job was clear',
+                 'the van-fails line said phone first']),
+ dict(title='The sorry-it-is-late call', genre='pocket lines',
+      rubric='Write the three sentences of the phone-first call '
+             'for a late van.',
+      how='Your own words: the fact and the new time, the '
+          'promise said again, and the thanks.',
+      fig=F.mini_table('THE POCKET LINES',
+            ['Moment', 'The line'],
+            [['the fact and new time', 'the van is late — the '
+              'new time is two o’clock'],
+             ['the promise again', 'your medicine is still put '
+              'by, your name on it'],
+             ['the thanks', 'thank you for your patience — '
+              'see you after two'],
+             ['the rule under them', 'phone before they set '
+              'out, always']],
+            highlight=[3]),
+      fig_cap='Three spoken lines and one rule. The call costs '
+              'a minute and saves the promise.',
+      model=['Good morning — it is the pharmacy. The van is '
+             'late today; the new time is two o’clock.',
+             'Your medicine is still put by, with your name on '
+             'it.',
+             'Thank you for your patience — see you after '
+             'two.'],
+      scaffold=['The fact and the new time', 'The promise said again', 'The thanks with the new time'],
+      checklist=['the call opened with the fact, not a sorry '
+                 'story',
+                 'the new time was exact',
+                 'the put-by promise was said again',
+                 'the call came before the person set out']),
 ],
 
-review_intro='Five activities, one for each skill. None of them repeats a task you have already done: the words are the same, the sentences are new. Do them in order. They take twenty minutes.',
+review_intro='Five activities, one for each skill. None of them '
+             'repeats a task you have already done: the terms are '
+             'the same, the sentences are new. Do them in order. '
+             'They take twenty-five minutes.',
 review=[
- dict(skill='reading', title='The no-moment, in order',
-   kind='order', rubric='Put the six moves of one empty-shelf moment in the order they happen.',
-   how='Then say which move your own pharmacy does best, and which it cuts when the counter is busy.',
-   example='Check the screen, the shelf and the stockroom.  —  1',
-   bank=['the checking', 'the no with the offer', 'the choices', 'the sorted promise',
-         'the note', 'the call'],
-   bank_head='The six moves these lines name',
-   pics=['screen', 'speech', 'card', 'phone'],
-   pairs=[('Check the screen, the shelf and the stockroom.', '1'),
-          ('We do not have it today — and here is what we can do.', '2'),
-          ('The van tomorrow, another pharmacy today, or part now.', '3'),
-          ('Ours with will; the van’s with usually.', '4'),
-          ('The owing note, written and checked.', '5'),
-          ('The call, the moment it arrives.', '6')],
-   fig=F.step_sequence('THE MOMENT, ONCE IT IS IN ORDER',
-     ['Checked, three places.', 'The no and the offer, one breath.',
-      'Three real choices, handed over.', 'The promise, sorted by owner.',
-      'The note that keeps it overnight.', 'The call that keeps it out loud.'],
-     stop_points=[3],
-     note='The marked move is the one this unit added to what you knew.'),
-   fig_cap='The six moves, once they are in the right order.'),
- dict(skill='listening', title='Four things from 5.2 that you did not write down',
-   kind='choice', rubric='Listen to 5.2 once more and circle a, b or c.',
-   how='You do not need the transcript. One listening is enough. These are not the questions you answered in part 5.',
-   example='The empty item was on   a) the Demir paper   b) the Haddad paper   c) no paper.   Answer: b',
-   bank=['the second item', 'last winter', 'three lines', 'one call'],
+ dict(skill='reading', title='The kind no, rebuilt',
+   kind='order', rubric='Put the five parts of the kind no in '
+                        'order.',
+   how='Then say why the fact must come before the choices.',
+   example='I am sorry — we do not have it today.  —  1',
+   bank=['the fact', 'the reason', 'the choices', 'the '
+         'promise', 'the door'],
+   bank_head='The five parts these lines belong to',
+   pics=['cross', 'van', 'tick', 'send'],
+   pairs=[('I am sorry — we do not have it today.', '1'),
+          ('The delivery comes tomorrow before ten.', '2'),
+          ('We can order it in, or phone the other '
+           'pharmacy.', '3'),
+          ('I can put one by with your name on it.', '4'),
+          ('We will let you know the moment it arrives.', '5')],
+   fig=F.step_sequence('THE KIND NO, IN ORDER',
+     ['Fact.', 'Reason.', 'Choices.', 'Promise.', 'Door.'],
+     stop_points=[2],
+     note='The marked part is the choices — the heart that '
+          'turns a closed door into two open ones.'),
+   fig_cap='Five parts, once they are in the right order.'),
+ dict(skill='listening', title='Four small things from 5.3',
+   kind='choice', rubric='Listen to 5.3 once more and circle a, '
+                         'b or c.',
+   how='You do not need the transcript. One listening is '
+       'enough. These are not the questions from part 5.',
+   example='The story happened in   a) summer   b) winter   c) '
+           'spring.   Answer: b',
+   bank=['the season', 'the first call', 'the feelings', 'the '
+         'last line'],
    bank_head='The four small things to listen for this time',
-   pics=['form', 'van', 'screen', 'phone'],
-   pairs=[('The missing item was   a) the first on the paper   b) the second   c) the last', 'b'),
-          ('Last winter the van once came at   a) nine   b) twelve   c) four', 'c'),
-          ('The order screen takes   a) three lines and send   b) a form   c) a letter', 'a'),
-          ('The cheapest rule costs   a) nothing   b) one call   c) one day', 'b')],
-   fig=F.mini_table('WHAT YOU ARE LISTENING FOR THIS TIME',
+   pics=['calendar', 'phone', 'person', 'speech'],
+   pairs=[('The first call went to   a) the six people   b) the '
+           'wholesaler   c) the doctor', 'b'),
+          ('Who made the first call?   a) Samir   b) Grace   c) '
+           'Petra', 'c'),
+          ('How many thanked the pharmacy?   a) one   b) five   '
+           'c) six', 'b'),
+          ('The door never closes while   a) the van runs   b) '
+           'we hold the phone   c) the shelf is full', 'b')],
+   fig=F.mini_table('LISTENING FOR THE SMALL THINGS',
      ['Not this', 'But this'],
-     [['whose the hour is', 'which item was out'],
-      ['ours and theirs', 'what last winter did'],
-      ['the promise rule', 'what the rule costs']]),
-   fig_cap='The same recording, listened to for different things.'),
- dict(skill='speaking', title='The person who heard a bigger promise once',
-   rubric='Hold the right-sized promise against somebody who wants the big one.',
-   how='Student B says: the other place always says nine sharp. Student A keeps the promise its right size without running the other place down. Three minutes, then swap. Then say how the same moment would go at a counter in your own country.',
-   model=[('Patient', 'The other place always says nine sharp.'),
-          ('You', 'Then they are braver than the van.'),
-          ('You', 'Here is what is mine: the order goes tonight.'),
-          ('You', 'The van usually comes by ten.'),
-          ('You', 'And we will telephone you the moment it is here.'),
-          ('Patient', 'The call. Fine. The call will do.')],
-   checklist=['you did not run the other pharmacy down',
-              'yours came with will, the van’s with usually',
-              'the call closed the exchange',
-              'the person ended friendlier than they started'],
-   fig=F.conversation('THE RIGHT SIZE, DEFENDED',
-     dict(name='You', role='the counter', skin='2', hair='black', style='short',
-          tunic='teal'),
-     dict(name='Your partner', role='wanting nine sharp', skin='5', hair='grey',
-          style='bald', tunic='sand'),
-     [('R', 'The other place always says nine sharp.'),
-      ('L', 'Then they are braver than the van.'),
-      ('R', 'So promise me nine.'),
-      ('L', 'I will promise you the call. The call is mine.'),
-      ('R', 'And the van?'),
-      ('L', 'Usually by ten. And the call beats the clock.')],
-     note='One joke, no insult to anybody, and the promise stays its right size.'),
-   fig_cap='The exchange where the promise keeps its size under pressure.'),
- dict(skill='writing', title='The same note, the morning after',
-   rubric='Rewrite the owing note after the van has come and the rest is here.',
-   how='Not the note from part 8. The rest arrived with the morning van; the call was made at a quarter past ten; she will come after lunch. Update the note so the promise shows as kept.',
-   model=['The rest of the second item arrived with the morning van.',
-          'Telephoned Mrs Demir at a quarter past ten. She comes after lunch.',
-          'Medicine and held paper wait together at the counter.',
-          'G. Mensah. The owing note stays with it, marked done.'],
-   scaffold=['What arrived, and with what van', 'The call: when, and what she said',
-             'Where everything waits now', 'Who updated it, and the old note marked done'],
-   checklist=['the first line names the van, not an invented hour',
-              'the call is recorded with its time',
-              'the note shows the promise as kept, step by step',
-              'the old note is kept and marked, not thrown away'],
-   fig=F.mini_table('THE SAME NOTE, BEFORE AND AFTER',
-     ['Line', 'Last night it carried', 'Now it carries'],
-     [['the rest', 'owed, on order', 'arrived with the morning van'],
-      ['the call', 'promised', 'made, at a quarter past ten'],
-      ['the close', 'we telephone her', 'she comes after lunch — done']],
-     highlight=[0]),
-   fig_cap='A note that shows its history is a promise you can watch being kept.'),
- dict(skill='reading', title='Which of these promises is the right size?',
-   kind='sort', rubric='Write R for right-sized and B for too big.',
-   columns=('R', 'B'),
-   how='A right-sized promise belongs to the person making it. A too-big one borrows from the van, the weather or luck. Then find the too-big promise a kind counter most often makes, and cut it to size.',
-   example='We will telephone you when it is here.  —  R',
-   bank=['ours to keep', 'borrowed from the van', 'borrowed from luck', 'the honest limit'],
-   bank_head='The marks of the two kinds',
-   pics=['tick', 'van', 'cross', 'phone'],
-   pairs=[('We will telephone you when it is here.', 'R'),
-          ('It will be here by nine, for sure.', 'B'),
-          ('The order goes tonight. That part is certain.', 'R'),
-          ('The van never lets us down.', 'B'),
-          ('I will not guess. I will find out.', 'R'),
-          ('No problem at all, trust me.', 'B')],
-   fig=F.contrast('TWO PROMISES ABOUT ONE VAN',
-     'TOO BIG', ['By nine, no problem.', 'The van never fails.', 'Trust me.'],
-     'RIGHT-SIZED', ['The order goes tonight.', 'The van usually comes by ten.',
-                     'We will telephone you the moment it is here.'],
-     'Warm today, broken tomorrow.', 'A breath longer, and still true at ten past.'),
-   fig_cap='Both promises mean well. Only one of them survives the morning.'),
+     [['the lesson', 'who was phoned first'],
+      ['the rule', 'who made the call'],
+      ['the moral', 'how many said thank you']]),
+   fig_cap='The same story, listened to for different things.'),
+ dict(skill='speaking', title='The person who needs it today',
+   rubric='The medicine is out and the person cannot wait for '
+          'tomorrow. Offer what the counter truly can — and '
+          'bring the pharmacist in for the rest.',
+   how='Student B plays the person, worried and in a hurry. '
+       'Three minutes, then swap.',
+   model=[('Person', 'Tomorrow is no good — I take the last '
+           'one tonight.'),
+          ('You', 'Then let us not wait. We can phone the '
+           'other pharmacy right now.'),
+          ('Person', 'And if they do not have it either?'),
+          ('You', 'Then our pharmacist takes over — one '
+           'moment, please.'),
+          ('Person', 'So I will not just be sent away?'),
+          ('You', 'Not from here. Someone holds this until it '
+           'is solved.')],
+   checklist=['the real urgency was heard first',
+              'the now-choice came before the tomorrow-choice',
+              'no advice was given about the medicine itself',
+              'the pharmacist was brought in before the '
+              'person ran out of road'],
+   fig=F.conversation('THE NO THAT CANNOT WAIT',
+     dict(name='You', role='offering the now-choices', skin='4',
+          hair='black', style='short', tunic='teal'),
+     dict(name='The person', role='out of medicine tonight', skin='2',
+          hair='grey', style='short', tunic='plum'),
+     [('R', 'Tomorrow is no good — I finish them tonight.'),
+      ('L', 'Then we phone the other pharmacy right now.'),
+      ('R', 'And if they are out too?'),
+      ('L', 'Then our pharmacist takes over. One moment.')],
+     note='When tomorrow is too late, the order of choices '
+          'changes — and the pharmacist comes in early.'),
+   fig_cap='The hardest empty shelf: the one that cannot wait '
+           'for the van.'),
+ dict(skill='writing', title='The order-book line',
+   rubric='Write the one line that goes in the order book for '
+          'Mrs Abadi’s medicine.',
+   how='One line a colleague could use alone: what, who it is for, promised when, and the let-know job.',
+   model=['Ordered in for Mrs M. Abadi — promised safe after '
+          'ten, 1 Dec — put by on arrival and phone her.'],
+   scaffold=['What, and who it is for', 'The promised time', 'The '
+             'action on arrival'],
+   checklist=['a colleague could keep the promise from this '
+              'line alone',
+              'the promised time matched what was said',
+              'the on-arrival action was named',
+              'the line fit in the book — one line'],
+   fig=F.mini_table('THE ORDER-BOOK LINE',
+     ['Part', 'Why it is there'],
+     [['who it is for', 'the promise has an owner'],
+      ['promised when', 'tomorrow’s colleague can repeat it '
+       'exactly'],
+      ['on arrival', 'put by and phone — the door stays '
+       'open']],
+     highlight=[1]),
+   fig_cap='One line, three jobs. The promise must survive a '
+           'change of shift.'),
+ dict(skill='reading', title='Promise or hope?',
+   kind='sort', rubric='Sort the sentences: write P for a safe '
+                       'promise and H for hope wearing a '
+                       'promise’s clothes.',
+   columns=('P', 'H'),
+   how='The test: can the van’s timetable keep it? Then turn '
+       'two H sentences into P ones.',
+   example='The van comes before ten; after ten is safe.  —  P',
+   bank=['the van can keep it', 'only luck can keep it', 'has '
+         'room in it', 'built on “usually”'],
+   bank_head='What stands behind each sentence',
+   pics=['van', 'cross', 'clock', 'tick'],
+   pairs=[('The van comes before ten; after ten is safe.', 'P'),
+          ('It should be here by nine.', 'H'),
+          ('It usually comes early.', 'H'),
+          ('I can put one by with your name on it.', 'P'),
+          ('I am sure it will be fine.', 'H'),
+          ('If the van is late, we phone you first.', 'P')],
+   fig=F.contrast('PROMISE AND HOPE',
+     'PROMISE', ['after ten is safe',
+                 'put by, with your name on it',
+                 'we phone you first if it fails'],
+     'HOPE', ['should be here by nine',
+              'usually comes early',
+              'I am sure it will be fine'],
+     'the van stands behind it', 'only luck stands behind '
+     'it'),
+   fig_cap='A promise has a van behind it. Hope has only '
+           '“usually”. Sort them fast, every time.'),
 ],
 
 fluency=dict(
-  title='The no-moment, three times',
-  rubric='Run the whole empty-shelf moment with three different partners.',
-  how='Four minutes with the first partner, three with the second, two with the third. Say the same thing every time. Nothing new goes in.',
-  content=['The checking: the screen, the shelf, the stockroom.',
-           'The no with the offer: we do not have it today — and here is what we can do.',
-           'The choices: the van tomorrow, another pharmacy today, part now.',
-           'The promise, sorted: the order with will, the van with usually.',
-           'The close: we will telephone you. We can hold your paper.',
-           'The rule: nobody leaves with nothing.'],
-  words=['to order', 'the wholesaler', 'tomorrow', 'to hold', 'a choice',
-         'to promise', 'honest', 'part'],
-  fig_title='FOUR MINUTES, THEN THREE, THEN TWO',
-  point='You can run the no-moment without stopping to think, which leaves your whole mind free for the person’s choice.',
-  ask='Which choice came out fastest the third time, and which promise still wanted to grow too big?',
-  icons=['speech', 'van', 'card', 'phone']),
+  title='The kind no, three times',
+  rubric='Say the whole kind no out loud, with three different '
+         'partners.',
+  how='Three minutes with the first partner, two with the '
+      'second, one with the third. The same kind no every time. '
+      'Nothing new goes in.',
+  content=['I am sorry — we do not have it today.',
+           'The delivery comes tomorrow before ten.',
+           'We can order it in, or phone the other pharmacy for '
+           'you now.',
+           'I can put one by with your name on it.',
+           'After ten is a safe time to come in.',
+           'We will let you know the moment it arrives.'],
+  words=['the delivery', 'the other pharmacy', 'the promise',
+         'the choice', 'to run out', 'to offer', 'to put by',
+         'to let know'],
+  fig_title='THREE MINUTES, THEN TWO, THEN ONE',
+  point='You can say a whole kind no: the fact first, two '
+        'choices with can, a promise the van can keep, and a '
+        'door that never closes.',
+  ask='Which part fell out first when you spoke faster — and '
+      'what does the person lose when that part goes?',
+  icons=['cross', 'van', 'tick', 'send']),
 
-cases_intro='Three short cases from one week of empty shelves. Each one can be answered in more than one way. Work in threes. Say what you would do, and give a reason every time. The words you need are under each case.',
+cases_intro='Three short cases from real counters. Each one can be '
+            'answered in more than one way. Work in threes. Say '
+            'what you would do, and give a reason every time. The '
+            'words you need are under each case.',
 cases=[
- dict(tier='B', title='Just give me something similar',
-  situation=['The shelf says no, and Grace offers the three choices. The man waves them away. You have a wall of medicines, he says. Just give me something similar and we are both done in a minute.',
-             'He is friendly, he is in a hurry, and he says his old pharmacy used to do it all the time.'],
+ dict(tier='B', title='The Friday evening shelf',
+  situation=['Half past five on a Friday. A regular’s repeat '
+             'medicine is out, the next delivery is Monday '
+             'morning, and the person has two days of tablets '
+             'left at home — enough for the weekend, and nothing more.',
+             'Grace must build a kind no where the van is two '
+             'days away, not one.'],
   who=['Grace Mensah'],
-  facts=['The three choices were offered and waved away.',
-         'He asks the counter to pick something similar.',
-         'Whether anything else could serve is a medicine question.',
-         'The pharmacist is three steps away and can be asked now.'],
-  question='What does Grace say to a friendly man asking for the one thing the counter must not pick?',
-  questions=['Why can the counter not answer, even if it happens to know?',
-             'What sentence keeps the door shut and the welcome warm?',
-             'What does shall I ask her now do that sorry, I cannot does not?'],
-  words=['a choice', 'honest', 'the pharmacist', 'to ask', 'similar'],
-  language=[('Keeping the door shut warmly', ['That is a question for the pharmacist — and a good one.',
-                                              'I can ask her right now. Two minutes.']),
-            ('Holding the choices open', ['And if she says no, the van is still tomorrow.',
-                                          'You will not leave with nothing either way.'])],
-  how='In threes. Five minutes. One person writes the chosen sentence down.',
-  point='You can refuse the wrong question and still serve the person who asked it, in the same breath.',
-  ask='Say your group’s sentence to the man, warmly, at counter volume.',
-  note='The case is not about whether something similar exists. It is about whose question that is.',
-  icons=['speech', 'person', 'cross', 'tick'],
-  guidance=('Common practice', 'One-medicine-for-another questions go to the pharmacist',
-            'General professional guidance, 2025–2026.')),
- dict(tier='C', title='The traveller and the morning van',
-  situation=['A woman needs her medicine before an early train tomorrow. The van usually comes by ten; her train leaves at seven. The order cannot beat the clock, and she is standing at the counter working that out.',
-             'Another pharmacy, two streets away, may have it on the shelf right now. Sending her there means losing the supply, the visit, and maybe the habit.'],
+  facts=['The next van comes Monday before ten.',
+         'The person has exactly the weekend covered at home.',
+         'The other pharmacy is open until six tonight.',
+         'Whether anything more can be done is the '
+         'pharmacist’s call.'],
+  question='What does the kind no look like when the gap is '
+           'two days?',
+  questions=['Why does “how many days do you have left?” come '
+             'first?',
+             'Which choice moves to the front on a Friday '
+             'evening?',
+             'When does the pharmacist come in, and why '
+             'early?'],
+  words=['the delivery', 'the other pharmacy', 'to run out',
+         'to offer', 'the choice'],
+  language=[('Measuring the gap', ['How many days do you have '
+                                   'at home?',
+                                   'The next van is Monday — '
+                                   'that is the gap we are '
+                                   'working with.']),
+            ('Moving the choices', ['The other pharmacy is '
+                                    'open until six — we can '
+                                    'phone them now.',
+                                    'And I will tell our '
+                                    'pharmacist — two days is '
+                                    'her kind of question.'])],
+  how='In threes. Five minutes. One person is the clock at '
+      'half past five; the phone call must beat it.',
+  point='You can resize the kind no to the real gap: measure '
+        'the days first, move the now-choice to the front when '
+        'the van is far, and bring the pharmacist in early when '
+        'the weekend is thin.',
+  ask='Say the measuring question, and the choice you offer '
+      'first on a Friday evening.',
+  note='Nothing has gone wrong yet — the person is covered. '
+       'The case is about not letting a thin weekend become '
+       'Monday’s emergency.',
+  icons=['calendar', 'phone', 'van', 'tick'],
+  guidance=('Common practice', 'Supply gaps are assessed '
+            'against the patient’s remaining supply, with '
+            'referral to the pharmacist where cover is '
+            'short',
+            'Common pharmacy practice, 2025–2026.')),
+ dict(tier='C', title='The person who asks what to take '
+                      'instead',
+  situation=['The medicine is out until tomorrow, the kind no '
+             'is said, and then comes the question: “What can '
+             'I take instead, just for tonight?” The shelf '
+             'behind Rosa is full of medicines that are, in '
+             'fact, in stock.',
+             'Rosa can offer vans, phone calls and put-bys — '
+             'and must not offer medicines.'],
   who=['Rosa Almeida'],
-  facts=['The van cannot arrive before her train leaves.',
-         'Another pharmacy may have it today, two streets away.',
-         'Telephoning ahead takes two minutes and makes her walk certain.',
-         'The till loses either way; the person need not.'],
-  question='What does the counter do when its best choice sends the person somewhere else?',
-  questions=['Why telephone ahead instead of just naming the other pharmacy?',
-             'What does the counter gain on the day it loses the sale?',
-             'What would keeping her waiting on a hope have cost?'],
-  words=['another pharmacy', 'to telephone', 'tomorrow', 'honest', 'a choice'],
-  language=[('Making the walk certain', ['Let me telephone them first, while you are here.',
-                                         'They have it. They will keep it at the counter for you.']),
-            ('Naming the trade', ['Your train beats our van. That is the whole story.',
-                                  'Come back to us when the timing is kinder.'])],
-  how='In threes. Five minutes. Try the telephone sentence out loud.',
-  point='You can lose a sale and win a customer, in the same two minutes.',
-  ask='Say the sentence that sends her, certain and served, to the other counter.',
-  note='The easy answer is maybe the van will be early. Say what that maybe would be playing with.',
-  icons=['clock', 'phone', 'door', 'tick']),
- dict(tier='C', title='Part now, and the person who never came back',
-  situation=['Three weeks ago, a part-supply went out: part then, the rest owed. The rest came with the next morning’s van and was telephoned twice. The person never returned, and the owed medicine still waits at the counter.',
-             'Today the person is back — for something quite different — and seems to have forgotten the owed rest ever existed.'],
-  who=['Petra Horakova'],
-  facts=['The rest arrived the next morning and was telephoned twice.',
-         'The owing note kept every step, with names and times.',
-         'The person has forgotten; the counter has not.',
-         'Whether the rest is still right to hand over may be a question.'],
-  question='What does the counter do with an owed medicine the person has forgotten?',
-  questions=['What does the owing note make possible today, three weeks later?',
-             'Why does the forgotten rest go past the pharmacist before it goes over the counter?',
-             'What would a counter without the note be standing on right now?'],
-  words=['to owe the rest', 'the note', 'to hold', 'the pharmacist', 'honest'],
-  language=[('Raising it kindly', ['While you are here — the rest of your earlier item is waiting.',
-                                   'The note says we telephoned twice. Welcome back to it.']),
-            ('Routing it right', ['Three weeks is a question, not a problem.',
-                                  'The pharmacist looks, and then it is yours.'])],
-  how='In threes. Five minutes. One person is the returning patient and says how it felt.',
-  point='You can keep a promise for three weeks on paper, and still check it is right before you finish keeping it.',
-  ask='Say the first sentence — the one that welcomes him back to his own medicine.',
-  note='The case turns on the note. Without it, there is nothing to keep and nothing to check.',
-  icons=['form', 'clock', 'person', 'tick']),
+  facts=['The question sounds small and is a weighing '
+         'question.',
+         'What can replace a medicine is the pharmacist’s '
+         'decision.',
+         'The kind no’s choices are about supply, never about '
+         'treatment.',
+         'The pharmacist is in the building and can answer '
+         'now.'],
+  question='How does Rosa refuse the instead-question and still '
+           'hold the person?',
+  questions=['Why is “just for tonight” still a weighing '
+             'question?',
+             'What is the difference between supply choices '
+             'and treatment choices?',
+             'How does the door line change when the '
+             'pharmacist takes over?'],
+  words=['to offer', 'the choice', 'the promise', 'to let '
+         'know', 'the other pharmacy'],
+  language=[('Holding the boundary', ['That is a question for '
+                                      'our pharmacist, not '
+                                      'for me.',
+                                      'My choices are vans '
+                                      'and phone calls — hers '
+                                      'are medicines.']),
+            ('Keeping the warmth', ['It is a good question — '
+                                    'let me bring her now.',
+                                    'You will leave with an '
+                                    'answer, not with a '
+                                    'no.'])],
+  how='In threes. Five minutes. The person is tired, and the full shelf behind the counter is close; the boundary must hold warmly.',
+  point='You can keep the kind no’s choices on the supply side '
+        '— vans, calls, put-bys — and hand every '
+        'instead-question to the pharmacist, with the person '
+        'still warm and still held.',
+  ask='Say the boundary sentence, and the warm line that goes '
+      'with it.',
+  note='The person is not asking for anything wrong. The case '
+       'is about which counter the question belongs to — '
+       'recycling Unit 4’s door, on a harder day.',
+  icons=['cross', 'person', 'door', 'tick']),
+ dict(tier='C', title='The promise somebody else made',
+  situation=['A man arrives at nine, cross and certain: “The '
+             'other assistant promised it would be here at '
+             'nine.” The van is not due until ten. Whoever '
+             'said nine — and nobody can check now — the '
+             'person built their morning on it.',
+             'Grace must fix a promise she did not make, with no word against a colleague she cannot ask.'],
+  who=['Grace Mensah'],
+  facts=['The van’s real time is ten, and it has not failed.',
+         'The man heard nine, from somebody, and believed it.',
+         'A word against the colleague fixes nothing and costs much.',
+         'The put-by with his name on it is real and '
+         'waiting.'],
+  question='How is a promise put right when it was wrong from the start?',
+  questions=['Why does it not matter, right now, who said '
+             'nine?',
+             'What can Grace offer the man for the hour he '
+             'has lost?',
+             'What does the team fix later, so nine never '
+             'happens again?'],
+  words=['the promise', 'the delivery', 'to put by', 'to let '
+         'know', 'to stand behind'],
+  language=[('Putting it right now', ['You were told nine, and I am '
+                                'sorry — the van comes at '
+                                'ten.',
+                                'Your medicine is put by; '
+                                'your name is on it.']),
+            ('Offering the hour back', ['We can phone you the '
+                                        'moment it arrives — '
+                                        'no second trip '
+                                        'wasted.',
+                                        'Later, we will look at how that nine '
+                                        'happened.'])],
+  how='In threes. Five minutes. The man starts cross; the fix must work without one word against the colleague.',
+  point='You can fix a wrong promise by owning it as the '
+        'pharmacy’s — sorry, the real time is ten, your '
+        'medicine is safe — and offering the lost hour back '
+        'with a phone call, while the team fixes the cause '
+        'later.',
+  ask='Say the put-right sentence, and the offer that gives him '
+      'his hour back.',
+  note='The case never finds out who said nine — on purpose. '
+       'The counter speaks for the pharmacy, and the pharmacy '
+       'has one voice.',
+  icons=['clock', 'person', 'phone', 'tick']),
 ],
 
-end_fig_title='THE EMPTY SHELF, ON ONE PAGE',
-end_fig_steps=['Check three places before the no: the screen, the shelf, the stockroom.',
-               'The no and the offer travel in one breath.',
-               'Three real choices: the van tomorrow, another pharmacy today, part now.',
-               'Something similar is the pharmacist’s question, never the counter’s.',
-               'Sort the promise by owner: ours with will, the van’s with usually.',
-               'The call covers the rest — and nobody leaves with nothing.'],
-end_fig_note='Six lines. If you only remember one, remember the last.',
+end_fig_title='THE KIND NO, IN ONE PICTURE',
+end_fig_steps=['The fact first: we do not have it today — '
+               'plainly, with no hiding.',
+               'The reason: a shelf and a van, not the person.',
+               'The choices, with can: order it in, or phone the '
+               'other pharmacy.',
+               'The promise: the van’s real time, with room — '
+               'and a name on what is put by.',
+               'The door: we will let you know the moment it '
+               'arrives.',
+               'The rule under it all: promise the van, not the '
+               'wish — and phone first when it fails.'],
+end_fig_note='Six lines. If you only remember one, remember: '
+             'nobody leaves with only a no — the choices are what '
+             'make it kind.',
 end_fig_cap='The whole of Unit 6 on one page.',
 
-p1_recap=['You have said, in English, what your own counter does when the shelf says no.',
-          'You have met the rule that holds the empty-shelf day together: nobody leaves with nothing.'],
-p1_ask='Which of the three questions was hardest to answer in English?',
-p1_icons=['speech', 'card', 'tick', 'pen'],
-p2_recap=['Eight words you can now say: to order, the wholesaler, tomorrow, to hold, a choice, to promise, honest, part.',
-          'The sentence that carries the moment: we do not have it today — and here is what we can do.',
-          'One rule to keep: the no and the offer travel in one breath.'],
-p2_ask='Which three of the eight words name things you do, and which name what you offer?',
-p3_recap=['You have gone from knowing a word when you see it to saying it yourself.',
-          'Every word in this part comes back in the listening, so say them out loud now.'],
-p3_ask='Say four of the eight words without looking at the page.',
-p3_icons=['van', 'card', 'phone', 'tick'],
-p4_recap=['Will makes a promise you own: we will telephone you. Usually carries what is not yours: the van usually comes by ten.',
-          'Will not is the honest limit, said warmly: I will not guess. I will find out.'],
-p4_ask='Which promise would you make with will, and which part would you give to usually?',
-p10_recap=['You can say the no with its offer, lay out three real choices, and let the person choose.',
-           'You can sort every promise by owner, write the note that keeps it overnight, and make the call that keeps it out loud.',
-           'Unit 7 turns the telephone the other way: the counter rings the surgery. The careful sentences you practised here are the ones that travel down that line.'],
-p10_ask='Run the no-moment from memory, with one too-big promise refused, to the person next to you.',
+p1_recap=['You have met the five parts of the kind no, and the '
+          'promise rule that keeps tomorrow true.',
+          'You have met the idea under it all: the shelf stays '
+          'empty, but the person is carried.'],
+p1_ask='Which of the three warm-up questions was hardest to '
+       'answer in English?',
+p1_icons=['cross', 'van', 'tick', 'send'],
+p2_recap=['Eight terms you can now use: the delivery, the other '
+          'pharmacy, the promise, the choice, to run out, to '
+          'offer, to put by, to let know.',
+          'Ten sentences that say a kind no and send nobody away '
+          'with nothing.'],
+p2_ask='Which three of the eight terms would you need for one '
+       'empty shelf?',
+p3_recap=['You have gone from knowing a term when you see it to '
+          'using it yourself.',
+          'Every term in this part comes back in the listening, '
+          'so say them out loud now.'],
+p3_ask='Say four of the eight terms without looking at the '
+       'page.',
+p4_recap=['We do not have carries the fact; can carries every '
+          'choice.',
+          'The offer question turns can round: can I put one by '
+          'for you?'],
+p4_ask='Tell the person next to you about something your home '
+       'does not have — and offer two choices with can.',
+p10_recap=['You can say the kind no whole: fact, reason, '
+           'choices, promise, door.',
+           'You can write the card, the put-by note, and the '
+           'phone-first call.',
+           'Unit 7 picks up the telephone — the tool that went after the gaps and fixed the promises all through this unit.'],
+p10_ask='Say the kind no to the person next to you for a thing '
+        'that ran out this week, ending with the open door.',
 )
 
 for _i, _pt in enumerate([
-    'You now know what a served no sounds like: the no with its offer, three real choices, and a plan in the person’s hand.',
-    'You now know how promises are sorted before they are made: ours with will, the van’s with usually, and the note that keeps them.',
-    'You now know what a kept promise sounds like on the telephone: the news in the first breath, and the thanks from the counter first.']):
+    'You now know the whole kind no at a real counter — and who '
+    'makes the choice.',
+    'You now know the three parts and the rule: promise the '
+    'van, not the wish.',
+    'You now know what phone-first does: it turns a broken '
+    'promise into a kept one.']):
     U['listening'][_i]['point'] = _pt
-U['listening'][0]['ask'] = 'Which choice did Mr Khalil take, and what was held at the counter?'
-U['listening'][1]['ask'] = 'Whose is the hour, and whose is the call — in Petra’s words?'
-U['listening'][2]['ask'] = 'What did Mrs Demir call the kept promise, and who said thank you first?'
+U['listening'][0]['ask'] = 'What does Grace ask before the '\
+                           'choices, and who chooses?'
+U['listening'][1]['ask'] = 'What is the person really asking, '\
+                           'and what answers it?'
+U['listening'][2]['ask'] = 'What did the six phone calls save, '\
+                           'and when were they made?'
 
 for _i, _pt in enumerate([
-    'You can say the no and the offer in one breath, which is the whole job.',
-    'You can keep a promise its right size under pressure, and close with the call.',
-    'You can run the full no-moment against a push-back, which is the only version a bad week allows.']):
+    'You can say the kind no in five lines, ending with an open '
+    'door.',
+    'You can open every closed-door line with a can.',
+    'You can hold a pushed promise at the van’s real time, and '
+    'bring the pharmacist in past it.']):
     U['speaking'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'The no is not the fault; the shrug is. Three real choices turn an empty shelf into service.',
-    'A promise one hour too big cost seventy minutes and a year of trust; the repair was one right-sized sentence.',
-    'Nobody leaves with nothing: a plan is service, the similar door stays shut kindly, and the call covers the rest.']):
+    'The kind no moves the weight: the shelf stays empty, but '
+    'the person is carried.',
+    'What moves between the two counters is the work — and the '
+    'pharmacy has the tools for it.',
+    'Promise the van, not the wish — and when the van fails, '
+    'phone before the person sets out.']):
     U['reading'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'A choices card is four sayable lines, and the first line carries both parts of the moment.',
-    'An owing note names the item by its line, repeats the promise exactly, and lets tomorrow’s team keep today’s word.',
-    'An it-is-here message puts the news in the first breath and promises nothing that is not already here.']):
+    'The kind-no card holds five lines, and the choices line '
+    'is the heart.',
+    'The put-by note lets any colleague keep your promise '
+    'exactly.',
+    'The phone-first call costs a minute and saves the '
+    'promise.']):
     U['writing'][_i]['point'] = _pt

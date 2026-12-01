@@ -8,7 +8,7 @@ aims=['Open a surgery call with the whole first breath: who, where from, the '
       'Spell names from the paper, ask for the read-back, and write answers '
       'warm in the query book.',
       'Leave a message built to travel: question, name, number, clock.'],
-recycles='the query road from Unit 3, the read-back from Unit 4, and the '
+recycles='the find-and-pass from Unit 3, the say-back from Unit 5, and the '
          'right-sized promise from Unit 6',
 prepares='Unit 8 (the label and the second check) reads everything gathered '
          'here against the printed label. Do not move on until the first '

@@ -10,7 +10,7 @@ aims=['Open every child’s handover with both questions in one breath, '
       'with water, shown back.',
       'Give the night line out loud with its permission, and write the three '
       'lines a tired parent can read at two in the morning.'],
-recycles='the three questions from Unit 4, the tell-back from Unit 5, and the '
+recycles='the three questions from Unit 4, the teachback from Unit 5, and the '
          'honest clock from Unit 6',
 prepares='Unit 10 (the day you cannot supply) is the last unit, and it needs '
          'this unit’s calm. Do not move on until the age question is '

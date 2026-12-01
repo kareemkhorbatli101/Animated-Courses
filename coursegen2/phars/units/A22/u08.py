@@ -145,7 +145,7 @@ vocab_tasks=[
       example='to count / to measure / to sign / the shelf  —  the shelf is a place, not a step',
       bank=['a step done to the work', 'a thing or a place', 'a word about agreement', 'about trouble'],
       bank_head='The four groups these words fall into',
-      pics=['to count', 'the second check', 'to sign', 'a discrepancy'],
+      pics=['counttriangle', 'tick', 'pen', 'cross'],
       pairs=[('to count / to measure / to sign / the shelf', 'the shelf'),
              ('to record / to witness / to check / the tally', 'the tally'),
              ('the second check / fresh eyes / two people / by hand', 'by hand'),

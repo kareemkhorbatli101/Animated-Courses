@@ -146,7 +146,7 @@ vocab_tasks=[
       example='heat / light / damp / the fridge  —  the fridge is a cure, not an enemy',
       bank=['an enemy', 'a cure', 'a date', 'a place in the house'],
       bank_head='The four groups these words fall into',
-      pics=['storage', 'the cold chain', 'the expiry date', 'sealed'],
+      pics=['shelfunit', 'fridge', 'calendar', 'tick'],
       pairs=[('heat / light / damp / the fridge', 'the fridge'),
              ('the expiry date / the in-use date / once opened / the windowsill', 'the windowsill'),
              ('the bathroom shelf / the windowsill / the cooker / the cold chain', 'the cold chain'),

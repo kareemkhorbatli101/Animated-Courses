@@ -13,7 +13,7 @@ can_do=['ask who a medicine is for, and the child’s age, before anything else'
         'show the measuring spoon or oral syringe, and have it shown back to you',
         'send every question about the medicine to the pharmacist, warmly and at once',
         'write the three lines a tired parent can follow at two in the morning'],
-recycles='the three questions from Unit 4, the tell-back from Unit 5, and the clear instruction from this counter’s own work',
+recycles='the three questions from Unit 4, the teachback from Unit 5, and the clear instruction from this counter’s own work',
 allow=['syringe', 'syringes', 'midnight', 'fuss', 'rang', 'glad'],
 prepares='Unit 10, the last unit, where the counter must say no and still send the person away served',
 
@@ -143,7 +143,7 @@ vocab_tasks=[
       example='the spoon / the syringe / the dose spoon / the parent  —  the parent is a person, not a tool',
       bank=['a person', 'a measuring tool', 'how somebody feels', 'about time'],
       bank_head='The four groups these words fall into',
-      pics=['a child', 'the measuring spoon', 'worried', 'at night'],
+      pics=['person', 'spoon5', 'cross', 'clock'],
       pairs=[('the spoon / the syringe / the dose spoon / the parent', 'the parent'),
              ('worried / frightened / calm / the weight', 'the weight'),
              ('a child / the parent / the sick child / out of reach', 'out of reach'),

@@ -151,7 +151,7 @@ vocab_tasks=[
       bank=['a thing on the bench', 'a stage of the cycle', 'about order',
             'about what is written'],
       bank_head='The four groups these words fall into',
-      pics=['the basket', 'to assemble', 'in turn', 'the record'],
+      pics=['send', 'form', 'clock', 'pen'],
       pairs=[('the basket / the trolley / the bench / the cycle', 'the cycle'),
              ('to take in / to assemble / to hand over / the stage', 'the stage'),
              ('in turn / end to end / one after another / the bench', 'the bench'),
