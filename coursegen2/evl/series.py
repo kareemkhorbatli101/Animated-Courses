@@ -55,12 +55,21 @@ bicycle bicycles lend lends lent borrow borrows borrowed
 cousin cousins aunt aunts uncle uncles colleague colleagues
 calendar calendars danger apology apologies cancel cancels
 cancelled midnight invitation invitations favour favours
+freezer freezers mend mends mended mending fortnight fortnights
+shift shifts confirm confirms confirmed confirmation
+differ differs defend defends defended refusal refusals
+propose proposes proposed genuinely easily firm undo
+alternative alternatives apologise apologises apologised
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # A22 unit 1
+    'the day': 'calendar', 'the hour': 'clock', 'free': 'tick',
+    'to fit in': 'balance', 'to move': 'send',
+    'from … until …': 'balance', 'by …': 'tick',
  'the flat': 'house', 'home': 'house', 'the building': 'house',
  'the shop': 'door', 'the market': 'basket', 'the bus': 'bus',
  'the stop': 'bus', 'the cafe': 'cup', 'coffee': 'cup', 'tea': 'cup',
