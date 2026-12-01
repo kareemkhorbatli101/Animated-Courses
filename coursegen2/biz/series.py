@@ -46,7 +46,8 @@ files system systems login password passwords screen screens laptop
 laptops projector headset video call calls chat message messages task
 tasks project projects budget budgets total totals net gross unit units
 reference references item items form forms process processes update
-updates schedule schedules shift shifts site visits
+updates schedule schedules shift shifts site visits daily
+receptionist receptionists staffed clash clashes chart charts advance
 """
 DOMAIN = DOMAIN.split()
 
@@ -60,6 +61,12 @@ ICON_FOR = {
  'the report': 'book', 'the chart': 'chart', 'the price': 'coin',
  'the warehouse': 'shelfunit', 'the delivery': 'van',
  'the parcel': 'parcel', 'the message': 'envelope', 'the call': 'phone',
+ 'the meeting room': 'door', 'the layout': 'form',
+ 'to share': 'person', 'to lead to': 'send', 'to sit': 'desk',
+ 'to book': 'calendar', 'the reception': 'door',
+ 'the department': 'person',
+ 'there is …': 'house', 'there are …': 'form',
+ 'is there …?': 'book', 'there is no …': 'cross',
 }
 
 BOOKS = {

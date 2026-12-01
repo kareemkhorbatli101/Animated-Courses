@@ -57,6 +57,12 @@ ICON_FOR = {
  'the key': 'key', 'the keys': 'key', 'rain': 'umbrella',
  'the weather': 'umbrella', 'the suitcase': 'suitcase',
  'the message': 'envelope', 'the phone': 'phone', 'the street': 'door',
+ 'the name': 'badge', 'the neighbour': 'person',
+ 'the greeting': 'star', 'to meet': 'person', 'to live': 'house',
+ 'to come from': 'suitcase', 'to spell': 'pen',
+ 'I am …': 'badge', 'i am …': 'badge',
+ 'you are …': 'person', 'this is …': 'send',
+ 'is this …?': 'book',
 }
 
 BOOKS = {
