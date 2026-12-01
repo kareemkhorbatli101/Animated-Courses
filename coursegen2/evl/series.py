@@ -44,6 +44,9 @@ groceries grocer grocers bakery butcher pharmacy market stall stalls
 signpost signposts stop stops route routes fare fares ticket tickets
 return returns change kiosk app apps message messages text texts missed
 charger chargers password passwords wifi online offline screen screens
+appointment appointments account accounts clinic clinics
+collection collections voicemail extension extensions
+dial dials dialled accent accents
 """
 DOMAIN = DOMAIN.split()
 
@@ -91,6 +94,11 @@ ICON_FOR = {
  'Can you …?': 'form', 'can you …?': 'form',
  'Can I …?': 'star', 'can i …?': 'star',
  'No, thank you': 'tick', 'no, thank you': 'tick',
+ 'the call': 'phone', 'the reason': 'book', 'to ring': 'phone',
+ 'to repeat': 'send', 'to write down': 'pen', 'to check': 'tick',
+ 'this is …': 'badge',
+ 'calling about …': 'house', 'calling to ask …': 'book',
+ 'say that again': 'send',
 }
 
 BOOKS = {
