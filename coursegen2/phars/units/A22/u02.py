@@ -4,1159 +4,1634 @@ import figs2 as F
 U = dict(
 num=2,
 level='A2.2',
+allow=['lozenge', 'puffs', 'greasy', 'rash', 'disc', 'discs', 'gel', 'consonant'],
 title='The Dose Forms, and How We Name Them',
-strap='CEFR A2.2  ·  Grammar: is swallowed, is applied, is inhaled: the passive of use  '
-      '·  The shapes a medicine comes in, and why the names matter',
-threads={'domain': ['the dose forms', 'the pack', 'the route'],
-         'function': ['naming', 'classifying', 'saying how it is used']},
-can_do=['name the common dose forms and point to each one on a shelf',
-        'define a form in one sentence, with what makes it different',
-        'say how each form is used, with the passive: it is swallowed, it is applied',
-        'follow a lecture that sorts many things into few groups',
-        'write the form line of a label in the right words'],
-recycles='the shelves, the fridge, a basket and the bench, from Unit 1',
-allow=['fog'],
-prepares='Unit 3, where the prescription names a form on every line',
+strap='CEFR A2.2  ·  Grammar: naming a class — is a …, is called, and '
+      'the plurals  ·  One medicine, many shapes, and a name for every '
+      'shape',
+threads={'domain': ['the tablet', 'the capsule', 'the mixture',
+                    'the inhaler'],
+         'function': ['naming a form correctly', 'matching the form to '
+                      'its route', 'saying what the body does with it']},
+can_do=['name the common dose forms, in the singular and the plural',
+        'define a form in one sentence: a tablet is a solid dose form',
+        'use is called to give and ask for a name',
+        'match each form to its route into the body',
+        'say why one medicine is made in more than one form'],
+recycles='Unit 1’s map of the dispensary. The shelves you walked past '
+         'are full of these forms; now each one gets its name.',
+prepares='Unit 3, where the prescription asks for one of these forms by '
+         'name, and the name must be read exactly.',
 
-warm=['How many different shapes of medicine can you name in your own language, in one minute?',
-      'Which forms have you used yourself, and which have you only seen on a shelf?',
-      'Why do you think one medicine is sometimes made in more than one form?'],
-warm_fig=F.icon_cards('EIGHT SHAPES A MEDICINE TAKES',
-    [('a tablet','tabletpill'),('a capsule','capsule'),('a liquid','liquidbottle'),
-     ('a cream','creamtube'),('drops','dropper'),('an inhaler','inhaler'),
-     ('a patch','patch'),('a suppository','capsule')], cols=4,
-    note='Eight shapes. By the end of this unit each one has a name and a sentence.'),
-warm_fig_cap='The shapes, before the names. Two share a picture; the unit explains why.',
-warm_fig2=F.mini_table('THE SAME MEDICINE, THREE WAYS',
-    ['Form', 'Who it suits'],
-    [['a tablet', 'most adults, most of the time'],
-     ['a liquid', 'children, and people who cannot swallow tablets'],
-     ['drops', 'when the medicine must land in one small place']],
+warm=['How many shapes of medicine have you met in your life — '
+      'swallowed, rubbed in, breathed in, dropped in?',
+      'Why does the same medicine often come as a tablet, a mixture '
+      'and a cream? Who is each shape for?',
+      'In your language, is there one everyday word for all medicines '
+      '— like “pills” in English? What does that word hide?'],
+warm_fig=F.mini_table('ONE MEDICINE, FOUR SHAPES',
+    ['The form', 'Who it is for'],
+    [['the tablet', 'the adult who can swallow it whole'],
+     ['the mixture', 'the child, or a person who cannot swallow tablets'],
+     ['the cream', 'the skin, where the problem sits on the '
+      'surface'],
+     ['the inhaler', 'the lungs, where the medicine must land '
+      'directly']],
     highlight=[1]),
-warm_fig2_cap='One medicine, three forms. The form follows the person, not the other way round.',
-warm_fig_alt='Eight small cards showing a scored tablet, a two-colour capsule, a '
-             'bottle of liquid, a tube of cream, a dropper bottle, an inhaler, a '
-             'patch and a capsule shape, then a small table of one medicine in '
-             'three forms.',
+warm_fig_cap='The same medicine, four shapes. The shape is chosen for '
+             'the person and the route, never for fun.',
+warm_fig2=F.icon_cards('FIVE WORDS OF THE FORM BENCH',
+    [('the tablet','tabletpill'),('the capsule','pill'),
+     ('the mixture','liquidbottle'),('the inhaler','send'),
+     ('the route','door')], cols=5,
+    note='Five words. By the end of this unit you will define each one '
+         'in a single sentence.'),
+warm_fig2_cap='The same five words, as pictures to point at.',
+warm_fig_alt='A table showing one medicine in four forms — tablet, '
+             'mixture, cream and inhaler — and who each form is for.',
 
-preview_intro='Everything in this unit uses these eight terms and these ten sentences. '
-              'Read this page first, and say each term out loud as you meet it. The '
-              'names of the forms are the words a dispensary uses most in any hour.',
+preview_intro='Everything in this unit uses these eight terms and these '
+              'ten sentences. Read this page first. Say each term out '
+              'loud, in the singular and in the plural. Then come back '
+              'whenever a task stops making sense.',
 set_fig_title='THE EIGHT TERMS OF UNIT 2',
-set_fig_cap='The eight terms you will be able to define by the end of this unit.',
+set_fig_cap='The eight terms you will be able to use by the end of '
+            'this unit.',
 set=[
- dict(term='a dose form', pos='noun', thread='domain',
-      definition='the physical shape a medicine is made in',
-      example='The same medicine can be made in more than one dose form.',
-      collocation='a solid dose form  ·  the form line', recycle=[2, 3, 10]),
- dict(term='a tablet', pos='noun', thread='domain',
-      definition='a pressed solid form, often scored so it breaks evenly',
-      example='A tablet is swallowed whole, with water.',
-      collocation='a scored tablet  ·  half a tablet', recycle=[2, 5, 8]),
- dict(term='a capsule', pos='noun', thread='domain',
-      definition='a form whose medicine sits inside a small closed shell',
-      example='A capsule is swallowed whole, and the shell opens inside.',
-      collocation='a hard capsule  ·  open a capsule', recycle=[2, 5, 8]),
- dict(term='a liquid', pos='noun', thread='domain',
-      definition='a form that is poured and measured, not counted',
-      example='A liquid is measured with a spoon or an oral syringe.',
-      collocation='a liquid medicine  ·  shake the liquid', recycle=[2, 6, 8]),
- dict(term='a cream', pos='noun', thread='domain',
-      definition='a soft form that is applied to the skin',
-      example='A cream is applied thinly, to the skin only.',
-      collocation='apply a cream  ·  a thin layer of cream', recycle=[2, 4, 9]),
- dict(term='drops', pos='noun', thread='domain',
-      definition='a liquid form given one small drop at a time',
-      example='Drops are counted as they fall, one by one.',
-      collocation='two drops  ·  eye drops', recycle=[2, 4, 9]),
- dict(term='an inhaler', pos='noun', thread='domain',
-      definition='a form whose medicine is breathed in through the mouth',
-      example='An inhaler is used standing or sitting, never lying down.',
-      collocation='use an inhaler  ·  shake the inhaler', recycle=[2, 6, 9]),
- dict(term='a patch', pos='noun', thread='domain',
-      definition='a form that sticks to the skin and works slowly through it',
-      example='A patch is worn on the skin, and the old one comes off first.',
-      collocation='wear a patch  ·  change the patch', recycle=[2, 6, 9]),
+ dict(term='the tablet', pos='noun', thread='domain',
+      definition='a solid dose form, pressed hard, usually swallowed '
+                 'whole',
+      example='A tablet is a solid dose form that is swallowed whole.',
+      collocation='a white tablet  ·  take two tablets', recycle=[3, 8]),
+ dict(term='the capsule', pos='noun', thread='domain',
+      definition='a dose form with a shell outside and the medicine '
+                 'inside',
+      example='A capsule is a shell that carries the medicine inside '
+              'it.',
+      collocation='a hard capsule  ·  open a capsule — never without '
+                  'asking', recycle=[3, 6]),
+ dict(term='the mixture', pos='noun', thread='domain',
+      definition='a liquid dose form, measured with a spoon or a '
+                 'syringe',
+      example='A mixture is a liquid that is measured, never guessed.',
+      collocation='shake the mixture  ·  five millilitres of mixture', recycle=[5, 8]),
+ dict(term='the inhaler', pos='noun', thread='domain',
+      definition='a dose form that carries the medicine into the lungs',
+      example='An inhaler sends the medicine where it works: the '
+              'lungs.',
+      collocation='a blue inhaler  ·  two puffs from the inhaler', recycle=[5, 7]),
+ dict(term='the route', pos='noun', thread='function',
+      definition='the way a medicine enters the body',
+      example='The route decides the form: by mouth, on the skin, '
+              'into the lungs.',
+      collocation='the oral route  ·  the route into the body', recycle=[3, 9]),
+ dict(term='to swallow', pos='verb', thread='function',
+      definition='to take a medicine down the throat, into the stomach',
+      example='Most tablets are swallowed whole, with water.',
+      collocation='swallow it whole  ·  hard to swallow', recycle=[6, 8]),
+ dict(term='to apply', pos='verb', thread='function',
+      definition='to put a medicine on the skin, or another outside '
+                 'surface',
+      example='A cream is applied to the skin, in a thin layer.',
+      collocation='apply the cream  ·  apply twice daily', recycle=[6, 7]),
+ dict(term='to name', pos='verb', thread='function',
+      definition='to give something its exact word, and no other',
+      example='Name the form exactly: a mixture is not “some drops”.',
+      collocation='name the form  ·  named and labelled', recycle=[4, 10]),
 ],
-set_note='Eight terms. Say each one out loud twice before you go on.',
+set_note='Eight terms. Say each one twice: once in the singular, once '
+         'in the plural.',
 receptive=[
- dict(term='an ointment', definition='a greasy relative of the cream, for drier skin',
-      example='An ointment is thicker and stays on the skin longer than a cream.'),
- dict(term='a suppository', definition='a solid form that is not swallowed and melts inside the body',
-      example='A suppository is one of the forms a patient most needs explained.'),
- dict(term='a spray', definition='a liquid form that arrives as a fine mist',
-      example='A nose spray is used with the head held level, not tipped back.'),
- dict(term='a powder', definition='a dry form that is mixed with water before it is taken',
-      example='The powder is mixed with water just before it is taken.'),
- dict(term='the route', definition='the way a medicine enters the body',
-      example='The form and the route travel together: a cream’s route is the skin.'),
- dict(term='oral', definition='by mouth: the route of tablets, capsules and most liquids',
-      example='Oral means by mouth, and most dose forms are oral.'),
- dict(term='topical', definition='on the skin: the route of creams, ointments and patches',
-      example='A topical form works where it is put.'),
- dict(term='to swallow', definition='to take something down the throat',
-      example='A tablet is swallowed whole, not chewed.'),
- dict(term='to apply', definition='to put a form onto the skin',
-      example='The cream is applied twice a day, thinly.'),
- dict(term='to inhale', definition='to breathe a medicine in',
-      example='The medicine in an inhaler is inhaled, not swallowed.'),
+ dict(term='the cream', definition='a soft form, applied to the skin',
+      example='A cream is applied where the problem sits: on the '
+              'surface.'),
+ dict(term='the ointment', definition='a greasy form for the skin, '
+      'heavier than a cream',
+      example='An ointment stays on the skin longer than a cream '
+              'does.'),
+ dict(term='the drops', definition='a liquid form given drop by drop — '
+      'eye, ear or nose',
+      example='Drops are counted, one by one, into a small place.'),
+ dict(term='the patch', definition='a form that sticks to the skin and '
+      'works slowly',
+      example='A patch gives its medicine through the skin, hour by '
+              'hour.'),
+ dict(term='the suppository', definition='a solid form that is not '
+      'swallowed, but inserted',
+      example='A suppository melts at body temperature.'),
+ dict(term='the spray', definition='a liquid form pushed out as a fine '
+      'cloud',
+      example='A nose spray lands exactly where it is aimed.'),
+ dict(term='the shell', definition='the outside of a capsule, which '
+      'holds the medicine',
+      example='The shell protects the medicine until it dissolves.'),
+ dict(term='oral', definition='by mouth — the most common route',
+      example='The oral route covers tablets, capsules and '
+              'mixtures.'),
+ dict(term='the singular and the plural', definition='the word for '
+      'one, and the word for more than one',
+      example='One tablet, two tablets; one suppository, two '
+              'suppositories.'),
+ dict(term='whole', definition='in one piece, not broken or opened',
+      example='Swallowed whole means not crushed, not chewed, not '
+              'opened.'),
 ],
 
-phrase_fig_title='HOW A FORM IS TALKED ABOUT',
-phrase_fig_cap='Ten sentence frames. Every form in this unit is described with them.',
+phrase_fig_title='WHAT YOU SAY, AND WHEN',
+phrase_fig_cap='Ten sentences. They name any form on the bench and say '
+               'what the body does with it.',
 phrases=[
- ('Naming and defining',
-  ['A tablet is a pressed solid form.',
-   'A capsule is a form whose medicine sits inside a shell.',
-   'Drops are a liquid form given one drop at a time.']),
- ('Saying how it is used',
-  ['A tablet is swallowed whole, with water.',
-   'A cream is applied to the skin, thinly.',
-   'The medicine in an inhaler is inhaled, not swallowed.']),
- ('Saying what it must not meet',
-  ['A capsule is not opened unless the pharmacist says so.',
-   'A patch is not cut.']),
- ('Connecting form and route',
-  ['The form and the route travel together.',
-   'A topical form works where it is put.']),
+ ('Defining a form',
+  ['A tablet is a solid dose form.',
+   'A mixture is a liquid dose form, measured with a spoon.']),
+ ('Giving the name',
+  ['This form is called a capsule.',
+   'What is this one called? — It is called a patch.']),
+ ('Matching the route',
+  ['Tablets go by mouth; creams go on the skin.',
+   'An inhaler carries the medicine into the lungs.']),
+ ('Counting the forms',
+  ['One tablet, two tablets; one box, two boxes.',
+   'One suppository, two suppositories — the y becomes ies.']),
 ],
-phrase_note='Say the whole frame. The passive is the voice the dispensary speaks in.',
+phrase_note='Is a defines; is called names. The definition tells you '
+            'what it is; the name tells you what to ask for. A '
+            'pharmacy needs both, said exactly.',
 
 preview_task=dict(kind='match',
   rubric='Match each term with what it means.',
-  how='Use the pictures above. Do this before you read anything else in this unit.',
-  pairs=[('a dose form', 'the physical shape a medicine is made in'),
-         ('a tablet', 'a pressed solid, often scored'),
-         ('a capsule', 'medicine inside a small closed shell'),
-         ('a liquid', 'a form that is poured and measured'),
-         ('drops', 'a liquid given one small drop at a time'),
-         ('a patch', 'a form that sticks to the skin and works slowly')]),
+  how='Use the four-shapes table above. Do this before you read '
+      'anything else in this unit.',
+  pairs=[('the tablet', 'a solid dose form, swallowed whole'),
+         ('the capsule', 'a shell with the medicine inside'),
+         ('the mixture', 'a liquid, measured with a spoon or '
+          'syringe'),
+         ('the inhaler', 'a form that carries medicine into the '
+          'lungs'),
+         ('the route', 'the way a medicine enters the body'),
+         ('to apply', 'to put a medicine on the skin')]),
 
 vocab_tasks=[
- dict(kind='gap', rubric='Write the missing term. Each term is used once.',
-      example='A tablet is swallowed whole, with water.',
+ dict(kind='gap', rubric='Write the missing term. Each term is used '
+                         'once.',
+      example='A tablet is a solid dose form that is swallowed whole.',
       how='The eight terms are on the preview page.',
-      pairs=[('A ____________ is swallowed whole, with water.', 'tablet'),
-             ('A ____________ has its medicine inside a small shell.', 'capsule'),
-             ('A ____________ is measured with a spoon, not counted.', 'liquid'),
-             ('A ____________ is applied thinly, to the skin only.', 'cream'),
-             ('____________ are counted as they fall, one by one.', 'Drops'),
-             ('An ____________ is used standing or sitting.', 'inhaler'),
-             ('A ____________ is worn on the skin and changed, old one off first.', 'patch'),
-             ('The same medicine can be made in more than one dose ____________.', 'form')]),
+      pairs=[('A ____________ is a solid dose form, pressed hard.', 'tablet'),
+             ('A ____________ is a shell with the medicine '
+              'inside.', 'capsule'),
+             ('A ____________ is a liquid, measured with a '
+              'spoon.', 'mixture'),
+             ('An ____________ carries the medicine into the '
+              'lungs.', 'inhaler'),
+             ('The ____________ is the way a medicine enters the '
+              'body.', 'route'),
+             ('Most tablets are ____________ed whole, with '
+              'water.', 'swallow'),
+             ('A cream is ____________ to the skin.', 'applied'),
+             ('____________ the form exactly — never “some '
+              'drops”.', 'Name')]),
  dict(kind='odd',
-      rubric='Three of the four belong together. Circle the one that does not, and say why.',
-      how='There is more than one good reason in some lines. Say yours out loud.',
-      example='a tablet / a capsule / a liquid / a patch  —  a patch is not swallowed',
-      bank=['swallowed', 'put on the skin', 'breathed in', 'measured, not counted'],
-      bank_head='The four ways these forms are used',
-      pics=['a tablet', 'a cream', 'an inhaler', 'a liquid'],
-      pairs=[('a tablet / a capsule / a liquid / a cream', 'a cream'),
-             ('a cream / an ointment / a patch / drops', 'drops'),
-             ('a liquid / drops / a spray / a tablet', 'a tablet'),
-             ('an inhaler / a spray / a powder / to inhale', 'a powder'),
-             ('oral / topical / the route / a capsule', 'a capsule')]),
+      rubric='Three of the four belong together. Circle the one that '
+             'does not, and say why.',
+      how='Say your reason out loud. More than one reason can be '
+          'right.',
+      example='the tablet / the capsule / the mixture / to swallow  —  '
+              'to swallow is a verb, the others are forms',
+      bank=['a dose form', 'a route', 'a verb', 'a part of a form'],
+      bank_head='The four groups these words fall into',
+      pics=['tabletpill', 'door', 'tick', 'pill'],
+      pairs=[('the tablet / the capsule / the mixture / to '
+              'swallow', 'to swallow'),
+             ('the cream / the ointment / the patch / the '
+              'inhaler', 'the inhaler'),
+             ('to swallow / to apply / to name / the shell', 'the shell'),
+             ('oral / on the skin / into the lungs / the '
+              'spoon', 'the spoon'),
+             ('the drops / the spray / the mixture / the '
+              'tablet', 'the tablet')]),
  dict(kind='gap', rubric='Put the word that goes with it.',
-      example='a scored tablet',
-      how='These are the pairs the dispensary speaks in. Learn them together.',
-      pairs=[('a scored ____________', 'tablet'),
-             ('open a ____________', 'capsule'),
-             ('shake the ____________', 'liquid'),
-             ('apply a ____________', 'cream'),
-             ('two ____________', 'drops'),
-             ('change the ____________', 'patch')]),
- dict(kind='short', rubric='Define it in one sentence, out loud, then in writing.',
-      example='a tablet  (A tablet is a pressed solid form, often scored so it breaks evenly.)',
-      how='Use the frames from the preview page. A definition needs a verb.',
-      pairs=[('a tablet', 'a pressed solid form, often scored so it breaks evenly'),
-             ('a capsule', 'a form whose medicine sits inside a small closed shell'),
-             ('a liquid', 'a form that is poured and measured, not counted'),
-             ('drops', 'a liquid form given one small drop at a time'),
-             ('a patch', 'a form that sticks to the skin and works slowly through it'),
-             ('a dose form', 'the physical shape a medicine is made in')]),
+      example='shake the mixture',
+      how='These are the words that live together. Learn them in '
+          'pairs.',
+      pairs=[('swallow it ____________', 'whole'),
+             ('____________ the mixture before you measure it', 'shake'),
+             ('two ____________ from the inhaler', 'puffs'),
+             ('apply the cream in a thin ____________', 'layer'),
+             ('the ____________ route — by mouth', 'oral'),
+             ('named and ____________', 'labelled')]),
+ dict(kind='short', rubric='Say these out loud to your partner. Then '
+                           'write them.',
+      example='Define a tablet.  (A tablet is a solid dose form, '
+              'swallowed whole.)',
+      how='Use the sentences from the preview page. Then, in your own '
+          'words, define two more forms for your partner.',
+      pairs=[('Define a tablet.',
+              'A tablet is a solid dose form, swallowed whole.'),
+             ('Define a mixture.',
+              'A mixture is a liquid dose form, measured with a '
+              'spoon.'),
+             ('Give the name of the shell-form.',
+              'This form is called a capsule.'),
+             ('Ask for a name.',
+              'What is this one called? — It is called a patch.'),
+             ('Match the inhaler to its route.',
+              'An inhaler carries the medicine into the lungs.'),
+             ('Count the suppository.',
+              'One suppository, two suppositories — the y becomes '
+              'ies.')]),
 ],
 
-g_point='is swallowed, is applied, is inhaled: the passive of use',
-g_source='the how-it-is-used frames on the preview page',
-g_rule=['The dispensary describes use without naming a person: a tablet is '
-        'swallowed, a cream is applied.',
-        'Make it with is or are and the third form: swallow, swallowed; apply, '
-        'applied; inhale, inhaled.',
-        'The negative warns: a capsule is not opened; a patch is not cut.',
-        'The passive is not politeness. It is accuracy: the sentence is true for '
-        'every patient, because it names none.'],
-g_mnemonic_title='THREE FRAMES, THREE ROUTES',
-g_mnemonic=[('is swallowed', 'the oral route: down the throat',
-             'A tablet is swallowed whole.', 'tabletpill'),
-            ('is applied', 'the topical route: onto the skin',
-             'A cream is applied thinly.', 'creamtube'),
-            ('is inhaled', 'the breathed route: into the lungs',
-             'The medicine is inhaled, not swallowed.', 'inhaler')],
-g_mnemonic_cap='Three verbs, three routes. The verb tells you where the medicine goes.',
-g_mnemonic_note='If the verb and the form disagree, one of them is wrong. Check the pack.',
-g_fig=('TWO WAYS TO DESCRIBE USE', 'WITH A PERSON',
-       ['You swallow the tablet.', 'You put the cream on.', 'You breathe it in.',
-        'You do not open the capsule.'],
-       'THE DISPENSARY’S WAY',
-       ['The tablet is swallowed whole, with water.',
-        'The cream is applied thinly, to the skin only.',
-        'The medicine is inhaled, not swallowed.',
-        'The capsule is not opened unless the pharmacist says so.'],
-       'true for you, today',
-       'true for every patient, every day'),
-g_fig_cap='Both columns are correct English. The right column is the register of the shelf.',
+g_point='naming a class: is a …, is called, and the plurals',
+g_source='the defining sentences on the preview page',
+g_rule=['Is a puts a thing into its class: a tablet is a solid dose '
+        'form.',
+        'Is called gives the exact name: this form is called a '
+        'capsule.',
+        'The question for a name is what is it called, not how do you '
+        'name it.',
+        'Most plurals add s: tablet, tablets. After s, x, ch or sh, '
+        'add es: box, boxes.',
+        'A consonant and then y becomes ies: suppository, suppositories.'],
+g_mnemonic_title='FOUR SHAPES OF NAMING',
+g_mnemonic=[('is a …', 'putting it in its class',
+             'A capsule is a dose form.', 'tick'),
+            ('is called …', 'giving the exact name',
+             'This one is called an ointment.', 'pen'),
+            ('what is it called?', 'asking for the name',
+             'What is this form called?', 'book'),
+            ('the plural', 'counting more than one',
+             'One box, two boxes.', 'counttriangle')],
+g_mnemonic_cap='Class, name, question, plural: four shapes that let '
+               'you talk about every object in the building.',
+g_mnemonic_note='If you only learn one thing, learn the difference: is '
+                'a defines the thing; is called gives you the word to '
+                'ask for it.',
+g_fig=('TWO WAYS TO ANSWER “WHAT IS THIS?”',
+       'POINTING AND GUESSING',
+       ['Some medicine.', 'A sort of liquid thing.',
+        'Those white ones.', 'You know — for the skin.'],
+       'NAMING THE CLASS',
+       ['It is a mixture — a liquid dose form.',
+        'It is called an ointment.',
+        'They are tablets; the plural adds s.',
+        'It is a cream, and it is applied, not swallowed.'],
+       'words that point', 'words that name'),
+g_fig_cap='The same objects, described two ways. Only one way can be '
+          'written on a label or said over a bench.',
 g_tasks=[
- dict(kind='gap', rubric='Write is or are, and the right third form.',
-      example='A tablet is swallowed whole.',
-      pairs=[('A tablet ____________ whole, with water.', 'is swallowed'),
-             ('Drops ____________ one by one, as they fall.', 'are counted'),
-             ('A cream ____________ thinly, to the skin only.', 'is applied'),
-             ('The medicine in an inhaler ____________, not swallowed.', 'is inhaled'),
-             ('A liquid ____________ with a spoon or an oral syringe.', 'is measured'),
-             ('A patch ____________ on the skin.', 'is worn')]),
- dict(kind='short', rubric='Turn the you-sentence into the dispensary’s way.',
-      example='You swallow the tablet.  →  The tablet is swallowed whole, with water.',
-      pairs=[('You swallow the tablet.', 'The tablet is swallowed whole, with water.'),
-             ('You put the cream on.', 'The cream is applied thinly, to the skin only.'),
-             ('You breathe it in.', 'The medicine is inhaled, not swallowed.'),
-             ('You do not open the capsule.', 'The capsule is not opened.'),
-             ('You count the drops.', 'The drops are counted as they fall.'),
-             ('You change the patch.', 'The patch is changed, old one off first.')]),
- dict(kind='short', rubric='Answer the question with the right frame.',
-      example='How is a liquid measured?  →  It is measured with a spoon or an oral syringe.',
-      pairs=[('How is a liquid measured?', 'It is measured with a spoon or an oral syringe.'),
-             ('How is a tablet taken?', 'It is swallowed whole, with water.'),
-             ('Where is a cream applied?', 'It is applied to the skin, thinly.'),
-             ('How are drops given?', 'They are given one drop at a time.'),
-             ('Is a capsule opened?', 'It is not opened unless the pharmacist says so.'),
-             ('Is a patch cut?', 'A patch is not cut.')]),
- dict(kind='gap', rubric='One word is wrong in each line. Write the right word.',
-      example='A tablet is swallowed whole. — correct',
-      pairs=[('A tablet is swallow whole.', 'swallowed'),
-             ('Drops is counted one by one.', 'are'),
-             ('A cream is applied thick.', 'thinly'),
-             ('The medicine is inhaled, not swallow.', 'swallowed'),
-             ('A capsule is not open unless the pharmacist says so.', 'opened'),
-             ('A patch is weared on the skin.', 'worn')]),
+ dict(kind='gap', rubric='Write is a, is called, or the right '
+                         'plural.',
+      example='A tablet ____________ solid dose form.  →  is a',
+      pairs=[('A tablet ____________ solid dose form.', 'is a'),
+             ('This form ____________ a capsule.', 'is called'),
+             ('One box, two ____________.', 'boxes'),
+             ('One suppository, two ____________.', 'suppositories'),
+             ('A patch ____________ form that sticks to the '
+              'skin.', 'is a'),
+             ('What ____________ this one ____________?', 'is … '
+              'called')]),
+ dict(kind='short', rubric='Rewrite the pointing phrase as a naming sentence.',
+      example='Some liquid for coughs.  →  It is a mixture — a liquid '
+              'dose form.',
+      pairs=[('Some liquid for coughs.',
+              'It is a mixture — a liquid dose form.'),
+             ('Those white ones.',
+              'They are tablets — solid dose forms.'),
+             ('The thing you breathe in.',
+              'It is called an inhaler; it carries medicine into '
+              'the lungs.'),
+             ('The greasy one for skin.',
+              'It is called an ointment, and it is applied to the '
+              'skin.'),
+             ('The square that sticks to skin.',
+              'It is a patch; it works through the skin, '
+              'slowly.'),
+             ('The tiny bottle for eyes.',
+              'They are drops — counted one by one into the '
+              'eye.')]),
+ dict(kind='short', rubric='Answer from the four-shapes table at the '
+                           'start of this unit.',
+      example='Who is the mixture for?  (the child, or a person who cannot swallow tablets)',
+      pairs=[('Who is the mixture for?', 'the child, or a person who cannot swallow tablets'),
+             ('Where must the inhaler’s medicine land?', 'in the '
+              'lungs, directly'),
+             ('Which form is for a problem on the surface?', 'the '
+              'cream'),
+             ('Who is the whole tablet for?', 'the adult who can '
+              'swallow it'),
+             ('What is never the reason for a shape?', 'fun — the '
+              'shape follows the person and the route'),
+             ('What decides the form, in one word?', 'the route')]),
+ dict(kind='gap', rubric='Find what is wrong in each line and write the right word.',
+      example='A capsule are a shell with medicine inside.  →  is',
+      pairs=[('A capsule are a shell with medicine inside.', 'is'),
+             ('This form is call a patch.', 'called'),
+             ('One box, two boxs.', 'boxes'),
+             ('Two suppositorys melt at body temperature.', 'suppositories'),
+             ('A cream is swallowed to the skin.', 'applied'),
+             ('What does this form called?', 'is')]),
 ],
 
-listen_intro='Three recordings. Each one is two minutes or less. Do the task before you '
-             'listen, then the task while you listen, then the task after. The transcripts '
-             'are at the back of this book, but do not read them first.',
+listen_intro='Three recordings. Each one is short. Do the task before '
+             'you listen, then the task while you listen, then the '
+             'task after. The transcripts are at the back of this '
+             'book, but do not read them first.',
 listening=[
- dict(title='Lecture: many shapes, few groups', genre='lecture extract',
-      what='a lecturer sorting the dose forms into three groups by route',
-      speakers=['Dr Sofia Ricci', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'There are many forms, but only a few routes.'),
-                  ('L', 'Swallowed, put on the skin, breathed in.'),
-                  ('R', 'Where do drops belong?'),
-                  ('L', 'Good question. Drops follow the place they land.'),
-                  ('L', 'Sort by route, and the shelf makes sense.')],
-      conv_note='A lecture that turns eight shapes into three groups, with one '
-                'question from the floor.',
-      conv_cap='The lecturer, and the sorting that the extract performs.',
-      fig=F.mini_table('EIGHT FORMS, THREE ROUTES',
-            ['Route', 'The forms that take it'],
-            [['swallowed', 'tablet, capsule, liquid, powder'],
-             ['on the skin', 'cream, ointment, patch'],
-             ['breathed in', 'inhaler, some sprays']],
+ dict(title='Every form answers a question', genre='lecture '
+            'extract',
+      what='Dr Ricci’s lecture: why one medicine is made in many '
+           'forms, and what each form answers',
+      speakers=['Dr Sofia Ricci'],
+      conv_lines=[('L', 'Why does one medicine come in four '
+                        'shapes?'),
+                  ('L', 'Because bodies ask four different '
+                        'questions.'),
+                  ('L', 'A child cannot swallow; the mixture '
+                        'answers.'),
+                  ('L', 'A lung needs the medicine there; the '
+                        'inhaler answers.'),
+                  ('L', 'The form is never decoration. It is an '
+                        'answer.')],
+      conv_note='A lecture, so one voice. The five lines above are '
+                'its skeleton.',
+      conv_cap='One medicine, many forms — each form is an answer '
+               'to a question a body asked.',
+      fig=F.mini_table('THE QUESTION BEHIND EACH FORM',
+            ['The body asks', 'The form that answers'],
+            [['I cannot swallow a tablet', 'the mixture'],
+             ['the problem is on my skin', 'the cream or the '
+              'ointment'],
+             ['the medicine must reach my lungs', 'the inhaler'],
+             ['I forget my doses', 'the patch, working hour by '
+              'hour'],
+             ['the medicine tastes terrible', 'the capsule and '
+              'its shell']],
             highlight=[0]),
-      fig_cap='The lecture’s one idea, as a table.',
-      script=[('Dr Ricci', 'Last week we walked the room. Today we open the packs.'),
-              ('Dr Ricci', 'On a shelf you will meet many shapes.'),
-              ('Dr Ricci', 'Tablets, capsules, liquids, creams, drops, inhalers, patches.'),
-              ('Dr Ricci', 'It looks like a crowd. It is really three groups.'),
-              ('Dr Ricci', 'Ask one question of any form: which way does it enter?'),
-              ('Dr Ricci', 'Some forms are swallowed. Tablets, capsules, liquids.'),
-              ('Dr Ricci', 'That route is called oral: by mouth.'),
-              ('Dr Ricci', 'Some forms are put on the skin.'),
-              ('Dr Ricci', 'Creams, ointments, patches. That route is called topical.'),
-              ('Dr Ricci', 'And some are breathed in, like the inhaler.'),
-              ('Marcus', 'Where do drops belong?'),
-              ('Dr Ricci', 'Good question. Drops follow the place they land.'),
-              ('Dr Ricci', 'Eye drops belong to the eye, ear drops to the ear.'),
-              ('Dr Ricci', 'The form is the same; the route is the place.'),
-              ('Dr Ricci', 'Now, why do so many forms exist at all?'),
-              ('Dr Ricci', 'Because patients differ. A child cannot swallow a tablet.'),
-              ('Dr Ricci', 'A sore eye needs the medicine there, not everywhere.'),
-              ('Dr Ricci', 'So one medicine is often made in several forms.'),
-              ('Dr Ricci', 'The prescriber chooses the form to fit the patient.'),
-              ('Dr Ricci', 'Your job, this year, is smaller and harder.'),
-              ('Dr Ricci', 'Call every form by its right name, every time.'),
-              ('Dr Ricci', 'Pills is not a name. It is a fog.'),
-              ('Dr Ricci', 'Sort by route, and the shelf makes sense.'),
-              ('Dr Ricci', 'Next week: the prescription, line by line.')],
+      fig_cap='Five questions, five answers. Listen for which '
+              'question Dr Ricci calls the oldest one.',
+      script=[('Dr Ricci', 'Good morning. On the bench in front '
+               'of me there is one medicine — and it is here in '
+               'four shapes. A tablet, a mixture, a cream and an '
+               'inhaler. Same medicine, four forms. Today I want '
+               'you to stop seeing shapes and start seeing '
+               'answers.'),
+              ('Dr Ricci', 'Every dose form answers a question '
+               'that a body asked. The oldest question is the '
+               'child’s question: I cannot swallow that. For '
+               'thousands of years, families crushed and mixed '
+               'and hoped. The measured mixture is the '
+               'profession’s answer — a liquid, with a spoon '
+               'that makes the dose exact.'),
+              ('Dr Ricci', 'The skin asks a different question: '
+               'the problem is here, on the surface — why send '
+               'the medicine through the whole body? The cream '
+               'is the answer. It is applied where the problem '
+               'sits, and the rest of the body is left in '
+               'peace.'),
+              ('Dr Ricci', 'The lungs ask the hardest question: '
+               'the medicine must land here, deep inside, and '
+               'nowhere else. The inhaler is a small machine '
+               'built as the answer. Two puffs, and the medicine '
+               'is standing exactly where it works.'),
+              ('Dr Ricci', 'And the capsule? The capsule answers '
+               'a simple question: this medicine tastes '
+               'terrible. The shell carries it past the tongue '
+               'and dissolves in the stomach, where taste does '
+               'not matter.'),
+              ('Dr Ricci', 'So when you pick up a form this '
+               'week, do not ask what it looks like. Ask what '
+               'question it answers. A form is never '
+               'decoration. It is an answer with a name — and '
+               'next week, the prescription will ask you for '
+               'that name exactly.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect the sorting to be.',
-          how='Look at the table figure. Decide, then listen.',
-          example='The lecture sorts forms by   a) size   b) route   c) price.   Answer: b',
-          bank=['oral', 'topical', 'breathed in', 'the place drops land'],
-          bank_head='The three groups, and the question case',
-          pics=['a tablet', 'a cream', 'an inhaler', 'drops'],
-          pairs=[('The lecture sorts the forms by   a) colour   b) route   c) shelf', 'b'),
-                 ('Oral means   a) by mouth   b) on the skin   c) breathed in', 'a'),
-                 ('Drops are sorted by   a) their bottle   b) the place they land   c) their colour', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='It looks like a crowd. It is really three groups.',
-               pairs=[('It looks like a crowd. It is really three ____________.', 'groups'),
-                      ('Ask one question of any form: which way does it ____________?', 'enter'),
-                      ('That route is called ____________: by mouth.', 'oral'),
-                      ('Drops follow the place they ____________.', 'land'),
-                      ('A child cannot swallow a ____________.', 'tablet'),
-                      ('Pills is not a name. It is a ____________.', 'fog')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='How many routes does the lecture name?  (three)',
-               pairs=[('How many routes does the lecture name?', 'three'),
-                      ('What is the skin route called?', 'topical'),
-                      ('Who chooses the form for a patient?', 'the prescriber'),
-                      ('Why does a child get a liquid?', 'a child cannot swallow a tablet'),
-                      ('What is next week about?', 'the prescription')])),
- dict(title='Tutorial: is a capsule just a tablet in a coat?', genre='tutorial',
-      what='a tutorial group testing a definition until it holds',
-      speakers=['Dr Sofia Ricci', 'Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'Lina says a capsule is a tablet in a coat. True?'),
-                  ('R', 'The medicine is loose inside, not pressed.'),
-                  ('L', 'So what is the difference-maker?'),
-                  ('R', 'Pressed solid against a filled shell.'),
-                  ('L', 'Good. Now say both definitions whole.')],
-      conv_cap='The tutor and two students, sharpening one definition.',
-      fig=F.mini_table('TABLET AND CAPSULE, SIDE BY SIDE',
-            ['', 'A tablet', 'A capsule'],
-            [['The solid', 'pressed into shape', 'loose, inside a shell'],
-             ['Often scored?', 'yes, to break evenly', 'never — it is not broken'],
-             ['Opened?', 'it is not opened; it is whole', 'not opened unless the pharmacist says so'],
-             ['Swallowed', 'whole, with water', 'whole, with water']],
-            highlight=[0]),
-      fig_cap='The table the tutorial builds, row by row.',
-      script=[('Dr Ricci', 'A small test before you go.'),
-              ('Dr Ricci', 'Lina says a capsule is a tablet in a coat. True?'),
-              ('Marcus', 'It sounds right. Both are swallowed whole.'),
-              ('Dr Ricci', 'Then why do we have two names?'),
-              ('Lina', 'The inside is different.'),
-              ('Dr Ricci', 'Go on. Say the whole thought.'),
-              ('Lina', 'A tablet is pressed solid, all the way through.'),
-              ('Lina', 'In a capsule the medicine is loose inside a shell.'),
-              ('Dr Ricci', 'So what is the difference-maker?'),
-              ('Marcus', 'Pressed solid against a filled shell.'),
-              ('Dr Ricci', 'Good. And what follows from it?'),
-              ('Lina', 'A tablet can be scored, so it breaks evenly.'),
-              ('Lina', 'A capsule is never scored. It is not broken.'),
-              ('Marcus', 'And a capsule is not opened, usually.'),
-              ('Dr Ricci', 'Usually. Who says when it may be?'),
-              ('Marcus', 'The pharmacist says, not the patient.'),
-              ('Dr Ricci', 'Exactly. Now say both definitions whole.'),
-              ('Lina', 'A tablet is a pressed solid form, often scored to break evenly.'),
-              ('Marcus', 'A capsule is a form whose medicine sits loose inside a shell.'),
-              ('Dr Ricci', 'Both would earn the mark.'),
-              ('Dr Ricci', 'Notice what the coat idea was missing.'),
-              ('Dr Ricci', 'Not the shell. The pressed inside against the loose inside.'),
-              ('Dr Ricci', 'A definition lives on its difference-maker.'),
-              ('Dr Ricci', 'Write both in your notebooks tonight. Off you go.')],
+          rubric='Before you listen, choose what a form is, in Dr '
+                 'Ricci’s words.',
+          how='Use the question-behind-each-form table. Decide, '
+              'then listen.',
+          example='For Dr Ricci, a form is   a) a decoration   b) an '
+                  'answer   c) a price.   Answer: b',
+          bank=['the mixture', 'the cream', 'the inhaler',
+                'the capsule'],
+          bank_head='The four answers in the lecture',
+          pics=['liquidbottle', 'drop', 'send', 'pill'],
+          pairs=[('The oldest question comes from   a) the lungs   '
+                  'b) the child   c) the skin', 'b'),
+                 ('The cream answers the question of   a) the '
+                  'surface   b) the stomach   c) the taste', 'a'),
+                 ('The shell of the capsule answers   a) a terrible '
+                  'taste   b) a high price   c) a long name', 'a')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the missing '
+                                          'word.',
+               example='Same medicine, four forms.',
+               pairs=[('Stop seeing shapes and start seeing '
+                       '____________.', 'answers'),
+                      ('The oldest question is the child’s '
+                       'question: I cannot ____________ '
+                       'that.', 'swallow'),
+                      ('It is applied where the problem '
+                       '____________.', 'sits'),
+                      ('The medicine must land here, deep inside, '
+                       'and ____________ else.', 'nowhere'),
+                      ('The shell carries it past the '
+                       '____________.', 'tongue'),
+                      ('A form is never ____________.', 'decoration')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What is on the bench?  (one medicine, in '
+                       'four shapes)',
+               pairs=[('What is on the bench?',
+                       'one medicine, in four forms'),
+                      ('What did families do before the measured '
+                       'mixture?',
+                       'crushed and mixed and hoped'),
+                      ('Why is the cream kind to the rest of the '
+                       'body?',
+                       'it works on the surface and leaves the '
+                       'body in peace'),
+                      ('What question does the capsule answer?',
+                       'this medicine tastes terrible'),
+                      ('What will the prescription ask for next '
+                       'week?',
+                       'the exact name of the form')])),
+ dict(title='The tray of unnamed things', genre='bench tutorial',
+      what='Petra walking Lina along a tray of forms, asking for '
+           'the name of each one',
+      speakers=['Petra Horakova', 'Lina Petrova'],
+      conv_lines=[('L', 'What is this one called?'),
+                  ('R', 'It is called a capsule — the shell '
+                        'carries the medicine.'),
+                  ('L', 'And these, counted one by one?'),
+                  ('R', 'They are drops. Eye, ear or nose.'),
+                  ('L', 'Good. The name first; everything else '
+                        'follows the name.')],
+      conv_cap='A tray, a question, a name — repeated until the '
+               'names arrive without thinking.',
+      fig=F.step_sequence('HOW THE NAMING GAME RUNS',
+            ['Petra holds up a form from the tray.',
+             'Lina gives the class: it is a solid dose form.',
+             'Lina gives the name: it is called a tablet.',
+             'Lina gives the plural: one tablet, two tablets.',
+             'The hard ones come last: suppositories, and the '
+             'forms that look alike.'],
+            note='Class, name, plural — in that order, for every '
+                 'object on the tray.'),
+      fig_cap='The naming game, before you hear it played.',
+      script=[('Petra', 'The tray game. I hold something up; you '
+               'name it. Class first, then name, then plural. '
+               'Ready?'),
+              ('Lina', 'Ready.'),
+              ('Petra', 'This white disc.'),
+              ('Lina', 'It is a solid dose form. It is called a '
+               'tablet. One tablet, two tablets.'),
+              ('Petra', 'This one — a shell in two halves.'),
+              ('Lina', 'It is called a capsule. The medicine is '
+               'inside the shell. One capsule, two capsules.'),
+              ('Petra', 'This bottle, thick and sweet.'),
+              ('Lina', 'A mixture — a liquid dose form, measured '
+               'with a spoon. We shake it first.'),
+              ('Petra', 'Why do we shake it?'),
+              ('Lina', 'So the medicine is spread through the '
+               'whole liquid, and every spoonful is equal.'),
+              ('Petra', 'Good. This small tube?'),
+              ('Lina', 'A cream. It is applied to the skin, in a '
+               'thin layer.'),
+              ('Petra', 'And its heavier brother?'),
+              ('Lina', 'The ointment. Greasy, and it stays on '
+               'the skin longer.'),
+              ('Petra', 'This tiny bottle with the long nose?'),
+              ('Lina', 'Drops. Counted one by one — eye, ear or '
+               'nose.'),
+              ('Petra', 'Now the one everybody fears. This long rounded shape.'),
+              ('Lina', 'A suppository. One suppository, two '
+               'suppositories — the y becomes ies.'),
+              ('Petra', 'Perfect. Last question. Why do I make '
+               'you say the plural every time?'),
+              ('Lina', 'Because labels count things. Take two '
+               'tablets is a plural; the label is wrong if the '
+               'word is wrong.'),
+              ('Petra', 'The name first. Everything else in this '
+               'building follows the name.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect the test to be about.',
-          how='Look at the table. Decide, then listen.',
-          example='The question is about   a) two forms   b) two routes   c) two shelves.   Answer: a',
-          bank=['pressed solid', 'a filled shell', 'scored', 'not opened'],
-          bank_head='The four ideas the answer needs',
-          pics=['a tablet', 'a capsule', 'book', 'tick'],
-          pairs=[('The tablet’s inside is   a) loose   b) pressed   c) liquid', 'b'),
-                 ('A capsule is scored   a) always   b) sometimes   c) never', 'c'),
-                 ('Who says when a capsule may be opened?   a) the patient   b) the pharmacist   c) nobody', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Lina says a capsule is a tablet in a coat.',
-               pairs=[('Lina says a capsule is a tablet in a ____________.', 'coat'),
-                      ('A tablet is pressed solid, all the way ____________.', 'through'),
-                      ('In a capsule the medicine is ____________ inside a shell.', 'loose'),
-                      ('A tablet can be ____________, so it breaks evenly.', 'scored'),
-                      ('The ____________ says, not the patient.', 'pharmacist'),
-                      ('A definition lives on its ____________-maker.', 'difference')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Who started with the coat idea?  (Lina)',
-               pairs=[('Who started with the coat idea?', 'Lina'),
-                      ('What is the tablet’s inside like?', 'pressed solid'),
-                      ('Why can a tablet be scored?', 'so it breaks evenly'),
-                      ('Is a capsule ever broken?', 'no'),
-                      ('What was the coat idea missing?', 'the difference-maker')])),
- dict(title='In the teaching dispensary: name what I am holding', genre='clinical supervision',
-      what='a teaching pharmacist holding up forms, two students naming and placing them',
-      speakers=['Petra Horakova', 'Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'Name what I am holding. Quickly.'),
-                  ('R', 'A scored tablet.'),
-                  ('L', 'How is it taken?'),
-                  ('R', 'Swallowed whole, with water.'),
-                  ('L', 'Good. Next: where does this one live?')],
-      conv_cap='The pharmacist, two students, and a tray of forms as the lesson.',
-      fig=F.exchange('THE NAMING ROUND', 'THE PHARMACIST',
-            ['Name what I am holding.', 'How is it taken, or used?',
-             'Where does it live?', 'What is it never?'],
-            'THE STUDENTS',
-            ['The form, by its right name.', 'The passive sentence.',
-             'The shelf, the fridge, the cabinet.', 'Not cut, not opened, not chewed.'],
-            note='Four kinds of question. Every answer is one sentence.'),
-      fig_cap='The shape of the round: short questions, real things, whole sentences.',
-      script=[('Petra', 'Good afternoon. Hands washed, bags by the door.'),
-              ('Lina', 'Done, both of us.'),
-              ('Petra', 'A tray of forms. Name what I am holding. Quickly.'),
-              ('Lina', 'A scored tablet.'),
-              ('Petra', 'How is it taken?'),
-              ('Lina', 'Swallowed whole, with water.'),
-              ('Petra', 'Then why the score line?'),
-              ('Lina', 'So it can break evenly, when that is wanted.'),
-              ('Petra', 'Good. This one?'),
-              ('Marcus', 'A capsule. Swallowed whole. Not opened.'),
-              ('Petra', 'Unless?'),
-              ('Marcus', 'Unless the pharmacist says so.'),
-              ('Petra', 'This bottle?'),
-              ('Lina', 'A liquid. Measured, not counted. Shaken first.'),
-              ('Petra', 'With what is it measured?'),
-              ('Lina', 'A spoon or an oral syringe. Never a kitchen spoon.'),
-              ('Petra', 'Why never?'),
-              ('Marcus', 'Kitchen spoons are all different sizes.'),
-              ('Petra', 'Good. And this flat one in the wrapper?'),
-              ('Marcus', 'A patch. Worn on the skin. Never cut.'),
-              ('Petra', 'And where does the old one go?'),
-              ('Marcus', 'Off first, folded shut, and away safely.'),
-              ('Petra', 'Last one. This tube?'),
-              ('Lina', 'A cream. Applied thinly, to the skin only.'),
-              ('Petra', 'All named, all placed. One more question.'),
-              ('Petra', 'Lina, which of these lives in the fridge?'),
-              ('Lina', 'None of them today. The storage line on each says room temperature.'),
-              ('Petra', 'You read the boxes. Good.'),
-              ('Petra', 'That habit will save you, one day, quietly.'),
-              ('Petra', 'Thursday: the prescription itself.')],
+          rubric='Before you listen, choose the order of the naming '
+                 'game.',
+          how='Use the naming-game figure. Decide, then listen.',
+          example='The order is   a) plural, name, class   b) class, '
+                  'name, plural   c) name only.   Answer: b',
+          bank=['the class', 'the name', 'the plural', 'the '
+                'route'],
+          bank_head='The parts of a full answer',
+          pics=['tick', 'pen', 'counttriangle', 'door'],
+          pairs=[('The game starts with   a) the plural   b) the '
+                  'class   c) the price', 'b'),
+                 ('The mixture is shaken so that   a) it looks nice '
+                  '  b) every spoonful is equal   c) it opens '
+                  'easily', 'b'),
+                 ('The plural matters because   a) labels count '
+                  'things   b) it sounds polite   c) exams ask '
+                  'it', 'a')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Class first, then name, then plural.',
+               pairs=[('It is a solid dose form. It is called a '
+                       '____________.', 'tablet'),
+                      ('The medicine is inside the '
+                       '____________.', 'shell'),
+                      ('So the medicine is spread through the '
+                       'whole liquid, and every spoonful is '
+                       '____________.', 'equal'),
+                      ('Greasy, and it stays on the skin '
+                       '____________.', 'longer'),
+                      ('Counted one by one — eye, ear or '
+                       '____________.', 'nose'),
+                      ('Because labels ____________ things.', 'count')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What is the order of the game?  (class, '
+                       'name, plural)',
+               pairs=[('What is the order of the game?',
+                       'class first, then name, then plural'),
+                      ('Why is the mixture shaken?',
+                       'so every spoonful carries the same '
+                       'medicine'),
+                      ('How do the cream and the ointment '
+                       'differ?',
+                       'the ointment is greasy and stays on '
+                       'longer'),
+                      ('Which plural changes its letters?',
+                       'suppository — the y becomes ies'),
+                      ('Why does Petra demand the plural?',
+                       'labels count things; a wrong word makes '
+                       'a wrong label')])),
+ dict(title='The word “pills”', genre='student discussion',
+      what='Lina and Marcus arguing about the everyday word pills, '
+           'and what it hides',
+      speakers=['Lina Petrova', 'Marcus Oyelaran'],
+      conv_lines=[('L', 'My grandmother calls everything '
+                        '“pills”.'),
+                  ('R', 'Mine too — drops, creams, the lot.'),
+                  ('L', 'It is a warm word. And it hides '
+                        'everything that matters.'),
+                  ('R', 'A capsule you must not open. A tablet '
+                        'you swallow whole.'),
+                  ('L', 'One word, many forms — and the '
+                        'differences are the medicine.')],
+      conv_cap='An everyday word, held up to the light by two '
+               'students.',
+      fig=F.contrast('ONE WORD, OR THE RIGHT WORD',
+            'EVERYTHING IS “PILLS”', ['Take your pills, Grandma.',
+                                      'The drops are pills; the '
+                                      'patch is pills.',
+                                      'Nobody knows which is '
+                                      'which.',
+                                      'The instructions melt into one.'],
+            'EVERY FORM HAS ITS NAME', ['The tablet is swallowed '
+                                        'whole.',
+                                        'The drops are counted '
+                                        'into the eye.',
+                                        'The patch is changed '
+                                        'once a day.',
+                                        'Each name carries its '
+                                        'own instruction.'],
+            'one word, one blur', 'one name, one action'),
+      fig_cap='The family word and the professional words. Both '
+              'have their place — and only one belongs on a '
+              'label.',
+      script=[('Marcus', 'My grandmother has a box at home. She '
+               'calls everything in it her pills.'),
+              ('Lina', 'Everything? The drops too?'),
+              ('Marcus', 'The drops, the cream, the inhaler. '
+               'Pills, pills, pills.'),
+              ('Lina', 'Mine says the same word in Bulgarian. I '
+               'think every language has that word.'),
+              ('Marcus', 'It is a warm word. I like it, at '
+               'home.'),
+              ('Lina', 'So do I. But look what it hides. Her '
+               'capsule must be swallowed whole — the shell is '
+               'doing a job. If everything is a pill, who tells '
+               'her that?'),
+              ('Marcus', 'And her patch is not swallowed at '
+               'all. Imagine the instruction take one daily '
+               'landing on the wrong thing.'),
+              ('Lina', 'That is the point, isn’t it? The name '
+               'carries the instruction. Tablet means swallow '
+               'whole. Drops means count them into the eye. '
+               'Patch means stick it on and change it.'),
+              ('Marcus', 'So when we write a label, the form '
+               'word is not decoration. It is half the '
+               'instruction.'),
+              ('Lina', 'And when her doctor says pills, '
+               'kindly, at her kitchen table — that is fine. '
+               'The warm word belongs at home.'),
+              ('Marcus', 'But not on the bench, and not on a '
+               'label. On the bench we say the name.'),
+              ('Lina', 'One word for love, one word for work. I '
+               'am going to teach my grandmother the difference '
+               'anyway.'),
+              ('Marcus', 'Good luck. Mine has called the '
+               'inhaler a pill for twenty years.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what a naming round asks for.',
-          how='Look at the exchange figure. Decide, then listen.',
-          example='An answer in the round is   a) a word   b) a sentence   c) a page.   Answer: b',
-          bank=['the name', 'the passive sentence', 'the place', 'the never'],
-          bank_head='The four things each form gets',
-          pics=['a tablet', 'a liquid', 'a patch', 'a cream'],
-          pairs=[('The first form named is   a) a capsule   b) a tablet   c) a cream', 'b'),
-                 ('A liquid is measured with   a) any spoon   b) a spoon or oral syringe   c) a cup', 'b'),
-                 ('A patch is never   a) worn   b) cut   c) changed', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Name what I am holding. Quickly.',
-               pairs=[('Name what I am ____________. Quickly.', 'holding'),
-                      ('So it can break ____________, when that is wanted.', 'evenly'),
-                      ('A liquid. Measured, not counted. ____________ first.', 'Shaken'),
-                      ('Never a ____________ spoon.', 'kitchen'),
-                      ('A patch. Worn on the skin. Never ____________.', 'cut'),
-                      ('Off first, folded shut, and away ____________.', 'safely')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='What is on the tray?  (forms)',
-               pairs=[('What is on the tray?', 'forms'),
-                      ('Why is the tablet scored?', 'to break evenly'),
-                      ('Why never a kitchen spoon?', 'they are all different sizes'),
-                      ('What happens to an old patch?', 'folded shut and away safely'),
-                      ('What is Thursday about?', 'the prescription')])),
+          rubric='Before you listen, choose what the word “pills” '
+                 'does.',
+          how='Look at the one-word figure. Decide, then listen.',
+          example='The word pills   a) names exactly   b) hides the '
+                  'differences   c) is on every label.   Answer: b',
+          bank=['the capsule', 'the patch', 'the drops', 'the '
+                'label'],
+          bank_head='The things the word covers up',
+          pics=['pill', 'form', 'drop', 'pen'],
+          pairs=[('Marcus’s grandmother calls the inhaler   a) a '
+                  'spray   b) a pill   c) a puff', 'b'),
+                 ('The shell of her capsule   a) is doing a job   '
+                  'b) is decoration   c) tastes sweet', 'a'),
+                 ('The students decide the warm word belongs   a) '
+                  'on labels   b) at home   c) on the bench', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='She calls everything in it her pills.',
+               pairs=[('I think every language has that '
+                       '____________.', 'word'),
+                      ('The shell is doing a ____________.', 'job'),
+                      ('The name carries the '
+                       '____________.', 'instruction'),
+                      ('The form word is not decoration. It is '
+                       'half the ____________.', 'instruction'),
+                      ('The warm word belongs at '
+                       '____________.', 'home'),
+                      ('On the bench we say the '
+                       '____________.', 'name')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What is in the grandmother’s box?  (drops, '
+                       'cream, inhaler — all called pills)',
+               pairs=[('What is in the grandmother’s box?',
+                       'drops, a cream, an inhaler — all called '
+                       'pills'),
+                      ('What does the warm word hide?',
+                       'the differences — and the differences '
+                       'carry the instructions'),
+                      ('What does the name tablet carry with it?',
+                       'swallow it whole'),
+                      ('Where does the warm word belong?',
+                       'at home, at the kitchen table'),
+                      ('Where must the exact name be used?',
+                       'on the bench and on the label')])),
 ],
 
 speaking=[
- dict(title='Present a form in thirty seconds', genre='present a structure',
-      rubric='Present one dose form to your group in thirty seconds.',
-      how='Choose one of the eight terms. Name it, define it, give its passive '
-          'sentence, and one never. Thirty seconds, timed. Then the group asks one '
-          'question.',
-      model=[('You', 'This is a capsule.'),
-             ('You', 'It is a form whose medicine sits loose inside a shell.'),
-             ('You', 'It is swallowed whole, with water.'),
-             ('You', 'It is not opened unless the pharmacist says so.'),
-             ('A listener', 'Why is it never scored?'),
-             ('You', 'Because it is not broken. Only a tablet breaks evenly.')],
-      conv=['Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'This is a capsule.'),
-                  ('L', 'It is swallowed whole, with water.'),
-                  ('L', 'It is not opened unless the pharmacist says so.'),
-                  ('R', 'Why is it never scored?')],
+ dict(title='The tray game, played by you', genre='scripted model',
+      rubric='Name five forms from the tray: class, name, plural — '
+             'in that order, like Lina.',
+      how='Work in pairs. One partner points at a form on the '
+          'tray figure; the other gives the three-part answer. '
+          'Swap after five forms.',
+      model=[('Partner', 'This white disc.'),
+             ('You', 'It is a solid dose form.'),
+             ('You', 'It is called a tablet.'),
+             ('You', 'One tablet, two tablets.'),
+             ('Partner', 'And this shell in two halves?'),
+             ('You', 'A capsule — one capsule, two capsules.')],
+      conv=['Petra Horakova', 'Lina Petrova'],
+      conv_lines=[('L', 'This white disc.'),
+                  ('R', 'A solid dose form, called a tablet.'),
+                  ('L', 'Plural?'),
+                  ('R', 'One tablet, two tablets.')],
       frame=[['Change this', 'To this'],
-             ['a capsule', 'any of the eight terms'],
-             ['not opened', 'the never that fits your form'],
-             ['Why is it never scored?', 'any one question'],
-             ['thirty seconds', 'twenty, once it is easy']],
-      fig=F.phrase_box('THE THIRTY-SECOND SHAPE', [
-          ('Name it', ['This is a …']),
-          ('Define it', ['It is a form that …', 'It is a form whose …']),
-          ('Use and never', ['It is swallowed / applied / inhaled …',
-                             'It is not cut / opened / chewed.'])]),
-      fig_cap='Four moves. A form is known when its never can be said.',
-      checklist=['you named and defined it with a verb',
-                 'your use sentence was in the passive',
-                 'you gave the never that fits the form',
-                 'you answered the question without the book']),
- dict(title='Explain why the forms exist', genre='explain a process',
-      rubric='Explain to a partner why one medicine is made in several forms.',
-      how='Your partner asks why after every sentence. Use because at least three '
-          'times. Then swap and explain why drops are sorted by the place they '
-          'land.',
-      model=[('You', 'One medicine is often made in several forms.'),
-             ('Partner', 'Why?'),
-             ('You', 'Because patients differ. A child cannot swallow a tablet.'),
-             ('You', 'So the same medicine is also made as a liquid.'),
-             ('Partner', 'Why a liquid?'),
-             ('You', 'Because a liquid is measured, so small amounts are possible.'),
-             ('You', 'And a sore eye gets drops.'),
-             ('Partner', 'Why drops?'),
-             ('You', 'Because drops put the medicine where it is needed, and nowhere else.')],
+             ['the white disc', 'any form on the tray'],
+             ['a tablet', 'its right name'],
+             ['two tablets', 'its right plural'],
+             ['five forms', 'as many as you can in two minutes']],
+      fig=F.phrase_box('THE THREE-PART ANSWER', [
+          ('Class', ['It is a solid dose form.']),
+          ('Name', ['It is called a tablet.']),
+          ('Plural', ['One tablet, two tablets.']),
+          ('If unsure', ['What is this one called, exactly?']),
+          ('Never', ['“Some medicine.” “Those white ones.”'])]),
+      fig_cap='Three parts, one breath. The fourth line is the '
+              'honest one: asking for a name is professional; '
+              'guessing is not.',
+      checklist=['every answer had class, name and plural',
+                 'the hard plurals were said, not avoided',
+                 'an unknown form got a question, not a guess',
+                 'the speed rose without the order breaking']),
+ dict(title='Defining without the name', genre='definition game',
+      rubric='Define a form without saying its name; your partner '
+             'names it.',
+      how='Define with is a and the route. Your partner answers with it is called. Three forms each, then swap.',
+      model=[('You', 'It is a liquid dose form, measured with a '
+              'spoon, and you shake it first.'),
+             ('Partner', 'It is called a mixture.'),
+             ('You', 'It is a form that sticks to the skin and '
+              'works hour by hour.'),
+             ('Partner', 'It is called a patch.'),
+             ('You', 'It is a solid form that melts at body '
+              'temperature.'),
+             ('Partner', 'A suppository — two suppositories.')],
       frame=[['Change this', 'To this'],
-             ['a child and a tablet', 'an eye and a cream'],
-             ['several forms', 'the three routes'],
-             ['three whys', 'five whys, for a strong pair'],
-             ['drops', 'the patch, and why it works slowly']],
-      fig=F.step_sequence('ONE MEDICINE, MANY FORMS, ONE REASON',
-            ['Patients differ: in age, in swallowing, in where the trouble is.',
-             'So the makers offer the same medicine in several forms.',
-             'The prescriber chooses the form that fits the patient.',
-             'The dispensary supplies exactly the form that was chosen.'],
+             ['a liquid dose form', 'the class of your form'],
+             ['measured with a spoon', 'what is done with it'],
+             ['you shake it first', 'one detail that gives it away'],
+             ['three forms', 'harder ones each round']],
+      fig=F.contrast('WHAT NAMES, AND WHAT DOES NOT',
+            'WEAK WORDS', ['It is white.', 'It is small.',
+                          'My uncle takes it.'],
+            'STRONG WORDS', ['It is a liquid, measured with a '
+                           'spoon.',
+                           'It is applied to the skin, in a thin '
+                           'layer.',
+                           'It carries the medicine into the '
+                           'lungs.'],
+            'colour and size name nothing', 'class and route name '
+            'everything'),
+      fig_cap='White and small describe half the bench. Class and '
+              'route describe exactly one thing.',
+      checklist=['every turn used is a and a class',
+                 'colour and size never did the naming',
+                 'every answer used is called',
+                 'the route appeared in at least three turns']),
+ dict(title='Explaining a form to a patient’s family',
+      genre='role-play with a task',
+      rubric='A family member calls everything “pills”. Explain one '
+             'form’s name and what the name asks them to do.',
+      how='Student A is the family member, warm and confused. '
+          'Student B explains one form — kindly, with its name and '
+          'its action. Then swap.',
+      model=[('Family', 'So these are the new pills for her '
+              'chest.'),
+             ('You', 'Nearly — this one is called an inhaler.'),
+             ('You', 'It is not swallowed. It carries the '
+              'medicine into the lungs.'),
+             ('Family', 'So she breathes it in?'),
+             ('You', 'Exactly — two puffs, like this. The name '
+              'tells you: inhaler, to inhale.'),
+             ('Family', 'Inhaler. I will write that on the '
+              'box.')],
+      conv=['Lina Petrova', 'the patient’s son'],
+      conv_lines=[('L', 'This one is called an inhaler.'),
+                  ('R', 'Not a pill, then?'),
+                  ('L', 'Not a pill. It is breathed in — two '
+                        'puffs.'),
+                  ('R', 'Inhaler. I will remember.')],
+      cards=[dict(who='Family card 1', brief='Your mother has a '
+                  'new capsule. You want to open it and mix it '
+                  'into her tea, because that is what you do '
+                  'with her other medicines. The student must '
+                  'explain the shell — and route the opening '
+                  'question to the pharmacist, deciding nothing '
+                  'alone.'),
+             dict(who='Family card 2', brief='Your father calls '
+                  'his patch his “sticker pill” and sometimes '
+                  'forgets whether he changed it. The student '
+                  'must give the real name and the once-a-day '
+                  'habit that goes with it.')],
+      fig=F.step_sequence('EXPLAINING A NAME, KINDLY',
+            ['Keep the warm word warm: never laugh at '
+             '“pills”.',
+             'Give the real name once, clearly: it is called an '
+             'inhaler.',
+             'Attach the action to the name: inhaler — breathed '
+             'in, two puffs.',
+             'Let them say it back once.',
+             'Anything about changing a form — opening, '
+             'crushing, mixing — goes to the pharmacist, not to '
+             'you.'],
             stop_points=[4],
-            note='The marked step is the dispensary’s whole part in the story.'),
-      fig_cap='The chain, with the dispensary’s one job at the end of it.',
-      checklist=['you gave a reason, not only a fact',
-                 'you used because at least three times',
-                 'your reasons were about patients, not factories',
-                 'you could still do it with the book closed']),
- dict(title='The naming round, run by you', genre='be questioned',
-      rubric='Run the supervision round from listening 5.3 with your partner.',
-      how='Your partner holds up drawings or packs (or the picture cards from the '
-          'warm-up, cut out). You name, give the passive sentence, the place and '
-          'the never. Six forms inside two minutes, then swap. The third round, '
-          'use forms common in pharmacies in your own country and say which of '
-          'the eight they are.',
-      model=[('Partner', 'Name it.'),
-             ('You', 'A scored tablet.'),
-             ('Partner', 'How is it taken?'),
-             ('You', 'Swallowed whole, with water.'),
-             ('Partner', 'What is it never?'),
-             ('You', 'It is never chewed, and a capsule is never opened.')],
-      conv=['Marcus Oyelaran', 'Lina Petrova'],
-      conv_lines=[('L', 'Name it.'),
-                  ('R', 'A scored tablet.'),
-                  ('L', 'How is it taken?'),
-                  ('R', 'Swallowed whole, with water.'),
-                  ('L', 'What is it never?'),
-                  ('R', 'Never chewed.')],
-      conv_cap='Question, answer, next. The round does not wait.',
-      cards=[dict(who='Questioner card', brief='Hold up one card at a time. Ask only: '
-                  'name it; how is it used; where does it live; what is it never. If '
-                  'an answer has no verb, say: whole sentence, please.'),
-             dict(who='Answerer card', brief='One sentence per answer, in the '
-                  'passive. If you do not know the never, say what you would check '
-                  'and where.')],
-      fig=F.exchange('SIX FORMS, TWO MINUTES', 'THE QUESTIONER',
-            ['Name it.', 'How is it used?', 'Where does it live?', 'What is it never?'],
-            'YOU',
-            ['The right name, quickly.', 'The passive sentence.',
-             'Shelf, fridge, or cabinet.', 'The never, or what you would check.'],
-            note='Only the name may be answered in one word.'),
-      fig_cap='What each side does. Speed is the point; verbless is the only foul.',
-      checklist=['your use sentences were in the passive',
-                 'every form got its place',
-                 'every form got its never, or an honest check',
-                 'you kept the speed: six forms inside two minutes']),
+            note='The marked step is the student’s line: naming '
+                 'is yours; changing a form is a decision, and '
+                 'decisions belong to the pharmacist.'),
+      fig_cap='Five moves for one name. The last one is the '
+              'boundary this whole book keeps.',
+      checklist=['the family word was respected, not laughed at',
+                 'the real name was given with is called',
+                 'the action travelled with the name',
+                 'the opening question went to the pharmacist']),
 ],
 
 reading=[
- dict(title='Textbook: the dose forms, one by one', genre='textbook passage',
-      fig=F.mini_table('THE EIGHT FORMS, AND THEIR ONE-LINE JOBS',
-            ['Form', 'In one line'],
-            [['a tablet', 'pressed solid; swallowed whole; may be scored'],
-             ['a capsule', 'loose medicine in a shell; never scored'],
-             ['a liquid', 'poured and measured; often shaken first'],
-             ['a cream', 'applied thinly to the skin'],
-             ['drops', 'one drop at a time, where they land'],
-             ['an inhaler', 'breathed in; never swallowed'],
-             ['a patch', 'worn on the skin; never cut'],
-             ['a suppository', 'not swallowed; melts inside the body']],
-            highlight=[7]),
-      fig_cap='The passage in one table. Read the table first, then the prose.',
-      pre=dict(rubric='Look at the table. Find two things before you read.',
+ dict(title='Why one medicine has many forms',
+      genre='textbook extract',
+      fig=F.mini_table('THE SAME MEDICINE, FIVE WAYS',
+            ['The form', 'The question it answers'],
+            [['the tablet', 'cheap, exact, easy to carry'],
+             ['the mixture', 'for the person who cannot '
+              'swallow'],
+             ['the cream', 'for the problem that sits on the '
+              'skin'],
+             ['the inhaler', 'for the medicine that must reach '
+              'the lungs'],
+             ['the patch', 'for the dose that must arrive slowly, '
+              'all day']],
+            highlight=[1]),
+      fig_cap='Five forms of one medicine. Each row is a person, '
+              'not a shape.',
+      pre=dict(rubric='Look at the table. Find two things before '
+                      'you read.',
                how='Thirty seconds. Do not read every word yet.',
-               items=['Which two forms carry a never about cutting or scoring?',
-                      'Which form is the one most often misunderstood by patients?']),
+               items=['Which form exists for a person, not for a '
+                      'place in the body?',
+                      'Which form carries its dose slowly, across '
+                      'a whole day?']),
       text=[
-       'A dose form is the physical shape a medicine is made in, and the shapes '
-       'are not decoration. Each form exists because it solves a problem that '
-       'another form cannot. This passage takes the common forms one by one, '
-       'and gives each its name, its use and its never. By the end of the page the '
-       'crowd on the shelf has become a short list of old friends.',
-       'The tablet is the commonest form on any shelf. It is a pressed solid: '
-       'the medicine and its carriers are pressed into one firm piece. It is '
-       'swallowed whole, with water. Many tablets carry a score line, so that '
-       'the piece can break evenly when a half is wanted. A tablet without a '
-       'score line is not made for breaking, and that is its quiet never.',
-       'The capsule looks like the tablet’s close relative and is built the other '
-       'way. The medicine sits loose inside a small closed shell, and the shell '
-       'opens inside the body, not outside it. A capsule is swallowed whole. It '
-       'is never scored, because it is never broken, and it is not opened '
-       'unless the pharmacist says so.',
-       'The liquid is the form for people who cannot swallow solids, and for '
-       'amounts too small for a tablet to carry. A liquid is poured, so it is '
-       'measured, not counted. It is measured with the spoon or the oral syringe that comes '
-       'with it, and never with a kitchen spoon. Kitchen spoons are '
-       'all different sizes. Many liquids are shaken before use, so that the '
-       'medicine is spread evenly through the bottle.',
-       'The skin forms work where they are put. A cream is applied thinly, to '
-       'the skin only; an ointment is its heavier relative, for drier skin. '
-       'The patch also lives on the skin, but it works slowly, letting its '
-       'medicine through for hours or days. A patch is never cut, and the old '
-       'patch comes off before the new one goes on.',
-       'Drops are a liquid given one drop at a time, where they land: the eye, '
-       'the ear, the nose. The inhaler sends its medicine into the lungs; what '
-       'it carries is inhaled, not swallowed. And the suppository is the form '
-       'patients most need explained, because it is not swallowed at all. It '
-       'melts inside the body, and the pharmacist’s sentence about it is '
-       'worth more than the leaflet’s paragraph.',
-       'Why so many shapes? Because patients differ: in age, in swallowing, in '
-       'where the trouble is. One medicine is often made in several forms, and '
-       'the prescriber chooses the form that fits the person. The dispensary’s '
-       'job is exact and small: supply the form that was chosen, call it by its '
-       'right name, and pass on its never with the bag.'],
-      source=('Introductory descriptions of common dose forms and their use.',
-              'General textbook treatment, 2025–2026.'),
+       'Walk along any dispensary shelf and the first thing you see is how many kinds there are: discs and shells, bottles and tubes, '
+       'sprays and patches. A new student can mistake this for a mess, or for marketing. It is neither. Every form on '
+       'the shelf exists because somebody, somewhere, could not '
+       'use the form that already existed. The history of dose '
+       'forms is a history of problems, each one answered with a '
+       'shape.',
+       'Begin with the tablet, the king of forms. It is cheap to '
+       'make in millions, exact in its dose, dry and stable on a '
+       'shelf, and small enough to carry in a pocket. If every '
+       'patient were an adult with a good throat, a good memory '
+       'and a stomach that medicines do not upset, the tablet '
+       'might be the only form we need. But patients are not all '
+       'like that — and each way they differ is the start of '
+       'another form.',
+       'The child is the oldest exception. A three-year-old '
+       'cannot swallow a tablet, and cutting a tablet in half with a kitchen knife makes a guess, not a dose. The mixture '
+       'answers: the medicine is spread evenly through a liquid, '
+       'and a marked spoon or an oral syringe turns the dose '
+       'into something a parent can measure exactly. The same '
+       'answer serves the older patient with a weak swallow, and people who simply cannot manage a solid form.',
+       'The skin asks the next question. If the problem is a '
+       'rash on one arm, why send the medicine through the '
+       'stomach, the blood and the whole body to reach it? The '
+       'cream and the ointment put the medicine where the '
+       'problem lives and nowhere else. The choice between them '
+       'is itself an answer: the light cream for the wet rash, the greasy ointment for the dry one, staying '
+       'longer on the skin.',
+       'Some parts of the body cannot be reached from outside at all, and '
+       'the stomach route is too slow or too wasteful for them. '
+       'The lungs are the great example. An inhaler is a small machine that turns a dose into a fine cloud and carries it down the airways. The medicine lands on the exact tissue that needs it. A tablet for the same problem would wash the whole body in medicine so that a little could arrive at the lungs. The inhaler delivers almost all of it to the target.',
+       'And some doses must arrive slowly. A patch holds its '
+       'medicine in a layer against the skin and releases it '
+       'hour by hour, so the patient who would forget a tablet at lunchtime wears their dose instead. The suppository, which students laugh at and nurses respect, answers the '
+       'hardest room of all: the patient whose stomach can keep nothing down by mouth.',
+       'So read the shelf as a list of people. The tablet is the healthy adult; the mixture is the child and the weak swallow; the cream is the problem on the surface. The inhaler is the lungs; the patch is the forgetful day; the suppository is the stomach that cannot hold. '
+       'When Unit 3 puts a prescription in your hand, the form written on it will be a decision about a person. You will be expected to know what the decision means.'],
+      source=('Dose forms exist to serve different patients and '
+              'routes; form choice follows the patient and the '
+              'target tissue.',
+              'Standard pharmaceutics teaching, 2025–2026.'),
       source_tier='B',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What is a tablet’s quiet never?  (an unscored tablet is not for breaking)',
-               pairs=[('Why do some tablets carry a score line?', 'so they break evenly'),
-                      ('Where does a capsule’s shell open?', 'inside the body'),
-                      ('Why is a liquid measured, not counted?', 'it is poured'),
-                      ('Why never a kitchen spoon?', 'they are all different sizes'),
-                      ('What comes off before a new patch goes on?', 'the old patch'),
-                      ('Whose job is it to choose the form?', 'the prescriber’s')])},
-      post=dict(kind='short', rubric='Why does the passage say this? Answer in a few words.',
-               example='Why do the forms exist?  (each solves a problem another cannot)',
-               pairs=[('Why do the forms exist?',
-                       'each solves a problem another form cannot'),
-                      ('Why is a capsule never scored?',
-                       'it is never broken'),
-                      ('Why does the suppository need the pharmacist’s sentence?',
-                       'patients most misunderstand it'),
-                      ('What is the dispensary’s exact small job?',
-                       'supply the chosen form and pass on its never')])),
- dict(title='A case: the student who said pills', genre='case',
-      fig=F.form_annotated('WHAT WAS SAID, AND WHAT WAS MEANT', 'THE PRACTICE CLASS, 14.15',
-            [('The question', 'what is in this basket?'),
-             ('The answer given', '“some pills and a cream”'),
-             ('Actually in it', 'a scored tablet pack, a capsule pack, a cream'),
-             ('The tutor’s move', 'put the answer on the board, unnamed'),
-             ('The class’s job', 'say what the answer hides'),
-             ('Harm done', 'none — the case is about why not')],
-            callouts=[(1, 'the fog word, in quotation marks'),
-                      (2, 'what the fog was hiding')]),
-      fig_cap='The exchange as the tutor recorded it, fog and all.',
-      pre=dict(rubric='Look at the record. Find two things before you read.',
-               how='Twenty seconds. The case turns on both of them.',
-               items=['What word did the student actually say?',
-                      'How many different forms were really in the basket?']),
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What can a new student mistake the shelf '
+                       'for?  (chaos, or marketing)',
+               pairs=[('What can a new student mistake the shelf '
+                       'for?',
+                       'chaos, or marketing'),
+                      ('Why is the tablet the king of forms?',
+                       'cheap, exact, stable and easy to carry'),
+                      ('Why is half a tablet from a kitchen knife '
+                       'not a dose?',
+                       'it is a guess — nothing was measured'),
+                      ('What does the inhaler do that a tablet '
+                       'cannot?',
+                       'it lands the medicine on the lungs '
+                       'directly'),
+                      ('Who is the patch for?',
+                       'the person who would forget a midday '
+                       'dose'),
+                      ('What is the shelf, read correctly?',
+                       'a list of people, not of shapes')])},
+      post=dict(kind='short', rubric='Why is it built this way? '
+                                     'Answer in a few words.',
+               example='Why does variety exist on the shelf?  '
+                       '(every form answers somebody’s problem)',
+               pairs=[('Why does variety exist on the shelf?',
+                       'each form exists because somebody could '
+                       'not use the others'),
+                      ('Why would the tablet alone not be '
+                       'enough?',
+                       'patients differ — in swallow, memory, '
+                       'stomach and age'),
+                      ('Why are the cream and ointment two forms, '
+                       'not one?',
+                       'light for the weeping rash, greasy for '
+                       'the dry one'),
+                      ('Why does Unit 3 need this unit first?',
+                       'the prescription names a form, and the '
+                       'name is a decision about a person')])),
+ dict(title='The grammar of the shelf', genre='annotated scene',
+      fig=F.contrast('TWO STUDENTS, ONE SHELF',
+            'THE POINTING STUDENT', ['Those white ones, next to '
+                                     'the boxes.',
+                                     'The liquid thing for '
+                                     'coughs.',
+                                     'You know — the skin '
+                                     'stuff.',
+                                     'The breathing one.'],
+            'THE NAMING STUDENT', ['The tablets, in the '
+                                   'blister packs.',
+                                   'The cough mixture — shake, '
+                                   'then measure.',
+                                   'The ointment, for the dry '
+                                   'rash.',
+                                   'The inhaler — two puffs, '
+                                   'into the lungs.'],
+            'needs a finger to point', 'works over the phone, on '
+            'a label, in the dark'),
+      fig_cap='Two students describing one shelf. Only one of them '
+              'could do it over the telephone.',
+      pre=dict(rubric='Look at the two columns. Find three things.',
+               how='Twenty seconds. You will read about each one '
+                   'next.',
+               items=['what the pointing student needs that the '
+                      'naming student does not',
+                      'which column could be written on a label',
+                      'which column works when the thing is not '
+                      'in the room']),
       text=[
-       'In a Thursday practice class at the school, a tutor held up a basket '
-       'from the teaching dispensary and asked a '
-       'simple question: what is in this basket? A student looked, and gave an '
-       'honest answer in everyday English: some pills and a cream.',
-       'The tutor did not correct the student, and she did not move on either. '
-       'She wrote the answer on the '
-       'board, drew a box around the word pills, and asked the class a better '
-       'question: what is this word hiding?',
-       'It took the class a quiet minute to see it, and the seeing was the lesson. The basket held a pack of scored '
-       'tablets and a pack of capsules. The word pills covered both, the way '
-       'fog covers two houses. Everything true about the answer was useless, '
-       'because the two forms it covered have different nevers. The tablet may be '
-       'broken at its score line when a half is wanted. The capsule is never '
-       'broken at all.',
-       'Then the tutor told a short story from a real counter, and the room went '
-       'still as it arrived, because everybody could hear it was true. A patient once '
-       'asked whether the pills could be crushed for a child. The counter '
-       'said yes, thinking of tablets. The pack in the bag held capsules. '
-       'Nothing happened, because the pharmacist caught the sentence on its '
-       'way out of the door. But the word pills had nearly carried an answer '
-       'from one form to another, and the two answers were opposites.',
-       'The class then tried the same trap on themselves. Each student wrote '
-       'one sentence about a form without naming it, and passed the paper to a '
-       'neighbour across the desk. The neighbour had to read it once and say '
-       'which form the sentence was about. '
-       'Half of the sentences could not be placed at all, and two of them '
-       'fitted three forms at once. The exercise took five minutes, and it '
-       'taught what no correction could: a sentence without the form\u2019s '
-       'name asks the reader to guess, and a dispensary is not a place for '
-       'guessing.',
-       'This is why the dispensary is strict about names in a way that can '
-       'look too careful from outside. The names are not politeness. Each form’s '
-       'name carries its never, and a sentence that drops the name drops the '
-       'never with it. Fog words — pills, stuff, the usual — are '
-       'harmless in a kitchen and expensive in a pharmacy.',
-       'The class ended with a rule the students wrote down, and it is the '
-       'rule of this unit. Call every form by its right name, every time, '
-       'even when a shorter word would be understood. Understood is not the '
-       'standard. Safe is the standard, and safety lives in the names.'],
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What did the student say?  (some pills and a cream)',
-               pairs=[('What did the student say?', 'some pills and a cream'),
-                      ('What did the tutor draw around the word?', 'a box'),
-                      ('What two forms did the word hide?', 'tablets and capsules'),
-                      ('What did the patient at the real counter ask?', 'whether the pills could be crushed'),
-                      ('Who caught the sentence?', 'the pharmacist'),
-                      ('What does each form’s name carry?', 'its never')])},
-      post=dict(kind='short', rubric='What does the case teach? Answer in a few words.',
-               example='Why are fog words expensive in a pharmacy?  (they carry answers between forms)',
-               pairs=[('Why are fog words expensive in a pharmacy?',
-                       'they carry answers between different forms'),
-                      ('Why did the tutor not simply correct the student?',
-                       'the class had to see what the word hid'),
-                      ('What is the standard, if not being understood?',
-                       'being safe'),
-                      ('What is the rule of this unit?',
-                       'call every form by its right name, every time')])),
- dict(title='Procedure: reading a pack, outside first', genre='procedure',
-      fig=F.step_sequence('THE PACK, READ IN ORDER',
-            ['The name of the medicine, largest on the box.',
-             'The form word, right beside it: tablets, capsules, cream.',
-             'The route words, if the form needs them: for the eye, for the skin.',
-             'The storage line: room, fridge, or locked away.',
-             'The expiry date, and the batch beside it.'],
-            stop_points=[2],
-            note='The marked line is this unit: the form word decides the sentence you say.'),
-      fig_cap='Five reads, in order. The second is the one this unit trains.',
-      pre=dict(rubric='Answer from what you already know.',
-               how='One minute with your partner. The passage will check you.',
-               items=['Where on a box would you look for the form word?',
-                      'Which line on a pack tells you where it lives in the pharmacy?']),
+       'There is a test for professional language, and it is '
+       'simpler than it sounds: can your sentence do its work '
+       'over the telephone? A finger pointing at a shelf works '
+       'only in the room. A name works anywhere — in the room, '
+       'on a label, over the phone to a prescriber, in a record '
+       'read by a colleague three years later. This unit’s '
+       'grammar, small as it looks, is the machine that makes '
+       'language work at a distance.',
+       'Watch the two students in the figure. The pointing '
+       'student is not stupid; in the room, pointing works, '
+       'and we all talk this way at home. Those white ones '
+       'finds the tablets when the tablets are in front of '
+       'you. But move one step away — to the phone, the label, '
+       'the record — and the pointing collapses. Which white '
+       'ones? There are forty white things on that shelf. The '
+       'words were never carrying the meaning; the finger was.',
+       'The naming student carries the meaning in the words. '
+       'It is a mixture puts the thing in its class, and the '
+       'class brings its instructions with it: liquid, so '
+       'shake it; measured, so use the spoon, never a guess. '
+       'It is called an ointment picks one thing out of the '
+       'world exactly, and the exactness travels. A colleague '
+       'who reads the ointment, applied at night does not need '
+       'you, your finger, or the room. The sentence works '
+       'alone.',
+       'This is why your teachers are strict about is a and is '
+       'called, and even about plurals. Take two tablets '
+       'counts; take two tablet is not just bad grammar, it is '
+       'a label that reads wrongly out loud. A plural that changes its letters — one suppository, two suppositories — must be known, not guessed. A written s in the wrong place changes what a tired reader understands at eight in the evening. The strictness is not about examinations. It is about the distance your words must travel: every label is read in a room you are not in, by a person you cannot help, at an hour you cannot choose.',
+       'There is also a quieter lesson in the naming column: '
+       'the honest question. The naming student is not the '
+       'student who knows every name; nobody does, on the '
+       'first day. The naming student is the one who refuses '
+       'to guess. What is this one called, exactly? is a '
+       'professional sentence — more professional than a '
+       'confident wrong name, which is the most dangerous '
+       'sentence on any bench.',
+       'So practise the small machine until it runs without '
+       'you thinking about it. Class, with is a. Name, with is '
+       'called. Count, with the right plural. Then test '
+       'yourself the professional way: describe tonight’s '
+       'shelf to somebody who cannot see it, and see how far '
+       'your words travel without your finger.'],
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What is the test for professional '
+                       'language?  (does it work over the '
+                       'telephone?)',
+               pairs=[('What is the test for professional '
+                       'language?',
+                       'whether the sentence works over the '
+                       'telephone'),
+                      ('When does pointing work perfectly '
+                       'well?',
+                       'in the room, with the thing in front of '
+                       'you'),
+                      ('What was carrying the meaning in those '
+                       'white ones?',
+                       'the finger, not the words'),
+                      ('What does is a bring with the class?',
+                       'the class’s instructions — shake it, '
+                       'measure it'),
+                      ('Why do plurals matter on labels?',
+                       'labels count things, and a wrong letter '
+                       'misreads out loud'),
+                      ('What is the most dangerous sentence on a '
+                       'bench?',
+                       'a confident wrong name')])},
+      post=dict(kind='short', rubric='What is missing? Write what the naming student says instead.',
+               example='“Those white ones.”  (the tablets, in the '
+                       'blister packs)',
+               pairs=[('“Those white ones.”',
+                       'the tablets, in the blister packs'),
+                      ('“The liquid thing for coughs.”',
+                       'the cough mixture — shaken, then '
+                       'measured'),
+                      ('“You know — the skin stuff.”',
+                       'the ointment, for the dry rash'),
+                      ('“The breathing one.”',
+                       'the inhaler — two puffs, into the '
+                       'lungs')])),
+ dict(title='The name is half the instruction', genre='explainer',
+      fig=F.step_sequence('WHAT A FORM’S NAME CARRIES',
+            ['Tablet: swallow it whole, with water.',
+             'Capsule: swallow it whole — the shell is doing a '
+             'job.',
+             'Mixture: shake, then measure; never guess.',
+             'Drops: count them, one by one, into the right '
+             'place.',
+             'Patch: stick it on, and change it on time.'],
+            note='Five names, five instructions. The instruction '
+                 'rides inside the name, free of charge.'),
+      fig_cap='Say the name and you have already said half of '
+              'what to do.',
+      pre=dict(rubric='Before you read: one minute with your '
+                      'partner.',
+               how='Answer in your own words. Then read, and '
+                   'compare your answers with the text and with '
+                   'the everyday words used in your own country.',
+               items=['What does your family call medicines at '
+                      'home, in your language?',
+                      'Which forms would that word describe '
+                      'badly, and what could go wrong?']),
       text=[
-       'Every pack in a pharmacy is covered in words, in several sizes, and a new student’s '
-       'eye slides over most of them. Reading a pack is a skill, and like the '
-       'prescription before it, it has an order that pays to keep. This passage gives the order for the '
-       'outside of the box; later units go inside.',
-       'First comes the name of the medicine, printed largest on the face of the box. You read it, and you '
-       'read it again when you pick the pack up, because neighbouring packs '
-       'look alike and the shelf does not protect you from a similar box.',
-       'Second, and beside the name, the form word: tablets, capsules, oral '
-       'liquid, cream, drops. This single word decides the sentence you will '
-       'say at the counter. Tablets may be scored; capsules are not opened; '
-       'a liquid is measured. The form word is the pack telling you its '
-       'never, if you give it the one second it takes to read.',
-       'Third, the route words, where the form needs them: for the eye, for '
-       'the ear, for the skin only. Drops especially travel with their place, '
-       'and a drop for the ear is not a drop for the eye. When the route '
-       'words are there, they are there because somebody once needed them.',
-       'Fourth, the storage line. Most packs live at room temperature on '
-       'their fixed shelf; some say keep refrigerated, and go to the fridge; '
-       'a few belong in the locked cabinet. The storage line is how a pack '
-       'tells you its address in the pharmacy, and Unit 7 is built on it.',
-       'Last, the expiry date, with the batch number beside it. The date '
-       'says until when the pack may be used; the batch says which making of '
-       'the medicine this box came from. Both are copied into records at '
-       'moments later units will teach; for now, know where they live: on '
-       'the end of the box, in small print, and they stand always together.',
-       'Two habits keep the reading honest. The first is to read with a '
-       'finger: touch each line as you say it, because the finger slows the '
-       'eye to the speed of truth. The second is to read the form word out '
-       'loud when a colleague is near. A spoken word can be caught by another '
-       'ear, and many wrong packs have been stopped by a colleague who heard '
-       'tablets where the basket said capsules.',
-       'Five reads, one box, perhaps six seconds. The habit seems slow for '
-       'exactly one week, and then it is faster than not having it, because '
-       'the pack answers questions before they are asked. A student who '
-       'reads the outside of the box in order is already speaking the '
-       'dispensary’s language: name, form, route, storage, date.'],
-      source=('Pack reading order and labelling conventions as commonly taught.',
-              'General professional guidance, 2025–2026.'),
+       'Every family has a word like pills. It is said at '
+       'kitchen tables in every language: take your pills, did '
+       'you take your pills, where are my pills. The word is '
+       'warm, worn smooth by love and habit, and inside a '
+       'family it works, because the box is on the table and '
+       'everyone knows what is in it. Nothing in this unit asks '
+       'you to correct your grandmother.',
+       'But carry that word into professional work and watch '
+       'what it drops. A capsule, inside the family word, is just another pill. So why not open it and mix the powder into tea, as the family has always done with bitter things? Yet many capsules are built as shells on purpose. The shell can carry the medicine past the tongue, protect it from the stomach, or let it out slowly across the day. Opening one can undo the '
+       'building. Whether one particular capsule may ever be opened is a real question. It is a pharmacist’s question, answered from the reference shelf — never a guess at a kitchen table or a counter.',
+       'The patch, inside the family word, disappears '
+       'entirely. Take one daily sounds like swallowing, and there are true stories of patches swallowed and tablets taped to arms. These are gentle comedies when they are caught, and not comedies at all when they are not. The '
+       'drops, the sprays, the suppositories: each one, '
+       'flattened into pill, loses the action that makes it '
+       'work.',
+       'This is the deep reason your course drills is called. '
+       'The professional name is not vocabulary for show. Each form’s name carries half its instruction '
+       'inside it, free of charge. Tablet says: swallow me '
+       'whole. Mixture says: shake me, then measure me. Drops '
+       'says: count me, one by one, into the right place. '
+       'Patch says: stick me on, and take the old one off. A '
+       'person who holds the right name holds half the right '
+       'behaviour — before any leaflet is opened.',
+       'The skill this asks of you is double. On the bench and '
+       'the label, you use the exact name, always: that is the '
+       'easy half. The harder half is at the counter and the '
+       'kitchen table, where the family word rules. There you respect the warm word, because nobody was ever helped by being corrected about their grandmother’s pills. Then you attach the real name kindly where it matters: this one is called an inhaler; it is breathed in, not swallowed. One sentence, no blame, and the real name begins its work in that family.',
+       'So the unit ends where it started, with one medicine '
+       'in many shapes. The shapes are answers to people. The names carry hidden instructions. And you now hold both halves of the skill: the exact word for the work, and the kind word for the kitchen. The craft is knowing, each time, which room you are standing in.'],
+      source=('Form names encode handling instructions; '
+              'confusing form names is a recognised source of '
+              'medication error.',
+              'Standard medicines-safety teaching, 2025–2026.'),
       source_tier='A',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What is printed largest?  (the name of the medicine)',
-               pairs=[('What is printed largest?', 'the name of the medicine'),
-                      ('What does the form word decide?', 'the sentence you say'),
-                      ('Which form especially travels with its place?', 'drops'),
-                      ('What is the storage line?', 'the pack’s address in the pharmacy'),
-                      ('What sits beside the expiry date?', 'the batch number'),
-                      ('How long do the five reads take?', 'perhaps six seconds')])},
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='Why does the family word work at home?  '
+                       '(the box is on the table; everyone knows '
+                       'it)',
+               pairs=[('Why does the family word work at home?',
+                       'the box is on the table and everyone '
+                       'knows what is in it'),
+                      ('Why are many capsules built as shells?',
+                       'to pass the tongue, protect the '
+                       'medicine, or let it out slowly'),
+                      ('Who answers whether a capsule may be '
+                       'opened?',
+                       'the pharmacist, from the reference '
+                       'shelf — never a guess'),
+                      ('What happens to the patch inside the '
+                       'word pills?',
+                       'it disappears — take one daily sounds '
+                       'like swallowing'),
+                      ('What does each form’s name carry?',
+                       'half its instruction, free of charge'),
+                      ('What is the harder half of the skill?',
+                       'respecting the warm word and attaching '
+                       'the real name gently')])},
       post=dict(kind='tf',
-          rubric='True or false? If it is false, write the correction in six words or fewer.',
-          how='Then say which of the five reads a busy dispensary is most tempted to skip.',
-          example='The name is read once.  —  false (again when you pick it up)',
-          bank=['name read twice', 'the form word decides the sentence', 'drops travel with their place',
-                'the storage line is the address', 'date and batch together'],
-          bank_head='The five reads, in five phrases',
-          pics=['a tablet', 'drops', 'the fridge', 'calendar'],
-          pairs=[('The name is read only once.', 'false — again when you pick it up'),
-                 ('The form word decides the sentence you say.', 'true'),
-                 ('A drop for the ear can go to the eye.', 'false — drops travel with their place'),
-                 ('The storage line says where the pack lives.', 'true'),
-                 ('The batch number is printed far from the date.',
-                  'false — they are always together')])),
+          rubric='True or false? If it is false, write the '
+                 'correction in ten words or fewer.',
+          how='Then say the name-is-half-the-instruction idea in '
+              'your own words.',
+          example='The unit asks you to correct your grandmother.  '
+                  '—  false: the warm word is respected at home',
+          bank=['the shell', 'the patch', 'the exact name',
+                'the kind word'],
+          bank_head='The four ideas of the reading',
+          pics=['pill', 'form', 'pen', 'person'],
+          pairs=[('Opening a capsule can undo what it was built '
+                  'to do.', 'true'),
+                 ('Whether a capsule may be opened is decided at '
+                  'the counter.',
+                  'false — the pharmacist answers it, from the '
+                  'reference shelf'),
+                 ('Patches have really been swallowed because of '
+                  'the word pills.', 'true'),
+                 ('The professional name is vocabulary for its '
+                  'own sake.',
+                  'false — the name carries half the '
+                  'instruction'),
+                 ('The family word should be used on labels, for '
+                  'kindness.',
+                  'false — labels take the exact name; kindness '
+                  'lives at the counter')])),
 ],
 
 writing=[
- dict(title='Three definitions with their nevers', genre='definition',
-      rubric='Write one-sentence definitions of three forms, each with its never.',
-      how='Use the frames. Each answer is two sentences: the definition, then the '
-          'never. Choose the three forms whose nevers matter most.',
-      fig=F.mini_table('DEFINITION PLUS NEVER', ['Part', 'In the example'],
-            [['the definition', 'a capsule is a form whose medicine sits loose inside a shell'],
-             ['the never', 'it is not opened unless the pharmacist says so']],
-            highlight=[1]),
-      fig_cap='Two sentences per form. The second is the one the counter repeats.',
-      model=['A capsule is a form whose medicine sits loose inside a shell. It is '
-             'not opened unless the pharmacist says so.',
-             'A patch is a form that sticks to the skin and works slowly through '
-             'it. A patch is never cut.',
-             'A tablet is a pressed solid form, often scored. An unscored tablet '
-             'is not made for breaking.'],
-      scaffold=['A ____ is a form that/whose ____.  Its never: ____.',
-                'A ____ is …  It is never …',
-                'A ____ is …  It is not … unless …'],
-      checklist=['each definition has a verb and a difference-maker',
-                 'each never is in the passive',
-                 'the three nevers are the ones that matter most',
-                 'nothing begins with “it is when”']),
- dict(title='A short examination answer', genre='short exam answer',
-      rubric='Answer in four sentences: why is one medicine made in several forms?',
-      how='Use the lecture from listening 5.1. One sentence of fact, two of '
-          'reasons with examples, one that names whose choice the form is. '
-          'Twelve minutes, then swap and mark with the checklist.',
-      fig=F.mini_table('THE FOUR-SENTENCE SHAPE', ['Sentence', 'Carries'],
-            [['1', 'the fact: one medicine, several forms'],
-             ['2', 'the first reason, with its example'],
-             ['3', 'the second reason, with its example'],
-             ['4', 'whose choice the form is']],
-            highlight=[3]),
-      fig_cap='Four sentences, four jobs. The fourth is the one students forget.',
-      model=['One medicine is often made in more than one dose form.',
-             'Patients differ in swallowing: a child who cannot swallow a tablet '
-             'can take the same medicine as a liquid.',
-             'Patients differ in where the trouble is: a sore eye needs drops '
-             'that land there and nowhere else.',
-             'The prescriber chooses the form to fit the patient, and the '
-             'dispensary supplies exactly the form that was chosen.'],
-      scaffold=['One medicine …', 'Patients differ in …: …',
-                'Patients differ in …: …', 'The prescriber …, and the dispensary …'],
-      checklist=['sentence one states the fact plainly',
-                 'both reasons carry an example',
-                 'sentence four names the prescriber and the dispensary',
-                 'every use of a form’s name is its right name']),
- dict(title='The form line, written for a label', genre='labelled diagram',
-      rubric='Draw three packs as boxes, and write the two lines a label-reader '
-             'needs on each: the form word, and the never.',
-      how='The drawing is boxes and words: this is not an art task. Pick three '
-          'forms with different routes. Under each box, line one is the form '
-          'word as a pack would print it; line two is the never, in the '
-          'passive. Use packs you have seen in pharmacies in your own country '
-          'as your models.',
-      fig=F.form_annotated('THE THREE BOXES, AS A MARKER READS THEM', 'FORM AND NEVER',
-            [('Box 1', 'tablets — swallowed whole; unscored ones not broken'),
-             ('Box 2', 'cream — applied thinly, to the skin only'),
-             ('Box 3', 'inhaler — inhaled, never swallowed'),
-             ('The routes', 'one swallowed, one topical, one breathed'),
-             ('The test', 'could a stranger use each never safely?')],
-            callouts=[(3, 'three different routes, on purpose'),
-                      (4, 'the marker’s one question')]),
-      fig_cap='What a marker looks for: three routes, and a never a stranger '
-              'could follow.',
-      model=['TABLETS. Swallowed whole, with water. An unscored tablet is not '
-             'broken.',
-             'CREAM. Applied thinly, to the skin only.',
-             'INHALER. The medicine is inhaled, not swallowed.'],
-      scaffold=['Box 1: the form word.  Its never, in the passive.',
-                'Box 2: …', 'Box 3: …'],
-      checklist=['the three forms take three different routes',
-                 'every never is in the passive',
-                 'the form words are the right names, not fog words',
-                 'a stranger could follow each line safely']),
+ dict(title='The form card', genre='reference card',
+      rubric='Write a card for one dose form: class, name, plural, '
+             'route, and the action that rides in the name.',
+      how='Five lines, one form. Choose a form nobody else at your '
+          'table chose.',
+      fig=F.form_annotated('THE CARD, LINE BY LINE', 'FIVE LINES',
+            [('Class', 'it is a solid dose form'),
+             ('Name', 'it is called a tablet'),
+             ('Plural', 'one tablet, two tablets'),
+             ('Route', 'by mouth — the oral route'),
+             ('Action', 'swallowed whole, with water')],
+            callouts=[(2, 'the plural is written out, not '
+                       'assumed'),
+                      (4, 'the action is the name’s own '
+                       'instruction')]),
+      fig_cap='Five lines that hold everything this unit knows '
+              'about one form.',
+      model=['It is a solid dose form.',
+             'It is called a tablet.',
+             'One tablet, two tablets.',
+             'The route is by mouth — the oral route.',
+             'The action: swallowed whole, with water.'],
+      scaffold=['The class, with is a', 'The name, with is '
+                'called', 'The plural, written out', 'The route', 'The '
+                'action in the name'],
+      checklist=['is a and is called both appeared',
+                 'the plural was written out in full',
+                 'the route was named',
+                 'the action matched the name']),
+ dict(title='The plural table', genre='table',
+      rubric='Build the plural table for eight forms, sorted by '
+             'their rule.',
+      how='Three columns: add s, add es, y becomes ies. Put each '
+          'form in its column and write both words in full.',
+      fig=F.mini_table('THE THREE PLURAL RULES',
+            ['Rule', 'Example'],
+            [['add s', 'tablet → tablets, capsule → capsules'],
+             ['after s, x, ch, sh: add es', 'box → boxes, patch '
+              '→ patches'],
+             ['consonant + y: ies', 'suppository → '
+              'suppositories'],
+             ['watch the odd ones', 'drops — usually already '
+              'plural'],
+             ['when unsure', 'say it out loud; the ear catches '
+              'most errors']],
+            highlight=[2]),
+      fig_cap='Three rules carry nearly every form on the shelf. '
+              'The highlighted one is the exam favourite.',
+      model=['Add s: tablet → tablets; capsule → capsules; cream '
+             '→ creams.',
+             'Add es: box → boxes; patch → patches.',
+             'Y becomes ies: suppository → suppositories.',
+             'Already plural, usually: the drops.'],
+      scaffold=['The add-s column', 'The add-es column', 'The '
+                'ies column', 'The odd ones, noted'],
+      checklist=['every form sat in exactly one column',
+                 'both singular and plural were written out',
+                 'patch and box landed in the es column',
+                 'suppositories was spelled right']),
+ dict(title='The kitchen-table sentence', genre='one sentence, '
+            'twice',
+      rubric='Write the same fact twice: once for the label, once '
+             'for the kitchen table.',
+      how='Take one form. Write the label line with the exact '
+          'name. Then, in your own words, write the kind sentence '
+          'that gives the family the name without blame.',
+      fig=F.contrast('ONE FACT, TWO ROOMS',
+            'FOR THE LABEL', ['The inhaler: two puffs, twice '
+                              'daily.',
+                              'Exact name, exact count.',
+                              'No warmth needed; no reader '
+                              'blamed.'],
+            'FOR THE KITCHEN TABLE', ['This one is called an '
+                                      'inhaler — it is breathed '
+                                      'in, not swallowed.',
+                                      'The warm word stays '
+                                      'welcome.',
+                                      'The real name arrives '
+                                      'without a lecture.'],
+            'the exact word for the work', 'the kind word for '
+            'the kitchen'),
+      fig_cap='The same fact, dressed for two rooms. A '
+              'professional owns both sentences.',
+      model=['Label: The inhaler — two puffs, twice daily.',
+             'Kitchen table: I know the box says pills — this '
+             'one is called an inhaler, and it is breathed in, '
+             'not swallowed. Two puffs, like this.'],
+      scaffold=['The label line, exact', 'The kitchen-table line, '
+                'kind, with the name attached'],
+      checklist=['the label line used the exact name and count',
+                 'the kitchen line kept the warm word welcome',
+                 'the real name arrived without blame',
+                 'the action travelled with the name in both']),
 ],
 
-review_intro='Five activities, one for each skill. None of them repeats a task you have '
-             'already done: the terms are the same, the sentences are new. Do them in '
-             'order. They take twenty minutes.',
+review_intro='Five activities, one for each skill. None of them '
+             'repeats a task you have already done: the terms are the '
+             'same, the sentences are new. Do them in order. They take '
+             'twenty-five minutes.',
 review=[
- dict(skill='reading', title='The pack, in reading order',
-   kind='order', rubric='Put the five reads of a pack in the order the procedure gave.',
-   how='Then say which read a pharmacy in your own country prints differently.',
-   example='The name of the medicine.  —  1',
-   bank=['the name', 'the form word', 'the route words', 'the storage line', 'date and batch'],
-   bank_head='The five reads these lines name',
-   pics=['a tablet', 'drops', 'the fridge', 'calendar'],
-   pairs=[('The name of the medicine, printed largest.', '1'),
-          ('The form word beside it.', '2'),
-          ('The route words, where the form needs them.', '3'),
-          ('The storage line.', '4'),
-          ('The expiry date, with the batch beside it.', '5')],
-   fig=F.step_sequence('FIVE READS, SIX SECONDS',
-     ['The name — and again when you pick it up.', 'The form word.',
-      'The route words.', 'The storage line.', 'The date and the batch, together.'],
-     stop_points=[2],
-     note='The marked read is the one this unit trained.'),
-   fig_cap='The reading order, once it is in order.'),
- dict(skill='listening', title='Four things from 5.1 that you did not write down',
-   kind='choice', rubric='Listen to 5.1 once more and circle a, b or c.',
-   how='You do not need the transcript. One listening is enough. These are not the '
-       'questions you answered in part 5.',
-   example='The lecture is about   a) forms   b) prices   c) people.   Answer: a',
-   bank=['the crowd', 'eye drops', 'the child', 'the fog'],
-   bank_head='The four small things to listen for this time',
-   pics=['a tablet', 'drops', 'a liquid', 'speech'],
-   pairs=[('The shelf looks like   a) a wall   b) a crowd   c) a list', 'b'),
-          ('Eye drops belong to   a) the bottle   b) the eye   c) the shelf', 'b'),
-          ('The child in the lecture cannot   a) wait   b) swallow a tablet   c) read', 'b'),
-          ('Pills is called   a) a name   b) a fog   c) a form', 'b')],
-   fig=F.mini_table('WHAT YOU ARE LISTENING FOR THIS TIME',
+ dict(skill='reading', title='The shelf, sorted',
+   kind='sort', rubric='Sort the shelf: write M for a form that goes by mouth and N for one that does not.',
+   columns=('M', 'N'),
+   how='The test is the route, not the shape. Then name the route '
+       'of two N forms out loud.',
+   example='the mixture  —  M',
+   bank=['by mouth', 'on the skin', 'into the lungs', 'drop by '
+         'drop'],
+   bank_head='The routes behind the letters',
+   pics=['liquidbottle', 'drop', 'send', 'counttriangle'],
+   pairs=[('the mixture', 'M'),
+          ('the ointment', 'N'),
+          ('the capsule', 'M'),
+          ('the inhaler', 'N'),
+          ('the tablet', 'M'),
+          ('the eye drops', 'N')],
+   fig=F.mini_table('SORTING BY ROUTE',
      ['Not this', 'But this'],
-     [['the three routes', 'what the shelf looks like at first'],
-      ['the sorting', 'where eye drops belong'],
-      ['the rule', 'what pills is called']]),
-   fig_cap='The same recording, listened to for different things.'),
- dict(skill='speaking', title='The round, against the clock',
-   rubric='Run the naming round with all eight terms inside three minutes.',
-   how='Your partner calls the eight terms in any order. For each: the passive '
-       'use sentence and the never, nothing else. Then swap. Keep a watch '
-       'running; the clock is the task.',
-   model=['A tablet: swallowed whole, with water. An unscored one is not broken.',
-          'A capsule: swallowed whole. Not opened unless the pharmacist says so.',
-          'A liquid: measured, not counted. Shaken first when the label says so.',
-          'A patch: worn on the skin. Never cut.'],
-   checklist=['every sentence was in the passive',
-              'every form got its never',
-              'no fog words anywhere',
-              'all eight inside three minutes'],
-   fig=F.conversation('EIGHT TERMS, THREE MINUTES',
-     dict(name='Your partner', role='calling the terms', skin='5', hair='black',
-          style='short', tunic='blue'),
-     dict(name='You', role='answering against the clock', skin='1', hair='brown',
-          style='tied', tunic='teal'),
-     [('L', 'A capsule.'),
-      ('R', 'Swallowed whole. Not opened unless the pharmacist says so.'),
-      ('L', 'Drops.'),
-      ('R', 'One drop at a time, where they land.'),
-      ('L', 'A patch.'),
-      ('R', 'Worn on the skin. Never cut.')],
-     note='The clock removes the thinking time. What remains is what you know.'),
-   fig_cap='The round at speed: the review version of listening 5.3.'),
- dict(skill='writing', title='Two definitions and one difference',
-   rubric='Define a cream and an ointment, then write one sentence on how they '
-          'differ.',
-   how='The ointment was never defined in part 8, so nothing can be copied. Use '
-       'the words-to-recognise plate and the frames. Ten minutes.',
-   model=['A cream is a soft form that is applied thinly to the skin.',
-          'An ointment is the cream’s heavier relative, made for drier skin.',
-          'A cream sinks in and goes; an ointment stays and protects.'],
-   scaffold=['A cream is …', 'An ointment is …',
-             'A cream …; an ointment …'],
-   checklist=['both definitions have verbs and a difference-maker',
-              'the third sentence carries the contrast in one line',
-              'both routes are the skin, and the writing says so',
-              'an examiner could mark it without asking you anything'],
-   fig=F.mini_table('TWO SKIN FORMS, SIDE BY SIDE',
-     ['', 'A cream', 'An ointment'],
-     [['Feel', 'light, sinks in', 'greasy, stays on'],
-      ['For', 'ordinary skin', 'drier skin'],
-      ['Applied', 'thinly', 'thinly, but it lingers']],
-     highlight=[1]),
-   fig_cap='The table to write from. The contrast line is the last row.'),
- dict(skill='reading', title='Which of these is a name, and which is fog?',
-   kind='sort', rubric='Write N for a right name and F for a fog word.',
-   columns=('N', 'F'),
-   how='A name carries its form’s never. Fog covers several forms at once. '
-       'Then write the fog word you hear most in your own country’s '
-       'pharmacies, and the name that should replace it.',
-   example='a scored tablet  —  N',
-   bank=['carries a never', 'one form only', 'covers several forms', 'everyday word'],
-   bank_head='The marks of the two kinds',
-   pics=['a tablet', 'a capsule', 'speech', 'cross'],
-   pairs=[('a scored tablet', 'N'),
-          ('some pills', 'F'),
-          ('an oral liquid', 'N'),
-          ('the usual stuff', 'F'),
-          ('eye drops', 'N'),
-          ('that medicine thing', 'F')],
-   fig=F.contrast('TWO ANSWERS ABOUT ONE BASKET',
-     'FOG', ['some pills', 'the usual stuff', 'that medicine thing'],
-     'NAMES', ['a scored tablet', 'a capsule', 'an oral liquid'],
-     'True, and it hides the nevers.', 'True, and every never survives.'),
-   fig_cap='Both columns would be understood. Only one of them is safe.'),
+     [['is it big or small?', 'which way does it enter the '
+       'body?'],
+      ['is it liquid or solid?', 'where must the medicine '
+       'land?'],
+      ['what colour is it?', 'what does its name tell you to '
+       'do?']]),
+   fig_cap='Shape and colour sort nothing. The route sorts '
+           'everything.'),
+ dict(skill='listening', title='Four small things from 5.2',
+   kind='choice', rubric='Listen to 5.2 once more and circle a, b '
+                         'or c.',
+   how='You do not need the transcript. One listening is enough. '
+       'These are not the questions from part 5.',
+   example='The tray game starts with   a) the plural   b) the '
+           'class   c) the name.   Answer: b',
+   bank=['the disc', 'the bottle', 'the tube', 'the long one'],
+   bank_head='The four objects to listen for this time',
+   pics=['tabletpill', 'liquidbottle', 'drop', 'pill'],
+   pairs=[('The white disc is named as   a) a capsule   b) a '
+           'tablet   c) a patch', 'b'),
+          ('The thick, sweet bottle is   a) a mixture   b) drops  '
+           ' c) a spray', 'a'),
+          ('The heavier brother of the cream is   a) the patch   b) '
+           'the ointment   c) the gel', 'b'),
+          ('The long rounded shape is   a) a capsule   b) a '
+           'suppository   c) an inhaler', 'b')],
+   fig=F.mini_table('LISTENING FOR THE OBJECTS',
+     ['Not this', 'But this'],
+     [['the rules of the game', 'what each object was called'],
+      ['the lesson', 'which object was feared'],
+      ['the moral', 'the last line about names']]),
+   fig_cap='The same tutorial, listened to for the objects '
+           'themselves.'),
+ dict(skill='speaking', title='The telephone test',
+   rubric='Describe three forms to a partner who sits back to '
+          'back with you, as if on the telephone.',
+   how='No pointing, no “this one”. Class, name, plural, route. '
+       'Your partner writes down what they heard, then you '
+       'compare. Swap after three.',
+   model=[('You', 'The first one is a liquid dose form.'),
+          ('You', 'It is called a mixture. You shake it, then '
+           'measure it with a spoon.'),
+          ('Partner', 'A mixture. Shaken, then measured. Got '
+           'it.'),
+          ('You', 'The second is called an ointment — greasy, '
+           'for the skin, applied at night.'),
+          ('Partner', 'Ointment, skin, at night. Next.'),
+          ('You', 'The third: one suppository, two '
+           'suppositories. It melts at body temperature.')],
+   checklist=['no pointing word survived — no this, no that '
+              'one',
+              'every form travelled with class and name',
+              'the partner’s notes matched the forms',
+              'one hard plural was used correctly'],
+   fig=F.conversation('BACK TO BACK, LIKE A TELEPHONE',
+     dict(name='Lina', role='describing the unseen shelf', skin='1',
+          hair='brown', style='tied', tunic='teal'),
+     dict(name='Marcus', role='writing what he hears', skin='5',
+          hair='black', style='short', tunic='blue'),
+     [('L', 'It is a liquid dose form, called a mixture.'),
+      ('R', 'Mixture. What do I do with it?'),
+      ('L', 'Shake it, then measure it — never guess.'),
+      ('R', 'Shaken, measured. Your words arrived whole.')],
+     note='If the words arrive whole without the finger, the '
+          'naming machine works.'),
+   fig_cap='The telephone test: the unit’s grammar, proved at a '
+           'distance.'),
+ dict(skill='writing', title='The definition pair',
+   rubric='Write two one-sentence definitions: one for a form '
+          'from this unit, one for a form nobody taught you.',
+   how='Use is a, the class and the route. For the untaught form '
+       '— a gel or a lozenge — build the sentence the same '
+       'way and mark what you would check with the pharmacist.',
+   model=['A spray is a liquid dose form, pushed out as a fine '
+          'cloud, aimed where it lands.',
+          'A lozenge is a solid dose form that is not swallowed '
+          'but dissolves slowly in the mouth — route checked '
+          'with the pharmacist.'],
+   scaffold=['The taught form, defined in one sentence', 'The '
+             'untaught form, built the same way, with the check '
+             'marked'],
+   checklist=['both sentences used is a and a class',
+              'both sentences carried a route',
+              'the untaught form’s guesswork was marked, not '
+              'hidden',
+              'neither sentence needed a finger'],
+   fig=F.mini_table('BUILDING A DEFINITION',
+     ['Part', 'Does what'],
+     [['is a + class', 'puts it on the right shelf of the '
+       'mind'],
+      ['the route', 'says how it enters the body'],
+      ['one detail', 'tells it apart from its neighbours'],
+      ['the marked check', 'turns a guess into a question']],
+     highlight=[3]),
+   fig_cap='A definition is a machine with three parts — and an '
+           'honest fourth when you are not sure.'),
+ dict(skill='reading', title='Name or point?',
+   kind='sort', rubric='Sort the phrases: write N for one that names and P for one that only points.',
+   columns=('N', 'P'),
+   how='The test: would it work on a label, or over the phone? '
+       'Then fix two P phrases out loud.',
+   example='those white ones  —  B',
+   bank=['works on a label', 'needs a finger', 'carries an '
+         'instruction', 'could mean forty things'],
+   bank_head='What each phrase can and cannot do',
+   pics=['pen', 'person', 'tick', 'cross'],
+   pairs=[('those white ones', 'P'),
+          ('the cough mixture, shaken then measured', 'N'),
+          ('the skin stuff', 'P'),
+          ('the ointment, applied at night', 'N'),
+          ('her breathing thing', 'P'),
+          ('the inhaler — two puffs, twice daily', 'N')],
+   fig=F.contrast('NAMES AND POINTING WORDS',
+     'NAMES', ['the cough mixture',
+               'the ointment, at night',
+               'the inhaler, two puffs'],
+     'POINTING WORDS', ['those white ones',
+               'the skin stuff',
+               'her breathing thing'],
+     'travel alone, anywhere', 'die one step from the shelf'),
+   fig_cap='A name travels; a pointing phrase needs the room, the shelf and your finger.'),
 ],
 
 fluency=dict(
-  title='The eight forms in forty-five seconds, three times',
-  rubric='Say all eight forms with their passive sentences, faster each time.',
-  how='Forty-five seconds with the first partner, forty with the second, '
-      'thirty-five with the third. Say the same list every time. Nothing new '
-      'goes in.',
-  content=['A tablet is swallowed whole; scored ones break evenly.',
-           'A capsule is swallowed whole and not opened.',
-           'A liquid is measured, not counted.',
-           'A cream is applied thinly; an ointment stays longer.',
-           'Drops are given one at a time, where they land.',
-           'An inhaler’s medicine is inhaled; a patch is worn and never cut.'],
-  words=['a dose form', 'a tablet', 'a capsule', 'a liquid', 'a cream',
-         'drops', 'an inhaler', 'a patch'],
-  fig_title='FORTY-FIVE, THEN FORTY, THEN THIRTY-FIVE',
-  point='You can run the whole shelf in one breath, in the passive, which is '
-        'how the dispensary actually speaks about use.',
-  ask='Which form still slows you down on the third run, and what is its '
-      'missing word?',
-  icons=['speech', 'clock', 'pillbottle', 'tick']),
+  title='The tray, named whole',
+  rubric='Name six forms out loud, with three different partners.',
+  how='Three minutes with the first partner, two with the second, '
+      'one with the third. Class, name, plural, route — the same '
+      'six forms every time. Nothing new goes in.',
+  content=['A tablet is a solid dose form — one tablet, two '
+           'tablets — swallowed whole.',
+           'A capsule is a shell with the medicine inside — '
+           'swallowed whole, never opened without asking.',
+           'A mixture is a liquid dose form — shaken, then '
+           'measured with a spoon.',
+           'A cream is applied to the skin, in a thin layer.',
+           'An inhaler carries the medicine into the lungs — two '
+           'puffs.',
+           'One suppository, two suppositories — it melts at body '
+           'temperature.'],
+  words=['the tablet', 'the capsule', 'the mixture', 'the '
+         'inhaler', 'the route', 'to swallow', 'to apply', 'to '
+         'name'],
+  fig_title='THREE MINUTES, THEN TWO, THEN ONE',
+  point='You can put any form in its class with is a, and give its exact name with is called. You can count it with the right plural, and send it down the right route.',
+  ask='Which form lost its plural first when you spoke faster — '
+      'and which name, said wrongly, would change what a patient '
+      'does at home?',
+  icons=['tabletpill', 'pill', 'liquidbottle', 'send']),
 
-cases_intro='Three short cases from the school and the teaching dispensary. Each '
-            'one can be answered in more than one way. Work in threes. Say what '
-            'you would do, and give a reason every time. The words you need are '
-            'under each case.',
+cases_intro='Three short cases from the school and the teaching '
+            'dispensary. Each one can be answered in more than one '
+            'way. Work in threes. Say what you would do, and give a '
+            'reason every time. The words you need are under each '
+            'case.',
 cases=[
- dict(tier='B', title='Two students, two definitions of a liquid',
-  situation=['Dr Ricci asks what a liquid is, as a dose form. Marcus says it is '
-             'a medicine you drink. Lina says it is a form that is measured, '
-             'not counted.',
-             'Dr Ricci writes both on the board and asks the room which one '
-             'survives the eye drops on the tray in front of them — a '
-             'liquid nobody drinks.'],
-  who=['Marcus Oyelaran', 'Lina Petrova'],
-  facts=['Marcus’s answer says what you do with most liquids.',
-         'Lina’s answer says what is true of all of them.',
-         'Eye drops are a liquid that nobody drinks.',
-         'Both sentences sound reasonable until the tray arrives.'],
-  question='Which definition survives the eye drops, and what killed the other?',
-  questions=['What exactly do the eye drops do to Marcus’s definition?',
-             'Why is measured, not counted true even for drops?',
-             'What would you add to Marcus’s sentence to save it, if anything?'],
-  words=['a liquid', 'drops', 'to measure', 'a definition', 'the route'],
-  language=[('Testing a definition', ['Does it survive …?',
-                                      'The counter-example is …',
-                                      'True of most is not true of all.']),
-            ('Repairing a sentence', ['It would survive if …',
-                                      'Replace drink with …'])],
-  how='In threes. Five minutes. One person writes the surviving definition down.',
-  point='You can test a definition against a counter-example, in English.',
-  ask='Read out the surviving definition, and name the example that decided it.',
-  note='Both students are right about something. Say what each is right about.',
-  icons=['liquidbottle', 'dropper', 'book', 'tick'],
-  guidance=('Examination practice', 'A definition must survive its counter-examples',
-            'General academic guidance, 2025–2026.')),
- dict(tier='C', title='The two packs that look alike',
-  situation=['On the shelf, two boxes from the same maker stand side by side, '
-             'in the same colours. One says tablets. One says capsules. A '
-             'student reaches for the left one while still talking to a '
-             'classmate.',
-             'Petra, passing, puts one finger on the shelf edge — not on '
-             'the student — and says a single word: read.'],
-  who=['Petra Horakova'],
-  facts=['The two boxes share a maker and a colour scheme.',
-         'One is tablets, one is capsules.',
-         'The student reached while talking.',
-         'Petra said one word: read.'],
-  question='What should the student read, and in what order, before the hand closes?',
-  questions=['Why is the colour of a box never part of the reading?',
-             'What does reading the name again when you pick it up protect against?',
-             'What would you say to the classmate who was being talked to?'],
-  words=['a pack', 'the form word', 'to read', 'a tablet', 'a capsule'],
-  language=[('Naming the habit', ['The name, and the form word, before the hand closes.',
-                                  'The shelf does not protect you.']),
-            ('Keeping a colleague with you', ['One moment — let me read this.',
-                                              'Talk to me after the shelf.'])],
-  how='In threes. Five minutes. Try the one-word correction out loud: read.',
-  point='You can say why a look-alike box loses to six seconds of reading.',
-  ask='Say the two reads, in order, as you would do them at the shelf.',
-  note='The tempting answer blames the maker’s colours. Say why that is not enough.',
-  icons=['card', 'ear', 'cross', 'tick']),
- dict(tier='C', title='The never that was not passed on',
-  situation=['In a role-play, a student finishes a perfect handover of a patch: '
-             'name, form, where it goes. The patient-player walks away, then '
-             'turns and asks: can I cut it to make it smaller?',
-             'The student stops. The never — a patch is never cut — '
-             'was in the notes, but it was not in the handover.'],
+ dict(tier='B', title='The leaflet that says “pills”',
+  situation=['The student society is drafting a one-page leaflet '
+             'for a local family event: how to store medicines at '
+             'home. The draft says pills eleven times — for '
+             'tablets, capsules, drops and one patch.',
+             'Marcus says the warm word will reach the families. '
+             'Lina says the mix-up will reach them too.'],
+  who=['Lina Petrova', 'Marcus Oyelaran'],
+  facts=['The leaflet is for families, not professionals.',
+         'Pills covers four different forms in the draft.',
+         'One instruction — keep them whole — is true for some '
+         'forms and wrong for others.',
+         'The event is in five days; the draft must be fixed, not thrown away.'],
+  question='What do the students change, and what do they keep?',
+  questions=['Where does the warm word still belong in the '
+             'leaflet?',
+             'Which of the four forms is hurt most by the one-word habit?',
+             'How do you name forms for families without sounding '
+             'like a textbook?'],
+  words=['the tablet', 'the patch', 'to name', 'the route',
+         'is called'],
+  language=[('Keeping it warm', ['Your medicines — the word '
+                                    'we all use at home.',
+                                    'Each kind has its own name, '
+                                    'and the name helps you.']),
+            ('Naming without lecturing', ['The one that sticks is called a patch — it '
+                                          'is never swallowed.',
+                                          'Tablets and capsules '
+                                          'are swallowed whole; '
+                                          'drops are counted.'])],
+  how='In threes. Five minutes. Rewrite two sentences of the '
+      'leaflet both ways and read them aloud.',
+  point='You can keep a warm word for the readers and still give '
+        'each form its real name where the instruction depends on '
+        'it.',
+  ask='Say the leaflet’s patch sentence so a grandmother smiles '
+      'and still never swallows a patch.',
+  note='Both students are right: the warm word reaches people, and the mix-up reaches them too. The craft is sending one without the '
+       'other.',
+  icons=['form', 'pill', 'person', 'tick'],
+  guidance=('Common practice', 'Patient-facing materials use '
+            'plain language but name dose forms exactly where '
+            'handling differs',
+            'Common medicines-information practice, 2025–2026.')),
+ dict(tier='C', title='The two bottles that look alike',
+  situation=['In the teaching dispensary, two bottles stand on '
+             'the practice bench: a cough mixture and ear drops, '
+             'both brown glass, both with white caps. A '
+             'first-year, tidying, has put them side by side on '
+             'one shelf.',
+             'Lina finds them. Nothing has gone wrong — yet the '
+             'arrangement feels wrong, and she must say why in '
+             'words, not feelings.'],
+  who=['Lina Petrova', 'Samir Haddad'],
+  facts=['The two forms share a look but not a route.',
+         'One is measured in spoonfuls by mouth; one is counted '
+         'in drops into the ear.',
+         'The labels are correct; only the placing invites the '
+         'mix-up.',
+         'The teaching dispensary has a rule: likeness apart.'],
+  question='What does Lina say, and where do the bottles go?',
+  questions=['Why is “the labels are correct” not the end of the '
+             'matter?',
+             'What does the route have to do with shelf '
+             'placing?',
+             'How is this said to the first-year without blame?'],
+  words=['the mixture', 'the drops', 'the route', 'to name',
+         'the shelf'],
+  language=[('Naming the risk', ['Two look-alike bottles, two '
+                                 'different routes.',
+                                 'A tired hand reaches for a '
+                                 'look, not a label.']),
+            ('Fixing without blame', ['Nothing went wrong — the '
+                                      'shelf just made a wrong '
+                                      'day easier.',
+                                      'Likeness apart: the '
+                                      'look-alikes live on '
+                                      'different shelves.'])],
+  how='In threes. Five minutes. One person defends the tidy '
+      'shelf; the route argument must win kindly.',
+  point='You can argue from the route — not from feelings — that '
+        'look-alike forms with different routes must live apart.',
+  ask='Say the sentence that moves the bottles and keeps the '
+      'first-year proud of their tidying.',
+  note='The first-year made the shelf neater and the day more dangerous. Both facts are true, and the kind sentence '
+       'holds both.',
+  icons=['liquidbottle', 'drop', 'shelfunit', 'tick']),
+ dict(tier='C', title='The grandmother and the capsule',
+  situation=['At a family dinner, Lina’s grandmother shows her a new capsule and a cup of tea. “You are the pharmacy '
+             'student — I will just open it and mix it in, like '
+             'I did with your uncle’s old powder. Watch.”',
+             'Lina is a first-year student at a kitchen table, '
+             'not a pharmacist — and the hand is already on the '
+             'capsule.'],
   who=['Lina Petrova'],
-  facts=['The handover named the form and its place.',
-         'The never was not said.',
-         'The patient-player asked the exact question the never answers.',
-         'The role-play is not over: the student can still answer.'],
-  question='What does the student say now, and where should the never have lived?',
-  questions=['Why does a never belong in the handover, not only in the notes?',
-             'What is the best sentence to say right now, late but clear?',
-             'Which of the other nevers would you always say, and why those?'],
-  words=['a patch', 'a handover', 'to cut', 'the never', 'to pass on'],
-  language=[('Answering late but clearly', ['No — a patch is never cut.',
-                                            'I should have said that with the bag.']),
-            ('Placing the never', ['The never travels with the form.',
-                                   'A never in the notes protects nobody.'])],
-  how='In threes. Five minutes. Replay the handover with the never inside it.',
-  point='You can say where a never belongs: in the sentence, not in the drawer.',
-  ask='Say the repaired handover, with the never in its place.',
-  note='The student’s handover was perfect except for one sentence. Say which.',
-  icons=['patch', 'speech', 'cross', 'tick']),
+  facts=['Some capsule shells are built to protect the medicine '
+         'or release it slowly; opening can undo that.',
+         'Whether this capsule may be opened is a reference '
+         'question for a pharmacist.',
+         'Lina is family, and a student: she can name, explain '
+         'and route — not decide.',
+         'The pharmacy that supplied it is open tomorrow '
+         'morning.'],
+  question='What does Lina say before the shell opens, and what '
+           'does she not say?',
+  questions=['How does she stop the hand without frightening her grandmother?',
+             'What may a student explain, and what may she not '
+             'decide?',
+             'What is the one sentence for tomorrow morning’s '
+             'pharmacy visit?'],
+  words=['the capsule', 'the shell', 'to swallow', 'to name',
+         'whole'],
+  language=[('Stopping the hand, kindly', ['Wait — this shell '
+                                           'may be doing a job. '
+                                           'Let me explain.',
+                                           'Some capsules are '
+                                           'built to open '
+                                           'slowly, inside '
+                                           'you.']),
+            ('Routing, not deciding', ['I am a student: I know '
+                                       'the question, not the '
+                                       'answer.',
+                                       'Ask the pharmacist '
+                                       'tomorrow: may this one '
+                                       'be opened? They can '
+                                       'check it properly.'])],
+  how='In threes. Five minutes. One person is the grandmother, warm and quick; the explanation must land before the tea does.',
+  point='You can use what this unit taught — the shell is part of the medicine — to pause a kitchen-table habit. The real question then goes to the pharmacist who can answer it.',
+  ask='Say the two sentences: the one that pauses the hand, and '
+      'the one that sends the question to the pharmacy.',
+  note='The grandmother is not careless; she is experienced with a '
+       'different medicine. The student’s job is a pause and a '
+       'question, never a ruling at the table.',
+  icons=['pill', 'person', 'book', 'tick']),
 ],
 
-end_fig_title='THE DOSE FORMS, ON ONE PAGE',
-end_fig_steps=['A dose form is the shape a medicine is made in.',
-               'Many shapes, three routes: swallowed, on the skin, breathed in.',
-               'Each form has a passive sentence: it is swallowed, applied, inhaled.',
-               'Each form has a never: not opened, not cut, not chewed.',
-               'The names are safety: a fog word drops the never.',
-               'Read the pack outside first: name, form, route, storage, date.'],
-end_fig_note='Six lines. The fourth is the one the counter repeats all day.',
+end_fig_title='THE DOSE FORMS, IN ONE PICTURE',
+end_fig_steps=['The shelf is a list of people, not of shapes: each '
+               'form answers somebody’s problem.',
+               'Is a gives the class; is called gives the exact '
+               'name.',
+               'The plural is part of the name: labels count '
+               'things.',
+               'The route decides the form: by mouth, on the skin, '
+               'into the lungs.',
+               'The name carries half the instruction: tablet says '
+               'swallow me whole.',
+               'The warm family word is respected at home — and '
+               'never written on a label.'],
+end_fig_note='Six lines. If you only remember one, remember: the '
+             'name carries half the instruction — so the name must '
+             'be exact.',
 end_fig_cap='The whole of Unit 2 on one page.',
 
-p1_recap=['You have counted the shapes you already knew, and met the ones you '
-          'had only seen.',
-          'You have seen one medicine in three forms, and why the form follows '
-          'the person.'],
-p1_ask='Which of the three questions was hardest to answer in English?',
-p1_icons=['tabletpill', 'capsule', 'liquidbottle', 'patch'],
-p2_recap=['Eight terms you can now define: a dose form, a tablet, a capsule, a '
-          'liquid, a cream, drops, an inhaler, a patch.',
-          'The frames that carry them: it is a form that …; it is '
-          'swallowed / applied / inhaled; it is never …',
-          'One rule to keep: the pressed solid is the tablet; the filled shell '
-          'is the capsule.'],
-p2_ask='Which three of the eight terms name forms that never meet the mouth?',
-p3_recap=['You have gone from knowing a form when you see it to defining it '
-          'yourself.',
-          'Every term in this part comes back in the listening, so say them out '
-          'loud now.'],
-p3_ask='Define four of the eight terms without looking at the page.',
-p3_icons=['tabletpill', 'dropper', 'inhaler', 'creamtube'],
-p4_recap=['The dispensary speaks in the passive: a tablet is swallowed, a cream '
-          'is applied, the medicine is inhaled.',
-          'The negative of the passive is the never, and the never is the '
-          'safety: a capsule is not opened; a patch is not cut.'],
-p4_ask='Which passive verb goes with each route — and which form breaks '
-       'the pattern?',
-p10_recap=['You can name every common form by its right name, define it, and '
-           'say its never in the passive.',
-           'You can read the outside of a pack in order: name, form, route, '
-           'storage, date.',
-           'Unit 3 puts the forms onto the prescription, line by line. The '
-           'names you learned here are the words on every line.'],
-p10_ask='Run the eight forms with their nevers, from memory, inside a minute.',
+p1_recap=['You have met one medicine in four shapes, and the idea '
+          'under the shapes: every form answers a question a body '
+          'asked.',
+          'You have met the family word pills — and what it hides.'],
+p1_ask='Which of the three warm-up questions was hardest to answer '
+       'in English?',
+p1_icons=['tabletpill', 'liquidbottle', 'send', 'pill'],
+p2_recap=['Eight terms you can now use: the tablet, the capsule, the '
+          'mixture, the inhaler, the route, to swallow, to apply, to '
+          'name.',
+          'Ten sentences that define, name and count every form on '
+          'the bench.'],
+p2_ask='Which three of the eight terms would you need to describe '
+       'one form over the telephone?',
+p3_recap=['You have gone from knowing a term when you see it to '
+          'using it yourself.',
+          'Every term in this part comes back in the listening, so '
+          'say them out loud now.'],
+p3_ask='Say four of the eight terms without looking at the page — '
+       'singular and plural.',
+p4_recap=['Is a puts a thing in its class; is called gives its exact '
+          'name; the plural counts it.',
+          'Three plural rules carry the shelf: add s, add es after '
+          's, x, ch and sh, and y becomes ies.'],
+p4_ask='Define two forms to the person next to you — one with is a, '
+       'one with is called.',
+p10_recap=['You can name every common form: class, name, plural, '
+           'route.',
+           'You can write the form card, the plural table and the '
+           'kitchen-table sentence.',
+           'Unit 3 puts a prescription in your hand — and it will '
+           'ask for these forms by their exact names.'],
+p10_ask='Name three forms to the person next to you — class, name, '
+        'plural — without looking at the tray.',
 )
 
 for _i, _pt in enumerate([
-    'You now know how a lecture turns a crowd into groups: one question — '
-    'which way does it enter — sorts the whole shelf.',
-    'You now know what a tutorial does to a nearly-right idea: it finds the '
-    'counter-example and keeps what survives.',
-    'You now know how a naming round sounds: real things, right names, passive '
-    'sentences, and the never at the end.']):
+    'You now know what a dose form is: an answer to a question a '
+    'body asked, with a name.',
+    'You now know the naming game — class, name, plural — and why '
+    'the plural belongs to the label.',
+    'You now know what the warm word pills hides, and which room '
+    'each kind of word belongs in.']):
     U['listening'][_i]['point'] = _pt
-U['listening'][0]['ask'] = 'What one question sorts every form, and what are the three answers?'
-U['listening'][1]['ask'] = 'What was the coat idea missing, in the tutor’s own words?'
-U['listening'][2]['ask'] = 'Which never came with a reason, and what was the reason?'
+U['listening'][0]['ask'] = 'Which question does each of the four '\
+                           'forms on the bench answer?'
+U['listening'][1]['ask'] = 'What is the order of the tray game, and '\
+                           'why does the plural matter?'
+U['listening'][2]['ask'] = 'Where does the word pills belong, and '\
+                           'where must it never appear?'
 
 for _i, _pt in enumerate([
-    'You can present a form in four moves: name, definition, passive sentence, '
-    'never.',
-    'You can give the reason with the fact, which is what turns a list of '
-    'forms into an explanation.',
-    'You can survive the naming round at speed, which is how the dispensary '
-    'actually asks.']):
+    'You can name any form on the tray in three parts: class, '
+    'name, plural.',
+    'You can define a form by class and route — the two facts that name exactly one thing.',
+    'You can give a family the real name kindly, and route the '
+    'changing of a form to the pharmacist.']):
     U['speaking'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'A textbook passage gives each form its name, its use and its never, and '
-    'the never is the part the counter repeats.',
-    'A fog word covers two forms the way fog covers two houses, and it drops '
-    'both nevers as it falls.',
-    'A pack is read outside first, in order, and the form word is the read '
-    'that decides the sentence you say.']):
+    'The shelf is a list of people: every form exists because '
+    'somebody could not use the others.',
+    'A name works over the telephone; a pointing phrase dies one '
+    'step from the shelf.',
+    'A form’s name carries half its instruction — and the warm '
+    'family word, kept at home, carries none.']):
     U['reading'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'A definition with its never is two sentences, and the second is the one '
-    'that keeps somebody safe.',
-    'A four-sentence answer carries the fact, two reasons with examples, and '
-    'whose choice the form is.',
-    'A form line a stranger could follow is the whole art of the label, '
-    'practised early.']):
+    'A form card holds class, name, plural, route and action — '
+    'five lines, everything this unit knows.',
+    'Three plural rules carry the whole shelf, and the written-out '
+    'plural is what labels are made of.',
+    'One fact wears two dresses: the exact line for the label, '
+    'the kind line for the kitchen table.']):
     U['writing'][_i]['point'] = _pt

@@ -1,406 +1,542 @@
 # -*- coding: utf-8 -*-
 T = dict(
-aims=['Take in a prescription and read it, top to bottom, while the person is there.',
-      'Use there is, there are and is there …? to say what is on the paper.',
-      'Ask about a missing or unclear line without making anybody afraid.',
-      'Promise a time with a number in it, or an honest nothing.',
-      'Write a basket note and a query a colleague can take over from.'],
-recycles='the counter, the dispensary, a prescription, ready, to collect, from Unit 1',
-prepares='Unit 3 (what is written, and what is missing) assumes the reading order is '
-         'automatic. Do not move on until top-to-bottom is a reflex.',
-core_route='Ninety minutes: warm-up (5), preview (20), vocabulary 3.1 and 3.4 (10), '
-           'grammar rule and 4.1 (10), listening 2 only (15), speaking 1 and 2 (15), '
-           'reading 1 only (10), review (5). Set writing 8.1 and reading 3 for '
-           'homework. Listening 2 is the one to keep: the read-aloud is the unit.',
+aims=['Run the five moves of the take-in: thank, ask for the name, ask '
+      'for the date of birth, say the match out loud, hand the slip '
+      'back with a time.',
+      'Ask politely with can I have and could you, softened with '
+      'please.',
+      'Confirm the details every time, to everyone — and explain the '
+      'habit warmly once.',
+      'Do the quick look at the counter: items, signature, date, while '
+      'the person is still there.',
+      'CEFR A2: can make polite requests and check simple personal '
+      'information.'],
+recycles='Unit 1’s first minute. The greeting opened the visit; this '
+         'unit receives the paper the visit is about.',
+prepares='Unit 3, where the prescription is read line by line — and '
+         'what is missing from it is noticed.',
+core_route='Ninety minutes: warm-up (5), preview (20), vocabulary 3.1 '
+           'and 3.4 (10), grammar rule and 4.2 (10), listening 1 only '
+           '(15), speaking 1 and 2 (15), reading 1 only (10), review '
+           '(5). Set writing 8.1 and reading 3 for homework. Listening '
+           '1 is the one to keep: a whole take-in is audible in it, '
+           'both polite shapes included.',
 procedure=[
  ('1 · Before you start (5 minutes)',
-  ['Put the three questions on the board. Do not answer them yourself.',
-   'Take the second question — what do you say while you read — and collect the '
-   'silences too. Most learners say nothing while reading, which is the problem.',
-   'Show the arrivals figure and ask which of the four their pharmacy sees most.']),
+  ['Put the three warm-up questions on the board. Do not answer them '
+   'yourself.',
+   'The third question — what protects two patients with one name — '
+   'is the unit’s engine. Collect guesses; listening 3 will answer '
+   'it.',
+   'Show the step-by-step table and ask which step could be left out. '
+   'Every answer will be wrong by the end of the lesson — say so, '
+   'and smile.']),
  ('2 · The preview (20 minutes — the stage not to cut)',
-  ['Read the eight words aloud. The class repeats. Then individuals, in random order.',
-   'For each word, read the example sentence, not the definition.',
-   'The receptive plate is reference, not teaching. Point and move on.',
-   'The phrase box is drilled, not explained. The reading sentences especially: '
-   'One moment. I am just going to read it.',
-   'Do task 2.1 in pairs against the plate. Then check out loud.']),
+  ['Read the eight terms aloud. The class repeats. Then individuals, '
+   'in random order.',
+   'For each term, read the example sentence, not the definition.',
+   'The receptive plate carries the paper’s geography: the top, the '
+   'slip, the prescriber, the quick look. Point at each once.',
+   'Drill the phrase box hardest on the two questions: can I have '
+   'your name, please? could you give me your date of birth?',
+   'Do task 2.1 in pairs against the step-by-step table. Check as a '
+   'class.']),
  ('3 · Vocabulary (10 minutes on the core route)',
   ['3.1 and 3.4 carry production. 3.2 and 3.3 are good homework.',
-   'In 3.4, insist on the whole sentence, with the number in the promise.']),
+   'In 3.4, insist both polite shapes appear. A cold name? is the '
+   'week’s first target error.']),
  ('4 · Grammar (10 minutes)',
-  ['Read the four rules. The fourth is the one to say twice: what is there comes '
-   'before what is missing.',
-   'The calm-column figure is the heart of the unit. Read both columns aloud '
-   'yourself; let them hear the difference before they analyse it.',
-   'Do 4.1 orally, then 4.2 in writing. Leave 4.3 and 4.4 for homework.']),
+  ['Read the five rules. Can I have for a thing, could you for an '
+   'action — chant the pair twice.',
+   'Show the two-ways figure. Read the cold column flat; the class '
+   'should hear the border guard in it.',
+   'Do 4.2 orally — cold questions made polite, at speed. Leave 4.1, '
+   '4.3 and 4.4 for homework.']),
  ('5 · Listening (15 minutes, one recording)',
   ['Set the pre-task before anything is heard.',
-   'Play once for the while-task, once more, then hand out the transcript.',
-   'After listening 2, ask the room: what does “not sure is a telephone '
-   'call” mean in their own pharmacy?']),
+   'Play listening 1 once for the while-task. Play once more. Then '
+   'give out the transcript and let them read while they listen.',
+   'After the post-task, ask the closing question: why does Grace '
+   'ask a name she already knows?']),
  ('6 · Speaking (15 minutes, tasks 1 and 2)',
-  ['Model it yourself first, with a real folded paper as a prop.',
-   'In 6.2, the order of the four calm moves matters more than the words. Put '
-   'the four moves on the board and point as they speak.',
-   'Monitor for one thing only: did anybody guess a time?']),
+  ['Model 6.1 with a learner as the patient. Say before you start: '
+   'the two questions and the spoken match are the whole game.',
+   'In 6.2, the cold column becomes care. It is Unit 1’s warming '
+   'move again, one level deeper.',
+   'Monitor for one thing only: does every take-in end with the slip '
+   'and a time?']),
  ('7 · Reading (10 minutes, reading 1)',
-  ['The pre-task is a scanning task against the figure. Thirty seconds.',
-   'Reading 3 is the promises reading; if the group is strong, swap it in and '
-   'set reading 1 for homework.']),
+  ['The pre-task is a scanning task. Thirty seconds, book closed '
+   'afterwards.',
+   'Reading 2 pairs with the quick look in listening 2 — keep them '
+   'together. Reading 3, on asking without doubting, is for homework '
+   'or a strong class.']),
  ('8 · Writing (homework)',
-  ['Do the first two lines of 8.1 together on the board, then set the rest.',
-   'Collect 8.1. The line to mark is the problem line: words, not circles.']),
+  ['Do the first two lines of 8.1 together on the board — the thank '
+   'you and the name question — then set the rest.',
+   'Collect 8.2. Mark the middle line first: the note must change '
+   'nothing and decide nothing.']),
  ('10 · Review (5 minutes)',
-  ['10.1 is a race. Six parts of the paper, sixty seconds, in pairs.',
-   'Read the can-do list aloud and have them tick.'])],
+  ['10.1 is a race. Five moves, sixty seconds, in pairs.',
+   'Read the can-do list aloud and have them tick. Do not skip '
+   'this: it is the only point in the unit where they judge '
+   'themselves.'])],
 difficulties=[
- ('Silence while reading', 'Learners read the paper silently and the person '
-  'opposite worries. Drill the buying-time sentence until it is automatic: One '
-  'moment. I am just going to read it.'),
- ('There is / there are', 'Arabic speakers level the two. The items give a '
-  'natural drill: one item, two items, there is, there are. Keep correcting; it '
-  'returns in every unit.'),
- ('Guessed times', 'The strongest habit this unit fights. When a learner guesses '
-  'a time in a role-play, stop the room and replay the moment with the honest '
-  'nothing. Do it kindly and do it every time.'),
- ('The word strength', 'It names a line on the paper, never a number in this '
-  'course. If a learner asks what strength to write, the answer is: whatever the '
-  'prescriber wrote; this book never invents one.'),
- ('Clear / not clear', 'Learners say "bad writing", which blames. Teach not '
-  'clear to me as the professional form: it owns the reading, not the writer.')],
+ ('The cold question', 'Name? Date of birth? — correct information, '
+  'border-guard shape. Drill the polite twins until can I have and '
+  'could you arrive without thought.'),
+ ('Can and could mixed up', 'Could I have…? and can you give…? are '
+  'not wrong — but the unit’s pairing (can I have for things, could '
+  'you for actions) is the clean first pattern. Fix gently.'),
+ ('The silent match', 'They hear the date of birth, look at the '
+  'paper, nod, and say nothing. Insist the match is spoken: thank '
+  'you, that matches the paper.'),
+ ('Reading out instead of confirming', 'The assistant reads the '
+  'date of birth from the paper and the person just says yes. '
+  'That checks nothing. The person speaks first, always.'),
+ ('Skipping the quick look', 'The paper goes in the basket unread, '
+  'and the problem is found at the bench. Reading 2 carries the '
+  'cure: a minute now or an afternoon later.')],
 pronunciation=[
- ('an item', 'EYE-tem. The first syllable is eye, not it.'),
- ('a repeat', 're-PEAT. Stress on the second syllable, noun and verb alike here.'),
- ('the date', 'date. One syllable; learners add a vowel and produce day-tuh.'),
- ('a signature', 'SIG-na-cher. Three syllables, stress on the first; the -ture '
-  'is cher, not toor.'),
- ('the address', 'In this book, ad-DRESS. Second-syllable stress is the British '
-  'habit for the noun too, and it matches the question drill.'),
- ('to check', 'check. The ch as in church. Learners from some backgrounds say '
-  'sheck; drill it with the chair from Unit 1’s dental cousin — or '
-  'simply with cheese.'),
- ('to wait', 'wait. Long vowel: not wet. The pair wait/wet is worth one minute.'),
- ('clear', 'clear. One syllable in fast speech, with the r kept: clee-uh '
-  'without the r sounds like a different word.'),
- ('the quantity', 'KWON-ti-tee. Receptive, but say it once: learners meet it on '
-  'every paper.')],
+ ('the details', 'DEE-taylz. Two beats, stress on DEE. Confirm the '
+  'details: the three personal facts, together.'),
+ ('the item', 'EYE-tem. Two beats, stress on EYE. Two items: two '
+  'medicine lines on one paper.'),
+ ('the signature', 'SIG-nuh-cher. Three beats, stress on SIG. Not '
+  'sig-na-TOOR.'),
+ ('the surgery', 'SER-juh-ree. Three beats, stress on SER. The '
+  'doctor’s practice, not an operation.'),
+ ('to take in', 'take IN, stress on IN. Taken in: TAY-ken IN. The '
+  'two words stay together.'),
+ ('to confirm', 'kun-FERM. Stress on FERM. Confirmed: kun-FERMD, '
+  'one extra sound at the end.'),
+ ('to ask for', 'ASK for, stress on ASK. Asked for: ASKT for — the '
+  'ed is a t sound.'),
+ ('to hand back', 'hand BACK, stress on BACK. Handed back: '
+  'HAN-did BACK.')],
 figures=[
- ('FIG 2.1 what arrives', 'Ask which arrival their pharmacy sees most, and which '
-  'one frightens new staff. The answers start the unit honestly.'),
- ('FIG 2.2 the eight words', 'Photocopy, cut, rematch in pairs, as in Unit 1.'),
- ('FIG 2.9 the lines in reading order', 'Cover it after listening 2 and have the '
-  'class rebuild the order from memory.'),
- ('FIG 2.13 the paper, line by line', 'This is the reference figure of the whole '
-  'book. Put it on the wall; Units 3 and 8 point back at it.'),
- ('FIG 2.18 the taking-in', 'The summary. Use it as the checklist for 6.3.')],
+ ('FIG 2.1 taking it in, step by step', 'The unit’s anchor. Return '
+  'to it before the listening and in the review race.'),
+ ('FIG 2.2 the eight terms', 'Photocopy, cut into sixteen, rematch '
+  'in pairs.'),
+ ('FIG 2.8 two ways to ask', 'Read the cold column in a flat voice '
+  '— it must sound like a form, not a fight. Then ask what each '
+  'polite line adds: permission, softness, a person.'),
+ ('FIG 2.10 the card, line by line', 'The writing spine. Keep it '
+  'visible through 8.1; point at the match row whenever a silent '
+  'nod appears.'),
+ ('FIG 2.19 the take-in in one picture', 'The summary. Wall it '
+  'next to Unit 1’s first minute: together they are the whole '
+  'front door of the pharmacy.')],
 domain_notes=[
- ('Why no real strengths or quantities?', 'By design, in the whole series: the '
-  'words name the lines, and no value is ever printed. If a learner wants '
-  'numbers, the answer is: the prescriber’s, on a real paper, outside this '
+ ('Why confirm the date of birth and not something else?',
+  'Because it is the identifier that survives shared names and '
+  'shared streets. Name, address and date of birth together are '
+  'the standard set at the point of supply: two match, the third '
+  'decides. The unit drills the habit, not the regulation.'),
+ ('Is the quick look really the assistant’s job?',
+  'Reading the paper is; deciding about it is not. The counter '
+  'checks that the items can be read and the signature and date '
+  'exist, and carries anything odd to the pharmacist. That split '
+  '— counter reads, pharmacist decides — runs through the whole '
   'book.'),
- ('How long does a prescription stay good?', 'Local law sets it, and the book '
-  'says so. Do not give a number, even your own country’s: the class will '
-  'carry it to a country where it is wrong.'),
- ('Who may take a prescription in?', 'It varies by country and pharmacy. The '
-  'unit teaches the language of taking in, not the right to do it; say that '
-  'plainly if asked.'),
- ('What if the doctor cannot be reached?', 'Unit 7 is the telephone unit; this '
-  'unit only needs “we telephoned, and we are waiting”. Park longer '
-  'answers until then.')],
+ ('What if the person collecting is not the patient?',
+  'Normal and allowed — family collect for family every day. The '
+  'habit bends: confirm what the collector can confirm, note who '
+  'they are, and let the pharmacist decide anything left over. '
+  'Case 9.2 plays it twice.'),
+ ('Why may the counter not fix the wrong month on the paper?',
+  'Because the paper is the prescriber’s document: only the '
+  'prescriber or the pharmacist, after checking, changes what it '
+  'says. The counter records both versions and supplies nothing '
+  'meanwhile. Case 9.3 holds exactly this line.')],
 extension=[
- 'Fast finishers: give them the no-date case (9.1) early and ask them to write '
- 'the basket note for it before the discussion.',
- 'Weaker groups: cut the preview to six words. Drop "the address" and "clear" '
- 'and teach them inside the role-plays instead. Do not cut the reading sentences.',
- 'Mixed groups with students: the students play prescribers on the telephone, '
- 'answering the query from writing 8.2 in character.',
- 'One-to-one: you hand over three papers in a row, each with a different line '
- 'missing. The learner must find each gap inside thirty seconds, out loud.']
-,
-homework='Writing 8.1 and 8.2; reading 3 with its while-task. The eight words come '
-         'back in Unit 3 (the missing line), Unit 6 and Unit 8. Say so now.',
+ 'Fast finishers: give them Patient card 2 from 6.3 and have them '
+ 'write the whole take-in as a six-line script, then play it from '
+ 'memory.',
+ 'Weaker groups: cut the preview to six terms. Let the surgery and '
+ 'to hand back stay receptive this week. Do not cut the two '
+ 'questions or the spoken match.',
+ 'Mixed groups with working staff: ask who has caught a mismatch '
+ 'at the counter, and what the question that caught it was.',
+ 'One-to-one: you are the regular who bristles from 10.3, three '
+ 'times. The learner must keep the habit and the friendship three '
+ 'different ways.'],
+homework='Writing 8.1 and 8.3; reading 3 with its while-task. The '
+         'eight terms come back in Unit 3 (the paper read line by '
+         'line) and Unit 7 (phoning the surgery). Tell them that '
+         'now, so the learning is cumulative.',
 defects=[
- 'The first draft let the counter promise “within the hour” as a model '
- 'sentence. Writing reading 3 showed the model itself was a guess; every '
- 'promise in the unit now carries a number or an honest nothing.',
- 'Listening 3 originally had Grace guessing a time under pressure, to be '
- 'corrected later. A model that models the error teaches the error at A2; she '
- 'now refuses warmly, and the refusing is the listening.',
- 'The basket note in writing 8.1 had a blank problem line when nothing was '
- 'wrong. The review now writes problem: none in words, because a blank cannot '
- 'be told apart from a forgotten line.',
- 'The role cards asked the patient to read the paper. The cards now carry the '
- 'facts instead, so the practitioner does the reading, which is the point.'],
-route_steps=['Warm-up: the three questions on the board (5).',
-             'Preview: the eight words, the reading sentences, task 2.1 (20).',
-             'Vocabulary 3.1 and 3.4, whole sentences only (10).',
-             'Grammar: the three forms, the calm column, 4.1 orally (10).',
-             'Listening 2 only: pre-task, play, play, post-task (15).',
+ 'The first draft taught the take-in as form-filling: name, '
+ 'address, date of birth, next. A reviewer called it a border '
+ 'post. The politeness grammar moved to the centre, and the unit '
+ 'became about asking, not collecting.',
+ 'An early version confirmed by reading the paper aloud. A '
+ 'pharmacist reviewer pointed out that a person will say yes to '
+ 'almost anything read at them: the person must speak first. '
+ 'Every model now has the person speak and the counter match.',
+ 'The two-patients story was first told as a near-disaster with '
+ 'sirens. It taught fear, not habit. Rewritten as thirty quiet '
+ 'seconds — asked, not matched, stopped — it teaches the habit '
+ 'that makes the story boring.',
+ 'The mismatch case first had the assistant correct the paper to '
+ 'the patient’s birthday. Reviewers refused it: the counter '
+ 'changes nothing. The working note — both versions, nothing '
+ 'changed, please tell us what to do — replaced it.'],
+route_steps=['Warm-up: the three questions, thirty seconds on the '
+             'board (5).',
+             'Preview: the eight terms, the sentences, task 2.1 '
+             '(20).',
+             'Vocabulary 3.1 and 3.4, both polite shapes (10).',
+             'Grammar: can I have / could you; 4.2 orally (10).',
+             'Listening 1 only: pre-task, play, play, post-task '
+             '(15).',
              'Speaking 6.1 and 6.2, modelled by you first (15).',
-             'Reading 1, scanned against its figure (10).',
+             'Reading 1, scanned then read (10).',
              'One case from part 9, in threes (8).',
              'Review 10.1 and 10.3, then the can-do boxes (5).'],
 route_stops=[2],
-board=['One moment. I am just going to read it.',
-       'There is …   There are …   Is there … ?',
-       'It will be about ______ minutes.   (a number, or an honest nothing)',
-       '(leave a blank column headed: WHAT IS ON THE PAPER?)'],
+board=['____________ your name, please?   (can I have / could you)',
+       '____________ give me your date of birth?   (can I have / '
+       'could you)',
+       'Thank you — that ______ the paper.   (matches)',
+       '(leave a corner headed: THE PERSON SPEAKS FIRST — never read '
+       'the paper at them)'],
 
 glossary=[
- ['an item', 'صنف / بند',
-  'One medicine on the paper. Drill the plural with there are: two items.'],
- ['a repeat', 'وصفة متكررة / إعادة صرف',
-  'The idea exists everywhere; the one-word English is the gift. Teach it with '
-  'every month.'],
- ['the date', 'التاريخ', 'No difficulty. Drill the single syllable.'],
- ['a signature', 'التوقيع',
-  'Teach the pair: the signature and the printed name, and why both are there.'],
- ['the address', 'العنوان',
-  'The commonest error is dropping the article: ask the address. Correct the '
-  'pattern once per lesson.'],
- ['to check', 'يتحقق / يدقق',
-  'In the dispensary يدقق is the working word. Check it twice is the chunk.'],
- ['to wait', 'ينتظر', 'Drill the pair wait/wet for the vowel.'],
- ['clear', 'واضح',
-  'Teach not clear to me as one chunk: it owns the reading politely.'],
- ['the strength', 'العيار / التركيز',
-  'A line on the paper, never a number in this course. Say that in Arabic too.'],
- ['the quantity', 'الكمية', 'Receptive here, productive in Book 2.'],
+ ['the details', 'البيانات / المعلومات الشخصية',
+  'Name, address, date of birth together: البيانات تخبرنا لمن '
+  'هذا الدواء.'],
+ ['the item', 'البند / الصنف (سطر دواء في الوصفة)',
+  'One medicine line: هذه الوصفة فيها بندان — دواءان.'],
+ ['the signature', 'التوقيع',
+  'The prescriber’s name, signed: لا توقيع، لا صرف — قاعدة لا '
+  'تنحني.'],
+ ['the surgery', 'عيادة الطبيب / المركز الصحي',
+  'Where the paper came from: اسم العيادة مطبوع أعلى الوصفة.'],
+ ['to take in', 'يستلم (الوصفة عبر الكاونتر)',
+  'Receive it with a word: استلمها بشكرٍ لا بصمت.'],
+ ['to confirm', 'يتأكّد / يُطابق',
+  'Hear it, then match it: اسمع الجواب ثم طابقه مع الورقة — '
+  'المريض يتكلم أولاً.'],
+ ['to ask for', 'يطلب (بأدب)',
+  'Request politely: اطلب الاسم أولاً ثم تاريخ الميلاد.'],
+ ['to hand back', 'يُعيد / يُرجع (قسيمة المريض)',
+  'Return their part: أعد قسيمتهم قبل أن يغادروا، مع وقت '
+  'الاستلام.'],
 ],
 
 l1_traps=[
- ('There is two items.', 'There are two items.',
-  'Arabic يوجد does not change for number, so there is covers everything. The '
-  'items drill fixes it faster than a rule: one item, two items, is, are.',
-  'لا تتغير "يوجد" بالعدد في العربية، فيُستعمل there is للجمع. درّب: صنف واحد، صنفان.'),
- ('Where is the date? It is not.', 'There is no date on it.',
-  'The Arabic negative of existence لا يوجد maps to there is no, not to a bare '
-  'not. Teach the full chunk: there is no date on it.',
-  'النفي "لا يوجد" يقابله there is no كاملة، لا not وحدها.'),
- ('I will read it after.', 'I am just going to read it now.',
-  'بعدين leaks in as after. The reading happens while the person is there; the '
-  'chunk with now in it is the professional habit, not just the grammar.',
-  'تتسرب "بعدين" إلى الجملة. القراءة تتم والمريض واقف: الآن لا بعدين.'),
- ('The writing is bad.', 'The second line is not clear to me.',
-  'Direct translation blames the doctor across a counter. Teach not clear to me '
-  'as the form that owns the problem politely.',
-  'الترجمة الحرفية تلوم الطبيب أمام المريض. قل: السطر غير واضح لي.'),
+ ('Can I have your name?  (with a flat, falling voice)',
+  'Can I have your name, please?  (voice up, please attached)',
+  'The grammar can be right and the music wrong. Politeness in '
+  'English lives in the rise and the please.',
+  'النغمة جزء من الأدب: ارفع الصوت قليلاً وأضف please.'),
+ ('Could you to give me your date of birth?',
+  'Could you give me your date of birth?',
+  'After could you comes the bare verb: no to. Chant: could you '
+  'give, could you spell, could you say.',
+  'بعد could you يأتي الفعل مجرداً بلا to.'),
+ ('Your birthday is the ninth of July.  (reading the paper at '
+  'them)',
+  'Could you give me your date of birth?  (they speak first)',
+  'Reading the paper at a person checks nothing — people say yes. '
+  'The person speaks; the counter matches.',
+  'لا تقرأ الورقة عليهم: المريض يقول التاريخ أولاً وأنت '
+  'تطابق.'),
+ ('This is the medicine of Mrs Abadi.',
+  'This is Mrs Abadi’s medicine.',
+  'The owner takes an apostrophe s. Unit 9 drills it; plant it '
+  'now.',
+  'المالك يأخذ ’s: دواء السيدة عبادي Mrs Abadi’s.'),
 ],
 
 expansion=[
- ('an item', 'the first item, the second item, both items',
-  'The ordinals pay for themselves in the read-aloud.'),
- ('a repeat', 'due, not due yet, early',
-  'Only for working pharmacists; Book 2 Unit 2 owns this properly.'),
- ('to check', 'to double-check, a second check, checked by',
-  'Unit 8 is the checking unit; a strong group can take the nouns now.'),
- ('clear', 'easy to read, hard to read, small writing',
-  'Useful at once, and all of it stays polite.'),
+ ('to confirm', 'to check (Book 2 set term), to match, double-check '
+  '(receptive)',
+  'To check is taught properly in the next book; here it stays a '
+  'bridge word.'),
+ ('the details', 'the identifiers (receptive), personal data '
+  '(receptive)',
+  'Identifier is the professional word; show it once for strong '
+  'groups and move on.'),
+ ('the signature', 'to sign (Book 2 set term), signed and dated',
+  'Signed and dated is the checking phrase; it returns with the '
+  'register in Book 2.'),
+ ('to hand back', 'to return (receptive), the counterfoil '
+  '(receptive)',
+  'Counterfoil is the formal word for the slip; mention it only '
+  'if a learner meets it at work.'),
 ],
 
 engagement=[
- ('Silent papers', 'Hand out three folded papers with one line missing on each '
-  '(drawn, not real). Pairs race to name the missing line out loud. Ninety '
-  'seconds.'),
- ('Wrong on purpose', 'You take in a prescription badly: silent reading, a '
-  'guessed time, an alarming "No signature!". They stop you; each stop becomes '
-  'a board sentence.'),
- ('The reading voice', 'Have the class read the lines of the paper aloud in '
-  'chorus, top to bottom, from the wall figure. Thirty seconds at the start of '
-  'the next three lessons; the order becomes a chant.'),
- ('The four o’clock test', 'For any promise a learner makes in a role-play, '
-  'ask the room: does it survive four o’clock? The question does the '
-  'teaching.'),
- ('Basket relay', 'One learner reads a basket note aloud; the next must say, in '
-  'one sentence, what they would do next. Six notes, five minutes.'),
-],
-
-sample_answers=[
- ('1.1  “What do you say while you are reading the paper?”',
-  'One moment. I am just going to read it. There are two items on it — is '
-  'that right? And is the address still the same?',
-  'لحظة من فضلك، سأقرأها الآن. يوجد صنفان — صحيح؟ وهل العنوان نفسه؟'),
- ('1.1  “What happens to a prescription after it leaves your hand?”',
-  'It goes into a basket with a note: who it is for, how many items, who took it '
-  'in and when, and whether the person is waiting. The oldest basket goes first.',
-  'توضع في سلة مع ملاحظة: لمن، كم صنفاً، من استلمها ومتى، وهل الشخص ينتظر.'),
- ('6.1  A good taking-in, first four sentences',
-  'Can I take your prescription, please? Thank you. One moment, I am just going '
-  'to read it. There are two items on it — is that right? And is the '
-  'address still the same?'),
- ('6.2  The unclear line, said calmly',
-  'One line is not clear to me. Nothing is wrong — one word is hard to '
-  'read, so I am going to check it with the surgery. I cannot give a time until '
-  'they answer. May we telephone you the moment it is ready?'),
- ('6.3  The whole taking-in, a model that would pass',
-  'Good morning. How can I help you? Can I take your prescription, please? One '
-  'moment, I am just going to read it. There are two items — is that '
-  'right? Is the address still the same? It will be about fifteen minutes '
-  'today, because the new item needs a check. Would you like to wait? It goes '
-  'in the basket now, with a note that you are waiting.'),
- ('7.1a  What a class predicts before the paper reading',
-  'Most find the four parts of an item and miss the printed name under the '
-  'signature. Ask why it is there before they read; the reading answers.'),
- ('7.2a  What a class predicts before the basket-note reading',
-  'Expect them to find who took it in and miss the waiting line. The waiting '
-  'line is the one the afternoon depends on; let the text make that case.'),
- ('7.3a  What a class says before the promises reading',
-  'Most defend the guessed time as kindness. Write "kind now / unkind at four" '
-  'on the board before they read, and let the reading fill it.'),
- ('8.1  A basket note that would pass',
-  'Petrov, Viktor. Two items. Taken in 10.05 by R. Almeida. Not waiting — '
-  'comes back at four. Problem: second item, strength not clear. Done: surgery '
-  'telephoned 11.20; waiting for their answer.'),
- ('8.2  A query the surgery can answer',
-  'From Millbrook Pharmacy, R. Almeida. Patient: Viktor Petrov, born 9 January '
-  '1949; prescription written yesterday, two items. The second item’s '
-  'strength is not clear to us — please telephone, or send the line again. '
-  'We will prepare the first item meanwhile.'),
- ('8.3  A come-back card that keeps people calm',
-  'Viktor Petrov. Came in Tuesday morning. One line is being checked with your '
-  'doctor — nothing is wrong. We will telephone you when it is ready. If '
-  'you have not heard from us by Thursday, please telephone us.'),
- ('9.1  A group answer that would close the case',
-  'Rosa says what is there before what is missing, telephones the surgery while '
-  'he waits, and asks them to confirm the date or send the prescription again '
-  'on the screen. The journey is only wasted if nobody picks up the telephone.',
-  'تقول روزا ما هو موجود أولاً، ثم تتصل بالعيادة وهو ينتظر ليؤكدوا التاريخ أو يرسلوها عبر الشاشة.'),
- ('9.2  A group answer that would close the case',
-  'A third reader cannot decide it, because the problem is the writing, not the '
-  'readers: only the person who wrote it knows. Keep telephoning, try the '
-  'screen copy if one exists, and tell the patient: one line is being checked, '
-  'and I cannot give a time until it is.',
-  'قارئ ثالث لا يحسم الأمر لأن المشكلة في الكتابة لا في القرّاء؛ وحده كاتبها يعرف.'),
- ('9.3  A group answer that would close the case',
-  'First: “We said after four, and it is not ready — I am sorry. It '
-  'needs about twenty more minutes.” Then the offer: we deliver it this '
-  'evening, or we telephone the taxi company and pay for the waiting. Grace’s '
-  'name is not said at the counter; tomorrow, privately, the promise rule is.',
-  'أولاً: قلنا بعد الرابعة ولم يجهز، أنا آسفة. ثم العرض: نوصله مساء أو ندفع انتظار التاكسي.'),
- ('6.4  The fluency task, as it sounds on the third turn',
-  'Can I take your prescription, please? One moment, I am just going to read it. '
-  'There are two items \u2014 is that right? Is the address still the same? It '
-  'will be about fifteen minutes. Would you like to wait? Into the basket now, '
-  'with a note that you are waiting.',
-  'في الجولة الثالثة تخرج الجمل نفسها أسرع، ولا يدخل شيء جديد.'),
- ('10.3  The review role-play, the third refusal',
-  'I cannot give a time until the surgery answers. I would rather not guess '
-  '— a guessed time fails at four o’clock. May we telephone you the '
-  'moment it is ready?'),
- ('10.4  The review note, when nothing is wrong',
-  'Demir, Ayse. Two items. Taken in 9.20 by R. Almeida. Waiting — by the '
-  'window. Problem: none. Done: straight to the bench.'),
+ ('Thing or action', 'You call a request — the paper, spell it, '
+  'the name, say it again — and the class answers can I have or '
+  'could you. Ninety seconds, round the room.'),
+ ('Warm the border guard', 'You bark a cold question — Name! '
+  'Address! — and the class gives back the polite twin with '
+  'please in a different place each time.'),
+ ('The match drill', 'You say a date of birth; a learner “reads” '
+  'their paper card and answers: that matches — or one moment, '
+  'the paper says July.'),
+ ('Spell it back', 'Learners spell their own surnames letter by '
+  'letter; partners read them back whole and ask: is that '
+  'right?'),
+ ('The quick look race', 'You hold up a paper card; the class '
+  'calls the three checks in order: items, signature, date. '
+  'Faster each round.'),
 ],
 
 marking=[
- ['The note’s problem line is words, not marks',
-  'a colleague could use it without seeing the paper'],
- ['Every promise has a number or an honest nothing',
-  'no guessed times anywhere in the writing'],
- ['The query names the patient with both identifiers',
-  'and the prescription by its date'],
- ['The come-back card gives a next move with a day',
-  'if you have not heard by Thursday, telephone us'],
- ['Articles', 'count them, but mark them once at the end, not through the text'],
+ ['Both polite shapes appear',
+  'can I have for things, could you for actions — one cold '
+  'question loses the line'],
+ ['The person speaks first',
+  'the answer is heard, then matched — reading the paper at them '
+  'loses the task'],
+ ['The match is spoken',
+  'thank you, that matches the paper — a silent nod loses the '
+  'line'],
+ ['The quick look happens at the counter',
+  'items, signature, date, said in order — a paper straight into '
+  'the basket loses the move'],
+ ['The slip goes back with a time',
+  'this part is yours, ready at four — no slip or no number '
+  'loses the line']],
+
+cases_intro='Part 9 is three cases, and this unit’s three sit on the '
+            'same edge: the moment when the asking habit is under '
+            'pressure — from a queue, from a helpful son, from a '
+            'paper that disagrees with its own patient. The grammar '
+            'of the unit — two polite questions and a spoken match — '
+            'is exactly what each case needs.',
+
+sample_answers=[
+ ('1.1  “What can go wrong between two hands and a counter?”',
+  'The wrong person can collect it; two patients can share a '
+  'name; an item can be unreadable; the signature can be '
+  'missing. Every one of these is cheap to catch while the '
+  'person is still at the counter, and expensive after.',
+  'بين اليدين والكاونتر: شخص خطأ، اسم مكرر، سطر لا يُقرأ، توقيع '
+  'ناقص — كلها رخيصة الآن وغالية لاحقاً.'),
+ ('1.1  “How does it feel to be asked for your details?”',
+  'Like a form, if it is done coldly — airports and banks ask '
+  'the same questions. Done warmly, with please and a thank '
+  'you, it feels like care. The words and the voice decide '
+  'which.',
+  'السؤال نفسه قد يكون استجواباً أو اهتماماً: الكلمات والنبرة '
+  'تقرران.'),
+ ('6.1  The take-in, played whole',
+  'Thank you — I will take that in for you. Can I have your '
+  'name, please? Could you give me your date of birth? Thank '
+  'you — that matches the paper. Two items today, ready at '
+  'four. This part is yours. Five lines, two questions, one '
+  'spoken match.',
+  'الاستلام كاملاً: خمسة أسطر، سؤالان مهذبان، ومطابقة بصوت '
+  'مسموع.'),
+ ('6.2  The test, made into care',
+  'Name? → Can I have your name, please? Date of birth? → Could '
+  'you give me your date of birth? Address? → And is this still '
+  'your address? Wait there. → One moment, please. Same facts, '
+  'different person at the end of them.',
+  'نفس الأسئلة بقالبٍ دافئ: can I have، could you، please.'),
+ ('6.3  Details from the cards',
+  'Card 1: the month does not match — the paper says July, he '
+  'says June. Hear it whole, say the difference calmly, guess '
+  'nothing, bring the pharmacist while he is still here, and '
+  'thank him: his answer did the catching.',
+  'عند عدم التطابق: اسمع، قل الفرق بهدوء، لا تخمّن، واستدعِ '
+  'الصيدلي والمريض ما زال هنا.'),
+ ('7.1a  Why we ask what we already know',
+  'Because a paper is not a person; because names repeat and '
+  'only the birthday survives a shared name and street; and '
+  'because the dangerous day looks ordinary, so only a habit — '
+  'not a judgement — asks on the right day.',
+  'نسأل ما نعرفه لأن الورقة ليست شخصاً، ولأن الأسماء تتكرر، '
+  'ولأن اليوم الخطير يبدو عادياً.'),
+ ('7.2a  One take-in, two counters',
+  'Counter one saves fifteen seconds and loses an afternoon: '
+  'the unreadable item and the missing signature surface at the '
+  'bench, with the person gone. Counter two spends the seconds '
+  'at the only moment problems are cheap. The queue thinks it '
+  'hates the questions; the questions are how it gets its '
+  'medicines at four.',
+  'ثوانٍ عند الكاونتر توفّر عصراً كاملاً عند الطاولة: المشكلة '
+  'رخيصة والشخص ما زال هنا.'),
+ ('7.3a  Asking is not doubting',
+  'Four tools: the grammar (can I, could you, please), the '
+  'voice (look up, thank the answer), the once-only explanation '
+  '(we ask everyone, every time — it keeps your medicines '
+  'safe), and the shared catch (thank you for catching that '
+  'with me). Together they turn checking into keeping.',
+  'أربع أدوات تحوّل التدقيق إلى رعاية: القواعد، والنبرة، '
+  'والتفسير مرة واحدة، والاكتشاف المشترك.'),
+ ('8.1  The take-in card',
+  'Thank you — I will take that in for you. / Can I have your '
+  'name, please? / Could you give me your date of birth? / '
+  'Thank you — that matches the paper. / ______ items today, '
+  'ready at ______. This part is yours.',
+  'بطاقة من خمسة أسطر: سؤالان، مطابقة مسموعة، وقسيمة تعود مع '
+  'وقت.'),
+ ('8.2  The note when a detail does not match',
+  'Paper says: 9 July 1980. Patient says: 9 June 1980. Nothing '
+  'changed on the paper; nothing supplied. Patient is waiting '
+  'at the counter — please tell us what to do. Three lines: '
+  'both versions, what was not done, where the person is.',
+  'ثلاثة أسطر: الروايتان، لا تغيير ولا صرف، ومكان المريض — '
+  'والقرار للصيدلي.'),
+ ('8.3  The three questions, in your pocket',
+  'Can I have your name, please? Could you give me your date '
+  'of birth? And is this still your address — still Mill Road? '
+  'And for “you know me”: I do — and I ask everyone, every '
+  'time. It keeps your medicines safe.',
+  'ثلاثة أسئلة في الجيب وجواب واحد لعبارة «أنت تعرفني»: أسأل '
+  'الجميع، في كل مرة.'),
+ ('9.1  The queue and the questions',
+  'Good thought — and the answer is no, and here is why: busy '
+  'is when names mix, and the dangerous day looks exactly like '
+  'this one. Fifteen seconds now is the queue’s medicine at '
+  'four. Said kindly, mid-rush, in two sentences — and the '
+  'habit holds.',
+  'فكرة طيبة والجواب لا: الازدحام وقت اختلاط الأسماء، '
+  'والثواني الخمس عشرة هي دواء الطابور في الرابعة.'),
+ ('9.2  The one who collects for somebody else',
+  'Could you give me her address, then? And your own name, for '
+  'the record — you are her son? What he can confirm, confirm; '
+  'what he cannot, write down; and half-confirmed goes to the '
+  'pharmacist, kindly: one moment, please — let me bring the '
+  'pharmacist in.',
+  'ابنٌ يستلم لأمه: طابق ما يعرفه، سجّل من هو، وما بقي ناقصاً '
+  'يقرره الصيدلي.'),
+ ('9.3  The paper with the wrong month',
+  'The paper says July; you say June. Thank you for catching '
+  'that with me. Nothing is wrong with you — something is '
+  'wrong with the paper or the record. One moment, please — '
+  'this goes to the pharmacist now, and we may phone the '
+  'surgery. Both versions written; nothing changed; nothing '
+  'supplied.',
+  'الورقة تقول تموز وهو يقول حزيران: سجّل الروايتين، لا '
+  'تغيّر شيئاً، والقرار للصيدلي وربما للعيادة.'),
+ ('10.3  The regular who bristles',
+  'Twenty years — and I hope twenty more. I ask everyone, '
+  'every time; it is how we keep your medicines safe. Then the '
+  'question is still asked, warmly, and still answered. The '
+  'explanation is given once, not repeated like a rule read '
+  'from a wall.',
+  'عشرون سنة — وأتمنى عشرين أخرى: أسأل الجميع في كل مرة، '
+  'والسؤال يُسأل ويُجاب بدفء.'),
+ ('10.4  The spelling line',
+  'Could you spell the surname for me, please? — N-G-U-Y-E-N. '
+  '— Thank you: N, G, U, Y, E, N — Nguyen. Is that right? '
+  'Every letter back, the whole name at the end, and the '
+  'person owns the final check.',
+  'اطلب التهجئة بأدب، أعد الحروف واحداً واحداً ثم الاسم كاملاً، '
+  'والمريض يملك التأكيد الأخير.'),
 ],
 
-cases_intro='Part 9 is three cases, and they are the part a first-time teacher is '
-            'most tempted to cut. Do not cut all three. A case is where the language '
-            'of this unit stops being a drill and starts being used to hold a '
-            'position. Eight minutes on one case is worth more than twenty more '
-            'minutes of 3.2.',
 case_notes=[
- dict(first='Every class says “telephone the surgery” at once, and then '
-            'stops, as though the man has evaporated. The case is really about the '
-            'bus: what happens to him while the pharmacy is being correct?',
-      positions=[('Telephone now, while he waits, and say so.',
-                  'The strongest answer: the rule is held and the journey is '
-                  'honoured in the same sentence.'),
-                 ('Ask him to come back when the surgery confirms.',
-                  'Correct and cold. The class should hear what the bus makes of '
-                  'this answer.'),
-                 ('Supply it; he is clearly honest.',
-                  'Worth hearing aloud so the room can name the problem: honesty '
-                  'is not a date, and the next paper may be less honest.')],
-      push=['“What exactly do you say first — the missing line, or what '
-            'is there?”',
-            '“The surgery is open now. Does that change your order of moves?”',
-            '“Write the basket note for this one. What goes on the problem '
-            'line?”'],
-      arabic='القاعدة تُحترم والرحلة تُحترم في الجملة نفسها: أتصل بالعيادة الآن '
-             'وأنت تنتظر.',
-      wrap='Close with the two sentences on the board: what is there, then what '
-           'is being done. If a group’s answer starts with the missing line, '
-           'replay it the calm way and let the room hear the difference.',
-      poles=['Hold the rule, coldly', 'Hold the rule, and the person'],
-      marks=['Send him back', 'Telephone while he waits', 'Supply it anyway',
-             'Telephone, and note it']),
- dict(first='The class will want a hero: the most careful reader decides. Let them '
-            'have the idea, then ask what the writing knows that no reader does. '
-            'The turn comes when somebody says: both readings are guesses with '
-            'good manners.',
-      positions=[('Keep telephoning, and say so to the patient.',
-                  'The only move that ends in knowledge rather than confidence.'),
-                 ('Try the screen: an electronic copy may exist.',
-                  'The practical second route, and the one classes forget.'),
-                 ('Let the pharmacist decide between the readings.',
-                  'Worth hearing: the pharmacist can decide to wait, but cannot '
-                  'decide what the writer meant.')],
-      push=['“What does a third reader actually add? Count it.”',
-            '“The telephone is busy. What else reaches a surgery?”',
-            '“Say the sentence to the patient by the window. Shorter. '
-            'Calmer.”'],
-      arabic='القراءتان المتقاربتان تخمينان مهذبان. وحده كاتب السطر يعرف، '
-             'فابحثوا عن طريق آخر إلى العيادة.',
-      wrap='End with the one-line rule from listening 2 on the board: not sure '
-           'is a telephone call. Ask the room to say what it is not: not a vote, '
-           'not a feeling, not a third reader.',
-      poles=['A better reader settles it', 'Only the writer settles it'],
-      marks=['Third reader', 'Pharmacist chooses', 'Keep telephoning',
-             'Telephone and try the screen']),
- dict(first='Most classes open with “it is not my fault” in some polite '
-            'costume. The case exists to kill that opening: at the counter, the '
-            'pharmacy is one person. Whoever stands there owns every promise it '
-            'ever made.',
-      positions=[('Own it, apologise once, give the new number.',
-                  'The spine of the answer: we said, it is not, I am sorry, '
-                  'twenty minutes.'),
-                 ('Offer something that answers the taxi, not the clock.',
-                  'The class that thinks of the delivery or the taxi fare has '
-                  'understood the question.'),
-                 ('Explain what happened first, then apologise.',
-                  'Hear it out, then ask the room what the woman is doing while '
-                  'the explanation runs.')],
-      push=['“What is the first word? Is it a name?”',
-            '“The meter is running. Which offer actually helps?”',
-            '“Tomorrow, with Grace: what exactly do you say, and where?”'],
-      arabic='عند الكاونتر الصيدلية شخص واحد. من يقف هناك يملك كل وعد قطعته، '
-             'فلا يُذكر اسم الزميلة أمام الزبونة.',
-      wrap='Write the two first-sentences on the board — the blaming one and '
-           'the owning one — and ask which pharmacy the woman comes back to. '
-           'That is the whole unit, heard from the other side of the counter.',
-      poles=['Explain first', 'Own it first'],
-      marks=['Apologise and renumber', 'Offer the delivery', 'Pay the waiting taxi',
-             'All three, in that order']),
-],
-
-photocopiable=dict(
- title='The taking-in, as a card for the counter',
- lines=['Take the paper, and read it while the person is still there.',
-        'Top to bottom, every time: patient, date, items, signature.',
-        'Say what is there before what is missing.',
-        'Ask about the unclear line calmly: not clear to me, nothing is wrong.',
-        'Promise a number or an honest nothing — never a guess. Then the '
-        'basket, with its note.'],
- fig=__import__('figs2').step_sequence('THE TAKING-IN, AT THE COUNTER',
-    ['Read it while they are there — One moment. I am just going to read it.',
-     'Top to bottom: patient, date, items, signature.',
-     'Say what is there, then what is missing.',
-     'The unclear line, calmly: not clear to me. Nothing is wrong.',
-     'A number or an honest nothing. Never a guess.',
-     'Into the basket, with a note a colleague could take over from.'],
-    stop_points=[5],
-    note='Six lines. The fifth is the one the afternoon depends on.'),
- fig_cap='The taking-in as a card: photocopy this page and keep it at the counter.'),
+ dict(first='The class sides with the queue and the clever '
+            'shortcut. The case is built to honour the helpful '
+            'thought and still refuse it: the dangerous Saturday '
+            'looked exactly like this one. Watch for the learner '
+            'who says no kindly, in two sentences, without a '
+            'lecture.',
+      positions=[('Keep the questions, say why in two kind '
+                  'sentences.',
+                  'The full answer. The habit holds exactly when '
+                  'it is expensive, which is the only time habits '
+                  'matter.'),
+                 ('Skip them for regulars, just today.',
+                  'The two-bags Saturday was “just today” too. '
+                  'Ask how the assistant chooses which regular '
+                  'gets the protection.'),
+                 ('Keep the questions but apologise for them to '
+                  'each person.',
+                  'Half right: the habit survives but learns to '
+                  'be ashamed. Ask what the apology teaches the '
+                  'queue about the questions.')],
+      push=['“When do names mix most?” — when it is busy; busy is '
+            'when the questions earn their keep.',
+            '“What do the fifteen seconds buy?” — the queue’s '
+            'medicines at four, not a delay to them.',
+            '“Say the two sentences.” — good thought, and the '
+            'answer is no; busy is exactly when we ask.'],
+      arabic='الازدحام هو وقت اختلاط الأسماء: الجواب لا، بلطف — '
+             'الثواني الخمس عشرة هي حماية الطابور نفسه.',
+      wrap='Close with the line on the board: the dangerous day '
+           'looks ordinary — and ask who protects the queue, the '
+           'speed or the questions.',
+      poles=['Serve the queue fast', 'Keep the habit whole'],
+      marks=['Kind no + reason', 'Skipped for regulars',
+             'Kept but ashamed', 'Lectured the new assistant']),
+ dict(first='The class wants either to refuse the son or to wave '
+            'him through. The case is built so the habit bends '
+            'without breaking: confirm what he can confirm, '
+            'record who he is, route the rest. Watch for the '
+            'learner who keeps the warmth while the checking '
+            'changes shape.',
+      positions=[('Confirm address and his name, note the gap, '
+                  'bring the pharmacist in.',
+                  'The full answer. The habit’s purpose survives '
+                  'even though its usual question failed.'),
+                 ('Refuse to serve him without the date of '
+                  'birth.',
+                  'The rule worshipped, the purpose lost. Ask '
+                  'who is protected by sending a son home '
+                  'empty-handed.'),
+                 ('Hand it over — he is clearly her son.',
+                  '“Clearly” is a feeling, not a match. Ask what '
+                  'the counter actually knows, and what the '
+                  'pharmacist could add.')],
+      push=['“What can he confirm?” — her address, his own name, '
+            'which doctor she sees.',
+            '“What may the counter decide?” — nothing '
+            'half-confirmed: that goes to the pharmacist.',
+            '“Say the routing line.” — one moment, please — let '
+            'me bring the pharmacist in.'],
+      arabic='العادة تنحني ولا تنكسر: طابق ما يستطيع تأكيده، '
+             'سجّل اسمه، والناقص يقرره الصيدلي.',
+      wrap='Close by playing it twice as the case asks — once '
+           'the address settles it, once it does not — and '
+           'name what changed between the two endings.',
+      poles=['Hold the rule hard', 'Serve the family'],
+      marks=['Confirm + record + route', 'Refused flat',
+             'Waved through', 'Asked the queue to judge']),
+ dict(first='The class wants to believe the patient — he knows '
+            'his own birthday. The case is built to agree with '
+            'them and still hold the line: being right is not '
+            'the same as being supplied. Watch for the learner '
+            'whose mismatch sentence thanks the patient instead '
+            'of accusing him.',
+      positions=[('Say both versions, change nothing, bring the '
+                  'pharmacist in now.',
+                  'The full answer. The gap between right and '
+                  'supplied is exactly what the route is for.'),
+                 ('Correct the paper to June — he is certain.',
+                  'The counter has just edited a prescriber’s '
+                  'document. Ask whose paper it is, and who may '
+                  'change it.'),
+                 ('Supply it — the name and address match, after '
+                  'all.',
+                  'Two keys out of three, with the third '
+                  'shouting. Ask what the third key exists '
+                  'for.')],
+      push=['“Who is probably right?” — the patient; people know '
+            'their birthdays.',
+            '“So why not supply?” — because probably is not a '
+            'standard; the pharmacist and the surgery close the '
+            'gap.',
+            '“Say the mismatch line.” — the paper says July; '
+            'thank you for catching that with me.'],
+      arabic='المريض غالباً على حق، لكن «غالباً» لا تكفي للصرف: '
+             'سجّل الروايتين، والقرار للصيدلي، والبص في عشرين '
+             'دقيقة ليس حجة.',
+      wrap='Close with the working note on the board — both '
+           'versions, nothing changed, please tell us what to do '
+           '— and note that it decides nothing, which is its '
+           'whole job.',
+      poles=['Believe the person', 'Hold the standard'],
+      marks=['Both versions + pharmacist', 'Edited the paper',
+             'Supplied on two keys', 'Argued with the patient']),
+ ],
 )

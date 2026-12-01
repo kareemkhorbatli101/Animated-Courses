@@ -202,4 +202,7 @@ ICON_FOR = {
  'dispensary': 'door', 'bench': 'shelfunit', 'shelf': 'shelfunit',
  'hold': 'tick', 'there is': 'tick', 'there are': 'counttriangle',
  'behind / next to / above': 'shelfunit', 'through / past / to': 'door',
+ 'mixture': 'liquidbottle', 'route': 'door', 'name': 'pen',
+ 'is a …': 'tick', 'is called …': 'pen',
+ 'what is it called?': 'book', 'the plural': 'counttriangle', 'plural': 'counttriangle',
 }

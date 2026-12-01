@@ -186,4 +186,9 @@ ICON_FOR = {
  'collect': 'door', 'counter': 'shelfunit', 'opening hours': 'clock',
  'I am': 'person', 'i am': 'person', 'this is': 'tick', 'from … to': 'clock',
  'we are open': 'door',
+ 'details': 'form', 'confirm': 'tick', 'ask for': 'person',
+ 'hand back': 'send', 'item': 'pill', 'signature': 'pen', 'surgery': 'door',
+ 'take in': 'form',
+ 'can I have …?': 'form', 'can i have …?': 'form',
+ 'could you …?': 'person', 'please': 'tick', 'here you are': 'send',
 }

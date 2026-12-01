@@ -1,451 +1,538 @@
 # -*- coding: utf-8 -*-
 T = dict(
-aims=['Name the common dose forms by their right names, and refuse the fog words.',
-      'Define each form with a difference-maker, and give its never.',
-      'Use the passive of use: is swallowed, is applied, is inhaled.',
-      'Read the outside of a pack in order: name, form, route, storage, date.',
-      'Write definitions, a four-sentence answer and label lines in the register.'],
-recycles='the shelves, the fridge, a basket and the bench, from Unit 1',
-prepares='Unit 3 (the prescription, line by line) assumes the form names are '
-         'automatic: every line of the paper carries one. Do not move on until '
-         'they are.',
-core_route='Ninety minutes: warm-up (5), preview (20), vocabulary 3.1 and 3.4 '
-           '(10), grammar rule and 4.1 (10), listening 1 only (15), speaking 1 '
-           'and 2 (15), reading 2 only (10), review (5). Set writing 8.1 and '
-           'reading 3 for homework. Reading 2 is the case, and the case is the '
-           'unit’s heart: do not cut it.',
+aims=['Name the common dose forms in three parts: class with is a, '
+      'name with is called, and the written-out plural.',
+      'Match each form to its route: by mouth, on the skin, into the '
+      'lungs, drop by drop.',
+      'Say why one medicine is made in several forms — the shelf as a '
+      'list of people.',
+      'Hold the boundary: students name and explain; changing a form '
+      '(opening, crushing, mixing) is the pharmacist’s question.',
+      'CEFR A2.2: can define everyday professional objects and give '
+      'and ask for exact names.'],
+recycles='Unit 1’s map of the dispensary. The shelves walked past '
+         'last week now get their contents named.',
+prepares='Unit 3, where the prescription asks for these forms by '
+         'name, line by line.',
+core_route='Ninety minutes: warm-up (5), preview (20), vocabulary 3.1 '
+           'and 3.4 (10), grammar rule and 4.1 (10), listening 2 only '
+           '(15), speaking 1 and 2 (15), reading 1 only (10), review '
+           '(5). Set writing 8.1 and reading 3 for homework. '
+           'Listening 2 is the one to keep: the whole naming game is '
+           'audible in it, plurals included.',
 procedure=[
  ('1 · Before you start (5 minutes)',
-  ['Put the three questions on the board. Do not answer them yourself.',
-   'The first question is a race in their own language: shapes in one minute. '
-   'Keep the list on the board; English names land on it all lesson.',
-   'Show the eight-shapes figure and ask which they have used themselves.']),
+  ['Put the three warm-up questions on the board. Do not answer them '
+   'yourself.',
+   'The third question — the everyday word for all medicines in '
+   'their language — is the unit’s engine. Collect the words; '
+   'listening 3 will hold them up to the light.',
+   'Show the one-medicine-four-shapes table and ask why a factory '
+   'would bother. Reading 1 answers; let them guess first.']),
  ('2 · The preview (20 minutes — the stage not to cut)',
-  ['Read the eight terms aloud. The class repeats. Then individuals, in random '
-   'order.',
+  ['Read the eight terms aloud. The class repeats — singular AND '
+   'plural, every time.',
    'For each term, read the example sentence, not the definition.',
-   'The words-to-recognise plate is reference, not teaching. Point and move on.',
-   'The frames are drilled, not explained: it is swallowed, it is applied, it '
-   'is never cut.',
-   'Do task 2.1 in pairs against the plate. Then check out loud.']),
+   'The receptive plate carries the rarer forms: the ointment, the '
+   'patch, the suppository, the spray. Point at each once.',
+   'Drill the phrase box hardest on is a against is called — the '
+   'class defines, the name picks out.',
+   'Do task 2.1 in pairs against the four-shapes table. Check as a '
+   'class.']),
  ('3 · Vocabulary (10 minutes on the core route)',
   ['3.1 and 3.4 carry production. 3.2 and 3.3 are good homework.',
-   'In 3.4, insist on the difference-maker. "A tablet is a medicine" earns '
-   'nothing; say so kindly and ask for the pressed solid.']),
+   'In 3.4, insist on the full three-part answer. A bare name '
+   'without its class is this week’s first target error.']),
  ('4 · Grammar (10 minutes)',
-  ['Read the four rules. The fourth is the one to say twice: the passive is '
-   'accuracy, not politeness.',
-   'The two-column figure is the register lesson: read both columns aloud and '
-   'let them hear the shelf’s voice.',
-   'Do 4.1 orally, then 4.2 in writing. Leave 4.3 and 4.4 for homework.']),
+  ['Read the five rules. The three plural rules — s, es, ies — are '
+   'the ones to chant twice.',
+   'Show the pointing/naming figure. Read the pointing column and '
+   'ask what it needs that the naming column does not: a finger, '
+   'and the room.',
+   'Do 4.1 orally — is a, is called, plurals at speed. Leave 4.2, '
+   '4.3 and 4.4 for homework.']),
  ('5 · Listening (15 minutes, one recording)',
   ['Set the pre-task before anything is heard.',
-   'Play once for the while-task, once more, then hand out the transcript.',
-   'After listening 1, put the one sorting question on the board: which way '
-   'does it enter?']),
+   'Play listening 2 once for the while-task. Play once more. Then '
+   'give out the transcript and let them read while they listen.',
+   'After the post-task, ask the closing question: why does Petra '
+   'demand the plural every single time?']),
  ('6 · Speaking (15 minutes, tasks 1 and 2)',
-  ['Model the thirty-second form yourself first, badly: all names, no nevers. '
-   'Let them catch it.',
-   'In 6.2, the whys are the task; a pair that finishes early answered too few.',
-   'Monitor for one thing only: is every use sentence in the passive?']),
- ('7 · Reading (10 minutes, reading 2)',
-  ['The pre-task is a scanning task against the record figure. Thirty seconds.',
-   'Read the fog paragraph aloud yourself; it is the best two minutes in the '
-   'unit. Then let them finish silently.']),
+  ['Model 6.1 with a learner pointing at the tray figure. Class, '
+   'name, plural — say the order before you start.',
+   'In 6.2, the definition game, watch the clues: class and route '
+   'name one thing; colour and size name forty.',
+   'Monitor for one thing only: does every unknown form get a '
+   'question instead of a guess?']),
+ ('7 · Reading (10 minutes, reading 1)',
+  ['The pre-task is a scanning task. Thirty seconds, book closed '
+   'afterwards.',
+   'Reading 2 pairs with the telephone test in the review — keep '
+   'them together. Reading 3, on the word pills, is for homework or '
+   'a strong class.']),
  ('8 · Writing (homework)',
-  ['Do one definition-plus-never together on the board, then set the rest.',
-   'Collect 8.1. The line to mark is the never: passive, and the right one '
-   'for the form.']),
+  ['Do the first form card of 8.1 together on the board — the '
+   'tablet, five lines — then set a different form for each '
+   'learner.',
+   'Collect 8.2. Mark the ies column first: suppositories, spelled '
+   'out, is the exam favourite.']),
  ('10 · Review (5 minutes)',
-  ['10.1 is a race. Five reads of a pack, sixty seconds, in pairs.',
-   'Read the can-do list aloud and have them tick.'])],
+  ['10.1 is a race. Six forms sorted by route, sixty seconds, in '
+   'pairs.',
+   'Read the can-do list aloud and have them tick. Do not skip '
+   'this: it is the only point in the unit where they judge '
+   'themselves.'])],
 difficulties=[
- ('The fog words', 'Pills will surface in the first five minutes. Do not ban '
-  'it; box it, the way the tutor in reading 2 does, and let the class name '
-  'what it hides. A banned word hides; a boxed word teaches.'),
- ('The passive', 'Arabic speakers reach for the you-form, which is natural '
-  'speech. Keep both registers alive: the you-column is for a patient at the '
-  'counter; the is-column is for the shelf, the label and the examination.'),
- ('Tablet versus capsule', 'The difference-maker is pressed against loose, '
-  'not the shell. Listening 2 exists for this; do not pre-teach it.'),
- ('Suppository', 'The class will laugh once. Let them, then give the form its '
-  'dignity: it is the form patients most need explained, which makes it the '
-  'professional’s form more than any other.'),
- ('Drops and their places', 'Learners want drops to be one thing. Drops '
-  'follow the place they land; the lecture’s sentence settles it, so '
-  'quote it rather than re-explaining.')],
+ ('The bare name', 'Learners answer “tablet” and stop. Drill the '
+  'three-part shape until class and plural arrive attached: a solid '
+  'dose form, called a tablet, one tablet, two tablets.'),
+ ('Is a against is called', 'It is a capsule and it is called a '
+  'capsule blur together. Keep the jobs apart: is a classifies; is '
+  'called names. The question what is it called? belongs to the '
+  'second only.'),
+ ('The plural left as a guess', 'Boxs, suppositorys. Chant the '
+  'three rules — add s; es after s, x, ch, sh; consonant and then '
+  'y becomes ies — and write the hard ones out in full.'),
+ ('Pointing words in English', 'This one, that stuff, the white '
+  'ones — fluent-sounding and empty. The telephone test exposes '
+  'them kindly: words that need a finger die on the phone.'),
+ ('The student who rules on capsules', 'Somebody will say their '
+  'family opens capsules all the time. Do not argue the case; '
+  'teach the boundary. Whether one capsule may be opened is a '
+  'reference question for a pharmacist — the student’s line is the '
+  'pause and the question.')],
 pronunciation=[
- ('a dose form', 'DOHS form. The s of dose is soft, not z: doze is sleeping.'),
- ('a tablet', 'TAB-let. Stress on the first syllable.'),
- ('a capsule', 'CAP-syool. Two syllables, stress on the first.'),
- ('a liquid', 'LIK-wid. The qu is kw; learners drop the w.'),
- ('a cream', 'creem. One syllable, long vowel; not crem.'),
- ('drops', 'drops. The final s must be heard: it is nearly always plural.'),
- ('an inhaler', 'in-HAY-ler. Stress on the second syllable, and the h is '
-  'sounded: in-AY-ler is a different-sounding word.'),
- ('a patch', 'patch. The tch as in match; learners say pash.'),
- ('an ointment', 'OYNT-ment. Receptive, but say it once: the oi is the oi '
-  'of oil.')],
+ ('the tablet', 'TAB-let. Two beats, stress on TAB. Tablets: '
+  'TAB-lets, the s crisp.'),
+ ('the capsule', 'KAP-syool. Two beats, stress on KAP. Capsules: '
+  'KAP-syoolz.'),
+ ('the mixture', 'MIKS-cher. Two beats, stress on MIKS. Not '
+  'mix-TOOR.'),
+ ('the inhaler', 'in-HAY-ler. Three beats, stress on HAY. To '
+  'inhale: in-HAYL.'),
+ ('the route', 'ROOT, like the root of a tree. Not ROWT in this '
+  'profession.'),
+ ('to swallow', 'SWOL-oh. Two beats, stress on SWOL. Swallowed: '
+  'SWOL-ohd.'),
+ ('to apply', 'uh-PLY. Stress on PLY. Applied: uh-PLYD, one '
+  'syllable more in writing than in sound.'),
+ ('to name', 'NAYM, one syllable, long ay. Named: NAYMD.')],
 figures=[
- ('FIG 2.1 the eight shapes', 'Cut it up for the naming round in 6.3; the '
-  'cards are the equipment the task needs.'),
- ('FIG 2.2 the eight terms', 'Photocopy, cut, rematch in pairs, as always.'),
- ('FIG 2.10 tablet and capsule side by side', 'Cover one column after '
-  'listening 2 and have the class rebuild it row by row.'),
- ('FIG 2.13 the forms table', 'The reference figure of the unit: on the wall. '
-  'Units 3 and 6 point back at it.'),
- ('FIG 2.18 the dose forms on one page', 'The summary. Use it as the '
-  'checklist for the fluency task.')],
+ ('FIG 2.1 one medicine, four shapes', 'The unit’s anchor. Return '
+  'to it before the lecture and in the review sort.'),
+ ('FIG 2.2 the eight terms', 'Photocopy, cut into sixteen, rematch '
+  'in pairs — singular matched to plural.'),
+ ('FIG 2.8 pointing against naming', 'Read the pointing column '
+  'aloud and mime the finger. Then cover the shelf: the column '
+  'dies. The naming column survives anything.'),
+ ('FIG 2.10 the form card, line by line', 'The writing spine. Keep '
+  'it visible through 8.1; point at the plural row whenever an s '
+  'goes missing.'),
+ ('FIG 2.19 the dose forms in one picture', 'The summary. Wall it '
+  'next to Unit 1’s map: the room, then the things in the room, '
+  'named.')],
 domain_notes=[
- ('Why no strengths, ever?', 'By design, in the whole series: the forms have '
-  'names here, never numbers. If a learner asks what strength a tablet is, '
-  'the answer is: whatever the prescriber wrote, on a real paper, outside '
-  'this book.'),
- ('May a capsule ever be opened?', 'The book says: not unless the pharmacist '
-  'says so. Which capsules, and when, is a clinical question; the sentence '
-  'the class needs is the referral itself: ask the pharmacist.'),
- ('What about forms this unit skips?', 'Granules, injections, pessaries and '
-  'the rest exist and are not A2 work. If a learner names one, welcome it, '
-  'put it on the board, and say which unit of the later books owns it.'),
- ('Is crushing ever allowed?', 'The case in reading 2 is about the words, '
-  'not the clinical answer. If the class asks the clinical question, the '
-  'answer is the referral: that decision belongs to the pharmacist with the '
-  'pack in hand, never to a coursebook.')],
+ ('Is the tablet really the “king of forms”?',
+  'As teaching shorthand, yes: it is the cheapest exact dose to '
+  'make, ship and store, so it is the default when nothing about '
+  'the patient argues otherwise. Every other form exists because '
+  'something about a patient did argue otherwise.'),
+ ('Why so much weight on plurals?',
+  'Because labels count things. Take two tablets is a counted '
+  'instruction, and dispensing software, labels and registers all '
+  'carry written plurals. A wrong plural on a bench document reads '
+  'as a wrong count at worst and carelessness at best.'),
+ ('Is opening a capsule really forbidden?',
+  'Not forbidden — conditional. Some capsules may be opened and '
+  'sprinkled; many must not be, because the shell controls where '
+  'or how fast the medicine is released. The point for students: '
+  'the answer lives in the reference sources and belongs to the '
+  'pharmacist, never to a guess. That boundary returns in Book '
+  '2’s reference unit.'),
+ ('Do professionals really avoid the word “pills”?',
+  'On labels and records, yes — the exact form name is the '
+  'standard, because handling differs by form. In speech with '
+  'patients, professionals often meet the family word and then '
+  'attach the exact name, which is precisely the double skill the '
+  'unit teaches.')],
 extension=[
- 'Fast finishers: give them the ointment-versus-cream review task early, and '
- 'ask for a third pair of forms contrasted the same way.',
- 'Weaker groups: cut the preview to six terms. Drop "a dose form" and "an '
- 'inhaler" and teach them inside the lecture instead. Do not cut the nevers.',
- 'Mixed groups with working pharmacists: the pharmacists bring (empty) packs '
- 'from their own shelves and run the naming round with real boxes.',
- 'One-to-one: you hold up the picture cards in random order against a timer; '
- 'the learner gives name, passive sentence and never, and the timer falls '
- 'lesson by lesson.']
-,
-homework='Writing 8.1 and 8.2; reading 3 with its while-task. The eight terms '
-         'come back in Unit 3 (every line of the prescription names a form), '
-         'Unit 6 and Unit 10. Say so now.',
+ 'Fast finishers: give them the untaught forms — a gel, a lozenge, '
+ 'a foam — and have them build is-a definitions with the check '
+ 'marked, as in the review writing task.',
+ 'Weaker groups: cut the preview to six terms. Let the route and '
+ 'to name stay receptive this week. Do not cut the plurals or is '
+ 'called.',
+ 'Mixed groups with working staff: ask which look-alike bottles '
+ 'live apart on their shelves at work, and who decided that.',
+ 'One-to-one: play the tray game with real objects from a pencil '
+ 'case — class, name, plural for erasers and pens — then switch '
+ 'to the forms. The grammar transfers in one step.'],
+homework='Writing 8.1 and 8.2; reading 3 with its while-task. The '
+         'eight terms come back in Unit 3 (the prescription asks for '
+         'forms by name) and Unit 6 (one instruction per form). Tell '
+         'them that now, so the learning is cumulative.',
 defects=[
- 'The first draft defined the forms by their look (round, two-coloured), and '
- 'the tutorial then had nothing to sharpen. The definitions now carry the '
- 'build — pressed against loose — and the look stays in the pictures '
- 'where it belongs.',
- 'The case originally ended with the near-miss story. It now ends with the '
- 'class writing fog sentences themselves, because a trap a learner builds '
- 'is remembered longer than a trap a learner hears about.',
- 'The pack-reading procedure listed the five reads without their reasons; a '
- 'procedure without reasons is a poster, not a lesson. Each read now carries '
- 'its because, and the finger-and-voice habits were added from the same '
- 'logic.',
- 'The naming round first ran on written prompts. It now runs on the cut-up '
- 'picture cards, because the dispensary’s real prompt is a thing in the '
- 'hand, not a word on a page.'],
-route_steps=['Warm-up: the shapes race, then the three questions (5).',
-             'Preview: the eight terms, the frames, task 2.1 (20).',
-             'Vocabulary 3.1 and 3.4, difference-makers required (10).',
-             'Grammar: the passive, the two columns, 4.1 orally (10).',
-             'Listening 1 only: pre-task, play, play, post-task (15).',
+ 'The first draft taught twelve forms in the set. Nobody could '
+ 'say any of them by Friday. Eight terms with four receptive '
+ 'spares replaced it: the tray game needs depth, not coverage.',
+ 'An early version defined forms by appearance — small, white, '
+ 'round. The telephone test exposed the whole approach: colour '
+ 'and size name nothing. Every definition was rebuilt on class '
+ 'and route.',
+ 'The pills discussion was first written as a lecture against '
+ 'sloppy language. A reviewer called it unkind to every '
+ 'grandmother in the room. It was rewritten as two students who '
+ 'love the warm word and still see what it hides.',
+ 'The capsule case first had Lina explain which capsules may be '
+ 'opened. A pharmacist reviewer stopped it: a first-year cannot '
+ 'carry that knowledge, and the book must not model the guess. '
+ 'Her line is now the pause and the question to the pharmacy.'],
+route_steps=['Warm-up: the three questions, the family words on the '
+             'board (5).',
+             'Preview: the eight terms, singular and plural, task '
+             '2.1 (20).',
+             'Vocabulary 3.1 and 3.4, three-part answers (10).',
+             'Grammar: is a / is called / plurals; 4.1 orally (10).',
+             'Listening 2 only: pre-task, play, play, post-task '
+             '(15).',
              'Speaking 6.1 and 6.2, modelled by you first (15).',
-             'Reading 2, the fog paragraph read aloud by you (10).',
+             'Reading 1, scanned then read (10).',
              'One case from part 9, in threes (8).',
              'Review 10.1 and 10.3, then the can-do boxes (5).'],
 route_stops=[2],
-board=['A ______ is a form that ______.   Its never: it is not ______.',
-       'it is swallowed · it is applied · it is inhaled',
-       'name · form · route · storage · date',
-       '(leave a blank column headed: WHAT DOES THE FOG WORD HIDE?)'],
+board=['A tablet ______ solid dose form.   (is a / is called)',
+       'This form ______ a capsule.   (is a / is called)',
+       'one box, two ______ ; one suppository, two ______',
+       '(leave a corner headed: CLASS → NAME → PLURAL, in that '
+       'order)'],
 
 glossary=[
- ['a dose form', 'الشكل الصيدلاني',
-  'The Arabic term is standard and exact. Use it once, then live in English.'],
- ['a tablet', 'قرص، والجمع أقراص',
-  'Drill the English against حبة, which is the fog word’s cousin: '
-  'حبة covers tablet and capsule alike, exactly like pills.'],
- ['a capsule', 'كبسولة',
-  'Already borrowed into Arabic. Anchor the stress: CAP-syool.'],
- ['a liquid', 'شراب / سائل',
-  'شراب is what patients say. Map it, then teach measured, not counted.'],
- ['a cream', 'كريم / مرهم خفيف',
-  'Teach the cream-ointment pair together: المرهم is the heavier one.'],
- ['drops', 'قطرة، والجمع قطرات',
-  'Arabic uses the singular قطرة for the whole bottle; English keeps the '
-  'plural. Drill two drops, three drops.'],
- ['an inhaler', 'بخاخ',
-  'بخاخ also covers sprays; English splits them. The inhaler is breathed in; '
-  'a spray lands where it is aimed.'],
- ['a patch', 'لصقة',
-  'Teach it with its never in both languages: اللصقة لا تُقَص — a patch '
-  'is never cut.'],
- ['an ointment', 'مرهم', 'Receptive here, productive with the skin unit later.'],
- ['the route', 'طريق الإعطاء',
-  'The professional Arabic is exact. One mention anchors the English.'],
+ ['the tablet', 'القرص / الحبة المضغوطة',
+  'Solid, pressed, swallowed whole: القرص يُبلع كاملاً مع '
+  'الماء.'],
+ ['the capsule', 'الكبسولة',
+  'A shell with medicine inside: الغلاف يعمل عملاً — لا تفتحها '
+  'دون سؤال.'],
+ ['the mixture', 'الشراب / المزيج الدوائي',
+  'Liquid, measured: رجّ الزجاجة ثم قِس بالملعقة — لا تخمين.'],
+ ['the inhaler', 'البخّاخ (جهاز الاستنشاق)',
+  'Carries medicine to the lungs: بختان إلى الرئتين مباشرة.'],
+ ['the route', 'طريق الدواء إلى الجسم',
+  'By mouth, on the skin, into the lungs: الطريق يقرر الشكل.'],
+ ['to swallow', 'يبلع',
+  'Down the throat, into the stomach: تُبلع كاملة، لا تُمضغ ولا '
+  'تُكسر.'],
+ ['to apply', 'يضع / يدهن (على الجلد)',
+  'On the skin, thin layer: يُدهن الكريم طبقةً رقيقة.'],
+ ['to name', 'يسمّي (بالاسم الدقيق)',
+  'The exact word, no other: سمِّ الشكل باسمه — «شراب» لا «بعض '
+  'النقط».'],
 ],
 
 l1_traps=[
- ('The tablet is swallow.', 'The tablet is swallowed.',
-  'The passive needs the third form, and Arabic builds its passive inside '
-  'the verb, so the -ed feels invisible. Drill swallowed, applied, inhaled '
-  'as a chant.',
-  'المبني للمجهول في العربية داخل الفعل، فتسقط -ed. درّب: swallowed, applied, inhaled.'),
- ('He drinks the medicine.', 'He takes the medicine.',
-  'يشرب الدواء is the normal Arabic for liquids and leaks onto everything. '
-  'English takes all forms, and drinks only drinks: teach take as the '
-  'umbrella verb.',
-  '"يشرب الدواء" تنسحب على كل الأشكال. في الإنكليزية الفعل الجامع هو take.'),
- ('I put cream.', 'I put cream on. / The cream is applied.',
-  'The particle disappears because Arabic needs none. Teach put on as one '
-  'word, and give the register pair: put on at home, applied on the label.',
-  'يسقط الحرف لأن العربية لا تحتاجه. علّم put on كوحدة، وapplied للملصق.'),
- ('a drops / two drop', 'drops / two drops',
-  'The plural-only noun confuses both directions. Drill the bottle-and-count '
-  'pattern: eye drops, two drops, morning and night.',
-  'الاسم جمعٌ دائماً في الإنكليزية: drops. درّب العدّ: قطرتان = two drops.'),
+ ('This is call a capsule.', 'This is called a capsule.',
+  'The passive needs called, with -ed. Chant: it is called, they '
+  'are called.',
+  'الصيغة الصحيحة is called بالـ -ed دائماً.'),
+ ('One box, two boxs.', 'One box, two boxes.',
+  'After s, x, ch and sh the plural adds es, and it is a spoken '
+  'syllable: BOX-iz.',
+  'بعد s, x, ch, sh نضيف es وتُلفظ مقطعاً كاملاً.'),
+ ('A mixture is a liquid for drink.', 'A mixture is a liquid '
+  'dose form for drinking.',
+  'For takes the -ing form: for drinking, for measuring. Unit 5 '
+  'builds a whole lesson on this.',
+  'بعد for يأتي الفعل بصيغة -ing: for drinking.'),
+ ('The medicines of the shelf are many.', 'There are many '
+  'medicines on the shelf.',
+  'Place with on, quantity with there are — Unit 1’s grammar, '
+  'still working.',
+  'نقول on the shelf وللكمية there are — قواعد الوحدة الأولى '
+  'تعمل هنا.'),
 ],
 
 expansion=[
- ('a tablet', 'a scored tablet, half a tablet, whole',
-  'The breaking words pay for themselves at any counter.'),
- ('a liquid', 'shake the bottle, the oral syringe, the measuring spoon',
-  'Unit 8 of Book 1 owns measuring; a strong group can take the nouns now.'),
- ('a patch', 'wear, change, old one off first',
-  'The patch verbs are the patch’s safety; teach them as one move.'),
- ('the route', 'oral, topical, for the eye, for the ear',
-  'Only for groups that are ready; the route words return in Unit 3.'),
+ ('the tablet', 'the caplet (receptive), the chewable form, '
+  'scored / unscored',
+  'Scored means marked for breaking — and whether breaking is '
+  'allowed is still a pharmacist’s question. Name the bridge to '
+  'the capsule boundary.'),
+ ('the mixture', 'the suspension (receptive), the solution '
+  '(Book 2)',
+  'Book 2 separates solutions from suspensions properly; here '
+  'both live inside the mixture.'),
+ ('the route', 'oral, topical (receptive), inhaled',
+  'Topical returns in Book 2; show the word once for strong '
+  'groups.'),
+ ('to name', 'the generic name (Book 2), the trade name '
+  '(receptive)',
+  'The two kinds of medicine name are a Book 2 unit of their '
+  'own; plant the distinction, do not teach it.'),
 ],
 
 engagement=[
- ('The shapes race', 'One minute, own language, how many shapes. The board '
-  'fills with the lesson’s agenda and nobody has been taught anything '
-  'yet. The best warm-up in the book.'),
- ('Box the fog', 'Whenever a fog word appears all lesson, anybody may call '
-  '“box it” and it goes on the board in a box. By the end the '
-  'board is a museum of fog, and the class built it.'),
- ('Wrong on purpose', 'Describe forms badly: a capsule is a little tablet; '
-  'you can cut a patch to make it smaller. They stop you; every stop '
-  'becomes a board sentence with its never.'),
- ('The tray from home', 'Ask learners to bring one empty box each (no '
-  'medicine inside). The naming round with the class’s own boxes is '
-  'worth two with the cards.'),
- ('The never chant', 'Not opened. Never cut. Not chewed. Thirty seconds, '
-  'whole class, at the start of the next three lessons. Nevers that are '
-  'chanted are nevers that surface at a counter.'),
-],
-
-sample_answers=[
- ('1.1  “Why is one medicine sometimes made in more than one form?”',
-  'Because patients differ. A child who cannot swallow a tablet can take the '
-  'same medicine as a liquid, and a sore eye needs drops that land there '
-  'and nowhere else. The prescriber chooses the form to fit the person.',
-  'لأن المرضى يختلفون: طفل لا يبلع القرص يأخذ الدواء شراباً، والعين تحتاج قطرة تصل إليها وحدها.'),
- ('1.1  “Which forms have you used, and which only seen?”',
-  'I have used tablets and a cream myself. I have seen inhalers and patches '
-  'on the shelf, but I have never used one, so their nevers are the ones I '
-  'most need to learn.',
-  'استعملتُ الأقراص والكريم، ورأيتُ البخاخ واللصقة على الرف فقط.'),
- ('6.1  A thirty-second form that would pass',
-  'This is a patch. It is a form that sticks to the skin and works slowly '
-  'through it. It is worn for hours or days, and the old one comes off '
-  'before the new one goes on. Its never: a patch is never cut.'),
- ('6.2  The forms explained with because',
-  'One medicine is often made in more than one form, because patients '
-  'differ. A child gets a liquid because a liquid is measured, so small '
-  'amounts are possible. A sore eye gets drops because drops put the '
-  'medicine where it is needed and nowhere else.'),
- ('6.3  A naming round that would pass',
-  'A scored tablet: swallowed whole, with water; it breaks evenly when a '
-  'half is wanted. A capsule: swallowed whole; not opened unless the '
-  'pharmacist says so. A liquid: measured, not counted; shaken first. A '
-  'patch: worn on the skin; never cut. I do not know this last one, so I '
-  'would read its box: the form word is beside the name.'),
- ('7.1a  What a class predicts before the forms passage',
-  'Most find the cutting nevers quickly and choose the inhaler as the '
-  'misunderstood form. The passage says the suppository; let the surprise '
-  'land, then ask why.'),
- ('7.2a  What a class predicts before the case',
-  'Expect them to find the word pills at once and to miss that two forms '
-  'were in the basket. The second find is the case; give the pre-task its '
-  'full twenty seconds.'),
- ('7.3a  What a class says before the pack procedure',
-  'Most would look for the form word first, not the name. Write both orders '
-  'on the board and let the passage argue for name first, twice.'),
- ('8.1  Three definitions with their nevers',
-  'A capsule is a form whose medicine sits loose inside a shell; it is not '
-  'opened unless the pharmacist says so. A patch is a form that sticks to '
-  'the skin and works slowly through it; a patch is never cut. A tablet is '
-  'a pressed solid form, often scored; an unscored tablet is not made for '
-  'breaking.'),
- ('8.2  The four-sentence examination answer',
-  'One medicine is often made in more than one dose form. Patients differ '
-  'in swallowing: a child who cannot swallow a tablet can take the same '
-  'medicine as a liquid. Patients differ in where the trouble is: a sore '
-  'eye needs drops that land there and nowhere else. The prescriber '
-  'chooses the form to fit the patient, and the dispensary supplies '
-  'exactly the form that was chosen.'),
- ('8.3  Three form lines a stranger could follow',
-  'TABLETS. Swallowed whole, with water; an unscored tablet is not broken. '
-  'CREAM. Applied thinly, to the skin only. INHALER. The medicine is '
-  'inhaled, not swallowed.'),
- ('9.1  A group answer that would close the case',
-  'Lina’s definition survives, because measured, not counted is true '
-  'of every liquid, drops included. The eye drops killed Marcus’s '
-  'sentence: nobody drinks them, so a medicine you drink was true of most '
-  'and not of all. His sentence is saved by replacing drink with take, or '
-  'better, with pour and measure.',
-  'تعريف لينا يصمد لأن "يُقاس ولا يُعَدّ" صحيح لكل سائل، وقطرة العين أسقطت جملة ماركوس.'),
- ('9.2  A group answer that would close the case',
-  'Before the hand closes: the name, read once on the shelf and again as '
-  'the pack lifts, then the form word beside it. The colours are never '
-  'part of the reading, because makers dress whole families alike. To the '
-  'classmate: one moment — let me read this; talk to me after the '
-  'shelf.',
-  'قبل أن تُغلق اليد: الاسم مرتين ثم كلمة الشكل. الألوان ليست قراءة أبداً.'),
- ('9.3  A group answer that would close the case',
-  'Now, late but clearly: no — a patch is never cut, and I should '
-  'have said that when I handed it over. The never belongs in the handover '
-  'itself, because a never in the notes protects nobody. The nevers I '
-  'would always say: never cut for the patch, not opened for the capsule, '
-  'inhaled not swallowed for the inhaler.',
-  'الآن وبوضوح: لا، اللصقة لا تُقَص، وكان عليّ قولها مع الكيس. الممنوعات تُقال في التسليم.'),
- ('6.4  The fluency task, as it sounds on the third run',
-  'A tablet is swallowed whole; scored ones break evenly. A capsule is swallowed '
-  'whole and not opened. A liquid is measured, not counted. A cream is applied '
-  'thinly. Drops are given one at a time, where they land. An inhaler\u2019s '
-  'medicine is inhaled; a patch is worn and never cut.',
-  'في الجولة الثالثة تخرج الأشكال الثمانية بممنوعاتها في أقل من دقيقة.'),
- ('10.3  The round against the clock, as it should sound',
-  'A tablet: swallowed whole; scored ones break evenly. A capsule: '
-  'swallowed whole; not opened. A liquid: measured, not counted. A cream: '
-  'applied thinly. Drops: one at a time, where they land. An inhaler: '
-  'inhaled, never swallowed. A patch: worn, never cut. A dose form: the '
-  'shape a medicine is made in.'),
- ('10.4  The review definitions, with their difference line',
-  'A cream is a soft form that is applied thinly to the skin. An ointment '
-  'is the cream’s heavier relative, made for drier skin. A cream '
-  'sinks in and goes; an ointment stays and protects.'),
+ ('Class, name, plural', 'You hold up a picture card; the class '
+  'answers in the three-part shape, chorus first, then '
+  'individuals. Ninety seconds.'),
+ ('The plural bee', 'You call a singular — box, patch, '
+  'suppository, cream — and the class spells the plural out '
+  'loud, letter by letter on the hard ones.'),
+ ('Telephone shelf', 'Two learners back to back: one describes '
+  'a form without pointing words, the other names it. The class '
+  'listens for any this one or that stuff.'),
+ ('Route corners', 'Four corners of the room: mouth, skin, '
+  'lungs, drops. You call a form; everyone walks to its route. '
+  'Last one explains.'),
+ ('What is it called?', 'Learners hold up anything — a pen, a '
+  'bottle, a glasses case — and drill the honest question and '
+  'answer: what is this called? it is called…'),
 ],
 
 marking=[
- ['Every definition has a difference-maker',
-  'pressed against loose, measured against counted'],
- ['Every never is in the passive',
-  'is not opened, is never cut; the you-form loses the register mark'],
- ['The four-sentence answer keeps its order',
-  'fact, two reasons with examples, whose choice it is'],
- ['No fog words anywhere in the writing',
-  'pills, stuff and their relatives cost the sentence they appear in'],
- ['Articles', 'count them, but mark them once at the end, not through the text'],
+ ['The three-part answer',
+  'class, name, plural, in that order — a bare name loses the '
+  'line'],
+ ['Is a and is called in their jobs',
+  'is a classifies, is called names — swapped jobs lose the '
+  'line'],
+ ['The plural written out in full',
+  'boxes, patches, suppositories — a guessed plural loses the '
+  'line'],
+ ['The route named, not the look',
+  'by mouth, on the skin, into the lungs — colour and size '
+  'earn nothing'],
+ ['The boundary held',
+  'opening, crushing and mixing go to the pharmacist — a ruling '
+  'at the table loses the task']],
+
+cases_intro='Part 9 is three cases, and this unit’s three sit on the '
+            'same edge: the moment when the right name meets the '
+            'warm word — in a leaflet, on a look-alike shelf, at a '
+            'kitchen table with a capsule already in hand. The '
+            'grammar of the unit — is a, is called, the exact '
+            'plural — is exactly what each case needs.',
+
+sample_answers=[
+ ('1.1  “How many shapes of medicine have you met?”',
+  'Most learners list four or five: tablets, capsules, a '
+  'mixture from childhood, a cream, maybe an inhaler in the '
+  'family. The point to draw out: each one entered the body a '
+  'different way, and that difference is the unit.',
+  'أغلبهم عرف أربعة أو خمسة أشكال، وكلٌّ دخل الجسم بطريق '
+  'مختلف — وهذا هو الدرس.'),
+ ('1.1  “Why does one medicine come in three forms?”',
+  'Because patients differ: the child cannot swallow, the rash '
+  'sits on the surface, the lungs need the medicine landed on '
+  'them. The shelf is a list of people, not of shapes.',
+  'لأن المرضى مختلفون: الرف قائمة أشخاص لا قائمة أشكال.'),
+ ('6.1  The tray game, played whole',
+  'It is a solid dose form. It is called a tablet. One tablet, '
+  'two tablets. — A capsule: the shell carries the medicine; '
+  'one capsule, two capsules. — A mixture: liquid, shaken, '
+  'measured with a spoon. Class, name, plural, every time.',
+  'لعبة الصينية: التصنيف ثم الاسم ثم الجمع، في كل مرة.'),
+ ('6.2  Defining without the name',
+  'It is a liquid dose form, measured with a spoon, shaken '
+  'first — a mixture. It sticks to the skin and works hour by '
+  'hour — a patch. The good definitions used class and route; '
+  'colour and size were never the giveaway.',
+  'عرّف بالفئة والطريق لا باللون والحجم — فذلك ما يسمّي شيئاً '
+  'واحداً بالضبط.'),
+ ('6.3  Explaining a form to a patient’s family',
+  'Card 1: the shell may be doing a job — it can carry the '
+  'medicine past the tongue or let it out slowly. Please do '
+  'not open it yet; ask the pharmacist tomorrow whether this '
+  'one may be opened. The student names and explains; the '
+  'pharmacist decides.',
+  'الطالب يسمّي ويشرح ويوقف اليد بلطف، والقرار في فتح '
+  'الكبسولة للصيدلي.'),
+ ('7.1a  Why one medicine has many forms',
+  'The tablet serves the healthy adult; the mixture serves the '
+  'child and the weak swallow; the cream serves the problem on '
+  'the surface; the inhaler lands the dose on the lungs; the '
+  'patch carries the forgetful day. Every form answers a '
+  'person.',
+  'كل شكل يجيب سؤال إنسانٍ ما: الرف قائمة أشخاص.'),
+ ('7.2a  The grammar of the shelf',
+  'The test is the telephone: a name works at a distance; a '
+  'pointing phrase needs the room and a finger. Is a brings '
+  'the class and its instructions; is called picks out one '
+  'thing exactly; the honest question — what is this called, '
+  'exactly? — beats a confident wrong name.',
+  'اختبار الهاتف: الاسم يسافر وحده، وعبارة الإشارة تموت خارج '
+  'الغرفة.'),
+ ('7.3a  The name is half the instruction',
+  'Tablet says swallow me whole; mixture says shake then '
+  'measure; drops say count me; patch says stick me on and '
+  'change me. The family word pills is respected at home and '
+  'never written on a label — and opening a capsule is the '
+  'pharmacist’s question.',
+  'الاسم نصف التعليمات، وكلمة البيت تُحترم في البيت ولا '
+  'تُكتب على ملصق.'),
+ ('8.1  The form card',
+  'It is a solid dose form. It is called a tablet. One tablet, '
+  'two tablets. The route is by mouth — the oral route. The '
+  'action: swallowed whole, with water. Five lines; the plural '
+  'written out; the action matching the name.',
+  'بطاقة من خمسة أسطر: فئة، اسم، جمع مكتوب، طريق، وفعل يطابق '
+  'الاسم.'),
+ ('8.2  The plural table',
+  'Add s: tablets, capsules, creams. Add es: boxes, patches. '
+  'Y becomes ies: suppositories. Noted as odd: the drops, '
+  'usually already plural. Every form in exactly one column, '
+  'both words written in full.',
+  'ثلاث قواعد للجمع: s، ثم es بعد s/x/ch/sh، وies بعد الحرف '
+  'الساكن مع y.'),
+ ('8.3  The kitchen-table sentence',
+  'Label: The inhaler — two puffs, twice daily. Kitchen table: '
+  'I know the box says pills — this one is called an inhaler, '
+  'and it is breathed in, not swallowed. Two puffs, like '
+  'this. The exact word for the work, the kind word for the '
+  'kitchen.',
+  'جملتان لحقيقة واحدة: الدقيقة للملصق، واللطيفة لمائدة '
+  'المطبخ.'),
+ ('9.1  The leaflet that says “pills”',
+  'Keep the warm headline — your medicines at home — and name '
+  'the forms where handling differs: tablets and capsules are '
+  'swallowed whole; drops are counted; the one that sticks is '
+  'called a patch and is never swallowed. The patch was the '
+  'form most hurt by the one-word habit.',
+  'نبقي الدفء في العنوان ونسمّي الأشكال حيث تختلف الطريقة — '
+  'واللصقة أكثر المتضررين من كلمة واحدة.'),
+ ('9.2  The two bottles that look alike',
+  'Two look-alike bottles, two different routes: one is '
+  'measured by mouth, one is counted into the ear. A tired '
+  'hand reaches for a look, not a label — so likeness lives '
+  'apart. Nothing went wrong; the shelf just made a wrong day '
+  'easier. The bottles move, and the tidying is still '
+  'praised.',
+  'زجاجتان متشابهتان وطريقان مختلفان: المتشابهات تسكن '
+  'منفصلة، والترتيب يُمدح والرف يُصحَّح.'),
+ ('9.3  The grandmother and the capsule',
+  'Wait — this shell may be doing a job; some capsules are '
+  'built to open slowly, inside you. I am a student: I know '
+  'the question, not the answer. Ask the pharmacist tomorrow: '
+  'may this one be opened? The hand pauses, the tea waits, '
+  'and nobody ruled at the table.',
+  'توقفي لحظة — الغلاف قد يعمل عملاً: أنا أعرف السؤال لا '
+  'الجواب، والصيدلي يجيب غداً.'),
+ ('10.3  The telephone test',
+  'It is a liquid dose form, called a mixture — shaken, then '
+  'measured. It is called an ointment — greasy, for the skin, '
+  'at night. One suppository, two suppositories — it melts at '
+  'body temperature. The words arrived whole, without a '
+  'finger.',
+  'اختبار الهاتف: وصلت الكلمات كاملة بلا إصبع يشير.'),
+ ('10.4  The definition pair',
+  'A spray is a liquid dose form, pushed out as a fine cloud, '
+  'aimed where it lands. A lozenge is a solid dose form that '
+  'dissolves slowly in the mouth — route checked with the '
+  'pharmacist. The guess is marked, not hidden.',
+  'تعريفان: المعروف يُعرَّف، والمجهول يُبنى بالطريقة نفسها مع '
+  'وسم ما يحتاج تدقيق الصيدلي.'),
 ],
 
-cases_intro='Part 9 is three cases, and they are the part a first-time teacher '
-            'is most tempted to cut. Do not cut all three. A case is where the '
-            'language of this unit stops being a drill and starts being used to '
-            'hold a position. Eight minutes on one case is worth more than '
-            'twenty more minutes of 3.2.',
 case_notes=[
- dict(first='Every class picks Lina quickly, because the eye drops are sitting '
-            'on the tray. The work is naming what killed the other sentence: '
-            'true of most is not true of all. Most groups need that sentence '
-            'given to them once, and then they use it for weeks.',
-      positions=[('Lina’s survives; Marcus’s dies on the drops.',
-                  'The expected answer, and right. Push for the words that '
-                  'explain the death.'),
-                 ('Both survive, in different rooms.',
-                  'Worth hearing: drink is fine at a kitchen table. The class '
-                  'should name the room where it fails.'),
-                 ('Marcus’s, repaired, is better than either.',
-                  'The strongest position: replace drink with pour and '
-                  'measure, and his sentence now teaches the method, not the '
-                  'mouth.')],
-      push=['“Say the exact moment the eye drops kill the sentence.”',
-            '“Repair Marcus’s sentence in one word. Now in two.”',
-            '“What other definitions die on a counter-example? Find one '
-            'from Unit 1.”'],
-      arabic='جملة ماركوس تموت عند قطرة العين: صحيحٌ عن الأكثر لا يعني صحيحاً '
-             'عن الكل. أصلِحوها بكلمة واحدة.',
-      wrap='Close with the test sentence on the board — does it survive '
-           'the counter-example? — and tell the class it is the sharpest '
-           'tool this book will give them for examinations.',
-      poles=['True of most is enough', 'True of all, or repair it'],
-      marks=['Lina’s as it stands', 'Both, in their rooms',
-             'Marcus’s repaired', 'Either, with the death named']),
- dict(first='The class’s first instinct is to blame the maker’s '
-            'colours, and the instinct is half right and fully useless: the '
-            'colours are not going to change. The case turns when somebody '
-            'says the only thing in the room the student controls is the '
-            'reading.',
-      positions=[('Read the name twice and the form word, before the hand '
-                  'closes.',
-                  'The spine of the answer, straight from the procedure.'),
-                 ('Stop talking while reaching.',
-                  'The second habit, and the one the case’s detail — '
-                  'while still talking — points at.'),
-                 ('Ask for the look-alikes to be shelved apart.',
-                  'A real move in real pharmacies; worth naming as the '
-                  'system’s share of the work, after the reader’s.')],
-      push=['“What did Petra’s one word do that a sentence would '
-            'not have done?”',
-            '“Why the shelf edge and not the student’s arm? What '
-            'does that teach without words?”',
-            '“Write the two reads in order, as a chant.”'],
-      arabic='الألوان لن تتغيّر؛ الذي بيد الطالب هو القراءة: الاسم مرتين ثم '
-             'كلمة الشكل، قبل أن تُغلق اليد.',
-      wrap='End with the room chanting the two reads — the name, again, '
-           'the form word — and note aloud that Petra’s whole '
-           'correction was one syllable. Economy is authority.',
-      poles=['Blame the look-alikes', 'Own the reading'],
-      marks=['Read name twice', 'Stop talking first', 'Both habits',
-             'Both, and shelve them apart']),
- dict(first='Most classes want to comfort the student: the handover was nearly '
-            'perfect. Take that word nearly and hang the case on it. A '
-            'handover is not a list that can be nearly complete; the never is '
-            'the safety line, and a safety line is either said or not.',
-      positions=[('Answer now, late but clear, and say where the never should '
-                  'have lived.',
-                  'The spine: no — a patch is never cut — and I '
-                  'should have said that with the bag.'),
-                 ('The never belongs in the handover, always, for some forms.',
-                  'The generalising move: patch, capsule, inhaler. Push the '
-                  'class to name their always-say list.'),
-                 ('The notes are enough if the leaflet repeats it.',
-                  'Hear it out, then ask who reads leaflets, and when, and '
-                  'in what language.')],
-      push=['“Say the repaired handover out loud. Where does the never '
-            'sit in it?”',
-            '“Which three nevers would you say every time, and why '
-            'those three?”',
-            '“What does a never in a drawer protect?”'],
-      arabic='التسليم لا يكون شبه كامل: جملة الأمان إمّا قيلت أو لا. أعيدوا '
-             'التسليم واللصقةُ لا تُقَص في وسطه.',
-      wrap='Close by having one group replay the handover with the never '
-           'inside it, and ask the room where it landed best: with the bag, '
-           'not after the question. The case ends when the sentence has a '
-           'home.',
-      poles=['Nearly perfect is perfect', 'The never is the handover'],
-      marks=['Answer late, clearly', 'Repair the handover',
-             'Name the always-say list', 'All three, in order']),
-],
-
-photocopiable=dict(
- title='The forms and their nevers, as a bench card',
- lines=['A tablet is swallowed whole; a scored one breaks evenly, an unscored '
-        'one is not broken.',
-        'A capsule is swallowed whole and not opened unless the pharmacist '
-        'says so.',
-        'A liquid is measured, not counted — with its own spoon or '
-        'syringe, never a kitchen spoon.',
-        'A cream is applied thinly; a patch is worn and never cut; an '
-        'inhaler’s medicine is inhaled, not swallowed.',
-        'Read the pack outside first: name, form, route, storage, date.'],
- fig=__import__('figs2').mini_table('THE FORMS, ON ONE CARD',
-    ['Form', 'It is …', 'Its never'],
-    [['a tablet', 'swallowed whole', 'unscored ones are not broken'],
-     ['a capsule', 'swallowed whole', 'not opened unless the pharmacist says'],
-     ['a liquid', 'measured, not counted', 'never a kitchen spoon'],
-     ['a cream', 'applied thinly', 'skin only'],
-     ['drops', 'given one at a time', 'only where they belong'],
-     ['an inhaler', 'inhaled', 'never swallowed'],
-     ['a patch', 'worn on the skin', 'never cut']],
-    highlight=[6]),
- fig_cap='The forms as a card: photocopy this page and keep it at the bench '
-         'in the teaching dispensary.'),
+ dict(first='The class splits between warmth and exactness as if '
+            'they were enemies. The case is built so the leaflet '
+            'can carry both: a warm frame and exact names where '
+            'handling differs. Watch for the learner who finds '
+            'the patch — the form the one-word habit hurts '
+            'most.',
+      positions=[('Warm frame, exact names where handling '
+                  'differs.',
+                  'The full answer. The grandmother smiles and '
+                  'still never swallows a patch.'),
+                 ('Keep pills throughout — families will not '
+                  'read textbook words.',
+                  'The warm choice, and the patch disappears '
+                  'inside it. Ask what take one daily lands on.'),
+                 ('Name every form and cut the warmth — safety '
+                  'first.',
+                  'Exact and unread. Ask who finishes a leaflet '
+                  'that scolds its reader.')],
+      push=['“Which form is hurt most by the one word?” — the '
+            'patch: it is not swallowed at all.',
+            '“Where may the warm word stay?” — in the headline '
+            'and the welcome, where no handling hangs on it.',
+            '“Say the patch sentence.” — the one that sticks is '
+            'called a patch, and it is never swallowed.'],
+      arabic='الدفء في الإطار والدقة حيث تختلف الطريقة: اللصقة '
+             'تُسمّى باسمها ولا تُبلع أبداً.',
+      wrap='Close with the two rewritten sentences read aloud — '
+           'and the test: does the grandmother smile, and does '
+           'the patch stay on the arm?',
+      poles=['Reach the families', 'Name the forms'],
+      marks=['Warm frame + exact names', 'Pills throughout',
+             'Textbook throughout', 'Cut the patch line']),
+ dict(first='The class sees correct labels and calls the shelf '
+            'fine. The case is built to move the argument from '
+            'labels to hands: a tired hand reaches for a look. '
+            'Watch for the learner who argues from the route — '
+            'mouth against ear — and not from feelings.',
+      positions=[('Move the bottles apart and praise the '
+                  'tidying.',
+                  'The full answer. The risk argument lands and '
+                  'the first-year stays proud.'),
+                 ('Leave them — the labels are correct.',
+                  'True and beside the point. Ask what a tired '
+                  'hand reads at eight in the evening: the label '
+                  'or the look.'),
+                 ('Report the first-year for unsafe shelving.',
+                  'The rule without the kindness. Ask who ever '
+                  'tidies that bench again.')],
+      push=['“What do the two bottles share, and not share?” — '
+            'the look; not the route.',
+            '“Who reaches for a look?” — a tired hand, on a '
+            'busy day.',
+            '“Say the moving sentence kindly.” — nothing went '
+            'wrong; the shelf just made a wrong day easier.'],
+      arabic='الملصقات صحيحة لكن اليد المتعبة تمدّ نحو الشكل: '
+             'المتشابهات تفترق، والمرتِّب يُشكَر.',
+      wrap='Close with the rule on the board — likeness apart — '
+           'and the reason under it: labels are read by eyes; '
+           'shelves are read by hands.',
+      poles=['Trust the labels', 'Respect the tired hand'],
+      marks=['Moved + praised', 'Left as correct',
+             'Reported the first-year', 'Argued from feelings']),
+ dict(first='The class wants Lina to show what she knows, and '
+            'the case is built to make not-knowing the '
+            'professional move. Her knowledge stops the hand; '
+            'her honesty routes the question. Watch for the '
+            'learner who keeps the grandmother’s dignity while '
+            'the tea goes cold.',
+      positions=[('Pause the hand, explain the shell, send the '
+                  'question to the pharmacy.',
+                  'The full answer. The student knows the '
+                  'question, not the answer — and says exactly '
+                  'that.'),
+                 ('Let her open it — she has done it for '
+                  'years.',
+                  'Experience with a different medicine is not '
+                  'knowledge of this one. Ask what the shell '
+                  'might be doing.'),
+                 ('Rule it out firmly: capsules are never '
+                  'opened.',
+                  'False as a rule, and a first-year ruling '
+                  'either way is the real error. Ask who may '
+                  'answer, and from what shelf.')],
+      push=['“What does Lina actually know?” — that shells can '
+            'be doing a job, and that this is a reference '
+            'question.',
+            '“What may she not do?” — decide, at a kitchen '
+            'table, either way.',
+            '“Say the two sentences.” — wait, the shell may be '
+            'working; ask the pharmacist tomorrow whether this '
+            'one may be opened.'],
+      arabic='لينا تعرف السؤال لا الجواب: توقف اليد بلطف، '
+             'وتشرح عمل الغلاف، وترسل السؤال إلى الصيدلي — '
+             'ولا تحكم على المائدة.',
+      wrap='Close with the boundary on the board — students '
+           'name, explain and route; pharmacists decide — and '
+           'note that the pause, not the ruling, was the '
+           'professional act.',
+      poles=['Show what you know', 'Know what is not yours'],
+      marks=['Pause + explain + route', 'Waved it through',
+             'Ruled “never”', 'Lectured the grandmother']),
+ ],
 )
