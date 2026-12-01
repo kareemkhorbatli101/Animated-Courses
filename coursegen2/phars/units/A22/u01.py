@@ -4,1146 +4,1617 @@ import figs2 as F
 U = dict(
 num=1,
 level='A2.2',
+allow=['layout', 'stockroom', 'walkway'],
 title='The Pharmacy, Part by Part',
-strap='CEFR A2.2  ·  Grammar: the language of definition: is, is for, is kept in  '
-      '·  The places of a pharmacy, named and used',
-threads={'domain': ['the dispensary', 'places', 'equipment'],
-         'function': ['defining', 'locating', 'naming']},
+strap='CEFR A2.2  ·  Grammar: there is, there are, and the prepositions '
+      'of place  ·  Learning the room before you learn the work, because '
+      'the room is a map of the work',
+threads={'domain': ['the dispensary', 'the bench', 'the shelf'],
+         'function': ['saying what is there', 'saying where it is',
+                      'saying what each place is for']},
 can_do=['name the parts of a pharmacy and say what each part is for',
-        'define a place in one sentence an examiner would accept',
-        'say where a medicine is kept, and why it is kept there',
-        'follow a lecture that moves from part to part',
-        'label a diagram and write one sentence about each label'],
-recycles='nothing yet — this is the first unit',
-prepares='Unit 2, where the dose forms get their names',
+        'say what is in a room with there is and there are',
+        'say where things are with behind, next to, under and above',
+        'describe the dispensary so that a stranger could find things '
+        'in it',
+        'see the layout of the room as part of the safety of the work'],
+recycles='the first words of the course: the places and things you will '
+         'point at in every later unit begin here.',
+prepares='Unit 2, where the things on these shelves get their proper '
+         'names: the dose forms, and how we name them.',
 
-warm=['Which rooms does a pharmacy have, in your country, behind the part a customer sees?',
-      'Where would you look for a medicine that must stay cold, and why there?',
-      'Which part of a pharmacy have you stood in, and which have you only seen from the door?'],
-warm_fig=F.counter_scene('THE PHARMACY',
-    ['the counter', 'the screen', 'the shelves', 'the dispensary', 'the fridge'],
-    note='Five of the eight parts this unit names. The other three are behind the walls.'),
-warm_fig_cap='The pharmacy, from the public side. Most of this unit happens behind it.',
-warm_fig2=F.icon_cards('THE EIGHT PARTS, AS PICTURES',
-    [('the counter','counterdesk'),('the dispensary','benchtop'),('the bench','benchtop'),
-     ('a shelf','shelfunit'),('the fridge','fridge'),('the cabinet','cdcabinet'),
-     ('the stock room','door'),('a basket','basket')], cols=4,
-    note='Two of these share a picture on purpose: the bench stands inside the dispensary.'),
-warm_fig2_cap='The eight parts of this unit, as pictures to point at.',
-warm_fig_alt='The inside of a pharmacy from the door: a counter with a screen on it, '
-             'shelves of packs behind it, the dispensary seen through its doorway, and '
-             'a medicines fridge, each numbered and named in a key.',
+warm=['Before your first day in a pharmacy, you will learn the room '
+      'itself. Why might the room come before the work?',
+      'Think of a kitchen you know well. You can find things in it with '
+      'your eyes closed. What does that change about the cooking?',
+      'In a pharmacy, some things sit in reach and some things sit '
+      'behind a locked door. What decides which is which?'],
+warm_fig=F.mini_table('ONE PHARMACY, SIX PARTS',
+    ['Part', 'What it is for'],
+    [['the shop', 'where people wait and small things are sold'],
+     ['the counter', 'where prescriptions come in and medicines go '
+      'out'],
+     ['the dispensary', 'the room behind, where medicines are made '
+      'ready'],
+     ['the bench', 'the long table where the work is done'],
+     ['the shelves', 'where the medicines wait, in a fixed order'],
+     ['the stockroom', 'where the boxes from the wholesaler arrive']],
+    highlight=[2]),
+warm_fig_cap='Six parts, from the public shop to the private stockroom. '
+             'The dispensary is the heart of all of them.',
+warm_fig2=F.icon_cards('FIVE WORDS OF THE ROOM',
+    [('the dispensary','door'),('the bench','shelfunit'),
+     ('the shelf','shelfunit'),('to hold','tick'),
+     ('to face','person')], cols=5,
+    note='Five words. You will walk a stranger through a whole pharmacy '
+         'with them by the end of this unit.'),
+warm_fig2_cap='The same five words, as pictures to point at.',
+warm_fig_alt='A table of the six parts of a pharmacy: the shop, the '
+             'counter, the dispensary, the bench, the shelves, and the '
+             'stockroom.',
 
-preview_intro='Everything in this unit uses these eight terms and these ten sentences. '
-              'Read this page first, and say each term out loud as you meet it. A term '
-              'you have said is a term you can find again when a lecture moves quickly.',
+preview_intro='Everything in this unit uses these eight terms and these '
+              'ten sentences. Read this page first. Say each term out '
+              'loud. Then come back to this page whenever a task stops '
+              'making sense.',
 set_fig_title='THE EIGHT TERMS OF UNIT 1',
-set_fig_cap='The eight terms you will be able to define by the end of this unit.',
+set_fig_cap='The eight terms you will be able to use by the end of this '
+            'unit.',
 set=[
- dict(term='the counter', pos='noun', thread='domain',
-      definition='the desk at the front where the pharmacy meets the public',
-      example='The counter is the only part of the pharmacy most people ever see.',
-      collocation='at the counter  ·  behind the counter', recycle=[1, 3, 10]),
  dict(term='the dispensary', pos='noun', thread='domain',
-      definition='the working room behind the counter where medicines are prepared and checked',
-      example='A prescription is read, prepared and checked in the dispensary.',
-      collocation='in the dispensary  ·  the dispensary bench', recycle=[1, 5, 10]),
+      definition='the room behind the counter where medicines are made '
+                 'ready',
+      example='The dispensary is quiet on purpose, because careful work '
+              'needs a calm room.',
+      collocation='in the dispensary  ·  the dispensary door', recycle=[2, 5]),
  dict(term='the bench', pos='noun', thread='domain',
-      definition='the long working surface in the dispensary where one task is done at a time',
-      example='The bench is cleared before the next basket is opened.',
-      collocation='on the bench  ·  clear the bench', recycle=[1, 5, 8]),
- dict(term='a shelf', pos='noun', thread='domain',
-      definition='one level of the frames where packs stand in a fixed order',
-      example='Every pack has a shelf, and the shelf does not change from day to day.',
-      collocation='on the shelf  ·  back to its shelf', recycle=[1, 2, 7]),
- dict(term='the fridge', pos='noun', thread='domain',
-      definition='the cold cupboard for medicines that must be kept between two and eight degrees',
-      example='The fridge is read and written down every working day.',
-      collocation='in the fridge  ·  the fridge record', recycle=[1, 7, 8]),
- dict(term='the cabinet', pos='noun', thread='domain',
-      definition='the locked cupboard for the small group of medicines the law treats separately',
-      example='The cabinet is locked, and the key does not leave the pharmacist.',
-      collocation='the locked cabinet  ·  the cabinet key', recycle=[1, 7, 10]),
- dict(term='the stock room', pos='noun', thread='domain',
-      definition='the room where boxes wait before their packs go out to the shelves',
-      example='A delivery goes to the stock room first, and the fridge items go in first of all.',
-      collocation='in the stock room  ·  from the stock room', recycle=[1, 7, 9]),
- dict(term='a basket', pos='noun', thread='domain',
-      definition='the open box that keeps one patient’s work together on the bench',
-      example='One patient, one basket, is the oldest rule in the dispensary.',
-      collocation='one patient, one basket  ·  in the basket', recycle=[1, 5, 8]),
+      definition='the long work table where medicines are prepared and '
+                 'checked',
+      example='The bench is kept clear, because a crowded bench hides '
+              'mistakes.',
+      collocation='on the bench  ·  a clear bench', recycle=[5, 8]),
+ dict(term='the shelf', pos='noun', thread='domain',
+      definition='one level of the storage where medicines wait in a '
+                 'fixed order',
+      example='Every medicine has one home on one shelf, and it always '
+              'goes back there.',
+      collocation='on the shelf  ·  back on the shelf', recycle=[2, 7]),
+ dict(term='the layout', pos='noun', thread='domain',
+      definition='the plan of the room: what is where, and why',
+      example='The layout is not an accident; it follows the path of '
+              'the work.',
+      collocation='the layout of the room  ·  learn the layout', recycle=[5, 10]),
+ dict(term='to hold', pos='verb', thread='function',
+      definition='to have something on or in it',
+      example='The top shelf holds the liquids, and the drawer below '
+              'holds the boxes.',
+      collocation='the shelf holds  ·  the drawer holds', recycle=[2, 7]),
+ dict(term='to lead to', pos='verb', thread='function',
+      definition='to take you from one place to the next',
+      example='The corridor leads to the stockroom, and the stockroom '
+              'leads to the back door.',
+      collocation='leads to the stockroom  ·  the door leads to', recycle=[5, 10]),
+ dict(term='to face', pos='verb', thread='function',
+      definition='to look towards something',
+      example='The counter faces the shop, so the team can see '
+              'everyone who comes in.',
+      collocation='faces the shop  ·  facing the door', recycle=[9, 10]),
+ dict(term='to belong', pos='verb', thread='function',
+      definition='to have one proper place',
+      example='In a pharmacy everything belongs somewhere, and nothing '
+              'floats.',
+      collocation='belongs on the shelf  ·  belongs here', recycle=[7, 8]),
 ],
 set_note='Eight terms. Say each one out loud twice before you go on.',
 receptive=[
- dict(term='the hatch', definition='the opening between the dispensary and the counter',
-      example='A finished bag passes through the hatch to the counter.'),
- dict(term='the till', definition='the machine at the counter where payment is taken',
-      example='The till belongs to the counter, not to the dispensary.'),
- dict(term='the sink', definition='the basin in the dispensary with water for washing and measuring',
-      example='The sink has its own corner of the bench.'),
- dict(term='the consultation room', definition='the small room where a patient can talk in private',
-      example='A question that needs privacy moves to the consultation room.'),
- dict(term='a tote', definition='the plastic box a delivery arrives in',
-      example='The wholesaler’s totes are returned with the next delivery.'),
- dict(term='a delivery', definition='the boxes that arrive from the wholesaler',
-      example='The delivery is opened in the stock room, not at the counter.'),
- dict(term='the wholesaler', definition='the company that supplies medicines to the pharmacy',
-      example='Most pharmacies order from the wholesaler every working day.'),
- dict(term='the cold chain', definition='the unbroken line of cold from the factory to the fridge',
-      example='A fridge medicine left on the bench has fallen out of the cold chain.'),
- dict(term='the fridge record', definition='the written note of the fridge temperature, made daily',
-      example='The fridge record shows the highest and the lowest reading.'),
- dict(term='the quiet corner', definition='the part of the counter kept for conversations others should not hear',
-      example='The quiet corner is a place, but it is also a habit.'),
+ dict(term='the stockroom', definition='the back room where deliveries '
+      'arrive and spare stock waits',
+      example='The stockroom is the pharmacy’s cupboard: full, but in '
+              'order.'),
+ dict(term='the sink', definition='the place for water and washing in '
+      'the dispensary',
+      example='The sink has its own corner, away from the medicines.'),
+ dict(term='the drawer', definition='a sliding box under the bench or '
+      'the shelves',
+      example='The drawers hold the small things: labels, caps, '
+              'spoons.'),
+ dict(term='the walkway', definition='the clear path through the room '
+      'that nothing may block',
+      example='A box on the walkway is a fall waiting for a busy '
+              'day.'),
+ dict(term='the hatch', definition='the small opening between the '
+      'dispensary and the counter',
+      example='Finished bags pass through the hatch to the counter.'),
+ dict(term='in reach', definition='close enough to take without '
+      'moving your feet',
+      example='The everyday things live in reach; the rare things live '
+              'higher.'),
+ dict(term='locked', definition='closed with a key, for the medicines '
+      'that the law watches',
+      example='One cupboard is always locked, and one person holds the '
+              'key.'),
+ dict(term='tidy', definition='with everything in its place',
+      example='A tidy bench is not about beauty; it is about seeing '
+              'what is missing.'),
+ dict(term='the corridor', definition='the narrow way between the '
+      'rooms',
+      example='The corridor is short, but everything travels along '
+              'it.'),
+ dict(term='the floor plan', definition='the drawing of the room seen '
+      'from above',
+      example='The floor plan on the wall shows a new starter where '
+              'everything lives.'),
 ],
 
-phrase_fig_title='HOW A PLACE IS DEFINED',
-phrase_fig_cap='Ten sentence frames. Every definition in this unit is built from them.',
+phrase_fig_title='WHAT YOU SAY, AND WHEN',
+phrase_fig_cap='Ten sentences. They describe a whole pharmacy, from the '
+               'front door to the locked cupboard.',
 phrases=[
- ('Saying what a place is',
-  ['The dispensary is the working room behind the counter.',
-   'A basket is the open box that keeps one patient’s work together.',
-   'The cabinet is the locked cupboard for a small group of medicines.']),
- ('Saying what a place is for',
-  ['The bench is for one task at a time.',
-   'The stock room is for boxes that have not been opened yet.',
-   'The consultation room is for questions that need privacy.']),
- ('Saying where something is kept',
-  ['A cold medicine is kept in the fridge.',
-   'The key is kept by the pharmacist.',
-   'Every pack is kept on its own shelf.']),
- ('Saying why',
-  ['It is kept there because the law says so, and because it is safer.']),
+ ('Saying what is there',
+  ['There is one counter, and there are two benches behind it.',
+   'There is a small room for private questions, next to the '
+   'shelves.']),
+ ('Saying where it is',
+  ['The dispensary is behind the counter, through the hatch.',
+   'The liquids are on the top shelf, above the boxes.']),
+ ('Saying what it is for',
+  ['The bench is for preparing; the counter is for people.',
+   'The locked cupboard holds the medicines that the law watches.']),
+ ('Walking someone through',
+  ['The corridor leads to the stockroom, past the sink.',
+   'Everything belongs somewhere, so look before you put a thing '
+   'down.']),
 ],
-phrase_note='Say the whole frame. A definition with no verb is a label, not a definition.',
+phrase_note='There is for one thing, there are for more than one. The '
+            'prepositions — behind, next to, under, above, through — '
+            'hang the things on the map.',
 
 preview_task=dict(kind='match',
   rubric='Match each term with what it means.',
-  how='Use the pictures above. Do this before you read anything else in this unit.',
-  pairs=[('the dispensary', 'the working room where medicines are prepared and checked'),
-         ('the bench', 'the surface where one task is done at a time'),
-         ('the fridge', 'the cold cupboard for medicines kept between two and eight degrees'),
-         ('the cabinet', 'the locked cupboard the law asks for'),
-         ('the stock room', 'the room where boxes wait before the shelves'),
-         ('a basket', 'the open box that keeps one patient’s work together')]),
+  how='Use the six-parts table above. Do this before you read anything '
+      'else in this unit.',
+  pairs=[('the dispensary', 'the room behind the counter where '
+          'medicines are made ready'),
+         ('the bench', 'the long work table'),
+         ('the shelf', 'one level of the storage, with a fixed '
+          'order'),
+         ('the layout', 'the plan of the room: what is where, and '
+          'why'),
+         ('to hold', 'to have something on or in it'),
+         ('to belong', 'to have one proper place')]),
 
 vocab_tasks=[
- dict(kind='gap', rubric='Write the missing term. Each term is used once.',
-      example='A prescription is prepared in the dispensary.',
+ dict(kind='gap', rubric='Write the missing term. Each term is used '
+                         'once.',
+      example='The dispensary is quiet on purpose.',
       how='The eight terms are on the preview page.',
-      pairs=[('A prescription is prepared in the ____________.', 'dispensary'),
-             ('One task at a time is done on the ____________.', 'bench'),
-             ('A cold medicine is kept in the ____________.', 'fridge'),
-             ('The ____________ is locked, and the pharmacist keeps the key.', 'cabinet'),
-             ('A delivery waits in the ____________ room.', 'stock'),
-             ('One patient’s work stays together in a ____________.', 'basket'),
-             ('Every pack goes back to its own ____________.', 'shelf'),
-             ('The public side of the pharmacy is the ____________.', 'counter')]),
+      pairs=[('The ____________ is quiet on purpose.', 'dispensary'),
+             ('The ____________ is kept clear, because a crowded one '
+              'hides mistakes.', 'bench'),
+             ('Every medicine has one home on one ____________.', 'shelf'),
+             ('The ____________ is not an accident; it follows the '
+              'work.', 'layout'),
+             ('The top shelf ____________s the liquids.', 'hold'),
+             ('The corridor ____________s ____________ the '
+              'stockroom.', 'lead … to'),
+             ('The counter ____________s the shop.', 'face'),
+             ('Everything ____________s somewhere, and nothing '
+              'floats.', 'belong')]),
  dict(kind='odd',
-      rubric='Three of the four belong together. Circle the one that does not, and say why.',
-      how='There is more than one good reason in some lines. Say yours out loud.',
-      example='the fridge / the cabinet / the shelf / a basket  —  a basket moves; the others stay',
-      bank=['a place that stays', 'a thing that moves', 'a person', 'a written thing'],
+      rubric='Three of the four belong together. Circle the one that '
+             'does not, and say why.',
+      how='Say your reason out loud. More than one reason can be '
+          'right.',
+      example='the bench / the shelf / the drawer / to face  —  to '
+              'face is a verb, the others are furniture',
+      bank=['a part of the room', 'a thing that stores', 'a verb of '
+            'place', 'a person word'],
       bank_head='The four groups these words fall into',
-      pics=['the fridge', 'a basket', 'the counter', 'the stock room'],
-      pairs=[('the fridge / the cabinet / the stock room / a tote', 'a tote'),
-             ('the bench / the sink / the hatch / a delivery', 'a delivery'),
-             ('a basket / a tote / a shelf / a bag', 'a shelf'),
-             ('the counter / the till / the quiet corner / the fridge record', 'the fridge record'),
-             ('the dispensary / the consultation room / the stock room / the wholesaler', 'the wholesaler')]),
+      pics=['door', 'shelfunit', 'send', 'person'],
+      pairs=[('the bench / the shelf / the drawer / to face', 'to face'),
+             ('the dispensary / the stockroom / the corridor / the '
+              'layout', 'the layout'),
+             ('to hold / to lead to / to face / the hatch', 'the hatch'),
+             ('in reach / locked / tidy / the sink', 'the sink'),
+             ('the walkway / the corridor / the floor plan / the '
+              'drawer', 'the drawer')]),
  dict(kind='gap', rubric='Put the word that goes with it.',
-      example='on the bench',
-      how='These are the pairs the dispensary speaks in. Learn them together.',
-      pairs=[('on the ____________', 'bench'),
-             ('in the ____________ room', 'stock'),
-             ('one patient, one ____________', 'basket'),
-             ('back to its ____________', 'shelf'),
-             ('the locked ____________', 'cabinet'),
-             ('the ____________ record', 'fridge')]),
- dict(kind='short', rubric='Define it in one sentence, out loud, then in writing.',
-      example='the bench  (The bench is the surface where one task is done at a time.)',
-      how='Use the frames from the preview page. A definition needs a verb.',
-      pairs=[('the dispensary', 'the working room behind the counter where medicines are prepared and checked'),
-             ('a basket', 'the open box that keeps one patient’s work together'),
-             ('the fridge', 'the cold cupboard for medicines kept between two and eight degrees'),
-             ('the cabinet', 'the locked cupboard for the medicines the law treats separately'),
-             ('the stock room', 'the room where boxes wait before their packs go to the shelves'),
-             ('the counter', 'the desk at the front where the pharmacy meets the public')]),
+      example='in the dispensary',
+      how='These are the words that live together. Learn them in '
+          'pairs.',
+      pairs=[('in the ____________', 'dispensary'),
+             ('a clear ____________', 'bench'),
+             ('back on the ____________', 'shelf'),
+             ('learn the ____________', 'layout'),
+             ('____________ to the stockroom', 'leads'),
+             ('____________ the shop', 'faces')]),
+ dict(kind='short', rubric='Say these out loud to your partner. Then '
+                           'write them.',
+      example='Say what is there.  (There is one counter, and there '
+              'are two benches behind it.)',
+      how='Use the sentences from the preview page. Then, in your own '
+          'words, describe the room you are sitting in now.',
+      pairs=[('Say what is there.',
+              'There is one counter, and there are two benches '
+              'behind it.'),
+             ('Say where the dispensary is.',
+              'The dispensary is behind the counter, through the '
+              'hatch.'),
+             ('Say where the liquids are.',
+              'The liquids are on the top shelf, above the boxes.'),
+             ('Say what the bench is for.',
+              'The bench is for preparing; the counter is for '
+              'people.'),
+             ('Walk someone to the stockroom.',
+              'The corridor leads to the stockroom, past the sink.'),
+             ('Say the rule of places.',
+              'Everything belongs somewhere, so look before you put '
+              'a thing down.')]),
 ],
 
-g_point='the language of definition: is, is for, is kept in',
-g_source='the definition frames on the preview page',
-g_rule=['X is Y says what something is. The dispensary is the working room behind the counter.',
-        'X is for Y says what something does. The bench is for one task at a time.',
-        'X is kept in Y says where something lives. A cold medicine is kept in the fridge.',
-        'An examiner accepts a definition with a verb in it. A label with no verb is '
-        'not an answer, however correct the word is.'],
-g_mnemonic_title='THREE FRAMES, THREE QUESTIONS',
-g_mnemonic=[('X is …', 'answers: what is it?',
-             'The cabinet is the locked cupboard.', 'book'),
-            ('X is for …', 'answers: what does it do?',
-             'The bench is for one task at a time.', 'tick'),
-            ('X is kept in …', 'answers: where does it live?',
-             'A cold medicine is kept in the fridge.', 'fridge')],
-g_mnemonic_cap='What it is, what it does, where it lives. Three frames carry the whole unit.',
-g_mnemonic_note='If an examiner asks "what is X?", the first frame is the answer’s shape.',
-g_fig=('TWO ANSWERS TO THE SAME QUESTION', 'A LABEL',
-       ['The fridge.', 'Basket.', 'Stock room.', 'The cabinet.'],
-       'A DEFINITION',
-       ['The fridge is the cold cupboard for medicines kept between two and eight degrees.',
-        'A basket is the open box that keeps one patient’s work together.',
-        'The stock room is the room where boxes wait before the shelves.',
-        'The cabinet is the locked cupboard the law asks for.'],
-       'four words that point at something',
-       'four sentences that would earn the mark'),
-g_fig_cap='The left column is what you know. The right column is what an examiner can mark.',
+g_point='there is and there are, with the prepositions of place',
+g_source='the describing sentences on the preview page',
+g_rule=['There is says that one thing exists: there is one counter.',
+        'There are says that more than one exists: there are two '
+        'benches.',
+        'The prepositions hang each thing on the map: behind, next to, '
+        'under, above, between, through.',
+        'Behind the counter, the dispensary; on the bench, the work; '
+        'above the boxes, the liquids.',
+        'Questions turn it around: is there a sink? are there two '
+        'doors? — and the short answers are there is, there are.'],
+g_mnemonic_title='FOUR TOOLS FOR A ROOM',
+g_mnemonic=[('there is', 'one thing exists',
+             'There is one counter.', 'tick'),
+            ('there are', 'more than one exists',
+             'There are two benches.', 'counttriangle'),
+            ('behind / next to / above', 'where it sits',
+             'The dispensary is behind the counter.', 'shelfunit'),
+            ('through / past / to', 'how you move',
+             'The corridor leads to the stockroom.', 'door')],
+g_mnemonic_cap='What exists, how many, where it sits, and how you move: '
+               'four tools draw any room in words.',
+g_mnemonic_note='If you only learn one thing, learn the pair: there is '
+                'one, there are two — the verb changes with the '
+                'number.',
+g_fig=('TWO WAYS TO DESCRIBE A ROOM', 'A HEAP OF NAMES',
+       ['A counter. Shelves. A bench.',
+        'Some drawers somewhere.',
+        'A locked thing, I think.',
+        'And a back room.'],
+       'A ROOM ON A MAP',
+       ['There is one counter, facing the shop.',
+        'Behind it, through the hatch, is the dispensary.',
+        'There are two benches, kept clear.',
+        'The corridor leads past the sink to the stockroom.'],
+       'names with no places',
+       'a room a stranger could walk through'),
+g_fig_cap='The left column knows the words. The right column hangs them '
+          'on a map, and a stranger could find the stockroom with it.',
 g_tasks=[
- dict(kind='gap', rubric='Write is, is for or is kept in.',
-      example='The bench is for one task at a time.',
-      pairs=[('The dispensary ____________ the working room behind the counter.', 'is'),
-             ('The bench ____________ one task at a time.', 'is for'),
-             ('A cold medicine ____________ the fridge.', 'is kept in'),
-             ('The consultation room ____________ questions that need privacy.', 'is for'),
-             ('The cabinet key ____________ the pharmacist’s pocket.', 'is kept in'),
-             ('A tote ____________ the plastic box a delivery arrives in.', 'is')]),
- dict(kind='short', rubric='Turn the label into a definition.',
-      example='The fridge.  →  The fridge is the cold cupboard for medicines that must stay cold.',
-      pairs=[('The fridge.', 'The fridge is the cold cupboard for medicines that must stay cold.'),
-             ('A basket.', 'A basket is the open box that keeps one patient’s work together.'),
-             ('The hatch.', 'The hatch is the opening between the dispensary and the counter.'),
-             ('The till.', 'The till is the machine at the counter where payment is taken.'),
-             ('The stock room.', 'The stock room is the room where boxes wait before the shelves.'),
-             ('The bench.', 'The bench is the surface where one task is done at a time.')]),
- dict(kind='short', rubric='Answer the question with the right frame.',
-      example='Where is a cold medicine kept?  →  It is kept in the fridge.',
-      pairs=[('Where is a cold medicine kept?', 'It is kept in the fridge.'),
-             ('What is the dispensary?', 'It is the working room behind the counter.'),
-             ('What is the bench for?', 'It is for one task at a time.'),
-             ('Where is the cabinet key kept?', 'It is kept by the pharmacist.'),
-             ('What is a tote?', 'It is the plastic box a delivery arrives in.'),
-             ('What is the quiet corner for?', 'It is for conversations others should not hear.')]),
- dict(kind='gap', rubric='One word is wrong in each line. Write the right word.',
-      example='The bench is for one task at a time. — correct',
-      pairs=[('The fridge is the cold cupboard for medicines who must stay cold.', 'that'),
-             ('A basket keep one patient’s work together.', 'keeps'),
-             ('The cabinet is lock, and the pharmacist keeps the key.', 'locked'),
-             ('A delivery is opened on the stock room.', 'in'),
-             ('The counter is the desk which the pharmacy meets the public.', 'where'),
-             ('One task at the time is done on the bench.', 'a')]),
+ dict(kind='gap', rubric='Write there is or there are.',
+      example='____________ one counter.  →  There is',
+      pairs=[('____________ one counter, facing the shop.', 'There is'),
+             ('____________ two benches behind it.', 'There are'),
+             ('____________ a small room for private questions.', 'There is'),
+             ('____________ three shelves of liquids.', 'There are'),
+             ('____________ a locked cupboard in the corner.', 'There is'),
+             ('____________ drawers under every bench.', 'There are')]),
+ dict(kind='short', rubric='Join the thing to its place with the '
+                           'preposition given.',
+      example='the dispensary / the counter (behind)  →  The '
+              'dispensary is behind the counter.',
+      pairs=[('the dispensary / the counter (behind)',
+              'The dispensary is behind the counter.'),
+             ('the liquids / the boxes (above)',
+              'The liquids are above the boxes.'),
+             ('the drawers / the bench (under)',
+              'The drawers are under the bench.'),
+             ('the sink / the back door (next to)',
+              'The sink is next to the back door.'),
+             ('the consultation room / the shelves (between the '
+              'counter and)',
+              'The consultation room is between the counter and the '
+              'shelves.'),
+             ('the stockroom / the corridor (at the end of)',
+              'The stockroom is at the end of the corridor.')]),
+ dict(kind='short', rubric='Answer from the six-parts table at the '
+                           'start of this unit.',
+      example='What is the shop for?  (where people wait and small '
+              'things are sold)',
+      pairs=[('What is the shop for?', 'where people wait and small '
+              'things are sold'),
+             ('What is the counter for?', 'prescriptions in, '
+              'medicines out'),
+             ('What is the dispensary?', 'the room behind, where '
+              'medicines are made ready'),
+             ('What is the bench for?', 'the work: preparing and '
+              'checking'),
+             ('What do the shelves do?', 'hold the medicines, in a '
+              'fixed order'),
+             ('What arrives in the stockroom?', 'the boxes from the '
+              'wholesaler')]),
+ dict(kind='gap', rubric='One word is wrong in each line. Write the '
+                         'right word.',
+      example='There are one counter.  →  is',
+      pairs=[('There are one counter.', 'is'),
+             ('There is two benches behind it.', 'are'),
+             ('The liquids are in the top shelf.', 'on'),
+             ('The dispensary is anterior the counter.', 'behind'),
+             ('The corridor leads at the stockroom.', 'to'),
+             ('Is there drawers under the bench?', 'Are')]),
 ],
 
-listen_intro='Three recordings. Each one is two minutes or less. Do the task before you '
-             'listen, then the task while you listen, then the task after. The transcripts '
-             'are at the back of this book, but do not read them first.',
+listen_intro='Three recordings. The first is a short lecture; the other '
+             'two are the dispensary itself. Do the task before you '
+             'listen, then the task while you listen, then the task '
+             'after. The transcripts are at the back of this book, but '
+             'do not read them first.',
 listening=[
- dict(title='Lecture: the pharmacy, part by part', genre='lecture extract',
-      what='a lecturer, walking a first-year class through the places of a pharmacy',
+ dict(title='The room is a map of the work', genre='lecture extract',
+      what='Dr Ricci explaining why a dispensary is laid out the way '
+           'it is',
       speakers=['Dr Sofia Ricci', 'Lina Petrova'],
-      conv_lines=[('L', 'A pharmacy is a set of places, and each place has one job.'),
-                  ('L', 'The counter is the only part the public sees.'),
-                  ('L', 'The dispensary is where the real work happens.'),
-                  ('R', 'Where does a delivery go when it arrives?'),
-                  ('L', 'To the stock room first. Good question.'),
-                  ('L', 'Learn the places first. The work will make sense afterwards.')],
-      conv_note='A lecture with one question from the floor, cut to its first two minutes.',
-      conv_cap='The lecturer, and the five sentences the extract hangs on.',
-      fig=F.step_sequence('THE ROUTE THE LECTURE TAKES',
-            ['The counter: the public face, and the till that belongs to it.',
-             'The dispensary: the bench, the sink, and one task at a time.',
-             'The shelves and the stock room: where packs live and where boxes wait.',
-             'The fridge and the cabinet: the two places with rules of their own.'],
-            note='Four stops. The lecture visits them in this order.'),
-      fig_cap='The route, before you hear it.',
-      script=[('Dr Ricci', 'Good morning. Today we walk through a pharmacy, part by part.'),
-              ('Dr Ricci', 'A pharmacy is a set of places, and each place has one job.'),
-              ('Dr Ricci', 'We begin at the counter, because the public begins there.'),
-              ('Dr Ricci', 'The counter is the desk where the pharmacy meets the public.'),
-              ('Dr Ricci', 'The till belongs to the counter, and so does the quiet corner.'),
-              ('Dr Ricci', 'Behind the counter is the dispensary, the working room.'),
-              ('Dr Ricci', 'The dispensary is where a prescription is read, prepared and checked.'),
-              ('Dr Ricci', 'Its heart is the bench, and the bench has one rule.'),
-              ('Dr Ricci', 'One task at a time, and the bench is cleared between tasks.'),
-              ('Dr Ricci', 'A basket keeps one patient’s work together on that bench.'),
-              ('Dr Ricci', 'One patient, one basket. You will hear that again this year.'),
-              ('Dr Ricci', 'The shelves hold the packs, and every pack has its place.'),
-              ('Dr Ricci', 'The stock room holds the boxes that have not been opened yet.'),
-              ('Lina', 'Where does a delivery go when it arrives?'),
-              ('Dr Ricci', 'To the stock room first, never to the counter. Good question.'),
-              ('Dr Ricci', 'Now the two places with rules of their own.'),
-              ('Dr Ricci', 'The fridge is for medicines kept between two and eight degrees.'),
-              ('Dr Ricci', 'It is read and written down every working day, without exception.'),
-              ('Dr Ricci', 'The cabinet is the locked cupboard the law asks for.'),
-              ('Dr Ricci', 'It stays locked, and the key stays with the pharmacist.'),
-              ('Dr Ricci', 'Why these rules? Because a place can do part of a person’s thinking.'),
-              ('Dr Ricci', 'A cold medicine in the fridge is a decision already made.'),
-              ('Dr Ricci', 'Learn the places first. The work will make sense afterwards.'),
-              ('Dr Ricci', 'Next week we open the packs themselves: the dose forms.')],
+      conv_lines=[('L', 'A dispensary is not furniture in a room. '
+                        'It is the work, drawn as a room.'),
+                  ('R', 'So the layout means something.'),
+                  ('L', 'Every place means something. The bench is '
+                        'clear so mistakes have nowhere to hide.'),
+                  ('R', 'And the locked cupboard?'),
+                  ('L', 'Is locked because the law watches what is '
+                        'inside it.'),
+                  ('R', 'The room is a set of decisions, then.')],
+      conv_note='Six turns: the room read as a map of decisions, not '
+                'a set of furniture.',
+      conv_cap='Why the dispensary looks the way it looks, in one '
+               'exchange.',
+      fig=F.step_sequence('READING A DISPENSARY',
+            ['The path: the work flows from the hatch to the bench '
+             'and back.',
+             'The reach: everyday things sit close; rare things sit '
+             'high.',
+             'The order: every medicine has one home, always the '
+             'same.',
+             'The lock: what the law watches sits behind a key.'],
+            note='Four readings of one room. Listen for the reason '
+                 'behind each.'),
+      fig_cap='A dispensary, read as decisions rather than '
+              'furniture.',
+      script=[('Lina', 'Dr Ricci, my placement starts with a week of learning the room. It sounded like a wasted week.'),
+              ('Dr Ricci', 'It is the most useful week of the term. A dispensary is not furniture in a room. It is the work itself, drawn as a room.'),
+              ('Lina', 'What does that mean, exactly?'),
+              ('Dr Ricci', 'Take the bench. It is long, clear, and it faces the shelves. Long, so two people can work without touching. Clear, so a wrong box has nowhere to hide.'),
+              ('Lina', 'And facing the shelves saves steps.'),
+              ('Dr Ricci', 'Thousands of steps a week. Now the '
+               'shelves. Every medicine has one home, and it is '
+               'always the same home. Why?'),
+              ('Lina', 'So you can find it quickly?'),
+              ('Dr Ricci', 'So you notice when something is wrong. A tidy shelf shows a gap at once. An untidy shelf hides it for a week.'),
+              ('Lina', 'I never thought of tidy as information.'),
+              ('Dr Ricci', 'Then there is reach. The things you use every hour sit by the bench. The things you use once a month sit high.'),
+              ('Lina', 'And the locked cupboard?'),
+              ('Dr Ricci', 'Holds the medicines the law watches most closely. One cupboard, one lock, one key-holder at a time. The room enforces the rule for us.'),
+              ('Lina', 'The room enforces the rule. That is the '
+               'idea, is it not? The layout is a set of decisions.'),
+              ('Dr Ricci', 'Every wall and shelf is a decision made for safety. Learn the room, and you have learned half the rules — without opening a book.'),
+              ('Lina', 'So the wasted week is really the rule '
+               'book.'),
+              ('Dr Ricci', 'The rule book you can walk through. '
+               'That is why the room comes first.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect from a lecture called '
-                 '“the pharmacy, part by part”.',
-          how='You have not heard it yet. Guess from the route figure, then listen.',
-          example='The lecture starts at   a) the counter   b) the fridge   c) the bench.   Answer: a',
-          bank=['the counter', 'the dispensary', 'the fridge', 'the cabinet'],
-          bank_head='The four places the extract spends longest on',
-          pics=['the counter', 'the dispensary', 'the fridge', 'the cabinet'],
-          pairs=[('The lecture begins at   a) the stock room   b) the counter   c) the bench', 'b'),
-                 ('The bench’s one rule is about   a) cleaning   b) one task at a time   c) speed', 'b'),
-                 ('The two places with their own rules are   a) the till and the sink   '
-                  'b) the fridge and the cabinet   c) the shelves and the hatch', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='A pharmacy is a set of places.',
-               pairs=[('A pharmacy is a set of ____________.', 'places'),
-                      ('The dispensary is the ____________ room.', 'working'),
-                      ('One ____________ at a time, and the bench is cleared.', 'task'),
-                      ('One patient, one ____________.', 'basket'),
-                      ('A delivery goes to the ____________ room first.', 'stock'),
-                      ('The key stays with the ____________.', 'pharmacist')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Where does the public begin?  (at the counter)',
-               pairs=[('Where does the public begin?', 'at the counter'),
-                      ('What is the heart of the dispensary?', 'the bench'),
-                      ('Where do unopened boxes wait?', 'the stock room'),
-                      ('How often is the fridge written down?', 'every working day'),
-                      ('What is next week about?', 'the dose forms')])),
- dict(title='Tutorial: a question nobody could answer', genre='tutorial',
-      what='a tutorial group, stuck on why the cabinet is different from the fridge',
-      speakers=['Dr Sofia Ricci', 'Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'Both are closed. Why is only one of them locked?'),
-                  ('R', 'Because the fridge is about temperature?'),
-                  ('L', 'Go on. And the cabinet?'),
-                  ('R', 'The cabinet is about the law, not the temperature.'),
-                  ('L', 'Good. Now say it as two definitions.')],
-      conv_cap='The tutor and two students, and the question that splits the room.',
-      fig=F.mini_table('TWO CLOSED CUPBOARDS, TWO REASONS',
-            ['', 'The fridge', 'The cabinet'],
-            [['What closes it', 'a door', 'a lock'],
-             ['Why', 'temperature', 'the law'],
-             ['Who holds the key', 'nobody needs one', 'the pharmacist'],
-             ['What is written', 'the temperature, daily', 'every movement in and out']],
+          rubric='Before you listen, choose what a dispensary '
+                 'really is.',
+          how='Use the reading-a-dispensary figure. Decide, then '
+              'listen.',
+          example='A dispensary is   a) furniture   b) the work '
+                  'drawn as a room   c) a shop.   Answer: b',
+          bank=['the path', 'the reach', 'the order', 'the lock'],
+          bank_head='The four readings of the room',
+          pics=['send', 'tick', 'shelfunit', 'door'],
+          pairs=[('The bench is kept clear so that   a) it looks '
+                  'nice   b) a wrong box has nowhere to hide   c) '
+                  'it is easy to clean', 'b'),
+                 ('A tidy shelf shows   a) good manners   b) a gap '
+                  'the moment a box is missing   c) the brand '
+                  'names', 'b'),
+                 ('The everyday things sit   a) high up   b) in '
+                  'reach of the bench   c) in the stockroom', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the missing '
+                                          'word.',
+               example='It is the work itself, drawn as a room.',
+               pairs=[('Long, so that two people can work without '
+                       '____________.', 'touching'),
+                      ('A wrong box has nowhere to '
+                       '____________.', 'hide'),
+                      ('Every medicine has one ____________.', 'home'),
+                      ('An untidy shelf hides it for a '
+                       '____________.', 'week'),
+                      ('The room ____________ the rule.', 'enforces'),
+                      ('The rule book you can walk '
+                       '____________.', 'through')])},
+      post=dict(kind='short', rubric='Answer in a sentence.',
+               example='Why is the bench long and clear?  (two can '
+                       'work apart, and nothing can hide)',
+               pairs=[('Why is the bench long and clear?',
+                       'two people can work apart, and a wrong box '
+                       'has nowhere to hide'),
+                      ('Why does every medicine have one home?',
+                       'a tidy shelf shows a gap at once'),
+                      ('What decides what sits in reach?',
+                       'how often it is used'),
+                      ('Why is one cupboard locked?',
+                       'the law watches what is inside it'),
+                      ('What is the layout, in the end?',
+                       'a set of decisions that make the work '
+                       'safe')])),
+ dict(title='The bench, walked end to end', genre='tutorial '
+            'dialogue',
+      what='Petra walking the first-year students along the '
+           'teaching bench, place by place',
+      speakers=['Petra Horakova', 'Marcus Oyelaran'],
+      conv_lines=[('L', 'Stand here. This is the receiving end of '
+                        'the bench.'),
+                  ('R', 'So the work moves along the bench?'),
+                  ('L', 'Left to right, always. Baskets in on the '
+                        'left, bags out on the right.'),
+                  ('R', 'And in the middle?'),
+                  ('L', 'The middle is for one job at a time.'),
+                  ('R', 'One basket, one space, one job.')],
+      conv_cap='The bench as a one-way street: in on the left, out '
+               'on the right.',
+      fig=F.mini_table('THE BENCH, END TO END',
+            ['Place', 'What happens there'],
+            [['the left end', 'baskets arrive and wait their turn'],
+             ['the middle', 'one job at a time, with space around '
+              'it'],
+             ['the right end', 'finished bags wait for the check'],
+             ['under the bench', 'drawers: labels, caps, spoons'],
+             ['above the bench', 'the everyday shelf, in reach']],
             highlight=[1]),
-      fig_cap='The table the tutorial builds on the board, column by column.',
-      script=[('Dr Ricci', 'A quick question before you go.'),
-              ('Dr Ricci', 'The fridge is closed. The cabinet is closed.'),
-              ('Dr Ricci', 'Why is only one of them locked?'),
-              ('Lina', 'Because the fridge is about temperature?'),
-              ('Dr Ricci', 'Go on. Say the whole thought.'),
-              ('Lina', 'The fridge protects the medicine from heat.'),
-              ('Lina', 'A lock would not make it colder.'),
-              ('Dr Ricci', 'Good. Marcus, and the cabinet?'),
-              ('Marcus', 'The cabinet is about the law, not the temperature.'),
-              ('Marcus', 'Some medicines must be locked away and counted.'),
-              ('Dr Ricci', 'Who says so?'),
-              ('Marcus', 'The law says so, and the pharmacy’s own rules say how.'),
-              ('Dr Ricci', 'Exactly. Now say it as two definitions.'),
-              ('Lina', 'The fridge is the cold cupboard for medicines that must stay cold.'),
-              ('Marcus', 'The cabinet is the locked cupboard for the medicines the law treats separately.'),
-              ('Dr Ricci', 'Both of those would earn the mark.'),
-              ('Dr Ricci', 'Notice what you did. You did not describe the doors.'),
-              ('Dr Ricci', 'You gave the reason each cupboard exists.'),
-              ('Dr Ricci', 'A definition that carries the reason is the one that survives.'),
-              ('Marcus', 'What is written down for each one?'),
-              ('Dr Ricci', 'For the fridge, the temperature, every working day.'),
-              ('Dr Ricci', 'For the cabinet, every movement in and out.'),
-              ('Dr Ricci', 'That difference is next term’s work. Off you go.')],
+      fig_cap='Five places on one bench. The middle belongs to one '
+              'job at a time.',
+      script=[('Petra', 'Gather round. Today you learn the bench, '
+               'end to end. Stand here, at the left.'),
+              ('Marcus', 'Why the left?'),
+              ('Petra', 'Because the bench is a one-way street. '
+               'Baskets come in on the left, finished bags go out '
+               'on the right, and the work flows one way between '
+               'them.'),
+              ('Marcus', 'What goes in the middle?'),
+              ('Petra', 'One job. Only ever one. There is space '
+               'around the middle on purpose, so that nothing from '
+               'one basket can slip into another.'),
+              ('Marcus', 'And if two jobs are urgent?'),
+              ('Petra', 'Then they take turns, quickly. Two jobs '
+               'in one space is how the wrong tablet ends up in '
+               'the right bag. The space is the safety.'),
+              ('Marcus', 'What is under the bench?'),
+              ('Petra', 'Drawers. Labels in the first, caps and '
+               'spoons in the second, bags in the third. The same '
+               'order in every drawer unit, so your hands learn '
+               'it.'),
+              ('Marcus', 'And above?'),
+              ('Petra', 'The everyday shelf. The things you touch '
+               'every hour sit there, in reach. You should be able '
+               'to work a whole morning without walking.'),
+              ('Marcus', 'Where do the finished bags go?'),
+              ('Petra', 'To the right end, behind the little little gate. '
+               'That little gate matters: a bag behind the little gate is '
+               'waiting for its final check. Nothing leaves the '
+               'bench except past that little gate.'),
+              ('Marcus', 'So the bench has a grammar. In on the '
+               'left, one job in the middle, out past the little gate.'),
+              ('Petra', 'Exactly. Learn it with your feet this '
+               'week, and by next week your feet will do it while '
+               'your head thinks about the medicine.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect the stuck question to be.',
-          how='Look at the table figure. Decide, then listen.',
-          example='The question is about   a) two cupboards   b) two rooms   c) two people.   Answer: a',
-          bank=['temperature', 'the law', 'the key', 'the record'],
-          bank_head='The four ideas the answer needs',
-          pics=['the fridge', 'the cabinet', 'the pharmacist', 'book'],
-          pairs=[('The fridge is closed because of   a) the law   b) temperature   c) habit', 'b'),
-                 ('The cabinet is locked because of   a) the law   b) temperature   c) space', 'a'),
-                 ('The cabinet key is held by   a) anybody   b) the technician   c) the pharmacist', 'c')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Why is only one of them locked?',
-               pairs=[('Why is only one of them ____________?', 'locked'),
-                      ('The fridge protects the medicine from ____________.', 'heat'),
-                      ('A lock would not make it ____________.', 'colder'),
-                      ('Some medicines must be locked away and ____________.', 'counted'),
-                      ('The ____________ says so.', 'law'),
-                      ('A definition that carries the ____________ is the one that survives.', 'reason')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Who answers first?  (Lina)',
-               pairs=[('Who answers first?', 'Lina'),
-                      ('What would a lock not do for the fridge?', 'make it colder'),
-                      ('What is written for the fridge?', 'the temperature'),
-                      ('What is written for the cabinet?', 'every movement'),
-                      ('When is the cabinet record studied?', 'next term')])),
- dict(title='In the teaching dispensary: a pharmacist points at things', genre='clinical supervision',
-      what='a teaching pharmacist, walking two students round the dispensary itself',
-      speakers=['Petra Horakova', 'Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'Stand here. What is this surface called?'),
-                  ('R', 'The bench.'),
-                  ('L', 'And what is its rule?'),
-                  ('R', 'One task at a time.'),
-                  ('L', 'Good. Now find me the fridge record.')],
-      conv_cap='The pharmacist, two students, and the room itself as the lesson.',
-      fig=F.exchange('WHO SAYS WHAT, IN THE ROOM', 'THE PHARMACIST',
-            ['What is this called?', 'What is its rule?', 'Where does this live?',
-             'Show me, do not tell me.'],
-            'THE STUDENTS',
-            ['Name the thing.', 'Say the rule.', 'Point to the place.', 'Walk there.'],
-            note='Four kinds of question. Every supervision in this book uses them.'),
-      fig_cap='The shape of a supervision: short questions, pointed at real things.',
-      script=[('Petra', 'Good afternoon, both of you. Leave your bags by the door.'),
-              ('Petra', 'Hands washed before you came in?'),
-              ('Lina', 'Yes, both of us.'),
-              ('Petra', 'Good. Stand here. What is this surface called?'),
-              ('Lina', 'The bench.'),
-              ('Petra', 'And what is its rule?'),
-              ('Lina', 'One task at a time, and it is cleared between tasks.'),
-              ('Petra', 'Why cleared?'),
-              ('Marcus', 'So the work of two patients can never mix.'),
-              ('Petra', 'Good. What keeps one patient’s work together?'),
-              ('Marcus', 'A basket. One patient, one basket.'),
-              ('Petra', 'Show me where the baskets wait.'),
-              ('Marcus', 'There, at the end of the bench.'),
-              ('Petra', 'Now find me the fridge record.'),
-              ('Lina', 'Is it this book, by the fridge door?'),
-              ('Petra', 'It is. Read me yesterday’s line.'),
-              ('Lina', 'Five degrees, read at eight in the morning, signed P.H.'),
-              ('Petra', 'What would you do if that line were empty?'),
-              ('Lina', 'Tell the pharmacist before using anything from the fridge.'),
-              ('Petra', 'Good answer. Last question. The cabinet.'),
-              ('Petra', 'Who opens it, and who watches it being opened?'),
-              ('Marcus', 'The pharmacist opens it. The record watches it.'),
-              ('Petra', 'A neat answer. Now say it without the joke.'),
-              ('Marcus', 'The pharmacist opens it, and every movement is written down.'),
-              ('Petra', 'Good. Same time on Thursday, and bring your diagrams.')],
+          rubric='Before you listen, choose how the bench works.',
+          how='Use the end-to-end table. Decide, then listen.',
+          example='The bench is   a) a one-way street   b) a '
+                  'storage place   c) a desk.   Answer: a',
+          bank=['the left end', 'the middle', 'the right end',
+                'the drawers'],
+          bank_head='The places of the bench',
+          pics=['send', 'tick', 'door', 'shelfunit'],
+          pairs=[('Baskets come in on the   a) right   b) left   c) '
+                  'middle', 'b'),
+                 ('The middle holds   a) one job at a time   b) all '
+                  'the urgent jobs   c) the labels', 'a'),
+                 ('A bag behind the little gate is   a) finished for good   '
+                  'b) waiting for its final check   c) lost', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the missing '
+                                          'word.',
+               example='The bench is a one-way street.',
+               pairs=[('Baskets come in on the ____________.', 'left'),
+                      ('There is ____________ around the middle on '
+                       'purpose.', 'space'),
+                      ('Two jobs in one space is how the wrong '
+                       'tablet ends up in the right '
+                       '____________.', 'bag'),
+                      ('The same order in every drawer unit, so '
+                       'your ____________ learn it.', 'hands'),
+                      ('You should work a whole morning without '
+                       '____________.', 'walking'),
+                      ('Nothing leaves the bench except past that '
+                       '____________.', 'little gate')])},
+      post=dict(kind='short', rubric='Answer in a sentence.',
+               example='Why is the bench one-way?  (the work flows '
+                       'left to right, in to out)',
+               pairs=[('Why is the bench one-way?',
+                       'baskets in on the left, bags out on the '
+                       'right — the work flows one way'),
+                      ('Why does the middle hold one job only?',
+                       'so nothing from one basket wanders into '
+                       'another'),
+                      ('Why is every drawer unit in the same '
+                       'order?', 'so your hands learn it without '
+                       'looking'),
+                      ('What does the little gate at the right end mean?',
+                       'a bag behind it is waiting for its final '
+                       'check'),
+                      ('What should your feet learn this week?',
+                       'the grammar of the bench, so your head is '
+                       'free for the medicine')])),
+ dict(title='The box on the walkway', genre='study discussion',
+      what='Lina and Marcus arguing about whether a box left on the '
+           'floor for ten minutes really matters',
+      speakers=['Lina Petrova', 'Marcus Oyelaran'],
+      conv_lines=[('L', 'It is one box, for ten minutes. Does it '
+                        'really matter?'),
+                  ('R', 'On the walkway? It matters.'),
+                  ('L', 'Nobody is going to fall over a box they '
+                        'can see.'),
+                  ('R', 'On a quiet morning, no. The walkway is '
+                        'not for quiet mornings.'),
+                  ('L', 'Go on.'),
+                  ('R', 'The room is built for the worst hour, '
+                        'not the easiest.')],
+      conv_cap='One box, ten minutes, and the rule it quietly '
+               'breaks.',
+      fig=F.contrast('THE ROOM ON TWO MORNINGS',
+            'THE QUIET MORNING', ['The box is easy to see.',
+                                  'Everyone steps around it.',
+                                  'Nothing happens.',
+                                  'The rule looks silly.'],
+            'THE WORST HOUR', ['The phone rings, the queue '
+                               'grows.',
+                               'Eyes are on baskets, not '
+                               'floors.',
+                               'Someone carries liquids through.',
+                               'The box is exactly where feet '
+                               'go.'],
+            'rules look silly when it is calm', 'rules earn their '
+            'keep when it is not'),
+      fig_cap='The same box on two mornings. The rule is written '
+              'for the second one.',
+      script=[('Lina', 'Be honest, Marcus. One box, on the floor, '
+               'for ten minutes, in full view. Does it really '
+               'matter?'),
+              ('Marcus', 'Where is it standing?'),
+              ('Lina', 'On the walkway, by the bench. Tomas just '
+               'delivered it.'),
+              ('Marcus', 'Then it matters, and I will try to earn '
+               'the answer rather than just say the rule.'),
+              ('Lina', 'Please. Because the rule sounds too careful '
+               'today.'),
+              ('Marcus', 'Today, yes. It is quiet, the box is '
+               'bright, everyone can see it. On a morning like '
+               'this, nothing will happen, and the rule looks '
+               'silly.'),
+              ('Lina', 'That is my point.'),
+              ('Marcus', 'But the walkway is not built for '
+               'mornings like this. It is built for the worst '
+               'hour: the phone ringing, the queue growing, three '
+               'baskets open, everyone’s eyes on their work.'),
+              ('Lina', 'And nobody’s eyes on the floor.'),
+              ('Marcus', 'Nobody’s. Now send someone through that '
+               'hour carrying a tray of liquids, and put your '
+               'bright, visible box exactly where their feet '
+               'go.'),
+              ('Lina', 'All right. In that hour, the box cannot be seen.'),
+              ('Marcus', 'Nothing on the floor can be seen in that hour. That is why the rule has no exceptions: nothing on the walkway, not for ten minutes, not '
+               'in full view. The rule does not trust our eyes, '
+               'because in the worst hour our eyes are busy.'),
+              ('Lina', 'So the room is kept safe for the hour '
+               'when nobody can keep it safe.'),
+              ('Marcus', 'That is the whole idea of the layout. '
+               'Tidy is not for the easy mornings. Tidy is the '
+               'worst hour, paid for early.'),
+              ('Lina', 'Paid for early. Fine. I will move '
+               'the box.'),
+              ('Marcus', 'And I will stop sounding like a '
+               'poster.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what a supervision asks for.',
-          how='Look at the exchange figure. Decide, then listen.',
-          example='A supervision question is usually   a) long   b) short   c) written.   Answer: b',
-          bank=['name it', 'say its rule', 'point to it', 'walk to it'],
-          bank_head='The four things the students are asked to do',
-          pics=['the bench', 'a basket', 'the fridge', 'the cabinet'],
-          pairs=[('The first question is about   a) the fridge   b) the bench   c) the cabinet', 'b'),
-                 ('The students must sometimes answer by   a) writing   b) pointing and walking   c) drawing', 'b'),
-                 ('The last question is about   a) the cabinet   b) the sink   c) the till', 'a')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='What is this surface called?',
-               pairs=[('What is this surface ____________?', 'called'),
-                      ('So two patients’ work can never ____________.', 'mix'),
-                      ('One patient, one ____________.', 'basket'),
-                      ('Read me yesterday’s ____________.', 'line'),
-                      ('Five ____________, read at eight in the morning.', 'degrees'),
-                      ('Every movement is written ____________.', 'down')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='What must be washed before the round?  (hands)',
-               pairs=[('What must be washed before the round?', 'hands'),
-                      ('Why is the bench cleared between tasks?', 'so work cannot mix'),
-                      ('Where do the baskets wait?', 'at the end of the bench'),
-                      ('What was yesterday’s fridge reading?', 'five degrees'),
-                      ('What must the students bring on Thursday?', 'their diagrams')])),
+          rubric='Before you listen, choose when the walkway rule '
+                 'earns its keep.',
+          how='Use the two-mornings figure. Decide, then listen.',
+          example='The rule is written for   a) quiet mornings   b) '
+                  'the worst hour   c) inspections.   Answer: b',
+          bank=['the quiet morning', 'the worst hour', 'the eyes',
+                'the rule'],
+          bank_head='The four ideas of the argument',
+          pics=['calendar', 'flash', 'person', 'tick'],
+          pairs=[('On a quiet morning the rule looks   a) wise   b) '
+                  'silly   c) new', 'b'),
+                 ('In the worst hour, eyes are on   a) the floor   '
+                  'b) the work   c) the door', 'b'),
+                 ('The rule is absolute because it does not trust   '
+                  'a) the boxes   b) our eyes   c) the drivers', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='One box, on the floor, for ten minutes.',
+               pairs=[('On a morning like this, the rule looks '
+                       '____________.', 'silly'),
+                      ('It is built for the worst '
+                       '____________.', 'hour'),
+                      ('Nothing on the floor can be ____________ in that hour.', 'seen'),
+                      ('The rule does not trust our '
+                       '____________.', 'eyes'),
+                      ('Tidy is the worst hour, paid for ____________.', 'early'),
+                      ('Fine. I will move the ____________.', 'box')])},
+      post=dict(kind='short', rubric='Answer in a sentence.',
+               example='Why does the rule look silly today?  (it is '
+                       'quiet and the box is easy to see)',
+               pairs=[('Why does the rule look silly on a quiet '
+                       'morning?',
+                       'the box is visible and nothing happens'),
+                      ('What is the walkway really built for?',
+                       'the worst hour, when eyes are on the work'),
+                      ('Why is the rule absolute?',
+                       'it does not trust eyes that are busy'),
+                      ('What does “tidy” really buy?',
+                       'safety in the hour when nobody can watch '
+                       'the floor'),
+                      ('How does the argument end?',
+                       'Lina moves the box — the rule earned its '
+                       'keep')])),
 ],
 
 speaking=[
- dict(title='Present a place in thirty seconds', genre='present a structure',
-      rubric='Present one part of the pharmacy to your group in thirty seconds.',
-      how='Choose one of the eight terms. Say what it is, what it is for, and one rule '
-          'that lives in it. Thirty seconds, timed. Then the group asks one question.',
-      model=[('You', 'This is the dispensary.'),
-             ('You', 'It is the working room behind the counter, where medicines are '
-                     'prepared and checked.'),
-             ('You', 'Its heart is the bench, and the bench takes one task at a time.'),
-             ('You', 'The rule I would remember is: one patient, one basket.'),
-             ('A listener', 'Where does a finished bag go next?'),
-             ('You', 'Through the hatch, to the counter.')],
+ dict(title='The room, described whole', genre='scripted model',
+      rubric='Describe a pharmacy from the front door to the '
+             'stockroom: what there is, where it sits, what it is '
+             'for.',
+      how='Work in pairs. Read the model twice. Then close the book '
+          'and, in your own words, describe a room you know well.',
+      model=[('You', 'There is one counter, and it faces the '
+              'shop.'),
+             ('You', 'Behind the counter, through the hatch, is '
+              'the dispensary.'),
+             ('You', 'There are two benches, and both are kept '
+              'clear.'),
+             ('You', 'The everyday shelf is above the bench, in '
+              'reach.'),
+             ('You', 'The corridor leads past the sink to the '
+              'stockroom.'),
+             ('You', 'And one cupboard is locked, in the far '
+              'corner.')],
       conv=['Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'This is the dispensary.'),
-                  ('L', 'It is the working room behind the counter.'),
-                  ('L', 'The bench takes one task at a time.'),
-                  ('R', 'Where does a finished bag go next?')],
+      conv_lines=[('L', 'There is one counter, facing the shop.'),
+                  ('R', 'And behind it?'),
+                  ('L', 'The dispensary, with two clear benches.'),
+                  ('R', 'The corridor leads to the stockroom.')],
       frame=[['Change this', 'To this'],
-             ['the dispensary', 'any of the eight terms'],
-             ['one patient, one basket', 'the rule that lives in your place'],
-             ['Where does a finished bag go?', 'any one question'],
-             ['thirty seconds', 'twenty, once it is easy']],
-      fig=F.phrase_box('THE THIRTY-SECOND SHAPE', [
-          ('Name it', ['This is the …']),
-          ('Define it', ['It is the … where …', 'It is for …']),
-          ('Give its rule', ['The rule I would remember is …'])]),
-      fig_cap='Three moves. A presentation is a definition with a rule on the end.',
-      checklist=['you named the place and defined it with a verb',
-                 'you said what it is for',
-                 'you gave one rule that lives in it',
-                 'you answered the question without opening the book']),
- dict(title='Explain why, not only what', genre='explain a process',
-      rubric='Explain to a partner why a delivery is unpacked in a fixed order.',
-      how='Your partner is a new student who asks why after every sentence. Use '
-          'because at least three times. Then swap and explain the bench rule the '
-          'same way.',
-      model=[('You', 'A delivery goes to the stock room first.'),
-             ('Partner', 'Why?'),
-             ('You', 'Because the counter is for patients, not for boxes.'),
-             ('You', 'The fridge items go in before anything else.'),
-             ('Partner', 'Why?'),
-             ('You', 'Because every minute on the bench breaks the cold chain.'),
-             ('You', 'And the totes go back to the wholesaler.'),
-             ('Partner', 'Why?'),
-             ('You', 'Because they are counted, like everything else in this room.')],
+             ['one counter', 'what your room has one of'],
+             ['two benches', 'what it has two of'],
+             ['above the bench', 'a place in your room'],
+             ['the stockroom', 'where your corridor leads']],
+      fig=F.phrase_box('THE ROOM, IN FIVE MOVES', [
+          ('What exists', ['There is one counter; there are two '
+                           'benches.']),
+          ('Where it sits', ['The dispensary is behind the '
+                             'counter.']),
+          ('What is in reach', ['The everyday shelf is above the '
+                                'bench.']),
+          ('How you move', ['The corridor leads past the sink.']),
+          ('What is locked', ['One cupboard is locked, in the '
+                              'corner.'])]),
+      fig_cap='A whole pharmacy in five spoken moves.',
+      checklist=['there is and there are matched the numbers',
+                 'every thing got a place word',
+                 'the path was walkable in the mind',
+                 'the locked cupboard was named last']),
+ dict(title='The pile, hung on the map', genre='register shift',
+      rubric='A partner reads the pile-of-names column. Give the '
+             'room back with places: there is, behind, above, leads '
+             'to.',
+      how='Your partner reads one plain line at a time from the '
+          'grammar figure. You hang it on the map. Then swap.',
+      model=[('Partner', 'A counter. Shelves. A bench.'),
+             ('You', 'There is one counter, facing the shop, with '
+              'the shelves behind it.'),
+             ('Partner', 'Some drawers somewhere.'),
+             ('You', 'The drawers are under the bench: labels, '
+              'caps, bags.'),
+             ('Partner', 'And a back room.'),
+             ('You', 'The corridor leads to the stockroom, past '
+              'the sink.')],
       frame=[['Change this', 'To this'],
-             ['a delivery', 'the bench rule'],
-             ['the cold chain', 'two patients’ work must never mix'],
-             ['the totes', 'the baskets'],
-             ['three whys', 'five whys, for a strong pair']],
-      fig=F.step_sequence('THE DELIVERY, AND ITS REASONS',
-            ['To the stock room first, because the counter is for patients.',
-             'Fridge items first of all, because the cold chain is breaking.',
-             'Then the shelves, because every pack has its place.',
-             'Totes back to the wholesaler, because they are counted too.'],
-            stop_points=[2], note='The marked step is the one with a clock running on it.'),
-      fig_cap='Each step with its because. The reasons are the lesson; the steps are easy.',
-      checklist=['you gave a reason, not only an order',
-                 'you used because at least three times',
-                 'your reasons were about safety or the law, not habit',
-                 'you could still do it with the book closed']),
- dict(title='Being asked in the room', genre='be questioned',
-      rubric='Answer supervision questions about the room, fast and short.',
-      how='Your partner plays the pharmacist from listening 5.3 and asks six questions '
-          'from the figure: name it, its rule, where it lives. Answer in one sentence '
-          'each. Then swap. The third round, ask about the pharmacy in your own '
-          'country: which of the eight places does it have, and which is missing?',
-      model=[('Pharmacist', 'What is this surface called?'),
-             ('You', 'The bench.'),
-             ('Pharmacist', 'Its rule?'),
-             ('You', 'One task at a time, cleared between tasks.'),
-             ('Pharmacist', 'Where does a cold medicine live?'),
-             ('You', 'In the fridge, and the fridge is written down every day.')],
-      conv=['Petra Horakova', 'Lina Petrova'],
-      conv_lines=[('L', 'What is this surface called?'),
-                  ('R', 'The bench.'),
-                  ('L', 'Its rule?'),
-                  ('R', 'One task at a time.'),
-                  ('L', 'Where does a cold medicine live?'),
-                  ('R', 'In the fridge.')],
-      conv_cap='Question, answer, next. A supervision does not wait.',
-      cards=[dict(who='Questioner card', brief='Ask only questions the room can answer: '
-                  'name it, its rule, where it lives, why. If the answer has no verb, '
-                  'say: whole sentence, please.'),
-             dict(who='Answerer card', brief='One sentence per answer. If you do not '
-                  'know, say what you would check and where: that is also an answer.')],
-      fig=F.exchange('SIX QUESTIONS, SIX SENTENCES', 'THE QUESTIONER',
-            ['Name it.', 'Its rule?', 'Where does it live?', 'Why there?'],
-            'YOU',
-            ['One word is allowed here.', 'One sentence.', 'One sentence.',
-             'Because …, in one sentence.'],
-            note='Only the first question may be answered with a single word.'),
-      fig_cap='What each side does. Short is good; verbless is not.',
-      checklist=['your answers after the first had verbs in them',
-                 'you answered why with because, not with silence',
-                 'you said what you would check when you did not know',
-                 'you kept the speed: six questions inside two minutes']),
+             ['a plain noun', 'there is / there are + the noun'],
+             ['somewhere', 'a real place word'],
+             ['I think', 'a position you are sure of'],
+             ['a back room', 'its name and its path']],
+      fig=F.contrast('NAMES, THEN A MAP',
+            'THE HEAP', ['A counter. Shelves. A bench.',
+                         'Some drawers somewhere.',
+                         'A locked thing, I think.'],
+            'THE MAP', ['There is one counter, facing the shop.',
+                        'The drawers are under the bench.',
+                        'The locked cupboard is in the far '
+                        'corner.'],
+            'words without places', 'the same words, hung where '
+            'they live'),
+      fig_cap='Every plain noun gets a verb and a place, and the '
+              'pile becomes a room.',
+      checklist=['every noun got there is or there are',
+                 'somewhere became a real position',
+                 'I think became a sure place',
+                 'the room could be walked from the words']),
+ dict(title='The floor plan, explained', genre='role-play with a '
+            'task',
+      rubric='Take a floor-plan card and walk a new student through '
+             'the room, place by place.',
+      how='Student A holds the card and explains; Student B draws '
+          'the room from the words alone, then compares. Then '
+          'swap.',
+      model=[('You', 'Start at the door. The counter is straight '
+              'ahead, facing you.'),
+             ('New student', 'One counter. Then?'),
+             ('You', 'Behind it, through a hatch, is the '
+              'dispensary.'),
+             ('New student', 'Where is the bench?'),
+             ('You', 'In the middle, with drawers under it and the '
+              'everyday shelf above.'),
+             ('You', 'The corridor on the left leads to the '
+              'stockroom.')],
+      conv=['Marcus Oyelaran', 'Lina Petrova'],
+      conv_lines=[('L', 'Start at the door. The counter faces '
+                        'you.'),
+                  ('R', 'And the dispensary is behind it?'),
+                  ('L', 'Through the hatch. Bench in the middle.'),
+                  ('R', 'Drawn. Now the stockroom.')],
+      cards=[dict(who='Floor-plan card 1', brief='Door at the '
+                  'south; counter facing the door; dispensary '
+                  'behind the counter; bench in the middle with '
+                  'drawers under it; sink in the north-east '
+                  'corner; corridor west to the stockroom.'),
+             dict(who='Floor-plan card 2', brief='Door at the '
+                  'west; shop shelves along the south wall; '
+                  'counter facing the shop; hatch to the '
+                  'dispensary; locked cupboard in the far corner; '
+                  'consultation room between the counter and the '
+                  'window.')],
+      fig=F.step_sequence('WALKING A STRANGER THROUGH',
+            ['Start at the door, and say what faces them.',
+             'Move behind the counter, through the hatch.',
+             'Stand at the bench: under it, above it.',
+             'Follow the corridor, past the sink.',
+             'End at the locked cupboard, and say why it is '
+             'locked.'],
+            stop_points=[4],
+            note='The marked stop is the lock. Every tour of a '
+                 'pharmacy ends with what the law watches.'),
+      fig_cap='Five stops from the door to the lock. If the '
+              'listener can draw it, you said it right.',
+      checklist=['the tour started at the door',
+                 'every place got a preposition',
+                 'the listener could draw the room',
+                 'the locked cupboard ended the tour']),
 ],
 
 reading=[
- dict(title='Textbook: the dispensary and its places', genre='textbook passage',
-      fig=F.mini_table('THE EIGHT PLACES, AND THEIR ONE-LINE JOBS',
-            ['Place', 'Job'],
-            [['the counter', 'where the pharmacy meets the public'],
-             ['the dispensary', 'where prescriptions are prepared and checked'],
-             ['the bench', 'one task at a time'],
-             ['the shelves', 'every pack in its fixed place'],
-             ['the stock room', 'boxes wait here, unopened'],
-             ['the fridge', 'two to eight degrees, written down daily'],
-             ['the cabinet', 'locked, and every movement recorded'],
-             ['a basket', 'one patient’s work, kept together']],
-            highlight=[2]),
-      fig_cap='The passage in one table. Read the table first, then the prose.',
-      pre=dict(rubric='Look at the table. Find two things before you read.',
+ dict(title='Why the room comes before the work',
+      genre='textbook extract',
+      fig=F.mini_table('WHAT THE LAYOUT DECIDES',
+            ['Feature of the room', 'What it quietly does'],
+            [['the clear bench', 'gives mistakes nowhere to hide'],
+             ['one home per medicine', 'shows a gap the moment it '
+              'appears'],
+             ['everyday things in reach', 'saves a thousand steps '
+              'and keeps eyes on the work'],
+             ['the empty walkway', 'keeps the worst hour safe in '
+              'advance'],
+             ['the locked cupboard', 'enforces the law without '
+              'somebody remembering it']],
+            highlight=[4]),
+      fig_cap='Five features, five quiet jobs. The room works '
+              'alongside the people, all day, for free.',
+      pre=dict(rubric='Look at the table. Find two things before '
+                      'you read.',
                how='Thirty seconds. Do not read every word yet.',
-               items=['Which place has a temperature in its job line?',
-                      'Which place’s job is about the public, not about medicines?']),
+               items=['Which feature works hardest when the room is '
+                      'busiest?',
+                      'Which feature does a job the law cares '
+                      'about?']),
       text=[
-       'A pharmacy looks, from the door, like one room with a desk in it. In fact it '
-       'is a set of places, and each place exists because it does one job that no '
-       'other place can do as safely. This passage walks through those places in the '
-       'order a prescription meets them. That is also the order this book will use '
-       'all year.',
-       'The counter is the desk at the front where the pharmacy meets the public. It '
-       'is the only part most people ever see, and it is busier than it looks. The '
-       'till lives there, and so does the quiet corner. Every question a patient '
-       'brings arrives there first. The counter\u2019s job is people. Boxes, baskets '
-       'and bags belong to the rooms behind it.',
-       'Behind the counter is the dispensary, the working room where a prescription '
-       'is read, prepared and checked. Its heart is the bench, a long clear surface '
-       'with one rule that every pharmacy in the world shares. One task at a time, '
-       'and the bench is cleared before the next task begins. The reason is simple '
-       'and serious. The work of two patients must never share the surface, because '
-       'two medicines side by side will, one day, change hands.',
-       'The basket makes that rule practical. A basket is an open box for one '
-       'patient\u2019s prescription, packs and label. It keeps them together from '
-       'the first moment of the work until the bag is closed. One patient, one '
-       'basket is the oldest saying in the dispensary, and it is not really about '
-       'baskets. It is about never letting two stories mix.',
-       'The shelves hold the packs the pharmacy uses every day, and every pack has a '
-       'fixed place. A fixed place means a missing pack is visible, and it means a '
-       'tired person can find things with their eyes half closed. The stock room '
-       'holds what the shelves do not. The unopened boxes a delivery brings wait '
-       'there, in their totes, until somebody has time to put them away.',
-       'Two places have rules of their own. The fridge keeps its medicines between '
-       'two and eight degrees. Its temperature is read and written down every '
-       'working day, because a cold medicine that has been warm is not the same '
-       'medicine any more. The cabinet is the locked cupboard the law asks for. A '
-       'small group of medicines must be locked away, and every movement in and out '
-       'of that cupboard is written down. The fridge answers to the thermometer; '
-       'the cabinet answers to the law.',
-       'None of this is about furniture. A place can do part of a person\u2019s '
-       'thinking. A basket remembers whose work this is, and a fixed shelf '
-       'remembers where the pack lives. A locked door remembers the rule when the '
-       'person is tired. Learn the places first, and the work of the next nine '
-       'units will make sense as it arrives.'],
-      source=('Introductory descriptions of dispensary layout and its safety logic.',
-              'General textbook treatment, 2025–2026.'),
+       'Every pharmacy placement begins the same way, and every '
+       'new student complains about it the same way. Before you '
+       'touch a single medicine, somebody walks you around the '
+       'room. Here is the counter, here is the bench, here is the '
+       'sink, here is the locked cupboard. It can feel like a '
+       'wasted morning, a tour you could have skipped. This '
+       'reading argues the opposite: the room is the first '
+       'textbook of the course, and learning it is learning the '
+       'work.',
+       'Start with a simple observation. Almost nothing in a '
+       'dispensary is where it is by accident. The bench is long and clear for two reasons. Two people must work without touching. And a lost box on a crowded surface is exactly how the wrong medicine gets into the right bag. The everyday shelf hangs above the bench, in reach. A pharmacist who walks across the room forty times a day is a pharmacist whose eyes leave the work forty times a day. '
+       'The sink lives in its own corner because water and '
+       'medicines are kept apart. Each of these is a decision, '
+       'made once, by somebody thinking about safety — and then '
+       'built into the furniture, where it keeps working forever.',
+       'That is the deep idea of this unit: a well-laid-out room '
+       'is a colleague. It does real jobs, silently, all day. A tidy shelf, where every medicine has exactly one home, is an information system. The moment a box is missing, the shelf shows a gap. And a gap is a question somebody will ask. An empty walkway is a safety net, paid early for the worst hour of the week, when every eye is '
+       'on a basket and nobody can watch the floor. A locked '
+       'cupboard is the law, made of wood and metal, enforcing '
+       'itself without somebody needing to remember it.',
+       'Once you read the room this way, the first-day tour '
+       'changes meaning. You are not being shown where things are. '
+       'You are being shown a set of decisions, and behind every decision there is a story. Usually it is a story about something that once went wrong somewhere. The room was changed so it could not go wrong the same way again. '
+       'The clear bench, the single home per medicine, the little gate at the end of the bench: each one is the mark of an old mistake, built into the furniture.',
+       'And this is why the room comes before the work. If you '
+       'learn the layout as a list of places, you will forget it '
+       'by Friday. If you learn it as a set of reasons, you have already learned half the rules of dispensing. And you learned them standing up, in ten minutes, without opening a book. A later unit will tell you to keep one job on the bench at a time, and to put every box back in its one home. Neither will be a new rule. It will be something the '
+       'room has been telling you since the first morning.',
+       'So walk the tour slowly, and ask one question at every '
+       'stop: why is this here, and not somewhere else? The '
+       'person showing you around will usually know, and where '
+       'they do not, the two of you can work it out together. A '
+       'student who can read a room this way will be able to read '
+       'any room — and will one day arrange one, and arrange it '
+       'well.'],
+      source=('Workspace layout and standardised storage are core '
+              'controls against dispensing error.',
+              'Common pharmacy practice, 2025–2026.'),
       source_tier='B',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What is the counter’s job?  (people)',
-               pairs=[('What is the counter’s job?', 'people'),
-                      ('What is the bench’s one rule?', 'one task at a time'),
-                      ('What keeps one patient’s work together?', 'a basket'),
-                      ('Why does every pack have a fixed place?', 'a missing pack is visible'),
-                      ('What is written down for the fridge?', 'the temperature'),
-                      ('What does the cabinet answer to?', 'the law')])},
-      post=dict(kind='short', rubric='Why does the passage say this? Answer in a few words.',
-               example='Why must the bench be cleared?  (two patients’ work must never mix)',
-               pairs=[('Why must the bench be cleared?',
-                       'two patients’ work must never mix'),
-                      ('Why is one patient, one basket not really about baskets?',
-                       'it is about never letting two stories mix'),
-                      ('Why is a warm fridge medicine a problem?',
-                       'it is not the same medicine any more'),
-                      ('What does it mean that a place can think?',
-                       'a place remembers a rule when a person is tired')])),
- dict(title='A case: the basket that held two patients', genre='case',
-      fig=F.form_annotated('WHAT THE BENCH LOOKED LIKE', 'THE TEACHING DISPENSARY, 15.40',
-            [('Basket 1', 'Demir: prescription, one pack, label printed'),
-             ('Basket 2', 'empty, waiting at the end of the bench'),
-             ('On the bench', 'a second pack, outside any basket'),
-             ('The student', 'had started Petrov before closing Demir'),
-             ('Found by', 'the teaching pharmacist, on her walk past'),
-             ('Harm done', 'none — the case is about why not')],
-            callouts=[(2, 'the pack that belongs to nobody is the alarm'),
-                      (5, 'no harm, which is exactly the point')]),
-      fig_cap='The bench as the pharmacist found it, laid out as a record.',
-      pre=dict(rubric='Look at the record. Find two things before you read.',
-               how='Twenty seconds. The case turns on both of them.',
-               items=['What was on the bench but outside any basket?',
-                      'Was any harm actually done?']),
+      **{'while': dict(kind='short', rubric='Answer with a short '
+                                            'sentence.',
+               example='What does every placement begin with?  (a '
+                       'tour of the room)',
+               pairs=[('Why is the bench long and clear?',
+                       'two people work without touching, and '
+                       'nothing can hide'),
+                      ('Why does the everyday shelf hang in reach?',
+                       'so eyes stay on the work instead of '
+                       'crossing the room'),
+                      ('How is a tidy shelf an information system?',
+                       'a missing box shows as a gap at once'),
+                      ('What is the empty walkway called?',
+                       'an safety net for the worst hour'),
+                      ('What is behind every layout decision?',
+                       'usually a story of something that once went '
+                       'wrong'),
+                      ('How should you learn the layout?',
+                       'as a set of reasons, not a list of '
+                       'places')])},
+      post=dict(kind='short', rubric='Why is it built this way? '
+                                     'Answer in a sentence.',
+               example='Why is the room called a colleague?  (it '
+                       'does real safety jobs silently, all day)',
+               pairs=[('Why is the room called a colleague?',
+                       'it does real safety jobs silently, all '
+                       'day'),
+                      ('Why is the locked cupboard called the law '
+                       'in wood?', 'it enforces the rule without '
+                       'memory'),
+                      ('Why do the scars live in the furniture?',
+                       'rooms get changed so old mistakes cannot '
+                       'repeat'),
+                      ('Why ask why at every stop of the tour?',
+                       'the reasons are the rules, learned '
+                       'standing up')])),
+ dict(title='One dispensary, walked in words', genre='annotated '
+            'walkthrough',
+      fig=F.contrast('TWO DESCRIPTIONS OF ONE ROOM',
+            'THE LIST', ['Counter, hatch, bench.',
+                         'Shelves, drawers, sink.',
+                         'Stockroom at the back.',
+                         'Cupboard (locked).'],
+            'THE WALKTHROUGH', ['The counter faces the shop; the '
+                                'hatch is behind it.',
+                                'The bench runs left to right, '
+                                'drawers under, shelf above.',
+                                'The corridor leads past the sink '
+                                'to the stockroom.',
+                                'The locked cupboard stands in '
+                                'the far corner.'],
+            'true, and unusable', 'the same facts, walkable'),
+      fig_cap='A list and a walkthrough hold the same facts. Only '
+              'one of them gets a stranger to the stockroom.',
+      pre=dict(rubric='Look at the two descriptions. Find three '
+                      'things.',
+               how='Twenty seconds. You will read about each one '
+                   'next.',
+               items=['which description has verbs in it',
+                      'which description could you draw from',
+                      'which description would help on day one']),
       text=[
-       'On a Thursday afternoon in the teaching dispensary, a student was preparing '
-       'a prescription for a patient named Demir. The work was going well. The pack '
-       'was in the basket, the label was printed, and the bag only needed closing. '
-       'Then the next basket\u2019s prescription, for a patient named Petrov, was '
-       'put on the bench beside it. The student reached for the Petrov pack before '
-       'the Demir bag was closed.',
-       'For about ninety seconds, the bench held one open basket and one closed '
-       'basket waiting. Between them, on the open surface, sat one pack that '
-       'belonged to neither. It was at that moment that the teaching pharmacist '
-       'walked past, stopped, and asked a question this book will keep asking: '
-       'whose is this?',
-       'The student\u2019s answer was honest. The pack was Petrov\u2019s, and it '
-       'was on the bench because starting the next task early felt faster. The '
-       'pharmacist did not raise her voice, because nothing had actually gone '
-       'wrong. The Demir bag was closed a minute later with the right pack inside, '
-       'and the Petrov work then started cleanly in its own basket.',
-       'What she did instead was name what had nearly happened. A pack outside a '
-       'basket has no story attached to it, and a bench holds no answers of its own. Nobody can look at it and say whose it '
-       'is, and a pack nobody can name is a pack that can end up in the wrong bag. '
-       'The bench rule, one task at a time, is not a rule about keeping things '
-       'neat. It is the rule that keeps every pack inside a story from the shelf '
-       'to the bag.',
-       'The case ends the way most good cases end: with nothing at all to report. No harm '
-       'was done, and nobody was blamed. The student who reached for the second '
-       'pack is now the person who explains this case to new students, with the '
-       'same ninety seconds laid out on the same bench. The near miss became a '
-       'lesson because somebody stopped and asked whose is this while the answer '
-       'still mattered, and while the lesson was still cheap.',
-       'There is one more thing to notice, and it is about time. Starting the '
-       'second task early saved, at best, half a minute. Finding a wrong pack in '
-       'a closed bag costs a telephone call, a journey back, and a patient\u2019s '
-       'trust in the pharmacy. The slow way was the fast way, as it usually is at '
-       'a bench.',
-       'When you work at a bench of your own, the test is easy to carry. Every '
-       'pack you can see should have a basket you can point to. If you cannot '
-       'point, stop. The pointing is the safety check, and it costs one second.'],
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='Whose bag was nearly finished?  (Demir’s)',
-               pairs=[('Whose bag was nearly finished?', 'Demir’s'),
-                      ('Whose pack was outside any basket?', 'Petrov’s'),
-                      ('How long did the risky minute and a half last?', 'about ninety seconds'),
-                      ('What question did the pharmacist ask?', 'whose is this'),
-                      ('What harm was done?', 'no harm'),
-                      ('Who explains the case to new students now?', 'the student')])},
-      post=dict(kind='short', rubric='What does the case teach? Answer in a few words.',
-               example='What has a pack outside a basket lost?  (its story)',
-               pairs=[('What has a pack outside a basket lost?', 'its story'),
-                      ('What is the bench rule really about?',
-                       'keeping every pack inside a story'),
-                      ('Why did the pharmacist not raise her voice?',
-                       'nothing had actually gone wrong'),
-                      ('What is the one-second safety check?',
-                       'point from the pack to its basket')])),
- dict(title='Procedure: how a delivery is put away', genre='procedure',
-      fig=F.step_sequence('THE DELIVERY, FROM VAN TO SHELF',
-            ['The totes go from the van to the stock room, and nowhere else.',
-             'The fridge items are found first and go straight into the fridge.',
-             'The fridge record gets a line: what arrived, and when it went in.',
-             'The rest is checked against the order, box by box.',
-             'Packs go out to their fixed shelves; the totes go back for the van.'],
-            stop_points=[2],
-            note='The marked step has a clock on it: the cold chain is breaking until it is done.'),
-      fig_cap='Five steps. The second one is the reason the procedure exists.',
-      pre=dict(rubric='Answer from what you already know.',
-               how='One minute with your partner. The passage will check you.',
-               items=['Which items in a delivery are found and put away first?',
-                      'Where does a delivery wait before the shelves, in a pharmacy '
-                      'in your country?']),
+       'Here is one dispensary, described twice. Both '
+       'descriptions are accurate, both were written by people '
+       'who know the room well, and only one of them is any use '
+       'to a stranger. The difference between them is the whole '
+       'grammar of this unit.',
+       'The list names everything and places nothing. Counter, '
+       'hatch, bench; shelves, drawers, sink. Reading it is like being handed the pieces of a game in a bag. Every piece is real, and you still cannot see the picture. The relationships are missing — the behinds and aboves and leads-tos that turn a pile of nouns into a space. A '
+       'new student armed with the list still has to ask where '
+       'everything is, which is to say the list has done almost '
+       'nothing.',
+       'The walkthrough uses the same nouns and adds three small '
+       'kinds of word. It adds there is and there are, which '
+       'bring each thing into the room one at a time, with its '
+       'number. It adds the prepositions — behind, above, under, '
+       'past, through — which hang each thing in its position, so '
+       'that every sentence places something relative to '
+       'something already placed. And it adds a handful of verbs '
+       'of the room: the counter faces the shop, the corridor '
+       'leads to the stockroom, the top shelf holds the liquids. '
+       'Face, lead, hold: three verbs, and suddenly the room has '
+       'directions and purposes, not just contents.',
+       'Notice also the order of the walkthrough, because it is '
+       'not A-to-Z and not random. It moves the way a person moves. In at the door, up to the counter, behind it through the hatch. Then along the bench and down the corridor, ending at the cupboard in the corner. A good description '
+       'of a room is a walk through the room, slowed down and '
+       'spoken. That is why the listener can draw it: their '
+       'pencil is simply walking where your words walked.',
+       'There is a test for all of this, and it is worth '
+       'remembering because it works for every description you '
+       'will ever write, of rooms and of much else. Give your '
+       'description to somebody who has never seen the thing, and '
+       'ask them to draw it. If the drawing is roughly right, the '
+       'description worked. If the drawing is a guess, you wrote '
+       'a list. The room does not care how many of its parts you '
+       'can name; it cares whether your words can stand in for '
+       'it when it is not there.',
+       'On your placement, you will be asked, sooner or later, to '
+       'tell somebody where something is — a new colleague, a delivery driver, a visitor. In that moment, the '
+       'difference between the list and the walkthrough stops '
+       'being grammar and becomes minutes: the minutes the other '
+       'person spends finding the thing, or not finding it. Learn '
+       'to speak the walkthrough now, while the cost of a mistake is only a classroom exercise.'],
+      **{'while': dict(kind='short', rubric='Answer with a short '
+                                            'sentence.',
+               example='What is wrong with the list?  (it names '
+                       'everything and places nothing)',
+               pairs=[('What is wrong with the list?',
+                       'it names everything and places nothing'),
+                      ('What three kinds of word does the '
+                       'walkthrough add?',
+                       'there is/are, prepositions, and verbs of '
+                       'the room'),
+                      ('What do face, lead and hold give the '
+                       'room?', 'directions and purposes, not just '
+                       'contents'),
+                      ('What order does a good walkthrough '
+                       'follow?', 'the way a person moves through '
+                       'the room'),
+                      ('What is the drawing test?',
+                       'a stranger draws from your words; right '
+                       'drawing, right description'),
+                      ('When does the difference become minutes?',
+                       'when somebody real must find something '
+                       'from your words')])},
+      post=dict(kind='short', rubric='Turn the list line into a '
+                                     'walkthrough line.',
+               example='“Counter, hatch.”  (The counter faces the '
+                       'shop, and the hatch is behind it.)',
+               pairs=[('“Counter, hatch, bench.”',
+                       'The counter faces the shop; the hatch is '
+                       'behind it; the bench runs after it.'),
+                      ('“Shelves, drawers.”',
+                       'The shelf is above the bench, and the '
+                       'drawers are under it.'),
+                      ('“Stockroom at the back.”',
+                       'The corridor leads past the sink to the '
+                       'stockroom.'),
+                      ('“Cupboard (locked).”',
+                       'The locked cupboard stands in the far '
+                       'corner, away from the door.')])),
+ dict(title='In reach, up high, or behind a lock', genre='explainer',
+      fig=F.step_sequence('THE THREE HOMES OF A THING',
+            ['In reach: used every hour, lives at the bench.',
+             'Up high or further away: used rarely, steps are '
+             'cheap.',
+             'Behind the lock: watched by law, one key, one '
+             'holder.',
+             'The test: how often, how heavy, how watched?',
+             'The prize: a room where the right thing is always '
+             'the easy thing.'],
+            note='Three homes, one test. Listen for how often, how '
+                 'heavy, how watched.'),
+      fig_cap='Everything in the room lives in one of three homes, '
+              'and a three-part test decides which.',
+      pre=dict(rubric='Before you read: one minute with your '
+                      'partner.',
+               how='Answer in your own words. Then read, and '
+                   'compare with a workplace or kitchen you know '
+                   'in your own country.',
+               items=['What earns a thing a place within arm’s '
+                      'reach?',
+                      'What sends a thing behind a locked door?'],),
       text=[
-       'A delivery arrives from the wholesaler once or twice a working day, in '
-       'plastic totes with the pharmacy\u2019s name on them. What happens next '
-       'looks like unpacking, and it is really a procedure, with an order that '
-       'exists for reasons. This passage gives the order first and the reasons '
-       'with it, because a step whose reason you know is a step you will not skip.',
-       'First, the totes go from the van to the stock room, and nowhere else. The '
-       'counter is for patients, and a tote on the counter is in everybody\u2019s '
-       'way. The bench is for one task at a time, and unpacking is not that task. '
-       'The stock room exists so that arriving boxes have somewhere to be that is '
-       'not in the middle of the work.',
-       'Second, and before anything else is touched, the fridge items are found '
-       'and put into the fridge. A fridge medicine travels in a cold box, and the '
-       'cold box is only cold for so long. Every minute in a warm room is a '
-       'minute taken off the cold chain, the unbroken line of cold that runs from '
-       'the factory to the patient. This is the step with a clock on it. That is '
-       'why it comes first, and why it is never left for later.',
-       'Third, the fridge record gets a line: what arrived and when it went in. '
-       'The record is how tomorrow\u2019s reader knows the chain was not broken '
-       'today. Fourth, the rest of the delivery is checked against the order, box '
-       'by box. What was ordered and did not come is written down. Somebody '
-       'promised a patient that item, and the promise now needs a new date.',
-       'Last, the packs go out to the shelves, each to its fixed place, and the '
-       'empty totes are put together for the van to take back. Putting away is '
-       'the part everybody underestimates. A pack on the wrong shelf is a pack '
-       'that has disappeared, and the next person will order it again while it '
-       'sits there. Slow hands on the shelves save hours later in the week.',
-       'Two small habits make the whole procedure safer. Open one tote at a '
-       'time, for the same reason the bench takes one task at a time. And say '
-       'out loud what you are putting away when a colleague is in the room, '
-       'because a spoken name is one more chance for a wrong pack to be caught.',
-       'The whole procedure is a chain of reasons, and the reasons are always '
-       'the same two: keep the cold things cold, and keep every pack where the '
-       'next person will look for it. How a pharmacy divides the work is set by '
-       'its own written rules. The first thing to do in a new dispensary is to '
-       'read them.'],
-      source=('Delivery handling and cold-chain steps as commonly taught.',
-              'General professional guidance, 2025–2026.'),
+       'Stand at the bench of any well-run dispensary and '
+       'stretch out your arm. Everything you can touch without '
+       'moving your feet is there because somebody decided it '
+       'earned that place. Reach is the most expensive space in the room. There is very little of it, and every centimetre is argued over. What wins a spot in reach says everything about how the work really goes.',
+       'The first home is in reach, and the rule for it is '
+       'frequency. The labels, the bags, the caps, the everyday medicines that go out twenty times a day: these live at the bench. They sit on the shelf above it or in the drawers below it. Every trip across the room costs more than steps. It costs attention. A pharmacist who leaves the '
+       'bench leaves the job, for ten seconds, forty times a day '
+       '— and breaks in attention, not lazy people, are where errors are born. Keeping the everyday in reach is not for speed; it is error control.',
+       'The second home is everywhere else: the higher shelves, '
+       'the far cupboards, the stockroom down the corridor. This '
+       'is the home of the rarely used — the monthly things, the '
+       'spare stock, the big bottles that feed the small ones. '
+       'Here the rule reverses. Steps are cheap when you take '
+       'them once a week, so distance stops mattering and order '
+       'starts mattering more. The stockroom can be far away; it '
+       'cannot be disorganised, because a thing you bring rarely '
+       'is a thing whose home you half-remember.',
+       'The third home is behind the lock, and the rule for it '
+       'is neither frequency nor distance but law. A small '
+       'number of medicines are watched closely by the state, '
+       'because they can harm and because some people want them '
+       'for the wrong reasons. These live in one cupboard, '
+       'locked, with one key, held by one named person at a '
+       'time. Notice that the lock is not about trust in '
+       'colleagues. It is about being able to say, on any day, '
+       'exactly who could have opened that door — a sentence the '
+       'law sometimes asks a pharmacy to say.',
+       'Three homes, then, and a three-question test that sorts '
+       'every object in the building: how often is it used? how '
+       'far can it live? who watches it? Ask the three questions '
+       'about anything — a box of labels, a bottle of liquid, a '
+       'controlled medicine — and the room itself tells you '
+       'where it belongs. This is why a well-arranged pharmacy '
+       'feels calm. Nobody is deciding where things go, because '
+       'everything already knows.',
+       'Where your own country draws the legal lines differs — which medicines live behind the lock, who may hold the key, what the record must show. Your course will teach you the local list. The portable idea is the '
+       'test itself. How often buys reach; how rare buys distance; the law buys a lock. Learn to sort with those three '
+       'questions, and you can walk into any pharmacy on earth '
+       'and know, within a morning, where everything is and '
+       'why.'],
+      source=('Point-of-use storage for high-frequency items and '
+              'secured storage for controlled medicines are '
+              'standard dispensary design.',
+              'Common pharmacy practice, 2025–2026.'),
       source_tier='A',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='Where do the totes go first?  (the stock room)',
-               pairs=[('Where do the totes go first?', 'the stock room'),
-                      ('Which items are put away before anything else?', 'the fridge items'),
-                      ('What is the cold chain?', 'the unbroken line of cold'),
-                      ('What gets a line in the fridge record?', 'what arrived and when it went in'),
-                      ('What happens to what was ordered but did not come?', 'it is written down'),
-                      ('Where do the empty totes go?', 'back for the van')])},
+      **{'while': dict(kind='short', rubric='Answer with a short '
+                                            'sentence.',
+               example='What is the most expensive property in the '
+                       'room?  (reach)',
+               pairs=[('Why is reach the most expensive property?',
+                       'there is little of it and every centimetre '
+                       'is argued over'),
+                      ('What rule governs the first home?',
+                       'frequency — the everyday lives at the '
+                       'bench'),
+                      ('Why do trips across the room matter?',
+                       'they cost attention, and broken attention breeds errors'),
+                      ('What rule governs the stockroom?',
+                       'distance is cheap, so order matters most'),
+                      ('What is the lock really about?',
+                       'being able to say exactly who could have '
+                       'opened it'),
+                      ('What are the three questions?',
+                       'how often, how far, who watches')])},
       post=dict(kind='tf',
-          rubric='True or false? If it is false, write the correction in six words or fewer.',
-          how='Then say which step a busy pharmacy in your country is most tempted to skip.',
-          example='The totes go to the stock room first.  —  true',
-          bank=['stock room first', 'fridge items first of all', 'the record gets a line',
-                'checked against the order', 'fixed shelves'],
-          bank_head='The five steps, in five phrases',
-          pics=['a delivery', 'the fridge', 'the stock room', 'a shelf'],
-          pairs=[('The totes are unpacked at the counter.', 'false — in the stock room'),
-                 ('The fridge items are put away first of all.', 'true'),
-                 ('The fridge record is written at the end of the week.',
-                  'false — when the items go in'),
-                 ('The delivery is checked against the order, box by box.', 'true'),
-                 ('A pack on the wrong shelf is found quickly.',
-                  'false — it has disappeared')])),
+          rubric='True or false? If it is false, write the '
+                 'correction in a short sentence.',
+          how='Then say the three-homes test in your own words.',
+          example='Reach is given to whatever is prettiest.  —  '
+                  'false: reach is earned by frequency',
+          bank=['in reach', 'up high', 'behind the lock', 'the '
+                'test'],
+          bank_head='The three homes and the test',
+          pics=['tick', 'shelfunit', 'door', 'counttriangle'],
+          pairs=[('The everyday things earn the place in reach.',
+                  'true'),
+                 ('Leaving the bench costs only steps.',
+                  'false — it costs attention, where errors are '
+                  'born'),
+                 ('The stockroom may be disorganised because it is '
+                  'far.', 'false — rarely fetched things need the '
+                  'strictest order'),
+                 ('The lock exists because colleagues are not '
+                  'trusted.',
+                  'false — it exists so the pharmacy can say who '
+                  'could have opened it'),
+                 ('The three questions are: how often, how far, '
+                  'who watches.', 'true')])),
 ],
 
 writing=[
- dict(title='A definition an examiner would accept', genre='definition',
-      rubric='Write one-sentence definitions of three of the eight terms.',
-      how='Use the frames from the grammar page. Each definition needs a verb, the '
-          'kind of thing it is, and what makes it different from its neighbours.',
-      fig=F.mini_table('WHAT A FULL DEFINITION CARRIES', ['Part', 'In the example'],
-            [['the term', 'the cabinet'],
-             ['what kind of thing', 'is the locked cupboard'],
-             ['what makes it different', 'for the medicines the law treats separately']],
-            highlight=[2]),
-      fig_cap='Three parts. The third is the one that separates a definition from a label.',
-      model=['The cabinet is the locked cupboard for the medicines the law treats separately.',
-             'A basket is the open box that keeps one patient’s work together on the bench.',
-             'The stock room is the room where boxes wait before their packs go to the shelves.'],
-      scaffold=['The ____ is the ____ that/where ____.',
-                'A ____ is the ____ that/where ____.',
-                'The ____ is the ____ for ____.'],
-      checklist=['each definition has a verb',
-                 'each says what kind of thing the term is',
-                 'each says what makes it different from its neighbours',
-                 'none of them begins with “it is when”']),
- dict(title='A short examination answer', genre='short exam answer',
-      rubric='Answer in four sentences: why are the fridge and the cabinet treated '
-             'differently?',
-      how='Use the tutorial from listening 5.2. Two sentences of definition, one of '
-          'reason, one of record. Twelve minutes, then swap and mark with the checklist.',
-      fig=F.mini_table('THE FOUR-SENTENCE SHAPE', ['Sentence', 'Carries'],
-            [['1', 'what the fridge is, with its reason'],
-             ['2', 'what the cabinet is, with its reason'],
-             ['3', 'the difference in one line'],
-             ['4', 'what is written down for each']],
-            highlight=[2]),
-      fig_cap='Four sentences, four jobs. Examiners mark the third one hardest.',
-      model=['The fridge is the cold cupboard for medicines that must stay between '
-             'two and eight degrees.',
-             'The cabinet is the locked cupboard for the small group of medicines '
-             'the law treats separately.',
-             'The fridge answers to the thermometer, while the cabinet answers to '
-             'the law.',
-             'For the fridge the temperature is recorded daily; for the cabinet, '
-             'every movement in and out.'],
-      scaffold=['The fridge is …', 'The cabinet is …',
-                'The fridge answers to …, while the cabinet …',
-                'For the fridge …; for the cabinet …'],
-      checklist=['sentences one and two define, with reasons',
-                 'sentence three carries the difference in one line',
-                 'sentence four names both records',
-                 'nothing in it describes the doors']),
- dict(title='A labelled diagram, and the sentences under it', genre='labelled diagram',
-      rubric='Draw the pharmacy as a plan, label the eight places, and write one '
-             'sentence under three of the labels.',
-      how='The drawing can be boxes and words: this is not an art task. Choose the '
-          'three places whose jobs are easiest to confuse, and let each sentence '
-          'say what only that place does. Use the plan of a pharmacy in your own '
-          'country if you know one well.',
-      fig=F.form_annotated('THE PLAN, AS A MARKER READS IT', 'THE EIGHT LABELS',
-            [('the counter', 'front, with the till and the quiet corner'),
-             ('the dispensary', 'behind it, with the bench and the sink'),
-             ('the shelves', 'along the dispensary wall'),
-             ('the stock room', 'behind the dispensary'),
-             ('the fridge and the cabinet', 'drawn apart, because their rules differ'),
-             ('a basket', 'drawn on the bench, where it works')],
-            callouts=[(4, 'the two the marker checks first'),
-                      (5, 'a thing that moves, drawn where it belongs')]),
-      fig_cap='What a marker looks for: the labels in the right rooms, and the two '
-              'special places kept apart.',
-      model=['The bench: one task at a time is done here, and it is cleared between tasks.',
-             'The stock room: boxes wait here, unopened, until the shelves have room.',
-             'The fridge: cold medicines live here, and its temperature is written '
-             'down every working day.'],
-      scaffold=['Label: …  Sentence: what only this place does.',
-                'Label: …  Sentence: …',
-                'Label: …  Sentence: …'],
-      checklist=['all eight labels are on the plan, in the right rooms',
-                 'the fridge and the cabinet are drawn and labelled apart',
-                 'each sentence says what only that place does',
-                 'a reader who has never seen a pharmacy could follow it']),
+ dict(title='The room, in one paragraph', genre='description',
+      rubric='Describe the dispensary in one paragraph, so that a '
+             'stranger could walk it from your words.',
+      how='In your own words: there is and there are for what '
+          'exists, prepositions for where, and one verb of the '
+          'room per sentence.',
+      fig=F.form_annotated('THE PARAGRAPH, MOVE BY MOVE', 'FIVE '
+            'MOVES',
+            [('Open at the door', 'what faces the visitor first'),
+             ('What exists', 'there is / there are, with numbers'),
+             ('Where things sit', 'behind, above, under, next to'),
+             ('How you move', 'leads to, past, through'),
+             ('End at the lock', 'and say why it is locked')],
+            callouts=[(2, 'every thing needs a place word'),
+                      (4, 'the tour always ends at the law')]),
+      fig_cap='Five moves, one paragraph. If a stranger can draw '
+              'it, you wrote it right.',
+      model=['The counter faces the shop, and the hatch is behind '
+             'it. Through the hatch there is the dispensary, with '
+             'two long benches kept clear. The everyday shelf is '
+             'above the bench, in reach, and the drawers under it '
+             'hold the labels, caps and bags. The corridor leads '
+             'past the sink to the stockroom, where the deliveries '
+             'arrive. In the far corner there is one locked '
+             'cupboard, for the medicines that the law watches.'],
+      scaffold=['Open at the door', 'There is / there are', 'The '
+                'places, with prepositions', 'The path', 'The '
+                'lock, with its reason'],
+      checklist=['there is and there are matched the numbers',
+                 'every thing had a place word',
+                 'the paragraph moved like a walk',
+                 'it ended at the locked cupboard']),
+ dict(title='The floor plan label set', genre='labels',
+      rubric='Write the eight labels for the floor plan on the '
+             'dispensary wall, each with one line that says what '
+             'the place is for.',
+      how='A label is a name and a job: short enough to read '
+          'across the room.',
+      fig=F.contrast('TWO LABEL SETS',
+            'NAMES ONLY', ['BENCH', 'SHELF', 'SINK',
+                           'STOCKROOM'],
+            'NAMES WITH JOBS', ['BENCH — one job at a time',
+                                'EVERYDAY SHELF — in reach, used '
+                                'hourly',
+                                'SINK — water, away from '
+                                'medicines',
+                                'STOCKROOM — deliveries in, order '
+                                'kept'],
+            'says what it is', 'says what it is for'),
+      fig_cap='A name tells you what a place is. A job line tells a '
+              'new starter how to treat it.',
+      model=['COUNTER — prescriptions in, medicines out',
+             'DISPENSARY — quiet on purpose; careful work lives '
+             'here',
+             'BENCH — one job at a time, space around it',
+             'EVERYDAY SHELF — in reach, because hours are short',
+             'DRAWERS — labels, caps, bags: same order everywhere',
+             'WALKWAY — kept empty, for the worst hour',
+             'STOCKROOM — far but ordered',
+             'LOCKED CUPBOARD — the law, in wood and metal'],
+      scaffold=['Name in capitals', 'A short line', 'The job, in one '
+                'short line'],
+      checklist=['each label was a name and a job',
+                 'each job line fit on one line',
+                 'the walkway label said why it is empty',
+                 'the lock label named the law']),
+ dict(title='The where-things-are note for a new starter',
+      genre='note',
+      rubric='Write the short note that lives by the door: where '
+             'the five most-asked-for things are.',
+      how='Five lines, each one thing and one place, written for '
+          'somebody on their first morning.',
+      fig=F.mini_table('THE NOTE BY THE DOOR',
+            ['Thing', 'Where it lives'],
+            [['the labels', 'first drawer, under the bench'],
+             ['the bags', 'third drawer, same unit'],
+             ['the spare till roll', 'shelf under the counter'],
+             ['the first-aid box', 'on the wall, by the sink'],
+             ['the keys', 'with the pharmacist — always']],
+            highlight=[4]),
+      fig_cap='Five things everybody asks for in week one. The '
+              'last line is the one that never changes.',
+      model=['Labels: first drawer under the bench.',
+             'Bags: third drawer, same unit.',
+             'Spare till roll: shelf under the counter.',
+             'First-aid box: on the wall, by the sink.',
+             'Keys: with the pharmacist — always with the '
+             'pharmacist.'],
+      scaffold=['Thing, then its place — five times', 'End with the '
+                'keys'],
+      checklist=['five things, five places',
+                 'each place used a preposition',
+                 'readable at a glance by the door',
+                 'the keys line closed it']),
 ],
 
-review_intro='Five activities, one for each skill. None of them repeats a task you have '
-             'already done: the terms are the same, the sentences are new. Do them in '
-             'order. They take twenty minutes.',
+review_intro='Five activities, one for each skill. None of them repeats '
+             'a task you have already done: the terms are the same, the '
+             'sentences are new. Do them in order. They take twenty-five '
+             'minutes.',
 review=[
- dict(skill='reading', title='A prescription’s journey, in order',
-   kind='order', rubric='Put the six places in the order a prescription meets them.',
-   how='Then say which order a pharmacy in your own country would change, and why.',
-   example='The counter, where it is handed in.  —  1',
-   bank=['handed in', 'waiting its turn', 'prepared', 'checked', 'bagged', 'collected'],
-   bank_head='The six things that happen at these places',
-   pics=['the counter', 'a basket', 'the bench', 'a bag'],
-   pairs=[('The counter, where it is handed in.', '1'),
-          ('A basket, where it waits its turn.', '2'),
-          ('The bench, where it is prepared.', '3'),
-          ('The bench again, where a second person checks it.', '4'),
-          ('The hatch, which the finished bag passes through.', '5'),
-          ('The counter again, where it is collected.', '6')],
-   fig=F.step_sequence('THE JOURNEY, ONCE IT IS IN ORDER',
-     ['Handed in at the counter.', 'Into a basket, and into the queue.',
-      'Prepared on the bench, one task at a time.', 'Checked by a second person.',
-      'Through the hatch as a closed bag.', 'Collected at the counter, after two questions.'],
+ dict(skill='reading', title='The room, rebuilt',
+   kind='order', rubric='Put the five stops of the walkthrough in '
+                        'the order a visitor meets them.',
+   how='Then say why the tour ends where it ends.',
+   example='The counter, facing the shop.  —  1',
+   bank=['the counter', 'the hatch', 'the bench', 'the corridor',
+         'the locked cupboard'],
+   bank_head='The five stops these lines belong to',
+   pics=['shelfunit', 'door', 'send', 'tick'],
+   pairs=[('The counter, facing the shop.', '1'),
+          ('The hatch, behind the counter.', '2'),
+          ('The bench, with drawers under it.', '3'),
+          ('The corridor, leading past the sink.', '4'),
+          ('The locked cupboard, in the far corner.', '5')],
+   fig=F.step_sequence('THE WALK, IN ORDER',
+     ['Counter.', 'Hatch.', 'Bench.', 'Corridor.', 'Lock.'],
      stop_points=[4],
-     note='The marked step is the one Unit 8 of this book is about.'),
-   fig_cap='The six places, once they are in the right order.'),
- dict(skill='listening', title='Four things from 5.1 that you did not write down',
-   kind='choice', rubric='Listen to 5.1 once more and circle a, b or c.',
-   how='You do not need the transcript. One listening is enough. These are not the '
-       'questions you answered in part 5.',
-   example='The lecture is about   a) places   b) medicines   c) people.   Answer: a',
-   bank=['the till', 'the saying', 'the delivery', 'next week'],
+     note='The marked stop is the lock — every tour of a pharmacy '
+          'ends at what the law watches.'),
+   fig_cap='Five stops, once they are in the right order.'),
+ dict(skill='listening', title='Four small things from 5.3',
+   kind='choice', rubric='Listen to 5.3 once more and circle a, b '
+                         'or c.',
+   how='You do not need the transcript. One listening is enough. '
+       'These are not the questions from part 5.',
+   example='The box was delivered by   a) Petra   b) Tomas   c) '
+           'Lina.   Answer: b',
+   bank=['the box', 'the tray', 'the poster', 'the ending'],
    bank_head='The four small things to listen for this time',
-   pics=['the counter', 'a basket', 'the stock room', 'book'],
-   pairs=[('The till belongs to   a) the dispensary   b) the counter   c) the stock room', 'b'),
-          ('The saying the class will hear again is   a) one patient, one basket   '
-           'b) cold things first   c) whose is this', 'a'),
-          ('A delivery goes first to   a) the counter   b) the shelves   c) the stock room', 'c'),
-          ('Next week’s lecture is about   a) the law   b) the dose forms   c) the fridge', 'b')],
-   fig=F.mini_table('WHAT YOU ARE LISTENING FOR THIS TIME',
+   pics=['form', 'balance', 'speech', 'tick'],
+   pairs=[('The box stood   a) on the bench   b) on the walkway   '
+           'c) in the stockroom', 'b'),
+          ('The dangerous load in the example was a tray of   a) '
+           'boxes   b) liquids   c) labels', 'b'),
+          ('Marcus says he will stop sounding like a   a) teacher   '
+           'b) poster   c) lawyer', 'b'),
+          ('The argument ends with Lina   a) leaving the box   b) '
+           'moving the box   c) calling Petra', 'b')],
+   fig=F.mini_table('LISTENING FOR THE SMALL THINGS',
      ['Not this', 'But this'],
-     [['the route of the lecture', 'where the till belongs'],
-      ['the bench rule', 'the saying that will return'],
-      ['the two special places', 'what next week holds']]),
-   fig_cap='The same recording, listened to for different things.'),
- dict(skill='speaking', title='The room, presented backwards',
-   rubric='Present the pharmacy starting from the stock room and ending at the counter.',
-   how='Thirty seconds again, but the route reversed: stock room, shelves, bench, '
-       'hatch, counter. Walking it backwards stops you repeating from memory and makes you think '
-       'in places. Two minutes to prepare, then present to your group from memory.',
-   model=['Deliveries arrive at the back: the stock room is where boxes wait, unopened.',
-          'The shelves come next: every pack has a fixed place on them.',
-          'The bench is where the work happens, one task and one basket at a time.',
-          'A finished bag passes through the hatch.',
-          'And the counter is where the pharmacy meets the public, twice: handing '
-          'in, and collecting.'],
-   checklist=['you kept the reversed order without the book',
-              'every place got a verb, not just a name',
-              'the two special cupboards were mentioned where they belong',
-              'you ended at the counter, with the public'],
-   fig=F.conversation('THE REVERSED ROUTE',
-     dict(name='You', role='presenting', skin='1', hair='brown', style='tied',
-          tunic='teal'),
-     dict(name='Your group', role='listening for the order', skin='5', hair='black',
-          style='short', tunic='blue'),
-     [('L', 'Deliveries arrive at the back.'),
-      ('L', 'The stock room is where boxes wait.'),
-      ('L', 'The shelves hold every pack in its place.'),
-      ('L', 'The bench works one basket at a time.'),
-      ('R', 'And the counter?'),
-      ('L', 'The counter is where the pharmacy meets the public.')],
-     note='Backwards is harder, which is exactly why it is the review.'),
-   fig_cap='The same room, walked the other way.'),
- dict(skill='writing', title='Two definitions and one difference',
-   rubric='Define the hatch and the quiet corner, then write one sentence on how '
-          'they differ.',
-   how='Neither term was defined in part 8, so nothing can be copied. Use the '
-       'words-to-recognise plate and the frames. Ten minutes.',
-   model=['The hatch is the opening between the dispensary and the counter, which a '
-          'finished bag passes through.',
-          'The quiet corner is the part of the counter kept for conversations '
-          'others should not hear.',
-          'The hatch moves things; the quiet corner protects words.'],
-   scaffold=['The hatch is …', 'The quiet corner is …',
-             'The ____ moves …; the ____ protects …'],
-   checklist=['both definitions have verbs and a difference-maker',
-              'the third sentence carries the contrast in one line',
-              'no sentence begins with “it is when”',
-              'an examiner could mark it without asking you anything'],
-   fig=F.mini_table('TWO SMALL PLACES, SIDE BY SIDE',
-     ['', 'The hatch', 'The quiet corner'],
-     [['Belongs to', 'the wall between two rooms', 'the counter'],
-      ['Carries', 'bags', 'words'],
-      ['Exists because', 'rooms must pass things', 'some words need privacy']],
+     [['the whole argument', 'where exactly the box stood'],
+      ['the rule', 'what was being carried in the example'],
+      ['the lesson', 'the joke at the end']]),
+   fig_cap='The same argument, listened to for different things.'),
+ dict(skill='speaking', title='The student who wants to rearrange',
+   rubric='A new student thinks the drawers would be “better” in a '
+          'different order and starts swapping them. Explain why '
+          'the layout is not theirs to improve alone.',
+   how='Student B says: “Caps first makes more sense than labels '
+       'first — I am swapping them.” Three minutes, then swap '
+       'roles.',
+   model=[('Partner', 'Caps first makes more sense. I am swapping '
+           'the drawers.'),
+          ('You', 'Maybe it does — but every drawer unit in the '
+           'room is in the same order.'),
+          ('You', 'Hands learn that order. Forty hands, not just '
+           'yours.'),
+          ('Partner', 'So nothing can ever improve?'),
+          ('You', 'It can — at the team meeting, for every unit at '
+           'once.'),
+          ('You', 'A better idea for one drawer is a worse room, '
+           'if it breaks the pattern.')],
+   checklist=['the same-order rule was explained, not just '
+              'stated',
+              'other people’s hands were mentioned',
+              'a real path for improvement was offered',
+              'the student was not treated as foolish'],
+   fig=F.conversation('IMPROVING WITHOUT BREAKING',
+     dict(name='You', role='protecting the pattern', skin='3',
+          hair='black', style='short', tunic='teal'),
+     dict(name='The new student', role='full of ideas', skin='2',
+          hair='brown', style='tied', tunic='plum'),
+     [('R', 'Caps first makes more sense. I am swapping them.'),
+      ('L', 'Every unit in the room is in the same order — hands '
+       'learn it.'),
+      ('L', 'Swap one drawer and forty hands reach wrong '
+       'tomorrow.'),
+      ('R', 'So how does anything improve?'),
+      ('L', 'At the meeting, for every unit at once. Bring it '
+       'there.')],
+     note='The pattern belongs to everybody’s hands, so changes '
+          'go through everybody.'),
+   fig_cap='A good idea, routed the right way instead of acted on '
+           'alone.'),
+ dict(skill='writing', title='The one-line answer to “where is '
+                             'it?”',
+   rubric='Write one-line answers to three where-questions, each '
+          'with a preposition and a landmark.',
+   how='Not the whole tour — one line each, as you would say it '
+       'across the room.',
+   model=['The spare labels? First drawer under the bench, left '
+          'end.',
+          'The big bottles? Stockroom, second shelf, past the '
+          'sink.',
+          'The key? With Petra — the pharmacist holds it, '
+          'always.'],
+   scaffold=['The thing, as a question', 'The place: preposition '
+             'and landmark'],
+   checklist=['each answer fit in one line',
+              'each used a preposition and a landmark',
+              'a stranger could follow each one',
+              'the key answer named a person, not a place'],
+   fig=F.mini_table('ACROSS-THE-ROOM ANSWERS',
+     ['Weak', 'Working'],
+     [['over there', 'first drawer under the bench'],
+      ['in the back', 'stockroom, second shelf, past the sink'],
+      ['around somewhere', 'with Petra — always with the '
+       'pharmacist']],
      highlight=[1]),
-   fig_cap='The table to write from. The contrast line is the last row.'),
- dict(skill='reading', title='Which of these is a definition, and which is a label?',
-   kind='sort', rubric='Write D for a definition and L for a label.',
-   columns=('D', 'L'),
-   how='A definition has a verb and a difference-maker. A label points and stops. '
-       'Then write the one label that is hardest to turn into a definition, and '
-       'turn it.',
-   example='The fridge is the cold cupboard for medicines that must stay cold.  —  D',
-   bank=['has a verb', 'has a difference-maker', 'points and stops', 'names only'],
-   bank_head='The four marks of the two kinds',
-   pics=['book', 'the fridge', 'a basket', 'the counter'],
-   pairs=[('The fridge is the cold cupboard for medicines that must stay cold.', 'D'),
-          ('The fridge.', 'L'),
-          ('A basket is the open box that keeps one patient’s work together.', 'D'),
-          ('The locked one, in the corner.', 'L'),
-          ('The stock room is where boxes wait before the shelves.', 'D'),
-          ('Stock room, back left.', 'L')],
-   fig=F.contrast('TWO ANSWERS, SIDE BY SIDE',
-     'A LABEL', ['The fridge.', 'The locked one, in the corner.',
-                 'Stock room, back left.'],
-     'A DEFINITION', ['The fridge is the cold cupboard for medicines that must stay cold.',
-                      'The cabinet is the locked cupboard the law asks for.',
-                      'The stock room is where boxes wait before the shelves.'],
-     'True, and unmarkable.', 'True, and worth the mark.'),
-   fig_cap='Both columns are true. Only one of them can be marked.'),
+   fig_cap='“Over there” answers nothing. A preposition and a '
+           'landmark answer it for good.'),
+ dict(skill='reading', title='Reason, or just a place?',
+   kind='sort', rubric='Write R for a line that gives the reason '
+                       'behind the layout and P for one that only '
+                       'names a place.',
+   columns=('R', 'P'),
+   how='The test: does the line say why? Then add the missing why '
+       'to one P line.',
+   example='The bench is kept clear, so mistakes cannot hide.  —  '
+           'R',
+   bank=['says why', 'only says where', 'safety reason', 'law '
+         'reason'],
+   bank_head='What a layout line can carry',
+   pics=['tick', 'shelfunit', 'flash', 'door'],
+   pairs=[('The bench is kept clear, so mistakes cannot hide.', 'R'),
+          ('The sink is in the corner.', 'P'),
+          ('The walkway stays empty, for the worst hour.', 'R'),
+          ('The drawers are under the bench.', 'P'),
+          ('One cupboard is locked, because the law watches it.', 'R'),
+          ('The stockroom is at the end of the corridor.', 'P')],
+   fig=F.contrast('THE TWO KINDS OF LAYOUT LINE',
+     'WITH A WHY', ['clear, so nothing hides',
+                    'empty, for the worst hour',
+                    'locked, because the law watches'],
+     'PLACE ONLY', ['in the corner', 'under the bench',
+                    'at the end of the corridor'],
+     'teaches the rule with the place', 'leaves the rule to be '
+     'guessed'),
+   fig_cap='A place line locates a thing. A reason line teaches '
+           'the rule that put it there.'),
 ],
 
 fluency=dict(
-  title='The pharmacy in thirty seconds, three times',
-  rubric='Present the whole room to three different partners, faster each time.',
-  how='Thirty seconds with the first partner, twenty-five with the second, twenty '
-      'with the third. Say the same route every time. Nothing new goes in.',
-  content=['Start at the counter: where the pharmacy meets the public.',
-           'The dispensary behind it: the bench, one task at a time.',
-           'A basket for each patient, so no two stories mix.',
-           'The shelves: every pack in its fixed place.',
-           'The fridge: cold, and written down daily.',
-           'The cabinet: locked, and every movement recorded.'],
-  words=['the counter', 'the dispensary', 'the bench', 'a shelf',
-         'the fridge', 'the cabinet', 'the stock room', 'a basket'],
-  fig_title='THIRTY SECONDS, THEN TWENTY-FIVE, THEN TWENTY',
-  point='You can walk the whole room in one breath, which is what an examiner, a '
-        'supervisor and a patient each hear as knowing it.',
-  ask='Which place still slows you down on the third run, and what is its missing word?',
-  icons=['speech', 'clock', 'counterdesk', 'tick']),
+  title='The room, three times',
+  rubric='Describe the pharmacy out loud, to three different '
+         'partners.',
+  how='Three minutes with the first partner, two with the second, '
+      'one with the third. The same room every time. Nothing new '
+      'goes in.',
+  content=['There is one counter, and it faces the shop.',
+           'Behind it, through the hatch, is the dispensary.',
+           'There are two benches, kept clear on purpose.',
+           'The everyday shelf is above the bench, in reach.',
+           'The corridor leads past the sink to the stockroom.',
+           'And one cupboard is locked, in the far corner.'],
+  words=['the dispensary', 'the bench', 'the shelf', 'the layout',
+         'to hold', 'to lead to', 'to face', 'to belong'],
+  fig_title='THREE MINUTES, THEN TWO, THEN ONE',
+  point='You can walk a stranger through a whole pharmacy in words '
+        '— there is and there are for what exists, prepositions '
+        'for where it sits, and the verbs of the room for what it '
+        'does.',
+  ask='Which stop fell out first when you spoke faster — and '
+      'which one, if lost, leaves the stranger unable to draw the '
+      'room?',
+  icons=['door', 'shelfunit', 'send', 'tick']),
 
-cases_intro='Three short cases from the school and the teaching dispensary. Each one '
-            'can be answered in more than one way. Work in threes. Say what you would '
-            'do, and give a reason every time. The words you need are under each case.',
+cases_intro='Three short cases from real dispensaries. Each one can be '
+            'answered in more than one way. Work in threes. Say what '
+            'you would do, and give a reason every time. The words you '
+            'need are under each case.',
 cases=[
- dict(tier='B', title='Two students, two different answers',
-  situation=['In a tutorial, Dr Ricci asks what the dispensary is. Lina says it is '
-             'the room behind the counter. Marcus says it is the room where '
-             'prescriptions are prepared and checked.',
-             'Dr Ricci writes both sentences on the board, puts her pen down, and '
-             'asks the room which answer would earn the mark, and what the other '
-             'one is missing.'],
-  who=['Lina Petrova', 'Marcus Oyelaran'],
-  facts=['Lina’s answer says where the room is.',
-         'Marcus’s answer says what the room does.',
-         'Both sentences are true.',
-         'Only one of them separates the dispensary from the stock room.'],
-  question='Which answer earns the mark, and what exactly is the other one missing?',
-  questions=['Which answer separates the dispensary from the stock room, and how?',
-             'What would Lina add to her sentence to make it earn the mark?',
-             'Why would an examiner accept a true sentence from Marcus and not from Lina?'],
-  words=['the dispensary', 'the stock room', 'a definition', 'the bench',
-         'to prepare', 'to check'],
-  language=[('Comparing two answers', ['Both are true, but …',
-                                       'The first one says where; the second says what.',
-                                       'The difference-maker is …']),
-            ('Improving a sentence', ['It would earn the mark if …',
-                                      'Add what the room does, because …'])],
-  how='In threes. Five minutes. One person writes the improved sentence down.',
-  point='You can say, in English, what separates a true sentence from a markable one.',
-  ask='Read out the improved sentence, and name the one thing you added.',
-  note='Both students are right about something. Say what each is right about.',
-  icons=['person', 'speech', 'book', 'tick'],
-  guidance=('Examination practice', 'A definition carries a difference-maker, not only a truth',
-            'General academic guidance, 2025–2026.')),
- dict(tier='C', title='The pack on the bench',
-  situation=['On the practical, a student sees a pack lying on the bench, outside '
-             'any basket. Two baskets stand close to it, one open and one closed. The '
-             'student who was working there has gone to the shelves.',
-             'The pack could belong to either basket. The practical is timed, the '
-             'bench is needed, and the returning student will know the answer in '
-             'thirty seconds.'],
+ dict(tier='B', title='The borrowed thing that never went home',
+  situation=['Somebody borrowed the small measuring cylinder from '
+             'the bench and left it by the sink. For two days, '
+             'everyone who needs it loses a minute finding it, '
+             'and nobody has put it back.',
+             'Lina knows where it is. The question is what to do '
+             'after it putting it back once.'],
   who=['Lina Petrova'],
-  facts=['A pack is on the bench, outside any basket.',
-         'Two baskets stand close to it: one open, one closed.',
-         'The student who was working there is at the shelves.',
-         'The practical is timed, and the bench is needed.'],
-  question='What should Lina do with the pack, and what should she not do?',
-  questions=['Why would putting the pack into the open basket be the wrong move?',
-             'What makes waiting thirty seconds the cheaper choice here?',
-             'What would you say to the returning student, in one sentence?'],
-  words=['a basket', 'the bench', 'a pack', 'to mix', 'to check'],
-  language=[('Holding back', ['I would not …, because …',
-                              'The pack stays where it is until …']),
-            ('Asking the one question', ['Whose is this?',
-                                         'Is this yours, from the open basket?'])],
-  how='In threes. Five minutes. Try both wrong answers out loud before the right one.',
-  point='You can explain why not touching something is sometimes the safety action.',
-  ask='Say the one sentence you would say when the student returns.',
-  note='The tempting answer is to tidy. Say what tidying would destroy here.',
-  icons=['basket', 'card', 'clock', 'cross']),
- dict(tier='C', title='The diagram with one label missing',
-  situation=['For homework, Marcus draws the pharmacy plan and labels seven of the '
-             'eight places. He cannot remember what the opening between the '
-             'dispensary and the counter is called, so he leaves it blank.',
-             'Lina says he should write “the window” so the diagram looks '
-             'finished. Marcus thinks a blank is more honest than a wrong word. '
-             'The diagrams are collected on Thursday.'],
-  who=['Marcus Oyelaran', 'Lina Petrova'],
-  facts=['Seven of the eight labels are right.',
-         'The missing term is the hatch.',
-         'Lina suggests writing a wrong word so it looks finished.',
-         'Marcus prefers a blank to a wrong word.'],
-  question='What should Marcus hand in on Thursday, and what should he do before then?',
-  questions=['What does a wrong label cost that a blank does not?',
-             'What could Marcus do before Thursday instead of choosing between them?',
-             'How would you mark the blank, the wrong word, and the looked-up answer?'],
-  words=['a label', 'a diagram', 'the hatch', 'to look up', 'blank'],
-  language=[('Weighing two bad options', ['A blank costs …, but a wrong word costs …',
-                                          'Neither, because …']),
-            ('Naming the third option', ['Before Thursday he could …',
-                                         'The words-to-recognise plate has …'])],
-  how='In threes. Five minutes. End by finding the missing term in this unit.',
-  point='You can argue that looking something up beats both guessing and giving up.',
-  ask='Say where in this unit the missing term is, and read its definition out.',
-  note='The case has a third answer that is better than both of theirs. Find it.',
-  icons=['book', 'cross', 'tick', 'speech']),
+  facts=['The cylinder has one home on the bench.',
+         'It has been by the sink for two days.',
+         'Everyone loses a minute; nobody fixes it.',
+         'A thing out of place stays out of place until somebody '
+         'acts.'],
+  question='What does Lina do after it carrying it back once?',
+  questions=['Why does everyone lose the minute rather than fix '
+             'the problem?',
+             'What does “everything belongs somewhere” ask of the '
+             'person who finds a lost?',
+             'How is this raised with the team without hunting '
+             'for who did it?'],
+  words=['to belong', 'the bench', 'the layout', 'tidy',
+         'the shelf'],
+  language=[('Acting, not just noticing', ['A lost thing goes '
+                                           'home the moment it is '
+                                           'seen.',
+                                           'Putting it back costs '
+                                           'ten seconds; leaving '
+                                           'it costs a minute '
+                                           'each, forever.']),
+            ('Raising it kindly', ['Not who moved it — why it '
+                                   'stayed moved for two days.',
+                                   'The rule is for everyone who '
+                                   'passes it, not the one who '
+                                   'moved it.'])],
+  how='In threes. Five minutes. Decide what is said at the team meeting, in two sentences, no names.',
+  point='You can treat every lost object as yours to return — '
+        'the rule “everything belongs somewhere” holds the finder, '
+        'not just the mover.',
+  ask='Say the two no-name sentences for the meeting.',
+  note='The interesting failure is not the borrowing; it is two '
+       'days of everyone noticing and nobody acting.',
+  icons=['tick', 'shelfunit', 'person', 'speech'],
+  guidance=('Common practice', 'Point-of-use storage with fixed '
+            'locations; items returned immediately after use',
+            'Common pharmacy practice, 2025–2026.')),
+ dict(tier='C', title='The reach that does not fit everyone',
+  situation=['The everyday shelf was set at the height of the '
+             'tallest pharmacist. Grace, who is shorter, stretches '
+             'or brings the step-stool thirty times a day, and '
+             'has started leaving frequent items out on the bench '
+             'instead.',
+             'The clear-bench rule and the in-reach rule are now '
+             'quietly fighting each other.'],
+  who=['Grace Mensah', 'Petra Horakova'],
+  facts=['The shelf height fits one person, not all.',
+         'Grace has started keeping things out on the bench.',
+         'The clear bench and in-reach rules now conflict.',
+         'The layout, not a person, is the problem.'],
+  question='What should change: Grace’s habit, or the shelf?',
+  questions=['Why is Grace’s workaround reasonable and still '
+             'wrong?',
+             'What does “in reach” mean in a team of different '
+             'heights?',
+             'How is this fixed for everyone, not patched for '
+             'one?'],
+  words=['in reach', 'the layout', 'the bench', 'to belong',
+         'to hold'],
+  language=[('Naming the real problem', ['The bench is not the '
+                                         'problem; the shelf '
+                                         'height is.',
+                                         'A rule that fights '
+                                         'another rule is a '
+                                         'layout fault, not a '
+                                         'person fault.']),
+            ('Fixing for everyone', ['Move the everyday row to '
+                                     'the height the whole team '
+                                     'reaches.',
+                                     'In reach means in '
+                                     'everyone’s reach, or it '
+                                     'means nothing.'])],
+  how='In threes. Five minutes. Propose the one change that ends '
+      'the conflict between the two rules.',
+  point='You can read a repeated workaround as a message from the '
+        'layout — when two good rules fight, the room is wrong, '
+        'not the person.',
+  ask='Say what moves, to what height, and why that ends the '
+      'bench mess by itself.',
+  note='Nobody here is careless. The shelf was set for one body '
+       'and the team has many; the fix is in centimetres, not in '
+       'discipline.',
+  icons=['shelfunit', 'person', 'balance', 'tick']),
+ dict(tier='C', title='The map that lies',
+  situation=['The floor plan by the door still shows the old '
+             'layout: the sink where the fridge now stands, the '
+             'old stockroom door, labels for shelves that moved '
+             'last spring. New students learn the room from it '
+             'and then unlearn it, badly.',
+             'Marcus is asked why the plan is still up if it is '
+             'wrong.'],
+  who=['Marcus Oyelaran'],
+  facts=['The posted plan shows last year’s room.',
+         'New students learn from it first.',
+         'The older team stopped seeing the plan long ago.',
+         'A wrong map teaches wrong habits fast.'],
+  question='What does Marcus do about the lying map?',
+  questions=['Why is a wrong map worse than no map?',
+             'Who stopped seeing the plan, and why?',
+             'What keeps the new plan true next spring?'],
+  words=['the floor plan', 'the layout', 'to lead to', 'the '
+         'stockroom', 'to face'],
+  language=[('Why it matters', ['A wrong map teaches the room '
+                                'wrong on day one.',
+                                'The people who could fix it '
+                                'stopped seeing it years ago.']),
+            ('Keeping it true', ['Redraw it now; date it in the '
+                                 'corner.',
+                                 'Whoever moves a thing updates '
+                                 'the map — same day, same '
+                                 'pen.'])],
+  how='In threes. Five minutes. Write the one-line rule that '
+      'keeps the map true after every future change.',
+  point='You can treat the posted plan like the door sign: a '
+        'promise that must stay true — and the rule that keeps it '
+        'true names the mover, not a committee.',
+  ask='Say the one-line rule, and where it is written.',
+  note='The map did not lie on purpose; the room changed and the '
+       'paper did not. Every document that describes a room needs '
+       'an owner.',
+  icons=['form', 'door', 'pen', 'tick']),
 ],
 
-end_fig_title='THE PHARMACY, ON ONE PAGE',
-end_fig_steps=['The counter: where the pharmacy meets the public.',
-               'The dispensary and its bench: one task, one basket at a time.',
-               'The shelves and the stock room: fixed places, and boxes that wait.',
-               'The fridge: two to eight degrees, written down daily.',
-               'The cabinet: locked, with every movement recorded.',
-               'A definition has a verb and a difference-maker, every time.'],
-end_fig_note='Six lines. The sixth is the one the examination will test.',
+end_fig_title='THE ROOM, IN ONE PICTURE',
+end_fig_steps=['There is and there are: what exists, with its '
+               'number.',
+               'The prepositions: behind, above, under, past — where '
+               'each thing sits.',
+               'The verbs of the room: faces, holds, leads to — what '
+               'each place does.',
+               'The three homes: in reach, up high, behind the lock '
+               '— and the test that sorts them.',
+               'The walkway and the clear bench: the worst hour, '
+               'paid for early.',
+               'The tour ends at the lock: the law, standing in the '
+               'corner, made of wood.'],
+end_fig_note='Six lines. If you remember one, remember: the room is '
+             'a map of the work, and learning it is learning the '
+             'rules.',
 end_fig_cap='The whole of Unit 1 on one page.',
 
-# ---- what closes each part, and the space it has to fill -----------------
-p1_recap=['You have said, in English, which parts of a pharmacy you have stood in '
-          'and which you have only seen from the door.',
-          'You have named the five public-side things: the counter, the screen, the '
-          'shelves, the dispensary and the fridge.'],
-p1_ask='Which of the three questions was hardest to answer in English?',
-p1_icons=['counterdesk', 'shelfunit', 'benchtop', 'fridge'],
-p2_recap=['Eight terms you can now define: the counter, the dispensary, the bench, '
-          'a shelf, the fridge, the cabinet, the stock room, a basket.',
-          'Three frames that carry every definition: X is, X is for, X is kept in.',
-          'One rule to keep: a definition has a verb; a label points and stops.'],
-p2_ask='Which three of the eight terms name places a patient never sees?',
-p3_recap=['You have gone from knowing a term when you see it to defining it yourself.',
-          'Every term in this part comes back in the listening, so say them out loud now.'],
-p3_ask='Define four of the eight terms without looking at the page.',
-p3_icons=['benchtop', 'basket', 'fridge', 'cdcabinet'],
-p4_recap=['X is says what a thing is. X is for says what it does. X is kept in says '
-          'where it lives.',
-          'An examiner marks the difference-maker, not the truth alone.'],
-p4_ask='Which frame answers the question “why is it there?” — and what word '
-       'does that answer always need?',
-p10_recap=['You can walk a pharmacy in English, from the counter to the cabinet, '
-           'giving each place its job as you pass it.',
-           'You can write a definition an examiner would accept, and say what '
-           'separates it from a label.',
-           'Unit 2 opens the packs themselves: the dose forms. The places you '
-           'learned here are where all of them live.'],
-p10_ask='Present the room in thirty seconds, from memory, to the person next to you.',
+p1_recap=['You have met the six parts of a pharmacy, and the idea '
+          'under them: the room is a map of the work.',
+          'You have met the three homes of things — in reach, up '
+          'high, behind the lock.'],
+p1_ask='Which of the three warm-up questions was hardest to answer '
+       'in English?',
+p1_icons=['door', 'shelfunit', 'send', 'tick'],
+p2_recap=['Eight terms you can now use: the dispensary, the bench, '
+          'the shelf, the layout, to hold, to lead to, to face, to '
+          'belong.',
+          'Ten sentences that describe a whole pharmacy, from the '
+          'door to the lock.'],
+p2_ask='Which three of the eight terms would you need to walk a '
+       'stranger to the stockroom?',
+p3_recap=['You have gone from knowing a term when you see it to '
+          'using it yourself.',
+          'Every term in this part comes back in the listening, so '
+          'say them out loud now.'],
+p3_ask='Say four of the eight terms without looking at the page.',
+p3_icons=['door', 'shelfunit', 'person', 'tick'],
+p4_recap=['There is for one, there are for more than one — the verb '
+          'changes with the number.',
+          'The prepositions hang the things on the map, and the '
+          'verbs of the room give them jobs.'],
+p4_ask='Describe the room you are in now: three there-sentences, '
+       'each with a place word.',
+p10_recap=['You can describe a pharmacy so a stranger could draw '
+           'it, and read a layout as a set of reasons.',
+           'You can write the paragraph, the labels, and the note '
+           'by the door.',
+           'Unit 2 fills these shelves with their proper names: '
+           'the dose forms, and how we name them.'],
+p10_ask='Walk the person next to you through the pharmacy, from '
+        'the door to the lock, from memory.',
 )
 
 for _i, _pt in enumerate([
-    'You now know how a lecture walks a room: place by place, each with its job, '
-    'and a reason under every rule.',
-    'You now know what a tutorial does with a stuck question: it splits it in two, '
-    'and the two halves answer each other.',
-    'You now know how a supervision sounds: short questions, pointed at real '
-    'things, answered in sentences with verbs.']):
+    'You now know that a dispensary is the work drawn as a room, '
+    'and every shelf is a decision.',
+    'You now know the bench as a one-way street: in on the left, '
+    'one job in the middle, out past the little gate.',
+    'You now know why the walkway rule has no exceptions: the room is '
+    'kept safe for the hour when nobody can watch it.']):
     U['listening'][_i]['point'] = _pt
-U['listening'][0]['ask'] = 'Which two places did the lecture call the ones with rules of their own?'
-U['listening'][1]['ask'] = 'What does the fridge answer to, and what does the cabinet answer to?'
-U['listening'][2]['ask'] = 'Which question could only be answered by walking, not speaking?'
+U['listening'][0]['ask'] = 'What does the tidy shelf tell you, '\
+                           'the moment a box goes missing?'
+U['listening'][1]['ask'] = 'What are the three parts of the '\
+                           'bench, and what does the little gate mean?'
+U['listening'][2]['ask'] = 'Why does the rule refuse to trust '\
+                           'our eyes?'
 
 for _i, _pt in enumerate([
-    'You can present a place in thirty seconds: name, definition, rule, and one '
-    'answered question.',
-    'You can give the reason with the step, which is what separates a procedure '
-    'from a habit.',
-    'You can survive a round of supervision questions, including the ones you '
-    'answer by saying what you would check.']):
+    'You can describe a whole room so a stranger could draw it.',
+    'You can turn a pile of names into a map with there is, a '
+    'preposition, and a verb of the room.',
+    'You can walk a new student through the room and end the '
+    'tour at the lock.']):
     U['speaking'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'A textbook passage moves place by place, and every place carries one job and '
-    'one reason.',
-    'A case is a story with a question in the middle, and this one’s question '
-    'was: whose is this?',
-    'A procedure is a chain of reasons, and the step with a clock on it always '
-    'comes first.']):
+    'The room is the first textbook: every feature is a decision, '
+    'and the reasons are the rules.',
+    'A list names things; a walkthrough places them — and only '
+    'the walkthrough gets a stranger to the stockroom.',
+    'Three homes sort everything: how often buys reach, how rare buys distance, and the law buys a lock.']):
     U['reading'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'A definition has a verb and a difference-maker, which is what makes it '
-    'markable.',
-    'A four-sentence answer carries two definitions, one difference and one '
-    'record, in that order.',
-    'A labelled diagram is marked on where the labels sit, and on whether the '
-    'two special cupboards stand apart.']):
+    'A paragraph that moves like a walk can stand in for the room '
+    'itself.',
+    'A label is a name and a job, and the job line teaches the '
+    'rule.',
+    'A where-answer is a preposition and a landmark — and the '
+    'keys live with a person, not a place.']):
     U['writing'][_i]['point'] = _pt

@@ -4,1073 +4,1468 @@ import figs2 as F
 U = dict(
 num=1,
 level='A2.1',
+allow=['till'],
 title='Good Morning. This Is the Pharmacy.',
-strap='CEFR A2.1  ·  Grammar: asking and offering: can you, would you, I am going to  '
-      '·  The first two minutes at the counter',
-threads={'domain': ['the pharmacy', 'the counter', 'roles'],
-         'function': ['greeting', 'identifying', 'receiving']},
-can_do=['greet a person at the counter and give your own name',
-        'check a person’s name and date of birth out loud',
-        'take in a prescription and say how long it will be',
-        'say what you are going to do before you do it',
-        'write the three lines that go on a waiting bag'],
-recycles='nothing yet — this is the first unit',
-prepares='Unit 2, where you take in a prescription line by line',
+strap='CEFR A2.1  ·  Grammar: the verb be — I am, this is, we are open '
+      'from nine to six  ·  The first words at the counter, and why they '
+      'carry the whole visit',
+threads={'domain': ['the counter', 'the queue', 'the prescription'],
+         'function': ['greeting a person', 'saying who you are',
+                      'saying when and where']},
+can_do=['greet a person at the counter with a name and a question',
+        'say who you are and what your job is',
+        'say when the pharmacy is open, with from and to',
+        'tell a person where to wait and when it is ready',
+        'see the greeting as the start of trust, not just good manners'],
+recycles='nothing yet — this is the first unit of the book. Everything '
+         'starts here, at the counter, with good morning.',
+prepares='Unit 2, where a prescription comes over the counter and you '
+         'take it in, line by line.',
 
-warm=['Who is the first person a patient speaks to in your pharmacy?',
-      'What do you say when somebody puts a prescription on the counter?',
-      'How do you know the bag in your hand is for the right person?'],
-warm_fig=F.counter_scene('THE PHARMACY',
-    ['the counter', 'the screen', 'the shelves', 'the dispensary', 'the fridge'],
-    note='Five things in the room. You will name all five by the end of this unit.'),
-warm_fig_cap='The pharmacy, from the door. The patient sees this before they see you.',
-warm_fig2=F.icon_cards('THE FIVE THINGS IN THE ROOM',
-    [('the counter','counterdesk'),('the screen','screen'),('the shelves','shelfunit'),
-     ('the dispensary','benchtop'),('the fridge','fridge')], cols=5,
-    note='Point at each one in your own pharmacy before the lesson ends.'),
-warm_fig2_cap='The same five things, as pictures to point at.',
-warm_fig_alt='The inside of a pharmacy from the door: a counter with a screen on it, '
-             'shelves of packs behind it, the dispensary seen through its doorway, and '
-             'a medicines fridge, each numbered and named in a key.',
+warm=['A person walks in. The first thirty seconds decide how the whole '
+      'visit feels. What can you say in thirty seconds?',
+      'Think of a shop where you felt welcome. What did the person at '
+      'the counter do?',
+      'A pharmacy is a shop and not a shop. What is different about the '
+      'people who walk in?'],
+warm_fig=F.mini_table('THE FIRST MINUTE, STEP BY STEP',
+    ['Step', 'What you say'],
+    [['the greeting', 'good morning — with your name'],
+     ['the offer', 'how can I help?'],
+     ['the place', 'the queue starts here; the counter is there'],
+     ['the time', 'it is ready at four; we are open to six'],
+     ['the goodbye', 'see you at four — with their name']],
+    highlight=[0]),
+warm_fig_cap='Five steps. The first one costs three seconds and sets '
+             'the tone for everything after it.',
+warm_fig2=F.icon_cards('FIVE WORDS OF THE FIRST MINUTE',
+    [('the counter','shelfunit'),('the queue','person'),
+     ('the prescription','form'),('to greet','speech'),
+     ('to serve','tick')], cols=5,
+    note='Five words. You will run a whole first minute with them by '
+         'the end of this unit.'),
+warm_fig2_cap='The same five words, as pictures to point at.',
+warm_fig_alt='A table of the five steps of the first minute at the '
+             'counter: the greeting, the offer, the place, the time, '
+             'and the goodbye.',
 
-preview_intro='Everything in this unit uses these eight words and these ten sentences. '
-              'Read this page first. Say each word out loud. Then come back to this page '
-              'whenever a task stops making sense.',
-set_fig_title='THE EIGHT WORDS OF UNIT 1',
-set_fig_cap='The eight words you will be able to say by the end of this unit.',
+preview_intro='Everything in this unit uses these eight terms and these '
+              'ten sentences. Read this page first. Say each term out '
+              'loud. Then come back to this page whenever a task stops '
+              'making sense.',
+set_fig_title='THE EIGHT TERMS OF UNIT 1',
+set_fig_cap='The eight terms you will be able to use by the end of this '
+            'unit.',
 set=[
- dict(term='the pharmacy', pos='noun', thread='domain',
-      definition='the shop where medicines are given out',
-      example='Good morning. This is Millbrook Pharmacy.',
-      collocation='at the pharmacy  ·  telephone the pharmacy', recycle=[1, 4, 8]),
  dict(term='the counter', pos='noun', thread='domain',
-      definition='the long desk where you meet the patient',
-      example='Please come to the counter.',
-      collocation='at the counter  ·  behind the counter', recycle=[1, 3, 7]),
- dict(term='the dispensary', pos='noun', thread='domain',
-      definition='the room behind the counter where medicines are made ready',
-      example='I will take this to the dispensary now.',
-      collocation='in the dispensary  ·  back to the dispensary', recycle=[1, 4, 8]),
- dict(term='the pharmacist', pos='noun', thread='domain',
-      definition='the person who checks every medicine before it goes out',
-      example='My name is Rosa Almeida. I am the pharmacist today.',
-      collocation='ask the pharmacist  ·  the second pharmacist', recycle=[1, 5, 9]),
- dict(term='the technician', pos='noun', thread='domain',
-      definition='the colleague who prepares the medicines with you',
-      example='This is Samir, our technician.',
-      collocation='our technician  ·  the technician on today', recycle=[1, 5, 9]),
- dict(term='a prescription', pos='noun', thread='domain',
-      definition='the paper or screen order a doctor writes for a medicine',
-      example='Can I take your prescription, please?',
-      collocation='take in a prescription  ·  a repeat prescription', recycle=[1, 2, 6]),
+      definition='the place where the pharmacy meets the person',
+      example='Everything in this book happens at the counter.',
+      collocation='at the counter  ·  behind the counter', recycle=[2, 4]),
+ dict(term='the queue', pos='noun', thread='domain',
+      definition='the line of people waiting for their turn',
+      example='The queue starts here, by the window.',
+      collocation='in the queue  ·  the front of the queue', recycle=[4, 6]),
+ dict(term='the prescription', pos='noun', thread='domain',
+      definition='the paper from the prescriber that asks for a medicine',
+      example='The prescription says what, how much, and who it is for.',
+      collocation='a prescription for  ·  hand in a prescription', recycle=[2, 3]),
+ dict(term='the opening hours', pos='noun', thread='domain',
+      definition='the times when the pharmacy is open',
+      example='The opening hours are on the door: nine to six.',
+      collocation='the opening hours  ·  outside opening hours', recycle=[6, 10]),
+ dict(term='to greet', pos='verb', thread='function',
+      definition='to say good morning, with your name',
+      example='Greet every person the same way, busy or not.',
+      collocation='greet a person  ·  a warm greeting', recycle=[2, 9]),
+ dict(term='to serve', pos='verb', thread='function',
+      definition='to help the person whose turn it is',
+      example='Serve one person at a time, start to finish.',
+      collocation='serve a person  ·  who is served next', recycle=[4, 6]),
  dict(term='to collect', pos='verb', thread='function',
-      definition='to come and take away something that is ready',
-      example='You can collect it after four o’clock.',
-      collocation='collect a medicine  ·  ready to collect', recycle=[1, 3, 6]),
- dict(term='ready', pos='adjective', thread='function',
-      definition='finished, and waiting for the person to take it',
-      example='Your medicine is ready now.',
-      collocation='ready to collect  ·  ready in ten minutes', recycle=[1, 3, 6]),
+      definition='to pick up a medicine that is ready',
+      example='You can collect it at four o’clock today.',
+      collocation='collect a medicine  ·  ready to collect', recycle=[5, 6]),
+ dict(term='to hand in', pos='verb', thread='function',
+      definition='to give the prescription over the counter',
+      example='Hand it in here, and we do the rest.',
+      collocation='hand in a prescription  ·  handed in at nine', recycle=[2, 3]),
 ],
-set_note='Eight words. Say each one out loud twice before you go on.',
+set_note='Eight terms. Say each one out loud twice before you go on.',
 receptive=[
- dict(term='the shelves', definition='the open frames behind the counter where the packs wait',
-      example='The bag is on the shelves, under D.'),
- dict(term='the fridge', definition='the cold cupboard for medicines that must stay cold',
-      example='That one lives in the fridge.'),
- dict(term='the screen', definition='the computer at the counter where the record lives',
-      example='Her record is on the screen.'),
- dict(term='a basket', definition='the small open box that keeps one person’s medicines together',
-      example='One patient, one basket.'),
- dict(term='a bag', definition='the paper bag a medicine goes home in',
-      example='The bag has her name on it.'),
- dict(term='a date of birth', definition='the day, month and year a person was born',
-      example='Can you tell me your date of birth?'),
- dict(term='the surgery', definition='the doctors’ building where prescriptions come from',
-      example='I will telephone the surgery.'),
- dict(term='a delivery', definition='the boxes that arrive from the wholesaler',
-      example='The delivery comes at eleven.'),
- dict(term='the wholesaler', definition='the company that sells medicines to the pharmacy',
-      example='We can order it from the wholesaler today.'),
- dict(term='to hand over', definition='to give the medicine to the person at the counter',
-      example='I will hand it over myself.'),
+ dict(term='the till', definition='where money is taken, away from the '
+      'medicines counter',
+      example='The till is for the shop; the counter is for the '
+              'medicines.'),
+ dict(term='the sign', definition='the board that tells people the '
+      'hours and the waiting time',
+      example='The sign on the door says nine to six.'),
+ dict(term='the consultation room', definition='the small room for a '
+      'quiet word',
+      example='The consultation room is behind the counter, on the '
+              'left.'),
+ dict(term='the waiting time', definition='how long a person waits for '
+      'a medicine today',
+      example='The waiting time this morning is twenty minutes.'),
+ dict(term='the name badge', definition='the small sign with your name '
+      'and your job',
+      example='The name badge says who is speaking: Rosa, '
+              'pharmacist.'),
+ dict(term='ready', definition='finished, checked, and waiting to be '
+      'collected',
+      example='Ready means checked — not just in the bag.'),
+ dict(term='open', definition='the doors are unlocked and the team is '
+      'serving',
+      example='We are open from nine, but the pharmacist is here from '
+              'eight.'),
+ dict(term='closed', definition='the doors are locked; the sign says '
+      'when to come back',
+      example='Closed does not mean gone: the sign says where to go '
+              'tonight.'),
+ dict(term='the turn', definition='the moment when the next person is '
+      'served',
+      example='Your turn comes when the person before you is '
+              'finished.'),
+ dict(term='the regular', definition='a person who comes to this '
+      'pharmacy every month',
+      example='A regular is greeted by name, and notices when you '
+              'forget.'),
 ],
 
 phrase_fig_title='WHAT YOU SAY, AND WHEN',
-phrase_fig_cap='Ten sentences. They cover the first two minutes at the counter.',
+phrase_fig_cap='Ten sentences. They carry the first minute at the '
+               'counter, from good morning to see you at four.',
 phrases=[
- ('Greeting and giving your name',
-  ['Good morning. My name is Rosa Almeida.',
-   'I am the pharmacist today.',
-   'How can I help you?']),
- ('Checking who the person is',
-  ['Can you tell me your name, please?',
-   'And your date of birth?',
-   'Thank you. That is what I have here.']),
- ('Taking in the prescription',
-  ['Can I take your prescription, please?',
-   'It will be about ten minutes.',
-   'You can wait, or come back later.']),
- ('Saying what happens next',
-  ['I am going to check this with the pharmacist first.']),
+ ('Greeting, and saying who you are',
+  ['Good morning. My name is Rosa. How can I help?',
+   'I am the pharmacist here. This is Samir, our technician.']),
+ ('Saying where',
+  ['This is the counter for medicines; the till is over there.',
+   'The queue starts here, by the window.']),
+ ('Saying when',
+  ['We are open from nine to six, Monday to Saturday.',
+   'Your medicine is ready at four o’clock.']),
+ ('Ending well',
+  ['Here is your prescription back — this part is for you.',
+   'See you at four, Mr Price. Ask for me if there is a queue.']),
 ],
-phrase_note='Say the whole sentence. Do not say half of it.',
+phrase_note='The verb be does almost all the work: I am, this is, we '
+            'are open, it is ready. Add the name — yours and theirs — '
+            'and the minute is warm instead of cold.',
 
 preview_task=dict(kind='match',
-  rubric='Match each word with what it means.',
-  how='Use the picture above. Do this before you read anything else in this unit.',
-  pairs=[('the pharmacy', 'the shop where medicines are given out'),
-         ('the counter', 'the long desk where you meet the patient'),
-         ('the dispensary', 'the room where medicines are made ready'),
-         ('the technician', 'the colleague who prepares the medicines'),
-         ('a prescription', 'the order a doctor writes for a medicine'),
-         ('ready', 'finished, and waiting to be taken away')]),
+  rubric='Match each term with what it means.',
+  how='Use the first-minute table above. Do this before you read '
+      'anything else in this unit.',
+  pairs=[('the counter', 'the place where the pharmacy meets the '
+          'person'),
+         ('the queue', 'the line of people waiting for their turn'),
+         ('the prescription', 'the paper that asks for a medicine'),
+         ('to greet', 'to say good morning, with your name'),
+         ('to collect', 'to pick up a medicine that is ready'),
+         ('to hand in', 'to give the prescription over the counter')]),
 
 vocab_tasks=[
- dict(kind='gap', rubric='Write the missing word. Each word is used once.',
-      example='Mrs Demir is at the counter.',
-      how='The eight words are on the preview page.',
-      pairs=[('Mrs Demir is at the ____________.', 'counter'),
-             ('Can I take your ____________, please?', 'prescription'),
-             ('I will take this to the ____________ now.', 'dispensary'),
-             ('This is Samir, our ____________.', 'technician'),
-             ('You can ____________ it after four o’clock.', 'collect'),
-             ('Your medicine is ____________ now.', 'ready'),
-             ('My name is Rosa. I am the ____________ today.', 'pharmacist'),
-             ('Good morning. This is Millbrook ____________.', 'Pharmacy')]),
+ dict(kind='gap', rubric='Write the missing term. Each term is used '
+                         'once.',
+      example='Everything in this book happens at the counter.',
+      how='The eight terms are on the preview page.',
+      pairs=[('Everything in this book happens at the ____________.', 'counter'),
+             ('The ____________ starts here, by the window.', 'queue'),
+             ('The ____________ says what, how much, and who it is for.', 'prescription'),
+             ('The ____________ are on the door: nine to six.', 'opening hours'),
+             ('____________ every person the same way, busy or not.', 'Greet'),
+             ('____________ one person at a time, start to finish.', 'Serve'),
+             ('You can ____________ it at four o’clock today.', 'collect'),
+             ('____________ it ____________ here, and we do the rest.', 'Hand … in')]),
  dict(kind='odd',
-      rubric='Three of the four belong together. Circle the one that does not, and say why.',
-      how='There is more than one good reason in some lines. Say yours out loud.',
-      example='the counter / the dispensary / the fridge / ready  —  ready is not a thing in the room',
-      bank=['a room or a thing', 'a person', 'a paper', 'a word about time'],
+      rubric='Three of the four belong together. Circle the one that '
+             'does not, and say why.',
+      how='Say your reason out loud. More than one reason can be '
+          'right.',
+      example='to greet / to serve / to collect / the counter  —  the counter is a place, the others are things you do',
+      bank=['a place in the pharmacy', 'something you do', 'a thing '
+            'made of paper', 'a time word'],
       bank_head='The four groups these words fall into',
-      pics=['the counter', 'the pharmacist', 'a prescription', 'ready'],
-      pairs=[('the counter / the shelves / the fridge / the pharmacist', 'the pharmacist'),
-             ('the pharmacist / the technician / the patient / a basket', 'a basket'),
-             ('a prescription / a bag / a basket / to collect', 'to collect'),
-             ('ready / at four o’clock / in ten minutes / the dispensary', 'the dispensary'),
-             ('the pharmacy / the dispensary / the surgery / a date of birth', 'a date of birth')]),
+      pics=['shelfunit', 'tick', 'form', 'clock'],
+      pairs=[('to greet / to serve / to collect / the counter', 'the counter'),
+             ('the counter / the till / the queue / to hand in', 'to hand in'),
+             ('the prescription / the sign / the name badge / to '
+              'serve', 'to serve'),
+             ('open / closed / ready / the consultation room', 'the consultation room'),
+             ('greet / serve / collect / the opening hours', 'the opening hours')]),
  dict(kind='gap', rubric='Put the word that goes with it.',
       example='at the counter',
-      how='These are the words that live together. Learn them in pairs.',
+      how='These are the words that live together. Learn them in '
+          'pairs.',
       pairs=[('at the ____________', 'counter'),
-             ('take in a ____________', 'prescription'),
+             ('the front of the ____________', 'queue'),
+             ('hand in a ____________', 'prescription'),
              ('ready to ____________', 'collect'),
-             ('in the ____________', 'dispensary'),
-             ('ask the ____________', 'pharmacist'),
-             ('____________ in ten minutes', 'ready')]),
- dict(kind='short', rubric='Say these out loud to your partner. Then write them.',
-      example='Say your own name and your job.  (My name is … I am the …)',
-      how='Use the sentences from the preview page.',
-      pairs=[('Say your own name and your job.', 'My name is … I am the pharmacist today.'),
-             ('Ask the person their name.', 'Can you tell me your name, please?'),
-             ('Ask for the date of birth.', 'And your date of birth?'),
-             ('Ask for the prescription.', 'Can I take your prescription, please?'),
-             ('Say how long it will be.', 'It will be about ten minutes.'),
-             ('Say what you are going to do.', 'I am going to check this with the pharmacist first.')]),
+             ('a warm ____________', 'greeting'),
+             ('outside opening ____________', 'hours')]),
+ dict(kind='short', rubric='Say these out loud to your partner. Then '
+                           'write them.',
+      example='Greet a person.  (Good morning. My name is Rosa. How '
+              'can I help?)',
+      how='Use the sentences from the preview page. Then greet your '
+          'partner with your own name.',
+      pairs=[('Greet a person.',
+              'Good morning. My name is Rosa. How can I help?'),
+             ('Say who you are.',
+              'I am the pharmacist here.'),
+             ('Say where the queue is.',
+              'The queue starts here, by the window.'),
+             ('Say the opening hours.',
+              'We are open from nine to six.'),
+             ('Say when it is ready.',
+              'Your medicine is ready at four o’clock.'),
+             ('End well.',
+              'See you at four, Mr Price.')]),
 ],
 
-g_point='asking and offering: can you, would you, I am going to',
-g_source='the counter sentences on the preview page',
-g_rule=['Can you … ? asks the person to do something. Can you tell me your name, please?',
-        'Would you like … ? offers the person something. Would you like to wait?',
-        'I am going to … says what you will do next. I am going to check this first.',
-        'Say I am going to before you walk away with the prescription. A person who '
-        'knows what is coming does not worry.'],
-g_mnemonic_title='THREE SENTENCES, THREE JOBS',
-g_mnemonic=[('Can you … ?', 'you ask the person to do something',
-             'Can you tell me your name?', 'ear'),
-            ('Would you like … ?', 'you offer the person something',
-             'Would you like to wait?', 'clock'),
-            ('I am going to …', 'you say what you will do next',
-             'I am going to check this first.', 'tick')],
-g_mnemonic_cap='Ask, offer, tell. Three pictures, three jobs, three sentences.',
-g_mnemonic_note='If you only learn one of the three, learn the third one.',
-g_fig=('TWO WAYS TO SAY THE SAME THING', 'SHORT',
-       ['Name?', 'Wait there.', 'Prescription.', 'Come back later.'],
-       'CLEAR',
-       ['Can you tell me your name, please?',
-        'Would you like to wait?',
-        'Can I take your prescription, please?',
-        'You can collect it after four o’clock.'],
-       'four words a person obeys but does not like',
-       'four sentences a person answers'),
-g_fig_cap='The left column is not rude in your language. In English it is.',
+g_point='the verb be: I am, this is, we are open from nine to six',
+g_source='the greeting sentences on the preview page',
+g_rule=['The verb be has three forms in the present: am, is, are.',
+        'I am. He is, she is, it is, this is. We are, you are, they '
+        'are.',
+        'This is introduces a person or a place: this is Samir; this '
+        'is the counter.',
+        'Open and ready go with be: we are open; it is ready.',
+        'From and to carry the hours: we are open from nine to six.'],
+g_mnemonic_title='ONE VERB, FOUR JOBS',
+g_mnemonic=[('I am', 'who you are',
+             'I am Rosa. I am the pharmacist.', 'person'),
+            ('this is', 'who or what this is',
+             'This is Samir. This is the counter.', 'speech'),
+            ('we are open', 'the state of things',
+             'We are open. It is ready.', 'tick'),
+            ('from … to', 'the hours',
+             'From nine to six, Monday to Saturday.', 'clock')],
+g_mnemonic_cap='Who you are, what this is, how things stand, and the '
+               'hours: one small verb carries the whole first minute.',
+g_mnemonic_note='If you only learn one thing, learn to add the name: I '
+                'am Rosa beats a plain good morning every time.',
+g_fig=('TWO FIRST MINUTES', 'WITHOUT NAMES OR TIMES',
+       ['Morning.', 'Yes?', 'Leave it there.',
+        'Come back later.'],
+       'WITH BE, NAMES AND TIMES',
+       ['Good morning. My name is Rosa.',
+        'This is the counter for medicines.',
+        'Your medicine is ready at four.',
+        'We are open to six. See you, Mr Price.'],
+       'cold, and the person feels it',
+       'warm, and the person remembers it'),
+g_fig_cap='The left column is correct and cold. The right column uses '
+          'the same minute to build trust.',
 g_tasks=[
- dict(kind='gap', rubric='Write can you, would you like or I am going to.',
-      example='Can you tell me your name, please?',
-      pairs=[('____________ tell me your name, please?', 'Can you'),
-             ('____________ check this with the pharmacist first.', 'I am going to'),
-             ('____________ to wait?', 'Would you like'),
-             ('____________ tell me your date of birth?', 'Can you'),
-             ('____________ take this to the dispensary now.', 'I am going to'),
-             ('____________ a seat while you wait?', 'Would you like')]),
- dict(kind='short', rubric='Make the short sentence polite.',
-      example='Name?  →  Can you tell me your name, please?',
-      pairs=[('Name?', 'Can you tell me your name, please?'),
-             ('Date of birth?', 'And your date of birth?'),
-             ('Prescription.', 'Can I take your prescription, please?'),
-             ('Wait there.', 'Would you like to wait?'),
-             ('Come back later.', 'You can collect it after four o’clock.'),
-             ('Sit.', 'Would you like a seat?')]),
- dict(kind='short', rubric='What do you say first? Write the sentence.',
-      example='You are going to check the prescription.  →  I am going to check this first.',
-      pairs=[('You are going to check the prescription.', 'I am going to check this first.'),
-             ('You are going to the dispensary.', 'I am going to take this to the dispensary now.'),
-             ('You are going to look at the screen.', 'I am going to look at your record.'),
-             ('You are going to telephone the surgery.', 'I am going to telephone the surgery.'),
-             ('You want the person’s name.', 'Can you tell me your name, please?'),
-             ('You want to offer a chair.', 'Would you like a seat?')]),
- dict(kind='gap', rubric='One word is wrong in each line. Write the right word.',
-      example='Can you tell me your name, please? — correct',
-      pairs=[('I am go to check this first.', 'going'),
-             ('Can you tells me your name?', 'tell'),
-             ('Would you like wait?', 'to'),
-             ('Your medicine are ready now.', 'is'),
+ dict(kind='gap', rubric='Write am, is or are.',
+      example='I ____________ Rosa.  →  am',
+      pairs=[('I ____________ the pharmacist here.', 'am'),
+             ('This ____________ Samir, our technician.', 'is'),
+             ('We ____________ open from nine to six.', 'are'),
+             ('Your medicine ____________ ready at four.', 'is'),
+             ('The queue ____________ by the window.', 'is'),
+             ('You ____________ next, Mrs Abadi.', 'are')]),
+ dict(kind='short', rubric='Introduce them. Use this is.',
+      example='Samir, technician.  →  This is Samir, our technician.',
+      pairs=[('Samir, technician.',
+              'This is Samir, our technician.'),
+             ('Grace, dispensing assistant.',
+              'This is Grace, our dispensing assistant.'),
+             ('Petra, the second pharmacist.',
+              'This is Petra, the second pharmacist.'),
+             ('the counter for medicines.',
+              'This is the counter for medicines.'),
+             ('the consultation room.',
+              'This is the consultation room.'),
+             ('Millbrook Pharmacy.',
+              'This is Millbrook Pharmacy.')]),
+ dict(kind='short', rubric='Answer from the first-minute table at the '
+                           'start of this unit.',
+      example='What comes first?  (the greeting, with your name)',
+      pairs=[('What comes first?', 'the greeting, with your name'),
+             ('What is the offer?', 'how can I help?'),
+             ('What do you say about the place?', 'the queue starts '
+              'here; the counter is there'),
+             ('What do you say about the time?', 'it is ready at '
+              'four; we are open to six'),
+             ('How do you end?', 'with their name — see you at four'),
+             ('How long does the greeting cost?', 'three seconds')]),
+ dict(kind='gap', rubric='One word is wrong in each line. Write the '
+                         'right word.',
+      example='I is the pharmacist here.  →  am',
+      pairs=[('I is the pharmacist here.', 'am'),
+             ('We is open from nine to six.', 'are'),
              ('This are Samir, our technician.', 'is'),
-             ('You can collect it at four o’clock in Thursday.', 'on')]),
+             ('Your medicine are ready at four.', 'is'),
+             ('We are open from nine at six.', 'to'),
+             ('The queue start here, by the window.', 'starts')]),
 ],
 
-listen_intro='Three recordings. Each one is two minutes or less. Do the task before you '
-             'listen, then the task while you listen, then the task after. The transcripts '
-             'are at the back of this book, but do not read them first.',
+listen_intro='Three recordings. Each one is short. Do the task before '
+             'you listen, then the task while you listen, then the task '
+             'after. The transcripts are at the back of this book, but '
+             'do not read them first.',
 listening=[
- dict(title='Two minutes at the counter', genre='patient exchange',
-      what='a pharmacist and a patient, at the start of a visit',
-      speakers=['Rosa Almeida', 'Mrs Ayse Demir'],
-      conv_lines=[('L', 'Good morning. How can I help you?'),
-                  ('R', 'I have a prescription.'),
-                  ('L', 'Can you tell me your name, please?'),
-                  ('R', 'Ayse Demir.'),
-                  ('L', 'And your date of birth?'),
-                  ('R', 'The second of May, nineteen fifty-eight.')],
-      conv_note='Three turns each. That is the whole of the first two minutes.',
-      conv_cap='The two people you are about to hear, and what each one says.',
-      fig=F.exchange('WHO SAYS WHAT, AND WHEN', 'THE PHARMACIST',
-            ['Good morning. How can I help you?', 'Can you tell me your name, please?',
-             'It will be about ten minutes.'],
-            'THE PATIENT',
-            ['I have a prescription.', 'Ayse Demir.', 'Then I will wait, thank you.'],
-            note='Three turns each. That is the whole of the first two minutes.'),
-      fig_cap='The shape of the exchange, before you hear it.',
-      script=[('Rosa', 'Good morning. How can I help you?'),
-              ('Patient', 'Good morning. I have a prescription.'),
-              ('Rosa', 'Thank you. Can I take it?'),
-              ('Patient', 'Here you are.'),
-              ('Rosa', 'My name is Rosa Almeida. I am the pharmacist today.'),
-              ('Rosa', 'Can you tell me your name, please?'),
-              ('Patient', 'Ayse Demir.'),
-              ('Rosa', 'Thank you. And your date of birth?'),
-              ('Patient', 'The second of May, nineteen fifty-eight.'),
-              ('Rosa', 'Thank you. That is what I have here.'),
-              ('Rosa', 'Is this your first time with us?'),
-              ('Patient', 'No, I come every month.'),
-              ('Rosa', 'Good. Then you are on the screen.'),
-              ('Rosa', 'It will be about ten minutes.'),
-              ('Patient', 'Can I wait here?'),
-              ('Rosa', 'Of course. Would you like a seat?'),
-              ('Patient', 'Yes, please. My legs are not good today.'),
-              ('Rosa', 'The chairs are by the window.'),
-              ('Rosa', 'I am going to check this with my colleague first.'),
-              ('Patient', 'All right. Thank you.'),
-              ('Rosa', 'If anything is not clear, I will come and ask you.'),
-              ('Patient', 'That is fine.'),
-              ('Rosa', 'Samir, one to take in, please.'),
-              ('Samir', 'Thank you. In the basket.'),
-              ('Rosa', 'Mrs Demir, we will call your name.'),
-              ('Patient', 'Thank you very much.'),
-              ('Rosa', 'Is the name Demir with one M?'),
-              ('Patient', 'Yes, one M. D-E-M-I-R.'),
-              ('Rosa', 'Thank you. And you still live at the same address?'),
-              ('Patient', 'Yes, the same one.'),
-              ('Rosa', 'Good. Ten minutes, then. Please take a seat.')],
+ dict(title='A first good morning', genre='counter exchange',
+      what='Rosa greeting Mr Price, taking in his prescription, and '
+           'saying when it is ready',
+      speakers=['Rosa Almeida', 'Mr Price'],
+      conv_lines=[('L', 'Good morning. My name is Rosa. How can I '
+                        'help?'),
+                  ('R', 'Good morning. I have a prescription.'),
+                  ('L', 'Thank you. Hand it in here.'),
+                  ('R', 'When is it ready?'),
+                  ('L', 'At four o’clock today. Is that all '
+                        'right?'),
+                  ('R', 'Four is fine. Thank you.')],
+      conv_note='Six turns: the greeting, the prescription, and the '
+                'time, all carried by the verb be.',
+      conv_cap='A whole first visit, in under a minute.',
+      fig=F.step_sequence('THE FIRST VISIT, MOVE BY MOVE',
+            ['The greeting: good morning, with a name.',
+             'The offer: how can I help?',
+             'The prescription: handed in at the counter.',
+             'The time: ready at four.',
+             'The goodbye: with the person’s name.'],
+            note='Five moves. Listen for the two names: hers, and '
+                 'his.'),
+      fig_cap='The shape of the first visit, before you hear it.',
+      script=[('Rosa', 'Good morning. My name is Rosa.'),
+              ('Rosa', 'How can I help?'),
+              ('Mr Price', 'Good morning. I have a prescription.'),
+              ('Rosa', 'Thank you. You can hand it in here.'),
+              ('Mr Price', 'Here you are. It is from Riverside '
+               'Surgery.'),
+              ('Rosa', 'Thank you. And your name, please?'),
+              ('Mr Price', 'Price. P, R, I, C, E.'),
+              ('Rosa', 'Thank you, Mr Price. One moment.'),
+              ('Rosa', 'Yes — this is fine.'),
+              ('Mr Price', 'When is it ready?'),
+              ('Rosa', 'It is ready at four o’clock today.'),
+              ('Mr Price', 'Four o’clock. I am at work until '
+               'three.'),
+              ('Rosa', 'Four is after three, so that works.'),
+              ('Mr Price', 'It does. And you are open until?'),
+              ('Rosa', 'We are open until six today.'),
+              ('Mr Price', 'Good. Where do I wait at four?'),
+              ('Rosa', 'The queue starts here, by the window.'),
+              ('Rosa', 'But ask for me if it is long.'),
+              ('Mr Price', 'Ask for Rosa. I can remember that.'),
+              ('Rosa', 'Here is your paper back. This part is '
+               'yours.'),
+              ('Mr Price', 'Thank you very much.'),
+              ('Rosa', 'One more thing, Mr Price.'),
+              ('Mr Price', 'Yes? What is it?'),
+              ('Rosa', 'If four is hard, we are open to six.'),
+              ('Mr Price', 'That is good to know. Four is fine.'),
+              ('Rosa', 'Then your bag is here at four.'),
+              ('Mr Price', 'Thank you. You are very kind.'),
+              ('Rosa', 'See you at four, Mr Price.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect to hear.',
-          how='You have not heard it yet. Guess from the picture, then listen and find out.',
-          example='The visit starts with   a) a question   b) a name   c) a price.   Answer: a',
-          bank=['the pharmacist', 'the patient', 'the technician', 'the prescription'],
-          bank_head='The four people and things in this recording',
-          pics=['the pharmacist', 'the counter', 'a prescription', 'the dispensary'],
-          pairs=[('The first person to speak is   a) the patient   b) the pharmacist   c) the technician', 'b'),
-                 ('The pharmacist asks for   a) the name only   b) the name and the date of birth   c) the address', 'b'),
-                 ('Before she walks away, the pharmacist   a) says nothing   b) says what she is going to do   c) asks for money', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='I have a prescription.',
-               pairs=[('I have a ____________.', 'prescription'),
-                      ('I am the ____________ today.', 'pharmacist'),
-                      ('And your ____________ of birth?', 'date'),
-                      ('It will be about ten ____________.', 'minutes'),
-                      ('Would you like a ____________?', 'seat'),
-                      ('I am going to ____________ this with my colleague first.', 'check')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='What is the patient’s family name?  (Demir)',
-               pairs=[('What is the patient’s family name?', 'Demir'),
-                      ('Does she come to this pharmacy often?', 'yes, every month'),
-                      ('How long will it be?', 'about ten minutes'),
-                      ('Where are the chairs?', 'by the window'),
-                      ('Who does Rosa give the prescription to?', 'Samir')])),
- dict(title='The technician tells you about the morning', genre='colleague handover',
-      what='a technician and a pharmacist, before the doors open',
+          rubric='Before you listen, choose what comes first at the '
+                 'counter.',
+          how='Think of the warm-up. Decide, then listen.',
+          example='The first thing is   a) the money   b) the '
+                  'greeting   c) the queue.   Answer: b',
+          bank=['the greeting', 'the prescription', 'the time',
+                'the goodbye'],
+          bank_head='The four parts of the visit',
+          pics=['speech', 'form', 'clock', 'tick'],
+          pairs=[('Rosa gives her   a) age   b) name   c) address', 'b'),
+                 ('The medicine is ready at   a) three   b) four   '
+                  'c) six', 'b'),
+                 ('The pharmacy is open until   a) four   b) five   '
+                  'c) six', 'c')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the missing '
+                                          'word.',
+               example='Good morning. My name is Rosa.',
+               pairs=[('How can I ____________?', 'help'),
+                      ('You can hand it in ____________.', 'here'),
+                      ('And your ____________, please?', 'name'),
+                      ('It is ready at ____________ o’clock '
+                       'today.', 'four'),
+                      ('The queue starts here, by the '
+                       '____________.', 'window'),
+                      ('See you at four, Mr ____________.', 'Price')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What does Rosa say first?  (good morning, '
+                       'and her name)',
+               pairs=[('What does Rosa say first?',
+                       'good morning, and her name'),
+                      ('What does Mr Price hand in?',
+                       'a prescription from the surgery'),
+                      ('When is the medicine ready?',
+                       'at four o’clock today'),
+                      ('Where does the queue start?',
+                       'by the window'),
+                      ('How does Rosa say goodbye?',
+                       'with his name — see you at four, Mr '
+                       'Price')])),
+ dict(title='The tour on day one', genre='colleague welcome',
+      what='Petra showing Rosa the pharmacy on her first morning: '
+           'the places, the people, the hours',
+      speakers=['Petra Horakova', 'Rosa Almeida'],
+      conv_lines=[('L', 'Welcome, Rosa. This is Millbrook '
+                        'Pharmacy.'),
+                  ('R', 'Thank you. It is bigger than I '
+                        'thought.'),
+                  ('L', 'This is the counter. That is the till.'),
+                  ('R', 'And behind the counter?'),
+                  ('L', 'The dispensary. The medicines are '
+                        'there.'),
+                  ('R', 'So the counter is the door between '
+                        'them.')],
+      conv_cap='The pharmacy, introduced place by place with this '
+               'is and that is.',
+      fig=F.mini_table('THE PHARMACY, PLACE BY PLACE',
+            ['Place', 'What it is for'],
+            [['the counter', 'medicines in, medicines out'],
+             ['the till', 'the shop things, and the money'],
+             ['the dispensary', 'where medicines are made ready'],
+             ['the consultation room', 'a quiet word, with a door'],
+             ['the queue', 'who is next — by the window']],
+            highlight=[0]),
+      fig_cap='Five places. The counter is the one where '
+              'everything in this book happens.',
+      script=[('Petra', 'Welcome, Rosa. This is Millbrook '
+               'Pharmacy.'),
+              ('Rosa', 'Thank you, Petra. I am happy to be here.'),
+              ('Petra', 'The tour is short. This is the counter.'),
+              ('Rosa', 'The counter for medicines?'),
+              ('Petra', 'Yes. Medicines in, medicines out. Only '
+               'here.'),
+              ('Petra', 'That is the till, for the shop things.'),
+              ('Rosa', 'So money there, medicines here.'),
+              ('Petra', 'Exactly. Behind the counter is the '
+               'dispensary.'),
+              ('Rosa', 'Where the medicines are made ready.'),
+              ('Petra', 'Yes. And this small door is the '
+               'consultation room.'),
+              ('Rosa', 'For a quiet word.'),
+              ('Petra', 'For a quiet word, with a door that '
+               'closes.'),
+              ('Petra', 'Now the people. This is Samir, our '
+               'technician.'),
+              ('Samir', 'Good morning, Rosa. Welcome.'),
+              ('Petra', 'And this is Grace, our dispensing '
+               'assistant.'),
+              ('Rosa', 'Good morning. I am Rosa, the new '
+               'pharmacist.'),
+              ('Petra', 'The hours are on the door. Nine to six.'),
+              ('Rosa', 'Monday to Saturday?'),
+              ('Petra', 'Monday to Saturday. Sunday we are '
+               'closed.'),
+              ('Petra', 'One more thing. The name badge.'),
+              ('Rosa', 'Rosa, pharmacist. It is already made.'),
+              ('Petra', 'Wear it every day. The name is the '
+               'greeting.'),
+              ('Rosa', 'And where do I stand?'),
+              ('Petra', 'Behind the counter, where people can '
+               'see you.'),
+              ('Rosa', 'Not in the dispensary?'),
+              ('Petra', 'The dispensary does the work.'),
+              ('Petra', 'The counter does the welcome.'),
+              ('Rosa', 'Then I start at the counter.')],
+      pre=dict(kind='choice',
+          rubric='Before you listen, choose what the counter is '
+                 'for.',
+          how='Use the place-by-place table. Decide, then listen.',
+          example='The counter is for   a) money   b) medicines   '
+                  'c) waiting.   Answer: b',
+          bank=['the counter', 'the till', 'the dispensary',
+                'the consultation room'],
+          bank_head='The four places of the tour',
+          pics=['shelfunit', 'counttriangle', 'door', 'speech'],
+          pairs=[('Money is taken at   a) the counter   b) the till '
+                  '  c) the door', 'b'),
+                 ('Medicines are made ready in   a) the queue   b) '
+                  'the dispensary   c) the till', 'b'),
+                 ('On Sunday the pharmacy is   a) open   b) closed   '
+                  'c) busy', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Welcome, Rosa. This is Millbrook Pharmacy.',
+               pairs=[('This is the ____________.', 'counter'),
+                      ('That is the ____________, for the shop '
+                       'things.', 'till'),
+                      ('Behind the counter is the '
+                       '____________.', 'dispensary'),
+                      ('And this small door is the consultation '
+                       '____________.', 'room'),
+                      ('The hours are on the door. Nine to '
+                       '____________.', 'six'),
+                      ('The name is the ____________.', 'greeting')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What happens only at the counter?  '
+                       '(medicines in, medicines out)',
+               pairs=[('What happens only at the counter?',
+                       'medicines in, medicines out'),
+                      ('What is the till for?',
+                       'the shop things, and the money'),
+                      ('What is behind the counter?',
+                       'the dispensary'),
+                      ('What is the consultation room for?',
+                       'a quiet word, with a door that closes'),
+                      ('Why wear the name badge every day?',
+                       'the name is the greeting')])),
+ dict(title='The greeting that turned a morning', genre='told '
+            'experience',
+      what='Samir telling Rosa how one warm greeting changed a hard '
+           'morning with a long queue',
       speakers=['Samir Haddad', 'Rosa Almeida'],
-      conv_lines=[('L', 'Shall I tell you about the morning?'),
-                  ('R', 'Yes, please.'),
-                  ('L', 'Four bags are ready on the shelves.'),
-                  ('R', 'And the delivery?'),
-                  ('L', 'It comes at eleven, from the wholesaler.'),
-                  ('R', 'Thank you. Open the doors, please.')],
-      conv_cap='The technician and the pharmacist, before the first patient.',
-      fig=F.step_sequence('THE MORNING, IN ORDER',
-            ['Four bags ready on the shelves, from yesterday.',
-             'Two prescriptions waiting in the basket.',
-             'The delivery from the wholesaler at eleven.',
-             'The fridge checked and written down at eight.'],
-            note='Four things. Listen for the number and the time.'),
-      fig_cap='The list, as the technician says it.',
-      script=[('Samir', 'Good morning. Shall I tell you about the morning?'),
-              ('Rosa', 'Yes, please.'),
-              ('Samir', 'Four bags are ready on the shelves.'),
-              ('Samir', 'They are from yesterday afternoon.'),
-              ('Rosa', 'Who checked them?'),
-              ('Samir', 'Petra did, before she went home.'),
-              ('Rosa', 'Good. And the basket?'),
-              ('Samir', 'Two prescriptions are waiting in it.'),
-              ('Samir', 'Both came in late yesterday.'),
-              ('Rosa', 'I will start with those.'),
-              ('Samir', 'The delivery comes at eleven.'),
-              ('Rosa', 'From the wholesaler?'),
-              ('Samir', 'Yes, the usual van.'),
-              ('Rosa', 'Who takes it in?'),
-              ('Samir', 'I will. It is my turn.'),
-              ('Rosa', 'Thank you. And the fridge?'),
-              ('Samir', 'I checked it at eight.'),
-              ('Samir', 'I wrote it in the book.'),
-              ('Rosa', 'Good. Anything else?'),
-              ('Samir', 'One thing. Mrs Demir is coming this morning.'),
-              ('Rosa', 'The lady who comes every month?'),
-              ('Samir', 'Yes. Her bag is not ready yet.'),
-              ('Rosa', 'Then I will do her first.'),
-              ('Samir', 'Thank you. Shall I open the doors?'),
-              ('Rosa', 'One moment. Is the screen on?'),
-              ('Samir', 'It is. I started it at eight.'),
-              ('Rosa', 'And is there anything for the fridge today?'),
-              ('Samir', 'Two things, in the delivery at eleven.'),
-              ('Rosa', 'Then they go in first, before the boxes.'),
-              ('Samir', 'I know. Cold things first, always.'),
-              ('Rosa', 'Who signs for the delivery?'),
-              ('Samir', 'I do, and you count the fridge things with me.'),
-              ('Rosa', 'Good. Then we are ready. Open the doors, please.')],
+      conv_lines=[('L', 'One morning the queue was out of the '
+                        'door.'),
+                  ('R', 'What went wrong?'),
+                  ('L', 'The computer was down. Everything was '
+                        'slow.'),
+                  ('R', 'And people were angry?'),
+                  ('L', 'They were. Until Petra did one small '
+                        'thing.'),
+                  ('R', 'What did she do?')],
+      conv_cap='A hard morning, and the small thing that turned '
+               'it.',
+      fig=F.contrast('TWO WAYS TO MEET A LONG QUEUE',
+            'SAY NOTHING', ['The queue grows.',
+                            'Nobody knows the waiting time.',
+                            'Every minute feels longer.',
+                            'People leave angry.'],
+            'SAY WHO AND WHEN', ['The queue is greeted.',
+                                 'The waiting time is named.',
+                                 'Every minute has a number.',
+                                 'People wait, and stay calm.'],
+            'silence makes it worse', 'a name and a time make it '
+            'bearable'),
+      fig_cap='The same queue, two mornings. The difference is one '
+              'sentence, said early.',
+      script=[('Rosa', 'You said one greeting turned a whole '
+               'morning. Tell me.'),
+              ('Samir', 'It was a Monday, last winter. The '
+               'computer was down.'),
+              ('Rosa', 'So everything was slow.'),
+              ('Samir', 'Everything. The queue was out of the '
+               'door.'),
+              ('Rosa', 'And nobody said anything?'),
+              ('Samir', 'At first, no. We just worked, heads '
+               'down.'),
+              ('Rosa', 'And the queue?'),
+              ('Samir', 'Got angrier. Quiet angry, which is the '
+               'worst kind.'),
+              ('Rosa', 'So what did Petra do?'),
+              ('Samir', 'She came out from behind the counter.'),
+              ('Samir', 'She said: good morning, everyone. I am '
+               'Petra, the pharmacist.'),
+              ('Rosa', 'To the whole queue?'),
+              ('Samir', 'To the whole queue. Then: the computer '
+               'is down.'),
+              ('Samir', 'The waiting time is thirty minutes '
+               'today.'),
+              ('Rosa', 'She gave them the number.'),
+              ('Samir', 'The number, and her name. That was '
+               'all.'),
+              ('Rosa', 'And it worked?'),
+              ('Samir', 'Like a key. People sat down. Two went '
+               'for coffee.'),
+              ('Samir', 'One man said: thank you for telling '
+               'us.'),
+              ('Rosa', 'So the greeting is not just for one '
+               'person.'),
+              ('Samir', 'It is for everybody who is waiting and does not know.'),
+              ('Rosa', 'A name and a time.'),
+              ('Samir', 'A name and a time. It cost her ten '
+               'seconds.'),
+              ('Rosa', 'Ten seconds for a whole morning.'),
+              ('Samir', 'The cheapest ten seconds in this '
+               'shop.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect from the list of the morning.',
-          how='Look at the list. Decide, then listen.',
-          example='A handover is given by   a) the pharmacist   b) the technician   c) the patient.   Answer: b',
-          bank=['four bags', 'two prescriptions', 'eleven o’clock', 'eight o’clock'],
-          bank_head='The four numbers and times in this recording',
-          pics=['a bag', 'a basket', 'a delivery', 'the fridge'],
-          pairs=[('The bags on the shelves are from   a) this morning   b) yesterday   c) last week', 'b'),
-                 ('The delivery comes from   a) the surgery   b) the wholesaler   c) another pharmacy', 'b'),
-                 ('The fridge was checked   a) at eight   b) at eleven   c) not at all', 'a')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the time or the number.',
-               example='Four bags are ready on the shelves.',
-               pairs=[('____________ bags are ready on the shelves.', 'Four'),
-                      ('____________ prescriptions are waiting in the basket.', 'Two'),
-                      ('The delivery comes at ____________.', 'eleven'),
-                      ('I checked the fridge at ____________.', 'eight'),
-                      ('Mrs Demir comes every ____________.', 'month'),
-                      ('I wrote it in the ____________.', 'book')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Who checked the four bags?  (Petra)',
-               pairs=[('Who checked the four bags?', 'Petra'),
-                      ('Who will take in the delivery?', 'Samir'),
-                      ('Whose bag is not ready yet?', 'Mrs Demir’s'),
-                      ('What will Rosa do first?', 'Mrs Demir’s bag'),
-                      ('What does Samir open at the end?', 'the doors')])),
- dict(title='The surgery telephones the pharmacy', genre='telephone',
-      what='a receptionist at the surgery, telephoning the counter',
-      speakers=['Riverside Surgery', 'Grace Mensah'],
-      conv_lines=[('L', 'Hello, it is Riverside Surgery.'),
-                  ('R', 'Good morning. Millbrook Pharmacy.'),
-                  ('L', 'It is about Mr Petrov. His prescription is coming over.'),
-                  ('R', 'When will it arrive?'),
-                  ('L', 'Before twelve, on the screen.'),
-                  ('R', 'Thank you. I will tell the pharmacist.')],
-      conv_cap='The surgery and the counter, on the telephone.',
-      fig=F.form_annotated('THE MESSAGE, AS IT IS WRITTEN DOWN', 'TELEPHONE MESSAGE',
-            [('For', 'Rosa Almeida'), ('From', 'Riverside Surgery'),
-             ('Time', '9.40'), ('Patient', 'Mr Petrov'),
-             ('Message', 'prescription arriving before 12, on the screen'),
-             ('Action', 'tell Mr Petrov when he comes in')],
-            callouts=[(2, 'the time of the call, not the visit'),
-                      (4, 'what is coming, in one line')]),
-      fig_cap='What Grace writes while the telephone is still in her hand.',
-      script=[('Caller', 'Hello, it is Riverside Surgery.'),
-              ('Grace', 'Good morning. Millbrook Pharmacy. Grace speaking.'),
-              ('Caller', 'Is the pharmacist free?'),
-              ('Grace', 'She is with a patient. Can I take a message?'),
-              ('Caller', 'Yes, please. It is about Mr Petrov.'),
-              ('Grace', 'Can you spell the family name?'),
-              ('Caller', 'P-E-T-R-O-V. Viktor Petrov.'),
-              ('Grace', 'Thank you. Go on.'),
-              ('Caller', 'His prescription is coming over to you.'),
-              ('Caller', 'It will be on your screen before twelve.'),
-              ('Grace', 'Before twelve. I have written that down.'),
-              ('Caller', 'He will come in this afternoon.'),
-              ('Grace', 'Shall we tell him anything?'),
-              ('Caller', 'Yes. The doctor wants him to come back next week.'),
-              ('Grace', 'To the surgery, or to us?'),
-              ('Caller', 'To the surgery. He can book at the desk.'),
-              ('Grace', 'I will write that on the bag.'),
-              ('Caller', 'Thank you. One more thing.'),
-              ('Grace', 'Yes?'),
-              ('Caller', 'Can you read the message back to me?'),
-              ('Grace', 'Yes. Mr Petrov, prescription on the screen before twelve.'),
-              ('Grace', 'He comes in this afternoon.'),
-              ('Grace', 'The doctor wants him back at the surgery next week.'),
-              ('Caller', 'That is right. Thank you for reading it back.'),
-              ('Grace', 'We always do. It is quicker than being wrong.'),
-              ('Caller', 'Then I will leave you to the morning.'),
-              ('Grace', 'Thank you. He will have the message with his bag.'),
-              ('Grace', 'Thank you for telephoning. Goodbye.'),
-              ('Caller', 'Goodbye.')],
-      pre=dict(kind='choice',
-          rubric='Before you listen, choose what a telephone message has to carry.',
-          how='Three of these go on every message. One does not. Decide first, then listen.',
-          example='A message says who it is   a) for   b) about   c) both.   Answer: c',
-          bank=['who it is for', 'who it is from', 'what is coming', 'what to do next'],
-          bank_head='The four lines of a message',
-          pics=['the pharmacist', 'the surgery', 'the screen', 'a bag'],
-          pairs=[('A message must say   a) who it is from   b) how the caller sounded   c) the weather', 'a'),
-                 ('A time in a message is written   a) as a number   b) as “later”   c) not at all', 'a'),
-                 ('If something must be done, the message says   a) nothing   b) what, in one line   c) “maybe”', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='It is Riverside Surgery.',
-               pairs=[('It is Riverside ____________.', 'Surgery'),
-                      ('Can I take a ____________?', 'message'),
-                      ('It will be on your ____________ before twelve.', 'screen'),
-                      ('He will come in this ____________.', 'afternoon'),
-                      ('The doctor wants him to come back next ____________.', 'week'),
-                      ('I will write that on the ____________.', 'bag')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Which patient is the call about?  (Mr Petrov)',
-               pairs=[('Which patient is the call about?', 'Mr Petrov'),
-                      ('When will the prescription arrive?', 'before twelve'),
-                      ('How will it arrive?', 'on the screen'),
-                      ('When will Mr Petrov come in?', 'this afternoon'),
-                      ('Where must he book?', 'at the surgery')])),
+          rubric='Before you listen, choose what turned the '
+                 'morning.',
+          how='Look at the two-queues figure. Decide, then '
+              'listen.',
+          example='The morning was turned by   a) a faster computer '
+                  '  b) a name and a time   c) a bigger team.   '
+                  'Answer: b',
+          bank=['the computer', 'the queue', 'the greeting',
+                'the waiting time'],
+          bank_head='The four pieces of the story',
+          pics=['flash', 'person', 'speech', 'clock'],
+          pairs=[('The computer was   a) new   b) down   c) fast', 'b'),
+                 ('Petra spoke to   a) one person   b) the whole '
+                  'queue   c) the surgery', 'b'),
+                 ('The waiting time she gave was   a) ten   b) '
+                  'twenty   c) thirty   minutes', 'c')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='It was a Monday, last winter.',
+               pairs=[('The queue was out of the '
+                       '____________.', 'door'),
+                      ('Quiet angry, which is the worst '
+                       '____________.', 'kind'),
+                      ('She came out from behind the '
+                       '____________.', 'counter'),
+                      ('The waiting time is ____________ minutes '
+                       'today.', 'thirty'),
+                      ('The number, and her ____________.', 'name'),
+                      ('It cost her ten ____________.', 'seconds')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='Why was the queue angry?  (slow morning, '
+                       'and nobody said anything)',
+               pairs=[('Why was the queue angry?',
+                       'everything was slow, and nobody said '
+                       'anything'),
+                      ('What did Petra say first?',
+                       'good morning — her name, and her job'),
+                      ('What number did she give?',
+                       'the waiting time: thirty minutes'),
+                      ('What did people do then?',
+                       'sat down, stayed calm; two went for '
+                       'coffee'),
+                      ('What did it cost her?',
+                       'ten seconds')])),
 ],
 
 speaking=[
- dict(title='Your name, and your job', genre='scripted model',
-      rubric='Say the first four sentences of a counter visit.',
-      how='Work in pairs. One of you is the pharmacist, one is the patient. Read the model '
-          'twice. Then close the book and say it again.',
-      model=[('You', 'Good morning. How can I help you?'),
-             ('Patient', 'I have a prescription.'),
-             ('You', 'Thank you. My name is Rosa Almeida. I am the pharmacist today.'),
-             ('You', 'Can you tell me your name, please?'),
-             ('Patient', 'Ayse Demir.'),
-             ('You', 'Thank you. And your date of birth?')],
-      conv=['Rosa Almeida', 'Mrs Ayse Demir'],
-      conv_lines=[('L', 'Good morning. How can I help you?'),
-                  ('R', 'I have a prescription.'),
-                  ('L', 'My name is Rosa Almeida. I am the pharmacist today.'),
-                  ('L', 'Can you tell me your name, please?')],
+ dict(title='The first minute, played whole', genre='scripted model',
+      rubric='Run a whole first minute: greet, offer, take the '
+             'prescription in, give the time, say goodbye with the '
+             'name.',
+      how='Work in pairs. Read the model twice. Then close the book '
+          'and, in your own words, run the minute with your own '
+          'names.',
+      model=[('You', 'Good morning. My name is Rosa. How can I '
+              'help?'),
+             ('Patient', 'Good morning. I have a prescription.'),
+             ('You', 'Thank you. You can hand it in here.'),
+             ('You', 'It is ready at four o’clock today.'),
+             ('Patient', 'Four is fine. Thank you.'),
+             ('You', 'See you at four, Mr Price.')],
+      conv=['Rosa Almeida', 'Mr Price'],
+      conv_lines=[('L', 'Good morning. My name is Rosa.'),
+                  ('R', 'Good morning. I have a prescription.'),
+                  ('L', 'Hand it in here. Ready at four.'),
+                  ('R', 'Thank you. See you at four.')],
       frame=[['Change this', 'To this'],
-             ['My name is Rosa Almeida', 'your own name'],
-             ['I am the pharmacist today', 'I am the technician today'],
-             ['Ayse Demir', 'another name'],
-             ['a prescription', 'a question about a medicine']],
-      fig=F.phrase_box('THE FOUR SENTENCES', [
-          ('Say who you are', ['Good morning. My name is …', 'I am the pharmacist today.']),
-          ('Ask who they are', ['Can you tell me your name, please?', 'And your date of birth?']),
-          ('Take it in', ['Can I take your prescription, please?'])]),
-      fig_cap='Four sentences. Say all four, in this order, every time.',
-      checklist=['you gave your own name and your job',
-                 'you asked for the name and the date of birth',
-                 'you said thank you after the answer',
-                 'you did not start anything before both answers came']),
- dict(title='Taking it in, and saying how long', genre='substitution drill',
-      rubric='Take in a prescription, and say what happens next before you move.',
-      how='Your partner puts a prescription on the counter. You say each sentence '
-          'before you do anything. Do it four times, changing the words in bold.',
-      model=[('You', 'Can I take your prescription, please?'),
-             ('Patient', 'Here you are.'),
-             ('You', 'Thank you. It will be about ten minutes.'),
-             ('You', 'Would you like to wait?'),
-             ('Patient', 'How long did you say?'),
-             ('You', 'About ten minutes. I am going to check it with the pharmacist first.')],
+             ['Rosa', 'your own name'],
+             ['a prescription', 'what the person brings'],
+             ['four o’clock', 'your own time'],
+             ['Mr Price', 'the person’s name']],
+      fig=F.phrase_box('THE MINUTE, IN FIVE LINES', [
+          ('Greet', ['Good morning. My name is Rosa.']),
+          ('Offer', ['How can I help?']),
+          ('Take in', ['Thank you. Hand it in here.']),
+          ('Time', ['It is ready at four o’clock.']),
+          ('Goodbye', ['See you at four, Mr Price.'])]),
+      fig_cap='A whole first minute in five spoken lines.',
+      checklist=['the greeting carried your name',
+                 'the offer was a question',
+                 'the time used is ready at',
+                 'the goodbye carried their name']),
+ dict(title='The cold minute, warmed up', genre='register shift',
+      rubric='A partner plays a cold counter: no names, no times. '
+             'Replay the same minute warm.',
+      how='Your partner reads the cold column from the grammar '
+          'figure. You give back the warm version, line for line. '
+          'Then swap.',
+      model=[('Partner', 'Morning.'),
+             ('You', 'Good morning. My name is Rosa. How can I '
+              'help?'),
+             ('Partner', 'Leave it there.'),
+             ('You', 'Thank you — you can hand it in here.'),
+             ('Partner', 'Come back later.'),
+             ('You', 'It is ready at four. We are open to six.')],
       frame=[['Change this', 'To this'],
-             ['about ten minutes', 'about twenty minutes'],
-             ['Would you like to wait?', 'Would you like a seat?'],
-             ['check it with the pharmacist', 'take it to the dispensary'],
-             ['How long did you say?', 'Can I come back later?']],
-      fig=F.step_sequence('SAY IT, THEN DO IT',
-            ['Say: can I take your prescription, please?',
-             'Say: it will be about ten minutes.',
-             'Say: I am going to check it first.',
-             'Then walk to the dispensary.',
-             'Call the name when the bag is ready.'],
-            stop_points=[3], note='Step three is the one people miss when the queue is long.'),
-      fig_cap='The order. Saying it comes before doing it, every time.',
-      checklist=['you said how long it would be, with a number',
-                 'you offered something: a wait, a seat, or a later time',
-                 'you said what you were going to do before you walked away',
-                 'you did not promise anything you cannot be sure of']),
- dict(title='The whole two minutes', genre='role-play with a task',
-      rubric='Run the first two minutes at the counter, from the greeting to the basket.',
-      how='Student A is the pharmacist. Student B is the patient and takes a role card. '
-          'Run it once. Then swap and run it again with the other card. The third time, '
-          'use the place you actually work: name the people in your own pharmacy.',
-      model=[('You', 'Good morning. How can I help you?'),
-             ('You', 'My name is … I am the pharmacist today.'),
-             ('You', 'Can you tell me your name, please? And your date of birth?'),
-             ('You', 'Can I take your prescription, please?'),
-             ('You', 'It will be about ten minutes. Would you like to wait?'),
-             ('You', 'I am going to check it with my colleague first.')],
-      conv=['Rosa Almeida', 'Viktor Petrov'],
-      conv_lines=[('L', 'Good morning. How can I help you?'),
-                  ('R', 'I am collecting for Petrov.'),
-                  ('L', 'Can you tell me the name and the date of birth?'),
-                  ('R', 'Viktor Petrov. The ninth of January, nineteen forty-nine.'),
-                  ('L', 'Thank you. That is what I have here.'),
-                  ('L', 'It will be about ten minutes.')],
-      conv_cap='The whole two minutes, with the second patient.',
-      cards=[dict(who='Patient card 1', brief='You are Ayse Demir, born 2 May 1958. '
-                  'You come every month. Today your legs hurt and you want a seat.'),
-             dict(who='Patient card 2', brief='You are Viktor Petrov, born 9 January 1949. '
-                  'You are in a hurry and you ask twice how long it will be.')],
-      fig=F.exchange('THE TWO MINUTES', 'YOU',
-            ['Greet, and give your name and job.', 'Ask for name and date of birth.',
-             'Take the prescription in.', 'Say how long, and what you will do.'],
-            'THE PATIENT',
-            ['Answers.', 'Gives name and date.', 'Hands it over.', 'Decides to wait or go.'],
-            note='Four moves each. Nothing else happens in the first two minutes.'),
-      fig_cap='What each person does, in order.',
-      checklist=['you gave your name and your job',
-                 'you checked the name and the date of birth',
-                 'you said how long it would be, with a number',
-                 'you said what you were going to do before you did it',
-                 'you dealt with what the patient told you']),
+             ['Morning.', 'a greeting with a name'],
+             ['Leave it there.', 'an invitation: hand it in here'],
+             ['Come back later.', 'a real time: ready at four'],
+             ['silence at the end', 'a goodbye with their name']],
+      fig=F.contrast('COLD LINES, WARMED',
+            'COLD', ['Morning.', 'Yes?', 'Leave it there.',
+                     'Come back later.'],
+            'WARM', ['Good morning. My name is Rosa.',
+                     'How can I help?',
+                     'Hand it in here, thank you.',
+                     'Ready at four. See you then.'],
+            'correct, and cold', 'the same minute, with trust in '
+            'it'),
+      fig_cap='Every cold line has a warm version. The grammar is the '
+              'same; the names and times are new.',
+      checklist=['every cold line got a warm version',
+                 'a name appeared in the first line',
+                 'a real time replaced later',
+                 'the ending was a goodbye, not silence']),
+ dict(title='The tour, given by you', genre='role-play with a task',
+      rubric='Give a new colleague the one-minute tour: the counter, '
+             'the till, the dispensary, the hours.',
+      how='Student A gives the tour from the card; Student B is new '
+          'and asks one question per place. Then swap cards.',
+      model=[('You', 'Welcome. This is the counter — medicines in, '
+              'medicines out.'),
+             ('New colleague', 'And the till?'),
+             ('You', 'That is the till, for the shop things.'),
+             ('New colleague', 'Where are the medicines made '
+              'ready?'),
+             ('You', 'Behind the counter. That is the dispensary.'),
+             ('You', 'And the hours are nine to six.')],
+      conv=['Rosa Almeida', 'Grace Mensah'],
+      conv_lines=[('L', 'This is the counter — medicines in, '
+                        'medicines out.'),
+                  ('R', 'And the till?'),
+                  ('L', 'For the shop things, over there.'),
+                  ('R', 'Nine to six, the sign says.')],
+      cards=[dict(who='Tour card 1', brief='Show: the counter, the '
+                  'till, the queue by the window, the hours nine to '
+                  'six. The new colleague asks where to stand and '
+                  'when lunch is.'),
+             dict(who='Tour card 2', brief='Show: the dispensary, '
+                  'the consultation room, the name badges, Sunday '
+                  'closed. The new colleague asks what the small '
+                  'room is for and who has a badge.')],
+      fig=F.step_sequence('THE TOUR, IN FIVE STOPS',
+            ['The counter: medicines in, medicines out.',
+             'The till: the shop things, and the money.',
+             'The dispensary: behind the counter.',
+             'The consultation room: a quiet word.',
+             'The door: the hours, nine to six.'],
+            stop_points=[0],
+            note='The marked stop is the counter. Every tour starts '
+                 'and ends there.'),
+      fig_cap='Five stops, one minute. This is and that is carry '
+              'all of it.',
+      checklist=['every place got a this is or that is',
+                 'the counter came first',
+                 'the hours were said with from and to',
+                 'the new colleague’s questions got real answers']),
 ],
 
 reading=[
- dict(title='A notice in the pharmacy window', genre='notice',
-      fig=F.form_annotated('THE NOTICE IN THE WINDOW', 'MILLBROOK PHARMACY',
-            [('Opening', 'Monday to Saturday, 9.00 – 18.00'),
-             ('Prescriptions', 'usually ready in about twenty minutes'),
-             ('Collecting for somebody', 'bring their name and date of birth'),
-             ('If it is not ready', 'we will say when it will be'),
-             ('The pharmacist', 'is here all day and will talk with you'),
-             ('At the counter', 'please tell us your name and date of birth')],
-            callouts=[(2, 'this line is why the counter asks twice'),
-                      (5, 'two things, every visit')]),
-      fig_cap='The notice a patient reads before they come in.',
-      pre=dict(rubric='Look at the notice. Find two things before you read.',
+ dict(title='Why the greeting is work, not politeness',
+      genre='textbook extract',
+      fig=F.mini_table('WHAT THE GREETING DOES',
+            ['In three seconds', 'What the person learns'],
+            [['good morning', 'you saw them'],
+             ['my name is Rosa', 'a person is responsible'],
+             ['how can I help?', 'their turn has started'],
+             ['the waiting time is twenty minutes', 'the wait has '
+              'a number'],
+             ['see you at four, Mr Price', 'they were remembered']],
+            highlight=[1]),
+      fig_cap='Five small sentences, five real messages. None of '
+              'them is just good manners.',
+      pre=dict(rubric='Look at the table. Find two things before '
+                      'you read.',
                how='Thirty seconds. Do not read every word yet.',
-               items=['What time does the pharmacy open?',
-                      'What must you bring when you collect for somebody else?']),
+               items=['Which line tells the person that somebody is '
+                      'responsible?',
+                      'Which line gives the wait a number?']),
       text=[
-       'Welcome to Millbrook Pharmacy. We are open from nine until six, Monday to '
-       'Saturday. We are closed on Sunday.',
-       'When you bring a prescription, it is usually ready in about twenty minutes. '
-       'You can wait, or you can come back later the same day. If we cannot make it '
-       'ready that day, we will say so, and we will say when it will be ready.',
-       'When you arrive, please tell the person at the counter your name and your date '
-       'of birth. We ask every patient, every visit. We ask because two people can have '
-       'the same name. It is not because we have forgotten you.',
-       'You can collect a medicine for somebody else. Please bring their name and their '
-       'date of birth. We will ask you for both at the counter.',
-       'Some questions need the pharmacist, not the counter. The pharmacist is here all '
-       'day. If you want to talk where other people cannot hear, say so. There is a '
-       'quiet corner for that.',
-       'If you need a medicine and the pharmacy is closed, the notice on the door says '
-       'which pharmacy is open late this week.',
-       'If your medicine is not ready when we said, please tell the counter. We will '
-       'say what happened, and we will give you a new time with a number in it.',
-       'Thank you for your help. It keeps the counter moving, and it keeps your '
-       'medicines safe.'],
-      source=('Pharmacy notices commonly ask for two identifiers at the counter.',
-              'General professional guidance, 2025–2026.'),
+       'A pharmacy is a shop, and it is not a shop. People walk in '
+       'with a cold, with a crying child, with a paper from a '
+       'doctor they are worried about. Some are old. Some are in '
+       'pain. Almost nobody is there for fun. This is why the '
+       'greeting at the counter is not politeness. It is work, and '
+       'it does real things.',
+       'Start with the name. Good morning is good; good morning, '
+       'my name is Rosa is better. The name tells the person that '
+       'a real somebody is responsible for them now. A counter '
+       'without a name feels like a machine. A counter with a name '
+       'feels like a person, and people trust people, not '
+       'machines.',
+       'Then the offer: how can I help? Four small words, and they '
+       'do a big job. They say: your turn has started, and I am '
+       'listening. Without them, the person must guess when to '
+       'speak. With them, the counter is open, and the visit '
+       'begins.',
+       'Then the time. Ready at four is a promise with a number. '
+       'People can wait a long time if the wait has a number on '
+       'it. They cannot wait ten minutes if nobody tells them '
+       'anything. The number is the kindness, not the speed.',
+       'And at the end, the name again — theirs this time. See '
+       'you at four, Mr Price tells the person that they were not '
+       'just served. They were remembered. A regular who is '
+       'greeted by name comes back for thirty years. Ask any old '
+       'pharmacist what built the business. The answer is never '
+       'the shelves.',
+       'So learn the five lines of this unit the way you learn '
+       'the medicines: exactly. Good morning, with your name. How '
+       'can I help? Hand it in here. Ready at four. See you then, '
+       'with their name. Three seconds each, and together they '
+       'are the difference between a counter people use and a '
+       'counter people trust.'],
+      source=('A clear greeting with a name and a stated waiting '
+              'time measurably improves patient experience at '
+              'pharmacy counters.',
+              'Common service practice, 2025–2026.'),
       source_tier='B',
-      **{'while': dict(kind='short', rubric='Answer with a number or a few words.',
-               example='What time does the pharmacy open?  (nine)',
-               pairs=[('What time does the pharmacy open?', 'nine'),
-                      ('How long is a prescription usually?', 'about twenty minutes'),
-                      ('What two things do you say at the counter?', 'name and date of birth'),
-                      ('What do you bring when you collect for somebody?', 'their name and date of birth'),
-                      ('Who is here all day?', 'the pharmacist'),
-                      ('What does the notice on the door say?', 'which pharmacy is open late')])},
-      post=dict(kind='short', rubric='Why does the pharmacy do this? Answer in a few words.',
-               example='Why does the counter ask for the date of birth?  (two people can have the same name)',
-               pairs=[('Why does the counter ask for the date of birth?',
-                       'two people can have the same name'),
-                      ('Why does the notice say about twenty minutes?',
-                       'so people know they can wait or come back'),
-                      ('Why is there a quiet corner?',
-                       'so people can talk where others cannot hear'),
-                      ('Why does the door notice name another pharmacy?',
-                       'somebody may need a medicine when this one is closed')])),
- dict(title='A waiting bag, line by line', genre='record',
-      fig=F.form_annotated('THE BAG ON THE SHELF', 'WAITING BAG  ·  MILLBROOK',
-            [('Family name', 'Demir'), ('Given name', 'Ayse'),
-             ('Date of birth', '2 May 1958'), ('Ready on', '12 March'),
-             ('Items inside', 'two'), ('Checked by', 'P. Horakova'),
-             ('Shelf', 'D')],
-            callouts=[(2, 'written in full: 2 May, never 2/5'),
-                      (5, 'a name, so a person can be asked')]),
-      fig_cap='The bag, and the two lines people most often get wrong.',
-      pre=dict(rubric='Look at the bag label. Find three things.',
-               how='Twenty seconds. You will read about them next.',
-               items=['the patient’s family name', 'the date of birth', 'who checked the bag']),
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='Why is a pharmacy not just a shop?  (people '
+                       'come worried, or in pain)',
+               pairs=[('Why is a pharmacy not just a shop?',
+                       'people come worried, old, or in pain'),
+                      ('What does the name tell the person?',
+                       'a real somebody is responsible for them'),
+                      ('What do the four words how can I help do?',
+                       'say that their turn has started'),
+                      ('Why does the time matter?',
+                       'a wait with a number is easy to carry'),
+                      ('What does the name at the end do?',
+                       'tells them they were remembered'),
+                      ('What builds the business?',
+                       'the greeting — never the shelves')])},
+      post=dict(kind='short', rubric='Why is it built this way? '
+                                     'Answer in a few words.',
+               example='Why learn the five lines exactly?  (they do '
+                       'real work, like the medicines)',
+               pairs=[('Why is the greeting called work?',
+                       'it does real things: trust, a turn, a '
+                       'number'),
+                      ('Why is a counter without a name like a '
+                       'machine?', 'nobody is responsible'),
+                      ('Why can people wait when the wait has a '
+                       'number?', 'they can plan; the wait has an '
+                       'end'),
+                      ('Why does the regular come back?',
+                       'they are greeted by name — remembered')])),
+ dict(title='One counter, two mornings', genre='annotated scene',
+      fig=F.contrast('THE SAME MORNING, TWICE',
+            'MORNING ONE', ['Morning.',
+                            'Yes?',
+                            'Leave it there.',
+                            'Come back later.'],
+            'MORNING TWO', ['Good morning. My name is Rosa.',
+                            'How can I help?',
+                            'Hand it in here, thank you.',
+                            'Ready at four. See you then, Mr '
+                            'Price.'],
+            'four lines, no names, no times', 'the same four '
+            'lines, with everything in them'),
+      fig_cap='The same work, said two ways. Only one of them '
+              'builds a pharmacy.',
+      pre=dict(rubric='Look at the two mornings. Find three '
+                      'things.',
+               how='Twenty seconds. You will read about each one '
+                   'next.',
+               items=['which morning has a name in it',
+                      'which morning has a time in it',
+                      'which morning would bring you back']),
       text=[
-       'Every bag that waits on the shelves has a label. The label says who the '
-       'medicine is for, when it was made ready, what is inside, and who checked it.',
-       'The family name and the given name go in different places. Ayse is the given '
-       'name. Demir is the family name. The bag goes on the shelf under D, for Demir. '
-       'If you write the names in the wrong order, the next person cannot find the bag.',
-       'The date of birth is written in full: the second of May, nineteen fifty-eight. '
-       'We do not write 2/5, because in some countries that means the fifth of '
-       'February. A date in full is the same in every country.',
-       'The label also says how many items are inside. Two items means two medicines '
-       'in one bag. When you hand it over, you say that: there are two in here.',
-       'Last comes the name of the person who checked the bag. A name, not a tick. '
-       'A tick cannot be asked a question next week. A person can.',
-       'Write the label when you close the bag, not at the end of the day. You will '
-       'not remember the morning bags in the evening, and the label is the only thing '
-       'that will.',
-       'One more rule. Write what is true, not what you hope. Ready on Friday is a '
-       'line you can only write when Friday is sure.'],
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='Which name is the family name?  (Demir)',
-               pairs=[('Which name is the family name?', 'Demir'),
-                      ('Which shelf does the bag go under?', 'D'),
-                      ('How is the date of birth written?', 'in full'),
-                      ('Why not write 2/5?', 'it means something else in some countries'),
-                      ('What does two items mean?', 'two medicines in one bag'),
-                      ('When do you write the label?', 'when you close the bag')])},
-      post=dict(kind='short', rubric='What is wrong? Write the line correctly.',
-               example='Label says: Demir Ayse, 2/5/58.  (Family name Demir, given name Ayse, 2 May 1958)',
-               pairs=[('Label says: Demir Ayse, 2/5/58.',
-                       'Family name Demir, given name Ayse, 2 May 1958'),
-                      ('Label says: checked ✓',
-                       'write the name of the person who checked'),
-                      ('Label says nothing under Items inside.',
-                       'write how many medicines are in the bag'),
-                      ('Labels written at the end of the day.',
-                       'write the label when you close the bag')])),
- dict(title='Checking who the medicine is for', genre='professional guidance',
-      fig=F.step_sequence('THE CHECK, IN ORDER',
-            ['Ask the person to say the name on the bag.',
-             'Ask for the date of birth.',
-             'Compare both with the label in your hand.',
-             'If anything is different, stop and ask the pharmacist.'],
-            stop_points=[4],
-            note='The person says it. You do not read the bag out for them to agree with.'),
-      fig_cap='Four steps. The fourth one is the reason for the first three.',
-      pre=dict(rubric='Answer from what you do now.',
-               how='One minute with your partner. Then compare with your own pharmacy’s rule.',
-               items=['Do you ask the person to say the name, or do you read it out?',
-                      'What do you do if the answer is different from the label?']),
+       'Here is one counter, on one morning, written out twice. '
+       'The same prescription is taken in both times. The same '
+       'medicine is ready at the same hour. The difference is '
+       'only in the words, and the difference is everything.',
+       'Morning one is fast and correct. Morning. Yes? Leave it '
+       'there. Come back later. Nothing in it is wrong. The '
+       'prescription is taken; the work gets done. But look at '
+       'what the person walks away with: no name, no time, no '
+       'turn, no goodbye. They know the pharmacy has their paper. '
+       'They do not know who has it, or when to come back, or whether somebody saw them at all.',
+       'Later is the coldest word at a counter. It is a time with '
+       'no number. Is later two o’clock? Five? Tomorrow? The '
+       'person comes back too early and waits, or too late and '
+       'worries. One missing number makes the afternoon heavy.',
+       'Morning two takes perhaps twenty seconds more. Good '
+       'morning, my name is Rosa — now somebody is responsible. '
+       'How can I help? — now it is their turn. Hand it in here, '
+       'thank you — now the paper has a home. Ready at four. See '
+       'you then, Mr Price — now the afternoon has a shape, and '
+       'the person has a name in their pocket to ask for.',
+       'Count what morning two gave: a responsible '
+       'person, a started turn, a received paper, a promised '
+       'hour, a remembered name. Five real things, carried by the '
+       'smallest verb in the language. Was, is, are — the verb be '
+       'does not look like much. At a counter, it is the '
+       'difference between served and welcomed.',
+       'The lesson is short. The work was the same. The words were '
+       'different, and the words are the part the person takes '
+       'home. Say the warm version until it is a habit, because '
+       'on a busy day you will only have time for your habits.'],
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What is the same in both mornings?  (the '
+                       'work and the medicine)',
+               pairs=[('What is the same in both mornings?',
+                       'the prescription, the work, the hour'),
+                      ('What does the person lack after morning '
+                       'one?', 'a name, a time, a turn, a goodbye'),
+                      ('Why is later the coldest word?',
+                       'it is a time with no number'),
+                      ('What does ready at four give the '
+                       'afternoon?', 'a shape'),
+                      ('What five things did morning two give?',
+                       'a person, a turn, a received paper, an '
+                       'hour, a name'),
+                      ('Why practise the warm version now?',
+                       'on a busy day you only have your habits')])},
+      post=dict(kind='short', rubric='What is cold? Write the warm '
+                                     'version.',
+               example='“Morning.”  (Good morning. My name is '
+                       'Rosa.)',
+               pairs=[('“Morning.”',
+                       'Good morning. My name is Rosa.'),
+                      ('“Yes?”',
+                       'How can I help?'),
+                      ('“Leave it there.”',
+                       'Hand it in here, thank you.'),
+                      ('“Come back later.”',
+                       'It is ready at four. See you then, Mr '
+                       'Price.')])),
+ dict(title='The sign on the door is a promise', genre='explainer',
+      fig=F.step_sequence('WHAT THE SIGN PROMISES',
+            ['Open from nine: somebody is here at nine, ready.',
+             'To six: the last person at six is served whole.',
+             'Monday to Saturday: the week has a shape.',
+             'Closed Sunday: and the sign says where to go '
+             'instead.',
+             'The waiting time board: today’s number, kept '
+             'true.'],
+            note='Five promises. A sign that lies once is read '
+                 'with doubt for a year.'),
+      fig_cap='The sign is the pharmacy speaking while the team is '
+              'busy. It must tell the truth.',
+      pre=dict(rubric='Before you read: one minute with your '
+                      'partner.',
+               how='Answer in your own words. Then read, and '
+                   'compare with the shops you know in your own '
+                   'country.',
+               items=['What does an opening-hours sign promise, '
+                      'exactly?',
+                      'What happens to trust when a sign is '
+                      'wrong?'],),
       text=[
-       'Guidance on handing over commonly asks for two things that belong to the '
-       'patient and not to the visit. In most pharmacies these two things are the '
-       'name and the date of birth.',
-       'The person says them. You do not read the bag out and wait for them to agree. '
-       'A person who is in a hurry, or who does not hear well, will say yes to almost '
-       'anything. Then the check has told you nothing at all.',
-       'You compare the answer with the label in your hand. Not with your memory of '
-       'the morning, and not with the face in front of you. Faces are not identifiers.',
-       'If one of the two is different, you stop. You do not hand the bag over. You '
-       'ask the pharmacist, and the pharmacist checks. Most of the time it is a small '
-       'thing. Sometimes it is two patients with the same family name on the same '
-       'shelf.',
-       'This takes about eight seconds. It is the cheapest safety check in the '
-       'pharmacy, and it is the one most often left out when the queue is long.',
-       'A person can collect for somebody else. Then the two things still belong to '
-       'the patient, not to the person at the counter. You ask for the patient’s '
-       'name and the patient’s date of birth.',
-       'What must be checked, and how, is set by local law and by the pharmacy’s '
-       'own written rules. The two-item check above is common practice, not a rule '
-       'for every country.'],
-      source=('Identification at handover commonly uses two patient identifiers.',
-              'General professional guidance, 2025–2026.'),
+       'Every pharmacy door carries a small sign: open from nine '
+       'to six, Monday to Saturday. It looks like information. It '
+       'is really a promise, and this reading is about what it costs when it breaks.',
+       'Open from nine does not mean the door is unlocked at '
+       'nine. It means that at nine a person is behind the counter, ready. People plan their mornings '
+       'around that line. A man comes at ten past nine. If the counter is not really open, the sign '
+       'took ten minutes from him, and he remembers it.',
+       'To six is the harder promise. It means the person who '
+       'arrives at five to six is served — whole, calmly, without '
+       'hurry. Closing early turns the sign into a small lie. The '
+       'person at the door thinks: the sign is wrong, and maybe '
+       'the labels are careless too. Trust in a pharmacy is one '
+       'piece, not many.',
+       'Closed Sunday is also part of the promise — if the sign '
+       'says where to go instead. A closed door with nothing on '
+       'it sends a sick person home. A closed door with one line '
+       '— tonight, Northgate Pharmacy is open until ten — turns '
+       'the same door into help. Closed is allowed. Silent is '
+       'not.',
+       'Inside, the waiting time board makes a smaller promise: '
+       'today the wait is twenty minutes. The number must stay '
+       'true, because people decide with it — to wait, or to come '
+       'back at four. A board that says twenty when the truth is '
+       'forty does the same harm as the wrong hours.',
+       'None of this needs long sentences. Open from nine to '
+       'six. Ready at four. Twenty minutes today. The grammar is the smallest in the book: be, from, to. '
+       'What the unit asks is bigger: that every one of those '
+       'little sentences is true. The person outside cannot check '
+       'the dispensary. They can check the sign. Let them find '
+       'it honest.'],
+      source=('Accurate posted hours and stated waiting times are '
+              'basic service honesty and drive repeat use.',
+              'Common service practice, 2025–2026.'),
       source_tier='A',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='How many things do you check?  (two)',
-               pairs=[('How many things do you check?', 'two'),
-                      ('Who says the name?', 'the person at the counter'),
-                      ('What do you compare the answer with?', 'the label in your hand'),
-                      ('What do you do if one is different?', 'stop and ask the pharmacist'),
-                      ('How long does the check take?', 'about eight seconds'),
-                      ('Who sets what must be checked?', 'local law and the pharmacy')])},
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What does the sign really contain?  (a '
+                       'promise, not just information)',
+               pairs=[('What is the sign, really?',
+                       'a promise, not just information'),
+                      ('What does open from nine mean?',
+                       'somebody is ready to serve at nine'),
+                      ('What does to six promise?',
+                       'the person at five to six is served '
+                       'whole'),
+                      ('What makes a closed door into help?',
+                       'one line saying where to go instead'),
+                      ('What must the waiting board do?',
+                       'the number must stay true'),
+                      ('What can the person outside check?',
+                       'the sign — so let them find it honest')])},
       post=dict(kind='tf',
-          rubric='True or false? If it is false, write the correction in six words or fewer.',
-          how='Then say which of the five you have seen go wrong in your own pharmacy.',
-          example='The person says the name.  —  true',
-          bank=['the person says it', 'you compare with the label', 'you stop if one differs',
-                'about eight seconds', 'local law and pharmacy rules'],
-          bank_head='What the reading said, in five lines',
-          pics=['a bag', 'a date of birth', 'the pharmacist', 'the counter'],
-          pairs=[('You read the bag out and the person agrees.', 'false — the person says it'),
-                 ('You compare the answer with the label in your hand.', 'true'),
-                 ('If one of the two is different, you hand it over carefully.',
-                  'false — you stop and ask the pharmacist'),
-                 ('The check takes about eight seconds.', 'true'),
-                 ('The same two items are required in every country.',
-                  'false — local law and pharmacy rules decide')])),
+          rubric='True or false? If it is false, write the '
+                 'correction in ten words or fewer.',
+          how='Then say the sign-as-promise rule in your own '
+              'words.',
+          example='The sign is only information.  —  false: it is '
+                  'a promise people plan around',
+          bank=['open from nine', 'to six', 'closed Sunday',
+                'the waiting board'],
+          bank_head='The four promises of the reading',
+          pics=['clock', 'door', 'calendar', 'counttriangle'],
+          pairs=[('Open from nine means ready to serve at nine.',
+                  'true'),
+                 ('Closing the counter early to be tidy keeps the '
+                  'promise.',
+                  'false — it turns the sign into a small lie'),
+                 ('A closed door needs nothing on it.',
+                  'false — it must say where to go instead'),
+                 ('The waiting board number can go old.',
+                  'false — it must be kept true all day'),
+                 ('Trust in a pharmacy is one piece, not many.',
+                  'true')])),
 ],
 
 writing=[
- dict(title='Three lines on a waiting bag', genre='bag label',
-      rubric='Write the three lines of a label for one bag.',
-      how='Use the model. Then write your own with the facts in the frame.',
-      fig=F.form_annotated('WHAT THE THREE LINES CARRY', 'BAG  ·  12 MARCH',
-            [('Line 1', 'who it is for'), ('Line 2', 'what is inside, and when it was ready'),
-             ('Line 3', 'who checked it')],
-            callouts=[(0, 'two identifiers: name and date of birth'),
-                      (2, 'a name, not a tick')]),
-      fig_cap='Three lines. Every waiting bag has these three and nothing less.',
-      model=['Ayse Demir, born 2 May 1958.',
-             'Two items. Ready on 12 March.',
-             'Checked by P. Horakova.'],
-      scaffold=['Who it is for', 'What is inside, and when',
-                'Who checked it'],
-      checklist=['your line one has the name and the date of birth',
-                 'your line two says how many items and the date it was ready',
-                 'your line three has a person’s name, not a tick',
-                 'you wrote it when the bag was closed, not later']),
- dict(title='A message for the pharmacist', genre='message',
-      rubric='Write a message of four lines for the pharmacist.',
-      how='The surgery telephones while the pharmacist is with a patient. Write what '
-          'she needs.',
-      fig=F.form_annotated('A MESSAGE THAT WORKS', 'MESSAGE',
-            [('For', 'who it is for'), ('From', 'who it is from'),
-             ('Time', 'when the call came'), ('Message', 'what is coming, in one line'),
-             ('Action', 'what must be done')],
-            callouts=[(2, 'the time of the call'), (4, 'or write: none')]),
-      fig_cap='Five fields. A message without the fourth is not a message.',
-      model=['For: Rosa Almeida.',
-             'From: Riverside Surgery. 9.40.',
-             'Mr Petrov’s prescription arrives on the screen before 12.',
-             'Action: tell him the doctor wants him back next week.'],
-      scaffold=['For:', 'From:', 'Message:', 'Action:'],
-      checklist=['you wrote who it is for and who it is from',
-                 'you wrote the time of the call',
-                 'you wrote what is coming in one line',
-                 'you wrote what must be done, or “none”']),
- dict(title='A card for the person to take away', genre='collection card',
-      rubric='Write a collection card a person can read at home.',
-      how='Use the model. Write the day and the date in full. Write what they must '
-          'bring.',
-      fig=F.form_annotated('THE CARD THE PERSON TAKES HOME', 'COLLECTION',
-            [('Name', 'Viktor Petrov'), ('Ready on', 'Thursday 14 March'),
-             ('After', '4.00 in the afternoon'), ('At', 'Millbrook Pharmacy'),
-             ('Please bring', 'the patient’s name and date of birth'),
-             ('If you cannot come', 'telephone us and we will keep it')],
-            callouts=[(1, 'the day and the date, both'),
-                      (4, 'the one line people act on')]),
-      fig_cap='Six lines. The person reads this at home, without you beside them.',
-      model=['Viktor Petrov.',
-             'Ready on Thursday 14 March, after four o’clock.',
-             'At Millbrook Pharmacy.',
-             'Please bring the patient’s name and date of birth.'],
-      scaffold=['Name:', 'Ready on, and after what time:', 'Where:', 'Please bring:'],
-      checklist=['you wrote the day and the date',
-                 'you wrote the time it is ready after',
-                 'you wrote what the person must bring',
-                 'you did not promise an exact minute']),
+ dict(title='The greeting card by the till', genre='script card',
+      rubric='Write the five lines of the first minute on a small '
+             'card for a new starter.',
+      how='In your own words, one line per move: greet, offer, take '
+          'in, time, goodbye.',
+      fig=F.form_annotated('THE CARD, LINE BY LINE', 'FIVE LINES',
+            [('Greet', 'good morning, with your name'),
+             ('Offer', 'how can I help?'),
+             ('Take in', 'hand it in here, thank you'),
+             ('Time', 'it is ready at — a real hour'),
+             ('Goodbye', 'see you then, with their name')],
+            callouts=[(0, 'your name goes here — always'),
+                      (3, 'a number, never “later”')]),
+      fig_cap='Five lines on one card. The names and the number are '
+              'what make it work.',
+      model=['Good morning. My name is ______. How can I help?',
+             'Thank you — you can hand it in here.',
+             'It is ready at ______ o’clock today.',
+             'We are open until ______ tonight.',
+             'See you at ______, Mr / Mrs ______.'],
+      scaffold=['The greeting with a name', 'The offer', 'Taking it '
+                'in', 'The time, with a number', 'The goodbye with '
+                'their name'],
+      checklist=['your name was in line one',
+                 'the offer was a question',
+                 'the time was a number, not later',
+                 'their name closed the card']),
+ dict(title='The sign for the door', genre='notice',
+      rubric='Write the door sign: the hours, the week, and the one '
+             'line for when you are closed.',
+      how='A person outside reads it in five seconds, in the rain. '
+          'Short lines, true numbers.',
+      fig=F.contrast('TWO DOOR SIGNS',
+            'THE BARE SIGN', ['Open 9–6.',
+                              'Closed Sunday.'],
+            'THE WORKING SIGN', ['Open from nine to six, Monday to '
+                                 'Saturday.',
+                                 'Closed Sunday.',
+                                 'Tonight after six: Northgate '
+                                 'Pharmacy, until ten.'],
+            'true, but it leaves you alone', 'true, and it helps '
+            'you even when closed'),
+      fig_cap='The working sign keeps helping after the door is '
+              'locked. That last line is the pharmacy’s manners.',
+      model=['MILLBROOK PHARMACY',
+             'Open from nine to six, Monday to Saturday.',
+             'Closed Sunday.',
+             'Tonight after six: Northgate Pharmacy, High Street, '
+             'until ten.'],
+      scaffold=['The name', 'The hours, with from and to', 'The '
+                'closed day', 'Where to go instead'],
+      checklist=['the hours used from and to',
+                 'the closed day was named',
+                 'the sign said where to go instead',
+                 'it read in five seconds']),
+ dict(title='The waiting time board', genre='board line',
+      rubric='Write the three lines of the waiting time board for a '
+             'slow morning.',
+      how='The truth, a number, and a kindness — nothing else '
+          'fits on a board.',
+      fig=F.mini_table('THE BOARD, LINE BY LINE',
+            ['Line', 'What it carries'],
+            [['the fact', 'we are slower than usual today'],
+             ['the number', 'the waiting time is thirty minutes'],
+             ['the kindness', 'leave your name — we call you when '
+              'it is ready']],
+            highlight=[1]),
+      fig_cap='Three lines. The number is the one people decide '
+              'with, so it must stay true.',
+      model=['We are slower than usual this morning — sorry.',
+             'The waiting time is about thirty minutes.',
+             'Leave your name with Samir and come back: we keep '
+             'it ready for you.'],
+      scaffold=['The honest fact', 'The number', 'The kindness '
+                'with a name'],
+      checklist=['the fact was honest, no excuses',
+                 'the wait had a real number',
+                 'the kindness gave people a choice',
+                 'the board read in a second']),
 ],
 
-review_intro='Five activities, one for each skill. None of them repeats a task you have '
-             'already done: the words are the same, the sentences are new. Do them in '
-             'order. They take twenty minutes.',
+review_intro='Five activities, one for each skill. None of them repeats '
+             'a task you have already done: the terms are the same, the '
+             'sentences are new. Do them in order. They take twenty-five '
+             'minutes.',
 review=[
- dict(skill='reading', title='The visit, in order',
-   kind='order', rubric='Put the six lines of one counter visit in the order they happen.',
-   how='Then say which line happens differently in your own pharmacy, and why.',
-   example='Greet the person and give your name.  —  1',
-   bank=['greeting', 'identifying', 'taking in', 'telling the time', 'checking', 'handing over'],
-   bank_head='The six jobs these lines do',
-   pics=['the counter', 'a prescription', 'the dispensary', 'a bag'],
-   pairs=[('Greet the person and give your name and job.', '1'),
-          ('Ask for the name and the date of birth.', '2'),
-          ('Take the prescription in.', '3'),
-          ('Say how long it will be, with a number.', '4'),
-          ('Check the bag with a second person.', '5'),
-          ('Hand it over, after the same two questions.', '6')],
-   fig=F.step_sequence('THE SIX LINES, ONCE THEY ARE IN ORDER',
-     ['Greet, with your name and your job.', 'Two identifiers: name and date of birth.',
-      'Take the prescription in.', 'Say how long, with a number.',
-      'A second person checks the bag.', 'The same two questions before it is handed over.'],
-     stop_points=[2],
-     note='The marked step is the one that gets dropped when the queue is long.'),
-   fig_cap='The six lines, once they are in the right order.'),
- dict(skill='listening', title='Four things from 5.1 that you did not write down',
-   kind='choice', rubric='Listen to 5.1 once more and circle a, b or c.',
-   how='You do not need the transcript. One listening is enough. These are not the '
-       'questions you answered in part 5.',
-   example='The patient’s family name is   a) Demir   b) Petrov   c) Mensah.   Answer: a',
-   bank=['the seat', 'the window', 'the basket', 'the month'],
+ dict(skill='reading', title='The first minute, rebuilt',
+   kind='order', rubric='Put the five moves of the first minute in '
+                        'order.',
+   how='Then say which move people miss out when busy, and what it '
+       'costs.',
+   example='Good morning. My name is Rosa.  —  1',
+   bank=['the greeting', 'the offer', 'taking it in', 'the time',
+         'the goodbye'],
+   bank_head='The five moves these lines belong to',
+   pics=['speech', 'tick', 'form', 'clock'],
+   pairs=[('Good morning. My name is Rosa.', '1'),
+          ('How can I help?', '2'),
+          ('Thank you — hand it in here.', '3'),
+          ('It is ready at four o’clock.', '4'),
+          ('See you at four, Mr Price.', '5')],
+   fig=F.step_sequence('THE MINUTE, IN ORDER',
+     ['Greet.', 'Offer.', 'Take in.', 'Time.', 'Goodbye.'],
+     stop_points=[3],
+     note='The marked move is the time. Skip it, and the person '
+          'goes home with “later”.'),
+   fig_cap='Five moves, once they are in the right order.'),
+ dict(skill='listening', title='Four small things from 5.3',
+   kind='choice', rubric='Listen to 5.3 once more and circle a, b '
+                         'or c.',
+   how='You do not need the transcript. One listening is enough. '
+       'These are not the questions from part 5.',
+   example='The computer was   a) new   b) down   c) fast.   '
+           'Answer: b',
+   bank=['the Monday', 'the coffee', 'the thank you', 'the ten '
+         'seconds'],
    bank_head='The four small things to listen for this time',
-   pics=['the counter', 'a basket', 'the screen', 'a prescription'],
-   pairs=[('The patient asks for a seat because   a) she is early   b) her legs hurt   c) it is raining', 'b'),
-          ('The chairs are   a) by the window   b) by the door   c) by the counter', 'a'),
-          ('The prescription goes into   a) a bag   b) a basket   c) a drawer', 'b'),
-          ('The patient comes   a) every week   b) every month   c) for the first time', 'b')],
-   fig=F.mini_table('WHAT YOU ARE LISTENING FOR THIS TIME',
+   pics=['calendar', 'person', 'speech', 'clock'],
+   pairs=[('The story happened   a) last winter   b) last week   '
+           'c) yesterday', 'a'),
+          ('After Petra spoke, two people went   a) home   b) for '
+           'coffee   c) to the surgery', 'b'),
+          ('One man said   a) hurry up   b) thank you for telling '
+           'us   c) nothing', 'b'),
+          ('The greeting cost Petra   a) ten seconds   b) ten '
+           'minutes   c) nothing', 'a')],
+   fig=F.mini_table('LISTENING FOR THE SMALL THINGS',
      ['Not this', 'But this'],
-     [['who speaks first', 'why she wants a seat'],
-      ['the date of birth', 'where the chairs are'],
-      ['the names', 'where the prescription goes']]),
-   fig_cap='The same recording, listened to for different things.'),
- dict(skill='speaking', title='A person who starts before you ask',
-   rubric='Run an opening in which the person gives the name before you ask for it.',
-   how='Student B walks up and says “Collecting for Demir.” Student A still has '
-       'to get both identifiers and still says every step first. Three minutes, then '
-       'swap. Use the names of the people in your own pharmacy.',
-   model=[('You', 'Good morning. How can I help you?'),
-          ('Patient', 'Collecting for Demir.'),
-          ('You', 'Thank you. Can you tell me the full name?'),
-          ('Patient', 'Ayse Demir.'),
-          ('You', 'And her date of birth?'),
-          ('You', 'Thank you. That is what I have on the bag.')],
-   checklist=['you still asked for both identifiers',
-              'you asked for the patient’s details, not the collector’s',
-              'you said what you were going to do before you did it',
-              'you did not sound as if the person had done something wrong'],
-   fig=F.conversation('THE PERSON WHO STARTS FIRST',
-     dict(name='You', role='the pharmacist', skin='3', hair='brown', style='tied',
-          tunic='teal'),
-     dict(name='Your partner', role='collecting for a patient', skin='4', hair='black',
-          style='short', tunic='plum'),
-     [('R', 'Collecting for Demir.'),
-      ('L', 'Thank you. Can you tell me the full name?'),
-      ('R', 'Ayse Demir.'),
-      ('L', 'And her date of birth?'),
-      ('R', 'The second of May, nineteen fifty-eight.'),
-      ('L', 'Thank you. That is what I have on the bag.')],
-     note='The person has done half your job. You still have to do the other half.'),
-   fig_cap='The opening when the person gets in first.'),
- dict(skill='writing', title='The same bag, written for somebody else',
-   rubric='Write the three lines of a label for a bag with a problem in it.',
-   how='Not the bag you wrote in part 8. This time one item is not in yet, and the '
-       'person will come back for it on Friday.',
-   model=['Viktor Petrov, born 9 January 1949.',
-          'One item inside. One item to come: ready on Friday 15 March.',
-          'Checked by R. Almeida.'],
-   scaffold=['Who it is for:', 'What is inside, and what is to come:',
-             'Who checked it:'],
-   checklist=['line one carries both identifiers',
-              'line two says what is inside and what is still to come',
-              'line two has a day and a date, not a hope',
-              'line three has a person’s name'],
-   fig=F.mini_table('THE SAME THREE LINES, A DIFFERENT DAY',
-     ['Line', 'In part 8 it carried', 'Here it carries'],
-     [['1', 'who it is for', 'who it is for'],
-      ['2', 'two items, ready today', 'one item in, one to come, with its day'],
-      ['3', 'who checked it', 'who checked it']], highlight=[1]),
-   fig_cap='Why the second line is the hard one when something is missing.'),
- dict(skill='reading', title='Which of these is a label, and which is a story?',
-   kind='sort', rubric='Write L for a label line and S for a story.',
-   columns=('L', 'S'),
-   how='A label says what is in the bag and who checked it. A story says what '
-       'somebody thought or felt. Then find one line from your own pharmacy that is '
-       'really a story.',
-   example='Two items. Ready on 12 March.  —  L',
-   bank=['what is inside', 'who checked it', 'what somebody thought', 'what somebody felt'],
-   bank_head='The four things a line can carry',
-   pics=['a bag', 'the shelves', 'the pharmacist', 'speech'],
-   pairs=[('Two items. Ready on 12 March.', 'L'),
-          ('She seemed happy enough with it.', 'S'),
-          ('Checked by P. Horakova.', 'L'),
-          ('I think it was all there.', 'S'),
-          ('One item to come: ready on Friday.', 'L'),
-          ('Nice lady, no trouble at all.', 'S')],
-   fig=F.contrast('TWO LINES ABOUT THE SAME BAG',
-     'A STORY', ['I think it was all there.', 'She seemed happy enough.',
-                 'Nice lady, no trouble.'],
-     'A LABEL', ['Two items. Ready on 12 March.',
-                 'One item to come: Friday.',
-                 'Checked by P. Horakova.'],
-     'Nobody can check any of it.', 'Anybody can check all of it.'),
-   fig_cap='The difference is not politeness. It is whether a second person can check it.'),
+     [['the lesson', 'when the story happened'],
+      ['the queue', 'what two people did after'],
+      ['the moral', 'what one man said']]),
+   fig_cap='The same story, listened to for different things.'),
+ dict(skill='speaking', title='The whole queue, greeted',
+   rubric='The computer is down and the queue is long. Say the '
+          'three sentences Petra said — as yourself.',
+   how='Student B plays the quiet, angry queue. Say your name, '
+       'the problem, and the number. Three minutes, then swap.',
+   model=[('You', 'Good morning, everyone. I am ______, the '
+           'pharmacist.'),
+          ('You', 'Our computer is down, so we are slow today.'),
+          ('You', 'The waiting time is about thirty minutes.'),
+          ('Queue', '(someone) Thirty minutes? I have a bus at '
+           'ten.'),
+          ('You', 'Leave your name with me — yours is first '
+           'then.'),
+          ('You', 'Thank you all for waiting. We are moving.')],
+   checklist=['the greeting went to the whole queue',
+              'the problem was named honestly',
+              'the wait got a number',
+              'the person with the bus got an answer'],
+   fig=F.conversation('A NAME AND A TIME, FOR EVERYONE',
+     dict(name='You', role='greeting the queue', skin='2',
+          hair='black', style='short', tunic='teal'),
+     dict(name='The queue', role='waiting, quietly angry', skin='4',
+          hair='grey', style='short', tunic='plum'),
+     [('L', 'Good morning, everyone. I am Rosa, the pharmacist.'),
+      ('L', 'Our computer is down, so we are slow today.'),
+      ('L', 'The waiting time is about thirty minutes.'),
+      ('R', 'Thank you for telling us.'),
+      ('L', 'Leave your name if you need to go — we keep it '
+       'ready.')],
+     note='A name and a number, said early, to everyone at once.'),
+   fig_cap='The hardest greeting in the book: the one to a whole '
+           'queue.'),
+ dict(skill='writing', title='The name badge, written right',
+   rubric='Write the two lines of a name badge, and the one '
+          'sentence you say while pointing at it.',
+   how='The badge is the greeting you wear. First name big, job '
+       'under it.',
+   model=['ROSA — Pharmacist',
+          '“I am Rosa, the pharmacist — ask for me any time.”'],
+   scaffold=['The badge: name, then job', 'The sentence that '
+             'points at it'],
+   checklist=['the name came before the job',
+              'the job was one word',
+              'the spoken line matched the badge',
+              'it invited the person to ask again'],
+   fig=F.mini_table('THE BADGE AND THE LINE',
+     ['On the badge', 'Out loud'],
+     [['ROSA', 'I am Rosa'],
+      ['Pharmacist', 'the pharmacist here'],
+      ['(worn every day)', 'ask for me any time']],
+     highlight=[0]),
+   fig_cap='The badge says it all day; the line says it once, '
+           'warmly.'),
+ dict(skill='reading', title='Warm, or cold?',
+   kind='sort', rubric='Write W for a warm counter line and C for a '
+                       'cold one.',
+   columns=('W', 'C'),
+   how='The test: does it carry a name, a number, or an '
+       'invitation? Then rewrite one C as a W.',
+   example='Good morning. My name is Rosa.  —  W',
+   bank=['has a name or number', 'has neither', 'invites the '
+         'person', 'leaves them guessing'],
+   bank_head='What a counter line can carry',
+   pics=['speech', 'cross', 'tick', 'clock'],
+   pairs=[('Good morning. My name is Rosa.', 'W'),
+          ('Next.', 'C'),
+          ('It is ready at four o’clock today.', 'W'),
+          ('Come back later.', 'C'),
+          ('See you at four, Mr Price.', 'W'),
+          ('Leave it there.', 'C')],
+   fig=F.contrast('THE TWO KINDS OF LINE',
+     'WARM (NAME, NUMBER, INVITE)', ['My name is Rosa.',
+                                     'Ready at four.',
+                                     'Hand it in here.'],
+     'COLD (NONE OF THEM)', ['Next.', 'Come back later.',
+                             'Leave it there.'],
+     'builds trust in seconds', 'spends trust in seconds'),
+   fig_cap='A warm line carries a name, a number, or an '
+           'invitation. A cold line carries nothing but the '
+           'order.'),
 ],
 
 fluency=dict(
-  title='The first two minutes, three times',
-  rubric='Say the whole of the first two minutes to three different partners.',
-  how='Four minutes with the first partner, three with the second, two with the third. '
-      'Say the same thing every time. Nothing new goes in.',
-  content=['Greet the person and give your own name and your job.',
-           'Ask for the name, and then for the date of birth.',
-           'Take the prescription in, and thank them.',
-           'Say how long it will be, with a number.',
-           'Offer a wait, a seat, or a later time.',
-           'Say that you are going to check it first, and then go.'],
-  words=['the pharmacy', 'the counter', 'the dispensary', 'the pharmacist',
-         'the technician', 'a prescription', 'to collect', 'ready'],
-  fig_title='FOUR MINUTES, THEN THREE, THEN TWO',
-  point='You can say the whole opening without stopping to think, which is the only '
-        'version a patient ever hears.',
-  ask='Which sentence came out fastest the third time, and which still made you stop?',
-  icons=['speech', 'clock', 'person', 'tick']),
+  title='The first minute, three times',
+  rubric='Run the first minute out loud, with three different '
+         'partners.',
+  how='Three minutes with the first partner, two with the second, '
+      'one with the third. The same minute every time. Nothing new '
+      'goes in.',
+  content=['Good morning. My name is Rosa. How can I help?',
+           'Thank you — you can hand it in here.',
+           'It is ready at four o’clock today.',
+           'We are open until six tonight.',
+           'The queue starts here, by the window.',
+           'See you at four, Mr Price.'],
+  words=['the counter', 'the queue', 'the prescription',
+         'the opening hours', 'to greet', 'to serve', 'to collect',
+         'to hand in'],
+  fig_title='THREE MINUTES, THEN TWO, THEN ONE',
+  point='You can run a whole first minute at the counter — a '
+        'greeting with your name, an offer, a received '
+        'prescription, a true time, and a goodbye with their name '
+        '— on the smallest verb in the language.',
+  ask='Which line fell out first when you spoke faster — and '
+      'which one, if lost, makes the counter cold again?',
+  icons=['speech', 'form', 'clock', 'tick']),
 
-cases_intro='Three short cases from one morning at the pharmacy. Each one can be '
-            'answered in more than one way. Work in threes. Say what you would do, '
-            'and give a reason every time. The words you need are under each case.',
+cases_intro='Three short cases from real counters. Each one can be '
+            'answered in more than one way. Work in threes. Say what '
+            'you would do, and give a reason every time. The words you '
+            'need are under each case.',
 cases=[
- dict(tier='B', title='Two patients, one family name',
-  situation=['It is 9.00 on a Tuesday. Two bags wait on the shelf under D. Both say '
-             'Demir. One is for Ayse Demir and one is for her sister-in-law.',
-             'A woman at the counter says, “Demir, please.” Grace puts her '
-             'hand on the first bag. The second bag’s label has no date of '
-             'birth on it.'],
-  who=['Grace Mensah', 'Rosa Almeida'],
-  facts=['Two bags on the same shelf carry the same family name.',
-         'The woman at the counter said only the family name.',
-         'One label has no date of birth on it.',
-         'Grace already has her hand on the first bag.'],
-  question='Who should ask the next question, and what should it be?',
-  questions=['What is the first question, and who asks it?',
-             'Why is the family name not enough here?',
-             'What would you do about the label with no date of birth on it?'],
-  words=['a bag', 'a date of birth', 'the shelves', 'the counter',
-         'the pharmacist', 'to hand over'],
-  language=[('Saying what you would do', ['I would ask …', 'I would not hand it over until …',
-                                          'The first thing is …']),
-            ('Giving a reason', ['… because two bags have the same name.',
-                                 '… because the label is not finished.'])],
-  how='In threes. Five minutes. One person writes the decision down in one sentence.',
-  point='You can argue, in English, for stopping a queue that is already moving.',
-  ask='Say your group’s decision in one sentence, and the one fact it rests on.',
-  note='More than one answer works here. Say which one you would take, and why.',
-  icons=['person', 'pbag', 'clock', 'counterdesk'],
-  guidance=('Common practice', 'Two patient identifiers, asked at every handover',
-            'General professional guidance, 2025–2026.')),
- dict(tier='C', title='Collecting for a neighbour',
-  situation=['A man Rosa has never seen says he is collecting for his neighbour, '
-             'Mr Petrov. He has a photograph of the bag label on his telephone.',
-             'He knows the house number but not the date of birth. The bag is ready '
-             'on the shelf. There are four people in the queue behind him.'],
+ dict(tier='B', title='The man at five to six',
+  situation=['It is five to six. The team is tidying, the tills '
+             'are counted, and a man comes in with a prescription '
+             'in his hand. He says: the sign says six. He is '
+             'right.',
+             'Grace is tired and the bus leaves at ten past. The '
+             'sign on the door is still a promise.'],
+  who=['Grace Mensah'],
+  facts=['The sign says open to six.',
+         'The man arrived before six.',
+         'The team is tired and nearly closed.',
+         'A sign that lies once is doubted for a year.'],
+  question='What does Grace say, and what happens to the '
+           'prescription?',
+  questions=['What exactly does the sign promise this man?',
+             'What does it cost to serve him whole — and to turn '
+             'him away?',
+             'What can Grace say so he knows he is welcome, not a '
+             'problem?'],
+  words=['the opening hours', 'to serve', 'the counter',
+         'to hand in', 'to greet'],
+  language=[('Welcoming, even now', ['Good evening — yes, we are '
+                                     'open until six.',
+                                     'Hand it in here; you are in '
+                                     'time.']),
+            ('Keeping the promise', ['The sign says six, so six '
+                                     'it is.',
+                                     'A person at five to six is '
+                                     'served whole, not '
+                                     'hurried.']),],
+  how='In threes. Five minutes. One person plays the tired team; '
+      'the greeting must still be warm.',
+  point='You can keep the sign honest at the hardest minute of the '
+        'day — the last one — because open to six is a promise '
+        'about five to six, not about the middle of the day.',
+  ask='Say the first sentence to the man at five to six, so he '
+      'feels in time and not in the way.',
+  note='The team is not lazy; they are tired, and the bus is '
+       'real. The case is about what the sign means, not about '
+       'who is good.',
+  icons=['clock', 'door', 'form', 'tick'],
+  guidance=('Common practice', 'Posted opening hours are honoured '
+            'to the last minute; late arrivals are served fully',
+            'Common service practice, 2025–2026.')),
+ dict(tier='C', title='The queue with no number',
+  situation=['A slow Saturday. The queue reaches the door, the '
+             'waiting board still says ten minutes from the quiet '
+             'morning, and the real wait is forty. Nobody has '
+             'said anything to the queue yet.',
+             'Samir can feel the mood turning. The board, like '
+             'the sign, is a promise.'],
+  who=['Samir Haddad'],
+  facts=['The board says ten minutes; the truth is forty.',
+         'Nobody has spoken to the queue.',
+         'People are deciding with the wrong number.',
+         'The mood is turning quiet and angry.'],
+  question='What does Samir change first — the board, or the '
+           'silence?',
+  questions=['Which does more harm right now: the old number, '
+             'or the silence?',
+             'What are the three sentences to say to the whole '
+             'queue?',
+             'How does the board stay true for the rest of the '
+             'day?'],
+  words=['the queue', 'the waiting time', 'to greet', 'to serve',
+         'the sign'],
+  language=[('Fixing the number', ['The board says ten; the truth '
+                                   'is forty. Change it first.',
+                                   'People decide with the '
+                                   'number, so the number comes '
+                                   'first.']),
+            ('Breaking the silence', ['Good morning, everyone — I '
+                                      'am Samir.',
+                                      'The wait is forty minutes '
+                                      'today. Leave your name if '
+                                      'you need to go.'])],
+  how='In threes. Five minutes. Decide the order: board first or speech first, and say why.',
+  point='You can turn a bad queue with a true number and a name — '
+        'and the old board must die first, because a wrong '
+        'number keeps lying even while you speak.',
+  ask='Say the three sentences to the queue, and name what you '
+      'change on the board.',
+  note='Both answers can be right; what is wrong is leaving both the board and the silence as they are.',
+  icons=['counttriangle', 'person', 'speech', 'clock']),
+ dict(tier='C', title='The regular who was not greeted',
+  situation=['Mrs Abadi has collected her medicines at Millbrook '
+             'every month for nine years. Today a new assistant '
+             'serves her quickly and correctly — and asks her '
+             'name, asks her address, and calls her “next”.',
+             'She says nothing, but Rosa sees her face. Correct '
+             'is not the same as welcomed.'],
   who=['Rosa Almeida'],
-  facts=['The man is not the patient and has never been in before.',
-         'He has a photograph of the bag label on his telephone.',
-         'He does not know the patient’s date of birth.',
-         'Four people are waiting behind him.'],
-  question='What can Rosa ask for, and what can she do if the answer never comes?',
-  questions=['What would you ask the man first, and why that question?',
-             'Why is the photograph not the same as an answer?',
-             'What could the man do next, if he cannot answer today?'],
-  words=['to collect', 'a date of birth', 'a bag', 'the counter', 'ready'],
-  language=[('Saying what you need', ['I need … before I can …',
-                                      'Can you find out … ?']),
-            ('Keeping the door open', ['The bag will still be here.',
-                                       'You can telephone us with it.'])],
-  how='In threes. Five minutes. Try the words out loud before you choose.',
-  point='You can hold a rule politely, in English, with a queue listening.',
-  ask='Say the one sentence you would use, at the speed you would use it.',
-  note='The photograph makes this hard. Say what it shows, and what it does not.',
-  icons=['person', 'phone', 'pbag', 'speech']),
- dict(tier='C', title='The bag that nearly went over the counter',
-  situation=['Grace is new. A woman says, “Demir,” and Grace picks up the '
-             'bag, smiles, and holds it out across the counter.',
-             'Rosa is two steps away at the screen. Nobody has asked the two '
-             'questions yet, and nothing has been checked by anybody. The woman’s hand is already on the bag.'],
-  who=['Grace Mensah', 'Rosa Almeida'],
-  facts=['The bag is already over the counter.',
-         'Nobody has asked for the name or the date of birth.',
-         'Grace is new and was trying to be quick.',
-         'Nothing has actually gone wrong yet.'],
-  question='What does Rosa say first: to the woman, or to Grace?',
-  questions=['Who should Rosa speak to first, and what should she say?',
-             'Why does it matter that nothing has gone wrong yet?',
-             'What would you say to Grace afterwards, and where would you say it?'],
-  words=['to hand over', 'a date of birth', 'the counter', 'a bag', 'the pharmacist'],
-  language=[('Putting it right with the patient', ['One moment, please. Can I just check … ?',
-                                                   'Thank you. That is what I have here.']),
-            ('Saying it to a colleague', ['Could we ask the two questions first next time?',
-                                          'I would rather we …'])],
-  how='In threes. Five minutes. One person is the woman and says how it felt.',
-  point='You can put a small thing right in two sentences, one to each person.',
-  ask='Say both sentences: the one to the woman, and the one to Grace.',
-  note='There is a right order here. Say which person you would speak to first.',
-  icons=['pbag', 'person', 'speech', 'tick']),
+  facts=['Mrs Abadi is a regular of nine years.',
+         'The service was fast and correct.',
+         'She was treated as a stranger.',
+         'Regulars notice when the welcome disappears.'],
+  question='What does Rosa do — for Mrs Abadi now, and for the '
+           'new assistant after?',
+  questions=['What did Mrs Abadi lose today, if nothing went '
+             'wrong?',
+             'What does Rosa say to her before she leaves?',
+             'How is the new assistant taught this without making it her fault?'],
+  words=['the regular', 'to greet', 'to serve', 'the counter',
+         'the name badge'],
+  language=[('Repairing now', ['Mrs Abadi — good morning. How is '
+                               'the new knee?',
+                               'This is our new colleague; she '
+                               'will know you next month.']),
+            ('Teaching after', ['Nothing was wrong, and something '
+                                'was missing.',
+                                'A regular is greeted by name; '
+                                'the book at the counter shows '
+                                'who they are.'])],
+  how='In threes. Five minutes. Play the repair first, then the '
+      'quiet word with the new assistant.',
+  point='You can repair a cold minute with one warm sentence that '
+        'uses the person’s name — and teach the lesson as '
+        'something missing, not something wrong.',
+  ask='Say the sentence to Mrs Abadi, and then the one to the new '
+      'assistant.',
+  note='The new assistant did nothing wrong. The lesson is the '
+       'difference between correct and welcomed — the whole '
+       'lesson of this unit.',
+  icons=['person', 'speech', 'tick', 'book']),
 ],
 
-end_fig_title='THE FIRST TWO MINUTES, IN ORDER',
-end_fig_steps=['Greet the person and give your own name and your job.',
-               'Ask the person to say their name and date of birth.',
-               'Compare both with the screen or the label in front of you.',
-               'Take the prescription in, and say how long it will be.',
-               'Offer a wait, a seat, or a later time.',
-               'Say what you are going to do before you walk away.'],
-end_fig_note='Six steps. If you only remember one, remember the third.',
+end_fig_title='THE FIRST MINUTE, IN ONE PICTURE',
+end_fig_steps=['The greeting: good morning, with your name — somebody '
+               'is responsible.',
+               'The offer: how can I help? — the turn has started.',
+               'Taking it in: hand it in here — the paper has a '
+               'home.',
+               'The time: ready at four — a promise with a number.',
+               'The goodbye: see you then, with their name — '
+               'remembered, not just served.',
+               'The sign and the board: the same promises, written '
+               'down and kept true.'],
+end_fig_note='Six lines. If you only remember one, remember: a name '
+             'and a number, early.',
 end_fig_cap='The whole of Unit 1 on one page.',
 
-# ---- what closes each part, and the space it has to fill -----------------
-p1_recap=['You have said, in English, what the first ten seconds of your own day '
-          'sound like.',
-          'You have named the five things a patient sees from the door: the counter, '
-          'the screen, the shelves, the dispensary and the fridge.'],
-p1_ask='Which of the three questions was hardest to answer in English?',
-p1_icons=['counterdesk', 'screen', 'shelfunit', 'fridge'],
-p2_recap=['Eight words you can now say: the pharmacy, the counter, the dispensary, '
-          'the pharmacist, the technician, a prescription, to collect, ready.',
-          'Two ways of asking a person to do something: Can you tell me your name? '
-          'and I am going to check this first.',
-          'One rule to keep: the desk you stand at is the counter; the room behind '
-          'it is the dispensary.'],
-p2_ask='Which three of the eight words would you use to say when a medicine can be taken away?',
-p3_recap=['You have gone from knowing a word when you see it to saying it yourself.',
-          'Every word in this part comes back in the listening, so say them out loud now.'],
-p3_ask='Say four of the eight words without looking at the page.',
-p3_icons=['counterdesk', 'person', 'clock', 'prescription'],
-p4_recap=['Can you …? asks. Would you like …? offers. I am going to … tells '
-          'the person what happens next.',
-          'A person who is told before you walk away with the prescription does not '
-          'have to guess.'],
-p4_ask='Which of the three do you use when the prescription is already in your hand?',
-p10_recap=['You can open a counter visit in English: your name and job, two '
-           'identifiers, one prescription taken in, one time given with a number.',
-           'You can write the three lines that say who a bag is for, what is inside '
-           'and who checked it.',
-           'Unit 2 reads the prescription itself. Everything you learned here still '
-           'runs under it.'],
-p10_ask='Say the first two minutes from memory, in six turns, to the person next to you.',
+p1_recap=['You have met the five moves of the first minute, and the '
+          'idea under them: the greeting is work, not politeness.',
+          'You have met the counter, the queue, and the sign — the '
+          'places where the words happen.'],
+p1_ask='Which of the three questions was hardest to answer in '
+       'English?',
+p1_icons=['speech', 'form', 'clock', 'tick'],
+p2_recap=['Eight terms you can now use: the counter, the queue, the '
+          'prescription, the opening hours, to greet, to serve, to '
+          'collect, to hand in.',
+          'Ten sentences that carry the first minute, from good '
+          'morning to see you at four.'],
+p2_ask='Which three of the eight terms would you need for one '
+       'first minute?',
+p3_recap=['You have gone from knowing a term when you see it to '
+          'using it yourself.',
+          'Every term in this part comes back in the listening, so '
+          'say them out loud now.'],
+p3_ask='Say four of the eight terms without looking at the page.',
+p3_icons=['speech', 'form', 'person', 'clock'],
+p4_recap=['The verb be carries the minute: I am, this is, we are '
+          'open, it is ready.',
+          'From and to carry the hours; the names — yours and theirs — carry the welcome.'],
+p4_ask='Say who you are, what this room is, and when you are '
+       'here — with am, is and are.',
+p10_recap=['You can greet, offer, take in, give a true time, and '
+           'say goodbye with a name.',
+           'You can write the card, the sign, and the board — and '
+           'keep all three honest.',
+           'Unit 2 takes the prescription you just received and '
+           'reads it, line by line.'],
+p10_ask='Run the first minute for the person next to you, from '
+        'memory, ending with their name.',
 )
 
 for _i, _pt in enumerate([
-    'You now know what the start of a counter visit sounds like from both sides: '
-    'the pharmacist asks, the person answers, and nothing moves until both have spoken.',
-    'You now know how a technician hands you a morning: the list, the thing in it '
-    'that is not ready, and what has already been done about it.',
-    'You now know how a telephone call reaches the counter, and what must be '
-    'written down before the telephone is put back.']):
+    'You now know the five moves of a first visit, and that two '
+    'names and one number carry all of them.',
+    'You now know the places of the pharmacy — and that the '
+    'counter is where every unit of this book will happen.',
+    'You now know the greeting works on a whole queue too: a name '
+    'and a true number, said early, for everyone.']):
     U['listening'][_i]['point'] = _pt
-U['listening'][0]['ask'] = 'What were the two questions, in the order they came?'
-U['listening'][1]['ask'] = 'What had already been done about the bag that was not ready?'
-U['listening'][2]['ask'] = 'What did Grace write down, and what did she leave out?'
+U['listening'][0]['ask'] = 'What are the two names in the visit, '\
+                           'and where does each one come?'
+U['listening'][1]['ask'] = 'What is the counter for, and what is '\
+                           'the till for?'
+U['listening'][2]['ask'] = 'What did Petra say to the queue, and '\
+                           'what did it cost her?'
 
 for _i, _pt in enumerate([
-    'You can give your name and your job together, without stopping, which is how '
-    'a person knows who is checking their medicine.',
-    'You can take in a prescription and keep the person with you, because you say '
-    'every step before you take it.',
-    'You can run the whole two minutes without stopping, which is the only version '
-    'a patient ever hears.']):
+    'You can run the whole first minute, with your name at the '
+    'start and theirs at the end.',
+    'You can warm every cold line with a name, a number, or an '
+    'invitation.',
+    'You can give the one-minute tour with this is and that is, '
+    'ending on the hours.']):
     U['speaking'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'A notice is written for a person who is already worried. Short lines, one idea '
-    'in each, and the thing they must do in the last line.',
-    'A bag label is read in ten seconds by somebody who was not there when it was '
-    'written. That is why every line is in the same place every time.',
-    'Checking who the medicine is for takes eight seconds and is the one check '
-    'nobody can do for you.']):
+    'The greeting is work: it hands over a responsible person, a '
+    'started turn, and a wait with a number.',
+    'One counter, two mornings: the work was the same, and the '
+    'words were the part the person took home.',
+    'The sign is a promise — open from nine means ready at nine, '
+    'and to six means whole at five to six.']):
     U['reading'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'Three lines, written when the bag is closed, are worth more than a page '
-    'written at the end of the day.',
-    'A message for the pharmacist answers the question she is going to ask next.',
-    'A card the person takes away says the day, the time and what to bring.']):
+    'A greeting card holds five lines; the names and the number '
+    'make them work.',
+    'A door sign keeps helping after the door is locked, if it '
+    'says where to go instead.',
+    'A waiting board carries a fact, a number, and a kindness — '
+    'and the number must stay true.']):
     U['writing'][_i]['point'] = _pt

@@ -182,4 +182,8 @@ ICON_FOR = {
  'list': 'form', 'leave out': 'cross',
  'first, then, finally': 'counttriangle', 'in all, the total': 'counttriangle',
  'next week': 'send',
+ 'queue': 'person', 'greet': 'person', 'serve': 'tick', 'hand in': 'form',
+ 'collect': 'door', 'counter': 'shelfunit', 'opening hours': 'clock',
+ 'I am': 'person', 'i am': 'person', 'this is': 'tick', 'from … to': 'clock',
+ 'we are open': 'door',
 }

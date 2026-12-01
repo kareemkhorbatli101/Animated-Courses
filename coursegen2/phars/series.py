@@ -198,4 +198,8 @@ ICON_FOR = {
  'conclude': 'send',
  'for example…': 'counttriangle', 'this matters because…': 'balance',
  'in short…': 'send',
+ 'layout': 'form', 'lead to': 'door', 'face': 'person', 'belong': 'tick',
+ 'dispensary': 'door', 'bench': 'shelfunit', 'shelf': 'shelfunit',
+ 'hold': 'tick', 'there is': 'tick', 'there are': 'counttriangle',
+ 'behind / next to / above': 'shelfunit', 'through / past / to': 'door',
 }
