@@ -83,19 +83,22 @@ glyph family" in the pharmacy line):
 ## 3. Pair 1 — A2.1 / A2.2
 
 Shared world: one international city; the life book lives in it, the
-business book works in it. Each unit pair shares a communicative
-function (the alignment column that the records will later verify).
+business book works in it. As in the professional pairs, each pair
+shares its **world**, not a forced function match per unit number —
+but deliberate echoes are planned (the kind no, the one-sentence
+instruction, the phone/message opener) and the records will verify
+them.
 
 | Unit | Everyday A2.1 — *Streets, Shops and Small Talk* | Grammar | Business A2.2 — *The Office, Day by Day* | Grammar |
 |---|---|---|---|---|
 | 1 | Hello. I Am New Here. | the verb be: I am, this is, we are | The Office, Part by Part | there is / there are + prepositions of place |
 | 2 | In the Shop | polite requests: can I have …?, could you …?, please | Jobs, Teams and What We Call Them | naming: is a …, is called, and the plurals |
 | 3 | The Street and the Flat | there is, there are, there is no | The Email, Line by Line | each and every, with has: each line has a job |
-| 4 | The Questions People Ask | questions with do, does and have you | The Calendar and the Deadline | time: at, on, from … until, by |
-| 5 | Directions, and Doing Things Daily | imperatives + once, twice, every day | The Tools on the Desk | is for + -ing, and is used to + verb |
+| 4 | Small Talk: The Questions People Ask | questions with do, does and have you (weather, work, weekends) | The Calendar and the Deadline | time: at, on, from … until, by |
+| 5 | Directions, and Getting Around | imperatives + once, twice, every day (bus, train, map on the phone) | The Tools on the Desk | is for + -ing, and is used to + verb |
 | 6 | When They Do Not Have It | we do not have, and offers with can | The Instruction in One Sentence | the imperative + what, how much, when (the SOP line) |
-| 7 | On the Phone | I am calling about … / to ask …: saying why, first | Office Rules That Are Always True | the zero conditional: if + present, present |
-| 8 | Times, Days and Being On Time | prepositions of time: at, on, in, before, after | The Order and the Invoice | the passive of process: it is checked, it is signed |
+| 7 | On the Phone, and in Messages | I am calling about … / to ask …; the short message that says why first | Office Rules That Are Always True | the zero conditional: if + present, present (incl. password and security rules) |
+| 8 | Eating Out, and Meeting at Seven | prepositions of time: at, on, in, before, after (ordering recycles unit 2) | The Order and the Invoice | the passive of process: it is checked, it is signed |
 | 9 | Family, Friends and Whose It Is | possessive 's, my/your/their, for + person | Finding It in the System | defining relatives with where, which and that |
 | 10 | Saying No Kindly, and Making a Plan | the two-part answer: I cannot … but I can … | The Whole Task, from Inbox to Done | time clauses with before, after, once and until |
 
@@ -107,13 +110,13 @@ Shared world: running a household / running a small department.
 |---|---|---|---|---|
 | 1 | The Week on One Page | time: at, on, from … until, by | What a Company Is Made Of | is made up of / consists of / is added so that |
 | 2 | The Rules of the Building | must, must not, never, not until | How an Order Moves Through the Company | time clauses: once, as, until, by the time |
-| 3 | Done, or Done Already? | past simple vs present perfect (errands) | When Two Deadlines Meet | conditionals: if + present / will; unless |
+| 3 | The Night the Heating Broke | past simple: was/were, went, did not — the first full past | When Two Deadlines Meet | conditionals: if + present / will; unless |
 | 4 | Money, and Whether There Is Enough | some, any, much, many, enough, too few | The Price, and Why It Is Not a Guess | as … as, twice as, the more … the more |
-| 5 | The Night the Heating Broke | past simple: was/were, went, did not | Reading a Contract Clause | relative clauses: that, which, who, where |
+| 5 | Done, or Done Already? | present perfect vs past simple (errands) — built on unit 3 | Reading a Contract Clause | relative clauses: that, which, who, where |
 | 6 | What I Have To Do This Week | have to, need to, be allowed to | Comparing Two Offers | whereas/while; both … and, neither … nor |
 | 7 | Habits, Good and Bad | adverbs of frequency, and their position | Why a Project Slips | because of, due to, as a result, so … that |
-| 8 | Let Me Help You With That | I will, I can, let me — offers and promises | The Monthly Report | the passive: was measured, is tested |
-| 9 | The Small Accident | past continuous + past simple, joined by when | A Process, Described | sequence linkers + time clauses, in the passive |
+| 8 | The Order That Did Not Arrive | I will, I can, let me — offers and promises (an online order, chased kindly) | The Monthly Report | the passive: was measured, is tested |
+| 9 | The Small Accident on the Way | past continuous + past simple, joined by when (a journey mishap) | A Process, Described | sequence linkers + time clauses, in the passive |
 | 10 | The Week, Told Whole | summarising: first, then, finally | Answering a Short Written Question | state the point, support, explain, conclude |
 
 ## 5. Pair 3 — B1.1 / B1.2
@@ -198,3 +201,54 @@ Estimated shape from the pharmacy pair's actuals: one chapter (two
 units + two teacher books, gated clean) per working block; one pair ≈
 the effort of Pharmacy Book 1; the whole line ≈ three times that, plus
 one engineering block up front.
+
+## 9. Evaluation against standard materials criteria
+
+The ladders above were audited against the usual coursebook-evaluation
+checklist before authoring begins; changes it forced are already in the
+tables.
+
+- **Currency.** Scenes include the life actually lived now: messages
+  beside phone calls (EL1 u7), map-on-the-phone directions (EL1 u5),
+  an online order chased kindly (EL2 u8), password and security rules
+  (BL1 u7), a video meeting as the summarised meeting (BL3 u9). No
+  dated realia (no cheques, fax, phone boxes); no content that ages
+  fast (no named platforms — "the message", "the app", "the call").
+- **Sequencing.** Grammar is strictly cumulative within each track:
+  the audit caught and fixed one real fault (present perfect vs past
+  simple was planned *before* past simple in EL2; now u3 teaches the
+  past, u5 builds the contrast on it). EL1 stays present-focused by
+  design (A2.1, transactional), but formulaic past chunks ("how was
+  your weekend?") appear **receptively** in EL1 u4 small talk, so the
+  EL2 u3 past arrives pre-heard — the same receptive-first device the
+  professional books use. Across tracks, every structure a business
+  book uses productively has appeared one half-level earlier in the
+  life book (e.g. reported speech: EL3 u9 basics → BL3 u1 in anger).
+- **Interest and variety.** Topic spread per book checked against the
+  classic everyday/workplace domains: EL now covers shops, housing,
+  food (eating out), transport and journeys, money, repairs, phones
+  and messages, family, health-adjacent small talk, plans; BL covers
+  the office, email, calendars, orders/invoices, rules, contracts,
+  prices, reports, complaints, meetings, decisions. Within every unit
+  the engine already forces genre variety: three listening genres,
+  three reading genres, three speaking formats, three writing forms,
+  and a five-skill review that never repeats a task type.
+- **Pedagogy.** Dual syllabus (grammatical ladder × communicative
+  function per unit), CEFR-anchored can-do statements opening every
+  unit, presentation→practice→production shape inside each part,
+  Bloom mix enforced by the gates (≤60 % remember, ≥3 analyse/
+  evaluate/create per unit), teach-back and task-based cases, explicit
+  recycling fields (`recycles`/`prepares`) checked by the gates, and
+  self-assessment at every review (the can-do tick list).
+- **Integration.** Skills are chained inside units exactly as in the
+  professional line (a reading pairs with a listening, writing grows
+  out of the speaking model, the fluency task re-uses the unit's set
+  only); the two tracks integrate through the shared city and planned
+  cross-track echoes (the kind no at the shop ↔ at the supplier; the
+  one-sentence instruction at home ↔ the SOP line), rather than a
+  forced per-unit function match — matching how the dental and
+  pharmacy pairs actually behave.
+- **Learner autonomy and assessment.** Preview pages as self-study
+  anchors, transcripts at the back, answer keys and marking rubrics in
+  the teacher volume, homework routes named per unit, and the review
+  part sized for self-testing — all engine-level and unchanged.
