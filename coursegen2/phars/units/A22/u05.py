@@ -4,965 +4,1742 @@ import figs2 as F
 U = dict(
 num=5,
 level='A2.2',
+allow=['counting', 'measuring', 'crushing', 'wipe', 'wiped', 'shell', 'shells', 'warmth'],
 title='The Equipment on the Bench',
-strap='CEFR A2.2  ·  Grammar: is used for, is used to: naming a tool by its job  ·  Every tool has a job, and every job has a failure',
-threads={'domain': ['the balance', 'the cylinder', 'the triangle and the mortar'],
-         'function': ['naming by use', 'working accurately', 'keeping it clean']},
-can_do=['name the main tools of the dispensing bench and say what each is used for',
-        'say how a tool is used well, and what goes wrong when it is used badly',
-        'read a measuring cylinder at eye level and say why the eyes must come down',
-        'explain why counting is done with a triangle and never with the hands',
-        'write a tool’s card: its name, its use, its care and its failure'],
-recycles='the dose forms from Unit 2, and the label from Unit 4, which the bench works to fill',
-allow=['cylinder', 'cylinders', 'mortar', 'pestle', 'accurate', 'accurately'],
-prepares='Unit 6, where the instruction the patient follows is built into one clear sentence',
+strap='CEFR A2.2  ·  Grammar: is for + -ing, is used to + verb — the '
+      'spatula is for lifting  ·  Each tool on the bench has one job, '
+      'and a name for it',
+threads={'domain': ['the spatula', 'the balance', 'the counting '
+                    'triangle'],
+         'function': ['naming a tool by its job', 'saying what a '
+                      'tool is for', 'choosing the right tool']},
+can_do=['name the common tools on a dispensing bench',
+        'say what each tool is for, using is for + -ing',
+        'use is used to to say what a tool does',
+        'match a tool to its job, and a job to its tool',
+        'explain why the right tool is a safety choice, not a '
+        'habit'],
+recycles='Unit 4’s label and its direction. The label said how much; '
+         'the tools on this bench are how the how-much is measured '
+         'out.',
+prepares='Unit 8, where the counting and measuring these tools do is '
+         'checked — the number behind a quantity made safe.',
 
-warm=['Which tools stand on a dispensing bench in your country, and which one looks oldest?',
-      'Why does a pharmacy weigh and measure, when the factory already did?',
-      'Which is worse at a bench: a dirty tool or a hurried hand — and why?'],
-warm_fig=F.form_annotated('A BENCH, BEFORE THE NAMES', 'THE DISPENSING BENCH',
-    [('?', 'the tool that weighs — the oldest tool in the room'),
-     ('?', 'the tall glass that measures liquids, read at eye level'),
-     ('?', 'the flat tool that counts tablets without one touch'),
-     ('?', 'the bowl and its partner that make powders one thing'),
-     ('?', 'the rule over all of them: clean, dry, and put back')],
-    callouts=[(1, 'the reading the eyes must come down to'),
-              (2, 'the tool that keeps hands off medicines')]),
-warm_fig_cap='The bench with its names removed. By the end of the unit, every question mark has a name and a job.',
-warm_fig2=F.icon_cards('THE BENCH, AS PICTURES',
-    [('it weighs','balance'),('it measures','cylinder'),
-     ('it counts','counttriangle'),('it grinds','mortar')], cols=4,
-    note='Four tools, four jobs. The unit gives each one its name and its failure.'),
-warm_fig2_cap='Four jobs as pictures to point at.',
-warm_fig_alt='A dispensing bench drawn with question marks instead of its tools: the balance, the measuring cylinder, the counting triangle and the mortar, with two callouts.',
+warm=['Think of a kitchen you know. Which tool is for one job only, '
+      'and what goes wrong if you use the wrong one?',
+      'A dispensing bench has special tools instead of ordinary '
+      'ones. What might a special tool do that a hand cannot?',
+      'In your language, do everyday tools and professional tools '
+      'share names, or have different ones? What does that tell '
+      'you?'],
+warm_fig=F.mini_table('FIVE TOOLS, FIVE JOBS',
+    ['The tool', 'What it is for'],
+    [['the counting triangle', 'counting tablets quickly and '
+      'cleanly'],
+     ['the spatula', 'lifting and moving solids without hands'],
+     ['the balance', 'weighing a powder to an exact amount'],
+     ['the measuring cylinder', 'measuring a liquid to the '
+      'line'],
+     ['the mortar and pestle', 'crushing and mixing by hand']],
+    highlight=[0]),
+warm_fig_cap='Five tools, five jobs. Each one does a thing a bare '
+             'hand does worse — or not at all.',
+warm_fig2=F.icon_cards('FIVE WORDS OF THE BENCH',
+    [('the spatula','spoon5'),('the balance','balance'),
+     ('the cylinder','counttriangle'),('is for','tick'),
+     ('is used to','person')], cols=5,
+    note='Five words. You will say what every tool on the bench is '
+         'for by the end of this unit.'),
+warm_fig2_cap='The same five words, as pictures to point at.',
+warm_fig_alt='A table of five dispensing tools and the one job each '
+             'one is for, with the counting triangle highlighted.',
 
-preview_intro='Everything in this unit uses these eight terms and these ten sentences. Read this page first, and say each term out loud as you meet it. A tool you cannot name is a tool you cannot ask for.',
+preview_intro='Everything in this unit uses these eight terms and '
+              'these ten sentences. Read this page first. Say each '
+              'term out loud. Then come back whenever a task stops '
+              'making sense.',
 set_fig_title='THE EIGHT TERMS OF UNIT 5',
-set_fig_cap='The eight terms you will be able to define by the end of this unit.',
+set_fig_cap='The eight terms you will be able to use by the end of '
+            'this unit.',
 set=[
+ dict(term='the spatula', pos='noun', thread='domain',
+      definition='a flat tool for lifting and moving solids without '
+                 'touching them',
+      example='The spatula is for lifting tablets off the triangle.',
+      collocation='a steel spatula  ·  lift it with the spatula', recycle=[6, 8]),
  dict(term='the balance', pos='noun', thread='domain',
-      definition='the instrument that weighs, standing level and still',
-      example='The balance is used for weighing, and for nothing else.',
-      collocation='on the balance  ·  a level balance', recycle=[5, 8, 10]),
+      definition='an instrument that weighs a powder to an exact '
+                 'amount',
+      example='The balance is used to weigh a dose to the '
+              'milligram.',
+      collocation='on the balance  ·  a clean balance', recycle=[7, 8]),
  dict(term='the measuring cylinder', pos='noun', thread='domain',
-      definition='the tall marked glass that measures liquids',
-      example='The measuring cylinder is read at eye level, every time.',
-      collocation='a measuring cylinder  ·  read the cylinder', recycle=[5, 8, 10]),
+      definition='a tall marked vessel for measuring a liquid to a '
+                 'line',
+      example='The cylinder is for measuring a liquid exactly.',
+      collocation='read the cylinder at eye level  ·  the ten '
+                  'millilitre line', recycle=[6, 8]),
  dict(term='the counting triangle', pos='noun', thread='domain',
-      definition='the flat tool that counts tablets without touching them',
-      example='The counting triangle keeps the hands off the medicine.',
-      collocation='on the triangle  ·  count with the triangle', recycle=[5, 8, 9]),
- dict(term='a mortar', pos='noun', thread='domain',
-      definition='the bowl in which powders are ground with its pestle',
-      example='A mortar and its pestle make two powders into one thing.',
-      collocation='a mortar and pestle  ·  in the mortar', recycle=[5, 8, 10]),
- dict(term='to weigh', pos='verb', thread='function',
-      definition='to find how heavy something is',
-      example='What is weighed is written down at once.',
-      collocation='weigh it out  ·  weighed on the balance', recycle=[5, 6, 8]),
- dict(term='to measure', pos='verb', thread='function',
-      definition='to find how much there is, against a marked line',
-      example='Liquids are measured in the cylinder, not guessed in a beaker.',
-      collocation='measure it out  ·  measured at eye level', recycle=[5, 6, 8]),
- dict(term='to count', pos='verb', thread='function',
-      definition='to find how many there are, one by one',
-      example='Tablets are counted on the triangle, in fives.',
-      collocation='count them out  ·  counted twice', recycle=[5, 8, 9]),
- dict(term='accurate', pos='adjective', thread='function',
-      definition='exactly right, not nearly right',
-      example='A bench is accurate or it is dangerous; there is no third thing.',
-      collocation='an accurate reading  ·  accurate work', recycle=[5, 8, 10]),
+      definition='a flat tray with a corner, for counting tablets '
+                 'fast and clean',
+      example='The triangle is used to count tablets without '
+              'touching them.',
+      collocation='count on the triangle  ·  wipe the triangle '
+                  'between medicines', recycle=[6, 7]),
+ dict(term='to be for', pos='verb', thread='function',
+      definition='to have as its one job (with a verb in -ing)',
+      example='A spatula is for lifting, not for mixing.',
+      collocation='is for counting  ·  is for measuring', recycle=[6, 9]),
+ dict(term='to be used to', pos='verb', thread='function',
+      definition='to be the tool a job is done with (with a plain '
+                 'verb)',
+      example='The balance is used to weigh; the cylinder is used '
+              'to measure.',
+      collocation='is used to weigh  ·  is used to crush', recycle=[6, 10]),
+ dict(term='to choose', pos='verb', thread='function',
+      definition='to pick the one right tool for the job',
+      example='Choose the tool by the job, not by what is '
+              'nearest.',
+      collocation='choose the right tool  ·  choose by the job', recycle=[7, 10]),
+ dict(term='to clean', pos='verb', thread='function',
+      definition='to wipe a tool so nothing passes from one medicine '
+                 'to the next',
+      example='Clean the triangle between medicines, every time.',
+      collocation='clean between uses  ·  a cleaned spatula', recycle=[8, 9]),
 ],
-set_note='Eight terms. Say each one out loud twice before you go on.',
+set_note='Eight terms. Say each one out loud twice before you go '
+         'on.',
 receptive=[
- dict(term='the pestle', definition='the heavy stick that grinds inside the mortar',
-      example='The pestle turns; the mortar holds still.'),
- dict(term='a spatula', definition='the flat blade that moves powders and tablets',
-      example='A spatula moves the tablets; the hand never does.'),
- dict(term='eye level', definition='the height of your own eyes, where readings are taken',
-      example='Bring your eyes to the mark, not the cylinder to your eyes.'),
- dict(term='the curve', definition='the shape a liquid’s surface makes in the glass',
-      example='Read the bottom of the curve, at eye level.'),
- dict(term='level', definition='flat and even, not leaning',
-      example='A balance only tells the truth standing level.'),
- dict(term='to rinse', definition='to wash through with clean water',
-      example='Rinsed, dried, and put back: the tool’s whole day.'),
- dict(term='dry', definition='with no water left on it',
-      example='A wet cylinder changes the next thing it measures.'),
- dict(term='in fives', definition='five at a time, the triangle’s counting rhythm',
-      example='Counting in fives is fast, and easy to check.'),
- dict(term='about', definition='the word that means a guess — banned at the bench',
-      example='About is the enemy of accurate.'),
- dict(term='the second check', definition='a colleague’s fresh eyes on your work',
-      example='The second check catches what the first pair of eyes cannot.'),
+ dict(term='the mortar and pestle', definition='a bowl and a club '
+      'for crushing and mixing',
+      example='The mortar and pestle is used to crush a tablet to a '
+              'powder.'),
+ dict(term='the weighing boat', definition='a small dish that holds '
+      'a powder on the balance',
+      example='A powder is weighed in a weighing boat, never '
+              'loose.'),
+ dict(term='the meniscus', definition='the curved top of a liquid '
+      'in a cylinder',
+      example='Read the cylinder at the bottom of the meniscus.'),
+ dict(term='the solid', definition='a tablet, a capsule or a powder',
+      example='A spatula moves a solid; a cylinder measures a '
+              'liquid.'),
+ dict(term='the liquid', definition='a mixture, a solution or '
+      'drops',
+      example='A liquid is measured, not counted.'),
+ dict(term='stainless steel', definition='a metal that does not '
+      'rust and is easy to clean',
+      example='Bench tools are stainless steel for a reason: they '
+              'clean well.'),
+ dict(term='to calibrate', definition='to set an instrument so its '
+      'readings are true',
+      example='A balance is calibrated before it is trusted.'),
+ dict(term='contamination', definition='something from one medicine '
+      'left on a tool and passed to the next',
+      example='Cleaning between medicines stops contamination.'),
+ dict(term='the right tool', definition='the one made for exactly '
+      'this job',
+      example='The right tool is a safety choice, not a habit.'),
+ dict(term='by hand', definition='with fingers, which a bench tries '
+      'to avoid for medicines',
+      example='Counting by hand is slower and less clean than the '
+              'triangle.'),
 ],
 
-phrase_fig_title='NAMING A TOOL BY ITS JOB',
-phrase_fig_cap='Ten sentence frames. A tool, its job, its care and its failure.',
+phrase_fig_title='WHAT YOU SAY, AND WHEN',
+phrase_fig_cap='Ten sentences. They name any tool on the bench and '
+               'say what it is for.',
 phrases=[
- ('Saying what it is used for',
-  ['The balance is used for weighing.',
-   'The cylinder is used to measure liquids.',
-   'The triangle is used for counting tablets, in fives.']),
- ('Saying how it is used well',
-  ['The cylinder is read at eye level, at the bottom of the curve.',
-   'The balance must stand level and still.']),
- ('Saying the care',
-  ['Every tool is rinsed, dried and put back.',
-   'Clean and dry, before and after: the bench’s oldest rule.']),
- ('Naming the failure',
-  ['Read from above, the cylinder tells a different number.',
-   'A hand that touches the tablets has signed them.',
-   'About is the enemy of accurate.']),
+ ('Saying what a tool is for',
+  ['The spatula is for lifting solids.',
+   'The cylinder is for measuring liquids to a line.']),
+ ('Saying what a tool is used to do',
+  ['The balance is used to weigh a powder exactly.',
+   'The triangle is used to count tablets without touching '
+   'them.']),
+ ('Choosing the right tool',
+  ['For a liquid, use the cylinder, not the balance.',
+   'For a powder, use the balance, not the cylinder.']),
+ ('Keeping tools safe',
+  ['Clean the triangle between medicines, every time.',
+   'A tool used wrongly is not quicker — it is unsafe.']),
 ],
-phrase_note='Say the whole frame. The tool and its failure travel together.',
+phrase_note='Is for takes a verb in -ing: is for lifting, is for '
+            'counting. Is used to takes a plain verb: is used to '
+            'lift, is used to count. Both say the one job a tool '
+            'has.',
 
 preview_task=dict(kind='match',
   rubric='Match each term with what it means.',
-  how='Use the figure above. Do this before you read anything else in this unit.',
-  pairs=[('the balance', 'the instrument that weighs, standing level'),
-         ('the measuring cylinder', 'the tall marked glass that measures liquids'),
-         ('the counting triangle', 'the flat tool that counts without touching'),
-         ('a mortar', 'the bowl in which powders are ground'),
-         ('to measure', 'to find how much, against a marked line'),
-         ('accurate', 'exactly right, not nearly right')]),
+  how='Use the five-tools table above. Do this before you read '
+      'anything else in this unit.',
+  pairs=[('the spatula', 'a flat tool for lifting solids'),
+         ('the balance', 'an instrument that weighs a powder '
+          'exactly'),
+         ('the measuring cylinder', 'a marked vessel for '
+          'measuring a liquid'),
+         ('the counting triangle', 'a tray for counting tablets '
+          'fast and clean'),
+         ('to be for', 'to have as its one job, with a verb in '
+          '-ing'),
+         ('to be used to', 'to be the tool a job is done with')]),
 
 vocab_tasks=[
- dict(kind='gap', rubric='Write the missing term. Each term is used once.',
-      example='The balance is used for weighing.',
+ dict(kind='gap', rubric='Write the missing term. Each term is used '
+                         'once.',
+      example='The spatula is for lifting tablets off the triangle.',
       how='The eight terms are on the preview page.',
-      pairs=[('The ____________ is used for weighing, and for nothing else.', 'balance'),
-             ('The measuring ____________ is read at eye level.', 'cylinder'),
-             ('The counting ____________ keeps the hands off the medicine.', 'triangle'),
-             ('A ____________ and its pestle make two powders into one thing.', 'mortar'),
-             ('What is ____________ is written down at once.', 'weighed'),
-             ('Liquids are ____________ in the cylinder, not guessed.', 'measured'),
-             ('Tablets are ____________ on the triangle, in fives.', 'counted'),
-             ('A bench is ____________ or it is dangerous.', 'accurate')]),
+      pairs=[('The ____________ is for lifting solids without '
+              'hands.', 'spoon5'),
+             ('The ____________ is used to weigh a dose to the '
+              'milligram.', 'balance'),
+             ('The ____________ ____________ is for measuring a '
+              'liquid to a line.', 'measuring cylinder'),
+             ('The ____________ ____________ is used to count '
+              'tablets.', 'counting triangle'),
+             ('A spatula is ____________ lifting, not for mixing.', 'for'),
+             ('The balance is ____________ ____________ weigh a '
+              'powder.', 'used to'),
+             ('____________ the tool by the job, not by what is '
+              'nearest.', 'Choose'),
+             ('____________ the triangle between medicines, every '
+              'time.', 'Clean')]),
  dict(kind='odd',
-      rubric='Three of the four belong together. Circle the one that does not, and say why.',
-      how='There is more than one good reason in some lines. Say yours out loud.',
-      example='the balance / the cylinder / the triangle / to rinse  —  to rinse is care, not a tool',
-      bank=['a tool', 'an action of the bench', 'a word about quality', 'a rule of care'],
+      rubric='Three of the four belong together. Circle the one '
+             'that does not, and say why.',
+      how='Say your reason out loud. More than one reason can be '
+          'right.',
+      example='the spatula / the balance / the cylinder / to '
+              'choose  —  to choose is a verb, the others are '
+              'tools',
+      bank=['a tool on the bench', 'a verb', 'for a solid', 'for '
+            'a liquid'],
       bank_head='The four groups these words fall into',
-      pics=['the balance', 'the measuring cylinder', 'to count', 'accurate'],
-      pairs=[('the balance / the cylinder / the triangle / to rinse', 'to rinse'),
-             ('to weigh / to measure / to count / the pestle', 'the pestle'),
-             ('accurate / level / dry / the spatula', 'the spatula'),
-             ('rinsed / dried / put back / about', 'about'),
-             ('the mortar / the pestle / the spatula / eye level', 'eye level')]),
- dict(kind='gap', rubric='Put the word that goes with it, and say why the two live together.',
-      example='read at eye level',
-      how='These are the pairs the bench speaks in. Learn them together.',
-      pairs=[('read at eye ____________', 'level'),
-             ('a mortar and ____________', 'pestle'),
-             ('count them out in ____________', 'fives'),
-             ('rinsed, dried and put ____________', 'back'),
-             ('an ____________ reading', 'accurate'),
-             ('____________ it out on the balance', 'weigh')]),
- dict(kind='short', rubric='Define it in one sentence, out loud, then in writing.',
-      example='the balance  (The balance is the instrument that weighs, standing level and still.)',
-      how='Use the frames from the preview page. A definition needs the tool’s job.',
-      pairs=[('the balance', 'the instrument that weighs, standing level and still'),
-             ('the measuring cylinder', 'the tall marked glass that measures liquids'),
-             ('the counting triangle', 'the flat tool that counts tablets without touching them'),
-             ('a mortar', 'the bowl in which powders are ground with its pestle'),
-             ('to measure', 'to find how much there is, against a marked line'),
-             ('accurate', 'exactly right, not nearly right')]),
+      pics=['spoon5', 'tick', 'tabletpill', 'liquidbottle'],
+      pairs=[('the spatula / the balance / the cylinder / to '
+              'choose', 'to choose'),
+             ('to be for / to be used to / to choose / the '
+              'triangle', 'the triangle'),
+             ('the spatula / the balance / the triangle / the '
+              'cylinder', 'the cylinder'),
+             ('weighing / counting / lifting / stainless', 'stainless'),
+             ('the solid / the powder / the tablet / the '
+              'liquid', 'the liquid')]),
+ dict(kind='gap', rubric='Put the word that goes with it.',
+      example='weigh on the balance',
+      how='These are the words that live together. Learn them in '
+          'pairs.',
+      pairs=[('weigh on the ____________', 'balance'),
+             ('count on the counting ____________', 'triangle'),
+             ('lift with the ____________', 'spoon5'),
+             ('read the cylinder at ____________ level', 'eye'),
+             ('clean between ____________', 'medicines'),
+             ('choose by the ____________', 'job')]),
+ dict(kind='short', rubric='Say these out loud to your partner. '
+                           'Then write them.',
+      example='Say what a spatula is for.  (It is for lifting '
+              'solids.)',
+      how='Use the sentences from the preview page. Then, in your '
+          'own words, say what two more tools on the bench are '
+          'for.',
+      pairs=[('Say what a spatula is for.',
+              'It is for lifting solids without hands.'),
+             ('Say what a cylinder is for.',
+              'It is for measuring liquids to a line.'),
+             ('Say what a balance is used to do.',
+              'It is used to weigh a powder exactly.'),
+             ('Say what a triangle is used to do.',
+              'It is used to count tablets without touching '
+              'them.'),
+             ('Choose for a liquid.',
+              'For a liquid, use the cylinder, not the '
+              'balance.'),
+             ('Say the cleaning rule.',
+              'Clean the triangle between medicines, every '
+              'time.')]),
 ],
 
-g_point='is used for, is used to: naming a tool by its job',
-g_source='the tool frames on the preview page',
-g_rule=['Is used for takes the -ing form: the balance is used for weighing.',
-        'Is used to takes the plain verb: the cylinder is used to measure liquids.',
-        'Both frames name the tool by its job, which is how a bench names everything.',
-        'The negative draws the tool’s limit: the balance is not used for counting. One tool, one job.'],
-g_mnemonic_title='TWO FRAMES, ONE JOB',
-g_mnemonic=[('is used for + -ing', 'the job as an activity',
-             'The triangle is used for counting.', 'counttriangle'),
-            ('is used to + verb', 'the job as an action',
-             'The cylinder is used to measure liquids.', 'cylinder'),
-            ('is not used for', 'the border around the job',
-             'The balance is not used for mixing.', 'cross')],
-g_mnemonic_cap='Two frames for the job, one for the border. A bench speaks in all three.',
-g_mnemonic_note='If the two frames confuse you, keep one: is used for + -ing always works.',
-g_fig=('TWO WAYS TO NAME A TOOL', 'BY ITS LOOK',
-       ['The tall glass one.', 'The flat metal one.', 'The old heavy one.',
-        'The bowl thing.'],
-       'BY ITS JOB',
-       ['The cylinder: it is used to measure liquids.',
-        'The triangle: it is used for counting tablets.',
-        'The balance: it is used for weighing.',
-        'The mortar: it is used for grinding powders.'],
-       'four names that need pointing',
-       'four names that work on the telephone'),
-g_fig_cap='The left column needs a finger. The right column works from the next room.',
+g_point='is for + -ing, and is used to + verb',
+g_source='the saying-what-a-tool-is-for sentences on the preview '
+         'page',
+g_rule=['Is for takes the -ing form: the spatula is for lifting.',
+        'Is used to takes the plain verb: the spatula is used to '
+        'lift.',
+        'Both name the one job a tool has — they are two ways to '
+        'say it.',
+        'The question is what is it for? or what is it used to '
+        'do?',
+        'Do not confuse is used to (a job) with used to (a past '
+        'habit).'],
+g_mnemonic_title='FOUR SHAPES OF NAMING A JOB',
+g_mnemonic=[('is for + -ing', 'the job, as a thing',
+             'The balance is for weighing.', 'balance'),
+            ('is used to + verb', 'the job, as an action',
+             'The balance is used to weigh.', 'person'),
+            ('what is it for?', 'asking the job',
+             'What is the triangle for?', 'book'),
+            ('the right tool', 'choosing by the job',
+             'For a liquid, the cylinder.', 'tick')],
+g_mnemonic_cap='The job as a thing, the job as an action, the '
+               'question, and the choice: four shapes talk about '
+               'every tool.',
+g_mnemonic_note='If you only learn one thing, learn the pair: is '
+                'for lifting, is used to lift — same job, two '
+                'grammars.',
+g_fig=('TWO WAYS TO TALK ABOUT A TOOL', 'POINTING AT IT',
+       ['That flat thing.',
+        'The weighing one.',
+        'The tall glass thing.',
+        'You know — for the pills.'],
+       'NAMING ITS JOB',
+       ['The spatula is for lifting solids.',
+        'The balance is used to weigh a powder.',
+        'The cylinder is for measuring a liquid.',
+        'The triangle is used to count tablets.'],
+       'needs a finger and the room', 'works on a label, over the '
+       'phone, in a list'),
+g_fig_cap='The same tools, described two ways. Only one way names '
+          'the job — and the job is what makes it the right '
+          'tool.',
 g_tasks=[
- dict(kind='gap', rubric='Write is used for or is used to.',
-      example='The balance is used for weighing.',
-      pairs=[('The triangle ____________ counting tablets.', 'is used for'),
-             ('The cylinder ____________ measure liquids.', 'is used to'),
-             ('The mortar ____________ grinding powders.', 'is used for'),
-             ('The spatula ____________ move tablets and powders.', 'is used to'),
-             ('The balance ____________ weighing, and nothing else.', 'is used for'),
-             ('The second check ____________ catch what one pair of eyes cannot.', 'is used to')]),
- dict(kind='short', rubric='Turn the look-name into a job-name.',
-      example='The tall glass one.  →  The cylinder: it is used to measure liquids.',
-      pairs=[('The tall glass one.', 'The cylinder: it is used to measure liquids.'),
-             ('The flat metal one.', 'The triangle: it is used for counting tablets.'),
-             ('The old heavy one.', 'The balance: it is used for weighing.'),
-             ('The bowl thing.', 'The mortar: it is used for grinding powders.'),
-             ('The little blade.', 'The spatula: it is used to move powders and tablets.'),
-             ('The stick in the bowl.', 'The pestle: it is used for grinding, inside the mortar.')]),
- dict(kind='short', rubric='Answer the question with the right frame.',
-      example='What is the triangle used for?  →  It is used for counting tablets, in fives.',
-      pairs=[('What is the triangle used for?', 'It is used for counting tablets, in fives.'),
-             ('What is the cylinder used to do?', 'It is used to measure liquids, at eye level.'),
-             ('What is the balance used for?', 'It is used for weighing, and for nothing else.'),
-             ('What is the mortar used for?', 'It is used for grinding powders into one thing.'),
-             ('Is the balance used for mixing?', 'No. The balance is not used for mixing.'),
-             ('Why one job per tool?', 'Because a tool with two jobs does both of them worse.')]),
- dict(kind='gap', rubric='One word is wrong in each line. Write the right word.',
-      example='The balance is used for weighing. — correct',
-      pairs=[('The cylinder is used for measure liquids.', 'to'),
-             ('The triangle is used to counting tablets.', 'for'),
-             ('The mortar is use for grinding powders.', 'used'),
-             ('The balance is used for weigh.', 'weighing'),
-             ('Tablets is counted on the triangle.', 'are'),
-             ('The spatula is used to moves the tablets.', 'move')]),
+ dict(kind='gap', rubric='Write is for or is used to.',
+      example='The spatula ____________ lifting solids.  →  is '
+              'for',
+      pairs=[('The spatula ____________ lifting solids.', 'is for'),
+             ('The balance ____________ weigh a powder.', 'is used to'),
+             ('The cylinder ____________ measuring a liquid.', 'is for'),
+             ('The triangle ____________ count tablets.', 'is used to'),
+             ('The mortar ____________ crushing a tablet.', 'is for'),
+             ('The spatula ____________ lift, not to mix.', 'is used to')]),
+ dict(kind='short', rubric='Turn the pointing phrase into a '
+                           'naming-the-job sentence.',
+      example='That flat thing.  →  The spatula is for lifting '
+              'solids.',
+      pairs=[('That flat thing.',
+              'The spatula is for lifting solids.'),
+             ('The weighing one.',
+              'The balance is used to weigh a powder.'),
+             ('The tall glass thing.',
+              'The cylinder is for measuring a liquid.'),
+             ('The thing for the pills.',
+              'The triangle is used to count tablets.'),
+             ('The bowl and club.',
+              'The mortar and pestle is for crushing and '
+              'mixing.'),
+             ('The little dish on the scale.',
+              'The weighing boat is used to hold a powder on '
+              'the balance.')]),
+ dict(kind='short', rubric='Answer from the five-tools table at the '
+                           'start of this unit.',
+      example='What is the triangle for?  (counting tablets fast '
+              'and clean)',
+      pairs=[('What is the triangle for?', 'counting tablets fast '
+              'and clean'),
+             ('What is the spatula for?', 'lifting and moving '
+              'solids without hands'),
+             ('What is the balance used to do?', 'weigh a powder '
+              'to an exact amount'),
+             ('What is the cylinder used to do?', 'measure a '
+              'liquid to the line'),
+             ('What is the mortar and pestle for?', 'crushing '
+              'and mixing by hand'),
+             ('What decides which tool?', 'the job — not what is '
+              'nearest')]),
+ dict(kind='gap', rubric='One word is wrong in each line. Write the '
+                         'right word.',
+      example='The spatula is for lift solids.  →  lifting',
+      pairs=[('The spatula is for lift solids.', 'lifting'),
+             ('The balance is used to weighing a powder.', 'weigh'),
+             ('The cylinder is for measure a liquid.', 'measuring'),
+             ('A liquid is counted, not measured.', 'measured'),
+             ('Choose the tool by what is nearest.', 'the job'),
+             ('Clean the triangle between patients.', 'medicines')]),
 ],
 
-listen_intro='Three recordings. Each one is two minutes or less. Do the task before you listen, then the task while you listen, then the task after. The transcripts are at the back of this book, but do not read them first.',
+listen_intro='Three recordings. Each one is short. Do the task '
+             'before you listen, then the task while you listen, '
+             'then the task after. The transcripts are at the back '
+             'of this book, but do not read them first.',
 listening=[
- dict(title='Lecture: the bench, tool by tool', genre='lecture extract',
-      what='a lecturer walking the bench and giving each tool its job and its failure',
-      speakers=['Dr Sofia Ricci', 'Lina Petrova'],
-      conv_lines=[('L', 'Every tool on this bench answers one question.'),
-                  ('L', 'The balance answers how heavy. The cylinder, how much.'),
-                  ('R', 'And the triangle answers how many?'),
-                  ('L', 'Exactly. One tool, one question, one failure.'),
-                  ('L', 'Learn the failure and the tool is yours.')],
-      conv_note='A lecture with one question from the floor, and the question completes the pattern.',
-      conv_cap='The lecturer, and the one-question rule the bench is built on.',
-      fig=F.step_sequence('ONE TOOL, ONE QUESTION',
-            ['The balance: how heavy? — and it must stand level.',
-             'The cylinder: how much? — and it is read at eye level.',
-             'The triangle: how many? — and the hands stay off.',
-             'The mortar: how do two powders become one? — patiently.',
-             'Over all of them: clean, dry, and put back.'],
-            note='Five lines. The lecture visits them left to right along the bench.'),
-      fig_cap='The route along the bench, before you hear it.',
-      script=[('Dr Ricci', 'Last week, the label. Today, the bench that fills it.'),
-              ('Dr Ricci', 'Every tool on this bench answers one question.'),
-              ('Dr Ricci', 'The balance answers how heavy. It is used for weighing.'),
-              ('Dr Ricci', 'It tells the truth on two conditions: level, and still.'),
-              ('Dr Ricci', 'A balance that is not level lies politely, which is the worst kind of lying.'),
-              ('Dr Ricci', 'The cylinder answers how much. It is used to measure liquids.'),
-              ('Dr Ricci', 'The liquid’s surface makes a curve in the glass.'),
-              ('Dr Ricci', 'You read the bottom of that curve, at eye level.'),
-              ('Dr Ricci', 'Read from above, the same glass gives a different number.'),
-              ('Lina', 'And the triangle answers how many?'),
-              ('Dr Ricci', 'Exactly. It is used for counting tablets, in fives.'),
-              ('Dr Ricci', 'In fives because fives are fast, and fast to check.'),
-              ('Dr Ricci', 'And without hands, because a hand that touches has signed them.'),
-              ('Dr Ricci', 'The mortar and pestle answer a quieter question.'),
-              ('Dr Ricci', 'How do two powders become one thing? Patiently, and in circles.'),
-              ('Dr Ricci', 'Now the rule over all of them.'),
-              ('Dr Ricci', 'Clean, dry, and put back. Before and after, every time.'),
-              ('Dr Ricci', 'A wet cylinder changes the next thing it measures.'),
-              ('Dr Ricci', 'A mortar left dirty puts yesterday into today’s work.'),
-              ('Dr Ricci', 'One tool, one question, one failure. Learn the failure and the tool is yours.'),
-              ('Dr Ricci', 'Thursday: each of you, each tool, out loud, by its job.')],
-      pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect the lecture to say.',
-          how='Look at the route figure. Decide, then listen.',
-          example='Every tool answers   a) one question   b) two   c) none.   Answer: a',
-          bank=['how heavy', 'how much', 'how many', 'clean and dry'],
-          bank_head='The four answers the bench gives',
-          pics=['balance', 'cylinder', 'counttriangle', 'water'],
-          pairs=[('The balance tells the truth   a) always   b) level and still   c) when new', 'b'),
-                 ('The cylinder is read   a) from above   b) at eye level   c) from the side bench', 'b'),
-                 ('Tablets are counted   a) by hand   b) in fives, on the triangle   c) by the box', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Every tool on this bench answers one question.',
-               pairs=[('It tells the truth on two conditions: ____________, and still.', 'level'),
-                      ('A leaning balance lies ____________.', 'politely'),
-                      ('You read the bottom of that curve, at eye ____________.', 'level'),
-                      ('In fives because fives are fast, and fast to ____________.', 'check'),
-                      ('A wet cylinder changes the next thing it ____________.', 'measures'),
-                      ('A mortar left dirty puts ____________ into today’s work.', 'yesterday')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='What does the balance answer?  (how heavy)',
-               pairs=[('What does the balance answer?', 'how heavy'),
-                      ('What is the worst kind of lying?', 'polite lying'),
-                      ('Why fives?', 'fast, and fast to check'),
-                      ('What has a touching hand done?', 'signed them'),
-                      ('What is Thursday?', 'each tool, out loud, by its job')])),
- dict(title='Demonstration: reading the cylinder', genre='practical demonstration',
-      what='a teaching pharmacist showing two students why the eyes must come down',
-      speakers=['Petra Horakova', 'Marcus Oyelaran', 'Lina Petrova'],
-      conv_lines=[('L', 'Marcus, read it standing, from where you are.'),
-                  ('R', 'Done. I have a number.'),
-                  ('L', 'Now bend down. Eyes level with the mark. Read again.'),
-                  ('R', 'That is… a different number.'),
-                  ('L', 'Same glass, same liquid. Which reading is true?')],
-      conv_cap='The demonstration: one glass, two readings, one lesson.',
-      fig=F.exchange('THE TWO READINGS', 'STANDING',
-            ['The eyes look down at the mark.', 'The curve hides its bottom.',
-             'The number comes fast.', 'And it is wrong.'],
-            'AT EYE LEVEL',
-            ['The eyes meet the mark.', 'The curve shows its bottom.',
-             'The number takes three seconds more.', 'And it is true.'],
-            note='The difference is the height of your eyes, nothing else.'),
-      fig_cap='Two ways to read one glass. The bench only accepts the second.',
-      script=[('Petra', 'One cylinder, one liquid, two students. Watch.'),
-              ('Petra', 'Marcus, read it standing, from where you are.'),
-              ('Marcus', 'Done. I have a number.'),
-              ('Petra', 'Keep it to yourself. Now bend down. Eyes level with the mark.'),
-              ('Marcus', 'That is… a different number.'),
-              ('Petra', 'Same glass, same liquid. Which reading is true?'),
-              ('Marcus', 'The second one. But why?'),
-              ('Petra', 'Lina, you were watching. What moved?'),
-              ('Lina', 'Nothing moved. Only his eyes came down.'),
-              ('Petra', 'So what was wrong with the first reading?'),
-              ('Lina', 'He read the curve from above. The top of it, not the bottom.'),
-              ('Petra', 'Exactly. The liquid makes a curve against the glass.'),
-              ('Petra', 'From above, the curve hides its bottom and shows you a lie.'),
-              ('Petra', 'At eye level, you see the bottom of the curve on the mark.'),
-              ('Marcus', 'So the glass was honest. My height was not.'),
-              ('Petra', 'Well said. The cylinder is used to measure liquids —'),
-              ('Petra', '— and it only works at eye level.'),
-              ('Lina', 'Is that why the bench has a low shelf?'),
-              ('Petra', 'That is exactly why. Bring your eyes to the mark.'),
-              ('Petra', 'Never lift the cylinder to your face. Liquids travel badly.'),
-              ('Petra', 'Now both of you: pour, bend down, read, write it down.'),
-              ('Marcus', 'And the first number?'),
-              ('Petra', 'The first number never existed. Only eye level counts.')],
-      pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect the demonstration to show.',
-          how='Look at the two-readings figure. Decide, then listen.',
-          example='The two readings differ because of   a) the glass   b) the eyes   c) the liquid.   Answer: b',
-          bank=['standing', 'bending down', 'the curve', 'the mark'],
-          bank_head='The four words the lesson turns on',
-          pics=['person', 'cylinder', 'ear', 'tick'],
-          pairs=[('Marcus reads first   a) bent down   b) standing   c) from a photo', 'b'),
-                 ('What moved between the readings?   a) the glass   b) nothing — only his eyes   c) the liquid', 'b'),
-                 ('The cylinder is brought   a) to the face   b) nowhere — the eyes come down   c) to the window', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='One cylinder, one liquid, two students.',
-               pairs=[('Now kneel. Eyes level with the ____________.', 'mark'),
-                      ('Nothing moved. Only his ____________ came down.', 'eyes'),
-                      ('He read the curve from ____________.', 'above'),
-                      ('So the glass was honest. My ____________ was not.', 'height'),
-                      ('Never lift the cylinder to your face. Liquids travel ____________.', 'badly'),
-                      ('The first number never ____________.', 'existed')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='How many numbers did Marcus read?  (two)',
-               pairs=[('How many numbers did Marcus read?', 'two'),
-                      ('What was wrong with the first reading?', 'read from above'),
-                      ('What part of the curve is read?', 'the bottom'),
-                      ('Why is the cylinder never lifted to the face?', 'liquids travel badly'),
-                      ('What happened to the first number?', 'it never existed')])),
- dict(title='Tutorial: the triangle, and why hands never count', genre='tutorial',
-      what='a tutorial group arguing about gloves, hands and the counting triangle',
-      speakers=['Dr Sofia Ricci', 'Marcus Oyelaran', 'Lina Petrova'],
-      conv_lines=[('L', 'Why the triangle? I wear gloves. Gloves are clean.'),
-                  ('R', 'Clean for you, or clean for the tablets?'),
-                  ('L', 'For both, surely.'),
-                  ('R', 'The next patient’s tablets crossed your gloves too.'),
-                  ('L', 'Ah. The gloves remember the last job.')],
-      conv_cap='The tutorial: a fair question, and the answer that survives it.',
-      fig=F.mini_table('HANDS, GLOVES AND THE TRIANGLE',
-            ['', 'Bare hands', 'Gloves', 'The triangle'],
-            [['Touches the tablets', 'yes', 'yes', 'never'],
-             ['Carries the last job', 'yes', 'yes', 'no — rinsed between'],
-             ['Counts in fives', 'no', 'no', 'yes'],
-             ['Easy to check', 'no', 'no', 'yes — fives on a flat field']],
+ dict(title='Every tool answers a question', genre='lecture '
+            'extract',
+      what='Dr Ricci’s lecture: the bench as a set of answers to '
+           'things a hand cannot do well',
+      speakers=['Dr Sofia Ricci'],
+      conv_lines=[('L', 'A hand can do most things on a bench — '
+                        'badly.'),
+                  ('L', 'It can count tablets, and leave warmth '
+                        'and oil on them.'),
+                  ('L', 'It can measure a liquid by eye, and be '
+                        'wrong.'),
+                  ('L', 'Each tool exists where the hand is not '
+                        'good enough.'),
+                  ('L', 'A tool is a hand made exact.')],
+      conv_note='A lecture, so one voice. The five lines above '
+                'are its skeleton.',
+      conv_cap='The bench as a set of answers — each tool where a '
+               'bare hand falls short.',
+      fig=F.mini_table('WHAT THE HAND DOES BADLY, AND THE '
+                       'ANSWER',
+            ['The hand', 'The tool that answers'],
+            [['counts tablets, leaving warmth and oil', 'the '
+              'counting triangle'],
+             ['lifts solids, with fingers on them', 'the '
+              'spoon5'],
+             ['measures liquid by eye', 'the measuring '
+              'cylinder'],
+             ['guesses a weight', 'the balance'],
+             ['crushes unevenly', 'the mortar and pestle']],
             highlight=[0]),
-      fig_cap='The table the tutorial builds. The triangle wins every row.',
-      script=[('Dr Ricci', 'A question came in writing this week. A good one.'),
-              ('Dr Ricci', 'Why the triangle? I wear gloves, and gloves are clean.'),
-              ('Marcus', 'It was mine. I stand by it.'),
-              ('Dr Ricci', 'Good. Lina, answer him.'),
-              ('Lina', 'Clean for you, or clean for the tablets?'),
-              ('Marcus', 'For both, surely. Fresh gloves.'),
-              ('Lina', 'Fresh from the box — and then you touched the bench,'),
-              ('Lina', 'the bottle, the drawer handle, your own coat.'),
-              ('Marcus', 'Ah. The gloves remember the last five things I did.'),
-              ('Dr Ricci', 'And there is a second reason. Marcus, count to thirty in your head, one by one, while I talk to Lina.'),
-              ('Marcus', 'That is unfair.'),
-              ('Dr Ricci', 'That is a Tuesday. Counting one by one breaks the moment anything else happens.'),
-              ('Lina', 'And fives on the triangle do not break?'),
-              ('Dr Ricci', 'Fives leave a picture. Six rows of five stand on the triangle like a little field.'),
-              ('Dr Ricci', 'Lose your place, and the field shows you where you were.'),
-              ('Marcus', 'So the triangle is a memory as well as a tool.'),
-              ('Dr Ricci', 'The best tools are. The balance writes nothing down —'),
-              ('Dr Ricci', '— which is why you do, at once.'),
-              ('Lina', 'One tool, one question, one failure.'),
-              ('Dr Ricci', 'And one habit each. Thursday, the whole bench, out loud.')],
+      fig_cap='Five things a hand does badly, and the tool for '
+              'each. Listen for the one Dr Ricci calls the '
+              'oldest.',
+      script=[('Dr Ricci', 'Look at a dispensing bench and you might think it is untidy. A tray with a corner, a flat blade, a tall glass, a small machine, a stone bowl. Why not just use your hands? You have ten tools already.'),
+              ('Dr Ricci', 'A hand is a wonderful tool for almost everything, and a poor one for what a bench needs. Your hand can count tablets — and it '
+               'leaves warmth and oil on every one. For your own tablets, fine. For '
+               'another person’s medicine, not fine. The '
+               'counting triangle is the answer: it counts '
+               'fast, and nothing from you touches the '
+               'tablet.'),
+              ('Dr Ricci', 'Your hand can lift a tablet, but again it touches it. The spatula lifts without touching. Your hand can pour to “about there” — and about there is not a dose. The cylinder is read to a line, at eye level. And your hand cannot weigh at all; it can only guess. The balance turns a guess into a number.'),
+              ('Dr Ricci', 'The oldest answer on the bench is '
+               'the stone bowl — the mortar and pestle. '
+               'People have crushed medicines in one for thousands of years, because a hand crushes unevenly and a mortar crushes the same way every time. It is older than glass, older than steel.'),
+              ('Dr Ricci', 'So when this unit asks you to say '
+               'what each tool is for, do not learn it as a '
+               'list of objects. Learn it as a list of '
+               'answers. Each tool is a hand made exact — '
+               'and the exactness is not decoration. It is '
+               'the difference between a dose and a guess.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect the answer to be.',
-          how='Look at the table. Decide, then listen.',
-          example='The question is about   a) gloves   b) prices   c) labels.   Answer: a',
-          bank=['what gloves remember', 'counting that breaks', 'fives as a picture', 'the written number'],
-          bank_head='The four ideas the tutorial lands on',
-          pics=['hand', 'counttriangle', 'book', 'pen'],
-          pairs=[('The gloves are clean   a) for everything   b) fresh from the box only   c) never', 'b'),
-                 ('Counting one by one breaks when   a) you are tired   b) anything else happens   c) it rains', 'b'),
-                 ('Fives on the triangle leave   a) dust   b) a picture   c) marks', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Why the triangle? I wear gloves, and gloves are clean.',
-               pairs=[('Clean for you, or clean for the ____________?', 'tablets'),
-                      ('The gloves remember the last five ____________ I did.', 'things'),
-                      ('Counting one by one breaks the moment anything else ____________.', 'happens'),
-                      ('Six rows of five stand on the triangle like a little ____________.', 'field'),
-                      ('Lose your place, and the field shows you where you ____________.', 'were'),
-                      ('So the triangle is a ____________ as well as a tool.', 'memory')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Whose question was it?  (Marcus’s)',
-               pairs=[('Whose question was it?', 'Marcus’s'),
-                      ('What do the gloves remember?', 'the last things he did'),
-                      ('When does one-by-one counting break?', 'when anything else happens'),
-                      ('What do fives leave on the triangle?', 'a picture'),
-                      ('What does the balance not do?', 'write anything down')])),
+          rubric='Before you listen, choose what a tool is, in Dr '
+                 'Ricci’s words.',
+          how='Use the hand-and-tool table. Decide, then listen.',
+          example='For Dr Ricci, a tool is   a) decoration   b) a '
+                  'hand made exact   c) a rule.   Answer: b',
+          bank=['the triangle', 'the spatula', 'the balance',
+                'the mortar'],
+          bank_head='The four answers in the lecture',
+          pics=['counttriangle', 'spoon5', 'balance', 'mortar'],
+          pairs=[('The hand counts tablets and leaves   a) '
+                  'nothing   b) warmth and oil   c) a '
+                  'number', 'b'),
+                 ('The balance turns a guess into   a) a line   '
+                  'b) a number   c) a powder', 'b'),
+                 ('The oldest tool on the bench is   a) the '
+                  'cylinder   b) the mortar and pestle   c) the '
+                  'balance', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='A hand is a wonderful tool for almost '
+                       'everything.',
+               pairs=[('You have ten tools already, attached to '
+                       'your ____________.', 'arms'),
+                      ('Nothing from you touches the '
+                       '____________.', 'tablet'),
+                      ('About there is not a '
+                       '____________.', 'dose'),
+                      ('The balance turns a guess into a '
+                       '____________.', 'number'),
+                      ('A mortar crushes the same way every '
+                       '____________.', 'time'),
+                      ('Each tool is a hand made '
+                       '____________.', 'exact')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='Why not just use your hands?  (a hand is '
+                       'poor at exactly what a bench needs)',
+               pairs=[('Why not just use your hands?',
+                       'a hand is poor at exactly the things a '
+                       'bench needs'),
+                      ('What does the hand leave on counted '
+                       'tablets?',
+                       'warmth, oil and the odd skin cell'),
+                      ('What does the balance do that a hand '
+                       'cannot?',
+                       'weigh — turn a guess into a number'),
+                      ('Why is the mortar the oldest tool?',
+                       'people have crushed medicines in one '
+                       'for thousands of years'),
+                      ('What is a tool, in one line?',
+                       'a hand made exact')])),
+ dict(title='The tray of tools, named by job', genre='bench '
+            'tutorial',
+      what='Petra and Lina going along the bench, saying what '
+           'each tool is for and used to do',
+      speakers=['Petra Horakova', 'Lina Petrova'],
+      conv_lines=[('L', 'What is this flat blade for?'),
+                  ('R', 'It is for lifting solids — the '
+                        'spatula.'),
+                  ('L', 'And used to do what, exactly?'),
+                  ('R', 'Used to lift tablets without touching '
+                        'them.'),
+                  ('L', 'Good. The job first; the name '
+                        'follows the job.')],
+      conv_cap='A bench, a question, a job — repeated until the '
+               'jobs come without thinking.',
+      fig=F.step_sequence('HOW THE NAMING GAME RUNS',
+            ['Petra points at a tool on the bench.',
+             'Lina says what it is for: is for + -ing.',
+             'Lina says what it is used to do: is used to + '
+             'verb.',
+             'Lina says when to choose it: for a liquid, for a '
+             'powder.',
+             'The hard ones come last: the tools that look '
+             'alike.'],
+            note='For, used to, choose — in that order, for '
+                 'every tool on the bench.'),
+      fig_cap='The naming game, before you hear it played.',
+      script=[('Petra', 'Along the bench, tool by tool. I '
+               'point; you name the job. Ready?'),
+              ('Lina', 'Ready.'),
+              ('Petra', 'This flat metal blade.'),
+              ('Lina', 'The spatula. It is for lifting '
+               'solids. It is used to lift tablets without '
+               'touching them.'),
+              ('Petra', 'This tray with a corner.'),
+              ('Lina', 'The counting triangle. It is for '
+               'counting tablets, fast and clean.'),
+              ('Petra', 'Why clean?'),
+              ('Lina', 'Because nothing from my hand touches '
+               'the tablets. And we wipe it between '
+               'medicines.'),
+              ('Petra', 'Good. This tall marked glass.'),
+              ('Lina', 'The measuring cylinder. It is for '
+               'measuring a liquid to a line.'),
+              ('Petra', 'Read to the line how?'),
+              ('Lina', 'At eye level, at the bottom of the '
+               'curve. Not from above.'),
+              ('Petra', 'This small machine with the glass '
+               'box.'),
+              ('Lina', 'The balance. It is used to weigh a '
+               'powder to an exact amount.'),
+              ('Petra', 'Why the glass box?'),
+              ('Lina', 'So a breath of air does not move the '
+               'reading.'),
+              ('Petra', 'And the old stone bowl?'),
+              ('Lina', 'The mortar and pestle. It is for '
+               'crushing and mixing by hand.'),
+              ('Petra', 'Now choose. A liquid — which '
+               'tool?'),
+              ('Lina', 'The cylinder, not the balance. '
+               'Liquids are measured, not weighed.'),
+              ('Petra', 'A powder?'),
+              ('Lina', 'The balance, not the cylinder. '
+               'Powders are weighed, not measured.'),
+              ('Petra', 'The job first.'),
+              ('Lina', 'The job first. Everything on this '
+               'bench follows the job.')],
+      pre=dict(kind='choice',
+          rubric='Before you listen, choose the order of the '
+                 'naming game.',
+          how='Use the naming-game figure. Decide, then listen.',
+          example='The order is   a) choose, for, used to   b) '
+                  'for, used to, choose   c) name only.   '
+                  'Answer: b',
+          bank=['is for', 'is used to', 'choose', 'the name'],
+          bank_head='The parts of a full answer',
+          pics=['tick', 'person', 'balance', 'pen'],
+          pairs=[('The spatula is for   a) stirring   b) lifting '
+                  '  c) measuring', 'b'),
+                 ('A liquid is   a) weighed   b) measured   c) '
+                  'counted', 'b'),
+                 ('A powder is   a) measured   b) weighed   c) '
+                  'poured', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='I point; you name the job.',
+               pairs=[('It is used to lift tablets without '
+                       '____________ them.', 'touching'),
+                      ('And we wipe it between '
+                       '____________.', 'medicines'),
+                      ('At eye level, at the bottom of the '
+                       '____________.', 'curve'),
+                      ('So a breath of air does not move the '
+                       '____________.', 'reading'),
+                      ('Liquids are measured, not '
+                       '____________.', 'weighed'),
+                      ('Everything on this bench follows the '
+                       '____________.', 'job')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What is the order of the game?  (for, '
+                       'used to, choose)',
+               pairs=[('What is the order of the game?',
+                       'for, used to, then choose by the job'),
+                      ('Why is the triangle clean?',
+                       'nothing from the hand touches the '
+                       'tablets, and it is wiped between '
+                       'medicines'),
+                      ('How is the cylinder read?',
+                       'at eye level, at the bottom of the '
+                       'curve'),
+                      ('Why does the balance have a glass '
+                       'box?',
+                       'so a breath of air does not move the '
+                       'reading'),
+                      ('How do you choose a tool?',
+                       'by the job: liquids measured, powders '
+                       'weighed')])),
+ dict(title='The spoon at home', genre='student discussion',
+      what='Lina and Marcus arguing about the kitchen spoon '
+           'people use for medicine at home',
+      speakers=['Lina Petrova', 'Marcus Oyelaran'],
+      conv_lines=[('L', 'My aunt measures her cough mixture '
+                        'with a tea spoon.'),
+                  ('R', 'Everyone does. A spoon is a spoon.'),
+                  ('L', 'No two spoons hold the same amount, '
+                        'though.'),
+                  ('R', 'So the dose is a guess every time.'),
+                  ('L', 'That is why the cylinder exists — and '
+                        'the oral syringe.'),
+                  ('R', 'The right tool, even at home.')],
+      conv_cap='An everyday spoon, held up to the light by two '
+               'students.',
+      fig=F.contrast('THE KITCHEN SPOON OR THE RIGHT TOOL',
+            'A SPOON IS A SPOON', ['Measure it with any '
+                                   'spoon.',
+                                   'Big spoon, small spoon — '
+                                   'who checks?',
+                                   'The dose changes with the '
+                                   'drawer.',
+                                   'Nobody knows how much was '
+                                   'taken.'],
+            'THE RIGHT TOOL', ['Measure it with a 5 ml '
+                               'spoon or syringe.',
+                               'The line is the line, every '
+                               'time.',
+                               'The dose is the dose, every '
+                               'time.',
+                               'Everyone knows exactly how '
+                               'much.'],
+            'a spoon is a guess', 'a marked tool is a dose'),
+      fig_cap='The family spoon and the measuring tool. Both '
+              'hold liquid — only one holds a dose.',
+      script=[('Marcus', 'My grandmother has a special spoon '
+               'for medicine. Silver, from a drawer.'),
+              ('Lina', 'A nice spoon. How much does it '
+               'hold?'),
+              ('Marcus', 'A spoonful. You know — a '
+               'spoonful.'),
+              ('Lina', 'But how many millilitres is a '
+               'spoonful?'),
+              ('Marcus', 'I… do not actually know.'),
+              ('Lina', 'Nobody does. A teaspoon can hold '
+               'three millilitres or seven, depending on '
+               'the spoon.'),
+              ('Marcus', 'So two different spoons give two '
+               'different doses.'),
+              ('Lina', 'From the same bottle, the same '
+               '“one spoonful”. That is the problem.'),
+              ('Marcus', 'And for a child, the difference '
+               'matters more.'),
+              ('Lina', 'For a child it can matter a lot. '
+               'That is why pharmacies give a 5 ml spoon '
+               'or an oral syringe.'),
+              ('Marcus', 'The right tool, even at the '
+               'kitchen table.'),
+              ('Lina', 'The right tool is not a pharmacy '
+               'rule. It is what turns a guess into a '
+               'dose.'),
+              ('Marcus', 'So the silver spoon is lovely '
+               'and useless.'),
+              ('Lina', 'Lovely for tea. For medicine, the '
+               'marked one. Same idea as the bench — the '
+               'tool is chosen by the job.'),
+              ('Marcus', 'I am going to measure her next '
+               'dose both ways and show her.'),
+              ('Lina', 'Good. The difference will teach her faster than we can.'),
+              ('Marcus', 'A spoon against a syringe, side by side.'),
+              ('Lina', 'She will see it in one pour.')],
+      pre=dict(kind='choice',
+          rubric='Before you listen, choose the problem with the '
+                 'kitchen spoon.',
+          how='Look at the spoon figure. Decide, then listen.',
+          example='The problem is   a) the colour   b) no two hold '
+                  'the same amount   c) the price.   Answer: b',
+          bank=['the spoon', 'the millilitres', 'the child',
+                'the syringe'],
+          bank_head='The four pieces of the problem',
+          pics=['liquidbottle', 'counttriangle', 'person',
+                'send'],
+          pairs=[('A teaspoon can hold   a) always five ml   b) '
+                  'three to seven ml   c) exactly one '
+                  'dose', 'b'),
+                 ('The difference matters most for   a) an '
+                  'adult   b) a child   c) nobody', 'b'),
+                 ('The pharmacy gives a 5 ml spoon or an   a) '
+                  'oral syringe   b) ordinary spoon   c) '
+                  'cup', 'a')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='A special spoon for medicine. Silver, '
+                       'from a drawer.',
+               pairs=[('But how many millilitres is a '
+                       '____________?', 'spoonful'),
+                      ('A teaspoon can hold three millilitres '
+                       'or ____________.', 'seven'),
+                      ('From the same bottle, the same “one '
+                       '____________”.', 'spoonful'),
+                      ('For a child it can matter a '
+                       '____________.', 'lot'),
+                      ('The right tool is what turns a guess '
+                       'into a ____________.', 'dose'),
+                      ('The tool is chosen by the '
+                       '____________.', 'job')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What does the silver spoon hold?  (nobody '
+                       'knows exactly — “a spoonful”)',
+               pairs=[('What does the silver spoon hold?',
+                       'nobody knows exactly — just “a '
+                       'spoonful”'),
+                      ('Why is that a problem?',
+                       'two spoons give two different doses '
+                       'from the same bottle'),
+                      ('Who does the difference matter most '
+                       'for?',
+                       'a child, where a small difference '
+                       'matters a lot'),
+                      ('What does the pharmacy give instead?',
+                       'a 5 ml spoon or an oral syringe'),
+                      ('What turns a guess into a dose?',
+                       'the right tool, chosen by the job')])),
 ],
 
 speaking=[
- dict(title='Present a tool in thirty seconds', genre='present a structure',
-      rubric='Present one tool of the bench to your group in thirty seconds.',
-      how='Choose one tool. Name it, say what it is used for, how it is used well, and what goes wrong without that care. Thirty seconds, timed. Then the group asks one question.',
-      model=[('You', 'This is the measuring cylinder.'),
-             ('You', 'It is used to measure liquids, against a marked line.'),
-             ('You', 'It is read at eye level, at the bottom of the curve.'),
-             ('You', 'Read from above, it gives a different number — politely.'),
-             ('A listener', 'Why not lift it up to your eyes instead?'),
-             ('You', 'Liquids travel badly. The eyes come down; the glass stays.')],
-      conv=['Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'This is the measuring cylinder.'),
-                  ('L', 'It is used to measure liquids.'),
-                  ('L', 'Read from above, it gives a different number.'),
-                  ('R', 'Why not lift it up to your eyes instead?')],
+ dict(title='The bench, named by job', genre='scripted model',
+      rubric='Name five tools on the bench: what each is for, '
+             'and used to do.',
+      how='Work in pairs. One points at a tool on the bench '
+          'figure; the other says is for + -ing and is used to '
+          '+ verb. Swap after five.',
+      model=[('Partner', 'This flat metal blade.'),
+             ('You', 'The spatula. It is for lifting '
+              'solids.'),
+             ('You', 'It is used to lift tablets without '
+              'touching them.'),
+             ('Partner', 'And this tall marked glass?'),
+             ('You', 'The cylinder. It is for measuring a '
+              'liquid.'),
+             ('You', 'It is used to measure to the line, at '
+              'eye level.')],
+      conv=['Petra Horakova', 'Lina Petrova'],
+      conv_lines=[('L', 'This tray with a corner.'),
+                  ('R', 'The triangle. It is for counting '
+                        'tablets.'),
+                  ('L', 'Used to do what?'),
+                  ('R', 'Used to count without touching '
+                        'them.')],
       frame=[['Change this', 'To this'],
-             ['the measuring cylinder', 'any tool on the bench'],
-             ['read at eye level', 'how your tool is used well'],
-             ['Why not lift it…?', 'any one question'],
-             ['thirty seconds', 'twenty, once it is easy']],
-      fig=F.phrase_box('THE THIRTY-SECOND SHAPE', [
-          ('Name it', ['This is the …']),
-          ('Its job and its manner', ['It is used for … / to …',
-                                      'It is used well when …']),
-          ('Its failure', ['Without that, …'])]),
-      fig_cap='Four moves. A tool is known when its failure can be named.',
-      checklist=['you named the tool and its one job',
-                 'you used is used for or is used to correctly',
-                 'you named the failure, not only the rule',
-                 'you answered the question without the book']),
- dict(title='Explain the care rule with because', genre='explain a process',
-      rubric='Explain to a partner why every tool is rinsed, dried and put back.',
-      how='Your partner asks why after every sentence. Use because at least three times. Then swap and explain why the cylinder is read at eye level.',
-      model=[('You', 'Every tool is rinsed, dried and put back. Every time.'),
-             ('Partner', 'Why rinsed?'),
-             ('You', 'Because the tool remembers the last job, and the next job must not meet it.'),
-             ('Partner', 'Why dried?'),
-             ('You', 'Because a wet cylinder changes the next thing it measures.'),
-             ('Partner', 'And why put back?'),
-             ('You', 'Because a tool with a home is a tool you can find with your eyes shut — and a bench you can check at a glance.')],
+             ['the spatula', 'any tool on the bench'],
+             ['is for lifting', 'its real job, in -ing'],
+             ['is used to lift', 'its real job, as a verb'],
+             ['five tools', 'as many as you can in two '
+              'minutes']],
+      fig=F.phrase_box('THE TWO-PART ANSWER', [
+          ('For', ['It is for lifting solids.']),
+          ('Used to', ['It is used to lift tablets.']),
+          ('Choose', ['For a powder, use the balance.']),
+          ('If unsure', ['What is this one used to do, '
+                         'exactly?']),
+          ('Never', ['“That flat thing.” “The weighing '
+                     'one.”'])]),
+      fig_cap='Two parts, one breath. The honest line is the '
+              'fourth: asking a tool’s job is professional; '
+              'guessing is not.',
+      checklist=['every answer used is for and is used to',
+                 'the -ing and the plain verb were both right',
+                 'an unknown tool got a question, not a guess',
+                 'the speed rose without the grammar breaking']),
+ dict(title='Choosing the tool for the job', genre='choice '
+            'game',
+      rubric='Your partner names a job; you choose the tool and '
+             'say why.',
+      how='Partner: “measure a cough mixture.” You: “the '
+          'cylinder — liquids are measured.” Three jobs each, '
+          'then swap.',
+      model=[('Partner', 'Weigh a powder.'),
+             ('You', 'The balance — powders are weighed, not '
+              'measured.'),
+             ('Partner', 'Count twenty-eight tablets.'),
+             ('You', 'The triangle — fast, and nothing touches '
+              'them.'),
+             ('Partner', 'Crush a tablet for a child.'),
+             ('You', 'The mortar and pestle — and I would '
+              'check that this tablet may be crushed.')],
       frame=[['Change this', 'To this'],
-             ['the care rule', 'the eye-level rule'],
-             ['three whys', 'five whys, for a strong pair'],
-             ['the tool remembers', 'the curve hides its bottom'],
-             ['found with eyes shut', 'the first number never existed']],
-      fig=F.step_sequence('THE CARE RULE, WITH ITS REASONS',
-            ['Rinsed — because the tool remembers the last job.',
-             'Dried — because water changes the next measurement.',
-             'Put back — because a home makes the bench checkable.',
-             'Before and after — because you cannot trust the person before you.'],
-            stop_points=[3],
-            note='The marked line is the honest one, and the exam loves it.'),
-      fig_cap='Each step with its because. The reasons are the lesson.',
-      checklist=['you gave a reason, not only a rule',
-                 'you used because at least three times',
-                 'your reasons were about the next job, not about neatness',
-                 'you could still do it with the book closed']),
- dict(title='The bench round, run by you', genre='be questioned',
-      rubric='Run a one-question bench round with your partner, tool by tool.',
-      how='Point at each tool on the warm-up figure in turn. Your partner must give its name, its job in a used-for sentence, and its failure. You push with and what goes wrong? after every answer. Then swap. The third round, ask about the bench of a pharmacy in your own country: which of these tools would stand on it, and which question would each one answer there?',
-      model=[('You', 'This one.'),
-             ('Partner', 'The balance. It is used for weighing.'),
-             ('You', 'And what goes wrong?'),
-             ('Partner', 'Off level, it lies politely. It must stand level and still.'),
-             ('You', 'Next. This one.'),
-             ('Partner', 'The triangle — counting, in fives, and the hands stay off.')],
-      conv=['Marcus Oyelaran', 'Lina Petrova'],
-      conv_lines=[('L', 'This one.'),
-                  ('R', 'The cylinder. It is used to measure liquids.'),
-                  ('L', 'And what goes wrong?'),
-                  ('R', 'Read from above, it gives a different number.'),
-                  ('L', 'Last one. The bowl.'),
-                  ('R', 'The mortar. Grinding — patiently, in circles.')],
-      conv_cap='Question, answer, push. The quiz does not wait.',
-      cards=[dict(who='Questioner card', brief='Point, do not name. Push every answer with: and what goes wrong? An answer without a failure is half an answer.'),
-             dict(who='Answerer card', brief='Name, job, failure — in that order, in used-for sentences. If you blank, start from the question the tool answers: how heavy, how much, how many.')],
-      fig=F.exchange('THE BENCH ROUND', 'THE QUESTIONER',
-            ['Points at a tool.', 'And what goes wrong?',
-             'Keeps the speed up.', 'Swaps after one round.'],
-            'YOU',
-            ['Name it.', 'Its job, in a used-for sentence.',
-             'Its failure, named.', 'The care rule, if pushed twice.'],
-            note='An answer without a failure is half an answer.'),
-      fig_cap='What each side does. The push is the teaching.',
-      checklist=['every tool got name, job and failure',
-                 'every job used is used for or is used to',
-                 'the push came after every answer, not only the weak ones',
-                 'you kept the speed: the whole bench inside four minutes']),
+             ['weigh a powder', 'any job on the bench'],
+             ['the balance', 'the right tool'],
+             ['powders are weighed', 'the reason'],
+             ['three jobs', 'harder ones each round']],
+      fig=F.contrast('THE JOB AND THE TOOL',
+            'THE JOB', ['measure a liquid',
+                        'weigh a powder',
+                        'count tablets',
+                        'crush a tablet'],
+            'THE TOOL', ['the measuring cylinder',
+                         'the balance',
+                         'the counting triangle',
+                         'the mortar and pestle'],
+            'name the job first', 'then the one right tool'),
+      fig_cap='Name the job, then the tool. Never reach for '
+              'what is nearest.',
+      checklist=['every job was matched to its one tool',
+                 'the reason named measured or weighed',
+                 'the crush answer added a check with the '
+                 'pharmacist',
+                 'no tool was chosen by what was nearest']),
+ dict(title='The spoon, explained to a family',
+      genre='role-play with a task',
+      rubric='A family member measures medicine with a kitchen '
+             'spoon. Explain the right tool, kindly, and give '
+             'the reason.',
+      how='Student A is the family member, warm and sure; '
+          'Student B explains the marked tool and the reason. '
+          'Then swap.',
+      model=[('Family', 'I always use this spoon — it is the '
+              'right size.'),
+             ('You', 'It is a lovely spoon. May I show you '
+              'something?'),
+             ('You', 'Two spoons can hold different amounts, '
+              'so the dose changes.'),
+             ('Family', 'Does that matter for a cough?'),
+             ('You', 'For a child it can matter a lot. This '
+              '5 ml spoon is the line, every time.'),
+             ('Family', 'Five millilitres. I will use this '
+              'one.')],
+      conv=['Lina Petrova', 'a patient’s daughter'],
+      conv_lines=[('L', 'Two spoons hold different '
+                        'amounts.'),
+                  ('R', 'So the dose changes?'),
+                  ('L', 'Every time. This 5 ml one is the '
+                        'same, always.'),
+                  ('R', 'Then we use the 5 ml one.')],
+      cards=[dict(who='Family card 1', brief='You measure a '
+                  'child’s medicine with a soup spoon, '
+                  'because it looks “about right”. The student '
+                  'explains the 5 ml spoon or oral syringe and '
+                  'the reason — and does not laugh at the soup spoon.'),
+             dict(who='Family card 2', brief='You crush your '
+                  'mother’s tablet with the back of a spoon to '
+                  'mix it into food. The student explains the '
+                  'mortar — and routes the may-this-be-crushed '
+                  'question to the pharmacist, deciding nothing '
+                  'alone.')],
+      fig=F.step_sequence('EXPLAINING THE RIGHT TOOL, KINDLY',
+            ['Keep the kitchen tool kind: never laugh at the spoon.',
+             'Name the right tool once, clearly: a 5 ml spoon '
+             'or syringe.',
+             'Give the reason: two spoons, two different '
+             'doses.',
+             'Let them hold it and say the amount back.',
+             'Anything about crushing or changing a form goes '
+             'to the pharmacist.'],
+            stop_points=[4],
+            note='The marked step is the student’s boundary: '
+                 'naming a tool is yours; deciding to crush a '
+                 'medicine is the pharmacist’s.'),
+      fig_cap='Five moves for one tool. The last one is the '
+              'boundary this whole book keeps.',
+      checklist=['the kitchen tool was respected, not laughed at',
+                 'the right tool was named with its job',
+                 'the reason was two spoons, two doses',
+                 'the crushing question went to the '
+                 'pharmacist']),
 ],
 
 reading=[
- dict(title='Textbook: the bench, and the questions it answers', genre='textbook passage',
-      fig=F.form_annotated('THE BENCH, FULLY NAMED', 'THE DISPENSING BENCH',
-            [('The balance', 'how heavy — level and still, or it lies politely'),
-             ('The measuring cylinder', 'how much — eye level, bottom of the curve'),
-             ('The counting triangle', 'how many — in fives, and no hands'),
-             ('The mortar and pestle', 'two powders into one — patiently'),
-             ('The rule over all', 'clean, dry, and put back — before and after')],
-            callouts=[(1, 'the reading the eyes must come down to'),
-                      (4, 'the rule that makes every other rule possible')]),
-      fig_cap='The warm-up figure again, with every question mark answered.',
-      pre=dict(rubric='Look at the figure. Find two things before you read.',
-               how='Thirty seconds. Do not read every word yet.',
-               items=['Which tool’s rule mentions your own eyes?',
-                      'Which rule stands over all the tools at once?']),
+ dict(title='Why the right tool is a safety choice',
+      genre='textbook extract',
+      fig=F.mini_table('EACH TOOL, AND THE GUESS IT REPLACES',
+            ['The tool', 'The guess it removes'],
+            [['the counting triangle', 'counting by warm, marked by hands '
+              'fingers'],
+             ['the spatula', 'lifting tablets by hand'],
+             ['the measuring cylinder', 'pouring a liquid to '
+              '“about there”'],
+             ['the balance', 'guessing a weight'],
+             ['the mortar and pestle', 'crushing unevenly on a '
+              'plate']],
+            highlight=[2]),
+      fig_cap='Five tools, five guesses removed. Each tool is '
+              'the place where a guess becomes a measurement.',
+      pre=dict(rubric='Look at the table. Find two things before '
+                      'you read.',
+               how='Thirty seconds. Do not read every word '
+                   'yet.',
+               items=['Which tool removes the guess of “about '
+                      'there”?',
+                      'What does every tool turn a guess '
+                      'into?']),
       text=[
-       'A dispensing bench looks quiet. Four or five tools, a clear surface, a low shelf. But each tool on it exists to answer one question exactly, and the bench as a whole exists so that nobody ever has to guess. Guessing has a word, and the word is banned here: about. About is the enemy of accurate, and accurate is the bench’s whole religion.',
-       'The balance answers how heavy. It is used for weighing and for nothing else, and it tells the truth on two conditions: it stands level, and it stands still. A balance that is off level does not refuse to work. It gives you a number anyway — a wrong one, politely. That is why the level is checked before the weighing, not after, and why what is weighed is written down at once. The balance has no memory. The paper is its memory.',
-       'The measuring cylinder answers how much. It is used to measure liquids against a marked line, and the liquid makes it harder by curving where it meets the glass. The rule is three words long: bottom, curve, eye level. You bring your eyes down to the mark — never the glass up to your face, because liquids travel badly — and you read the bottom of the curve where it sits on the line. Read from above, the same glass gives a different number, and nothing on the bench will tell you which reading was true. Only the habit knows.',
-       'The counting triangle answers how many. Tablets are poured onto it and counted in fives — fives because they are fast, and because six rows of five stand on the flat field like a picture that can be checked at a glance. The hands never touch the tablets, gloved or not, because a hand carries its whole morning with it, and because a hand that touches has signed what it touched. The spatula moves; the triangle holds; the hands stay home.',
-       'The mortar and its pestle answer the quietest question: how do two powders become one thing? Patiently, and in circles. The work cannot be rushed, and it cannot be half done, because a mixture that is almost mixed is two medicines wearing one name.',
-       'Over all of it stands the oldest rule in the room: clean, dry, and put back — before and after, every time. Rinsed, because every tool remembers its last job. Dried, because a wet cylinder changes the next thing it measures. Put back, because a bench where everything has a home can be checked with one look. The rule is small and it carries the rest: an accurate bench is not a bench with expensive tools. It is a bench with habits.',
-       'Which tools a pharmacy must have, and how they are checked and kept, is set by local law and the pharmacy’s own written rules. The questions the tools answer are the same everywhere: how heavy, how much, how many — and never about.'],
-      source=('The dispensing bench and its equipment, as commonly taught.',
-              'General professional guidance, 2025–2026.'),
-      source_tier='A',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What word is banned at the bench?  (about)',
-               pairs=[('What word is banned at the bench?', 'about'),
-                      ('What is the balance’s memory?', 'the paper'),
-                      ('What is the three-word rule?', 'bottom, curve, eye level'),
-                      ('Why do the hands stay off, even gloved?', 'a hand carries its whole morning'),
-                      ('What is an almost-mixed mixture?', 'two medicines wearing one name'),
-                      ('What makes a bench accurate?', 'habits, not expensive tools')])},
-      post=dict(kind='short', rubric='Why is it built this way? Answer in a few words.',
-               example='Why is the level checked before the weighing?  (an off-level balance lies politely)',
-               pairs=[('Why is the level checked before the weighing?',
-                       'an off-level balance gives a wrong number politely'),
-                      ('Why do the eyes come down, not the glass up?',
-                       'liquids travel badly'),
-                      ('Why fives on the triangle?',
-                       'fast, and the rows make a checkable picture'),
-                      ('Why is the care rule the one that carries the rest?',
-                       'every tool remembers its last job')])),
- dict(title='A case: the number that was read standing up', genre='case',
-      fig=F.form_annotated('WHAT THE SECOND CHECK CAUGHT', 'THE TEACHING DISPENSARY, 11.20',
-            [('The task', 'a liquid measured in the cylinder, for a practice mixture'),
-             ('The reading', 'taken quickly, standing, from above the mark'),
-             ('The record', 'the number written down at once — the right habit'),
-             ('The catch', 'the second check re-read the cylinder at eye level'),
-             ('The gap', 'two readings, one glass — the standing one was wrong'),
-             ('Harm done', 'none — practice mixture, and the check worked')],
-            callouts=[(2, 'one good habit survived the hurry — and it saved the work'),
-                      (3, 'the second check is a habit, not an accusation')]),
-      fig_cap='The reading and its catching, laid out as a record.',
-      pre=dict(rubric='Look at the record. Find two things before you read.',
-               how='Twenty seconds. The case turns on both of them.',
-               items=['Which good habit survived the hurry?',
-                      'What caught the wrong reading?']),
-      text=[
-       'On a Wednesday morning, a student measured a liquid for a practice mixture. The bench was busy, the next class was close, and she read the cylinder the fast way: standing, eyes well above the mark, the curve seen from above. She got a number, and — this matters — she wrote it down at once, as trained. Nothing about the morning looked unusual.',
-       'The mixture moved along the bench. The second check is the teaching dispensary’s standing rule: before anything is used, a colleague’s fresh eyes re-read what the first eyes read. Lina bent down, brought her eyes level with the mark, and read the bottom of the curve. Her number was not the written number.',
-       'Two readings, one glass, one liquid. Nothing had been spilled and nothing added; the liquid had not moved. What differed was the height of two pairs of eyes. The standing reading had seen the curve from above, where it hides its bottom, and had written down the lie the glass politely offered.',
-       'The repair cost one minute. The liquid was re-measured at eye level, by both students in turn, and the two eye-level readings agreed with each other and disagreed with the standing one. The written record kept all three numbers, each with its name — because a record that quietly loses the wrong number also loses the lesson.',
-       'The tutor’s close was short. First: the habit of writing it down at once is what made the catch possible — an unwritten wrong number can never be caught, only repeated. Second: the second check is a habit, not an accusation. It is not there because the first student is doubted. It is there because every pair of eyes, hers and yours and the tutor’s own, reads from its own height. The check is not a person checking a person. It is the bench checking itself.',
-       'And the fast way? It is not faster. The standing reading and its repair cost four minutes. Bending down costs three seconds. The class walked the gap afterwards, slowly, because it is an honest gap that catches honest people. The standing reader was not careless. She was busy, the bench was crowded, and her eyes were where eyes always are: at their own height. That is the point the case keeps. Eye level is not where the eyes go on their own; it is where the habit sends them. A rule that asks the body to move cannot live in the head alone. It lives in the knees, or it does not live. The case went up on the board under five words: the first number never existed. Nobody wrote the student’s name beside them. The lesson was about height, and everybody in the room has a height.'],
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='How was the first reading taken?  (standing, from above)',
-               pairs=[('How was the first reading taken?', 'standing, from above'),
-                      ('Which habit survived the hurry?', 'writing it down at once'),
-                      ('What did Lina do before reading?', 'knelt to eye level'),
-                      ('How many numbers did the record keep?', 'three'),
-                      ('What is the second check not?', 'an accusation'),
-                      ('What five words went on the board?', 'the first number never existed')])},
-      post=dict(kind='short', rubric='What does the case teach? Answer in a few words.',
-               example='Why keep the wrong number in the record?  (losing it loses the lesson)',
-               pairs=[('Why keep the wrong number in the record?',
-                       'a record that loses the wrong number loses the lesson'),
-                      ('What made the catch possible?',
-                       'the number was written down at once'),
-                      ('What is the second check, really?',
-                       'the bench checking itself'),
-                      ('Why is the fast way not faster?',
-                       'the repair cost four minutes; kneeling costs three seconds')])),
- dict(title='Procedure: the care of the bench, between jobs', genre='procedure',
-      fig=F.step_sequence('BETWEEN TWO JOBS',
-            ['Finish the job completely: the number written, the work moved on.',
-             'Rinse every tool the job touched, with clean water.',
-             'Dry each one — a wet tool changes the next measurement.',
-             'Put each tool back in its home, handle the same way round.',
-             'Look once along the bench: clear, dry, everything home. Now begin.'],
-            stop_points=[4],
-            note='The marked step is the point: the look is the check, and it takes two seconds.'),
-      fig_cap='Five steps between jobs. The last one is the one that pays.',
-      pre=dict(rubric='Answer from what you already know.',
-               how='One minute with your partner. The passage will check you.',
-               items=['Why is a tool rinsed even when it looks clean?',
-                      'What does putting tools back in the same place make possible?']),
-      text=[
-       'The care of a bench is done between jobs, which is exactly when nobody feels like doing it. The last job is finished, the next one is waiting, and the tools are only a little used. Every step of the between-time exists because that feeling, repeated for a week, builds a bench nobody can trust.',
-       'First, the finished job is actually finished: the number is written, the work has moved on, and nothing of it remains on the bench. A job that half-remains is the start of two jobs mixing, and two jobs mixing is the one story every pharmacy works never to tell.',
-       'Then the rinse. Every tool the job touched is rinsed with clean water — even the ones that look clean, because looking clean is not the standard. A mortar keeps a memory of its last powder; a cylinder keeps a film of its last liquid on its walls. Clean water costs seconds; what it carries away costs trust. The rinse is not for the tool you see. It is for the residue you cannot see.',
-       'Then the drying, which feels like too much care and is not. A wet cylinder does not measure your liquid; it measures your liquid and yesterday’s water together, and it quietly thins whatever it touches. Dry is not about neatness. Dry is a condition of accuracy, the same way level is for the balance.',
-       'Then each tool goes home — the same place, the same way round, every time. This is the step that looks like neatness and is actually speed and safety at once. A bench where everything has a home can be read in one look: what is out is in use, what is missing is in the wrong place, and a stranger to the bench — a new student, a colleague, a visitor — can check it as fast as its owner can. The same-way-round rule sounds strict until the first dark winter evening: a hand that knows where the handle waits can work while the eyes are busy elsewhere.',
-       'Last, the look. Two seconds, end to end: clear, dry, everything home. The look is the whole system paying out. A bench that passes the look is ready for any job; a bench that fails it tells you exactly where, before anything is on it that matters. A visitor can test this in any pharmacy: ask to see the bench between jobs, and the between-time will tell more than the newest tool ever could.',
-       'How often deeper cleaning happens, and what is written where, is set by each pharmacy’s own written rules. The between-jobs care is the same everywhere, because the reason is the same everywhere: the next job needs a bench with no history.'],
-      source=('Bench and equipment care, as commonly taught.',
-              'General professional guidance, 2025–2026.'),
+       'A new student on a dispensing bench sees a crowd of '
+       'objects and a simple question comes to mind: why so '
+       'many, when I have two perfectly good hands? It is a '
+       'fair question, and the answer is the key to the whole '
+       'unit. Every tool on the bench exists at exactly the '
+       'point where a human hand stops being accurate enough '
+       'for medicine. The bench is not a set of '
+       'objects. It is a set of answers to the hand’s '
+       'weaknesses.',
+       'Consider counting. A hand can count tablets perfectly '
+       'well; children do it. But a hand that counts tablets '
+       'also touches them, and a hand carries warmth, a little oil, and sometimes more. For the tablets you '
+       'will swallow yourself, none of that matters. For a '
+       'stranger’s medicine, handled dozens of times a day, '
+       'it matters a great deal. The counting triangle lets you count just as fast and touch nothing. It can be wiped clean between one medicine and the next, so nothing passes from one patient to another.',
+       'Consider measuring a liquid. The eye is easily wrong. A liquid poured to “about there” in an ordinary cup can be a third too much or too little — and the person pouring will feel quite sure they got it right. The measuring cylinder removes the feeling '
+       'and replaces it with a line. Read at eye level, at '
+       'the bottom of the curved surface, the line is the '
+       'same amount every time, for every person who reads '
+       'it. The cylinder does not make you more careful; it '
+       'makes carefulness unnecessary, which is better, '
+       'because carefulness is the first thing a busy day '
+       'takes away.',
+       'Consider weight. Here the hand is not merely '
+       'not exact; it is helpless. Nobody can feel the '
+       'difference between ninety and a hundred milligrams in one hand. A weight is not something a hand can '
+       'estimate at all, only invent. The balance turns an '
+       'impossible guess into a plain number, and a number is '
+       'something that can be checked, recorded, and trusted '
+       'by the next person in the chain. Much of what a '
+       'pharmacy does safely, it does because somewhere a '
+       'guess was turned into a number that others could '
+       'see.',
+       'The pattern repeats across the whole bench. The '
+       'spatula removes the hand from the solid. The mortar '
+       'crushes the same way every time, where a spoon on a '
+       'plate crushes differently in every kitchen. Even the '
+       'glass box around the balance has a reason: a breath '
+       'of moving air is enough to shift a reading, so the '
+       'box holds the air still. Nothing on the bench is '
+       'there by tradition. Each object earns its place by '
+       'removing one specific way a hand can be wrong.',
+       'So the deepest lesson of this unit is not a list of '
+       'tools. It is a habit of mind: choose the tool by the '
+       'job, never by what is nearest. The nearest thing is '
+       'usually the hand, and the hand is exactly what the '
+       'bench was built to improve on. When you reach past a '
+       'convenient spoon for the marked cylinder, or past '
+       'your fingers for the spatula, you are not being '
+       'too careful. You are doing the one thing that separates a dose from a guess. On the other end of that choice is a person who will never know how close their medicine came to being roughly right.'],
+      source=('Dispensing equipment exists to achieve accuracy '
+              'and prevent contamination; correct tool '
+              'selection is a core competency.',
+              'Standard dispensing practice, 2025–2026.'),
       source_tier='B',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='When is the care of a bench done?  (between jobs)',
-               pairs=[('When is the care of a bench done?', 'between jobs'),
-                      ('What is not the standard?', 'looking clean'),
-                      ('What does a mortar keep?', 'a memory of its last powder'),
-                      ('What does a wet cylinder measure?', 'your liquid plus yesterday’s water'),
-                      ('What can a homed bench be read in?', 'one look'),
-                      ('What does the next job need?', 'a bench with no history')])},
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What does the new student ask?  (why so '
+                       'many tools, when I have hands?)',
+               pairs=[('What does the new student ask?',
+                       'why so many tools, when I have two '
+                       'hands?'),
+                      ('What is the bench, really?',
+                       'a set of answers to the hand’s '
+                       'weaknesses'),
+                      ('What does a counting hand leave on '
+                       'tablets?',
+                       'warmth, a little oil, and sometimes '
+                       'more'),
+                      ('What does the cylinder replace a '
+                       'feeling with?',
+                       'a line, read the same way every '
+                       'time'),
+                      ('Why is the hand helpless at weight?',
+                       'nobody can feel ninety against a '
+                       'hundred milligrams'),
+                      ('What is the deepest lesson?',
+                       'choose the tool by the job, not by '
+                       'what is nearest')])},
+      post=dict(kind='short', rubric='Why is it built this way? '
+                                     'Answer in a few words.',
+               example='Why is the triangle better than '
+                       'fingers?  (fast, and nothing touches '
+                       'the tablet)',
+               pairs=[('Why is the triangle better than '
+                       'fingers?',
+                       'just as fast, and nothing from the '
+                       'hand touches the tablet'),
+                      ('Why does the cylinder beat a feeling?',
+                       'carefulness fades on a busy day; a '
+                       'line does not'),
+                      ('Why turn a weight into a number?',
+                       'a number can be checked, recorded and '
+                       'trusted'),
+                      ('Why is the glass box around the '
+                       'balance?',
+                       'moving air shifts a reading; the box '
+                       'holds it still')])),
+ dict(title='The same job, two benches', genre='annotated '
+            'scene',
+      fig=F.contrast('ONE JOB, TWO WAYS',
+            'THE NEAREST-THING BENCH', ['Count with fingers — '
+                                        'they are right '
+                                        'there.',
+                                        'Pour to “about there” '
+                                        'in a cup.',
+                                        'Guess the weight; it '
+                                        'looks right.',
+                                        'Crush with a spoon on '
+                                        'a plate.'],
+            'THE RIGHT-TOOL BENCH', ['Count on the triangle; '
+                                     'touch nothing.',
+                                     'Measure to the line, at '
+                                     'eye level.',
+                                     'Weigh on the balance; '
+                                     'read the number.',
+                                     'Crush in the mortar, the '
+                                     'same way each time.'],
+            'fast, and a guess', 'as fast, and a '
+            'measurement'),
+      fig_cap='The same four jobs on two benches. The tools do '
+              'not cost time — they cost a guess.',
+      pre=dict(rubric='Look at the two benches. Find three '
+                      'things.',
+               how='Twenty seconds. You will read about each '
+                   'one next.',
+               items=['what the nearest-thing bench reaches '
+                      'for',
+                      'what the right-tool bench reaches for',
+                      'what the difference actually costs']),
+      text=[
+       'Imagine two students given the same four jobs: count '
+       'twenty-eight tablets, measure ten millilitres of a '
+       'mixture, weigh two hundred milligrams of a powder, '
+       'and crush one tablet. They have the same medicines, '
+       'the same time, and the same good intentions. The only '
+       'difference is what each one reaches for, and that '
+       'difference decides whether four doses leave the bench '
+       'or four guesses do.',
+       'The first student reaches for the nearest thing, '
+       'which is almost always the hand or something '
+       'hand-like. Fingers count the tablets quickly, warm and marked by the skin. A cup measures the mixture to about the right level. The powder looks like two '
+       'hundred milligrams, more or less. The back of a spoon '
+       'crushes the tablet on a saucer. Every job is done, '
+       'and done fast, and if you watched from across the '
+       'room it would look like skilled work. Nothing '
+       'visible has gone wrong.',
+       'But look closely at what has actually been produced. '
+       'The tablet count is probably right, and the tablets '
+       'now carry whatever was on the fingers. The mixture is '
+       'measured to a feeling, and feelings vary by a third '
+       'without anybody noticing. The powder is an invented '
+       'weight that no two people would invent the same way. '
+       'The crushed tablet is a different fineness from the '
+       'one the next student would make. Four jobs, four '
+       'small doubts, each one unseen and each one '
+       'travelling home with a patient.',
+       'The second student reaches past the nearest thing '
+       'every time. The triangle counts the tablets and '
+       'touches nothing. The cylinder measures the mixture to '
+       'a line that means the same to everyone. The balance '
+       'weighs the powder to a number that can be read aloud '
+       'and written down. The mortar crushes the tablet the '
+       'same way it has crushed tablets for a thousand years. '
+       'The work takes the same few minutes, but what leaves '
+       'the bench is four measurements, not four guesses.',
+       'The important thing is how little separates the two '
+       'students. They are equally skilled, equally kind, '
+       'equally quick. The entire difference is a habit: '
+       'whether, when a job appears, the mind goes first to '
+       'the job or first to the nearest object. The '
+       'nearest-thing student is not lazy or careless. They '
+       'are doing exactly what untaught habit does, which '
+       'is to use the hand, because the hand is always there '
+       'and has always worked for everything else in life.',
+       'This is why the grammar of this unit matters more '
+       'than it looks. Is for lifting, is used to weigh — '
+       'these little phrases train the mind to meet a tool '
+       'with its job attached, and to meet a job with its '
+       'tool. Say them enough and the habit forms: the job '
+       'comes first, the right tool second, and the nearest '
+       'thing does not get a vote. That habit, built on a '
+       'teaching bench where mistakes are free, is the one '
+       'that stands between a real patient and a benchful of '
+       'roughly right care.'],
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What is the only difference between the '
+                       'students?  (what each reaches for)',
+               pairs=[('What is the only difference between '
+                       'the students?',
+                       'what each one reaches for'),
+                      ('What does the first student reach '
+                       'for?',
+                       'the nearest thing — the hand or '
+                       'something hand-like'),
+                      ('Why does the first bench look '
+                       'skilled?',
+                       'every job is done, and done fast'),
+                      ('What has the first bench really '
+                       'produced?',
+                       'four small, unseen '
+                       'doubts'),
+                      ('What does the second student reach '
+                       'past?',
+                       'the nearest thing, every time'),
+                      ('What is the entire difference?',
+                       'a habit: job first, or nearest object '
+                       'first')])},
+      post=dict(kind='short', rubric='What is missing? Write '
+                                     'what the right-tool bench '
+                                     'does instead.',
+               example='“Fingers count the tablets.”  (the '
+                       'triangle counts and touches '
+                       'nothing)',
+               pairs=[('“Fingers count the tablets.”',
+                       'the triangle counts and touches '
+                       'nothing'),
+                      ('“A cup measures the mixture.”',
+                       'the cylinder measures to a line, at '
+                       'eye level'),
+                      ('“The powder looks about right.”',
+                       'the balance weighs it to a number'),
+                      ('“The back of a spoon crushes it.”',
+                       'the mortar crushes it the same way '
+                       'each time')])),
+ dict(title='The tool is chosen by the job', genre='explainer',
+      fig=F.step_sequence('HOW A TOOL EARNS ITS PLACE',
+            ['Name the job first: measure, weigh, count, '
+             'crush.',
+             'Ask what the hand does badly at that job.',
+             'Reach for the tool made for exactly that.',
+             'Clean it, so nothing passes to the next '
+             'medicine.',
+             'When unsure, ask — never reach for the '
+             'nearest.'],
+            note='Five steps that put the job before the '
+                 'object. The last one is the honest one.'),
+      fig_cap='A tool earns its place by the job it does '
+              'better than a hand — never by being nearest.',
+      pre=dict(rubric='Before you read: one minute with your '
+                      'partner.',
+               how='Answer in your own words. Then read, and '
+                   'compare with the tools people reach for at '
+                   'home in your own country.',
+               items=['When did reaching for the nearest thing '
+                      'go wrong for you?',
+                      'What would the right tool have '
+                      'changed?']),
+      text=[
+       'There is a sentence that sums up this whole unit, worth carrying out of the classroom. The tool is chosen by the job, not by what is nearest. It '
+       'sounds obvious, and it is the opposite of what '
+       'untaught hands do all day. Untrained hands reach for '
+       'the nearest thing, because the nearest thing is fast '
+       'and usually good enough. On a dispensing bench, '
+       '“usually good enough” is exactly the standard that '
+       'medicine cannot accept.',
+       'Start with why the nearest thing is so tempting. It '
+       'is quick: no walking, no searching, no cleaning a '
+       'tool you then have to put away. It is familiar: you '
+       'have used your hands and ordinary spoons your whole '
+       'life, and they have never obviously failed. And it is '
+       'unseen when it goes wrong: a dose measured with '
+       'the wrong spoon does not look wrong, taste wrong, or '
+       'announce itself. All three of these — fast, familiar, '
+       'unseen — pull the hand toward the nearest object '
+       'and away from the right tool.',
+       'Now set against that the one advantage of the right '
+       'tool, which outweighs all three: it is made for the '
+       'job and nothing else. A measuring cylinder has no purpose but to measure a liquid to a line. So everything about it — the shape, the markings, the eye-level reading — is built to make that one job accurate. A spatula is useless for '
+       'almost everything, which is precisely why it is '
+       'perfect for lifting a solid without touching it. The '
+       'narrowness of a tool is not a limitation. It is the '
+       'source of its accuracy.',
+       'This is why the grammar is worth the drill. Is for '
+       'lifting ties the tool to a single job in your mind. '
+       'Is used to weigh does the same from the other '
+       'direction. When you have said these phrases enough, a '
+       'strange and useful thing happens: you stop seeing a '
+       'bench of objects and start seeing a bench of jobs '
+       'with tools attached. A job appears — measure this — '
+       'and the cylinder comes to mind before your hand '
+       'reaches for a cup. The grammar has trained the '
+       'habit.',
+       'There is also an honest limit to build in, and the '
+       'unit insists on it. Choosing the right tool is the '
+       'student’s job; deciding whether a medicine may be '
+       'crushed, split or changed at all is not. A mortar will easily crush any tablet. But some tablets must never be crushed, because crushing destroys the shell that makes them work. And whether this tablet may be crushed is a pharmacist’s question, answered from the reference shelf. The presence of a mortar decides nothing. The right '
+       'tool makes a job accurate; it does not make the job '
+       'allowed.',
+       'So carry the sentence with you, into the hospital, into the kitchen at home, wherever a small measuring job '
+       'appears: the tool is chosen by the job. Reach past '
+       'the nearest thing. Ask when you are not sure. And remember what the whole crowded bench is for. With its blades and glasses and stone bowls, it says one quiet thing to every patient who will never see it: your medicine was measured, not guessed.'],
+      source=('Equipment selection and technique are taught as '
+              'safety behaviours; the correct tool is chosen '
+              'for the task, with handling decisions referred '
+              'to the pharmacist.',
+              'Standard pharmacy-education practice, '
+              '2025–2026.'),
+      source_tier='A',
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What is the sentence that sums up the '
+                       'unit?  (the tool is chosen by the '
+                       'job)',
+               pairs=[('What is the sentence that sums up the '
+                       'unit?',
+                       'the tool is chosen by the job, not by '
+                       'what is nearest'),
+                      ('Why is the nearest thing tempting?',
+                       'it is fast, familiar, and unseen '
+                       'when it goes wrong'),
+                      ('What is the one advantage of the '
+                       'right tool?',
+                       'it is made for the job and nothing '
+                       'else'),
+                      ('Why is a tool’s narrowness good?',
+                       'it is the source of its accuracy'),
+                      ('What does the grammar train?',
+                       'the habit — job first, tool '
+                       'attached'),
+                      ('What is not the student’s decision?',
+                       'whether a medicine may be crushed or '
+                       'changed')])},
       post=dict(kind='tf',
-          rubric='True or false? If it is false, write the correction in six words or fewer.',
-          how='Then say which step the pharmacies in your own country would call the hardest to keep.',
-          example='The rinse is for the tool you can see.  —  false (for the residue you cannot)',
-          bank=['finished means gone', 'rinse the clean-looking too', 'dry is accuracy',
-                'a home for every tool', 'the two-second look'],
-          bank_head='The five steps, in five phrases',
-          pics=['tick', 'water', 'cylinder', 'shelfunit'],
-          pairs=[('A job that half-remains starts two jobs mixing.', 'true'),
-                 ('Tools that look clean can skip the rinse.', 'false — looking clean is not the standard'),
-                 ('Drying is about neatness.', 'false — dry is a condition of accuracy'),
-                 ('A homed bench can be checked by a stranger.', 'true'),
-                 ('The final look takes about a minute.', 'false — two seconds, end to end')])),
+          rubric='True or false? If it is false, write the '
+                 'correction in ten words or fewer.',
+          how='Then say the tool-is-chosen-by-the-job idea in '
+              'your own words.',
+          example='A tool’s narrowness is a limitation.  —  '
+                  'false: it is the source of its accuracy',
+          bank=['the nearest thing', 'the right tool', 'the '
+                'grammar', 'the boundary'],
+          bank_head='The four ideas of the reading',
+          pics=['person', 'tick', 'pen', 'balance'],
+          pairs=[('The nearest thing is tempting because it '
+                  'is fast and familiar.', 'true'),
+                 ('The right tool is good because it does '
+                  'many jobs.',
+                  'false — it is made for one job and nothing '
+                  'else'),
+                 ('A tool’s narrowness is the source of its '
+                  'accuracy.', 'true'),
+                 ('Choosing the tool and deciding to crush '
+                  'are the same job.',
+                  'false — crushing decisions belong to the '
+                  'pharmacist'),
+                 ('The grammar trains the habit to meet a '
+                  'job with its tool.', 'true')])),
 ],
 
 writing=[
- dict(title='Three tool cards', genre='tool cards',
-      rubric='Write the bench card for three tools: name, job, manner, failure.',
-      how='Use the model. Each card is four short lines. The job line uses is used for or is used to; the failure line names what goes wrong, not who went wrong.',
-      fig=F.mini_table('WHAT THE FOUR LINES CARRY', ['Line', 'Carries'],
-            [['the name', 'the tool, named so the telephone understands'],
-             ['the job', 'is used for … / is used to …'],
-             ['the manner', 'how it is used well — the rule'],
-             ['the failure', 'what goes wrong without the rule']],
-            highlight=[3]),
-      fig_cap='Four lines per tool. The failure line is the one exams ask for.',
-      model=['THE MEASURING CYLINDER',
-             'It is used to measure liquids, against a marked line.',
-             'Read at eye level, at the bottom of the curve.',
-             'Read from above, it gives a different number — politely.'],
-      scaffold=['The name, in capitals', 'The job, in a used-for frame',
-                'The manner: its one rule', 'The failure, named exactly'],
-      checklist=['each card has all four lines, in order',
-                 'every job line uses is used for or is used to',
-                 'every failure names what goes wrong, not who',
-                 'a stranger could run the bench from your three cards']),
- dict(title='The care rule, written for the wall', genre='wall notice',
-      rubric='Write the between-jobs care rule as a five-line wall notice.',
-      how='Use the model. Each line is an instruction a tired reader can follow: verb first, no reasons on the wall — the reasons live in your head, from reading 3.',
-      fig=F.form_annotated('A NOTICE THAT WORKS', 'ON THE WALL, OVER THE BENCH',
-            [('Shape', 'five lines, verb first, eight words or fewer'),
-             ('Order', 'finish — rinse — dry — put back — look'),
-             ('Voice', 'plain instructions; no please, no reasons'),
-             ('The test', 'followable at the end of a long day'),
-             ('Not the place for', 'explanations — they live in the training'),
-             ('The last line', 'the two-second look that checks all the others')],
-            callouts=[(2, 'a notice that explains has stopped instructing'),
-                      (5, 'the look is the system paying out')]),
-      fig_cap='The craft of a wall notice: short, ordered, verb-first.',
-      model=['FINISH THE JOB: NUMBER WRITTEN, WORK MOVED ON.',
-             'RINSE EVERY TOOL THE JOB TOUCHED.',
-             'DRY EACH ONE — EVERY TIME.',
-             'PUT EACH TOOL BACK IN ITS HOME.',
-             'LOOK ONCE: CLEAR, DRY, EVERYTHING HOME.'],
-      scaffold=['Finish …', 'Rinse …', 'Dry …', 'Put back …',
-                'Look …'],
-      checklist=['five lines, in the working order',
-                 'every line starts with its verb',
-                 'no line carries a reason or a please',
-                 'the last line is the look, and it closes the circle']),
- dict(title='The second-check report', genre='check report',
-      rubric='Write the four-line report of the standing-reading case.',
-      how='Use the model and the case from reading 2. Report what was read, what the second check found, what was done, and what the record kept — and keep the story of all three readings without writing any number.',
-      fig=F.form_annotated('A CHECK, REPORTED', 'SECOND-CHECK REPORT',
-            [('First reading', 'taken standing, from above the mark; written at once'),
-             ('Second check', 're-read at eye level; did not agree'),
-             ('Action', 're-measured at eye level, twice; the two agreed'),
-             ('The record', 'kept all three readings, each with its name'),
-             ('By', 'L. Petrova, with M. Oyelaran, 11.20'),
-             ('The lesson line', 'the first number never existed')],
-            callouts=[(3, 'the record keeps the wrong reading — that is the craft'),
-                      (5, 'five words that close the report')]),
-      fig_cap='Four lines and a lesson. The report is the case, written down.',
-      model=['First reading taken standing, from above the mark; written down at once.',
-             'Second check re-read the cylinder at eye level and did not agree.',
-             'Re-measured at eye level by both; the two eye-level readings agreed. The record keeps all three, each with its name.',
-             'L. Petrova, with M. Oyelaran, 11.20. The first number never existed.'],
-      scaffold=['What was read, and how', 'What the check found',
-                'What was done, and what agreed', 'The record, the names, the lesson'],
-      checklist=['the first reading’s manner is named, without blame',
-                 'the disagreement is stated as a fact',
-                 'the record line says the wrong reading was kept, and why that matters',
-                 'two names and a time close the report']),
+ dict(title='The tool card', genre='reference card',
+      rubric='Write a card for one bench tool: name, what it is '
+             'for, what it is used to do, the job it suits, and '
+             'its cleaning.',
+      how='Five lines, one tool. Choose a tool nobody else at '
+          'your table chose.',
+      fig=F.form_annotated('THE CARD, LINE BY LINE', 'FIVE '
+            'LINES',
+            [('Name', 'the measuring cylinder'),
+             ('Is for', 'is for measuring a liquid to a line'),
+             ('Is used to', 'is used to measure at eye level'),
+             ('Job', 'liquids — measured, not weighed'),
+             ('Clean', 'rinse between medicines')],
+            callouts=[(1, 'is for takes the -ing form'),
+                      (2, 'is used to takes the plain verb')]),
+      fig_cap='Five lines that hold everything this unit knows '
+              'about one tool.',
+      model=['The measuring cylinder.',
+             'It is for measuring a liquid to a line.',
+             'It is used to measure at eye level, at the bottom '
+             'of the curve.',
+             'The job: liquids are measured, not weighed.',
+             'Clean: wash between medicines.'],
+      scaffold=['The name', 'Is for + -ing', 'Is used to + '
+                'verb', 'The job it suits', 'The cleaning'],
+      checklist=['is for took the -ing form',
+                 'is used to took the plain verb',
+                 'the job named measured or weighed',
+                 'the cleaning line was present']),
+ dict(title='The job-and-tool table', genre='table',
+      rubric='Build a table of five jobs and the one tool each '
+             'needs, with the reason.',
+      how='Three columns: the job, the tool, and why that tool '
+          'and not the hand.',
+      fig=F.mini_table('JOB, TOOL, REASON',
+            ['Job', 'Tool and reason'],
+            [['count tablets', 'triangle — fast, and nothing '
+              'touches them'],
+             ['measure a liquid', 'cylinder — a line, not a '
+              'feeling'],
+             ['weigh a powder', 'balance — a number, not a '
+              'guess'],
+             ['lift a solid', 'spatula — no fingers on it'],
+             ['crush a tablet', 'mortar — the same way every '
+              'time']],
+            highlight=[2]),
+      fig_cap='Five jobs, five tools, five reasons. The '
+              'highlighted one turns a guess into a number.',
+      model=['Count tablets → the triangle: fast, and nothing '
+             'from the hand touches them.',
+             'Measure a liquid → the cylinder: a line, read '
+             'the same way every time.',
+             'Weigh a powder → the balance: a number, not a '
+             'guess.',
+             'Lift a solid → the spatula: no fingers on the '
+             'medicine.'],
+      scaffold=['The counting job', 'The measuring job', 'The '
+                'weighing job', 'The lifting job'],
+      checklist=['every job had exactly one tool',
+                 'every row gave a reason',
+                 'the reason beat the hand, not just named '
+                 'the tool',
+                 'measured and weighed were used correctly']),
+ dict(title='The kitchen-table sentence', genre='one sentence, '
+            'twice',
+      rubric='Write the same advice twice: once for a bench '
+             'note, once for a family at home.',
+      how='Take one tool. Write the bench line with is used to. '
+          'Then, in your own words, write the kind sentence '
+          'that gives a family the reason without a lecture.',
+      fig=F.contrast('ONE IDEA, TWO ROOMS',
+            'FOR THE BENCH', ['The cylinder is used to '
+                              'measure to a line.',
+                              'Exact, and said plainly.',
+                              'No warmth needed.'],
+            'FOR THE KITCHEN TABLE', ['Two spoons can hold '
+                                      'different amounts, so '
+                                      'the dose changes.',
+                                      'This 5 ml spoon is the '
+                                      'same, every time.',
+                                      'The reason arrives '
+                                      'without a lecture.'],
+            'the exact word for the work', 'the kind word for '
+            'the kitchen'),
+      fig_cap='The same idea, dressed for two rooms. A '
+              'professional owns both sentences.',
+      model=['Bench: the measuring cylinder is used to measure '
+             'a liquid to a line.',
+             'Kitchen table: two spoons can hold different '
+             'amounts, so the dose changes — this 5 ml spoon '
+             'is the same, every time.'],
+      scaffold=['The bench line, with is used to', 'The '
+                'kitchen line, kind, with the reason'],
+      checklist=['the bench line used is used to',
+                 'the kitchen line gave the two-spoons reason',
+                 'neither sentence laughed at the family tool',
+                 'both pointed to the same marked tool']),
 ],
 
-review_intro='Five activities, one for each skill. None of them repeats a task you have already done: the terms are the same, the sentences are new. Do them in order. They take twenty minutes.',
+review_intro='Five activities, one for each skill. None of them '
+             'repeats a task you have already done: the terms are '
+             'the same, the sentences are new. Do them in order. '
+             'They take twenty-five minutes.',
 review=[
- dict(skill='reading', title='The care of the bench, in order',
-   kind='order', rubric='Put the five steps of the between-jobs care in order.',
-   how='Then say which step the busiest bench you can imagine would be most tempted to cut.',
-   example='Finish the job completely.  —  1',
-   bank=['finish', 'rinse', 'dry', 'put back', 'look'],
-   bank_head='The five steps these lines name',
-   pics=['tick', 'water', 'shelfunit', 'ear'],
-   pairs=[('Finish the job: number written, work moved on.', '1'),
-          ('Rinse every tool the job touched.', '2'),
-          ('Dry each one — a wet tool changes the next job.', '3'),
-          ('Put each tool back in its home.', '4'),
-          ('Look once along the bench, end to end.', '5')],
-   fig=F.step_sequence('THE CARE, ONCE IT IS IN ORDER',
-     ['Finished.', 'Rinsed.', 'Dried.', 'Home.', 'The look — and begin.'],
-     stop_points=[4],
-     note='The marked step is the two seconds that check all the others.'),
-   fig_cap='The care, once it is in the right order.'),
- dict(skill='listening', title='Four things from 5.3 that you did not write down',
-   kind='choice', rubric='Listen to 5.3 once more and circle a, b or c.',
-   how='You do not need the transcript. One listening is enough. These are not the questions you answered in part 5.',
-   example='The question arrived   a) by telephone   b) in writing   c) shouted.   Answer: b',
-   bank=['the written question', 'the coat', 'the little field', 'the balance’s memory'],
-   bank_head='The four small things to listen for this time',
-   pics=['pen', 'hand', 'counttriangle', 'book'],
-   pairs=[('Marcus’s question arrived   a) in writing   b) by telephone   c) out loud in class', 'a'),
-          ('Among the things the gloves touched was   a) his coat   b) his hair   c) the door', 'a'),
-          ('Six rows of five stand like   a) a wall   b) a little field   c) a queue', 'b'),
-          ('The balance writes   a) everything   b) nothing — you do, at once   c) slowly', 'b')],
-   fig=F.mini_table('WHAT YOU ARE LISTENING FOR THIS TIME',
+ dict(skill='reading', title='Solid or liquid?',
+   kind='sort', rubric='Sort the jobs: write S for a tool that '
+                       'works on a solid and L for one that '
+                       'works on a liquid.',
+   columns=('S', 'L'),
+   how='The test is what the tool handles, not its shape. Then '
+       'name the tool for two of them.',
+   example='weighing a powder  —  S',
+   bank=['handles a solid', 'handles a liquid', 'weighed or '
+         'counted', 'measured'],
+   bank_head='What each tool handles',
+   pics=['tabletpill', 'liquidbottle', 'balance', 'counttriangle'],
+   pairs=[('weighing a powder', 'S'),
+          ('measuring a mixture', 'L'),
+          ('counting tablets', 'S'),
+          ('measuring drops to a line', 'L'),
+          ('lifting a tablet', 'S'),
+          ('pouring a solution', 'L')],
+   fig=F.mini_table('SORTING BY WHAT IT HANDLES',
      ['Not this', 'But this'],
-     [['why the triangle wins', 'how the question arrived'],
-      ['the counting rhythm', 'what the rows look like'],
-      ['one tool, one question', 'what the balance cannot do']]),
-   fig_cap='The same recording, listened to for different things.'),
- dict(skill='speaking', title='The bench, presented from its failures',
-   rubric='Present the whole bench by naming only what goes wrong at each tool.',
-   how='Thirty seconds: do not name any tool — instead say, for each one, its failure. Your group guesses which tool each failure belongs to. Two minutes to prepare, then run it from memory.',
-   model=['This one lies politely when it is off level: the balance.',
-          'This one hides the bottom of the curve from above: the cylinder.',
-          'This one is ruined by one touching hand: the triangle.',
-          'This one keeps a memory of its last powder: the mortar.',
-          'And the whole bench fails on one word: about.'],
-   checklist=['every failure pointed at exactly one tool',
-              'the group could name each tool from its failure',
-              'the last line was the banned word',
-              'you kept the bench’s order, left to right'],
-   fig=F.conversation('THE FAILURE ROUND',
-     dict(name='You', role='naming the failures', skin='2', hair='black',
-          style='short', tunic='teal'),
-     dict(name='Your group', role='guessing the tools', skin='4', hair='brown',
-          style='tied', tunic='blue'),
-     [('L', 'This one lies politely when it is off level.'),
-      ('R', 'The balance.'),
-      ('L', 'This one hides the bottom of its curve from above.'),
-      ('R', 'The cylinder.'),
-      ('L', 'This one keeps a memory of its last powder.'),
-      ('R', 'The mortar.')],
-     note='A tool is truly known when its failure can be named.'),
-   fig_cap='The bench, taught backwards: failures first, tools second.'),
- dict(skill='writing', title='Two definitions and one difference',
-   rubric='Define to weigh and to measure, then write one sentence on how they differ.',
-   how='Use the lecture from listening 5.1. The difference sentence must use how heavy and how much. Ten minutes.',
-   model=['To weigh is to find how heavy something is, on a balance that stands level and still.',
-          'To measure is to find how much there is, against a marked line, at eye level.',
-          'Weighing answers how heavy; measuring answers how much; and the bench never lets one tool answer both.'],
-   scaffold=['To weigh is …', 'To measure is …',
-             'Weighing answers …; measuring answers …; and …'],
-   checklist=['both definitions carry the tool and its condition',
-              'the third sentence uses how heavy and how much',
-              'the sentence ends with the one-tool-one-job rule',
-              'an examiner could mark it without asking you anything'],
-   fig=F.mini_table('THE PAIR, SIDE BY SIDE',
-     ['', 'To weigh', 'To measure'],
-     [['Answers', 'how heavy', 'how much'],
-      ['Tool', 'the balance', 'the cylinder'],
-      ['Condition', 'level and still', 'eye level, bottom of the curve']],
-     highlight=[0]),
-   fig_cap='The table to write from. The contrast line is the first row.'),
- dict(skill='reading', title='Which of these is accurate work, and which is about?',
-   kind='sort', rubric='Write A for accurate work and B for about.',
-   columns=('A', 'B'),
-   how='Accurate work follows the tool’s rule and writes the number down. About trusts the eye, the memory or the hurry. Then say the about a good student is most tempted by, and what the bench rule says to it.',
-   example='Read at eye level, written down at once.  —  A',
-   bank=['the rule followed', 'written at once', 'trusted the eye', 'trusted the hurry'],
-   bank_head='The marks of the two kinds',
-   pics=['cylinder', 'pen', 'cross', 'clock'],
-   pairs=[('Read at eye level, written down at once.', 'A'),
-          ('That looks like roughly the right amount.', 'B'),
-          ('Counted in fives, twice, on the triangle.', 'A'),
-          ('Counted once, by hand — the gloves were fresh.', 'B'),
-          ('The level checked before the weighing.', 'A'),
-          ('The number remembered until the end of the job.', 'B')],
-   fig=F.contrast('TWO STUDENTS AT ONE BENCH',
-     'ABOUT', ['Roughly right, by eye.', 'Counted once, from memory.', 'Written up later.'],
-     'ACCURATE', ['At eye level, on the mark.', 'In fives, twice, no hands.',
-                  'Written down at once.'],
-     'Faster today, and unprovable tomorrow.', 'Three seconds slower, and true for years.'),
-   fig_cap='Both students mean well. Only one of them can be checked.'),
+     [['is it big or small?', 'does it handle a solid or a '
+       'liquid?'],
+      ['is it metal or glass?', 'is the job weighing or '
+       'measuring?'],
+      ['is it nearest?', 'is it the tool made for the job?']]),
+   fig_cap='Tools sort by what they handle, not by what they '
+           'are made of.'),
+ dict(skill='listening', title='Four small things from 5.2',
+   kind='choice', rubric='Listen to 5.2 once more and circle a, '
+                         'b or c.',
+   how='You do not need the transcript. One listening is '
+       'enough. These are not the questions from part 5.',
+   example='The game goes along the   a) shelf   b) bench   c) '
+           'counter.   Answer: b',
+   bank=['the blade', 'the glass', 'the box', 'the bowl'],
+   bank_head='The four tools to listen for this time',
+   pics=['spoon5', 'counttriangle', 'balance', 'mortar'],
+   pairs=[('The flat metal blade is the   a) spatula   b) '
+           'triangle   c) cylinder', 'a'),
+          ('The cylinder is read at   a) any level   b) eye '
+           'level   c) from above', 'b'),
+          ('The balance has a glass box so that   a) it looks '
+           'nice   b) air does not move the reading   c) it '
+           'stays warm', 'b'),
+          ('The old stone bowl is the   a) mortar and pestle   '
+           'b) balance   c) weighing boat', 'a')],
+   fig=F.mini_table('LISTENING FOR THE OBJECTS',
+     ['Not this', 'But this'],
+     [['the grammar', 'what each tool was called'],
+      ['the lesson', 'how the cylinder is read'],
+      ['the moral', 'why the balance has a box']]),
+   fig_cap='The same tutorial, listened to for the objects '
+           'themselves.'),
+ dict(skill='speaking', title='The nearest thing',
+   rubric='A partner keeps reaching for the nearest thing. '
+          'Offer the right tool each time, with the reason, '
+          'kindly.',
+   how='Student B names the nearest thing — “I will just use my '
+       'fingers.” You offer the tool and the reason. Three '
+       'jobs, then swap.',
+   model=[('Partner', 'I will just count these with my '
+           'fingers.'),
+          ('You', 'The triangle is quicker, and nothing '
+           'touches the tablets.'),
+          ('Partner', 'A cup will do for the liquid.'),
+          ('You', 'The cylinder has a line — a cup is a '
+           'guess.'),
+          ('Partner', 'I can tell the weight by hand.'),
+          ('You', 'Nobody can, really. The balance gives a '
+           'number.')],
+   checklist=['every nearest-thing got the right tool',
+              'each answer gave a reason, not just a name',
+              'the partner was never laughed at',
+              'is for or is used to appeared at least once'],
+   fig=F.conversation('THE NEAREST THING',
+     dict(name='You', role='offering the tool and the reason', skin='1',
+          hair='brown', style='tied', tunic='teal'),
+     dict(name='The partner', role='reaching for what is near', skin='5',
+          hair='black', style='short', tunic='plum'),
+     [('R', 'I will just use my fingers.'),
+      ('L', 'The triangle is quicker, and touches nothing.'),
+      ('R', 'A teacup for the liquid?'),
+      ('L', 'The cylinder has a line — a cup is a guess.')],
+     note='The right tool is offered with its reason, warmly — '
+          'never as a telling-off.'),
+   fig_cap='The habit, practised against the pull of the '
+           'nearest thing.'),
+ dict(skill='writing', title='The two-grammar pair',
+   rubric='Write one tool two ways: with is for, and with is '
+          'used to.',
+   how='Pick a tool. Write is for + -ing, then is used to + '
+       'verb, for the same job.',
+   model=['The balance is for weighing a powder.',
+          'The balance is used to weigh a powder to an exact '
+          'amount.'],
+   scaffold=['The is-for sentence, with -ing', 'The is-used-to '
+             'sentence, with the plain verb'],
+   checklist=['is for took the -ing form',
+              'is used to took the plain verb',
+              'both sentences named the same job',
+              'neither used “used to” for a past habit'],
+   fig=F.mini_table('TWO GRAMMARS, ONE JOB',
+     ['Shape', 'Example'],
+     [['is for + -ing', 'is for weighing'],
+      ['is used to + verb', 'is used to weigh'],
+      ['not this', 'used to weigh (a past habit)']],
+     highlight=[2]),
+   fig_cap='Two grammars say the one job. The third line is the '
+           'trap to avoid.'),
+ dict(skill='reading', title='Job or object?',
+   kind='sort', rubric='Sort the sentences: write J for one '
+                       'that starts from the job and O for one '
+                       'that starts from the nearest object.',
+   columns=('J', 'O'),
+   how='The test: does it reach for the job or for what is '
+       'near? Then turn two O sentences into J ones.',
+   example='“I need to measure, so the cylinder.”  —  J',
+   bank=['starts from the job', 'starts from what is near',
+         'chooses the right tool', 'reaches for the hand'],
+   bank_head='Where each sentence starts',
+   pics=['tick', 'person', 'balance', 'cross'],
+   pairs=[('I need to measure, so the cylinder.', 'J'),
+          ('My fingers are right here, so I will count.', 'O'),
+          ('To weigh it exactly, the balance.', 'J'),
+          ('A cup is nearest, so a cup.', 'O'),
+          ('For lifting without touching, the spatula.', 'J'),
+          ('The spoon is in the drawer, so the spoon.', 'O')],
+   fig=F.contrast('JOB-FIRST AND OBJECT-FIRST',
+     'JOB FIRST', ['to measure, the cylinder',
+                   'to weigh, the balance',
+                   'to lift, the spatula'],
+     'OBJECT FIRST', ['fingers are here, so count',
+                      'a cup is near, so pour',
+                      'a spoon is handy, so crush'],
+     'reaches the right tool', 'reaches the nearest thing'),
+   fig_cap='Job-first thinking finds the right tool. '
+           'Object-first thinking finds the nearest one.'),
 ],
 
 fluency=dict(
-  title='The bench in forty-five seconds, three times',
-  rubric='Walk the bench with its questions and failures, faster each time.',
-  how='Forty-five seconds with the first partner, forty with the second, thirty-five with the third. Say the same walk every time. Nothing new goes in.',
-  content=['The balance: how heavy — level and still, or it lies politely.',
-           'The cylinder: how much — eye level, bottom of the curve.',
-           'The triangle: how many — in fives, and the hands stay off.',
-           'The mortar and pestle: two powders into one — patiently, in circles.',
-           'Over all of it: clean, dry, and put back — before and after.',
-           'And the banned word: about. About is the enemy of accurate.'],
-  words=['the balance', 'the measuring cylinder', 'the counting triangle',
-         'a mortar', 'to weigh', 'to measure', 'to count', 'accurate'],
-  fig_title='FORTY-FIVE, THEN FORTY, THEN THIRTY-FIVE',
-  point='You can walk the bench in one breath, each tool with its question and its failure, which is what an exam and a real bench both listen for.',
-  ask='Which tool still slows you down on the third run, and what is its failure?',
-  icons=['balance', 'cylinder', 'counttriangle', 'mortar']),
+  title='The bench, named whole',
+  rubric='Name six tools out loud, with three different '
+         'partners.',
+  how='Three minutes with the first partner, two with the '
+      'second, one with the third. The same six tools every '
+      'time. Nothing new goes in.',
+  content=['The spatula is for lifting solids — used to lift '
+           'tablets without touching them.',
+           'The counting triangle is for counting tablets, '
+           'fast and clean.',
+           'The measuring cylinder is for measuring a liquid '
+           'to a line, at eye level.',
+           'The balance is used to weigh a powder to an exact '
+           'number.',
+           'The mortar and pestle is for crushing and mixing '
+           'by hand.',
+           'Choose the tool by the job — never by what is '
+           'nearest.'],
+  words=['the spatula', 'the balance', 'the measuring '
+         'cylinder', 'the counting triangle', 'to be for', 'to '
+         'be used to', 'to choose', 'to clean'],
+  fig_title='THREE MINUTES, THEN TWO, THEN ONE',
+  point='You can say what every tool on the bench is for and used to do. You can choose the right tool by the job, and explain why that is a safety choice.',
+  ask='Which tool’s job came out wrong first when you spoke '
+      'faster — and what guess would the wrong tool bring '
+      'back?',
+  icons=['spoon5', 'balance', 'counttriangle', 'tick']),
 
-cases_intro='Three short cases from the school and the teaching dispensary. Each one can be answered in more than one way. Work in threes. Say what you would do, and give a reason every time. The words you need are under each case.',
+cases_intro='Three short cases from the school and the teaching '
+            'dispensary. Each one can be answered in more than '
+            'one way. Work in threes. Say what you would do, and '
+            'give a reason every time. The words you need are '
+            'under each case.',
 cases=[
- dict(tier='B', title='Two students, two answers on what makes work safe to trust',
-  situation=['Dr Ricci asks what makes a measurement safe to trust. Lina says: the tool — a good balance, a clean cylinder. Marcus says: the habit — eye level, written down, checked twice.',
-             'Dr Ricci sets beside them the case of the standing reading: a perfect cylinder, a wrong number, and a second check that caught it.'],
+ dict(tier='B', title='The nearest thing on a busy bench',
+  situation=['The teaching dispensary is busy, and a '
+             'first-year is counting tablets with their '
+             'fingers because the triangle is at the far end '
+             'of the bench. The count will be right; the '
+             'tablets will carry whatever the fingers carry.',
+             'Lina must say why “the count is right” is not the '
+             'same as “the job is done safely”.'],
   who=['Lina Petrova', 'Marcus Oyelaran'],
-  facts=['Lina’s answer is about the equipment.',
-         'Marcus’s answer is about the habits.',
-         'The standing-reading case had a perfect tool and a wrong number.',
-         'Both answers sound complete until the case arrives.'],
-  question='What does the standing reading do to each answer, and what survives it?',
-  questions=['Which answer does the case break, and at exactly which step?',
-             'What could a perfect bench full of perfect tools still not give you?',
-             'How would you join the two answers into one that survives?'],
-  words=['accurate', 'the second check', 'eye level', 'to measure', 'a habit'],
-  language=[('Testing with the case', ['Does it survive the standing reading?',
-                                       'The tool was perfect, and the number was wrong.']),
-            ('Joining the answers', ['A measurement you can trust is a good tool in a good habit’s hands.'])],
-  how='In threes. Five minutes. One person writes the surviving answer down.',
-  point='You can test a definition against the case that was built to break it.',
-  ask='Read out the joined answer, and name which half of it the case supplied.',
-  note='Both students are right about something. Say what each is right about.',
-  icons=['balance', 'person', 'book', 'tick'],
-  guidance=('Examination practice', 'A definition must survive its counter-examples',
-            'General academic guidance, 2025–2026.')),
- dict(tier='C', title='The beaker that was nearer',
-  situation=['A student needs to measure a liquid for a practice mixture. The measuring cylinder is at the other end of the bench, being dried. A beaker with marks on its side stands within reach.',
-             'The marks on the beaker are wide and far apart. The student says: it is only a practice mixture, and the beaker says about the same.'],
-  who=['Marcus Oyelaran'],
-  facts=['The right tool exists and is three steps away, being dried.',
-         'The marks on the beaker are rough guides, not measuring lines.',
-         'The sentence in the air contains the banned word.',
-         'Practice is where bench habits are actually built.'],
-  question='What does the bench say to a tool that is nearer but not right?',
-  questions=['What does about the same cost here, and where does it really cost it?',
-             'Why does only a practice mixture make the case worse, not better?',
-             'What is the honest move — and how many seconds does it cost?'],
-  words=['the measuring cylinder', 'to measure', 'accurate', 'about', 'a habit'],
-  language=[('Naming the fault exactly', ['The beaker holds liquids; it does not measure them.',
-                                          'About the same is a guess wearing a number.']),
-            ('Choosing the way out', ['Three steps, thirty seconds, the right glass.',
-                                      'Practice is where the hand learns what it will later do alone.'])],
-  how='In threes. Five minutes. Try the tempting answer out loud before the right one.',
-  point='You can argue from habit: practice work builds the hand that real work will trust.',
-  ask='Say the one-line answer to it is only a practice mixture.',
-  note='The tempting answer is that nothing real is at risk. Say what is actually being built, badly.',
-  icons=['cylinder', 'cross', 'clock', 'tick']),
- dict(tier='C', title='The second check that felt like an accusation',
-  situation=['A new student finishes a careful count on the triangle. A classmate steps up, as the dispensary’s rule requires, to count it again. The new student goes quiet, then says: you do not trust me.',
-             'The classmate knows the rule is right and cannot yet say why it is not an accusation. The count sits on the triangle between them.'],
+  facts=['The finger count will give the right number.',
+         'The fingers leave warmth, oil and more on the '
+         'tablets.',
+         'The triangle is clean and touches nothing.',
+         'Busy is exactly when the nearest thing tempts most.'],
+  question='Is a right count with the wrong tool a job well '
+           'done?',
+  questions=['What does the right count miss that the right '
+             'tool catches?',
+             'Why does busy make the nearest thing more '
+             'tempting, not less?',
+             'How is this said to a first-year without sounding '
+             'superior?'],
+  words=['the counting triangle', 'to choose', 'to clean', 'by '
+         'hand', 'the right tool'],
+  language=[('Naming what is missing', ['The number is right; '
+                                        'the tablets are not '
+                                        'clean.',
+                                        'Right count, wrong '
+                                        'tool — still not '
+                                        'safe.']),
+            ('Keeping it kind', ['The triangle is worth the '
+                                 'two steps — here, I will '
+                                 'get it.',
+                                 'Busy is exactly when we '
+                                 'reach for it, not past '
+                                 'it.'])],
+  how='In threes. Five minutes. One person argues “but the '
+      'count is right”; the cleanliness point must win kindly.',
+  point='You can separate a right number from a safe job. The finger count is accurate and unclean, and the triangle is the right tool exactly on the busy days when the hand tempts most.',
+  ask='Say the sentence that grants the right count and still '
+      'sends them for the triangle.',
+  note='The first-year is being efficient, not careless. The '
+       'case respects that and still names what speed '
+       'missed.',
+  icons=['counttriangle', 'person', 'tick', 'cross'],
+  guidance=('Common practice', 'Tablets are counted using a '
+            'counting triangle, not by hand, to prevent '
+            'contamination',
+            'Standard dispensing practice, 2025–2026.')),
+ dict(tier='C', title='The tablet that must not be crushed',
+  situation=['A classmate reaches for the mortar to crush a '
+             'tablet so it can be mixed into a child’s food. '
+             'The mortar will crush it perfectly. But this '
+             'tablet has a special shell, and crushing it may '
+             'destroy the very thing that makes it work.',
+             'Marcus must separate two questions the mortar '
+             'mixes together: can this be crushed, and how.'],
+  who=['Marcus Oyelaran', 'Petra Horakova'],
+  facts=['The mortar is the right tool for crushing — if '
+         'crushing is allowed.',
+         'Some shells must never be crushed; it is a reference '
+         'question.',
+         'Whether this tablet may be crushed is a pharmacist’s '
+         'decision.',
+         'Having the right tool does not make the action '
+         'allowed.'],
+  question='What does Marcus do when the right tool is ready '
+           'but the action may be wrong?',
+  questions=['Why does the presence of the mortar not settle '
+             'the question?',
+             'Which question is the student’s, and which the '
+             'pharmacist’s?',
+             'What does the classmate hear, so the pause makes '
+             'sense?'],
+  words=['the mortar and pestle', 'to choose', 'to be used to',
+         'the right tool', 'to clean'],
+  language=[('Separating the two questions', ['The mortar can '
+                                              'crush it — that '
+                                              'is not the '
+                                              'question.',
+                                              'The question is '
+                                              'whether it may '
+                                              'be crushed at '
+                                              'all.']),
+            ('Routing, not deciding', ['That shell may be '
+                                       'doing a job — ask the '
+                                       'pharmacist.',
+                                       'The right tool does '
+                                       'not make the action '
+                                       'right.'])],
+  how='In threes. Five minutes. One person is the classmate, '
+      'tool in hand; the pause must land before the pestle '
+      'does.',
+  point='You can see that the right tool makes a job accurate but not allowed. The mortar can crush, yet whether this tablet may be crushed is the pharmacist’s question.',
+  ask='Say the sentence that stops the pestle, and the one '
+      'that sends the question to the pharmacist.',
+  note='The classmate chose the right tool for crushing — '
+       'which is not wrong, only incomplete. The case fixes the '
+       'missing question, not the tool.',
+  icons=['mortar', 'cross', 'person', 'tick'],
+  ),
+ dict(tier='C', title='The cylinder read from above',
+  situation=['A first-year measures a mixture in the right '
+             'tool — the cylinder — but reads it from above, '
+             'standing over the bench, not at eye level. The '
+             'right tool is in their hand, and the reading is '
+             'still wrong.',
+             'Lina must say that the right tool used the wrong '
+             'way is not the right tool at all.'],
   who=['Lina Petrova'],
-  facts=['The second check is the dispensary’s standing rule for everybody.',
-         'The new student heard it as doubt aimed at her.',
-         'The classmate believes in the rule but cannot yet defend it.',
-         'The case from the readings answers it: eyes read from their own height.'],
-  question='How does the classmate explain a rule that checks everybody without doubting anybody?',
-  questions=['What exactly did the new student get wrong about who is being checked?',
-             'What sentence turns the check from an accusation into a system?',
-             'What would the dispensary lose the day the check became optional?'],
-  words=['the second check', 'accurate', 'a habit', 'to count', 'in fives'],
-  language=[('Moving the doubt', ['The check is not of you. It is of the bench.',
-                                  'My count gets checked too — today, by you.']),
-            ('Making it mutual', ['Count mine next. That is the whole system.',
-                                  'Fresh eyes catch what tired eyes cannot — anybody’s tired eyes.'])],
-  how='In threes. Five minutes. One person is the new student and says how it felt.',
-  point='You can defend a checking rule by making it mutual: everybody’s work, everybody’s eyes.',
-  ask='Say the two sentences in order: the moving, then the making-mutual.',
-  note='The case is won when the new student asks to check the classmate’s count — and means it as teamwork.',
-  icons=['counttriangle', 'person', 'speech', 'tick']),
+  facts=['The cylinder is the correct tool for the job.',
+         'Read from above, the line is read too high — the '
+         'dose is wrong.',
+         'The cylinder is read at eye level, at the bottom of '
+         'the curve.',
+         'A right tool used wrongly gives a confident wrong '
+         'reading.'],
+  question='Why is “I used the cylinder” not enough?',
+  questions=['How can the right tool still give a wrong dose?',
+             'What is the one habit that makes the cylinder '
+             'honest?',
+             'Why is a confident wrong reading worse than an '
+             'obvious guess?'],
+  words=['the measuring cylinder', 'to be used to', 'to '
+         'choose', 'the right tool', 'by hand'],
+  language=[('Naming the technique', ['Right tool — now read it '
+                                      'at eye level.',
+                                      'From above, the line '
+                                      'lies to you.']),
+            ('Why it matters', ['The tool is only as good as '
+                                'the reading.',
+                                'A confident wrong dose is '
+                                'the hardest to catch.'])],
+  how='In threes. Five minutes. One person reads from above '
+      'and is sure; the eye-level habit must be shown, not just '
+      'told.',
+  point='You can see that the right tool is only right when used right. The cylinder read from above gives a confident wrong dose; eye-level reading is the habit that makes it honest.',
+  ask='Say the sentence that keeps the tool and fixes the '
+      'reading.',
+  note='Choosing the right tool was correct; using it was '
+       'not. The case teaches that technique is part of the '
+       'tool, not an extra.',
+  icons=['counttriangle', 'person', 'tick', 'cross'],
+  ),
 ],
 
-end_fig_title='THE BENCH, ON ONE PAGE',
-end_fig_steps=['Every tool answers one question: how heavy, how much, how many.',
-               'The balance: level and still, or it lies politely.',
-               'The cylinder: eye level, bottom of the curve — the first number never existed.',
-               'The triangle: in fives, no hands — a touching hand has signed them.',
-               'Clean, dry, and put back — before and after, every time.',
-               'The banned word is about. The second check is the bench checking itself.'],
-end_fig_note='Six lines. The third is the one the standing-reading case tested.',
+end_fig_title='THE BENCH, IN ONE PICTURE',
+end_fig_steps=['The bench is a set of answers to things a hand '
+               'does badly.',
+               'Is for takes the -ing form; is used to takes the '
+               'plain verb.',
+               'Each tool is for one job, and a name for that '
+               'job.',
+               'Choose the tool by the job, never by what is '
+               'nearest.',
+               'The right tool turns a guess into a '
+               'measurement.',
+               'And whether a medicine may be changed is the '
+               'pharmacist’s question, not the tool’s.'],
+end_fig_note='Six lines. If you only remember one, remember: the '
+             'tool is chosen by the job — the hand is what the '
+             'bench was built to improve on.',
 end_fig_cap='The whole of Unit 5 on one page.',
 
-p1_recap=['You have said, in English, which tools stand on a bench in your own country and what each one is for.',
-          'You have met the bench’s religion: accurate, never about.'],
-p1_ask='Which of the three questions was hardest to answer in English?',
-p1_icons=['balance', 'cylinder', 'counttriangle', 'mortar'],
-p2_recap=['Eight terms you can now define: the balance, the measuring cylinder, the counting triangle, a mortar, to weigh, to measure, to count, accurate.',
-          'The frames that name a tool by its job: is used for, is used to.',
-          'One rule to keep: one tool, one question, one failure.'],
-p2_ask='Which three of the eight terms name actions, and which name the tools that do them?',
-p3_recap=['You have gone from knowing a term when you see it to defining it yourself.',
-          'Every term in this part comes back in the listening, so say them out loud now.'],
-p3_ask='Define four of the eight terms without looking at the page.',
-p3_icons=['balance', 'cylinder', 'book', 'tick'],
-p4_recap=['Is used for takes -ing: the balance is used for weighing. Is used to takes the plain verb: the cylinder is used to measure.',
-          'The negative draws the limit: one tool, one job, and not the other’s.'],
-p4_ask='Which frame would you use to say the triangle’s job — and can you say it both ways?',
-p10_recap=['You can name the bench’s tools by their jobs, say how each is used well, and name each one’s failure.',
-           'You can explain the care rule with its reasons, and defend the second check as the bench checking itself.',
-           'Unit 6 builds the instruction the patient follows into one clear sentence. The accuracy you practised here is what that sentence carries.'],
-p10_ask='Walk the bench with its questions and failures, from memory, to the person next to you.',
+p1_recap=['You have met the five tools of the bench and the one '
+          'job each is for.',
+          'You have met the idea under them: a tool is a hand '
+          'made exact.'],
+p1_ask='Which of the three warm-up questions was hardest to '
+       'answer in English?',
+p1_icons=['spoon5', 'balance', 'counttriangle', 'tick'],
+p2_recap=['Eight terms you can now use: the spatula, the '
+          'balance, the measuring cylinder, the counting '
+          'triangle, to be for, to be used to, to choose, to '
+          'clean.',
+          'Ten sentences that name any tool and say what it is '
+          'for.'],
+p2_ask='Which three of the eight terms would you need to '
+       'describe one tool over the telephone?',
+p3_recap=['You have gone from knowing a term when you see it to '
+          'using it yourself.',
+          'Every term in this part comes back in the listening, '
+          'so say them out loud now.'],
+p3_ask='Say four of the eight terms without looking at the '
+       'page.',
+p4_recap=['Is for takes the -ing form; is used to takes the '
+          'plain verb.',
+          'Do not confuse is used to (a job) with used to (a '
+          'past habit).'],
+p4_ask='Say what two tools near you are for, and used to do.',
+p10_recap=['You can name every tool: what it is for, what it is '
+           'used to do, and the job it suits.',
+           'You can write the tool card, the job-and-tool '
+           'table, and the kitchen-table sentence.',
+           'Unit 6 writes the whole instruction in one '
+           'sentence; Unit 8 checks the counting and measuring '
+           'these tools do.'],
+p10_ask='Name three tools to the person next to you — is for, '
+        'is used to, the job — without looking at the bench.',
 )
 
 for _i, _pt in enumerate([
-    'You now know the bench’s pattern: one tool, one question, one failure — and the failure is the part worth learning.',
-    'You now know why the eyes come down to the mark: from above, the curve hides its bottom, and the first number never existed.',
-    'You now know why hands never count: gloves remember the morning, and fives on the triangle leave a picture that can be checked.']):
+    'You now know what a bench tool is: a hand made exact, an '
+    'answer to something a hand does badly.',
+    'You now know the naming game — is for, is used to, choose '
+    '— for every tool on the bench.',
+    'You now know what the kitchen spoon hides: no two spoons '
+    'hold the same dose.']):
     U['listening'][_i]['point'] = _pt
-U['listening'][0]['ask'] = 'Which tool’s failure is called polite, and why is that the worst kind?'
-U['listening'][1]['ask'] = 'What moved between the two readings, and what never existed?'
-U['listening'][2]['ask'] = 'What do fives leave on the triangle, and what does the balance leave to you?'
+U['listening'][0]['ask'] = 'Which job does each tool answer, and '\
+                           'which tool is the oldest?'
+U['listening'][1]['ask'] = 'What is each tool for and used to '\
+                           'do, and how do you choose?'
+U['listening'][2]['ask'] = 'Why is a kitchen spoon a guess, and '\
+                           'what is the right tool?'
 
 for _i, _pt in enumerate([
-    'You can present a tool in four moves: name, job, manner, failure.',
-    'You can give the care rule its reasons, which is what separates a rule from a habit with no reason.',
-    'You can run the bench round at speed, with every answer carrying its failure.']):
+    'You can name any tool in two grammars: is for lifting, '
+    'is used to lift.',
+    'You can choose the tool by the job, and say why, not by '
+    'what is nearest.',
+    'You can give a family the right tool kindly, and route '
+    'the crushing question to the pharmacist.']):
     U['speaking'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'Each tool answers one question exactly, and the bench exists so that nobody ever has to guess.',
-    'A perfect tool can still give a wrong number: the habit, the written record and the second check are what caught it.',
-    'The care of the bench happens between jobs, and the next job needs a bench with no history.']):
+    'Each tool is the place where a guess becomes a '
+    'measurement; the right tool is a safety choice.',
+    'Two benches, one job: the nearest thing gives a guess, '
+    'the right tool gives a measurement.',
+    'The tool is chosen by the job, not by what is nearest — '
+    'and the right tool does not make the job allowed.']):
     U['reading'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'A tool card is four lines, and the failure line is the one that shows understanding.',
-    'A wall notice instructs; its reasons live in the training, not on the wall.',
-    'A second-check report keeps the wrong reading, because losing it would lose the lesson.']):
+    'The tool card holds name, is-for, is-used-to, the job and '
+    'the cleaning — five lines.',
+    'The job-and-tool table pairs five jobs with five tools '
+    'and five reasons.',
+    'One idea wears two dresses: the is-used-to line for the '
+    'bench, the two-spoons reason for the kitchen.']):
     U['writing'][_i]['point'] = _pt

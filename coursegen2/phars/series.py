@@ -213,4 +213,9 @@ ICON_FOR = {
  'tell': 'send', 'show': 'tick', 'follow': 'person', 'leave out': 'cross',
  'tells you how much': 'counttriangle', 'says how often': 'clock',
  'shows how': 'tick', 'does the label say …?': 'book',
+ 'spatula': 'tweezers', 'measuring cylinder': 'cylinder',
+ 'counting triangle': 'counttriangle', 'be for': 'tick', 'be used to': 'person',
+ 'choose': 'balance', 'clean': 'drop',
+ 'is for + -ing': 'tick', 'is used to + verb': 'person',
+ 'what is it for?': 'book', 'the right tool': 'balance',
 }

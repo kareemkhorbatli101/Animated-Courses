@@ -199,4 +199,8 @@ ICON_FOR = {
  'do you …?': 'book', 'does she …?': 'person',
  'have you had …?': 'clock', 'yes, I do / no, I have not': 'tick',
  'yes, i do / no, i have not': 'tick',
+ 'teachback': 'person', 'gap': 'cross', 'bag': 'send',
+ 'plan': 'form', 'repeat': 'person', 'hand over': 'door',
+ 'take one …': 'pill', '… twice a day': 'clock',
+ '… with food': 'tick', 'do not …': 'cross',
 }
