@@ -61,6 +61,8 @@ senior seniority template templates exception exceptions
 amount amounts handover handovers
 security salary salaries lent visitor visitors escort escorts
 confidential policy policies badge badges
+approval approvals approve approves approved international
+staff pavement dispatch dispatched quantity quantities
 """
 DOMAIN = DOMAIN.split()
 
@@ -110,6 +112,11 @@ ICON_FOR = {
  'to allow': 'tick',
  'if …, …': 'form', 'when …, …': 'clock',
  '… if …': 'balance', 'because …': 'book',
+ 'the delivery note': 'parcel', 'the line': 'chart',
+ 'to match': 'balance', 'to approve': 'tick', 'to query': 'cross',
+ 'to hold': 'clock',
+ 'is checked': 'form', 'are dispatched': 'parcel',
+ 'is approved by …': 'badge', 'was signed': 'pen',
 }
 
 BOOKS = {
