@@ -83,12 +83,25 @@ sought specific specifics specifically urgent urgently rota rotas
 priority priorities swap swaps swapped swapping cancel cancels cancelled
 cancelling manage manages managed managing childcare overtime flexible
 advance advances ban bans banned clash clashes clause clauses defence defences evidence fraction fractions
+adverb adverbs alive challenge challenges challenged comparison comparisons
+content contents examine examines examined fatal frequency frequencies
+midday persuade persuades persuaded possibly ruin ruins ruined tone tones
+vague vaguely habit habits routine routines reminder reminders excuse excuses
+skip skips skipped skipping streak streaks trigger triggers reward rewards
+consistent consistently gradually eventually slip slips slipped
+guilt guilty
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # A22 unit 7 - habits, good and bad
+    'habit': 'tick', 'routine': 'calendar', 'reminder': 'phone', 'excuse': 'cross',
+    'keep up': 'tick', 'give up': 'cross', 'skip': 'flash', 'stick to': 'hand',
+    'always': 'tick', 'hardly ever': 'flash', 'never': 'cross',
+    'twice a week': 'calendar',
+
     # A22 unit 6 - what I have to do this week
     'priority': 'star', 'priorities': 'star',
     'swap': 'balance', 'cancel': 'cross',
