@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
 """Drop media files no longer referenced after a unit extraction, and put a
-page break before the answer key."""
+page break before the answer key.
+
+Usage: slim.py <in.docx> <out.docx> [unit-number]
+"""
 import re, shutil, sys, zipfile, os
 from lxml import etree
 
 src, dst = sys.argv[1], sys.argv[2]
+unit = sys.argv[3] if len(sys.argv) > 3 else None
 zin = zipfile.ZipFile(src)
 names = zin.namelist()
 parts = {n: zin.read(n) for n in names}
@@ -41,12 +45,12 @@ for n in list(parts):
 media = {n for n in parts if n.startswith("word/media/")}
 dropped = media - keep_media
 
-# page break before the answer key heading
+# page break before the answer key heading (when a unit number is given)
 doc = etree.fromstring(parts["word/document.xml"])
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
-for p in doc.iter(W + "p"):
+for p in (doc.iter(W + "p") if unit else ()):
     txt = "".join(t.text or "" for t in p.iter(W + "t"))
-    if re.search(r"Answer Key\s*[—–-]\s*Unit 9", txt):
+    if re.search(rf"Answer Key\s*[—–-]\s*Unit {unit}\b", txt):
         pPr = p.find(W + "pPr")
         if pPr is None:
             pPr = etree.SubElement(p, W + "pPr"); p.insert(0, pPr)
