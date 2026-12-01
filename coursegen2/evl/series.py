@@ -102,6 +102,11 @@ ICON_FOR = {
  'this is …': 'badge',
  'calling about …': 'house', 'calling to ask …': 'book',
  'say that again': 'send',
+ 'the table': 'desk', 'the menu': 'book', 'the dish': 'basket',
+ 'the bill': 'form', 'to book': 'calendar', 'to order': 'send',
+ 'to meet': 'person', 'to be late': 'clock',
+ 'at …': 'clock', 'on …': 'calendar', 'in …': 'house',
+ 'before / after': 'send',
 }
 
 BOOKS = {
