@@ -69,6 +69,11 @@ ICON_FOR = {
  'can I have …?': 'basket', 'can i have …?': 'basket',
  'could you …?': 'person', 'how much …?': 'coin',
  'here you are': 'send',
+ 'the corner': 'door', 'the window': 'house', 'to stand': 'house',
+ 'to see': 'star', 'to miss': 'cross', 'to show': 'send',
+ 'the street': 'door', 'the flat': 'house',
+ 'there is …': 'house', 'there are …': 'cup',
+ 'there is no …': 'cross', 'is there …?': 'book',
 }
 
 BOOKS = {
