@@ -51,6 +51,11 @@ receptionist receptionists staffed clash clashes chart charts advance
 introduction introductions nickname nicknames org route routes seniors
 mail thread threads coordinator coordinators corridor corridors
 envelope envelopes delete deletes deleted click clicks clicked
+tool tools software icon icons backup backups scanner scanners
+desktop desktops headset headsets shortcut shortcuts login logins
+drawer drawers sticker stickers label labels labelled labelling
+version versions audit audits auditor auditors scroll scrolls
+scrolling induction inductions
 """
 DOMAIN = DOMAIN.split()
 
@@ -86,6 +91,11 @@ ICON_FOR = {
  'to remind': 'star', 'to fit in': 'tick',
  'at …': 'clock', 'on …': 'calendar',
  'from … until …': 'form', 'by …': 'cross',
+ 'the tool': 'desk', 'the file': 'form', 'the folder': 'book',
+ 'the printer': 'laptop', 'to save': 'shelfunit', 'to label': 'badge',
+ 'to back up': 'parcel',
+ 'is for …ing': 'book', 'is used to …': 'form',
+ 'you use it to …': 'person', 'not for …': 'cross',
 }
 
 BOOKS = {
