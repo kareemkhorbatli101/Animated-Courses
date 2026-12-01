@@ -99,6 +99,12 @@ absurd addition additions admission allowance bare bluff bluffing
 competitor competitors concession concessions defensive honesty
 inexperience inflexible instinctively insult insults insulting
 recovery resistance slack artificial clarity
+ability abilities chapter chapters contrary custom customs dictionary
+dignity discovery discoveries formality fully imperfectly impression
+impressions obligation obligations opaque organisational pronoun pronouns
+punctuation semicolon semicolons separable specifically subset subsets
+tedious drafted drafting terminate terminated termination waive waived
+restrictive operative evidential acceptance altogether deserve deserves foolish outrageous overwhelmingly prose skim skims skimmed wrinkle wrinkles
 slippery uncertainty uncertainties
 overlap overlaps span spans spanned centralise centralises duplicate
 duplicates duplicated ratify ratifies ratified unreachable layer layers
@@ -110,6 +116,11 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 5
+    'the clause': 'form', 'the term': 'pen', 'the notice period': 'calendar',
+    'the exception': 'cross', 'to require': 'signature',
+    'to be entitled to': 'badge', 'that …': 'form', 'which …': 'pen',
+    'who …': 'badge', 'where …': 'book',
     # B11 unit 4
     'the quotation': 'form', 'the estimate': 'chart', 'the margin': 'balance',
     'the overhead': 'desk', 'the volume': 'parcel', 'to quote': 'pen',
