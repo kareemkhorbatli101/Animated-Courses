@@ -1,0 +1,102 @@
+# -*- coding: utf-8 -*-
+"""English for Everyday Life - series parameters (life track, global context)."""
+KIND = 'E'
+BILINGUAL = False
+TITLE = 'English for Everyday Life'
+EDITION = 'First Edition'
+SERIES = 'ENGLISH FOR LIFE AND WORK'
+STRAP = 'The English of the street, the shop, the home and the people in them'
+FILESTEM = 'English_for_Everyday_Life'
+FIELD_PHRASE = 'everyday life in an English-speaking city'
+ORDER = ['A21', 'A22', 'B11']
+
+CAST = [
+ ('Amal Haddad', 'new in the city, learning it street by street'),
+ ('Jonas Weber', 'her neighbour at Maple Court, lived here for years'),
+ ('Mei Chen', 'runs the corner shop with her family'),
+ ('Tunde Okafor', 'bus driver, knows everyone on the route'),
+ ('Sofia Marchetti', 'waiter at the Corner Cafe'),
+ ('Mrs Devi', 'the landlady of Maple Court'),
+]
+
+CITY = 'Westbridge'
+BUILDING = 'Maple Court'
+CAFE = 'the Corner Cafe'
+SHOP = 'the corner shop'
+
+CAST_LOOK = {
+ 'Amal Haddad':     dict(skin='4', hair='black', style='tied',  tunic='teal'),
+ 'Jonas Weber':     dict(skin='1', hair='grey',  style='short', tunic='sand'),
+ 'Mei Chen':        dict(skin='2', hair='black', style='tied',  tunic='green'),
+ 'Tunde Okafor':    dict(skin='5', hair='black', style='short', tunic='blue'),
+ 'Sofia Marchetti': dict(skin='2', hair='brown', style='long',  tunic='plum'),
+ 'Mrs Devi':        dict(skin='3', hair='grey',  style='tied',  tunic='grey', glasses=True),
+}
+COVER_PEOPLE = ['Amal Haddad', 'Jonas Weber', 'Mei Chen', 'Tunde Okafor']
+
+DOMAIN = """landlord landlady landlords flat flats neighbour neighbours
+neighbourhood receipt receipts timetable timetables platform platforms cafe
+cafes waiter waiters menu menus parcel parcels delivery deliveries deposit
+deposits laundry lift lifts stairs corridor corridors doorbell heating boiler
+tap taps plug plugs socket sockets bin bins rubbish recycling pavement
+crossing crossings roundabout queue queues till tills cashier cashiers
+groceries grocer grocers bakery butcher pharmacy market stall stalls
+signpost signposts stop stops route routes fare fares ticket tickets
+return returns change kiosk app apps message messages text texts missed
+charger chargers password passwords wifi online offline screen screens
+"""
+DOMAIN = DOMAIN.split()
+
+CAST_ROLE = {n: r for n, r in CAST}
+
+ICON_FOR = {
+ 'the flat': 'house', 'home': 'house', 'the building': 'house',
+ 'the shop': 'door', 'the market': 'basket', 'the bus': 'bus',
+ 'the stop': 'bus', 'the cafe': 'cup', 'coffee': 'cup', 'tea': 'cup',
+ 'the parcel': 'parcel', 'the delivery': 'van', 'money': 'coin',
+ 'the key': 'key', 'the keys': 'key', 'rain': 'umbrella',
+ 'the weather': 'umbrella', 'the suitcase': 'suitcase',
+ 'the message': 'envelope', 'the phone': 'phone', 'the street': 'door',
+}
+
+BOOKS = {
+ 'A21': dict(code='A21', level='A2', bandge='A2.1', book='BOOK 1', emblem='door',
+   cover_lines=['English for', 'Everyday Life'], sub='Streets, Shops and Small Talk',
+   blurb=['Book 1 is the city met for the first time, in English. Amal',
+          'Haddad arrives, says who she is, buys what she needs, finds',
+          'her street and her flat, answers the questions people ask,',
+          'follows directions and gives them, hears that a thing is not',
+          'there today, makes a call and sends a message, orders a meal,',
+          'talks about her people, and learns to say no kindly and',
+          'offer a plan instead.'],
+   units=['Hello. I Am New Here.',
+          'In the Shop',
+          'The Street and the Flat',
+          'Small Talk: The Questions People Ask',
+          'Directions, and Getting Around',
+          'When They Do Not Have It',
+          'On the Phone, and in Messages',
+          'Eating Out, and Meeting at Seven',
+          'Family, Friends and Whose It Is',
+          'Saying No Kindly, and Making a Plan']),
+ 'A22': dict(code='A22', level='A2', bandge='A2.2', book='BOOK 2', emblem='house',
+   cover_lines=['English for', 'Everyday Life'], sub='Home, Money and Plans',
+   blurb=['Book 2 is the life behind the front door: the week, the',
+          'rules, the money, the night something broke, and the words',
+          'that keep a home running in English.'],
+   units=['The Week on One Page', 'The Rules of the Building',
+          'The Night the Heating Broke', 'Money, and Whether There Is Enough',
+          'Done, or Done Already?', 'What I Have To Do This Week',
+          'Habits, Good and Bad', 'The Order That Did Not Arrive',
+          'The Small Accident on the Way', 'The Week, Told Whole']),
+ 'B11': dict(code='B11', level='B1', bandge='B1.1', book='BOOK 3', emblem='speech',
+   cover_lines=['English for', 'Everyday Life'], sub='People, Problems and Stories',
+   blurb=['Book 3 is a life with other people in it: opinions held and',
+          'given, plans that change, stories told whole, and problems',
+          'talked through to the end.'],
+   units=['The People You Know', 'If the Plan Changes',
+          'Two Cities, Compared', 'How Things Are Done Here',
+          'The Story of the Move', 'Saying What You Think',
+          'Why Things Happen', 'What You Should Do',
+          'What They Said', 'A Problem, Solved and Told']),
+}

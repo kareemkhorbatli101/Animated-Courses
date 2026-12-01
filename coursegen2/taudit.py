@@ -13,6 +13,7 @@ PKG, CODE = sys.argv[1], sys.argv[2]
 NUMS = [int(x) for x in sys.argv[3].split(',')]
 sys.path.insert(0, os.path.join(HERE, PKG))
 sys.path.insert(0, os.path.join(HERE, PKG, 'units', CODE))
+import series
 
 
 def open_tasks(U):
@@ -63,13 +64,15 @@ for num in NUMS:
     gl = {g[0].lower() for g in T['glossary']}
     miss = [it['term'] for it in U['set'] if it['term'].lower() not in gl]
     print('U%d GLOSSARY  %s' % (n, 'all eight core terms glossed' if not miss
-                                else 'core terms with no Arabic: ' + ', '.join(miss)))
+                                else 'core terms with no gloss: ' + ', '.join(miss)))
 
     # does every case have notes, and does every note have the four parts
     for j, C in enumerate(U['cases'], 1):
         N = T['case_notes'][j - 1]
-        gaps = [k for k in ('first', 'positions', 'push', 'arabic', 'poles', 'marks')
-                if not N.get(k)]
+        need = ('first', 'positions', 'push', 'arabic', 'poles', 'marks') \
+            if getattr(series, 'BILINGUAL', True) \
+            else ('first', 'positions', 'push', 'poles', 'marks')
+        gaps = [k for k in need if not N.get(k)]
         if gaps:
             print('U%d CASE %d    missing: %s' % (n, j, ', '.join(gaps)))
     print('U%d CASES     %d sets of notes for %d cases'

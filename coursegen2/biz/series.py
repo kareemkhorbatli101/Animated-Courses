@@ -1,0 +1,106 @@
+# -*- coding: utf-8 -*-
+"""English for Business Life - series parameters (work track, global context)."""
+KIND = 'B'
+BILINGUAL = False
+TITLE = 'English for Business Life'
+EDITION = 'First Edition'
+SERIES = 'ENGLISH FOR LIFE AND WORK'
+STRAP = 'The English of the desk, the deadline, the client and the decision'
+FILESTEM = 'English_for_Business_Life'
+FIELD_PHRASE = 'working life in an international company'
+ORDER = ['A22', 'B11', 'B12']
+
+CAST = [
+ ('Priya Nair', 'new at Northgate Trading, learning the office'),
+ ('Omar Haddad', 'her team lead, patient and precise'),
+ ('Ingrid Olsen', 'office manager, keeper of the calendar'),
+ ('Carlos Rivera', 'warehouse coordinator'),
+ ('Ms Tanaka', 'head of the department'),
+ ('Mr Mensah', 'the buyer at Brightwell & Co, the client'),
+]
+
+COMPANY = 'Northgate Trading'
+CLIENTCO = 'Brightwell & Co'
+SUPPLIER = 'Velda Supplies'
+
+CAST_LOOK = {
+ 'Priya Nair':    dict(skin='4', hair='black', style='tied',  tunic='teal'),
+ 'Omar Haddad':   dict(skin='4', hair='black', style='short', tunic='blue'),
+ 'Ingrid Olsen':  dict(skin='1', hair='fair',  style='tied',  tunic='green'),
+ 'Carlos Rivera': dict(skin='3', hair='dark',  style='short', tunic='sand'),
+ 'Ms Tanaka':     dict(skin='2', hair='black', style='tied',  tunic='grey', glasses=True),
+ 'Mr Mensah':     dict(skin='5', hair='black', style='short', tunic='plum'),
+}
+COVER_PEOPLE = ['Priya Nair', 'Omar Haddad', 'Ingrid Olsen', 'Carlos Rivera']
+
+DOMAIN = """office offices desk desks colleague colleagues department
+departments manager managers team teams meeting meetings agenda agendas
+minutes calendar calendars deadline deadlines invoice invoices order orders
+supplier suppliers client clients customer customers warehouse warehouses
+stock delivery deliveries dispatch shipment shipments quotation quotations
+quote quotes price prices discount discounts contract contracts clause
+clauses report reports spreadsheet spreadsheets attachment attachments
+inbox email emails reply replies forward cc subject sign-off signature
+signatures badge badges reception printer printers folder folders file
+files system systems login password passwords screen screens laptop
+laptops projector headset video call calls chat message messages task
+tasks project projects budget budgets total totals net gross unit units
+reference references item items form forms process processes update
+updates schedule schedules shift shifts site visits
+"""
+DOMAIN = DOMAIN.split()
+
+CAST_ROLE = {n: r for n, r in CAST}
+
+ICON_FOR = {
+ 'the office': 'desk', 'the desk': 'desk', 'the laptop': 'laptop',
+ 'the email': 'envelope', 'the inbox': 'envelope', 'the meeting': 'person',
+ 'the calendar': 'calendar', 'the deadline': 'clock', 'the invoice': 'form',
+ 'the order': 'form', 'the client': 'person', 'the badge': 'badge',
+ 'the report': 'book', 'the chart': 'chart', 'the price': 'coin',
+ 'the warehouse': 'shelfunit', 'the delivery': 'van',
+ 'the parcel': 'parcel', 'the message': 'envelope', 'the call': 'phone',
+}
+
+BOOKS = {
+ 'A22': dict(code='A22', level='A2', bandge='A2.2', book='BOOK 1', emblem='desk',
+   cover_lines=['English for', 'Business Life'], sub='The Office, Day by Day',
+   blurb=['Book 1 is the office learned from its desks up. Priya Nair',
+          'arrives at Northgate Trading, learns what each part of the',
+          'office is for, what people and teams are called, how an email',
+          'is built line by line, how the calendar and the deadline',
+          'work, what the tools on the desk do, how an instruction is',
+          'written in one sentence, which rules are always true, how an',
+          'order is checked and signed, how anything is found in the',
+          'system, and how one task runs from inbox to done.'],
+   units=['The Office, Part by Part',
+          'Jobs, Teams and What We Call Them',
+          'The Email, Line by Line',
+          'The Calendar and the Deadline',
+          'The Tools on the Desk',
+          'The Instruction in One Sentence',
+          'Office Rules That Are Always True',
+          'The Order and the Invoice',
+          'Finding It in the System',
+          'The Whole Task, from Inbox to Done']),
+ 'B11': dict(code='B11', level='B1', bandge='B1.1', book='BOOK 2', emblem='form',
+   cover_lines=['English for', 'Business Life'], sub='Orders, Deadlines and Reports',
+   blurb=['Book 2 is the work itself: how an order moves, what a price',
+          'rests on, what a contract clause says, why a project slips,',
+          'and how a month is reported in writing.'],
+   units=['What a Company Is Made Of', 'How an Order Moves Through the Company',
+          'When Two Deadlines Meet', 'The Price, and Why It Is Not a Guess',
+          'Reading a Contract Clause', 'Comparing Two Offers',
+          'Why a Project Slips', 'The Monthly Report',
+          'A Process, Described', 'Answering a Short Written Question']),
+ 'B12': dict(code='B12', level='B1', bandge='B1.2', book='BOOK 3', emblem='chart',
+   cover_lines=['English for', 'Business Life'], sub='Clients, Projects and Decisions',
+   blurb=['Book 3 is the work that faces outward: the client’s words',
+          'carried whole, options weighed, risks named, complaints',
+          'answered in writing, and decisions argued to a close.'],
+   units=['The Client’s Words, Carried Whole', 'If We Had More Time',
+          'Reading Between the Lines', 'Asking Without Demanding',
+          'The Plan and Its Risks', 'Although, However, Even So',
+          'The Complaint, Answered in Writing', 'Getting Things Done by Others',
+          'The Meeting, Summarised', 'The Decision Memo']),
+}

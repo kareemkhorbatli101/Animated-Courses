@@ -1167,6 +1167,88 @@ def icon(name, cx, cy, s=1.0, col=None):
                       cx+64*s, cy+20*s, cx+24*s, cy+20*s), f=c))
         o.append(C_(-34, 28, 13, '#2B3440', st=LEAD))
         o.append(C_(38, 28, 13, '#2B3440', st=LEAD))
+    elif name == 'house':
+        # A home: body, roof, door.
+        o.append(R(-44, -10, 88, 54, '#FFFFFF'))
+        o.append(P('M %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                   % (cx-54*s, cy-10*s, cx, cy-52*s, cx+54*s, cy-10*s), f=c))
+        o.append(R(-12, 12, 24, 32, GUM))
+    elif name == 'bus':
+        # The bus: one long body, a window band, two wheels.
+        o.append(R(-62, -34, 124, 56, '#FFFFFF', r=10))
+        o.append(R(-52, -26, 104, 22, c, r=6))
+        o.append(L(-10, -26, -10, -4, '#FFFFFF', 5))
+        o.append(L(24, -26, 24, -4, '#FFFFFF', 5))
+        o.append(C_(-34, 30, 12, '#2B3440', st=LEAD))
+        o.append(C_(36, 30, 12, '#2B3440', st=LEAD))
+    elif name == 'cup':
+        # A cup of something hot: the pause in the day.
+        o.append(R(-34, -18, 60, 48, '#FFFFFF', r=8))
+        o.append(P('M %.1f %.1f A %.1f %.1f 0 0 1 %.1f %.1f'
+                   % (cx+26*s, cy-8*s, 18*s, 16*s, cx+26*s, cy+20*s),
+                   st=LEAD, w=7))
+        o.append(L(-16, -34, -12, -24, c, 6))
+        o.append(L(4, -38, 8, -24, c, 6))
+    elif name == 'suitcase':
+        # The suitcase: a journey packed into one box.
+        o.append(R(-46, -22, 92, 54, '#FFFFFF', r=10))
+        o.append(P('M %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f'
+                   % (cx-18*s, cy-22*s, cx-18*s, cy-38*s, cx+18*s, cy-38*s,
+                      cx+18*s, cy-22*s), st=LEAD, w=7))
+        o.append(L(-46, 0, 46, 0, c, 6))
+    elif name == 'parcel':
+        # The parcel: ordered, sent, waited for.
+        o.append(R(-42, -34, 84, 72, '#FFFFFF'))
+        o.append(L(0, -34, 0, 38, c, 8))
+        o.append(L(-42, -6, 42, -6, c, 8))
+    elif name == 'chart':
+        # The chart: three bars and a floor.
+        o.append(L(-48, 38, 52, 38, '#2B3440', 7))
+        o.append(R(-38, 2, 20, 36, GUM))
+        o.append(R(-8, -18, 20, 56, c))
+        o.append(R(22, -34, 20, 72, '#FFFFFF'))
+    elif name == 'badge':
+        # The name badge: who you are at work.
+        o.append(R(-38, -46, 76, 92, '#FFFFFF', r=10))
+        o.append(C_(0, -16, 15, c))
+        o.append(L(-22, 14, 22, 14, '#2B3440', 6))
+        o.append(L(-22, 30, 10, 30, '#9AA7B2', 6))
+    elif name == 'coin':
+        # Money, as one neutral coin.
+        o.append(C_(0, 0, 44, '#FFFFFF'))
+        o.append(C_(0, 0, 32, 'none', st=c))
+        o.append(L(-10, -14, -10, 14, '#2B3440', 7))
+        o.append(L(-10, -14, 8, 14, '#2B3440', 7))
+        o.append(L(8, -14, 8, 14, '#2B3440', 7))
+    elif name == 'desk':
+        # The desk: a top and two legs, the day's workbench.
+        o.append(R(-56, -12, 112, 14, c))
+        o.append(L(-46, 2, -46, 44, '#2B3440', 8))
+        o.append(L(46, 2, 46, 44, '#2B3440', 8))
+        o.append(R(14, 2, 36, 26, '#FFFFFF'))
+    elif name == 'laptop':
+        # The laptop: a screen and its base.
+        o.append(R(-40, -40, 80, 52, '#FFFFFF', r=6))
+        o.append(R(-32, -32, 64, 36, c, r=4))
+        o.append(P('M %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                   % (cx-52*s, cy+28*s, cx+52*s, cy+28*s, cx+42*s, cy+14*s,
+                      cx-42*s, cy+14*s), f='#D7DEE6', w=5))
+    elif name == 'umbrella':
+        # The umbrella: weather, planned for.
+        o.append(P('M %.1f %.1f A %.1f %.1f 0 0 1 %.1f %.1f Z'
+                   % (cx-48*s, cy-2*s, 48*s, 44*s, cx+48*s, cy-2*s), f=c))
+        o.append(L(0, -2, 0, 36, '#2B3440', 7))
+        o.append(P('M %.1f %.1f A %.1f %.1f 0 0 1 %.1f %.1f'
+                   % (cx, cy+36*s, 10*s, 10*s, cx+18*s, cy+36*s),
+                   st=LEAD, w=7))
+        o.append(L(0, -2, 0, -16, '#2B3440', 7))
+    elif name == 'key':
+        # The key: the flat, the office, the trust.
+        o.append(C_(-26, -16, 20, '#FFFFFF'))
+        o.append(C_(-26, -16, 8, GUM))
+        o.append(L(-12, -2, 34, 42, '#2B3440', 9))
+        o.append(L(22, 30, 34, 18, '#2B3440', 8))
+        o.append(L(32, 40, 44, 28, '#2B3440', 8))
     elif name == 'pill':
         # A capsule and a scored tablet: medicine, a painkiller.
         o.append(R(-58, -36, 72, 34, '#FFFFFF', r=17))
@@ -1229,6 +1311,7 @@ counterdesk benchtop shelfunit fridge cdcabinet prescription plabel pillbottle
 tabletpill capsule liquidbottle dropper inhaler creamtube patch spoon5
 oralsyringe cylinder counttriangle mortar balance pbag basket van screen signature
 leaflet
+house bus cup suitcase parcel chart badge coin desk laptop umbrella key
 '''.split())
 
 

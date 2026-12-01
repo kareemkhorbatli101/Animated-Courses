@@ -474,8 +474,9 @@ def bilingual(en, ar, note=None):
 
 
 def gloss_table(rows, header=('English', 'العربية', 'Note for the teacher'),
-                widths=(2200, 2200, 4200)):
-    """English | Arabic | note. The Arabic column is set right to left."""
+                widths=(2200, 2200, 4200), arabic_col=True):
+    """English | gloss | note. The middle column is RTL Arabic unless arabic_col
+    is False, in which case it is set like the others."""
     total = sum(widths)
     grid = '<w:tblGrid>' + ''.join('<w:gridCol w:w="%d"/>' % w for w in widths) + '</w:tblGrid>'
     out = ['<w:tbl><w:tblPr><w:tblW w:type="dxa" w:w="%d"/>' % total + BORDERS + TCMAR +
@@ -494,10 +495,12 @@ def gloss_table(rows, header=('English', 'العربية', 'Note for the teacher
         return '<w:tc>' + tcpr + body + '</w:tc>'
 
     out.append('<w:tr>' + ''.join(
-        cell(h, widths[j], arabic=(j == 1), head=True) for j, h in enumerate(header)) + '</w:tr>')
+        cell(h, widths[j], arabic=(arabic_col and j == 1), head=True)
+        for j, h in enumerate(header)) + '</w:tr>')
     for r in rows:
         out.append('<w:tr>' + ''.join(
-            cell(str(c), widths[j], arabic=(j == 1)) for j, c in enumerate(r)) + '</w:tr>')
+            cell(str(c), widths[j], arabic=(arabic_col and j == 1))
+            for j, c in enumerate(r)) + '</w:tr>')
     out.append('</w:tbl>')
     return ''.join(out) + blank(100)
 

@@ -25,6 +25,7 @@ import render as R, art, art2, figs2 as F2, build2
 F2.ICON_FOR_LOCAL = getattr(series, 'ICON_FOR', {})
 
 B = series.BOOKS[CODE]
+BILINGUAL = getattr(series, 'BILINGUAL', True)
 R.set_accent(B['level'])
 art.set_accent(B['level'])
 art2.ACCENT = art.ACCENT
@@ -61,7 +62,9 @@ _cv, _cvh, _cvd = F2.cover2(
     B['book'], series.SERIES, series.EDITION,
     ['Stage-by-stage procedure, with two timing routes',
      'A sample answer for every open task, and notes on all three cases',
-     'Bilingual glossary, Syrian usage noted, and the Arabic interference points'],
+     ('Bilingual glossary, Syrian usage noted, and the Arabic interference points'
+      if BILINGUAL else
+      'Plain-English glossary, pronunciation notes and the errors to listen for')],
     people=[dict(series.CAST_LOOK[n], name=n) for n in series.COVER_PEOPLE],
     emblem=B.get('emblem', 'tooth'))
 _p = os.path.join(MEDIA, 'cover.png')
@@ -104,15 +107,24 @@ for t in [
  'push.']:
     out.append(R.readbox(t))
 
-out.append(R.rubric('Using the Arabic in this book'))
-out.append(R.readbox(
-    'The Arabic here is for you, not for the learners’ books. Use it to check that a '
-    'definition has landed, to unstick a learner who has stopped, and to settle a term '
-    'quickly when two learners are using different Arabic words for the same thing. Where '
-    'Syrian clinical usage differs from the Modern Standard Arabic term that a dictionary '
-    'gives, the Syrian usage is listed first, because that is what a Syrian colleague will '
-    'say at a chairside. Do not conduct the lesson in Arabic. Translate the word, then go '
-    'back to English and make the learner say the English sentence.'))
+if BILINGUAL:
+    out.append(R.rubric('Using the Arabic in this book'))
+    out.append(R.readbox(
+        'The Arabic here is for you, not for the learners’ books. Use it to check that a '
+        'definition has landed, to unstick a learner who has stopped, and to settle a term '
+        'quickly when two learners are using different Arabic words for the same thing. Where '
+        'Syrian clinical usage differs from the Modern Standard Arabic term that a dictionary '
+        'gives, the Syrian usage is listed first, because that is what a Syrian colleague will '
+        'say at a chairside. Do not conduct the lesson in Arabic. Translate the word, then go '
+        'back to English and make the learner say the English sentence.'))
+else:
+    out.append(R.rubric('Using the glossary in this book'))
+    out.append(R.readbox(
+        'The glossary gives each core term a plain-English gloss: a shorter, simpler way to '
+        'say the same thing. Use it to check that a definition has landed, and to unstick a '
+        'learner who has stopped. The class may share no single first language, so the repair '
+        'tool is the gloss, the example sentence and the board — not translation. Say the '
+        'gloss, point at the example, and then make the learner say the English sentence.'))
 
 out.append(R.rubric('Three routes through a unit'))
 out.append(R.table([['Stage', 'Short (60 min)', 'Core (90 min)', 'Full (180 min)'],
@@ -200,16 +212,26 @@ for i in (ONLY or range(1, 11)):
         for s in steps:
             out.append(R.bullet(s))
 
-    out.append(R.band_part('THE WORDS OF THIS UNIT, IN ARABIC'))
-    out.append(R.body('Syrian clinical usage first, where it differs from the standard term. '
-                      'Use this to check, not to teach.', after=100))
-    out.append(R.gloss_table(T['glossary']))
+    if BILINGUAL:
+        out.append(R.band_part('THE WORDS OF THIS UNIT, IN ARABIC'))
+        out.append(R.body('Syrian clinical usage first, where it differs from the standard '
+                          'term. Use this to check, not to teach.', after=100))
+        out.append(R.gloss_table(T['glossary']))
+    else:
+        out.append(R.band_part('THE WORDS OF THIS UNIT, GLOSSED'))
+        out.append(R.body('A plain-English gloss for each core term, and the note that goes '
+                          'with it. Use this to check, not to teach.', after=100))
+        out.append(R.gloss_table(T['glossary'],
+                                 header=('English', 'Plain gloss',
+                                         'Note for the teacher'),
+                                 arabic_col=False))
     fig('gloss%d' % i, F2.icon_cards('THE EIGHT, AS PICTURES, FOR THE BOARD',
         [(it['term'],) for it in U['set']], cols=4,
         note='Photocopy, cut up, and use as a silent elicitation set.'),
         'The unit’s eight words as cards you can hold up.')
 
-    out.append(R.band_part('WHERE ARABIC PULLS THE ENGLISH OUT OF SHAPE'))
+    out.append(R.band_part('WHERE ARABIC PULLS THE ENGLISH OUT OF SHAPE' if BILINGUAL
+                           else 'THE ERRORS TO LISTEN FOR IN THIS UNIT'))
     out.append(R.body('These are the errors you will hear in this unit, not errors in '
                       'general. Correct the pattern, not the word.', after=100))
     for tr in T['l1_traps']:
@@ -227,7 +249,8 @@ for i in (ONLY or range(1, 11)):
     out.append(R.band_part('SAMPLE ANSWERS FOR EVERY OPEN TASK'))
     out.append(R.body('The closed tasks are in the answer key at the back of the learner’s '
                       'book. These are the ones that have no single answer: what a good one '
-                      'sounds like, and the Arabic you can fall back on.', after=100))
+                      'sounds like%s.' % (', and the Arabic you can fall back on'
+                                          if BILINGUAL else ''), after=100))
     for sa in T['sample_answers']:
         out.append(R.sample_answer(*sa))
 
@@ -282,8 +305,9 @@ for i in (ONLY or range(1, 11)):
             out.append(R.bullet(p))
         out.append(R.band_part('LANGUAGE TO FEED IN WHEN THEY RUN OUT'))
         out.append(R.langbank('SAY IT LIKE THIS', C['language']))
-        out.append(R.band_part('IN ARABIC, IF THE DISCUSSION STOPS'))
-        out.append(R.ar_para(N['arabic']))
+        if BILINGUAL and N.get('arabic'):
+            out.append(R.band_part('IN ARABIC, IF THE DISCUSSION STOPS'))
+            out.append(R.ar_para(N['arabic']))
         if N.get('wrap'):
             out.append(R.band_part('HOW TO CLOSE IT'))
             out.append(R.body(N['wrap'], after=140))

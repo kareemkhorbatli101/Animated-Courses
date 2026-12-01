@@ -128,7 +128,7 @@ def check_unit(U, level, series_kind, fails, warns):
                 P('writing %d has no %s' % (i, need))
 
     # --- length bands
-    lo, hi = READ_S[band] if series_kind == 'S' else READ_P[band]
+    lo, hi = READ_S[band] if series_kind in ('S', 'B') else READ_P[band]
     for i, r in enumerate(U.get('reading', []), 1):
         n_w = sum(words(p) for p in r['text'])
         if not (lo <= n_w <= hi):
@@ -138,7 +138,7 @@ def check_unit(U, level, series_kind, fails, warns):
         n_w = sum(words(l) for _, l in L['script'])
         if not (llo <= n_w <= lhi):
             W('listening %d script is %d words (band %d-%d)' % (i, n_w, llo, lhi))
-        if series_kind == 'P':
+        if series_kind in ('P', 'E'):
             longest = max(words(l) for _, l in L['script'])
             if longest > TURN[band]:
                 W('listening %d has a %d-word turn (cap %d)' % (i, longest, TURN[band]))
@@ -154,12 +154,12 @@ def check_unit(U, level, series_kind, fails, warns):
     ss = sentences([p for p in prose if p])
     if ss:
         msl = sum(len(s.split()) for s in ss) / len(ss)
-        bands = BANDS_S if series_kind == 'S' else BANDS_P
-        cap = (CAPS_S if series_kind == 'S' else CAPS)[band]
+        bands = BANDS_S if series_kind in ('S', 'B') else BANDS_P
+        cap = (CAPS_S if series_kind in ('S', 'B') else CAPS)[band]
         blo, bhi = bands[level]
         if not (blo <= msl <= bhi):
             P('mean sentence length %.2f outside %s %s band %.1f-%.1f'
-              % (msl, level, 'reception' if series_kind == 'S' else 'production',
+              % (msl, level, 'reception' if series_kind in ('S', 'B') else 'production',
                  blo, bhi))
         over = [s for s in ss if len(s.split()) > cap]
         if len(over) / len(ss) > 0.03:
@@ -198,7 +198,7 @@ LEX_UP = {'A1': 'A2', 'A2': 'B1', 'B1': 'B2', 'B2': 'C1', 'C1': 'C1'}
 
 def check_level(U, band, series_kind, domain, fails, warns):
     """Nothing a learner reads may sit above the band unless it is taught here."""
-    if series_kind == 'S':
+    if series_kind in ('S', 'B'):
         band = LEX_UP[band]
     texts = []
     for r in U.get('reading', []):
@@ -240,7 +240,7 @@ def check_level(U, band, series_kind, domain, fails, warns):
                      % (U['num'], len(U['allow'])))
     hits = levels.check([t for t in texts if t], band, taught=taught,
                         domain=domain, allow=U.get('allow', []),
-                        academic=(series_kind == 'S'))
+                        academic=(series_kind in ('S', 'B')))
     if hits:
         for w, where in sorted(hits.items())[:40]:
             fails.append('U%d: above %s: "%s"  in: %s' % (U['num'], band, w, where))
