@@ -134,12 +134,29 @@ flag flags flagged flagging absorb absorbs absorbed float floats
 contingency contingencies compress compresses concurrent concurrently
 handover handovers slippage knock-on
 blunt bluntly flood floods suspicion suspicions suspicious
+appendix appendices depart departs departed director directors
+distraction distractions grammatical grammatically inherit inherits
+inherited participle participles proof proofs responsibility
+responsibilities stylistic style styles trio trios
+report reports summary summaries period periods variance variances
+record records recorded recording review reviews reviewed circulate
+circulates circulated commentary narrative narratives trend trends
+aggregate aggregates aggregated despatch despatched pipette
+intervention interventions prune prunes pruned pruning
+indifference indifferent acknowledgement acknowledgements
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 8 - the monthly report
+    'report': 'form', 'summary': 'leaflet', 'period': 'calendar',
+    'variance': 'chart', 'exception': 'flash', 'record': 'pen',
+    'review': 'tick', 'circulate': 'send',
+    'is tested': 'cylinder', 'was measured': 'balance',
+    'has been reviewed': 'tick', 'was decided': 'flash',
+
     # B11 unit 7 - why a project slips
     'milestone': 'star', 'dependency': 'key', 'delay': 'clock',
     'cause': 'flash', 'consequence': 'send', 'slip': 'chart',
