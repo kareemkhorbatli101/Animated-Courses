@@ -191,4 +191,7 @@ ICON_FOR = {
  'take in': 'form',
  'can I have …?': 'form', 'can i have …?': 'form',
  'could you …?': 'person', 'please': 'tick', 'here you are': 'send',
+ 'quantity': 'balance', 'read through': 'form', 'find': 'flash', 'mark': 'pen',
+ 'there is …': 'tick', 'there are …': 'counttriangle',
+ 'there is no …': 'cross', 'is there …?': 'book',
 }

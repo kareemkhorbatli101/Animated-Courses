@@ -4,1134 +4,1544 @@ import figs2 as F
 U = dict(
 num=3,
 level='A2.1',
+allow=['strength', 'quantity', 'favour', 'ink', 'arrow', 'author'],
 title='What Is Written, and What Is Missing',
-strap='CEFR A2.1  ·  Grammar: can, cannot and must: what the paper allows  '
-      '·  The missing line, and the safe meanwhile',
-threads={'domain': ['the missing line', 'the query', 'the query book'],
-         'function': ['deciding', 'asking', 'recording']},
-can_do=['say which line of a prescription is missing, and which are there',
-        'say what you can do now and what must wait for an answer',
-        'raise a query the surgery can answer in one call',
-        'write a query book entry, and the answer when it comes',
-        'tell a patient what is happening without a guess in it'],
-recycles='an item, the date, a signature, the address, to check and clear, from Unit 2',
-prepares='Unit 4, where the questions move from the paper to the patient',
+strap='CEFR A2.1  ·  Grammar: there is, there are, there is no  ·  The '
+      'paper is read line by line, and the empty places are found while '
+      'the person is still here',
+threads={'domain': ['the line', 'the strength', 'the quantity'],
+         'function': ['reading through in order', 'marking what is '
+                      'missing', 'passing it on, not fixing it']},
+can_do=['read a prescription through, line by line, in one order',
+        'say what is there: there is a signature, there are two items',
+        'say what is missing: there is no strength on item two',
+        'mark the empty place and pass the paper on',
+        'never fill in a missing thing yourself'],
+recycles='Unit 2’s take-in. The paper is in your hands and the person '
+         'is still at the counter; now you read what the paper says.',
+prepares='Unit 7, where the missing thing is chased by telephone, and '
+         'Unit 8, where the label is checked the same way.',
 
-warm=['Which line is most often missing on the prescriptions your pharmacy sees?',
-      'Who decides, in your pharmacy, what can be prepared while a question waits?',
-      'Where is a question written down, so it is not asked twice?'],
-warm_fig=F.icon_cards('WHAT CAN BE MISSING',
-    [('the date','calendar'),('the signature','signature'),('the address','door'),
-     ('a whole line','cross')], cols=4,
-    note='Four gaps. By the end of this unit each one has a sentence and a next move.'),
-warm_fig_cap='Four gaps a reading finds. The unit gives each one its answer.',
-warm_fig2=F.step_sequence('FROM GAP TO ANSWER',
-    ['The reading finds the gap, while the person is still there.',
-     'The gap becomes a query, written in the query book.',
-     'The surgery is telephoned, once, with one clear question.',
-     'What is clear is prepared meanwhile. What is not, waits.',
-     'The answer comes, is written down, and the basket moves.'],
-    stop_points=[4],
-    note='The marked step is this unit’s hardest lesson: the safe meanwhile.'),
-warm_fig2_cap='The journey of a gap, from the counter to the answer.',
-warm_fig_alt='Four cards showing a calendar, a signature, a door and a cross, then a '
-             'five-step sequence from finding a gap to writing down the answer, with '
-             'the meanwhile step marked.',
+warm=['A prescription has only a few lines. Which lines could be '
+      'empty — and which empty line is the worst?',
+      'Who is allowed to fill in a missing thing on a prescription? '
+      'Think before you answer.',
+      'Why is a missing thing best found now, at the counter, and not '
+      'at four o’clock?'],
+warm_fig=F.mini_table('THE LINES OF THE PAPER',
+    ['Line', 'What should be there'],
+    [['the top', 'the person: name, address, date of birth'],
+     ['each item line', 'the medicine, the strength, the quantity'],
+     ['the directions', 'how to take it, in words'],
+     ['the bottom', 'the signature and the date'],
+     ['the back', 'sometimes a note from the surgery']],
+    highlight=[1]),
+warm_fig_cap='Five places to read, in order. Each item line carries '
+             'three things — and any of the three can be missing.',
+warm_fig2=F.icon_cards('FIVE WORDS OF THE READ-THROUGH',
+    [('the line','form'),('the strength','counttriangle'),
+     ('the quantity','balance'),('to mark','pen'),
+     ('to pass on','send')], cols=5,
+    note='Five words. You will read a whole prescription with them by '
+         'the end of this unit.'),
+warm_fig2_cap='The same five words, as pictures to point at.',
+warm_fig_alt='A table of the five places to read on a prescription: '
+             'the top, the item lines, the directions, the bottom and '
+             'the back.',
 
-preview_intro='Everything in this unit uses these eight words and these ten sentences. '
-              'Read this page first. Say each word out loud. Then come back to this page '
-              'whenever a task stops making sense.',
-set_fig_title='THE EIGHT WORDS OF UNIT 3',
-set_fig_cap='The eight words you will be able to say by the end of this unit.',
+preview_intro='Everything in this unit uses these eight terms and '
+              'these ten sentences. Read this page first. Say each '
+              'term out loud. Then come back to this page whenever a '
+              'task stops making sense.',
+set_fig_title='THE EIGHT TERMS OF UNIT 3',
+set_fig_cap='The eight terms you will be able to use by the end of '
+            'this unit.',
 set=[
- dict(term='missing', pos='adjective', thread='domain',
-      definition='not there, when it should be',
-      example='The date is missing from this one.',
-      collocation='a missing line  ·  nothing missing', recycle=[3, 4, 8]),
- dict(term='complete', pos='adjective', thread='domain',
-      definition='with every line it needs',
-      example='The paper is complete. It can go to the bench.',
-      collocation='a complete prescription  ·  checked complete', recycle=[3, 8, 10]),
- dict(term='a query', pos='noun', thread='domain',
-      definition='a question about a prescription that must be answered before you go on',
-      example='This is a query for the surgery, not a guess for us.',
-      collocation='raise a query  ·  an open query', recycle=[3, 6, 7]),
- dict(term='an answer', pos='noun', thread='domain',
-      definition='what comes back when a query is asked',
-      example='The answer is written down the moment it comes.',
-      collocation='wait for the answer  ·  write the answer down', recycle=[3, 7, 10]),
- dict(term='to telephone', pos='verb', thread='function',
-      definition='to call somebody and speak to them',
-      example='I am going to telephone the surgery now.',
-      collocation='telephone the surgery  ·  telephone back', recycle=[3, 6, 7]),
- dict(term='to supply', pos='verb', thread='domain',
-      definition='to give out a medicine against a prescription',
-      example='We cannot supply this today. One line is missing.',
-      collocation='supply a medicine  ·  nothing is supplied', recycle=[3, 6, 10]),
- dict(term='to prepare', pos='verb', thread='domain',
-      definition='to make a medicine ready at the bench',
-      example='Samir can prepare the first item meanwhile.',
-      collocation='prepare an item  ·  prepared and checked', recycle=[3, 5, 8]),
- dict(term='safe', pos='adjective', thread='function',
-      definition='with nothing in it that can go wrong',
-      example='It is safe to prepare the clear item now.',
-      collocation='safe to prepare  ·  the safe answer', recycle=[3, 4, 9]),
+ dict(term='the line', pos='noun', thread='domain',
+      definition='one written row on the prescription',
+      example='Read the paper line by line, top to bottom.',
+      collocation='the item line  ·  line by line', recycle=[4, 8]),
+ dict(term='the strength', pos='noun', thread='domain',
+      definition='how strong the medicine is, written as a number',
+      example='There is no strength on the second item.',
+      collocation='the strength is missing  ·  check the strength', recycle=[4, 7]),
+ dict(term='the quantity', pos='noun', thread='domain',
+      definition='how much to supply, written as a number',
+      example='The quantity says how much we give.',
+      collocation='the quantity line  ·  no quantity written', recycle=[4, 6]),
+ dict(term='the date', pos='noun', thread='domain',
+      definition='the day the prescriber signed the paper',
+      example='An old date is a question for the pharmacist.',
+      collocation='signed and dated  ·  the date at the bottom', recycle=[5, 7]),
+ dict(term='to read through', pos='verb', thread='function',
+      definition='to read the whole paper, in one order, every time',
+      example='Read through before the person leaves.',
+      collocation='read it through  ·  a full read-through', recycle=[5, 8]),
+ dict(term='to find', pos='verb', thread='function',
+      definition='to see the thing that is missing or strange',
+      example='The counter finds; the pharmacist decides.',
+      collocation='find the gap  ·  found at the counter', recycle=[5, 9]),
+ dict(term='to mark', pos='verb', thread='function',
+      definition='to show the empty place with a light pencil note',
+      example='Mark the gap; never write in the gap.',
+      collocation='mark it in pencil  ·  a marked paper', recycle=[6, 8]),
+ dict(term='to pass on', pos='verb', thread='function',
+      definition='to carry the marked paper to the pharmacist',
+      example='Pass it on with the person still here.',
+      collocation='pass it on now  ·  passed on, not fixed', recycle=[6, 10]),
 ],
-set_note='Eight words. Say each one out loud twice before you go on.',
+set_note='Eight terms. Say each one out loud twice before you go on.',
 receptive=[
- dict(term='the query book', definition='the book where every query and its answer is written',
-      example='Look in the query book before you telephone.'),
- dict(term='an open query', definition='a query that has no answer yet',
-      example='There is one open query from this morning.'),
- dict(term='a guess', definition='an answer you made up instead of asking',
-      example='A guess is not an answer.'),
- dict(term='meanwhile', definition='in the time while you wait for something',
-      example='The clear item is prepared meanwhile.'),
- dict(term='the top copy', definition='the first sheet of a paper prescription',
-      example='The top copy stays with the basket.'),
- dict(term='a rule', definition='a line in the pharmacy’s written way of working',
-      example='The rule says: no signature, no supply.'),
- dict(term='to confirm', definition='to say that something is right, so work can go on',
-      example='The surgery will confirm the line this afternoon.'),
- dict(term='to read back', definition='to say an answer back, word for word, to the person who gave it',
-      example='Read the answer back before you put the telephone down.'),
- dict(term='spoken by', definition='the words that name who gave an answer out loud',
-      example='Write: spoken by Dr Lindgren, at twelve forty.'),
- dict(term='the afternoon shift', definition='the colleagues who work after lunch',
-      example='Leave a note for the afternoon shift.'),
+ dict(term='the gap', definition='the empty place where something '
+      'should be written',
+      example='A gap on an item line stops the supply.'),
+ dict(term='the directions', definition='the words that say how to '
+      'take the medicine',
+      example='The directions become the label in Unit 8.'),
+ dict(term='the item line', definition='the row that carries one '
+      'medicine',
+      example='Each item line carries three things.'),
+ dict(term='readable', definition='clear enough to read without '
+      'guessing',
+      example='If a line is not readable, ask now.'),
+ dict(term='in pencil', definition='with a pencil, so nothing is '
+      'changed for ever',
+      example='The counter marks in pencil, at the edge.'),
+ dict(term='the edge of the paper', definition='the empty border, '
+      'outside the lines',
+      example='Marks live at the edge, never in the gap.'),
+ dict(term='the order', definition='the same path through the paper '
+      'every time',
+      example='Top, items, directions, bottom, back — that order.'),
+ dict(term='complete', definition='with nothing missing',
+      example='Only a complete paper goes to the bench.'),
+ dict(term='the prescriber', definition='the person who wrote and '
+      'signed the paper',
+      example='Only the prescriber can fill a gap, or the '
+              'pharmacist after a call.'),
+ dict(term='the query', definition='the question that travels with '
+      'the marked paper',
+      example='The query says what is missing and where.'),
 ],
 
 phrase_fig_title='WHAT YOU SAY, AND WHEN',
-phrase_fig_cap='Ten sentences. They carry a gap from the counter to its answer.',
+phrase_fig_cap='Ten sentences. They read a prescription out loud and '
+               'hand its gaps to the right person.',
 phrases=[
- ('Saying what is there, and what is not',
-  ['Everything is here except the date.',
-   'The signature is missing from this one.',
-   'The paper is complete. It can go to the bench.']),
- ('Saying what can happen now',
-  ['We cannot supply this today, but we can start.',
-   'It is safe to prepare the first item meanwhile.',
-   'The second item must wait for the answer.']),
- ('Raising the query',
-  ['I am going to telephone the surgery now.',
-   'One question: is there a date on your copy?']),
- ('Closing it',
-  ['The answer is written down, with the time and the name.',
-   'Read it back before you put the telephone down.']),
+ ('Saying what is there',
+  ['There is a signature, and there is a date.',
+   'There are two items on this prescription.']),
+ ('Saying what is missing',
+  ['There is no strength on the second item.',
+   'There is no quantity here — the line is empty.']),
+ ('Marking and passing on',
+  ['I will mark it in pencil, at the edge.',
+   'This goes to the pharmacist now, with a query.']),
+ ('Keeping the person',
+  ['One moment, please — one line needs a check.',
+   'Thank you for waiting; it is quicker while you are here.']),
 ],
-phrase_note='Say the whole sentence. Do not say half of it.',
+phrase_note='There is for one thing; there are for more than one; '
+            'there is no for the gap. The counter says what it sees — '
+            'it never writes what it hopes.',
 
 preview_task=dict(kind='match',
-  rubric='Match each word with what it means.',
-  how='Use the pictures above. Do this before you read anything else in this unit.',
-  pairs=[('missing', 'not there, when it should be'),
-         ('complete', 'with every line it needs'),
-         ('a query', 'a question that must be answered before you go on'),
-         ('to supply', 'to give out a medicine against a prescription'),
-         ('to prepare', 'to make a medicine ready at the bench'),
-         ('safe', 'with nothing in it that can go wrong')]),
+  rubric='Match each term with what it means.',
+  how='Use the lines-of-the-paper table above. Do this before you '
+      'read anything else in this unit.',
+  pairs=[('the line', 'one written row on the prescription'),
+         ('the strength', 'how strong, written as a number'),
+         ('the quantity', 'how much to supply'),
+         ('to read through', 'to read the whole paper, in one '
+          'order'),
+         ('to mark', 'to show the empty place in pencil'),
+         ('to pass on', 'to carry the marked paper to the '
+          'pharmacist')]),
 
 vocab_tasks=[
- dict(kind='gap', rubric='Write the missing word. Each word is used once.',
-      example='The date is missing from this one.',
-      how='The eight words are on the preview page.',
-      pairs=[('The date is ____________ from this one.', 'missing'),
-             ('The paper is ____________. It can go to the bench.', 'complete'),
-             ('This is a ____________ for the surgery, not a guess for us.', 'query'),
-             ('The ____________ is written down the moment it comes.', 'answer'),
-             ('I am going to ____________ the surgery now.', 'telephone'),
-             ('We cannot ____________ this today.', 'supply'),
-             ('Samir can ____________ the first item meanwhile.', 'prepare'),
-             ('It is ____________ to prepare the clear item now.', 'safe')]),
+ dict(kind='gap', rubric='Write the missing term. Each term is used '
+                         'once.',
+      example='Read the paper line by line, top to bottom.',
+      how='The eight terms are on the preview page.',
+      pairs=[('Read the paper ____________ by ____________.', 'line … line'),
+             ('There is no ____________ on the second item.', 'strength'),
+             ('The ____________ says how much we give.', 'quantity'),
+             ('Signed and ____________d, at the bottom.', 'date'),
+             ('____________ it ____________ before the person '
+              'leaves.', 'Read … through'),
+             ('The counter ____________s; the pharmacist '
+              'decides.', 'find'),
+             ('____________ the gap; never write in the gap.', 'Mark'),
+             ('____________ it ____________ with the person still '
+              'here.', 'Pass … on')]),
  dict(kind='odd',
-      rubric='Three of the four belong together. Circle the one that does not, and say why.',
-      how='There is more than one good reason in some lines. Say yours out loud.',
-      example='missing / complete / safe / the query book  —  the query book is a thing, not a word about a state',
-      bank=['a state the paper is in', 'an action', 'a thing in the room', 'a person’s words'],
+      rubric='Three of the four belong together. Circle the one that '
+             'does not, and say why.',
+      how='Say your reason out loud. More than one reason can be '
+          'right.',
+      example='the line / the strength / the quantity / to mark  —  '
+              'to mark is a verb, the others are on the paper',
+      bank=['a thing on the paper', 'something the counter does',
+            'a person', 'an empty place'],
       bank_head='The four groups these words fall into',
-      pics=['a query', 'to telephone', 'the query book', 'an answer'],
-      pairs=[('missing / complete / safe / to supply', 'to supply'),
-             ('to telephone / to prepare / to supply / an answer', 'an answer'),
-             ('a query / an answer / a guess / the afternoon shift', 'the afternoon shift'),
-             ('the query book / the top copy / the counter / to confirm', 'to confirm'),
-             ('read back / spoken by / written down / the fridge', 'the fridge')]),
+      pics=['form', 'pen', 'person', 'cross'],
+      pairs=[('the line / the strength / the quantity / to mark', 'to mark'),
+             ('to read through / to find / to pass on / the '
+              'date', 'the date'),
+             ('the gap / the empty line / the missing strength / '
+              'the prescriber', 'the prescriber'),
+             ('the top / the bottom / the back / the query', 'the query'),
+             ('readable / complete / in pencil / the item '
+              'line', 'the item line')]),
  dict(kind='gap', rubric='Put the word that goes with it.',
-      example='raise a query',
-      how='These are the words that live together. Learn them in pairs.',
-      pairs=[('raise a ____________', 'query'),
-             ('a ____________ line', 'missing'),
-             ('checked ____________', 'complete'),
-             ('____________ the surgery', 'telephone'),
-             ('____________ to prepare', 'safe'),
-             ('write the ____________ down', 'answer')]),
- dict(kind='short', rubric='Say these out loud to your partner. Then write them.',
-      example='Say what is missing.  (The signature is missing from this one.)',
-      how='Use the sentences from the preview page.',
-      pairs=[('Say what is missing.', 'The signature is missing from this one.'),
-             ('Say the paper is all there.', 'The paper is complete. It can go to the bench.'),
-             ('Say what you are going to do.', 'I am going to telephone the surgery now.'),
-             ('Say what can start meanwhile.', 'It is safe to prepare the first item meanwhile.'),
-             ('Say what must wait.', 'The second item must wait for the answer.'),
-             ('Close the query out loud.', 'The answer is written down, with the time and the name.')]),
+      example='line by line',
+      how='These are the words that live together. Learn them in '
+          'pairs.',
+      pairs=[('line by ____________', 'line'),
+             ('check the ____________', 'strength'),
+             ('no ____________ written', 'quantity'),
+             ('signed and ____________', 'dated'),
+             ('a full ____________-through', 'read'),
+             ('mark it in ____________', 'pencil')]),
+ dict(kind='short', rubric='Say these out loud to your partner. Then '
+                           'write them.',
+      example='Say what is there.  (There is a signature, and there '
+              'is a date.)',
+      how='Use the sentences from the preview page. Then, in your '
+          'own words, tell your partner what you would say about a '
+          'paper with one empty line.',
+      pairs=[('Say what is there.',
+              'There is a signature, and there is a date.'),
+             ('Count the items.',
+              'There are two items on this prescription.'),
+             ('Say the gap.',
+              'There is no strength on the second item.'),
+             ('Mark it.',
+              'I will mark it in pencil, at the edge.'),
+             ('Pass it on.',
+              'This goes to the pharmacist now, with a query.'),
+             ('Keep the person.',
+              'One moment, please — one line needs a '
+              'check.')]),
 ],
 
-g_point='can, cannot and must: what the paper allows',
-g_source='the meanwhile sentences on the preview page',
-g_rule=['Can says what is allowed now. We can prepare the first item.',
-        'Cannot says what is not allowed yet. We cannot supply this today.',
-        'Must says what has to happen. The second item must wait for the answer.',
-        'The paper decides, not the mood of the day. A complete line can move; '
-        'a missing line must wait.'],
-g_mnemonic_title='THREE WORDS, THREE DOORS',
-g_mnemonic=[('can', 'the door is open: allowed now',
-             'We can prepare the first item.', 'tick'),
-            ('cannot', 'the door is shut: not yet',
-             'We cannot supply this today.', 'cross'),
-            ('must', 'the one door there is: no choice',
-             'The second item must wait.', 'clock')],
-g_mnemonic_cap='Open, shut, and the only way through. Three doors, three sentences.',
-g_mnemonic_note='If you only learn one of the three, learn cannot: it keeps people safe.',
-g_fig=('TWO WAYS TO SAY THE SAME THING', 'A MOOD',
-       ['I do not like this one.', 'This feels wrong.', 'Better not, maybe.',
-        'Let us just do it.'],
-       'THE PAPER’S RULE',
-       ['The signature is missing, so we cannot supply it.',
-        'The date is missing, so this line must wait.',
-        'The first item is clear, so we can prepare it.',
-        'The paper is complete, so it can go to the bench.'],
-       'four feelings nobody can check',
-       'four sentences that point at a line'),
-g_fig_cap='Both columns stop the work. Only one of them says why, and for how long.',
+g_point='there is, there are, and there is no',
+g_source='the saying-what-is-there sentences on the preview page',
+g_rule=['There is says one thing exists: there is a signature.',
+        'There are counts more than one: there are two items.',
+        'There is no says the gap: there is no strength here.',
+        'The question turns it round: is there a date? are there '
+        'two items?',
+        'Short answers keep the shape: yes, there is; no, there is '
+        'not.'],
+g_mnemonic_title='FOUR SHAPES OF READING OUT LOUD',
+g_mnemonic=[('there is …', 'one thing is on the paper',
+             'There is a date at the bottom.', 'tick'),
+            ('there are …', 'more than one thing',
+             'There are two items.', 'counttriangle'),
+            ('there is no …', 'the gap, said plainly',
+             'There is no quantity on item two.', 'cross'),
+            ('is there …?', 'the checking question',
+             'Is there a signature? — Yes, there is.', 'book')],
+g_mnemonic_cap='One, many, the gap, and the question: four shapes '
+               'read every paper in the building.',
+g_mnemonic_note='If you only learn one thing, learn there is no — the '
+                'counter’s most important sentence is about an empty '
+                'place.',
+g_fig=('TWO WAYS TO READ A PAPER', 'READING WITH HOPE',
+       ['It is probably all there.',
+        'The strength will be the usual one.',
+        'The doctor knows what they meant.',
+        'It can be sorted at the bench.'],
+       'READING WHAT IS THERE',
+       ['There is a signature; there is a date.',
+        'There are two items.',
+        'There is no strength on item two.',
+        'Marked, and passed on — now.'],
+       'hope fills gaps with guesses',
+       'reading says only what it sees'),
+g_fig_cap='The same paper, read two ways. Hope is the counter’s '
+          'enemy; there is no is its friend.',
 g_tasks=[
- dict(kind='gap', rubric='Write can, cannot or must.',
-      example='We can prepare the first item.',
-      pairs=[('We ____________ prepare the first item. It is clear.', 'can'),
-             ('We ____________ supply this today. The signature is missing.', 'cannot'),
-             ('The second item ____________ wait for the answer.', 'must'),
-             ('You ____________ write the answer down the moment it comes.', 'must'),
-             ('The patient ____________ collect the first item now.', 'can'),
-             ('A guess ____________ go in the query book.', 'cannot')]),
- dict(kind='short', rubric='Turn the mood into the paper’s rule.',
-      example='This feels wrong.  →  The date is missing, so this line must wait.',
-      pairs=[('This feels wrong.', 'The date is missing, so this line must wait.'),
-             ('I do not like this one.', 'The signature is missing, so we cannot supply it.'),
-             ('Let us just do it.', 'The first item is clear, so we can prepare it.'),
-             ('Better not, maybe.', 'This is a query for the surgery, not a guess for us.'),
-             ('It is probably fine.', 'The answer must come from the surgery, not from us.'),
-             ('Looks all right to me.', 'The paper is complete, so it can go to the bench.')]),
- dict(kind='short', rubric='What do you say? Write the sentence.',
-      example='The signature is missing.  →  We cannot supply this today, but we can start.',
-      pairs=[('The signature is missing.', 'We cannot supply this today, but we can start.'),
-             ('The first item is clear.', 'It is safe to prepare the first item meanwhile.'),
-             ('The answer has just come.', 'The answer is written down, with the time and the name.'),
-             ('The query has no answer yet.', 'The second item must wait for the answer.'),
-             ('Everything is on the paper.', 'The paper is complete. It can go to the bench.'),
-             ('You are about to call.', 'I am going to telephone the surgery now.')]),
- dict(kind='gap', rubric='One word is wrong in each line. Write the right word.',
-      example='We cannot supply this today. — correct',
-      pairs=[('We cannot to supply this today.', 'supply'),
-             ('The second item must waits for the answer.', 'wait'),
-             ('It is safe for prepare the first item.', 'to'),
-             ('The date is missing of this one.', 'from'),
-             ('I am going to telephone to the surgery.', 'telephone'),
-             ('The paper is complete, so it can goes to the bench.', 'go')]),
+ dict(kind='gap', rubric='Write there is, there are, or there is '
+                         'no.',
+      example='____________ a signature at the bottom.  →  There is',
+      pairs=[('____________ a signature at the bottom.', 'There is'),
+             ('____________ two items on this paper.', 'There are'),
+             ('____________ strength on the second item.', 'There is no'),
+             ('____________ a date next to the signature.', 'There is'),
+             ('____________ three medicines this time.', 'There are'),
+             ('____________ quantity — the line is empty.', 'There is no')]),
+ dict(kind='short', rubric='Rewrite the hoping sentence as a reading '
+                           'sentence.',
+      example='It is probably all there.  →  There is a signature; '
+              'there is a date; there are two items.',
+      pairs=[('It is probably all there.',
+              'There is a signature, there is a date, and there '
+              'are two items.'),
+             ('The strength will be the usual one.',
+              'There is no strength written — that is a gap.'),
+             ('The doctor knows what they meant.',
+              'There is no quantity on the line — the paper must '
+              'say it.'),
+             ('It can be sorted at the bench.',
+              'There is a gap, so it is marked and passed on '
+              'now.'),
+             ('Someone will notice later.',
+              'There is a missing date — I am saying it now.'),
+             ('It looks fine to me.',
+              'There is a signature, and there is a readable '
+              'strength on each item.')]),
+ dict(kind='short', rubric='Answer from the lines-of-the-paper table '
+                           'at the start of this unit.',
+      example='What is at the top?  (the person: name, address, date '
+              'of birth)',
+      pairs=[('What is at the top?', 'the person: name, address, '
+              'date of birth'),
+             ('What does each item line carry?', 'the medicine, '
+              'the strength, the quantity'),
+             ('What do the directions say?', 'how to take it, in '
+              'words'),
+             ('What is at the bottom?', 'the signature and the '
+              'date'),
+             ('What is sometimes on the back?', 'a note from the '
+              'surgery'),
+             ('Which line carries three things?', 'each item '
+              'line')]),
+ dict(kind='gap', rubric='Find what is wrong in each line and write '
+                         'the right word.',
+      example='There is two items on the paper.  →  are',
+      pairs=[('There is two items on the paper.', 'are'),
+             ('There are a date at the bottom.', 'is'),
+             ('There is not strength on item two.', 'no'),
+             ('Is there two medicines this time?', 'Are'),
+             ('Mark the gap and write in the gap.', 'never'),
+             ('The counter finds; the counter decides.', 'pharmacist')]),
 ],
 
-listen_intro='Three recordings. Each one is two minutes or less. Do the task before you '
-             'listen, then the task while you listen, then the task after. The transcripts '
-             'are at the back of this book, but do not read them first.',
+listen_intro='Three recordings. Each one is short. Do the task before '
+             'you listen, then the task while you listen, then the '
+             'task after. The transcripts are at the back of this '
+             'book, but do not read them first.',
 listening=[
- dict(title='The paper with no signature', genre='patient exchange',
-      what='a pharmacist and a patient, when the signature is missing',
-      speakers=['Rosa Almeida', 'Viktor Petrov'],
-      conv_lines=[('L', 'Everything is here except one thing.'),
-                  ('R', 'What is missing?'),
-                  ('L', 'The signature. Without it we cannot supply.'),
-                  ('R', 'So my journey is wasted?'),
-                  ('L', 'No. I am going to telephone the surgery now.'),
-                  ('R', 'Then I will wait.')],
-      conv_note='A missing line, said calmly, with the next move in the same breath.',
-      conv_cap='The two people, and the gap between them on the counter.',
-      fig=F.exchange('WHO SAYS WHAT, AND WHEN', 'THE PHARMACIST',
-            ['Everything is here except one thing.', 'Without it we cannot supply.',
-             'I am going to telephone the surgery now.'],
-            'THE PATIENT',
-            ['What is missing?', 'So my journey is wasted?', 'Then I will wait.'],
-            note='What is there first, then the gap, then the move. Always that order.'),
-      fig_cap='The shape of the exchange, before you hear it.',
-      script=[('Rosa', 'Mr Petrov? I have read your prescription.'),
-              ('Patient', 'Good. Is it ready to start?'),
-              ('Rosa', 'Nearly. Everything is here except one thing.'),
-              ('Patient', 'What is missing?'),
-              ('Rosa', 'The signature. The doctor has not signed it.'),
-              ('Patient', 'Is that a problem?'),
-              ('Rosa', 'It is a rule. Without it we cannot supply.'),
-              ('Patient', 'So my journey is wasted?'),
-              ('Rosa', 'No. I am going to telephone the surgery now.'),
-              ('Patient', 'And they can fix it today?'),
-              ('Rosa', 'Usually, yes. They can send it again, signed.'),
-              ('Patient', 'Then I will wait.'),
-              ('Rosa', 'Good. The chairs are by the window.'),
-              ('Rosa', 'One more thing, so you know.'),
-              ('Patient', 'Yes?'),
-              ('Rosa', 'Nothing is wrong with the medicine itself.'),
-              ('Rosa', 'The paper is the problem, not you.'),
-              ('Patient', 'That is good to hear.'),
-              ('Rosa', 'Grace, the query book, please.'),
-              ('Grace', 'Here. Nothing open from this morning.'),
-              ('Rosa', 'Then this is the first. Petrov, no signature.'),
-              ('Grace', 'Written. And the time: ten past ten.'),
-              ('Rosa', 'Thank you. Now the telephone.'),
-              ('Patient', 'How long do these calls take?'),
-              ('Rosa', 'Minutes when they answer. I cannot promise when.'),
-              ('Patient', 'You people and your careful sentences.'),
-              ('Rosa', 'They are how your medicine stays yours, Mr Petrov.'),
-              ('Patient', 'Then I will not argue with them.'),
-              ('Rosa', 'Thank you. The window seat is free.'),
-              ('Patient', 'I know the way by now.')],
+ dict(title='A paper read out loud, whole', genre='counter '
+            'reading',
+      what='Rosa reading a complete prescription through, line by '
+           'line, with Samir listening',
+      speakers=['Rosa Almeida', 'Samir Haddad'],
+      conv_lines=[('L', 'Top first. There is a name, an address, '
+                        'a date of birth.'),
+                  ('R', 'Good. The items?'),
+                  ('L', 'There are two. Each has a strength and '
+                        'a quantity.'),
+                  ('R', 'Bottom?'),
+                  ('L', 'There is a signature, and there is a '
+                        'date.'),
+                  ('R', 'Then this paper is complete.')],
+      conv_note='Six turns: the whole read-through, said out '
+                'loud.',
+      conv_cap='A complete paper, read in the fixed order: top, '
+               'items, directions, bottom, back.',
+      fig=F.step_sequence('THE READ-THROUGH, IN ORDER',
+            ['The top: the person’s three details.',
+             'Each item line: medicine, strength, quantity.',
+             'The directions: how to take it.',
+             'The bottom: signature and date.',
+             'The back: one turn, in case of a note.'],
+            note='Five stops, same order every time. Listen for '
+                 'what Rosa says at each stop.'),
+      fig_cap='The read-through, before you hear it.',
+      script=[('Samir', 'Read me this one out loud. Every '
+               'line.'),
+              ('Rosa', 'Top first. There is a name: Mariam '
+               'Abadi.'),
+              ('Rosa', 'There is an address, and a date of '
+               'birth.'),
+              ('Samir', 'So the top is complete. The items?'),
+              ('Rosa', 'There are two items.'),
+              ('Rosa', 'Item one: there is a strength, and a '
+               'quantity.'),
+              ('Rosa', 'Item two: strength and quantity '
+               'again. Both readable.'),
+              ('Samir', 'Directions?'),
+              ('Rosa', 'There are directions for both. In words, not signs.'),
+              ('Samir', 'Why do the words matter?'),
+              ('Rosa', 'Signs can be read two ways. Words cannot.'),
+              ('Samir', 'Now the bottom. The part people '
+               'forget.'),
+              ('Rosa', 'There is a signature. And there is a '
+               'date — last Tuesday.'),
+              ('Samir', 'And the back?'),
+              ('Rosa', 'One turn. Nothing on the back.'),
+              ('Samir', 'Why turn it at all?'),
+              ('Rosa', 'For the one day when something is there.'),
+              ('Samir', 'So what do you say about this '
+               'paper?'),
+              ('Rosa', 'It is complete. Nothing is missing.'),
+              ('Samir', 'Say it the long way. The way that shows it is true.'),
+              ('Rosa', 'There is a person, there are two full '
+               'items, there are directions.'),
+              ('Rosa', 'There is a signature, and there is a '
+               'date.'),
+              ('Samir', 'That sentence is the whole job.'),
+              ('Rosa', 'And it took twenty seconds.'),
+              ('Samir', 'Twenty seconds, every paper, same order. That is the work.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect to hear.',
-          how='You have not heard it yet. Guess from the picture, then listen and find out.',
-          example='The missing line is   a) the date   b) the signature   c) the address.   Answer: b',
-          bank=['the signature', 'the rule', 'the telephone call', 'the query book'],
-          bank_head='The four things the exchange turns on',
-          pics=['a signature', 'a rule', 'to telephone', 'the query book'],
-          pairs=[('The missing line is   a) the date   b) the signature   c) the address', 'b'),
-                 ('Without it, the pharmacy   a) supplies anyway   b) cannot supply   c) guesses', 'b'),
-                 ('Rosa’s next move is   a) waiting   b) telephoning the surgery   c) sending him home', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Everything is here except one thing.',
-               pairs=[('Everything is here except one ____________.', 'thing'),
-                      ('It is a rule. Without it we cannot ____________.', 'supply'),
-                      ('I am going to ____________ the surgery now.', 'telephone'),
-                      ('Nothing is wrong with the ____________ itself.', 'medicine'),
-                      ('Grace, the query ____________, please.', 'book'),
-                      ('Written. And the time: ten past ____________.', 'ten')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Which line is missing?  (the signature)',
-               pairs=[('Which line is missing?', 'the signature'),
-                      ('What can the surgery do today?', 'send it again, signed'),
-                      ('What is wrong with the medicine itself?', 'nothing'),
-                      ('Where is the query written?', 'in the query book'),
-                      ('What time was it written?', 'ten past ten')])),
- dict(title='Deciding the safe meanwhile', genre='colleague decision',
-      what='two pharmacists deciding what can start while a query waits',
-      speakers=['Rosa Almeida', 'Petra Horakova'],
-      conv_lines=[('L', 'Two items. The second has an open query.'),
-                  ('R', 'And the first?'),
-                  ('L', 'Clear, complete, nothing missing.'),
-                  ('R', 'Then the first can be prepared meanwhile.'),
-                  ('L', 'And the second must wait.'),
-                  ('R', 'Exactly. The paper decides, not the queue.')],
-      conv_cap='Two pharmacists, one basket, and the line between can and must.',
-      fig=F.mini_table('THE MEANWHILE DECISION',
-            ['The line', 'Its state', 'So'],
-            [['item one', 'clear and complete', 'can be prepared now'],
-             ['item two', 'open query on the strength', 'must wait for the answer'],
-             ['the bag', 'half ready', 'cannot be handed over yet'],
-             ['the patient', 'waiting by the window', 'is told, without a guess']],
-            highlight=[1]),
-      fig_cap='One basket, four lines, and what each one is allowed to do.',
-      script=[('Rosa', 'Petra, one minute. The Petrov basket.'),
-              ('Petra', 'The one with the query?'),
-              ('Rosa', 'Yes. Two items. The second has an open query.'),
-              ('Petra', 'And the first?'),
-              ('Rosa', 'Clear, complete, nothing missing.'),
-              ('Petra', 'Then the first can be prepared meanwhile.'),
-              ('Rosa', 'That is what I thought. And the second?'),
-              ('Petra', 'The second must wait. No answer, no bench.'),
-              ('Rosa', 'Samir is free. He can start now.'),
-              ('Petra', 'Good. But the bag stays open.'),
-              ('Rosa', 'Of course. Half ready is not ready.'),
-              ('Petra', 'And nothing is handed over until both are checked.'),
-              ('Rosa', 'The patient is waiting by the window.'),
-              ('Petra', 'Then he is told. Without a guess.'),
-              ('Rosa', 'I said: minutes when they answer, no promise when.'),
-              ('Petra', 'The right sentence. Who holds the query?'),
-              ('Rosa', 'I do. It is in the book with my name.'),
-              ('Petra', 'Then it will not be asked twice. Good.'),
-              ('Rosa', 'One more thing. If the answer changes the line?'),
-              ('Petra', 'Then the paper comes back to me before the bench.'),
-              ('Rosa', 'Even if the change is small?'),
-              ('Petra', 'Small is a size. Changed is changed.'),
-              ('Rosa', 'Understood. The first item starts now.'),
-              ('Petra', 'And the queue looks after itself. The paper decides.'),
-              ('Rosa', 'I will write that over the bench one day.'),
-              ('Petra', 'Write it small. The paper is the poster.')],
+          rubric='Before you listen, choose the order of the '
+                 'read-through.',
+          how='Use the five-stops figure. Decide, then listen.',
+          example='The read-through starts at   a) the bottom   b) '
+                  'the top   c) the back.   Answer: b',
+          bank=['the top', 'the items', 'the bottom', 'the back'],
+          bank_head='The stops of the read-through',
+          pics=['person', 'pill', 'pen', 'form'],
+          pairs=[('After the top come   a) the items   b) the back '
+                  '  c) the signature', 'a'),
+                 ('Each item line should carry   a) one thing   b) '
+                  'two things   c) three things', 'c'),
+                 ('The back gets   a) nothing   b) one turn   c) a '
+                  'pencil mark', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the missing '
+                                          'word.',
+               example='Top first. There is a name: Mariam Abadi.',
+               pairs=[('There is an address, and a date of '
+                       '____________.', 'birth'),
+                      ('There are two ____________.', 'items'),
+                      ('Both ____________.', 'readable'),
+                      ('There are directions for both. In '
+                       '____________, not signs.', 'words'),
+                      ('And there is a date — last '
+                       '____________.', 'Tuesday'),
+                      ('Twenty seconds, every paper, same '
+                       '____________.', 'order')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='Where does the read-through start?  (at the '
+                       'top, with the person)',
+               pairs=[('Where does the read-through start?',
+                       'at the top, with the person'),
+                      ('What does each item line carry here?',
+                       'a strength and a quantity, both '
+                       'readable'),
+                      ('What is on the back?',
+                       'nothing — but it still gets one turn'),
+                      ('What is the long sentence that shows the paper is complete?',
+                       'there is a person, two full items, '
+                       'directions, a signature and a date'),
+                      ('How long did the whole read take?',
+                       'about twenty seconds')])),
+ dict(title='The short list of missing things', genre='colleague '
+            'coaching',
+      what='Petra teaching Rosa the gaps that matter most, and the '
+           'two rules of marking',
+      speakers=['Petra Horakova', 'Rosa Almeida'],
+      conv_lines=[('L', 'Four gaps stop a paper: signature, '
+                        'date, strength, quantity.'),
+                  ('R', 'And when I find one?'),
+                  ('L', 'Mark it in pencil, at the edge. Rule '
+                        'one.'),
+                  ('R', 'And rule two?'),
+                  ('L', 'Never write in the gap. Not one '
+                        'letter.'),
+                  ('R', 'The counter finds; the pharmacist '
+                        'decides.')],
+      conv_cap='The short list, and the two rules that keep the '
+               'counter honest.',
+      fig=F.mini_table('THE GAPS THAT STOP A PAPER',
+            ['The gap', 'Why it stops everything'],
+            [['no signature', 'the paper is not real without it'],
+             ['no date', 'nobody knows if it is still good'],
+             ['no strength', 'which one of three bottles?'],
+             ['no quantity', 'how much is “some”?'],
+             ['unreadable line', 'a guess is not a reading']],
+            highlight=[2]),
+      fig_cap='Five gaps, one rule: found at the counter, marked '
+              'at the edge, passed on whole.',
+      script=[('Rosa', 'You said there is a short list. The '
+               'gaps that matter most.'),
+              ('Petra', 'Four of them. Signature, date, '
+               'strength, quantity.'),
+              ('Rosa', 'Why those four?'),
+              ('Petra', 'No signature — the paper is not real.'),
+              ('Petra', 'No date — nobody knows if it is '
+               'still good.'),
+              ('Rosa', 'And the strength?'),
+              ('Petra', 'One medicine can come in three '
+               'strengths.'),
+              ('Petra', 'No strength means: which of three '
+               'bottles? A guess.'),
+              ('Rosa', 'And we never guess.'),
+              ('Petra', 'Never. The quantity is the same '
+               'story. “Some” is not a number.'),
+              ('Rosa', 'So I find a gap. What exactly do I '
+               'do?'),
+              ('Petra', 'Rule one: mark it. Pencil, at the '
+               'edge, a small arrow.'),
+              ('Rosa', 'Why pencil?'),
+              ('Petra', 'Because the paper is not ours. '
+               'Pencil can leave again.'),
+              ('Petra', 'Rule two: never write in the gap '
+               'itself. Not one letter.'),
+              ('Rosa', 'Even if I am sure?'),
+              ('Petra', 'Sure is a feeling. The gap belongs '
+               'to the prescriber.'),
+              ('Petra', 'Our pharmacist can phone the '
+               'surgery. That is Unit 7.'),
+              ('Rosa', 'So: find, mark, pass on. With the '
+               'person still here.'),
+              ('Petra', 'Say it kindly: one moment, please — one line needs a check.'),
+              ('Rosa', 'The counter finds; the pharmacist '
+               'decides.'),
+              ('Petra', 'Write that over the till. It is the '
+               'whole unit.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect the decision to be.',
-          how='Look at the table. Decide, then listen.',
-          example='The basket has   a) one item   b) two items   c) three.   Answer: b',
-          bank=['can be prepared', 'must wait', 'stays open', 'is told'],
-          bank_head='The four decisions in this recording',
-          pics=['an item', 'a query', 'a bag', 'person'],
-          pairs=[('The first item   a) waits   b) can be prepared   c) is supplied', 'b'),
-                 ('The second item   a) is guessed   b) must wait   c) is cancelled', 'b'),
-                 ('The bag   a) is handed over   b) stays open   c) goes on the shelf', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='The second has an open query.',
-               pairs=[('The second has an open ____________.', 'query'),
-                      ('Clear, ____________, nothing missing.', 'complete'),
-                      ('The first can be prepared ____________.', 'meanwhile'),
-                      ('No answer, no ____________.', 'bench'),
-                      ('Half ready is not ____________.', 'ready'),
-                      ('Small is a size. Changed is ____________.', 'changed')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='How many items are in the basket?  (two)',
-               pairs=[('How many items are in the basket?', 'two'),
-                      ('Who will prepare the first item?', 'Samir'),
-                      ('Why does the bag stay open?', 'half ready is not ready'),
-                      ('Whose name is on the query?', 'Rosa’s'),
-                      ('What happens if the answer changes the line?', 'the paper goes back to Petra')])),
- dict(title='The answer comes back', genre='telephone',
-      what='the surgery telephoning back with the answer to a query',
-      speakers=['Dr Anna Lindgren', 'Rosa Almeida'],
-      conv_lines=[('L', 'It is Dr Lindgren, about the Petrov query.'),
-                  ('R', 'Thank you for calling back.'),
-                  ('L', 'The line is confirmed as written.'),
-                  ('R', 'May I read it back to you?'),
-                  ('L', 'Please do.'),
-                  ('R', 'Confirmed as written. Spoken by Dr Lindgren, twelve forty.')],
-      conv_cap='The call that closes a query, with the read-back inside it.',
-      fig=F.form_annotated('THE QUERY, CLOSED', 'QUERY BOOK  ·  ENTRY 1',
-            [('Patient', 'Petrov, Viktor'), ('Raised', '10.10, by R. Almeida'),
-             ('Question', 'second item: strength not clear'),
-             ('Answer', 'confirmed as written'),
-             ('Spoken by', 'Dr Lindgren, at 12.40'),
-             ('Read back', 'yes — word for word, before the call ended')],
-            callouts=[(4, 'who said it, and when: the answer’s own signature'),
-                      (5, 'the read-back line, ticked only when it was done')]),
-      fig_cap='The entry as it looks when the answer has come and been read back.',
-      script=[('Caller', 'Good afternoon. It is Dr Lindgren, Riverside Surgery.'),
-              ('Rosa', 'Dr Lindgren, thank you for calling back.'),
-              ('Caller', 'You had a query on Viktor Petrov.'),
-              ('Rosa', 'Yes. The second item. The strength was not clear.'),
-              ('Caller', 'I have the record in front of me.'),
-              ('Caller', 'The line is confirmed as written.'),
-              ('Rosa', 'Thank you. May I read it back to you?'),
-              ('Caller', 'Please do.'),
-              ('Rosa', 'Second item, strength confirmed as written on your record.'),
-              ('Caller', 'That is right.'),
-              ('Rosa', 'Then I am writing it in the book now.'),
-              ('Rosa', 'Confirmed as written. Spoken by Dr Lindgren, twelve forty.'),
-              ('Caller', 'You write the time as well?'),
-              ('Rosa', 'Always. An answer without a time is half an answer.'),
-              ('Caller', 'I should tell my receptionists that.'),
-              ('Rosa', 'They can telephone us if they want the speech.'),
-              ('Caller', 'Is Mr Petrov still with you?'),
-              ('Rosa', 'He is by the window. He will hear it next.'),
-              ('Caller', 'Tell him the paper is fine now.'),
-              ('Rosa', 'I will tell him the query is closed.'),
-              ('Caller', 'Even better. Goodbye.'),
-              ('Rosa', 'Goodbye, and thank you for the call.'),
-              ('Rosa', 'Samir! The Petrov query is closed.'),
-              ('Samir', 'Then the second item starts now.'),
-              ('Rosa', 'It does. The answer is in the book, with its time.')],
+          rubric='Before you listen, choose what the counter does '
+                 'with a gap.',
+          how='Use the gaps table. Decide, then listen.',
+          example='The counter   a) fills the gap   b) marks the gap '
+                  '  c) hides the gap.   Answer: b',
+          bank=['the signature', 'the date', 'the strength',
+                'the quantity'],
+          bank_head='The four gaps of the short list',
+          pics=['pen', 'calendar', 'counttriangle', 'balance'],
+          pairs=[('The short list has   a) three gaps   b) four '
+                  'gaps   c) ten gaps', 'b'),
+                 ('The mark is made in   a) ink   b) pencil   c) '
+                  'red', 'b'),
+                 ('The gap belongs to   a) the counter   b) the '
+                  'prescriber   c) the queue', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Four of them. Signature, date, strength, '
+                       'quantity.',
+               pairs=[('No signature — the paper is not '
+                       '____________.', 'real'),
+                      ('One medicine can come in three '
+                       '____________.', 'strengths'),
+                      ('“Some” is not a ____________.', 'number'),
+                      ('Pencil, at the edge, a small '
+                       '____________.', 'arrow'),
+                      ('Because the paper is not '
+                       '____________.', 'ours'),
+                      ('Sure is a ____________.', 'feeling')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What are the four gaps?  (signature, date, '
+                       'strength, quantity)',
+               pairs=[('What are the four gaps?',
+                       'signature, date, strength, quantity'),
+                      ('Why pencil and not ink?',
+                       'the paper is not ours — pencil can leave '
+                       'again'),
+                      ('What is rule two?',
+                       'never write in the gap itself'),
+                      ('Why is “sure” not enough?',
+                       'sure is a feeling; the gap belongs to '
+                       'the prescriber'),
+                      ('What is the sentence for over the till?',
+                       'the counter finds; the pharmacist '
+                       'decides')])),
+ dict(title='The paper with no strength', genre='told experience',
+      what='Samir telling the story of a two-strength medicine, an '
+           'empty line, and a bus that waited',
+      speakers=['Samir Haddad', 'Grace Mensah'],
+      conv_lines=[('L', 'The item line said the medicine — and '
+                        'no strength.'),
+                  ('R', 'And it comes in two strengths.'),
+                  ('L', 'Two. The gap could have been either '
+                        'bottle.'),
+                  ('R', 'Who filled it in the end?'),
+                  ('L', 'The surgery, by phone, in four '
+                        'minutes.'),
+                  ('R', 'Because you found it while she was '
+                        'still here.')],
+      conv_cap='An empty line, found in time, filled by the only '
+               'people allowed to fill it.',
+      fig=F.contrast('ONE EMPTY LINE, TWO ENDINGS',
+            'FOUND AT THE BENCH, LATER', ['The person is gone.',
+                                          'The surgery phone is '
+                                          'busy.',
+                                          'The bag misses four '
+                                          'o’clock.',
+                                          'Somebody is tempted '
+                                          'to guess.'],
+            'FOUND AT THE COUNTER, NOW', ['The person waits two '
+                                          'minutes.',
+                                          'The pharmacist '
+                                          'phones at once.',
+                                          'The surgery answers: '
+                                          'the lower one.',
+                                          'The bag is ready at '
+                                          'four.'],
+            'late means guessing pressure', 'early means a '
+            'small, boring fix'),
+      fig_cap='The same gap, found at two moments. Early gaps are '
+              'boring; late gaps are dangerous.',
+      script=[('Grace', 'Tell Rosa the no-strength story. She '
+               'should hear it this week.'),
+              ('Samir', 'Last spring. A Tuesday afternoon, '
+               'not even busy.'),
+              ('Samir', 'A prescription for Mrs Vane. Two '
+               'items.'),
+              ('Grace', 'And you read it through at the '
+               'counter.'),
+              ('Samir', 'Same order as always. Top: '
+               'complete. Item one: complete.'),
+              ('Samir', 'Item two: the medicine, the '
+               'quantity — and no strength.'),
+              ('Grace', 'And that medicine comes in two '
+               'strengths.'),
+              ('Samir', 'Two. A low one and a high one.'),
+              ('Samir', 'The empty line could have been '
+               'either bottle.'),
+              ('Grace', 'What did you say to Mrs Vane?'),
+              ('Samir', 'One moment, please. One line needs '
+               'a check.'),
+              ('Samir', 'She had a bus in twenty minutes. '
+               'She told me so.'),
+              ('Grace', 'And you still did not hurry the '
+               'gap.'),
+              ('Samir', 'I marked it in pencil and passed '
+               'it on.'),
+              ('Samir', 'Petra phoned the surgery. Four '
+               'minutes.'),
+              ('Grace', 'And the answer?'),
+              ('Samir', 'The lower strength. The doctor '
+               'said thank you for asking.'),
+              ('Grace', 'And Mrs Vane?'),
+              ('Samir', 'Caught her bus. Bag ready at '
+               'four.'),
+              ('Grace', 'Now say the other ending. The '
+               'bench ending.'),
+              ('Samir', 'Found at five, person gone, phone '
+               'busy, no bag at four.'),
+              ('Samir', 'And a tired hand near the wrong '
+               'bottle.'),
+              ('Grace', 'Early gaps are boring.'),
+              ('Samir', 'That is the goal. Boring, every '
+               'time.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what a closing call must carry.',
-          how='Three of these belong in every closing call. One does not. Decide first.',
-          example='The answer is written with   a) the time   b) the weather   c) a tick only.   Answer: a',
-          bank=['the answer', 'who spoke it', 'the time', 'the read-back'],
-          bank_head='The four parts of a closed query',
-          pics=['an answer', 'the prescriber', 'clock', 'ear'],
-          pairs=[('The answer to the query is   a) changed   b) confirmed as written   c) still open', 'b'),
-                 ('Before the call ends, Rosa   a) guesses   b) reads the answer back   c) hangs up', 'b'),
-                 ('The entry carries   a) a tick only   b) who spoke it and when   c) nothing new', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='The line is confirmed as written.',
-               pairs=[('The line is ____________ as written.', 'confirmed'),
-                      ('May I read it ____________ to you?', 'back'),
-                      ('Spoken by Dr Lindgren, twelve ____________.', 'forty'),
-                      ('An answer without a time is half an ____________.', 'answer'),
-                      ('I will tell him the query is ____________.', 'closed'),
-                      ('Then the second item ____________ now.', 'starts')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Who telephoned back?  (Dr Lindgren)',
-               pairs=[('Who telephoned back?', 'Dr Lindgren'),
-                      ('What was the answer?', 'confirmed as written'),
-                      ('What did Rosa do before the call ended?', 'read it back'),
-                      ('What goes with the answer in the book?', 'who spoke it and the time'),
-                      ('What happens to the second item now?', 'it starts')])),
+          rubric='Before you listen, choose who filled the empty '
+                 'line.',
+          how='Look at the two-endings figure. Decide, then '
+              'listen.',
+          example='The gap was filled by   a) Samir   b) the surgery '
+                  '  c) nobody.   Answer: b',
+          bank=['the empty line', 'the two strengths', 'the '
+                'pencil mark', 'the phone call'],
+          bank_head='The four pieces of the story',
+          pics=['cross', 'counttriangle', 'pen', 'phone'],
+          pairs=[('The medicine came in   a) one strength   b) two '
+                  'strengths   c) five strengths', 'b'),
+                 ('Mrs Vane had   a) a taxi   b) a bus   c) all '
+                  'day', 'b'),
+                 ('The surgery answered in   a) four minutes   b) '
+                  'four hours   c) four days', 'a')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Same order as always. Top: complete.',
+               pairs=[('Item two: the medicine, the quantity — '
+                       'and no ____________.', 'strength'),
+                      ('A low one and a ____________ one.', 'high'),
+                      ('The empty line could have been either '
+                       '____________.', 'bottle'),
+                      ('I marked it in ____________ and passed '
+                       'it on.', 'pencil'),
+                      ('The doctor said thank you for '
+                       '____________.', 'asking'),
+                      ('Early gaps are ____________.', 'boring')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What was missing on item two?  (the '
+                       'strength)',
+               pairs=[('What was missing on item two?',
+                       'the strength — and the medicine comes in '
+                       'two'),
+                      ('Why was the gap dangerous?',
+                       'the empty line could have meant either '
+                       'bottle'),
+                      ('What did Samir do with the gap?',
+                       'marked it in pencil and passed it on'),
+                      ('Who gave the missing strength?',
+                       'the surgery, by phone, through the '
+                       'pharmacist'),
+                      ('What is the goal for every gap?',
+                       'boring — found early, fixed small')])),
 ],
 
 speaking=[
- dict(title='What is there, then what is not', genre='scripted model',
-      rubric='Tell a patient about a missing line, in the right order.',
-      how='Work in pairs. One of you is the pharmacist, one is the patient. Read the '
-          'model twice. Then close the book and say it again.',
-      model=[('You', 'I have read your prescription.'),
-             ('You', 'Everything is here except one thing.'),
-             ('Patient', 'What is missing?'),
-             ('You', 'The date. Without it, this line must wait.'),
-             ('You', 'Nothing is wrong with the medicine itself.'),
-             ('You', 'I am going to telephone the surgery now.')],
-      conv=['Rosa Almeida', 'Viktor Petrov'],
-      conv_lines=[('L', 'Everything is here except one thing.'),
-                  ('R', 'What is missing?'),
-                  ('L', 'The date. Without it, this line must wait.'),
-                  ('L', 'I am going to telephone the surgery now.')],
+ dict(title='The read-through, said out loud', genre='scripted '
+            'model',
+      rubric='Read a prescription through out loud: top, items, '
+             'directions, bottom, back.',
+      how='Work in pairs. Read the model twice. Then close the book '
+          'and, in your own words, read your partner’s paper card '
+          'through in the same order.',
+      model=[('You', 'Top first. There is a name, an address, a '
+              'date of birth.'),
+             ('You', 'There are two items.'),
+             ('You', 'Item one: strength and quantity, both '
+              'there.'),
+             ('You', 'Item two: there is no strength. That is a '
+              'gap.'),
+             ('You', 'Bottom: there is a signature, and there is '
+              'a date.'),
+             ('You', 'One gap. Marked, and passed on.')],
+      conv=['Rosa Almeida', 'Samir Haddad'],
+      conv_lines=[('L', 'Item two: there is no strength.'),
+                  ('R', 'So what happens now?'),
+                  ('L', 'Pencil at the edge, and the pharmacist '
+                        'has it.'),
+                  ('R', 'With the person still here. Good.')],
       frame=[['Change this', 'To this'],
-             ['The date', 'The signature'],
-             ['must wait', 'cannot be supplied yet'],
-             ['telephone the surgery', 'ask the surgery on the screen'],
-             ['one thing', 'one line']],
-      fig=F.phrase_box('THE ORDER THAT CALMS', [
-          ('What is there', ['Everything is here except one thing.']),
-          ('The gap, and its rule', ['The date is missing.',
-                                     'Without it, this line must wait.']),
-          ('The person, kept safe', ['Nothing is wrong with the medicine itself.',
-                                     'I am going to telephone the surgery now.'])]),
-      fig_cap='Three moves, in this order, every time. The order is the kindness.',
-      checklist=['you said what is there before what is missing',
-                 'you named the gap and its rule, not a feeling',
-                 'you said nothing is wrong with the medicine itself',
-                 'you ended on the move, not on the problem']),
- dict(title='Can, cannot, must: the basket explained', genre='substitution drill',
-      rubric='Explain one basket’s meanwhile to a colleague, line by line.',
-      how='Your partner is the technician. Explain what can start, what cannot move, '
-          'and what must wait. Do it four times, changing the words in bold.',
-      model=[('You', 'Two items. The second has an open query.'),
-             ('You', 'The first is clear, so you can prepare it now.'),
-             ('You', 'The second must wait for the answer.'),
-             ('Partner', 'And the bag?'),
-             ('You', 'The bag stays open. Half ready is not ready.'),
-             ('You', 'Nothing is handed over until both are checked.')],
+             ['two items', 'the number on your card'],
+             ['no strength', 'the gap on your card'],
+             ['a signature', 'what your card really shows'],
+             ['passed on', 'your closing line']],
+      fig=F.phrase_box('THE READ-THROUGH, IN FIVE LINES', [
+          ('Top', ['There is a name, an address, a date of '
+                   'birth.']),
+          ('Items', ['There are two items; item one is '
+                     'complete.']),
+          ('The gap', ['There is no strength on item two.']),
+          ('Bottom', ['There is a signature, and there is a '
+                      'date.']),
+          ('Close', ['One gap — marked, and passed on now.'])]),
+      fig_cap='A whole read-through in five spoken lines.',
+      checklist=['the order never changed: top, items, '
+                 'directions, bottom, back',
+                 'every there is / there are / there is no was '
+                 'right',
+                 'the gap was said plainly, not hoped away',
+                 'the close said marked and passed on']),
+ dict(title='Hope against reading', genre='register shift',
+      rubric='A partner reads with hope; you read what is there.',
+      how='Your partner reads the hoping column from the grammar '
+          'figure. You answer each hope with a there-is sentence '
+          'about the same line. Then swap.',
+      model=[('Partner', 'It is probably all there.'),
+             ('You', 'There is a signature; there is no date.'),
+             ('Partner', 'The strength will be the usual one.'),
+             ('You', 'There is no strength written. The paper '
+              'must say it.'),
+             ('Partner', 'It can be sorted at the bench.'),
+             ('You', 'It is sorted now — marked, and passed '
+              'on.')],
       frame=[['Change this', 'To this'],
-             ['the second has an open query', 'the date is missing on the second'],
-             ['you can prepare it now', 'Samir can start it meanwhile'],
-             ['stays open', 'waits on the bench'],
-             ['both are checked', 'the query is closed']],
-      fig=F.step_sequence('ONE BASKET, EXPLAINED',
-            ['Name the state: one clear item, one open query.',
-             'Open the door: the clear one can start.',
-             'Shut the door: the unclear one cannot move.',
-             'The only way through: it must wait for the answer.',
-             'The bag stays open until both are checked.'],
-            stop_points=[5],
-            note='The fifth line is the one a busy afternoon forgets.'),
-      fig_cap='The meanwhile, said as doors: open, shut, and the only way through.',
-      checklist=['you used can, cannot and must, each at least once',
-                 'every door pointed at a line, not a feeling',
-                 'the bag’s rule was said out loud',
-                 'nothing in it guessed the answer']),
- dict(title='The closing call', genre='role-play with a task',
-      rubric='Take the surgery’s answer, read it back, and write it down.',
-      how='Student A is the pharmacist. Student B is the surgery and takes a role '
-          'card. Run the call once. Then swap and run it with the other card. The '
-          'third time, run it the way the telephone sits in your own pharmacy: who '
-          'answers, and who writes.',
-      model=[('Surgery', 'It is the surgery, about your query.'),
-             ('You', 'Thank you for calling back.'),
-             ('Surgery', 'The line is confirmed as written.'),
-             ('You', 'May I read it back to you?'),
-             ('You', 'Confirmed as written. Spoken by you, at twelve forty.'),
-             ('You', 'It is in the book. The bench can move.')],
-      conv=['Dr Anna Lindgren', 'Rosa Almeida'],
-      conv_lines=[('L', 'The line is confirmed as written.'),
-                  ('R', 'May I read it back to you?'),
-                  ('L', 'Please do.'),
-                  ('R', 'Confirmed as written. Spoken by Dr Lindgren, twelve forty.')],
-      conv_cap='The closing call, with the read-back at its centre.',
-      cards=[dict(who='Surgery card 1', brief='You confirm the line as written. If the '
-                  'pharmacist does not offer a read-back, ask: will you read that '
-                  'back to me?'),
-             dict(who='Surgery card 2', brief='You change one line: the item is to be '
-                  'sent again on the screen, corrected. The pharmacist must write who '
-                  'said it and when, and the paper must go back to the pharmacist '
-                  'before the bench.')],
-      fig=F.exchange('THE CLOSING CALL', 'YOU',
-            ['Thank the caller, and name the query.', 'Hear the answer.',
-             'Read it back, word for word.', 'Write it down: answer, name, time.'],
-            'THE SURGERY',
-            ['Names the patient.', 'Gives the answer.', 'Confirms the read-back.',
-             'Ends the call.'],
-            note='Four moves each. The read-back is the one that catches the slip.'),
-      fig_cap='What each person does, in order.',
-      checklist=['you read the answer back before the call ended',
-                 'you wrote who spoke it and at what time',
-                 'a changed line went back to the pharmacist, not to the bench',
-                 'you told the waiting person the query was closed']),
+             ['probably all there', 'what the card really '
+              'shows'],
+             ['the usual one', 'there is no strength written'],
+             ['at the bench', 'now, at the counter'],
+             ['someone later', 'me, with a pencil']],
+      fig=F.contrast('THE SAME LINE, TWO VOICES',
+            'THE HOPE', ['It is probably fine.',
+                         'The doctor knows what they meant.',
+                         'Later will do.'],
+            'THE READING', ['There is no date on this paper.',
+                            'There is no strength on item two.',
+                            'Marked, and passed on — now.'],
+            'hope speaks about the future', 'reading speaks about '
+            'the paper'),
+      fig_cap='Hope and reading sound alike in the queue. Only one '
+              'of them can be checked.',
+      checklist=['every hope got a there-is answer',
+                 'there is no was used at least twice',
+                 'nothing was written into any gap',
+                 'the voice stayed kind while the reading stayed '
+                 'hard']),
+ dict(title='Gaps from the cards', genre='role-play with a task',
+      rubric='Read a paper card out loud, find its gap, and keep '
+             'the person at the counter kindly.',
+      how='Student A plays the person in a hurry; Student B reads '
+          'through, finds the gap, marks it and says the kind '
+          'keeping line. Then swap.',
+      model=[('You', 'One moment, please — I will read it '
+              'through now.'),
+             ('You', 'There is no quantity on this item.'),
+             ('Person', 'I have a bus in fifteen minutes.'),
+             ('You', 'It is quicker while you are here.'),
+             ('You', 'Two minutes — the pharmacist may phone '
+              'the surgery.'),
+             ('Person', 'All right. Two minutes.')],
+      conv=['Grace Mensah', 'Mr Price'],
+      conv_lines=[('L', 'There is no quantity on this item.'),
+                  ('R', 'Can you not just put the usual?'),
+                  ('L', 'The paper must say it. We never write '
+                        'in the gap.'),
+                  ('R', 'Then I will wait the two minutes.')],
+      cards=[dict(who='Paper card 1', brief='Two items; item one '
+                  'complete; item two has medicine and strength '
+                  'but no quantity. Signature and date present. '
+                  'The person asks you to “just put the '
+                  'usual”.'),
+             dict(who='Paper card 2', brief='One item, complete; '
+                  'but there is no date at the bottom. The '
+                  'person says the doctor “only wrote it '
+                  'yesterday”. The paper still must carry the '
+                  'date itself.')],
+      fig=F.step_sequence('WHEN THE PERSON ASKS YOU TO FILL THE '
+                          'GAP',
+            ['Hear the wish kindly. It sounds sensible.',
+             'Say the rule as a fact: the paper must say it.',
+             'Never write in the gap — not one letter.',
+             'Offer the fast road: the pharmacist can phone '
+             'now.',
+             'Thank them for the two minutes.'],
+            stop_points=[2],
+            note='The marked step is the line the whole '
+                 'profession stands on: the gap is filled by the '
+                 'prescriber or the pharmacist after a call — '
+                 'never by the counter.'),
+      fig_cap='Five moves when a kind person asks for a small '
+              'wrong thing.',
+      checklist=['the gap was found by reading, not by luck',
+                 'the rule was said as a fact, kindly',
+                 'nothing was written into the gap',
+                 'the fast road was offered and the wait was '
+                 'thanked']),
 ],
 
 reading=[
- dict(title='The lines that can be missing', genre='guide',
-      fig=F.mini_table('FOUR GAPS, FOUR RULES',
-            ['The missing line', 'The rule', 'The move'],
-            [['the signature', 'no signature, no supply', 'telephone; they can send it signed'],
-             ['the date', 'the line must wait', 'telephone; confirm when it was written'],
-             ['the address', 'check before handover', 'ask the patient, check the screen'],
-             ['part of an item', 'never guess it', 'query it, prepare the rest meanwhile']],
-            highlight=[3]),
-      fig_cap='The four commonest gaps, each with its rule and its move.',
-      pre=dict(rubric='Look at the table. Find two things before you read.',
+ dict(title='Why the counter reads but never writes',
+      genre='textbook extract',
+      fig=F.mini_table('WHO MAY DO WHAT, ON ONE PAPER',
+            ['Person', 'May do'],
+            [['the counter', 'read, find, mark at the edge, pass '
+              'on'],
+             ['the pharmacist', 'decide, phone the surgery, '
+              'endorse'],
+             ['the prescriber', 'write and sign every line'],
+             ['the person collecting', 'answer questions, '
+              'confirm details'],
+             ['nobody at all', 'write inside a gap on a guess']],
+            highlight=[4]),
+      fig_cap='One paper, four people, and one thing nobody may '
+              'do.',
+      pre=dict(rubric='Look at the table. Find two things before '
+                      'you read.',
                how='Thirty seconds. Do not read every word yet.',
-               items=['Which gap has the rule no supply at all?',
-                      'Which gap can the patient themselves help to close?']),
+               items=['Which row belongs to the counter?',
+                      'What may nobody do, ever?']),
       text=[
-       'Unit 2 taught the reading order. This unit is about the day the reading '
-       'finds something. A gap on a prescription is not an emergency. It is a '
-       'job. It has a rule and a move, and they depend on which line is missing.',
-       'The signature is the hardest gap. A paper with no signature is not a '
-       'prescription yet. Nothing is supplied on it. The move is the telephone. '
-       'The surgery can send the paper again, signed, often the same day. The '
-       'patient hears what is there first, then the gap, then the move.',
-       'The date is softer, but it is still a wall. A prescription is written '
-       'on a day, and the law needs to know which day. The line must wait while '
-       'the surgery confirms it. Meanwhile, the clear items can be made ready.',
-       'The address is the gap the patient can help with. You can ask the '
-       'person at the counter, and you can check the screen. The rule is about '
-       'the handover. The bag does not cross the counter until the record and '
-       'the person agree.',
-       'A gap inside an item has the shortest rule of all: never guess it. A '
-       'strength or a quantity you cannot read is a query, not a game. The '
-       'writer of the line is one telephone call away. The rest of the paper is '
-       'prepared meanwhile, and the unclear line waits.',
-       'Every gap goes through the same gate: the query book. A question that '
-       'is written down is asked once. A question in somebody\u2019s head is '
-       'asked three times, by three people. After that, the surgery stops '
-       'answering the telephone politely.',
-       'Which lines a prescription must carry is set by local law. So is how '
-       'long it stays good. The rules in this unit are the common shape. Your '
-       'own pharmacy\u2019s written rules fill in the exact lines, and reading '
-       'them is the first job of any first week.'],
-      source=('Commonly taught handling of incomplete prescriptions.',
-              'General professional guidance, 2025–2026.'),
-      source_tier='A',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What is a gap, if not a disaster?  (a job, with a rule and a move)',
-               pairs=[('What is a gap, if not a disaster?', 'a job with a rule and a move'),
-                      ('What is the rule for a missing signature?', 'no signature, no supply'),
-                      ('What can the surgery often do the same day?', 'send it again, signed'),
-                      ('Which gap can the patient help with?', 'the address'),
-                      ('What is the rule for a line you cannot read?', 'never guess it'),
-                      ('Who sets which lines a prescription must carry?', 'local law')])},
-      post=dict(kind='short', rubric='Why is the rule this way? Answer in a few words.',
-               example='Why is an unsigned paper not a prescription yet?  (the signature makes it real)',
-               pairs=[('Why is an unsigned paper not a prescription yet?',
-                       'the signature makes it real'),
-                      ('Why does the law need the date?',
-                       'it needs to know which day it was written'),
-                      ('Why does the bag wait when the address is unsure?',
-                       'the record and the person must agree'),
-                      ('Why is a guess never an answer?',
-                       'the writer is one telephone call away')])),
- dict(title='The query book, page by page', genre='record',
-      fig=F.form_annotated('ONE PAGE OF THE QUERY BOOK', 'QUERIES  ·  TUESDAY',
-            [('Entry 1', 'Petrov — raised 10.10 — strength not clear'),
-             ('Its answer', 'confirmed as written — Dr Lindgren, 12.40 — read back'),
-             ('Entry 2', 'Demir — raised 11.05 — no date on the paper'),
-             ('Its answer', 'open — surgery will call back after lunch'),
-             ('Who holds it', 'each entry carries one name, never two'),
-             ('The rule', 'written once, asked once, answered once')],
-            callouts=[(3, 'an open entry says what everybody is waiting for'),
-                      (4, 'one name, so it is not asked twice')]),
-      fig_cap='A page of the book, with one closed query and one still open.',
-      pre=dict(rubric='Look at the page. Find three things.',
-               how='Twenty seconds. You will read about them next.',
-               items=['which entry is still open', 'who spoke the first answer',
-                      'how many names hold each entry']),
-      text=[
-       'The query book is a plain book with a line down each page. It does a '
-       'job no memory can do. On the left is the question: who it is about, '
-       'when it was raised, and what is being asked. On the right is the '
-       'answer: what was said, who said it, at what time, and whether it was '
-       'read back.',
-       'Each entry carries one name. That person holds the query. Holding '
-       'means owning. That person telephones, and that person writes the '
-       'answer. Anybody else with the same question goes to the book, not to '
-       'the telephone. One name is how a busy surgery is asked once, not three '
-       'times.',
-       'An open entry is as useful as a closed one. It says what everybody is '
-       'waiting for. The afternoon shift arrives and reads the page. The Demir '
-       'paper waits for a date. The surgery will call after lunch. Nobody '
-       'needs to ask again.',
-       'The answer\u2019s line has a shape, and the shape is the safety. What '
-       'was said, in the words it was said in. Spoken by, with a name. The '
-       'time. And read back \u2014 ticked only when the answer really was said '
-       'back, word for word, before the call ended.',
-       'Why so much around one small answer? Because a spoken answer is air. '
-       'By the evening, nobody can check air. Written with its name and its '
-       'time, the answer can be stood on next week, by somebody who never '
-       'heard the call.',
-       'The book also shows a guess for what it is. A guess has no spoken-by '
-       'line, because nobody spoke it. An entry you cannot finish honestly is '
-       'not ready to be written. And a line that is not ready to be written is '
-       'not ready to be used. The empty spoken-by line is the book asking: '
-       'who says so?'],
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What goes on the left of the page?  (the question)',
-               pairs=[('What goes on the left of the page?', 'the question'),
-                      ('What does holding a query mean?', 'owning it'),
-                      ('Why is an open entry useful?', 'it says what everybody is waiting for'),
-                      ('When is read back ticked?', 'only when it was really done'),
-                      ('What is a spoken answer, by evening?', 'air'),
-                      ('What has a guess not got?', 'a spoken-by line')])},
-      post=dict(kind='short', rubric='What is wrong with each entry? Write the better line.',
-               example='Answer: sorted.  (write what was said, who said it, and the time)',
-               pairs=[('Answer: sorted.',
-                       'write what was said, who said it, and the time'),
-                      ('Entry held by: the morning team.',
-                       'one name, not a team'),
-                      ('Answer written, read-back ticked, call never made.',
-                       'tick the read-back only when it was done'),
-                      ('Query asked at the counter, never written.',
-                       'write it in the book, once')])),
- dict(title='The safe meanwhile', genre='professional guidance',
-      fig=F.step_sequence('WHILE THE ANSWER IS COMING',
-            ['Sort the paper: which lines are clear, which one waits.',
-             'Prepare the clear items. The bench does not stand still.',
-             'Keep the bag open. Half ready is not ready.',
-             'Tell the person the true state, without a guess.',
-             'When the answer comes, write it down, then move.'],
-            stop_points=[3],
-            note='The marked step is the one that fails quietly on a busy day.'),
-      fig_cap='Five moves of the meanwhile. The third is the quiet one.',
-      pre=dict(rubric='Answer from what you do now.',
-               how='One minute with your partner. Then compare with your own '
-                   'pharmacy’s habit.',
-               items=['What does your pharmacy prepare while a query is open?',
-                      'Who is allowed to close a query, and who is not?']),
-      text=[
-       'A query stops one line. It does not stop the pharmacy. Between the '
-       'question and the answer there is a stretch of time. What happens in '
-       'that stretch is a skill with rules of its own. The rules have one '
-       'shape: move everything that is safe, and stop everything that is not.',
-       'What is safe? The lines the query does not touch. A clear first item '
-       'can be prepared, checked and bagged while the second item waits. The '
-       'waiting line stops exactly as it stands. Nothing is prepared against '
-       'it. Nothing is promised against it. Nothing is guessed about it.',
-       'The bag is the wall between the two. While any line is open, the bag '
-       'stays open too, and nothing crosses the counter. A half-ready bag that '
-       'goes over is a decision made by a queue. Queues are not allowed to '
-       'make decisions.',
-       'The person at the counter is part of the meanwhile. They are told the '
-       'true state in three sentences: what is done, what is waiting, and '
-       'what everybody is waiting for. No guessed times. A person who knows '
-       'what the wait is for waits better.',
-       'When the answer comes, it goes through the book before the bench. '
-       'Written, named, timed, read back. Only then does the stopped line '
-       'move again. If the answer changes anything, the paper goes back to '
-       'the pharmacist first. A changed line is a new decision, whatever its '
-       'size.',
-       'Who may prepare, who may check and who may close a query are set by '
-       'local law and the pharmacy\u2019s own written rules. They are not the '
-       'same in every country. The shape above is the common one. The names '
-       'in it are filled in by the place where you stand.'],
-      source=('On work during open queries, as commonly taught.',
-              'General professional guidance, 2025–2026.'),
+       'A prescription looks like one piece of paper, but it is '
+       'really a shared machine. Four people touch it: the '
+       'prescriber who writes it, the person who carries it, '
+       'the counter that reads it, and the pharmacist who '
+       'decides on it. The machine works because each pair of '
+       'hands does its own part — and only its own part.',
+       'The counter’s part is reading. A full read-through, in the same order every time. The order matters more than cleverness. A clever reader looks where trouble usually is; an ordered reader looks everywhere, so no gap can hide.',
+       'The counter’s second part is saying what it sees. There is a signature. '
+       'There are two items. There is no strength on item two. '
+       'These sentences sound simple, and they are the whole job: they contain no hope, no guess, and no future. '
+       'They say only what the paper says.',
+       'And then the line that this book will repeat until you '
+       'dream it: the counter never writes. Not the missing '
+       'strength, however sure you feel. Not the quantity the '
+       'person “always gets”. Not even the date. The gap '
+       'belongs to the prescriber. The pharmacist may fill it '
+       'after a phone call that is written down — that is Unit '
+       '7. The counter marks the edge in pencil and passes the '
+       'paper on, whole.',
+       'Why so hard a line for so small a mark? Because a prescription is trusted everywhere it goes, since everybody knows who wrote every word on it. One helpful number, added at a counter, breaks that for every paper after it. It is about what the paper has to stay: a paper where every line has one known author.',
+       'So read in order, say what is there, mark the edge, '
+       'pass it on. Four small verbs, with the person still at the counter. The pharmacist, the surgery and Mrs Vane’s bus all depend on them.'],
+      source=('At the point of receipt, prescriptions are '
+              'checked for completeness; missing particulars '
+              'are referred, and are never added by counter '
+              'staff.',
+              'Common pharmacy practice, 2025–2026.'),
       source_tier='B',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='What does a query stop?  (one line, not the pharmacy)',
-               pairs=[('What does a query stop?', 'one line'),
-                      ('What is safe to move?', 'the lines the query does not touch'),
-                      ('What is the bag, in the meanwhile?', 'the wall'),
-                      ('What is the person told?', 'the true state, in three sentences'),
-                      ('Where does the answer go first?', 'through the book'),
-                      ('What is a changed line, whatever its size?', 'a new decision')])},
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What is a prescription, really?  (a shared '
+                       'machine, touched by four people)',
+               pairs=[('What is a prescription, really?',
+                       'a shared machine — four people, each '
+                       'with their own part'),
+                      ('Why does the order beat cleverness?',
+                       'an ordered reader looks everywhere, so '
+                       'no gap can hide'),
+                      ('What do the there-is sentences contain?',
+                       'no hope, no guess, no future — only the '
+                       'paper'),
+                      ('Who may fill a gap, and how?',
+                       'the prescriber; or the pharmacist after '
+                       'a written-down call'),
+                      ('Why does one helpful number break so '
+                       'much?',
+                       'the paper must keep one known author '
+                       'for every line'),
+                      ('What are the counter’s four verbs?',
+                       'read, find, mark, pass on')])},
+      post=dict(kind='short', rubric='Why is it built this way? '
+                                     'Answer in a few words.',
+               example='Why the same order every time?  (so the '
+                       'strange paper cannot hide its gap)',
+               pairs=[('Why the same order every time?',
+                       'so the one strange paper cannot hide its '
+                       'gap'),
+                      ('Why may the counter not add the date?',
+                       'every line must have one known author'),
+                      ('Why pencil at the edge?',
+                       'the paper is not ours; the mark can '
+                       'leave again'),
+                      ('Why keep the person at the counter?',
+                       'gaps are cheap to fix while they are '
+                       'still here')])),
+ dict(title='One gap, two afternoons', genre='annotated scene',
+      fig=F.contrast('THE SAME EMPTY LINE, TWICE',
+            'AFTERNOON ONE', ['The gap rides to the bench '
+                              'unseen.',
+                              'It is found at five o’clock.',
+                              'The person is gone; the surgery '
+                              'is closed.',
+                              'The bag waits until tomorrow — '
+                              'or a guess waits for a tired '
+                              'hand.'],
+            'AFTERNOON TWO', ['The gap is found in the twenty-'
+                              'second read.',
+                              'Marked in pencil, passed on '
+                              'whole.',
+                              'The pharmacist phones; four '
+                              'minutes.',
+                              'The bag is ready at four, and '
+                              'nobody remembers the gap.'],
+            'a gap found late grows teeth', 'a gap found early '
+            'stays boring'),
+      fig_cap='The same paper, two afternoons apart. The only '
+              'difference is when somebody read it.',
+      pre=dict(rubric='Look at the two afternoons. Find three '
+                      'things.',
+               how='Twenty seconds. You will read about each one '
+                   'next.',
+               items=['when each afternoon finds the gap',
+                      'who is available in each afternoon',
+                      'which afternoon ends with a guess close by']),
+      text=[
+       'Here is one prescription with one empty line, lived '
+       'through twice. Nothing else changes — the same paper, the same pharmacy, the same people. Only the '
+       'moment of reading moves — and with it, everything '
+       'else.',
+       'In afternoon one, the take-in is quick and warm, and the paper rides to the bench unread. At five o’clock somebody picks it up and sees the empty strength line. Now count what left with the person: the chance to ask, the chance to phone in time, the chance to keep the four o’clock promise. The person is on a bus. '
+       'The surgery is closing. The bag is due.',
+       'And something worse has arrived: pressure on a tired mind. It is probably the low strength; the doctor can be phoned tomorrow. Every word of that is hope wearing a work '
+       'coat. Most days, hope guesses right. The counter rule '
+       'exists for the day it guesses wrong.',
+       'Afternoon two costs twenty seconds at the counter. The '
+       'read-through runs its fixed order, and the empty line '
+       'is found while its owner is still standing there. '
+       'What follows is small and boring. A pencil arrow at the edge. A pharmacist, a phone, a surgery that '
+       'answers in four minutes, a strength written in by the '
+       'right hands. The person catches the bus. Nobody '
+       'remembers the afternoon, because nothing happened in '
+       'it.',
+       'That is the strange deal of this unit: the '
+       'twenty seconds do not make the day bigger; they make it smaller and quieter. An early gap is a small boring fix; a late one is a story people tell. Pharmacies should be places with as few stories as possible.',
+       'So when the queue is long and the voice says read it '
+       'at the bench, remember afternoon one. The empty line, the closed surgery, and hope reaching for a bottle. Then read the paper now, in order — and let today be boring.'],
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What changes between the two afternoons?  '
+                       '(only the moment of reading)',
+               pairs=[('What changes between the two '
+                       'afternoons?',
+                       'only the moment of reading'),
+                      ('What goes missing with the person?',
+                       'the chance to ask, to phone in time, '
+                       'to keep the promise'),
+                      ('What is hope in a work coat?',
+                       'pressure on a tired mind'),
+                      ('What follows the early find?',
+                       'a pencil arrow, a kind sentence, a '
+                       'four-minute phone call'),
+                      ('Why should pharmacies have few '
+                       'stories?',
+                       'stories mean something went wrong; '
+                       'boring means it did not'),
+                      ('What is the unit’s strange arithmetic?',
+                       'twenty seconds make the day less '
+                       'dramatic, not more')])},
+      post=dict(kind='short', rubric='What is missing? Write what '
+                                     'afternoon two does instead.',
+               example='“The paper rides to the bench unread.”  '
+                       '(the twenty-second read at the counter)',
+               pairs=[('“The paper rides to the bench unread.”',
+                       'the read-through happens at the '
+                       'counter, in order'),
+                      ('“It is found at five o’clock.”',
+                       'it is found in twenty seconds, with the '
+                       'person there'),
+                      ('“The surgery is closing.”',
+                       'the pharmacist phones while the surgery '
+                       'answers'),
+                      ('“A guess waits for a tired hand.”',
+                       'the right hands write the strength in, '
+                       'after the call')])),
+ dict(title='Saying no to a small favour', genre='explainer',
+      fig=F.step_sequence('THE FAVOUR, AND WHAT IT REALLY ASKS',
+            ['“Just put the usual” sounds like service.',
+             'It asks the counter to become the author of a '
+             'line.',
+             'The paper would carry a word nobody signed.',
+             'Every later reader would trust that word.',
+             'So the no protects the person who asked for the '
+             'yes.'],
+            note='Five steps from a kind wish to the reason it '
+                 'must be refused — kindly.'),
+      fig_cap='The favour is small. What it asks the paper to '
+              'become is not.',
+      pre=dict(rubric='Before you read: one minute with your '
+                      'partner.',
+               how='Answer in your own words. Then read, and '
+                   'compare with how small favours are asked in '
+                   'shops in your own country.',
+               items=['When did a “small favour” at work turn out '
+                      'to be bigger than it looked?',
+                      'How do you say no and stay warm?']),
+      text=[
+       'Sooner or later, a kind person in a hurry will ask you '
+       'for a small wrong thing. Just put the usual quantity — you can see what I always get. The person means well. They are being practical. This reading is about why the answer is no, and how to say it warmly.',
+       'Start with what the favour really asks. A prescription is trusted because every word on it has a known author. The prescriber wrote and signed it, or the pharmacist added a note after a written-down call. The favour asks the counter to slip '
+       'one unsigned word into that system. Nobody would ever '
+       'know — which is exactly the problem. Every later reader would trust a word that nobody had the right to write.',
+       'The favour is also dangerous for the asker. If the usual has changed, the friendly counter has just handed over the old amount without a question. The no protects the person from a shortcut they cannot see the end of.',
+       'The no can be said three ways. Coldly: we are not allowed. True, and it sounds like a wall. With three sorries. False, and the queue learns the rule is silly. Or plainly and warmly: the paper has to say it — and the fast way to fix it is right here. The pharmacist can phone the surgery now, while you wait. The no and the help arrive in the '
+       'same breath.',
+       'That pairing is the whole skill. A no without a road leaves '
+       'the person stuck, and stuck people argue. A no with a road gives them something better: a correct paper, supplied today, with nobody’s trust spent.',
+       'And if the person is still cross? Let them be cross at a system with one known author per line, not at a pharmacy that guesses. The first costs two minutes. The second can cost a career.'],
+      source=('Counter staff do not amend prescriptions; '
+              'missing particulars are resolved by the '
+              'prescriber or by the pharmacist under recorded '
+              'professional procedures.',
+              'Common pharmacy practice, 2025–2026.'),
+      source_tier='A',
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='Is the person asking the favour cheating?  '
+                       '(no — being practical, in a hurry)',
+               pairs=[('Is the person asking the favour '
+                       'cheating?',
+                       'no — they are being practical, in a '
+                       'hurry'),
+                      ('Why is “nobody would know” the '
+                       'problem?',
+                       'later readers would trust a word nobody '
+                       'signed'),
+                      ('How is the favour a trap for the '
+                       'asker?',
+                       'the “usual” may have changed, and the '
+                       'old amount arrives confidently'),
+                      ('What is wrong with the apologetic no?',
+                       'it teaches the queue that the rule is '
+                       'silly'),
+                      ('What must travel with every no?',
+                       'a road — the pharmacist can phone now, '
+                       'while you wait'),
+                      ('What does the person get instead of the '
+                       'favour?',
+                       'a correct paper, supplied today, with '
+                       'no trust spent')])},
       post=dict(kind='tf',
-          rubric='True or false? If it is false, write the correction in six words or fewer.',
-          how='Then say which of the five moves your own pharmacy finds hardest.',
-          example='A query stops the whole pharmacy.  —  false (it stops one line)',
-          bank=['move the safe lines', 'stop the waiting line', 'the bag stays open',
-                'the true state, no guess', 'the book before the bench'],
-          bank_head='The five moves, in five phrases',
-          pics=['an item', 'a bag', 'person', 'the query book'],
-          pairs=[('A query stops the whole pharmacy.', 'false — it stops one line'),
-                 ('The clear items can be prepared meanwhile.', 'true'),
-                 ('A half-ready bag may cross the counter if the queue is long.',
-                  'false — the bag stays open'),
-                 ('The person is told the true state, without a guess.', 'true'),
-                 ('An answer can go straight to the bench if it is urgent.',
-                  'false — the book comes first')])),
+          rubric='True or false? If it is false, write the '
+                 'correction in ten words or fewer.',
+          how='Then say the no-with-a-road idea in your own words.',
+          example='The favour would really save the person time.  —  '
+                  'true',
+          bank=['the known author', 'the trap', 'the three nos',
+                'the road'],
+          bank_head='The four ideas of the reading',
+          pics=['pen', 'cross', 'speech', 'send'],
+          pairs=[('Every word on a prescription has a known '
+                  'author.', 'true'),
+                 ('The no protects only the pharmacy.',
+                  'false — it protects the asker from the '
+                  'shortcut'),
+                 ('“We are not allowed” is the warmest no.',
+                  'false — plain and warm, with the road, beats '
+                  'it'),
+                 ('A no without a road makes people argue.',
+                  'true'),
+                 ('The favour gives the person something better '
+                  'than the rule does.',
+                  'false — the rule gives a correct paper '
+                  'today')])),
 ],
 
 writing=[
- dict(title='A query book entry, raised', genre='query entry',
-      rubric='Write the left side of a query book entry: the question, ready to be '
-             'answered.',
-      how='Use the model. Then write your own with the facts in the frame, for a '
-          'paper with no date on it.',
-      fig=F.mini_table('WHAT THE LEFT SIDE CARRIES', ['Line', 'Carries'],
-            [['who it is about', 'family name, given name'],
-             ['when it was raised', 'the time, to the minute'],
-             ['who holds it', 'one name, never two'],
-             ['the question', 'one line the surgery can answer'],
-             ['the meanwhile', 'what is moving while it waits']],
+ dict(title='The read-through card', genre='script card',
+      rubric='Write the five stops of the read-through on a card '
+             'for a new starter.',
+      how='One line per stop, in order, each starting with there '
+          'is, there are or check.',
+      fig=F.form_annotated('THE CARD, LINE BY LINE', 'FIVE STOPS',
+            [('Top', 'there is a name, an address, a date of '
+              'birth'),
+             ('Items', 'each line: medicine, strength, '
+              'quantity'),
+             ('Directions', 'there are words, not guesses'),
+             ('Bottom', 'there is a signature and a date'),
+             ('Back', 'one turn — sometimes a note')],
+            callouts=[(1, 'three things per item line — any can '
+                       'be missing'),
+                      (3, 'no signature, no supply — ever')]),
+      fig_cap='Five stops on one card. The item lines are where '
+              'most gaps hide.',
+      model=['Top: there is a name, an address, a date of '
+             'birth.',
+             'Items: each line has medicine, strength, '
+             'quantity.',
+             'Directions: there are words for every item.',
+             'Bottom: there is a signature, and there is a '
+             'date.',
+             'Back: one turn. Then: complete, or marked and '
+             'passed on.'],
+      scaffold=['The top', 'The item lines', 'The directions',
+                'The bottom and the back', 'The closing line'],
+      checklist=['the five stops came in the fixed order',
+                 'there is / there are appeared on every line',
+                 'the item line named its three things',
+                 'the close offered both endings: complete, or '
+                 'passed on']),
+ dict(title='The query that travels with the paper', genre='note',
+      rubric='Write the three-line query for a paper with one '
+             'gap.',
+      how='What is missing, where it is missing, and where the '
+          'person is now. Nothing filled in, nothing guessed.',
+      fig=F.contrast('TWO QUERIES TO THE PHARMACIST',
+            'THE GUESSING QUERY', ['Strength missing on item 2 — '
+                                   'probably the low one.',
+                                   'I wrote it in to save '
+                                   'time.',
+                                   'All sorted.'],
+            'THE WORKING QUERY', ['There is no strength on item '
+                                  '2.',
+                                  'Nothing written in; gap '
+                                  'marked in pencil.',
+                                  'Person waiting at the counter '
+                                  '— bus in 15 minutes.'],
+            'the counter became an author', 'the counter stayed '
+            'a reader'),
+      fig_cap='The working query adds no words to the paper — '
+              'only facts beside it.',
+      model=['There is no strength on item 2 (two strengths '
+             'exist).',
+             'Nothing written in; the gap is marked in pencil at '
+             'the edge.',
+             'The person is waiting at the counter — bus in '
+             'fifteen minutes.'],
+      scaffold=['The gap, named with there is no', 'What was not '
+                'done', 'Where the person is, and their time'],
+      checklist=['the gap was named exactly, with its line',
+                 'the note said what was not written',
+                 'the person’s wait and hurry were given',
+                 'the decision was left where it belongs']),
+ dict(title='The sentence over the till', genre='pocket lines',
+      rubric='Write the three sentences you will actually say over '
+             'a gap, plus the rule for the wall.',
+      how='Your own words, short and warm — the keeping line, the '
+          'no-with-a-road, and the thank-you.',
+      fig=F.mini_table('THE POCKET LINES',
+            ['Moment', 'The line'],
+            [['keeping the person', 'one moment, please — one '
+              'line needs a check'],
+             ['the no with a road', 'the paper has to say it — '
+              'the pharmacist can phone now'],
+             ['the thank-you', 'thank you for the two minutes — '
+              'it is ready at four'],
+             ['the wall', 'the counter finds; the pharmacist '
+              'decides']],
             highlight=[3]),
-      fig_cap='Five lines. The fourth decides whether one call will be enough.',
-      model=['Petrov, Viktor.',
-             'Raised 10.10, held by R. Almeida.',
-             'Question: second item — the strength is not clear to us.',
-             'Meanwhile: first item being prepared; bag stays open.'],
-      scaffold=['Who it is about', 'Raised when, and who holds it',
-                'The question, in one answerable line', 'The meanwhile'],
-      checklist=['one name holds the query',
-                 'the time is to the minute',
-                 'the question is one line the surgery can answer',
-                 'the meanwhile says what is moving and what is stopped']),
- dict(title='The answer, written down', genre='answer line',
-      rubric='Write the right side of the entry: the answer, as the book needs it.',
-      how='The surgery telephoned at 12.40 and Dr Lindgren confirmed the line as '
-          'written. You read it back. Write the answer line, then write the one for '
-          'an answer that changed the line instead.',
-      fig=F.form_annotated('THE ANSWER’S FOUR PARTS', 'THE RIGHT SIDE',
-            [('What was said', 'confirmed as written — the words themselves'),
-             ('Spoken by', 'Dr Lindgren — a person, not a surgery'),
-             ('At', '12.40 — the time of the call'),
-             ('Read back', 'yes — ticked only when it was done'),
-             ('If it changed the line', 'add: paper to the pharmacist before the bench')],
-            callouts=[(1, 'a person speaks; a building does not'),
-                      (4, 'the extra line a changed answer always carries')]),
-      fig_cap='Four parts, and a fifth for the answer that changes something.',
-      model=['Answer: confirmed as written.',
-             'Spoken by Dr Lindgren, at 12.40. Read back: yes.',
-             'If changed: item to be sent again on the screen, corrected. Spoken by '
-             'Dr Lindgren, 12.40. Read back: yes. Paper to P. Horakova before the '
-             'bench.'],
-      scaffold=['What was said, in its own words', 'Spoken by, and at what time',
-                'Read back: yes or no, honestly', 'If it changed the line: who sees '
-                'the paper next'],
-      checklist=['the answer is in the words that were spoken',
-                 'a person’s name speaks it, not a building',
-                 'the read-back line is honest',
-                 'a changed line sends the paper to the pharmacist']),
- dict(title='A note for the afternoon shift', genre='handover note',
-      rubric='Write the four-line note the afternoon shift reads before anything else.',
-      how='You go home at two. One query is still open. Write what the afternoon '
-          'needs so nobody asks the surgery twice.',
-      fig=F.form_annotated('THE NOTE THE AFTERNOON READS', 'TO THE AFTERNOON SHIFT',
-            [('Open', 'Demir — no date on the paper'),
-             ('The surgery', 'will telephone back after lunch'),
-             ('Meanwhile', 'nothing to prepare; paper waits whole'),
-             ('If they call', 'answer to the book first, then the bench'),
-             ('The patient', 'knows; will collect tomorrow morning'),
-             ('Held by', 'passes to the afternoon pharmacist, by name')],
-            callouts=[(1, 'what everybody is waiting for, named'),
-                      (5, 'the query changes hands by name, never by team')]),
-      fig_cap='Six lines. The afternoon starts where the morning stopped, exactly.',
-      model=['Open query: Demir — no date on the paper. Surgery will telephone '
-             'back after lunch.',
-             'Meanwhile: nothing to prepare. The paper waits whole.',
-             'If they call: the answer goes to the book first, then the bench.',
-             'The patient knows and will collect tomorrow morning. Query passes to '
-             'P. Horakova.'],
-      scaffold=['What is open, and what it waits for', 'The meanwhile',
-                'Where the answer goes first', 'What the patient knows, and who '
-                'holds the query now'],
-      checklist=['the open query is named with what it waits for',
-                 'the note says what the patient already knows',
-                 'the query passes to one name',
-                 'nothing in it needs the morning shift to be telephoned']),
+      fig_cap='Three spoken lines and one wall line. The wall line '
+              'is the whole unit in six words.',
+      model=['One moment, please — one line needs a check.',
+             'The paper has to say it — and the pharmacist can '
+             'phone the surgery now, while you wait.',
+             'Thank you for the two minutes. It will be ready at '
+             'four.',
+             'For the wall: THE COUNTER FINDS; THE PHARMACIST '
+             'DECIDES.'],
+      scaffold=['The keeping line', 'The no with a road', 'The '
+                'thank-you with a time', 'The wall line'],
+      checklist=['the keeping line came before any explanation',
+                 'the no travelled with its road',
+                 'the thank-you carried a time',
+                 'the wall line had six words or fewer']),
 ],
 
-review_intro='Five activities, one for each skill. None of them repeats a task you have '
-             'already done: the words are the same, the sentences are new. Do them in '
-             'order. They take twenty minutes.',
+review_intro='Five activities, one for each skill. None of them '
+             'repeats a task you have already done: the terms are the '
+             'same, the sentences are new. Do them in order. They '
+             'take twenty-five minutes.',
 review=[
- dict(skill='reading', title='A gap’s journey, in order',
-   kind='order', rubric='Put the six steps of one gap in the order they happen.',
-   how='Then say which step moves fastest in your own pharmacy, and which is slow.',
-   example='The reading finds the gap.  —  1',
-   bank=['found', 'written', 'telephoned', 'moving meanwhile', 'answered', 'closed'],
-   bank_head='The six things that happen to a gap',
-   pics=['a prescription', 'the query book', 'to telephone', 'an answer'],
-   pairs=[('The reading finds the gap, at the counter.', '1'),
-          ('The gap is written in the query book, with one name.', '2'),
-          ('The surgery is telephoned, once.', '3'),
-          ('The clear items are prepared meanwhile.', '4'),
-          ('The answer comes, and is read back.', '5'),
-          ('The answer is written, and the stopped line moves.', '6')],
-   fig=F.step_sequence('THE GAP, FROM FOUND TO CLOSED',
-     ['Found at the counter.', 'Written, with one name.', 'Telephoned, once.',
-      'The safe meanwhile moves.', 'Answered, and read back.', 'Written, and the line thaws.'],
-     stop_points=[4],
-     note='The marked step is the one this unit added to what you knew.'),
-   fig_cap='The six steps, once they are in the right order.'),
- dict(skill='listening', title='Four things from 5.2 that you did not write down',
-   kind='choice', rubric='Listen to 5.2 once more and circle a, b or c.',
-   how='You do not need the transcript. One listening is enough. These are not the '
-       'questions you answered in part 5.',
-   example='The basket belongs to   a) Demir   b) Petrov   c) Mensah.   Answer: b',
-   bank=['the bag', 'the queue', 'the name', 'the small change'],
+ dict(skill='reading', title='The read-through, rebuilt',
+   kind='order', rubric='Put the five stops of the read-through in '
+                        'order.',
+   how='Then say why the order itself — not cleverness — is what keeps the paper safe.',
+   example='The top: the person’s three details.  —  1',
+   bank=['the top', 'the items', 'the directions', 'the bottom',
+         'the back'],
+   bank_head='The five stops these lines belong to',
+   pics=['person', 'pill', 'speech', 'pen'],
+   pairs=[('The person’s three details.', '1'),
+          ('Medicine, strength, quantity — per line.', '2'),
+          ('The words that say how to take it.', '3'),
+          ('The signature and the date.', '4'),
+          ('One turn, in case of a note.', '5')],
+   fig=F.step_sequence('THE READ-THROUGH, IN ORDER',
+     ['Top.', 'Items.', 'Directions.', 'Bottom.', 'Back.'],
+     stop_points=[1],
+     note='The marked stop is the items — three things per line, '
+          'and most gaps hide there.'),
+   fig_cap='Five stops, once they are in the right order.'),
+ dict(skill='listening', title='Four small things from 5.3',
+   kind='choice', rubric='Listen to 5.3 once more and circle a, b '
+                         'or c.',
+   how='You do not need the transcript. One listening is enough. '
+       'These are not the questions from part 5.',
+   example='The story happened on   a) a Monday   b) a Tuesday   c) '
+           'a Friday.   Answer: b',
+   bank=['the day', 'the items', 'the doctor', 'the ending'],
    bank_head='The four small things to listen for this time',
-   pics=['a bag', 'person', 'the query book', 'speech'],
-   pairs=[('The bag stays   a) closed   b) open   c) on the shelf', 'b'),
-          ('Decisions are not made by   a) pharmacists   b) the paper   c) queues', 'c'),
-          ('The query is held by   a) Rosa   b) Petra   c) Samir', 'a'),
-          ('A small change to a line is   a) fine   b) still a change   c) ignored', 'b')],
-   fig=F.mini_table('WHAT YOU ARE LISTENING FOR THIS TIME',
+   pics=['calendar', 'pill', 'person', 'tick'],
+   pairs=[('The prescription was for   a) Mr Price   b) Mrs Vane   '
+           'c) Mrs Abadi', 'b'),
+          ('The gap was on   a) item one   b) item two   c) the '
+           'directions', 'b'),
+          ('The doctor’s answer was   a) the higher strength   b) '
+           'the lower strength   c) neither', 'b'),
+          ('Samir calls the goal   a) speed   b) boring   c) luck', 'b')],
+   fig=F.mini_table('LISTENING FOR THE SMALL THINGS',
      ['Not this', 'But this'],
-     [['what can start', 'what the bag does'],
-      ['the open query', 'who is not allowed to decide'],
-      ['the two items', 'what Petra says about small changes']]),
-   fig_cap='The same recording, listened to for different things.'),
- dict(skill='speaking', title='The person who wants the half-ready bag',
-   rubric='Hold the bag rule against a person who asks for the ready item now.',
-   how='Student B says: just give me the first one, I will come back for the rest. '
-       'Student A holds the rule warmly, without a guess, and offers what can '
-       'honestly be offered. Three minutes, then swap. Then say how the same '
-       'conversation would go in your own pharmacy.',
-   model=[('Patient', 'Just give me the first one. I will come back.'),
-          ('You', 'I understand. And the answer is nearly here.'),
-          ('You', 'But the bag crosses the counter once, complete and checked.'),
-          ('Patient', 'That is a rule?'),
-          ('You', 'It is. It is how nothing gets lost between two visits.'),
-          ('You', 'May we telephone you the moment it is ready?')],
-   checklist=['you held the rule without blaming anybody',
-              'you gave the rule’s reason in one sentence',
-              'you did not guess when the answer would come',
-              'you offered something true instead'],
-   fig=F.conversation('THE HALF-READY REQUEST',
-     dict(name='You', role='the pharmacist', skin='3', hair='brown', style='tied',
-          tunic='teal'),
-     dict(name='Your partner', role='a person in a hurry', skin='3', hair='grey',
-          style='headscarf', tunic='plum'),
-     [('R', 'Just give me the first one. I will come back.'),
-      ('L', 'I understand. And the answer is nearly here.'),
-      ('L', 'But the bag crosses the counter once, complete and checked.'),
-      ('R', 'That is a rule?'),
-      ('L', 'It is how nothing gets lost between two visits.'),
-      ('R', 'All right. Telephone me, then.')],
-     note='The rule, its reason, and an honest offer: the whole unit in six turns.'),
-   fig_cap='The exchange where the bag rule has to hold.'),
- dict(skill='writing', title='The same entry, after the answer changed the line',
-   rubric='Write a complete query book entry — both sides — for an answer '
-          'that changed the line.',
-   how='Not the entry from part 8. This time the surgery corrects the item and '
-       'sends it again on the screen. Write the question side and the answer side, '
-       'with the extra line that says who sees the paper next.',
-   model=['Demir, Ayse. Raised 11.05, held by R. Almeida.',
-          'Question: no date on the paper — when was it written?',
-          'Answer: paper cancelled; corrected prescription sent on the screen.',
-          'Spoken by Dr Lindgren, at 14.20. Read back: yes.',
-          'Paper to P. Horakova before the bench.'],
-   scaffold=['The question side: who, when, held by, the one-line question',
-             'The answer side: what was said, spoken by, at, read back',
-             'The extra line a changed answer always carries'],
-   checklist=['both sides are in the book’s shape',
-              'the answer is in the words that were spoken',
-              'the read-back line is honest',
-              'the changed paper routes to the pharmacist, by name'],
-   fig=F.mini_table('THE SAME ENTRY, A HARDER DAY',
-     ['Side', 'In part 8 it carried', 'Here it carries'],
-     [['question', 'strength not clear', 'no date — when was it written?'],
-      ['answer', 'confirmed as written', 'cancelled; corrected on the screen'],
-      ['routing', 'none needed', 'to the pharmacist before the bench']],
-     highlight=[2]),
-   fig_cap='Why the changed answer is the one that tests the entry’s shape.'),
- dict(skill='reading', title='Which of these is a query, and which is a guess?',
-   kind='sort', rubric='Write Q for a query and G for a guess.',
-   columns=('Q', 'G'),
-   how='A query has an answerable question and waits for a person. A guess fills '
-       'the gap itself. Then write the guess you think a tired colleague is most '
-       'likely to make, and the query that replaces it.',
-   example='Is there a date on your copy?  —  Q',
-   bank=['waits for a person', 'one answerable line', 'fills the gap itself', 'sounds confident'],
-   bank_head='The marks of the two kinds',
-   pics=['a query', 'phone', 'cross', 'tick'],
-   pairs=[('Is there a date on your copy?', 'Q'),
-          ('It is clearly this week’s. Date it Monday.', 'G'),
-          ('Can you confirm the second item’s strength?', 'Q'),
-          ('That mark is clearly a signature. Close enough.', 'G'),
-          ('Was this paper meant to carry two items or one?', 'Q'),
-          ('They always mean the usual one. Use that.', 'G')],
-   fig=F.contrast('TWO VOICES AT THE SAME GAP',
-     'THE GUESS', ['Date it Monday.', 'Close enough.', 'They always mean the usual.'],
-     'THE QUERY', ['Is there a date on your copy?',
-                   'Can you confirm the second item?',
-                   'Two items, or one?'],
-     'Confident, and checkable by nobody.', 'Slower by minutes, and standable-on for years.'),
-   fig_cap='Both voices sound helpful. Only one of them can be stood on next week.'),
+     [['the lesson', 'which item carried the gap'],
+      ['the rule', 'what the doctor said'],
+      ['the moral', 'the last word of the story']]),
+   fig_cap='The same story, listened to for different things.'),
+ dict(skill='speaking', title='The favour, refused warmly',
+   rubric='A person in a hurry asks you to “just put the usual”. '
+          'Refuse, keep them warm, and give the road.',
+   how='Student B plays the person, kind and pressed for time. '
+       'Three minutes, then swap.',
+   model=[('Person', 'Just put the usual quantity — you can see '
+           'what I always get.'),
+          ('You', 'I wish I could — the paper has to say it.'),
+          ('You', 'Here is the fast way: the pharmacist can '
+           'phone the surgery now.'),
+          ('Person', 'How long?'),
+          ('You', 'Two minutes, usually. You are first in the '
+           'queue for it.'),
+          ('Person', 'Go on then. Two minutes.')],
+   checklist=['the no came without saying sorry three times',
+              'the road arrived in the same breath',
+              'nothing was written into the gap',
+              'the person stayed warm to the end'],
+   fig=F.conversation('THE NO WITH A ROAD',
+     dict(name='You', role='reader, not author', skin='3',
+          hair='black', style='short', tunic='teal'),
+     dict(name='The person', role='kind, and in a hurry', skin='2',
+          hair='brown', style='short', tunic='plum'),
+     [('R', 'Just put the usual — you can see it.'),
+      ('L', 'The paper has to say it.'),
+      ('L', 'The pharmacist can phone the surgery now.'),
+      ('R', 'Two minutes? All right.')],
+     note='The no and the help arrive in the same breath — that pairing does the work.'),
+   fig_cap='The hardest sentence of the unit, said warmly.'),
+ dict(skill='writing', title='The complete-paper sentence',
+   rubric='Write the one long sentence that shows a paper is complete.',
+   how='One sentence, using there is and there are, covering all '
+       'five stops.',
+   model=['There is a person, there are two items with strengths and quantities, there are directions, there is a signature, and there is a date.'],
+   scaffold=['The top', 'The items, counted and full', 'The '
+             'directions', 'The signature and the date'],
+   checklist=['all five stops appeared in one sentence',
+              'there is and there are were both used',
+              'the items carried strengths and quantities',
+              'the sentence could be read to a pharmacist as '
+              'proof'],
+   fig=F.mini_table('THE PROOF SENTENCE',
+     ['Stop', 'Its clause'],
+     [['the top', 'there is a person'],
+      ['the items', 'there are two full items'],
+      ['the bottom', 'there is a signature and a date']],
+     highlight=[1]),
+   fig_cap='One sentence that walks the whole paper. If a clause '
+           'will not come, you have found your gap.'),
+ dict(skill='reading', title='Edge or gap?',
+   kind='sort', rubric='Sort the moves: write E for one that '
+                       'belongs at the edge and G for one that goes into the gap, and so is never done.',
+   columns=('E', 'G'),
+   how='The test: does the move add a word to the paper itself? '
+       'Then say the rule for the G column in one line.',
+   example='a small pencil arrow  —  E',
+   bank=['adds a word to the paper', 'adds a mark beside it',
+         'done every day', 'never done at all'],
+   bank_head='What each move really does',
+   pics=['pen', 'cross', 'tick', 'form'],
+   pairs=[('a small pencil arrow', 'E'),
+          ('the “usual” quantity, written in', 'G'),
+          ('a query note on a separate slip', 'E'),
+          ('the missing strength, added in ink', 'G'),
+          ('a circle round the empty line, in pencil', 'E'),
+          ('yesterday’s date, helpfully supplied', 'G')],
+   fig=F.contrast('THE EDGE AND THE GAP',
+     'AT THE EDGE', ['a pencil arrow',
+                     'a circle round the empty line',
+                     'a query on its own slip'],
+     'IN THE GAP', ['a strength', 'a quantity', 'a date'],
+     'the counter may mark here', 'only the prescriber — or the '
+     'pharmacist after a call — writes here'),
+   fig_cap='Everything the counter does lives at the edge. The '
+           'gap itself belongs to other hands.'),
 ],
 
 fluency=dict(
-  title='The gap, handled, three times',
-  rubric='Handle a whole missing-line moment with three different partners.',
-  how='Four minutes with the first partner, three with the second, two with the '
-      'third. Say the same thing every time. Nothing new goes in.',
-  content=['Say what is there before what is missing.',
-           'Name the gap, and its rule: cannot supply, or must wait.',
-           'Say nothing is wrong with the medicine itself.',
-           'Raise the query out loud: the book, the name, the telephone.',
-           'Say the safe meanwhile: what starts, what stops, the open bag.',
-           'Close it: the answer, read back, written with its name and time.'],
-  words=['missing', 'complete', 'a query', 'an answer', 'to telephone',
-         'to supply', 'to prepare', 'safe'],
-  fig_title='FOUR MINUTES, THEN THREE, THEN TWO',
-  point='You can carry a gap from found to closed without stopping to think, '
-        'which is the only version a worried person ever hears.',
-  ask='Which sentence came out fastest the third time, and which still made you stop?',
-  icons=['speech', 'clock', 'book', 'tick']),
+  title='The read-through, three times',
+  rubric='Read a paper card through out loud, with three different '
+         'partners.',
+  how='Three minutes with the first partner, two with the second, '
+      'one with the third. The same read-through every time. '
+      'Nothing new goes in.',
+  content=['Top: there is a name, an address, a date of birth.',
+           'There are two items.',
+           'Item one: strength and quantity, both there.',
+           'Item two: there is no strength — that is a gap.',
+           'Bottom: there is a signature, and there is a date.',
+           'One gap: marked in pencil, and passed on now.'],
+  words=['the line', 'the strength', 'the quantity', 'the date',
+         'to read through', 'to find', 'to mark', 'to pass on'],
+  fig_title='THREE MINUTES, THEN TWO, THEN ONE',
+  point='You can read a whole prescription out loud in the fixed '
+        'order, say its gaps with there is no, and close with '
+        'marked and passed on.',
+  ask='Which stop fell out first when you spoke faster — and what '
+      'could hide in that stop tomorrow?',
+  icons=['form', 'counttriangle', 'pen', 'send']),
 
-cases_intro='Three short cases from one day at the pharmacy. Each one can be '
-            'answered in more than one way. Work in threes. Say what you would do, '
-            'and give a reason every time. The words you need are under each case.',
+cases_intro='Three short cases from real counters. Each one can be '
+            'answered in more than one way. Work in threes. Say what '
+            'you would do, and give a reason every time. The words '
+            'you need are under each case.',
 cases=[
- dict(tier='B', title='The query from yesterday, and the patient from today',
-  situation=['Mrs Demir is at the counter. Her paper’s query — no date '
-             '— was raised yesterday afternoon, and the book says the surgery '
-             'would telephone back the same day. Nobody did.',
-             'The query is held by Grace, and today is her day off. The paper waits '
-             'whole. Mrs Demir has been told nothing since yesterday.'],
-  who=['Mrs Ayse Demir', 'Rosa Almeida'],
-  facts=['The query is a day old, and the promised call never came.',
-         'The holder of the query is off today.',
-         'The paper waits whole; nothing could be prepared.',
-         'The patient has heard nothing since yesterday.'],
-  question='What does Rosa do with the query, and what does she tell Mrs Demir first?',
-  questions=['Who holds the query now, and how does that change hands properly?',
-             'What is the first sentence to Mrs Demir, after a silent day?',
-             'What would stop this happening to the next day-old query?'],
-  words=['an open query', 'to telephone', 'the query book', 'to hold', 'an answer'],
-  language=[('Taking over an open query', ['The query passes to me, by name.',
-                                           'I am going to telephone them now, '
-                                           'while you are here.']),
-            ('Owning the silence', ['You should have heard from us yesterday. '
-                                    'I am sorry.',
-                                    'Here is where it stands now.'])],
-  how='In threes. Five minutes. One person writes the decision down in one sentence.',
-  point='You can take over a colleague’s query and own its silence, in English.',
-  ask='Say your group’s decision in one sentence, and the one fact it rests on.',
-  note='More than one answer works here. Say which one you would take, and why.',
-  icons=['book', 'person', 'clock', 'phone'],
-  guidance=('Common practice', 'An open query is held by one named person at all times',
-            'General professional guidance, 2025–2026.')),
- dict(tier='C', title='The colleague who is sure',
-  situation=['Samir looks at the unclear strength and says: it is clearly the '
-             'usual one. She has it every month, it is in her record, and the '
-             'surgery’s telephone has been busy for an hour.',
-             'Everything Samir says is true. The record does show the usual line. '
-             'Rosa has the query book open and the pen in her hand.'],
-  who=['Samir Haddad', 'Rosa Almeida'],
-  facts=['Samir’s facts are all true: the record shows the usual line.',
-         'The paper itself is still unclear.',
-         'The surgery’s telephone has been busy for an hour.',
-         'The query book is open and unwritten.'],
-  question='What is wrong with an answer that is true but not spoken by the writer?',
-  questions=['What can the record confirm, and what can only the writer confirm?',
-             'What would you say to Samir, in one sentence that keeps him with you?',
-             'What could be tried next, with the telephone busy for an hour?'],
-  words=['a guess', 'a query', 'the record', 'to confirm', 'spoken by'],
-  language=[('Honouring the facts, holding the line', ['Everything you say is true.',
-                                                       'And the paper is still unclear.']),
-            ('Naming the missing voice', ['The record shows the usual. Only the '
-                                          'writer can say this paper means it.'])],
-  how='In threes. Five minutes. Try Samir’s side out loud before you answer it.',
-  point='You can say why true is not the same as confirmed, without a lecture.',
-  ask='Say the one sentence to Samir, in the voice you would really use.',
-  note='The case is hard because Samir is right about everything except the question.',
-  icons=['person', 'screen', 'cross', 'speech']),
- dict(tier='C', title='The answer that came through the patient',
-  situation=['A man collecting for his mother says: the doctor telephoned her this '
-             'morning and changed the second medicine. He seems sure, and he has '
-             'come before the surgery’s lunch closes.',
-             'The paper in the basket still shows the old line. Nothing from the '
-             'surgery has arrived on the screen, and the query book has no entry '
-             'for her at all.'],
-  who=['Rosa Almeida'],
-  facts=['The man reports a change the doctor made by telephone to the patient.',
-         'The paper still shows the old line.',
-         'Nothing has arrived on the screen.',
-         'The man is honest and the surgery closes for lunch soon.'],
-  question='Which voices are allowed to change a line, and what can Rosa do with this one?',
-  questions=['Why can a change not travel through the patient, even a true one?',
-             'What exactly would you say to the man, holding both the man and '
-             'the rule?',
-             'What is the fastest honest way to the change, before lunch?'],
-  words=['to confirm', 'the surgery', 'a query', 'the screen', 'to supply'],
-  language=[('Holding the channel', ['A change reaches us from the surgery, not '
-                                     'through the counter.',
-                                     'I believe you. And I still have to hear it '
-                                     'from them.']),
-            ('Moving fast and straight', ['I am going to telephone them now, '
-                                          'before their lunch.',
-                                          'If it is as you say, the screen will '
-                                          'carry it in minutes.'])],
-  how='In threes. Five minutes. One person is the man and says how it felt.',
-  point='You can refuse the way an answer came without refusing the person.',
-  ask='Say the two sentences: I believe you, and the rule, in that order.',
-  note='The case turns on the way the answer travelled, not on trust. Say that out loud.',
-  icons=['person', 'phone', 'screen', 'prescription']),
+ dict(tier='B', title='The line nobody can read',
+  situation=['Item one is clear. Item two is a line of letters '
+             'that three people have now looked at, turning the paper under the lamp. The person is at the counter '
+             'and remembers only “something for my knees”.',
+             'Grace must treat a line nobody can read exactly '
+             'like a line that is not there.'],
+  who=['Grace Mensah'],
+  facts=['An unreadable line gives the same choice as an empty '
+         'one: ask, or guess.',
+         'The person’s memory — “for my knees” — is a help, not '
+         'an answer.',
+         'The surgery can read its own writing in ten seconds.',
+         'The person is here now and gone in five minutes.'],
+  question='What does Grace do with a line that is there and not '
+           'there at once?',
+  questions=['Why is “for my knees” not enough to choose a bottle?',
+             'What exactly goes in the query to the pharmacist?',
+             'What does Grace say so the person feels helped, '
+             'not doubted?'],
+  words=['readable', 'to find', 'to mark', 'to pass on', 'the '
+         'query'],
+  language=[('Naming it honestly', ['There is a line here that I '
+                                    'cannot read.',
+                                    'A guess is not a reading — '
+                                    'we ask instead.']),
+            ('Keeping the person', ['Your memory helps us ask '
+                                    'the right question.',
+                                    'One moment, please — the '
+                                    'surgery can read its own '
+                                    'writing.'])],
+  how='In threes. Five minutes. One person is the lamp-tilting '
+      'colleague who says “it is probably…” — the honest naming '
+      'must survive them.',
+  point='You can treat an unreadable line as a gap: name it '
+        'honestly, mark it, pass it on. The person’s memory helps the question, never replaces the answer.',
+  ask='Say the sentence that names the unreadable line without saying the handwriting is bad.',
+  note='Three people round a lamp is the pharmacy saying '
+       '“we do not know” slowly. The case teaches saying it '
+       'quickly.',
+  icons=['form', 'cross', 'person', 'send'],
+  guidance=('Common practice', 'Illegible prescription items are '
+            'confirmed with the prescriber, not interpreted at '
+            'the counter',
+            'Common pharmacy practice, 2025–2026.')),
+ dict(tier='C', title='The paper with two dates',
+  situation=['The bottom of the paper carries a signature and a date. The top corner carries a different date, printed by the surgery’s computer, nine days '
+             'earlier.',
+             'Rosa has found a paper that does not agree with itself, and nothing on it is missing — a new kind of find.'],
+  who=['Rosa Almeida', 'Petra Horakova'],
+  facts=['Nothing is empty: both dates are clearly written.',
+         'The two dates disagree by nine days.',
+         'Which date counts is a pharmacist’s question, not a '
+         'counter guess.',
+         'The person says: “I only saw the doctor on Friday.”'],
+  question='Is a paper that disagrees with itself complete? What '
+           'happens next?',
+  questions=['Why is this a find, even though no line is empty?',
+             'What does the pencil mark look like here?',
+             'What may Rosa say about which date is right?'],
+  words=['the date', 'to find', 'to mark', 'the query', 'to '
+         'pass on'],
+  language=[('Naming the disagreement', ['There are two dates on '
+                                         'this paper, nine days '
+                                         'apart.',
+                                         'Nothing is missing — '
+                                         'and something does '
+                                         'not agree.']),
+            ('Staying a reader', ['I cannot say which date is '
+                                  'right.',
+                                  'The pharmacist will decide, '
+                                  'and may phone the '
+                                  'surgery.'])],
+  how='In threes. Five minutes. Play it twice: once where the '
+      'person pushes for Friday, once where they do not care at '
+      'all.',
+  point='You can treat “wrong-looking” like “missing”: a paper '
+        'that disagrees with itself is found, marked and passed on exactly like a gap. The counter still decides nothing.',
+  ask='Say the two-dates sentence, and then the sentence that '
+      'refuses to pick one.',
+  note='The person’s Friday is probably right — and probably is '
+       'the word this whole book is built against.',
+  icons=['calendar', 'cross', 'form', 'tick'],
+  ),
+ dict(tier='C', title='The gap at five to six',
+  situation=['Ten minutes before closing, the read-through finds '
+             'a missing quantity on the only item. The surgery '
+             'switchboard closed at five-thirty. The person '
+             'needs the medicine tonight, and says so quietly.',
+             'Grace can neither fill the gap nor phone the surgery — '
+             'and cannot pretend the gap is not there.'],
+  who=['Grace Mensah', 'Petra Horakova'],
+  facts=['The gap is real and the counter may not fill it.',
+         'The surgery cannot be reached until morning.',
+         'Whether anything can be supplied tonight is purely '
+         'the pharmacist’s decision.',
+         'The person’s need is real, and it is said quietly.'],
+  question='What can the counter honestly offer, and what must '
+           'it honestly not?',
+  questions=['Why does the closed switchboard change nothing '
+             'about the gap rule?',
+             'What belongs in tonight’s query so morning starts '
+             'fast?',
+             'What does Grace say that is true, kind and '
+             'promise-free?'],
+  words=['the quantity', 'the gap', 'to pass on', 'the query',
+         'complete'],
+  language=[('Being honest about tonight', ['There is no '
+                                            'quantity on this '
+                                            'item, and the '
+                                            'surgery is closed.',
+                                            'I cannot fill it, '
+                                            'and I will not '
+                                            'guess it.']),
+            ('Handing it upward', ['The pharmacist is the one '
+                                   'person who can decide '
+                                   'tonight.',
+                                   'Let me bring her now — '
+                                   'please sit one moment.'])],
+  how='In threes. Five minutes. One person is the clock. The '
+      'kind sentences must survive it, and no promise may be '
+      'made that the counter cannot keep.',
+  point='You can hold the gap rule even when the fix is out of reach. Pass the person — not just the paper — to the '
+        'pharmacist, and write the query that makes tomorrow '
+        'fast.',
+  ask='Say the true, kind, promise-free sentence — and then '
+      'bring the pharmacist in.',
+  note='The case does not tell you what the pharmacist decides; '
+       'that is the point. The counter’s job ends exactly where '
+       'it always ends, even at five to six.',
+  icons=['clock', 'cross', 'person', 'send'],
+  ),
 ],
 
-end_fig_title='THE GAP, ON ONE PAGE',
-end_fig_steps=['What is there first, then the gap, then the move.',
-               'No signature, no supply. No date, the line waits. Never guess.',
-               'One query, one book entry, one name, one call.',
-               'The safe meanwhile: clear items move, the bag stays open.',
-               'The answer: read back, written, with its name and time.',
-               'A change, any size, goes through the pharmacist first.'],
-end_fig_note='Six lines. If you only remember one, remember the third.',
+end_fig_title='THE READ-THROUGH, IN ONE PICTURE',
+end_fig_steps=['The order: top, items, directions, bottom, back — '
+               'the same every time.',
+               'The saying: there is, there are, there is no — only '
+               'what the paper says.',
+               'The short list: signature, date, strength, quantity '
+               '— the gaps that stop everything.',
+               'The marking: pencil, at the edge — never a word in '
+               'the gap.',
+               'The passing on: to the pharmacist, with the person '
+               'still here.',
+               'The wall line: the counter finds; the pharmacist '
+               'decides.'],
+end_fig_note='Six lines. If you only remember one, remember: never '
+             'write in the gap — not one letter, however sure you '
+             'feel.',
 end_fig_cap='The whole of Unit 3 on one page.',
 
-p1_recap=['You have said, in English, which line goes missing most in your own '
-          'pharmacy and who decides the meanwhile.',
-          'You have seen the four gaps and the journey each one takes: found, '
-          'written, telephoned, answered, closed.'],
-p1_ask='Which of the three questions was hardest to answer in English?',
-p1_icons=['calendar', 'signature', 'door', 'cross'],
-p2_recap=['Eight words you can now say: missing, complete, a query, an answer, '
-          'to telephone, to supply, to prepare, safe.',
-          'Two sentences that carry the whole unit: We cannot supply this today, '
-          'but we can start. It is safe to prepare the first item meanwhile.',
-          'One rule to keep: a question written once is asked once; a question '
-          'in somebody’s head is asked three times.'],
-p2_ask='Which three of the eight words say how the paper is, and which say what you do?',
-p3_recap=['You have gone from knowing a word when you see it to saying it '
-          'yourself.',
-          'Every word in this part comes back in the listening, so say them out '
-          'loud now.'],
-p3_ask='Say four of the eight words without looking at the page.',
-p3_icons=['cross', 'tick', 'phone', 'book'],
-p4_recap=['Can opens a door. Cannot shuts one. Must is the only door there is.',
-          'The paper decides, not the mood of the day and not the queue.'],
-p4_ask='Which of the three words goes with a missing signature, and which with '
-       'a clear first item?',
-p10_recap=['You can find a gap, name its rule, and raise a query the surgery '
-           'can answer in one call.',
-           'You can run the safe meanwhile: move what is clear, stop what is '
-           'not, keep the bag open, and tell the truth without a guess.',
-           'Unit 4 turns from the paper to the person: the three questions at '
-           'the counter. The calm you learned here runs under all of them.'],
-p10_ask='Say the gap’s journey from memory, in six steps, to the person '
-        'next to you.',
+p1_recap=['You have met the five stops of the read-through, and the '
+          'short list of gaps that stop a paper.',
+          'You have met the idea under it all: the counter reads; '
+          'it never writes.'],
+p1_ask='Which of the three warm-up questions was hardest to answer '
+       'in English?',
+p1_icons=['form', 'counttriangle', 'pen', 'send'],
+p2_recap=['Eight terms you can now use: the line, the strength, the '
+          'quantity, the date, to read through, to find, to mark, '
+          'to pass on.',
+          'Ten sentences that read a paper out loud and hand its '
+          'gaps to the right person.'],
+p2_ask='Which three of the eight terms would you need for one '
+       'found gap?',
+p3_recap=['You have gone from knowing a term when you see it to '
+          'using it yourself.',
+          'Every term in this part comes back in the listening, so '
+          'say them out loud now.'],
+p3_ask='Say four of the eight terms without looking at the page.',
+p4_recap=['There is for one thing; there are for the count; there '
+          'is no for the gap.',
+          'The question turns it round — is there a date? — and '
+          'the short answer keeps the shape.'],
+p4_ask='Read the nearest piece of paper out loud to your partner, '
+       'with there is and there are.',
+p10_recap=['You can read a prescription through in the fixed order '
+           'and say its gaps plainly.',
+           'You can write the card, the query, and the pocket '
+           'lines — and the wall line in six words.',
+           'Unit 4 turns to the three questions the counter asks '
+           'every person; Unit 7 will follow today’s gaps by telephone.'],
+p10_ask='Read your partner’s paper card through from memory, '
+        'ending with complete — or marked and passed on.',
 )
 
 for _i, _pt in enumerate([
-    'You now know how a missing signature sounds at the counter: what is there '
-    'first, the rule, and the move, with the patient kept out of it.',
-    'You now know how two pharmacists decide a meanwhile: door by door, with '
-    'the paper deciding and the bag staying open.',
-    'You now know how a query closes: the answer, the read-back, and the '
-    'book’s four lines, written while the telephone is still warm.']):
+    'You now know the fixed order of the read-through — and the long sentence that shows a paper complete.',
+    'You now know the short list of gaps and the two rules: mark '
+    'the edge; never write in the gap.',
+    'You now know what an early find costs — twenty seconds — and '
+    'what a late one risks.']):
     U['listening'][_i]['point'] = _pt
-U['listening'][0]['ask'] = 'What was written in the query book, and at what time?'
-U['listening'][1]['ask'] = 'What did Petra say about small changes, word for word?'
-U['listening'][2]['ask'] = 'What did Rosa write after spoken by, and why the time too?'
+U['listening'][0]['ask'] = 'What does Rosa say at each of the five '\
+                           'stops, and how long does it take?'
+U['listening'][1]['ask'] = 'What are the four gaps, and what are '\
+                           'the two rules of marking?'
+U['listening'][2]['ask'] = 'What made the no-strength gap boring '\
+                           'instead of dangerous?'
 
 for _i, _pt in enumerate([
-    'You can tell a person about a gap in the order that calms: what is there, '
-    'the rule, the move.',
-    'You can explain a basket’s meanwhile in doors: can, cannot and must, '
-    'each pointing at a line.',
-    'You can close a query on the telephone, read-back and all, which is the '
-    'moment the whole unit exists for.']):
+    'You can read a paper out loud in the fixed order and close '
+    'with its true ending.',
+    'You can answer hope with reading — there is, there are, '
+    'there is no.',
+    'You can find a gap, refuse to fill it, and keep the person '
+    'warm while the right hands fix it.']):
     U['speaking'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'Each gap has a rule and a move, and the pair is what turns a bad moment '
-    'into a job.',
-    'The query book is the pharmacy’s memory for questions: one entry, one '
-    'name, one call, and an answer that can be stood on.',
-    'The safe meanwhile moves everything the query does not touch, and the '
-    'bag is the wall that keeps the two apart.']):
+    'The counter reads and never writes, because every line of a '
+    'prescription must keep one known author.',
+    'The same gap is boring at the counter and dangerous at the '
+    'bench — only the moment of reading moves.',
+    'A no without a road makes people argue; a no with a road '
+    'gives them something better than the favour.']):
     U['reading'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'A query entry with an answerable question is a telephone call that only '
-    'needs making once.',
-    'An answer with its name and time can be stood on next week by somebody '
-    'who never heard the call.',
-    'A handover note that names the open query and its holder lets the '
-    'afternoon start exactly where the morning stopped.']):
+    'The read-through card holds five stops in a fixed order, '
+    'and the item lines hide most gaps.',
+    'The query names the gap, adds nothing to the paper, and '
+    'says where the person is.',
+    'Three pocket lines carry the counter through any gap — and '
+    'the wall line holds the whole unit.']):
     U['writing'][_i]['point'] = _pt

@@ -4,1182 +4,1734 @@ import figs2 as F
 U = dict(
 num=3,
 level='A2.2',
+allow=['particular', 'particulars', 'contract', 'voices', 'imaginary', 'scrap', 'inspector', 'inspectors'],
 title='The Prescription, Line by Line',
-strap='CEFR A2.2  ·  Grammar: must be signed, must carry: requirement in the passive  '
-      '·  The paper as a message, and what every line is for',
-threads={'domain': ['the prescription', 'its lines', 'what makes it valid'],
-         'function': ['naming the parts', 'stating requirements', 'testing completeness']},
-can_do=['name the lines of a prescription in the order they are read',
-        'say what each line is for, and what goes wrong without it',
-        'state a requirement in the passive: the paper must be signed',
-        'test a paper for completeness and name the missing line',
-        'write a short answer on why a line is required'],
-recycles='the dose forms and their names, from Unit 2; the bench and the basket, from Unit 1',
-prepares='Unit 4, where the directions line becomes the label',
+strap='CEFR A2.2  ·  Grammar: each and every, with has — each line '
+      'has a job  ·  The paper is taken apart, and every particular '
+      'earns its place',
+threads={'domain': ['the prescriber', 'the heading', 'the '
+                    'particular'],
+         'function': ['stating exactly', 'identifying without '
+                      'doubt', 'knowing what each line requires']},
+can_do=['name the parts of a prescription, from heading to '
+        'signature',
+        'say what each line has and what every item requires',
+        'use each and every with has: each line has a job',
+        'explain why a particular is required, not polite',
+        'treat a practice paper with the same care as a real one'],
+recycles='Unit 2’s dose forms. The names you learned — tablet, '
+         'mixture, inhaler — now appear written on item lines, and '
+         'must be read exactly.',
+prepares='Unit 4, where one of these lines — the direction — '
+         'becomes the label, and every word of it must work alone.',
 
-warm=['What is written on a prescription in your country, from the top of the paper '
-      'to the bottom?',
-      'Who is a prescription really written to — the patient who carries it, or '
-      'somebody else?',
-      'Which line would you miss first: the date, the signature, or the strength?'],
-warm_fig=F.form_annotated('THE PAPER, BEFORE THE NAMES', 'PRESCRIPTION',
-    [('?', 'a block of patient details at the top'),
-     ('?', 'a small line with a day in it'),
-     ('?', 'one line for each medicine, in four parts'),
-     ('?', 'a handwritten mark near the bottom'),
-     ('?', 'a printed name under the mark')],
-    callouts=[(2, 'the lines this unit spends longest on'),
-              (3, 'the mark that makes the paper real')]),
-warm_fig_cap='The paper with its names removed. By the end of the unit, every '
-             'question mark has a name and a job.',
-warm_fig2=F.icon_cards('THE LINES, AS PICTURES',
-    [('the heading','form'),('the date','calendar'),('an item line','pillbottle'),
-     ('the signature','signature')], cols=4,
-    note='Four of the lines. The unit adds the rest, and the reasons.'),
-warm_fig2_cap='Four lines as pictures to point at.',
-warm_fig_alt='A prescription drawn with question marks instead of labels: a details '
-             'block, a date line, item lines in four parts, a handwritten mark and a '
-             'printed name, with two callouts.',
+warm=['You have seen prescriptions as a patient. What do you '
+      'remember being written on one?',
+      'A prescription is read by people who never met the '
+      'prescriber. What must the paper do that a conversation '
+      'does not?',
+      'In your country, what does a prescription look like — '
+      'printed, handwritten, or on a computer? What is always on it?'],
+warm_fig=F.mini_table('THE PARTS OF THE PAPER',
+    ['Part', 'What it has'],
+    [['the heading', 'who the paper is for, and from where'],
+     ['each item line', 'the medicine, the form, the strength, '
+      'the quantity'],
+     ['the direction', 'how to take it — the words that become '
+      'the label'],
+     ['the signature and date', 'who answers for it, and '
+      'since when'],
+     ['the back', 'sometimes a note; always worth one turn']],
+    highlight=[1]),
+warm_fig_cap='Five parts, read in order. The item line carries '
+             'four particulars — and Unit 2’s form names sit '
+             'right inside it.',
+warm_fig2=F.icon_cards('FIVE WORDS OF THE PAPER',
+    [('the prescriber','pen'),('the heading','form'),
+     ('the particular','tick'),('to state','speech'),
+     ('to identify','person')], cols=5,
+    note='Five words. You will take a whole prescription apart '
+         'with them by the end of this unit.'),
+warm_fig2_cap='The same five words, as pictures to point at.',
+warm_fig_alt='A table of the five parts of a prescription: the '
+             'heading, the item lines, the direction, the '
+             'signature and date, and the back.',
 
-preview_intro='Everything in this unit uses these eight terms and these ten sentences. '
-              'Read this page first, and say each term out loud as you meet it. The '
-              'lines of the paper sit under everything a dispensary does.',
+preview_intro='Everything in this unit uses these eight terms and '
+              'these ten sentences. Read this page first. Say each '
+              'term out loud. Then come back whenever a task stops '
+              'making sense.',
 set_fig_title='THE EIGHT TERMS OF UNIT 3',
-set_fig_cap='The eight terms you will be able to define by the end of this unit.',
+set_fig_cap='The eight terms you will be able to use by the end '
+            'of this unit.',
 set=[
- dict(term='a prescription', pos='noun', thread='domain',
-      definition='a written order for a medicine, sent by a prescriber to a pharmacy',
-      example='A prescription is a message, and the patient is its carrier, not its reader.',
-      collocation='write a prescription  ·  a paper prescription', recycle=[3, 4, 10]),
- dict(term='a line', pos='noun', thread='domain',
-      definition='one row of the paper, carrying one kind of information',
-      example='Each line of the paper has one job, and the jobs do not overlap.',
-      collocation='the date line  ·  line by line', recycle=[3, 4, 8]),
  dict(term='the prescriber', pos='noun', thread='domain',
-      definition='the person with the legal right to order a medicine',
-      example='The prescriber owns every decision about the medicine on the paper.',
-      collocation='the prescriber’s signature  ·  contact the prescriber', recycle=[3, 7, 10]),
+      definition='the person with the right to write a '
+                 'prescription, who signs it',
+      example='Every paper has one prescriber, and the signature '
+              'names them.',
+      collocation='the prescriber’s signature  ·  contact the '
+                  'prescriber', recycle=[4, 9]),
  dict(term='the heading', pos='noun', thread='domain',
-      definition='the block at the top that says who the patient is',
-      example='The heading carries the name and the address, and it is read first.',
-      collocation='in the heading  ·  the patient’s heading', recycle=[3, 4, 9]),
- dict(term='the signature', pos='noun', thread='domain',
-      definition='the prescriber’s handwritten mark that makes the paper real',
-      example='Without the signature, the paper is a note, not a prescription.',
-      collocation='signed and dated  ·  the signature line', recycle=[3, 7, 10]),
- dict(term='the strength', pos='noun', thread='domain',
-      definition='the part of an item line that says how strong the medicine is',
-      example='The strength is written by the prescriber and copied by everybody else.',
-      collocation='the strength line  ·  check the strength', recycle=[3, 6, 8]),
- dict(term='the quantity', pos='noun', thread='domain',
-      definition='the part of an item line that says how much is to be supplied',
-      example='The quantity decides what leaves the shelf, so it is read twice.',
-      collocation='the quantity line  ·  count the quantity', recycle=[3, 6, 8]),
- dict(term='valid', pos='adjective', thread='domain',
-      definition='accepted by the law: complete, signed and in date',
-      example='A valid prescription is one the law lets the pharmacy act on.',
-      collocation='a valid prescription  ·  no longer valid', recycle=[3, 7, 10]),
+      definition='the top part: who the paper is for, and where '
+                 'it comes from',
+      example='The heading identifies the patient and the '
+              'surgery.',
+      collocation='the printed heading  ·  read the heading '
+                  'first', recycle=[4, 6]),
+ dict(term='the particular', pos='noun', thread='domain',
+      definition='one required piece of information on the paper',
+      example='Each line has its particulars, and every one is '
+              'required.',
+      collocation='a missing particular  ·  the required '
+                  'particulars', recycle=[5, 8]),
+ dict(term='the direction', pos='noun', thread='domain',
+      definition='the line that says how the medicine is to be '
+                 'taken',
+      example='The direction becomes the label, word for word or '
+              'better.',
+      collocation='a clear direction  ·  the direction line', recycle=[5, 10]),
+ dict(term='to state', pos='verb', thread='function',
+      definition='to say exactly, in writing, leaving no room for '
+                 'guessing',
+      example='The paper must state the strength; nobody may '
+              'guess it.',
+      collocation='state the dose form  ·  clearly stated', recycle=[6, 8]),
+ dict(term='to identify', pos='verb', thread='function',
+      definition='to say who or which, so that no two can be '
+                 'confused',
+      example='Two particulars together identify one patient.',
+      collocation='identify the patient  ·  identified without '
+                  'doubt', recycle=[6, 7]),
+ dict(term='to require', pos='verb', thread='function',
+      definition='to need by rule, not by politeness',
+      example='Every item line requires a strength and a '
+              'quantity.',
+      collocation='required by law  ·  the paper requires it', recycle=[7, 9]),
+ dict(term='to complete', pos='verb', thread='function',
+      definition='to have every required particular present',
+      example='A paper is completed by its prescriber, never by '
+              'its readers.',
+      collocation='a completed paper  ·  complete the record', recycle=[7, 10]),
 ],
-set_note='Eight terms. Say each one out loud twice before you go on.',
+set_note='Eight terms. Say each one out loud twice before you go '
+         'on.',
 receptive=[
- dict(term='the date line', definition='the line that says which day the paper was written',
-      example='The date line tells the law how old the message is.'),
- dict(term='an item line', definition='one medicine’s whole row: name, strength, quantity, directions',
-      example='A paper with two medicines has two item lines.'),
- dict(term='the printed name', definition='the prescriber’s name in print, under the signature',
-      example='The printed name lets strangers read who signed.'),
- dict(term='the directions', definition='the words that tell the patient how to take the medicine',
-      example='The directions are copied onto the label, word for word.'),
- dict(term='an electronic prescription', definition='the same message, sent on the screen instead of paper',
-      example='An electronic prescription cannot be sent with its date missing.'),
- dict(term='a private prescription', definition='a prescription written outside the public system',
-      example='A private prescription follows the same shape with different paperwork.'),
- dict(term='an abbreviation', definition='a shortened way of writing a word',
-      example='An abbreviation saves the writer time and can cost the reader more.'),
- dict(term='incomplete', definition='missing at least one required line',
-      example='An incomplete paper stops at the query desk, not at the bench.'),
- dict(term='the query desk', definition='where an incomplete paper waits while its question is asked',
-      example='The query desk is a place in small pharmacies and a book in most.'),
- dict(term='the top copy', definition='the first sheet of a paper prescription',
-      example='The top copy is the legal one; a photograph of it is not.'),
+ dict(term='the item line', definition='the row that carries one '
+      'medicine and its particulars',
+      example='Each item line has four particulars to check.'),
+ dict(term='the signature', definition='the prescriber’s name, '
+      'written by their own hand',
+      example='The signature turns a note into a prescription.'),
+ dict(term='the date of issue', definition='the day the paper '
+      'was signed',
+      example='The date of issue says how old the paper is.'),
+ dict(term='the age', definition='the patient’s age, required '
+      'for a child',
+      example='For a child, the age is a required particular.'),
+ dict(term='legible', definition='clear enough to read without '
+      'guessing',
+      example='A particular that is not legible is not stated.'),
+ dict(term='the abbreviation', definition='a shortened written '
+      'form of a word',
+      example='Some abbreviations are safe; many are not.'),
+ dict(term='the issuer', definition='the surgery or clinic the '
+      'paper comes from',
+      example='The heading names the issuer and its telephone '
+              'number.'),
+ dict(term='the query', definition='the written question sent '
+      'about a paper',
+      example='A missing particular becomes a query, never a '
+              'guess.'),
+ dict(term='valid', definition='still good to use, by its date',
+      example='An old paper may no longer be valid.'),
+ dict(term='the practice paper', definition='a teaching '
+      'prescription, used in class',
+      example='A practice paper is handled like a real one — '
+              'that is the point of it.'),
 ],
 
-phrase_fig_title='HOW A REQUIREMENT IS STATED',
-phrase_fig_cap='Ten sentence frames. Every rule about the paper is built from them.',
+phrase_fig_title='WHAT YOU SAY, AND WHEN',
+phrase_fig_cap='Ten sentences. They take a prescription apart and '
+               'say what every line requires.',
 phrases=[
- ('Stating what must be there',
-  ['The paper must be signed by the prescriber.',
-   'Every item line must carry a strength and a quantity.',
-   'The heading must name the patient.']),
- ('Stating what must not happen',
-  ['The paper must not be changed by anyone except the prescriber.',
-   'A missing line must not be guessed.']),
- ('Testing a paper',
-  ['Is it signed? Is it dated? Is it complete?',
-   'This one is valid: complete, signed and in date.']),
- ('Naming the failure',
-  ['This paper is incomplete: the date line is empty.',
-   'Without the signature, it is a note, not a prescription.']),
+ ('Naming the parts',
+  ['The heading identifies the patient and the issuer.',
+   'The signature and the date close the paper.']),
+ ('Saying what each has',
+  ['Each line has a job, and each job has a name.',
+   'Every item line has four particulars: medicine, form, '
+   'strength, quantity.']),
+ ('Saying what is required',
+  ['The paper must state the strength — guessing is not '
+   'reading.',
+   'Every particular is required; none of them is '
+   'decoration.']),
+ ('Handling what is wrong',
+  ['This particular is missing, so I write a query.',
+   'A reader never completes a paper; the prescriber does.']),
 ],
-phrase_note='Say the whole frame. A requirement without must is only a habit.',
+phrase_note='Each looks at the lines one by one; every takes them all at once. Both take has, not have — each '
+            'line has, every paper has.',
 
 preview_task=dict(kind='match',
   rubric='Match each term with what it means.',
-  how='Use the figure above. Do this before you read anything else in this unit.',
-  pairs=[('a prescription', 'a written order sent by a prescriber to a pharmacy'),
-         ('the heading', 'the block that says who the patient is'),
-         ('the signature', 'the handwritten mark that makes the paper real'),
-         ('the strength', 'the part that says how strong the medicine is'),
-         ('the quantity', 'the part that says how much is to be supplied'),
-         ('valid', 'accepted by the law: complete, signed and in date')]),
+  how='Use the parts-of-the-paper table above. Do this before '
+      'you read anything else in this unit.',
+  pairs=[('the prescriber', 'the person who writes and signs the '
+          'paper'),
+         ('the heading', 'the top part: for whom, and from '
+          'where'),
+         ('the particular', 'one required piece of information'),
+         ('the direction', 'the line that says how to take it'),
+         ('to state', 'to say exactly, in writing'),
+         ('to require', 'to need by rule, not politeness')]),
 
 vocab_tasks=[
- dict(kind='gap', rubric='Write the missing term. Each term is used once.',
-      example='Without the signature, the paper is a note, not a prescription.',
+ dict(kind='gap', rubric='Write the missing term. Each term is '
+                         'used once.',
+      example='The heading identifies the patient and the '
+              'surgery.',
       how='The eight terms are on the preview page.',
-      pairs=[('Without the ____________, the paper is a note, not a prescription.', 'signature'),
-             ('The ____________ carries the name and the address.', 'heading'),
-             ('The ____________ owns every decision about the medicine.', 'prescriber'),
-             ('The ____________ says how strong the medicine is.', 'strength'),
-             ('The ____________ decides what leaves the shelf.', 'quantity'),
-             ('A ____________ prescription is one the law lets us act on.', 'valid'),
-             ('Each ____________ of the paper has one job.', 'line'),
-             ('A ____________ is a message, and the patient is its carrier.', 'prescription')]),
+      pairs=[('Every paper has one ____________, and the '
+              'signature names them.', 'prescriber'),
+             ('The ____________ identifies the patient and the '
+              'surgery.', 'heading'),
+             ('A missing ____________ becomes a query.', 'particular'),
+             ('The ____________ becomes the label, word for '
+              'word or better.', 'direction'),
+             ('The paper must ____________ the strength.', 'state'),
+             ('Two particulars together ____________ one '
+              'patient.', 'identify'),
+             ('Every item line ____________s a strength and a '
+              'quantity.', 'require'),
+             ('A paper is ____________d by its prescriber, '
+              'never by its readers.', 'complete')]),
  dict(kind='odd',
-      rubric='Three of the four belong together. Circle the one that does not, and say why.',
-      how='There is more than one good reason in some lines. Say yours out loud.',
-      example='the heading / the date line / the signature / the prescriber  —  the prescriber is a person, not a line',
-      bank=['a line of the paper', 'a person', 'a state of the paper', 'a part of an item line'],
+      rubric='Three of the four belong together. Circle the one '
+             'that does not, and say why.',
+      how='Say your reason out loud. More than one reason can '
+          'be right.',
+      example='the heading / the direction / the signature / to '
+              'state  —  to state is a verb, the others are '
+              'parts of the paper',
+      bank=['a part of the paper', 'a verb', 'a person', 'a '
+            'quality of writing'],
       bank_head='The four groups these words fall into',
-      pics=['a line', 'the prescriber', 'valid', 'the strength'],
-      pairs=[('the heading / the date line / the signature / the prescriber', 'the prescriber'),
-             ('the strength / the quantity / the directions / the query desk', 'the query desk'),
-             ('valid / incomplete / in date / the top copy', 'the top copy'),
-             ('an electronic prescription / a private prescription / a paper one / an abbreviation', 'an abbreviation'),
-             ('the printed name / the signature / the heading / to supply', 'to supply')]),
- dict(kind='gap', rubric='Put the word that goes with it, and say why the two live together.',
-      example='a valid prescription',
-      how='These are the pairs the dispensary speaks in. Learn them together.',
-      pairs=[('a ____________ prescription', 'valid'),
-             ('signed and ____________', 'dated'),
-             ('the ____________ line', 'date'),
-             ('check the ____________', 'strength'),
-             ('count the ____________', 'quantity'),
-             ('line by ____________', 'line')]),
- dict(kind='short', rubric='Define it in one sentence, out loud, then in writing.',
-      example='the signature  (The signature is the prescriber’s handwritten mark that makes the paper real.)',
-      how='Use the frames from the preview page. A definition needs a verb.',
-      pairs=[('the signature', 'the prescriber’s handwritten mark that makes the paper real'),
-             ('the heading', 'the block at the top that says who the patient is'),
-             ('the strength', 'the part of an item line that says how strong the medicine is'),
-             ('the quantity', 'the part that says how much is to be supplied'),
-             ('valid', 'accepted by the law: complete, signed and in date'),
-             ('a prescription', 'a written order sent by a prescriber to a pharmacy')]),
+      pics=['form', 'tick', 'person', 'pen'],
+      pairs=[('the heading / the direction / the signature / to '
+              'state', 'to state'),
+             ('to state / to identify / to require / the '
+              'prescriber', 'the prescriber'),
+             ('legible / valid / complete / the item '
+              'line', 'the item line'),
+             ('the patient / the prescriber / the issuer / the '
+              'particular', 'the particular'),
+             ('the strength / the quantity / the form / the '
+              'query', 'the query')]),
+ dict(kind='gap', rubric='Put the word that goes with it.',
+      example='the required particulars',
+      how='These are the words that live together. Learn them '
+          'in pairs.',
+      pairs=[('the required ____________s', 'particular'),
+             ('the prescriber’s ____________', 'signature'),
+             ('a clear ____________', 'direction'),
+             ('____________ the patient', 'identify'),
+             ('clearly ____________d', 'state'),
+             ('the date of ____________', 'issue')]),
+ dict(kind='short', rubric='Say these out loud to your partner. '
+                           'Then write them.',
+      example='Name the four particulars of an item line.  (the '
+              'medicine, the form, the strength, the quantity)',
+      how='Use the sentences from the preview page. Then, in '
+          'your own words, tell your partner what the heading '
+          'of a prescription in your country has.',
+      pairs=[('Name the four particulars of an item line.',
+              'the medicine, the form, the strength, the '
+              'quantity'),
+             ('Say what the heading does.',
+              'The heading identifies the patient and the '
+              'issuer.'),
+             ('Say what closes the paper.',
+              'The signature and the date close the paper.'),
+             ('Say the rule about guessing.',
+              'The paper must state the strength — guessing is '
+              'not reading.'),
+             ('Say who completes a paper.',
+              'A reader never completes a paper; the prescriber '
+              'does.'),
+             ('Say what a missing particular becomes.',
+              'A missing particular becomes a query, never a '
+              'guess.')]),
 ],
 
-g_point='must be signed, must carry: requirement in the passive',
-g_source='the requirement frames on the preview page',
-g_rule=['A requirement names no person, because it is true for every person: the '
-        'paper must be signed.',
-        'Make it with must be and the third form: signed, dated, named — or '
-        'with must carry for what sits on the paper.',
-        'The negative requirement says never: the paper must not be changed.',
-        'Need not releases: the heading need not repeat the prescriber’s name, '
-        'because the printed name carries it.'],
-g_mnemonic_title='THREE FRAMES, THREE FORCES',
-g_mnemonic=[('must be …', 'always: this has to happen',
-             'The paper must be signed.', 'signature'),
-            ('must not be …', 'never: this may not happen',
-             'The paper must not be changed.', 'cross'),
-            ('need not …', 'free: this is not required',
-             'The heading need not repeat the name.', 'tick')],
-g_mnemonic_cap='Always, never, free. Three forces, and the paper under all of them.',
-g_mnemonic_note='If the force is unclear, ask: who gets in trouble, and for what?',
-g_fig=('TWO WAYS TO STATE A RULE', 'AS A HABIT',
-       ['We always check the date.', 'People usually sign here.',
-        'You should look at the strength.', 'Nobody changes the paper.'],
-       'AS A REQUIREMENT',
-       ['The paper must be dated.',
-        'The paper must be signed by the prescriber.',
-        'Every item line must carry a strength.',
-        'The paper must not be changed by anyone except the prescriber.'],
-       'four habits, true until somebody is tired',
-       'four requirements, true whoever is standing there'),
-g_fig_cap='Both columns describe the same pharmacy. Only one of them is examinable.',
+g_point='each and every, with has: each line has a job',
+g_source='the saying-what-each-has sentences on the preview page',
+g_rule=['Each looks at the members one by one: each line has a '
+        'job.',
+        'Every looks at all the members at once: every paper has a prescriber.',
+        'Both are singular, so both take has, never have.',
+        'Each can stand alone — each has its place; every '
+        'cannot.',
+        'For the group as a group, use all with have: all papers '
+        'have headings.'],
+g_mnemonic_title='FOUR SHAPES OF EACH AND EVERY',
+g_mnemonic=[('each … has', 'one by one, in turn',
+             'Each line has a job.', 'tick'),
+            ('every … has', 'all of them, at once',
+             'Every item line has four particulars.', 'counttriangle'),
+            ('each of … has', 'one by one, out of a named group',
+             'Each of the five parts has a name.', 'form'),
+            ('all … have', 'the group, as a group',
+             'All papers have headings.', 'superimposed')],
+g_mnemonic_cap='One by one, all at once, out of a group, as a '
+               'group: four shapes that count without numbers.',
+g_mnemonic_note='If you only learn one thing, learn that each and '
+                'every are singular: each line HAS, every paper '
+                'HAS.',
+g_fig=('TWO WAYS TO DESCRIBE THE PAPER', 'THE WAVE AT THE PAPER',
+       ['There is stuff at the top.',
+        'The lines have things on them.',
+        'Somewhere it says how to take it.',
+        'Somebody signed it, probably.'],
+       'THE LINE-BY-LINE ACCOUNT',
+       ['The heading identifies the patient and the issuer.',
+        'Each item line has four particulars.',
+        'The direction states how to take it.',
+        'The signature and the date close the paper.'],
+       'words that wave at the paper', 'words that take it '
+       'apart'),
+g_fig_cap='The same paper, described two ways. Only one '
+          'description can find what is missing.',
 g_tasks=[
- dict(kind='gap', rubric='Write must be, must not be or need not.',
-      example='The paper must be signed.',
-      pairs=[('The paper ____________ signed by the prescriber.', 'must be'),
-             ('The paper ____________ changed by anyone else.', 'must not be'),
-             ('The heading ____________ repeat the prescriber’s name.', 'need not'),
-             ('Every item line ____________ complete.', 'must be'),
-             ('A missing line ____________ guessed.', 'must not be'),
-             ('The quantity ____________ written twice.', 'need not')]),
- dict(kind='short', rubric='Turn the habit into a requirement.',
-      example='We always check the date.  →  The paper must be dated.',
-      pairs=[('We always check the date.', 'The paper must be dated.'),
-             ('People usually sign here.', 'The paper must be signed by the prescriber.'),
-             ('You should look at the strength.', 'Every item line must carry a strength.'),
-             ('Nobody changes the paper.', 'The paper must not be changed by anyone except the prescriber.'),
-             ('We like the heading complete.', 'The heading must name the patient.'),
-             ('Guessing is a bad idea.', 'A missing line must not be guessed.')]),
- dict(kind='short', rubric='Answer the question with the right frame.',
-      example='Does the paper need a signature?  →  Yes. It must be signed by the prescriber.',
-      pairs=[('Does the paper need a signature?', 'Yes. It must be signed by the prescriber.'),
-             ('May the pharmacy correct a line?', 'No. The paper must not be changed by anyone except the prescriber.'),
-             ('Does the heading repeat the prescriber’s name?', 'No. It need not — the printed name carries it.'),
-             ('Does every item line need a quantity?', 'Yes. Every item line must carry a quantity.'),
-             ('May a missing line be guessed?', 'No. A missing line must not be guessed.'),
-             ('Does the paper need a date?', 'Yes. It must be dated.')]),
- dict(kind='gap', rubric='One word is wrong in each line. Write the right word.',
-      example='The paper must be signed. — correct',
-      pairs=[('The paper must be sign by the prescriber.', 'signed'),
-             ('The paper must not changed by anyone else.', 'be'),
-             ('The heading need not to repeat the name.', 'repeat'),
-             ('Every item line must carries a strength.', 'carry'),
-             ('A missing line must not being guessed.', 'be'),
-             ('The paper must be date and signed.', 'dated')]),
+ dict(kind='gap', rubric='Write each, every, or all.',
+      example='____________ line has a job.  →  Each',
+      pairs=[('____________ line has a job.', 'Each'),
+             ('____________ item line has four particulars.', 'Every'),
+             ('____________ papers have headings.', 'All'),
+             ('____________ of the five parts has a name.', 'Each'),
+             ('____________ paper has one prescriber.', 'Every'),
+             ('____________ directions have to be clear.', 'All')]),
+ dict(kind='gap', rubric='Write has or have.',
+      example='Each line ____________ a job.  →  has',
+      pairs=[('Each line ____________ a job.', 'has'),
+             ('Every paper ____________ a prescriber.', 'has'),
+             ('All item lines ____________ particulars.', 'have'),
+             ('Each of the parts ____________ a name.', 'has'),
+             ('Every direction ____________ to work alone.', 'has'),
+             ('The two dates ____________ to agree.', 'have')]),
+ dict(kind='short', rubric='Rewrite the wave as a line-by-line account.',
+      example='There is stuff at the top.  →  The heading '
+              'identifies the patient and the issuer.',
+      pairs=[('There is stuff at the top.',
+              'The heading identifies the patient and the '
+              'issuer.'),
+             ('The lines have things on them.',
+              'Each item line has four particulars.'),
+             ('Somewhere it says how to take it.',
+              'The direction states how to take it.'),
+             ('Somebody signed it, probably.',
+              'The signature and the date close the paper.'),
+             ('It is all there, more or less.',
+              'Every required particular is present.'),
+             ('Some number is missing somewhere.',
+              'The strength is missing on the second item '
+              'line.')]),
+ dict(kind='gap', rubric='Find what is wrong in each line and '
+                         'write the right word.',
+      example='Each lines has a job.  →  line',
+      pairs=[('Each lines has a job.', 'line'),
+             ('Every paper have a prescriber.', 'has'),
+             ('All paper have headings.', 'papers'),
+             ('Each of the part has a name.', 'parts'),
+             ('Every item line has four particular.', 'particulars'),
+             ('The direction state how to take it.', 'states')]),
 ],
 
-listen_intro='Three recordings. Each one is two minutes or less. Do the task before you '
-             'listen, then the task while you listen, then the task after. The transcripts '
-             'are at the back of this book, but do not read them first.',
+listen_intro='Three recordings. Each one is short. Do the task '
+             'before you listen, then the task while you listen, '
+             'then the task after. The transcripts are at the back '
+             'of this book, but do not read them first.',
 listening=[
- dict(title='Lecture: a message with required parts', genre='lecture extract',
-      what='a lecturer reading a prescription as a message, line by line',
-      speakers=['Dr Sofia Ricci', 'Lina Petrova'],
-      conv_lines=[('L', 'A prescription is a message with required parts.'),
-                  ('L', 'The heading says who. The date says when.'),
-                  ('L', 'The item lines say what, and the signature says: I order this.'),
-                  ('R', 'Who is the message written to?'),
-                  ('L', 'To the pharmacy. The patient carries it, and does not have to read it.')],
-      conv_note='A lecture with one question from the floor, and the question is '
-                'the one the whole unit answers.',
-      conv_cap='The lecturer, and the five sentences the extract hangs on.',
-      fig=F.step_sequence('THE MESSAGE, PART BY PART',
-            ['The heading: who the patient is.',
-             'The date: when the message was sent.',
-             'The item lines: what is ordered, in four parts each.',
-             'The signature and the printed name: who orders it, twice over.'],
-            note='Four stops. The lecture visits them in reading order.'),
-      fig_cap='The route, before you hear it.',
-      script=[('Dr Ricci', 'Last week, the forms. Today, the paper that orders them.'),
-              ('Dr Ricci', 'A prescription is a message with required parts.'),
-              ('Dr Ricci', 'Required means the law asks for them, not the pharmacy.'),
-              ('Dr Ricci', 'Take the parts in reading order, top to bottom.'),
-              ('Dr Ricci', 'The heading says who: the patient’s name and address.'),
-              ('Dr Ricci', 'Two people can share a name. Nobody shares both lines.'),
-              ('Dr Ricci', 'The date says when the message was sent.'),
-              ('Dr Ricci', 'A message with no date cannot be aged, and the law ages these messages.'),
-              ('Dr Ricci', 'Then the item lines. One medicine, one line.'),
-              ('Dr Ricci', 'Each line in four parts: name, strength, quantity, directions.'),
-              ('Dr Ricci', 'The strength and the quantity are the prescriber’s numbers, never ours.'),
-              ('Dr Ricci', 'We copy them. We query them. We do not invent them.'),
-              ('Lina', 'Who is the message written to?'),
-              ('Dr Ricci', 'To the pharmacy. The patient carries it, and does not have to read it.'),
-              ('Dr Ricci', 'That is why every part must be on the paper itself.'),
-              ('Dr Ricci', 'The carrier cannot be asked to fill the gaps.'),
-              ('Dr Ricci', 'Last, the signature, and under it the printed name.'),
-              ('Dr Ricci', 'The signature makes the order real. The printed name makes it readable.'),
-              ('Dr Ricci', 'Together they answer the question every pharmacy must be able to answer:'),
-              ('Dr Ricci', 'who ordered this, and could we reach them by lunchtime?'),
-              ('Dr Ricci', 'A paper with all its parts, signed and in date, is called valid.'),
-              ('Dr Ricci', 'Valid is a legal word, and it is the first test every paper must pass.'),
-              ('Dr Ricci', 'Next week: the directions line grows up and becomes the label.')],
-      pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect the lecture to say.',
-          how='Look at the route figure. Decide, then listen.',
-          example='The lecture reads the paper   a) bottom up   b) top to bottom   c) items first.   Answer: b',
-          bank=['the heading', 'the date', 'the item lines', 'the signature'],
-          bank_head='The four stops of the lecture',
-          pics=['the heading', 'the date', 'an item line', 'the signature'],
-          pairs=[('Required parts are asked for by   a) the pharmacy   b) the law   c) habit', 'b'),
-                 ('The strength and quantity belong to   a) the pharmacy   b) the patient   c) the prescriber', 'c'),
-                 ('The message is written to   a) the patient   b) the pharmacy   c) the family', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='A prescription is a message with required parts.',
-               pairs=[('A prescription is a message with required ____________.', 'parts'),
-                      ('Two people can share a name. Nobody shares both ____________.', 'lines'),
-                      ('A message with no date cannot be ____________.', 'aged'),
-                      ('We copy them. We query them. We do not ____________ them.', 'invent'),
-                      ('The patient carries it, and does not have to ____________ it.', 'read'),
-                      ('The signature makes the order ____________.', 'real')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='Who asks for the required parts?  (the law)',
-               pairs=[('Who asks for the required parts?', 'the law'),
-                      ('Why are both heading lines needed?', 'nobody shares both'),
-                      ('Whose numbers are the strength and quantity?', 'the prescriber’s'),
-                      ('What makes the order readable?', 'the printed name'),
-                      ('What is next week about?', 'the label')])),
- dict(title='Tutorial: why sign twice?', genre='tutorial',
-      what='a tutorial group testing why the paper carries a signature and a printed name',
-      speakers=['Dr Sofia Ricci', 'Marcus Oyelaran', 'Lina Petrova'],
-      conv_lines=[('L', 'The paper names the prescriber twice. Why?'),
-                  ('R', 'The signature is for the law, the print is for the reader?'),
-                  ('L', 'Go on. What can each one do that the other cannot?'),
-                  ('R', 'A signature proves. A printed name informs.'),
-                  ('L', 'Good. Now say what happens when each is missing.')],
-      conv_cap='The tutor and two students, splitting one puzzle into two jobs.',
-      fig=F.mini_table('SIGNATURE AND PRINTED NAME, SIDE BY SIDE',
-            ['', 'The signature', 'The printed name'],
-            [['What it does', 'makes the order real', 'makes the signer readable'],
-             ['Who can read it', 'often nobody', 'everybody'],
-             ['Missing means', 'not a prescription yet', 'a telephone hunt for the signer'],
-             ['Can one replace the other?', 'no', 'no']],
+ dict(title='Three voices on one page', genre='lecture extract',
+      what='Dr Ricci’s lecture: the prescription as a contract '
+           'between three people who may never meet',
+      speakers=['Dr Sofia Ricci'],
+      conv_lines=[('L', 'A prescription is a contract with '
+                        'three voices.'),
+                  ('L', 'The prescriber speaks: give this, '
+                        'this strongly, this much.'),
+                  ('L', 'The patient is identified: this '
+                        'person, no other.'),
+                  ('L', 'And the dispenser answers: read, '
+                        'checked, supplied.'),
+                  ('L', 'Every particular serves one of the '
+                        'three voices.')],
+      conv_note='A lecture, so one voice. The five lines above '
+                'are its skeleton.',
+      conv_cap='Three voices on one page — and every particular '
+               'belongs to one of them.',
+      fig=F.mini_table('WHICH VOICE OWNS WHICH PARTICULAR',
+            ['Voice', 'Its particulars'],
+            [['the prescriber speaking', 'medicine, form, '
+              'strength, quantity, direction'],
+             ['the patient identified', 'name, address, date of '
+              'birth, age for a child'],
+             ['the dispenser answering', 'the checks, the '
+              'endorsements, the record'],
+             ['the issuer behind it all', 'the heading and its '
+              'telephone number'],
+             ['time itself', 'the date of issue — how old is '
+              'this promise?']],
             highlight=[0]),
-      fig_cap='The table the tutorial builds, row by row.',
-      script=[('Dr Ricci', 'A question before you go.'),
-              ('Dr Ricci', 'The paper names the prescriber twice: a signature, and a printed name.'),
-              ('Dr Ricci', 'Why twice? One of them should be enough.'),
-              ('Marcus', 'The signature is for the law, and the print is for the reader?'),
-              ('Dr Ricci', 'Go on. What can each one do that the other cannot?'),
-              ('Marcus', 'A signature proves. Nobody can sign for you.'),
-              ('Lina', 'And a printed name informs. Anybody can read it.'),
-              ('Dr Ricci', 'Good. Now cross them over.'),
-              ('Dr Ricci', 'Could a printed name prove the order?'),
-              ('Lina', 'No. Anybody can print a name.'),
-              ('Dr Ricci', 'Could a signature alone inform the reader?'),
-              ('Marcus', 'No. Most signatures cannot be read at all.'),
-              ('Dr Ricci', 'So the paper needs both, doing different jobs.'),
-              ('Dr Ricci', 'Now say what happens when each is missing.'),
-              ('Lina', 'No signature: the paper is not a prescription yet. Nothing is supplied.'),
-              ('Marcus', 'No printed name: the paper is real, but nobody can say who signed it.'),
-              ('Marcus', 'The pharmacy has a telephone hunt instead of a name.'),
-              ('Dr Ricci', 'Exactly. One failure stops the paper. The other slows every question about it.'),
-              ('Dr Ricci', 'Write the pair in your notebooks as two sentences.'),
-              ('Lina', 'The signature makes the order real.'),
-              ('Marcus', 'The printed name makes the signer readable.'),
-              ('Dr Ricci', 'Both would earn the mark. Off you go.')],
+      fig_cap='Five owners, every particular accounted for. '
+              'Listen for which voice Dr Ricci calls the '
+              'quietest.',
+      script=[('Dr Ricci', 'Here is a prescription on the screen. Today I want you to hear it instead — because a prescription is a conversation written down, a small contract between three voices that may never meet.'),
+              ('Dr Ricci', 'The first voice is the prescriber. '
+               'Give this medicine, in this form, at this '
+               'strength, in this quantity, taken this way. '
+               'Five decisions, five particulars. When a particular is missing, the voice breaks off '
+               'in the middle of its sentence — and nobody '
+               'else may finish that sentence for it.'),
+              ('Dr Ricci', 'The second voice does not speak; '
+               'it is spoken about. The heading identifies '
+               'the patient: this person, at this address, '
+               'born on this day — and for a child, the age '
+               'as well. Why so many particulars for one '
+               'quiet voice? Because names repeat, and the '
+               'medicine must find exactly one body in a '
+               'town full of similar names.'),
+              ('Dr Ricci', 'The third voice is the dispenser — one of you, soon. This voice answers the paper: read, checked, queried '
+               'where it had to be, supplied, recorded. Your '
+               'voice is the quietest on the page, and it is '
+               'the one that makes the other two true.'),
+              ('Dr Ricci', 'And around all three, the issuer '
+               'and the date: where this promise comes from, '
+               'and how old it is. A contract nobody can '
+               'date is a contract nobody can trust.'),
+              ('Dr Ricci', 'So when this course asks you to learn the particulars, remember that none of them is decoration. Each particular serves a voice. '
+               'Remove one, and somewhere on that page, a '
+               'voice goes silent in the middle of its '
+               'sentence.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what you expect the puzzle to be.',
-          how='Look at the table. Decide, then listen.',
-          example='The puzzle is about   a) two names   b) two dates   c) two papers.   Answer: a',
-          bank=['proves', 'informs', 'stops the paper', 'slows the questions'],
-          bank_head='The four ideas the answer needs',
-          pics=['the signature', 'the printed name', 'cross', 'phone'],
-          pairs=[('A signature   a) informs   b) proves   c) decorates', 'b'),
-                 ('A printed name   a) proves   b) informs   c) orders', 'b'),
-                 ('A missing printed name causes   a) no supply   b) a telephone hunt   c) nothing', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='The paper names the prescriber twice.',
-               pairs=[('The paper names the prescriber ____________.', 'twice'),
-                      ('A signature ____________. Nobody can sign for you.', 'proves'),
-                      ('And a printed name ____________.', 'informs'),
-                      ('Anybody can ____________ a name.', 'print'),
-                      ('Most signatures cannot be ____________ at all.', 'read'),
-                      ('The pharmacy has a telephone ____________ instead of a name.', 'hunt')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='How many times is the prescriber named?  (twice)',
-               pairs=[('How many times is the prescriber named?', 'twice'),
-                      ('What can nobody do for you?', 'sign'),
-                      ('What can anybody do?', 'print a name'),
-                      ('Which failure stops the paper?', 'no signature'),
-                      ('Which failure slows the questions?', 'no printed name')])),
- dict(title='In the teaching dispensary: find the missing line', genre='clinical supervision',
-      what='a teaching pharmacist with four practice papers, each missing something',
-      speakers=['Petra Horakova', 'Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'Four papers. Each one fails the test somewhere.'),
-                  ('R', 'This one has no date.'),
-                  ('L', 'So what is it, and what does it need?'),
-                  ('R', 'Incomplete. It needs the writer, not a guess.'),
-                  ('L', 'Good. Next paper.')],
-      conv_cap='The pharmacist, two students, and four papers built to fail.',
-      fig=F.exchange('THE COMPLETENESS ROUND', 'THE PHARMACIST',
-            ['Test this paper.', 'What is missing?', 'What is it now: valid or not?',
-             'What does it need?'],
-            'THE STUDENTS',
-            ['Read it top to bottom.', 'Name the empty line.', 'Say the state, with the reason.',
-             'Name the next move, never a guess.'],
-            note='Four questions per paper. Every answer is one sentence.'),
-      fig_cap='The shape of the round: four questions, asked of four papers.',
-      script=[('Petra', 'Good afternoon. Four papers on the bench.'),
-              ('Petra', 'They are practice papers, and each one fails the test somewhere.'),
-              ('Petra', 'Lina. Paper one. Read it top to bottom, out loud.'),
-              ('Lina', 'Heading complete. Date — there is no date.'),
-              ('Petra', 'So what is it, and what does it need?'),
-              ('Lina', 'Incomplete. It needs the writer to confirm the date. Not a guess.'),
-              ('Petra', 'Good. Marcus, paper two.'),
-              ('Marcus', 'Heading, date, one item line… the strength is empty.'),
-              ('Petra', 'Can we fill it from the patient’s record?'),
-              ('Marcus', 'No. The record shows the past. Only the writer orders the present.'),
-              ('Petra', 'Well said. Paper three, Lina.'),
-              ('Lina', 'Everything is here… no. The signature line is empty.'),
-              ('Petra', 'And so?'),
-              ('Lina', 'It is a note, not a prescription. Nothing is supplied on it.'),
-              ('Petra', 'Paper four, Marcus. This one is harder.'),
-              ('Marcus', 'Heading, date, item lines, signature, printed name… it all seems there.'),
-              ('Petra', 'Read the date again.'),
-              ('Marcus', 'Oh. It is from last year. The paper is out of date.'),
-              ('Petra', 'So complete is not the same as valid.'),
-              ('Marcus', 'Valid is complete, signed and in date. This one is complete and dead.'),
-              ('Petra', 'A hard way to say it, and correct.'),
-              ('Petra', 'Remember the order of the test: complete first, then signed, then in date.'),
-              ('Petra', 'Thursday we follow an incomplete paper to the query desk.'),
-              ('Lina', 'Does the query desk get its own lesson?'),
-              ('Petra', 'It gets its own week. Off you go.')],
+          rubric='Before you listen, choose what Dr Ricci calls '
+                 'a prescription.',
+          how='Use the voices table. Decide, then listen.',
+          example='A prescription is   a) a list   b) a contract '
+                  'with three voices   c) a letter.   Answer: b',
+          bank=['the prescriber', 'the patient', 'the '
+                'dispenser', 'the issuer'],
+          bank_head='The owners of the particulars',
+          pics=['pen', 'person', 'tick', 'form'],
+          pairs=[('The first voice is   a) the patient   b) the '
+                  'prescriber   c) the issuer', 'b'),
+                 ('The patient’s voice   a) speaks loudest   b) '
+                  'is spoken about   c) signs the paper', 'b'),
+                 ('The dispenser’s voice is   a) the quietest   '
+                  'b) the oldest   c) missing', 'a')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='A small contract between three voices.',
+               pairs=[('A prescription is a conversation written '
+                       '____________.', 'down'),
+                      ('Five decisions, five '
+                       '____________.', 'particulars'),
+                      ('Nobody else may finish that '
+                       '____________ for it.', 'sentence'),
+                      ('The medicine must find exactly one '
+                       '____________.', 'body'),
+                      ('A contract nobody can date is a '
+                       'contract nobody can ____________.', 'trust'),
+                      ('Each particular serves a '
+                       '____________.', 'voice')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What are the three voices?  (prescriber, '
+                       'patient, dispenser)',
+               pairs=[('What are the three voices?',
+                       'the prescriber, the patient, the '
+                       'dispenser'),
+                      ('What happens when a particular is '
+                       'missing?',
+                       'a voice breaks off mid-sentence, and '
+                       'nobody may finish it'),
+                      ('Why so many particulars for the quiet '
+                       'patient?',
+                       'names repeat — the medicine must find '
+                       'exactly one body'),
+                      ('Whose is the quietest voice?',
+                       'the dispenser’s — and it makes the '
+                       'other two true'),
+                      ('What is a contract without a date?',
+                       'one that nobody can trust')])),
+ dict(title='A paper taken apart on the bench', genre='bench '
+            'tutorial',
+      what='Petra and Lina reading a teaching prescription line '
+           'by line, naming what each line has',
+      speakers=['Petra Horakova', 'Lina Petrova'],
+      conv_lines=[('L', 'Start at the heading. What does it '
+                        'have?'),
+                  ('R', 'The patient, the address, the date '
+                        'of birth — and the issuer.'),
+                  ('L', 'The first item line?'),
+                  ('R', 'Medicine, form, strength, quantity. '
+                        'All four present.'),
+                  ('L', 'Say the form out loud.'),
+                  ('R', 'Tablets. Unit 2 was for '
+                        'something.')],
+      conv_cap='A teaching paper, read with the question: what '
+               'does each line have?',
+      fig=F.step_sequence('THE BENCH READING, STEP BY STEP',
+            ['The heading: who, where, born when, from '
+             'which issuer.',
+             'Item line one: medicine, form, strength, '
+             'quantity.',
+             'Item line two: the same four — checked, not '
+             'assumed.',
+             'The direction: words a patient could follow.',
+             'The close: signature and date of issue.'],
+            note='Five steps. Listen for the particular Lina '
+                 'nearly misses.'),
+      fig_cap='The bench reading, before you hear it.',
+      script=[('Petra', 'Teaching paper number four. Take it '
+               'apart for me, line by line.'),
+              ('Lina', 'The heading first. It has the '
+               'patient: name, address, date of birth.'),
+              ('Petra', 'Is that all the heading has?'),
+              ('Lina', 'No — the issuer. Riverside Surgery, '
+               'and a telephone number.'),
+              ('Petra', 'Good. Why does the issuer matter to '
+               'us?'),
+              ('Lina', 'If there is a query, that number is '
+               'where it goes.'),
+              ('Petra', 'First item line.'),
+              ('Lina', 'The medicine. The form — tablets. '
+               'The strength, in milligrams. The quantity, '
+               'twenty-eight.'),
+              ('Petra', 'Four particulars. And the second '
+               'item?'),
+              ('Lina', 'Medicine, form — a mixture. '
+               'Strength… yes, stated. Quantity, one '
+               'bottle, one hundred millilitres.'),
+              ('Petra', 'You slowed down at the strength. '
+               'Why?'),
+              ('Lina', 'Because I nearly read past it. '
+               'Mixtures state strength per five '
+               'millilitres, and the line is easy to read past.'),
+              ('Petra', 'Good catch. The direction?'),
+              ('Lina', 'One tablet twice daily after food. '
+               'And for the mixture: ten millilitres at '
+               'night.'),
+              ('Petra', 'Could a patient follow those words '
+               'alone?'),
+              ('Lina', 'Yes. Each direction has an amount, a '
+               'time, and a how.'),
+              ('Petra', 'And the close?'),
+              ('Lina', 'Signature — Dr Lindgren — and the '
+               'date of issue, last Monday.'),
+              ('Petra', 'So give me the verdict, in one '
+               'sentence.'),
+              ('Lina', 'Every required particular is '
+               'present; the paper is complete.'),
+              ('Petra', 'That sentence, said honestly, is '
+               'the whole skill. Tomorrow I will give you a '
+               'paper where it is not true.')],
       pre=dict(kind='choice',
-          rubric='Before you listen, choose what a completeness round asks for.',
-          how='Look at the exchange figure. Decide, then listen.',
-          example='Each paper gets   a) one question   b) four questions   c) a mark.   Answer: b',
-          bank=['no date', 'no strength', 'no signature', 'out of date'],
-          bank_head='The four failures, one per paper',
-          pics=['the date', 'the strength', 'the signature', 'book'],
-          pairs=[('Paper one is missing   a) the date   b) the heading   c) the signature', 'a'),
-                 ('The strength can be filled from the record   a) yes   b) no   c) sometimes', 'b'),
-                 ('Paper four fails because it is   a) unsigned   b) out of date   c) unheaded', 'b')]),
-      **{'while': dict(kind='gap', rubric='Listen. Write the missing word.',
-               example='Each one fails the test somewhere.',
-               pairs=[('Each one fails the ____________ somewhere.', 'test'),
-                      ('It needs the writer to confirm the date. Not a ____________.', 'guess'),
-                      ('The record shows the ____________.', 'past'),
-                      ('It is a note, not a ____________.', 'prescription'),
-                      ('So complete is not the same as ____________.', 'valid'),
-                      ('This one is complete and ____________.', 'dead')])},
-      post=dict(kind='short', rubric='Answer in one or two words.',
-               example='How many papers are on the bench?  (four)',
-               pairs=[('How many papers are on the bench?', 'four'),
-                      ('Why can the record not fill the strength?', 'it shows the past'),
-                      ('What is an unsigned paper?', 'a note'),
-                      ('What three things make valid?', 'complete, signed, in date'),
-                      ('What is Thursday about?', 'the query desk')])),
+          rubric='Before you listen, choose what the bench '
+                 'reading asks of each line.',
+          how='Use the five-steps figure. Decide, then listen.',
+          example='The question for each line is   a) who wrote '
+                  'it   b) what does it have   c) how old is '
+                  'it.   Answer: b',
+          bank=['the heading', 'the item lines', 'the '
+                'direction', 'the close'],
+          bank_head='The four stations of the bench reading',
+          pics=['form', 'pill', 'speech', 'pen'],
+          pairs=[('The heading has the patient and   a) the '
+                  'price   b) the issuer   c) the form', 'b'),
+                 ('Each item line has   a) three particulars   '
+                  'b) four particulars   c) five', 'b'),
+                 ('The verdict sentence says every particular '
+                  'is   a) present   b) printed   c) '
+                  'guessed', 'a')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='Teaching paper number four.',
+               pairs=[('If there is a query, that number is '
+                       'where it ____________.', 'goes'),
+                      ('The form — ____________.', 'tablets'),
+                      ('Because I nearly read ____________ '
+                       'it.', 'past'),
+                      ('Each direction has an amount, a time, '
+                       'and a ____________.', 'how'),
+                      ('And the date of issue, last '
+                       '____________.', 'Monday'),
+                      ('Every required particular is '
+                       '____________.', 'present')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What does the heading have, in full?  '
+                       '(patient: name, address, date of birth '
+                       '— and the issuer with its number)',
+               pairs=[('What does the heading have, in full?',
+                       'the patient’s three details, and the '
+                       'issuer with its telephone number'),
+                      ('Which particular did Lina nearly '
+                       'miss?',
+                       'the mixture’s strength, stated per '
+                       'five millilitres'),
+                      ('What must a direction have?',
+                       'an amount, a time, and a how'),
+                      ('What is the verdict sentence?',
+                       'every required particular is present; '
+                       'the paper is complete'),
+                      ('What happens tomorrow?',
+                       'a paper where the verdict sentence is '
+                       'not true')])),
+ dict(title='Only a practice paper', genre='student discussion',
+      what='Lina and Marcus arguing about a classmate who '
+           'filled in a gap on a teaching prescription',
+      speakers=['Lina Petrova', 'Marcus Oyelaran'],
+      conv_lines=[('L', 'He wrote the strength in himself. On '
+                        'the practice paper.'),
+                  ('R', 'It is only a practice paper.'),
+                  ('L', 'The paper is practice. The habit is '
+                        'real.'),
+                  ('R', 'So what should he have done?'),
+                  ('L', 'What we will do for forty years: '
+                        'write a query.'),
+                  ('R', 'Even when the patient is '
+                        'imaginary.')],
+      conv_cap='A filled-in gap on a paper that does not '
+               'matter — and a habit that does.',
+      fig=F.contrast('TWO WAYS TO TREAT A PRACTICE PAPER',
+            '“IT IS ONLY PRACTICE”', ['The gap is filled in by '
+                                      'the student.',
+                                      'The exercise finishes '
+                                      'faster.',
+                                      'The habit learned: '
+                                      'readers may complete '
+                                      'papers.',
+                                      'The habit waits for a '
+                                      'real Tuesday.'],
+            '“THE HABIT IS REAL”', ['The gap gets a query, '
+                                    'like a real one.',
+                                    'The exercise takes five '
+                                    'minutes longer.',
+                                    'The habit learned: '
+                                    'readers query; '
+                                    'prescribers complete.',
+                                    'The habit is ready for '
+                                    'the real Tuesday.'],
+            'practising the shortcut', 'practising the '
+            'profession'),
+      fig_cap='Two students, two habits, one future counter. '
+              'Practice papers exist to train the second '
+              'column.',
+      script=[('Marcus', 'You saw what Tomas did with '
+               'teaching paper six?'),
+              ('Lina', 'The missing strength. He wrote it in '
+               'himself and finished first.'),
+              ('Marcus', 'And Petra gave him zero. Harsh, '
+               'for a practice paper.'),
+              ('Lina', 'Was it? What exactly was he '
+               'practising?'),
+              ('Marcus', 'Finishing, I suppose. The exercise '
+               'says complete the dispensing.'),
+              ('Lina', 'And the paper had a gap. The real '
+               'exercise was the gap.'),
+              ('Marcus', 'You think she built it in on '
+               'purpose.'),
+              ('Lina', 'She told us she would. Tomorrow I '
+               'will give you a paper where the verdict '
+               'sentence is not true — remember?'),
+              ('Marcus', 'So the right answer was a query.'),
+              ('Lina', 'Two lines: the strength is not '
+               'stated on item one; query sent to the '
+               'issuer. Then stop.'),
+              ('Marcus', 'Stop? The exercise is not '
+               'finished.'),
+              ('Lina', 'It is finished. On a real Tuesday, '
+               'stopped-and-queried is finished. Supplying '
+               'is not the only ending.'),
+              ('Marcus', 'It is only a practice paper, '
+               'though. No patient exists.'),
+              ('Lina', 'The patient is imaginary. The habit '
+               'is not. Whatever my hand practises now, it '
+               'will do later without asking me.'),
+              ('Marcus', 'So Petra is not marking the paper. '
+               'She is marking the habit.'),
+              ('Lina', 'And the habit Tomas showed her was: '
+               'when a voice breaks off, I finish its '
+               'sentence. That habit fails a course — '
+               'because one day it fails a person.'),
+              ('Marcus', 'Zero seems fair, suddenly.'),
+              ('Lina', 'He can resit it. The Tuesday '
+               'cannot.')],
+      pre=dict(kind='choice',
+          rubric='Before you listen, choose what Petra was '
+                 'really marking.',
+          how='Look at the two-ways figure. Decide, then '
+              'listen.',
+          example='Petra marked   a) the handwriting   b) the '
+                  'habit   c) the speed.   Answer: b',
+          bank=['the gap', 'the query', 'the zero', 'the '
+                'habit'],
+          bank_head='The four pieces of the story',
+          pics=['cross', 'pen', 'balance', 'tick'],
+          pairs=[('Tomas filled in   a) the quantity   b) the '
+                  'strength   c) the date', 'b'),
+                 ('The real exercise was   a) speed   b) the '
+                  'gap   c) the handwriting', 'b'),
+                 ('Lina says stopped-and-queried is   a) '
+                  'failure   b) finished   c) lazy', 'b')]),
+      **{'while': dict(kind='gap', rubric='Listen. Write the '
+                                          'missing word.',
+               example='He wrote it in himself and finished '
+                       'first.',
+               pairs=[('The real exercise was the '
+                       '____________.', 'gap'),
+                      ('Supplying is not the only '
+                       '____________.', 'ending'),
+                      ('The patient is imaginary. The habit '
+                       'is ____________.', 'not'),
+                      ('Whatever my hand practises now, it '
+                       'will do later without '
+                       '____________ me.', 'asking'),
+                      ('She is marking the '
+                       '____________.', 'habit'),
+                      ('He can resit it. The Tuesday '
+                       '____________.', 'cannot')])},
+      post=dict(kind='short', rubric='Answer in a few words.',
+               example='What did Tomas do?  (filled in the '
+                       'missing strength himself)',
+               pairs=[('What did Tomas do?',
+                       'wrote the missing strength in himself '
+                       'and finished first'),
+                      ('What was the exercise really '
+                       'testing?',
+                       'the gap — whether students query or '
+                       'complete'),
+                      ('What is the right two-line answer?',
+                       'the strength is not stated; query '
+                       'sent to the issuer'),
+                      ('Why does a practice paper deserve '
+                       'real habits?',
+                       'the hand practises now what it will '
+                       'do later without asking'),
+                      ('What fails one day if the habit '
+                       'fails?',
+                       'a person, on a real Tuesday')])),
 ],
 
 speaking=[
- dict(title='Present a line in thirty seconds', genre='present a structure',
-      rubric='Present one line of the paper to your group in thirty seconds.',
-      how='Choose one of the lines. Name it, define it, say its requirement in the '
-          'passive, and what goes wrong without it. Thirty seconds, timed. Then the '
-          'group asks one question.',
-      model=[('You', 'This is the date line.'),
-             ('You', 'It says which day the message was sent.'),
-             ('You', 'The paper must be dated, because the law ages these messages.'),
-             ('You', 'Without it, the line must wait while the writer confirms the day.'),
-             ('A listener', 'Can the pharmacy add the date if the patient remembers it?'),
-             ('You', 'No. The paper must not be changed by anyone except the prescriber.')],
+ dict(title='The paper, taken apart out loud', genre='scripted '
+            'model',
+      rubric='Take a teaching prescription apart: heading, item '
+             'lines, direction, close — saying what each has.',
+      how='Work in pairs. Read the model twice. Then close the '
+          'book and take your partner’s paper card apart in the '
+          'same order.',
+      model=[('You', 'The heading has the patient and the '
+              'issuer.'),
+             ('You', 'Item line one has all four particulars: '
+              'medicine, form, strength, quantity.'),
+             ('You', 'Item line two has four as well — the '
+              'mixture states strength per five millilitres.'),
+             ('You', 'The direction has an amount, a time and a '
+              'how.'),
+             ('You', 'The close has the signature and the date '
+              'of issue.'),
+             ('You', 'Verdict: every required particular is '
+              'present.')],
       conv=['Lina Petrova', 'Marcus Oyelaran'],
-      conv_lines=[('L', 'This is the date line.'),
-                  ('L', 'The paper must be dated.'),
-                  ('L', 'Without it, the line must wait.'),
-                  ('R', 'Can the pharmacy add it?')],
+      conv_lines=[('L', 'Item line one has all four '
+                        'particulars.'),
+                  ('R', 'Name them as you point.'),
+                  ('L', 'Medicine, form, strength, '
+                        'quantity.'),
+                  ('R', 'And the verdict?')],
       frame=[['Change this', 'To this'],
-             ['the date line', 'any line of the paper'],
-             ['the law ages these messages', 'the reason that fits your line'],
-             ['Can the pharmacy add it?', 'any one question'],
-             ['thirty seconds', 'twenty, once it is easy']],
-      fig=F.phrase_box('THE THIRTY-SECOND SHAPE', [
-          ('Name it', ['This is the … line.']),
-          ('Define it', ['It says …', 'It carries …']),
-          ('Require and fail', ['The paper must be …',
-                                'Without it, …'])]),
-      fig_cap='Four moves. A line is known when its failure can be described.',
-      checklist=['you named and defined the line',
-                 'your requirement was in the passive, with must',
-                 'you said what goes wrong without it',
-                 'you answered the question without the book']),
- dict(title='Explain why the paper repeats nothing', genre='explain a process',
-      rubric='Explain to a partner why each line exists, using because.',
-      how='Your partner asks why after every sentence. Use because at least three '
-          'times. Then swap and explain why the patient, the carrier, is never '
-          'asked to fill a gap.',
-      model=[('You', 'The heading carries the name and the address.'),
-             ('Partner', 'Why both?'),
-             ('You', 'Because two people can share a name, and nobody shares both lines.'),
-             ('You', 'The date line ages the message.'),
-             ('Partner', 'Why does the law age it?'),
-             ('You', 'Because an old order may no longer be what the prescriber wants.'),
-             ('You', 'And the signature sits above a printed name.'),
-             ('Partner', 'Why two?'),
-             ('You', 'Because a signature proves and a printed name informs, and neither '
-                     'can do the other’s job.')],
+             ['all four particulars', 'what your card really '
+              'shows'],
+             ['the mixture', 'the form on your card'],
+             ['every particular present', 'your card’s true '
+              'verdict'],
+             ['the close', 'what your card’s close has']],
+      fig=F.phrase_box('THE TAKE-APART, IN FIVE LINES', [
+          ('Heading', ['It has the patient and the issuer.']),
+          ('Items', ['Each line has four particulars.']),
+          ('Direction', ['It has an amount, a time and a '
+                         'how.']),
+          ('Close', ['It has the signature and the date.']),
+          ('Verdict', ['Every required particular is present — '
+                       'or the gap, named.'])]),
+      fig_cap='A whole take-apart in five spoken lines, ending '
+              'in a verdict.',
+      checklist=['every line was asked: what does it have?',
+                 'each and every took has, never have',
+                 'the four particulars were named, not waved '
+                 'at',
+                 'the verdict was true for the card in hand']),
+ dict(title='The wave, repaired', genre='register shift',
+      rubric='A partner waves at the paper; you give the line-by-line account.',
+      how='Your partner reads the waving column from the grammar figure. You answer each wave with a sentence that states and identifies. Then swap.',
+      model=[('Partner', 'There is stuff at the top.'),
+             ('You', 'The heading identifies the patient and '
+              'the issuer.'),
+             ('Partner', 'The lines have things on them.'),
+             ('You', 'Each item line has four particulars.'),
+             ('Partner', 'Somebody signed it, probably.'),
+             ('You', 'The signature and the date close the '
+              'paper — Dr Lindgren, last Monday.')],
       frame=[['Change this', 'To this'],
-             ['the heading', 'the item line and its four parts'],
-             ['three whys', 'five whys, for a strong pair'],
-             ['the signature pair', 'why the carrier is never asked'],
-             ['because', 'so that, for variety']],
-      fig=F.step_sequence('THE PAPER, WITH ITS REASONS',
-            ['The heading: two lines, because nobody shares both.',
-             'The date: because the law ages the message.',
-             'The item line: four parts, because each answers one question.',
-             'The signature and the print: because proving and informing are two jobs.'],
-            stop_points=[3],
-            note='The marked line is the one the examination asks about most.'),
-      fig_cap='Each line with its because. The reasons are the lesson.',
-      checklist=['you gave a reason, not only a fact',
-                 'you used because at least three times',
-                 'your reasons were about the reader, not about habit',
-                 'you could still do it with the book closed']),
- dict(title='The completeness round, run by you', genre='be questioned',
-      rubric='Run the supervision round from listening 5.3 with your partner.',
-      how='Draw four quick papers, each missing one thing: the date, the strength, '
-          'the signature, and one in-date failure. Your partner tests each: what is '
-          'missing, what is its state, what does it need. Then swap. The third '
-          'round, use the shape of prescriptions in your own country and say which '
-          'lines they share with these.',
-      model=[('Partner', 'Test this paper.'),
-             ('You', 'Heading complete. Date missing.'),
-             ('Partner', 'Its state?'),
-             ('You', 'Incomplete, so not valid.'),
-             ('Partner', 'What does it need?'),
-             ('You', 'The writer, not a guess. The query desk has it from here.')],
-      conv=['Marcus Oyelaran', 'Lina Petrova'],
-      conv_lines=[('L', 'Test this paper.'),
-                  ('R', 'Heading complete. Date missing.'),
-                  ('L', 'Its state?'),
-                  ('R', 'Incomplete, so not valid.'),
-                  ('L', 'What does it need?'),
-                  ('R', 'The writer, not a guess.')],
-      conv_cap='Question, answer, next. The round does not wait.',
-      cards=[dict(who='Questioner card', brief='Four questions per paper: test it; '
-                  'what is missing; valid or not, with the reason; what does it '
-                  'need. If an answer has no reason, say: and because?'),
-             dict(who='Answerer card', brief='One sentence per answer. The state '
-                  'always comes with its reason: incomplete, so not valid. If you '
-                  'do not know, say what you would check and where.')],
-      fig=F.exchange('FOUR PAPERS, TWO MINUTES EACH', 'THE QUESTIONER',
-            ['Test this paper.', 'What is missing?', 'Valid or not?', 'What does it need?'],
-            'YOU',
-            ['Top to bottom, out loud.', 'The empty line, named.',
-             'The state, with its reason.', 'The writer — never a guess.'],
-            note='The last answer is the same for every paper, and that is the lesson.'),
-      fig_cap='What each side does. The reasons are the marks.',
-      checklist=['you read each paper top to bottom, out loud',
-                 'every state came with its reason',
-                 'the needed move was the writer, never a guess',
-                 'you kept the speed: four papers inside eight minutes']),
+             ['stuff at the top', 'the heading, named in '
+              'full'],
+             ['things on the lines', 'the four particulars'],
+             ['probably signed', 'the signature and its '
+              'date'],
+             ['more or less there', 'the verdict sentence']],
+      fig=F.contrast('WAVING AND STATING',
+            'WAVING', ['stuff at the top',
+                       'things on the lines',
+                       'signed, probably'],
+            'STATING', ['the heading identifies the patient',
+                        'each line has four particulars',
+                        'signed and dated, by name'],
+            'cannot find a gap', 'finds every gap'),
+      fig_cap='A wave cannot find a gap. A statement can — '
+              'that is the whole difference.',
+      checklist=['every wave got a stating sentence',
+                 'identify and state were both used',
+                 'nothing stayed “probably”',
+                 'the account ended with a verdict']),
+ dict(title='The query, spoken first', genre='role-play with a '
+            'task',
+      rubric='Find the missing particular on a card and say the '
+             'two-line query out loud before writing it.',
+      how='Student A holds the card and plays the tutor; '
+          'Student B reads line by line, finds the gap, and '
+          'speaks the query. Then swap.',
+      model=[('You', 'The heading is complete. Item line one '
+              'is complete.'),
+             ('You', 'Item line two: medicine, form, quantity '
+              '— and the strength is not stated.'),
+             ('Tutor', 'So what happens now?'),
+             ('You', 'A query, not a guess.'),
+             ('You', 'Query: the strength is not stated on '
+              'item two; sent to the issuer.'),
+             ('Tutor', 'And then you stop. Stopped-and-queried '
+              'is finished.')],
+      conv=['Petra Horakova', 'Lina Petrova'],
+      conv_lines=[('L', 'What does item two have?'),
+                  ('R', 'Medicine, form, quantity — and no '
+                        'stated strength.'),
+                  ('L', 'So?'),
+                  ('R', 'A query to the issuer. Then I '
+                        'stop.')],
+      cards=[dict(who='Paper card 1', brief='Heading complete; '
+                  'item one complete; item two is a mixture '
+                  'with medicine, form and quantity but no '
+                  'stated strength. The query names the line '
+                  'and goes to the issuer.'),
+             dict(who='Paper card 2', brief='Both item lines '
+                  'complete; the close has a signature but no '
+                  'date of issue. The query names the missing '
+                  'date — and nobody supplies an “obvious” '
+                  'one.')],
+      fig=F.step_sequence('FROM GAP TO QUERY',
+            ['Read line by line until a line does not have '
+             'what it requires.',
+             'Name the gap exactly: which particular, which '
+             'line.',
+             'Say the query out loud: two lines, no guesses.',
+             'Send it to the issuer named in the heading.',
+             'Stop. Stopped-and-queried is a finished state.'],
+            stop_points=[4],
+            note='The marked step is the hardest: stopping is '
+                 'finishing, when the paper has a gap.'),
+      fig_cap='Five steps from a gap to a sent query — and the '
+              'discipline of stopping.',
+      checklist=['the gap was named with its line and its '
+                 'particular',
+                 'the query had two lines and zero guesses',
+                 'the issuer was named as the destination',
+                 'the exercise ended at stopped-and-queried']),
 ],
 
 reading=[
- dict(title='Textbook: the paper, line by line', genre='textbook passage',
-      fig=F.form_annotated('THE PAPER, FULLY NAMED', 'PRESCRIPTION',
-            [('The heading', 'the patient’s name and address'),
-             ('The date line', 'the day the message was sent'),
-             ('Item line 1', 'name · strength · quantity · directions'),
-             ('Item line 2', 'the same four parts, for the second medicine'),
-             ('The signature', 'the handwritten mark that makes it real'),
-             ('The printed name', 'the signer, readable by strangers')],
-            callouts=[(2, 'the four parts this book keeps returning to'),
-                      (4, 'the line the law reads first')]),
-      fig_cap='The warm-up figure again, with every question mark answered.',
-      pre=dict(rubric='Look at the figure. Find two things before you read.',
+ dict(title='Why every particular is required',
+      genre='textbook extract',
+      fig=F.mini_table('EACH PARTICULAR, AND WHAT IT PREVENTS',
+            ['Particular', 'The failure it prevents'],
+            [['the patient’s three details', 'the right medicine '
+              'in the wrong hands'],
+             ['the form', 'the right medicine taken the wrong '
+              'way'],
+             ['the strength', 'the right medicine at the wrong '
+              'power'],
+             ['the quantity', 'too little to work, or too much '
+              'to be safe'],
+             ['the signature and date', 'a paper nobody answers '
+              'for, or one too old to trust']],
+            highlight=[2]),
+      fig_cap='Five particulars, five failures that never '
+              'happen — while the particulars are all there.',
+      pre=dict(rubric='Look at the table. Find two things before '
+                      'you read.',
                how='Thirty seconds. Do not read every word yet.',
-               items=['Which two lines name the prescriber, and how do they differ?',
-                      'How many parts does each item line carry?']),
+               items=['Which particular protects against the '
+                      'wrong power?',
+                      'What does the signature make somebody '
+                      'do?']),
       text=[
-       'A prescription is a message with required parts, and this passage walks '
-       'through the parts in reading order. The walk matters, because the order '
-       'is how a missing part is found early, while the question is still cheap '
-       'to ask. A dispensary reads every paper the same way for the same reason '
-       'an airline checks every plane the same way: the routine is the safety.',
-       'The heading opens the paper. It carries the patient’s name, and under '
-       'it the address. Two lines for one person, because two people can share a '
-       'name and nobody shares both lines. The heading is also how the paper '
-       'finds its patient on the screen: name and address together pull up one '
-       'record, not a choice of three.',
-       'The date line follows, small and easy to miss, and the law reads it with '
-       'care. A prescription is not a timeless document. It is written on a day, '
-       'it ages from that day, and after a time set by local law it dies. A '
-       'paper with no date cannot be aged, so it cannot be judged alive, so it '
-       'waits for its writer. Nobody else may feed it a day.',
-       'Then come the item lines, one for each medicine ordered. Each line has '
-       'four parts, and each part answers one question. The name answers what. '
-       'The strength answers how strong. The quantity answers how much, and it '
-       'decides what leaves the shelf. The directions answer how to take it, '
-       'and they are copied onto the label word for word, which is why Unit 4 '
-       'gives them a week of their own.',
-       'The strength and the quantity need one more sentence, because they '
-       'are the parts a dispensary touches most and owns least. They are the '
-       'prescriber’s numbers. The dispensary copies them, checks them, and '
-       'queries them when they are unclear — and never, under any pressure, '
-       'invents them. A number nobody ordered is not a small mistake. It is a '
-       'different order.',
-       'The paper closes with the prescriber, named twice. The signature is the '
-       'handwritten mark that makes the order real; nobody can make it for the '
-       'signer. The printed name underneath makes the signer readable; most '
-       'signatures cannot be read at all. One proves, one informs, and a valid '
-       'paper needs both, along with everything above them: complete, signed '
-       'and in date. Valid is a legal word, and it is the gate every paper '
-       'passes before the bench may begin.',
-       'Electronic prescriptions carry the same parts on a screen, and the '
-       'screen refuses to send an incomplete message, which is why their gaps '
-       'are rare. Paper is more forgiving, and so paper needs readers. That is '
-       'what the reading order is for, and why it is the first habit this book '
-       'asks you to make automatic.'],
-      source=('The standard parts of a prescription, as commonly taught.',
-              'General professional guidance, 2025–2026.'),
-      source_tier='A',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='Why does a dispensary read every paper the same way?  (the routine is the safety)',
-               pairs=[('Why does a dispensary read every paper the same way?', 'the routine is the safety'),
-                      ('Why does the heading carry two lines?', 'nobody shares both'),
-                      ('What happens to a paper after a time set by law?', 'it dies'),
-                      ('What does the quantity decide?', 'what leaves the shelf'),
-                      ('What is a number nobody ordered?', 'a different order'),
-                      ('Why are gaps rare on the screen?', 'it refuses to send an incomplete message')])},
-      post=dict(kind='short', rubric='Why does the passage say this? Answer in a few words.',
-               example='Why is the reading order a habit worth making automatic?  (it finds a missing part early)',
-               pairs=[('Why is the reading order a habit worth making automatic?',
-                       'it finds a missing part early, while the question is cheap'),
-                      ('Why may nobody feed a dateless paper a day?',
-                       'only the writer knows the day'),
-                      ('Why do the directions get a week of their own?',
-                       'they are copied onto the label word for word'),
-                      ('Why does paper need readers more than the screen does?',
-                       'paper is more forgiving of gaps')])),
- dict(title='A case: the paper that looked complete', genre='case',
-      fig=F.form_annotated('WHAT THE TWO READINGS FOUND', 'THE TEACHING DISPENSARY, 11.30',
-            [('First reading', 'at the desk — heading, items, signature: all there'),
-             ('What it missed', 'the date line, hidden under a fold'),
-             ('Second reading', 'at the bench, by a second person, top to bottom'),
-             ('What it found', 'the fold, and the empty line under it'),
-             ('The paper’s state', 'incomplete — to the query desk, not the bench'),
-             ('Harm done', 'none — the case is about why not')],
-            callouts=[(1, 'the fold: paper’s oldest trick'),
-                      (3, 'the second reading is not a repeat; it is a different pair of eyes')]),
-      fig_cap='The two readings, laid out as a record.',
-      pre=dict(rubric='Look at the record. Find two things before you read.',
-               how='Twenty seconds. The case turns on both of them.',
-               items=['Where was the date line hiding?',
-                      'Who found it — the first reader or the second?'],),
-      text=[
-       'On an ordinary Tuesday morning in the teaching dispensary, a practice paper came in '
-       'folded, the way real papers arrive from real pockets and real bags. The student at '
-       'the desk unfolded it and read: heading complete, two item lines in '
-       'all four parts, signature present, printed name under it. She passed '
-       'it to the bench with the state she honestly believed in, after an honest first reading: complete.',
-       'The second reader at the bench began the way second readers are taught '
-       'to begin here and everywhere, '
-       'which is at the top, as if nobody had read the paper before. The '
-       'habit feels wasteful for exactly as long as it finds nothing. On the '
-       'second line it found something: a fold, pressed flat, and under the '
-       'fold a date line with nothing in it.',
-       'The folded paper went straight to the query desk, not to the bench, with its question '
-       'already written in one answerable line, and the morning '
-       'moved on. Nothing dramatic had happened, which is the point. The '
-       'first reader had not been careless; she had read a folded paper, and '
-       'paper folds. The system had simply refused to let one reading, '
-       'however good, be the only reading.',
-       'The tutor used the five quiet minutes afterwards, while the tea was '
-       'made, to name what had '
-       'actually been tested. Not the student’s eyes — the route. A '
-       'paper’s state is not what the first reader believes. It is what '
-       'survives two readings that start from nothing. Complete is a decision, '
-       'and this decision needs two voices here.',
-       'She also named the fold itself, because a fold hides things, and real '
-       'papers arrive folded. A fold can hide a line, a stamp, a second page. The '
-       'move it teaches is physical, not mental: flatten the paper all the way '
-       'before the first reading, and let the second reader unfold it again '
-       'for themselves. Hands first, then eyes.',
-       'The class then measured the cost of the system, because systems are '
-       'not free. The second reading had taken forty seconds. The telephone '
-       'call a wrong supply would have needed takes ten minutes, and the '
-       'trust it spends cannot be counted in minutes at all. Forty seconds '
-       'against ten minutes is not really a choice. It only feels like one '
-       'at half past five, and that feeling is exactly what the route is '
-       'built to overrule.',
-       'The student who read first asked the question the whole class was '
-       'holding: should she have caught it? The tutor’s answer went up '
-       'on the board and stayed there for the week. One reader missing a '
-       'folded line is why the second reader exists. The system is not '
-       'disappointed in you. The system is built for you.'],
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='How did the paper arrive?  (folded)',
-               pairs=[('How did the paper arrive?', 'folded'),
-                      ('What state did the first reader believe in?', 'complete'),
-                      ('Where does a second reader begin?', 'at the top'),
-                      ('What was under the fold?', 'an empty date line'),
-                      ('Where did the paper go?', 'the query desk'),
-                      ('What was actually being tested?', 'the route')])},
-      post=dict(kind='short', rubric='What does the case teach? Answer in a few words.',
-               example='What is a paper’s state?  (what survives two readings)',
-               pairs=[('What is a paper’s state?',
-                       'what survives two readings'),
-                      ('Why does the second reading start from nothing?',
-                       'so one reading is never the only reading'),
-                      ('What is the physical move the fold teaches?',
-                       'flatten the paper before reading'),
-                      ('What is the board sentence about the second reader?',
-                       'one reader missing a line is why the second exists')])),
- dict(title='Procedure: how an incomplete paper travels', genre='procedure',
-      fig=F.step_sequence('FROM THE READING TO THE ANSWER',
-            ['The reading names the empty line, out loud.',
-             'The paper goes to the query desk, whole and unmarked.',
-             'The entry is written: the question, one name, the time.',
-             'The writer is asked, once. The safe work moves meanwhile.',
-             'The answer returns, is read back, and is written with its name.',
-             'Only then does the paper go to the bench, with its answer beside it.'],
-            stop_points=[2],
-            note='The marked step carries the rule the case in reading 2 is built on: '
-                 'whole and unmarked.'),
-      fig_cap='Six steps. The second is the one examination questions love.',
-      pre=dict(rubric='Answer from what you already know.',
-               how='One minute with your partner. The passage will check you.',
-               items=['What must never be written on the paper itself, and who may write on it?',
-                      'What may the dispensary do while the writer’s answer is '
-                      'coming?']),
-      text=[
-       'An incomplete paper is not thrown away, it is not supplied, and it is not fixed by the '
-       'person who finds the gap. It travels. The route is '
-       'short, strict and worth learning before your first placement. '
-       'Every pharmacy you ever work in will have some version of it, under one '
-       'name or another.',
-       'The journey begins at the reading, at the desk. The reader names the empty line '
-       'out loud. The date line is empty; the strength is missing from '
-       'item two. A named gap can be acted on, and a feeling '
-       'cannot. Naming it aloud also lets the room hear it, and rooms catch '
-       'what individuals drop.',
-       'The paper then goes to the query desk whole and unmarked. Whole, '
-       'because the paper is the prescriber’s document and the evidence '
-       'of what they wrote. Unmarked, because nothing may be added to it by '
-       'anyone except the prescriber — not a guessed date, not a helpful '
-       'correction, not even a small tick. The pharmacy’s own notes live '
-       'beside the paper, in the entry, never on it.',
-       'At the desk, the entry is written out in full: which paper, what exactly '
-       'is being asked, '
-       'who holds the question, and the time it was raised. One question, one '
-       'holder, one call. The discipline is the same in every pharmacy, '
-       'because the problem is the same everywhere: a busy writer '
-       'should be asked once, politely and by name, with a question that can be answered '
-       'in a sentence. A question shaped that way is usually answered the same '
-       'morning it is asked.',
-       'While the answer is coming, the safe work moves, and it moves without hurry. Items the question '
-       'does not touch may be prepared; the questioned line is left exactly '
-       'as it stands. Nothing is promised against it and nothing is guessed '
-       'about it. The waiting is active: the rest of the basket is '
-       'the meanwhile.',
-       'When the answer arrives at last, it is read back to the person who gave it, '
-       'then written in the entry with their name and the time. If the answer '
-       'changes the order — a new paper, a corrected line on the screen '
-       '— the changed order goes through the pharmacist before any bench '
-       'work touches it. And only then, with its answer beside it, does the '
-       'paper finish its journey and reach the bench it was heading for all '
-       'along.',
-       'The exact details of who may ask, who may answer and what is recorded are '
-       'set by local law and each pharmacy’s written procedures. The '
-       'shape, though, is everywhere the same, and it is the shape to carry '
-       'into your first week: name it, send it whole, ask once, move what is '
-       'safe, write the answer like evidence.'],
-      source=('Handling of incomplete prescriptions, as commonly taught.',
-              'General professional guidance, 2025–2026.'),
+       'A student meeting their first prescription form sees a small office object: boxes, lines, a place to '
+       'sign. It seems like too much. Why must the address be there, '
+       'when the name is? Why state the form, when the '
+       'strength is written? Why does a missing date stop a '
+       'supply, when the medicine itself is sitting on the '
+       'shelf, in date and ready? This reading answers with '
+       'one idea: a prescription is a machine built out of '
+       'particulars, and every particular is a wall against '
+       'one particular failure.',
+       'Begin with the patient’s details. One name finds many '
+       'people; a name and an address finds fewer; a name, '
+       'address and date of birth finds one. The first wall, '
+       'then, stands against the oldest failure in pharmacy: '
+       'the right medicine in the wrong hands. For a child, '
+       'the age joins the list, because so much of a child’s '
+       'dose is decided by how many years and kilograms are '
+       'standing behind the name.',
+       'Then the item line and its four particulars. The medicine names what. The form — Unit 2’s whole vocabulary — names how it enters the body. The strength names how much power rides in each tablet or five millilitres, and the quantity names how long the treatment lasts. Remove any one of the four and the '
+       'others cannot carry its weight. A medicine without a form could be a tablet or drops. A form without a strength could be either of two bottles, and a strength without a quantity is a treatment with no end.',
+       'The direction is the strangest particular, because it '
+       'is written for somebody who will never see the '
+       'prescription: the patient reads it later, on the '
+       'label, standing in a kitchen. That is why the '
+       'direction must already work alone — an amount, a '
+       'time, a how — and why Unit 4 gives it a whole unit of its own.',
+       'Last, the close. The signature makes one person '
+       'answerable for everything above it; an unsigned paper '
+       'is an opinion, not an instruction. The date of issue '
+       'tells every later reader how old the promise is, '
+       'because bodies change, treatments change, and an old '
+       'paper may describe a patient who no longer exists. A '
+       'contract nobody can date is a contract nobody can '
+       'trust.',
+       'Seen this way, the too-much feeling disappears. Nothing on '
+       'the form is decoration, and nothing is there just to make office work easy. Each particular has one job, '
+       'and every job is to stop a specific accident before '
+       'it starts. The day you meet a paper with a particular missing — and you will, this term — you now know what to think. Somewhere on this page, a wall has a hole in it. The query you write is the repair, and the '
+       'prescriber is the only builder allowed to fill it.'],
+      source=('Prescription requirements exist as safety '
+              'particulars; each required element guards '
+              'against a specific class of error.',
+              'Standard pharmacy-law teaching, 2025–2026.'),
       source_tier='B',
-      **{'while': dict(kind='short', rubric='Answer with a few words.',
-               example='Who fixes an incomplete paper?  (not the person who finds the gap)',
-               pairs=[('Who fixes an incomplete paper?', 'not the person who finds the gap'),
-                      ('Why is the gap named out loud?', 'a named gap can be acted on'),
-                      ('Why does the paper travel whole and unmarked?', 'it is the prescriber’s document'),
-                      ('Where do the pharmacy’s notes live?', 'in the entry, never on the paper'),
-                      ('What is the waiting, if not empty?', 'active — the safe work moves'),
-                      ('What happens to a changed order?', 'it goes through the pharmacist first')])},
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What does the form seem like at first?  '
+                       '(a fussy bureaucratic object)',
+               pairs=[('What does the form seem like at '
+                       'first?',
+                       'a small fussy object of boxes and '
+                       'lines'),
+                      ('What is a prescription, in one idea?',
+                       'a machine built out of particulars, '
+                       'each a wall against one failure'),
+                      ('Why does the age join a child’s '
+                       'details?',
+                       'a child’s dose depends on the years '
+                       'and kilograms behind the name'),
+                      ('Why can no particular carry another’s '
+                       'weight?',
+                       'a form without a strength could be '
+                       'either of two bottles'),
+                      ('Who is the direction really written '
+                       'for?',
+                       'the patient, reading the label later, '
+                       'in a kitchen'),
+                      ('What is an unsigned paper?',
+                       'an opinion, not an instruction')])},
+      post=dict(kind='short', rubric='Why is it built this way? '
+                                     'Answer in a few words.',
+               example='Why three details for one patient?  (one '
+                       'name finds many; three details find '
+                       'one)',
+               pairs=[('Why three details for one patient?',
+                       'one name finds many people; three '
+                       'details find one'),
+                      ('Why must the direction work alone?',
+                       'its reader never sees the '
+                       'prescription — only the label'),
+                      ('Why does an old date weaken a paper?',
+                       'bodies and treatments change; the '
+                       'patient it describes may be gone'),
+                      ('What is a query, in the reading’s last '
+                       'image?',
+                       'the repair of a wall — filled only by '
+                       'the builder')])),
+ dict(title='One paper, read by four readers', genre='annotated '
+            'scene',
+      fig=F.contrast('THE SAME PAPER, FOUR PAIRS OF EYES',
+            'WHAT THE PATIENT SEES', ['my name, spelled '
+                                      'right',
+                                      'the medicine the doctor '
+                                      'promised',
+                                      'words I will meet again '
+                                      'on the label'],
+            'WHAT THE PROFESSION SEES', ['an identified '
+                                         'patient — three '
+                                         'details matched',
+                                         'four particulars per '
+                                         'item, each checked',
+                                         'a signature that makes '
+                                         'one person '
+                                         'answerable'],
+            'a promise about me', 'a machine to be checked, '
+            'part by part'),
+      fig_cap='The same page is a promise to one reader and a '
+              'machine to another. Students must learn to see '
+              'both.',
+      pre=dict(rubric='Look at the two columns. Find three '
+                      'things.',
+               how='Twenty seconds. You will read about each '
+                   'one next.',
+               items=['what the patient reads the paper as',
+                      'what the profession reads it as',
+                      'which reader checks particulars one by '
+                      'one']),
+      text=[
+       'Put one prescription on a table and invite four '
+       'people to read it: the patient, the prescriber, the '
+       'dispenser, and — years later — an inspector. The '
+       'words on the page do not change. The reading does, '
+       'completely, and a pharmacy student must learn all '
+       'four readings, because the paper must survive every '
+       'one of them.',
+       'The patient reads a promise. My name, the medicine '
+       'we discussed, something that will make this week '
+       'better. Patients rarely read the strength and almost '
+       'never the quantity; they trust the system to have '
+       'done that. This trust is not lazy. It is the '
+       'whole point of having a profession: people hand over '
+       'the checking so they can get on with being ill and '
+       'getting well.',
+       'The prescriber reads a decision made under time. '
+       'Every particular they wrote was a choice: this '
+       'medicine and not its neighbour, this form for this '
+       'patient, this strength to start with, this quantity '
+       'until review. When a dispenser later queries a missing strength, the query is not an accusation. It is a request for the one copy of the decision that exists, which is in the prescriber’s head and should have been on the paper.',
+       'The dispenser — you, soon — reads a checklist. Does '
+       'the heading identify one patient, and only one? '
+       'Does each item line have its four particulars? Does '
+       'every direction have an amount, a time and a how? '
+       'Does the close carry a signature and a date that '
+       'together make the paper answerable and fresh? This '
+       'reading is slower than the patient’s and colder than '
+       'the prescriber’s, and it is the reading that makes the other two safe. Notice that it is also the only reading that happens every single time. Patients trust, prescribers remember, inspectors sample — but the checklist runs on every paper, every day, which is why this book gives it a whole unit.',
+       'And the inspector, years later, reads a record. '
+       'Long after the medicine is taken and the patient is well, the paper remains. It is evidence of who decided what, who supplied what, and whether the machine of particulars was running that day. Papers are kept '
+       'for years for exactly this reader. A paper that was '
+       'complete serves them in thirty seconds; a paper '
+       'with an unfilled gap and no query tells them a '
+       'story nobody wants to be in.',
+       'Four readers, one page. The patient needs the paper '
+       'to be kind; the prescriber needs it to be exact; '
+       'the dispenser needs it to be complete; the '
+       'inspector needs it to be honest. The remarkable '
+       'thing — and the reason this unit exists — is that '
+       'the same short list of particulars, all present and '
+       'all stated, satisfies all four at once.'],
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What does the patient read?  (a '
+                       'promise)',
+               pairs=[('What does the patient read?',
+                       'a promise — my name, the medicine we '
+                       'discussed'),
+                      ('Why is the patient’s trust not '
+                       'laziness?',
+                       'handing over the checking is the point '
+                       'of having a profession'),
+                      ('What is a query to the prescriber?',
+                       'a request for the decision that should '
+                       'have been on the paper'),
+                      ('What does the dispenser read?',
+                       'a checklist — particulars, directions, '
+                       'signature, date'),
+                      ('What does the inspector read, years '
+                       'later?',
+                       'a record of who decided and supplied '
+                       'what'),
+                      ('What satisfies all four readers at '
+                       'once?',
+                       'every particular present and stated')])},
+      post=dict(kind='short', rubric='What is missing? Write what '
+                                     'the complete paper gives '
+                                     'that reader instead.',
+               example='The patient, if the form is unclear…  '
+                       '(a label whose words they will meet '
+                       'again, exactly)',
+               pairs=[('The patient, with an unclear direction…',
+                       'a direction with an amount, a time and '
+                       'a how'),
+                      ('The prescriber, when memory fades…',
+                       'the decision stated on the paper, not '
+                       'in a head'),
+                      ('The dispenser, on a busy day…',
+                       'a checklist that can be run in the '
+                       'same order every time'),
+                      ('The inspector, years later…',
+                       'a thirty-second answer instead of a '
+                       'story')])),
+ dict(title='The habit is real', genre='explainer',
+      fig=F.step_sequence('HOW A HABIT IS BUILT, EITHER WAY',
+            ['A practice paper arrives with a built-in gap.',
+             'The hand wants to finish; the gap is in the '
+             'way.',
+             'Choice one: fill it in — the exercise ends '
+             'fast.',
+             'Choice two: query it — the exercise ends '
+             'правильно… correctly.',
+             'Years later, a tired Tuesday asks the hand '
+             'what it practised.'],
+            note='The fourth step hides a joke in a foreign '
+                 'word, to see if you are reading each line. '
+                 'Students who query the strange word have the '
+                 'right instinct: ask, never skim.'),
+      fig_cap='Every exercise trains a hand. The only question '
+              'is which habit it trains.',
+      pre=dict(rubric='Before you read: one minute with your '
+                      'partner.',
+               how='Answer in your own words. Then read, and '
+                   'compare with how practice is treated in '
+                   'your own country’s training.',
+               items=['What is something you practised wrongly '
+                      'once, and had to unlearn?',
+                      'Why do shortcuts feel harmless in '
+                      'practice settings?'],),
+      text=[
+       'There is a sentence students say in every teaching '
+       'dispensary in the world, and it always sounds '
+       'reasonable: it is only a practice paper. No patient '
+       'exists. The medicine is only sugar. The prescriber is '
+       'a rubber stamp with a made-up name. Why write a '
+       'formal query to a surgery that is really just '
+       'Petra’s desk?',
+       'The answer is one of the oldest facts about skill: '
+       'hands do not know the difference between practice and the real day. Whatever a hand does under '
+       'practice conditions — especially under practice '
+       'pressure, with a clock and classmates finishing '
+       'first — is what it will do later without asking. '
+       'Sports teachers say it plainly: practice does not '
+       'make perfect; practice makes permanent. A student '
+       'who fills gaps on practice papers is not failing to '
+       'practise. They are practising something — filling gaps — and getting better at it, week by week. The good news is that the rule works in both directions. A student who queries every practice gap is practising too. The pen that reaches for the query slip in class is the same pen three years later, on a crowded afternoon, with a real person waiting.',
+       'This is why teaching papers have gaps built in on '
+       'purpose. The gap is not an error in the exercise; '
+       'it is the exercise. The tutor is not testing '
+       'whether you can find a strength in a reference '
+       'book — later units test that. The tutor is testing what your hands do at the exact moment a voice breaks off mid-sentence. Do they reach for a pen to finish it, or for a query slip to report it?',
+       'Notice what the correct ending looks like, because '
+       'it feels wrong at first: you stop. The dispensing '
+       'is not completed. The bag is not filled. Your '
+       'bench stays open while classmates tidy theirs. '
+       'Stopped-and-queried is a finished state — on real Tuesdays, often the best one in the building. But it does not feel like finishing to a student trained by exams to reach the last line. Learning to feel finished while stopped is '
+       'itself part of the training.',
+       'And the zero that follows a filled-in gap? It is not angry. It is accuracy. The exercise asked one '
+       'question — what do your hands do at a gap? — and '
+       'the answer came back: they complete other people’s '
+       'sentences. That answer, carried into practice, has '
+       'a cost measured in people, which is why it costs '
+       'everything in class, where it is still cheap.',
+       'So treat every practice paper as the real thing in practice clothes. Read each line as if a person '
+       'stood behind it. Query the gaps as if a surgery '
+       'would answer. The patient is imaginary; the '
+       'prescriber is a stamp; the dispensary is a '
+       'classroom. The hands are real, and they are '
+       'listening.'],
+      source=('Skills practised under training conditions '
+              'transfer to professional behaviour; errors '
+              'rehearsed in simulation persist in practice.',
+              'Standard skills-training teaching, 2025–2026.'),
+      source_tier='A',
+      **{'while': dict(kind='short', rubric='Answer with a few '
+                                            'words.',
+               example='What do hands not know?  (the difference between practice and the real day)',
+               pairs=[('What do hands not know?',
+                       'the difference between practice and the real day'),
+                      ('What does practice make?',
+                       'permanent, not perfect'),
+                      ('What is the built-in gap, really?',
+                       'the exercise itself, not an error in '
+                       'it'),
+                      ('Why does the correct ending feel '
+                       'wrong?',
+                       'stopping does not feel like finishing '
+                       'to exam-trained students'),
+                      ('What is the zero, if not anger?',
+                       'accuracy — the exercise measured what '
+                       'the hands do at a gap'),
+                      ('What is a practice paper, in the last '
+                       'image?',
+                       'the real thing in practice clothes')])},
       post=dict(kind='tf',
-          rubric='True or false? If it is false, write the correction in six words or fewer.',
-          how='Then say which step the pharmacies in your own country do differently.',
-          example='The paper is fixed by whoever finds the gap.  —  false (only the prescriber)',
-          bank=['named out loud', 'whole and unmarked', 'one question one holder',
-                'the safe work moves', 'the answer like evidence'],
-          bank_head='The five rules, in five phrases',
-          pics=['a line', 'the query desk', 'an item line', 'the signature'],
-          pairs=[('The paper is fixed by whoever finds the gap.', 'false — only the prescriber'),
-                 ('The paper travels whole and unmarked.', 'true'),
-                 ('A small tick on the paper is allowed.', 'false — nothing is added'),
-                 ('The safe work moves while the answer is coming.', 'true'),
-                 ('A changed order can go straight to the bench.',
-                  'false — through the pharmacist first')])),
+          rubric='True or false? If it is false, write the '
+                 'correction in ten words or fewer.',
+          how='Then say the practice-makes-permanent idea in '
+              'your own words.',
+          example='The gap in a teaching paper is an error.  —  '
+                  'false: the gap is the exercise',
+          bank=['the hands', 'the gap', 'the stop', 'the '
+                'zero'],
+          bank_head='The four ideas of the reading',
+          pics=['person', 'cross', 'tick', 'balance'],
+          pairs=[('Hands behave differently in practice and '
+                  'performance.',
+                  'false — hands do not know the difference'),
+                 ('Practice makes permanent.', 'true'),
+                 ('Stopped-and-queried is an unfinished '
+                  'state.',
+                  'false — it is a finished state, often the '
+                  'best one'),
+                 ('The zero measures what the hands did at '
+                  'the gap.', 'true'),
+                 ('The patient in a practice paper is real.',
+                  'false — the patient is imaginary; the '
+                  'habit is real')])),
 ],
 
 writing=[
- dict(title='Three definitions with their failures', genre='definition',
-      rubric='Write one-sentence definitions of three lines, each with what goes '
-             'wrong without it.',
-      how='Use the frames. Each answer is two sentences: the definition, then the '
-          'failure. Choose the three lines whose failures differ most.',
-      fig=F.mini_table('DEFINITION PLUS FAILURE', ['Part', 'In the example'],
-            [['the definition', 'the signature is the handwritten mark that makes the paper real'],
-             ['the failure', 'without it, the paper is a note, and nothing is supplied']],
-            highlight=[1]),
-      fig_cap='Two sentences per line. The second is what the examiner reads twice.',
-      model=['The signature is the prescriber’s handwritten mark that makes the '
-             'paper real. Without it, the paper is a note, and nothing is supplied '
-             'on it.',
-             'The date line says which day the message was sent. Without it, the '
-             'paper cannot be aged, and it waits for its writer.',
-             'The quantity says how much is to be supplied. Without it, nothing can '
-             'leave the shelf, because nobody ordered an amount.'],
-      scaffold=['The ____ is …  Without it, …',
-                'The ____ says …  Without it, …',
-                'The ____ …  Without it, …'],
-      checklist=['each definition has a verb and a difference-maker',
-                 'each failure says what stops, and why',
-                 'the three failures differ from each other',
-                 'nothing begins with “it is when”']),
- dict(title='A short examination answer', genre='short exam answer',
-      rubric='Answer in four sentences: why must a prescription carry a date?',
-      how='Use the lecture and the textbook passage. One sentence of requirement, '
-          'two of reasons, one that says who may add a missing date. Twelve '
-          'minutes, then swap and mark with the checklist.',
-      fig=F.mini_table('THE FOUR-SENTENCE SHAPE', ['Sentence', 'Carries'],
-            [['1', 'the requirement, in the passive'],
-             ['2', 'the first reason: the law ages the message'],
-             ['3', 'the second reason: an old order may be a dead order'],
-             ['4', 'who may add a missing date, and who may not']],
-            highlight=[3]),
-      fig_cap='Four sentences, four jobs. The fourth is the one that shows judgement.',
-      model=['A prescription must be dated.',
-             'The law ages these messages: a paper lives for a time set by local '
-             'law, and the time runs from the date line.',
-             'An order also belongs to its day: what the prescriber wanted last '
-             'year may not be what they want now.',
-             'A missing date is added only by the prescriber; the pharmacy may '
-             'ask, but must not write on the paper.'],
-      scaffold=['The requirement, with must', 'The first reason',
-                'The second reason', 'Who may add it, and who may not'],
-      checklist=['sentence one is a requirement in the passive',
-                 'both reasons are about the reader and the law, not habit',
-                 'sentence four names the prescriber as the only writer',
-                 'nothing in it invents a number or a time limit']),
- dict(title='The paper, drawn and labelled', genre='labelled diagram',
-      rubric='Draw the paper as a plan, label its six parts, and write one sentence '
-             'under three of the labels.',
-      how='The drawing is boxes and words: this is not an art task. Label the '
-          'heading, the date line, one item line with its four parts, the '
-          'signature and the printed name. Under three labels, write what only '
-          'that part does. Use the shape of prescriptions in your own country if '
-          'it differs, and say where it differs.',
-      fig=F.form_annotated('THE PLAN, AS A MARKER READS IT', 'THE SIX LABELS',
-            [('the heading', 'top block: name, and address under it'),
-             ('the date line', 'small, near the top, easy to miss'),
-             ('an item line', 'drawn once, with its four parts named'),
-             ('the signature', 'near the bottom, drawn as a mark'),
-             ('the printed name', 'directly under the signature'),
-             ('the test', 'could a stranger find each part from your plan?')],
-            callouts=[(2, 'the four parts earn their own small labels'),
-                      (5, 'the marker’s one question')]),
-      fig_cap='What a marker looks for: the labels in the right places, and the '
-              'item line opened into its four parts.',
-      model=['The date line: the paper’s age runs from this day, and only the '
-             'prescriber may write it.',
-             'The strength: the prescriber’s number — copied and queried, '
-             'never invented.',
-             'The printed name: the signer, readable by strangers who cannot read '
-             'the signature.'],
-      scaffold=['Label: …  Sentence: what only this part does.',
-                'Label: …  Sentence: …',
-                'Label: …  Sentence: …'],
-      checklist=['all six labels sit in the right places',
-                 'the item line is opened into its four parts',
-                 'each sentence says what only that part does',
-                 'a reader who has never seen a prescription could follow it']),
+ dict(title='The particulars checklist', genre='reference card',
+      rubric='Write the checklist you will run on every paper: '
+             'five parts, and what each must have.',
+      how='Five lines, each starting with the part and ending '
+          'with its particulars.',
+      fig=F.form_annotated('THE CHECKLIST, LINE BY LINE', 'FIVE '
+            'PARTS',
+            [('Heading', 'patient’s three details + the '
+              'issuer'),
+             ('Item lines', 'medicine, form, strength, '
+              'quantity — each line'),
+             ('Direction', 'an amount, a time, a how'),
+             ('Close', 'signature + date of issue'),
+             ('Verdict', 'complete — or the gap, named for a '
+              'query')],
+            callouts=[(1, 'four particulars, every item line, '
+                       'no exceptions'),
+                      (4, 'stopped-and-queried is a finished '
+                       'state')]),
+      fig_cap='Five lines that run any paper, teaching or '
+              'real.',
+      model=['Heading: the patient’s three details, and the '
+             'issuer with its number.',
+             'Each item line: medicine, form, strength, '
+             'quantity.',
+             'Each direction: an amount, a time, and a how.',
+             'Close: the signature and the date of issue.',
+             'Verdict: every particular present — or the gap '
+             'named, for a query.'],
+      scaffold=['The heading', 'The item lines', 'The '
+                'directions', 'The close', 'The verdict line'],
+      checklist=['every part named what it must have',
+                 'the item line carried all four particulars',
+                 'each and every took has correctly',
+                 'the verdict allowed both endings']),
+ dict(title='The two-line query', genre='note',
+      rubric='Write the two-line query for a teaching paper '
+             'with one missing particular.',
+      how='Line one names the gap and its line. Line two names '
+          'where the query goes. Nothing is filled in.',
+      fig=F.contrast('TWO ANSWERS TO ONE GAP',
+            'THE COMPLETION', ['The strength is missing — I '
+                               'wrote 250.',
+                               'It is the usual strength.',
+                               'Exercise finished first.'],
+            'THE QUERY', ['The strength is not stated on item '
+                          'one.',
+                          'Query sent to the issuer named in '
+                          'the heading.',
+                          'Stopped — and finished.'],
+            'a reader became an author', 'a reader stayed a '
+            'reader'),
+      fig_cap='One gap, two habits. Only one of them can be '
+              'taken to work.',
+      model=['The strength is not stated on item one (a '
+             'mixture).',
+             'Query sent to the issuer named in the heading — '
+             'Riverside Surgery.'],
+      scaffold=['The gap, named with its line', 'The '
+                'destination, named from the heading'],
+      checklist=['the gap named both the particular and the '
+                 'line',
+                 'the destination came from the heading',
+                 'nothing was filled in or guessed',
+                 'the note ended at stopped-and-queried']),
+ dict(title='The three-voices paragraph', genre='short '
+            'paragraph',
+      rubric='Write a five-sentence paragraph explaining the '
+             'prescription as a contract of three voices.',
+      how='In your own words. One sentence per voice, one for '
+          'the close, one for what a missing particular does.',
+      fig=F.mini_table('THE PARAGRAPH, PLANNED',
+            ['Sentence', 'Carries'],
+            [['one', 'the prescriber speaks: five decisions'],
+             ['two', 'the patient is identified: three '
+              'details'],
+             ['three', 'the dispenser answers: read, checked, '
+              'supplied'],
+             ['four', 'the close: answerable, and dated'],
+             ['five', 'a missing particular: a voice cut off '
+              'mid-sentence']],
+            highlight=[4]),
+      fig_cap='Five sentences, planned before they are '
+              'written. The last one is the unit’s image.',
+      model=['A prescription is a contract between three '
+             'voices that may never meet.',
+             'The prescriber speaks five decisions: medicine, '
+             'form, strength, quantity, direction.',
+             'The patient does not speak but is identified, '
+             'three details deep.',
+             'The dispenser answers the paper: read, checked, '
+             'queried where needed, supplied.',
+             'A missing particular is a voice cut off '
+             'mid-sentence — and nobody else may finish it.'],
+      scaffold=['The contract sentence', 'The prescriber’s '
+                'voice', 'The patient’s silence', 'The '
+                'dispenser’s answer', 'The missing-particular '
+                'image'],
+      checklist=['each voice got exactly one sentence',
+                 'the five decisions were listed',
+                 'the final image was the cut-off voice',
+                 'every sentence was yours, not copied']),
 ],
 
-review_intro='Five activities, one for each skill. None of them repeats a task you have '
-             'already done: the terms are the same, the sentences are new. Do them in '
-             'order. They take twenty minutes.',
+review_intro='Five activities, one for each skill. None of them '
+             'repeats a task you have already done: the terms are '
+             'the same, the sentences are new. Do them in order. '
+             'They take twenty-five minutes.',
 review=[
- dict(skill='reading', title='The validity test, in order',
-   kind='order', rubric='Put the six steps of testing a paper in the order they happen.',
-   how='Then say which step the prescriptions of your own country make easiest.',
-   example='Flatten the paper, all the way.  —  1',
-   bank=['flatten', 'the heading', 'the date', 'the items', 'the signature pair', 'the state'],
-   bank_head='The six steps these lines name',
-   pics=['a prescription', 'the heading', 'the date', 'the signature'],
-   pairs=[('Flatten the paper all the way, with your hands.', '1'),
-          ('Read the heading: the name, and the address under it.', '2'),
-          ('Find the date line, and age the paper from it.', '3'),
-          ('Open each item line into its four parts.', '4'),
-          ('Find the signature, and the printed name under it.', '5'),
-          ('Say the state: valid, or what it waits for.', '6')],
-   fig=F.step_sequence('THE TEST, ONCE IT IS IN ORDER',
-     ['Hands first: flatten it.', 'The heading, both lines.', 'The date, and the age.',
-      'Each item line, four parts.', 'The signature, and the print.', 'The state, with its reason.'],
-     stop_points=[1],
-     note='The marked step is the one the folded-paper case taught.'),
-   fig_cap='The test, once it is in the right order.'),
- dict(skill='listening', title='Four things from 5.3 that you did not write down',
-   kind='choice', rubric='Listen to 5.3 once more and circle a, b or c.',
-   how='You do not need the transcript. One listening is enough. These are not the '
-       'questions you answered in part 5.',
-   example='The papers are   a) real   b) practice papers   c) old.   Answer: b',
-   bank=['the record', 'the note', 'the dead paper', 'Thursday'],
-   bank_head='The four small things to listen for this time',
-   pics=['a prescription', 'the strength', 'calendar', 'book'],
-   pairs=[('The record shows   a) the present   b) the past   c) the future', 'b'),
-          ('An unsigned paper is called   a) a draft   b) a note   c) a copy', 'b'),
-          ('Paper four is complete and   a) valid   b) dead   c) new', 'b'),
-          ('Thursday’s lesson follows a paper to   a) the bench   b) the query desk   c) the shelf', 'b')],
-   fig=F.mini_table('WHAT YOU ARE LISTENING FOR THIS TIME',
+ dict(skill='reading', title='Which wall is it?',
+   kind='sort', rubric='Sort the failures: write P for one the '
+                       'patient’s details prevent and I for one '
+                       'the item line’s particulars prevent.',
+   columns=('P', 'I'),
+   how='The test: which part of the paper stands in the way? '
+       'Then say which particular, exactly, for two of them.',
+   example='the right medicine in the wrong hands  —  P',
+   bank=['the heading’s job', 'the item line’s job', 'three '
+         'details', 'four particulars'],
+   bank_head='The walls behind the letters',
+   pics=['person', 'pill', 'form', 'counttriangle'],
+   pairs=[('the right medicine in the wrong hands', 'P'),
+          ('the right medicine at the wrong power', 'I'),
+          ('two same-name neighbours confused', 'P'),
+          ('a tablet supplied where drops were meant', 'I'),
+          ('a treatment with no end', 'I'),
+          ('a child dosed like an adult', 'P')],
+   fig=F.mini_table('SORTING BY WALL',
      ['Not this', 'But this'],
-     [['the four failures', 'what the record can and cannot do'],
-      ['the test order', 'what an unsigned paper is called'],
-      ['the states', 'where Thursday goes']]),
-   fig_cap='The same recording, listened to for different things.'),
- dict(skill='speaking', title='The paper, presented from its failures',
-   rubric='Present the whole paper by naming only what goes wrong without each line.',
-   how='Thirty seconds: do not define any line — instead say, for each one, '
-       'what breaks when it is empty. Your group guesses which line each failure '
-       'belongs to. Two minutes to prepare, then run it from memory.',
-   model=['Without this, two patients with one name become one patient: the heading.',
-          'Without this, the paper cannot be aged: the date line.',
-          'Without this, nobody ordered an amount, and the shelf stays shut: the '
-          'quantity.',
-          'Without this, the paper is a note, and nothing moves at all: the '
-          'signature.'],
-   checklist=['every failure pointed at exactly one line',
-              'the group could name each line from its failure',
-              'the signature’s failure came with its hard rule',
-              'you kept the order of the paper, top to bottom'],
-   fig=F.conversation('THE FAILURE ROUND',
-     dict(name='You', role='naming the failures', skin='1', hair='brown', style='tied',
-          tunic='teal'),
-     dict(name='Your group', role='guessing the lines', skin='5', hair='black',
-          style='short', tunic='blue'),
-     [('L', 'Without this, the paper cannot be aged.'),
-      ('R', 'The date line.'),
-      ('L', 'Without this, nobody ordered an amount.'),
-      ('R', 'The quantity.'),
-      ('L', 'Without this, it is a note, not a prescription.'),
-      ('R', 'The signature.')],
-     note='A line is truly known when its absence can be described.'),
-   fig_cap='The paper, taught backwards: failures first, names second.'),
- dict(skill='writing', title='Two definitions and one difference',
-   rubric='Define the signature and the printed name, then write one sentence on '
-          'how they differ.',
-   how='Use the tutorial from listening 5.2. The difference sentence must use '
-       'proves and informs. Ten minutes.',
-   model=['The signature is the prescriber’s handwritten mark, which nobody '
-          'can make for them.',
-          'The printed name is the prescriber’s name in print, which anybody '
-          'can read.',
-          'The signature proves the order; the printed name informs the reader; '
-          'neither can do the other’s job.'],
-   scaffold=['The signature is …', 'The printed name is …',
-             'The ____ proves …; the ____ informs …'],
-   checklist=['both definitions carry a difference-maker',
-              'the third sentence uses proves and informs',
-              'the sentence says neither can replace the other',
-              'an examiner could mark it without asking you anything'],
-   fig=F.mini_table('THE PAIR, SIDE BY SIDE',
-     ['', 'The signature', 'The printed name'],
-     [['Job', 'proves', 'informs'],
-      ['Made by', 'only the signer', 'any printer'],
-      ['Read by', 'often nobody', 'everybody']],
-     highlight=[0]),
-   fig_cap='The table to write from. The contrast line is the first row.'),
- dict(skill='reading', title='Which of these is a requirement, and which is a habit?',
-   kind='sort', rubric='Write R for a requirement and H for a habit.',
-   columns=('R', 'H'),
-   how='A requirement holds whoever is standing there; a habit is true until '
-       'somebody is tired. Then write one habit of the pharmacies in your own '
-       'country, and the requirement hiding inside it.',
-   example='The paper must be signed by the prescriber.  —  R',
-   bank=['binds everybody', 'in the passive with must', 'true until tired', 'names people'],
-   bank_head='The marks of the two kinds',
-   pics=['the signature', 'book', 'person', 'tick'],
-   pairs=[('The paper must be signed by the prescriber.', 'R'),
-          ('We always have a quick look at the date.', 'H'),
-          ('A missing line must not be guessed.', 'R'),
-          ('Petra usually reads the items twice.', 'H'),
-          ('The paper must not be changed by anyone except the prescriber.', 'R'),
-          ('Most of us flatten the paper first.', 'H')],
-   fig=F.contrast('THE SAME PHARMACY, TWO VOICES',
-     'HABITS', ['We always have a quick look.', 'Petra usually reads it twice.',
-                'Most of us flatten it first.'],
-     'REQUIREMENTS', ['The paper must be dated.',
-                      'A missing line must not be guessed.',
-                      'The paper must not be changed.'],
-     'True of these people, today.', 'True of any people, any day.'),
-   fig_cap='Both columns describe good work. Only one survives a staff change.'),
+     [['who made the error?', 'which particular was the '
+       'wall?'],
+      ['how bad was it?', 'which line should have stopped '
+       'it?'],
+      ['whose fault?', 'whose job, on the paper?']]),
+   fig_cap='Failures sort by the wall that stops them, not by '
+           'their size.'),
+ dict(skill='listening', title='Four small things from 5.1',
+   kind='choice', rubric='Listen to 5.1 once more and circle a, '
+                         'b or c.',
+   how='You do not need the transcript. One listening is '
+       'enough. These are not the questions from part 5.',
+   example='The lecture happens   a) at a bench   b) at a screen '
+           '  c) in a pharmacy.   Answer: b',
+   bank=['the screen', 'the five decisions', 'the quiet '
+         'voice', 'the date'],
+   bank_head='The four small things to listen for this time',
+   pics=['form', 'counttriangle', 'person', 'calendar'],
+   pairs=[('Dr Ricci wants students to   a) see shapes   b) '
+           'hear the paper   c) memorise laws', 'b'),
+          ('The prescriber’s voice makes   a) three decisions   '
+           'b) five decisions   c) one decision', 'b'),
+          ('The patient’s particulars exist because   a) names '
+           'repeat   b) offices like forms   c) ink is cheap', 'a'),
+          ('The dispenser’s voice   a) speaks first   b) makes '
+           'the other two true   c) signs the paper', 'b')],
+   fig=F.mini_table('LISTENING FOR THE SMALL THINGS',
+     ['Not this', 'But this'],
+     [['the big idea', 'the number of decisions'],
+      ['the moral', 'why the patient has three details'],
+      ['the ending', 'what the quiet voice does']]),
+   fig_cap='The same lecture, listened to for its details.'),
+ dict(skill='speaking', title='Defending the form, box by box',
+   rubric='A friend outside pharmacy says the form is too much paperwork. Defend one particular, '
+          'kindly, with its failure story.',
+   how='Student B plays the friend, who really doubts it. Pick '
+       'one particular and show the accident it prevents. '
+       'Three minutes, then swap and pick a different one.',
+   model=[('Friend', 'All those boxes! The doctor knows what '
+           'they meant.'),
+          ('You', 'The doctor knows. The paper has to know '
+           'too.'),
+          ('You', 'Take the strength. One medicine, two '
+           'bottles, one empty line.'),
+          ('Friend', 'So you phone and ask. Big deal.'),
+          ('You', 'Exactly — we phone. The box being required '
+           'is why we notice at all.'),
+          ('Friend', 'Hm. And the address? Surely the name is '
+           'enough.')],
+   checklist=['one particular was chosen and named',
+              'its specific failure story was told',
+              'the friend’s point was met, not mocked',
+              'each or every appeared with has, correctly'],
+   fig=F.conversation('THE FORM, DEFENDED',
+     dict(name='You', role='speaking for the particulars', skin='1',
+          hair='brown', style='tied', tunic='teal'),
+     dict(name='The friend', role='doubting, and listening', skin='5',
+          hair='black', style='short', tunic='plum'),
+     [('R', 'All those boxes! Bureaucracy.'),
+      ('L', 'Each box has a job.'),
+      ('L', 'The strength box keeps two bottles apart.'),
+      ('R', 'Go on — do the address.')],
+     note='Every particular can be defended with one failure '
+          'story. That is the test of knowing it.'),
+   fig_cap='If you can defend a particular to a sceptic, you '
+           'understand it.'),
+ dict(skill='writing', title='The verdict line, twice',
+   rubric='Write two verdict lines: one for a complete paper, '
+          'one for a paper with a named gap.',
+   how='Each verdict is one sentence. The second must name the '
+       'particular, the line, and the next step.',
+   model=['Verdict: every required particular is present; the '
+          'paper is complete.',
+          'Verdict: the strength is not stated on item two; '
+          'query sent to the issuer; stopped.'],
+   scaffold=['The complete verdict', 'The gap verdict: '
+             'particular, line, next step'],
+   checklist=['both verdicts were single sentences',
+              'the gap verdict named particular and line',
+              'the next step was the query, not a guess',
+              'stopped read as finished, not as failed'],
+   fig=F.mini_table('THE TWO VERDICTS',
+     ['Ending', 'Its sentence'],
+     [['complete', 'every required particular is present'],
+      ['gapped', 'the gap named; the query sent; stopped'],
+      ['never', '“probably fine” — the third ending does not '
+        'exist']],
+     highlight=[2]),
+   fig_cap='Two endings exist. The third one — probably fine — '
+           'is the one this unit deletes.'),
+ dict(skill='reading', title='Voice or wall?',
+   kind='sort', rubric='Sort the sentences: write V for one '
+                       'about the three voices and W for one '
+                       'about the walls.',
+   columns=('V', 'W'),
+   how='The test: is the sentence about who speaks on the '
+       'paper, or about what a particular prevents? Then say '
+       'one sentence of each kind yourself.',
+   example='The prescriber speaks five decisions.  —  V',
+   bank=['who speaks', 'what it prevents', 'the contract',
+         'the machine'],
+   bank_head='The two pictures of the unit',
+   pics=['speech', 'form', 'pen', 'tick'],
+   pairs=[('The prescriber speaks five decisions.', 'V'),
+          ('The strength keeps two bottles apart.', 'W'),
+          ('The patient is identified, three details deep.', 'V'),
+          ('The quantity gives the treatment an end.', 'W'),
+          ('The dispenser answers: read, checked, '
+           'supplied.', 'V'),
+          ('The date keeps old promises from being '
+           'trusted.', 'W')],
+   fig=F.contrast('TWO PICTURES OF ONE PAPER',
+     'THE CONTRACT', ['three voices',
+                      'a promise with authors',
+                      'a cut-off sentence when a particular '
+                      'is missing'],
+     'THE MACHINE', ['walls against failures',
+                     'each particular with one job',
+                     'a hole in a wall when a particular is '
+                     'missing'],
+     'who is speaking', 'what is prevented'),
+   fig_cap='Two true pictures of the same page. The unit '
+           'taught you both; keep whichever makes you '
+           'careful.'),
 ],
 
 fluency=dict(
-  title='The paper in forty-five seconds, three times',
-  rubric='Walk the whole paper, line by line, faster each time.',
-  how='Forty-five seconds with the first partner, forty with the second, '
-      'thirty-five with the third. Say the same walk every time. Nothing new '
-      'goes in.',
-  content=['The heading: who — the name, and the address because names are shared.',
-           'The date line: when — and the law ages the message from it.',
-           'Each item line: what, how strong, how much, and how to take it.',
-           'The strength and quantity: the prescriber’s numbers, never ours.',
-           'The signature proves; the printed name informs.',
-           'Complete, signed and in date: valid — and the bench may begin.'],
-  words=['a prescription', 'a line', 'the prescriber', 'the heading',
-         'the signature', 'the strength', 'the quantity', 'valid'],
-  fig_title='FORTY-FIVE, THEN FORTY, THEN THIRTY-FIVE',
-  point='You can walk the paper in one breath, with every line’s job attached, '
-        'which is what an examiner and a supervisor both hear as knowing it.',
-  ask='Which line still slows you down on the third run, and what is its missing '
-      'word?',
-  icons=['speech', 'clock', 'prescription', 'tick']),
+  title='The paper, taken apart whole',
+  rubric='Take a teaching prescription apart out loud, with '
+         'three different partners.',
+  how='Three minutes with the first partner, two with the '
+      'second, one with the third. The same take-apart every '
+      'time. Nothing new goes in.',
+  content=['The heading identifies the patient and the issuer.',
+           'Each item line has four particulars: medicine, '
+           'form, strength, quantity.',
+           'Every direction has an amount, a time and a how.',
+           'The signature and the date close the paper.',
+           'Verdict: every required particular is present —',
+           'or: the gap is named, the query is sent, and I '
+           'stop.'],
+  words=['the prescriber', 'the heading', 'the particular',
+         'the direction', 'to state', 'to identify', 'to '
+         'require', 'to complete'],
+  fig_title='THREE MINUTES, THEN TWO, THEN ONE',
+  point='You can take any prescription apart, part by part, '
+        'say what each line has, and end with a true verdict — '
+        'complete, or queried and stopped.',
+  ask='Which particular fell out of your account first when '
+      'you spoke faster — and what failure does that particular '
+      'prevent?',
+  icons=['form', 'pill', 'pen', 'tick']),
 
-cases_intro='Three short cases from the school and the teaching dispensary. Each '
-            'one can be answered in more than one way. Work in threes. Say what '
-            'you would do, and give a reason every time. The words you need are '
+cases_intro='Three short cases from the school and the teaching '
+            'dispensary. Each one can be answered in more than '
+            'one way. Work in threes. Say what you would do, and '
+            'give a reason every time. The words you need are '
             'under each case.',
 cases=[
- dict(tier='B', title='Two students, two answers on valid',
-  situation=['Dr Ricci asks what makes a prescription valid. Lina says: the '
-             'signature — without it, nothing else matters. Marcus says: '
-             'all its lines — a signed paper with no date is still stuck.',
-             'Dr Ricci writes both on the board and sets the fourth practice '
-             'paper from the supervision beside them: complete, signed, and a '
-             'year out of date.'],
+ dict(tier='B', title='The paper that is nearly complete',
+  situation=['A teaching prescription has everything except '
+             'the patient’s date of birth — and the class '
+             'knows the “patient” is imaginary anyway. Half '
+             'the group wants to proceed: the item lines are '
+             'perfect, and the exercise is about dispensing, '
+             'not headings.',
+             'Lina argues the heading is not decoration: an '
+             'unidentified patient stops a real paper, so it '
+             'stops this one.'],
   who=['Lina Petrova', 'Marcus Oyelaran'],
-  facts=['Lina’s answer makes the signature the whole test.',
-         'Marcus’s answer asks for every line.',
-         'The fourth paper is complete, signed — and dead.',
-         'Valid was defined in the lecture as complete, signed and in date.'],
-  question='What does the fourth paper do to each answer, and what survives it?',
-  questions=['Which part of valid does each student’s answer forget?',
-             'What three-part answer survives the fourth paper, and why?',
-             'How would you test any definition of valid against a new paper?'],
-  words=['valid', 'complete', 'the signature', 'in date', 'a line'],
-  language=[('Testing with a counter-example', ['Does it survive the fourth paper?',
-                                                'True of most papers is not a test.']),
-            ('Building the three-part answer', ['Valid is complete, signed and in '
-                                                'date — all three, or it waits.'])],
-  how='In threes. Five minutes. One person writes the surviving answer down.',
-  point='You can test a definition against a paper built to break it.',
-  ask='Read out the surviving answer, and name the paper that decided it.',
-  note='Both students are right about something. Say what each is right about.',
-  icons=['signature', 'calendar', 'book', 'tick'],
-  guidance=('Examination practice', 'A definition must survive its counter-examples',
-            'General academic guidance, 2025–2026.')),
- dict(tier='C', title='The abbreviation nobody could read',
-  situation=['On a practice paper, the directions are written as an abbreviation '
-             'that two students read two different ways. A reference list on the '
-             'dispensary wall shows the abbreviation — with exactly the two '
-             'meanings they found.',
-             'Marcus says the wall list settles it: the commoner meaning wins. '
-             'Lina is not sure a wall can answer for a writer.'],
+  facts=['Every particular is present except the date of '
+         'birth.',
+         'The exercise instructions say: dispense this '
+         'prescription.',
+         'On a real paper, two patients could share the name '
+         'and address.',
+         'A query costs five minutes; the class ends in '
+         'twenty.'],
+  question='Does the group proceed, or query a heading for an '
+           'imaginary patient?',
+  questions=['What does “dispense this prescription” assume '
+             'that the paper does not deliver?',
+             'Why does the identification wall matter even '
+             'with one name on one card?',
+             'How does the group query without losing the '
+             'dispensing practice?'],
+  words=['to identify', 'the heading', 'the particular', 'the '
+         'query', 'to complete'],
+  language=[('Holding the wall', ['An unidentified patient '
+                                  'stops a paper — any '
+                                  'paper.',
+                                  'The heading is a wall, not decoration.']),
+            ('Keeping the practice', ['Query first, then '
+                                      'dispense the rest as '
+                                      'planned.',
+                                      'Five minutes buys the '
+                                      'right habit and the '
+                                      'practice.'])],
+  how='In threes. Five minutes. One person argues the clock; '
+      'the wall argument must win without losing the '
+      'exercise.',
+  point='You can hold the identification rule on a teaching '
+        'paper and still keep the practice: query the gap, '
+        'note it, and continue the exercise marked as '
+        'queried.',
+  ask='Say the sentence that stops the group, and the sentence '
+      'that keeps the exercise alive.',
+  note='Both halves of the class want to learn. The case '
+       'teaches that querying and practising do not fight each other.',
+  icons=['person', 'form', 'pen', 'tick'],
+  guidance=('Common practice', 'Patient identification '
+            'particulars are checked before dispensing '
+            'proceeds',
+            'Common pharmacy practice, 2025–2026.')),
+ dict(tier='C', title='The query with no address',
+  situation=['Teaching paper seven has a gap, and the group '
+             'writes a correct two-line query — then discovers '
+             'that the heading names no issuer and carries no '
+             'telephone number. The query is perfect, and it '
+             'has nowhere to go.',
+             'The group must say what a paper without an '
+             'issuer really is, and what the dispensary can '
+             'and cannot do with it.'],
+  who=['Lina Petrova', 'Marcus Oyelaran'],
+  facts=['The query is well written: the gap named, nothing '
+         'filled in.',
+         'The heading has a patient but no issuer and no '
+         'number.',
+         'A query needs a destination as much as it needs a '
+         'question.',
+         'The person who brought the paper may know which '
+         'surgery it came from.'],
+  question='What is a paper with no issuer, and where does the '
+           'query go?',
+  questions=['Why is the missing issuer itself a missing '
+             'particular?',
+             'What may the person who brought the paper '
+             'contribute?',
+             'Who decides what happens when no destination '
+             'can be found?'],
+  words=['the issuer', 'the heading', 'the query', 'to '
+         'identify', 'the particular'],
+  language=[('Naming the double gap', ['The query is ready — '
+                                       'and it has no '
+                                       'address.',
+                                       'The heading must '
+                                       'identify the issuer, '
+                                       'and it does not.']),
+            ('Finding the road', ['The person may know the '
+                                  'surgery; their memory '
+                                  'shapes the search.',
+                                  'If no issuer can be found, '
+                                  'the pharmacist decides — '
+                                  'not us.'])],
+  how='In threes. Five minutes. One person plays the clock; '
+      'the group must name the double gap and route it '
+      'upward.',
+  point='You can see that a query needs a destination, and that the issuer line is a required particular like any other. A paper nobody can answer for goes to the pharmacist, not into the workflow.',
+  ask='Say the sentence that names the double gap, and the '
+      'sentence that routes it to the pharmacist.',
+  note='The group did everything right and still cannot '
+       'finish. That is the lesson: some papers end at the '
+       'pharmacist’s desk, and that ending is correct.',
+  icons=['form', 'cross', 'person', 'send'],
+  ),
+ dict(tier='C', title='The spare form used as scrap paper',
+  situation=['Tidying the teaching dispensary, Marcus finds a spare blank prescription form on the bench. A classmate is reaching for it to write a shopping list on, because “it is only the practice stock”.',
+             'Marcus must say why a blank form, even a '
+             'teaching one, is not scrap paper — without making a scene over a shopping list.'],
   who=['Marcus Oyelaran', 'Lina Petrova'],
-  facts=['Two students read the abbreviation two different ways.',
-         'The wall list carries both meanings.',
-         'Marcus wants the commoner meaning to win.',
-         'The writer of the line is reachable by telephone.'],
-  question='What can the wall list do here, and what can only the writer do?',
-  questions=['Why does the list carrying both meanings change what it can prove?',
-             'What exactly would you ask the writer, in one answerable line?',
-             'When is a reference allowed to settle a reading, if ever?'],
-  words=['an abbreviation', 'the directions', 'a query', 'to confirm', 'the prescriber'],
-  language=[('Weighing a reference', ['The list shows what it can mean, not what '
-                                      'it means here.',
-                                      'Two meanings on the wall is the question, '
-                                      'not the answer.']),
-            ('Raising the right query', ['One line: which of the two did you '
-                                         'intend?'])],
-  how='In threes. Five minutes. Try Marcus’s side out loud before you answer it.',
-  point='You can say what a reference proves and what only a writer can settle.',
-  ask='Say the one-line query you would raise, exactly as you would write it.',
-  note='The case is hard because the wall list is genuinely useful — for the '
-       'wrong question.',
-  icons=['book', 'ear', 'phone', 'cross']),
- dict(tier='C', title='The student who helped the paper',
-  situation=['A practice paper is missing its date. A student, meaning well, '
-             'writes yesterday’s date on the line — the patient said '
-             'yesterday, and the surgery stamp looks like yesterday — and '
-             'passes the paper on as complete.',
-             'The second reader notices the ink is different, and asks. The '
-             'student explains, honestly and at once. It is a practice paper; '
-             'nothing real could be hurt.'],
-  who=['Petra Horakova'],
-  facts=['The student wrote on the paper itself.',
-         'The guess was probably even right.',
-         'The student explained honestly when asked.',
-         'It was a practice paper, and nothing real could be hurt.'],
-  question='What exactly went wrong here, if the date was probably right?',
-  questions=['Why is a probably-right date still not the student’s to write?',
-             'What does the different ink show about why the rule exists?',
-             'What should happen next — for the paper, and for the student?'],
-  words=['the date line', 'to change', 'the prescriber', 'incomplete', 'the query desk'],
-  language=[('Naming the real fault', ['The fault is not the date. It is the pen.',
-                                       'The paper must not be changed by anyone '
-                                       'except the prescriber.']),
-            ('Repairing without burning', ['The honest answer is kept. The habit is '
-                                           'stopped.',
-                                           'The paper goes to the query desk, as '
-                                           'it should have at first.'])],
-  how='In threes. Five minutes. One person is the student and says how it felt.',
-  point='You can separate a right guess from a wrong act, in English.',
-  ask='Say the sentence to the student that keeps both the rule and the person.',
-  note='The case turns on the pen, not the date. Say that out loud early.',
-  icons=['calendar', 'cross', 'person', 'speech']),
+  facts=['Blank forms are controlled things: counted out, '
+         'counted back.',
+         'The teaching stock copies real practice so the '
+         'habits transfer.',
+         'A lost blank form is a serious problem in a real '
+         'pharmacy, so it is treated as one in class.',
+         'The classmate means nothing by it; paper is paper, '
+         'to them.'],
+  question='What does Marcus say, and where does the blank '
+           'form go?',
+  questions=['Why are blank forms counted, even in teaching '
+             'stock?',
+             'How is this said without making the shopping list a big thing?',
+             'What does the habit of respecting blanks '
+             'protect, later and elsewhere?'],
+  words=['the practice paper', 'to require', 'the record',
+         'to complete', 'the issuer'],
+  language=[('Saying it lightly', ['Not that one — blanks go '
+                                   'back in the folder, even '
+                                   'ours.',
+                                   'Here is real scrap; same '
+                                   'size, no history.']),
+            ('Giving the reason', ['Blank forms are counted '
+                                   'out and counted back.',
+                                   'The habit is the point: '
+                                   'what our hands do here, '
+                                   'they do later.'])],
+  how='In threes. Five minutes. The classmate is friendly and not yet sure; the reason must win, lightly.',
+  point='You can hold a small rule lightly: blank forms are counted and returned, and teaching stock copies real practice on purpose. The correction travels best with a smile and a piece of real scrap paper.',
+  ask='Say the light sentence that saves the form, and the '
+      'one-line reason behind it.',
+  note='Nobody in this case did anything bad. The case is '
+       'about how habits of respect for documents are built '
+       '— in exactly the moments when they seem not to '
+       'matter.',
+  icons=['form', 'tick', 'person', 'book'],
+  ),
 ],
 
-end_fig_title='THE PAPER, ON ONE PAGE',
-end_fig_steps=['A prescription is a message with required parts, written to the pharmacy.',
-               'The heading says who; the date says when; the items say what.',
-               'Each item line: name, strength, quantity, directions.',
-               'The strength and quantity are the prescriber’s numbers, never ours.',
-               'The signature proves; the printed name informs; valid needs both.',
-               'Incomplete papers travel whole and unmarked, and only the writer fills a gap.'],
-end_fig_note='Six lines. The sixth is the one the cases tested three ways.',
+end_fig_title='THE PRESCRIPTION, IN ONE PICTURE',
+end_fig_steps=['Five parts, read in order: heading, item lines, '
+               'direction, close, back.',
+               'Each line has a job, and every item line has '
+               'four particulars.',
+               'Each particular is a wall against one specific '
+               'failure.',
+               'The paper is a contract of three voices — and a '
+               'missing particular cuts one off mid-sentence.',
+               'A reader never completes a paper: the gap gets '
+               'a query, and stopped-and-queried is finished.',
+               'The habit is real, even when the paper is '
+               'practice.'],
+end_fig_note='Six lines. If you only remember one, remember: '
+             'each line has a job — and a reader never finishes '
+             'another voice’s sentence.',
 end_fig_cap='The whole of Unit 3 on one page.',
 
-p1_recap=['You have said, in English, what is written on a prescription in your '
-          'own country, from top to bottom.',
-          'You have met the question the unit answers: the paper is written to '
-          'the pharmacy, and the patient is its carrier.'],
-p1_ask='Which of the three questions was hardest to answer in English?',
-p1_icons=['form', 'calendar', 'pillbottle', 'signature'],
-p2_recap=['Eight terms you can now define: a prescription, a line, the prescriber, '
-          'the heading, the signature, the strength, the quantity, valid.',
-          'The frames that carry the rules: must be signed, must not be changed, '
-          'need not repeat.',
-          'One rule to keep: the strength and the quantity are the prescriber’s '
-          'numbers — copied and queried, never invented.'],
-p2_ask='Which three of the eight terms name parts of a single item line?',
-p3_recap=['You have gone from knowing a line when you see it to defining it '
-          'yourself.',
-          'Every term in this part comes back in the listening, so say them out '
-          'loud now.'],
-p3_ask='Define four of the eight terms without looking at the page.',
-p3_icons=['form', 'signature', 'calendar', 'tick'],
-p4_recap=['Must be says always. Must not be says never. Need not says free.',
-          'A requirement names no person, because it is true for every person — '
-          'which is why it survives a change of people and a habit does not.'],
-p4_ask='Which frame carries the rule about changing the paper, and why that one?',
-p10_recap=['You can walk a prescription line by line, giving each line its job, '
-           'its requirement and its failure.',
-           'You can test a paper — complete, signed, in date — and send '
-           'an incomplete one on its journey, whole and unmarked.',
-           'Unit 4 takes the directions line and grows it into the label. The '
-           'walk you learned here is the first half of that lesson.'],
-p10_ask='Walk the paper from memory, in six lines, to the person next to you.',
+p1_recap=['You have met the five parts of the paper and the '
+          'four particulars of every item line.',
+          'You have met the two pictures of the page: a '
+          'contract of voices, and a machine of walls.'],
+p1_ask='Which of the three warm-up questions was hardest to '
+       'answer in English?',
+p1_icons=['form', 'pen', 'person', 'tick'],
+p2_recap=['Eight terms you can now use: the prescriber, the '
+          'heading, the particular, the direction, to state, '
+          'to identify, to require, to complete.',
+          'Ten sentences that take any prescription apart and '
+          'end with a true verdict.'],
+p2_ask='Which three of the eight terms would you need to '
+       'describe one item line?',
+p3_recap=['You have gone from knowing a term when you see it '
+          'to using it yourself.',
+          'Every term in this part comes back in the '
+          'listening, so say them out loud now.'],
+p3_ask='Say four of the eight terms without looking at the '
+       'page.',
+p4_recap=['Each looks one by one; every looks at all at once; '
+          'both are singular and take has.',
+          'For the group as a group, all with have: all papers '
+          'have headings.'],
+p4_ask='Describe the nearest printed form with each and every: '
+       'each box has…, every page has…',
+p10_recap=['You can take a prescription apart, part by part, '
+           'and say what each line has.',
+           'You can write the checklist, the two-line query '
+           'and the three-voices paragraph.',
+           'Unit 4 takes the direction line and turns it into '
+           'the label — where its words must work alone.'],
+p10_ask='Take your partner’s paper card apart from memory, '
+        'ending with the verdict sentence.',
 )
 
 for _i, _pt in enumerate([
-    'You now know how a lecture reads a paper: as a message with required '
-    'parts, each part answering one question for a reader who was not there.',
-    'You now know what a tutorial does with a doubled thing: it splits the '
-    'double into two jobs and tests each one alone.',
-    'You now know how a completeness round sounds: four papers, four failures, '
-    'and the same last answer every time — the writer, never a guess.']):
+    'You now know the three voices of the paper — and that a '
+    'missing particular cuts one off mid-sentence.',
+    'You now know the bench reading: what each line has, '
+    'asked in order, ending in a verdict.',
+    'You now know why a practice paper gets real habits: '
+    'hands do not know the difference.']):
     U['listening'][_i]['point'] = _pt
-U['listening'][0]['ask'] = 'Who is the message written to, and what follows from that?'
-U['listening'][1]['ask'] = 'What can a signature do that a printed name cannot, and the reverse?'
-U['listening'][2]['ask'] = 'Why did the fourth paper fail, in the words Marcus used?'
+U['listening'][0]['ask'] = 'Which voice owns which particulars, '\
+                           'and whose voice is the quietest?'
+U['listening'][1]['ask'] = 'What does each part of the paper '\
+                           'have, and what is the verdict '\
+                           'sentence?'
+U['listening'][2]['ask'] = 'What was Petra really marking, and '\
+                           'why is stopped-and-queried finished?'
 
 for _i, _pt in enumerate([
-    'You can present a line in four moves: name, definition, requirement, '
-    'failure.',
-    'You can give the reason with the line, which is what turns the paper '
-    'from a form into an argument.',
-    'You can run the completeness round at speed, with every answer carrying '
-    'its reason.']):
+    'You can take a paper apart in five spoken lines, ending '
+    'with a verdict that is true.',
+    'You can turn every wave into a sentence that '
+    'states and identifies.',
+    'You can find a gap, speak the two-line query, and stop — '
+    'and feel finished.']):
     U['speaking'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'A textbook passage reads the paper as the dispensary does: in order, '
-    'with each part’s reason, and the gate called valid at the end.',
-    'A paper’s state is what survives two readings that start from '
-    'nothing — and the second reader exists because paper folds.',
-    'An incomplete paper travels whole and unmarked, and the pharmacy’s '
-    'words live beside it, never on it.']):
+    'Every particular is a wall against one specific failure; '
+    'none of them is decoration.',
+    'Four readers read one page — and the same complete '
+    'particulars satisfy all of them at once.',
+    'Practice makes permanent: the hands practise now what they will do later without asking.']):
     U['reading'][_i]['point'] = _pt
 
 for _i, _pt in enumerate([
-    'A definition with its failure is two sentences, and the failure is the '
-    'one that shows you understand the line’s job.',
-    'A four-sentence answer on the date carries the requirement, two reasons '
-    'and the one permitted writer.',
-    'A labelled plan with the item line opened into four parts is the whole '
-    'unit, drawn.']):
+    'The checklist runs five parts in order and ends with one '
+    'of two verdicts.',
+    'The two-line query names the gap and its destination, '
+    'and fills in nothing.',
+    'The three-voices paragraph holds the whole unit in five '
+    'planned sentences.']):
     U['writing'][_i]['point'] = _pt

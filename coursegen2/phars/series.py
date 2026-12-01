@@ -205,4 +205,8 @@ ICON_FOR = {
  'mixture': 'liquidbottle', 'route': 'door', 'name': 'pen',
  'is a …': 'tick', 'is called …': 'pen',
  'what is it called?': 'book', 'the plural': 'counttriangle', 'plural': 'counttriangle',
+ 'direction': 'send', 'identify': 'person', 'require': 'balance',
+ 'prescriber': 'pen', 'heading': 'form', 'particular': 'tick', 'state': 'pen', 'complete': 'tick',
+ 'each … has': 'tick', 'every … has': 'counttriangle',
+ 'each of … has': 'form', 'all … have': 'superimposed',
 }
