@@ -1,0 +1,119 @@
+[
+ {
+  "ord": 1,
+  "sid": "s01-warmup",
+  "part": 1,
+  "title": "Warm-Up",
+  "label": "Warm-Up · Warm-Up",
+  "n": 5,
+  "pid": "u6-s01"
+ },
+ {
+  "ord": 2,
+  "sid": "s02-vocabulary-1",
+  "part": 2,
+  "title": "Vocabulary 1",
+  "label": "Part 1 · Vocabulary 1",
+  "n": 5,
+  "pid": "u6-s02"
+ },
+ {
+  "ord": 3,
+  "sid": "s03-vocabulary-2",
+  "part": 3,
+  "title": "Vocabulary 2",
+  "label": "Part 1 · Vocabulary 2",
+  "n": 3,
+  "pid": "u6-s03"
+ },
+ {
+  "ord": 4,
+  "sid": "s04-grammar-1",
+  "part": 4,
+  "title": "Grammar 1",
+  "label": "Part 2 · Grammar 1",
+  "n": 3,
+  "pid": "u6-s04"
+ },
+ {
+  "ord": 5,
+  "sid": "s05-grammar-2",
+  "part": 5,
+  "title": "Grammar 2",
+  "label": "Part 2 · Grammar 2",
+  "n": 4,
+  "pid": "u6-s05"
+ },
+ {
+  "ord": 6,
+  "sid": "s06-listening-1",
+  "part": 6,
+  "title": "Listening 1",
+  "label": "Part 3 · Listening 1",
+  "n": 4,
+  "pid": "u6-s06"
+ },
+ {
+  "ord": 7,
+  "sid": "s07-listening-2",
+  "part": 7,
+  "title": "Listening 2",
+  "label": "Part 3 · Listening 2",
+  "n": 3,
+  "pid": "u6-s07"
+ },
+ {
+  "ord": 8,
+  "sid": "s08-reading-1",
+  "part": 8,
+  "title": "Reading 1",
+  "label": "Part 4 · Reading 1",
+  "n": 4,
+  "pid": "u6-s08"
+ },
+ {
+  "ord": 9,
+  "sid": "s09-reading-2",
+  "part": 9,
+  "title": "Reading 2",
+  "label": "Part 4 · Reading 2",
+  "n": 3,
+  "pid": "u6-s09"
+ },
+ {
+  "ord": 10,
+  "sid": "s10-speaking",
+  "part": 10,
+  "title": "Speaking",
+  "label": "Part 5 · Speaking",
+  "n": 4,
+  "pid": "u6-s10"
+ },
+ {
+  "ord": 11,
+  "sid": "s11-writing",
+  "part": 11,
+  "title": "Writing",
+  "label": "Part 6 · Writing",
+  "n": 4,
+  "pid": "u6-s11"
+ },
+ {
+  "ord": 12,
+  "sid": "s12-values",
+  "part": 12,
+  "title": "Values",
+  "label": "Part 7 · Values",
+  "n": 3,
+  "pid": "u6-s12"
+ },
+ {
+  "ord": 13,
+  "sid": "s13-review",
+  "part": 13,
+  "title": "Review",
+  "label": "Part 8 · Review",
+  "n": 2,
+  "pid": "u6-s13"
+ }
+]
