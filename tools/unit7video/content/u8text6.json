@@ -1,0 +1,251 @@
+{
+  "id": "u8text6",
+  "kind": "reading",
+  "unit": "Unit 8 · Meetings",
+  "number": "Text 6",
+  "title": "Eleven people, one update",
+  "titleAr": "أحد عشر شخصاً وتحديثٌ واحد",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "Every Thursday, eleven people meet for an hour.",
+        "ar": "كل خميس، يجتمع أحد عشر شخصاً لمدة ساعة.",
+        "icon": "users_group"
+      },
+      {
+        "en": "Most of that hour, each person listens to news from other departments that does not concern them.",
+        "ar": "في معظم تلك الساعة، يستمع كل شخص إلى أخبار من دوائر أخرى لا تخصّه.",
+        "icon": "clock_late"
+      },
+      {
+        "en": "What is that hour worth?",
+        "ar": "كم تساوي تلك الساعة؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Does this person need to speak — or do they only need to know?",
+      "ar": "هل يحتاج هذا الشخص إلى أن يتكلم — أم يحتاج فقط إلى أن يعرف؟"
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "irrelevant",
+        "ipa": "/ɪˈrel.ɪ.vənt/",
+        "def": "not connected with you or your work",
+        "ar": "غير ذي صلة",
+        "arDef": "لا علاقة له بك أو بعملك",
+        "icon": "no_name"
+      },
+      {
+        "term": "an update",
+        "ipa": "/ˈʌp.deɪt/",
+        "def": "news about what has happened, sent to people who need to know",
+        "ar": "تحديث",
+        "arDef": "أخبار عمّا جرى، تُرسل إلى من يحتاج إلى معرفتها",
+        "icon": "statement"
+      },
+      {
+        "term": "the invitation list",
+        "ipa": "/ˌɪn.vɪˈteɪ.ʃən lɪst/",
+        "def": "the list of people asked to attend a meeting",
+        "ar": "قائمة المدعوين",
+        "arDef": "قائمة الأشخاص المدعوين لحضور الاجتماع",
+        "icon": "users_group"
+      },
+      {
+        "term": "to split",
+        "ipa": "/splɪt/",
+        "def": "to divide one thing into two parts",
+        "ar": "يقسم",
+        "arDef": "تقسيم شيء واحد إلى جزأين",
+        "icon": "split"
+      },
+      {
+        "term": "arithmetic",
+        "ipa": "/əˈrɪθ.mə.tɪk/",
+        "def": "simple calculation with numbers",
+        "ar": "حساب",
+        "arDef": "عمليات حسابية بسيطة بالأرقام",
+        "icon": "ledger"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "boardroom",
+      "chapter": "How meetings grow",
+      "chapterAr": "كيف تكبر الاجتماعات",
+      "lines": [
+        {
+          "en": "The Thursday operations meeting had grown slowly, the way meetings do. It started years ago with four people and a real problem.",
+          "ar": "كان اجتماع العمليات يوم الخميس قد كبر ببطء، كما تكبر الاجتماعات. بدأ قبل سنوات بأربعة أشخاص ومشكلة حقيقية.",
+          "cues": [
+            { "at": "four", "icon": "meeting_table", "label": "born: 4 people, 1 real problem", "tone": "good" }
+          ]
+        },
+        {
+          "en": "By this year it had eleven people and an hour in the diary, and nobody could remember deciding to add anyone.",
+          "ar": "وبحلول هذا العام صار فيه أحد عشر شخصاً وساعة في المفكرة، ولا أحد يذكر أنه قرر إضافة أي أحد.",
+          "cues": [
+            { "at": "eleven", "icon": "users_group", "label": "now: 11 people, 1 hour", "tone": "warn", "big": true }
+          ]
+        },
+        {
+          "en": "Most of the hour was a tour of the departments. Each person reported what their department had done that week.",
+          "ar": "كان معظم الساعة جولة على الدوائر. كلٌّ يعرض ما أنجزته دائرته في الأسبوع.",
+          "cues": [
+            { "at": "tour", "icon": "broadcast", "label": "a weekly tour of reports" }
+          ]
+        },
+        {
+          "en": "The reports were accurate and well prepared. They were also, for nine or ten of the eleven listeners, completely irrelevant.",
+          "ar": "كانت التقارير دقيقة ومُعدّة جيداً. وكانت أيضاً، لتسعة أو عشرة من المستمعين الأحد عشر، غير ذات صلة على الإطلاق.",
+          "cues": [
+            { "at": "irrelevant", "icon": "no_name", "label": "accurate — and irrelevant", "tone": "bad", "big": true, "term": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "Huda's arithmetic",
+      "chapterAr": "حساب هدى",
+      "lines": [
+        {
+          "en": "Huda did the arithmetic one Thursday, quietly, while a colleague described a delivery to Homs.",
+          "ar": "أجرت هدى الحساب في أحد أيام الخميس، بهدوء، بينما كان زميل يصف تسليماً إلى حمص.",
+          "cues": [
+            { "at": "arithmetic", "icon": "accountant_f", "label": "Huda does the maths", "term": true }
+          ]
+        },
+        {
+          "en": "Eleven people, one hour, every week, is eleven working hours — more than a full working day of the company, every single week, spent mostly listening.",
+          "ar": "أحد عشر شخصاً، ساعة واحدة، كل أسبوع، تساوي إحدى عشرة ساعة عمل — أكثر من يوم عمل كامل للشركة، كل أسبوع، يُنفق معظمه في الاستماع.",
+          "cues": [
+            {
+              "at": "hours", "kind": "compare",
+              "a": { "label": "On the clock", "value": "1 hour", "tone": "warn" },
+              "b": { "label": "Company time", "value": "11 hours", "tone": "bad" },
+              "note": "every single week"
+            }
+          ]
+        },
+        {
+          "en": "She did not propose cancelling the meeting. She proposed splitting it in two.",
+          "ar": "لم تقترح إلغاء الاجتماع. بل اقترحت تقسيمه إلى اثنين.",
+          "cues": [
+            { "at": "splitting", "icon": "split", "label": "split it, don't kill it", "tone": "key", "big": true, "term": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "The page and the room",
+      "chapterAr": "الصفحة والقاعة",
+      "lines": [
+        {
+          "en": "The reporting half became a written update. Every department sends four lines to a shared page by Wednesday evening.",
+          "ar": "تحوّل نصف التقارير إلى تحديث مكتوب. كل دائرة ترسل أربعة أسطر إلى صفحة مشتركة قبل مساء الأربعاء.",
+          "cues": [
+            { "at": "written", "icon": "statement", "label": "4 lines per department, Wednesday", "tone": "good", "term": true }
+          ]
+        },
+        {
+          "en": "Anybody can read it in six minutes, and anybody who is not interested in the Homs delivery can skip that paragraph without being rude.",
+          "ar": "يستطيع أي شخص قراءتها في ست دقائق، ومن لا يعنيه تسليم حمص يتجاوز تلك الفقرة دون أن يكون فظاً.",
+          "cues": [
+            { "at": "six", "icon": "clock_fast", "label": "read in 6 minutes", "tone": "good" }
+          ]
+        },
+        {
+          "en": "What stayed in the room was the part a written page cannot do: the problems that need several heads, and the decisions that need several voices.",
+          "ar": "وما بقي في القاعة هو الجزء الذي لا تستطيعه صفحة مكتوبة: المشكلات التي تحتاج إلى عدة عقول، والقرارات التي تحتاج إلى عدة أصوات.",
+          "cues": [
+            { "at": "room", "icon": "meeting_table", "label": "the room is for decisions", "tone": "key", "big": true }
+          ]
+        },
+        {
+          "en": "That meeting is twenty minutes long, and the people invited are the people the problem concerns.",
+          "ar": "ذلك الاجتماع يستغرق عشرين دقيقة، والمدعوون إليه هم من تعنيهم المشكلة.",
+          "cues": [
+            { "at": "twenty", "icon": "clock_fast", "label": "20 minutes, right people", "tone": "good" }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "boardroom",
+      "chapter": "Speak, or know",
+      "chapterAr": "يتكلم أم يعرف",
+      "lines": [
+        {
+          "en": "The test Huda wrote on the admin page is a single question, asked before anyone is added to an invitation list. Does this person need to speak, or do they only need to know?",
+          "ar": "الاختبار الذي كتبته هدى في صفحة الإدارة سؤالٌ واحد، يُطرح قبل إضافة أي شخص إلى قائمة المدعوين: هل يحتاج هذا الشخص إلى أن يتكلم، أم يحتاج فقط إلى أن يعرف؟",
+          "cues": [
+            {
+              "at": "speak", "kind": "compare", "term": true,
+              "a": { "label": "Needs to speak", "value": "invite them", "tone": "good" },
+              "b": { "label": "Only needs to know", "value": "send the page", "tone": "key" },
+              "note": "one question before every invitation"
+            }
+          ]
+        },
+        {
+          "en": "If they only need to know, send them the page, not the invitation.",
+          "ar": "فإن كان يحتاج فقط إلى أن يعرف، فأرسل له الصفحة لا الدعوة.",
+          "cues": [
+            { "at": "page", "icon": "email_confirm", "label": "the page, not the invitation", "tone": "good" }
+          ]
+        },
+        {
+          "en": "The company recovered roughly eight working hours a week. Nobody has asked for the old meeting back.",
+          "ar": "استعادت الشركة نحو ثماني ساعات عمل أسبوعياً. ولم يطلب أحد عودة الاجتماع القديم.",
+          "cues": [
+            { "at": "eight", "icon": "paid", "label": "8 working hours a week recovered", "tone": "good", "big": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Information travels well on a page. Decisions need a room. Split the two, and invite only the people the decision concerns.",
+    "ar": "المعلومات تنتقل جيداً على صفحة. أما القرارات فتحتاج إلى قاعة. افصل بينهما، ولا تدعُ إلا من يعنيهم القرار.",
+    "icon": "split"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "How did the Thursday meeting grow to eleven people?", "ar": "كيف كبر اجتماع الخميس حتى بلغ أحد عشر شخصاً؟" },
+      { "en": "What was most of the hour spent doing, and what was wrong with it?", "ar": "فيمَ كان يُنفق معظم الساعة، وما العيب في ذلك؟" },
+      { "en": "How does Huda calculate the weekly cost of the meeting?", "ar": "كيف حسبت هدى الكلفة الأسبوعية للاجتماع؟" },
+      { "en": "What did Huda propose instead of cancelling the meeting?", "ar": "ماذا اقترحت هدى بدلاً من إلغاء الاجتماع؟" },
+      { "en": "What kind of work stayed in the room, and why can a written page not do it?", "ar": "أي نوع من العمل بقي في القاعة، ولماذا لا تستطيع الصفحة المكتوبة القيام به؟" },
+      { "en": "What single question is now asked before someone is invited to a meeting?", "ar": "ما السؤال الوحيد الذي يُطرح الآن قبل دعوة أي شخص إلى اجتماع؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Huda's question is: does this person need to speak, or only to know? Some managers say that attending meetings is how junior staff learn the business. Who is right, and does the answer change for a new employee?",
+    "ar": "سؤال هدى هو: هل يحتاج هذا الشخص إلى أن يتكلم أم فقط إلى أن يعرف؟ بعض المديرين يقولون إن حضور الاجتماعات هو طريقة الموظفين الجدد لتعلّم العمل. من المحق، وهل تتغير الإجابة مع موظف جديد؟"
+  }
+}

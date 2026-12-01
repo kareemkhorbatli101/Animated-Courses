@@ -1,0 +1,238 @@
+{
+  "id": "u8text3",
+  "kind": "reading",
+  "unit": "Unit 8 · Meetings",
+  "number": "Text 3",
+  "title": "Everyone's job is nobody's job",
+  "titleAr": "مهمة الجميع هي مهمة لا أحد",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A meeting produces a list of eight useful actions.",
+        "ar": "اجتماعٌ يُنتج قائمة من ثماني مهام مفيدة.",
+        "icon": "log_list"
+      },
+      {
+        "en": "No action has a name next to it, and none has a date.",
+        "ar": "لا تحمل أي مهمة اسماً بجانبها، ولا تاريخاً.",
+        "icon": "no_name"
+      },
+      {
+        "en": "How many of the eight will be done a month later?",
+        "ar": "كم مهمة من الثماني ستكون منجزة بعد شهر؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "An action without a name and a date is not an action. It is a wish.",
+      "ar": "المهمة بلا اسم وتاريخ ليست مهمة. إنها أمنية."
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "an action point",
+        "ipa": "/ˈæk.ʃən pɔɪnt/",
+        "def": "a task that a meeting decides must be done",
+        "ar": "بند تنفيذي / مهمة",
+        "arDef": "عمل يقرر الاجتماع أنه يجب إنجازه",
+        "icon": "schedule"
+      },
+      {
+        "term": "a deadline",
+        "ipa": "/ˈded.laɪn/",
+        "def": "the last day by which something must be finished",
+        "ar": "موعد نهائي",
+        "arDef": "آخر يوم يجب أن يُنجز فيه العمل",
+        "icon": "countdown"
+      },
+      {
+        "term": "the owner",
+        "ipa": "/ˈəʊ.nər/",
+        "def": "the one person who must make sure a task happens",
+        "ar": "المسؤول عن المهمة",
+        "arDef": "الشخص الواحد الذي عليه أن يضمن تنفيذ المهمة",
+        "icon": "clerk"
+      },
+      {
+        "term": "a quotation",
+        "ipa": "/kwəʊˈteɪ.ʃən/",
+        "def": "a stated price offer that a customer can accept",
+        "ar": "عرض سعر",
+        "arDef": "عرض سعر معلن يمكن للعميل قبوله",
+        "icon": "contract"
+      },
+      {
+        "term": "anonymous",
+        "ipa": "/əˈnɒn.ɪ.məs/",
+        "def": "carrying no name",
+        "ar": "مجهول الاسم",
+        "arDef": "لا يحمل اسم أحد",
+        "icon": "no_name"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "boardroom",
+      "chapter": "A healthy list",
+      "chapterAr": "قائمةٌ تبدو سليمة",
+      "lines": [
+        {
+          "en": "On the first Sunday of every month, the Damascus head office holds a coordination meeting. Nine people attend: finance, admin, imports, exports and the site teams.",
+          "ar": "في أول أحد من كل شهر، تعقد الإدارة العامة في دمشق اجتماع تنسيق. يحضره تسعة أشخاص: المالية والإدارة والاستيراد والتصدير وفرق المواقع.",
+          "cues": [
+            { "at": "coordination", "icon": "meeting_table", "label": "monthly coordination meeting" },
+            { "at": "Nine", "icon": "users_group", "label": "9 people, 5 departments" }
+          ]
+        },
+        {
+          "en": "In March, the meeting produced a healthy list of actions. Update the export price list. Check the Lattakia loading schedule. Ask the insurer about the new warehouse. Five more lines like these.",
+          "ar": "في آذار، أنتج الاجتماع قائمة مهام تبدو سليمة. تحديث قائمة أسعار التصدير. مراجعة جدول التحميل في اللاذقية. سؤال شركة التأمين عن المستودع الجديد. وخمسة أسطر أخرى مثلها.",
+          "cues": [
+            {
+              "at": "healthy", "kind": "doc", "tone": "warn", "docType": "March action list",
+              "title": "8 actions",
+              "rows": [
+                ["Update the export price list", "— · no date"],
+                ["Check the Lattakia loading schedule", "— · no date"],
+                ["Ask the insurer about the warehouse", "— · no date"]
+              ],
+              "totalLabel": "Names on the list", "total": "none"
+            }
+          ]
+        },
+        {
+          "en": "The list was clear, sensible — and anonymous. No action carried a name. No action carried a date.",
+          "ar": "كانت القائمة واضحة ومعقولة — ومجهولة الاسم. لا مهمة تحمل اسماً، ولا مهمة تحمل تاريخاً.",
+          "cues": [
+            { "at": "anonymous", "icon": "no_name", "label": "no names, no dates", "tone": "bad", "big": true, "term": true }
+          ]
+        },
+        {
+          "en": "Everyone left the room feeling that the work was agreed, which is not the same as feeling that the work was theirs.",
+          "ar": "غادر الجميع القاعة وهم يشعرون بأن العمل متفق عليه، وهذا ليس كالشعور بأن العمل عملهم.",
+          "cues": [
+            { "at": "theirs", "icon": "question", "label": "agreed ≠ owned", "tone": "key", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "The cost arrives",
+      "chapterAr": "وصول الفاتورة",
+      "lines": [
+        {
+          "en": "In April, the cost of that difference arrived. The export price list had not been updated, because imports thought exports owned it, and exports thought finance did.",
+          "ar": "في نيسان، وصلت كلفة ذلك الفرق. لم تُحدَّث قائمة أسعار التصدير، لأن الاستيراد ظن أنها مسؤولية التصدير، والتصدير ظن أنها مسؤولية المالية.",
+          "cues": [
+            { "at": "updated", "icon": "price_tag", "label": "price list never updated", "tone": "bad" },
+            { "at": "thought", "icon": "duplicate", "label": "each thought the other owned it", "tone": "bad" }
+          ]
+        },
+        {
+          "en": "Rami quoted January prices to a customer in Jordan. The customer accepted at once — January prices were low — and Al-Hasan was held to a quotation that no longer covered its costs.",
+          "ar": "قدّم رامي أسعار كانون الثاني لعميل في الأردن. قبل العميل فوراً — فأسعار كانون الثاني كانت منخفضة — وأصبح الحسن ملزماً بعرض سعر لم يعد يغطي تكاليفه.",
+          "cues": [
+            {
+              "at": "accepted", "kind": "compare", "term": true,
+              "a": { "label": "Quoted (January list)", "value": "old price", "tone": "bad" },
+              "b": { "label": "Real cost (April)", "value": "higher", "tone": "warn" },
+              "note": "a quotation, once accepted, binds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "boardroom",
+      "chapter": "What, who, by when",
+      "chapterAr": "ماذا، مَن، ومتى",
+      "lines": [
+        {
+          "en": "Karim brought one piece of paper to the April meeting. It had three columns: WHAT, WHO, and BY WHEN.",
+          "ar": "أحضر كريم ورقة واحدة إلى اجتماع نيسان. فيها ثلاثة أعمدة: ماذا، ومَن، وبحلول متى.",
+          "cues": [
+            {
+              "at": "columns", "kind": "doc", "tone": "key", "docType": "the action table",
+              "title": "April meeting",
+              "rows": [
+                ["WHAT · update the export price list", "WHO · Rami"],
+                ["BY WHEN · Monday the 18th", "confirmed aloud"]
+              ],
+              "totalLabel": "Rule", "total": "one name per line"
+            }
+          ]
+        },
+        {
+          "en": "\"From today,\" he said, \"an action without a name and a date is not an action. It is a wish.\"",
+          "ar": "وقال: «من اليوم، المهمة بلا اسم وتاريخ ليست مهمة. إنها أمنية.»",
+          "cues": [
+            { "at": "wish", "icon": "block_rule", "label": "no name + no date = a wish", "tone": "bad", "big": true }
+          ]
+        },
+        {
+          "en": "The new routine takes five minutes. At the end of the meeting, Fadi reads each line aloud: the task, the one person responsible, and the deadline.",
+          "ar": "الروتين الجديد يستغرق خمس دقائق. في نهاية الاجتماع، يقرأ فادي كل سطر بصوت عالٍ: المهمة، والشخص الواحد المسؤول، والموعد النهائي.",
+          "cues": [
+            { "at": "aloud", "icon": "broadcast", "label": "read back, five minutes", "tone": "key" },
+            { "at": "responsible", "icon": "clerk", "label": "one person, not a department", "tone": "key", "term": true }
+          ]
+        },
+        {
+          "en": "One person — not a department. If a line has no volunteer, the meeting does not move on until it has one.",
+          "ar": "شخص واحد — لا دائرة كاملة. وإذا بقي سطر بلا متطوع، لا ينتقل الاجتماع إلى غيره حتى يجد له اسماً.",
+          "cues": [
+            { "at": "volunteer", "icon": "hold_back", "label": "no name? the meeting waits", "tone": "warn", "big": true }
+          ]
+        },
+        {
+          "en": "In May, for the first time anyone could remember, every action from the previous meeting was either done or had a written reason why not.",
+          "ar": "وفي أيار، ولأول مرة يتذكرها أحد، كانت كل مهمة من الاجتماع السابق إما منجزة أو لها سبب مكتوب يوضح لماذا لم تُنجز.",
+          "cues": [
+            { "at": "done", "icon": "approve", "label": "May: all done or explained", "tone": "good", "big": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "A meeting's list is only as strong as its weakest line. Give every action one name and one date, and read them aloud before the room empties.",
+    "ar": "قائمة الاجتماع بقوة أضعف أسطرها. امنح كل مهمة اسماً واحداً وتاريخاً واحداً، واقرأها بصوت عالٍ قبل أن تفرغ القاعة.",
+    "icon": "schedule"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "Who attends the monthly coordination meeting?", "ar": "من يحضر اجتماع التنسيق الشهري؟" },
+      { "en": "What was wrong with the March action list, even though it was clear and sensible?", "ar": "ما العيب في قائمة مهام آذار مع أنها كانت واضحة ومعقولة؟" },
+      { "en": "Why was the export price list never updated?", "ar": "لماذا لم تُحدَّث قائمة أسعار التصدير قط؟" },
+      { "en": "What did the mistake cost Al-Hasan, through the Jordan quotation?", "ar": "ماذا كلّف هذا الخطأ الحسنَ عبر عرض السعر الأردني؟" },
+      { "en": "What are the three columns on Karim's paper, and what is his rule?", "ar": "ما الأعمدة الثلاثة في ورقة كريم، وما قاعدته؟" },
+      { "en": "What changed in the May meeting?", "ar": "ما الذي تغيّر في اجتماع أيار؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Karim's rule says one person, not a department, owns each action. Why is \"finance will handle it\" weaker than \"Huda will handle it by Thursday\"? Does naming one person feel unfair, or does it protect people?",
+    "ar": "قاعدة كريم تقول إن شخصاً واحداً، لا دائرة كاملة، يملك كل مهمة. لماذا تكون عبارة «المالية ستتولى الأمر» أضعف من «هدى ستتولاه بحلول الخميس»؟ هل تسمية شخص واحد ظلمٌ له، أم حماية للجميع؟"
+  }
+}

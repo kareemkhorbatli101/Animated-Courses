@@ -1,0 +1,260 @@
+{
+  "id": "u8text2",
+  "kind": "reading",
+  "unit": "Unit 8 · Meetings",
+  "number": "Text 2",
+  "title": "The agreement everyone remembered differently",
+  "titleAr": "الاتفاق الذي تذكّره كلٌّ بطريقته",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A meeting finishes well and everyone is smiling.",
+        "ar": "ينتهي الاجتماع بنجاح والجميع يبتسمون.",
+        "icon": "handshake"
+      },
+      {
+        "en": "Nobody sends the notes.",
+        "ar": "لا أحد يرسل المحضر.",
+        "icon": "log_list"
+      },
+      {
+        "en": "What exactly did both sides agree? Ask them three weeks later.",
+        "ar": "على ماذا اتفق الطرفان بالضبط؟ اسألهم بعد ثلاثة أسابيع.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Nobody was lying. A spoken sentence simply lived for three weeks in two different memories — and grew in one of them.",
+      "ar": "لم يكذب أحد. جملةٌ منطوقة عاشت ببساطة ثلاثة أسابيع في ذاكرتين مختلفتين — وكبرت في إحداهما."
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "the note-taker",
+        "ipa": "/ˈnəʊt ˌteɪ.kər/",
+        "def": "the person who writes down what a meeting decides",
+        "ar": "مُدوِّن المحضر",
+        "arDef": "الشخص الذي يكتب ما يقرره الاجتماع",
+        "icon": "handwritten"
+      },
+      {
+        "term": "the minutes",
+        "ipa": "/ˈmɪn.ɪts/",
+        "def": "the short written record of a meeting, sent afterwards",
+        "ar": "محضر الاجتماع",
+        "arDef": "السجل المكتوب المختصر للاجتماع، يُرسل بعده",
+        "icon": "log_list"
+      },
+      {
+        "term": "to confirm",
+        "ipa": "/kənˈfɜːm/",
+        "def": "to say officially that something is correct",
+        "ar": "يؤكّد",
+        "arDef": "أن تقول رسمياً إن الأمر صحيح",
+        "icon": "approve"
+      },
+      {
+        "term": "a purchase order",
+        "ipa": "/ˈpɜː.tʃəs ˈɔː.dər/",
+        "def": "the official order document a buyer sends",
+        "ar": "أمر شراء",
+        "arDef": "مستند الطلب الرسمي الذي يرسله المشتري",
+        "icon": "po"
+      },
+      {
+        "term": "a standing discount",
+        "ipa": "/ˈstæn.dɪŋ ˈdɪs.kaʊnt/",
+        "def": "a discount that applies to every order, not just one",
+        "ar": "خصم دائم",
+        "arDef": "خصم يسري على كل الطلبيات لا على طلبية واحدة",
+        "icon": "price_tag"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "boardroom",
+      "chapter": "A very good meeting",
+      "chapterAr": "اجتماعٌ ناجح جداً",
+      "lines": [
+        {
+          "en": "In June, the video meeting with NorthBridge went very well. A large repeat order was discussed, a discount of fifteen per cent was accepted, and a June shipment by sea was confirmed.",
+          "ar": "في حزيران، سار الاجتماع المرئي مع نورثبريدج على أفضل وجه. نوقشت طلبية متكررة كبيرة، وقُبل خصم بنسبة خمسة عشر بالمئة، وتأكد شحنٌ بحري في حزيران.",
+          "cues": [
+            { "at": "fifteen", "icon": "price_tag", "label": "15% discount accepted", "tone": "good" },
+            { "at": "shipment", "icon": "cargo_ship", "label": "June shipment by sea", "tone": "good" }
+          ]
+        },
+        {
+          "en": "Everyone said thank you, and the screens went dark.",
+          "ar": "شكر الجميع بعضهم بعضاً، وأُطفئت الشاشات.",
+          "cues": [
+            { "at": "dark", "icon": "video_meet", "label": "call ends, all smiles", "tone": "warn" }
+          ]
+        },
+        {
+          "en": "Fadi, the usual note-taker, was away at the Lattakia office that day. Nobody took his place. No notes were written, and no summary was sent.",
+          "ar": "كان فادي، مُدوِّن المحضر المعتاد، في مكتب اللاذقية ذلك اليوم. ولم يحل أحد محله. فلم يُكتب محضر، ولم يُرسل أي ملخص.",
+          "cues": [
+            { "at": "note-taker", "icon": "handwritten", "label": "the note-taker was away", "tone": "warn", "term": true },
+            { "at": "No", "icon": "log_list", "label": "no minutes written or sent", "tone": "bad", "big": true }
+          ]
+        },
+        {
+          "en": "Each side kept the meeting only in its memory.",
+          "ar": "واحتفظ كل طرف بالاجتماع في ذاكرته فقط.",
+          "cues": [
+            { "at": "memory", "icon": "question", "label": "memory is the only record", "tone": "bad" }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "Three weeks later",
+      "chapterAr": "بعد ثلاثة أسابيع",
+      "lines": [
+        {
+          "en": "Three weeks later, a purchase order arrived from Shanghai. Huda read it twice.",
+          "ar": "بعد ثلاثة أسابيع، وصل أمر شراء من شنغهاي. قرأته هدى مرتين.",
+          "cues": [
+            { "at": "purchase", "icon": "po", "label": "a purchase order arrives", "term": true },
+            { "at": "twice", "icon": "accountant_f", "label": "Huda reads it twice", "tone": "warn" }
+          ]
+        },
+        {
+          "en": "The order said: fifteen per cent discount on all orders placed this year.",
+          "ar": "كان الأمر يقول: خصم خمسة عشر بالمئة على جميع الطلبيات خلال هذا العام.",
+          "cues": [
+            { "at": "all", "icon": "invoice_bad", "label": "\"on ALL orders this year\"", "tone": "bad", "big": true }
+          ]
+        },
+        {
+          "en": "Lina checked her own notebook. Her line said something much smaller: fifteen per cent on this one order of two thousand tonnes.",
+          "ar": "راجعت لينا دفترها الخاص. كان سطرها يقول شيئاً أصغر بكثير: خمسة عشر بالمئة على هذه الطلبية الواحدة من ألفي طن.",
+          "cues": [
+            {
+              "at": "smaller", "kind": "compare", "term": true,
+              "a": { "label": "Shanghai remembered", "value": "15% · all year", "tone": "bad" },
+              "b": { "label": "Damascus remembered", "value": "15% · one order", "tone": "good" },
+              "note": "one spoken sentence, two memories"
+            }
+          ]
+        },
+        {
+          "en": "The difference between the two sentences was worth thousands of dollars.",
+          "ar": "وكان الفرق بين الجملتين يساوي آلاف الدولارات.",
+          "cues": [
+            { "at": "thousands", "icon": "profit_loss", "label": "thousands of dollars apart", "tone": "bad", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "Two honest memories",
+      "chapterAr": "ذاكرتان صادقتان",
+      "lines": [
+        {
+          "en": "Nobody was lying. Ms. Chen's team honestly remembered a yearly discount. Al-Hasan honestly remembered a one-time discount.",
+          "ar": "لم يكن أحد يكذب. فريق السيدة تشين تذكّر بصدق خصماً سنوياً. والحسن تذكّر بصدق خصماً لمرة واحدة.",
+          "cues": [
+            { "at": "lying", "icon": "thanks", "label": "nobody was lying", "tone": "key", "big": true }
+          ]
+        },
+        {
+          "en": "A spoken sentence had lived for three weeks in two different memories, and it had grown in one of them.",
+          "ar": "جملةٌ منطوقة عاشت ثلاثة أسابيع في ذاكرتين مختلفتين، وكبرت في إحداهما.",
+          "cues": [
+            { "at": "grown", "icon": "calendar2", "label": "memory grows with time", "tone": "warn" }
+          ]
+        },
+        {
+          "en": "Mr. Tarek telephoned Ms. Chen himself. He did not argue about memory. He proposed a clean solution: the full discount on the present order, as both sides expected, and a written price agreement for the rest of the year, negotiated separately next week.",
+          "ar": "اتصل السيد طارق بالسيدة تشين بنفسه. لم يجادل في الذاكرة. بل اقترح حلاً نظيفاً: الخصم الكامل على الطلبية الحالية كما توقع الطرفان، واتفاق أسعار مكتوب لبقية العام يُتفاوض عليه على حدة في الأسبوع التالي.",
+          "cues": [
+            { "at": "telephoned", "icon": "phone_call", "label": "Mr. Tarek calls himself", "tone": "key" },
+            { "at": "written", "icon": "contract", "label": "a written price agreement instead", "tone": "good", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "boardroom",
+      "chapter": "Finished means confirmed",
+      "chapterAr": "المنتهي هو المؤكَّد",
+      "lines": [
+        {
+          "en": "Then he made a new rule for every future meeting. The note-taker writes the decisions during the meeting. Before anyone leaves, the decisions are read aloud.",
+          "ar": "ثم وضع قاعدة جديدة لكل اجتماع قادم. يكتب مُدوِّن المحضر القرارات أثناء الاجتماع. وقبل أن يغادر أحد، تُقرأ القرارات بصوت عالٍ.",
+          "cues": [
+            { "at": "during", "icon": "handwritten", "label": "written during, not after", "tone": "key" },
+            { "at": "aloud", "icon": "broadcast", "label": "read aloud before anyone leaves", "tone": "key" }
+          ]
+        },
+        {
+          "en": "The notes go out the same day, and both sides reply with one word: confirmed.",
+          "ar": "يُرسل المحضر في اليوم نفسه، ويرد الطرفان بكلمة واحدة: مؤكَّد.",
+          "cues": [
+            {
+              "at": "confirmed", "kind": "doc", "tone": "good", "docType": "the new rule",
+              "title": "every meeting",
+              "rows": [
+                ["Decisions written during the meeting", "note-taker"],
+                ["Read aloud before anyone leaves", "all"],
+                ["Minutes sent the same day", "note-taker"]
+              ],
+              "totalLabel": "Both sides reply", "total": "confirmed"
+            }
+          ]
+        },
+        {
+          "en": "\"A meeting is not finished when the call ends,\" he told the team. \"It is finished when both sides have confirmed the same piece of paper.\"",
+          "ar": "وقال للفريق: «الاجتماع لا ينتهي عندما تنتهي المكالمة. بل ينتهي عندما يؤكد الطرفان الورقة نفسها.»",
+          "cues": [
+            { "at": "finished", "icon": "approve", "label": "finished = confirmed on paper", "tone": "good", "big": true, "term": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Memory is not a record. Write the decisions during the meeting, read them aloud, send them the same day, and get the word confirmed from both sides.",
+    "ar": "الذاكرة ليست سجلاً. اكتب القرارات أثناء الاجتماع، واقرأها بصوت عالٍ، وأرسلها في اليوم نفسه، واحصل على كلمة «مؤكَّد» من الطرفين.",
+    "icon": "log_list"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "Why were no notes written after the June meeting?", "ar": "لماذا لم يُكتب محضر بعد اجتماع حزيران؟" },
+      { "en": "What did the purchase order from Shanghai say about the discount?", "ar": "ماذا قال أمر الشراء الوارد من شنغهاي عن الخصم؟" },
+      { "en": "What did Lina's own notebook say?", "ar": "ماذا كان مكتوباً في دفتر لينا؟" },
+      { "en": "Why does the text say that nobody was lying?", "ar": "لماذا يقول النص إن أحداً لم يكن يكذب؟" },
+      { "en": "How did Mr. Tarek solve the disagreement without blaming anyone?", "ar": "كيف حلّ السيد طارق الخلاف دون أن يلوم أحداً؟" },
+      { "en": "What is the new rule for every future meeting?", "ar": "ما القاعدة الجديدة لكل اجتماع قادم؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Mr. Tarek gave NorthBridge the larger discount on the present order, even though Al-Hasan never meant to offer it. Was that generous, or simply good business? What would you have done?",
+    "ar": "منح السيد طارق نورثبريدج الخصم الأكبر على الطلبية الحالية، مع أن الحسن لم يقصد تقديمه قط. هل كان ذلك كرماً، أم مجرد حسن إدارة للأعمال؟ ماذا كنت ستفعل أنت؟"
+  }
+}

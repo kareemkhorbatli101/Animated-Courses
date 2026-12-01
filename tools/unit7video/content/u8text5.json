@@ -1,0 +1,247 @@
+{
+  "id": "u8text5",
+  "kind": "reading",
+  "unit": "Unit 8 · Meetings",
+  "number": "Text 5",
+  "title": "The decision nobody could make",
+  "titleAr": "القرار الذي لم يستطع أحد اتخاذه",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "Eight people meet for an hour to choose between two offers.",
+        "ar": "ثمانية أشخاص يجتمعون ساعةً للاختيار بين عرضين.",
+        "icon": "meeting_table"
+      },
+      {
+        "en": "The one person who can approve the money is not in the room.",
+        "ar": "الشخص الوحيد الذي يستطيع اعتماد المال ليس في القاعة.",
+        "icon": "no_name"
+      },
+      {
+        "en": "What can this meeting actually do?",
+        "ar": "ما الذي يستطيع هذا الاجتماع فعله حقاً؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "A meeting that cannot decide can still cost you the thing you were deciding about.",
+      "ar": "الاجتماع العاجز عن القرار قد يكلّفك الشيء الذي كنت تقرر بشأنه."
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "authority",
+        "ipa": "/ɔːˈθɒr.ɪ.ti/",
+        "def": "the power to approve a decision",
+        "ar": "الصلاحية",
+        "arDef": "سلطة اعتماد القرار",
+        "icon": "stamp_ok"
+      },
+      {
+        "term": "to postpone",
+        "ipa": "/pəʊstˈpəʊn/",
+        "def": "to move a decision to a later time",
+        "ar": "يؤجّل",
+        "arDef": "نقل القرار إلى وقت لاحق",
+        "icon": "clock_late"
+      },
+      {
+        "term": "a delegation",
+        "ipa": "/ˌdel.ɪˈɡeɪ.ʃən/",
+        "def": "giving part of your authority to another person, in writing",
+        "ar": "تفويض",
+        "arDef": "منح جزء من صلاحيتك لشخص آخر، كتابةً",
+        "icon": "delegate"
+      },
+      {
+        "term": "a forwarding agent",
+        "ipa": "/ˈfɔː.wə.dɪŋ ˈeɪ.dʒənt/",
+        "def": "a company that organises transport for other companies",
+        "ar": "وكيل شحن",
+        "arDef": "شركة تنظّم النقل لشركات أخرى",
+        "icon": "lorry"
+      },
+      {
+        "term": "capacity",
+        "ipa": "/kəˈpæs.ɪ.ti/",
+        "def": "the space or ability a company has reserved for your work",
+        "ar": "طاقة / سعة محجوزة",
+        "arDef": "المساحة أو القدرة التي حجزتها شركة لعملك",
+        "icon": "crate"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "port",
+      "chapter": "Two offers",
+      "chapterAr": "عرضان",
+      "lines": [
+        {
+          "en": "In November, Al-Hasan needed a new forwarding agent for the European routes. Two companies had sent offers, and the differences were real: one was cheaper, one was faster, and the contract would run for two years.",
+          "ar": "في تشرين الثاني، احتاج الحسن إلى وكيل شحن جديد للخطوط الأوروبية. أرسلت شركتان عرضيهما، وكانت الفروق حقيقية: إحداهما أرخص، والأخرى أسرع، والعقد يمتد سنتين.",
+          "cues": [
+            { "at": "forwarding", "icon": "lorry", "label": "a new forwarding agent", "term": true },
+            {
+              "at": "cheaper", "kind": "compare",
+              "a": { "label": "Offer A", "value": "cheaper", "tone": "key" },
+              "b": { "label": "Offer B", "value": "faster", "tone": "key" },
+              "note": "a two-year contract either way"
+            }
+          ]
+        },
+        {
+          "en": "Fadi booked a meeting to decide. Eight people came, with printed copies of both offers.",
+          "ar": "حجز فادي اجتماعاً لاتخاذ القرار. حضر ثمانية أشخاص ومعهم نسخ مطبوعة من العرضين.",
+          "cues": [
+            { "at": "Eight", "icon": "users_group", "label": "8 people, both offers printed" }
+          ]
+        },
+        {
+          "en": "The discussion was excellent. Rami compared the transit times, Huda compared the payment terms, and after fifty minutes the room agreed that the faster company deserved the contract.",
+          "ar": "كان النقاش ممتازاً. قارن رامي أزمنة النقل، وقارنت هدى شروط الدفع، وبعد خمسين دقيقة اتفقت القاعة على أن الشركة الأسرع تستحق العقد.",
+          "cues": [
+            { "at": "agreed", "icon": "handshake", "label": "the room agrees: the faster one", "tone": "good", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "boardroom",
+      "chapter": "Who signs this?",
+      "chapterAr": "من يوقّع هذا؟",
+      "lines": [
+        {
+          "en": "Then someone asked the question that ended everything. \"Who signs this?\"",
+          "ar": "ثم طرح أحدهم السؤال الذي أنهى كل شيء: «من يوقّع هذا؟»",
+          "cues": [
+            { "at": "signs", "icon": "question", "label": "\"who signs this?\"", "tone": "bad", "big": true }
+          ]
+        },
+        {
+          "en": "A contract of that size needed Mr. Tarek's approval, and Mr. Tarek was in Aleppo for the week. His diary was full for a further two weeks after that.",
+          "ar": "كان عقدٌ بهذا الحجم يحتاج إلى موافقة السيد طارق، وكان السيد طارق في حلب طوال الأسبوع. ومفكرته ممتلئة لأسبوعين آخرين بعده.",
+          "cues": [
+            { "at": "approval", "icon": "stamp_ok", "label": "only Mr. Tarek can approve", "tone": "warn", "term": true },
+            { "at": "Aleppo", "icon": "clock_late", "label": "away, then booked for weeks", "tone": "bad" }
+          ]
+        },
+        {
+          "en": "The excellent discussion dissolved into a waiting list. The decision was postponed.",
+          "ar": "تحوّل النقاش الممتاز إلى قائمة انتظار. وتأجّل القرار.",
+          "cues": [
+            { "at": "postponed", "icon": "hold_back", "label": "decision postponed", "tone": "bad", "big": true, "term": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "The cost of waiting",
+      "chapterAr": "ثمن الانتظار",
+      "lines": [
+        {
+          "en": "The faster company, hearing nothing for three weeks, gave the capacity it had reserved to another customer.",
+          "ar": "الشركة الأسرع، إذ لم تسمع شيئاً ثلاثة أسابيع، منحت الطاقة التي كانت قد حجزتها لعميل آخر.",
+          "cues": [
+            { "at": "capacity", "icon": "crate", "label": "reserved capacity given away", "tone": "bad", "big": true, "term": true }
+          ]
+        },
+        {
+          "en": "When the signature finally came, the terms were no longer the ones the meeting had chosen.",
+          "ar": "وحين جاء التوقيع أخيراً، لم تعد الشروط هي التي اختارها الاجتماع.",
+          "cues": [
+            {
+              "at": "terms", "kind": "compare",
+              "a": { "label": "What the meeting chose", "value": "the good terms", "tone": "good" },
+              "b": { "label": "What was finally signed", "value": "worse terms", "tone": "bad" },
+              "note": "three silent weeks in between"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "boardroom",
+      "chapter": "Move the meeting, or move the authority",
+      "chapterAr": "انقل الاجتماع أو انقل الصلاحية",
+      "lines": [
+        {
+          "en": "The lesson reached Mr. Tarek, and he answered it with two rules. The first is a question that must be answered before any decision meeting is booked: will a person with the authority to say yes be in the room?",
+          "ar": "وصل الدرس إلى السيد طارق، فأجاب عنه بقاعدتين. الأولى سؤال يجب الإجابة عنه قبل حجز أي اجتماع قرار: هل سيكون في القاعة شخصٌ يملك صلاحية قول نعم؟",
+          "cues": [
+            { "at": "room", "icon": "meeting_table", "label": "is the yes in the room?", "tone": "key", "big": true }
+          ]
+        },
+        {
+          "en": "If not, move the meeting, or move the authority.",
+          "ar": "وإن لم يكن، فانقل الاجتماع، أو انقل الصلاحية.",
+          "cues": [
+            { "at": "move", "icon": "delegate", "label": "move the meeting, or the authority", "tone": "key" }
+          ]
+        },
+        {
+          "en": "The second rule moved the authority. Lina received a written delegation: in Mr. Tarek's absence, she may approve supplier contracts up to a stated limit, and he reviews her decisions when he returns — after they are made, not before.",
+          "ar": "القاعدة الثانية نقلت الصلاحية. تلقّت لينا تفويضاً مكتوباً: في غياب السيد طارق، يحق لها اعتماد عقود المورّدين حتى سقف محدد، وهو يراجع قراراتها عند عودته — بعد اتخاذها، لا قبله.",
+          "cues": [
+            {
+              "at": "delegation", "kind": "doc", "tone": "good", "docType": "written delegation",
+              "title": "to Lina",
+              "rows": [
+                ["Supplier contracts, in Mr. Tarek's absence", "up to a set limit"],
+                ["Review by Mr. Tarek", "after, not before"]
+              ],
+              "totalLabel": "Signed", "total": "Mr. Tarek"
+            }
+          ]
+        },
+        {
+          "en": "\"A meeting that cannot decide,\" he told the directors, \"can still cost you the thing you were deciding about.\"",
+          "ar": "وقال للمديرين: «الاجتماع العاجز عن القرار قد يكلّفك مع ذلك الشيء الذي كنت تقرر بشأنه.»",
+          "cues": [
+            { "at": "cost", "icon": "profit_loss", "label": "indecision has a price", "tone": "bad", "big": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Before you book a decision meeting, make sure the yes will be in the room. If it cannot be, delegate it — in writing, with a limit, reviewed afterwards.",
+    "ar": "قبل أن تحجز اجتماع قرار، تأكد أن «نعم» ستكون في القاعة. وإن تعذّر ذلك، ففوّضها — كتابةً، وبسقف محدد، وبمراجعة لاحقة.",
+    "icon": "delegate"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "Why did Al-Hasan need the November meeting?", "ar": "لماذا احتاج الحسن إلى اجتماع تشرين الثاني؟" },
+      { "en": "What did the meeting agree after fifty minutes of good discussion?", "ar": "على ماذا اتفق الاجتماع بعد خمسين دقيقة من النقاش الجيد؟" },
+      { "en": "Which question ended the meeting, and why?", "ar": "ما السؤال الذي أنهى الاجتماع، ولماذا؟" },
+      { "en": "What did the delay cost Al-Hasan in the end?", "ar": "ماذا كلّف التأخير الحسنَ في النهاية؟" },
+      { "en": "What question must now be answered before any decision meeting is booked?", "ar": "ما السؤال الذي يجب الإجابة عنه الآن قبل حجز أي اجتماع قرار؟" },
+      { "en": "What exactly did Lina's written delegation allow her to do?", "ar": "ما الذي سمح به تفويض لينا المكتوب بالضبط؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Mr. Tarek reviews Lina's delegated decisions after they are made, not before. What does that order say about trust? Would the delegation still work if he checked each decision first?",
+    "ar": "يراجع السيد طارق قرارات لينا المفوَّضة بعد اتخاذها لا قبله. ماذا يقول هذا الترتيب عن الثقة؟ وهل كان التفويض سينجح لو دقق كل قرار مسبقاً؟"
+  }
+}

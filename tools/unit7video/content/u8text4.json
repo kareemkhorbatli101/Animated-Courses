@@ -1,0 +1,241 @@
+{
+  "id": "u8text4",
+  "kind": "reading",
+  "unit": "Unit 8 · Meetings",
+  "number": "Text 4",
+  "title": "Ten o'clock in which city?",
+  "titleAr": "العاشرة في أي مدينة؟",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "The invitation says: online meeting, Monday, ten o'clock.",
+        "ar": "تقول الدعوة: اجتماع عبر الإنترنت، الاثنين، الساعة العاشرة.",
+        "icon": "video_meet"
+      },
+      {
+        "en": "Damascus and Shanghai are five hours apart.",
+        "ar": "بين دمشق وشنغهاي خمس ساعات.",
+        "icon": "two_clocks"
+      },
+      {
+        "en": "Whose ten o'clock is it?",
+        "ar": "عاشرةُ مَن هي؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "A meeting time without a city is not a time.",
+      "ar": "وقتُ اجتماعٍ بلا مدينة ليس وقتاً."
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "the time difference",
+        "ipa": "/taɪm ˈdɪf.rəns/",
+        "def": "the difference in clock time between two places",
+        "ar": "فرق التوقيت",
+        "arDef": "الفرق في الساعة بين مكانين",
+        "icon": "two_clocks"
+      },
+      {
+        "term": "a calendar invitation",
+        "ipa": "/ˈkæl.ən.dər ˌɪn.vɪˈteɪ.ʃən/",
+        "def": "a file that puts a meeting into someone's electronic diary",
+        "ar": "دعوة تقويم",
+        "arDef": "ملف يُدخل الاجتماع في المفكرة الإلكترونية",
+        "icon": "calendar_fri"
+      },
+      {
+        "term": "a confirmation",
+        "ipa": "/ˌkɒn.fəˈmeɪ.ʃən/",
+        "def": "a short message checking that an arrangement still stands",
+        "ar": "رسالة تأكيد",
+        "arDef": "رسالة قصيرة تتحقق من أن الترتيب ما زال قائماً",
+        "icon": "email_confirm"
+      },
+      {
+        "term": "local time",
+        "ipa": "/ˈləʊ.kəl taɪm/",
+        "def": "the clock time in a particular place",
+        "ar": "التوقيت المحلي",
+        "arDef": "الوقت بحسب ساعة المكان نفسه",
+        "icon": "clock_fast"
+      },
+      {
+        "term": "to take responsibility",
+        "ipa": "/teɪk rɪˌspɒn.sɪˈbɪl.ɪ.ti/",
+        "def": "to say clearly that a mistake was yours",
+        "ar": "يتحمّل المسؤولية",
+        "arDef": "أن تقول بوضوح إن الخطأ خطؤك",
+        "icon": "thanks"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "office_damascus",
+      "chapter": "The invitation",
+      "chapterAr": "الدعوة",
+      "lines": [
+        {
+          "en": "After the June order, Al-Hasan and NorthBridge agreed to hold a short review meeting every month.",
+          "ar": "بعد طلبية حزيران، اتفق الحسن ونورثبريدج على عقد اجتماع مراجعة قصير كل شهر.",
+          "cues": [
+            { "at": "review", "icon": "meeting_table", "label": "a monthly review meeting", "tone": "good" }
+          ]
+        },
+        {
+          "en": "Fadi sent the first invitation by email: \"Online meeting, Monday, at 10:00.\"",
+          "ar": "أرسل فادي الدعوة الأولى بالبريد الإلكتروني: «اجتماع عبر الإنترنت، الاثنين، الساعة ١٠:٠٠.»",
+          "cues": [
+            { "at": "10:00", "icon": "email_doc", "label": "\"Monday, at 10:00\"", "tone": "warn", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "shanghai",
+      "chapter": "Five in the morning",
+      "chapterAr": "الخامسة فجراً",
+      "lines": [
+        {
+          "en": "Shanghai is five hours ahead of Damascus. At ten o'clock Shanghai time — five o'clock in the morning in Damascus — Ms. Chen and two colleagues joined the call and found an empty room.",
+          "ar": "شنغهاي تسبق دمشق بخمس ساعات. وفي العاشرة بتوقيت شنغهاي — الخامسة فجراً في دمشق — انضمت السيدة تشين وزميلان إلى المكالمة فوجدوا غرفة فارغة.",
+          "cues": [
+            {
+              "at": "empty", "kind": "compare", "term": true,
+              "a": { "label": "Shanghai reads it", "value": "10:00 local", "tone": "warn" },
+              "b": { "label": "In Damascus that is", "value": "05:00", "tone": "bad" },
+              "note": "five hours apart, one number"
+            }
+          ]
+        },
+        {
+          "en": "They waited twenty minutes, wrote a short message, and went back to their day.",
+          "ar": "انتظروا عشرين دقيقة، وكتبوا رسالة قصيرة، وعادوا إلى يومهم.",
+          "cues": [
+            { "at": "twenty", "icon": "clock_late", "label": "20 minutes of waiting", "tone": "bad" }
+          ]
+        },
+        {
+          "en": "At ten o'clock Damascus time, Fadi joined the same call, fresh and prepared, and found nobody.",
+          "ar": "وفي العاشرة بتوقيت دمشق، انضم فادي إلى المكالمة نفسها، نشيطاً ومستعداً، فلم يجد أحداً.",
+          "cues": [
+            { "at": "nobody", "icon": "video_meet", "label": "an empty call, twice", "tone": "bad", "big": true }
+          ]
+        },
+        {
+          "en": "His first feeling was honest confusion. His second, as he re-read his own invitation, was a cold little drop in the stomach that every admin officer knows.",
+          "ar": "كان شعوره الأول حيرة صادقة. أما الثاني، وهو يعيد قراءة دعوته، فكان تلك القشعريرة الصغيرة الباردة التي يعرفها كل موظف إداري.",
+          "cues": [
+            { "at": "re-read", "icon": "question", "label": "he re-reads his own words", "tone": "warn" }
+          ]
+        },
+        {
+          "en": "Ten o'clock had meant one thing in Damascus and another in Shanghai, and the invitation had not said which city it belonged to.",
+          "ar": "كانت العاشرة تعني شيئاً في دمشق وشيئاً آخر في شنغهاي، ولم تقل الدعوة لأي مدينة تنتمي.",
+          "cues": [
+            { "at": "city", "icon": "two_clocks", "label": "a time without a city", "tone": "bad", "big": true, "term": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "The call that repaired it",
+      "chapterAr": "المكالمة التي أصلحت الأمر",
+      "lines": [
+        {
+          "en": "Mr. Tarek asked Fadi to repair it personally, and quickly. Fadi telephoned Shanghai that afternoon. He did not hide behind the email.",
+          "ar": "طلب السيد طارق من فادي أن يصلح الأمر بنفسه، وبسرعة. فاتصل فادي بشنغهاي بعد الظهر. ولم يختبئ خلف البريد الإلكتروني.",
+          "cues": [
+            { "at": "telephoned", "icon": "phone_call", "label": "a call, not an email", "tone": "key" }
+          ]
+        },
+        {
+          "en": "\"The mistake was mine,\" he said. \"I wrote a time without a city. Thank you for waiting twenty minutes at five in the morning — that was more patience than my invitation deserved.\"",
+          "ar": "قال: «الخطأ خطئي. كتبت وقتاً بلا مدينة. شكراً لانتظاركم عشرين دقيقة في الخامسة فجراً — فذلك صبرٌ أكبر مما تستحقه دعوتي.»",
+          "cues": [
+            { "at": "mine", "icon": "thanks", "label": "\"the mistake was mine\"", "tone": "good", "big": true, "term": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "boardroom",
+      "chapter": "A time with a city",
+      "chapterAr": "وقتٌ له مدينة",
+      "lines": [
+        {
+          "en": "The meeting was rebuilt for Thursday, and the new invitation looked different. It gave the time twice — eleven o'clock Damascus, four o'clock Shanghai — and it carried a calendar file that put the meeting into each person's diary at the correct local hour.",
+          "ar": "أُعيد ترتيب الاجتماع ليوم الخميس، وبدت الدعوة الجديدة مختلفة. ذكرت الوقت مرتين — الحادية عشرة بتوقيت دمشق، والرابعة بتوقيت شنغهاي — وحملت ملف تقويم يُدخل الاجتماع في مفكرة كل شخص بساعته المحلية الصحيحة.",
+          "cues": [
+            {
+              "at": "twice", "kind": "doc", "tone": "good", "docType": "the new invitation",
+              "title": "Thursday review",
+              "rows": [
+                ["Damascus", "11:00"],
+                ["Shanghai", "16:00"],
+                ["Calendar file attached", "correct local hour"]
+              ],
+              "totalLabel": "Confirmation sent", "total": "the day before"
+            }
+          ]
+        },
+        {
+          "en": "The day before, Fadi sent a one-line confirmation, and Shanghai replied with one word.",
+          "ar": "وقبل الاجتماع بيوم، أرسل فادي تأكيداً من سطر واحد، فردّت شنغهاي بكلمة واحدة.",
+          "cues": [
+            { "at": "confirmation", "icon": "email_confirm", "label": "one line out, one word back", "tone": "good", "term": true }
+          ]
+        },
+        {
+          "en": "The monthly reviews have run on time ever since. The rule on the admin checklist is eleven words long: a meeting time without a city is not a time.",
+          "ar": "ومنذ ذلك الحين، تجري المراجعات الشهرية في موعدها. والقاعدة في قائمة الإدارة قصيرة: وقتُ اجتماعٍ بلا مدينة ليس وقتاً.",
+          "cues": [
+            { "at": "rule", "icon": "two_clocks", "label": "a time without a city is not a time", "tone": "good", "big": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Write every meeting time in both cities, attach the calendar file, and confirm the day before. And when the mistake is yours, say so by voice, not by email.",
+    "ar": "اكتب وقت كل اجتماع بتوقيت المدينتين، وأرفق ملف التقويم، وأكّد قبل الموعد بيوم. وإذا كان الخطأ خطأك، فقله بصوتك لا ببريدك.",
+    "icon": "two_clocks"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What did Fadi's first invitation say, and what important thing was missing?", "ar": "ماذا قالت دعوة فادي الأولى، وما الشيء المهم الذي كان ناقصاً؟" },
+      { "en": "What happened at five o'clock in the morning, Damascus time?", "ar": "ماذا حدث في الخامسة فجراً بتوقيت دمشق؟" },
+      { "en": "How did Fadi discover the mistake?", "ar": "كيف اكتشف فادي الخطأ؟" },
+      { "en": "How did Fadi apologise, and why was the telephone better than an email here?", "ar": "كيف اعتذر فادي، ولماذا كان الهاتف أفضل من البريد الإلكتروني هنا؟" },
+      { "en": "What two things made the new invitation different?", "ar": "ما الأمران اللذان جعلا الدعوة الجديدة مختلفة؟" },
+      { "en": "What is the rule now on the admin checklist?", "ar": "ما القاعدة الموجودة الآن في قائمة التحقق الإدارية؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Ms. Chen's team waited twenty minutes at five in the morning and stayed polite. Should the stronger partner in a relationship say something when the other side wastes its time, or stay silent the first time? Where is the line?",
+    "ar": "انتظر فريق السيدة تشين عشرين دقيقة في الخامسة فجراً وبقي مهذباً. هل ينبغي للشريك الأقوى في العلاقة أن يقول شيئاً عندما يهدر الطرف الآخر وقته، أم يصمت في المرة الأولى؟ أين يقع الحد؟"
+  }
+}

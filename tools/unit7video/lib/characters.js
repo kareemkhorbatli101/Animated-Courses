@@ -49,6 +49,26 @@
       shirt: '#fffaf2', jacket: '#a33d5e', jacketDark: '#7a2b45', tie: null,
       style: 'long', beard: false, glasses: false, earring: true
     },
+    tarek: {
+      skin: '#d2a378', skinShade: '#b58557', hair: '#8a8683', hairLight: '#a5a19d',
+      shirt: '#f4f6f9', jacket: '#3b3f4a', jacketDark: '#2a2d35', tie: '#7b2d43',
+      style: 'short', beard: true, glasses: false
+    },
+    fadi: {
+      skin: '#dcae84', skinShade: '#c09160', hair: '#2a1f16', hairLight: '#3f3022',
+      shirt: '#f2f7f1', jacket: '#466a52', jacketDark: '#32503c', tie: null,
+      style: 'short', beard: false, glasses: true
+    },
+    mansour: {
+      skin: '#c99a6b', skinShade: '#ab7c4e', hair: '#231a12', hairLight: '#38291a',
+      shirt: '#fbf7ef', jacket: '#8a6d3b', jacketDark: '#67512b', tie: null,
+      style: 'short', beard: true, glasses: false
+    },
+    kamau: {
+      skin: '#8f5f3f', skinShade: '#774c31', hair: '#14100c', hairLight: '#241b13',
+      shirt: '#eef4f6', jacket: '#2f5d68', jacketDark: '#21444d', tie: '#c9893f',
+      style: 'short', beard: false, glasses: true
+    },
     bilal: {
       skin: '#c08f60', skinShade: '#a37448', hair: '#1c1510', hairLight: '#2f241a',
       shirt: '#f0d9a8', jacket: '#7a6134', jacketDark: '#5a4724', tie: null,

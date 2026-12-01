@@ -1,0 +1,262 @@
+{
+  "id": "u8conv5",
+  "kind": "dialogue",
+  "mode": "inPerson",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 8 · Meetings",
+  "number": "Conversation 5",
+  "title": "What would make it a bad idea?",
+  "titleAr": "ما الذي يجعلها فكرة سيئة؟",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "face to face · over lunch in Dubai",
+  "settingAr": "وجهاً لوجه · على الغداء في دبي",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "rami": {
+      "name": "Rami",
+      "role": "Import Manager, Bashak",
+      "roleAr": "مدير الاستيراد، بشاك",
+      "place": "Dubai",
+      "placeAr": "دبي",
+      "backdrop": "shanghai",
+      "side": "left",
+      "look": "rami",
+      "color": "#2bb3a3",
+      "voice": "en-US-GuyNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    },
+    "mansour": {
+      "name": "Mr. Mansour",
+      "role": "Gulf Star Trading",
+      "roleAr": "غلف ستار للتجارة",
+      "place": "Dubai",
+      "placeAr": "دبي",
+      "backdrop": "shanghai",
+      "side": "right",
+      "look": "mansour",
+      "color": "#d9a03a",
+      "voice": "en-US-RogerNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "In September, Mr. Mansour said yes to opening a showroom. It is December, and there is no showroom.",
+        "ar": "في أيلول، قال السيد منصور نعم لافتتاح صالة عرض. نحن في كانون الأول، ولا صالة عرض.",
+        "icon": "shop"
+      },
+      {
+        "en": "Every email receives the same friendly answer: soon.",
+        "ar": "كل بريد يتلقى الجواب الودود نفسه: قريباً.",
+        "icon": "email_doc"
+      },
+      {
+        "en": "Listen for the question that finally gets the real answer.",
+        "ar": "استمع إلى السؤال الذي يصل أخيراً إلى الجواب الحقيقي.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "A fast yes with no questions is a warning, not a victory.",
+      "ar": "النعم السريعة بلا أسئلة إنذارٌ لا انتصار."
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I did not bring the contract.",
+        "def": "signalling that this talk is not a confrontation",
+        "ar": "لم أُحضر العقد.",
+        "arDef": "إشارة إلى أن هذا الحديث ليس مواجهة",
+        "icon": "contract"
+      },
+      {
+        "term": "Let me ask a different question.",
+        "def": "changing the question when the old one gets nowhere",
+        "ar": "دعني أطرح سؤالاً مختلفاً.",
+        "arDef": "تغيير السؤال حين لا يُوصل القديم إلى شيء",
+        "icon": "question"
+      },
+      {
+        "term": "What would make it a bad idea right now?",
+        "def": "inviting the objection instead of demanding a date",
+        "ar": "ما الذي يجعلها فكرة سيئة الآن؟",
+        "arDef": "دعوة الاعتراض بدلاً من المطالبة بموعد",
+        "icon": "question"
+      },
+      {
+        "term": "The risk sits entirely with me.",
+        "def": "naming who carries the cost if things go wrong",
+        "ar": "الخطر يقع عليّ وحدي.",
+        "arDef": "تسمية من يتحمّل الكلفة إذا ساءت الأمور",
+        "icon": "shield"
+      },
+      {
+        "term": "Let us share it.",
+        "def": "moving the risk so the promise can be kept",
+        "ar": "فلنتقاسمه.",
+        "arDef": "نقل جزء من الخطر حتى يمكن الوفاء بالوعد",
+        "icon": "handshake"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "rami",
+      "en": "Mr. Mansour, I did not bring the contract to lunch, and I am not going to ask you when the showroom opens.",
+      "ar": "سيد منصور، لم أُحضر العقد إلى الغداء، ولن أسألك متى تفتتح صالة العرض.",
+      "mood": "warm",
+      "phrase": "I did not bring the contract.",
+      "cues": [
+        { "at": "contract", "icon": "contract", "label": "no contract on the table", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "mansour",
+      "en": "I was expecting that question.",
+      "ar": "كنت أتوقع ذلك السؤال.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "expecting", "icon": "question", "label": "braced for pressure", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "I have asked it four times by email and received the same friendly answer. So let me ask a different one. What would make a showroom a bad idea right now?",
+      "ar": "سألته أربع مرات بالبريد وتلقيت الجواب الودود نفسه. فدعني أطرح سؤالاً مختلفاً: ما الذي يجعل صالة العرض فكرة سيئة الآن؟",
+      "mood": "warm",
+      "phrase": "What would make it a bad idea right now?",
+      "cues": [
+        { "at": "different", "icon": "question", "label": "a different kind of question", "tone": "key", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "mansour",
+      "en": "That is a fairer question. Honestly? The rent. Showroom space in our district has nearly doubled since we signed.",
+      "ar": "هذا سؤال أكثر إنصافاً. بصراحة؟ الإيجار. فأسعار صالات العرض في منطقتنا كادت تتضاعف منذ أن وقّعنا.",
+      "mood": "concerned",
+      "cues": [
+        {
+          "at": "doubled", "kind": "compare",
+          "a": { "label": "Rent at signing", "value": "affordable", "tone": "good" },
+          "b": { "label": "Rent today", "value": "nearly ×2", "tone": "bad" },
+          "note": "the world changed after the yes"
+        }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "Doubled. And the product line is still new in your market, so you would be paying that rent against sales you cannot yet predict.",
+      "ar": "تضاعف. والمنتج ما زال جديداً في سوقكم، أي أنك ستدفع ذلك الإيجار مقابل مبيعات لا يمكنك التنبؤ بها بعد.",
+      "mood": "warm",
+      "cues": [
+        { "at": "predict", "icon": "profit_loss", "label": "rent vs unpredictable sales", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "mansour",
+      "en": "Exactly. The risk sits entirely with me, and it is a larger risk than it was in September.",
+      "ar": "تماماً. الخطر يقع عليّ وحدي، وهو اليوم أكبر مما كان في أيلول.",
+      "mood": "concerned",
+      "phrase": "The risk sits entirely with me.",
+      "cues": [
+        { "at": "entirely", "icon": "shield", "label": "all the risk on one side", "tone": "bad", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "Why did you not say this in the signing meeting?",
+      "ar": "لماذا لم تقل هذا في اجتماع التوقيع؟",
+      "mood": "neutral",
+      "cues": [
+        { "at": "signing", "icon": "meeting_table", "label": "why silent in the room?", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "mansour",
+      "en": "Both teams were in the room. Saying no to a clause your partner clearly cares about, in front of eight people, is not easy. It was simpler to say it should be possible.",
+      "ar": "كان الفريقان في القاعة. وقول لا لبندٍ يهتم به شريكك بوضوح، أمام ثمانية أشخاص، ليس سهلاً. كان الأبسط أن أقول إنه ممكن.",
+      "mood": "concerned",
+      "cues": [
+        { "at": "eight", "icon": "users_group", "label": "a no is hard in front of eight", "tone": "warn", "big": true }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "I understand that better than you might think. So — if the risk is the problem, let us share it. Al-Hasan pays half the rent for six months, and we review it together when the sales figures arrive.",
+      "ar": "أفهم ذلك أكثر مما تظن. إذن — إن كان الخطر هو المشكلة، فلنتقاسمه. يدفع الحسن نصف الإيجار ستة أشهر، ونراجع الأمر معاً عندما تصل أرقام المبيعات.",
+      "mood": "warm",
+      "phrase": "Let us share it.",
+      "cues": [
+        {
+          "at": "share", "kind": "doc", "tone": "good", "docType": "the redesigned clause",
+          "title": "agreed over coffee",
+          "rows": [
+            ["Al-Hasan pays half the rent", "6 months"],
+            ["Review together", "when sales figures arrive"]
+          ],
+          "totalLabel": "Showroom opens", "total": "February"
+        }
+      ]
+    },
+    {
+      "sp": "mansour",
+      "en": "Half for six months changes the arithmetic completely. I could open in February.",
+      "ar": "النصف لستة أشهر يغيّر الحساب كلياً. أستطيع الافتتاح في شباط.",
+      "mood": "warm",
+      "cues": [
+        { "at": "February", "icon": "shop", "label": "February becomes possible", "tone": "good", "big": true }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "Then let us write that down this afternoon, while we both remember it the same way.",
+      "ar": "فلنكتب ذلك بعد الظهر إذن، ما دمنا نتذكره بالطريقة نفسها.",
+      "mood": "warm",
+      "cues": [
+        { "at": "write", "icon": "log_list", "label": "in writing, while memories match", "tone": "good" }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "When a promise keeps sliding, stop asking when and ask what would make it a bad idea. The real obstacle appears — and an obstacle can be shared.",
+    "ar": "عندما يستمر وعدٌ في التأجيل، كفّ عن سؤال «متى» واسأل «ما الذي يجعله فكرة سيئة». عندها يظهر العائق الحقيقي — والعائق يمكن تقاسمه.",
+    "icon": "question"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What two things does Rami say he will not do at lunch?", "ar": "ما الأمران اللذان قال رامي إنه لن يفعلهما على الغداء؟" },
+      { "en": "What question does he ask instead, and why is it better?", "ar": "ما السؤال الذي طرحه بدلاً من ذلك، ولماذا هو أفضل؟" },
+      { "en": "What is Mr. Mansour's real reason for the delay?", "ar": "ما السبب الحقيقي للتأخير عند السيد منصور؟" },
+      { "en": "Why did Mr. Mansour not give that reason in the signing meeting?", "ar": "لماذا لم يذكر السيد منصور ذلك السبب في اجتماع التوقيع؟" },
+      { "en": "What solution do they agree, and what does Rami want to do that same afternoon?", "ar": "ما الحل الذي اتفقا عليه، وما الذي أراد رامي فعله في ذلك المساء نفسه؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is a supplier whose partner keeps saying soon about a promise in their contract. Student B has a real reason they have not said aloud. Student A must find it by asking questions, not by quoting the contract.",
+    "ar": "الطالب (أ) مورّد يماطل شريكه بكلمة «قريباً» في وعدٍ وارد في عقدهما. والطالب (ب) لديه سبب حقيقي لم يقله بصوت عالٍ. على الطالب (أ) أن يكتشفه بالأسئلة، لا بالاستشهاد بالعقد."
+  }
+}

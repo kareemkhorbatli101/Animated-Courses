@@ -1,0 +1,261 @@
+{
+  "id": "u8text1",
+  "kind": "reading",
+  "unit": "Unit 8 · Meetings",
+  "number": "Text 1",
+  "title": "Ninety minutes, nothing agreed",
+  "titleAr": "تسعون دقيقة دون أي اتفاق",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A new partner wants a first meeting. Eight people join the video call.",
+        "ar": "شريكٌ جديد يريد اجتماعاً أول. ثمانية أشخاص ينضمون إلى المكالمة المرئية.",
+        "icon": "users_group"
+      },
+      {
+        "en": "There is no agenda.",
+        "ar": "لا يوجد جدول أعمال.",
+        "icon": "agenda"
+      },
+      {
+        "en": "What do you think happens in the next ninety minutes?",
+        "ar": "ماذا تتوقع أن يحدث خلال التسعين دقيقة التالية؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Everybody was friendly. Everybody was polite. And nothing — nothing at all — was agreed.",
+      "ar": "كان الجميع ودودين. وكان الجميع مهذبين. ولم يُتَّفق على شيء — لا شيء على الإطلاق."
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "a distributor",
+        "ipa": "/dɪˈstrɪb.jə.tər/",
+        "def": "a company that sells another company's products in a market",
+        "ar": "موزّع",
+        "arDef": "شركة تبيع منتجات شركة أخرى في سوق معيّنة",
+        "icon": "shop"
+      },
+      {
+        "term": "an agenda",
+        "ipa": "/əˈdʒen.də/",
+        "def": "a list of the things a meeting will talk about, in order",
+        "ar": "جدول أعمال",
+        "arDef": "قائمة بالأمور التي سيناقشها الاجتماع، مرتبةً",
+        "icon": "agenda"
+      },
+      {
+        "term": "a trial order",
+        "ipa": "/ˈtraɪəl ˈɔː.dər/",
+        "def": "a small first order that tests a new partner or market",
+        "ar": "طلبية تجريبية",
+        "arDef": "طلبية أولى صغيرة لاختبار شريك جديد أو سوق جديدة",
+        "icon": "crate"
+      },
+      {
+        "term": "next steps",
+        "ipa": "/nekst steps/",
+        "def": "the things each person must do after the meeting",
+        "ar": "الخطوات التالية",
+        "arDef": "ما يجب أن يفعله كل شخص بعد الاجتماع",
+        "icon": "schedule"
+      },
+      {
+        "term": "a result",
+        "ipa": "/rɪˈzʌlt/",
+        "def": "what a meeting actually produces — a decision, a plan, an order",
+        "ar": "نتيجة",
+        "arDef": "ما ينتجه الاجتماع فعلاً — قرار أو خطة أو طلبية",
+        "icon": "approve"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "shanghai",
+      "chapter": "A new partner calls",
+      "chapterAr": "شريكٌ جديد يتصل",
+      "lines": [
+        {
+          "en": "After the success with NorthBridge, other companies began to call. One of them was Gulf Star Trading, a large distributor in Dubai.",
+          "ar": "بعد النجاح مع نورثبريدج، بدأت شركات أخرى بالاتصال. إحداها كانت غلف ستار للتجارة، وهي موزّع كبير في دبي.",
+          "cues": [
+            { "at": "NorthBridge", "icon": "handshake", "label": "after the NorthBridge success", "tone": "good" },
+            { "at": "Gulf", "icon": "shop", "label": "Gulf Star Trading · Dubai", "term": true }
+          ]
+        },
+        {
+          "en": "Mr. Mansour, its commercial director, wanted to represent Al-Hasan products in the Gulf. A first video meeting was arranged for Monday morning.",
+          "ar": "أراد السيد منصور، مديرها التجاري، أن يمثّل منتجات الحسن في الخليج. فرُتِّب اجتماع مرئي أول لصباح الاثنين.",
+          "cues": [
+            { "at": "Mansour", "icon": "buyer", "label": "Mr. Mansour · commercial director" },
+            { "at": "video", "icon": "video_meet", "label": "first video meeting · Monday", "tone": "key" }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "Ninety friendly minutes",
+      "chapterAr": "تسعون دقيقة ودّية",
+      "lines": [
+        {
+          "en": "Nobody sent an agenda. Mr. Tarek thought Fadi had sent one; Fadi thought the meeting was just an introduction.",
+          "ar": "لم يرسل أحد جدول أعمال. ظنّ السيد طارق أن فادي أرسله، وظنّ فادي أن الاجتماع مجرد تعارف.",
+          "cues": [
+            { "at": "Nobody", "icon": "agenda", "label": "no agenda sent", "tone": "bad", "big": true, "term": true },
+            { "at": "thought", "icon": "question", "label": "each thought the other had", "tone": "warn" }
+          ]
+        },
+        {
+          "en": "Eight people joined the call: four from Damascus and four from Dubai.",
+          "ar": "انضم إلى المكالمة ثمانية أشخاص: أربعة من دمشق وأربعة من دبي.",
+          "cues": [
+            { "at": "Eight", "icon": "users_group", "label": "8 people on the call", "tone": "warn" }
+          ]
+        },
+        {
+          "en": "The meeting lasted ninety minutes. They talked about prices, then about shipping, then about the history of both companies, then about football, then about prices again.",
+          "ar": "استمر الاجتماع تسعين دقيقة. تحدثوا عن الأسعار، ثم عن الشحن، ثم عن تاريخ الشركتين، ثم عن كرة القدم، ثم عن الأسعار مجدداً.",
+          "cues": [
+            {
+              "at": "ninety", "kind": "doc", "tone": "warn", "docType": "ninety minutes",
+              "title": "what was discussed",
+              "rows": [
+                ["Prices, then shipping, then history", "no decision"],
+                ["Football, then prices again", "no decision"]
+              ],
+              "totalLabel": "Decisions made", "total": "0"
+            }
+          ]
+        },
+        {
+          "en": "Everybody was polite and friendly. When the call ended, Mr. Mansour said, \"Excellent. Let's talk again soon.\"",
+          "ar": "كان الجميع مهذبين وودودين. وعندما انتهت المكالمة قال السيد منصور: «ممتاز. لنتحدث مجدداً قريباً.»",
+          "cues": [
+            { "at": "soon", "icon": "handshake", "label": "\"let's talk again soon\"", "tone": "warn", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "What did we agree?",
+      "chapterAr": "على ماذا اتفقنا؟",
+      "lines": [
+        {
+          "en": "That afternoon, Mr. Tarek asked Lina a simple question: \"So what did we agree?\"",
+          "ar": "بعد الظهر، سأل السيد طارق لينا سؤالاً بسيطاً: «إذن، على ماذا اتفقنا؟»",
+          "cues": [
+            { "at": "agree", "icon": "question", "label": "\"so what did we agree?\"", "tone": "key", "big": true }
+          ]
+        },
+        {
+          "en": "Lina looked at her notes for a long moment. \"Nothing,\" she said. \"No quantities, no territory, no prices, no dates. We agreed to talk again. That is all.\"",
+          "ar": "نظرت لينا في ملاحظاتها لحظة طويلة. ثم قالت: «لا شيء. لا كميات، ولا منطقة، ولا أسعار، ولا تواريخ. اتفقنا على أن نتحدث مجدداً. هذا كل شيء.»",
+          "cues": [
+            { "at": "Nothing", "icon": "block_rule", "label": "nothing agreed", "tone": "bad", "big": true }
+          ]
+        },
+        {
+          "en": "Ninety minutes, multiplied by eight busy people, is twelve working hours — a day and a half of company time, spent on a pleasant conversation with no result.",
+          "ar": "تسعون دقيقة مضروبة بثمانية أشخاص مشغولين تساوي اثنتي عشرة ساعة عمل — يوم ونصف من وقت الشركة، أُنفق على حديث لطيف بلا نتيجة.",
+          "cues": [
+            {
+              "at": "twelve", "kind": "compare",
+              "a": { "label": "On the clock", "value": "90 min", "tone": "warn" },
+              "b": { "label": "Company time spent", "value": "12 hours", "tone": "bad" },
+              "note": "ninety minutes × eight people"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "boardroom",
+      "chapter": "The second meeting",
+      "chapterAr": "الاجتماع الثاني",
+      "lines": [
+        {
+          "en": "Lina prepared the second meeting differently. She sent a one-page agenda two days before: four points, twenty-five minutes, and a name next to each point.",
+          "ar": "حضّرت لينا الاجتماع الثاني بطريقة مختلفة. أرسلت جدول أعمال من صفحة واحدة قبل يومين: أربع نقاط، وخمس وعشرون دقيقة، واسم بجانب كل نقطة.",
+          "cues": [
+            { "at": "agenda", "icon": "agenda", "label": "one page, two days before", "tone": "key", "big": true, "term": true }
+          ]
+        },
+        {
+          "en": "Point one: which products, which markets. Point two: a trial order. Point three: prices and payment terms. Point four: next steps, with dates.",
+          "ar": "النقطة الأولى: أي منتجات وأي أسواق. الثانية: طلبية تجريبية. الثالثة: الأسعار وشروط الدفع. الرابعة: الخطوات التالية مع التواريخ.",
+          "cues": [
+            {
+              "at": "Point", "kind": "doc", "tone": "key", "docType": "agenda",
+              "title": "25 minutes · 4 points",
+              "rows": [
+                ["1 · Which products, which markets", "Lina"],
+                ["2 · A trial order", "Mr. Mansour"],
+                ["3 · Prices and payment terms", "Lina"],
+                ["4 · Next steps, with dates", "all"]
+              ],
+              "totalLabel": "Sent", "total": "2 days before"
+            }
+          ]
+        },
+        {
+          "en": "The second meeting took twenty-four minutes. At the end of it, Gulf Star had agreed a trial order of two hundred tonnes, and everyone knew who would do what, and by when.",
+          "ar": "استغرق الاجتماع الثاني أربعاً وعشرين دقيقة. وفي نهايته، وافقت غلف ستار على طلبية تجريبية من مئتي طن، وعرف الجميع من سيفعل ماذا، وفي أي موعد.",
+          "cues": [
+            { "at": "twenty-four", "icon": "clock_fast", "label": "24 minutes", "tone": "good" },
+            { "at": "trial", "icon": "crate", "label": "200-tonne trial order agreed", "tone": "good", "big": true, "term": true }
+          ]
+        },
+        {
+          "en": "\"The meeting,\" Lina told the team afterwards, \"starts before the meeting.\"",
+          "ar": "وقالت لينا للفريق بعد ذلك: «الاجتماع يبدأ قبل الاجتماع.»",
+          "cues": [
+            { "at": "starts", "icon": "meeting_table", "label": "the meeting starts before the meeting", "tone": "good", "big": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "A meeting without an agenda produces conversation. A meeting with four points, a time limit and a name on each point produces an order.",
+    "ar": "الاجتماع بلا جدول أعمال يُنتج حديثاً. أما الاجتماع بأربع نقاط وحدٍّ زمني واسمٍ على كل نقطة فيُنتج طلبية.",
+    "icon": "agenda"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "Why did Gulf Star Trading contact Al-Hasan?", "ar": "لماذا اتصلت غلف ستار للتجارة بالحسن؟" },
+      { "en": "Why did nobody send an agenda for the first meeting?", "ar": "لماذا لم يرسل أحد جدول أعمال للاجتماع الأول؟" },
+      { "en": "What did the first meeting actually agree?", "ar": "على ماذا اتفق الاجتماع الأول فعلياً؟" },
+      { "en": "How does Lina calculate the real cost of the first meeting?", "ar": "كيف حسبت لينا التكلفة الحقيقية للاجتماع الأول؟" },
+      { "en": "What four points were on Lina's agenda for the second meeting?", "ar": "ما النقاط الأربع في جدول أعمال لينا للاجتماع الثاني؟" },
+      { "en": "What did the second meeting achieve, and how long did it take?", "ar": "ماذا حقق الاجتماع الثاني، وكم استغرق؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Some people say a first meeting with a new partner should have no agenda, because its job is only to build trust. Do you agree? When is a free conversation useful, and when is it a waste of twelve working hours?",
+    "ar": "يقول بعض الناس إن الاجتماع الأول مع شريك جديد لا يحتاج إلى جدول أعمال، لأن هدفه بناء الثقة فقط. هل توافق؟ متى يكون الحديث الحر مفيداً، ومتى يكون هدراً لاثنتي عشرة ساعة عمل؟"
+  }
+}

@@ -132,6 +132,21 @@ var SKY = {
     '<rect x="710" y="150" width="34" height="112"/><rect x="800" y="150" width="34" height="112"/>' +
     '<rect x="270" y="262" width="660" height="14"/>' +
     '<rect x="80" y="200" width="120" height="68"/><rect x="1000" y="190" width="130" height="78"/>' +
+    '</g></svg>',
+  boardroom:
+    '<svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax meet">' +
+    '<g fill="currentColor">' +
+    '<rect x="0" y="282" width="1200" height="18"/>' +
+    '<rect x="500" y="40" width="200" height="120" rx="8"/>' +
+    '<rect x="540" y="160" width="120" height="10"/>' +
+    '<ellipse cx="600" cy="236" rx="420" ry="28"/>' +
+    '<rect x="180" y="236" width="840" height="34"/>' +
+    '<rect x="150" y="196" width="46" height="74" rx="10"/>' +
+    '<rect x="320" y="188" width="46" height="60" rx="10"/>' +
+    '<rect x="470" y="184" width="46" height="54" rx="10"/>' +
+    '<rect x="684" y="184" width="46" height="54" rx="10"/>' +
+    '<rect x="834" y="188" width="46" height="60" rx="10"/>' +
+    '<rect x="1004" y="196" width="46" height="74" rx="10"/>' +
     '</g></svg>'
 };
 
@@ -407,7 +422,7 @@ function init(tl) {
       host.querySelector('.sky').innerHTML =
         SKY[String(s.backdrop || s.place).toLowerCase()] || SKY.shanghai;
       host.querySelector('.sky').style.color = s.color;
-      var phone = tl.meta.mode !== 'inPerson';
+      var phone = (tl.meta.mode || 'phone') === 'phone';
       host.querySelector('.fig').innerHTML = '<svg viewBox="0 30 400 430">' +
         CHAR.build(s.look) + (phone ? handset(side, s.look) : '') + '</svg>';
       host.querySelector('.plate .nm').textContent = s.name;
@@ -427,7 +442,20 @@ function init(tl) {
     $('#clDots').innerHTML = dots;
     E.clDots = [].slice.call($('#clDots').children);
     E.clArc = $('#clArc');
-    if (tl.meta.mode === 'inPerson') E.callLink.style.display = 'none';
+    if (tl.meta.mode === 'inPerson' || tl.meta.mode === 'meeting') {
+      E.callLink.style.display = 'none';
+    }
+    /* meeting mode: the colleagues who are in the room but not speaking */
+    if (tl.meta.mode === 'meeting' && tl.meta.extras && tl.meta.extras.length) {
+      E.extras = $('#extras');
+      E.extras.style.display = 'flex';
+      E.extras.innerHTML = '<span class="cap">also in the room</span>' +
+        tl.meta.extras.map(function (x) {
+          return '<div class="ex"><div class="av"><svg viewBox="112 104 176 176">' +
+            CHAR.build(x.look) + '</svg></div><span class="nm">' + esc(x.name) +
+            '</span></div>';
+        }).join('');
+    }
   }
   E.railData = buildRail(tl);
   window.__ready = true;

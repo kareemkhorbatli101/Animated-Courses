@@ -1,0 +1,263 @@
+{
+  "id": "u8conv6",
+  "kind": "dialogue",
+  "mode": "inPerson",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 8 · Meetings",
+  "number": "Conversation 6",
+  "title": "Do I need to be in this one?",
+  "titleAr": "هل يلزم أن أحضر هذا الاجتماع؟",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "face to face · the Damascus head office",
+  "settingAr": "وجهاً لوجه · الإدارة العامة في دمشق",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "huda": {
+      "name": "Huda",
+      "role": "Accountant, head office",
+      "roleAr": "محاسبة، الإدارة العامة",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "damascus",
+      "side": "left",
+      "look": "huda",
+      "color": "#8a6bbf",
+      "voice": "en-US-JennyNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-AmanyNeural",
+      "arRate": "-4%"
+    },
+    "fadi": {
+      "name": "Fadi",
+      "role": "Admin, head office",
+      "roleAr": "الإدارة، المكتب الرئيسي",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "boardroom",
+      "side": "right",
+      "look": "fadi",
+      "color": "#5ea9f0",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Huda has sat through four hours of the Thursday meeting this month.",
+        "ar": "جلست هدى أربع ساعات في اجتماع الخميس هذا الشهر.",
+        "icon": "clock_late"
+      },
+      {
+        "en": "In those four hours, she spoke for about six minutes.",
+        "ar": "وفي تلك الساعات الأربع، تكلمت نحو ست دقائق.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for how she declines the invitation without declining her colleague.",
+        "ar": "استمع كيف تعتذر عن الدعوة دون أن ترفض زميلها.",
+        "icon": "thanks"
+      }
+    ],
+    "teaser": {
+      "en": "Does this person need to speak — or only need to know?",
+      "ar": "هل يحتاج هذا الشخص إلى أن يتكلم — أم فقط إلى أن يعرف؟"
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "May I ask you something without sounding rude?",
+        "def": "opening a sensitive question gently",
+        "ar": "هل لي أن أسألك شيئاً دون أن أبدو فظة؟",
+        "arDef": "افتتاح سؤال حساس بلطف",
+        "icon": "question"
+      },
+      {
+        "term": "Do I need to be in this one?",
+        "def": "questioning an invitation, not the meeting itself",
+        "ar": "هل يلزم أن أحضر هذا الاجتماع؟",
+        "arDef": "التشكيك في الدعوة لا في الاجتماع نفسه",
+        "icon": "meeting_table"
+      },
+      {
+        "term": "Send me the written update.",
+        "def": "offering the lighter channel instead of attendance",
+        "ar": "أرسل لي التحديث المكتوب.",
+        "arDef": "اقتراح القناة الأخف بدلاً من الحضور",
+        "icon": "statement"
+      },
+      {
+        "term": "Telephone me and I will come up.",
+        "def": "staying available while skipping the meeting",
+        "ar": "اتصل بي وسأصعد فوراً.",
+        "arDef": "البقاء جاهزاً مع الاعتذار عن الحضور",
+        "icon": "phone_call"
+      },
+      {
+        "term": "Does this person need to speak, or only to know?",
+        "def": "the one-question test for every invitation list",
+        "ar": "هل يحتاج هذا الشخص إلى أن يتكلم أم فقط إلى أن يعرف؟",
+        "arDef": "اختبار السؤال الواحد لكل قائمة مدعوين",
+        "icon": "users_group"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "huda",
+      "en": "Fadi, you have invited me to the Thursday operations meeting again. May I ask you something without sounding rude?",
+      "ar": "فادي، لقد دعوتني مجدداً إلى اجتماع العمليات يوم الخميس. هل لي أن أسألك شيئاً دون أن أبدو فظة؟",
+      "mood": "warm",
+      "phrase": "May I ask you something without sounding rude?",
+      "cues": [
+        { "at": "rude", "icon": "question", "label": "a gentle opening", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "You may ask me anything, and it will not sound rude.",
+      "ar": "اسأليني ما تشائين، ولن يبدو ذلك فظاً.",
+      "mood": "warm",
+      "cues": [
+        { "at": "anything", "icon": "thanks", "label": "the door is open", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "Do I need to be in this one? I attended the last four. In four hours, I spoke for about six minutes.",
+      "ar": "هل يلزم أن أحضر هذا الاجتماع؟ حضرت الاجتماعات الأربعة الماضية. وفي أربع ساعات، تكلمت نحو ست دقائق.",
+      "mood": "brisk",
+      "phrase": "Do I need to be in this one?",
+      "cues": [
+        {
+          "at": "four", "kind": "compare", "term": true,
+          "a": { "label": "Hours attended", "value": "4 h", "tone": "bad" },
+          "b": { "label": "Minutes speaking", "value": "6 min", "tone": "warn" },
+          "note": "one month of Thursdays"
+        }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "I invite you because the payments question sometimes comes up.",
+      "ar": "أدعوك لأن مسألة المدفوعات تُطرح أحياناً.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "sometimes", "icon": "question", "label": "\"sometimes comes up\"", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "It does, and when it does I am glad to be there. But it came up once in four weeks. The other three weeks I listened to delivery reports from Homs.",
+      "ar": "صحيح، وعندما تُطرح يسرّني أن أكون حاضرة. لكنها طُرحت مرة واحدة في أربعة أسابيع. وفي الأسابيع الثلاثة الأخرى استمعت إلى تقارير تسليم من حمص.",
+      "mood": "brisk",
+      "cues": [
+        { "at": "once", "icon": "clock_late", "label": "relevant once in four weeks", "tone": "bad" }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "So what would you prefer?",
+      "ar": "فما الذي تفضّلينه إذن؟",
+      "mood": "neutral",
+      "cues": [
+        { "at": "prefer", "icon": "question", "label": "he asks, not defends", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "Send me the written update, and invite me when a payment decision is actually on the agenda. If something comes up unexpectedly, telephone me — I am two floors away and I will come up.",
+      "ar": "أرسل لي التحديث المكتوب، وادعُني عندما يكون قرار مدفوعات مدرجاً فعلاً في جدول الأعمال. وإن طرأ شيء فجأة، فاتصل بي — فأنا على بُعد طابقين وسأصعد فوراً.",
+      "mood": "warm",
+      "phrase": "Send me the written update. · Telephone me and I will come up.",
+      "cues": [
+        {
+          "at": "update", "kind": "doc", "tone": "good", "docType": "the arrangement",
+          "title": "instead of attending",
+          "rows": [
+            ["Weekly written update", "always"],
+            ["Invitation", "when payments are on the agenda"],
+            ["Unexpected question", "telephone — two floors away"]
+          ],
+          "totalLabel": "Availability lost", "total": "none"
+        }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "That is reasonable. May I apply the same test to the whole invitation list?",
+      "ar": "هذا منطقي. هل لي أن أطبّق الاختبار نفسه على قائمة المدعوين كلها؟",
+      "mood": "brisk",
+      "cues": [
+        { "at": "whole", "icon": "users_group", "label": "one answer becomes a policy", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "Please do. The question is simple: does this person need to speak, or do they only need to know? If they only need to know, send them the page.",
+      "ar": "تفضل. السؤال بسيط: هل يحتاج هذا الشخص إلى أن يتكلم، أم فقط إلى أن يعرف؟ فإن كان يحتاج فقط إلى أن يعرف، فأرسل له الصفحة.",
+      "mood": "warm",
+      "phrase": "Does this person need to speak, or only to know?",
+      "cues": [
+        { "at": "speak", "icon": "meeting_table", "label": "speak → invite · know → the page", "tone": "key", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "I will rebuild the list this afternoon. I suspect the meeting will lose five people and twenty minutes.",
+      "ar": "سأعيد بناء القائمة بعد الظهر. وأظن أن الاجتماع سيفقد خمسة أشخاص وعشرين دقيقة.",
+      "mood": "brisk",
+      "cues": [
+        { "at": "lose", "icon": "split", "label": "−5 people, −20 minutes", "tone": "good", "big": true }
+      ]
+    },
+    {
+      "sp": "huda",
+      "en": "And nobody will miss either of them. Thank you, Fadi — and thank you for not taking the question personally.",
+      "ar": "ولن يفتقد أحدٌ أياً منهما. شكراً فادي — وشكراً لأنك لم تأخذ السؤال على محمل شخصي.",
+      "mood": "warm",
+      "cues": [
+        { "at": "personally", "icon": "thanks", "label": "the question, not the person", "tone": "good" }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Declining a meeting is not declining your colleagues. Offer the page, stay reachable, and give the organiser a test they can reuse: speak, or know?",
+    "ar": "الاعتذار عن الاجتماع ليس رفضاً لزملائك. اعرض الصفحة، وابقَ في المتناول، وامنح المنظّم اختباراً يعيد استخدامه: يتكلم أم يعرف؟",
+    "icon": "users_group"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What does Huda ask, and how does she introduce the question politely?", "ar": "ماذا سألت هدى، وكيف مهّدت لسؤالها بلطف؟" },
+      { "en": "Why did Fadi invite Huda to the meeting?", "ar": "لماذا كان فادي يدعو هدى إلى الاجتماع؟" },
+      { "en": "How much did Huda speak in four hours of meetings, and what did she listen to instead?", "ar": "كم تكلمت هدى في أربع ساعات من الاجتماعات، وإلى ماذا كانت تستمع بدلاً من ذلك؟" },
+      { "en": "What arrangement does Huda propose for future meetings?", "ar": "ما الترتيب الذي اقترحته هدى للاجتماعات المقبلة؟" },
+      { "en": "What test does Fadi decide to apply to the whole invitation list?", "ar": "ما الاختبار الذي قرر فادي تطبيقه على قائمة المدعوين كلها؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is invited to a long weekly meeting that is mostly irrelevant to their job. Student B organises it and feels that attendance shows commitment. Student A must decline politely and offer a workable alternative.",
+    "ar": "الطالب (أ) مدعو إلى اجتماع أسبوعي طويل معظمه لا يخص عمله. والطالب (ب) هو منظّمه ويرى أن الحضور دليل التزام. على الطالب (أ) أن يعتذر بلباقة ويقدّم بديلاً عملياً."
+  }
+}

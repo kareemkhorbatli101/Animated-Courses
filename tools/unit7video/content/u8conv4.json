@@ -1,0 +1,265 @@
+{
+  "id": "u8conv4",
+  "kind": "dialogue",
+  "mode": "phone",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 8 · Meetings",
+  "number": "Conversation 4",
+  "title": "I wrote a time without a city",
+  "titleAr": "كتبتُ وقتاً بلا مدينة",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "by telephone · Damascus ↔ Shanghai · the same afternoon",
+  "settingAr": "عبر الهاتف · دمشق ↔ شنغهاي · بعد ظهر اليوم نفسه",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "fadi": {
+      "name": "Fadi",
+      "role": "Admin, Al-Hasan",
+      "roleAr": "الإدارة، الحسن",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "damascus",
+      "side": "left",
+      "look": "fadi",
+      "color": "#5ea9f0",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    },
+    "chen": {
+      "name": "Ms. Chen",
+      "role": "NorthBridge Industrial Trading",
+      "roleAr": "نورثبريدج للتجارة الصناعية",
+      "place": "Shanghai",
+      "placeAr": "شنغهاي",
+      "backdrop": "shanghai",
+      "side": "right",
+      "look": "chen",
+      "color": "#e0943a",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-6%",
+      "arVoice": "ar-LB-LaylaNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "This morning, Ms. Chen's team waited twenty minutes in an empty online room — at five a.m. Damascus time.",
+        "ar": "هذا الصباح، انتظر فريق السيدة تشين عشرين دقيقة في غرفة إلكترونية فارغة — في الخامسة فجراً بتوقيت دمشق.",
+        "icon": "video_meet"
+      },
+      {
+        "en": "The invitation said ten o'clock. It never said whose.",
+        "ar": "قالت الدعوة: العاشرة. ولم تقل عاشرةَ مَن.",
+        "icon": "two_clocks"
+      },
+      {
+        "en": "Listen for an apology with no excuses in it.",
+        "ar": "استمع إلى اعتذار لا أعذار فيه.",
+        "icon": "thanks"
+      }
+    ],
+    "teaser": {
+      "en": "\"There was no misunderstanding. There was an invitation missing a word.\"",
+      "ar": "«لم يكن ثمة سوء فهم. كانت هناك دعوة ينقصها كلمة.»"
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I would rather do it by voice than by email.",
+        "def": "choosing the braver channel for an apology",
+        "ar": "أفضّل أن أفعلها بصوتي لا ببريدي.",
+        "arDef": "اختيار القناة الأشجع للاعتذار",
+        "icon": "phone_call"
+      },
+      {
+        "term": "The mistake was entirely mine.",
+        "def": "taking responsibility with no excuse attached",
+        "ar": "الخطأ كان خطئي بالكامل.",
+        "arDef": "تحمّل المسؤولية دون أي عذر",
+        "icon": "thanks"
+      },
+      {
+        "term": "That was more patience than it deserved.",
+        "def": "naming the other side's cost, with gratitude",
+        "ar": "كان ذلك صبراً أكبر مما يستحق.",
+        "arDef": "الاعتراف بما تكبّده الطرف الآخر، مع الامتنان",
+        "icon": "clock_late"
+      },
+      {
+        "term": "May I propose …?",
+        "def": "moving from apology to a concrete fix",
+        "ar": "هل لي أن أقترح …؟",
+        "arDef": "الانتقال من الاعتذار إلى حلّ ملموس",
+        "icon": "approve"
+      },
+      {
+        "term": "an invitation missing a word",
+        "def": "describing the fault precisely, not vaguely",
+        "ar": "دعوة ينقصها كلمة",
+        "arDef": "وصف الخلل بدقة لا بغموض",
+        "icon": "two_clocks"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "fadi",
+      "en": "Ms. Chen, this is Fadi in Damascus. I am calling to apologise, and I would rather do it by voice than by email.",
+      "ar": "سيدة تشين، معك فادي من دمشق. أتصل لأعتذر، وأفضّل أن أفعل ذلك بصوتي لا ببريدي.",
+      "mood": "concerned",
+      "phrase": "I would rather do it by voice than by email.",
+      "cues": [
+        { "at": "apologise", "icon": "phone_call", "label": "an apology, by voice", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "The meeting this morning. We did wonder.",
+      "ar": "اجتماع هذا الصباح. لقد تساءلنا فعلاً.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "wonder", "icon": "question", "label": "\"we did wonder\"", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "You waited twenty minutes at five o'clock in the morning for a meeting that nobody attended. The mistake was entirely mine. I wrote ten o'clock in the invitation and I did not write which city.",
+      "ar": "انتظرتم عشرين دقيقة في الخامسة فجراً اجتماعاً لم يحضره أحد. الخطأ كان خطئي بالكامل. كتبتُ العاشرة في الدعوة ولم أكتب أي مدينة.",
+      "mood": "concerned",
+      "phrase": "The mistake was entirely mine.",
+      "cues": [
+        { "at": "mine", "icon": "thanks", "label": "no excuses attached", "tone": "good", "big": true, "term": true },
+        { "at": "city", "icon": "two_clocks", "label": "a time without a city", "tone": "bad" }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "Ah. We read it as our ten o'clock.",
+      "ar": "آه. قرأناها على أنها عاشرتنا نحن.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "our", "icon": "clock_fast", "label": "they read their own clock", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "Which was the reasonable reading. Shanghai is five hours ahead of us, and my invitation gave you no way to know I meant Damascus. Thank you for waiting twenty minutes — that was more patience than the invitation deserved.",
+      "ar": "وكانت القراءة المعقولة. فشنغهاي تسبقنا بخمس ساعات، ولم تمنحكم دعوتي وسيلة لمعرفة أنني قصدت دمشق. شكراً لانتظاركم عشرين دقيقة — فذلك صبر أكبر مما تستحقه الدعوة.",
+      "mood": "warm",
+      "phrase": "That was more patience than it deserved.",
+      "cues": [
+        {
+          "at": "five", "kind": "compare", "term": true,
+          "a": { "label": "Their reasonable reading", "value": "10:00 Shanghai", "tone": "warn" },
+          "b": { "label": "What Fadi meant", "value": "10:00 Damascus", "tone": "warn" },
+          "note": "both readings were honest"
+        }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "These things happen. When shall we meet?",
+      "ar": "هذه الأمور تحدث. متى نجتمع إذن؟",
+      "mood": "warm",
+      "cues": [
+        { "at": "meet", "icon": "handshake", "label": "graciously forward", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "May I propose Thursday, eleven o'clock Damascus time, which is four o'clock in the afternoon for you? I will write both cities in the invitation, and I will attach a calendar file so your diary shows your own local hour.",
+      "ar": "هل لي أن أقترح الخميس، الحادية عشرة بتوقيت دمشق، أي الرابعة عصراً عندكم؟ سأكتب المدينتين في الدعوة، وسأرفق ملف تقويم تُظهر مفكرتُكم به ساعتكم المحلية.",
+      "mood": "brisk",
+      "phrase": "May I propose …?",
+      "cues": [
+        {
+          "at": "Thursday", "kind": "doc", "tone": "good", "docType": "new invitation",
+          "title": "Thursday review",
+          "rows": [
+            ["Damascus", "11:00"],
+            ["Shanghai", "16:00"],
+            ["Calendar file", "attached"]
+          ],
+          "totalLabel": "Each diary shows", "total": "its own local hour"
+        }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "Four o'clock Thursday is good for us.",
+      "ar": "الرابعة يوم الخميس مناسبة لنا.",
+      "mood": "warm",
+      "cues": [
+        { "at": "good", "icon": "approve", "label": "rebooked", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "I will also send a one-line confirmation on Wednesday. If you simply reply with the word yes, I will know the arrangement is still standing.",
+      "ar": "وسأرسل أيضاً تأكيداً من سطر واحد يوم الأربعاء. فإن رددتم بكلمة «نعم» فقط، عرفت أن الترتيب ما زال قائماً.",
+      "mood": "brisk",
+      "cues": [
+        { "at": "confirmation", "icon": "email_confirm", "label": "one line Wednesday, one word back", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "That is sensible. And Fadi — thank you for telephoning. Most people would have sent an email saying there was a misunderstanding.",
+      "ar": "هذا تصرّف حكيم. وفادي — شكراً لاتصالك. فمعظم الناس كانوا سيرسلون بريداً يقول إنه حصل سوء فهم.",
+      "mood": "warm",
+      "cues": [
+        { "at": "telephoning", "icon": "thanks", "label": "the call is noticed", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "There was no misunderstanding. There was an invitation missing a word.",
+      "ar": "لم يكن ثمة سوء فهم. كانت هناك دعوة ينقصها كلمة.",
+      "mood": "warm",
+      "phrase": "an invitation missing a word",
+      "cues": [
+        { "at": "missing", "icon": "two_clocks", "label": "precise about the fault", "tone": "good", "big": true, "term": true }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Apologise by voice, own the mistake precisely, and arrive with the fix already built: both cities, a calendar file, and a confirmation the day before.",
+    "ar": "اعتذر بصوتك، وتحمّل الخطأ بدقة، واحضر وفي يدك الحل جاهزاً: توقيتا المدينتين، وملف تقويم، وتأكيد قبل الموعد بيوم.",
+    "icon": "two_clocks"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "Why does Fadi telephone instead of sending an email?", "ar": "لماذا اتصل فادي بدلاً من إرسال بريد إلكتروني؟" },
+      { "en": "What exactly was wrong with his invitation?", "ar": "ما الخطأ في دعوته بالضبط؟" },
+      { "en": "Why does Fadi call Shanghai's reading of the invitation reasonable?", "ar": "لماذا وصف فادي قراءة شنغهاي للدعوة بأنها معقولة؟" },
+      { "en": "What three things will the new invitation include?", "ar": "ما الأمور الثلاثة التي ستتضمنها الدعوة الجديدة؟" },
+      { "en": "What does Ms. Chen thank Fadi for, and how does he answer her?", "ar": "علامَ شكرت السيدة تشين فادي، وبماذا أجابها؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A missed an online meeting with an important partner because of a mistake of their own. Student B is the partner, polite but clearly annoyed. Student A must apologise without excuses and propose a concrete fix.",
+    "ar": "الطالب (أ) فوّت اجتماعاً إلكترونياً مع شريك مهم بسبب خطأ ارتكبه بنفسه. والطالب (ب) هو الشريك، مهذب لكنه منزعج بوضوح. على الطالب (أ) أن يعتذر دون أعذار ويقترح حلاً ملموساً."
+  }
+}

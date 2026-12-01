@@ -1,0 +1,260 @@
+{
+  "id": "u8conv1",
+  "kind": "dialogue",
+  "mode": "video",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 8 · Meetings",
+  "number": "Conversation 1",
+  "title": "Shall we start with the agenda?",
+  "titleAr": "هل نبدأ بجدول الأعمال؟",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "by video call · Damascus ↔ Dubai · the second meeting",
+  "settingAr": "عبر مكالمة مرئية · دمشق ↔ دبي · الاجتماع الثاني",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "lina": {
+      "name": "Lina",
+      "role": "Finance Manager, Al-Hasan",
+      "roleAr": "مديرة الشؤون المالية، الحسن",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "damascus",
+      "side": "left",
+      "look": "lina",
+      "color": "#2bb3a3",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-AmanyNeural",
+      "arRate": "-4%"
+    },
+    "mansour": {
+      "name": "Mr. Mansour",
+      "role": "Gulf Star Trading",
+      "roleAr": "غلف ستار للتجارة",
+      "place": "Dubai",
+      "placeAr": "دبي",
+      "backdrop": "shanghai",
+      "side": "right",
+      "look": "mansour",
+      "color": "#d9a03a",
+      "voice": "en-US-RogerNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The first meeting with Gulf Star lasted ninety minutes and agreed nothing.",
+        "ar": "استغرق الاجتماع الأول مع غلف ستار تسعين دقيقة ولم يتفق على شيء.",
+        "icon": "clock_late"
+      },
+      {
+        "en": "This time, Lina sent a four-point agenda two days in advance.",
+        "ar": "هذه المرة، أرسلت لينا جدول أعمال من أربع نقاط قبل يومين.",
+        "icon": "agenda"
+      },
+      {
+        "en": "Listen for how she opens, moves from point to point, and closes with next steps.",
+        "ar": "استمع كيف تفتتح، وتنتقل من نقطة إلى نقطة، وتختم بالخطوات التالية.",
+        "icon": "meeting_table"
+      }
+    ],
+    "teaser": {
+      "en": "Twenty-five minutes on the agenda. Twenty-four on the clock.",
+      "ar": "خمس وعشرون دقيقة في الجدول. وأربع وعشرون على الساعة."
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Did the agenda reach you?",
+        "def": "checking the other side has the plan before you start",
+        "ar": "هل وصلك جدول الأعمال؟",
+        "arDef": "التأكد من أن الطرف الآخر يملك الخطة قبل البدء",
+        "icon": "agenda"
+      },
+      {
+        "term": "Shall we start with point one?",
+        "def": "opening the meeting and entering the agenda",
+        "ar": "هل نبدأ بالنقطة الأولى؟",
+        "arDef": "افتتاح الاجتماع والدخول في جدول الأعمال",
+        "icon": "meeting_table"
+      },
+      {
+        "term": "That was our fault, not yours.",
+        "def": "taking responsibility to clear the air",
+        "ar": "كان ذلك خطأنا، لا خطأكم.",
+        "arDef": "تحمّل المسؤولية لتصفية الأجواء",
+        "icon": "thanks"
+      },
+      {
+        "term": "May I send it rather than discuss it now?",
+        "def": "moving detail out of the meeting to protect the clock",
+        "ar": "هل لي أن أرسله بدلاً من مناقشته الآن؟",
+        "arDef": "إخراج التفاصيل من الاجتماع حفاظاً على الوقت",
+        "icon": "email_confirm"
+      },
+      {
+        "term": "I would rather be corrected today than in March.",
+        "def": "inviting correction while the memory is fresh",
+        "ar": "أفضّل أن أُصحَّح اليوم لا في آذار.",
+        "arDef": "دعوة الطرف الآخر إلى التصحيح والذاكرة حاضرة",
+        "icon": "approve"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "lina",
+      "en": "Good morning, Mr. Mansour. Thank you for making time again. Did the agenda reach you on Saturday?",
+      "ar": "صباح الخير سيد منصور. شكراً لتخصيص الوقت مجدداً. هل وصلك جدول الأعمال يوم السبت؟",
+      "mood": "warm",
+      "phrase": "Did the agenda reach you?",
+      "cues": [
+        { "at": "agenda", "icon": "agenda", "label": "sent Saturday — two days early", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "mansour",
+      "en": "It did, and I have it in front of me. Four points, twenty-five minutes. I confess I was surprised — pleasantly.",
+      "ar": "وصل، وهو أمامي الآن. أربع نقاط وخمس وعشرون دقيقة. أعترف أنني فوجئت — بسرور.",
+      "mood": "warm",
+      "cues": [
+        { "at": "Four", "icon": "schedule", "label": "4 points · 25 minutes", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Our last meeting was ninety minutes and we agreed nothing. That was our fault, not yours. Shall we start with point one — which products, which markets?",
+      "ar": "اجتماعنا الماضي استغرق تسعين دقيقة ولم نتفق على شيء. كان ذلك خطأنا، لا خطأكم. هل نبدأ بالنقطة الأولى — أي منتجات وأي أسواق؟",
+      "mood": "brisk",
+      "phrase": "That was our fault, not yours.",
+      "cues": [
+        { "at": "fault", "icon": "thanks", "label": "owning the last meeting", "tone": "good", "term": true },
+        { "at": "point", "icon": "meeting_table", "label": "straight into point one", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "mansour",
+      "en": "Yes. We are interested in two product lines for the Gulf: the bagged cement and the industrial cleaners. Not the steel, at this stage.",
+      "ar": "نعم. يهمنا خطا إنتاج للخليج: الإسمنت المعبّأ والمنظفات الصناعية. وليس الفولاذ في هذه المرحلة.",
+      "mood": "brisk",
+      "cues": [
+        { "at": "two", "icon": "cement", "label": "cement + cleaners", "tone": "good" },
+        { "at": "steel", "icon": "steel", "label": "steel: not at this stage", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Understood. Two lines, and we leave steel for later. Point two is a trial order. What size would be sensible for you?",
+      "ar": "مفهوم. خطان، ونترك الفولاذ لوقت لاحق. النقطة الثانية طلبية تجريبية. ما الحجم المناسب لكم؟",
+      "mood": "brisk",
+      "cues": [
+        { "at": "trial", "icon": "crate", "label": "point two: a trial order", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "mansour",
+      "en": "Two hundred tonnes. Enough to test the market, small enough that I can approve it myself.",
+      "ar": "مئتا طن. كمية تكفي لاختبار السوق، وصغيرة بما يكفي لأعتمدها بنفسي.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "hundred", "icon": "crate", "label": "200 t — he can approve it himself", "tone": "good", "big": true }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "That works for us. Point three, prices and payment terms — may I send our price list this afternoon rather than discuss figures now?",
+      "ar": "هذا مناسب لنا. النقطة الثالثة، الأسعار وشروط الدفع — هل لي أن أرسل قائمة الأسعار بعد الظهر بدلاً من مناقشة الأرقام الآن؟",
+      "mood": "brisk",
+      "phrase": "May I send it rather than discuss it now?",
+      "cues": [
+        { "at": "send", "icon": "email_confirm", "label": "detail leaves the meeting", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "mansour",
+      "en": "Please do. I prefer to read prices than to hear them.",
+      "ar": "تفضلي بذلك. أفضّل أن أقرأ الأسعار على أن أسمعها.",
+      "mood": "warm",
+      "cues": [
+        { "at": "read", "icon": "statement", "label": "prices are for reading", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Then point four: next steps. I will send the price list today. You confirm the two product lines by Thursday. We issue a quotation on Friday. Is that right?",
+      "ar": "إذن النقطة الرابعة: الخطوات التالية. أرسل قائمة الأسعار اليوم. وتؤكدون خطي الإنتاج بحلول الخميس. ونصدر عرض السعر يوم الجمعة. هل هذا صحيح؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "steps", "kind": "doc", "tone": "good", "docType": "next steps",
+          "title": "read back aloud",
+          "rows": [
+            ["Price list goes out", "Lina · today"],
+            ["Product lines confirmed", "Mr. Mansour · Thursday"],
+            ["Quotation issued", "Al-Hasan · Friday"]
+          ],
+          "totalLabel": "Each step has", "total": "a name and a day"
+        }
+      ]
+    },
+    {
+      "sp": "mansour",
+      "en": "That is right. And you will send these notes?",
+      "ar": "صحيح. وهل سترسلين هذا المحضر؟",
+      "mood": "warm",
+      "cues": [
+        { "at": "notes", "icon": "log_list", "label": "he asks for the minutes", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Within the hour. If anything in them does not match your memory of this call, please tell me — I would rather be corrected today than in March.",
+      "ar": "خلال ساعة. وإذا وجدت فيه ما لا يطابق ذاكرتك عن هذه المكالمة، فأخبرني من فضلك — أفضّل أن أُصحَّح اليوم لا في آذار.",
+      "mood": "warm",
+      "phrase": "I would rather be corrected today than in March.",
+      "cues": [
+        { "at": "corrected", "icon": "approve", "label": "corrected today, not in March", "tone": "good", "big": true, "term": true }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Open by checking the agenda arrived, keep detail out of the room, and close by reading the next steps aloud — each with a name and a day.",
+    "ar": "افتتح بالتأكد من وصول جدول الأعمال، وأبقِ التفاصيل خارج القاعة، واختم بقراءة الخطوات التالية بصوت عالٍ — ولكلٍّ منها اسم ويوم.",
+    "icon": "agenda"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "When did Lina send the agenda, and how did Mr. Mansour react to it?", "ar": "متى أرسلت لينا جدول الأعمال، وكيف كان رد فعل السيد منصور؟" },
+      { "en": "How does Lina describe the first meeting, and whose fault does she say it was?", "ar": "كيف وصفت لينا الاجتماع الأول، وخطأ من قالت إنه كان؟" },
+      { "en": "Which product lines does Gulf Star want, and which one is left for later?", "ar": "ما خطا الإنتاج اللذان تريدهما غلف ستار، وأيهما تُرك لوقت لاحق؟" },
+      { "en": "Why does Mr. Mansour choose two hundred tonnes?", "ar": "لماذا اختار السيد منصور مئتي طن؟" },
+      { "en": "What are the three next steps, and who does each one?", "ar": "ما الخطوات الثلاث التالية، ومن يتولى كلاً منها؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A chairs a first meeting with a new supplier and must get through four agenda points in fifteen minutes. Student B keeps returning to an interesting story about last year. Student A must be warm and still finish on time.",
+    "ar": "الطالب (أ) يترأس اجتماعاً أول مع مورّد جديد وعليه إنهاء أربع نقاط في خمس عشرة دقيقة. والطالب (ب) يعود باستمرار إلى قصة شيّقة عن العام الماضي. على الطالب (أ) أن يبقى ودوداً وينهي في الوقت المحدد."
+  }
+}

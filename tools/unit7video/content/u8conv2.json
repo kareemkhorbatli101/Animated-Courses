@@ -1,0 +1,268 @@
+{
+  "id": "u8conv2",
+  "kind": "dialogue",
+  "mode": "phone",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 8 · Meetings",
+  "number": "Conversation 2",
+  "title": "Forty per cent is not possible",
+  "titleAr": "أربعون بالمئة غير ممكنة",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "by telephone · Damascus ↔ East Africa",
+  "settingAr": "عبر الهاتف · دمشق ↔ شرق أفريقيا",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "tarek": {
+      "name": "Mr. Tarek",
+      "role": "General Manager, Al-Hasan",
+      "roleAr": "المدير العام، الحسن",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "damascus",
+      "side": "left",
+      "look": "tarek",
+      "color": "#2bb3a3",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    },
+    "kamau": {
+      "name": "Mr. Kamau",
+      "role": "Savanna Build",
+      "roleAr": "سافانا بيلد",
+      "place": "East Africa",
+      "placeAr": "شرق أفريقيا",
+      "backdrop": "plant",
+      "side": "right",
+      "look": "kamau",
+      "color": "#d98b3a",
+      "voice": "en-US-SteffanNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A serious buyer asks for forty per cent off.",
+        "ar": "مشترٍ جادّ يطلب خصماً بنسبة أربعين بالمئة.",
+        "icon": "price_tag"
+      },
+      {
+        "en": "Below a certain price, every tonne sold loses money.",
+        "ar": "تحت سعر معيّن، كل طن يُباع يخسر مالاً.",
+        "icon": "profit_loss"
+      },
+      {
+        "en": "Listen for how to say no clearly — and still end closer together than you started.",
+        "ar": "استمع كيف تقول لا بوضوح — وتنهي المكالمة أقرب مما بدأتها.",
+        "icon": "handshake"
+      }
+    ],
+    "teaser": {
+      "en": "\"Twenty-one with a supplier who shows me his numbers is worth more than forty from someone who disappears.\"",
+      "ar": "«واحد وعشرون مع مورّد يريني أرقامه خيرٌ من أربعين عند من يختفي.»"
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Thank you for being direct.",
+        "def": "welcoming a hard demand instead of fearing it",
+        "ar": "شكراً لصراحتك.",
+        "arDef": "الترحيب بالطلب الصعب بدل الخوف منه",
+        "icon": "thanks"
+      },
+      {
+        "term": "May I be equally direct?",
+        "def": "asking permission to say a hard no",
+        "ar": "هل لي أن أكون صريحاً بالقدر نفسه؟",
+        "arDef": "طلب الإذن بقول «لا» صعبة",
+        "icon": "question"
+      },
+      {
+        "term": "Let me show you instead of saying it.",
+        "def": "offering evidence where words are not believed",
+        "ar": "دعني أريك بدلاً من أن أقول.",
+        "arDef": "تقديم الدليل حيث لا تُصدَّق الكلمات",
+        "icon": "ledger"
+      },
+      {
+        "term": "What we can do is …",
+        "def": "turning from the refused request to a real offer",
+        "ar": "ما نستطيع فعله هو …",
+        "arDef": "الانتقال من الطلب المرفوض إلى عرض حقيقي",
+        "icon": "approve"
+      },
+      {
+        "term": "without any hard feelings",
+        "def": "keeping the relationship even if the deal fails",
+        "ar": "دون أي ضغينة",
+        "arDef": "الحفاظ على العلاقة حتى لو فشلت الصفقة",
+        "icon": "handshake"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "kamau",
+      "en": "Mr. Tarek, we have studied your quotation. We like the product and we like your people. But to work together, we need forty per cent off.",
+      "ar": "سيد طارق، درسنا عرض سعركم. أعجبنا المنتج وأعجبنا فريقكم. لكن لكي نعمل معاً، نحتاج إلى خصم أربعين بالمئة.",
+      "mood": "firm",
+      "cues": [
+        { "at": "forty", "icon": "price_tag", "label": "the demand: −40%", "tone": "bad", "big": true }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "Thank you for being direct — that saves us both a week. May I be equally direct? Forty per cent is below what the cement costs us to make.",
+      "ar": "شكراً لصراحتك — فهي توفّر علينا أسبوعاً. هل لي أن أكون صريحاً بالقدر نفسه؟ أربعون بالمئة أقل مما يكلّفنا صنع الإسمنت.",
+      "mood": "firm",
+      "phrase": "Thank you for being direct. · May I be equally direct?",
+      "cues": [
+        { "at": "direct", "icon": "thanks", "label": "directness is thanked", "tone": "good", "term": true },
+        { "at": "below", "icon": "profit_loss", "label": "below the cost of making it", "tone": "bad" }
+      ]
+    },
+    {
+      "sp": "kamau",
+      "en": "Every supplier says that.",
+      "ar": "كل مورّد يقول ذلك.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "Every", "icon": "question", "label": "\"every supplier says that\"", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "They do. So let me show you instead of saying it. May I send you our cost structure for a tonne of bagged cement — materials, bags, haulage to Lattakia, and freight? You will see where the floor is.",
+      "ar": "صحيح. فدعني إذن أريك بدلاً من أن أقول. هل أرسل لك هيكل تكلفتنا لطن الإسمنت المعبّأ — المواد والأكياس والنقل إلى اللاذقية والشحن؟ سترى أين يقع الحد الأدنى.",
+      "mood": "brisk",
+      "phrase": "Let me show you instead of saying it.",
+      "cues": [
+        {
+          "at": "cost", "kind": "doc", "tone": "key", "docType": "cost structure",
+          "title": "one tonne, bagged",
+          "rows": [
+            ["Materials and bags", "shown"],
+            ["Haulage to Lattakia", "shown"],
+            ["Sea freight", "shown"]
+          ],
+          "totalLabel": "Where the floor is", "total": "visible"
+        }
+      ]
+    },
+    {
+      "sp": "kamau",
+      "en": "You would send me your costs?",
+      "ar": "سترسل لي تكاليفكم؟",
+      "mood": "concerned",
+      "cues": [
+        { "at": "costs", "icon": "question", "label": "surprise: open numbers", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "The parts that concern your order, yes. I would rather you knew why I am saying no than think I am simply refusing you.",
+      "ar": "الأجزاء التي تخص طلبيتك، نعم. أفضّل أن تعرف لماذا أقول لا، على أن تظن أنني أرفضك وحسب.",
+      "mood": "warm",
+      "cues": [
+        { "at": "why", "icon": "ledger", "label": "a no with reasons", "tone": "good", "big": true }
+      ]
+    },
+    {
+      "sp": "kamau",
+      "en": "That is unusual. And what can you offer?",
+      "ar": "هذا غير مألوف. وماذا تستطيعون أن تعرضوا؟",
+      "mood": "neutral",
+      "cues": [
+        { "at": "offer", "icon": "question", "label": "the door opens", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "Twelve per cent at your volume. Eighteen if you take four shipments across the year instead of one, because that lets us plan our production. And we pay the inland haulage, which is worth about another three.",
+      "ar": "اثنا عشر بالمئة عند حجمكم الحالي. وثمانية عشر إذا أخذتم أربع شحنات موزعة على السنة بدل واحدة، لأن ذلك يتيح لنا تخطيط إنتاجنا. ونتحمل نحن النقل الداخلي، وقيمته نحو ثلاثة بالمئة إضافية.",
+      "mood": "firm",
+      "phrase": "What we can do is …",
+      "cues": [
+        {
+          "at": "Twelve", "kind": "doc", "tone": "good", "docType": "counter-offer",
+          "title": "instead of 40%",
+          "rows": [
+            ["At current volume", "12%"],
+            ["Four shipments across the year", "18%"],
+            ["Inland haulage paid by us", "≈ +3%"]
+          ],
+          "totalLabel": "In effect", "total": "≈ 21%"
+        }
+      ]
+    },
+    {
+      "sp": "kamau",
+      "en": "So twenty-one, in effect, for a yearly commitment.",
+      "ar": "إذن واحد وعشرون فعلياً، مقابل التزام سنوي.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "twenty-one", "icon": "handshake", "label": "21% for a yearly commitment", "tone": "key", "big": true }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "In effect, yes. Still not forty. If forty is genuinely your limit, I will tell you honestly that we are the wrong supplier, and I will say so without any hard feelings.",
+      "ar": "فعلياً، نعم. وما زالت ليست أربعين. فإذا كانت الأربعون حدّكم الحقيقي، فسأقول لك بصدق إننا المورّد الخطأ، وسأقولها دون أي ضغينة.",
+      "mood": "firm",
+      "phrase": "without any hard feelings",
+      "cues": [
+        { "at": "wrong", "icon": "block_rule", "label": "ready to walk away kindly", "tone": "warn", "term": true }
+      ]
+    },
+    {
+      "sp": "kamau",
+      "en": "No — send me the cost sheet and the four-shipment offer. Twenty-one with a supplier who shows me his numbers is worth more than forty from someone who disappears.",
+      "ar": "لا — أرسل لي ورقة التكاليف وعرض الشحنات الأربع. واحد وعشرون مع مورّد يريني أرقامه خيرٌ من أربعين عند من يختفي.",
+      "mood": "warm",
+      "cues": [
+        { "at": "disappears", "icon": "handshake", "label": "trust beats discount", "tone": "good", "big": true }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Say no with reasons and evidence, then move at once to what you can do. A clear floor plus a real counter-offer keeps both the margin and the customer.",
+    "ar": "قل لا بالأسباب والدليل، ثم انتقل فوراً إلى ما تستطيع فعله. الحد الواضح مع عرضٍ بديل حقيقي يحفظ الهامش والعميل معاً.",
+    "icon": "handshake"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What does Mr. Kamau ask for, and how does Mr. Tarek describe that figure?", "ar": "ماذا طلب السيد كاماو، وكيف وصف السيد طارق ذلك الرقم؟" },
+      { "en": "What does Mr. Tarek offer to send, and why is that unusual?", "ar": "ماذا عرض السيد طارق أن يرسل، ولماذا يُعدّ ذلك غير مألوف؟" },
+      { "en": "What three parts make up Mr. Tarek's counter-offer?", "ar": "ما الأجزاء الثلاثة التي يتكون منها عرض السيد طارق البديل؟" },
+      { "en": "Why does splitting the order into four shipments allow a bigger discount?", "ar": "لماذا يتيح تقسيم الطلبية إلى أربع شحنات خصماً أكبر؟" },
+      { "en": "What does Mr. Tarek say he will do if forty per cent is genuinely the limit?", "ar": "ماذا قال السيد طارق إنه سيفعل إذا كانت الأربعون بالمئة هي الحد الحقيقي؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A demands a 35% discount on a first order and says a competitor has offered it. Student B cannot go beyond 15% but must keep the relationship alive and offer something of real value instead of price.",
+    "ar": "الطالب (أ) يطالب بخصم ٣٥٪ على أول طلبية ويقول إن منافساً قد عرضه. والطالب (ب) لا يستطيع تجاوز ١٥٪ لكن عليه إبقاء العلاقة حية وتقديم شيء ذي قيمة حقيقية غير السعر."
+  }
+}

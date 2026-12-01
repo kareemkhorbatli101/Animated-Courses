@@ -268,6 +268,27 @@
                    '<path class="f" d="M42 8H26a4 4 0 0 0-4 4v28a4 4 0 0 1 4-4h16z"/>' +
                    '<path d="M42 8H26a4 4 0 0 0-4 4v28a4 4 0 0 1 4-4h16z"/>';
 
+
+  /* ---- meetings --------------------------------------------------------- */
+  I.agenda       = DOC + '<circle cx="18" cy="21" r="2" fill="currentColor" stroke="none"/>' +
+                   '<circle cx="18" cy="28" r="2" fill="currentColor" stroke="none"/>' +
+                   '<circle cx="18" cy="35" r="2" fill="currentColor" stroke="none"/>' +
+                   '<path d="M23 21h9M23 28h9M23 35h6"/>';
+  I.two_clocks   = '<circle cx="14" cy="18" r="11" class="f"/><circle cx="14" cy="18" r="11"/>' +
+                   '<path d="M14 12v6l4 2"/>' +
+                   '<circle cx="34" cy="31" r="11" class="f"/><circle cx="34" cy="31" r="11"/>' +
+                   '<path d="M34 25v6l-4 2"/>';
+  I.meeting_table= '<ellipse cx="24" cy="30" rx="18" ry="7" class="f"/>' +
+                   '<ellipse cx="24" cy="30" rx="18" ry="7"/>' +
+                   '<circle cx="10" cy="14" r="4"/><circle cx="24" cy="10" r="4"/>' +
+                   '<circle cx="38" cy="14" r="4"/><path d="M24 37v6M10 35l-3 6M38 35l3 6"/>';
+  I.delegate     = '<circle cx="14" cy="12" r="6" class="f"/><circle cx="14" cy="12" r="6"/>' +
+                   '<path class="f" d="M4 34c0-7 4.5-10 10-10s10 3 10 10z"/>' +
+                   '<path d="M4 34c0-7 4.5-10 10-10s10 3 10 10z"/>' +
+                   '<path d="M28 18h12M35 13l5 5-5 5"/>' +
+                   '<circle cx="38" cy="33" r="7" class="f"/><circle cx="38" cy="33" r="7"/>' +
+                   '<path d="M35 33l2.5 2.5 4.5-5"/>';
+
   /* ---------------------------------------------------------------------- */
   I.fallback = '<circle cx="24" cy="24" r="16" class="f"/><circle cx="24" cy="24" r="16"/><path d="M24 16v10M24 32v.5"/>';
 

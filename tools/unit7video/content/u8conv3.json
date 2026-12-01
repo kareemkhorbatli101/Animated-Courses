@@ -1,0 +1,283 @@
+{
+  "id": "u8conv3",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 8 · Meetings",
+  "number": "Conversation 3",
+  "title": "Before anyone leaves",
+  "titleAr": "قبل أن يغادر أحد",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "in the meeting room · the end of the monthly coordination meeting",
+  "settingAr": "في قاعة الاجتماعات · نهاية اجتماع التنسيق الشهري",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "extras": [
+    { "look": "rami", "name": "Rami" },
+    { "look": "huda", "name": "Huda" },
+    { "look": "lina", "name": "Lina" }
+  ],
+
+  "speakers": {
+    "fadi": {
+      "name": "Fadi",
+      "role": "Admin · note-taker",
+      "roleAr": "الإدارة · مدوِّن المحضر",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "boardroom",
+      "side": "left",
+      "look": "fadi",
+      "color": "#5ea9f0",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    },
+    "karim": {
+      "name": "Karim",
+      "role": "Finance & Accounts",
+      "roleAr": "المالية والحسابات",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "boardroom",
+      "side": "right",
+      "look": "omar",
+      "color": "#2bb3a3",
+      "voice": "en-US-EricNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The coordination meeting is ending. The action list is on the table.",
+        "ar": "اجتماع التنسيق يقترب من نهايته. وقائمة المهام على الطاولة.",
+        "icon": "meeting_table"
+      },
+      {
+        "en": "Last month, an action with no name cost the company real money.",
+        "ar": "في الشهر الماضي، كلّفت مهمةٌ بلا اسم الشركةَ مالاً حقيقياً.",
+        "icon": "no_name"
+      },
+      {
+        "en": "Listen for the five-minute routine that stops it happening again.",
+        "ar": "استمع إلى الروتين ذي الدقائق الخمس الذي يمنع تكرار ذلك.",
+        "icon": "log_list"
+      }
+    ],
+    "teaser": {
+      "en": "The action belongs to the person in the room — not to the person we hope will do it.",
+      "ar": "المهمة ملكُ من في القاعة — لا من نأمل أن يقوم بها."
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "May I read back the actions?",
+        "def": "closing a meeting by confirming its list aloud",
+        "ar": "هل لي أن أقرأ المهام مجدداً؟",
+        "arDef": "إنهاء الاجتماع بتأكيد قائمته بصوت عالٍ",
+        "icon": "log_list"
+      },
+      {
+        "term": "Is Thursday realistic?",
+        "def": "testing a deadline before it fails quietly",
+        "ar": "هل الخميس واقعي؟",
+        "arDef": "اختبار الموعد النهائي قبل أن يفشل بصمت",
+        "icon": "countdown"
+      },
+      {
+        "term": "Then we do not move on.",
+        "def": "refusing to pass an action that has no owner",
+        "ar": "إذن لا ننتقل إلى غيرها.",
+        "arDef": "رفض تجاوز مهمة بلا مسؤول",
+        "icon": "hold_back"
+      },
+      {
+        "term": "It belongs to whoever will telephone him.",
+        "def": "the owner is in the room, not outside it",
+        "ar": "إنها مسؤولية من سيتصل به.",
+        "arDef": "المسؤول موجود في القاعة لا خارجها",
+        "icon": "phone_call"
+      },
+      {
+        "term": "four names, four dates",
+        "def": "the shape of a finished action list",
+        "ar": "أربعة أسماء وأربعة تواريخ",
+        "arDef": "هيئة قائمة المهام المكتملة",
+        "icon": "schedule"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "fadi",
+      "en": "Before anyone leaves — may I have two minutes to read back the actions?",
+      "ar": "قبل أن يغادر أحد — هل لي بدقيقتين لقراءة المهام مجدداً؟",
+      "mood": "brisk",
+      "phrase": "May I read back the actions?",
+      "cues": [
+        { "at": "read", "icon": "log_list", "label": "the read-back begins", "tone": "key", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "Go ahead. Everyone stay seated, please.",
+      "ar": "تفضل. وليبقَ الجميع جالسين من فضلكم.",
+      "mood": "firm",
+      "cues": [
+        { "at": "seated", "icon": "meeting_table", "label": "nobody leaves yet", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "One. Update the export price list. Rami, by Thursday the fourteenth.",
+      "ar": "أولاً. تحديث قائمة أسعار التصدير. رامي، بحلول الخميس الرابع عشر.",
+      "mood": "brisk",
+      "cues": [
+        { "at": "Rami", "icon": "price_tag", "label": "price list · Rami · 14th", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "Rami, is Thursday realistic?",
+      "ar": "رامي، هل الخميس واقعي؟",
+      "mood": "neutral",
+      "phrase": "Is Thursday realistic?",
+      "cues": [
+        { "at": "realistic", "icon": "countdown", "label": "test the deadline now", "tone": "warn", "term": true }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "He says Monday the eighteenth, because he is in Aleppo until Friday.",
+      "ar": "يقول الاثنين الثامن عشر، لأنه في حلب حتى الجمعة.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "eighteenth", "icon": "calendar_fri", "label": "honest date: Monday 18th", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "Monday the eighteenth, then. Change it.",
+      "ar": "الاثنين الثامن عشر إذن. عدّلها.",
+      "mood": "firm",
+      "cues": [
+        { "at": "Change", "icon": "approve", "label": "a real date beats a brave one", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "Changed. Two. Ask the insurer about the new warehouse. Huda, by the twentieth. Three. Check the Lattakia loading schedule — and this one has no name yet.",
+      "ar": "عُدِّلت. ثانياً. سؤال شركة التأمين عن المستودع الجديد. هدى، بحلول العشرين. ثالثاً. مراجعة جدول التحميل في اللاذقية — وهذه لا تحمل اسماً بعد.",
+      "mood": "brisk",
+      "cues": [
+        { "at": "name", "icon": "no_name", "label": "action three: no owner", "tone": "bad", "big": true }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "Then we do not move on. Who is closest to the port?",
+      "ar": "إذن لا ننتقل إلى غيرها. من الأقرب إلى الميناء؟",
+      "mood": "firm",
+      "phrase": "Then we do not move on.",
+      "cues": [
+        { "at": "move", "icon": "hold_back", "label": "the meeting waits for a name", "tone": "warn", "term": true }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "Mr. Samir, but he is not in this meeting.",
+      "ar": "السيد سمير، لكنه ليس في هذا الاجتماع.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "not", "icon": "question", "label": "the obvious owner is absent", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "Then it belongs to whoever will telephone him. Not to Mr. Samir, who has not agreed to anything.",
+      "ar": "إذن هي مسؤولية من سيتصل به. لا مسؤولية السيد سمير، الذي لم يوافق على شيء.",
+      "mood": "firm",
+      "phrase": "It belongs to whoever will telephone him.",
+      "cues": [
+        { "at": "belongs", "icon": "phone_call", "label": "owner = the one who will call", "tone": "key", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "I will telephone him and own the line myself, by the fifteenth.",
+      "ar": "سأتصل به وأتولى هذا البند بنفسي، بحلول الخامس عشر.",
+      "mood": "warm",
+      "cues": [
+        { "at": "own", "icon": "clerk", "label": "Fadi takes it, by the 15th", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "karim",
+      "en": "Good. That is the rule — the action belongs to the person in the room, not to the person we hope will do it.",
+      "ar": "جيد. هذه هي القاعدة — المهمة ملكُ من في القاعة، لا من نأمل أن يقوم بها.",
+      "mood": "warm",
+      "cues": [
+        { "at": "rule", "icon": "meeting_table", "label": "in the room, not hoped-for", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "Four actions, four names, four dates. I will send the notes before five o'clock, and I will mark anything still open in red next month.",
+      "ar": "أربع مهام، أربعة أسماء، أربعة تواريخ. سأرسل المحضر قبل الخامسة، وسأضع علامة حمراء على كل بند ما زال مفتوحاً في الشهر القادم.",
+      "mood": "brisk",
+      "phrase": "four names, four dates",
+      "cues": [
+        {
+          "at": "Four", "kind": "doc", "tone": "good", "docType": "action list · April",
+          "title": "read back and confirmed",
+          "rows": [
+            ["Export price list", "Rami · Mon 18"],
+            ["Insurer, new warehouse", "Huda · 20th"],
+            ["Lattakia loading schedule", "Fadi · 15th"]
+          ],
+          "totalLabel": "Minutes sent", "total": "before 17:00"
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Close every meeting with a read-back: each action, one name, one honest date. If a line has no owner in the room, the meeting is not over.",
+    "ar": "اختم كل اجتماع بقراءة المهام: لكل مهمة اسم واحد وتاريخ صادق. وإذا بقي بند بلا مسؤول في القاعة، فالاجتماع لم ينتهِ.",
+    "icon": "log_list"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What does Fadi ask for before anyone leaves the meeting?", "ar": "ماذا طلب فادي قبل أن يغادر أحد الاجتماع؟" },
+      { "en": "Why is the first action's date changed, and what is the new date?", "ar": "لماذا غُيّر تاريخ المهمة الأولى، وما التاريخ الجديد؟" },
+      { "en": "What does Karim refuse to do when action three has no name?", "ar": "ما الذي يرفض كريم فعله عندما تكون المهمة الثالثة بلا اسم؟" },
+      { "en": "Why does Karim say the action cannot belong to Mr. Samir?", "ar": "لماذا يقول كريم إن المهمة لا يمكن أن تكون مسؤولية السيد سمير؟" },
+      { "en": "What two things will Fadi do after the meeting?", "ar": "ما الأمران اللذان سيفعلهما فادي بعد الاجتماع؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A closes a meeting and reads back five action points. Student B is a colleague who agrees to everything vaguely — \"yes, soon\", \"we'll look at it\". Student A must turn each vague yes into a name and a date.",
+    "ar": "الطالب (أ) يختم اجتماعاً ويقرأ خمس مهام. والطالب (ب) زميل يوافق على كل شيء بغموض — «نعم، قريباً»، «سننظر في الأمر». على الطالب (أ) تحويل كل موافقة غامضة إلى اسم وتاريخ."
+  }
+}
