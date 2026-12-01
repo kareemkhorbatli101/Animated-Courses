@@ -53,6 +53,8 @@ dessert desserts spicy allergy allergies nut nuts service
 kettle kettles label labels drill drills noon cupboard cupboards
 bicycle bicycles lend lends lent borrow borrows borrowed
 cousin cousins aunt aunts uncle uncles colleague colleagues
+calendar calendars danger apology apologies cancel cancels
+cancelled midnight invitation invitations favour favours
 """
 DOMAIN = DOMAIN.split()
 
@@ -115,6 +117,11 @@ ICON_FOR = {
  'to lend': 'send', 'to give back': 'door',
  'amal’s key': 'key', 'my key': 'badge', 'it is mine': 'star',
  'for mei': 'send',
+ 'the favour': 'star', 'the plan': 'calendar', 'the week': 'calendar',
+ 'to change': 'send', 'to let down': 'cross', 'to make up for': 'star',
+ 'i cannot …': 'cross', 'because …': 'book',
+ 'but i can …': 'star', '… at seven': 'clock',
+ 'instead': 'balance',
 }
 
 BOOKS = {
