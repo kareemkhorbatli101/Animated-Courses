@@ -64,6 +64,9 @@ actual alarm alarms anger awful battery batteries beyond enormous
 entire extinguisher extinguishers gown gowns indoors involve involves
 negative negatives odd plumbing rang ridiculous skip skips skipped
 torch torches whom woken dialled dial dials
+admit admits admitted arithmetic awkward burst bursts chase chases chased
+cough coughs culture cultures identical plumber plumbers
+reasonably slightly tempting tempt obstacle obstacles
 exception exceptions option options forbidden obvious obviously
 sensible sensibly politeness argument arguments invisible glad
 freezer freezers mend mends mended mending fortnight fortnights
@@ -77,6 +80,11 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # A22 unit 4
+    'the rent': 'house', 'enough': 'tick', 'to owe': 'cross',
+    'to afford': 'coin', 'to split': 'balance', 'to put aside': 'calendar',
+    'some / any': 'coin', 'much / many': 'form',
+    'too much / too few': 'balance',
     # A22 unit 3
     'the night': 'clock', 'the cold': 'water', 'the repair': 'hand',
     'the heating': 'water', 'to fix': 'tick', 'to wake up': 'clock',
