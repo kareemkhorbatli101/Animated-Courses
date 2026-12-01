@@ -91,6 +91,14 @@ northern southern padding pad plus presumably puzzle puzzles
 rang reality recurring recur reliably sincere stake stakes
 strip strips stripped theoretically variety varieties
 concrete conversationally evasive gracefully occasional
+lever levers mildly naive negotiable negotiate negotiated negotiating
+objection objections panic panics panicked proportional
+reduction reductions thousandth transaction transactions
+indivisible haggle haggling
+absurd addition additions admission allowance bare bluff bluffing
+competitor competitors concession concessions defensive honesty
+inexperience inflexible instinctively insult insults insulting
+recovery resistance slack artificial clarity
 slippery uncertainty uncertainties
 overlap overlaps span spans spanned centralise centralises duplicate
 duplicates duplicated ratify ratifies ratified unreachable layer layers
@@ -102,6 +110,11 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 4
+    'the quotation': 'form', 'the estimate': 'chart', 'the margin': 'balance',
+    'the overhead': 'desk', 'the volume': 'parcel', 'to quote': 'pen',
+    'as … as': 'balance', 'not as … as': 'chart',
+    'twice as … as': 'parcel', 'the more … the more': 'form',
     # B11 unit 3
     'the clash': 'cross', 'the priority': 'star', 'the trade-off': 'balance',
     'the commitment': 'signature', 'the slack': 'clock',
