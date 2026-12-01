@@ -1,0 +1,268 @@
+{
+  "id": "u10conv5",
+  "kind": "dialogue",
+  "mode": "inPerson",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 10 · Partnership",
+  "number": "Conversation 5",
+  "title": "A good customer having a bad year",
+  "titleAr": "عميل جيد يمرّ بعام سيّئ",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "face to face · the Damascus office, deciding on a late payment",
+  "settingAr": "وجهاً لوجه · مكتب دمشق، قرارٌ بشأن دفعة متأخرة",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "lina": {
+      "name": "Lina",
+      "role": "Finance Manager, Al-Hasan",
+      "roleAr": "مديرة الشؤون المالية، الحسن",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "bank",
+      "side": "left",
+      "look": "lina",
+      "color": "#2bb3a3",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-AmanyNeural",
+      "arRate": "-4%"
+    },
+    "tarek": {
+      "name": "Mr. Tarek",
+      "role": "General Manager, Al-Hasan",
+      "roleAr": "المدير العام، الحسن",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "damascus",
+      "side": "right",
+      "look": "tarek",
+      "color": "#d98b3a",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A four-year partner has paid late for the first time. The system wants to tighten their terms.",
+        "ar": "شريك منذ أربع سنوات تأخّر في الدفع لأول مرة. والنظام يريد تشديد شروطه.",
+        "icon": "shield"
+      },
+      {
+        "en": "Their country's construction sector is frozen.",
+        "ar": "قطاع البناء في بلده مُجمَّد.",
+        "icon": "frozen_proj"
+      },
+      {
+        "en": "Listen for a question the rule book does not contain.",
+        "ar": "استمع إلى سؤال لا يحتويه دفتر القواعد.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Is this a risky customer, or a good customer having a bad year?",
+      "ar": "هل هذا عميل محفوف بالمخاطر، أم عميل جيد يمرّ بعام سيّئ؟"
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "the system has flagged them",
+        "def": "an automatic rule has marked an account as risky",
+        "ar": "رصدهم النظام",
+        "arDef": "قاعدة آلية وسمت الحساب بأنه محفوف بالمخاطر",
+        "icon": "shield"
+      },
+      {
+        "term": "a risky customer, or a good customer having a bad year",
+        "def": "the distinction that decides everything",
+        "ar": "عميل محفوف بالمخاطر، أم عميل جيد في عام سيّئ",
+        "arDef": "التمييز الذي يحسم كل شيء",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "you carry them",
+        "def": "supporting a good partner through a hard time",
+        "ar": "تسنده",
+        "arDef": "دعم شريك جيد خلال وقت صعب",
+        "icon": "partnership"
+      },
+      {
+        "term": "the opposite of the system",
+        "def": "deliberately doing what the rule forbids",
+        "ar": "عكس النظام",
+        "arDef": "فعل ما تمنعه القاعدة عن قصد",
+        "icon": "exchange"
+      },
+      {
+        "term": "not from policing his account",
+        "def": "an offer born of understanding, not control",
+        "ar": "لا من مراقبة حسابه",
+        "arDef": "عرض ينبع من التفهّم لا من السيطرة",
+        "icon": "thanks"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "lina",
+      "en": "Savanna Build paid late for the first time in four years. The system has already flagged them and proposed cutting their credit limit and shortening their terms.",
+      "ar": "تأخّرت سافانا بيلد في الدفع لأول مرة في أربع سنوات. وقد رصدها النظام فعلاً واقترح خفض سقفها الائتماني وتقصير مهلتها.",
+      "mood": "brisk",
+      "phrase": "the system has flagged them",
+      "cues": [
+        { "at": "flagged", "icon": "shield", "label": "the system flags them", "tone": "warn", "term": true },
+        { "at": "cutting", "icon": "credit_line", "label": "cut limit, shorten terms", "tone": "bad" }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "That is the correct response, by the book.",
+      "ar": "هذا هو الردّ الصحيح، حسب الكتاب.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "book", "icon": "block_rule", "label": "correct, by the book", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "It is. But I read the history before I approved it. Four years. Every invoice paid, most of them early. One late payment, with an apology that was clearly hard to write.",
+      "ar": "صحيح. لكني قرأت التاريخ قبل أن أعتمده. أربع سنوات. كل فاتورة مدفوعة، معظمها مبكراً. دفعة متأخرة واحدة، مع اعتذار كان واضحاً أن كتابته صعبة.",
+      "mood": "firm",
+      "cues": [
+        { "at": "Four", "icon": "history_good", "label": "4 years, every invoice paid", "tone": "good", "big": true }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "So what is your question?",
+      "ar": "فما سؤالك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "lina",
+      "en": "Is this a risky customer, or a good customer having a bad year? The rule book cannot tell the difference. It sees one late payment and reacts.",
+      "ar": "هل هذا عميل محفوف بالمخاطر، أم عميل جيد يمرّ بعام سيّئ؟ دفتر القواعد لا يفرّق. يرى دفعة متأخرة واحدة فيتفاعل.",
+      "mood": "firm",
+      "phrase": "a risky customer, or a good customer having a bad year",
+      "cues": [
+        {
+          "at": "difference", "kind": "compare", "term": true,
+          "a": { "label": "A risky customer", "value": "tighten", "tone": "bad" },
+          "b": { "label": "A good one, bad year", "value": "carry", "tone": "good" },
+          "note": "the rule book sees them as the same"
+        }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "And you think the difference changes everything.",
+      "ar": "وترين أن الفرق يغيّر كل شيء.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "lina",
+      "en": "It is the whole decision. A risky customer, you protect yourself from. A good customer in a hard quarter, you carry — because they will remember who carried them.",
+      "ar": "إنه القرار كله. العميل المحفوف بالمخاطر تحمي نفسك منه. والعميل الجيد في ربع صعب تسنده — لأنه سيتذكّر من سنده.",
+      "mood": "firm",
+      "phrase": "you carry them",
+      "cues": [
+        { "at": "carry", "icon": "partnership", "label": "you carry a good partner", "tone": "good", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "What are you proposing? The opposite of the system, I assume.",
+      "ar": "ماذا تقترحين؟ عكس النظام، على ما أظن.",
+      "mood": "brisk",
+      "phrase": "the opposite of the system",
+      "cues": [
+        { "at": "opposite", "icon": "exchange", "label": "the opposite of the system", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Exactly the opposite. For two quarters, extend their terms instead of shortening them, and hold their price flat. Not forever. Until the freeze lifts.",
+      "ar": "عكسه تماماً. للربعين التاليين، مدّد مهلتهم بدل تقصيرها، وأبقِ سعرهم ثابتاً. لا إلى الأبد. بل حتى يُرفع التجميد.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "extend", "kind": "doc", "tone": "good", "docType": "the decision",
+          "title": "for two quarters",
+          "rows": [
+            ["Extend their terms", "not shorten"],
+            ["Hold their price flat", "no rise"],
+            ["Until", "the freeze lifts"]
+          ],
+          "totalLabel": "What the system advised", "total": "the opposite"
+        }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "If I telephone Mr. Kamau, I do not mention the late payment at all?",
+      "ar": "إن اتصلت بالسيد كاماو، لا أذكر الدفعة المتأخرة إطلاقاً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "lina",
+      "en": "Not a word. You call to ask how bad the freeze is and how long it will last. The offer comes from understanding his problem, not from policing his account.",
+      "ar": "ولا كلمة. تتصل لتسأل كم التجميد سيئ وكم سيدوم. العرض ينبع من فهم مشكلته، لا من مراقبة حسابه.",
+      "mood": "firm",
+      "phrase": "not from policing his account",
+      "cues": [
+        { "at": "understanding", "icon": "thanks", "label": "from understanding, not policing", "tone": "good", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "Then I will call him this afternoon. If he is a partner, this is the quarter that proves it — for both of us.",
+      "ar": "إذن سأتصل به بعد الظهر. إن كان شريكاً، فهذا هو الربع الذي يثبت ذلك — لكلينا.",
+      "mood": "warm",
+      "cues": [
+        { "at": "proves", "icon": "loyalty", "label": "the quarter that proves it", "tone": "good", "big": true }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Before the risk rule shortens a good partner's terms, ask whether they are risky or just having a bad year. Carry the good one, and they come back larger.",
+    "ar": "قبل أن تقصّر قاعدة المخاطر مهلة شريك جيد، اسأل: هل هو محفوف بالمخاطر أم يمرّ بعام سيّئ فحسب؟ اسند الجيد، فيعود أكبر.",
+    "icon": "partnership"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What did the system propose when Savanna Build paid late?", "ar": "ماذا اقترح النظام حين تأخّرت سافانا بيلد في الدفع؟" },
+      { "en": "What did Lina find when she read the account history?", "ar": "ماذا وجدت لينا حين قرأت سجل الحساب؟" },
+      { "en": "What is the key question Lina asks, and why can the rule book not answer it?", "ar": "ما السؤال المحوري الذي تطرحه لينا، ولماذا لا يستطيع دفتر القواعد الإجابة عنه؟" },
+      { "en": "What does Lina propose, and how long for?", "ar": "ماذا تقترح لينا، ولمدة كم؟" },
+      { "en": "Why does Mr. Tarek agree not to mention the late payment when he calls?", "ar": "لماذا يوافق السيد طارق على عدم ذكر الدفعة المتأخرة حين يتصل؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is a finance officer following the risk rules on a partner who paid late. Student B argues the long relationship should override the rule this once. Decide together, and plan the call to the partner.",
+    "ar": "الطالب (أ) موظف مالية يتبع قواعد المخاطر مع شريك تأخّر في الدفع. والطالب (ب) يرى أن العلاقة الطويلة ينبغي أن تتجاوز القاعدة هذه المرة. قرِّرا معاً وخطِّطا للاتصال بالشريك."
+  }
+}

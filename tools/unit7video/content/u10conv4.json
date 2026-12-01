@@ -1,0 +1,269 @@
+{
+  "id": "u10conv4",
+  "kind": "dialogue",
+  "mode": "video",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 10 · Partnership",
+  "number": "Conversation 4",
+  "title": "The discount still makes sense?",
+  "titleAr": "هل ما زال الخصم منطقياً؟",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "by video call · Damascus ↔ Shanghai · about the ageing discount",
+  "settingAr": "عبر مكالمة مرئية · دمشق ↔ شنغهاي · بشأن الخصم المتقادم",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "tarek": {
+      "name": "Mr. Tarek",
+      "role": "General Manager, Al-Hasan",
+      "roleAr": "المدير العام، الحسن",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "damascus",
+      "side": "left",
+      "look": "tarek",
+      "color": "#2bb3a3",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    },
+    "chen": {
+      "name": "Ms. Chen",
+      "role": "NorthBridge Industrial Trading",
+      "roleAr": "نورثبريدج للتجارة الصناعية",
+      "place": "Shanghai",
+      "placeAr": "شنغهاي",
+      "backdrop": "shanghai",
+      "side": "right",
+      "look": "chen",
+      "color": "#e0943a",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-6%",
+      "arVoice": "ar-LB-LaylaNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Three years ago, a fifteen per cent discount had a clear reason.",
+        "ar": "قبل ثلاث سنوات، كان لخصم خمسة عشر بالمئة سبب واضح.",
+        "icon": "price_tag"
+      },
+      {
+        "en": "Today the reason is worth about six. The discount never changed.",
+        "ar": "اليوم يساوي السبب نحو ستة. ولم يتغيّر الخصم قط.",
+        "icon": "calendar_q"
+      },
+      {
+        "en": "Listen for how to reopen it without it sounding like a price rise.",
+        "ar": "استمع كيف تعيد فتحه دون أن يبدو زيادة سعر.",
+        "icon": "scale_fair"
+      }
+    ],
+    "teaser": {
+      "en": "The discount did not change. The reason did.",
+      "ar": "الخصم لم يتغيّر. السبب هو الذي تغيّر."
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "this is not a price rise",
+        "def": "removing the fear before the argument",
+        "ar": "هذه ليست زيادة سعر",
+        "arDef": "إزالة الخوف قبل النقاش",
+        "icon": "thanks"
+      },
+      {
+        "term": "The discount did not change. The reason did.",
+        "def": "naming what is really out of date",
+        "ar": "الخصم لم يتغيّر. السبب هو الذي تغيّر.",
+        "arDef": "تسمية ما تقادم فعلاً",
+        "icon": "calendar_q"
+      },
+      {
+        "term": "a reason that expired two years ago",
+        "def": "a justification that quietly stopped being true",
+        "ar": "سبب انتهت صلاحيته قبل عامين",
+        "arDef": "مبرّر توقّف بهدوء عن كونه صحيحاً",
+        "icon": "deduct"
+      },
+      {
+        "term": "it will always be explainable",
+        "def": "the goal of a price tied to a formula",
+        "ar": "سيبقى قابلاً للشرح دائماً",
+        "arDef": "هدف السعر المرتبط بصيغة",
+        "icon": "ledger"
+      },
+      {
+        "term": "a price I can explain to my own board",
+        "def": "why a visible formula beats a low figure",
+        "ar": "سعر أستطيع شرحه لمجلس إدارتي",
+        "arDef": "لماذا تتفوق الصيغة الواضحة على الرقم المنخفض",
+        "icon": "scale_fair"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "tarek",
+      "en": "Ms. Chen, I am calling about your discount, and I want to be clear from the first sentence: this is not a price rise.",
+      "ar": "سيدة تشين، أتصل بشأن خصمك، وأريد أن أكون واضحاً من الجملة الأولى: هذه ليست زيادة سعر.",
+      "mood": "warm",
+      "phrase": "this is not a price rise",
+      "cues": [
+        { "at": "not", "icon": "thanks", "label": "\"this is not a price rise\"", "tone": "good", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "That is an unusual way to open a call about a discount. I am listening.",
+      "ar": "هذه طريقة غير معتادة لبدء مكالمة عن خصم. أنا أستمع.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "tarek",
+      "en": "Three years ago we gave you fifteen per cent. The reason was that your regular volume let our plant run efficiently, and we shared that saving. Do you remember the logic?",
+      "ar": "قبل ثلاث سنوات منحناك خمسة عشر بالمئة. وكان السبب أن حجمك المنتظم أتاح لمصنعنا العمل بكفاءة، وشاركناك ذلك الوفر. أتذكرين المنطق؟",
+      "mood": "brisk",
+      "cues": [
+        { "at": "fifteen", "icon": "price_tag", "label": "15% · volume → efficiency", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "I do. It was a good reason. Better than most discounts, which have no reason at all.",
+      "ar": "أتذكّره. كان سبباً جيداً. أفضل من معظم الخصومات التي لا سبب لها إطلاقاً.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "reason", "icon": "scale_fair", "label": "a discount with a real reason", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "Here are two numbers. Three years ago the efficiency saving was about fifteen per cent. Today, with higher fuel and bags, it is about six. The discount did not change. The reason did.",
+      "ar": "إليك رقمين. قبل ثلاث سنوات كان وفر الكفاءة نحو خمسة عشر بالمئة. واليوم، مع ارتفاع الوقود والأكياس، نحو ستة. الخصم لم يتغيّر. السبب هو الذي تغيّر.",
+      "mood": "firm",
+      "phrase": "The discount did not change. The reason did.",
+      "cues": [
+        {
+          "at": "numbers", "kind": "compare", "term": true,
+          "a": { "label": "3 years ago, saving", "value": "≈ 15%", "tone": "good" },
+          "b": { "label": "Today, saving", "value": "≈ 6%", "tone": "warn" },
+          "note": "the discount stayed at 15%"
+        }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "So you are giving me nine per cent for nothing.",
+      "ar": "إذن أنت تمنحني تسعة بالمئة مقابل لا شيء.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "nine", "icon": "deduct", "label": "9% for no current reason", "tone": "warn", "big": true }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "For a reason that expired two years ago, yes. I do not want to simply take it back. I want to propose something that will never go out of date.",
+      "ar": "مقابل سبب انتهت صلاحيته قبل عامين، نعم. لا أريد أن أسحبه ببساطة. بل أريد أن أقترح شيئاً لن يتقادم أبداً.",
+      "mood": "firm",
+      "phrase": "a reason that expired two years ago",
+      "cues": [
+        { "at": "expired", "icon": "calendar_q", "label": "the reason expired 2 years ago", "tone": "warn", "term": true }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "Go on.",
+      "ar": "تفضّل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "tarek",
+      "en": "A discount that moves with your volume, reviewed every year against the real saving. Some years it will be higher than six. Some years lower. But it will always be explainable.",
+      "ar": "خصمٌ يتحرك مع حجمك، يُراجَع كل عام مقابل الوفر الحقيقي. بعض الأعوام يكون أعلى من ستة. وبعضها أقل. لكنه سيبقى قابلاً للشرح دائماً.",
+      "mood": "brisk",
+      "phrase": "it will always be explainable",
+      "cues": [
+        {
+          "at": "moves", "kind": "doc", "tone": "good", "docType": "the proposal",
+          "title": "a discount that never dates",
+          "rows": [
+            ["Moves with the volume", "yearly"],
+            ["Checked against the real saving", "always"],
+            ["Some years up, some down", "but visible"]
+          ],
+          "totalLabel": "Goes out of date", "total": "never"
+        }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "A fixed discount always felt slightly arbitrary to me, honestly. A formula I can see is easier to trust — even the years it moves against me.",
+      "ar": "الخصم الثابت كان دائماً يبدو لي اعتباطياً بعض الشيء، بصراحة. والصيغة التي أراها أسهل في الثقة — حتى في الأعوام التي يتحرك فيها ضدّي.",
+      "mood": "warm",
+      "cues": [
+        { "at": "formula", "icon": "ledger", "label": "a formula beats a fixed figure", "tone": "good", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "That is exactly why I would rather show you the numbers than announce a figure.",
+      "ar": "لهذا بالضبط أفضّل أن أريك الأرقام على أن أعلن رقماً.",
+      "mood": "warm",
+      "cues": [
+        { "at": "show", "icon": "scale_fair", "label": "show the numbers, not a figure", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "Send me the formula. A price I can explain to my own board is worth more than a low one I cannot.",
+      "ar": "أرسل لي الصيغة. فسعرٌ أستطيع شرحه لمجلس إدارتي خير من سعر منخفض لا أستطيع شرحه.",
+      "mood": "warm",
+      "phrase": "a price I can explain to my own board",
+      "cues": [
+        { "at": "explain", "icon": "scale_fair", "label": "explainable > low", "tone": "good", "big": true, "term": true }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Reopen an ageing discount by showing the two numbers, not announcing a figure. A price tied to a visible formula is one both sides can defend — even when it moves.",
+    "ar": "أعد فتح الخصم المتقادم بعرض الرقمين، لا بإعلان رقم. فالسعر المرتبط بصيغة مرئية يستطيع الطرفان الدفاع عنه — حتى حين يتحرك.",
+    "icon": "scale_fair"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "How does Mr. Tarek open the call, and why is that unusual?", "ar": "كيف يفتتح السيد طارق المكالمة، ولماذا هذا غير معتاد؟" },
+      { "en": "What was the original reason for the fifteen per cent discount?", "ar": "ما السبب الأصلي لخصم الخمسة عشر بالمئة؟" },
+      { "en": "What two numbers does Mr. Tarek show Ms. Chen?", "ar": "ما الرقمان اللذان يعرضهما السيد طارق على السيدة تشين؟" },
+      { "en": "What does Mr. Tarek propose instead of taking the discount back?", "ar": "ماذا يقترح السيد طارق بدلاً من سحب الخصم؟" },
+      { "en": "Why does Ms. Chen prefer a formula to a fixed discount?", "ar": "لماذا تفضّل السيدة تشين الصيغة على الخصم الثابت؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A must reopen a discount that no longer reflects its original reason, without it sounding like a price grab. Student B is the partner who could lose money. Reach a rule both sides can explain.",
+    "ar": "الطالب (أ) عليه إعادة فتح خصم لم يعد يعكس سببه الأصلي، دون أن يبدو انتزاعاً للسعر. والطالب (ب) هو الشريك الذي قد يخسر مالاً. توصّلا إلى قاعدة يستطيع الطرفان شرحها."
+  }
+}

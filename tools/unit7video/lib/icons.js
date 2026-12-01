@@ -289,6 +289,41 @@
                    '<circle cx="38" cy="33" r="7" class="f"/><circle cx="38" cy="33" r="7"/>' +
                    '<path d="M35 33l2.5 2.5 4.5-5"/>';
 
+
+  /* ---- partnership ------------------------------------------------------ */
+  I.partnership  = '<circle cx="16" cy="16" r="7" class="f"/><circle cx="16" cy="16" r="7"/>' +
+                   '<circle cx="32" cy="16" r="7" class="f"/><circle cx="32" cy="16" r="7"/>' +
+                   '<path class="f" d="M3 42c0-8 5.5-12 13-12 3 0 5.6.8 7.6 2.2" opacity=".5"/>' +
+                   '<path d="M3 42c0-8 5.5-12 13-12s13 4 13 12M45 42c0-8-5.5-12-13-12"/>' +
+                   '<path d="M20 30h8" stroke-width="3"/>';
+  I.exchange     = '<path d="M10 16h26M30 10l6 6-6 6"/><path d="M38 32H12M18 26l-6 6 6 6"/>' +
+                   '<circle cx="8" cy="16" r="3" class="f"/><circle cx="8" cy="16" r="3"/>' +
+                   '<circle cx="40" cy="32" r="3" class="f"/><circle cx="40" cy="32" r="3"/>';
+  I.growth_arrow = '<path d="M6 40V8M6 40h36"/><path d="M12 32l9-10 7 5 12-16"/>' +
+                   '<path d="M34 11h7v7"/><path class="f" d="M12 32l9-10 7 5 12-16v24H12z"/>';
+  I.calendar_q   = '<path class="f" d="M6 10h36v32H6z"/><path d="M6 10h36v32H6z"/>' +
+                   '<path d="M6 20h36M15 5v9M33 5v9"/>' +
+                   '<text x="24" y="37" text-anchor="middle" font-size="13" font-weight="700" ' +
+                   'stroke="none" fill="currentColor" font-family="Inter,sans-serif">Q</text>';
+  I.loyalty      = '<path class="f" d="M24 42S5 30 5 18A10 10 0 0 1 24 13 10 10 0 0 1 43 18c0 12-19 24-19 24z"/>' +
+                   '<path d="M24 42S5 30 5 18A10 10 0 0 1 24 13 10 10 0 0 1 43 18c0 12-19 24-19 24z"/>' +
+                   '<path d="M15 20l5 5 13-11" stroke-width="2.6"/>';
+  I.role_card    = '<path class="f" d="M5 10h38v28H5z"/><path d="M5 10h38v28H5z"/>' +
+                   '<circle cx="15" cy="20" r="4"/><path d="M9 32c0-4 2.5-6 6-6s6 2 6 6"/>' +
+                   '<path d="M26 18h12M26 25h12M26 31h8"/>';
+  I.windfall     = '<path class="f" d="M8 18h32l-4 22H12z"/><path d="M8 18h32l-4 22H12z"/>' +
+                   '<circle cx="24" cy="29" r="6"/><path d="M14 10l4 6M34 10l-4 6M24 6v10"/>';
+  I.scale_fair   = '<path d="M24 8v30M10 44h28M24 12l-13 5M24 12l13 5"/>' +
+                   '<path class="f" d="M5 22l6-12 6 12zM31 22l6-12 6 12z"/>' +
+                   '<path d="M5 22a6 6 0 0 0 12 0M31 22a6 6 0 0 0 12 0"/>';
+  I.frozen_proj  = '<path class="f" d="M8 20h32v22H8z"/><path d="M8 20h32v22H8z"/>' +
+                   '<path d="M8 20l16-12 16 12"/>' +
+                   '<path d="M24 26v10M19 29l10 4M29 29l-10 4" stroke-width="2.2"/>';
+  I.living_doc   = '<path class="f" d="M11 5h18l8 8v30H11z"/><path d="M11 5h18l8 8v30H11z"/>' +
+                   '<path d="M29 5v8h8"/><path d="M16 22h16M16 28h16M16 34h10"/>' +
+                   '<circle cx="36" cy="36" r="7" fill="#0b1f33"/><path d="M36 32v4l3 2" ' +
+                   'stroke-width="2"/>';
+
   /* ---------------------------------------------------------------------- */
   I.fallback = '<circle cx="24" cy="24" r="16" class="f"/><circle cx="24" cy="24" r="16"/><path d="M24 16v10M24 32v.5"/>';
 

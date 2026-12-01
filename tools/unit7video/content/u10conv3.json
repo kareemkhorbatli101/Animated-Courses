@@ -1,0 +1,274 @@
+{
+  "id": "u10conv3",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 10 · Partnership",
+  "number": "Conversation 3",
+  "title": "Whose job is the summary?",
+  "titleAr": "مهمة من هي الخلاصة؟",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "in the meeting room · building the role card",
+  "settingAr": "في قاعة الاجتماعات · إعداد بطاقة الأدوار",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "extras": [
+    { "look": "huda", "name": "Huda" },
+    { "look": "omar", "name": "Karim" },
+    { "look": "tarek", "name": "Mr. Tarek" }
+  ],
+
+  "speakers": {
+    "lina": {
+      "name": "Lina",
+      "role": "Finance Manager, Al-Hasan",
+      "roleAr": "مديرة الشؤون المالية، الحسن",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "boardroom",
+      "side": "left",
+      "look": "lina",
+      "color": "#2bb3a3",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-AmanyNeural",
+      "arRate": "-4%"
+    },
+    "fadi": {
+      "name": "Fadi",
+      "role": "Admin · note-taker",
+      "roleAr": "الإدارة · مدوِّن المحضر",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "boardroom",
+      "side": "right",
+      "look": "fadi",
+      "color": "#d98b3a",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Last week a payment reminder went out twice, and the shipping summary never went out at all.",
+        "ar": "الأسبوع الماضي خرج تذكير بالدفع مرتين، ولم يخرج ملخّص الشحن إطلاقاً.",
+        "icon": "duplicate"
+      },
+      {
+        "en": "Both failures came from the same thing: no name on the task.",
+        "ar": "جاء الإخفاقان من الأمر نفسه: لا اسم على المهمة.",
+        "icon": "no_name"
+      },
+      {
+        "en": "Listen for how one page fixes what six busy people could not.",
+        "ar": "استمع كيف تُصلح صفحة واحدة ما عجز عنه ستة مشغولين.",
+        "icon": "role_card"
+      }
+    ],
+    "teaser": {
+      "en": "The problem was never the people. It was the edges between them.",
+      "ar": "لم تكن المشكلة في الأشخاص قط. بل في الحدود بينهم."
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "they are really the same thing",
+        "def": "spotting one cause behind two failures",
+        "ar": "إنهما في الحقيقة الشيء نفسه",
+        "arDef": "اكتشاف سبب واحد خلف إخفاقين",
+        "icon": "split"
+      },
+      {
+        "term": "one job on the floor",
+        "def": "a task that nobody picked up",
+        "ar": "مهمة على الأرض",
+        "arDef": "مهمة لم يلتقطها أحد",
+        "icon": "no_name"
+      },
+      {
+        "term": "Every recurring task, one name.",
+        "def": "the rule that gives each job an owner",
+        "ar": "كل مهمة متكررة، اسم واحد.",
+        "arDef": "القاعدة التي تمنح كل مهمة مسؤولاً",
+        "icon": "role_card"
+      },
+      {
+        "term": "'sends' and 'checks' are different lines",
+        "def": "two people, two distinct roles on one task",
+        "ar": "«يُرسل» و«يتحقق» سطران مختلفان",
+        "arDef": "شخصان ودوران متمايزان على مهمة واحدة",
+        "icon": "two_docs"
+      },
+      {
+        "term": "Busy is not the same as covered.",
+        "def": "effort does not guarantee every job is owned",
+        "ar": "المشغول ليس كالمُغطّى.",
+        "arDef": "الجهد لا يضمن أن لكل مهمة مسؤولاً",
+        "icon": "approve"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "lina",
+      "en": "Two things went wrong last week, and they are really the same thing. NorthBridge got the payment reminder twice, and nobody sent the shipping summary at all.",
+      "ar": "أمران حدثا خطأً الأسبوع الماضي، وهما في الحقيقة الشيء نفسه. نورثبريدج تلقّت تذكير الدفع مرتين، ولم يرسل أحد ملخّص الشحن إطلاقاً.",
+      "mood": "firm",
+      "phrase": "they are really the same thing",
+      "cues": [
+        { "at": "same", "icon": "split", "label": "two failures, one cause", "tone": "key", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "The reminder was Huda and Karim both. Each thought the other wasn't doing it.",
+      "ar": "التذكير كان من هدى وكريم معاً. ظنّ كلٌّ أن الآخر لا يفعله.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "both", "icon": "duplicate", "label": "both sent it", "tone": "bad" }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "And the summary — I assumed you, Lina, because you sent it last time.",
+      "ar": "والملخّص — ظننتكِ أنتِ يا لينا، لأنكِ أرسلتِه آخر مرة.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "assumed", "icon": "no_name", "label": "everyone assumed someone else", "tone": "bad", "big": true }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "And I assumed one of you had it this time. Three assumptions, one job on the floor. So — we write it down. Every recurring task, one name. Fadi, the quarterly shipping summary: yours or Rami's?",
+      "ar": "وأنا ظننت أن أحدكم يتولاه هذه المرة. ثلاثة افتراضات، ومهمة على الأرض. إذن — نكتبها. كل مهمة متكررة، اسم واحد. فادي، ملخّص الشحن الربعي: لك أم لرامي؟",
+      "mood": "firm",
+      "phrase": "Every recurring task, one name.",
+      "cues": [
+        { "at": "floor", "icon": "no_name", "label": "one job on the floor", "tone": "bad", "term": true },
+        { "at": "name", "icon": "role_card", "label": "one name per task", "tone": "good", "big": true }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "Rami's. He has the data already. He just never called it his job.",
+      "ar": "لرامي. لديه البيانات أصلاً. لكنه لم يسمّها مهمته قط.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "data", "icon": "clerk", "label": "Rami has the data → Rami owns it", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Now it is. The payment reminder — one name, not two. Huda or Karim?",
+      "ar": "الآن صارت مهمته. تذكير الدفع — اسم واحد، لا اثنان. هدى أم كريم؟",
+      "mood": "firm",
+      "cues": [
+        { "at": "two", "icon": "duplicate", "label": "one name, not two", "tone": "key" }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "Huda sends it, Karim checks it went. That way two people are involved but only one sends.",
+      "ar": "هدى تُرسله، وكريم يتحقق من إرساله. هكذا يشارك شخصان لكن يُرسل واحد فقط.",
+      "mood": "brisk",
+      "phrase": "'sends' and 'checks' are different lines",
+      "cues": [
+        {
+          "at": "sends", "kind": "doc", "tone": "good", "docType": "the role card",
+          "title": "one task, two lines",
+          "rows": [
+            ["Send the payment reminder", "Huda"],
+            ["Check it went", "Karim"],
+            ["Quarterly shipping summary", "Rami"]
+          ],
+          "totalLabel": "Tasks with no owner", "total": "0"
+        }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Good. Write that distinction down too — 'sends' and 'checks' are different lines. Fadi, you keep the card and read it aloud each quarter?",
+      "ar": "جيد. اكتب ذلك التمييز أيضاً — «يُرسل» و«يتحقق» سطران مختلفان. فادي، تحتفظ بالبطاقة وتقرأها بصوت عالٍ كل ربع؟",
+      "mood": "firm",
+      "cues": [
+        { "at": "distinction", "icon": "two_docs", "label": "sends ≠ checks", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "I do. Four minutes at the end of the review. Everyone confirms their own lines.",
+      "ar": "أفعل. أربع دقائق في نهاية المراجعة. كلٌّ يؤكّد أسطره.",
+      "mood": "warm",
+      "cues": [
+        { "at": "Four", "icon": "clock_fast", "label": "4 minutes, each confirms", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Then nobody can assume again. Busy is not the same as covered. Six busy people left a job on the floor because no name was on it.",
+      "ar": "عندئذٍ لا يستطيع أحد الافتراض مجدداً. المشغول ليس كالمُغطّى. ستة مشغولين تركوا مهمة على الأرض لأنه لم يكن عليها اسم.",
+      "mood": "warm",
+      "phrase": "Busy is not the same as covered.",
+      "cues": [
+        { "at": "covered", "icon": "approve", "label": "busy ≠ covered", "tone": "good", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "fadi",
+      "en": "One page fixes what six good people couldn't.",
+      "ar": "صفحة واحدة تُصلح ما عجز عنه ستة أشخاص جيّدين.",
+      "mood": "warm",
+      "cues": [
+        { "at": "page", "icon": "role_card", "label": "one page > six good people", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Because the problem was never the people. It was the edges between them.",
+      "ar": "لأن المشكلة لم تكن في الأشخاص قط. بل في الحدود بينهم.",
+      "mood": "warm",
+      "cues": [
+        { "at": "edges", "icon": "split", "label": "the edges, not the people", "tone": "key", "big": true }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Give every recurring task exactly one name, split 'does' from 'checks', and read the card aloud each quarter. The gaps between jobs are where good teams fail.",
+    "ar": "امنح كل مهمة متكررة اسماً واحداً، وافصل «يؤدّي» عن «يتحقق»، واقرأ البطاقة بصوت عالٍ كل ربع. فالفجوات بين المهام هي حيث تفشل الفرق الجيدة.",
+    "icon": "role_card"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What two things went wrong, and why does Lina say they are the same thing?", "ar": "ما الأمران اللذان حدثا خطأً، ولماذا تقول لينا إنهما الشيء نفسه؟" },
+      { "en": "Why was the payment reminder sent twice?", "ar": "لماذا أُرسل تذكير الدفع مرتين؟" },
+      { "en": "Why did nobody send the shipping summary?", "ar": "لماذا لم يرسل أحد ملخّص الشحن؟" },
+      { "en": "What distinction does Fadi draw between 'sends' and 'checks'?", "ar": "ما التمييز الذي يضعه فادي بين «يُرسل» و«يتحقق»؟" },
+      { "en": "What does Lina mean by 'the edges between them'?", "ar": "ماذا تقصد لينا بـ«الحدود بينهم»؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A runs a project where some tasks are doubled and others forgotten. Student B is a team member. Together, go through the tasks and put exactly one name on each, settling who 'does' and who 'checks'.",
+    "ar": "الطالب (أ) يدير مشروعاً تتكرر فيه بعض المهام وتُنسى أخرى. والطالب (ب) عضو في الفريق. استعرضا المهام معاً وضعا على كل واحدة اسماً واحداً بالضبط، محدِّدَين من «يؤدّي» ومن «يتحقق»."
+  }
+}

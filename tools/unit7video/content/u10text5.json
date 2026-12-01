@@ -1,0 +1,235 @@
+{
+  "id": "u10text5",
+  "kind": "reading",
+  "unit": "Unit 10 · Partnership",
+  "number": "Text 5",
+  "title": "The partner's bad year",
+  "titleAr": "عام الشريك الصعب",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "Your best partner has a terrible quarter. Their orders halve, their payments slow.",
+        "ar": "يمرّ أفضل شركائك بربع سيّئ. فتتراجع طلباته إلى النصف، وتتباطأ مدفوعاته.",
+        "icon": "frozen_proj"
+      },
+      {
+        "en": "The safe move is to tighten their terms.",
+        "ar": "والخطوة الآمنة هي تشديد شروطهم.",
+        "icon": "shield"
+      },
+      {
+        "en": "What does a partner do instead?",
+        "ar": "فماذا يفعل الشريك بدلاً من ذلك؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "A partnership is mostly measured in the bad quarters.",
+      "ar": "الشراكة تُقاس في معظمها في الأرباع الصعبة."
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "a credit limit",
+        "ipa": "/ˈkred.ɪt ˈlɪm.ɪt/",
+        "def": "the most a customer is allowed to owe",
+        "ar": "سقف ائتماني",
+        "arDef": "أقصى مبلغ يُسمح للعميل بأن يَدين به",
+        "icon": "credit_line"
+      },
+      {
+        "term": "frozen",
+        "ipa": "/ˈfrəʊ.zən/",
+        "def": "stopped, with no money moving",
+        "ar": "مُجمَّد",
+        "arDef": "متوقف، دون حركة مال",
+        "icon": "frozen_proj"
+      },
+      {
+        "term": "to extend terms",
+        "ipa": "/ɪkˈstend tɜːmz/",
+        "def": "to make a payment period longer",
+        "ar": "يمدّد المهلة",
+        "arDef": "أن تجعل فترة السداد أطول",
+        "icon": "calendar_q"
+      },
+      {
+        "term": "flat",
+        "ipa": "/flæt/",
+        "def": "kept at the same level, not raised",
+        "ar": "ثابت",
+        "arDef": "مُبقىً على المستوى نفسه دون رفع",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "to carry a customer",
+        "ipa": "/ˈkær.i/",
+        "def": "to support a good customer through a hard time",
+        "ar": "يسند عميلاً",
+        "arDef": "دعم عميل جيد خلال وقت صعب",
+        "icon": "partnership"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "port",
+      "chapter": "A wall",
+      "chapterAr": "جدار",
+      "lines": [
+        {
+          "en": "In its fourth year, Savanna Build hit a wall. A large government project in its country was frozen, payments across the whole construction sector slowed, and Mr. Kamau's orders to Al-Hasan dropped by half in a single quarter.",
+          "ar": "في عامها الرابع، اصطدمت سافانا بيلد بجدار. فقد جُمِّد مشروع حكومي كبير في بلدها، وتباطأت المدفوعات في قطاع البناء كله، وتراجعت طلبات السيد كاماو إلى الحسن إلى النصف في ربع واحد.",
+          "cues": [
+            { "at": "frozen", "icon": "frozen_proj", "label": "govt project frozen", "tone": "bad", "term": true },
+            { "at": "half", "icon": "deduct", "label": "orders halved in a quarter", "tone": "bad", "big": true }
+          ]
+        },
+        {
+          "en": "Then, for the first time in four years, a Savanna Build payment was late. Not refused, not disputed — just late, with an apologetic email that was clearly hard to write.",
+          "ar": "ثم، ولأول مرة في أربع سنوات، تأخّرت دفعة لسافانا بيلد. لا مرفوضة ولا متنازَع عليها — بل متأخرة فقط، مع بريد اعتذار كان واضحاً أن كتابته صعبة.",
+          "cues": [
+            { "at": "first", "icon": "clock_late", "label": "first late payment in 4 years", "tone": "warn", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "bank",
+      "chapter": "What the rule book says",
+      "chapterAr": "ما يقوله دفتر القواعد",
+      "lines": [
+        {
+          "en": "The finance department's instinct was automatic and sensible: reduce the credit limit, shorten the payment terms, protect Al-Hasan from a partner who now looked risky. Every rule book would have agreed.",
+          "ar": "كانت غريزة قسم المالية تلقائية ومعقولة: خفض السقف الائتماني، وتقصير مهلة السداد، وحماية الحسن من شريك بدا الآن محفوفاً بالمخاطر. وكل دفتر قواعد كان سيوافق.",
+          "cues": [
+            {
+              "at": "reduce", "kind": "doc", "tone": "bad", "docType": "the rule book",
+              "title": "the safe response",
+              "rows": [
+                ["Reduce the credit limit", "protect us"],
+                ["Shorten the payment terms", "protect us"]
+              ],
+              "totalLabel": "What it cannot see", "total": "four good years"
+            }
+          ]
+        },
+        {
+          "en": "Lina read the account history before she touched anything. Four years. Every invoice paid, most of them early. One hard quarter in sixteen.",
+          "ar": "قرأت لينا سجل الحساب قبل أن تمسّ شيئاً. أربع سنوات. كل فاتورة مدفوعة، ومعظمها مبكراً. ربعٌ صعب واحد من ستة عشر.",
+          "cues": [
+            { "at": "Four", "icon": "history_good", "label": "4 years, every invoice paid", "tone": "good", "big": true }
+          ]
+        },
+        {
+          "en": "She asked a question the rule book does not contain: \"Is this a risky customer, or a good customer having a bad year?\"",
+          "ar": "وطرحت سؤالاً لا يحتويه دفتر القواعد: «هل هذا عميل محفوف بالمخاطر، أم عميل جيد يمرّ بعام سيّئ؟»",
+          "cues": [
+            {
+              "at": "risky", "kind": "compare", "term": true,
+              "a": { "label": "A risky customer", "value": "protect yourself", "tone": "bad" },
+              "b": { "label": "A good one, bad year", "value": "carry them", "tone": "good" },
+              "note": "the rule book cannot tell them apart"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "The opposite of the rules",
+      "chapterAr": "عكس القواعد",
+      "lines": [
+        {
+          "en": "They were not the same thing, and the difference was the whole decision.",
+          "ar": "لم يكونا الشيء نفسه، والفرق كان القرار كله.",
+          "cues": [
+            { "at": "difference", "icon": "scale_fair", "label": "the difference is everything", "tone": "key" }
+          ]
+        },
+        {
+          "en": "Mr. Tarek telephoned Mr. Kamau — not about the late payment, which he did not mention, but to ask how bad the freeze really was and how long it might last.",
+          "ar": "اتصل السيد طارق بالسيد كاماو — لا بشأن الدفعة المتأخرة، التي لم يذكرها، بل ليسأل كم كان التجميد سيئاً حقاً وكم قد يدوم.",
+          "cues": [
+            { "at": "not", "icon": "phone_call", "label": "no mention of the late payment", "tone": "good" }
+          ]
+        },
+        {
+          "en": "Near the end, he made an offer the rule book would have forbidden. For the next two quarters, Al-Hasan would extend Savanna Build's payment terms, not shorten them, and hold its prices flat.",
+          "ar": "وقرب النهاية، قدّم عرضاً كان دفتر القواعد سيمنعه. فللربعين التاليين، سيمدّد الحسن مهلة سداد سافانا بيلد لا يقصّرها، ويُبقي أسعاره ثابتة.",
+          "cues": [
+            { "at": "extend", "icon": "calendar_q", "label": "extend terms, not shorten", "tone": "good", "big": true, "term": true },
+            { "at": "flat", "icon": "scale_fair", "label": "prices held flat", "tone": "good" }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "port",
+      "chapter": "Measured in bad quarters",
+      "chapterAr": "تُقاس في الأرباع الصعبة",
+      "lines": [
+        {
+          "en": "Mr. Kamau was quiet for a moment. Then he said that in a bad year, he was learning exactly which of his suppliers were partners and which were only sellers, and that it was a shorter list than he had expected.",
+          "ar": "صمت السيد كاماو لحظة. ثم قال إنه في عام سيّئ يتعلّم بالضبط أيٌّ من مورّديه شركاء وأيّهم مجرد بائعين، وأنها قائمة أقصر مما توقّع.",
+          "cues": [
+            { "at": "partners", "icon": "partnership", "label": "a short list of real partners", "tone": "good", "big": true }
+          ]
+        },
+        {
+          "en": "The government project un-froze eleven months later. Savanna Build's orders came back, larger than before, and they came back to the supplier who had made the hard quarter easier instead of harder.",
+          "ar": "أُزيل التجميد عن المشروع الحكومي بعد أحد عشر شهراً. وعادت طلبات سافانا بيلد، أكبر من قبل، وعادت إلى المورّد الذي جعل الربع الصعب أسهل لا أصعب.",
+          "cues": [
+            { "at": "larger", "icon": "growth_arrow", "label": "orders came back, larger", "tone": "good", "big": true }
+          ]
+        },
+        {
+          "en": "A partnership, it turned out, is mostly measured in the bad quarters.",
+          "ar": "وتبيّن أن الشراكة تُقاس في معظمها في الأرباع الصعبة.",
+          "cues": [
+            { "at": "measured", "icon": "loyalty", "label": "measured in the bad quarters", "tone": "key", "big": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "The rule book cannot tell a risky customer from a good one having a bad year. Read the history, carry the partner through the hard quarter, and they come back larger.",
+    "ar": "دفتر القواعد لا يفرّق بين عميل محفوف بالمخاطر وعميل جيد يمرّ بعام سيّئ. اقرأ التاريخ، واسند الشريك في الربع الصعب، فيعود أكبر.",
+    "icon": "partnership"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What happened to Savanna Build in its fourth year?", "ar": "ماذا حدث لسافانا بيلد في عامها الرابع؟" },
+      { "en": "What was different about the late payment, compared with the previous four years?", "ar": "ما الذي اختلف في الدفعة المتأخرة مقارنةً بالأعوام الأربعة السابقة؟" },
+      { "en": "What was the finance department's automatic instinct, and why was it sensible?", "ar": "ما الغريزة التلقائية لقسم المالية، ولماذا كانت معقولة؟" },
+      { "en": "What question did Lina ask that the rule book does not contain?", "ar": "ما السؤال الذي طرحته لينا ولا يحتويه دفتر القواعد؟" },
+      { "en": "What did Mr. Tarek offer Mr. Kamau, and why was it unusual?", "ar": "ماذا عرض السيد طارق على السيد كاماو، ولماذا كان غير معتاد؟" },
+      { "en": "What happened when the government project un-froze, and what is the text's main lesson?", "ar": "ماذا حدث عندما أُزيل التجميد عن المشروع الحكومي، وما الدرس الرئيسي في النص؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Lina extended terms for a partner who looked risky — exactly what the rule book forbids. When should a company follow its risk rules, and when should it trust a long relationship over them? Who should be allowed to decide?",
+    "ar": "مدّدت لينا المهلة لشريك بدا محفوفاً بالمخاطر — وهو تماماً ما يمنعه دفتر القواعد. فمتى تتبع الشركة قواعد المخاطر، ومتى تثق بعلاقة طويلة فوقها؟ ومن الذي يُسمح له بالقرار؟"
+  }
+}

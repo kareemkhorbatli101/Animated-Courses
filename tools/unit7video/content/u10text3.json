@@ -1,0 +1,222 @@
+{
+  "id": "u10text3",
+  "kind": "reading",
+  "unit": "Unit 10 · Partnership",
+  "number": "Text 3",
+  "title": "One job twice, one job never",
+  "titleAr": "عملٌ مرتين وعملٌ أبداً",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A team of six runs a big project. Two jobs are being done by two people each.",
+        "ar": "فريق من ستة يدير مشروعاً كبيراً. مهمتان يؤديهما شخصان لكل منهما.",
+        "icon": "users_group"
+      },
+      {
+        "en": "Two other jobs are being done by nobody. And everybody is busy.",
+        "ar": "ومهمتان أخريان لا يؤديهما أحد. والجميع مشغول.",
+        "icon": "no_name"
+      },
+      {
+        "en": "What is wrong?",
+        "ar": "ما الخطأ؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Busy is not the same as covered. Six busy people can still leave a job on the floor.",
+      "ar": "المشغول ليس كالمُغطّى. ستة مشغولين قد يتركون مهمة على الأرض."
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "recurring",
+        "ipa": "/rɪˈkɜː.rɪŋ/",
+        "def": "happening again at regular times",
+        "ar": "متكرر",
+        "arDef": "يحدث مجدداً في أوقات منتظمة",
+        "icon": "calendar_q"
+      },
+      {
+        "term": "a role card",
+        "ipa": "/rəʊl kɑːd/",
+        "def": "a page listing who does each task",
+        "ar": "بطاقة الأدوار",
+        "arDef": "صفحة تبيّن من يؤدي كل مهمة",
+        "icon": "role_card"
+      },
+      {
+        "term": "the edges of a job",
+        "ipa": "/ˈedʒ.ɪz/",
+        "def": "the exact limits of a person's work",
+        "ar": "حدود المهمة",
+        "arDef": "الحدود الدقيقة لعمل الشخص",
+        "icon": "split"
+      },
+      {
+        "term": "to claim a task",
+        "ipa": "/kleɪm/",
+        "def": "to say officially that a task is yours",
+        "ar": "يتبنّى مهمة",
+        "arDef": "أن تقول رسمياً إن المهمة مهمتك",
+        "icon": "approve"
+      },
+      {
+        "term": "an assumption",
+        "ipa": "/əˈsʌmp.ʃən/",
+        "def": "a thing you believe without checking it",
+        "ar": "افتراض",
+        "arDef": "أمر تصدّقه دون أن تتحقق منه",
+        "icon": "question"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "boardroom",
+      "chapter": "The quarterly machine",
+      "chapterAr": "آلة الربع",
+      "lines": [
+        {
+          "en": "The partnership with NorthBridge was now a quarterly machine: deliver, invoice, confirm payment, review, repeat. Six people kept it running, and all six were busy.",
+          "ar": "صارت الشراكة مع نورثبريدج آلةً ربعية: تسليم، فوترة، تأكيد دفع، مراجعة، تكرار. ستة أشخاص يُبقونها تعمل، وكلهم مشغولون.",
+          "cues": [
+            { "at": "quarterly", "icon": "calendar_q", "label": "deliver · invoice · pay · review", "tone": "good", "term": true },
+            { "at": "busy", "icon": "users_group", "label": "6 people, all busy", "tone": "warn" }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "Two small failures",
+      "chapterAr": "إخفاقان صغيران",
+      "lines": [
+        {
+          "en": "In the second quarter, two small things went wrong on the same week, and together they told a story.",
+          "ar": "في الربع الثاني، حدث أمران صغيران في الأسبوع نفسه، وقد رويا معاً قصةً.",
+          "cues": [
+            { "at": "two", "icon": "two_docs", "label": "two failures, one week", "tone": "warn" }
+          ]
+        },
+        {
+          "en": "First, NorthBridge received two identical payment reminders for the same invoice, one from Huda and one from Karim. Neither had known the other was sending it.",
+          "ar": "أولاً، تلقّت نورثبريدج تذكيرين متطابقين بالدفع للفاتورة نفسها، واحد من هدى وواحد من كريم. ولم يعرف أيٌّ منهما أن الآخر يرسله.",
+          "cues": [
+            { "at": "identical", "icon": "duplicate", "label": "reminder sent twice", "tone": "bad", "big": true }
+          ]
+        },
+        {
+          "en": "Second, nobody sent the quarterly shipping summary at all. Lina assumed Fadi owned it. Fadi assumed Rami owned it. Rami assumed Lina owned it.",
+          "ar": "ثانياً، لم يرسل أحد ملخّص الشحن الربعي إطلاقاً. ظنّت لينا أن فادي يملكه. وظنّ فادي أن رامي يملكه. وظنّ رامي أن لينا تملكه.",
+          "cues": [
+            {
+              "at": "assumed", "kind": "doc", "tone": "bad", "docType": "the shipping summary",
+              "title": "who owns it?",
+              "rows": [
+                ["Lina assumed", "Fadi"],
+                ["Fadi assumed", "Rami"],
+                ["Rami assumed", "Lina"]
+              ],
+              "totalLabel": "Actually sent by", "total": "nobody"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "The same root",
+      "chapterAr": "الجذر نفسه",
+      "lines": [
+        {
+          "en": "So one job was done twice and another was done by nobody, and both failures came from the same root: the roles had never been written down.",
+          "ar": "فعملٌ أُدّي مرتين وآخر لم يؤدِّه أحد، وجاء الإخفاقان من الجذر نفسه: لم تُكتب الأدوار قط.",
+          "cues": [
+            {
+              "at": "root", "kind": "compare", "term": true,
+              "a": { "label": "One job done", "value": "twice", "tone": "bad" },
+              "b": { "label": "One job done", "value": "never", "tone": "bad" },
+              "note": "same cause: the roles were never written"
+            }
+          ]
+        },
+        {
+          "en": "Everyone knew their work. Nobody had agreed the edges.",
+          "ar": "كان كلٌّ يعرف عمله. لكن لم يتفق أحد على الحدود.",
+          "cues": [
+            { "at": "edges", "icon": "split", "label": "the edges were never agreed", "tone": "key", "big": true, "term": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "boardroom",
+      "chapter": "The role card",
+      "chapterAr": "بطاقة الأدوار",
+      "lines": [
+        {
+          "en": "Lina fixed it in an hour, with a single page she called the role card. Down one side, every recurring task in the quarter. Beside each, one name. Not a department — a name.",
+          "ar": "أصلحتها لينا في ساعة، بصفحة واحدة سمّتها بطاقة الأدوار. على جانب منها كل مهمة متكررة في الربع. وبجانب كلٍّ اسمٌ واحد. لا دائرة — بل اسم.",
+          "cues": [
+            { "at": "card", "icon": "role_card", "label": "one page, one name per task", "tone": "good", "big": true, "term": true }
+          ]
+        },
+        {
+          "en": "And at the bottom, the tasks nobody had claimed, now claimed. The role card was read aloud at the next meeting, and each person confirmed their own lines. It took four minutes.",
+          "ar": "وفي الأسفل، المهام التي لم يتبنّها أحد، صارت متبنّاة. وقُرئت بطاقة الأدوار بصوت عالٍ في الاجتماع التالي، وأكّد كلٌّ أسطره. استغرق ذلك أربع دقائق.",
+          "cues": [
+            { "at": "aloud", "icon": "broadcast", "label": "read aloud, each confirms", "tone": "good" },
+            { "at": "four", "icon": "clock_fast", "label": "four minutes", "tone": "good" }
+          ]
+        },
+        {
+          "en": "The reminder was never sent twice again, and the shipping summary was never missed. \"Busy is not the same as covered,\" Lina said. \"Six busy people can still leave a job on the floor, if no name is on it.\"",
+          "ar": "لم يُرسل التذكير مرتين مجدداً، ولم يُنسَ ملخّص الشحن قط. قالت لينا: «المشغول ليس كالمُغطّى. ستة مشغولين قد يتركون مهمة على الأرض، إن لم يكن عليها اسم.»",
+          "cues": [
+            { "at": "covered", "icon": "approve", "label": "busy ≠ covered", "tone": "key", "big": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "A task with no name is nobody's, however busy the team. List every recurring job, put one name beside each, and read it aloud until everyone confirms their own lines.",
+    "ar": "المهمة بلا اسم ليست ملك أحد، مهما كان الفريق مشغولاً. اذكر كل مهمة متكررة، وضع بجانب كلٍّ اسماً واحداً، واقرأها بصوت عالٍ حتى يؤكّد كلٌّ أسطره.",
+    "icon": "role_card"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What were the five recurring steps of the NorthBridge partnership?", "ar": "ما الخطوات الخمس المتكررة في شراكة نورثبريدج؟" },
+      { "en": "What was the first small failure, and why did it look bad to the partner?", "ar": "ما الإخفاق الصغير الأول، ولماذا بدا سيئاً للشريك؟" },
+      { "en": "Why did nobody send the quarterly shipping summary?", "ar": "لماذا لم يرسل أحد ملخّص الشحن الربعي؟" },
+      { "en": "What single root cause lay behind both failures?", "ar": "ما السبب الجذري الواحد وراء الإخفاقين؟" },
+      { "en": "What is the role card, and what is written beside each task?", "ar": "ما بطاقة الأدوار، وما المكتوب بجانب كل مهمة؟" },
+      { "en": "What does Lina mean by 'busy is not the same as covered'?", "ar": "ماذا تقصد لينا بعبارة «المشغول ليس كالمُغطّى»؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Lina insists on one name per task, never a department. But naming one person can feel like blame waiting to happen. How do you give a task a clear owner without making that person afraid to own it?",
+    "ar": "تصرّ لينا على اسم واحد لكل مهمة، لا دائرة. لكن تسمية شخص واحد قد تبدو لوماً ينتظر الوقوع. فكيف تمنح المهمة مسؤولاً واضحاً دون أن تجعله يخشى تبنّيها؟"
+  }
+}

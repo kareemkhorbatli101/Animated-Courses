@@ -1,0 +1,260 @@
+{
+  "id": "u10conv2",
+  "kind": "dialogue",
+  "mode": "inPerson",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 10 · Partnership",
+  "number": "Conversation 2",
+  "title": "What do we want in three years?",
+  "titleAr": "ماذا نريد بعد ثلاث سنوات؟",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "face to face · the Damascus office, during the shortage",
+  "settingAr": "وجهاً لوجه · مكتب دمشق، أثناء الشُّحّ",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "rami": {
+      "name": "Rami",
+      "role": "Import Manager, Bashak",
+      "roleAr": "مدير الاستيراد، بشاك",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "plant",
+      "side": "left",
+      "look": "rami",
+      "color": "#2bb3a3",
+      "voice": "en-US-GuyNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    },
+    "lina": {
+      "name": "Lina",
+      "role": "Finance Manager, Al-Hasan",
+      "roleAr": "مديرة الشؤون المالية، الحسن",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "damascus",
+      "side": "right",
+      "look": "lina",
+      "color": "#d98b3a",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-AmanyNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A new buyer will pay double, this week, because of the shortage.",
+        "ar": "مشترٍ جديد سيدفع الضعف، هذا الأسبوع، بسبب الشُّحّ.",
+        "icon": "windfall"
+      },
+      {
+        "en": "One order at market price equals a whole quarter's profit.",
+        "ar": "طلبية واحدة بسعر السوق تعادل ربح ربع كامل.",
+        "icon": "price_tag"
+      },
+      {
+        "en": "Listen for the question that turns a windfall into a decision.",
+        "ar": "استمع إلى السؤال الذي يحوّل المكسب المفاجئ إلى قرار.",
+        "icon": "calendar_q"
+      }
+    ],
+    "teaser": {
+      "en": "We will lose a windfall and gain a partner. In three years that will not even be a close decision.",
+      "ar": "سنخسر مكسباً مفاجئاً ونكسب شريكاً. وبعد ثلاث سنوات لن يكون القرار قريباً أصلاً."
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "price is not the issue",
+        "def": "a buyer saying they will pay whatever is asked",
+        "ar": "السعر ليس المشكلة",
+        "arDef": "قول المشتري إنه سيدفع أياً كان المطلوب",
+        "icon": "windfall"
+      },
+      {
+        "term": "What do we want from this buyer in three years?",
+        "def": "judging a price by the future, not the week",
+        "ar": "ماذا نريد من هذا المشتري بعد ثلاث سنوات؟",
+        "arDef": "الحكم على السعر بالمستقبل لا بالأسبوع",
+        "icon": "calendar_q"
+      },
+      {
+        "term": "our price does not move when he is weak",
+        "def": "the reputation that outlasts a shortage",
+        "ar": "سعرنا لا يتحرك حين يكون ضعيفاً",
+        "arDef": "السمعة التي تبقى بعد زوال الشُّحّ",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "a test of us, not of him",
+        "def": "seeing the shortage as a test of character",
+        "ar": "اختبار لنا، لا له",
+        "arDef": "رؤية الشُّحّ اختباراً للأخلاق",
+        "icon": "loyalty"
+      },
+      {
+        "term": "lose a windfall and gain a partner",
+        "def": "trading a one-off profit for a relationship",
+        "ar": "نخسر مكسباً مفاجئاً ونكسب شريكاً",
+        "arDef": "مقايضة ربح لمرة واحدة بعلاقة",
+        "icon": "partnership"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "rami",
+      "en": "Lina, the new construction company wants eight hundred tonnes and their buyer said, word for word, 'price is not the issue.' At this month's market rate that is a quarter's profit in one order.",
+      "ar": "لينا، شركة الإنشاءات الجديدة تريد ثمانمئة طن، وقال مشتريها حرفياً: «السعر ليس المشكلة.» وبسعر السوق هذا الشهر، هذا ربح ربع في طلبية واحدة.",
+      "mood": "brisk",
+      "cues": [
+        { "at": "issue", "icon": "windfall", "label": "\"price is not the issue\"", "tone": "bad", "term": true },
+        { "at": "quarter", "icon": "price_tag", "label": "a quarter's profit, one order", "tone": "warn", "big": true }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "It is. And it is completely legal, and nobody would call it cheating. The cement really is scarce.",
+      "ar": "صحيح. وهو قانوني تماماً، ولن يسمّيه أحد غشّاً. فالإسمنت نادر فعلاً.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "legal", "icon": "scale_fair", "label": "legal, not cheating", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "So we charge the market price?",
+      "ar": "إذن نطلب سعر السوق؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "lina",
+      "en": "Let me ask it a different way. What do we want from this buyer in three years?",
+      "ar": "دعني أطرحه بطريقة مختلفة. ماذا نريد من هذا المشتري بعد ثلاث سنوات؟",
+      "mood": "firm",
+      "phrase": "What do we want from this buyer in three years?",
+      "cues": [
+        { "at": "three", "icon": "calendar_q", "label": "reframe: three years out", "tone": "key", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "A regular customer, ideally. A partner.",
+      "ar": "عميل منتظم، في الأفضل. شريك.",
+      "mood": "neutral",
+      "cues": [
+        { "at": "partner", "icon": "partnership", "label": "ideally: a partner", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Then think about what he remembers. If we charge him double in his worst week, he gets his cement — and he learns that our price depends on how desperate he is.",
+      "ar": "إذن فكّر فيما سيتذكّره. إن طلبنا منه الضعف في أسوأ أسابيعه، يحصل على إسمنته — ويتعلّم أن سعرنا يتوقف على مدى اضطراره.",
+      "mood": "firm",
+      "cues": [
+        { "at": "desperate", "icon": "windfall", "label": "he learns: price follows his need", "tone": "bad", "big": true }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "And if we charge him the normal price?",
+      "ar": "وإن طلبنا منه السعر المعتاد؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "lina",
+      "en": "He learns that our price does not move when he is weak. That is worth far more than one quarter's profit, because he will test it against everyone else who gouged him this month.",
+      "ar": "يتعلّم أن سعرنا لا يتحرك حين يكون ضعيفاً. وهذا يساوي أكثر بكثير من ربح ربع، لأنه سيقارنه بكل من استغلّه هذا الشهر.",
+      "mood": "firm",
+      "phrase": "our price does not move when he is weak",
+      "cues": [
+        {
+          "at": "move", "kind": "compare", "term": true,
+          "a": { "label": "Charge double", "value": "a quarter's profit", "tone": "bad" },
+          "b": { "label": "Charge normal", "value": "a ten-year partner", "tone": "good" },
+          "note": "he remembers the number either way"
+        }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "You think the shortage is really a test of us, not of him.",
+      "ar": "ترين أن الشُّحّ في الحقيقة اختبار لنا، لا له.",
+      "mood": "warm",
+      "phrase": "a test of us, not of him",
+      "cues": [
+        { "at": "test", "icon": "loyalty", "label": "a test of us, not of him", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Every buyer we quote this month is writing down a number they will remember for ten years. I would like the number they remember to be the normal one.",
+      "ar": "كل مشترٍ نُسعّر له هذا الشهر يسجّل رقماً سيتذكّره عشر سنوات. وأودّ أن يكون الرقم الذي يتذكّرونه هو المعتاد.",
+      "mood": "firm",
+      "cues": [
+        { "at": "ten", "icon": "loyalty", "label": "remembered for ten years", "tone": "good", "big": true }
+      ]
+    },
+    {
+      "sp": "rami",
+      "en": "Then I will send the standard quotation, and a line saying it is still our price when the shortage ends.",
+      "ar": "إذن سأرسل عرض السعر المعتاد، وسطراً يقول إنه يبقى سعرنا حين ينتهي الشُّحّ.",
+      "mood": "warm",
+      "cues": [
+        { "at": "standard", "icon": "scale_fair", "label": "standard quote + the promise", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "lina",
+      "en": "Send it. We will lose a windfall and gain a partner. In three years that will not even be a close decision.",
+      "ar": "أرسله. سنخسر مكسباً مفاجئاً ونكسب شريكاً. وبعد ثلاث سنوات لن يكون القرار قريباً أصلاً.",
+      "mood": "warm",
+      "phrase": "lose a windfall and gain a partner",
+      "cues": [
+        { "at": "windfall", "icon": "partnership", "label": "lose a windfall, gain a partner", "tone": "good", "big": true, "term": true }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "In a shortage, judge the price by what the buyer will remember in three years, not by what the week will bear. A windfall fades; a reputation does not.",
+    "ar": "في الشُّحّ، احكم على السعر بما سيتذكّره المشتري بعد ثلاث سنوات، لا بما يتحمّله الأسبوع. فالمكسب المفاجئ يزول، أما السمعة فلا.",
+    "icon": "loyalty"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What does the new buyer want, and what did he say about price?", "ar": "ماذا يريد المشتري الجديد، وماذا قال عن السعر؟" },
+      { "en": "Why does Lina agree that charging the market price would not be cheating?", "ar": "لماذا توافق لينا على أن طلب سعر السوق لن يكون غشّاً؟" },
+      { "en": "What question does Lina use to reframe the decision?", "ar": "ما السؤال الذي تستخدمه لينا لإعادة تأطير القرار؟" },
+      { "en": "What does a buyer 'learn' if charged double in his worst week?", "ar": "ماذا «يتعلّم» المشتري إن طُلب منه الضعف في أسوأ أسابيعه؟" },
+      { "en": "Why does Lina call the shortage a test of Al-Hasan rather than of the buyer?", "ar": "لماذا تسمّي لينا الشُّحّ اختباراً للحسن لا للمشتري؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A wants to charge a high price during a shortage, with good arguments. Student B argues for the normal price on long-term grounds. Reach a decision together and write the one-line note to the customer.",
+    "ar": "الطالب (أ) يريد طلب سعر مرتفع أثناء الشُّحّ، بحجج جيدة. والطالب (ب) يدافع عن السعر المعتاد لأسباب بعيدة المدى. توصّلا إلى قرار معاً واكتبا السطر الموجَّه إلى العميل."
+  }
+}

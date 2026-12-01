@@ -1,0 +1,263 @@
+{
+  "id": "u10conv1",
+  "kind": "dialogue",
+  "mode": "video",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 10 · Partnership",
+  "number": "Conversation 1",
+  "title": "More than one more order",
+  "titleAr": "أكثر من طلبية إضافية",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "setting": "by video call · Damascus ↔ Shanghai · proposing a partnership",
+  "settingAr": "عبر مكالمة مرئية · دمشق ↔ شنغهاي · اقتراح شراكة",
+  "accent": "teal",
+  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
+
+  "speakers": {
+    "tarek": {
+      "name": "Mr. Tarek",
+      "role": "General Manager, Al-Hasan",
+      "roleAr": "المدير العام، الحسن",
+      "place": "Damascus",
+      "placeAr": "دمشق",
+      "backdrop": "damascus",
+      "side": "left",
+      "look": "tarek",
+      "color": "#2bb3a3",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-6%",
+      "arVoice": "ar-SY-LaithNeural",
+      "arRate": "-4%"
+    },
+    "chen": {
+      "name": "Ms. Chen",
+      "role": "NorthBridge Industrial Trading",
+      "roleAr": "نورثبريدج للتجارة الصناعية",
+      "place": "Shanghai",
+      "placeAr": "شنغهاي",
+      "backdrop": "shanghai",
+      "side": "right",
+      "look": "chen",
+      "color": "#e0943a",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-6%",
+      "arVoice": "ar-LB-LaylaNeural",
+      "arRate": "-4%"
+    }
+  },
+
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "After a good first year, Al-Hasan wants more than the next order.",
+        "ar": "بعد عام أول جيد، يريد الحسن أكثر من الطلبية التالية.",
+        "icon": "growth_arrow"
+      },
+      {
+        "en": "They want a partnership — a plan for the whole year, with commitments on both sides.",
+        "ar": "يريدون شراكة — خطة لعام كامل، بالتزامات من الطرفين.",
+        "icon": "partnership"
+      },
+      {
+        "en": "Listen for why an exchange is stronger than a favour.",
+        "ar": "استمع لماذا يكون التبادل أقوى من المجاملة.",
+        "icon": "exchange"
+      }
+    ],
+    "teaser": {
+      "en": "The partnership is not a favour. It is an exchange.",
+      "ar": "الشراكة ليست مجاملة. إنها تبادل."
+    }
+  },
+
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I would like to propose something larger.",
+        "def": "opening a bigger idea than the one expected",
+        "ar": "أودّ أن أقترح شيئاً أكبر.",
+        "arDef": "طرح فكرة أكبر من المتوقَّع",
+        "icon": "growth_arrow"
+      },
+      {
+        "term": "commitments on both sides",
+        "def": "promises that each party makes, not just one",
+        "ar": "التزامات من الطرفين",
+        "arDef": "وعود يقدّمها كل طرف لا طرف واحد",
+        "icon": "exchange"
+      },
+      {
+        "term": "The partnership is not a favour. It is an exchange.",
+        "def": "framing a deal as mutual, not generous",
+        "ar": "الشراكة ليست مجاملة. إنها تبادل.",
+        "arDef": "تأطير الاتفاق كمتبادل لا ككرم",
+        "icon": "partnership"
+      },
+      {
+        "term": "What do you ask from me?",
+        "def": "inviting the other side to name their need",
+        "ar": "وماذا تطلب مني؟",
+        "arDef": "دعوة الطرف الآخر لتحديد حاجته",
+        "icon": "question"
+      },
+      {
+        "term": "change it rather than resent it",
+        "def": "fixing a deal that stops working, not enduring it",
+        "ar": "نغيّره بدل أن نستاء منه",
+        "arDef": "إصلاح اتفاق توقّف عن النجاح بدل تحمّله",
+        "icon": "scale_fair"
+      }
+    ]
+  },
+
+  "dialogue": [
+    {
+      "sp": "tarek",
+      "en": "Ms. Chen, thank you for a very good first year. Before we talk about the next order, I would like to propose something larger.",
+      "ar": "سيدة تشين، شكراً على عام أول جيد جداً. قبل أن نتحدث عن الطلبية التالية، أودّ أن أقترح شيئاً أكبر.",
+      "mood": "warm",
+      "phrase": "I would like to propose something larger.",
+      "cues": [
+        { "at": "larger", "icon": "growth_arrow", "label": "something larger than an order", "tone": "key", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "I thought you might. Go on.",
+      "ar": "ظننت أنك قد تفعل. تفضّل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "tarek",
+      "en": "Not one more order. A partnership — a plan for the whole year, reviewed every quarter, with commitments on both sides.",
+      "ar": "ليست طلبية إضافية واحدة. بل شراكة — خطة لعام كامل، تُراجَع كل ربع، بالتزامات من الطرفين.",
+      "mood": "brisk",
+      "cues": [
+        { "at": "partnership", "icon": "partnership", "label": "a year-long partnership", "tone": "good", "big": true },
+        { "at": "commitments", "icon": "exchange", "label": "commitments on both sides", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "Commitments on both sides. That is the part most suppliers leave out. What do you commit to?",
+      "ar": "التزامات من الطرفين. تلك هي الجزئية التي يُسقطها معظم المورّدين. فبماذا تلتزم أنت؟",
+      "mood": "firm",
+      "cues": [
+        { "at": "leave", "icon": "scale_fair", "label": "most suppliers omit their own half", "tone": "warn" }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "Two thousand tonnes every quarter, delivered by sea on a fixed schedule, at our partner price. And if anything goes wrong, you hear it from us first — you already know we do that.",
+      "ar": "ألفا طن كل ربع، تُسلَّم بحراً على جدول ثابت، بسعر الشراكة. وإن حدث خطأ، تسمعه منّا أولاً — وأنت تعرفين أننا نفعل ذلك.",
+      "mood": "brisk",
+      "cues": [
+        {
+          "at": "Two", "kind": "doc", "tone": "good", "docType": "what Al-Hasan commits",
+          "title": "our half",
+          "rows": [
+            ["2,000 tonnes every quarter", "fixed schedule"],
+            ["Partner price", "held"],
+            ["Bad news first", "always"]
+          ],
+          "totalLabel": "In return, we ask for", "total": "plannable volume"
+        }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "I do. And what do you ask from me?",
+      "ar": "أعرف. وماذا تطلب مني؟",
+      "mood": "neutral",
+      "phrase": "What do you ask from me?",
+      "cues": [
+        { "at": "ask", "icon": "question", "label": "\"what do you ask from me?\"", "tone": "key", "term": true }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "Volume we can plan around. If we know your quarters in advance, the plant runs efficiently and that saving is what pays for your discount. The partnership is not a favour. It is an exchange.",
+      "ar": "حجمٌ نخطّط حوله. فإذا عرفنا أرباعك مسبقاً، عمل المصنع بكفاءة، وذلك الوفر هو ما يدفع خصمك. الشراكة ليست مجاملة. إنها تبادل.",
+      "mood": "firm",
+      "phrase": "The partnership is not a favour. It is an exchange.",
+      "cues": [
+        { "at": "plan", "icon": "growth_arrow", "label": "your volume → our efficiency", "tone": "good" },
+        { "at": "exchange", "icon": "exchange", "label": "an exchange, not a favour", "tone": "key", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "I prefer that. A favour can be withdrawn. An exchange has reasons on both sides.",
+      "ar": "أفضّل ذلك. فالمجاملة يمكن سحبها. أما التبادل فله أسباب من الطرفين.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "withdrawn", "kind": "compare", "term": true,
+          "a": { "label": "A favour", "value": "can be withdrawn", "tone": "bad" },
+          "b": { "label": "An exchange", "value": "has reasons", "tone": "good" },
+          "note": "neither side depends on the other's generosity"
+        }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "Exactly. So neither of us depends on the other being generous. We depend on the arrangement making sense for both.",
+      "ar": "تماماً. فلا يعتمد أيٌّ منا على كرم الآخر. بل نعتمد على أن الترتيب منطقي للطرفين.",
+      "mood": "warm",
+      "cues": [
+        { "at": "sense", "icon": "scale_fair", "label": "it must make sense for both", "tone": "good" }
+      ]
+    },
+    {
+      "sp": "chen",
+      "en": "Then let us write it as an exchange, with my commitments next to yours, and review it every quarter. If it stops making sense for either side, we change it rather than resent it.",
+      "ar": "إذن لنكتبها تبادلاً، بالتزاماتي إلى جانب التزاماتك، ونراجعها كل ربع. وإن توقّفت عن كونها منطقية لأي طرف، نغيّرها بدل أن نستاء منها.",
+      "mood": "brisk",
+      "phrase": "change it rather than resent it",
+      "cues": [
+        { "at": "change", "icon": "calendar_q", "label": "review each quarter; change, don't resent", "tone": "good", "big": true, "term": true }
+      ]
+    },
+    {
+      "sp": "tarek",
+      "en": "That is exactly the partnership I wanted to propose. Welcome to a long one.",
+      "ar": "تلك بالضبط هي الشراكة التي أردت اقتراحها. أهلاً بك في شراكة طويلة.",
+      "mood": "warm",
+      "cues": [
+        { "at": "long", "icon": "partnership", "label": "welcome to a long one", "tone": "good", "big": true }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "Propose a partnership as an exchange, not a favour: name your own commitments beside the partner's, and agree to change the deal rather than resent it.",
+    "ar": "اقترح الشراكة تبادلاً لا مجاملة: اذكر التزاماتك إلى جانب التزامات الشريك، واتفقا على تغيير الاتفاق بدل الاستياء منه.",
+    "icon": "exchange"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "What does Mr. Tarek propose instead of just the next order?", "ar": "ماذا يقترح السيد طارق بدلاً من الطلبية التالية فقط؟" },
+      { "en": "Which part does Ms. Chen say most suppliers leave out?", "ar": "أي جزء تقول السيدة تشين إن معظم المورّدين يُسقطونه؟" },
+      { "en": "What does Al-Hasan commit to in the partnership?", "ar": "بماذا يلتزم الحسن في الشراكة؟" },
+      { "en": "What does Al-Hasan ask from NorthBridge, and why does it matter to the plant?", "ar": "ماذا يطلب الحسن من نورثبريدج، ولماذا يهمّ ذلك المصنع؟" },
+      { "en": "Why do both of them prefer an 'exchange' to a 'favour'?", "ar": "لماذا يفضّل كلاهما «التبادل» على «المجاملة»؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A proposes a long-term partnership to a customer, framed as mutual commitments. Student B is interested but wants to know exactly what each side promises. Together, build the exchange out loud.",
+    "ar": "الطالب (أ) يقترح شراكة طويلة الأمد على عميل، مؤطَّرة كالتزامات متبادلة. والطالب (ب) مهتم لكنه يريد معرفة ما يَعِد به كل طرف بالضبط. ابنيا التبادل معاً بصوت مسموع."
+  }
+}

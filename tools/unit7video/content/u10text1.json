@@ -1,0 +1,229 @@
+{
+  "id": "u10text1",
+  "kind": "reading",
+  "unit": "Unit 10 · Partnership",
+  "number": "Text 1",
+  "title": "Price is not the issue",
+  "titleAr": "السعر ليس المشكلة",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "accent": "amber",
+  "speechScale": 0.8,
+
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "For six weeks there is not enough cement in the region, and buyers will pay almost anything.",
+        "ar": "لستة أسابيع لا يوجد إسمنت كافٍ في المنطقة، والمشترون مستعدون لدفع أي ثمن تقريباً.",
+        "icon": "windfall"
+      },
+      {
+        "en": "A new customer says so openly: price is not the issue.",
+        "ar": "ويقول عميل جديد ذلك صراحةً: السعر ليس المشكلة.",
+        "icon": "price_tag"
+      },
+      {
+        "en": "What do you charge him?",
+        "ar": "فكم تطلب منه؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Every buyer we quote this month is writing down a number they will remember for ten years.",
+      "ar": "كل مشترٍ نُسعّر له هذا الشهر يسجّل رقماً سيتذكّره عشر سنوات."
+    }
+  },
+
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "a shortage",
+        "ipa": "/ˈʃɔː.tɪdʒ/",
+        "def": "a period when there is not enough of something to buy",
+        "ar": "نقص / شُحّ",
+        "arDef": "فترة لا يتوفر فيها ما يكفي من سلعة للشراء",
+        "icon": "deduct"
+      },
+      {
+        "term": "a purchasing director",
+        "ipa": "/ˈpɜː.tʃə.sɪŋ daɪˈrek.tər/",
+        "def": "the manager who buys for a company",
+        "ar": "مدير المشتريات",
+        "arDef": "المدير الذي يتولى الشراء لشركة",
+        "icon": "buyer"
+      },
+      {
+        "term": "a standing contract",
+        "ipa": "/ˈstæn.dɪŋ ˈkɒn.trækt/",
+        "def": "an agreement to supply regularly, not just once",
+        "ar": "عقد توريد دائم",
+        "arDef": "اتفاق على التوريد بانتظام لا لمرة واحدة",
+        "icon": "calendar_q"
+      },
+      {
+        "term": "what the market will bear",
+        "ipa": "/ˈmɑː.kɪt wɪl beər/",
+        "def": "the highest price buyers will accept paying",
+        "ar": "ما يتحمّله السوق",
+        "arDef": "أعلى سعر يقبل المشترون دفعه",
+        "icon": "windfall"
+      },
+      {
+        "term": "a windfall",
+        "ipa": "/ˈwɪnd.fɔːl/",
+        "def": "a large profit that arrives by luck, not by work",
+        "ar": "مكسب مفاجئ",
+        "arDef": "ربح كبير يأتي بالحظ لا بالجهد",
+        "icon": "windfall"
+      }
+    ]
+  },
+
+  "paragraphs": [
+    {
+      "scene": "plant",
+      "chapter": "The shortage",
+      "chapterAr": "الشُّحّ",
+      "lines": [
+        {
+          "en": "In May, two cement plants in the region stopped for repairs at the same time, and for about six weeks there was simply not enough cement to go around.",
+          "ar": "في أيار، توقّف مصنعا إسمنت في المنطقة للإصلاح في وقت واحد، ولمدة ستة أسابيع تقريباً لم يكن هناك إسمنت كافٍ للجميع.",
+          "cues": [
+            { "at": "stopped", "icon": "frozen_proj", "label": "two plants down at once", "tone": "warn" },
+            { "at": "six", "icon": "deduct", "label": "6 weeks of shortage", "tone": "bad", "big": true, "term": true }
+          ]
+        },
+        {
+          "en": "A construction company that had never bought from Al-Hasan before asked for eight hundred tonnes, urgently. Their purchasing director said the sentence every seller dreams about: \"Price is not the issue.\"",
+          "ar": "طلبت شركة إنشاءات لم تشترِ من الحسن من قبل ثمانمئة طن، بشكل عاجل. وقال مدير مشترياتها الجملة التي يحلم بها كل بائع: «السعر ليس المشكلة.»",
+          "cues": [
+            { "at": "eight", "icon": "crate", "label": "800 tonnes, urgent", "tone": "warn" },
+            { "at": "issue", "icon": "windfall", "label": "\"price is not the issue\"", "tone": "bad", "big": true, "term": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "The tempting sum",
+      "chapterAr": "الحساب المغري",
+      "lines": [
+        {
+          "en": "Around the table, the arithmetic was tempting. At that month's market prices, this single order could earn as much as a normal quarter.",
+          "ar": "حول الطاولة، كان الحساب مغرياً. فبأسعار السوق ذلك الشهر، قد تربح هذه الطلبية الواحدة ما يربحه ربع عام كامل.",
+          "cues": [
+            {
+              "at": "quarter", "kind": "compare", "term": true,
+              "a": { "label": "This one order, at market", "value": "a quarter's profit", "tone": "bad" },
+              "b": { "label": "This one order, at normal price", "value": "one order", "tone": "good" },
+              "note": "the shortage was real; so was the temptation"
+            }
+          ]
+        },
+        {
+          "en": "The shortage was real, the urgency was real, and charging what the market would bear is not dishonest.",
+          "ar": "كان الشُّحّ حقيقياً، والإلحاح حقيقياً، وطلب ما يتحمّله السوق ليس أمراً غير أمين.",
+          "cues": [
+            { "at": "dishonest", "icon": "scale_fair", "label": "not even dishonest", "tone": "warn" }
+          ]
+        },
+        {
+          "en": "Mr. Tarek asked one question before anyone named a number. \"What do we want from this buyer in three years?\"",
+          "ar": "طرح السيد طارق سؤالاً واحداً قبل أن يذكر أحدٌ رقماً. «ماذا نريد من هذا المشتري بعد ثلاث سنوات؟»",
+          "cues": [
+            { "at": "three", "icon": "calendar_q", "label": "\"...in three years?\"", "tone": "key", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "The standard price",
+      "chapterAr": "السعر المعتاد",
+      "lines": [
+        {
+          "en": "The quotation went out at Al-Hasan's standard price list. With it went three short sentences: the market is difficult this month; this is our normal price; it will still be our normal price when the market calms down.",
+          "ar": "خرج عرض السعر بقائمة أسعار الحسن المعتادة. ومعه ثلاث جمل قصيرة: السوق صعب هذا الشهر؛ هذا سعرنا المعتاد؛ وسيبقى سعرنا المعتاد حين يهدأ السوق.",
+          "cues": [
+            {
+              "at": "sentences", "kind": "doc", "tone": "good", "docType": "the quotation",
+              "title": "standard price, plus nothing",
+              "rows": [
+                ["The market is difficult this month", "we know"],
+                ["This is our normal price", "today"],
+                ["Still our price when it calms", "forever"]
+              ],
+              "totalLabel": "Shortage premium added", "total": "0%"
+            }
+          ]
+        },
+        {
+          "en": "The purchasing director telephoned the same day, partly to confirm and partly, he admitted, to check the quotation was not a mistake. He had spent the week being quoted double by companies he had worked with for years.",
+          "ar": "اتصل مدير المشتريات في اليوم نفسه، جزئياً للتأكيد، وجزئياً — كما اعترف — للتحقق من أن العرض ليس خطأً. فقد أمضى الأسبوع وهو يُسعَّر بالضعف من شركات عمل معها سنوات.",
+          "cues": [
+            { "at": "double", "icon": "windfall", "label": "others quoted him double", "tone": "bad", "big": true }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "bank",
+      "chapter": "The number they remember",
+      "chapterAr": "الرقم الذي يتذكّرونه",
+      "lines": [
+        {
+          "en": "The shortage ended in July, as shortages do. In September the same company placed its regular business with Al-Hasan — not one urgent order, but a standing contract.",
+          "ar": "انتهى الشُّحّ في تموز، كما ينتهي كل شُحّ. وفي أيلول وضعت الشركة نفسها تعاملها المنتظم لدى الحسن — لا طلبية عاجلة واحدة، بل عقد توريد دائم.",
+          "cues": [
+            { "at": "standing", "icon": "calendar_q", "label": "a standing contract", "tone": "good", "big": true, "term": true }
+          ]
+        },
+        {
+          "en": "The purchasing director gave his reason in writing, and Lina pinned the line to the finance office wall: \"We learned what your prices are when you could have charged us anything. Now we know what they will be forever.\"",
+          "ar": "قدّم مدير المشتريات سببه كتابةً، وعلّقت لينا السطر على جدار مكتب المالية: «عرفنا ما أسعاركم حين كان بإمكانكم أن تطلبوا أي ثمن. والآن نعرف ماذا ستكون إلى الأبد.»",
+          "cues": [
+            { "at": "forever", "icon": "loyalty", "label": "trust earned in the shortage", "tone": "good", "big": true }
+          ]
+        },
+        {
+          "en": "\"The shortage was a test,\" Mr. Tarek told the team. \"Not of the market. Of us. Every buyer we quoted that month will remember the number for ten years.\"",
+          "ar": "«كان الشُّحّ اختباراً،» قال السيد طارق للفريق. «لا للسوق، بل لنا. فكل مشترٍ سعّرناه ذلك الشهر سيتذكّر الرقم عشر سنوات.»",
+          "cues": [
+            { "at": "test", "icon": "scale_fair", "label": "a test of us, not the market", "tone": "key", "big": true }
+          ]
+        }
+      ]
+    }
+  ],
+
+  "takeaway": {
+    "en": "A windfall is one quarter's profit. A reputation for not raising prices when a customer is desperate is a partner for ten years. Charge the normal price.",
+    "ar": "المكسب المفاجئ ربح ربع عام. أما سمعة عدم رفع السعر حين يكون العميل مضطراً فهي شريك لعشر سنوات. اطلب السعر المعتاد.",
+    "icon": "loyalty"
+  },
+
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      { "en": "Why was there a shortage, and how long did it last?", "ar": "لماذا حدث الشُّحّ، وكم استمر؟" },
+      { "en": "What did the new buyer ask for, and what did their purchasing director say about price?", "ar": "ماذا طلب المشتري الجديد، وماذا قال مدير مشترياته عن السعر؟" },
+      { "en": "Why was the temptation real, and why would a high price not have been dishonest?", "ar": "لماذا كان الإغراء حقيقياً، ولماذا لم يكن السعر المرتفع أمراً غير أمين؟" },
+      { "en": "What question did Mr. Tarek ask before anyone named a number?", "ar": "ما السؤال الذي طرحه السيد طارق قبل أن يذكر أحدٌ رقماً؟" },
+      { "en": "What did the quotation say, in three sentences?", "ar": "ماذا قال عرض السعر في ثلاث جمل؟" },
+      { "en": "What happened in September, and what reason did the purchasing director give?", "ar": "ماذا حدث في أيلول، وما السبب الذي قدّمه مدير المشتريات؟" }
+    ]
+  },
+
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "Charging a high price in a shortage is legal, common, and arguably fair — the goods are scarce. Mr. Tarek still refused. Was that good ethics, good marketing, or both? Is there a shortage price you would charge?",
+    "ar": "طلب سعر مرتفع في وقت الشُّحّ قانوني وشائع ويمكن اعتباره عادلاً — فالسلعة نادرة. ومع ذلك رفض السيد طارق. هل كان ذلك أخلاقاً حسنة، أم تسويقاً حسناً، أم كليهما؟ وهل هناك سعر شُحّ كنت ستطلبه أنت؟"
+  }
+}

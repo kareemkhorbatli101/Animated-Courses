@@ -1,0 +1,305 @@
+{
+  "id": "u10text6",
+  "kind": "reading",
+  "unit": "Unit 10 · Partnership",
+  "number": "Text 6",
+  "title": "The agreement that lived in two heads",
+  "titleAr": "الاتفاق الذي عاش في رأسين",
+  "level": "CEFR B1",
+  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+  "narrator": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "-8%",
+    "look": "narrator_m"
+  },
+  "accent": "amber",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A partnership runs smoothly for years — because two people hold all the details in their heads.",
+        "ar": "تسير شراكة بسلاسة لسنوات — لأن شخصين يحفظان كل التفاصيل في رأسيهما.",
+        "icon": "partnership"
+      },
+      {
+        "en": "Then one of them goes on holiday.",
+        "ar": "ثم يذهب أحدهما في إجازة.",
+        "icon": "calendar2"
+      },
+      {
+        "en": "What happens to the partnership for two weeks?",
+        "ar": "فماذا يحدث للشراكة لمدة أسبوعين؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Write it down, and the friendship becomes a foundation instead of a secret.",
+      "ar": "اكتبها، فتصبح الصداقة أساساً بدل أن تكون سراً."
+    }
+  },
+  "vocab": {
+    "headline": "Words to listen for",
+    "headlineAr": "كلمات انتبه لها",
+    "items": [
+      {
+        "term": "verbal",
+        "ipa": "/ˈvɜː.bəl/",
+        "def": "spoken, not written down",
+        "ar": "شفهي",
+        "arDef": "منطوق، غير مكتوب",
+        "icon": "phone_call"
+      },
+      {
+        "term": "a surcharge",
+        "ipa": "/ˈsɜː.tʃɑːdʒ/",
+        "def": "an extra charge added to a price",
+        "ar": "رسم إضافي",
+        "arDef": "مبلغ إضافي يُضاف إلى السعر",
+        "icon": "deduct"
+      },
+      {
+        "term": "an exception",
+        "ipa": "/ɪkˈsep.ʃən/",
+        "def": "a special case that differs from the rule",
+        "ar": "استثناء",
+        "arDef": "حالة خاصة تختلف عن القاعدة",
+        "icon": "two_docs"
+      },
+      {
+        "term": "a living document",
+        "ipa": "/ˈlɪv.ɪŋ ˈdɒk.jə.mənt/",
+        "def": "a document kept up to date as things change",
+        "ar": "وثيقة حيّة",
+        "arDef": "وثيقة تُحدَّث باستمرار مع تغيّر الأمور",
+        "icon": "living_doc"
+      },
+      {
+        "term": "fragile",
+        "ipa": "/ˈfrædʒ.aɪl/",
+        "def": "easily broken or easily going wrong",
+        "ar": "هشّ",
+        "arDef": "سهل الكسر أو سهل الخطأ",
+        "icon": "bottle_bad"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "boardroom",
+      "chapter": "Two memories",
+      "chapterAr": "ذاكرتان",
+      "lines": [
+        {
+          "en": "The NorthBridge partnership worked beautifully, and almost all of it lived in two places: Lina's memory and Ms. Chen's.",
+          "ar": "سارت شراكة نورثبريدج بروعة، وعاش معظمها في مكانين: ذاكرة لينا وذاكرة السيدة تشين.",
+          "cues": [
+            {
+              "at": "two",
+              "icon": "partnership",
+              "label": "it lived in two memories",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Between them, the two women knew every price, every date, every small exception agreed over three years. They barely needed the paperwork, because they were the paperwork.",
+          "ar": "بينهما، عرفت المرأتان كل سعر، وكل تاريخ، وكل استثناء صغير اتُّفق عليه خلال ثلاث سنوات. وبالكاد احتاجتا إلى الأوراق، لأنهما كانتا الأوراق.",
+          "cues": [
+            {
+              "at": "exception",
+              "icon": "two_docs",
+              "label": "every exception, in their heads",
+              "tone": "warn",
+              "term": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "The same fortnight",
+      "chapterAr": "الأسبوعان نفسهما",
+      "lines": [
+        {
+          "en": "It worked perfectly until the August Lina took two weeks' leave and, on the same fortnight, Ms. Chen was away at a wedding.",
+          "ar": "سار الأمر بإتقان حتى آب الذي أخذت فيه لينا إجازة أسبوعين، وفي الأسبوعين نفسيهما كانت السيدة تشين في حفل زفاف.",
+          "cues": [
+            {
+              "at": "wedding",
+              "icon": "calendar2",
+              "label": "both away, same fortnight",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "A routine order arrived, and the Damascus office discovered how much it did not know. Was this quarter's delivery two thousand tonnes or two thousand two hundred — there had been a verbal increase in spring.",
+          "ar": "وصلت طلبية اعتيادية، واكتشف مكتب دمشق كم من الأمور يجهلها. هل تسليم هذا الربع ألفا طن أم ألفان ومئتان — فقد كانت هناك زيادة شفهية في الربيع.",
+          "cues": [
+            {
+              "at": "verbal",
+              "icon": "phone_call",
+              "label": "a verbal increase, unwritten",
+              "tone": "bad",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Did the discount apply to the surcharge for the special bags, or not? Was the payment due in thirty days or forty-five — an exception Lina had granted once and then kept?",
+          "ar": "هل يسري الخصم على الرسم الإضافي للأكياس الخاصة أم لا؟ وهل الدفع مستحق في ثلاثين يوماً أم خمسة وأربعين — استثناء منحته لينا مرة ثم أبقته؟",
+          "cues": [
+            {
+              "at": "surcharge",
+              "kind": "doc",
+              "tone": "bad",
+              "docType": "what Damascus did not know",
+              "title": "all agreed, all unwritten",
+              "rows": [
+                [
+                  "Delivery: 2,000 or 2,200 tonnes?",
+                  "verbal"
+                ],
+                [
+                  "Discount on the bag surcharge?",
+                  "unknown"
+                ],
+                [
+                  "Payment: 30 or 45 days?",
+                  "an exception"
+                ]
+              ],
+              "totalLabel": "Written down anywhere",
+              "total": "none of it"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "office_damascus",
+      "chapter": "True, agreed, invisible",
+      "chapterAr": "حقيقي، متفق عليه، غير مرئي",
+      "lines": [
+        {
+          "en": "None of it was written in one place. It was all true, all agreed, and all invisible. The partnership had been running on two people's memories, and both memories were on holiday.",
+          "ar": "لم يُكتب أيٌّ منه في مكان واحد. كان كله حقيقياً، ومتفقاً عليه، وغير مرئي. كانت الشراكة تعمل على ذاكرتَي شخصين، وكلتا الذاكرتين في إجازة.",
+          "cues": [
+            {
+              "at": "invisible",
+              "icon": "no_name",
+              "label": "true, agreed — and invisible",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The order was handled slowly and nervously. Nothing broke, but for two weeks a three-year partnership felt like a new and uncertain thing.",
+          "ar": "عولجت الطلبية ببطء وتوتّر. لم ينكسر شيء، لكن لأسبوعين بدت شراكة عمرها ثلاث سنوات شيئاً جديداً غير مؤكّد.",
+          "cues": [
+            {
+              "at": "uncertain",
+              "icon": "bottle_bad",
+              "label": "3 years felt suddenly fragile",
+              "tone": "bad",
+              "term": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "boardroom",
+      "chapter": "A foundation, not a secret",
+      "chapterAr": "أساس، لا سرّ",
+      "lines": [
+        {
+          "en": "When Lina returned, she did not simply catch up. She spent two days writing the partnership down: one living document, holding every current figure, every exception, every date, with the reason beside each.",
+          "ar": "حين عادت لينا، لم تكتفِ باللحاق. بل أمضت يومين تكتب الشراكة: وثيقة حيّة واحدة، تحمل كل رقم حالي، وكل استثناء، وكل تاريخ، مع السبب بجانب كلٍّ.",
+          "cues": [
+            {
+              "at": "living",
+              "icon": "living_doc",
+              "label": "one living document",
+              "tone": "good",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "She shared it with Ms. Chen, who added three things Lina had forgotten and corrected one.",
+          "ar": "شاركتها مع السيدة تشين، التي أضافت ثلاثة أمور نسيتها لينا وصحّحت واحداً.",
+          "cues": [
+            {
+              "at": "added",
+              "icon": "approve",
+              "label": "Ms. Chen added three, fixed one",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "en": "\"A partnership that only two people understand is not strong,\" Lina wrote at the top of it. \"It is fragile, and it is hiding the fact behind how well those two people get on. Write it down, and the friendship becomes a foundation instead of a secret.\"",
+          "ar": "«الشراكة التي لا يفهمها إلا شخصان ليست قوية،» كتبت لينا في أعلاها. «بل هشّة، وتخفي ذلك خلف مدى انسجام هذين الشخصين. اكتبها، فتصبح الصداقة أساساً بدل أن تكون سراً.»",
+          "cues": [
+            {
+              "at": "foundation",
+              "icon": "partnership",
+              "label": "friendship → a foundation",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "A partnership only two people understand is fragile, however well it runs. Write every figure and exception into one living document, with the reason beside each.",
+    "ar": "الشراكة التي لا يفهمها إلا شخصان هشّة مهما سارت جيداً. اكتب كل رقم واستثناء في وثيقة حيّة واحدة، مع السبب بجانب كلٍّ.",
+    "icon": "living_doc"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Where did almost all the details of the NorthBridge partnership live?",
+        "ar": "أين عاشت معظم تفاصيل شراكة نورثبريدج؟"
+      },
+      {
+        "en": "What coincidence exposed the problem one August?",
+        "ar": "أي مصادفة كشفت المشكلة في أحد شهور آب؟"
+      },
+      {
+        "en": "Give three specific things the Damascus office did not know.",
+        "ar": "اذكر ثلاثة أمور محددة لم يكن مكتب دمشق يعرفها."
+      },
+      {
+        "en": "Why does the text call the agreed details 'invisible'?",
+        "ar": "لماذا يصف النص التفاصيل المتفق عليها بأنها «غير مرئية»؟"
+      },
+      {
+        "en": "What did Lina do when she returned, and how did Ms. Chen help?",
+        "ar": "ماذا فعلت لينا حين عادت، وكيف ساعدت السيدة تشين؟"
+      },
+      {
+        "en": "Why does Lina say a partnership only two people understand is fragile, not strong?",
+        "ar": "لماذا تقول لينا إن الشراكة التي لا يفهمها إلا شخصان هشّة لا قوية؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "للنقاش",
+    "en": "The partnership ran well for years on two people's memories, and nothing broke even when they were away. So was writing it down really necessary, or was Lina fixing a problem that had not actually happened?",
+    "ar": "سارت الشراكة جيداً لسنوات على ذاكرتَي شخصين، ولم ينكسر شيء حتى حين غابا. فهل كانت كتابتها ضرورية حقاً، أم أن لينا كانت تعالج مشكلة لم تقع فعلاً؟"
+  }
+}
