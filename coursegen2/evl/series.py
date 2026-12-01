@@ -47,6 +47,9 @@ charger chargers password passwords wifi online offline screen screens
 appointment appointments account accounts clinic clinics
 collection collections voicemail extension extensions
 dial dials dialled accent accents
+arrange arranges arranged arrangement arrangements apron aprons
+tip tips bill bills starter starters main mains dish dishes
+dessert desserts spicy allergy allergies nut nuts service
 """
 DOMAIN = DOMAIN.split()
 
