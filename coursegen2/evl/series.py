@@ -79,6 +79,11 @@ ICON_FOR = {
  'to answer': 'tick', 'to agree': 'star', 'the weather': 'umbrella',
  'do you …?': 'person', 'does it …?': 'bus',
  'have you …?': 'cup', 'and you?': 'send',
+ 'the map': 'book', 'to turn': 'send', 'to cross': 'door',
+ 'to take': 'bus', 'to get off': 'door', 'the ticket': 'form',
+ 'the stop': 'bus', 'the bus': 'bus',
+ 'Turn …': 'send', 'turn …': 'send', 'Go …': 'door', 'go …': 'door',
+ 'Take …': 'bus', 'take …': 'bus', 'every …': 'clock',
 }
 
 BOOKS = {
