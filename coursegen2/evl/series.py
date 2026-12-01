@@ -84,6 +84,13 @@ ICON_FOR = {
  'the stop': 'bus', 'the bus': 'bus',
  'Turn …': 'send', 'turn …': 'send', 'Go …': 'door', 'go …': 'door',
  'Take …': 'bus', 'take …': 'bus', 'every …': 'clock',
+ 'the shelf': 'shelfunit', 'the order': 'form', 'the size': 'badge',
+ 'the day after': 'calendar', 'to wait': 'clock', 'to offer': 'send',
+ 'to try': 'star', 'to come back': 'door',
+ 'When …?': 'clock', 'when …?': 'clock',
+ 'Can you …?': 'form', 'can you …?': 'form',
+ 'Can I …?': 'star', 'can i …?': 'star',
+ 'No, thank you': 'tick', 'no, thank you': 'tick',
 }
 
 BOOKS = {
