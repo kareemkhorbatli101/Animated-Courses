@@ -90,12 +90,30 @@ vague vaguely habit habits routine routines reminder reminders excuse excuses
 skip skips skipped skipping streak streaks trigger triggers reward rewards
 consistent consistently gradually eventually slip slips slipped
 guilt guilty
+annoy annoys annoyed annoying annoyance annoyances apparent apparently
+consumer consumers deliberate deliberately describe describes description
+descriptions entitle entitled file files filing hung justify justified
+owe owed reject rejects rejected reluctant reluctantly ring rang rung
+shorten shortens shortened transfer transfers transferred
+order orders delivery deliveries receipt receipts refund refunds
+fault faults arrive arrives arrived replace replaces replaced replacement
+promise promises promised courier couriers depot depots damaged missing
+complaint complaints deliver delivers delivered return returns returned
+proof proofs exchange exchanges tracking
+accurate accurately achieve achieves achieved act acts acted aloud
+irritate irritates irritated irritating
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # A22 unit 8 - the order that did not arrive
+    'order': 'parcel', 'delivery': 'van', 'receipt': 'leaflet',
+    'refund': 'coin', 'fault': 'cross', 'arrive': 'house',
+    'replace': 'send', 'promise': 'hand',
+    'i will': 'send', 'i can': 'house', 'let me': 'hand', 'shall i': 'phone',
+
     # A22 unit 7 - habits, good and bad
     'habit': 'tick', 'routine': 'calendar', 'reminder': 'phone', 'excuse': 'cross',
     'keep up': 'tick', 'give up': 'cross', 'skip': 'flash', 'stick to': 'hand',
