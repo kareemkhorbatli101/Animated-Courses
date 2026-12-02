@@ -143,10 +143,10 @@ The teacher notes in both books name the pairing.
 
 | File | Size |
 |---|---|
-| L3UNITS1-5_print.docx | SIZE_L_A |
-| L3UNITS1-5_TEACHER_print.docx | SIZE_L_AT |
-| L3UNITS6-10_print.docx | SIZE_L_B |
-| L3UNITS6-10_TEACHER_print.docx | SIZE_L_BT |
+| L3UNITS1-5_print.docx | 49.2 MB |
+| L3UNITS1-5_TEACHER_print.docx | 2.5 MB |
+| L3UNITS6-10_print.docx | 49.0 MB |
+| L3UNITS6-10_TEACHER_print.docx | 2.5 MB |
 | B3UNITS1-5_print.docx | SIZE_B_A |
 | B3UNITS1-5_TEACHER_print.docx | SIZE_B_AT |
 | B3UNITS6-10_print.docx | SIZE_B_B |
