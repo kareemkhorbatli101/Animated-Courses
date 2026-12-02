@@ -49,7 +49,7 @@ set=[
       collocation='the next step  ·  step by step', recycle=[]),
  dict(term='the stage', pos='noun', thread='domain',
       definition='a group of steps with one owner and one output',
-      example='A stage ends where the work changes hands, and that is where most of the trouble lives.',
+      example='A stage ends where the work changes hands, and that is where most of the trouble lives. In Unit 2 a stage was a named part of a process; here it is a group of steps with one owner.',
       collocation='at this stage  ·  the final stage', recycle=[]),
  dict(term='the input', pos='noun', thread='domain',
       definition='what a stage needs before it can begin',

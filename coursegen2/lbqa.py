@@ -204,6 +204,16 @@ def gate_across(books):
                     p, c, n = terms[k]
                     if (c, n) == (code, U['num']):
                         pass
+                    elif c == code and re.search(
+                            r'\bin unit \d+\b', it['example'], re.I):
+                        # A second sense of a word taught earlier in the same
+                        # book is good practice, but only if the page says so.
+                        # The convention is one clause in the example naming
+                        # the earlier unit and the other meaning:
+                        #   "In Unit 1 you met somebody; here you meet them
+                        #    somewhere."
+                        note('core term "%s" is a marked second sense: %s %s u%02d '
+                             'after u%02d' % (it['term'], pkg, code, U['num'], n))
                     elif c == code:
                         # Twice as a core term in ONE book: one of the eighty
                         # term slots is spent twice and the glossary doubles.

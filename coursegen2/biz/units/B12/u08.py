@@ -48,7 +48,7 @@ set=[
       collocation='a clean handover  ·  hand over to', recycle=[]),
  dict(term='the brief', pos='noun', thread='domain',
       definition='the written statement of what is to be achieved, and inside what limits',
-      example='A brief states the outcome and the constraints, and it is shorter than most people believe a good one has to be.',
+      example='A brief states the outcome and the constraints, and it is shorter than most people believe a good one has to be. In Unit 1 the brief was the client’s; this one is your own.',
       collocation='write a brief  ·  brief somebody on', recycle=[]),
  dict(term='the checkpoint', pos='noun', thread='domain',
       definition='an agreed point before the deadline at which the work is looked at',

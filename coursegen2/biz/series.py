@@ -23,6 +23,8 @@ CAST = [
 # cast page is per book rather than per package. make2 and teacher2 fall back
 # to CAST where a code is not listed here.
 CAST_BY_CODE = {
+ # Mr Mensah is the client; he is named in Book 2 but never speaks in it.
+ 'B11': [c for c in CAST if c[0] != 'Mr Mensah'],
  'B12': [
   ('Priya Nair', 'at Northgate Trading, and the one people bring things to'),
   ('Tomas Novak', 'project lead, newer, and asks good questions'),
@@ -224,6 +226,7 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    'location': 'shelfunit', 'status': 'chart', 'offer': 'leaflet',
     # B12 unit 10 - the decision memo
     'memo': 'leaflet', 'recommendation': 'tick', 'rationale': 'chart',
     'approval': 'signature', 'set out': 'desk', 'recommend': 'hand',

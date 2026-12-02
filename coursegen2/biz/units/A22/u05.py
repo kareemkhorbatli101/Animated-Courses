@@ -67,7 +67,7 @@ set=[
       collocation='label the folder  ·  clearly labelled', recycle=[9, 10]),
  dict(term='to share', pos='verb', thread='function',
       definition='to let other people use or see a thing',
-      example='Share the folder, do not email ten copies.',
+      example='Share the folder, do not email ten copies. In Unit 1 people shared one object; here you give them access to a place.',
       collocation='share the file  ·  shared with the team', recycle=[9, 10]),
  dict(term='to back up', pos='verb', thread='function',
       definition='to keep a second copy somewhere else',

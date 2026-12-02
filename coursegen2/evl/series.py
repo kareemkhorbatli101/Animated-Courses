@@ -33,6 +33,19 @@ CAST_LOOK = {
  'Mrs Devi':        dict(skin='3', hair='grey',  style='tied',  tunic='grey', glasses=True),
 }
 COVER_PEOPLE = ['Amal Haddad', 'Jonas Weber', 'Mei Chen', 'Tunde Okafor']
+# The three books do not all use the whole cast, and a cast page that
+# introduces somebody a learner never meets is a small broken promise. Tunde
+# Okafor drives the bus in Book 1 only; Mrs Devi is the landlady of Book 1 and
+# Book 2. make2 and teacher2 fall back to CAST / COVER_PEOPLE for any code
+# not listed here.
+CAST_BY_CODE = {
+ 'A22': [c for c in CAST if c[0] != 'Tunde Okafor'],
+ 'B11': [c for c in CAST if c[0] not in ('Tunde Okafor', 'Mrs Devi')],
+}
+COVER_BY_CODE = {
+ 'A22': ['Amal Haddad', 'Jonas Weber', 'Mei Chen', 'Sofia Marchetti'],
+ 'B11': ['Amal Haddad', 'Jonas Weber', 'Mei Chen', 'Sofia Marchetti'],
+}
 
 DOMAIN = """landlord landlady landlords flat flats neighbour neighbours
 neighbourhood receipt receipts timetable timetables platform platforms cafe
@@ -158,7 +171,9 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    'owner': 'key',
     # B11 unit 10 - a problem, solved and told
+    'talk it through': 'mouth',
     'problem': 'flash', 'turning point': 'door', 'fix': 'patch', 'outcome': 'star',
     'look back': 'mirror', 'work out': 'chart', 'sort out': 'tick',
     'put it right': 'hand',

@@ -61,7 +61,7 @@ set=[
       collocation='the variance against  ·  explain a variance', recycle=[]),
  dict(term='the exception', pos='noun', thread='domain',
       definition='the thing that did not follow the usual pattern',
-      example='Report by exception and a four-page report becomes a one-page one.',
+      example='Report by exception and a four-page report becomes a one-page one. In Unit 5 an exception was what a clause did not cover; here it is what broke the pattern.',
       collocation='by exception  ·  the exceptions are', recycle=[]),
  dict(term='to record', pos='verb', thread='function',
       definition='to write down, so that it can be found later',

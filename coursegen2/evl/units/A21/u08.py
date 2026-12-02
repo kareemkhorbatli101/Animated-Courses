@@ -66,7 +66,7 @@ set=[
       collocation='order the fish  ·  ready to order', recycle=[9, 10]),
  dict(term='to meet', pos='verb', thread='function',
       definition='to come to the same place at the same time',
-      example='We meet at the door, at seven.',
+      example='We meet at the door, at seven. In Unit 1 you met somebody; here you meet them somewhere.',
       collocation='meet at seven  ·  meet outside', recycle=[9, 10]),
  dict(term='to be late', pos='verb', thread='function',
       definition='to arrive after the time you said',

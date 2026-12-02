@@ -62,7 +62,7 @@ pronunciation=[
  ('the outcome', 'OWT-cum. Stress on OWT. The second half is not come.'),
  ('to look back', 'look BACK. Stress on BACK. Looking back: LOOK-ing back.'),
  ('to work out', 'work OWT. Stress on OWT. Worked out: WURKT owt.'),
- ('to sort out', 'sort OWT. Stress on OWT. Sorted: SOR-tid.'),
+ ('to talk it through', 'talk it THROO. Stress at the end, and the gh is silent.'),
  ('to put it right', 'put it RYT. Stress at the end, and put it runs together.')],
 figures=[
  ('FIG 10.1 the four parts of any story', 'The anchor and the exit ticket. Return to it before the grammar.'),
@@ -116,10 +116,10 @@ glossary=[
   'Honest only if you say you could not have seen it at the time.'],
  ['to work out', 'to find out what was really going on',
   'Four days of this against an afternoon of fixing is the usual proportion.'],
- ['to sort out', 'to put something into the state it should be in',
-  'Not the same as apologising for it, and people often do the second instead.'],
+ ['to talk it through', 'to go through a problem with somebody until it is clear',
+  'Twenty minutes of this replaces four days of carrying the thing round.'],
  ['to put it right', 'to repair the effect on whoever was affected',
-  'About the other person. Sorting it out is about the thing.'],
+  'About the other person. Fixing the thing is a different job.'],
 ],
 l1_traps=[
  ('We waited a month, the letter came, nobody checked the page.',
