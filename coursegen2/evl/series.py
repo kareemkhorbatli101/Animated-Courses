@@ -127,12 +127,20 @@ stranger strangers mutual circle circles distant drift drifts drifted
 vouch vouches vouched well-connected close-knit biography biographies
 rewiring permission permissions
 bar bars collocation collocations transaction transactions
+
+conditional conditionals custom customs
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 2 - if the plan changes
+    'plan': 'calendar', 'arrangement': 'calendar', 'postpone': 'clock',
+    'call off': 'cross', 'let somebody know': 'phone', 'backup': 'key',
+    'depend on': 'balance', 'short notice': 'flash',
+    'if': 'balance', 'unless': 'cross', 'will': 'tick', 'might': 'flash',
+
     # B11 unit 1 - the people you know
     'acquaintance': 'person', 'colleague': 'desk', 'contact': 'phone',
     'stranger': 'cross', 'get on with': 'hand', 'lose touch': 'cross',

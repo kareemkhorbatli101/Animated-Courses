@@ -175,12 +175,22 @@ clarification verbatim readback readbacks minuted deliverable
 deliverables stakeholder stakeholders ambiguity ambiguities backshift
 evidential inference inferences attentiveness
 attitudinal calibrate calibrates calibrated circulation conscientious dossier dossiers
+
+conditional conditionals inversion deduction deductions calculation calculations
+possibility possibilities protection diligence evasion hostility courteous courteously
+instability demonstration
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B12 unit 2 - if we had more time
+    'trade-off': 'balance', 'option': 'chart', 'constraint': 'arrested',
+    'priority': 'star', 'weigh up': 'balance', 'rule out': 'cross',
+    'feasible': 'tick', 'shortfall': 'drop',
+    'if + past': 'clock', 'would': 'tick', 'could': 'key', 'might': 'flash',
+
     # B12 unit 1 - the client's words, carried whole
     'brief': 'leaflet', 'requirement': 'form', 'assumption': 'flash',
     'wording': 'pen', 'attribution': 'person', 'confirm': 'tick',
