@@ -154,12 +154,28 @@ prerequisite prerequisites validate validates validated reconcile
 reconciles reconciled supersede supersedes superseded decoration
 originator originators
 conceivably conceivable confusion confuse confuses infinite infinitely omission omissions
+curt curtly defer defers deferred deferral deferrals dodge dodges
+dodged eventual eventually factual factually impatience impatient
+junior juniors lead leads led nearby pleasantry pleasantries postpone
+postpones postponed preamble preambles presumptuous recognisable
+recognisably tone tones usability usable
+question questions answer answers claim claims evidence evidential
+qualification qualifications state states stated support supports
+supported conclude concludes concluded conclusion brief briefs
+recipient recipients paraphrase paraphrases qualify qualifies
+qualified verbatim hedge hedges hedged
+abrupt abruptly certainty certainties pushy exposed
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 10 - answering a short written question
+    'question': 'leaflet', 'answer': 'tick', 'claim': 'star',
+    'evidence': 'form', 'qualification': 'balance', 'state': 'pen',
+    'support': 'form', 'conclude': 'send', 'explain': 'key',
+
     # B11 unit 9 - a process, described
     'step': 'tick', 'stage': 'book', 'input': 'parcel', 'output': 'send',
     'checkpoint': 'balance', 'log': 'pen', 'release': 'send', 'escalate': 'flash',
