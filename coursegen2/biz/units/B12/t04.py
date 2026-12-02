@@ -182,7 +182,7 @@ sample_answers=[
   'I wonder whether you could come to the review on the eighteenth. It is their office, so it is a day and a journey each way, which I know is a great deal to ask. There is no hurry about answering — any time before the end of next week. And if you cannot, I will go on my own and manage slightly worse, and nothing falls over.',
   None),
  ('8.3  Declining three requests',
-  'I cannot do the second half before Friday; the Wednesday review takes the whole of Tuesday. I could do it by the following Monday, or read the first twenty pages properly this week if that is more use. And I am not going to be able to come on the eighteenth — I am away that week; Jonas knows the file almost as well and would be better than nobody.',
+  'I cannot do the second half before Friday; the Wednesday review takes the whole of Tuesday. I could do it by the following Monday, or read the first twenty pages properly this week if that is more use. And I am not going to be able to come on the eighteenth — I am away that week; Tomas knows the file almost as well and would be better than nobody.',
   None),
  ('9.1  The request you cannot refuse',
   'I say nothing in the room and go to him on Monday morning. Then: how many days is it, as you see it? I could not tell from how it came up. And once I know, I answer with what I can do — three days rather than five, and I would rather say that now than find out in week two.',

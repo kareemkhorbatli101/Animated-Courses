@@ -32,7 +32,7 @@ procedure=[
  ('5 · Listening (18 minutes, one recording)',
   ['Set the pre-task before anything is heard.',
    'Play listening 1 once for the while-task. Play once more. Then give out the transcript and let them read while they listen.',
-   'After the post-task ask the closing question: why is could you manage a bad question? Because it has one polite answer available, so it carries no information. Then ask what Mei does instead, and let somebody find the two asks in the transcript.']),
+   'After the post-task ask the closing question: why is could you manage a bad question? Because it has one polite answer available, so it carries no information. Then ask what Lucia does instead, and let somebody find the two asks in the transcript.']),
  ('6 · Speaking (18 minutes, tasks 1 and 2)',
   ['6.1 first. The partner’s job is to stop any sentence that could be heard as a request, and they will have to stop several in the first minute.',
    'Then 6.2, the what-would-it-take drill, which is the task that transfers. The rule is absolute: any answer without a figure in it is rejected and asked again. Hold to it, because the first instinct of every learner is to answer with a feeling.',
@@ -85,7 +85,7 @@ extension=[
 homework='Writing 8.1 and 8.2; reading 2 with its while-task; grammar 4.3 and 4.4. Writing 8.2 — the options paper — is the one to insist on, and it must be about real work. Tell them Unit 3 reads this same hedged language from the other side.',
 defects=[
  'The first draft taught the second and third conditionals together. Reviewers split them: learners met two remote forms at once and produced would have in sentences about next week. The third conditional now waits for a later book.',
- 'An early listening 1 had Jonas refusing the fortnight sharply. It was rewritten so that he accepts the distinction within two turns, because every piloting group discussed whether he was being unreasonable rather than hearing what Mei had done with the grammar.',
+ 'An early listening 1 had Tomas refusing the fortnight sharply. It was rewritten so that he accepts the distinction within two turns, because every piloting group discussed whether he was being unreasonable rather than hearing what Lucia had done with the grammar.',
  'The two-asks answer originally offered three options. Field teachers cut it to two: three asks read as a menu and invited the decider to split the difference, which is the one outcome the method is meant to avoid.',
  'Reading 1 first said that the conditional was more polite. That framing was removed and replaced with the structural account — it removes the request and leaves the cost — because politeness made learners treat it as decoration rather than as the point.',
  'Case 9.2 originally asked whether the original decision had been careless. The question was rewritten: it is not knowable from the record, it produced twenty minutes of speculation in trials, and the useful output is the nine-word sentence that prevents the next one.'],

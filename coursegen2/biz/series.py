@@ -29,6 +29,7 @@ CAST_BY_CODE = {
   ('Lucia Moretti', 'operations manager, has run this before'),
   ('Omar Haddad', 'her team lead, patient and precise'),
   ('Ingrid Olsen', 'office manager, keeper of the calendar'),
+  ('Carlos Rivera', 'warehouse coordinator'),
   ('Ms Tanaka', 'head of the department'),
  ],
 }
