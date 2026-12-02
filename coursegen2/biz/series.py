@@ -165,12 +165,29 @@ supported conclude concludes concluded conclusion brief briefs
 recipient recipients paraphrase paraphrases qualify qualifies
 qualified verbatim hedge hedges hedged
 abrupt abruptly certainty certainties pushy exposed
+clumsy clumsily customary custom decisive decisively exposure exposures
+illegible illegibly inaccurate inaccurately intact lossy production
+productions query queries resolution resolutions sketch sketches
+straighten straightens straightened tolerance tolerances warmth
+brief briefs requirement requirements wording attribution attributions
+confirm confirms confirmed confirmation clarify clarifies clarified
+clarification verbatim readback readbacks minuted deliverable
+deliverables stakeholder stakeholders ambiguity ambiguities backshift
+evidential inference inferences attentiveness
+attitudinal calibrate calibrates calibrated circulation conscientious dossier dossiers
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B12 unit 1 - the client's words, carried whole
+    'brief': 'leaflet', 'requirement': 'form', 'assumption': 'flash',
+    'wording': 'pen', 'attribution': 'person', 'confirm': 'tick',
+    'paraphrase': 'balance', 'clarify': 'key',
+    'said': 'book', 'told': 'person', 'asked': 'phone',
+    'backshift': 'clock',
+
     # B11 unit 10 - answering a short written question
     'question': 'leaflet', 'answer': 'tick', 'claim': 'star',
     'evidence': 'form', 'qualification': 'balance', 'state': 'pen',
