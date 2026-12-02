@@ -13,7 +13,7 @@ brands, no currencies, no named countries. The invented city is
 | Title | *English for Everyday Life* — People, Problems and Stories | *English for Business Life* — Clients, Projects and Decisions |
 | CEFR | B1.1 (production band 11.5–16.5 w/sentence, B1 lexis ceiling, 34-word sentence cap, 18-word turn cap, readings 320–450, listenings 260–400) | B1.2 (reception band 14.0–19.0, B2 lexis ceiling, 38-word sentence cap, no turn cap, readings 650–900, listenings 260–400, professional register) |
 | Seat | production — the learner speaks first and most | reception — the learner reads, checks and writes back |
-| Pages | 403 (units 1–5) + 403 (units 6–10) | PAGES_B_A (units 1–5) + PAGES_B_B (units 6–10) |
+| Pages | 403 (units 1–5) + 403 (units 6–10) | PAGES_B_A (units 1–5) + 409 (units 6–10) |
 | Figures | 655 a half, 27 in each teacher volume | 655 a half, 27 in each teacher volume |
 
 ## Alignment table
@@ -149,8 +149,8 @@ The teacher notes in both books name the pairing.
 | L3UNITS6-10_TEACHER_print.docx | 2.5 MB |
 | B3UNITS1-5_print.docx | SIZE_B_A |
 | B3UNITS1-5_TEACHER_print.docx | SIZE_B_AT |
-| B3UNITS6-10_print.docx | SIZE_B_B |
-| B3UNITS6-10_TEACHER_print.docx | SIZE_B_BT |
+| B3UNITS6-10_print.docx | 51.2 MB |
+| B3UNITS6-10_TEACHER_print.docx | 2.6 MB |
 
 All images slimmed to 300 dpi for print. These 8 complete the planned
 **24 print volumes** of the Everyday Life × Business Life line.
