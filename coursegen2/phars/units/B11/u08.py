@@ -70,11 +70,15 @@ set=[
       collocation='run a test  ·  the test result', recycle=[8, 9, 10]),
  dict(term='the result', pos='noun', thread='domain',
       definition='the number the test gives back',
-      example='A result is read against its range, never alone.',
+      example='A result is read against its range, never alone. In Unit 7 a '
+              'result was what a cause led to; here it is the number a test '
+              'gives back.',
       collocation='the result came back  ·  read the result', recycle=[8, 9, 10]),
  dict(term='the range', pos='noun', thread='domain',
       definition='the numbers a normal result sits between',
-      example='Inside the range is normal; outside it is flagged.',
+      example='Inside the range is normal; outside it is flagged. In Unit 4 '
+              'the range was what an entry allows; here it is where a normal '
+              'result sits.',
       collocation='the normal range  ·  within range', recycle=[8, 9, 10]),
  dict(term='the flag', pos='noun', thread='domain',
       definition='the quick mark: high, low, or normal',

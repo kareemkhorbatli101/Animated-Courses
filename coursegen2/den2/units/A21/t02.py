@@ -60,6 +60,15 @@ procedure=[
    'have a tooth number?',
    '8.2 is the task that separates strong learners: the same finding written twice, once '
    'for a record and once for a person.']),
+ ('9 · Cases (8 minutes, one case)',
+  ['Case 9.1 — the nurse wrote it down differently — is the '
+   'lightest, and the one any group can argue.',
+   'Take 9.2 if the group will talk, 9.3 if they are strong and '
+   'will take sides.',
+   'One case only. Put the two poles from the case notes up, let '
+   'them choose a side and say why, then close on the wrap line.',
+   'Keep it to eight minutes. A case that runs long eats the '
+   'review, and the review is where the unit is fixed in place.']),
  ('10 · Review (4 minutes)',
   ['10.1 for this unit, 10.2 for Unit 1. Tell them that 10.2 is Unit 1 coming back, and '
    'that it will come back again in Unit 4.'])],

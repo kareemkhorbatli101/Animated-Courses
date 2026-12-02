@@ -209,6 +209,22 @@ def gate_shape(pkg, code, units, teach):
         for key in TEACHER_PARTS:
             if not T.get(key):
                 fail('%s %s t%02d: no %s at all' % (pkg, code, U['num'], key))
+        # The lesson plan must actually schedule Part 9. 71 of the 140 units
+        # printed "8 . Writing" then "10 . Review": the cases and their
+        # teacher notes were all present, so taudit and the count-based
+        # anatomy check both passed, while the stage that runs the cases was
+        # missing and the numbering jump was visible on the page. Counting
+        # stages could never catch it -- the broken files had 9 stages, which
+        # is exactly what the correct Life/Business files have.
+        titles = [st for st, _ in T['procedure']]
+        if not any(re.search(r'case', st, re.I) for st in titles):
+            fail('%s %s t%02d: the procedure has no stage for Part 9\'s cases'
+                 % (pkg, code, U['num']))
+        nums = [int(m.group(1)) for st in titles
+                for m in [re.match(r'\s*(\d+)', st)] if m]
+        if nums and nums != list(range(1, len(nums) + 1)):
+            fail('%s %s t%02d: procedure stages are numbered %s, not 1..%d'
+                 % (pkg, code, U['num'], nums, len(nums)))
     for key in PARTS:
         consistency(pkg, code, key, [(U['num'], len(U.get(key, []))) for U in units])
     for key in TEACHER_PARTS:
@@ -287,6 +303,34 @@ def gate_cast(pkg, code, series, units, line_casts):
         for C in U['cases']:
             for n in C.get('who', []):
                 add(n)
+    # One person often appears under several labels: "Osei" and "Mrs Osei",
+    # "Tarek" and "Tarek Aziz". Counted separately they each look like a
+    # one-off, and a recurring character is missed. Fold the labels of one
+    # person together before judging how far they reach.
+    canon = {}
+    for w in used:
+        canon[w] = strip_title(w)
+    multi = set(v for v in canon.values() if ' ' in v)
+    for w, c in list(canon.items()):
+        if ' ' in c or w != c:
+            # Only an UNTITLED bare name folds into a full name. "Tarek" is
+            # Tarek Aziz; "Mrs Haddad" is NOT Nadia Haddad -- she is a patient
+            # telephoning to cancel, and merging on the surname across a title
+            # would silently make them one person. A titled label that really
+            # is a cast member ("Dr Nilsen" for Dr Petra Nilsen) still
+            # resolves, through variants(), without being merged here.
+            continue
+        hits = [m for m in multi
+                if m.split()[0] == c or m.split()[-1] == c]
+        if len(hits) == 1:
+            canon[w] = hits[0]
+    people = collections.defaultdict(lambda: [0, set(), set()])
+    for w, c in canon.items():
+        p = people[c]
+        p[0] += used[w]
+        p[1] |= span[w]
+        p[2].add(w)
+
     known = variants(allowed)
     fullnames = set(allowed)
     # Organisations: anything carrying a firm's suffix, plus the bare first
@@ -302,20 +346,23 @@ def gate_cast(pkg, code, series, units, line_casts):
             continue
         for nm in variants(onames):
             elsewhere.setdefault(nm, opkg)
-    for n in sorted(used):
-        where = 'u' + ', u'.join('%02d' % u for u in sorted(span[n]))
-        if n in known or strip_title(n) in fullnames:
+    for n in sorted(people):
+        lines_, units_, labels = people[n]
+        where = 'u' + ', u'.join('%02d' % u for u in sorted(units_))
+        shown = n if len(labels) == 1 else '%s (as %s)' % (
+            n, ', '.join(sorted(labels)))
+        if any(l in known or strip_title(l) in fullnames for l in labels):
             if n in allowed and n not in onpage:
                 note('%s %s: "%s" has a defined look and speaks %d times but '
                      'is not on this book\'s cast page (recurring guest)'
-                     % (pkg, code, n, used[n]))
-        elif n in orgs:
+                     % (pkg, code, n, lines_))
+        elif any(l in orgs for l in labels):
             note('%s %s: "%s" speaks %d times as an organisation (%s)'
-                 % (pkg, code, n, used[n], where))
+                 % (pkg, code, shown, lines_, where))
         elif is_role(n):
             note('%s %s: "%s" speaks %d times as a role, not a named person (%s)'
-                 % (pkg, code, n, used[n], where))
-        elif n in elsewhere:
+                 % (pkg, code, shown, lines_, where))
+        elif any(l in elsewhere for l in labels):
             # A character crossing between the two books of a pair is good
             # design -- the student on placement in the pharmacy, the
             # pharmacist visiting the teaching dispensary -- so this is not
@@ -324,17 +371,18 @@ def gate_cast(pkg, code, series, units, line_casts):
             # back to an empty look, so the same person is drawn one way in
             # their own book and as a default figure in their sibling's. One
             # copied look entry fixes it; no content changes.
+            src = next(elsewhere[l] for l in sorted(labels) if l in elsewhere)
             warn('%s %s: "%s" crosses over from %s (%d lines, %s) with no '
                  'CAST_LOOK entry here, so is drawn with the default '
                  'appearance instead of their own'
-                 % (pkg, code, n, elsewhere[n], used[n], where))
-        elif len(span[n]) >= 3:
+                 % (pkg, code, shown, src, lines_, where))
+        elif len(units_) >= 3:
             warn('%s %s: "%s" is a named person across %d units (%s) with no '
                  'CAST_LOOK entry, so is drawn with the default appearance'
-                 % (pkg, code, n, len(span[n]), where))
+                 % (pkg, code, shown, len(units_), where))
         else:
             note('%s %s: one-off guest "%s", %d lines in %s, drawn with the '
-                 'default appearance' % (pkg, code, n, used[n], where))
+                 'default appearance' % (pkg, code, shown, lines_, where))
     for n in sorted(onpage):
         if n not in used:
             note('%s %s: "%s" is on the cast page and never speaks' % (pkg, code, n))

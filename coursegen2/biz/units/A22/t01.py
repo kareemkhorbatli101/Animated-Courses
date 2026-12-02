@@ -83,6 +83,15 @@ procedure=[
    'Collect 8.2. Mark the rules lines first: a welcome card '
    'without the booking rule strands its reader by '
    'Tuesday.']),
+ ('9 · Cases (8 minutes, one case)',
+  ['Case 9.1 — the empty room you did not book — is the lightest, '
+   'and the one any group can argue.',
+   'Take 9.2 if the group will talk, 9.3 if they are strong and '
+   'will take sides.',
+   'One case only. Put the two poles from the case notes up, let '
+   'them choose a side and say why, then close on the wrap line.',
+   'Keep it to eight minutes. A case that runs long eats the '
+   'review, and the review is where the unit is fixed in place.']),
  ('10 · Review (5 minutes)',
   ['10.1 is a race. Five stops, sixty seconds, in pairs.',
    'Read the can-do list aloud and have them tick. Do not '

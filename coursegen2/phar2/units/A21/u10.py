@@ -58,11 +58,15 @@ set=[
       collocation='instead  ·  this instead  ·  something instead', recycle=[10]),
  dict(term='to offer', pos='verb', thread='function',
       definition='to put something real in front of somebody',
-      example='Offer only what you can actually do. An offer is a small promise.',
+      example='Offer only what you can actually do. An offer is a small '
+              'promise. In Unit 6 you offered in words, with can; here you '
+              'put the thing itself in front of them.',
       collocation='to offer  ·  I can offer', recycle=[10]),
  dict(term='the note', pos='noun', thread='domain',
       definition='what you write down and give them to carry away',
-      example='The note goes home instead of the medicine, so write it for a stranger.',
+      example='The note goes home instead of the medicine, so write it for a '
+              'stranger. In Unit 4 the note was what you wrote down for the '
+              'pharmacy; here it is what the person carries home.',
       collocation='write the note  ·  the note says', recycle=[10]),
  dict(term='empty-handed', pos='phrase', thread='domain',
       definition='with nothing at all in your hands',

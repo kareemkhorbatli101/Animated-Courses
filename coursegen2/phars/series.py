@@ -89,6 +89,11 @@ CAST_LOOK = {
  'Dr Sofia Ricci':  dict(skin='2', hair='dark',  style='long',  tunic='plum', glasses=True),
  'Petra Horakova':  dict(skin='1', hair='grey',  style='tied',  tunic='grey', glasses=True),
  'Samir Haddad':    dict(skin='4', hair='black', style='short', tunic='blue'),
+ # People who cross in from the pharmacist's book. Copied from phar2 unchanged
+ # so each is the same person on the page in both books of the pair.
+ 'Rosa Almeida':    dict(skin='3', hair='brown', style='tied',  tunic='teal'),
+ 'Grace Mensah':    dict(skin='5', hair='black', style='short', tunic='green'),
+ 'Tarek Aziz':      dict(skin='3', hair='dark',  style='short', tunic='grey'),
 }
 COVER_PEOPLE = ['Lina Petrova', 'Marcus Oyelaran', 'Dr Sofia Ricci', 'Petra Horakova']
 

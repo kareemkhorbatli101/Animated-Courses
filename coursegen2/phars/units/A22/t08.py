@@ -68,6 +68,15 @@ procedure=[
    'nobody.',
    'Collect 8.3. The line to mark is the never-done line: averaged, '
    'smoothed, quietly fixed.']),
+ ('9 · Cases (8 minutes, one case)',
+  ['Case 9.1 — two students, two answers on what a check is — is '
+   'the lightest, and the one any group can argue.',
+   'Take 9.2 if the group will talk, 9.3 if they are strong and '
+   'will take sides.',
+   'One case only. Put the two poles from the case notes up, let '
+   'them choose a side and say why, then close on the wrap line.',
+   'Keep it to eight minutes. A case that runs long eats the '
+   'review, and the review is where the unit is fixed in place.']),
  ('10 · Review (5 minutes)',
   ['10.1 is a race. Five steps of the two-person check, sixty seconds, in '
    'pairs.',

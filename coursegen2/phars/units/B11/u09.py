@@ -92,7 +92,9 @@ set=[
       collocation='checked against  ·  a second check', recycle=[9, 10]),
  dict(term='to release', pos='verb', thread='function',
       definition='to let something leave a stage, once it has passed',
-      example='It is released only after the second check.',
+      example='It is released only after the second check. In Unit 8 you '
+              'released a report, signed; here you release a batch from a '
+              'stage.',
       collocation='released to  ·  release the item', recycle=[9, 10]),
  dict(term='to record', pos='verb', thread='function',
       definition='to write down what was done, so the process can be '

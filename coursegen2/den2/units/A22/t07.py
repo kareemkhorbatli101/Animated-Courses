@@ -74,6 +74,15 @@ procedure=[
    'before anybody writes.',
    'Collect 8.3. The line to mark is the fix: a moved line or a set '
    'time, never a promise to be more careful.']),
+ ('9 · Cases (8 minutes, one case)',
+  ['Case 9.1 — the colleague with a private drawer — is the '
+   'lightest, and the one any group can argue.',
+   'Take 9.2 if the group will talk, 9.3 if they are strong and '
+   'will take sides.',
+   'One case only. Put the two poles from the case notes up, let '
+   'them choose a side and say why, then close on the wrap line.',
+   'Keep it to eight minutes. A case that runs long eats the '
+   'review, and the review is where the unit is fixed in place.']),
  ('10 · Review (5 minutes)',
   ['10.1 is a race. Six moves of the shelf system, sixty seconds, in '
    'pairs.',

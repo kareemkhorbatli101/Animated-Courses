@@ -81,6 +81,15 @@ procedure=[
    'the grumble, so the jolt paragraph stays theirs to write.',
    'Collect 8.3. The lines to mark are the this-week line and the word '
    'resembles.']),
+ ('9 · Cases (8 minutes, one case)',
+  ['Case 9.1 — the cold-water patient who fears the worst — is the '
+   'lightest, and the one any group can argue.',
+   'Take 9.2 if the group will talk, 9.3 if they are strong and '
+   'will take sides.',
+   'One case only. Put the two poles from the case notes up, let '
+   'them choose a side and say why, then close on the wrap line.',
+   'Keep it to eight minutes. A case that runs long eats the '
+   'review, and the review is where the unit is fixed in place.']),
  ('10 · Review (8 minutes)',
   ['10.1 is a race. Six stations, outside to inside, sixty seconds, in '
    'pairs.',

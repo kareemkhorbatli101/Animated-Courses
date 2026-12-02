@@ -16,7 +16,7 @@ CAST = [
  ('Grace Mensah', 'dispensing assistant'),
  ('Petra Horakova', 'pharmacy manager and second pharmacist'),
  ('Dr Anna Lindgren', 'a doctor at Riverside Surgery'),
- ('Tomas Vidal', 'delivery driver from the wholesaler'),
+ ('Tarek Aziz', 'dispensing assistant, from Unit 7'),
 ]
 
 PHARMACY = 'Millbrook Pharmacy'
@@ -97,7 +97,22 @@ CAST_LOOK = {
  'Mrs Ayse Demir':   dict(skin='3', hair='grey',  style='headscarf', tunic='plum'),
  'Viktor Petrov':    dict(skin='1', hair='grey',  style='bald',      tunic='sand'),
  'Mr Khalil':        dict(skin='4', hair='black', style='short',     tunic='plum'),
+ # Tarek Aziz is Lina's cousin and the new dispensing assistant from A2.2
+ # unit 7: four units, and until now no look of his own.
+ 'Tarek Aziz':       dict(skin='3', hair='dark',  style='short',     tunic='grey'),
+ # Mr Price returns in four units of A2.1.
+ 'Mr Price':         dict(skin='1', hair='grey',  style='short',     tunic='green'),
+ # Lina Petrova crosses in from the students' book in A2.2 unit 6, the unit
+ # before her cousin starts. Copied from phars so that she is the same person
+ # on the page in both books.
+ 'Lina Petrova':     dict(skin='1', hair='brown', style='tied',      tunic='teal'),
 }
+# Tarek Aziz arrives in A2.2 unit 7 and is in no part of A2.1, so A2.1's cast
+# page does not promise him.
+CAST_BY_CODE = {
+ 'A21': [(n, r) for n, r in CAST if n != 'Tarek Aziz'],
+}
+
 COVER_PEOPLE = ['Rosa Almeida', 'Samir Haddad', 'Grace Mensah', 'Petra Horakova']
 
 # Words this series is allowed to use above the band because they are its subject.

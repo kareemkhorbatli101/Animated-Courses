@@ -85,8 +85,9 @@ set=[
       collocation='crumble in the box  ·  crumbles at a touch', recycle=[7, 8, 10]),
  dict(term='to separate', pos='verb', thread='function',
       definition='to part into layers that should stay mixed',
-      example='The cream separates due to heat, so it is no longer one '
-              'thing.',
+      example='The cream separates due to heat, so it is no longer one thing. '
+              'In Unit 3 you separated two medicines in time, on purpose; '
+              'here a cream separates by itself, which nobody wants.',
       collocation='separate into layers  ·  separated cream', recycle=[7, 9, 10]),
  dict(term='to report', pos='verb', thread='function',
       definition='to say what you saw, to its owner, without guessing',

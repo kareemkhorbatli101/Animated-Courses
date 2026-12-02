@@ -79,6 +79,15 @@ procedure=[
    'and the date and ask what the line is still worth.',
    'Collect 8.2. The lines to mark are the edition’s year and the '
    'words whole entry read.']),
+ ('9 · Cases (8 minutes, one case)',
+  ['Case 9.1 — the word that is not in the index — is the lightest, '
+   'and the one any group can argue.',
+   'Take 9.2 if the group will talk, 9.3 if they are strong and '
+   'will take sides.',
+   'One case only. Put the two poles from the case notes up, let '
+   'them choose a side and say why, then close on the wrap line.',
+   'Keep it to eight minutes. A case that runs long eats the '
+   'review, and the review is where the unit is fixed in place.']),
  ('10 · Review (8 minutes)',
   ['10.1 is a race. Six steps of a look-up, sixty seconds, in pairs.',
    '10.5 is the sorting task that tells you whether the unit landed: a '

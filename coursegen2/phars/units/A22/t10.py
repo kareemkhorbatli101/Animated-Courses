@@ -82,6 +82,15 @@ procedure=[
    'away the last line and ask what a busy afternoon does without it.',
    'Collect 8.3. The lines to mark are the times on the invisible work '
    'and the owner on the open question.']),
+ ('9 · Cases (8 minutes, one case)',
+  ['Case 9.1 — two baskets, one bench — is the lightest, and the '
+   'one any group can argue.',
+   'Take 9.2 if the group will talk, 9.3 if they are strong and '
+   'will take sides.',
+   'One case only. Put the two poles from the case notes up, let '
+   'them choose a side and say why, then close on the wrap line.',
+   'Keep it to eight minutes. A case that runs long eats the '
+   'review, and the review is where the unit is fixed in place.']),
  ('10 · Review (8 minutes)',
   ['10.1 is a race. Seven stages, sixty seconds, in pairs.',
    '10.5 is the sorting task that tells you whether the unit landed: a '

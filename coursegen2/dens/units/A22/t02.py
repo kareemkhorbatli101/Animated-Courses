@@ -61,6 +61,15 @@ procedure=[
    '8.2 is the four-sentence answer and it has a figure to argue from. This is the first '
    'time in the course they argue from evidence rather than recall, so do the first '
    'sentence together.']),
+ ('9 · Cases (8 minutes, one case)',
+  ['Case 9.1 — tooth 14, twice — is the lightest, and the one any '
+   'group can argue.',
+   'Take 9.2 if the group will talk, 9.3 if they are strong and '
+   'will take sides.',
+   'One case only. Put the two poles from the case notes up, let '
+   'them choose a side and say why, then close on the wrap line.',
+   'Keep it to eight minutes. A case that runs long eats the '
+   'review, and the review is where the unit is fixed in place.']),
  ('10 · Review (9 minutes)',
   ['10.1 for this unit, 10.2 for Unit 1, 10.3 for the numbering.',
    'Tell them Unit 1 has come back, and that it will come back again in Unit 5.'])],

@@ -71,7 +71,9 @@ set=[
       recycle=[9, 10]),
  dict(term='the heading', pos='noun', thread='domain',
       definition='the bold words that divide an entry into its parts',
-      example='The headings inside an entry are a map; learn their order once and reuse it.',
+      example='The headings inside an entry are a map; learn their order once '
+              'and reuse it. In Unit 3 the heading was the top of the paper; '
+              'here it divides an entry from the inside.',
       collocation='under the heading  ·  the headings of an entry', recycle=[9, 10]),
  dict(term='the source', pos='noun', thread='function',
       definition='the book, edition and page you took the answer from',

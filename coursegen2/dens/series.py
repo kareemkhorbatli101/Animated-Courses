@@ -14,7 +14,6 @@ CAST = [
  ('Dr Petra Nilsen', 'lecturer in oral biology'),
  ('Dr Yusuf Rahman', 'clinical supervisor'),
  ('Mei-Ling Chen', 'dental nurse, in the teaching clinic'),
- ('Tomas Varga', 'dental technician'),
 ]
 
 SCHOOL = 'Northgate School of Dentistry'

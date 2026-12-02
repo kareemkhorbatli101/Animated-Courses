@@ -95,6 +95,11 @@ CAST_LOOK = {
  'Thandiwe Mabaso': dict(skin='5', hair='black', style='long',      tunic='plum'),
  'Marco Alvarez':   dict(skin='2', hair='dark',  style='short',     tunic='sand'),
  'Mrs Patel':       dict(skin='4', hair='black', style='long',      tunic='plum'),
+ # Recurring patients: each returns in three units of A2.2, so each needs a
+ # look of their own. Without one build2._who falls back to an empty look and
+ # they are drawn as the same default figure every time they come back.
+ 'Mrs Osei':        dict(skin='5', hair='black', style='long',      tunic='sand'),
+ 'Mrs Fontaine':    dict(skin='1', hair='brown', style='long',      tunic='blue'),
 }
 COVER_PEOPLE = ['Nadia Haddad', 'Mei-Ling Chen', 'Amara Okonkwo', 'Hugo Lindqvist']
 
