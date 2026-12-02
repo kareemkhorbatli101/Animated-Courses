@@ -182,12 +182,22 @@ instability demonstration
 
 modal modals prohibition prohibitions assertion assertions decoding courtesy courtesies
 appetite beyond gracious systematically predecessor predecessors axis
+
+anxiety brusque construction constructions crude decent gerund gerunds ledger ledgers
+national obstacle obstacles penalty penalties trivial stack
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B12 unit 4 - asking without demanding
+    'request': 'envelope', 'imposition': 'balance', 'lead time': 'clock',
+    'concession': 'hand', 'accommodate': 'tick', 'decline': 'cross',
+    'oblige': 'hand', 'discretionary': 'star',
+    'would you mind': 'hand', 'i wonder whether': 'phone', 'would it be possible': 'balance',
+    'if you could': 'tick',
+
     # B12 unit 3 - reading between the lines
     'the inference': 'balance', 'the hedge': 'mask', 'the caveat': 'leaflet',
     'the omission': 'cross', 'to imply': 'envelope', 'to infer': 'balance',

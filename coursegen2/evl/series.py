@@ -134,12 +134,22 @@ comparative comparatives superlative superlatives syllable syllables irregular b
 verdict verdicts currency currencies omission omissions convention conventions criticism
 comfort nearby furnished financial objection insult insults intolerable intrusive decent
 delete attraction attractions
+
+application applications applicant applicants passive participle clerk tenancy utility
+implication implications suggestion suggestions incompetent
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 4 - how things are done here
+    'procedure': 'form', 'appointment': 'calendar', 'proof': 'leaflet',
+    'queue': 'person', 'apply': 'pen', 'be turned down': 'cross',
+    'sort out': 'tick', 'office hours': 'clock',
+    'is kept': 'shelfunit', 'are sent': 'send', 'is checked': 'tick',
+    'by whom': 'person',
+
     # B11 unit 3 - two cities, compared
     'cost of living': 'coin', 'rent': 'house', 'wage': 'coin', 'commute': 'bus',
     'pace': 'clock', 'make ends meet': 'balance', 'be worth it': 'balance',
