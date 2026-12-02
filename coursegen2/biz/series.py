@@ -187,12 +187,21 @@ anxiety brusque construction constructions crude decent gerund gerunds ledger le
 national obstacle obstacles penalty penalties trivial stack
 
 disguise foreseeable hypocrisy inconsistent interval intervals operational
+
+complication complications conjunction conjunctions elastic financial minimal opposing
+rhetorically weaken weakens weakened weakening concessive subordinate
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B12 unit 6 - although, however, even so
+    'objection': 'cross', 'counter-argument': 'balance', 'merit': 'star',
+    'reservation': 'leaflet', 'concede': 'hand', 'maintain': 'tick',
+    'acknowledge': 'badge', 'on balance': 'balance',
+    'although': 'hand', 'however': 'cross', 'even so': 'tick', 'nevertheless': 'star',
+
     # B12 unit 5 - the plan and its risks
     'milestone': 'star', 'risk': 'flash', 'mitigation': 'patch', 'slippage': 'clock',
     'buffer': 'shelfunit', 'trigger': 'flash', 'forecast': 'chart', 'track': 'chart',

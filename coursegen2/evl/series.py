@@ -139,12 +139,24 @@ application applications applicant applicants passive participle clerk tenancy u
 implication implications suggestion suggestions incompetent
 
 enemy enemies expression expressions interruption interruptions slot slots evasive curt
+
+contradict contradicts contradicted contradicting contribution contributions courtesy
+discussion discussions preference preferences senior junior informal indirect tolerance
+machinery joint joints reliability pedantic calibrate calibrates foolish cowardly hedge
+hedges sake inch inches clause clauses
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 6 - saying what you think
+    'opinion': 'mouth', 'point of view': 'mirror', 'reason': 'key', 'example': 'leaflet',
+    'agree with': 'tick', 'disagree': 'cross', 'change your mind': 'mirror',
+    'see what you mean': 'balance', 'see what somebody means': 'balance',
+    'i think that': 'mouth', 'it seems to me': 'mirror', 'i am not sure': 'balance',
+    'i am not sure that': 'balance', 'the reason is': 'key', 'the reason is that': 'key',
+
     # B11 unit 5 - the story of the move
     'landlord': 'person', 'notice': 'leaflet', 'van': 'van', 'handover': 'key',
     'turn up': 'door', 'run out of': 'cross', 'fall into place': 'tick',
