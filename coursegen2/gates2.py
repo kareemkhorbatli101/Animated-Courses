@@ -253,6 +253,15 @@ def check_review(U, fails, warns):
     for need in ('reading', 'listening', 'speaking', 'writing'):
         if need not in skills:
             fails.append('U%d: review has no %s activity' % (U['num'], need))
+    # build2.unit indexes rv['fig'] and rv['fig_cap'] directly, so a review
+    # activity without them raises KeyError at build time rather than here.
+    # The authoring gate has to catch it: a missing figure is otherwise
+    # invisible until a forty-minute fit build dies in pass 0.
+    for i, rv in enumerate(U.get('review', []), 1):
+        for key in ('fig', 'fig_cap'):
+            if not rv.get(key):
+                fails.append('U%d: review 10.%d (%s) has no %s'
+                             % (U['num'], i, rv.get('title', '?'), key))
 
 
 def check_exercise_figs(ctx, fails, warns, floor=2):

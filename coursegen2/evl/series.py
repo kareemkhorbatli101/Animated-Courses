@@ -119,12 +119,26 @@ reasons gist ramble rambles rambled rambling thread threads briefly
 roughly
 elegant elegantly
 graceful gracefully
+comma commas default defaults discomfort electrician electricians
+factual factually introduction introductions intrusion intrusions
+logistics native natives prevention pronoun pronouns sentimental trio
+trios acquaintance acquaintances colleague colleagues contact contacts
+stranger strangers mutual circle circles distant drift drifts drifted
+vouch vouches vouched well-connected close-knit biography biographies
+rewiring permission permissions
+bar bars collocation collocations transaction transactions
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 1 - the people you know
+    'acquaintance': 'person', 'colleague': 'desk', 'contact': 'phone',
+    'stranger': 'cross', 'get on with': 'hand', 'lose touch': 'cross',
+    'introduce': 'hand', 'rely on': 'badge',
+    'who': 'person', 'where': 'house', 'whose': 'van', 'nothing': 'tick',
+
     # A22 unit 10 - the week, told whole
     'summary': 'leaflet', 'point': 'star', 'detail': 'pen',
     'result': 'tick', 'reason': 'key', 'leave out': 'cross',
