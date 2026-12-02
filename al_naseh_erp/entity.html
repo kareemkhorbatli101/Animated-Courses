@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Al Naseh ERP &middot; LearnActively</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23E8B418'/%3E%3Cpath d='M11 7h4.3v13.3h6.4V25H11z' fill='%231A1200'/%3E%3C/svg%3E">
+<!--
+  ONE PAGE FOR EVERY ENTITY. The address says which: entity.html#/v16/public.currencies,
+  entity.html#/v16/role_accountant.accounts?as=layla. entity.js is the tier's own
+  public/app.js, copied unchanged by tools/export_site.py; edit it there.
+-->
+<link rel="stylesheet" href="erp.css">
+<script>window.ALNASEH_API = 'https://alnaseh-edu-api.onrender.com';</script>
+</head><body class="viewer">
+<header class="top"><div class="wrap" style="max-width:none">
+  <a class="brand" href="../"><b>Learn</b>Actively</a>
+  <a class="crumb" href="./">/ Al Naseh ERP</a>
+  <label>Version <select id="version"></select></label>
+  <label>Read as <select id="as"><option value="">the tier's own login</option></select></label>
+  <span class="spacer"></span>
+  <span id="instance"></span>
+</div></header>
+<main>
+  <nav><input id="filter" placeholder="filter" autocomplete="off"><ul id="entities"></ul></nav>
+  <section>
+    <div id="status"></div>
+    <div id="pager"></div>
+    <div id="grid"></div>
+  </section>
+</main>
+<script type="module" src="entity.js"></script>
+</body></html>

@@ -1,0 +1,56 @@
+/* Al Naseh ERP for Education on learnactively.com: the site's own palette
+   (account/ is the pattern), no course runtime, no storage keys. */
+:root{
+  --bg:#0E1116; --surface:#161B22; --surface2:#1F262E; --border:#5B677A;
+  --text:#E6EDF3; --muted:#A9B4C0; --accent:#E8B418; --onAccent:#1A1200;
+  --focus:#58A6FF; --ok:#3FB950; --bad:#F85149;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Noto Sans Arabic",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:15px;line-height:1.5}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:4px}
+.top{border-bottom:1px solid var(--border);background:var(--surface)}
+.top .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:14px;padding:12px 20px}
+.brand{font-size:19px;font-weight:650;text-decoration:none;color:var(--text)}
+.brand b{color:var(--accent)}
+.crumb{color:var(--muted);text-decoration:none}
+.spacer{flex:1}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+main.page{padding:28px 0 60px}
+h1{font-size:26px;margin:0 0 6px}
+h2{font-size:17px;margin:26px 0 10px}
+.lede{color:var(--muted);margin:0 0 22px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+.featured{display:inline-block;background:var(--accent);color:var(--onAccent);font-weight:650;
+  text-decoration:none;padding:11px 18px;border-radius:10px;margin:4px 10px 4px 0}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0}
+.facts dt{color:var(--muted)} .facts dd{margin:0}
+.ok{color:var(--ok)} .bad{color:var(--bad)} .muted{color:var(--muted)}
+.schemas{columns:3 220px;column-gap:24px}
+.schemas section{break-inside:avoid;margin-bottom:14px}
+.schemas h3{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 4px}
+.schemas ul{list-style:none;margin:0;padding:0}
+.schemas li a{text-decoration:none} .schemas li a:hover{text-decoration:underline}
+label{color:var(--muted);font-size:14px}
+select,input{padding:6px 9px;border-radius:7px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font:inherit;font-size:14px}
+
+/* the entity viewer (entity.js = the tier's own public/app.js, unchanged) */
+body.viewer main{display:grid;grid-template-columns:240px 1fr;height:calc(100vh - 56px)}
+body.viewer nav{border-right:1px solid var(--border);overflow:auto;padding:10px}
+body.viewer nav input{width:100%;margin-bottom:6px}
+body.viewer nav ul{list-style:none;margin:0;padding:0}
+body.viewer nav a{display:block;padding:3px 8px;border-radius:5px;text-decoration:none;color:var(--text)}
+body.viewer nav li.on a{background:var(--surface2);color:var(--accent);font-weight:600}
+body.viewer nav a.locked{color:var(--muted)}
+body.viewer nav a.locked::after{content:" \1F512";font-size:11px}
+body.viewer nav li.schema{margin:12px 0 2px;padding:0 8px;font-size:11px;font-weight:650;
+  text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+body.viewer section{overflow:auto;padding:12px 18px}
+#status{margin-bottom:6px} #status.bad{color:var(--bad)}
+#pager{margin-bottom:8px;color:var(--muted)}
+#instance{color:var(--muted);font-size:12px}
+table{border-collapse:collapse;font-size:13px}
+th,td{border:1px solid var(--border);padding:5px 9px;text-align:start;white-space:nowrap}
+th{position:sticky;top:0;background:var(--surface)}
+td.null{color:var(--muted)}
