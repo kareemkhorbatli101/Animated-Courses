@@ -13,7 +13,7 @@ the invented company is **Northgate Trading**.
 | Title | *English for Everyday Life* — Home, Money and Plans | *English for Business Life* — Orders, Deadlines and Reports |
 | CEFR | A2.2 (production band 8.5–12.5 w/sentence, A2 lexis ceiling, 26-word sentence cap, 12-word turn cap, readings 220–320, listenings 180–260) | B1.1 (reception band 14.0–19.0, B2 lexis ceiling, 38-word sentence cap, no turn cap, readings 650–900, listenings 260–400, academic register) |
 | Seat | production — the learner speaks first and most | reception — the learner reads, checks and writes back |
-| Pages | 387 (units 1–5) + SUBB_EVL_PAGES (units 6–10) | 406 (units 1–5) + SUBB_BIZ_PAGES (units 6–10) |
+| Pages | 387 (units 1–5) + 388 (units 6–10) | 406 (units 1–5) + 409 (units 6–10) |
 | Figures | 655 a half, 27 in each teacher volume | 655 a half, 27 in each teacher volume |
 
 ## Alignment table
@@ -125,8 +125,8 @@ exception paths* (biz u09). Both books close on summarising — evl u10
 - Icon surveys: no fallback glyphs and no unknown icon names; every set
   term and every grammar mnemonic mapped in `ICON_FOR`.
 - Fit builds: **ALL CHECKS PASS** with **105/105 closing figures** on
-  every delivered half; worst residual white space 34 pt on both
-  sub-book A halves.
+  every one of the four delivered halves, with a worst residual white
+  space of 34 pt on all four.
 
 ## Deliverables (8 files)
 
@@ -134,12 +134,12 @@ exception paths* (biz u09). Both books close on summarising — evl u10
 |---|---|
 | L2UNITS1-5_English_for_Everyday_Life_A2-2_print.docx | 47.4 MB |
 | L2UNITS1-5_..._TEACHER_print.docx | 2.4 MB |
-| L2UNITS6-10_English_for_Everyday_Life_A2-2_print.docx | SUBB_EVL_SIZE |
-| L2UNITS6-10_..._TEACHER_print.docx | SUBB_EVL_TSIZE |
+| L2UNITS6-10_English_for_Everyday_Life_A2-2_print.docx | 47.6 MB |
+| L2UNITS6-10_..._TEACHER_print.docx | 2.5 MB |
 | B2UNITS1-5_English_for_Business_Life_B1-1_print.docx | 51.2 MB |
 | B2UNITS1-5_..._TEACHER_print.docx | 2.5 MB |
-| B2UNITS6-10_English_for_Business_Life_B1-1_print.docx | SUBB_BIZ_SIZE |
-| B2UNITS6-10_..._TEACHER_print.docx | SUBB_BIZ_TSIZE |
+| B2UNITS6-10_English_for_Business_Life_B1-1_print.docx | 51.5 MB |
+| B2UNITS6-10_..._TEACHER_print.docx | 2.6 MB |
 
 All images slimmed to 300 dpi for print. 24 print volumes are planned
 for the whole series; these 8 are Pair 2, bringing the running total to
@@ -156,7 +156,7 @@ for the whole series; these 8 are Pair 2, bringing the running total to
   `cf0bc45` (ch 7), `fcfa3bf`, `bb181db` (ch 8), `81cf0a1`, `c73b356`
   (ch 9), `ca0af56` (evl ch 10, book complete), `5ead29b` (biz ch 10,
   pair complete).
-- Sub-book B verified fit state: SUBB_COMMIT; L2UNITS6-10 and
+- Sub-book B verified fit state: `ca98c0f` (evl measurement), `92ddc9e` (evl verified), `36bfbd8` (biz verified); L2UNITS6-10 and
   B2UNITS6-10 (4 files) built, verified and delivered.
 
 ## Evaluation checkback
@@ -245,6 +245,28 @@ answered against what was actually built for this pair.
 - The fit pipeline leaves large `fit*` directories under `/tmp`; clear
   them between halves or the disk fills and `pdftoppm` fails inside fit
   pass 0.
+- **A review activity needs `fig` and `fig_cap`.** `build2.unit` indexes
+  both directly, so a review activity without them raises `KeyError` at
+  build time. `gates2.check_review` now requires them; before that gate
+  existed, ten such activities slipped in and the failure was invisible
+  until a fit build died in pass 0.
+- **`fitbuild.sh` hides pass-0 errors.** It runs `make2.py` with
+  `>/dev/null 2>&1 || true`, so a crash there produces no `fit0_*.docx`,
+  `fitpass.py` is handed an empty path, and LibreOffice sits at nought
+  per cent CPU. A flat-CPU `soffice` therefore has two possible causes,
+  and the upstream one is commoner: before killing anything, check
+  whether the log contains `cannot access ... fit0_` and run
+  `make2.py <pkg> <CODE> --units … --norecap` in the open to see the
+  real error. The Pair 1 note covered only the genuine LibreOffice hang
+  and cost twenty minutes of looking in the wrong place.
+- **Confirm `make2.py` completes before starting a fit build.** One run
+  of `make2.py … --norecap` per half takes a few minutes and tells you
+  whether the forty-minute build will survive its first pass.
+- A half whose fit passes and final verify have completed can be
+  **resumed** rather than rebuilt: the committed fit state is what the
+  passes produce, so the resume runs only the final `make2`, `teacher2`
+  and `slim`. This saved twenty minutes when a container restart killed
+  the sub-book B build between its verify and its final build.
 - Long builds must run as **harness-tracked background jobs**, not under
   `nohup`: a container restart killed one detached build mid-pass
   silently, and the harness-tracked version reports completion.
