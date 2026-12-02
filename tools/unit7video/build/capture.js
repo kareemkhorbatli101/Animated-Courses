@@ -2,7 +2,10 @@
 /* Render a timeline to a numbered JPEG sequence with Chromium.
 
    node capture.js <outdir> [--workers N] [--from A --to B]
-   node capture.js <outdir> --shots 3,41.5,120   (PNG stills for review)     */
+   node capture.js <outdir> --shots 3,41.5,120   (PNG stills for review)
+
+   The timeline names the page to render through its optional `page` key,
+   defaulting to the lesson renderer.                                        */
 const { chromium } = require('playwright');
 const { fork } = require('child_process');
 const fs = require('fs');
@@ -26,7 +29,7 @@ async function openPage(timeline) {
     deviceScaleFactor: 1
   });
   page.on('pageerror', e => console.error('  [page error]', e.message));
-  await page.goto('file://' + path.join(LIB, 'scene.html'));
+  await page.goto('file://' + path.join(LIB, timeline.page || 'scene.html'));
   await page.evaluate(() => document.fonts.ready);
   await page.evaluate(tl => window.__init(tl), timeline);
   await page.evaluate(() => document.fonts.ready);

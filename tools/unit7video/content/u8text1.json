@@ -7,10 +7,13 @@
   "titleAr": "تسعون دقيقة دون أي اتفاق",
   "level": "CEFR B1",
   "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
-  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
+  "narrator": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "-8%",
+    "look": "narrator_m"
+  },
   "accent": "amber",
   "speechScale": 0.8,
-
   "preview": {
     "headline": "Before you read",
     "headlineAr": "قبل القراءة",
@@ -36,7 +39,6 @@
       "ar": "كان الجميع ودودين. وكان الجميع مهذبين. ولم يُتَّفق على شيء — لا شيء على الإطلاق."
     }
   },
-
   "vocab": {
     "headline": "Words to listen for",
     "headlineAr": "كلمات انتبه لها",
@@ -83,7 +85,6 @@
       }
     ]
   },
-
   "paragraphs": [
     {
       "scene": "shanghai",
@@ -94,16 +95,35 @@
           "en": "After the success with NorthBridge, other companies began to call. One of them was Gulf Star Trading, a large distributor in Dubai.",
           "ar": "بعد النجاح مع نورثبريدج، بدأت شركات أخرى بالاتصال. إحداها كانت غلف ستار للتجارة، وهي موزّع كبير في دبي.",
           "cues": [
-            { "at": "NorthBridge", "icon": "handshake", "label": "after the NorthBridge success", "tone": "good" },
-            { "at": "Gulf", "icon": "shop", "label": "Gulf Star Trading · Dubai", "term": true }
+            {
+              "at": "NorthBridge",
+              "icon": "handshake",
+              "label": "after the NorthBridge success",
+              "tone": "good"
+            },
+            {
+              "at": "Gulf",
+              "icon": "shop",
+              "label": "Gulf Star Trading · Dubai",
+              "term": true
+            }
           ]
         },
         {
           "en": "Mr. Mansour, its commercial director, wanted to represent Al-Hasan products in the Gulf. A first video meeting was arranged for Monday morning.",
           "ar": "أراد السيد منصور، مديرها التجاري، أن يمثّل منتجات الحسن في الخليج. فرُتِّب اجتماع مرئي أول لصباح الاثنين.",
           "cues": [
-            { "at": "Mansour", "icon": "buyer", "label": "Mr. Mansour · commercial director" },
-            { "at": "video", "icon": "video_meet", "label": "first video meeting · Monday", "tone": "key" }
+            {
+              "at": "Mansour",
+              "icon": "buyer",
+              "label": "Mr. Mansour · commercial director"
+            },
+            {
+              "at": "video",
+              "icon": "video_meet",
+              "label": "first video meeting · Monday",
+              "tone": "key"
+            }
           ]
         }
       ]
@@ -117,15 +137,32 @@
           "en": "Nobody sent an agenda. Mr. Tarek thought Fadi had sent one; Fadi thought the meeting was just an introduction.",
           "ar": "لم يرسل أحد جدول أعمال. ظنّ السيد طارق أن فادي أرسله، وظنّ فادي أن الاجتماع مجرد تعارف.",
           "cues": [
-            { "at": "Nobody", "icon": "agenda", "label": "no agenda sent", "tone": "bad", "big": true, "term": true },
-            { "at": "thought", "icon": "question", "label": "each thought the other had", "tone": "warn" }
+            {
+              "at": "Nobody",
+              "icon": "agenda",
+              "label": "no agenda sent",
+              "tone": "bad",
+              "big": true,
+              "term": true
+            },
+            {
+              "at": "thought",
+              "icon": "question",
+              "label": "each thought the other had",
+              "tone": "warn"
+            }
           ]
         },
         {
           "en": "Eight people joined the call: four from Damascus and four from Dubai.",
           "ar": "انضم إلى المكالمة ثمانية أشخاص: أربعة من دمشق وأربعة من دبي.",
           "cues": [
-            { "at": "Eight", "icon": "users_group", "label": "8 people on the call", "tone": "warn" }
+            {
+              "at": "Eight",
+              "icon": "users_group",
+              "label": "8 people on the call",
+              "tone": "warn"
+            }
           ]
         },
         {
@@ -133,13 +170,23 @@
           "ar": "استمر الاجتماع تسعين دقيقة. تحدثوا عن الأسعار، ثم عن الشحن، ثم عن تاريخ الشركتين، ثم عن كرة القدم، ثم عن الأسعار مجدداً.",
           "cues": [
             {
-              "at": "ninety", "kind": "doc", "tone": "warn", "docType": "ninety minutes",
+              "at": "ninety",
+              "kind": "doc",
+              "tone": "warn",
+              "docType": "ninety minutes",
               "title": "what was discussed",
               "rows": [
-                ["Prices, then shipping, then history", "no decision"],
-                ["Football, then prices again", "no decision"]
+                [
+                  "Prices, then shipping, then history",
+                  "no decision"
+                ],
+                [
+                  "Football, then prices again",
+                  "no decision"
+                ]
               ],
-              "totalLabel": "Decisions made", "total": "0"
+              "totalLabel": "Decisions made",
+              "total": "0"
             }
           ]
         },
@@ -147,7 +194,13 @@
           "en": "Everybody was polite and friendly. When the call ended, Mr. Mansour said, \"Excellent. Let's talk again soon.\"",
           "ar": "كان الجميع مهذبين وودودين. وعندما انتهت المكالمة قال السيد منصور: «ممتاز. لنتحدث مجدداً قريباً.»",
           "cues": [
-            { "at": "soon", "icon": "handshake", "label": "\"let's talk again soon\"", "tone": "warn", "big": true }
+            {
+              "at": "soon",
+              "icon": "handshake",
+              "label": "\"let's talk again soon\"",
+              "tone": "warn",
+              "big": true
+            }
           ]
         }
       ]
@@ -161,14 +214,26 @@
           "en": "That afternoon, Mr. Tarek asked Lina a simple question: \"So what did we agree?\"",
           "ar": "بعد الظهر، سأل السيد طارق لينا سؤالاً بسيطاً: «إذن، على ماذا اتفقنا؟»",
           "cues": [
-            { "at": "agree", "icon": "question", "label": "\"so what did we agree?\"", "tone": "key", "big": true }
+            {
+              "at": "agree",
+              "icon": "question",
+              "label": "\"so what did we agree?\"",
+              "tone": "key",
+              "big": true
+            }
           ]
         },
         {
           "en": "Lina looked at her notes for a long moment. \"Nothing,\" she said. \"No quantities, no territory, no prices, no dates. We agreed to talk again. That is all.\"",
           "ar": "نظرت لينا في ملاحظاتها لحظة طويلة. ثم قالت: «لا شيء. لا كميات، ولا منطقة، ولا أسعار، ولا تواريخ. اتفقنا على أن نتحدث مجدداً. هذا كل شيء.»",
           "cues": [
-            { "at": "Nothing", "icon": "block_rule", "label": "nothing agreed", "tone": "bad", "big": true }
+            {
+              "at": "Nothing",
+              "icon": "block_rule",
+              "label": "nothing agreed",
+              "tone": "bad",
+              "big": true
+            }
           ]
         },
         {
@@ -176,9 +241,18 @@
           "ar": "تسعون دقيقة مضروبة بثمانية أشخاص مشغولين تساوي اثنتي عشرة ساعة عمل — يوم ونصف من وقت الشركة، أُنفق على حديث لطيف بلا نتيجة.",
           "cues": [
             {
-              "at": "twelve", "kind": "compare",
-              "a": { "label": "On the clock", "value": "90 min", "tone": "warn" },
-              "b": { "label": "Company time spent", "value": "12 hours", "tone": "bad" },
+              "at": "twelve",
+              "kind": "compare",
+              "a": {
+                "label": "On the clock",
+                "value": "90 min",
+                "tone": "warn"
+              },
+              "b": {
+                "label": "Company time spent",
+                "value": "12 hours",
+                "tone": "bad"
+              },
               "note": "ninety minutes × eight people"
             }
           ]
@@ -194,7 +268,14 @@
           "en": "Lina prepared the second meeting differently. She sent a one-page agenda two days before: four points, twenty-five minutes, and a name next to each point.",
           "ar": "حضّرت لينا الاجتماع الثاني بطريقة مختلفة. أرسلت جدول أعمال من صفحة واحدة قبل يومين: أربع نقاط، وخمس وعشرون دقيقة، واسم بجانب كل نقطة.",
           "cues": [
-            { "at": "agenda", "icon": "agenda", "label": "one page, two days before", "tone": "key", "big": true, "term": true }
+            {
+              "at": "agenda",
+              "icon": "agenda",
+              "label": "one page, two days before",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
           ]
         },
         {
@@ -202,15 +283,31 @@
           "ar": "النقطة الأولى: أي منتجات وأي أسواق. الثانية: طلبية تجريبية. الثالثة: الأسعار وشروط الدفع. الرابعة: الخطوات التالية مع التواريخ.",
           "cues": [
             {
-              "at": "Point", "kind": "doc", "tone": "key", "docType": "agenda",
+              "at": "Point",
+              "kind": "doc",
+              "tone": "key",
+              "docType": "agenda",
               "title": "25 minutes · 4 points",
               "rows": [
-                ["1 · Which products, which markets", "Lina"],
-                ["2 · A trial order", "Mr. Mansour"],
-                ["3 · Prices and payment terms", "Lina"],
-                ["4 · Next steps, with dates", "all"]
+                [
+                  "1 · Which products, which markets",
+                  "Lina"
+                ],
+                [
+                  "2 · A trial order",
+                  "Mr. Mansour"
+                ],
+                [
+                  "3 · Prices and payment terms",
+                  "Lina"
+                ],
+                [
+                  "4 · Next steps, with dates",
+                  "all"
+                ]
               ],
-              "totalLabel": "Sent", "total": "2 days before"
+              "totalLabel": "Sent",
+              "total": "2 days before"
             }
           ]
         },
@@ -218,44 +315,315 @@
           "en": "The second meeting took twenty-four minutes. At the end of it, Gulf Star had agreed a trial order of two hundred tonnes, and everyone knew who would do what, and by when.",
           "ar": "استغرق الاجتماع الثاني أربعاً وعشرين دقيقة. وفي نهايته، وافقت غلف ستار على طلبية تجريبية من مئتي طن، وعرف الجميع من سيفعل ماذا، وفي أي موعد.",
           "cues": [
-            { "at": "twenty-four", "icon": "clock_fast", "label": "24 minutes", "tone": "good" },
-            { "at": "trial", "icon": "crate", "label": "200-tonne trial order agreed", "tone": "good", "big": true, "term": true }
+            {
+              "at": "twenty-four",
+              "icon": "clock_fast",
+              "label": "24 minutes",
+              "tone": "good"
+            },
+            {
+              "at": "trial",
+              "icon": "crate",
+              "label": "200-tonne trial order agreed",
+              "tone": "good",
+              "big": true,
+              "term": true
+            }
           ]
         },
         {
           "en": "\"The meeting,\" Lina told the team afterwards, \"starts before the meeting.\"",
           "ar": "وقالت لينا للفريق بعد ذلك: «الاجتماع يبدأ قبل الاجتماع.»",
           "cues": [
-            { "at": "starts", "icon": "meeting_table", "label": "the meeting starts before the meeting", "tone": "good", "big": true }
+            {
+              "at": "starts",
+              "icon": "meeting_table",
+              "label": "the meeting starts before the meeting",
+              "tone": "good",
+              "big": true
+            }
           ]
         }
       ]
     }
   ],
-
   "takeaway": {
     "en": "A meeting without an agenda produces conversation. A meeting with four points, a time limit and a name on each point produces an order.",
     "ar": "الاجتماع بلا جدول أعمال يُنتج حديثاً. أما الاجتماع بأربع نقاط وحدٍّ زمني واسمٍ على كل نقطة فيُنتج طلبية.",
     "icon": "agenda"
   },
-
   "questions": {
     "headline": "Comprehension",
     "headlineAr": "أسئلة الفهم",
     "items": [
-      { "en": "Why did Gulf Star Trading contact Al-Hasan?", "ar": "لماذا اتصلت غلف ستار للتجارة بالحسن؟" },
-      { "en": "Why did nobody send an agenda for the first meeting?", "ar": "لماذا لم يرسل أحد جدول أعمال للاجتماع الأول؟" },
-      { "en": "What did the first meeting actually agree?", "ar": "على ماذا اتفق الاجتماع الأول فعلياً؟" },
-      { "en": "How does Lina calculate the real cost of the first meeting?", "ar": "كيف حسبت لينا التكلفة الحقيقية للاجتماع الأول؟" },
-      { "en": "What four points were on Lina's agenda for the second meeting?", "ar": "ما النقاط الأربع في جدول أعمال لينا للاجتماع الثاني؟" },
-      { "en": "What did the second meeting achieve, and how long did it take?", "ar": "ماذا حقق الاجتماع الثاني، وكم استغرق؟" }
+      {
+        "en": "Why did Gulf Star Trading contact Al-Hasan?",
+        "ar": "لماذا اتصلت غلف ستار للتجارة بالحسن؟"
+      },
+      {
+        "en": "Why did nobody send an agenda for the first meeting?",
+        "ar": "لماذا لم يرسل أحد جدول أعمال للاجتماع الأول؟"
+      },
+      {
+        "en": "What did the first meeting actually agree?",
+        "ar": "على ماذا اتفق الاجتماع الأول فعلياً؟"
+      },
+      {
+        "en": "How does Lina calculate the real cost of the first meeting?",
+        "ar": "كيف حسبت لينا التكلفة الحقيقية للاجتماع الأول؟"
+      },
+      {
+        "en": "What four points were on Lina's agenda for the second meeting?",
+        "ar": "ما النقاط الأربع في جدول أعمال لينا للاجتماع الثاني؟"
+      },
+      {
+        "en": "What did the second meeting achieve, and how long did it take?",
+        "ar": "ماذا حقق الاجتماع الثاني، وكم استغرق؟"
+      }
     ]
   },
-
   "discussion": {
     "headline": "Talk about it",
     "headlineAr": "للنقاش",
     "en": "Some people say a first meeting with a new partner should have no agenda, because its job is only to build trust. Do you agree? When is a free conversation useful, and when is it a waste of twelve working hours?",
     "ar": "يقول بعض الناس إن الاجتماع الأول مع شريك جديد لا يحتاج إلى جدول أعمال، لأن هدفه بناء الثقة فقط. هل توافق؟ متى يكون الحديث الحر مفيداً، ومتى يكون هدراً لاثنتي عشرة ساعة عمل؟"
+  },
+  "focus": {
+    "closer": {
+      "en": "The meeting starts before the meeting.",
+      "ar": "الاجتماع يبدأ قبل الاجتماع.",
+      "icon": "meeting_table"
+    },
+    "lines": [
+      {
+        "ref": "p0l0",
+        "en": "a new partner calls",
+        "ar": "شريك جديد يتصل",
+        "images": [
+          {
+            "at": "NorthBridge",
+            "icon": "handshake",
+            "en": "after NorthBridge",
+            "ar": "بعد نجاح نورثبريدج"
+          },
+          {
+            "at": "Gulf",
+            "icon": "shop",
+            "en": "Gulf Star Trading · Dubai",
+            "ar": "غلف ستار للتجارة · دبي"
+          }
+        ]
+      },
+      {
+        "ref": "p0l1",
+        "en": "a first video meeting",
+        "ar": "أول اجتماع مرئي",
+        "images": [
+          {
+            "at": "Mansour",
+            "icon": "buyer",
+            "en": "Mr. Mansour · Gulf Star",
+            "ar": "السيد منصور · المدير التجاري"
+          },
+          {
+            "at": "video",
+            "icon": "video_meet",
+            "en": "Monday morning",
+            "ar": "صباح الاثنين"
+          }
+        ]
+      },
+      {
+        "ref": "p1l0",
+        "en": "nobody sent an agenda",
+        "ar": "لم يرسل أحد جدول أعمال",
+        "images": [
+          {
+            "at": "Nobody",
+            "icon": "agenda",
+            "en": "no agenda",
+            "ar": "بلا جدول أعمال"
+          },
+          {
+            "at": "thought",
+            "icon": "question",
+            "en": "each thought the other had",
+            "ar": "كلٌّ ظنّ أن الآخر أرسله"
+          }
+        ]
+      },
+      {
+        "ref": "p1l1",
+        "en": "eight people joined",
+        "ar": "انضمّ ثمانية أشخاص",
+        "images": [
+          {
+            "at": "Eight",
+            "icon": "users_group",
+            "en": "8 people on the call",
+            "ar": "ثمانية في المكالمة"
+          }
+        ]
+      },
+      {
+        "ref": "p1l2",
+        "en": "ninety minutes",
+        "ar": "تسعون دقيقة",
+        "images": [
+          {
+            "at": "ninety",
+            "icon": "countdown",
+            "en": "90 minutes",
+            "ar": "تسعون دقيقة"
+          },
+          {
+            "at": "again",
+            "icon": "exchange",
+            "en": "round and round",
+            "ar": "دورانٌ بلا نهاية"
+          }
+        ]
+      },
+      {
+        "ref": "p1l3",
+        "en": "polite and friendly",
+        "ar": "مهذّبون وودودون",
+        "images": [
+          {
+            "at": "soon",
+            "icon": "handshake",
+            "en": "“let’s talk again soon”",
+            "ar": "«لنتحدث مجدداً قريباً»"
+          }
+        ]
+      },
+      {
+        "ref": "p2l0",
+        "en": "so what did we agree?",
+        "ar": "إذن على ماذا اتفقنا؟",
+        "images": [
+          {
+            "at": "agree",
+            "icon": "question",
+            "en": "“so what did we agree?”",
+            "ar": "«على ماذا اتفقنا؟»"
+          }
+        ]
+      },
+      {
+        "ref": "p2l1",
+        "en": "nothing",
+        "ar": "لا شيء",
+        "images": [
+          {
+            "at": "Nothing",
+            "icon": "block_rule",
+            "en": "nothing agreed",
+            "ar": "لا اتفاق على شيء"
+          },
+          {
+            "at": "quantities",
+            "icon": "no_name",
+            "en": "no quantities, no dates",
+            "ar": "لا كميات ولا تواريخ"
+          }
+        ]
+      },
+      {
+        "ref": "p2l2",
+        "en": "twelve working hours",
+        "ar": "اثنتا عشرة ساعة عمل",
+        "images": [
+          {
+            "at": "multiplied",
+            "icon": "countdown",
+            "en": "90 minutes × 8 people",
+            "ar": "٩٠ دقيقة × ٨ أشخاص"
+          },
+          {
+            "at": "half",
+            "icon": "write_off",
+            "en": "a day and a half, spent",
+            "ar": "يوم ونصف أُنفق"
+          }
+        ]
+      },
+      {
+        "ref": "p3l0",
+        "en": "a one-page agenda",
+        "ar": "جدول أعمال من صفحة واحدة",
+        "images": [
+          {
+            "at": "agenda",
+            "icon": "agenda",
+            "en": "one page, two days before",
+            "ar": "صفحة واحدة قبل يومين"
+          },
+          {
+            "at": "name",
+            "icon": "role_card",
+            "en": "a name next to each point",
+            "ar": "اسم بجانب كل نقطة"
+          }
+        ]
+      },
+      {
+        "ref": "p3l1",
+        "en": "four points",
+        "ar": "أربع نقاط",
+        "images": [
+          {
+            "at": "Point",
+            "icon": "log_list",
+            "en": "4 points, in order",
+            "ar": "أربع نقاط بالترتيب"
+          },
+          {
+            "at": "dates",
+            "icon": "due_date",
+            "en": "next steps, with dates",
+            "ar": "الخطوات التالية بمواعيدها"
+          }
+        ]
+      },
+      {
+        "ref": "p3l2",
+        "en": "twenty-four minutes",
+        "ar": "أربع وعشرون دقيقة",
+        "images": [
+          {
+            "at": "twenty-four",
+            "icon": "clock_fast",
+            "en": "24 minutes",
+            "ar": "أربع وعشرون دقيقة"
+          },
+          {
+            "at": "trial",
+            "icon": "crate",
+            "en": "200-tonne trial order",
+            "ar": "طلبية تجريبية ٢٠٠ طن"
+          },
+          {
+            "at": "knew",
+            "icon": "approve",
+            "en": "who does what, by when",
+            "ar": "من يفعل ماذا ومتى"
+          }
+        ]
+      },
+      {
+        "ref": "p3l3",
+        "en": "the meeting starts before the meeting",
+        "ar": "الاجتماع يبدأ قبل الاجتماع",
+        "images": [
+          {
+            "at": "starts",
+            "icon": "meeting_table",
+            "en": "it starts before it starts",
+            "ar": "يبدأ قبل أن يبدأ"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Focus renderer</title>
+<style>
+@font-face{font-family:Inter;src:url(fonts/inter-400.woff2)format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:Inter;src:url(fonts/inter-500.woff2)format('woff2');font-weight:500;font-display:block}
+@font-face{font-family:Inter;src:url(fonts/inter-600.woff2)format('woff2');font-weight:600;font-display:block}
+@font-face{font-family:Inter;src:url(fonts/inter-700.woff2)format('woff2');font-weight:700;font-display:block}
+@font-face{font-family:Inter;src:url(fonts/inter-800.woff2)format('woff2');font-weight:800;font-display:block}
+@font-face{font-family:Cairo;src:url(fonts/cairo-400.woff2)format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:Cairo;src:url(fonts/cairo-600.woff2)format('woff2');font-weight:600;font-display:block}
+@font-face{font-family:Cairo;src:url(fonts/cairo-700.woff2)format('woff2');font-weight:700;font-display:block}
+
+:root{
+  --ink:#eef4fb; --muted:#9db6cf; --dim:#64839f;
+  --amber:#f5b942; --teal:#2fb9a8; --cyber:#5ea9f0;
+  --accent:var(--amber); --accentInk:#2a1c05;
+  --card:rgba(255,255,255,.07); --cardLine:rgba(255,255,255,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:#05101d}
+body{font-family:Inter,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.ar{font-family:Cairo,sans-serif;direction:rtl}
+.ico{width:1em;height:1em;display:block}
+
+#stage{position:relative;width:1280px;height:720px;overflow:hidden}
+#bg{position:absolute;inset:0;background:
+  radial-gradient(900px 560px at 20% 6%, #1d4b78 0%, transparent 62%),
+  radial-gradient(820px 600px at 84% 90%, #123a5e 0%, transparent 58%),
+  linear-gradient(160deg,#0a1a2c 0%,#0b2036 48%,#071525 100%)}
+#bgGrid{position:absolute;inset:-40px;opacity:.14;
+  background-image:radial-gradient(rgba(150,200,255,.5) 1.3px, transparent 1.4px);
+  background-size:40px 40px}
+#skyline{position:absolute;left:0;right:0;bottom:196px;height:300px;opacity:.08;color:#9fd0ff}
+#skyline svg{width:100%;height:100%}
+#vignette{position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 104% at 50% 42%, transparent 50%, rgba(0,0,0,.6) 100%)}
+
+/* ---------- top chrome (deliberately tiny) ---------- */
+#prog{position:absolute;left:0;top:0;height:4px;background:var(--accent);z-index:60;
+  box-shadow:0 0 14px var(--accent)}
+#chip{position:absolute;left:28px;top:20px;z-index:50;display:flex;align-items:center;gap:9px;
+  padding:7px 15px;border-radius:999px;background:rgba(255,255,255,.07);
+  border:1px solid var(--cardLine);font-size:15px;font-weight:600;color:#bcd3e8;
+  letter-spacing:.3px}
+#chip .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+#count{position:absolute;right:28px;top:20px;z-index:50;font-size:15px;font-weight:600;
+  color:var(--dim);letter-spacing:.4px}
+
+/* ---------- people ---------- */
+.person{position:absolute;top:36px;width:410px;height:470px;z-index:20;
+  will-change:opacity,transform;
+  -webkit-mask-image:linear-gradient(180deg,#000 74%,rgba(0,0,0,.25) 93%,transparent 100%)}
+.person svg{width:100%;height:100%;overflow:visible}
+.person .glow{position:absolute;left:50%;top:52%;width:470px;height:330px;margin-left:-235px;
+  margin-top:-165px;border-radius:50%;z-index:-1;
+  background:radial-gradient(closest-side, rgba(245,185,66,.3), transparent 72%)}
+.nameTag{position:absolute;z-index:30;display:flex;align-items:center;gap:8px;
+  padding:6px 16px;border-radius:999px;background:rgba(8,20,34,.74);
+  border:1px solid var(--cardLine);font-size:19px;font-weight:700;letter-spacing:.2px;
+  white-space:nowrap}
+.nameTag .sq{width:9px;height:9px;border-radius:2px}
+
+/* ---------- illustration cards ---------- */
+.card{position:absolute;z-index:25;display:flex;align-items:center;gap:14px;
+  padding:14px 18px;border-radius:18px;background:rgba(11,26,43,.84);
+  border:1px solid var(--cardLine);box-shadow:0 16px 36px rgba(0,0,0,.44);
+  will-change:opacity,transform}
+.card .ci{flex:0 0 auto;width:54px;height:54px;border-radius:14px;display:grid;
+  place-items:center;background:rgba(245,185,66,.14);color:var(--accent);font-size:36px}
+.card .tx{min-width:0;display:flex;flex-direction:column;gap:3px}
+.card .en{font-size:20px;font-weight:700;line-height:1.2;letter-spacing:-.1px}
+.card .arx{font-family:Cairo,sans-serif;direction:rtl;font-size:18px;font-weight:600;
+  line-height:1.45;color:#a9c6e0}
+
+/* ---------- the words, under the people ---------- */
+#band{position:absolute;left:0;right:0;top:486px;height:234px;z-index:40;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+  padding:0 60px;text-align:center;
+  background:linear-gradient(180deg,rgba(5,16,29,0) 0%,rgba(5,16,29,.86) 30%,rgba(5,16,29,.97) 100%)}
+#bandRule{position:absolute;left:50%;top:0;width:150px;height:3px;margin-left:-75px;
+  border-radius:2px;background:var(--accent)}
+#kEn{font-size:52px;font-weight:800;letter-spacing:-1px;line-height:1.1;max-width:1140px}
+#kAr{font-family:Cairo,sans-serif;direction:rtl;font-size:38px;font-weight:600;
+  line-height:1.5;color:#b7d1e9;max-width:1100px}
+
+/* ---------- closing card ---------- */
+#closeCard{position:absolute;inset:0;z-index:70;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:20px;background:rgba(5,16,29,.9)}
+#closeCard .ci{width:112px;height:112px;border-radius:28px;display:grid;place-items:center;
+  background:rgba(245,185,66,.14);color:var(--accent);font-size:68px}
+#closeEn{font-size:46px;font-weight:800;letter-spacing:-.8px;max-width:1000px;text-align:center;
+  line-height:1.18}
+#closeAr{font-family:Cairo,sans-serif;direction:rtl;font-size:34px;font-weight:600;
+  color:#b7d1e9;max-width:980px;text-align:center;line-height:1.55}
+#closeMeta{margin-top:14px;font-size:17px;font-weight:600;letter-spacing:2.6px;
+  text-transform:uppercase;color:var(--dim)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="bg"></div>
+  <div id="bgGrid"></div>
+  <div id="skyline"></div>
+  <div id="people"></div>
+  <div id="cards"></div>
+  <div id="band">
+    <div id="bandRule"></div>
+    <div id="kEn"></div>
+    <div id="kAr" class="ar"></div>
+  </div>
+  <div id="closeCard" style="opacity:0">
+    <div class="ci" id="closeIco"></div>
+    <div id="closeEn"></div>
+    <div id="closeAr"></div>
+    <div id="closeMeta"></div>
+  </div>
+  <div id="vignette"></div>
+  <div id="prog"></div>
+  <div id="chip"><span class="dot"></span><span id="chipTx"></span></div>
+  <div id="count"></div>
+</div>
+<script src="icons.js"></script>
+<script src="characters.js"></script>
+<script src="skylines.js"></script>
+<script src="focus.js"></script>
+</body>
+</html>

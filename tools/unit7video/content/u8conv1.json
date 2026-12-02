@@ -13,8 +13,10 @@
   "setting": "by video call · Damascus ↔ Dubai · the second meeting",
   "settingAr": "عبر مكالمة مرئية · دمشق ↔ دبي · الاجتماع الثاني",
   "accent": "teal",
-  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
-
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
   "speakers": {
     "lina": {
       "name": "Lina",
@@ -47,7 +49,6 @@
       "arRate": "-4%"
     }
   },
-
   "preview": {
     "headline": "Before you listen",
     "headlineAr": "قبل الاستماع",
@@ -73,7 +74,6 @@
       "ar": "خمس وعشرون دقيقة في الجدول. وأربع وعشرون على الساعة."
     }
   },
-
   "vocab": {
     "headline": "Useful phrases",
     "headlineAr": "عبارات مفيدة",
@@ -115,7 +115,6 @@
       }
     ]
   },
-
   "dialogue": [
     {
       "sp": "lina",
@@ -124,7 +123,13 @@
       "mood": "warm",
       "phrase": "Did the agenda reach you?",
       "cues": [
-        { "at": "agenda", "icon": "agenda", "label": "sent Saturday — two days early", "tone": "key", "term": true }
+        {
+          "at": "agenda",
+          "icon": "agenda",
+          "label": "sent Saturday — two days early",
+          "tone": "key",
+          "term": true
+        }
       ]
     },
     {
@@ -133,7 +138,12 @@
       "ar": "وصل، وهو أمامي الآن. أربع نقاط وخمس وعشرون دقيقة. أعترف أنني فوجئت — بسرور.",
       "mood": "warm",
       "cues": [
-        { "at": "Four", "icon": "schedule", "label": "4 points · 25 minutes", "tone": "good" }
+        {
+          "at": "Four",
+          "icon": "schedule",
+          "label": "4 points · 25 minutes",
+          "tone": "good"
+        }
       ]
     },
     {
@@ -143,8 +153,19 @@
       "mood": "brisk",
       "phrase": "That was our fault, not yours.",
       "cues": [
-        { "at": "fault", "icon": "thanks", "label": "owning the last meeting", "tone": "good", "term": true },
-        { "at": "point", "icon": "meeting_table", "label": "straight into point one", "tone": "key" }
+        {
+          "at": "fault",
+          "icon": "thanks",
+          "label": "owning the last meeting",
+          "tone": "good",
+          "term": true
+        },
+        {
+          "at": "point",
+          "icon": "meeting_table",
+          "label": "straight into point one",
+          "tone": "key"
+        }
       ]
     },
     {
@@ -153,8 +174,18 @@
       "ar": "نعم. يهمنا خطا إنتاج للخليج: الإسمنت المعبّأ والمنظفات الصناعية. وليس الفولاذ في هذه المرحلة.",
       "mood": "brisk",
       "cues": [
-        { "at": "two", "icon": "cement", "label": "cement + cleaners", "tone": "good" },
-        { "at": "steel", "icon": "steel", "label": "steel: not at this stage", "tone": "warn" }
+        {
+          "at": "two",
+          "icon": "cement",
+          "label": "cement + cleaners",
+          "tone": "good"
+        },
+        {
+          "at": "steel",
+          "icon": "steel",
+          "label": "steel: not at this stage",
+          "tone": "warn"
+        }
       ]
     },
     {
@@ -163,7 +194,12 @@
       "ar": "مفهوم. خطان، ونترك الفولاذ لوقت لاحق. النقطة الثانية طلبية تجريبية. ما الحجم المناسب لكم؟",
       "mood": "brisk",
       "cues": [
-        { "at": "trial", "icon": "crate", "label": "point two: a trial order", "tone": "key" }
+        {
+          "at": "trial",
+          "icon": "crate",
+          "label": "point two: a trial order",
+          "tone": "key"
+        }
       ]
     },
     {
@@ -172,7 +208,13 @@
       "ar": "مئتا طن. كمية تكفي لاختبار السوق، وصغيرة بما يكفي لأعتمدها بنفسي.",
       "mood": "neutral",
       "cues": [
-        { "at": "hundred", "icon": "crate", "label": "200 t — he can approve it himself", "tone": "good", "big": true }
+        {
+          "at": "hundred",
+          "icon": "crate",
+          "label": "200 t — he can approve it himself",
+          "tone": "good",
+          "big": true
+        }
       ]
     },
     {
@@ -182,7 +224,13 @@
       "mood": "brisk",
       "phrase": "May I send it rather than discuss it now?",
       "cues": [
-        { "at": "send", "icon": "email_confirm", "label": "detail leaves the meeting", "tone": "key", "term": true }
+        {
+          "at": "send",
+          "icon": "email_confirm",
+          "label": "detail leaves the meeting",
+          "tone": "key",
+          "term": true
+        }
       ]
     },
     {
@@ -191,7 +239,12 @@
       "ar": "تفضلي بذلك. أفضّل أن أقرأ الأسعار على أن أسمعها.",
       "mood": "warm",
       "cues": [
-        { "at": "read", "icon": "statement", "label": "prices are for reading", "tone": "good" }
+        {
+          "at": "read",
+          "icon": "statement",
+          "label": "prices are for reading",
+          "tone": "good"
+        }
       ]
     },
     {
@@ -201,14 +254,27 @@
       "mood": "firm",
       "cues": [
         {
-          "at": "steps", "kind": "doc", "tone": "good", "docType": "next steps",
+          "at": "steps",
+          "kind": "doc",
+          "tone": "good",
+          "docType": "next steps",
           "title": "read back aloud",
           "rows": [
-            ["Price list goes out", "Lina · today"],
-            ["Product lines confirmed", "Mr. Mansour · Thursday"],
-            ["Quotation issued", "Al-Hasan · Friday"]
+            [
+              "Price list goes out",
+              "Lina · today"
+            ],
+            [
+              "Product lines confirmed",
+              "Mr. Mansour · Thursday"
+            ],
+            [
+              "Quotation issued",
+              "Al-Hasan · Friday"
+            ]
           ],
-          "totalLabel": "Each step has", "total": "a name and a day"
+          "totalLabel": "Each step has",
+          "total": "a name and a day"
         }
       ]
     },
@@ -218,7 +284,12 @@
       "ar": "صحيح. وهل سترسلين هذا المحضر؟",
       "mood": "warm",
       "cues": [
-        { "at": "notes", "icon": "log_list", "label": "he asks for the minutes", "tone": "key" }
+        {
+          "at": "notes",
+          "icon": "log_list",
+          "label": "he asks for the minutes",
+          "tone": "key"
+        }
       ]
     },
     {
@@ -228,33 +299,270 @@
       "mood": "warm",
       "phrase": "I would rather be corrected today than in March.",
       "cues": [
-        { "at": "corrected", "icon": "approve", "label": "corrected today, not in March", "tone": "good", "big": true, "term": true }
+        {
+          "at": "corrected",
+          "icon": "approve",
+          "label": "corrected today, not in March",
+          "tone": "good",
+          "big": true,
+          "term": true
+        }
       ]
     }
   ],
-
   "takeaway": {
     "en": "Open by checking the agenda arrived, keep detail out of the room, and close by reading the next steps aloud — each with a name and a day.",
     "ar": "افتتح بالتأكد من وصول جدول الأعمال، وأبقِ التفاصيل خارج القاعة، واختم بقراءة الخطوات التالية بصوت عالٍ — ولكلٍّ منها اسم ويوم.",
     "icon": "agenda"
   },
-
   "questions": {
     "headline": "Comprehension",
     "headlineAr": "أسئلة الفهم",
     "items": [
-      { "en": "When did Lina send the agenda, and how did Mr. Mansour react to it?", "ar": "متى أرسلت لينا جدول الأعمال، وكيف كان رد فعل السيد منصور؟" },
-      { "en": "How does Lina describe the first meeting, and whose fault does she say it was?", "ar": "كيف وصفت لينا الاجتماع الأول، وخطأ من قالت إنه كان؟" },
-      { "en": "Which product lines does Gulf Star want, and which one is left for later?", "ar": "ما خطا الإنتاج اللذان تريدهما غلف ستار، وأيهما تُرك لوقت لاحق؟" },
-      { "en": "Why does Mr. Mansour choose two hundred tonnes?", "ar": "لماذا اختار السيد منصور مئتي طن؟" },
-      { "en": "What are the three next steps, and who does each one?", "ar": "ما الخطوات الثلاث التالية، ومن يتولى كلاً منها؟" }
+      {
+        "en": "When did Lina send the agenda, and how did Mr. Mansour react to it?",
+        "ar": "متى أرسلت لينا جدول الأعمال، وكيف كان رد فعل السيد منصور؟"
+      },
+      {
+        "en": "How does Lina describe the first meeting, and whose fault does she say it was?",
+        "ar": "كيف وصفت لينا الاجتماع الأول، وخطأ من قالت إنه كان؟"
+      },
+      {
+        "en": "Which product lines does Gulf Star want, and which one is left for later?",
+        "ar": "ما خطا الإنتاج اللذان تريدهما غلف ستار، وأيهما تُرك لوقت لاحق؟"
+      },
+      {
+        "en": "Why does Mr. Mansour choose two hundred tonnes?",
+        "ar": "لماذا اختار السيد منصور مئتي طن؟"
+      },
+      {
+        "en": "What are the three next steps, and who does each one?",
+        "ar": "ما الخطوات الثلاث التالية، ومن يتولى كلاً منها؟"
+      }
     ]
   },
-
   "discussion": {
     "headline": "Role-play",
     "headlineAr": "تمثيل الأدوار",
     "en": "Student A chairs a first meeting with a new supplier and must get through four agenda points in fifteen minutes. Student B keeps returning to an interesting story about last year. Student A must be warm and still finish on time.",
     "ar": "الطالب (أ) يترأس اجتماعاً أول مع مورّد جديد وعليه إنهاء أربع نقاط في خمس عشرة دقيقة. والطالب (ب) يعود باستمرار إلى قصة شيّقة عن العام الماضي. على الطالب (أ) أن يبقى ودوداً وينهي في الوقت المحدد."
+  },
+  "focus": {
+    "closer": {
+      "en": "Open with the agenda. Close with the next steps.",
+      "ar": "ابدأ بجدول الأعمال. واختم بالخطوات التالية.",
+      "icon": "agenda"
+    },
+    "lines": [
+      {
+        "ref": "d0",
+        "en": "did the agenda reach you?",
+        "ar": "هل وصلك جدول الأعمال؟",
+        "images": [
+          {
+            "at": "Thank",
+            "icon": "thanks",
+            "en": "thank you for your time",
+            "ar": "شكراً على وقتك"
+          },
+          {
+            "at": "agenda",
+            "icon": "agenda",
+            "en": "the agenda, sent Saturday",
+            "ar": "جدول الأعمال، أُرسل السبت"
+          }
+        ]
+      },
+      {
+        "ref": "d1",
+        "en": "four points, twenty-five minutes",
+        "ar": "أربع نقاط، خمس وعشرون دقيقة",
+        "images": [
+          {
+            "at": "Four",
+            "icon": "log_list",
+            "en": "4 points",
+            "ar": "أربع نقاط"
+          },
+          {
+            "at": "twenty-five",
+            "icon": "clock_fast",
+            "en": "25 minutes",
+            "ar": "خمس وعشرون دقيقة"
+          }
+        ]
+      },
+      {
+        "ref": "d2",
+        "en": "that was our fault, not yours",
+        "ar": "كان ذلك خطأنا لا خطأكم",
+        "images": [
+          {
+            "at": "ninety",
+            "icon": "countdown",
+            "en": "last time: 90 minutes",
+            "ar": "المرة الماضية: ٩٠ دقيقة"
+          },
+          {
+            "at": "fault",
+            "icon": "thanks",
+            "en": "our fault, not yours",
+            "ar": "خطأنا لا خطأكم"
+          },
+          {
+            "at": "point",
+            "icon": "meeting_table",
+            "en": "start with point one",
+            "ar": "هل نبدأ بالنقطة الأولى؟"
+          }
+        ]
+      },
+      {
+        "ref": "d3",
+        "en": "two product lines",
+        "ar": "خطّا إنتاج",
+        "images": [
+          {
+            "at": "bagged",
+            "icon": "cement",
+            "en": "bagged cement",
+            "ar": "إسمنت معبّأ"
+          },
+          {
+            "at": "cleaners",
+            "icon": "factory",
+            "en": "industrial cleaners",
+            "ar": "منظفات صناعية"
+          },
+          {
+            "at": "steel",
+            "icon": "steel",
+            "en": "not the steel — not yet",
+            "ar": "ليس الفولاذ — ليس بعد"
+          }
+        ]
+      },
+      {
+        "ref": "d4",
+        "en": "point two: a trial order",
+        "ar": "النقطة الثانية: طلبية تجريبية",
+        "images": [
+          {
+            "at": "trial",
+            "icon": "crate",
+            "en": "a trial order",
+            "ar": "طلبية تجريبية"
+          }
+        ]
+      },
+      {
+        "ref": "d5",
+        "en": "two hundred tonnes",
+        "ar": "مئتا طن",
+        "images": [
+          {
+            "at": "hundred",
+            "icon": "crate",
+            "en": "200 tonnes",
+            "ar": "مئتا طن"
+          },
+          {
+            "at": "approve",
+            "icon": "approve",
+            "en": "I can approve it myself",
+            "ar": "صغيرة بما يكفي لأعتمدها بنفسي"
+          }
+        ]
+      },
+      {
+        "ref": "d6",
+        "en": "may I send the price list?",
+        "ar": "هل لي أن أرسل قائمة الأسعار؟",
+        "images": [
+          {
+            "at": "prices",
+            "icon": "price_tag",
+            "en": "point 3: prices and terms",
+            "ar": "النقطة الثالثة: الأسعار والشروط"
+          },
+          {
+            "at": "send",
+            "icon": "email_confirm",
+            "en": "send it, don’t discuss it",
+            "ar": "نرسلها بدل أن نناقشها"
+          }
+        ]
+      },
+      {
+        "ref": "d7",
+        "en": "I prefer to read prices",
+        "ar": "أفضّل أن أقرأ الأسعار",
+        "images": [
+          {
+            "at": "read",
+            "icon": "statement",
+            "en": "read them, not hear them",
+            "ar": "نقرأها لا نسمعها"
+          }
+        ]
+      },
+      {
+        "ref": "d8",
+        "en": "point four: next steps",
+        "ar": "النقطة الرابعة: الخطوات التالية",
+        "images": [
+          {
+            "at": "steps",
+            "icon": "log_list",
+            "en": "next steps",
+            "ar": "الخطوات التالية"
+          },
+          {
+            "at": "Thursday",
+            "icon": "due_date",
+            "en": "you confirm by Thursday",
+            "ar": "تؤكدون بحلول الخميس"
+          },
+          {
+            "at": "Friday",
+            "icon": "invoice_send",
+            "en": "we quote on Friday",
+            "ar": "نصدر العرض يوم الجمعة"
+          }
+        ]
+      },
+      {
+        "ref": "d9",
+        "en": "will you send the notes?",
+        "ar": "هل سترسلين المحضر؟",
+        "images": [
+          {
+            "at": "notes",
+            "icon": "log_list",
+            "en": "the notes of the call",
+            "ar": "محضر المكالمة"
+          }
+        ]
+      },
+      {
+        "ref": "d10",
+        "en": "corrected today, not in March",
+        "ar": "أُصحَّح اليوم لا في آذار",
+        "images": [
+          {
+            "at": "hour",
+            "icon": "clock_fast",
+            "en": "within the hour",
+            "ar": "خلال ساعة"
+          },
+          {
+            "at": "corrected",
+            "icon": "approve",
+            "en": "corrected today, not in March",
+            "ar": "التصحيح اليوم لا في آذار"
+          }
+        ]
+      }
+    ]
   }
 }
