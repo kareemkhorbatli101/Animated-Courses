@@ -185,12 +185,19 @@ appetite beyond gracious systematically predecessor predecessors axis
 
 anxiety brusque construction constructions crude decent gerund gerunds ledger ledgers
 national obstacle obstacles penalty penalties trivial stack
+
+disguise foreseeable hypocrisy inconsistent interval intervals operational
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B12 unit 5 - the plan and its risks
+    'milestone': 'star', 'risk': 'flash', 'mitigation': 'patch', 'slippage': 'clock',
+    'buffer': 'shelfunit', 'trigger': 'flash', 'forecast': 'chart', 'track': 'chart',
+    'will': 'tick', 'going to': 'send', 'are meeting': 'calendar', 'is due to': 'clock',
+
     # B12 unit 4 - asking without demanding
     'request': 'envelope', 'imposition': 'balance', 'lead time': 'clock',
     'concession': 'hand', 'accommodate': 'tick', 'decline': 'cross',

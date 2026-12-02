@@ -137,12 +137,21 @@ delete attraction attractions
 
 application applications applicant applicants passive participle clerk tenancy utility
 implication implications suggestion suggestions incompetent
+
+enemy enemies expression expressions interruption interruptions slot slots evasive curt
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 5 - the story of the move
+    'landlord': 'person', 'notice': 'leaflet', 'van': 'van', 'handover': 'key',
+    'turn up': 'door', 'run out of': 'cross', 'fall into place': 'tick',
+    'look back on': 'mirror',
+    'had packed': 'parcel', 'by the time': 'clock', 'already': 'tick',
+    'and then': 'van',
+
     # B11 unit 4 - how things are done here
     'procedure': 'form', 'appointment': 'calendar', 'proof': 'leaflet',
     'queue': 'person', 'apply': 'pen', 'be turned down': 'cross',
