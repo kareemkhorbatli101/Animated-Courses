@@ -111,12 +111,27 @@ witnesses trip trips tripped tripping drop drops dropped bump bumps
 bumped kerb kerbs crossing crossings puddle puddles slippery uneven
 swerve swerves swerved notice notices noticed apologise apologises
 disappoint disappoints disappointed let-down
+absence absences cheerful cheerfully demand demands demanded
+discipline dramatic dramatically dread dreads dreading dull funny
+horrible horribly irrelevant resist resists resisted warmth
+summary summaries point points detail details result results reason
+reasons gist ramble rambles rambled rambling thread threads briefly
+roughly
+elegant elegantly
+graceful gracefully
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # A22 unit 10 - the week, told whole
+    'summary': 'leaflet', 'point': 'star', 'detail': 'pen',
+    'result': 'tick', 'reason': 'key', 'leave out': 'cross',
+    'sum up': 'hand', 'make sense': 'balance',
+    'first': 'tick', 'then': 'clock', 'after that': 'calendar',
+    'in the end': 'star',
+
     # A22 unit 9 - the small accident on the way
     'accident': 'flash', 'pavement': 'house', 'corner': 'cross',
     'damage': 'cylinder', 'witness': 'person', 'trip': 'flash',
