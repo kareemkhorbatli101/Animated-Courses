@@ -13,7 +13,7 @@ brands, no currencies, no named countries. The invented city is
 | Title | *English for Everyday Life* — People, Problems and Stories | *English for Business Life* — Clients, Projects and Decisions |
 | CEFR | B1.1 (production band 11.5–16.5 w/sentence, B1 lexis ceiling, 34-word sentence cap, 18-word turn cap, readings 320–450, listenings 260–400) | B1.2 (reception band 14.0–19.0, B2 lexis ceiling, 38-word sentence cap, no turn cap, readings 650–900, listenings 260–400, professional register) |
 | Seat | production — the learner speaks first and most | reception — the learner reads, checks and writes back |
-| Pages | 403 (units 1–5) + 403 (units 6–10) | PAGES_B_A (units 1–5) + 409 (units 6–10) |
+| Pages | 403 (units 1–5) + 403 (units 6–10) | 406 (units 1–5) + 409 (units 6–10) |
 | Figures | 655 a half, 27 in each teacher volume | 655 a half, 27 in each teacher volume |
 
 ## Alignment table
