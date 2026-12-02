@@ -196,12 +196,19 @@ correspondence discrepancy discrepancies identification impersonal inconvenience
 irritation lapse lapses sake nominalisation nominalisations contraction contractions
 despatch despatched boilerplate
 application circular clerk existence horrified infinitive infinitives informative interference interrogate interrogates midday persuasion reassurance remedy salvage salvaged sensitivity sensitivities stolen supervision sworn tend tends theft translator translators
+additional authoritative clerical gist operation operations punctuate punctuated punctuation readily
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B12 unit 9 - the meeting, summarised
+    'minutes': 'leaflet', 'action point': 'tick', 'owner': 'person',
+    'decision log': 'desk', 'minute something': 'pen', 'attribute': 'person',
+    'circulate': 'send', 'note for the record': 'signature',
+    'who, as you know,': 'person', 'which we agreed': 'tick',
+    'tomas, the project lead,': 'badge', 'a point nobody raised': 'cross',
     # B12 unit 8 - getting things done by others
     'i translated it': 'hand', 'i had it translated': 'key',
     'i had it translated by them': 'person', 'it was translated': 'leaflet',

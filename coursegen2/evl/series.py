@@ -157,6 +157,12 @@ DOMAIN = DOMAIN.split()
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 9 - what they said
+    'message': 'envelope', 'version': 'mirror', 'gist': 'leaflet',
+    'wording': 'signature', 'pass on': 'send', 'get it wrong': 'cross',
+    'check back': 'phone', 'quote': 'mouth',
+    'he said that': 'mouth', 'he told me that': 'send', 'he asked whether': 'phone',
+    'his exact words': 'signature',
     # B11 unit 8 - what you should do
     'advice': 'leaflet', 'option': 'chart', 'risk': 'flash', 'worst case': 'cross',
     'weigh up': 'balance', 'be worth a try': 'tick', 'think it over': 'mirror',
