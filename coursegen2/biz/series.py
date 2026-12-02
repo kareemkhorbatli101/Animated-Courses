@@ -179,12 +179,22 @@ attitudinal calibrate calibrates calibrated circulation conscientious dossier do
 conditional conditionals inversion deduction deductions calculation calculations
 possibility possibilities protection diligence evasion hostility courteous courteously
 instability demonstration
+
+modal modals prohibition prohibitions assertion assertions decoding courtesy courtesies
+appetite beyond gracious systematically predecessor predecessors axis
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B12 unit 3 - reading between the lines
+    'the inference': 'balance', 'the hedge': 'mask', 'the caveat': 'leaflet',
+    'the omission': 'cross', 'to imply': 'envelope', 'to infer': 'balance',
+    'to read into': 'mirror', 'noncommittal': 'mask',
+    'must be': 'tick', 'might be': 'flash', 'cannot be': 'cross',
+    'should be': 'star',
+
     # B12 unit 2 - if we had more time
     'trade-off': 'balance', 'option': 'chart', 'constraint': 'arrested',
     'priority': 'star', 'weigh up': 'balance', 'rule out': 'cross',

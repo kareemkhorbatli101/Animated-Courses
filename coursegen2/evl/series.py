@@ -129,12 +129,24 @@ rewiring permission permissions
 bar bars collocation collocations transaction transactions
 
 conditional conditionals custom customs
+
+comparative comparatives superlative superlatives syllable syllables irregular brackets
+verdict verdicts currency currencies omission omissions convention conventions criticism
+comfort nearby furnished financial objection insult insults intolerable intrusive decent
+delete attraction attractions
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 3 - two cities, compared
+    'cost of living': 'coin', 'rent': 'house', 'wage': 'coin', 'commute': 'bus',
+    'pace': 'clock', 'make ends meet': 'balance', 'be worth it': 'balance',
+    'put up with': 'hand',
+    'bigger': 'chart', 'as big as': 'balance', 'not as big as': 'cross', 'the biggest': 'star',
+    'the more': 'chart',
+
     # B11 unit 2 - if the plan changes
     'plan': 'calendar', 'arrangement': 'calendar', 'postpone': 'clock',
     'call off': 'cross', 'let somebody know': 'phone', 'backup': 'key',
