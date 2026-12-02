@@ -1,23 +1,69 @@
 # -*- coding: utf-8 -*-
-"""Series-level QA for the Everyday Life x Business Life line.
+"""Series-level QA for the coursegen2 lines.
 
 The per-unit suite (gates2, taudit, iconsurvey) checks one unit at a time
-and cannot see across a book or across the three books of a package. This
-checks what only shows up when the whole line is read at once: a title or
-a core term taught twice, a grammar point repeated as if it were new, a
-person who speaks in a book but is not in its cast, a currency or a brand
-that slipped in, a recycles/prepares chain that does not join up, and a
-unit missing a structural part.
+and cannot see across a book or across the books of a line. This checks
+what only shows up when a whole line is read at once: a title or a core
+term taught twice, a grammar point repeated as if it were new, a person
+who speaks in a book but is not in its cast, a brand that slipped in, a
+part whose size jumps about from unit to unit, a recycles/prepares chain
+that does not join up, and a unit missing a structural part.
 
-    python3 lbqa.py              both packages, all six books
-    python3 lbqa.py evl          one package
+    python3 lbqa.py                 every line
+    python3 lbqa.py life            one line   (life | dentist | pharmacy)
+    python3 lbqa.py evl             one package
+
+What is a defect depends on the line, so the policy sits in PACKS rather
+than in the gates:
+
+  * Everyday Life x Business Life was commissioned global and
+    money-free: a currency or a real place name there is a defect,
+    because it dates and localises the book.
+  * The dentist and pharmacy lines were written Syria-context on
+    purpose, with costs and places in them. Running the placeless rule
+    over them would report ordinary, intended content as failures, so
+    those gates are off for those lines.
+  * No line may carry a brand, maker or product name. All six commit to
+    that, so that gate runs everywhere.
+
+Part sizes are NOT fixed by the engine (its one count rule is receptive
+<= 14); each book settled its own shape. So the anatomy gate checks that
+every part is PRESENT, and then that a book is internally consistent:
+the size a part takes in nine units and not in the tenth is a defect a
+reader notices, and is reported against the book's own modal shape
+rather than against a number carried over from another line.
 """
-import os, re, sys, importlib, collections, io
+import os, re, sys, importlib, collections
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PACKS = {'evl': ('English for Everyday Life', ['A21', 'A22', 'B11']),
-         'biz': ('English for Business Life', ['A22', 'B11', 'B12'])}
-ONLY = sys.argv[1] if len(sys.argv) > 1 else None
+
+# placeless: currency and real-place names are defects in this line.
+PACKS = {
+    'evl':   dict(line='life',     title='English for Everyday Life',
+                  codes=['A21', 'A22', 'B11'], placeless=True),
+    'biz':   dict(line='life',     title='English for Business Life',
+                  codes=['A22', 'B11', 'B12'], placeless=True),
+    'den2':  dict(line='dentist',  title='English for Dentists',
+                  codes=['A21', 'A22'], placeless=False),
+    'dens':  dict(line='dentist',  title='English for Dental Students',
+                  codes=['A22', 'B11'], placeless=False),
+    'phar2': dict(line='pharmacy', title='English for Pharmacists',
+                  codes=['A21', 'A22'], placeless=False),
+    'phars': dict(line='pharmacy', title='English for Pharmacy Students',
+                  codes=['A22', 'B11'], placeless=False),
+}
+LINES = ['life', 'dentist', 'pharmacy']
+
+ARG = sys.argv[1] if len(sys.argv) > 1 else None
+if ARG is None:
+    WANT = list(PACKS)
+elif ARG in LINES:
+    WANT = [p for p, c in PACKS.items() if c['line'] == ARG]
+elif ARG in PACKS:
+    WANT = [ARG]
+else:
+    sys.exit('unknown line or package %r (lines: %s; packages: %s)'
+             % (ARG, ', '.join(LINES), ', '.join(sorted(PACKS))))
 
 FAILS, WARNS, NOTES = [], [], []
 
@@ -91,91 +137,204 @@ PLACES = ['London', 'Paris', 'Berlin', 'Madrid', 'Rome', 'Cairo', 'Damascus',
 
 
 def gate_content(pkg, code, units):
-    """No currency, no brand, no real place: these are what localise a book."""
+    """No brand anywhere; no currency or real place where the line is placeless."""
+    placeless = PACKS[pkg]['placeless']
     for U in units:
         blob = '\n'.join(strings(U))
+        for b in BRANDS:
+            if re.search(r'\b%s\b' % re.escape(b), blob):
+                fail('%s %s u%02d: brand name "%s"' % (pkg, code, U['num'], b))
+        if not placeless:
+            continue
         for s in CURRENCY_SYM:
             if s in blob:
                 fail('%s %s u%02d: currency symbol %r' % (pkg, code, U['num'], s))
         m = CURRENCY_WORD.search(blob)
         if m:
             fail('%s %s u%02d: currency word "%s"' % (pkg, code, U['num'], m.group(0)))
-        for b in BRANDS:
-            if re.search(r'\b%s\b' % re.escape(b), blob):
-                fail('%s %s u%02d: brand name "%s"' % (pkg, code, U['num'], b))
         for p in PLACES:
             if re.search(r'(?<![\w-])%s(?![\w-])' % re.escape(p), blob):
                 fail('%s %s u%02d: real place "%s"' % (pkg, code, U['num'], p))
 
 
 # ---------------------------------------------------------------- gate 2
+# Parts every unit must carry. The engine fixes no size but one ceiling,
+# so presence is the hard rule and the size rule is consistency.
+PARTS = ['set', 'receptive', 'listening', 'reading', 'speaking', 'writing',
+         'cases', 'review', 'phrases', 'can_do', 'warm']
+TEACHER_PARTS = ['sample_answers', 'pronunciation', 'case_notes', 'procedure']
+RECEPTIVE_MAX = 14          # gates2's own ceiling
+
+
+def consistency(pkg, code, label, sizes):
+    """Report a part against the book's OWN modal shape.
+
+    No part size is fixed by the engine; each book settled its own, so a
+    number carried over from another line is not evidence of anything.
+    What a reader notices is a part that is one size in nine units and
+    another in the tenth, and that is what this reports.
+    """
+    counts = collections.Counter(s for _, s in sizes)
+    mode = counts.most_common(1)[0][0]
+    odd = [(n, s) for n, s in sizes if s != mode]
+    if not odd:
+        return
+    if len(odd) <= 3:
+        warn('%s %s: %s is %d in %d of 10 units but %s'
+             % (pkg, code, label, mode, 10 - len(odd),
+                ', '.join('%d in u%02d' % (s, n) for n, s in odd)))
+    else:
+        note('%s %s: %s varies across the book (%s)'
+             % (pkg, code, label,
+                ', '.join('%d unit%s at %d' % (c, '' if c == 1 else 's', v)
+                          for v, c in sorted(counts.items()))))
+
+
 def gate_shape(pkg, code, units, teach):
     """Every unit carries the full anatomy; every teacher file the full apparatus."""
-    want = [('set', 8, 8), ('receptive', 10, 10), ('listening', 3, 3),
-            ('reading', 3, 3), ('speaking', 3, 3), ('writing', 3, 3),
-            ('cases', 3, 3), ('review', 5, 5), ('phrases', 4, 4),
-            ('can_do', 5, 5), ('warm', 3, 3)]
     for U in units:
-        for key, lo, hi in want:
-            got = len(U.get(key, []))
-            if not lo <= got <= hi:
-                fail('%s %s u%02d: %s has %d, wants %d' % (pkg, code, U['num'], key, got, lo))
+        for key in PARTS:
+            if not U.get(key):
+                fail('%s %s u%02d: no %s at all' % (pkg, code, U['num'], key))
         for key in ('fluency', 'end_fig_steps', 'g_mnemonic', 'preview_task'):
             if not U.get(key):
                 fail('%s %s u%02d: no %s' % (pkg, code, U['num'], key))
+        if len(U.get('receptive', [])) > RECEPTIVE_MAX:
+            fail('%s %s u%02d: receptive is %d items, engine ceiling is %d'
+                 % (pkg, code, U['num'], len(U['receptive']), RECEPTIVE_MAX))
         for i, R in enumerate(U['review'], 1):
             if not R.get('fig') or not R.get('fig_cap'):
                 fail('%s %s u%02d: review %d has no fig/fig_cap' % (pkg, code, U['num'], i))
     for T, U in zip(teach, units):
-        n = U['num']
-        if len(T['sample_answers']) < 16:
-            fail('%s %s t%02d: %d sample answers, wants 16'
-                 % (pkg, code, n, len(T['sample_answers'])))
-        if len(T['pronunciation']) != 8:
-            fail('%s %s t%02d: %d pronunciation notes, wants 8'
-                 % (pkg, code, n, len(T['pronunciation'])))
-        if len(T['case_notes']) != 3:
-            fail('%s %s t%02d: %d case notes, wants 3' % (pkg, code, n, len(T['case_notes'])))
-        if len(T['procedure']) != 9:
-            fail('%s %s t%02d: %d procedure stages, wants 9'
-                 % (pkg, code, n, len(T['procedure'])))
+        for key in TEACHER_PARTS:
+            if not T.get(key):
+                fail('%s %s t%02d: no %s at all' % (pkg, code, U['num'], key))
+    for key in PARTS:
+        consistency(pkg, code, key, [(U['num'], len(U.get(key, []))) for U in units])
+    for key in TEACHER_PARTS:
+        consistency(pkg, code, 'teacher ' + key.replace('_', ' '),
+                    [(U['num'], len(T.get(key, []))) for T, U in zip(teach, units)])
 
 
 # ---------------------------------------------------------------- gate 3
-def gate_cast(pkg, code, series, units):
-    """Anybody who speaks in a book must be on that book's cast page."""
+TITLES = ('Mr', 'Mrs', 'Ms', 'Miss', 'Dr', 'Prof')
+# A speaker label that names a job rather than a person. Normal in the
+# clinical lines, where the patient in the chair or the voice on the
+# telephone is deliberately not a cast member.
+ROLES = set('patient caller visitor locum customer prescriber receptionist student nurse parent mother father daughter son technician assistant driver doctor pharmacist dentist hygienist supervisor lecturer manager voice speaker narrator colleague neighbour stranger clerk porter courier'.split())
+# An organisation that speaks: a wholesaler or a surgery on the telephone.
+ORG_SUFFIX = ('Wholesale', 'Wholesalers', 'Surgery', 'Practice', 'Pharmacy',
+              'Clinic', 'Laboratory', 'Lab', 'Ltd', 'Trading', 'Supplies',
+              'Hospital', 'Centre', 'Store', 'Depot', 'Works')
+
+
+def variants(names):
+    """Every way a cast member is addressed in a script.
+
+    Their full name, first name and surname, and -- only for a cast
+    member who carries a title -- that title with either name. The title
+    is NOT attached to an untitled cast member: den2's cast has "Nadia
+    Haddad" the dentist, while "Mrs Haddad" in A22 is a patient
+    telephoning to cancel. Generating "Mrs Haddad" from "Nadia Haddad"
+    would silently merge two different people.
+    """
+    out = set()
+    for a in names:
+        out.add(a)
+        ws = a.split()
+        titled = bool(ws) and ws[0] in TITLES
+        for w in ws:
+            if w not in TITLES:
+                out.add(w)
+        if titled and len(ws) > 2:
+            out.add('%s %s' % (ws[0], ws[-1]))
+            out.add('%s %s' % (ws[0], ws[1]))
+    return out
+
+
+def strip_title(name):
+    ws = name.split()
+    return ' '.join(ws[1:]) if ws and ws[0] in TITLES else name
+
+
+def is_role(label):
+    """A job label, not a person: "Patient", "a visitor", "the patient's son"."""
+    low = label.lower()
+    if label[:1].islower() or low.startswith(('a ', 'an ', 'the ')):
+        return True
+    return all(w.strip(".,'" + u"\u2019" + "s") in ROLES or w in ('the', 'of', 'a')
+               for w in low.split())
+
+
+def gate_cast(pkg, code, series, units, line_casts):
+    """Anybody who speaks must be placeable: cast member, guest, role or firm."""
     allowed = set(getattr(series, 'CAST_LOOK', {}))
     bybook = getattr(series, 'CAST_BY_CODE', {}).get(code)
     onpage = set(n for n, _ in (bybook if bybook else series.CAST))
-    used = collections.Counter()
+    used, span = collections.Counter(), collections.defaultdict(set)
     for U in units:
+        def add(w, _n=U['num']):
+            used[w] += 1
+            span[w].add(_n)
         for L in U['listening']:
             for n in L.get('speakers', []):
-                used[n] += 1
+                add(n)
             for who, _ in L.get('script', []):
-                used[who] += 1
+                add(who)
         for S in U['speaking']:
             for n in S.get('conv', []):
-                used[n] += 1
+                add(n)
         for C in U['cases']:
             for n in C.get('who', []):
-                used[n] += 1
-    # Scripts address people by first name ("Amal"), and somebody with a title
-    # by surname ("Tanaka" for Ms Tanaka). Both are normal; only a name that
-    # matches no cast member at all is a defect.
-    parts = set()
-    for a in allowed:
-        parts.add(a)
-        for w in a.split():
-            if w not in ('Mr', 'Mrs', 'Ms', 'Dr'):
-                parts.add(w)
+                add(n)
+    known = variants(allowed)
+    fullnames = set(allowed)
+    # Organisations: anything carrying a firm's suffix, plus the bare first
+    # word of one ("Castlegate" for "Castlegate Wholesale").
+    orgs = set(w for w in used if w.split()[-1] in ORG_SUFFIX)
+    orgs |= set(w for w in used
+                if any(o != w and o.startswith(w + ' ') for o in orgs))
+    # A cast member of ANOTHER package in the same line. This is the defect
+    # that peopled Business Life B1.2 with the Everyday Life cast.
+    elsewhere = {}
+    for opkg, onames in line_casts.items():
+        if opkg == pkg:
+            continue
+        for nm in variants(onames):
+            elsewhere.setdefault(nm, opkg)
     for n in sorted(used):
-        if n not in parts:
-            fail('%s %s: "%s" speaks %d times and is in no cast list'
-                 % (pkg, code, n, used[n]))
-        elif n in allowed and n not in onpage:
-            warn('%s %s: "%s" speaks %d times but is not on this book\'s cast page'
-                 % (pkg, code, n, used[n]))
+        where = 'u' + ', u'.join('%02d' % u for u in sorted(span[n]))
+        if n in known or strip_title(n) in fullnames:
+            if n in allowed and n not in onpage:
+                note('%s %s: "%s" has a defined look and speaks %d times but '
+                     'is not on this book\'s cast page (recurring guest)'
+                     % (pkg, code, n, used[n]))
+        elif n in orgs:
+            note('%s %s: "%s" speaks %d times as an organisation (%s)'
+                 % (pkg, code, n, used[n], where))
+        elif is_role(n):
+            note('%s %s: "%s" speaks %d times as a role, not a named person (%s)'
+                 % (pkg, code, n, used[n], where))
+        elif n in elsewhere:
+            # A character crossing between the two books of a pair is good
+            # design -- the student on placement in the pharmacy, the
+            # pharmacist visiting the teaching dispensary -- so this is not
+            # the wholesale wrong-cast defect. What it costs is consistency:
+            # with no CAST_LOOK entry in the RECEIVING package, _who falls
+            # back to an empty look, so the same person is drawn one way in
+            # their own book and as a default figure in their sibling's. One
+            # copied look entry fixes it; no content changes.
+            warn('%s %s: "%s" crosses over from %s (%d lines, %s) with no '
+                 'CAST_LOOK entry here, so is drawn with the default '
+                 'appearance instead of their own'
+                 % (pkg, code, n, elsewhere[n], used[n], where))
+        elif len(span[n]) >= 3:
+            warn('%s %s: "%s" is a named person across %d units (%s) with no '
+                 'CAST_LOOK entry, so is drawn with the default appearance'
+                 % (pkg, code, n, len(span[n]), where))
+        else:
+            note('%s %s: one-off guest "%s", %d lines in %s, drawn with the '
+                 'default appearance' % (pkg, code, n, used[n], where))
     for n in sorted(onpage):
         if n not in used:
             note('%s %s: "%s" is on the cast page and never speaks' % (pkg, code, n))
@@ -186,15 +345,22 @@ def norm(s):
     return re.sub(r'[^a-z ]', '', s.lower()).strip()
 
 
+SECOND_SENSE = re.compile(r'\bin unit \d+\b', re.I)
+
+
 def gate_across(books):
-    """Titles, core terms and grammar points across a whole package."""
+    """Titles, core terms and grammar points across a line."""
     titles, terms, points, firstdef = {}, {}, {}, {}
     for (pkg, code), (series, units, teach) in books.items():
+        line = PACKS[pkg]['line']
         for U in units:
-            t = norm(U['title'])
+            # A title is compared within a line: the two books of a pair are
+            # read side by side, so a shared title there is a collision. Two
+            # different lines sharing one is not.
+            t = (line, norm(U['title']))
             if t in titles:
-                fail('duplicate unit title "%s": %s %s u%02d and %s %s u%02d'
-                     % (U['title'], titles[t][0], titles[t][1], titles[t][2],
+                fail('duplicate unit title "%s" in the %s line: %s %s u%02d and %s %s u%02d'
+                     % (U['title'], line, titles[t][0], titles[t][1], titles[t][2],
                         pkg, code, U['num']))
             else:
                 titles[t] = (pkg, code, U['num'])
@@ -204,8 +370,8 @@ def gate_across(books):
                     p, c, n = terms[k]
                     if (c, n) == (code, U['num']):
                         pass
-                    elif c == code and re.search(
-                            r'\bin unit \d+\b', it['example'], re.I):
+                    elif c == code and SECOND_SENSE.search(
+                            it['example'] + ' ' + it['definition']):
                         # A second sense of a word taught earlier in the same
                         # book is good practice, but only if the page says so.
                         # The convention is one clause in the example naming
@@ -226,6 +392,10 @@ def gate_across(books):
                              % (it['term'], pkg, code, n, U['num']))
                         fail('      u%02d: %s' % (n, firstdef[k]))
                         fail('      u%02d: %s' % (U['num'], it['definition']))
+                    elif SECOND_SENSE.search(
+                            it['example'] + ' ' + it['definition']):
+                        note('core term "%s" re-met across books and marked: %s %s u%02d '
+                             '(first in %s u%02d)' % (it['term'], pkg, code, U['num'], c, n))
                     elif not it.get('recycle'):
                         # Across books this is ordinary re-meeting at a higher
                         # level; the defect is only that it is not marked.
@@ -254,9 +424,9 @@ def gate_chain(pkg, code, units):
         if not U.get('prepares'):
             fail('%s %s u%02d: no prepares' % (pkg, code, n))
             continue
-        # Pairs 1 and 2 point forward to whichever later units pick the thread
-        # up ("Unit 6 ... and Unit 8", "Book 2"), not strictly to n+1. Any
-        # later unit, or a hand-forward to the next book, joins the chain.
+        # A unit points forward to whichever later units pick the thread up
+        # ("Unit 6 ... and Unit 8", "Book 2"), not strictly to n+1. Any later
+        # unit, or a hand-forward to the next book, joins the chain.
         p = U['prepares'].lower()
         later = [m for m in re.findall(r'unit (\d+)', p) if int(m) > n]
         forward = 'book' in p or 'the next' in p
@@ -282,24 +452,29 @@ def gate_bands(pkg, code, series, units):
 
 # ---------------------------------------------------------------- run
 def main():
-    books = {}
-    for pkg, (title, codes) in PACKS.items():
-        if ONLY and pkg != ONLY:
-            continue
-        for code in codes:
+    books, line_casts = {}, collections.defaultdict(dict)
+    for pkg in [p for p in PACKS if p in WANT]:
+        for code in PACKS[pkg]['codes']:
             if not os.path.isdir(os.path.join(HERE, pkg, 'units', code)):
                 continue
-            series, units, teach = load(pkg, code)
-            books[(pkg, code)] = (series, units, teach)
-            gate_content(pkg, code, units)
-            gate_shape(pkg, code, units, teach)
-            gate_cast(pkg, code, series, units)
-            gate_chain(pkg, code, units)
-            gate_bands(pkg, code, series, units)
+            books[(pkg, code)] = load(pkg, code)
+    # Cast names per package, grouped by line, so a speaker can be traced to
+    # the sibling book they actually belong to.
+    for (pkg, code), (series, _, _) in books.items():
+        line_casts[PACKS[pkg]['line']][pkg] = set(getattr(series, 'CAST_LOOK', {}))
+    for (pkg, code), (series, units, teach) in books.items():
+        gate_content(pkg, code, units)
+        gate_shape(pkg, code, units, teach)
+        gate_cast(pkg, code, series, units, line_casts[PACKS[pkg]['line']])
+        gate_chain(pkg, code, units)
+        gate_bands(pkg, code, series, units)
     gate_across(books)
 
+    lines = sorted(set(PACKS[p]['line'] for p, _ in books))
     print('=' * 72)
-    print('SERIES QA — %d books, %d units' % (len(books), 10 * len(books)))
+    print('SERIES QA — %d books, %d units, %s line%s: %s'
+          % (len(books), 10 * len(books), len(lines), '' if len(lines) == 1 else 's',
+             ', '.join(lines)))
     print('=' * 72)
     for m in NOTES:
         print('  note  ' + m)
