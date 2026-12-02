@@ -65,7 +65,7 @@ _cv, _cvh, _cvd = F2.cover2(
      ('Bilingual glossary, Syrian usage noted, and the Arabic interference points'
       if BILINGUAL else
       'Plain-English glossary, pronunciation notes and the errors to listen for')],
-    people=[dict(series.CAST_LOOK[n], name=n) for n in series.COVER_PEOPLE],
+    people=[dict(series.CAST_LOOK[n], name=n) for n in getattr(series, 'COVER_BY_CODE', {}).get(CODE, series.COVER_PEOPLE)],
     emblem=B.get('emblem', 'tooth'))
 _p = os.path.join(MEDIA, 'cover.png')
 art2.render2(_cv, _cvh, _p, _cvd)
@@ -167,7 +167,8 @@ out.append(R.readbox(
 out.append(R.pagebreak())
 out.append(R.title_band('The people in this book'))
 _i, _h, _d = F2.cast_cards('THE PEOPLE IN THIS BOOK',
-    [dict(series.CAST_LOOK[n], name=n, role=r) for n, r in series.CAST],
+    [dict(series.CAST_LOOK[n], name=n, role=r)
+     for n, r in getattr(series, 'CAST_BY_CODE', {}).get(CODE, series.CAST)],
     note='The same people appear in every unit. Learners name them aloud in Unit 1.')
 _p2 = os.path.join(MEDIA, 'cast.png')
 art2.render2(_i, _h, _p2, _d)

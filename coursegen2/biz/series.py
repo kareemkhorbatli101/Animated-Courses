@@ -19,6 +19,20 @@ CAST = [
  ('Mr Mensah', 'the buyer at Brightwell & Co, the client'),
 ]
 
+# The B1.2 book brings in two people the earlier two books do not use, so the
+# cast page is per book rather than per package. make2 and teacher2 fall back
+# to CAST where a code is not listed here.
+CAST_BY_CODE = {
+ 'B12': [
+  ('Priya Nair', 'at Northgate Trading, and the one people bring things to'),
+  ('Tomas Novak', 'project lead, newer, and asks good questions'),
+  ('Lucia Moretti', 'operations manager, has run this before'),
+  ('Omar Haddad', 'her team lead, patient and precise'),
+  ('Ingrid Olsen', 'office manager, keeper of the calendar'),
+  ('Ms Tanaka', 'head of the department'),
+ ],
+}
+
 COMPANY = 'Northgate Trading'
 CLIENTCO = 'Brightwell & Co'
 SUPPLIER = 'Velda Supplies'
@@ -29,9 +43,14 @@ CAST_LOOK = {
  'Ingrid Olsen':  dict(skin='1', hair='fair',  style='tied',  tunic='green'),
  'Carlos Rivera': dict(skin='3', hair='dark',  style='short', tunic='sand'),
  'Ms Tanaka':     dict(skin='2', hair='black', style='tied',  tunic='grey', glasses=True),
+ 'Tomas Novak':   dict(skin='1', hair='brown', style='short', tunic='plum'),
+ 'Lucia Moretti': dict(skin='2', hair='auburn', style='tied',  tunic='teal'),
  'Mr Mensah':     dict(skin='5', hair='black', style='short', tunic='plum'),
 }
 COVER_PEOPLE = ['Priya Nair', 'Omar Haddad', 'Ingrid Olsen', 'Carlos Rivera']
+COVER_BY_CODE = {
+ 'B12': ['Priya Nair', 'Tomas Novak', 'Lucia Moretti', 'Omar Haddad'],
+}
 
 DOMAIN = """office offices desk desks colleague colleagues department
 departments manager managers team teams meeting meetings agenda agendas
