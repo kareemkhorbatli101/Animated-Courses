@@ -190,12 +190,24 @@ disguise foreseeable hypocrisy inconsistent interval intervals operational
 
 complication complications conjunction conjunctions elastic financial minimal opposing
 rhetorically weaken weakens weakened weakening concessive subordinate
+
+absolute adopt carriage characterise characterising clearance complainant complainants
+correspondence discrepancy discrepancies identification impersonal inconvenience instantly
+irritation lapse lapses sake nominalisation nominalisations contraction contractions
+despatch despatched boilerplate
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B12 unit 7 - the complaint, answered in writing
+    'complaint': 'envelope', 'acknowledgement': 'tick', 'remedy': 'patch',
+    'undertaking': 'signature', 'tone': 'mouth', 'apologise': 'hand',
+    'put right': 'tick', 'follow up': 'phone',
+    'we are sorry': 'hand', 'the delay in despatch': 'parcel', 'was despatched': 'send',
+    'i will telephone': 'phone',
+
     # B12 unit 6 - although, however, even so
     'objection': 'cross', 'counter-argument': 'balance', 'merit': 'star',
     'reservation': 'leaflet', 'concede': 'hand', 'maintain': 'tick',

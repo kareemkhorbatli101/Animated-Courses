@@ -145,6 +145,10 @@ engagement=[
  ('Said or told', 'You read fifteen reporting sentences, half with a person and half without, and the class shouts the verb. Ninety seconds, and it fixes the error of the unit better than any written drill.'),
  ('Still true, or not', 'You give a reported sentence and the class decides whether the present survives: the site closes at five, the lorry was outside, the contract runs to March. Fast, and the arguable ones are the useful ones.'),
  ('Ninety seconds to confirm', 'You brief one learner in six sentences while the room listens. They have ninety seconds to write the four lines on the board, and the room marks it against what you actually said. Everybody loses one requirement the first time.')],
+marking=[
+ ('What to mark in part 8', 'The three verbs first: said with no person, told with one, asked in statement order. One tick per correct report; told without a person loses the mark every time, and so does said with one.'),
+ ('The four-line confirmation', 'Four lines, with the client’s own wording marked as theirs and the writer’s summary marked as the writer’s. A confirmation that paraphrases the client and presents it as their words earns nothing for that line, however accurate the sense is.'),
+ ('Six reports', 'Check the backshift and then check the exception. A still-true present wrongly moved back — she said the site closed at five, when it still does — loses a mark, because over-applying the rule is the error this task is set to find.')],
 cases_intro='Part 9 is three cases, and this unit’s are the three ordinary failures of a brief: a requirement nobody can test, a requirement nobody can attribute, and a register where written confirmation reads as distrust. The second is the one to run in class. None of them asks who was at fault, and if a learner starts there, turn them to what they would do today.',
 sample_answers=[
  ('1.1  “When did work last go wrong over a requirement?”',

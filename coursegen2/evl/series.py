@@ -144,12 +144,24 @@ contradict contradicts contradicted contradicting contribution contributions cou
 discussion discussions preference preferences senior junior informal indirect tolerance
 machinery joint joints reliability pedantic calibrate calibrates foolish cowardly hedge
 hedges sake inch inches clause clauses
+
+abrupt allocate allocated allocates allocating ashamed assign assigned assistant
+authorise authorises comfortably conjunction consequently distinction distinctions
+grammatical lapse lapses memorise memorised merge merges multiply multiplied production
+punitive suggestive surname surnames suspicion suspicions tactful culprit culprits
+preposition prepositions nominal
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 7 - why things happen
+    'cause': 'key', 'effect': 'flash', 'delay': 'clock', 'mix-up': 'cross',
+    'be held up': 'arrested', 'put something down to': 'balance', 'make up for': 'hand',
+    'come to light': 'light',
+    'because': 'key', 'because of': 'key', 'due to': 'leaflet', 'so that': 'flash',
+
     # B11 unit 6 - saying what you think
     'opinion': 'mouth', 'point of view': 'mirror', 'reason': 'key', 'example': 'leaflet',
     'agree with': 'tick', 'disagree': 'cross', 'change your mind': 'mirror',

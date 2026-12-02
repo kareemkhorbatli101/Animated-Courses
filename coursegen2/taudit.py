@@ -78,6 +78,19 @@ for num in NUMS:
     print('U%d CASES     %d sets of notes for %d cases'
           % (n, len(T['case_notes']), len(U['cases'])))
 
+    # every key teacher2.py indexes directly, because a missing one is a KeyError
+    # forty minutes into a fit build rather than a complaint here. Pair 3's biz
+    # t01 had no 'marking' and the build died after the final verify had passed.
+    REQ = ('aims', 'board', 'case_notes', 'cases_intro', 'core_route', 'defects',
+           'difficulties', 'domain_notes', 'engagement', 'expansion', 'extension',
+           'figures', 'glossary', 'homework', 'marking', 'prepares', 'procedure',
+           'pronunciation', 'recycles', 'route_steps', 'sample_answers')
+    gone = [k for k in REQ if not T.get(k)]
+    print('U%d KEYS      %s' % (n, 'every key the builder indexes is present'
+                                if not gone
+                                else 'MISSING KEYS (the build will fail): '
+                                     + ', '.join(gone)))
+
     # pronunciation covers something from this unit's core
     pr = ' '.join(x[0].lower() for x in T['pronunciation'])
     hits = sum(1 for it in U['set'] if it['term'].split()[-1].lower() in pr)
