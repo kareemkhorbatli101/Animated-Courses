@@ -205,3 +205,28 @@ packages, `python3 lbqa.py evl` for one.
    out of unit 10.
 9. Each unit's declared CEFR level matches the book it is in, and the seat
    and band are reported per book.
+
+## Later addendum — a defect this pass missed (2 December 2026)
+
+Running `lbqa.py` over the dentist and pharmacy lines turned up a defect
+that reaches back into this one, and that this pass did not catch.
+
+In **7 units of this line** — Everyday Life A2.1 units 1–4 and Business
+Life A2.2 units 1–3 — the teacher's lesson plan printed "8 · Writing"
+then "10 · Review", with no stage for Part 9's three discussion cases
+and a visible gap in the numbering. The cases and their teacher notes
+were present throughout, so nothing else flagged it.
+
+The reason this pass missed it is worth recording: the anatomy gate
+checked `len(T['procedure']) == 9`, and **9 is exactly the count a
+broken file has**. The correct units in this line also have 9 stages —
+they drop the Writing stage to make room for the case stage. Counting
+could not distinguish them; only reading the stage titles in sequence
+could. The gate now reads the titles, and fails on a missing case stage
+or non-contiguous numbering.
+
+All 7 units were fixed and Pair 1's eight volumes rebuilt and verified
+(385 + 387 and 388 + 399 pages, 105/105 closing figures, 34 pt worst
+white space). Pairs 2 and 3 were unaffected and were not rebuilt.
+
+Full detail: `DENTIST_PHARMACY_QA_REPORT.md`.

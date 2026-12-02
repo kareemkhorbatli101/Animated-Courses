@@ -237,3 +237,21 @@ What changed in this pair:
 Full findings, including the four classes of false positive the first draft
 of the tool produced and the two items judged not worth fixing:
 `coursegen2/LIFE_BUSINESS_QA_REPORT.md`.
+
+## Second rebuild (2 December 2026)
+
+Rebuilt again after a series-level pass over the dentist and pharmacy
+lines found a defect in this pair: in units 1–4 of Everyday Life A2.1
+and units 1–3 of Business Life A2.2, the teacher's procedure skipped the
+stage that runs Part 9's three discussion cases and printed "8 ·
+Writing" then "10 · Review". Those 7 units now carry a Cases stage built
+from their own cases, and the procedure is numbered contiguously.
+
+Those units keep their Writing stage, so they carry 10 procedure stages
+where units 5–10 carry 9. That is deliberate: the sibling units made
+room for the case stage by dropping Writing, and its body holds in-class
+writing guidance worth more than a uniform stage count.
+
+Verified after the rebuild: 385 + 387 pages (Everyday Life) and 388 +
+399 (Business Life), 105/105 closing figures a half, 34 pt worst
+residual white space, ALL CHECKS PASS, 300 dpi.

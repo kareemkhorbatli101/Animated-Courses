@@ -111,3 +111,26 @@ Known build note: the fit pipeline leaves large `fit*` directories under
 fails inside fit pass 0. A fit half that sits at 0 % CPU on `soffice`
 is hung, not slow: kill the tree and run `make2.py <pkg> <CODE> --units
 … --norecap` in the open to see the real error.
+
+## Series-level QA remediation (2 December 2026)
+
+Both books were rebuilt after `lbqa.py`, a series-level gate that reads
+all ten units of a book at once, found three things no per-unit check
+could see:
+
+- The teacher's procedure in **all ten units of each book** skipped the
+  stage that runs Part 9's three discussion cases, printing "8 ·
+  Writing" then "10 · Review". The cases and their notes were present;
+  the stage scheduling them was not. Each unit now has one, built from
+  its own three cases.
+- **Tomas Vidal** had no line anywhere in either pharmacist book and was
+  removed from the cast; **Tarek Aziz** — Lina's cousin, the new
+  dispensing assistant from A2.2 unit 7 — took the roster slot and
+  gained a look, as did Mr Price and the characters who cross between
+  the two books of the pair.
+- Core terms taught twice in one book are now marked as second senses,
+  naming what differs the second time.
+
+Re-verified: 105/105 closing figures a half, 34 pt worst residual white
+space, ALL CHECKS PASS, 300 dpi. Full detail in
+`DENTIST_PHARMACY_QA_REPORT.md`.
