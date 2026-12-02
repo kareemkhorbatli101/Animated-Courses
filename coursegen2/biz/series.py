@@ -197,12 +197,19 @@ irritation lapse lapses sake nominalisation nominalisations contraction contract
 despatch despatched boilerplate
 application circular clerk existence horrified infinitive infinitives informative interference interrogate interrogates midday persuasion reassurance remedy salvage salvaged sensitivity sensitivities stolen supervision sworn tend tends theft translator translators
 additional authoritative clerical gist operation operations punctuate punctuated punctuation readily
+credibility dangle dangles dangling insufficiently omit omitted subjunctive
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B12 unit 10 - the decision memo
+    'memo': 'leaflet', 'recommendation': 'tick', 'rationale': 'chart',
+    'approval': 'signature', 'set out': 'desk', 'recommend': 'hand',
+    'weigh': 'balance', 'seek approval': 'signature',
+    'having reviewed the options': 'chart', 'it is recommended that': 'hand',
+    'on balance': 'balance', 'subject to approval': 'signature',
     # B12 unit 9 - the meeting, summarised
     'minutes': 'leaflet', 'action point': 'tick', 'owner': 'person',
     'decision log': 'desk', 'minute something': 'pen', 'attribute': 'person',

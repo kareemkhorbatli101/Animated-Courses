@@ -151,12 +151,19 @@ grammatical lapse lapses memorise memorised merge merges multiply multiplied pro
 punitive suggestive surname surnames suspicion suspicions tactful culprit culprits
 preposition prepositions nominal
 certainty deduction deferred deserve deserves deserved necessarily reversibility shrink shrinks shrank
+accuracy compress compressed compresses suspicious proportion
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 10 - a problem, solved and told
+    'problem': 'flash', 'turning point': 'door', 'fix': 'patch', 'outcome': 'star',
+    'look back': 'mirror', 'work out': 'chart', 'sort out': 'tick',
+    'put it right': 'hand',
+    'what was happening': 'clock', 'what happened': 'flash',
+    'what had happened before': 'mirror', 'what has happened since': 'star',
     # B11 unit 9 - what they said
     'message': 'envelope', 'version': 'mirror', 'gist': 'leaflet',
     'wording': 'signature', 'pass on': 'send', 'get it wrong': 'cross',
