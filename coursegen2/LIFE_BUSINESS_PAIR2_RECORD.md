@@ -132,18 +132,24 @@ exception paths* (biz u09). Both books close on summarising — evl u10
 
 | File | Size |
 |---|---|
-| L2UNITS1-5_English_for_Everyday_Life_A2-2_print.docx | 47.4 MB |
-| L2UNITS1-5_..._TEACHER_print.docx | 2.4 MB |
-| L2UNITS6-10_English_for_Everyday_Life_A2-2_print.docx | 47.6 MB |
-| L2UNITS6-10_..._TEACHER_print.docx | 2.5 MB |
-| B2UNITS1-5_English_for_Business_Life_B1-1_print.docx | 51.2 MB |
-| B2UNITS1-5_..._TEACHER_print.docx | 2.5 MB |
-| B2UNITS6-10_English_for_Business_Life_B1-1_print.docx | 51.5 MB |
-| B2UNITS6-10_..._TEACHER_print.docx | 2.6 MB |
+| L2UNITS1-5_English_for_Everyday_Life_A2-2_print.docx | 45.1 MB |
+| L2UNITS1-5_..._TEACHER_print.docx | 2.2 MB |
+| L2UNITS6-10_English_for_Everyday_Life_A2-2_print.docx | 45.3 MB |
+| L2UNITS6-10_..._TEACHER_print.docx | 2.3 MB |
+| B2UNITS1-5_English_for_Business_Life_B1-1_print.docx | 48.8 MB |
+| B2UNITS1-5_..._TEACHER_print.docx | 2.3 MB |
+| B2UNITS6-10_English_for_Business_Life_B1-1_print.docx | 49.0 MB |
+| B2UNITS6-10_..._TEACHER_print.docx | 2.5 MB |
 
 All images slimmed to 300 dpi for print. 24 print volumes are planned
 for the whole series; these 8 are Pair 2, bringing the running total to
 16.
+
+Sizes are as the filesystem reports them (MiB). Earlier revisions of
+this record quoted `slim.py`'s own decimal-MB figure, which is the same
+file about 5 per cent larger on paper; all three pair records now use
+the one measure.
+
 
 ## Build history (this pair)
 
@@ -277,3 +283,31 @@ not be reintroduced in any series, even reworded. Error content in these
 two books is framed as reporting, routing and recovering — never as
 decoding something unclear, confronting somebody live, or concealing a
 fact from a reader.
+
+## QA remediation (applied 2 December 2026, commit `a852532`)
+
+A series-level QA pass across both Life/Business series found defects that
+no per-unit gate could see, because `gates2`, `taudit` and the icon survey
+each read one unit at a time. The pass added `coursegen2/lbqa.py`, which
+reads the whole line at once, and both books of this pair were rebuilt from
+corrected source. Every half still verifies ALL CHECKS PASS with 105/105
+closing figures and 34 pt worst residual white space.
+
+What changed in this pair:
+
+- **biz B1.1 unit 6** repeated "the quotation" from unit 4. It now teaches
+  **the offer** — the unit's own title word, which had never been taught —
+  defined as everything one supplier is proposing, taken together.
+- **biz B1.1 units 7, 8 and 9** mark their second senses of *the delay*,
+  *the consequence*, *the exception* and *the stage* on the page.
+- **Cast pages are now per book.** evl A2.2 no longer introduces Tunde
+  Okafor and biz B1.1 no longer introduces Mr Mensah; neither speaks in
+  the book that was presenting them. `make2.py` and `teacher2.py` read
+  `series.CAST_BY_CODE` and `series.COVER_BY_CODE`, falling back to `CAST`
+  and `COVER_PEOPLE`.
+- **evl A2.2 had no term duplicates at all**, and both books came out
+  identical to their original builds page for page.
+
+Full findings, including the four classes of false positive the first draft
+of the tool produced and the two items judged not worth fixing:
+`coursegen2/LIFE_BUSINESS_QA_REPORT.md`.

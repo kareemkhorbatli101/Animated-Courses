@@ -13,7 +13,7 @@ the invented company is **Northgate Trading**.
 | Title | *English for Everyday Life* — Streets, Shops and Small Talk | *English for Business Life* — The Office, Day by Day |
 | CEFR | A2.1 (production band 8.5–12.5 w/sentence, A2 lexis ceiling, 26-word sentence cap, 12-word turn cap) | A2.2 (reception band 12.0–16.5, B1 lexis ceiling, 30-word sentence cap, no turn cap) |
 | Seat | production — the learner speaks first and most | reception — the learner reads, checks and writes back |
-| Pages | 381 (units 1–5) + 387 (units 6–10) | 388 (units 1–5) + 399 (units 6–10) |
+| Pages | 385 (units 1–5) + 387 (units 6–10) | 388 (units 1–5) + 399 (units 6–10) |
 | Figures | 655 in the 6–10 build, 27 in the teacher volume | 655 in the 6–10 build, 27 in the teacher volume |
 
 ## Alignment table
@@ -95,17 +95,23 @@ money and plans; orders, deadlines and reports).
 
 | File | Size |
 |---|---|
-| L1UNITS1-5_English_for_Everyday_Life_A2-1_print.docx | 44.7 MB |
+| L1UNITS1-5_English_for_Everyday_Life_A2-1_print.docx | 42.6 MB |
 | L1UNITS1-5_English_for_Everyday_Life_A2-1_TEACHER_print.docx | 2.2 MB |
-| L1UNITS6-10_English_for_Everyday_Life_A2-1_print.docx | 45.4 MB |
+| L1UNITS6-10_English_for_Everyday_Life_A2-1_print.docx | 43.3 MB |
 | L1UNITS6-10_English_for_Everyday_Life_A2-1_TEACHER_print.docx | 2.2 MB |
-| B1UNITS1-5_English_for_Business_Life_A2-2_print.docx | 46.2 MB |
+| B1UNITS1-5_English_for_Business_Life_A2-2_print.docx | 44.0 MB |
 | B1UNITS1-5_English_for_Business_Life_A2-2_TEACHER_print.docx | 2.2 MB |
-| B1UNITS6-10_English_for_Business_Life_A2-2_print.docx | 47.8 MB |
+| B1UNITS6-10_English_for_Business_Life_A2-2_print.docx | 45.6 MB |
 | B1UNITS6-10_English_for_Business_Life_A2-2_TEACHER_print.docx | 2.2 MB |
 
 All images slimmed to 300 dpi for print. 24 print volumes are planned
 for the whole series; these 8 are Pair 1.
+
+Sizes are as the filesystem reports them (MiB). Earlier revisions of
+this record quoted `slim.py`'s own decimal-MB figure, which is the same
+file about 5 per cent larger on paper; all three pair records now use
+the one measure.
+
 
 ## Build history (this pair)
 
@@ -197,3 +203,37 @@ classifier must not be reintroduced in any series, even reworded. Error
 content in these two books is framed as reporting, routing and
 recovering, never as decoding something unclear or confronting somebody
 live.
+
+## QA remediation (applied 2 December 2026, commit `a852532`)
+
+A series-level QA pass across both Life/Business series found defects that
+no per-unit gate could see, because `gates2`, `taudit` and the icon survey
+each read one unit at a time. The pass added `coursegen2/lbqa.py`, which
+reads the whole line at once, and both books of this pair were rebuilt from
+corrected source. Every half still verifies ALL CHECKS PASS with 105/105
+closing figures and 34 pt worst residual white space.
+
+What changed in this pair:
+
+- **evl A2.1 unit 9** taught "the neighbour" a second time, in the same
+  sense as unit 1. Its term slot now teaches **the owner** — "the person a
+  thing belongs to" — which serves the unit's own possessive grammar
+  better. The word *neighbour* stays throughout the unit's prose and
+  cases, where it is correctly known from unit 1.
+- **evl A2.1 units 8 and 10** teach genuine second senses of *to meet*,
+  *the reason* and *to offer*. Each now says so on the page, in one clause
+  of the example naming the earlier unit and the other meaning.
+- **biz A2.2 units 9 and 10** repeated "the folder" from unit 5 and "the
+  step" from unit 6. They now teach **the location** and **the status**.
+- **biz A2.2 unit 5** marks its second sense of *to share*: unit 1 is
+  co-using one object, unit 5 is granting access to a place. This one was
+  first listed for replacement and then kept, because "save, label, share,
+  back up" is that unit's spine and replacing it would have damaged it.
+- **evl A2.1's 1–5 half re-measured at 385 pages**, four more than the 381
+  recorded for the original build. Nothing in that half changed in this
+  remediation, so the difference comes from the fit converging differently;
+  it is recorded here as measured rather than explained.
+
+Full findings, including the four classes of false positive the first draft
+of the tool produced and the two items judged not worth fixing:
+`coursegen2/LIFE_BUSINESS_QA_REPORT.md`.

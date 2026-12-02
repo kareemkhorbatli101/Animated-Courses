@@ -145,15 +145,21 @@ The teacher notes in both books name the pairing.
 |---|---|
 | L3UNITS1-5_print.docx | 49.2 MB |
 | L3UNITS1-5_TEACHER_print.docx | 2.5 MB |
-| L3UNITS6-10_print.docx | 49.0 MB |
-| L3UNITS6-10_TEACHER_print.docx | 2.5 MB |
-| B3UNITS1-5_print.docx | 50.6 MB |
+| L3UNITS6-10_print.docx | 48.9 MB |
+| L3UNITS6-10_TEACHER_print.docx | 2.4 MB |
+| B3UNITS1-5_print.docx | 50.5 MB |
 | B3UNITS1-5_TEACHER_print.docx | 2.6 MB |
-| B3UNITS6-10_print.docx | 51.2 MB |
+| B3UNITS6-10_print.docx | 51.1 MB |
 | B3UNITS6-10_TEACHER_print.docx | 2.6 MB |
 
 All images slimmed to 300 dpi for print. These 8 complete the planned
 **24 print volumes** of the Everyday Life × Business Life line.
+
+Sizes are as the filesystem reports them (MiB). Earlier revisions of
+this record quoted `slim.py`'s own decimal-MB figure, which is the same
+file about 5 per cent larger on paper; all three pair records now use
+the one measure.
+
 
 ## Build history (this pair)
 
@@ -315,3 +321,38 @@ must not be reintroduced in any series, even reworded. Error content in
 these two books is framed as reporting, routing and recovering — never
 as decoding something unclear, confronting somebody live, or concealing
 a fact from a reader.
+
+## QA remediation (applied 2 December 2026, commit `a852532`)
+
+A series-level QA pass across both Life/Business series found defects that
+no per-unit gate could see, because `gates2`, `taudit` and the icon survey
+each read one unit at a time. The pass added `coursegen2/lbqa.py`, which
+reads the whole line at once, and both books of this pair were rebuilt from
+corrected source. Every half still verifies ALL CHECKS PASS with 105/105
+closing figures and 34 pt worst residual white space.
+
+What changed in this pair:
+
+- **The serious one. biz B1.2 units 2–7 were peopled by the Everyday Life
+  cast** — Amal Haddad, Mei Chen and Jonas Weber — while units 1 and 8–10
+  used the Business Life cast, so the book's cast page and cover listed
+  people who never appear in six of its ten units. The units themselves
+  are genuinely business content; this was a naming error, not a content
+  one. Remapped gender-preserving onto the three voices the book already
+  used: Amal Haddad → **Priya Nair**, Mei Chen → **Lucia Moretti**, Jonas
+  Weber → **Tomas Novak**, so every pronoun stays correct.
+- **biz B1.2 unit 4 named a real city** — "the London office", in seven
+  places. The line allows no named cities but the invented Westbridge, so
+  it is now "the Westbridge office".
+- **Carlos Rivera** speaks in biz B1.2 unit 1 but had been left off that
+  book's cast page. Added.
+- **evl B1.1 unit 10** repeated "to sort out" from unit 4. It now teaches
+  **to talk it through**, and its cast page no longer introduces Tunde
+  Okafor or Mrs Devi.
+- **biz B1.2 unit 8** marks its second sense of *the brief*: unit 1's is
+  the client's, unit 8's is your own.
+- Both books came out identical to their original builds page for page.
+
+Full findings, including the four classes of false positive the first draft
+of the tool produced and the two items judged not worth fixing:
+`coursegen2/LIFE_BUSINESS_QA_REPORT.md`.
