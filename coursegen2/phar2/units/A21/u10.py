@@ -46,7 +46,9 @@ set=[
       collocation='to supply it  ·  I cannot supply this', recycle=[10]),
  dict(term='the reason', pos='noun', thread='function',
       definition='why the answer is no, said in words a person can hear',
-      example='A reason is not a rule. A rule is a wall; a reason is a person.',
+      example='A reason is not a rule. A rule is a wall; a reason is a '
+              'person. In Unit 7 the reason opened a call you were making; '
+              'here it carries a no you have to give.',
       collocation='give the reason  ·  the reason is', recycle=[10]),
  dict(term='not today', pos='phrase', thread='domain',
       definition='the two words that keep tomorrow open',

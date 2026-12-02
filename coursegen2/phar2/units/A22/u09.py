@@ -66,7 +66,9 @@ set=[
       collocation='a good catch  ·  the catch came late', recycle=[9, 10]),
  dict(term='the mix-up', pos='noun', thread='domain',
       definition='two things that looked alike and nearly swapped',
-      example='The mix-up was two boxes with almost the same name.',
+      example='The mix-up was two boxes with almost the same name. In Unit 8 '
+              'the mix-up had already happened; here it was caught before it '
+              'left the counter.',
       collocation='a mix-up  ·  a look-alike mix-up', recycle=[9, 10]),
  dict(term='the note', pos='noun', thread='domain',
       definition='the written near miss, so it helps the next person',
@@ -86,7 +88,9 @@ set=[
       collocation='prevent the next one  ·  prevent a mistake', recycle=[9, 10]),
  dict(term='to report', pos='verb', thread='function',
       definition='to write the near miss down and pass it on',
-      example='We report near misses the same way we report mistakes.',
+      example='We report near misses the same way we report mistakes. In Unit '
+              '4 you reported a difference in the stock; here you report your '
+              'own near miss, which is harder and matters more.',
       collocation='report a near miss  ·  report it, no blame', recycle=[9, 10]),
 ],
 set_note='Eight terms. Say each one out loud twice before you go on.',

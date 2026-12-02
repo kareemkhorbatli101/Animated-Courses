@@ -54,11 +54,17 @@ set=[
       collocation='write up the visit  ·  written up the same day', recycle=[9, 10]),
  dict(term='complete', pos='adjective', thread='function',
       definition='with nothing missing that will matter later',
-      example='A complete entry answers next year’s question without anyone’s memory.',
+      example='A complete entry answers next year’s question without anyone’s '
+              'memory. In Unit 1 complete meant said out loud as well as '
+              'seen; here it means the record will still answer the question '
+              'months later.',
       collocation='a complete record  ·  complete by closing time', recycle=[9]),
  dict(term='missing', pos='adjective', thread='function',
       definition='not there — and needed',
-      example='A missing detail is found at the worst time: when somebody is asking about it.',
+      example='A missing detail is found at the worst time: when somebody is '
+              'asking about it. In Unit 1 what was missing was caught at the '
+              'chair; here it is found later, in the record, by somebody '
+              'else.',
       collocation='a missing entry  ·  nothing missing', recycle=[9]),
  dict(term='the detail', pos='noun', thread='domain',
       definition='the small fact that matters later',

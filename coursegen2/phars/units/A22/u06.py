@@ -58,11 +58,15 @@ set=[
       collocation='the imperative  ·  in the imperative', recycle=[6, 9, 10]),
  dict(term='to swallow', pos='verb', thread='domain',
       definition='to take down the throat, whole or not',
-      example='Swallow it whole is an instruction; do not chew is its partner.',
+      example='Swallow it whole is an instruction; do not chew is its '
+              'partner. In Unit 2 swallow named the route; here it is the '
+              'command you write, and whole or not is part of it.',
       collocation='swallow whole  ·  swallow with water', recycle=[6, 8, 9]),
  dict(term='to apply', pos='verb', thread='domain',
       definition='to put onto the skin or a surface, not into the mouth',
-      example='Apply is for the skin; take is for the mouth.',
+      example='Apply is for the skin; take is for the mouth. In Unit 2 apply '
+              'named the route; here it is the imperative you write, chosen '
+              'so the medicine cannot reach the mouth.',
       collocation='apply to  ·  apply twice a day', recycle=[6, 7, 9]),
  dict(term='plain', pos='adjective', thread='function',
       definition='simple and clear, with no hard words',
