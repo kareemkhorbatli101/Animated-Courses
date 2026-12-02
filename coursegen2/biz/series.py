@@ -144,12 +144,27 @@ circulates circulated commentary narrative narratives trend trends
 aggregate aggregates aggregated despatch despatched pipette
 intervention interventions prune prunes pruned pruning
 indifference indifferent acknowledgement acknowledgements
+absorption absorb annoyance annoyances apprenticeship authorise
+authorises authorised binding comfortably completion occurrence
+occurrences shrug shrugs sophistication spine spines
+step steps stage stages input inputs output outputs checkpoint
+checkpoints log logs logged logging release releases released
+escalate escalates escalated escalation hand-off owner owners
+prerequisite prerequisites validate validates validated reconcile
+reconciles reconciled supersede supersedes superseded decoration
+originator originators
+conceivably conceivable confusion confuse confuses infinite infinitely omission omissions
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 9 - a process, described
+    'step': 'tick', 'stage': 'book', 'input': 'parcel', 'output': 'send',
+    'checkpoint': 'balance', 'log': 'pen', 'release': 'send', 'escalate': 'flash',
+    'first … then': 'tick', 'once': 'key', 'until': 'clock', 'if': 'flash',
+
     # B11 unit 8 - the monthly report
     'report': 'form', 'summary': 'leaflet', 'period': 'calendar',
     'variance': 'chart', 'exception': 'flash', 'record': 'pen',
