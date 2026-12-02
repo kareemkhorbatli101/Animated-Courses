@@ -195,12 +195,22 @@ absolute adopt carriage characterise characterising clearance complainant compla
 correspondence discrepancy discrepancies identification impersonal inconvenience instantly
 irritation lapse lapses sake nominalisation nominalisations contraction contractions
 despatch despatched boilerplate
+application circular clerk existence horrified infinitive infinitives informative interference interrogate interrogates midday persuasion reassurance remedy salvage salvaged sensitivity sensitivities stolen supervision sworn tend tends theft translator translators
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B12 unit 8 - getting things done by others
+    'i translated it': 'hand', 'i had it translated': 'key',
+    'i had it translated by them': 'person', 'it was translated': 'leaflet',
+    'handover': 'key', 'brief': 'leaflet', 'checkpoint': 'tick', 'latitude': 'balance',
+    'delegate': 'hand', 'brief somebody': 'leaflet', 'check in': 'phone',
+    'sign off': 'signature',
+    'have it done': 'hand', 'get it checked': 'tick', 'had it sent': 'send',
+    'who by': 'person',
+
     # B12 unit 7 - the complaint, answered in writing
     'complaint': 'envelope', 'acknowledgement': 'tick', 'remedy': 'patch',
     'undertaking': 'signature', 'tone': 'mouth', 'apologise': 'hand',

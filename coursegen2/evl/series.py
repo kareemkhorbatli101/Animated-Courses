@@ -150,12 +150,19 @@ authorise authorises comfortably conjunction consequently distinction distinctio
 grammatical lapse lapses memorise memorised merge merges multiply multiplied production
 punitive suggestive surname surnames suspicion suspicions tactful culprit culprits
 preposition prepositions nominal
+certainty deduction deferred deserve deserves deserved necessarily reversibility shrink shrinks shrank
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # B11 unit 8 - what you should do
+    'advice': 'leaflet', 'option': 'chart', 'risk': 'flash', 'worst case': 'cross',
+    'weigh up': 'balance', 'be worth a try': 'tick', 'think it over': 'mirror',
+    'go ahead': 'door',
+    'should': 'leaflet', 'could': 'chart', 'might': 'flash', 'would have to': 'arrested',
+
     # B11 unit 7 - why things happen
     'cause': 'key', 'effect': 'flash', 'delay': 'clock', 'mix-up': 'cross',
     'be held up': 'arrested', 'put something down to': 'balance', 'make up for': 'hand',
