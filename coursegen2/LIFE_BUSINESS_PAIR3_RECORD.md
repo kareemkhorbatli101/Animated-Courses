@@ -147,8 +147,8 @@ The teacher notes in both books name the pairing.
 | L3UNITS1-5_TEACHER_print.docx | 2.5 MB |
 | L3UNITS6-10_print.docx | 49.0 MB |
 | L3UNITS6-10_TEACHER_print.docx | 2.5 MB |
-| B3UNITS1-5_print.docx | SIZE_B_A |
-| B3UNITS1-5_TEACHER_print.docx | SIZE_B_AT |
+| B3UNITS1-5_print.docx | 50.6 MB |
+| B3UNITS1-5_TEACHER_print.docx | 2.6 MB |
 | B3UNITS6-10_print.docx | 51.2 MB |
 | B3UNITS6-10_TEACHER_print.docx | 2.6 MB |
 
