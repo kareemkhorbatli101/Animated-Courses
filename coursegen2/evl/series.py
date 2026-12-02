@@ -102,12 +102,27 @@ complaint complaints deliver delivers delivered return returns returned
 proof proofs exchange exchanges tracking
 accurate accurately achieve achieves achieved act acts acted aloud
 irritate irritates irritated irritating
+compensation continuous error errors grow grows grew grown growth
+half halves honest honesty interchangeable jar jars mile miles
+neglect neglects neglected professional professionals secure secures
+secured settle settles settled slab slabs van vans vantage
+accident accidents pavement pavements corner corners damage witness
+witnesses trip trips tripped tripping drop drops dropped bump bumps
+bumped kerb kerbs crossing crossings puddle puddles slippery uneven
+swerve swerves swerved notice notices noticed apologise apologises
+disappoint disappoints disappointed let-down
 """
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 
 ICON_FOR = {
+    # A22 unit 9 - the small accident on the way
+    'accident': 'flash', 'pavement': 'house', 'corner': 'cross',
+    'damage': 'cylinder', 'witness': 'person', 'trip': 'flash',
+    'drop': 'parcel', 'bump into': 'hand',
+    'was crossing': 'house', 'came': 'flash', 'when': 'tick', 'while': 'clock',
+
     # A22 unit 8 - the order that did not arrive
     'order': 'parcel', 'delivery': 'van', 'receipt': 'leaflet',
     'refund': 'coin', 'fault': 'cross', 'arrive': 'house',
