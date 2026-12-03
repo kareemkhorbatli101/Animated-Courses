@@ -222,7 +222,7 @@ g_mnemonic=[('event + arose from + condition', 'points backwards from the event'
              'The credit was advised without comment. Consequently the discrepancy recurred.', 'transferchain')],
 g_mnemonic_cap='Four patterns. The first two point in opposite directions and the third is the one that tempts you into saying something simpler than the truth.',
 g_mnemonic_note='Say each pattern aloud with its example. Then say the same fact in all four patterns and notice how the emphasis moves.',
-g_fig=F.contrast('THE SAME CHAIN, TWO WAYS',
+g_fig=('THE SAME CHAIN, TWO WAYS',
     'STOPPED AT THE TRIGGER',
     ['The insurance certificate was dated after shipment.',
      'The documents were refused.',

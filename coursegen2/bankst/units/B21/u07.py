@@ -224,7 +224,7 @@ g_mnemonic=[('X is a Y in which Z', 'class first, then one distinguishing clause
              'Whereas a company keeps the profit, the surplus belongs to the members.', 'taccount')],
 g_mnemonic_cap='Four shapes: one for defining and three for comparing. The third is the one with the agreement trap in it.',
 g_mnemonic_note='Say each shape aloud with its example, then define and compare one pair of structures using all four. Two minutes a day for a week and these stop needing thought.',
-g_fig=F.contrast('TWO WAYS TO ANSWER THE SAME QUESTION',
+g_fig=('TWO WAYS TO ANSWER THE SAME QUESTION',
     'WHAT LOSES THE MARK',
     ['Musharaka and wakala are different.',
      'Musharaka is Islamic partnership financing.',

@@ -227,7 +227,7 @@ g_mnemonic=[('appears to / seems to / indicates', 'below proven: the evidence po
              'On the figures available, most savings are held in cash.', 'statement')],
 g_mnemonic_cap='Four devices for four jobs. The fourth is the one that can be checked, which is why a reader trusts it more than the other three together.',
 g_mnemonic_note='Say each shape aloud with its example. Then take one confident claim and write it four ways, once with each device, and say which of the four you would sign your name to.',
-g_fig=F.contrast('HEDGING AND HESITATING',
+g_fig=('HEDGING AND HESITATING',
     'A HEDGE: ABOUT THE EVIDENCE',
     ['On the figures available, use of the application appears to be rising.',
      'Customers tend to withdraw at the end of the month.',

@@ -224,7 +224,7 @@ g_mnemonic=[('was + made / retained / tested', 'the passive: the action at the f
              'It is true that only four sessions exist; nevertheless the entries are unattributable.', 'escalladder')],
 g_mnemonic_cap='Four shapes: two passives and two concessions. The third one is where although is wrongly followed by but, in about half of all student answers.',
 g_mnemonic_note='Say each shape aloud with its example. Then take one finding and write it twice: once conceding nothing, once conceding everything true. The second is the one that gets an action agreed.',
-g_fig=F.contrast('TWO WAYS TO WRITE THE SAME FINDING',
+g_fig=('TWO WAYS TO WRITE THE SAME FINDING',
     'CONCEDING NOTHING',
     ['Entries were made under a shared login.',
      'The branch has not complied with the policy.',
