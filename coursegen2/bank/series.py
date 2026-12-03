@@ -93,6 +93,8 @@ CAST_LOOK = {
                           role='officer at a correspondent bank'),
  'Ms Rihab Ajami':   dict(skin='3', hair='black', style='tied',      tunic='sand',
                           glasses=True, role='supervisory inspection team leader'),
+ 'Mr Rateb Haddad':  dict(skin='4', hair='brown', style='short',     tunic='teal',
+                          role='financial journalist'),
 }
 # Nour Tannous is compliance: she appears from Book 2 on, not at the counter.
 CAST_BY_CODE = {
@@ -156,6 +158,8 @@ absorb absorbed arose blotter bucket buckets circular commentary currencies curr
 acceptance altered analysis attendance burden conclusive contest contested contesting contests corridor defensive dependency dependent deserve deserves inaccurate independent inspector insufficient interval intervals objections organisational qualification recurring rostered sensible vendor
 additional allotted amber automated conceal credibility criticism default director drifting emphasis expenditure impression integration objection obstructive opposed preference reassurance reflex resolution resolutions uptake variety
 decisive
+automatically deceive hostile hundredth identical insincere journalist patience provisional
+addition
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
