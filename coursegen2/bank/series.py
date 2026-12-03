@@ -167,6 +167,8 @@ accountant brackets deleted
 adverb adverbs appendix awkward bare caution clicks competent counterfoil fades inconsistent instructional keystroke obstacle persuasion persuasive rehearse seminar vigilance
 propped
 courier verdict
+adopted aid appendices breach cement census commissioning competitor competitors compressed covenant departs envisage flag fog foreclose governorate incorporation opposing recur substitute suspicious weaken
+autumn foreseeable tenor
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
