@@ -130,6 +130,7 @@ DOMAIN = DOMAIN + ' populate populates populated unpopulated mandatory deduct de
 DOMAIN = DOMAIN + ' authenticity authentic carriage chamber chambers commerce collection collections conference conferences court courts expire expires expired expiring extension extensions independence independent independently oral orally production productions reduction reductions reliance warehouse warehouses consequential concession concessions calendar calendars'
 DOMAIN = DOMAIN + ' honour honours honoured honouring dishonour invoice invoices invoiced joint jointly foresee foresees foreseen praise praises praised'
 DOMAIN = DOMAIN + ' acceptance acceptances bond bonds bondholder bondholders chronology chronologies commission commissions commissioned crop crops historical permissible impermissible scholar scholars seasonal execution executions pronoun pronouns critic critics brand brands'
+DOMAIN = DOMAIN + ' additional attribution attributable unattributable credentials electronic forge forges forged forgery module modules chapter chapters semicolon semicolons terminal terminals initial initials initialled hourly'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
