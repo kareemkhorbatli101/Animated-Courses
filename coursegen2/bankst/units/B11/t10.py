@@ -390,4 +390,19 @@ defects=['The first draft taught description and interpretation in the same stag
          'The closing move — what the figures do not show — was originally an extension '
          'note. Reviewers promoted it to a marking criterion after pilot teachers reported that it '
          'was the single change that most improved learners’ written reports.'],
+l1_traps=[
+ ('Transfers rose to eleven per cent last week.',
+  'Transfers rose by eleven per cent last week.',
+  'Arabic بنسبة and إلى sit close together and English keeps them far apart. By is the size of the step; to is where it landed. The commonest error in the unit.'),
+ ('The volume increased with eleven per cent.',
+  'The volume increased by eleven per cent.',
+  'Arabic بـ becomes with in the learner’s mouth. Increase, decrease, rise and fall all take by for the size of the change.'),
+ ('Complaints are more than the last month.',
+  'Complaints are higher than last month.',
+  'Two faults: the article English throws away in time phrases, and more where a figure wants higher. Numbers are higher and lower, not more and less.'),
+ ('This means that the service improved.',
+  'This may mean that the service improved.',
+  'Not a grammar fault but the fault this unit exists to correct. Arabic هذا يعني is used for both the measurement and the reading; English marks the reading, or it is heard as a claim.'),
+],
+
 )

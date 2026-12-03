@@ -364,4 +364,19 @@ defects=['The first draft taught six instruments including bank drafts and money
          'The first version of case 1 recommended a transfer outright. Every reviewer who had worked '
          'outside Damascus objected, and the case became two questions that have to be asked before '
          'any recommendation is possible.'],
+l1_traps=[
+ ('I have many moneys in the account.',
+  'I have a lot of money in the account.',
+  'Arabic أموال is a plural and English money is not. There is no moneys, and a lot of does the work of many here.'),
+ ('The funds is available tomorrow.',
+  'The funds are available tomorrow.',
+  'Funds is plural and has no singular in this sense. It takes are, always, which catches learners who have just learned that money takes is.'),
+ ('He paid by cash.',
+  'He paid in cash.',
+  'Arabic بالكاش gives by. English pays in cash and by card, and the two prepositions do not swap.'),
+ ('The customer did a payment of fifty.',
+  'The customer made a payment of fifty.',
+  'Arabic عمل دفعة maps onto do. English makes a payment, makes a transfer and makes a deposit. Do belongs to none of them.'),
+],
+
 )

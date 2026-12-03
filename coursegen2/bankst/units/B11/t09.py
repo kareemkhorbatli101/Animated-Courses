@@ -394,4 +394,19 @@ defects=['The first draft taught a four-move complaint routine without the apolo
          'Reading 3 originally gave only the forty-one letters. Reviewers added the sixty hours '
          'against eleven minutes, because the staff-time comparison is what persuades a branch '
          'manager, and nothing else in the unit does that job.'],
+l1_traps=[
+ ('Because of the system was down, we could not post it.',
+  'Because the system was down, we could not post it.',
+  'Arabic بسبب takes a whole clause after it. English because of takes a noun only: because of a system failure, or because the system was down.'),
+ ('Because he complained, so we escalated it.',
+  'Because he complained, we escalated it.',
+  'Arabic لأن … ف marks both halves. English marks one: because at the front, or so in the middle, never both.'),
+ ('The reason is because the warning was not sent.',
+  'The reason is that the warning was not sent.',
+  'Common in written Arabic and common in learner English. After the reason is, English wants that.'),
+ ('Since he is a customer from ten years, we waived it.',
+  'Since he has been a customer for ten years, we waived it.',
+  'Two faults in one clause: the Arabic present for a continuing state, and من for a length. Both are repaired by the tense this book taught in Unit 8.'),
+],
+
 )

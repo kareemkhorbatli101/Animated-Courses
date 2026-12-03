@@ -379,4 +379,19 @@ defects=['The first draft listed eleven desks. Field teachers cut them to eight 
          'Relative clauses were first taught from a rule box. It was replaced by the four-way figure '
          'after two reviewers pointed out that the resumed pronoun error survives rules and does not '
          'survive a picture.'],
+l1_traps=[
+ ('The officer who he opened the account.',
+  'The officer who opened the account.',
+  'Arabic الذي فتحه keeps the pronoun. In English the relative pronoun IS the subject, so the second pronoun is one word too many. The commonest error in the unit.'),
+ ('The branch which in it the account was opened.',
+  'The branch where the account was opened.',
+  'Arabic الذي فيه again leaves a pronoun behind. Teach where for places and in which for the written register.'),
+ ('The customer which signed the form.',
+  'The customer who signed the form.',
+  'Arabic uses الذي for people and things alike. English splits them: who for people, which or that for everything else.'),
+ ('The man his account is frozen.',
+  'The man whose account is frozen.',
+  'Arabic الرجل الذي حسابه مجمّد is built exactly this way. Whose does the work of both words and learners rarely reach for it unprompted.'),
+],
+
 )

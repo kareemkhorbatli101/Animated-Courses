@@ -381,4 +381,19 @@ defects=['The first draft explained limits as a safeguard against error and frau
          'officer reported it herself, and a course that punishes self-reporting teaches silence.',
          'The present perfect was first taught with a rule about unfinished time. It was replaced by '
          'the finished-time test, which learners can actually apply under pressure.'],
+l1_traps=[
+ ('I have obtained the extract yesterday.',
+  'I obtained the extract yesterday.',
+  'Arabic has one past tense and English has two. The test learners can apply under pressure: is a finished time named? Then the past simple.'),
+ ('Nobody has signed it since two days.',
+  'Nobody has signed it for two days.',
+  'Arabic من يومين gives since. Since takes the point it started from, for takes the length. Drill the pair alone before any sentence work.'),
+ ('He is working here since 2019.',
+  'He has worked here since 2019.',
+  'Arabic uses the present for something still going on. English reaches for the present perfect, which is exactly the tense this unit teaches.'),
+ ('The record has amended twice this morning.',
+  'The record has been amended twice this morning.',
+  'A passive inside a perfect, and the been goes missing every time. Say it as one sound: hasbeenamended.'),
+],
+
 )

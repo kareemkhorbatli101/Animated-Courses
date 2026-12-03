@@ -384,4 +384,19 @@ defects=['The first draft let one case resolve by proceeding with a note. Every 
          'teaches a learner that the bank’s obligation is something to be embarrassed about.',
          'The receptive term to escalate was replaced by a referral in this unit, because to escalate '
          'is a core term in Unit 9 and the line must not teach the same word twice as new.'],
+l1_traps=[
+ ('You must not to decide at the counter.',
+  'You must not decide at the counter.',
+  'Arabic يجب أن يقرّر pushes a to after the modal. No modal in English takes one: must decide, should record, need not ask.'),
+ ('The customer must not bring the extract today.',
+  'The customer need not bring the extract today.',
+  'Arabic لا يجب covers both forbidding and excusing. In English must not forbids and need not excuses, and the gap between them is the whole of part 4.'),
+ ('He hasn’t to sign today.',
+  'He does not have to sign today.',
+  'Have to behaves like an ordinary verb in the negative, so it needs does. Hasn’t to is not English anywhere.'),
+ ('It should to be escalated this morning.',
+  'It should be escalated this morning.',
+  'The same missing-modal rule in the passive, where learners hear a gap and fill it with to.'),
+],
+
 )

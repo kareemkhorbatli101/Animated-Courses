@@ -369,4 +369,19 @@ defects=['The first draft taught the trial balance as the proof that the books w
          'used in their jobs the same week.',
          'The suspense account replaced an earlier core term, the entry, which duplicated Unit 3. The '
          'substitution improved the unit: suspense is where the unit’s hardest case lives.'],
+l1_traps=[
+ ('A mistake was did in the posting.',
+  'A mistake was made in the posting.',
+  'Arabic عمل خطأ reaches for do. English makes a mistake, makes an entry and makes a correction.'),
+ ('The two sides must be equal to each other.',
+  'The two sides must balance.',
+  'Arabic متساويين is accurate and clumsy in English. One verb carries it: the ledger balances, or the two sides agree.'),
+ ('The entry is in the debit side.',
+  'The entry is on the debit side.',
+  'Arabic في covers both. English is on a side, on a page and on a line, and in a ledger and in an account.'),
+ ('The difference divides on nine.',
+  'The difference is divisible by nine.',
+  'Arabic يقبل القسمة على gives on. The test is one the learners will use at a till, so the phrase has to come out right under pressure.'),
+],
+
 )

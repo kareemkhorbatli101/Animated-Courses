@@ -83,7 +83,8 @@ for num in NUMS:
     # t01 had no 'marking' and the build died after the final verify had passed.
     REQ = ('aims', 'board', 'case_notes', 'cases_intro', 'core_route', 'defects',
            'difficulties', 'domain_notes', 'engagement', 'expansion', 'extension',
-           'figures', 'glossary', 'homework', 'marking', 'prepares', 'procedure',
+           'figures', 'glossary', 'homework', 'l1_traps', 'marking', 'prepares',
+           'procedure',
            'pronunciation', 'recycles', 'route_steps', 'sample_answers')
     gone = [k for k in REQ if not T.get(k)]
     print('U%d KEYS      %s' % (n, 'every key the builder indexes is present'

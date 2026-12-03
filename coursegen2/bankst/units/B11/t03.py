@@ -369,4 +369,19 @@ defects=['The first draft taught the bank’s debit and credit alongside the cus
          'The third case originally ended with the customer being told to ask better questions. Every '
          'reviewer objected, and the remedy became a habit of the staff rather than a duty of the '
          'customer.'],
+l1_traps=[
+ ('the balance of the running after that line',
+  'the running balance after that line',
+  'Arabic builds every modifier after the noun, with إضافة. English puts the short modifier in front and keeps only the long one behind. This is the whole grammar of the unit in one phrase.'),
+ ('the date of the value',
+  'the value date',
+  'An إضافة reversed. Two nouns together in English read right to left: the second is the thing, the first describes it.'),
+ ('This is the statement of the month of November.',
+  'This is the November statement.',
+  'Three of-phrases where English wants none. Make them say it the short way before they write it.'),
+ ('the number of the reference',
+  'the reference number',
+  'The same reversal, and it matters: the reference number is on every form the learner will ever fill in.'),
+],
+
 )

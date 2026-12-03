@@ -379,4 +379,19 @@ defects=['The first draft opened with the balance sheet. Field teachers moved it
          'The spread was first called the bank’s profit. It was changed to a difference between '
          'two rates, because learners who learn it as profit cannot later explain a bank with a wide '
          'spread and a loss.'],
+l1_traps=[
+ ('The cheque was cleared from the bank.',
+  'The cheque was cleared by the bank.',
+  'Arabic من قبل البنك puts a from in the learner’s mouth. The English passive names its agent with by, every time, and nothing else will do.'),
+ ('The money is deposit in the account.',
+  'The money is deposited in the account.',
+  'Arabic has no participle ending to carry over, so the -ed disappears after is and are. Drill the pair aloud: is deposited, are credited.'),
+ ('Is considered the deposit a loan.',
+  'The deposit is considered a loan.',
+  'Arabic puts the verb first. English puts the subject first in a statement, and a learner who starts with the verb has written a question.'),
+ ('The account was opened in the last week.',
+  'The account was opened last week.',
+  'Arabic الأسبوع الماضي carries its article and English throws it away. Last week, last month, last year: no the and no in.'),
+],
+
 )

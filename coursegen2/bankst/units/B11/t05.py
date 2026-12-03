@@ -398,4 +398,19 @@ defects=['The first draft compared arrangements and left the reader to infer a j
          'The deposit case first framed the customer as badly informed. Reviewers reframed the fault '
          'as the bank’s explanation, because the first version taught learners to locate errors '
          'in customers.'],
+l1_traps=[
+ ('If the cheque will bounce, the fee applies.',
+  'If the cheque bounces, the fee applies.',
+  'Arabic إذا takes the future comfortably. English never puts will in the if-clause, however clearly the sentence is about the future.'),
+ ('If the funds arrive, we will released them.',
+  'If the funds arrive, we will release them.',
+  'Will takes the bare verb. Learners who have drilled the past participle all week attach it here out of habit.'),
+ ('If he will not sign, we cannot proceed.',
+  'If he does not sign, we cannot proceed.',
+  'The same rule in the negative, where it is harder to hear. Does not, not will not.'),
+ ('If the account was frozen, the transfer will fail.',
+  'If the account is frozen, the transfer will fail.',
+  'Arabic إذا كان tempts a past tense into a sentence about now. A real present condition takes the present.'),
+],
+
 )
