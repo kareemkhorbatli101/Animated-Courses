@@ -113,7 +113,7 @@ documentary applicant issuing advising
 institution institutions counterparty counterparties questionnaire questionnaires
 inclusion unbanked
 """
-DOMAIN = DOMAIN + ' pensioner pensioners shopkeeper shopkeepers trader traders confirm confirmed procedure procedures process processes routed shift shifts handover float checklist'
+DOMAIN = DOMAIN + ' pensioner pensioners shopkeeper shopkeepers trader traders staff colleague colleagues actions aloud civil collocation collocations defend definition definitions difficulty document documents drills elderly enquiry enquiries file files negatives odd poles skip skipped confirm confirmed procedure procedures process processes routed shift shifts handover float checklist'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}

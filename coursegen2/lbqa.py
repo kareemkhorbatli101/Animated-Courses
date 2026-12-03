@@ -579,8 +579,10 @@ def main():
     books, line_casts = {}, collections.defaultdict(dict)
     for pkg in [p for p in PACKS if p in WANT]:
         for code in PACKS[pkg]['codes']:
-            if not os.path.isfile(os.path.join(HERE, pkg, 'units', code, 'u01.py')):
-                continue      # a book whose units are not written yet
+            d = os.path.join(HERE, pkg, 'units', code)
+            if not all(os.path.isfile(os.path.join(d, 'u%02d.py' % i))
+                       for i in range(1, 11)):
+                continue      # a book still being written: not yet a series
             books[(pkg, code)] = load(pkg, code)
     # Cast names per package, grouped by line, so a speaker can be traced to
     # the sibling book they actually belong to.
