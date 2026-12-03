@@ -124,6 +124,8 @@ DOMAIN = DOMAIN + ' abrupt abruptly maintenance'
 DOMAIN = DOMAIN + ' admission admissions attend attendance calculate calculated calculation calculations circulate circulated considerably distort distortion distortions grown instructive mass mislead misleading misled numerator numerators resist resistance trick tricks violent violently'
 DOMAIN = DOMAIN + ' clerk clerks chief memorandum memoranda solvent solvency mill mills grain'
 DOMAIN = DOMAIN + ' licence licences licensed licenses licensing penalise penalised penalty penalties parliament parliaments questionnaire questionnaires retention retain retained exemption exemptions closure closures deletion deletions destruction dependency dependencies depart departs departed oblige obliges obliged international internationally appeal appeals appealed infinitive infinitives agent agents fortnight redraft redrafted redrafting supervisory adopt adopts adopted adoption binding unaltered'
+DOMAIN = DOMAIN + ' waive waives waived waiving waiver waivers signatory signatories forbid forbids forbidden exceptional unobtainable noticeboard discretion discretions obligation obligations prohibition prohibitions permission permissions entitlement entitlements modality modal modals'
+DOMAIN = DOMAIN + ' circular circulars channel channels absolute absolutely'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
