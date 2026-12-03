@@ -95,6 +95,8 @@ CAST_LOOK = {
                           glasses=True, role='supervisory inspection team leader'),
  'Mr Rateb Haddad':  dict(skin='4', hair='brown', style='short',     tunic='teal',
                           role='financial journalist'),
+ 'Mr Wasim Qabbani': dict(skin='3', hair='grey',  style='short',     tunic='green',
+                          role='owner of a cement works, and a borrower'),
 }
 # Nour Tannous is compliance: she appears from Book 2 on, not at the counter.
 CAST_BY_CODE = {
