@@ -131,6 +131,7 @@ DOMAIN = DOMAIN + ' authenticity authentic carriage chamber chambers commerce co
 DOMAIN = DOMAIN + ' honour honours honoured honouring dishonour invoice invoices invoiced joint jointly foresee foresees foreseen praise praises praised'
 DOMAIN = DOMAIN + ' acceptance acceptances bond bonds bondholder bondholders chronology chronologies commission commissions commissioned crop crops historical permissible impermissible scholar scholars seasonal execution executions pronoun pronouns critic critics brand brands'
 DOMAIN = DOMAIN + ' additional attribution attributable unattributable credentials electronic forge forges forged forgery module modules chapter chapters semicolon semicolons terminal terminals initial initials initialled hourly'
+DOMAIN = DOMAIN + ' usage usages rural respondent respondents ministry ministries minister ministers deputy deputies governorate governorates informal formal minority minorities decimal decimals lag lags lagged span spans residential systematic systematically rank ranks ranked ranking proven caution cautious cautiously danger dangers similarity similarities stack stacks stacked stacking motion motions nominal consecutive instrument instruments'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
