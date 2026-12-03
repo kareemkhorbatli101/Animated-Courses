@@ -20,6 +20,7 @@ CAST = [
  ('Araxi Boghossian', 'branch operations officer'),
  ('Mazen Dib', 'branch manager'),
  ('Nour Tannous', 'head of compliance'),
+ ('Delal Osman', 'relationship officer'),
 ]
 
 BANK = 'Barada Bank'
@@ -82,7 +83,11 @@ CAST_LOOK = {
 }
 # Nour Tannous is compliance: she appears from Book 2 on, not at the counter.
 CAST_BY_CODE = {
- 'A22': [(n, r) for n, r in CAST if n != 'Nour Tannous'],
+ 'A22': [(n, r) for n, r in CAST
+         if n not in ('Nour Tannous', 'Delal Osman')],
+ # Book 2 is the officer's desk: Rana is still at the counter, and Delal
+ # Osman joins as the relationship officer whose file the book is about.
+ 'B12': [(n, r) for n, r in CAST if n != 'Rana Khoury'],
 }
 COVER_PEOPLE = ['Rana Khoury', 'Bassel Ayoub', 'Araxi Boghossian', 'Mazen Dib']
 
