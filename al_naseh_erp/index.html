@@ -22,8 +22,9 @@
   permission below is read live from the ERP, so what you see is what is there.</p>
 
   <div class="card">
-    <a class="featured" id="currencies" href="entity.html#/v16/public.currencies">Currencies &rarr;</a>
-    <span class="muted">a first look: the currencies the ERP knows, in Arabic and English</span>
+    <a class="featured" id="open" href="entity.html">العربية &rarr;</a>
+    <a class="featured" id="open_en" href="entity.html">English &rarr;</a>
+    <span class="muted">open the ERP: every entity in a tree, in Arabic or English, read as any of its users</span>
   </div>
 
   <div class="card">
@@ -31,10 +32,10 @@
     <dl class="facts" id="facts"><dt>status</dt><dd class="muted">asking the ERP &hellip;</dd></dl>
   </div>
 
-  <h2>Everything in version <span id="vname">v16</span></h2>
-  <p class="lede" style="margin-bottom:12px"><code>public</code> holds the model itself; each
-  <code>role_&hellip;</code> group is what that role sees. Pick a user on the next page to see it as them.</p>
-  <div class="schemas" id="schemas"></div>
+  <h2>Entities in version <span id="vname">&hellip;</span> <span class="muted" id="config"></span></h2>
+  <p class="lede" style="margin-bottom:12px">Every name below is declared in the ERP's own model,
+  in Arabic and English, beside the thing it names. An owner lists the entities it owns.</p>
+  <ul class="tree" id="tree"></ul>
 </div></main>
 <script type="module" src="main.js"></script>
 </body></html>

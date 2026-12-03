@@ -1,18 +1,20 @@
 // The ERP's main page on learnactively.com. It knows the tier's contract
 // (/api/1), never the ERP: the version, the facts and every entity listed come
 // from the tier. No storage keys, no course runtime.
+// v16.1: a version with names lists its entities by NAME, as a tree (an owner
+// holding what it owns); a version without names lists its relations.
 const API = window.ALNASEH_API + '/api/1';
 const $ = id => document.getElementById(id);
 const el = (tag, attrs = {}, ...kids) => {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) k === 'text' ? (e.textContent = v) : e.setAttribute(k, v);
-  e.append(...kids);
+  e.append(...kids.filter(k => k !== null && k !== undefined));
   return e;
 };
 async function get(path) {
   const r = await fetch(API + path);
   const body = await r.json();
-  if (!r.ok) throw new Error(body.error || r.statusText);
+  if (!r.ok) { const e = new Error(body.error || r.statusText); e.status = r.status; throw e; }
   return body;
 }
 const fact = (k, v, cls = '') => [el('dt', { text: k }), el('dd', { text: v, class: cls })];
@@ -31,13 +33,23 @@ try {
                                         a.outcome === 'applied' ? '' : 'bad')).flat());
   if (!v) throw new Error('no version database exists yet');
   $('vname').textContent = v.version;
-  $('currencies').href = `entity.html#/${v.version}/public.currencies`;
-  const ents = await get(`/${v.version}/entities`);
-  const groups = new Map();
-  for (const e of ents) (groups.get(e.schema) || groups.set(e.schema, []).get(e.schema)).push(e);
-  $('schemas').replaceChildren(...[...groups].map(([schema, list]) =>
-    el('section', {}, el('h3', { text: schema }), el('ul', {}, ...list.map(e =>
-      el('li', {}, el('a', { href: `entity.html#/${v.version}/${e.name}`, text: e.relation })))))));
+  $('open').href = `entity.html#/${v.version}?lang=ar`;
+  $('open_en').href = `entity.html#/${v.version}?lang=en`;
+  const P = await get(`/${v.version}/presentation`).catch(e => { if (e.status === 404) return null; throw e; });
+  if (P) {
+    $('config').textContent = `· ${P.name.en} (${P.configuration})`;
+    const tree = await get(`/${v.version}/tree`);
+    const item = n => el('li', {},
+      el('a', { href: `entity.html#/${v.version}/${n.entity}?lang=ar`, text: n.name.ar }),
+      el('span', { class: 'en', text: ' · ' }),
+      el('a', { href: `entity.html#/${v.version}/${n.entity}?lang=en`, class: 'en', text: n.name.en }),
+      n.children.length ? el('ul', {}, ...n.children.map(item)) : null);
+    $('tree').replaceChildren(...tree.branches[0].children.map(item));
+  } else {
+    const ents = await get(`/${v.version}/entities`);
+    $('tree').replaceChildren(...ents.map(e =>
+      el('li', {}, el('a', { href: `entity.html#/${v.version}/${e.name}`, text: e.name }))));
+  }
 } catch (e) {
   $('facts').replaceChildren(...fact('status', 'the ERP did not answer: ' + e.message, 'bad'));
 }

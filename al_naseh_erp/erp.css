@@ -35,18 +35,38 @@ h2{font-size:17px;margin:26px 0 10px}
 label{color:var(--muted);font-size:14px}
 select,input{padding:6px 9px;border-radius:7px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font:inherit;font-size:14px}
 
-/* the entity viewer (entity.js = the tier's own public/app.js, unchanged) */
-body.viewer main{display:grid;grid-template-columns:240px 1fr;height:calc(100vh - 56px)}
-body.viewer nav{border-right:1px solid var(--border);overflow:auto;padding:10px}
+/* the entity viewer (entity.js = the tier's own public/app.js, unchanged).
+   v16.1: Arabic first, so every side is a LOGICAL side (start/end), and the tree. */
+body.viewer main{display:grid;grid-template-columns:300px 1fr;height:calc(100vh - 56px)}
+body.viewer.nav-end main{grid-template-columns:1fr 300px} body.viewer.nav-end nav{order:2}
+body.viewer nav{border-inline-end:1px solid var(--border);overflow:auto;padding:10px}
 body.viewer nav input{width:100%;margin-bottom:6px}
 body.viewer nav ul{list-style:none;margin:0;padding:0}
-body.viewer nav a{display:block;padding:3px 8px;border-radius:5px;text-decoration:none;color:var(--text)}
-body.viewer nav li.on a{background:var(--surface2);color:var(--accent);font-weight:600}
+body.viewer nav ul ul{padding-inline-start:14px}
+body.viewer nav .node{display:flex;align-items:baseline;gap:4px;padding:3px 6px;border-radius:5px;cursor:pointer;user-select:none}
+body.viewer nav .node:hover{background:var(--surface2)}
+body.viewer nav .node.root{font-weight:650}
+body.viewer nav .node.on>.name{color:var(--accent);font-weight:600}
+body.viewer nav .twisty{width:1em;display:inline-block;color:var(--muted)}
+[dir=rtl] body.viewer nav .twisty{transform:scaleX(-1)}
+body.viewer nav .count{color:var(--muted);font-size:11px}
+body.viewer nav li.leaf a{display:block;padding:2px 6px;padding-inline-start:22px;border-radius:5px;text-decoration:none;color:var(--text)}
+body.viewer nav li.leaf.on a{background:var(--surface2);color:var(--accent);font-weight:600}
+body.viewer nav li>a{display:block;padding:3px 8px;border-radius:5px;text-decoration:none;color:var(--text)}
 body.viewer nav a.locked{color:var(--muted)}
-body.viewer nav a.locked::after{content:" \1F512";font-size:11px}
 body.viewer nav li.schema{margin:12px 0 2px;padding:0 8px;font-size:11px;font-weight:650;
   text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 body.viewer section{overflow:auto;padding:12px 18px}
+.ident{color:var(--muted);font:11px ui-monospace,Consolas,monospace;direction:ltr;unicode-bidi:isolate}
+th .ident{font-weight:normal}
+button#lang{padding:5px 12px;border-radius:7px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font:inherit;font-size:14px;cursor:pointer}
+td.num{text-align:end;font-variant-numeric:tabular-nums}
+#pager a{margin-inline:4px}
+.tree{list-style:none;margin:0;padding:0;columns:3 240px;column-gap:24px}
+.tree>li{break-inside:avoid;margin-bottom:6px}
+.tree ul{list-style:none;margin:2px 0 0;padding-inline-start:16px;font-size:14px}
+.tree a{text-decoration:none} .tree a:hover{text-decoration:underline}
+.tree .en{color:var(--muted);font-size:13px}
 #status{margin-bottom:6px} #status.bad{color:var(--bad)}
 #pager{margin-bottom:8px;color:var(--muted)}
 #instance{color:var(--muted);font-size:12px}
