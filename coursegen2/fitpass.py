@@ -9,7 +9,7 @@ this and every part ends flush with the foot of its page.
 
     python3 fitpass.py <docx> <recaps.json> <fit.json>
 """
-import json, os, subprocess, sys, tempfile
+import json, os, shutil, subprocess, sys, tempfile
 
 PAGE_H_PT = 841.89          # A4
 BOTTOM_MARGIN_PT = 56.7     # 1134 twips
@@ -95,7 +95,12 @@ def measure(docx, recaps):
         gap = PAGE_H_PT - BOTTOM_MARGIN_PT - b
         left[key] = max(0.0, gap)
         extra[key] = max(0.0, (gap - SAFETY_PT)) * U_PER_PT
-    return left, extra, n, pdf
+    # tmp goes back to the caller because pdf lives inside it; whoever
+    # finishes with the pdf removes the directory. Left behind, each one
+    # holds a whole book as PDF plus a LibreOffice profile, about 200 MB:
+    # a hundred and fifty of them had filled /tmp with 17 GB and were
+    # starving the builds that created them.
+    return left, extra, n, pdf, tmp
 
 
 def blank_pages(pdf):
@@ -113,6 +118,7 @@ def blank_pages(pdf):
         im = Image.open(os.path.join(tmp, f)).convert('L')
         if im.getextrema()[0] > 245:
             out.append(int(f.rsplit('-', 1)[1].split('.')[0]))
+    shutil.rmtree(tmp, ignore_errors=True)
     return out
 
 
@@ -122,7 +128,7 @@ def main():
         'verify' if '--verify' in sys.argv else 'add')
     recaps = json.load(open(rjson))
     prev = json.load(open(fjson)) if os.path.exists(fjson) else {}
-    left, extra, pages, pdf = measure(docx, recaps)
+    left, extra, pages, pdf, tmp = measure(docx, recaps)
     if mode == 'absolute':
         # Pass 0 measured the room each part leaves with no closing figure in
         # it at all, so the measurement IS the target, not an increment.
@@ -138,6 +144,7 @@ def main():
               open(fjson.replace('.json', '_left.json'), 'w'), indent=0, sort_keys=True)
     worst = sorted(left.items(), key=lambda kv: -kv[1])[:6]
     blanks = blank_pages(pdf)
+    shutil.rmtree(tmp, ignore_errors=True)
     print('pages %d   closing figures found %d/%d   worst white: %s'
           % (pages, len(left), len(recaps),
              ', '.join('%s %.0fpt' % (k, v) for k, v in worst) or 'none'))
