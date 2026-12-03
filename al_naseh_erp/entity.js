@@ -27,7 +27,10 @@ export const IMPLEMENTS = {
              'withheld', 'nothing_readable', 'retired',
              'rehearse', 'commit', 'cancel', 'editor_token', 'token_needed', 'accepted_rehearsed',
              'saved', 'refused', 'not_permitted', 'unmapped', 'confirm_delete', 'owned_rows_count',
-             'required', 'choose_row', 'add_owned', 'expand', 'no_owned_rows', 'frozen_row'],
+             'required', 'choose_row', 'add_owned', 'expand', 'no_owned_rows', 'frozen_row',
+             'run', 'subject', 'parameters', 'produced', 'run_id', 'operation_refused',
+             'operation_succeeded', 'choose_subject', 'no_eligible'],
+  process_pages: ['parameter_widget', 'result_link'],
 };
 
 const API = (window.ALNASEH_API || '') + '/api/1';
@@ -52,12 +55,12 @@ function state() {
   const [path, query] = location.hash.replace(/^#\/?/, '').split('?');
   const [version, entity] = path.split('/').map(decodeURIComponent);
   const q = new URLSearchParams(query || '');
-  return { version, entity, as: q.get('as') || '', lang: q.get('lang') || '',
+  return { version, entity, as: q.get('as') || '', lang: q.get('lang') || '', p: q.get('p') || '',
            tech: q.get('tech') || '', offset: Number(q.get('offset') || 0), do: q.get('do') || '' };
 }
 function hashOf(s) {
   const q = new URLSearchParams();
-  for (const k of ['as', 'lang', 'tech', 'do']) if (s[k]) q.set(k, s[k]);
+  for (const k of ['as', 'lang', 'tech', 'do', 'p']) if (s[k]) q.set(k, s[k]);
   if (s.offset) q.set('offset', s.offset);
   return '#/' + [s.version, s.entity].filter(Boolean).map(encodeURIComponent).join('/') +
          (q.toString() ? '?' + q : '');
@@ -148,7 +151,11 @@ function drawTree(s) {
       el('div', { class: 'node root', 'data-toggle': id },
          el('span', { class: 'twisty', text: expanded ? '▾' : '▸' }),
          el('span', { class: 'name', text: N(b.name, s) })));
-    if (expanded) li.append(el('ul', {}, ...b.children.map(n => entityNode(n, s))));
+    if (expanded) li.append(el('ul', {}, ...b.children.map(n => n.process
+      ? el('li', { class: 'leaf' + (s.p === n.process ? ' on' : ''), 'data-match': (N(n.name, s) + ' ' + n.process).toLowerCase() },
+          el('a', { href: hashOf({ ...s, entity: n.subject_entity, offset: 0, do: 'run', p: n.process }), text: N(n.name, s) },
+             techOn(s) ? el('span', { class: 'ident', text: ' ' + n.process }) : null))
+      : entityNode(n, s))));
     items.push(li);
   }
   $('entities').replaceChildren(...items);
@@ -209,12 +216,15 @@ async function drawGrid(s) {
           (choosing ? ' · ' + W('choose_row', s) : '')
         : `${d.entity}: ${d.total} rows${withheld.length ? ' · withheld from this user: ' +
           withheld.join(', ') : ''}${s.as ? ' · read as ' + s.as : ''}`);
-  const lead = !!(d.shortcuts || d.owns);
+  const lead = !!(d.shortcuts || d.owns || d.runs);
   const body = [];
   d.rows.forEach((r, i) => {
     const acts = [];
     if (d.owns) acts.push(el('button', { class: 'plus', title: W('expand', s), text: '+', type: 'button',
                                          onclick: ev => toggleOwned(ev.target, d, r, s) }));
+    for (const rn of (d.runs || [])[i] || [])            // a process on a row in its starting state
+      acts.push(el('button', { class: 'sc run', type: 'button', text: N(rn.name, s),
+                               onclick: () => openProcess(rn.process, Object.fromEntries(d.key.map(k => [k, r[k]])), s) }));
     for (const sc of (d.shortcuts || [])[i] || [])
       acts.push(el('button', { class: 'sc', type: 'button', text: shortcutName(sc, s),
                                onclick: () => sc === 'update' ? openForm('update', current.relation, d, r, s)
@@ -240,6 +250,7 @@ async function drawGrid(s) {
   if (s.offset + d.rows.length < d.total) pages.push(el('a', { href: '#', text: next, 'data-o': s.offset + PAGE }));
   $('pager').replaceChildren(...pages);
   if (s.do === 'add') openForm('add', relation, d, null, s);
+  if (s.do === 'run' && s.p) openProcess(s.p, {}, s);
 }
 function shortcutName(sc, s) {
   const r = P.blocks.row_shortcuts?.find(x => x.key === sc);
@@ -401,13 +412,16 @@ async function runWrite(mode, actions, box, s, done, retire) {
       if (r.committed) { box.textContent = W('saved', s); box.className = 'result ok'; setTimeout(done, 600); return; }
       box.className = 'result ok';
       box.replaceChildren(el('div', { text: W('accepted_rehearsed', s) }),
-        ...r.results.flatMap(x => x.rows.slice(0, 1).map(row => el('pre', { dir: 'ltr', text: JSON.stringify(row, null, 1) }))));
+        ...r.results.flatMap(x => x.action === 'run' && x.run_id
+          ? [el('div', { text: `${W('run_id', s)}: ${x.run_id} · ${W('produced', s)}: ${x.produced}` })]
+          : (x.rows || []).slice(0, 1).map(row => el('pre', { dir: 'ltr', text: JSON.stringify(row, null, 1) }))));
       return;
     }
     const f = r.refusal;
     box.className = 'result bad';
     const lines = [el('div', { text: W('refused', s) })];
     if (f.kind === 'privilege') lines.push(el('div', { text: W('not_permitted', s) }));
+    else if (f.kind === 'operation') lines.push(el('div', {}, el('b', { text: f.name[L] }), ': ', f.message[L] || ''));
     else if (f.kind === 'rule') lines.push(el('div', {}, el('b', { text: f.rule.name[L] }), ': ', f.rule.message[L] || ''));
     else lines.push(el('div', { text: W('unmapped', s) + (techOn(s) ? ' · ' + (f.constraint || f.sqlstate) : '') }));
     if (techOn(s)) lines.push(el('div', { class: 'ident', text: [f.constraint, f.raised_in, f.sqlstate].filter(Boolean).join(' · ') }));
@@ -429,6 +443,81 @@ async function refresh(s, ownerTr) {
   }
   if (s.do) return go({ ...s, do: '' });
   await drawGrid(s);
+}
+
+// ---------------------------------------------------------------- processes (v16.3)
+// The chooser is the tier's: the subject through its key, column by column, each list
+// narrowed by what is chosen before it and by the state the process starts from; then the
+// parameters, by their declared type (process_pages.parameter_widget).
+async function openProcess(code, chosen, s) {
+  const L = lang(s);
+  const dlg = el('dialog', { class: 'form' });
+  const body = el('div', {});
+  const result = el('div', { class: 'result' });
+  let ch = null;
+  const values = {};
+  const load = async () => {
+    const q = new URLSearchParams({ as: s.as, chosen: JSON.stringify(chosen) });
+    ch = await get(`/${s.version}/process/${encodeURIComponent(code)}?${q}`);
+    const parts = [el('h3', { text: N(ch.name, s) + ' · ' + N(ch.subject_name, s) }),
+                   el('div', { class: 'muted', text: W('choose_subject', s) + (ch.state ? ' (' + N(ch.state.name, s) + ')' : '') })];
+    let stop = false;
+    for (const seg of ch.segments) {
+      if (stop) break;
+      const sel = el('select', { name: seg.column }, el('option', { value: '', text: '—' }),
+        ...seg.options.map(o => el('option', { value: o, selected: String(o) === String(seg.chosen),
+          text: o + ((seg.titles || []).find(t => t.value === o)?.title ? ' · ' + seg.titles.find(t => t.value === o).title[L] : '') })));
+      sel.addEventListener('change', async () => {
+        const at = ch.segments.findIndex(x => x.column === seg.column);
+        for (const later of ch.segments.slice(at)) delete chosen[later.column];
+        if (sel.value) chosen[seg.column] = sel.value;
+        await load();
+      });
+      parts.push(el('label', { class: 'field' }, el('span', { text: seg.label ? seg.label[L] : seg.column }), sel));
+      if (!seg.options.length) parts.push(el('div', { class: 'muted', text: W('no_eligible', s) }));
+      if (seg.chosen === null || seg.chosen === undefined) stop = true;
+    }
+    if (ch.complete && ch.params.length) {
+      parts.push(el('h4', { text: W('parameters', s) }));
+      for (const pp of ch.params) {
+        if (pp.rows) {                    // a value per row of an entity (repeats_per): a grid
+          for (const row of pp.rows) {
+            const inp = el('input', { type: pp.value_type === 'number' ? 'text' : 'text', inputmode: 'decimal',
+                                      'data-param': pp.param_code, 'data-row': row.value, value: values[pp.param_code + '|' + row.value] ?? '' });
+            inp.addEventListener('input', () => { values[pp.param_code + '|' + row.value] = inp.value; });
+            parts.push(el('label', { class: 'field' }, el('span', { text: N(pp.name, s) + ' · ' + row.value + ' ' + row.title[L] }), inp));
+          }
+        } else if (pp.options) {
+          const sel = el('select', { 'data-param': pp.param_code }, el('option', { value: '', text: '—' }),
+            ...pp.options.map(o => el('option', { value: o.value, text: o.value + ' · ' + o.title[L] })));
+          sel.addEventListener('change', () => { values[pp.param_code + '|'] = sel.value; });
+          parts.push(el('label', { class: 'field' }, el('span', { text: N(pp.name, s) }), sel));
+        } else {
+          const inp = el('input', { type: pp.value_type === 'date' ? 'date' : 'text', 'data-param': pp.param_code });
+          inp.addEventListener('input', () => { values[pp.param_code + '|'] = inp.value; });
+          parts.push(el('label', { class: 'field' }, el('span', { text: N(pp.name, s) + (pp.required ? ' *' : '') }), inp));
+        }
+      }
+    }
+    body.replaceChildren(...parts);
+    for (const b of dlg.querySelectorAll('.buttons button.go')) b.disabled = !ch.complete || (b.dataset.mode === 'commit' && !token());
+  };
+  const act = mode => {
+    const params = Object.entries(values).filter(([, v]) => v !== '' && v !== null && v !== undefined)
+      .map(([k, v]) => { const [pc, rk] = k.split('|'); return { param_code: pc, row_key: rk || null, value: v }; });
+    return runWrite(mode, [{ action: 'run', process: code, subject: ch.subject, params }], result, s, () => {
+      dlg.close(); dlg.remove(); if (s.do) go({ ...s, do: '', p: '' }); else drawGrid(s);
+      if (ch.produces) say(`${W('operation_succeeded', s)} · ${W('produced', s)}: ${N(ch.produces_name, s)}`);
+    });
+  };
+  const rehearse = el('button', { type: 'button', class: 'primary go', 'data-mode': 'rehearse', text: W('rehearse', s), onclick: () => act('rehearse') });
+  const commit = el('button', { type: 'button', class: 'go', 'data-mode': 'commit', text: W('commit', s), onclick: () => act('commit') });
+  if (!token()) commit.title = W('token_needed', s);
+  dlg.append(body, result, el('div', { class: 'buttons' }, rehearse, commit,
+    el('button', { type: 'button', text: W('cancel', s), onclick: () => { dlg.close(); dlg.remove(); if (s.do) go({ ...s, do: '', p: '' }); } })));
+  document.body.append(dlg);
+  dlg.showModal();
+  try { await load(); } catch (e) { result.className = 'result bad'; result.textContent = e.message; }
 }
 
 // ---------------------------------------------------------------- a version without names
@@ -476,7 +565,7 @@ async function render() {
           applyFrame(s);
           return say(/^retired user/.test(e.message) ? W('retired', s) + ': ' + s.as : e.message, true);
         }
-        open.add('b:entities');
+        open.add('b:entities'); open.add('b:operations');
       }
       loaded = { version: s.version, as: s.as };
     }
