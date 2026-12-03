@@ -97,6 +97,9 @@ CAST_LOOK = {
  # who hold it up: somebody who audits compliance and somebody who rules on it.
  'Ms Sawsan Atassi':  dict(skin='3', hair='dark',  style='tied',  tunic='teal', glasses=True),
  'Dr Bashir Halabi':  dict(skin='4', hair='grey',  style='short', tunic='sand', glasses=True),
+ # Unit 7 is about a system seen from two ends, so it needs the person who
+ # runs the middle of it.
+ 'Mr Fuad Zahra':     dict(skin='3', hair='black', style='short', tunic='teal'),
 }
 COVER_PEOPLE = ['Yara Dalati', 'Omar Saqqal', 'Dr Rim Barakat', 'Delal Osman']
 
@@ -166,6 +169,8 @@ pedantry
 aside calibrated comfortably composite cosmetic cruder dilution dispersion diverge fiftieth impressively rebuke reducible rigour sensitive
 argumentative contestable drift obtuse upside
 borne brochure calculable chart contradiction converging creditor crude deception deplored deters domain glossary hollowed importance introduction obligor purified residue residues scandal sincerity steadiness surplus traditional victory
+coordinates corridors disbursing dormancy electronically finality flow geography grocer groceries grocery instant instantly interchange logistics machinery mile negotiation obstacle plentiful pretence prolonging proxy reality registry reliably representative superagents tariff tightened
+bleak cement overwhelmed pace rung superagent
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
