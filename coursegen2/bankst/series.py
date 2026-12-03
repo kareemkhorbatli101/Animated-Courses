@@ -84,6 +84,10 @@ CAST_LOOK = {
  # a branch. They are drawn the same way each time they appear.
  'Dr Hind Azzam':    dict(skin='3', hair='grey',  style='tied',  tunic='sand', glasses=True),
  'Mr Karam Deeb':    dict(skin='4', hair='black', style='short', tunic='grey'),
+ # Unit 2 needs the other side of the counter: people whose decisions about
+ # where to keep money are the subject of the whole book.
+ 'Mrs Suad Rifai':   dict(skin='3', hair='grey',  style='tied',  tunic='plum'),
+ 'Mr Ihsan Mardini': dict(skin='4', hair='grey',  style='short', tunic='sand'),
 }
 COVER_PEOPLE = ['Yara Dalati', 'Omar Saqqal', 'Dr Rim Barakat', 'Delal Osman']
 
@@ -144,6 +148,8 @@ DOMAIN = DOMAIN + ' ' + '''
 admissible association attractive blunt bluntest bluntness collateral collocation decorative delegation disguise drain drained economist elegance endeavour excess fiscal flourish gently governor governorship gradient impersonal inadmissible injects intervention irrational irritates legible legislature lever levers loosened maturity naive national obstacles operative opposing
 paraphrase paraphrased paraphrasing pleaded political precedence qualification readily reluctance risky statute stigma subsection subsidy substitutes tightening timidly wheat
 credibility
+accidental accountant adverse contested decisive demolish departure director expatriates fatal frozen inaccurate institutional legality median monetary narrate narrated neutral outflow panicked realistically reproach sentimental strain stupidity tins unglamorous vacuum withdrawal withdrawals
+catastrophically suppressed
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
