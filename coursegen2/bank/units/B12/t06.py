@@ -170,7 +170,19 @@ procedure=[
    'line from the class: most differences are born at stage three and '
    'prevented at stage two.',
    'Say the two numbers from that line out loud: one page, four minutes. '
-   'They are what the class will carry out of the room.'])
+   'They are what the class will carry out of the room.']),
+ ('8 · The cases (a second hour)',
+  ['Case 1, the page that was never sent, is where reading 3 pays off. '
+   'Have the class name which differences the page would have prevented '
+   'before they discuss anybody’s fault.',
+   'Case 2, the last day that had already passed, needs the waivable and '
+   'the unwaivable kept apart. If the class blurs them, stop and go back '
+   'to the square.',
+   'Case 3, the buyer who cannot be reached, is tier C and needs a '
+   'lesson. The work is a record and three timed attempts, which '
+   'learners under-rate until it is said plainly.',
+   'Marking: both wordings quoted, no opinion from the officer, and the '
+   'buyer named as the only person who may answer.'])
 ],
 glossary=[['the documentary credit', 'الاعتماد المستندي', 'A bank’s '
            'promise to pay against papers that match. Teach it by what '

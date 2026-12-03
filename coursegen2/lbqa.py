@@ -546,7 +546,11 @@ def rate_hit(blob):
 # An identifier in a live format invites somebody to try it.
 IBAN_RE = re.compile(r'\b[A-Z]{2}\d{2}[A-Z0-9]{10,}\b')
 BIC_RE = re.compile(r'\b[A-Z]{6}[A-Z0-9]{2}([A-Z0-9]{3})?\b')
-LONGNUM_RE = re.compile(r'\b\d[\d\s-]{11,}\b')
+# An account or card number is written on one line, as twelve or more
+# digits in groups separated by at most one space or hyphen. A run that
+# crosses a newline, or that is spaced out like a column of figures, is
+# a table of its own and not an identifier.
+LONGNUM_RE = re.compile(r'\b\d(?:[ \t-]?\d){11,}\b')
 # Language that would make a case resolve by getting round a control rather
 # than by escalating it. Where it appears decides how hard the finding is:
 # in prescriptive content (a case, a model answer, a checklist, a phrase

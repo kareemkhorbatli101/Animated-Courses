@@ -178,7 +178,19 @@ procedure=[
    'failed mostly stopped halfway.',
    'Case 1 goes home in writing. Cases 2 and 3 each need a lesson, and '
    'case 3 should be taught by somebody who has read their own bank’s '
-   'policy first.'])
+   'policy first.']),
+ ('8 · The cases (a second hour)',
+  ['Case 1, the concern you cannot prove, belongs in the main lesson and '
+   'takes fifteen minutes. The two figure sentences and the have-not- '
+   'decided sentence are the whole task.',
+   'Cases 2 and 3 each need their own lesson, and both should be run '
+   'with named role cards so that nobody is speaking as themselves.',
+   'Case 2, the signature that is one short, is the rule in its own '
+   'words and then a route. Case 3, when the concern is about the '
+   'decision itself, needs the written policy read beforehand.',
+   'Let anybody who wants to sit out of cases 2 and 3 do so without '
+   'being asked why. Marking: no I-sentences, no motives, a named reader '
+   'and a dated deadline.'])
 ],
 glossary=[['the concern', 'ملاحظة / تحفّظ', 'Something noticed that may '
            'be wrong and cannot be settled by you. Not an accusation and '

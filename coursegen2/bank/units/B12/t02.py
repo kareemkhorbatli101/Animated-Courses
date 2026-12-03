@@ -130,6 +130,17 @@ procedure=[
    'say that unit 9 is where that line becomes a sentence you can say out '
    'loud.',
    'Set homework and read the marking line with it.']),
+ ('8 · The cases (a second hour)',
+  ['Case 1, the shop that was sold twice, is quick and the discipline is '
+   'the whole lesson: record both dates and choose between neither.',
+   'Case 2, the salary that does not cover it, is where learners want to '
+   'explain the difference away. Stop the first explanation and ask for '
+   'the two figures instead.',
+   'Case 3, the referral that came back nine times, is tier C and worth '
+   'a full lesson. The comparison is the point: a view creates weeks, '
+   'and eighty words of fact close it in a day.',
+   'Marking: a learner who reports a difference without resolving it has '
+   'done the professional thing, even when it feels unfinished.'])
 ],
 glossary=[
  ['the source of funds', 'مصدر الأم'

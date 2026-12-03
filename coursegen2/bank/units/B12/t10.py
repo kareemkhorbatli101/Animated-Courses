@@ -174,7 +174,19 @@ procedure=[
    'Last thing, at the very end of the volume: tell the class what book 4 '
    'does — other banks, a board, and people outside the bank — and that '
    'everything in it assumes the four frames they learned today. Then '
-   'stop. Do not make a speech.'])
+   'stop. Do not make a speech.']),
+ ('8 · The cases (a second hour)',
+  ['The three cases are spread across the two lessons. Case 1, nearly '
+   'ready, belongs in the first lesson if you can fit it, because it '
+   'kills the phrase before the handover work starts.',
+   'Case 2, a morning of handovers, is the second lesson. Put the eight '
+   'faults on the board as a list and rank them by cost to the person '
+   'taking the file.',
+   'Case 3, a signature on work you have not read, is tier C and closes '
+   'the book. Give it the last twenty-five minutes and do not resolve it '
+   'for them.',
+   'Marking across all three: an outstanding item with a thing, a person '
+   'and a day, and a sign-off that covers only what was read.'])
 ],
 glossary=[['the summary', 'الملخص', 'The three things a reader has to '
            'know. Not a short version of everything.'],

@@ -172,7 +172,18 @@ procedure=[
    'would rather was not written — needs its own lesson and a teacher who '
    'is not in a hurry.',
    'Last thing, said as you hand back the reports: write about the work, '
-   'not the worker. Nobody in this unit is careless. The screen was.'])
+   'not the worker. Nobody in this unit is careless. The screen was.']),
+ ('8 · The cases (a second hour)',
+  ['Case 1, the entry that was already out, is about order of work: '
+   'recover, record, tell. Fifteen minutes, and the order is the mark.',
+   'Case 2, the near miss that makes a colleague look slow, is where the '
+   'write-about-the-work rule is practised. Give them silence to write '
+   'the four lines first.',
+   'Case 3, the report somebody would rather was not written, is tier C '
+   'and needs a lesson and a teacher who will not rush it. Ask what is '
+   'true in the objection before anything else.',
+   'Marking: times on every line, numbers in, no apology, and a fifth '
+   'line about the work.'])
 ],
 glossary=[['the near miss', 'الخطأ الذي أُوقف قبل وقوعه', 'Something that '
            'would have gone wrong and was caught first. Costs nothing and '

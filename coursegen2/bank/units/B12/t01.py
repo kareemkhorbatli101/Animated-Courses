@@ -135,6 +135,19 @@ procedure=[
    'say that unit 9 is about what you do when you notice.',
    'Set the homework out loud and read the marking line with it. Learners '
    'write better sighting lines when they know how the line is marked.']),
+ ('8 · The cases (a second hour)',
+  ['Case 1, the customer who asks why, is the one every learner needs '
+   'and it takes ten minutes. Run it in pairs with the frame on the '
+   'board and insist on one sentence and no apology.',
+   'Case 2, the copy without a stamp, is about the form and not about '
+   'the officer. Say that sentence before the discussion starts, or half '
+   'the class will spend the time defending somebody.',
+   'Case 3, the file that was complete and useless, is tier C and needs '
+   'twenty-five minutes of its own. The expensive gap is the question '
+   'nobody was asked to ask, and the class has to find it rather than be '
+   'told it.',
+   'Marking the cases: a learner who names the missing question and says '
+   'whose job it was to ask it has passed, whatever the English is like.'])
 ],
 glossary=[
  ['the file', 'الملف',

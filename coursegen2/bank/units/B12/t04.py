@@ -125,6 +125,17 @@ procedure=[
    'same day even when incomplete, and ask the room how many queries are '
    'waiting on a desk for a complete answer right now.',
    'Homework out loud, with the marking line.']),
+ ('8 · The cases (a second hour)',
+  ['Case 1, the customer who cannot answer, runs in fifteen minutes. The '
+   'discipline is reporting what he said and not improving it.',
+   'Case 2, the name that stops everything, is about copying from the '
+   'account record rather than from a bill. Have a bill and a record on '
+   'the desk if you can.',
+   'Case 3, the recall that was refused, is tier C and needs its own '
+   'lesson, because the three costs of amendment, recall and return all '
+   'come back in it.',
+   'Marking: the customer’s words reported, not tidied, and the deadline '
+   'sentence said with a day in it.'])
 ],
 glossary=[
  ['the query', 'الاستعلام',

@@ -171,7 +171,17 @@ procedure=[
    'Close with the one-page figure. Read it down and stop on the last '
    'line: you assess and the committee decides. Ask what an assessment '
    'written as a decision takes away. The answer is somebody else’s '
-   'job.'])
+   'job.']),
+ ('8 · The cases (a second hour)',
+  ['Case 1, the year that looks good, runs in fifteen minutes with the '
+   'four-year page still on the board.',
+   'Case 2, three instalments and a reason, is about attributing a '
+   'reason to the customer without letting it move a figure.',
+   'Case 3, the file that has to go up on Friday, is tier C and the best '
+   'twenty minutes in the volume. Give it a lesson and do not resolve it '
+   'for the class.',
+   'Marking: every figure with a direction on it, and a does-not-show '
+   'sentence written as a question in all three cases.'])
 ],
 glossary=[['the loan file', 'ملف القرض', 'Everything the bank holds about '
            'one loan. Written for a reader who has never met the '

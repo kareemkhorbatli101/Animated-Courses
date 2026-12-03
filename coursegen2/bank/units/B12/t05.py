@@ -163,7 +163,17 @@ procedure=[
    'Review 10.6 is the two-line holding reply under time: three minutes, '
    'no discussion, collect them in. Then the one-page figure, read down '
    'with books closed, and the last line said twice: a branch cannot '
-   'answer a telephone at nine.'])
+   'answer a telephone at nine.']),
+ ('8 · The cases (a second hour)',
+  ['Case 1, the reply that said nothing, is ten minutes and it is the '
+   'lesson in miniature. Read her five lines aloud yourself.',
+   'Case 2, the question nobody answered twice, separates the officer '
+   'from the template. Insist on the one-sentence fix to the template.',
+   'Case 3, the three days of silence, is tier C and the best lesson in '
+   'the unit. Make the class state her reasoning generously before they '
+   'criticise it.',
+   'Marking: the two-line holding reply with a date in it is the piece '
+   'of work to look for in all three cases.'])
 ],
 glossary=[['the reply', 'الرد', 'The written answer that closes a query. '
            'Teach it with the count in it: four questions, four lines.'],

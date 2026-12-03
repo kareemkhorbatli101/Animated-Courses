@@ -124,6 +124,17 @@ procedure=[
    'hand out blank slips: every learner writes the five lines of writing '
    '8.1 for an imaginary payment before they leave.',
    'Homework out loud, with the marking line.']),
+ ('8 · The cases (a second hour)',
+  ['Case 1, the transfer that arrived short, needs the two charges '
+   'located before anything is offered. Do not let the class move to the '
+   'apology.',
+   'Case 2, the payment nobody could find, is about a counter habit and '
+   'not a bad week. Ask for the habit in one sentence.',
+   'Case 3, the name that did not match, is tier C and takes a lesson. '
+   'The week is bought back at the counter, which is the sentence to end '
+   'on.',
+   'Marking: the reference first, both dates named, and the charge '
+   'located in one of the three places.'])
 ],
 glossary=[
  ['the beneficiary', 'المستفيد',
