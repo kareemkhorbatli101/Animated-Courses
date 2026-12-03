@@ -2,25 +2,37 @@
 // entity, column, name and user it shows comes from the tier, which got it from
 // the database (the catalogue, and since v16.1 the `meta` schema of names and
 // the configuration `simple_alnaseh`).
-// The address bar holds the state: #/<version>/<entity>?as=<user>&lang=ar|en&tech=1&offset=
+// The address bar holds the state:
+//   #/<version>/<entity>?as=<user>&lang=ar|en&tech=1&offset=&do=add|update|delete
 //
-// v16.1: a version with names gets the TREE (Entities, an owner holding what it
-// owns, a Show All leaf per entity), Arabic first and right to left, and no
-// identifier on screen unless technical names are switched on. A version without
-// names (the spike's v16) keeps the plain list of relations.
+// v16.1: a version with names gets the TREE (Entities, a Show All leaf per entity),
+// Arabic first and right to left, and no identifier on screen unless technical
+// names are switched on. A version without names (the spike's v16) keeps the plain
+// list of relations.
+// v16.2: Add, Update and Delete leaves, Update and Delete shortcuts on each row, an
+// owner's rows each open with a + onto the rows they own (by KIND: the tier says
+// which entities a row owns, the page never names one), forms built from what the
+// tier says each column is and what the user may write, rehearse and commit.
 
 // The configuration rows THIS PAGE implements (read_by 'page' in the
-// presentation sheet). prove_v16_1.py compares it with the sheet both ways.
+// presentation sheet). prove_v16_N.py compares it with the sheet both ways.
 export const IMPLEMENTS = {
-  settings: ['default_locale', 'page_size', 'empty_value', 'nav_side', 'technical_names'],
-  entity_nesting: ['owners_collapsed'],
+  settings: ['default_locale', 'page_size', 'empty_value', 'nav_side', 'technical_names',
+             'state_columns_on_forms'],
+  entity_nesting: ['owners_collapsed', 'owned_rows_under_owner_row'],
+  field_widgets: ['small_text', 'large_text', 'small_number', 'money_amount', 'exchange_rate',
+                  'date_and_time', 'bookean', 'date_only', 'reference'],
   ui_words: ['product', 'version', 'read_as', 'tier_login', 'filter', 'language_name',
              'technical_names', 'rows', 'of', 'previous', 'next', 'loading', 'choose',
-             'withheld', 'nothing_readable', 'retired'],
+             'withheld', 'nothing_readable', 'retired',
+             'rehearse', 'commit', 'cancel', 'editor_token', 'token_needed', 'accepted_rehearsed',
+             'saved', 'refused', 'not_permitted', 'unmapped', 'confirm_delete', 'owned_rows_count',
+             'required', 'choose_row', 'add_owned', 'expand', 'no_owned_rows', 'frozen_row'],
 };
 
 const API = (window.ALNASEH_API || '') + '/api/1';
 const $ = id => document.getElementById(id);
+const TOKEN_KEY = 'alnaseh_editor_token';      // session storage only: never a cookie, never the URL
 
 async function get(path) {
   const r = await fetch(API + path);
@@ -28,16 +40,24 @@ async function get(path) {
   if (!r.ok) { const e = new Error(body.error || r.statusText); e.status = r.status; throw e; }
   return body;
 }
+async function post(path, body, token) {
+  const h = { 'content-type': 'application/json' };
+  if (token) h['x-editor-token'] = token;
+  const r = await fetch(API + path, { method: 'POST', headers: h, body: JSON.stringify(body) });
+  const out = await r.json();
+  if (!r.ok) { const e = new Error(out.error || r.statusText); e.status = r.status; throw e; }
+  return out;
+}
 function state() {
   const [path, query] = location.hash.replace(/^#\/?/, '').split('?');
   const [version, entity] = path.split('/').map(decodeURIComponent);
   const q = new URLSearchParams(query || '');
   return { version, entity, as: q.get('as') || '', lang: q.get('lang') || '',
-           tech: q.get('tech') || '', offset: Number(q.get('offset') || 0) };
+           tech: q.get('tech') || '', offset: Number(q.get('offset') || 0), do: q.get('do') || '' };
 }
 function hashOf(s) {
   const q = new URLSearchParams();
-  for (const k of ['as', 'lang', 'tech']) if (s[k]) q.set(k, s[k]);
+  for (const k of ['as', 'lang', 'tech', 'do']) if (s[k]) q.set(k, s[k]);
   if (s.offset) q.set('offset', s.offset);
   return '#/' + [s.version, s.entity].filter(Boolean).map(encodeURIComponent).join('/') +
          (q.toString() ? '?' + q : '');
@@ -47,7 +67,8 @@ function el(tag, attrs = {}, ...kids) {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) {
     if (v === undefined || v === null || v === false) continue;
-    k === 'text' ? (e.textContent = v) : e.setAttribute(k, v === true ? '' : v);
+    if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+    else k === 'text' ? (e.textContent = v) : e.setAttribute(k, v === true ? '' : v);
   }
   for (const k of kids) if (k !== null && k !== undefined) e.append(k);
   return e;
@@ -67,6 +88,8 @@ const W = (word, s) => {      // a screen word in the page's language
   return r ? r['display_name_' + lang(s)] : word;
 };
 const N = (nm, s) => nm ? nm[lang(s)] : '';
+const writes = () => !!P && !!setting('write_mode');
+const token = () => sessionStorage.getItem(TOKEN_KEY) || '';
 
 function applyFrame(s) {
   const L = lang(s);
@@ -85,28 +108,33 @@ function applyFrame(s) {
   $('lang').hidden = false;
   $('tech').checked = techOn(s);
   $('techbox').hidden = false;
+  if ($('token')) {
+    $('tokenbox').hidden = !writes();
+    $('token').placeholder = W('editor_token', s);
+    $('token').value = token();
+  }
   document.title = W('product', s);
 }
 
 // ---------------------------------------------------------------- the tree
-function entityNode(n, s, depth) {
-  const isOwner = n.children.length > 0;
-  // entity_nesting.owners_collapsed: an owner starts closed; so does every entity
-  // node, except the path to the entity on screen
+function entityNode(n, s) {
   const id = 'e:' + n.entity;
   const expanded = open.has(id);
   const label = el('span', { class: 'name', text: N(n.name, s) },
                    techOn(s) ? el('span', { class: 'ident', text: ' ' + n.relation }) : null);
   const head = el('div', { class: 'node' + (s.entity === n.entity ? ' on' : ''), 'data-toggle': id },
                   el('span', { class: 'twisty', text: expanded ? '▾' : '▸' }), label,
-                  isOwner ? el('span', { class: 'count', text: ' ' + n.children.length }) : null);
+                  n.children.length ? el('span', { class: 'count', text: ' ' + n.children.length }) : null);
   const li = el('li', { 'data-match': (N(n.name, s) + ' ' + n.entity).toLowerCase() }, head);
   if (expanded) {
     const kids = el('ul', {});
-    for (const l of n.leaves)
-      kids.append(el('li', { class: 'leaf' + (s.entity === n.entity ? ' on' : '') },
-        el('a', { href: hashOf({ ...s, entity: n.entity, offset: 0 }), text: N(l.name, s) })));
-    for (const c of n.children) kids.append(entityNode(c, s, depth + 1));
+    for (const l of n.leaves) {
+      const doIt = l.leaf === 'show_all' ? '' : l.leaf;
+      const on = s.entity === n.entity && s.do === doIt;
+      kids.append(el('li', { class: 'leaf' + (on ? ' on' : '') },
+        el('a', { href: hashOf({ ...s, entity: n.entity, offset: 0, do: doIt }), text: N(l.name, s) })));
+    }
+    for (const c of n.children) kids.append(entityNode(c, s));
     li.append(kids);
   }
   return li;
@@ -120,7 +148,7 @@ function drawTree(s) {
       el('div', { class: 'node root', 'data-toggle': id },
          el('span', { class: 'twisty', text: expanded ? '▾' : '▸' }),
          el('span', { class: 'name', text: N(b.name, s) })));
-    if (expanded) li.append(el('ul', {}, ...b.children.map(n => entityNode(n, s, 1))));
+    if (expanded) li.append(el('ul', {}, ...b.children.map(n => entityNode(n, s))));
     items.push(li);
   }
   $('entities').replaceChildren(...items);
@@ -145,7 +173,21 @@ function applyFilter() {
     li.hidden = !!f && !li.dataset.match.includes(f) && !li.querySelector(`li[data-match*="${CSS.escape(f)}"]`);
 }
 
+// ---------------------------------------------------------------- cells
+const numType = t => /^(numeric|integer|smallint|bigint|real|double)/.test(t || '');
+function cellText(v, s) {
+  const EMPTY = P ? setting('empty_value') : '—';
+  return v === null || v === undefined ? EMPTY : typeof v === 'object' ? JSON.stringify(v) : String(v);
+}
+function headRow(cols, s, lead) {
+  const tech = techOn(s), L = lang(s);
+  return el('tr', {}, ...(lead ? [el('th', { class: 'act' })] : []),
+    ...cols.map(c => el('th', { title: c.name + ' · ' + c.type }, c.label ? c.label[L] : c.name,
+      tech && c.label ? el('div', { class: 'ident', text: c.name }) : null)));
+}
+
 // ---------------------------------------------------------------- the grid
+let current = null;           // the rows on screen: { d, relation, s }
 async function drawGrid(s) {
   const found = P ? findNode(s.entity) : null;
   const relation = found ? found.path[found.path.length - 1].relation : s.entity;
@@ -156,32 +198,237 @@ async function drawGrid(s) {
   if (s.as) q.set('as', s.as);
   q.set('limit', PAGE); q.set('offset', s.offset);
   const d = await get(`/${s.version}/entities/${encodeURIComponent(relation)}?${q}`);
+  current = { d, relation, s };
   const tech = techOn(s), L = lang(s);
-  const EMPTY = P ? setting('empty_value') : '—';
-  const colName = c => c.label ? c.label[L] : c.name;
   const withheld = (d.withheld || d.withheld_columns.map(n => ({ name: n }))).map(w =>
     w.label ? w.label[L] + (tech ? ' (' + w.name + ')' : '') : w.name);
   const title = d.name ? d.name[L] + (tech ? ' · ' + relation : '') : d.entity;
+  const choosing = s.do === 'update' || s.do === 'delete';
   say(P ? `${title}: ${d.total} ${W('rows', s)}${withheld.length ? ' · ' + W('withheld', s) + ': ' +
-          withheld.join('، ') : ''}${s.as ? ' · ' + W('read_as', s) + ' ' + s.as : ''}`
+          withheld.join('، ') : ''}${s.as ? ' · ' + W('read_as', s) + ' ' + s.as : ''}` +
+          (choosing ? ' · ' + W('choose_row', s) : '')
         : `${d.entity}: ${d.total} rows${withheld.length ? ' · withheld from this user: ' +
           withheld.join(', ') : ''}${s.as ? ' · read as ' + s.as : ''}`);
-  const head = el('tr', {}, ...d.columns.map(c => el('th', { title: c.name + ' · ' + c.type },
-    colName(c), tech && c.label ? el('div', { class: 'ident', text: c.name }) : null)));
-  const num = c => /^(numeric|integer|smallint|bigint|real|double)/.test(c.type);
-  const body = d.rows.map((r, i) => el('tr', { title: d.titles ? d.titles[i][L] : null },
-    ...d.columns.map(c => {
-      const v = r[c.name];
-      return el('td', { dir: 'auto', class: (v === null ? 'null ' : '') + (num(c) ? 'num' : ''),
-                        text: v === null ? EMPTY : typeof v === 'object' ? JSON.stringify(v) : String(v) });
-    })));
-  $('grid').replaceChildren(el('table', {}, el('thead', {}, head), el('tbody', {}, ...body)));
+  const lead = !!(d.shortcuts || d.owns);
+  const body = [];
+  d.rows.forEach((r, i) => {
+    const acts = [];
+    if (d.owns) acts.push(el('button', { class: 'plus', title: W('expand', s), text: '+', type: 'button',
+                                         onclick: ev => toggleOwned(ev.target, d, r, s) }));
+    for (const sc of (d.shortcuts || [])[i] || [])
+      acts.push(el('button', { class: 'sc', type: 'button', text: shortcutName(sc, s),
+                               onclick: () => sc === 'update' ? openForm('update', current.relation, d, r, s)
+                                                              : confirmDelete(current.relation, d, r, s) }));
+    if (d.frozen && d.frozen[i] && (d.can?.can_update || d.can?.can_delete))
+      acts.push(el('span', { class: 'frozen', title: W('frozen_row', s), text: '❄' }));
+    const tr = el('tr', { title: d.titles ? d.titles[i][L] : null, class: choosing ? 'pick' : null },
+      ...(lead ? [el('td', { class: 'act' }, ...acts)] : []),
+      ...d.columns.map(c => el('td', { dir: 'auto', class: (r[c.name] === null ? 'null ' : '') + (numType(c.type) ? 'num' : ''),
+                                         text: cellText(r[c.name], s) })));
+    if (choosing) tr.addEventListener('click', ev => {
+      if (ev.target.closest('button')) return;
+      if (d.frozen && d.frozen[i]) return say(W('frozen_row', s), true);
+      s.do === 'update' ? openForm('update', current.relation, d, r, s) : confirmDelete(current.relation, d, r, s);
+    });
+    body.push(tr);
+  });
+  $('grid').replaceChildren(el('table', {}, el('thead', {}, headRow(d.columns, s, lead)), el('tbody', {}, ...body)));
   const pages = [];
   const prev = P ? W('previous', s) : '‹ previous', next = P ? W('next', s) : 'next ›';
   if (s.offset > 0) pages.push(el('a', { href: '#', text: prev, 'data-o': Math.max(s.offset - PAGE, 0) }));
   pages.push(el('span', { text: ` ${d.total ? s.offset + 1 : 0}–${s.offset + d.rows.length} ${P ? W('of', s) : 'of'} ${d.total} ` }));
   if (s.offset + d.rows.length < d.total) pages.push(el('a', { href: '#', text: next, 'data-o': s.offset + PAGE }));
   $('pager').replaceChildren(...pages);
+  if (s.do === 'add') openForm('add', relation, d, null, s);
+}
+function shortcutName(sc, s) {
+  const r = P.blocks.row_shortcuts?.find(x => x.key === sc);
+  return r ? r['display_name_' + lang(s)] : sc;
+}
+
+// the + : the rows an owner's row owns, beneath it, each owned entity's ordered by key
+async function toggleOwned(btn, d, r, s) {
+  const tr = btn.closest('tr');
+  if (tr.nextSibling && tr.nextSibling.classList?.contains('owned')) {
+    tr.nextSibling.remove(); btn.textContent = '+'; return;
+  }
+  btn.textContent = '−';
+  const key = d.key.map(k => r[k]);
+  const q = new URLSearchParams({ key: JSON.stringify(key) });
+  if (s.as) q.set('as', s.as);
+  const o = await get(`/${s.version}/owned/${encodeURIComponent(current.relation)}?${q}`);
+  const span = tr.children.length;
+  const parts = [];
+  for (const x of o.owned) {
+    const L = lang(s);
+    const rows = x.rows.map((rr, i) => el('tr', { title: x.titles ? x.titles[i][L] : null },
+      el('td', { class: 'act' }, ...(x.shortcuts[i] || []).map(sc => el('button', { class: 'sc', type: 'button',
+        text: shortcutName(sc, s), onclick: () => sc === 'update' ? openForm('update', x.relation, x, rr, s, tr)
+                                                                   : confirmDelete(x.relation, x, rr, s, tr) }))),
+      ...x.columns.map(c => el('td', { dir: 'auto', class: (rr[c.name] === null ? 'null ' : '') + (numType(c.type) ? 'num' : ''),
+                                       text: cellText(rr[c.name], s) }))));
+    const add = x.can.can_insert ? el('button', { class: 'sc', type: 'button', text: W('add_owned', s) + ' · ' + N(x.name, s),
+      onclick: () => openForm('add', x.relation, x, Object.fromEntries(d.key.map(k => [k, r[k]])), s, tr, true) }) : null;
+    parts.push(el('div', { class: 'ownedblock' },
+      el('div', { class: 'ownedhead' }, el('b', { text: N(x.name, s) }), ' ',
+         el('span', { class: 'count', text: x.total ? `${x.total} ${W('rows', s)}` : W('no_owned_rows', s) }), ' ', add),
+      x.total ? el('table', {}, el('thead', {}, headRow(x.columns, s, true)), el('tbody', {}, ...rows)) : null));
+  }
+  tr.after(el('tr', { class: 'owned' }, el('td', { colspan: span }, ...parts)));
+}
+
+// ---------------------------------------------------------------- forms
+function widgetOf(f) {
+  if (f?.references) return 'list_from_target_view';
+  const r = P.blocks.field_widgets?.find(x => x.key === f?.model_type);
+  return r ? r.widget : 'text';
+}
+async function optionsFor(target, attr, s) {
+  const f = findNode(target);
+  if (!f) return null;                          // the user may not read the target: type it
+  const n = f.path[f.path.length - 1];
+  const q = new URLSearchParams({ limit: setting('max_page_size') || 1000 });
+  if (s.as) q.set('as', s.as);
+  try {
+    const d = await get(`/${s.version}/entities/${encodeURIComponent(n.relation)}?${q}`);
+    const col = d.columns.some(c => c.name === attr) ? attr : d.key[d.key.length - 1];
+    const seen = new Set();
+    return d.rows.map((r, i) => ({ value: r[col], label: (d.titles ? d.titles[i][lang(s)] : '') }))
+      .filter(o => o.value !== null && !seen.has(o.value) && seen.add(o.value));
+  } catch { return null; }
+}
+async function openForm(kind, relation, d, row, s, ownerTr, prefill) {
+  const L = lang(s);
+  const form = d.form;
+  if (!form) return;
+  const allowed = new Set(kind === 'add' ? form.insert : form.update);
+  const stateOnly = setting('state_columns_on_forms') === 'process_only';
+  const fields = [];
+  const cols = d.columns.filter(c => allowed.has(c.name) || (kind === 'update' && form.fields[c.name]?.is_key))
+    // settings.state_columns_on_forms = process_only: a declared state changes through a
+    // process (16.3); a new row starts in its initial state, which the database supplies
+    .filter(c => !(stateOnly && form.state_columns.includes(c.name)));
+  for (const c of cols) {
+    const f = form.fields[c.name] || {};
+    const keyRO = kind === 'update' && f.is_key;
+    const fixed = prefill && row && c.name in row;        // the owner's key, for an owned row
+    const v = row && c.name in row ? row[c.name] : null;
+    const wid = widgetOf(f);
+    let input;
+    if (wid === 'checkbox') input = el('input', { type: 'checkbox', name: c.name, checked: v === true || v === 'true' || (kind === 'add' && String(f.default).toLowerCase() === 'true') });
+    else if (wid === 'textarea') input = el('textarea', { name: c.name, rows: 3 }, v ?? '');
+    else if (wid === 'list_from_target_view' && !keyRO && !fixed) {
+      input = el('select', { name: c.name }, el('option', { value: '', text: '—' }));
+      optionsFor(f.references, c.name, s).then(opts => {
+        if (!opts) { const t = el('input', { type: 'text', name: c.name, value: v ?? '' }); input.replaceWith(t); return; }
+        input.append(...opts.map(o => el('option', { value: o.value, text: o.value + (o.label && o.label !== String(o.value) ? ' · ' + o.label : ''),
+                                                     selected: String(o.value) === String(v) })));
+      });
+    } else {
+      const type = { integer: 'number', decimal: 'text', date: 'date', datetime: 'datetime-local' }[wid] || 'text';
+      input = el('input', { type, name: c.name, value: v ?? '', step: type === 'number' ? '1' : null,
+                            inputmode: wid === 'decimal' ? 'decimal' : null });
+    }
+    if (keyRO || fixed) input.setAttribute('disabled', '');
+    const req = f.required && !f.default;
+    fields.push(el('label', { class: 'field' },
+      el('span', {}, c.label ? c.label[L] : c.name, req ? el('em', { text: ' *', title: W('required', s) }) : null,
+         techOn(s) ? el('span', { class: 'ident', text: ' ' + c.name }) : null),
+      input));
+  }
+  const result = el('div', { class: 'result' });
+  const dlg = el('dialog', { class: 'form' },
+    el('h3', { text: (kind === 'add' ? W('add_owned', s) : shortcutName('update', s)) + ' · ' + N(d.name, s) }),
+    el('form', { method: 'dialog' }, ...fields), result);
+  const collect = () => {
+    const values = {};
+    for (const inp of dlg.querySelectorAll('[name]')) {
+      if (inp.disabled) continue;
+      const v = inp.type === 'checkbox' ? inp.checked : inp.value === '' ? null : inp.value;
+      if (kind === 'add' && v === null) continue;          // let the database supply its default
+      values[inp.name] = v;
+    }
+    if (kind === 'add' && prefill && row) Object.assign(values, row);
+    return values;
+  };
+  const act = mode => {
+    const values = collect();
+    const a = kind === 'add' ? { action: 'insert', relation, values }
+                             : { action: 'update', relation, key: Object.fromEntries(d.key.map(k => [k, row[k]])), values };
+    return runWrite(mode, [a], result, s, () => { dlg.close(); dlg.remove(); refresh(s, ownerTr); });
+  };
+  dlg.append(buttons(s, act, () => { dlg.close(); dlg.remove(); if (s.do) go({ ...s, do: '' }); }));
+  document.body.append(dlg);
+  dlg.showModal();
+}
+async function confirmDelete(relation, d, row, s, ownerTr) {
+  const L = lang(s);
+  const result = el('div', { class: 'result' });
+  const title = d.titles ? d.titles[d.rows.indexOf(row)]?.[L] : d.key.map(k => row[k]).join(' · ');
+  let owned = 0;
+  if (d.owns) {
+    const q = new URLSearchParams({ key: JSON.stringify(d.key.map(k => row[k])) });
+    if (s.as) q.set('as', s.as);
+    try { owned = (await get(`/${s.version}/owned/${encodeURIComponent(relation)}?${q}`)).owned.reduce((n, x) => n + x.total, 0); }
+    catch { owned = 0; }
+  }
+  const dlg = el('dialog', { class: 'form' },
+    el('h3', { text: W('confirm_delete', s) }),
+    el('p', { text: N(d.name, s) + ': ' + title }),
+    owned ? el('p', { text: `${owned} ${W('owned_rows_count', s)}` }) : null, result);
+  const key = Object.fromEntries(d.key.map(k => [k, row[k]]));
+  const act = mode => runWrite(mode, [{ action: 'delete', relation, key }], result, s,
+                              () => { dlg.close(); dlg.remove(); refresh(s, ownerTr); },
+                              { relation, key });
+  dlg.append(buttons(s, act, () => { dlg.close(); dlg.remove(); if (s.do) go({ ...s, do: '' }); }));
+  document.body.append(dlg);
+  dlg.showModal();
+}
+function buttons(s, act, cancel) {
+  const commit = el('button', { type: 'button', text: W('commit', s), onclick: () => act('commit') });
+  if (!token()) { commit.disabled = true; commit.title = W('token_needed', s); }
+  return el('div', { class: 'buttons' },
+    el('button', { type: 'button', class: 'primary', text: W('rehearse', s), onclick: () => act('rehearse') }),
+    commit, el('button', { type: 'button', text: W('cancel', s), onclick: cancel }));
+}
+async function runWrite(mode, actions, box, s, done, retire) {
+  const L = lang(s);
+  box.className = 'result';
+  box.textContent = W('loading', s);
+  try {
+    const r = await post(`/${s.version}/write`, { as: s.as, mode, actions }, mode === 'commit' ? token() : '');
+    if (r.outcome === 'accepted') {
+      if (r.committed) { box.textContent = W('saved', s); box.className = 'result ok'; setTimeout(done, 600); return; }
+      box.className = 'result ok';
+      box.replaceChildren(el('div', { text: W('accepted_rehearsed', s) }),
+        ...r.results.flatMap(x => x.rows.slice(0, 1).map(row => el('pre', { dir: 'ltr', text: JSON.stringify(row, null, 1) }))));
+      return;
+    }
+    const f = r.refusal;
+    box.className = 'result bad';
+    const lines = [el('div', { text: W('refused', s) })];
+    if (f.kind === 'privilege') lines.push(el('div', { text: W('not_permitted', s) }));
+    else if (f.kind === 'rule') lines.push(el('div', {}, el('b', { text: f.rule.name[L] }), ': ', f.rule.message[L] || ''));
+    else lines.push(el('div', { text: W('unmapped', s) + (techOn(s) ? ' · ' + (f.constraint || f.sqlstate) : '') }));
+    if (techOn(s)) lines.push(el('div', { class: 'ident', text: [f.constraint, f.raised_in, f.sqlstate].filter(Boolean).join(' · ') }));
+    if (r.retire_instead && retire) lines.push(el('button', { type: 'button', text: shortcutName('retire_instead', s),
+      onclick: () => runWrite(mode, [{ action: 'update', relation: retire.relation, key: retire.key, values: { is_active: false } }], box, s, done) }));
+    box.replaceChildren(...lines);
+  } catch (e) {
+    box.className = 'result bad';
+    box.textContent = e.status === 403 && mode === 'commit' ? W('token_needed', s) : e.message;
+  }
+}
+async function refresh(s, ownerTr) {
+  if (ownerTr) {                                // reopen the + it was made under
+    const btn = ownerTr.querySelector('button.plus');
+    if (ownerTr.nextSibling?.classList?.contains('owned')) ownerTr.nextSibling.remove();
+    if (btn) { const d = current.d; const i = [...ownerTr.parentNode.children].filter(x => !x.classList.contains('owned')).indexOf(ownerTr);
+               await toggleOwned(btn, d, d.rows[i], s); }
+    return;
+  }
+  if (s.do) return go({ ...s, do: '' });
+  await drawGrid(s);
 }
 
 // ---------------------------------------------------------------- a version without names
@@ -236,6 +483,12 @@ async function render() {
     applyFrame(s);
     // old links named a relation (public.currencies); with names, the entity is enough
     if (P && s.entity && s.entity.includes('.')) return go({ ...s, entity: s.entity.split('.').pop() });
+    if (P && s.entity && !findNode(s.entity)) {
+      // an owned entity is not a node of the tree (v16.2): its rows open under its owner's
+      for (const b of tree.branches) { const hit = (function find(ns) { for (const n of ns) {
+        if ((n.owns || []).some(o => o.entity === s.entity)) return n; const r = find(n.children); if (r) return r; } })(b.children);
+        if (hit) return go({ ...s, entity: hit.entity, do: '' }); }
+    }
     if (P && s.entity) { const f = findNode(s.entity); if (f) { open.add('b:' + f.branch.branch);
       for (const n of f.path) open.add('e:' + n.entity); } }
     if (P) drawTree(s); else await drawPlainList(s);
@@ -257,9 +510,12 @@ $('pager').addEventListener('click', e => {
   e.preventDefault(); go({ ...state(), offset: Number(e.target.dataset.o) });
 });
 $('version').addEventListener('change', () => go({ version: $('version').value, lang: state().lang }));
-$('as').addEventListener('change', () => go({ ...state(), as: $('as').value, offset: 0 }));
+$('as').addEventListener('change', () => go({ ...state(), as: $('as').value, offset: 0, do: '' }));
 $('lang').addEventListener('click', () => go({ ...state(), lang: lang(state()) === 'ar' ? 'en' : 'ar' }));
 $('tech').addEventListener('change', () => go({ ...state(), tech: $('tech').checked ? '1' : '0' }));
 $('filter').addEventListener('input', applyFilter);
+if ($('token')) $('token').addEventListener('change', () => {
+  $('token').value ? sessionStorage.setItem(TOKEN_KEY, $('token').value) : sessionStorage.removeItem(TOKEN_KEY);
+});
 addEventListener('hashchange', render);
 render();

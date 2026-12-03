@@ -43,7 +43,10 @@ try {
       el('a', { href: `entity.html#/${v.version}/${n.entity}?lang=ar`, text: n.name.ar }),
       el('span', { class: 'en', text: ' · ' }),
       el('a', { href: `entity.html#/${v.version}/${n.entity}?lang=en`, class: 'en', text: n.name.en }),
-      n.children.length ? el('ul', {}, ...n.children.map(item)) : null);
+      n.children.length ? el('ul', {}, ...n.children.map(item)) : null,
+      // v16.2: an owned entity opens with + under each row of its owner
+      (n.owns || []).length ? el('ul', {}, ...n.owns.map(o => el('li', { class: 'en' },
+        o.name.ar + ' · ' + o.name.en + '  (+)'))) : null);
     $('tree').replaceChildren(...tree.branches[0].children.map(item));
   } else {
     const ents = await get(`/${v.version}/entities`);

@@ -74,3 +74,26 @@ table{border-collapse:collapse;font-size:13px}
 th,td{border:1px solid var(--border);padding:5px 9px;text-align:start;white-space:nowrap}
 th{position:sticky;top:0;background:var(--surface)}
 td.null{color:var(--muted)}
+
+/* v16.2: row actions, the + onto owned rows, the forms */
+th.act,td.act{white-space:nowrap;width:1%}
+td.act button{font-size:12px;padding:2px 8px;margin-inline-end:3px;cursor:pointer;border-radius:5px;border:1px solid var(--border);background:var(--surface2);color:var(--text)}
+td.act button.plus{font-weight:700;min-width:2.2em;color:var(--accent)}
+td.act .frozen{color:var(--muted);font-size:12px}
+tr.pick{cursor:pointer} tr.pick:hover td{background:var(--surface2)}
+tr.owned>td{background:var(--surface);padding:8px 12px;padding-inline-start:38px}
+.ownedblock{margin:4px 0 10px} .ownedhead{margin-bottom:4px}
+.ownedhead button{font-size:12px;margin-inline-start:8px;border-radius:5px;border:1px solid var(--border);background:var(--surface2);color:var(--text);cursor:pointer}
+dialog.form{min-width:440px;max-width:780px;max-height:85vh;overflow:auto;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:12px}
+dialog.form::backdrop{background:#0008}
+dialog.form h3{margin:0 0 10px;font-size:17px}
+dialog.form .field{display:grid;grid-template-columns:210px 1fr;gap:8px;align-items:center;margin:6px 0}
+dialog.form .field em{color:var(--bad);font-style:normal}
+dialog.form input:not([type=checkbox]),dialog.form select,dialog.form textarea{width:100%}
+dialog.form .buttons{display:flex;gap:8px;margin-top:14px}
+dialog.form .buttons button{padding:6px 14px;border-radius:7px;border:1px solid var(--border);background:var(--surface2);color:var(--text);cursor:pointer}
+dialog.form .buttons .primary{background:var(--accent);color:var(--onAccent);font-weight:650}
+dialog.form .buttons button:disabled{opacity:.5;cursor:not-allowed}
+dialog.form .result{margin-top:12px} dialog.form .result.ok{color:var(--ok)} dialog.form .result.bad{color:var(--bad)}
+dialog.form pre{font-size:11px;max-height:160px;overflow:auto}
+#token{width:130px}
