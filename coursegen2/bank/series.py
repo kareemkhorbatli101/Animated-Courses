@@ -162,6 +162,8 @@ additional allotted amber automated conceal credibility criticism default direct
 decisive
 automatically deceive hostile hundredth identical insincere journalist patience provisional
 addition
+absence commissioned consignment consumption contractor delivery disburses dividend dividends embarrasses inherited instalments kiln maturity recovery risen satisfactory site summarised summarises technicality tolerable tonne tonnes unproven
+accountant brackets deleted
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
