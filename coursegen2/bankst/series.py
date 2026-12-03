@@ -93,6 +93,10 @@ CAST_LOOK = {
  'Mr Daniel Fenner': dict(skin='1', hair='brown', style='short', tunic='blue', glasses=True),
  # Unit 4 needs somebody whose whole job is the boundary of a duty.
  'Ms Ruba Haidar':   dict(skin='3', hair='black', style='tied',  tunic='plum', glasses=True),
+ # Unit 6 looks at a whole system of governance, which needs the two people
+ # who hold it up: somebody who audits compliance and somebody who rules on it.
+ 'Ms Sawsan Atassi':  dict(skin='3', hair='dark',  style='tied',  tunic='teal', glasses=True),
+ 'Dr Bashir Halabi':  dict(skin='4', hair='grey',  style='short', tunic='sand', glasses=True),
 }
 COVER_PEOPLE = ['Yara Dalati', 'Omar Saqqal', 'Dr Rim Barakat', 'Delal Osman']
 
@@ -161,6 +165,7 @@ acquaintance ancillary anxiety arbiter asymmetrical asymmetry capped collide com
 pedantry
 aside calibrated comfortably composite cosmetic cruder dilution dispersion diverge fiftieth impressively rebuke reducible rigour sensitive
 argumentative contestable drift obtuse upside
+borne brochure calculable chart contradiction converging creditor crude deception deplored deters domain glossary hollowed importance introduction obligor purified residue residues scandal sincerity steadiness surplus traditional victory
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
