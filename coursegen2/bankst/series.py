@@ -126,6 +126,7 @@ DOMAIN = DOMAIN + ' clerk clerks chief memorandum memoranda solvent solvency mil
 DOMAIN = DOMAIN + ' licence licences licensed licenses licensing penalise penalised penalty penalties parliament parliaments questionnaire questionnaires retention retain retained exemption exemptions closure closures deletion deletions destruction dependency dependencies depart departs departed oblige obliges obliged international internationally appeal appeals appealed infinitive infinitives agent agents fortnight redraft redrafted redrafting supervisory adopt adopts adopted adoption binding unaltered'
 DOMAIN = DOMAIN + ' waive waives waived waiving waiver waivers signatory signatories forbid forbids forbidden exceptional unobtainable noticeboard discretion discretions obligation obligations prohibition prohibitions permission permissions entitlement entitlements modality modal modals'
 DOMAIN = DOMAIN + ' circular circulars channel channels absolute absolutely'
+DOMAIN = DOMAIN + ' populate populates populated unpopulated mandatory deduct deducts deducted deduction deductions insufficient defective defect defects click clicks clicked clicking tab tabs recovery recoveries removal removals'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
