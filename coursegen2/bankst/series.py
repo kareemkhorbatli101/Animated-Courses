@@ -91,6 +91,8 @@ CAST_LOOK = {
  # Unit 3 is about a decision taken in another country, so somebody has to
  # take it on the page rather than off it.
  'Mr Daniel Fenner': dict(skin='1', hair='brown', style='short', tunic='blue', glasses=True),
+ # Unit 4 needs somebody whose whole job is the boundary of a duty.
+ 'Ms Ruba Haidar':   dict(skin='3', hair='black', style='tied',  tunic='plum', glasses=True),
 }
 COVER_PEOPLE = ['Yara Dalati', 'Omar Saqqal', 'Dr Rim Barakat', 'Delal Osman']
 
@@ -155,6 +157,8 @@ accidental accountant adverse contested decisive demolish departure director exp
 catastrophically suppressed
 affairs aggregation appetite border correlation declared emphasis generality glamorous imprecisely inconsistent journalist led mechanical outset overwhelmingly paradox participant periodic probability proportional quibble rational rationalisation scatter solution specificity tactical
 indifferent prudence sincere
+acquaintance ancillary anxiety arbiter asymmetrical asymmetry capped collide complainant curiosity demonstration detriment discretionary enquiries enquiry evasive formula generous hover irregular litigation loyalty permissive quarrel subjective sue suspensive symmetrical trivial trustee upon
+pedantry
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
