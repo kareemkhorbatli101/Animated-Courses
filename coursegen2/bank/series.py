@@ -87,6 +87,12 @@ CAST_LOOK = {
  'Fadi Khadra':      dict(skin='4', hair='black', style='short',     tunic='grey'),
  'Ghassan Mourad':   dict(skin='3', hair='grey',  style='short',     tunic='blue'),
  'Dr Samar Kheir':   dict(skin='2', hair='grey',  style='long',      tunic='green', glasses=True),
+ # Outsiders. They are not on the cast page, because they do not work here,
+ # but they recur often enough that they must be drawn the same way twice.
+ 'Ms Varga':         dict(skin='2', hair='brown', style='short',     tunic='grey',
+                          role='officer at a correspondent bank'),
+ 'Ms Rihab Ajami':   dict(skin='3', hair='black', style='tied',      tunic='sand',
+                          glasses=True, role='supervisory inspection team leader'),
 }
 # Nour Tannous is compliance: she appears from Book 2 on, not at the counter.
 CAST_BY_CODE = {
@@ -147,6 +153,9 @@ DOMAIN = DOMAIN + ' ' + '''applicable application applications approval approval
 DOMAIN = DOMAIN + ' ' + '''
 abstain abstained abstains advisory attractive author blurs callability creature creditworthiness defence deferral drily dull emphatic essay exposure exposures inherits modals nil permissible prediction quorate rancour referral security subjunctive supportive tone void
 absorb absorbed arose blotter bucket buckets circular commentary currencies currency declare dense drifts duration electronic euro excess execution expired historical inflexible inspection log obeyed optimism pedagogical praised procedural responsibly sum tuned tuning
+acceptance altered analysis attendance burden conclusive contest contested contesting contests corridor defensive dependency dependent deserve deserves inaccurate independent inspector insufficient interval intervals objections organisational qualification recurring rostered sensible vendor
+additional allotted amber automated conceal credibility criticism default director drifting emphasis expenditure impression integration objection obstructive opposed preference reassurance reflex resolution resolutions uptake variety
+decisive
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
