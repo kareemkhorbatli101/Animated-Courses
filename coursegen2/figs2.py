@@ -1294,6 +1294,184 @@ def icon(name, cx, cy, s=1.0, col=None):
         o.append(P('M %.1f %.1f Q %.1f %.1f %.1f %.1f L %.1f %.1f Z'
                    % (cx-66*s, cy+30*s, cx, cy-44*s, cx+66*s, cy+30*s, cx-66*s, cy+30*s),
                    f=GUM))
+    # ---------------------------------------------- banking glyph family
+    elif name == 'tellerwindow':
+        # The counter with its glass screen and the pass-through tray: the
+        # one piece of furniture the whole entry-level book happens at.
+        o.append(R(-78, 10, 156, 54, PLASTIC))
+        o.append(R(-70, -70, 140, 76, '#FFFFFF', st=METAL))
+        o.append(L(-70, -34, 70, -34, METAL, 4))
+        o.append(R(-26, 52, 52, 16, METAL))
+    elif name == 'ticketdisplay':
+        o.append(R(-62, -44, 124, 88, LEAD, st=LEAD))
+        o.append(t(cx, cy + 20 * s, 'A-07', int(44 * s), '#FFFFFF', bold=True))
+    elif name == 'atm':
+        o.append(R(-58, -76, 116, 152, PLASTIC))
+        o.append(R(-44, -62, 88, 52, '#FFFFFF', st=METAL))
+        for r_ in range(2):
+            for cc in range(3):
+                o.append(R(-38 + cc * 28, 2 + r_ * 24, 20, 16, METAL, r=4))
+        o.append(R(-30, 56, 60, 10, LEAD))
+    elif name == 'posterm':
+        o.append(R(-46, -40, 92, 100, PLASTIC))
+        o.append(R(-34, -28, 68, 34, '#FFFFFF', st=METAL))
+        for cc in range(3):
+            o.append(R(-30 + cc * 24, 16, 16, 14, METAL, r=4))
+        o.append(R(-14, -60, 76, 22, HILITE, st=LEAD, r=6))
+    elif name in ('bankcard', 'card2'):
+        o.append(R(-74, -46, 148, 92, PLASTIC, r=14))
+        o.append(R(-56, -22, 34, 26, HILITE, st=LEAD, r=5))
+        o.append(L(-74, 16, 74, 16, METAL, 14))
+    elif name == 'banknote':
+        # A note with a leaf motif and no portrait, as the new series is.
+        o.append(R(-80, -46, 160, 92, '#EAF3EC', st=ACCENT))
+        o.append(R(-70, -36, 140, 72, 'none', st=METAL, r=4))
+        o.append(P('M %.1f %.1f Q %.1f %.1f %.1f %.1f Q %.1f %.1f %.1f %.1f Z'
+                   % (cx - 26 * s, cy + 16 * s, cx - 30 * s, cy - 28 * s,
+                      cx + 4 * s, cy - 30 * s, cx - 4 * s, cy - 6 * s,
+                      cx - 26 * s, cy + 16 * s), f='#BFDCC6', st=ACCENT, w=4))
+        o.append(t(cx + 40 * s, cy + 12 * s, '50', int(40 * s), ACCENT, bold=True))
+    elif name == 'notepair':
+        # One new for one hundred old: the redenomination in one picture.
+        o.append(R(-82, -40, 70, 70, '#F0EBE2', st=MUTE, r=6))
+        o.append(t(cx - 47 * s, cy + 8 * s, '100', int(30 * s), MUTE, bold=True))
+        o.append(R(14, -40, 70, 70, '#EAF3EC', st=ACCENT, r=6))
+        o.append(t(cx + 49 * s, cy + 8 * s, '1', int(34 * s), ACCENT, bold=True))
+        o.append(L(-8, -4, 8, -4, LEAD, 6))
+        o.append(L(-8, 6, 8, 6, LEAD, 6))
+    elif name == 'tillcash':
+        o.append(R(-76, -20, 152, 70, PLASTIC))
+        for cc in range(4):
+            o.append(R(-66 + cc * 34, -10, 26, 24, '#FFFFFF', st=METAL, r=3))
+        o.append(R(-66, 22, 128, 18, METAL, r=4))
+    elif name in ('depositslip', 'slip2'):
+        o.append(R(-56, -72, 112, 144, '#FFFFFF'))
+        for i in range(5):
+            o.append(L(-42, -48 + i * 26, 42, -48 + i * 26, MUTE, 5))
+        o.append(R(-42, 44, 40, 18, HILITE, st=LEAD, r=4))
+    elif name == 'openform':
+        o.append(R(-62, -76, 124, 152, '#FFFFFF'))
+        for i in range(4):
+            o.append(R(-46, -58 + i * 34, 92, 22, 'none', st=MUTE, r=3))
+        o.append(R(-46, 42, 44, 22, HILITE, st=LEAD, r=3))
+    elif name == 'civilextract':
+        # The extract with the stamp on it: the document the counter asks for.
+        o.append(R(-58, -74, 116, 148, '#FFFFFF'))
+        for i in range(4):
+            o.append(L(-42, -52 + i * 22, 42, -52 + i * 22, MUTE, 5))
+        o.append(C_(26, 42, 26, 'none', st=ACCENT))
+        o.append(C_(26, 42, 17, 'none', st=ACCENT))
+    elif name == 'signcard':
+        o.append(R(-72, -48, 144, 96, '#FFFFFF'))
+        o.append(L(-54, 20, 54, 20, MUTE, 5))
+        o.append(P('M %.1f %.1f Q %.1f %.1f %.1f %.1f Q %.1f %.1f %.1f %.1f'
+                   % (cx - 46 * s, cy + 12 * s, cx - 20 * s, cy - 26 * s,
+                      cx + 2 * s, cy + 10 * s, cx + 26 * s, cy - 22 * s,
+                      cx + 48 * s, cy + 6 * s), w=6))
+    elif name == 'statement':
+        o.append(R(-64, -76, 128, 152, '#FFFFFF'))
+        o.append(R(-50, -62, 100, 20, HILITE, st=LEAD, r=3))
+        for i in range(5):
+            o.append(L(-50, -30 + i * 22, 20, -30 + i * 22, MUTE, 5))
+            o.append(L(32, -30 + i * 22, 50, -30 + i * 22, LEAD, 5))
+    elif name == 'taccount':
+        o.append(L(-66, -54, 66, -54, LEAD, 7))
+        o.append(L(0, -54, 0, 66, LEAD, 7))
+        o.append(t(cx - 34 * s, cy - 20 * s, 'Dr', int(34 * s), ACCENT, bold=True))
+        o.append(t(cx + 34 * s, cy - 20 * s, 'Cr', int(34 * s), MUTE, bold=True))
+        for i in range(2):
+            o.append(L(-56, 10 + i * 24, -10, 10 + i * 24, MUTE, 5))
+            o.append(L(10, 10 + i * 24, 56, 10 + i * 24, MUTE, 5))
+    elif name == 'ledgerentry':
+        o.append(R(-74, -40, 148, 80, '#FFFFFF'))
+        o.append(L(-74, -16, 74, -16, MUTE, 4))
+        o.append(L(22, -40, 22, 40, MUTE, 4))
+        o.append(t(cx - 26 * s, cy + 16 * s, 'entry', int(26 * s), MUTE))
+        o.append(C_(48, 10, 14, HILITE, st=LEAD))
+    elif name == 'escalladder':
+        # Teller, supervisor, compliance: the decision moving upward.
+        for i, w_ in enumerate((96, 72, 48)):
+            o.append(R(-w_ / 2.0, 34 - i * 40, w_, 26, PLASTIC if i < 2 else HILITE, r=5))
+        o.append(L(0, 28, 0, 16, LEAD, 6))
+        o.append(L(0, -12, 0, -24, LEAD, 6))
+        o.append(P('M %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                   % (cx - 9 * s, cy - 56 * s, cx + 9 * s, cy - 56 * s, cx, cy - 72 * s),
+                   f=LEAD, st=None))
+    elif name == 'murabaha':
+        # The bank buys, then sells at a disclosed mark-up: two sales, not a loan.
+        o.append(R(-80, -22, 48, 44, PLASTIC, r=6))
+        o.append(R(-16, -22, 48, 44, HILITE, r=6))
+        o.append(R(48, -22, 36, 44, PLASTIC, r=6))
+        o.append(L(-30, 0, -20, 0, LEAD, 6))
+        o.append(L(34, 0, 44, 0, LEAD, 6))
+        o.append(t(cx + 8 * s, cy - 40 * s, '+', int(34 * s), ACCENT, bold=True))
+    elif name == 'ijara':
+        # A lease: the asset stays the bank's while the customer uses it.
+        o.append(R(-74, -30, 60, 60, PLASTIC, r=6))
+        o.append(R(18, -30, 60, 60, 'none', st=ACCENT, r=6))
+        o.append(P('M %.1f %.1f L %.1f %.1f' % (cx - 8 * s, cy - 12 * s, cx + 10 * s, cy - 12 * s)))
+        o.append(P('M %.1f %.1f L %.1f %.1f' % (cx + 10 * s, cy + 14 * s, cx - 8 * s, cy + 14 * s)))
+        o.append(C_(-44, 0, 13, HILITE, st=LEAD))
+    elif name == 'mudaraba':
+        # Capital on one side, work on the other, profit split by agreement.
+        o.append(C_(-44, 0, 30, PLASTIC))
+        o.append(C_(44, 0, 30, HILITE))
+        o.append(L(-14, 0, 14, 0, LEAD, 6))
+        o.append(L(0, -52, 0, -30, LEAD, 5))
+        o.append(L(0, -52, -22, -66, LEAD, 5))
+        o.append(L(0, -52, 22, -66, LEAD, 5))
+    elif name == 'kycfolder':
+        o.append(R(-70, -46, 140, 96, '#E8D9A8', st=LEAD, r=6))
+        for i in range(3):
+            o.append(R(-56 + i * 40, -62, 30, 18, '#D8C78F', st=LEAD, r=4))
+        o.append(L(-50, -16, 50, -16, MUTE, 5))
+        o.append(L(-50, 8, 24, 8, MUTE, 5))
+    elif name == 'transferchain':
+        # Ordering bank, correspondent, beneficiary bank.
+        for i, x_ in enumerate((-60, 0, 60)):
+            o.append(C_(x_, 0, 20, HILITE if i == 1 else PLASTIC))
+        o.append(L(-40, 0, -20, 0, LEAD, 6))
+        o.append(L(20, 0, 40, 0, LEAD, 6))
+        o.append(P('M %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                   % (cx + 44 * s, cy - 8 * s, cx + 44 * s, cy + 8 * s, cx + 58 * s, cy),
+                   f=LEAD, st=None))
+    elif name == 'phonewallet':
+        o.append(R(-40, -76, 80, 152, LEAD, r=12))
+        o.append(R(-32, -62, 64, 112, '#FFFFFF'))
+        o.append(R(-24, -48, 48, 32, '#EAF3EC', st=ACCENT, r=4))
+        o.append(L(-22, 4, 22, 4, MUTE, 5))
+        o.append(L(-22, 24, 6, 24, MUTE, 5))
+    elif name == 'fxboard':
+        o.append(R(-72, -56, 144, 112, LEAD))
+        o.append(L(0, -40, 0, 48, METAL, 4))
+        o.append(t(cx - 36 * s, cy - 18 * s, 'buy', int(26 * s), '#FFFFFF'))
+        o.append(t(cx + 36 * s, cy - 18 * s, 'sell', int(26 * s), '#FFFFFF'))
+        for i in range(2):
+            o.append(L(-58, 6 + i * 22, -14, 6 + i * 22, METAL, 5))
+            o.append(L(14, 6 + i * 22, 58, 6 + i * 22, METAL, 5))
+    elif name == 'vaultdoor':
+        o.append(C_(0, 0, 72, METAL))
+        o.append(C_(0, 0, 54, PLASTIC))
+        o.append(C_(0, 0, 18, METAL))
+        for a_ in (0, 1, 2, 3):
+            import math as _m
+            ang = a_ * 1.5708 + 0.7854
+            o.append(L(18 * _m.cos(ang), 18 * _m.sin(ang),
+                       46 * _m.cos(ang), 46 * _m.sin(ang), LEAD, 7))
+    elif name == 'cashbag':
+        o.append(P('M %.1f %.1f L %.1f %.1f Q %.1f %.1f %.1f %.1f L %.1f %.1f Z'
+                   % (cx - 46 * s, cy - 30 * s, cx + 46 * s, cy - 30 * s,
+                      cx + 62 * s, cy + 60 * s, cx - 62 * s, cy + 60 * s,
+                      cx - 46 * s, cy - 30 * s), f=PLASTIC, st=LEAD, w=5))
+        o.append(R(-50, -46, 100, 18, METAL, r=4))
+        o.append(C_(0, 20, 16, HILITE, st=LEAD))
+    elif name == 'orgchart':
+        o.append(R(-26, -70, 52, 28, HILITE, st=LEAD, r=4))
+        o.append(L(0, -42, 0, -22, LEAD, 5))
+        o.append(L(-48, -22, 48, -22, LEAD, 5))
+        for x_ in (-48, 0, 48):
+            o.append(L(x_, -22, x_, -4, LEAD, 5))
+            o.append(R(x_ - 22, -4, 44, 26, PLASTIC, r=4))
     else:
         o.append(C_(0, 0, 58, '#FFFFFF'))
         o.append(t(cx, cy + 18 * s, (name[:1] or '?').upper(), int(56 * s), c, bold=True))
@@ -1312,6 +1490,10 @@ tabletpill capsule liquidbottle dropper inhaler creamtube patch spoon5
 oralsyringe cylinder counttriangle mortar balance pbag basket van screen signature
 leaflet
 house bus cup suitcase parcel chart badge coin desk laptop umbrella key
+tellerwindow ticketdisplay atm posterm bankcard banknote notepair tillcash
+depositslip openform civilextract signcard statement taccount ledgerentry
+escalladder murabaha ijara mudaraba kycfolder transferchain phonewallet
+fxboard vaultdoor cashbag orgchart
 '''.split())
 
 

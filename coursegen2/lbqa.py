@@ -51,8 +51,15 @@ PACKS = {
                   codes=['A21', 'A22'], placeless=False),
     'phars': dict(line='pharmacy', title='English for Pharmacy Students',
                   codes=['A22', 'B11'], placeless=False),
+    # The banking line is Syria-context: money, places and figures ARE the
+    # subject, so the placeless rule is off. It carries four rules of its own
+    # instead, gated in gate_banking below.
+    'bank':  dict(line='banking', title='English for Banking Professionals',
+                  codes=['A22', 'B12', 'B22'], placeless=False),
+    'bankst': dict(line='banking', title='English for Banking Students',
+                   codes=['B11', 'B21', 'C11'], placeless=False),
 }
-LINES = ['life', 'dentist', 'pharmacy']
+LINES = ['life', 'dentist', 'pharmacy', 'banking']
 
 ARG = sys.argv[1] if len(sys.argv) > 1 else None
 if ARG is None:
@@ -498,13 +505,82 @@ def gate_bands(pkg, code, series, units):
     note('%s %s: %s seat, mean sentence band %s' % (pkg, code, seat, band))
 
 
+# ---------------------------------------------------------------- gate 9
+# The banking line's own four rules. These are content rules from its plan,
+# and a convention worth holding is a convention worth gating.
+
+# Real institutions and schemes. A teaching book that names one dates
+# itself and borrows somebody's trademark.
+BANK_NAMES = [
+    'Commercial Bank of Syria', 'Banque Bemo', 'Bemo', 'Byblos', 'QNB',
+    'Qatar National Bank', 'Fransabank', 'Arab Bank', 'Cham Bank',
+    'Al Baraka', 'Baraka', 'Syria International Islamic',
+    'Bank of Syria and Overseas', 'Syriatel', 'MTN Cash', 'Sham Cash',
+    'Paymera', 'Visa', 'Mastercard', 'MoneyGram', 'Western Union',
+    'SWIFT', 'Oliver Wyman',
+]
+# A rate dates a book within days. Spelled-out proportions are fine and
+# deliberate ("the ninety per cent"); a digit with a percentage is not.
+RATE_RE = re.compile(r'\d\s*(%|per\s*cent\b)|\bper\s+annum\b', re.I)
+# An identifier in a live format invites somebody to try it.
+IBAN_RE = re.compile(r'\b[A-Z]{2}\d{2}[A-Z0-9]{10,}\b')
+BIC_RE = re.compile(r'\b[A-Z]{6}[A-Z0-9]{2}([A-Z0-9]{3})?\b')
+LONGNUM_RE = re.compile(r'\b\d[\d\s-]{11,}\b')
+# Language that would make a case resolve by getting round a control rather
+# than by escalating it.
+EVASION = [
+    'avoid the check', 'avoid the control', 'split the transfer',
+    'split the payment', 'under the limit', 'below the limit so',
+    'without reporting', 'do not report it', 'not report it',
+    'work around', 'get around the', 'bypass', 'go round the rule',
+    'keep it off the', 'leave it off the record', 'do not write it down',
+]
+ESCALATION = ['escalate', 'compliance', 'the officer', 'supervisor',
+              'report it', 'pass it on', 'refer', 'written down', 'record']
+
+
+def gate_banking(pkg, code, units, teach):
+    """The banking line's own rules: institutions, rates, identifiers, evasion."""
+    for U in units:
+        n = U['num']
+        blob = '\n'.join(strings(U))
+        for b in BANK_NAMES:
+            if re.search(r'\b%s\b' % re.escape(b), blob, re.I):
+                fail('%s %s u%02d: names the real institution or scheme "%s"'
+                     % (pkg, code, n, b))
+        m = RATE_RE.search(blob)
+        if m:
+            fail('%s %s u%02d: carries a rate ("%s"), which dates the book'
+                 % (pkg, code, n, m.group(0).strip()))
+        for rx, what in ((IBAN_RE, 'an IBAN-shaped identifier'),
+                         (LONGNUM_RE, 'a long digit run that reads as an account or card number')):
+            m = rx.search(blob)
+            if m:
+                fail('%s %s u%02d: %s (%r)' % (pkg, code, n, what, m.group(0)[:24]))
+        for phrase in EVASION:
+            if phrase in blob.lower():
+                fail('%s %s u%02d: evasion language "%s" - a case must resolve '
+                     'by escalating, never by getting round a control'
+                     % (pkg, code, n, phrase))
+        # A case that raises a doubt should visibly route it. Reported as a
+        # note, not a failure: the words vary, and a human reads it.
+        for i, C in enumerate(U['cases'], 1):
+            ctext = ' '.join(strings(C)).lower()
+            raises = any(w in ctext for w in ('suspicious', 'suspicion', 'doubt',
+                                              'unclear', 'will not say',
+                                              'refuses to say', 'concern'))
+            if raises and not any(w in ctext for w in ESCALATION):
+                note('%s %s u%02d case %d raises a doubt without naming where '
+                     'it goes - check it routes' % (pkg, code, n, i))
+
+
 # ---------------------------------------------------------------- run
 def main():
     books, line_casts = {}, collections.defaultdict(dict)
     for pkg in [p for p in PACKS if p in WANT]:
         for code in PACKS[pkg]['codes']:
-            if not os.path.isdir(os.path.join(HERE, pkg, 'units', code)):
-                continue
+            if not os.path.isfile(os.path.join(HERE, pkg, 'units', code, 'u01.py')):
+                continue      # a book whose units are not written yet
             books[(pkg, code)] = load(pkg, code)
     # Cast names per package, grouped by line, so a speaker can be traced to
     # the sibling book they actually belong to.
@@ -516,6 +592,8 @@ def main():
         gate_cast(pkg, code, series, units, line_casts[PACKS[pkg]['line']])
         gate_chain(pkg, code, units)
         gate_bands(pkg, code, series, units)
+        if PACKS[pkg]['line'] == 'banking':
+            gate_banking(pkg, code, units, teach)
     gate_across(books)
 
     lines = sorted(set(PACKS[p]['line'] for p, _ in books))

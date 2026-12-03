@@ -1,0 +1,185 @@
+# -*- coding: utf-8 -*-
+"""English for Banking and Finance Students - series parameters (student track)."""
+KIND = 'S'
+TITLE = 'English for Banking Students'
+EDITION = 'First Edition'
+SERIES = 'ENGLISH FOR BANKING IN SYRIA'
+STRAP = 'The English of the institution, the rulebook and the system'
+FILESTEM = 'English_for_Banking_Students'
+FIELD_PHRASE = 'banking education and banking practice'
+CLINICIAN = 'a banking student'
+ORDER = ['B11', 'B21', 'C11']
+
+CAST = [
+ ('Yara Dalati', 'first-year banking student'),
+ ('Omar Saqqal', 'first-year banking student'),
+ ('Dr Rim Barakat', 'lecturer in banking'),
+ ('Delal Osman', 'final-year student, then relationship officer'),
+]
+
+BANK = 'Barada Bank'
+ISLAMIC = 'Qasioun Islamic Bank'
+INSTITUTE = 'the Institute of Banking Studies'
+CORRESPONDENT = 'Meridian Bank'
+
+BOOKS = {
+ 'B11': dict(code='B11', level='B1', bandge='B1.1', book='BOOK 1', emblem='book',
+   cover_lines=['English for', 'Banking Students'], sub='Inside the Bank',
+   blurb=['Book 1 is what a bank is, how it is put together, and how to',
+          'read it. Yara Dalati and Omar Saqqal work out what happens to',
+          'a deposit, who sits at which desk, what a line of a statement',
+          'means, the shapes money takes, interest and the other way,',
+          'debit and credit, the customer a bank must know, the system',
+          'behind the branch, what a complaint reveals, and how to report',
+          'a bank’s week in numbers and words.'],
+   units=['What a Bank Is For',
+          'The Desks and Who Sits at Them',
+          'Reading a Statement',
+          'The Shapes Money Takes',
+          'Interest, and the Other Way',
+          'Debit, Credit and the Ledger',
+          'The Customer a Bank Must Know',
+          'The Branch and the System Behind It',
+          'When a Customer Complains',
+          'A Bank’s Week']),
+ 'B21': dict(code='B21', level='B2', bandge='B2.1', book='BOOK 2', emblem='form',
+   cover_lines=['English for', 'Banking Students'], sub='Risk, Rules and the Record',
+   blurb=['Book 2 is where the rules come from and what they are for.'],
+   units=['The Kinds of Risk', 'Who Writes the Rulebook',
+          'Shall, Must, May', 'The Anatomy of a Payment Message',
+          'A Credit as a Contract', 'Reading a Credit File',
+          'Islamic Finance: the Structures', 'The Audit Trail',
+          'The Ninety Per Cent', 'A Sector in Numbers']),
+ 'C11': dict(code='C11', level='C1', bandge='C1.1', book='BOOK 3', emblem='globe',
+   cover_lines=['English for', 'Banking Students'], sub='The Bank and the System',
+   blurb=['Book 3 reads the sector as a system, and reads it critically.'],
+   units=['What a Central Bank Can and Cannot Do',
+          'Trust, and the Years the Transfers Stopped',
+          'Correspondent Banking and De-risking',
+          'The Boundary of a Bank’s Duty',
+          'Capital, and What It Absorbs',
+          'Islamic Banking as a System',
+          'Payments as Infrastructure',
+          'A Supervisor’s Report',
+          'The Argument You Can Defend',
+          'A System Coming Back']),
+}
+
+CAST_LOOK = {
+ 'Yara Dalati':      dict(skin='3', hair='black', style='long',  tunic='teal'),
+ 'Omar Saqqal':      dict(skin='4', hair='black', style='short', tunic='blue'),
+ 'Dr Rim Barakat':   dict(skin='3', hair='grey',  style='tied',  tunic='plum', glasses=True),
+ 'Delal Osman':      dict(skin='3', hair='dark',  style='tied',  tunic='blue'),
+ # Crosses in from the professionals' book, copied unchanged so that she is
+ # the same person on the page in both.
+ 'Araxi Boghossian': dict(skin='2', hair='dark',  style='long',  tunic='plum'),
+}
+COVER_PEOPLE = ['Yara Dalati', 'Omar Saqqal', 'Dr Rim Barakat', 'Delal Osman']
+
+DOMAIN = """bank banks banking banker bankers branch branches
+deposit deposits depositor depositors loan loans lend lends lending
+borrow borrows borrower borrowers spread spreads liquidity solvency
+teller tellers operations compliance officer officers
+statement statements entry entries ledger ledgers journal journals
+debit debits credit credits reconcile reconciles reconciliation
+transfer transfers cheque cheques clearing settlement instrument instruments
+interest rate rates riba markup mark-up profit profits sharing
+murabaha ijara mudaraba musharaka wakala sukuk
+diligence beneficial verify verifies verified verification rating ratings
+authorisation authorisations override overrides audit audits auditor auditors
+escalate escalates escalation complaint complaints acknowledge remedy remedies
+volume volumes trend trends ratio ratios figure figures
+risk risks credit market operational liquidity regulatory
+rulebook regulator regulators supervision supervisory supervisor
+documentary applicant issuing advising beneficiary beneficiaries
+correspondent correspondents counterparty counterparties
+capital buffer absorb absorbs absorbed
+inclusion unbanked infrastructure rail rails
+sanction sanctions monitoring remittance remittances
+institution institutions mandate mandates
+nominalisation segregation
+treasury custody custodian
+"""
+DOMAIN = DOMAIN + ' lecturer seminar coursework posting postings opening closing valuation confirm confirmed procedure procedures process processes routed'
+DOMAIN = DOMAIN.split()
+
+CAST_ROLE = {n: r for n, r in CAST}
+CAST_ROLE.update({'Araxi Boghossian': 'branch operations officer'})
+for _n, _r in CAST_ROLE.items():
+    CAST_LOOK.setdefault(_n, dict(skin='3', hair='black', style='short', tunic='teal'))
+    CAST_LOOK[_n]['role'] = _r
+
+ICON_FOR = {
+ 'the deposit': 'depositslip', 'deposit': 'depositslip',
+ 'the loan': 'openform', 'loan': 'openform',
+ 'to lend': 'send', 'lend': 'send', 'to borrow': 'hand', 'borrow': 'hand',
+ 'the spread': 'balance', 'spread': 'balance',
+ 'the depositor': 'person', 'depositor': 'person',
+ 'the borrower': 'person', 'borrower': 'person',
+ 'liquidity': 'tillcash',
+ 'the teller': 'tellerwindow', 'teller': 'tellerwindow',
+ 'the branch manager': 'person', 'branch manager': 'person',
+ 'operations': 'orgchart', 'compliance': 'kycfolder',
+ 'the relationship officer': 'person', 'relationship officer': 'person',
+ 'the back office': 'desk', 'back office': 'desk',
+ 'the front office': 'tellerwindow', 'front office': 'tellerwindow',
+ 'to report to': 'orgchart', 'report to': 'orgchart',
+ 'the statement': 'statement', 'statement': 'statement',
+ 'the entry': 'ledgerentry', 'entry': 'ledgerentry',
+ 'the debit': 'taccount', 'debit': 'taccount',
+ 'the credit': 'taccount', 'credit': 'taccount',
+ 'the opening balance': 'balance', 'opening balance': 'balance',
+ 'the closing balance': 'balance', 'closing balance': 'balance',
+ 'the reference': 'slip2', 'reference': 'slip2',
+ 'the value date': 'calendar', 'value date': 'calendar',
+ 'the transfer': 'transferchain', 'transfer': 'transferchain',
+ 'the cheque': 'slip2', 'cheque': 'slip2',
+ 'the card': 'bankcard', 'card': 'bankcard',
+ 'the wallet': 'phonewallet', 'wallet': 'phonewallet',
+ 'the clearing': 'transferchain', 'clearing': 'transferchain',
+ 'the settlement': 'tick', 'settlement': 'tick',
+ 'the instrument': 'form', 'instrument': 'form',
+ 'the rail': 'transferchain', 'rail': 'transferchain',
+ 'interest': 'balance', 'the rate': 'chart', 'rate': 'chart',
+ 'riba': 'cross', 'profit-sharing': 'mudaraba',
+ 'murabaha': 'murabaha', 'ijara': 'ijara', 'mudaraba': 'mudaraba',
+ 'the mark-up': 'murabaha', 'mark-up': 'murabaha',
+ 'the ledger': 'ledgerentry', 'ledger': 'ledgerentry',
+ 'the journal': 'ledgerentry', 'journal': 'ledgerentry',
+ 'to post': 'pen', 'post': 'pen',
+ 'to reconcile': 'balance', 'reconcile': 'balance',
+ 'the t-account': 'taccount', 't-account': 'taccount',
+ 'double entry': 'taccount', 'the trial balance': 'balance',
+ 'trial balance': 'balance',
+ 'know your customer': 'kycfolder', 'due diligence': 'kycfolder',
+ 'the beneficial owner': 'person', 'beneficial owner': 'person',
+ 'the source of funds': 'transferchain', 'source of funds': 'transferchain',
+ 'the identity document': 'card', 'identity document': 'card',
+ 'to verify': 'tick', 'verify': 'tick',
+ 'the risk rating': 'chart', 'risk rating': 'chart',
+ 'the file': 'kycfolder', 'file': 'kycfolder',
+ 'the core system': 'screen', 'core system': 'screen',
+ 'the field': 'openform', 'field': 'openform',
+ 'the record': 'statement', 'record': 'statement',
+ 'the login': 'key', 'login': 'key',
+ 'the authorisation': 'tick', 'authorisation': 'tick',
+ 'the limit': 'balance', 'limit': 'balance',
+ 'the override': 'cross', 'override': 'cross',
+ 'the audit log': 'statement', 'audit log': 'statement',
+ 'the complaint': 'form', 'complaint': 'form',
+ 'the register': 'book', 'register': 'book',
+ 'to acknowledge': 'hand', 'acknowledge': 'hand',
+ 'to escalate': 'escalladder', 'escalate': 'escalladder',
+ 'the root cause': 'flash', 'root cause': 'flash',
+ 'the remedy': 'tick', 'remedy': 'tick',
+ 'the deadline': 'calendar', 'deadline': 'calendar',
+ 'the response': 'send', 'response': 'send',
+ 'the volume': 'chart', 'volume': 'chart',
+ 'the trend': 'chart', 'trend': 'chart',
+ 'to increase': 'chart', 'increase': 'chart',
+ 'to decline': 'chart', 'decline': 'chart',
+ 'the ratio': 'balance', 'ratio': 'balance',
+ 'the figure': 'counttriangle', 'figure': 'counttriangle',
+ 'the report': 'form', 'report': 'form',
+ 'the period': 'calendar', 'period': 'calendar',
+}
