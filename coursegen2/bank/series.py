@@ -80,6 +80,13 @@ CAST_LOOK = {
  'Hanna Daoud':      dict(skin='2', hair='brown', style='short',     tunic='sand'),
  # Crosses in from the students' book.
  'Delal Osman':      dict(skin='3', hair='dark',  style='tied',      tunic='blue'),
+ # Book 3 is the institution speaking to other institutions, so it needs
+ # people senior enough to sign for it. They do not appear in Books 1 and 2,
+ # where nobody in the room may commit the bank to anything.
+ 'Lina Haffar':      dict(skin='3', hair='black', style='tied',      tunic='plum', glasses=True),
+ 'Fadi Khadra':      dict(skin='4', hair='black', style='short',     tunic='grey'),
+ 'Ghassan Mourad':   dict(skin='3', hair='grey',  style='short',     tunic='blue'),
+ 'Dr Samar Kheir':   dict(skin='2', hair='grey',  style='long',      tunic='green', glasses=True),
 }
 # Nour Tannous is compliance: she appears from Book 2 on, not at the counter.
 CAST_BY_CODE = {
@@ -88,6 +95,16 @@ CAST_BY_CODE = {
  # Book 2 is the officer's desk: Rana is still at the counter, and Delal
  # Osman joins as the relationship officer whose file the book is about.
  'B12': [(n, r) for n, r in CAST if n != 'Rana Khoury'],
+ # Book 3 sits above the branch: the counter does not appear, and four
+ # senior people join who can commit the institution in writing.
+ 'B22': [('Lina Haffar', 'deputy general manager'),
+         ('Nour Tannous', 'head of compliance'),
+         ('Fadi Khadra', 'head of treasury'),
+         ('Ghassan Mourad', 'head of internal audit'),
+         ('Araxi Boghossian', 'head of operations'),
+         ('Delal Osman', 'senior relationship officer'),
+         ('Mazen Dib', 'regional manager'),
+         ('Dr Samar Kheir', 'non-executive director')],
 }
 COVER_PEOPLE = ['Rana Khoury', 'Bassel Ayoub', 'Araxi Boghossian', 'Mazen Dib']
 
@@ -123,11 +140,18 @@ institution institutions counterparty counterparties questionnaire questionnaire
 inclusion unbanked
 """
 DOMAIN = DOMAIN + ' pensioner pensioners shopkeeper shopkeepers trader traders staff colleague colleagues act aside complicated correction corrections correspondence dash demanded draft drafted embarrassing error errors genuine incomplete pension pensions refusal refusals route routes suspect valid whose certified certify photocopy photocopies original originals applicant applicants joint minimum specimen proof residence salary income checklist documentation witness witnessed actions aloud civil collocation collocations defend definition definitions difficulty document documents drills elderly enquiry enquiries file files negatives odd poles skip skipped confirm confirmed procedure procedures process processes routed shift shifts handover float checklist vault vaults transit transaction transactions code codes band bands appointment appointments banknote banknotes conversion conversions zero zeros worth series motif motifs portrait portraits watermark watermarks counterfeit exchange exchanges relabel label labels labelled priced pricing reprice comparative comparatives calmly reassure reassuring panic panicking comparison comparisons quote quotes quoted quoting source sources rumour rumours owe owed owing pin pins keypad keypads chip chips terminal terminals helpline helplines cancellation cancellations retained retain expiry slot slots insert inserted inserting instruction instructions frightened shoulder shoulders confidential imperative imperatives negative interrupt interrupts interrupting interruption interruptions stolen steal steals repair repairs turn turns busy display displays priority seat seats approximate approximately briefing briefings shutter shutters rota rotas jump jumped jumping rush queueing quantifier quantifiers apology apologies apologise apologised blame blamed blaming advance generous noon suggestion suggestions glad fortnight exception exceptions authorisation authorisations authorise authorised deadline deadlines alternative alternatives favour favours instead sorry regular regulars warm warmth plainly attach attached attaching half halves department departments daily rank ranks court courts waive waived colon colons wallet wallets phone phones message messages confirmation confirmations network networks sender senders recipient recipients reversal reversals agent agents enquiry enquiries forward forwarded history screenshot comfort continuous cousin cousins destination destinations digit digits easily evidence grant granted informed instinct instincts narrate narrated narrates narrating observer observers proves semicolon semicolons whom statement statements mistake mistakes complaint complaints complain complained charge charges charged entry entries duplicate duplicates register registers registered reference references explanation explanations correction corrections correct corrected happen happened happens happening wrongly accuse accused accusing blameless shrug shrugged sigh sighed interrupt apologise apologised apology apologies unexplained itemise itemised past simple ordinary ordinarily admission admissions admit admitted asserted description descriptions describe described foolish handled handle handling metre metres paragraph paragraphs query queried queries simply till tills shift shifts handover handovers checklist checklists logbook briefing briefings quiet safe safes spare recount recounted recounting sequence sequencing unlock unlocked lock locked locking alarm alarms grille grilles tidy tidied overnight underneath pocket pockets honest honesty discrepancy bolt bolts failure failures maintenance shortened stiff'
+# Book 3 lexis: the register of one institution writing to another.
+DOMAIN = DOMAIN + ' ' + '''applicable application applications approval approvals approve approved bind binds binding central centrally chart charts chase chased chasing clarification clarifications clarify clarified clause clauses closure closures completion completions deputy diagram diagrams financial international investigation investigations investigate investigated licence licences licensed licensing notifiable notify notified notifying omit omitted omission omissions operation operations paginate paginated registration registrations retention retain retained senior seniority software supervise supervised supervision supervisor supervisors supervisory actor actors calendar calendars bundle bundles frequency frequencies evasion evasive hedge hedging arithmetic beyond complication complications discussion discussions forbid forbids forbidden forthcoming fully inconvenience logic logical periodic periodically possibility possibilities sake sought seek seeks questionnaires respondent respondents attestation attestations attest attested annex annexes annexe undertaking undertakings undertake undertakes undertaken disclose discloses disclosed disclosing disclosure disclosures nostro vostro ultimate beneficial screening screen screens screened terminate terminated termination terminations governance framework frameworks enhanced diligence refresh escalate escalated escalation escalations reviewer reviewers reconstruct reconstructs reconstructed interpret interprets interpreted interpretation interpretations contradict contradicts contradiction contradictions dare dared'''
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
 CAST_ROLE.update({'Mr Sabbagh': 'a customer', 'Mrs Zahra Amin': 'a customer',
                   'Hanna Daoud': 'a customer', 'Delal Osman': 'relationship officer'})
+# The four people who join in Book 3. Only the new names are added here: the
+# roles of the people who were already in Books 1 and 2 must not be rewritten
+# globally, or Araxi would be labelled head of operations on the cast page of
+# the book where she is still a branch operations officer.
+CAST_ROLE.update({n: r for n, r in CAST_BY_CODE['B22'] if n not in CAST_ROLE})
 for _n, _r in CAST_ROLE.items():
     CAST_LOOK.setdefault(_n, dict(skin='3', hair='black', style='short', tunic='teal'))
     CAST_LOOK[_n]['role'] = _r
