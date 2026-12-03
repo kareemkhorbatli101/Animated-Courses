@@ -510,8 +510,9 @@ async function openProcess(code, chosen, s) {
       if (ch.produces) say(`${W('operation_succeeded', s)} · ${W('produced', s)}: ${N(ch.produces_name, s)}`);
     });
   };
-  const rehearse = el('button', { type: 'button', class: 'primary go', 'data-mode': 'rehearse', text: W('rehearse', s), onclick: () => act('rehearse') });
-  const commit = el('button', { type: 'button', class: 'go', 'data-mode': 'commit', text: W('commit', s), onclick: () => act('commit') });
+  // disabled until the chooser has answered: a click before then has no subject to run
+  const rehearse = el('button', { type: 'button', class: 'primary go', 'data-mode': 'rehearse', text: W('rehearse', s), disabled: true, onclick: () => act('rehearse') });
+  const commit = el('button', { type: 'button', class: 'go', 'data-mode': 'commit', text: W('commit', s), disabled: true, onclick: () => act('commit') });
   if (!token()) commit.title = W('token_needed', s);
   dlg.append(body, result, el('div', { class: 'buttons' }, rehearse, commit,
     el('button', { type: 'button', text: W('cancel', s), onclick: () => { dlg.close(); dlg.remove(); if (s.do) go({ ...s, do: '', p: '' }); } })));
