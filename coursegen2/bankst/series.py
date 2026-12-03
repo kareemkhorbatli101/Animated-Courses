@@ -122,6 +122,7 @@ DOMAIN = DOMAIN + ' abuse abused abusing analysis analyses analyst analysts auth
 DOMAIN = DOMAIN + ' annoyance blemish compliant compliance connector connectors defensive deflect deflects deterioration discussion discussions drawee execute executed expression expressions fully grammatical grammatically memorable peak peaks privilege rang regulation regulations sneer upheld uphold upholds'
 DOMAIN = DOMAIN + ' abrupt abruptly maintenance'
 DOMAIN = DOMAIN + ' admission admissions attend attendance calculate calculated calculation calculations circulate circulated considerably distort distortion distortions grown instructive mass mislead misleading misled numerator numerators resist resistance trick tricks violent violently'
+DOMAIN = DOMAIN + ' clerk clerks chief memorandum memoranda solvent solvency mill mills grain'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
