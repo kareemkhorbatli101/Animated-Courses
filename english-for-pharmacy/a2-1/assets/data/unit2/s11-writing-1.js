@@ -160,7 +160,7 @@ PHRM.page("u2-s11", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "1. What is your child's date of birth, and how old is she?\n2. How much does she weigh in kilograms?\n3. Whose insurance card have you got, and what is the member number?\n4. Is she allergic to any medicine, and has she got a reaction or a rash?\n5. Who is the policyholder, and is this child a dependent?"
+   "model": "Target 45–65 words.  This model: 61 words.\n1. What is your child's date of birth, and how old is she?\n2. How much does she weigh in kilograms?\n3. Whose insurance card have you got, and what is the member number?\n4. Is she allergic to any medicine, and has she got a reaction or a rash?\n5. Who is the policyholder, and is this child a dependent?"
   }
  ]
 });

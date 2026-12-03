@@ -94,7 +94,7 @@ PHRM.page("u2-s12", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Mother: Claire Dubois. Patient: her child, 4 years old. DOB 03/14/2022. Weight 16 kg on our scale. Dose by weight. Her child has got no allergy. Her photo ID is checked. Her member number is 4471."
+   "model": "Target 30–40 words.  This model: 38 words.\nMother: Claire Dubois. Patient: her child, 4 years old. DOB 03/14/2022. Weight 16 kg on our scale. Dose by weight. Her child has got no allergy. Her photo ID is checked. Her member number is 4471."
   }
  ]
 });

@@ -94,7 +94,7 @@ PHRM.page("u6-s12", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "I take two tablets and one liquid medicine. I take a tablet at breakfast and a tablet in the evening. I take the liquid at noon. I drink a full glass of water. I fill my pill organizer weekly. I should not skip a meal. If I forget, I call the pharmacist. I have to avoid grapefruit."
+   "model": "Target 40–60 words.  This model: 57 words.\nI take two tablets and one liquid medicine. I take a tablet at breakfast and a tablet in the evening. I take the liquid at noon. I drink a full glass of water. I fill my pill organizer weekly. I should not skip a meal. If I forget, I call the pharmacist. I have to avoid grapefruit."
   }
  ]
 });

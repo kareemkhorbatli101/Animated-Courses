@@ -14,7 +14,7 @@ PHRM.page("u6-s20", {
   "steps": [
    {
     "ref": "17.8",
-    "what": "Write five sentences about your own medicine times.: answer in your own words; Show me reveals a sample where the book has one"
+    "what": "Write five sentences about your own medicine times.: write into the frame, then check your own work against the checklist"
    },
    {
     "ref": "17.9",
@@ -44,68 +44,69 @@ PHRM.page("u6-s20", {
    "id": "c1",
    "ref": "17.8",
    "bookRef": "Unit 6 · 17.8",
-   "type": "discuss",
+   "type": "writer",
    "title": "Write five sentences about your own medicine times.",
    "instruction": "Write five sentences about your own medicine times.",
-   "solo": "The book puts you with a partner. On your own, answer in the boxes - then press <b>Show me</b>, where there is one, to compare with a sample.",
-   "questions": [
+   "paras": [
     {
-     "q": "Say when you take each medicine in your day. Say what helps you remember.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Say when you take each medicine in your day. Say what helps you remember.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I take my tablet at ...",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Write 30–60 words.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I use ... to remember.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Sentence frames",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I write between 30 and 60 words.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "I take my tablet at ...",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I name two times of day.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "I use ... to remember.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I use three prepositions of time.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I say what helps me remember.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I check my capital letters and periods.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "If I forget, I ...",
+     "purpose": "",
+     "rows": 3
     }
    ],
-   "aiCheck": {
-    "task": "Write five sentences about your own medicine times.: Say when you take each medicine in your day. Say what helps you remember.",
-    "grammar": "A2 to A2+ sentences about pharmacy work",
-    "reader": "a colleague at the pharmacy counter",
-    "must": [
-     "an answer to each question"
+   "minWords": 10,
+   "coach": {
+    "title": "CHECK YOUR OWN WORK",
+    "minWords": 10,
+    "task": "Write five sentences about your own medicine times.",
+    "criteria": [
+     {
+      "t": "it answers the task: write five sentences about your own medicine times."
+     },
+     {
+      "t": "it is written in full sentences"
+     },
+     {
+      "t": "it uses this unit's own pharmacy vocabulary"
+     }
     ]
-   }
+   },
+   "aiCheck": {
+    "task": "Write five sentences about your own medicine times.",
+    "grammar": "A2 to A2+ written English for pharmacy work",
+    "reader": "a patient or a colleague at the pharmacy",
+    "must": [
+     "it answers the task: write five sentences about your own medicine times.",
+     "it is written in full sentences",
+     "it uses this unit's own pharmacy vocabulary"
+    ]
+   },
+   "model": "Target 30–60 words.  This model: 47 words.\nI take my tablet at breakfast, at seven o'clock. I take my second tablet at dinner, at six in the evening. I use a pill organizer with seven compartments. My phone gives me a reminder at midday. If I forget, I take it late the same day."
   },
   {
    "id": "c2",

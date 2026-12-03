@@ -345,8 +345,8 @@ PHRM.page("u1-s04", {
     "the",
     "These",
     "This",
-    "those",
-    "Those"
+    "Those",
+    "those"
    ]
   },
   {

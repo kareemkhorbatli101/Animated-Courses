@@ -93,7 +93,8 @@ PHRM.page("u10-s12", {
      "it is written in full sentences",
      "it uses this unit's own pharmacy vocabulary"
     ]
-   }
+   },
+   "model": "Target 51–69 words.  This model: 62 words.\nFor the late team. Two cartons are in the stockroom. Please unpack them and rotate the short date stock. Don't forget the expiry check. Luis is restocking the fridge. You must sign the temperature log before you go off duty. There was a spill at the self-checkout, so I put out the wet floor sign. The queue is always busy. Take care."
   }
  ]
 });

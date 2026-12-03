@@ -156,7 +156,7 @@ PHRM.page("u7-s11", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Dear Dr. Lindqvist, this note is from Priya Raman, a pharmacy technician at Riverside Pharmacy. I have a question about an e-prescription for Claire Dubois's daughter. The date written is today, the Rx number is 4471902, and the quantity is a 150 mL bottle. The Sig says 'as directed', so the dose in mL and the maximum in 24 hours are missing. Please send the child's weight in kilograms, the day supply, and how many doses the child takes each day."
+   "model": "Target 70–85 words.  This model: 81 words.\nDear Dr. Lindqvist, this note is from Priya Raman, a pharmacy technician at Riverside Pharmacy. I have a question about an e-prescription for Claire Dubois's daughter. The date written is today, the Rx number is 4471902, and the quantity is a 150 mL bottle. The Sig says 'as directed', so the dose in mL and the maximum in 24 hours are missing. Please send the child's weight in kilograms, the day supply, and how many doses the child takes each day."
   }
  ]
 });

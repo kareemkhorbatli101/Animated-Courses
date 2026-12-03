@@ -14,7 +14,7 @@ PHRM.page("u9-s20", {
   "steps": [
    {
     "ref": "17.8",
-    "what": "Write a message slip of thirty to sixty words.: answer in your own words; Show me reveals a sample where the book has one"
+    "what": "Write a message slip of thirty to sixty words.: write into the frame, then check your own work against the checklist"
    },
    {
     "ref": "17.9",
@@ -44,62 +44,69 @@ PHRM.page("u9-s20", {
    "id": "c1",
    "ref": "17.8",
    "bookRef": "Unit 9 · 17.8",
-   "type": "discuss",
+   "type": "writer",
    "title": "Write a message slip of thirty to sixty words.",
    "instruction": "Write a message slip of thirty to sixty words.",
-   "solo": "The book puts you with a partner. On your own, answer in the boxes - then press <b>Show me</b>, where there is one, to compare with a sample.",
-   "questions": [
+   "paras": [
     {
-     "q": "A caller asks about the price of his medicine. Write a message slip for the pharmacist. Say who called, the call-back number, and when he can come. Write thirty to sixty words.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "A caller asks about the price of his medicine. Write a message slip for the pharmacist. Sa",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "Please call ... back before ... .",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Write 30–60 words.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I write the name of the caller.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Sentence frames",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I write the call-back number one digit at a time.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "This is ... .",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I use He is calling about ... .",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "... called at ... .",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I write one time with o'clock, half past, or quarter to.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I use can for the request.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Please call ... back before ... .",
+     "purpose": "",
+     "rows": 3
     }
    ],
-   "aiCheck": {
-    "task": "Write a message slip of thirty to sixty words.: A caller asks about the price of his medicine. Write a message slip for the pharmacist. Say who called, the call-back number, and when he can come. Write thirty to sixty words.",
-    "grammar": "A2 to A2+ sentences about pharmacy work",
-    "reader": "a colleague at the pharmacy counter",
-    "must": [
-     "an answer to each question"
+   "minWords": 10,
+   "coach": {
+    "title": "CHECK YOUR OWN WORK",
+    "minWords": 10,
+    "task": "Write a message slip of thirty to sixty words.",
+    "criteria": [
+     {
+      "t": "it answers the task: write a message slip of thirty to sixty words."
+     },
+     {
+      "t": "it is written in full sentences"
+     },
+     {
+      "t": "it uses this unit's own pharmacy vocabulary"
+     }
     ]
-   }
+   },
+   "aiCheck": {
+    "task": "Write a message slip of thirty to sixty words.",
+    "grammar": "A2 to A2+ written English for pharmacy work",
+    "reader": "a patient or a colleague at the pharmacy",
+    "must": [
+     "it answers the task: write a message slip of thirty to sixty words.",
+     "it is written in full sentences",
+     "it uses this unit's own pharmacy vocabulary"
+    ]
+   },
+   "model": "Target 30–60 words.  This model: 45 words.\nMessage for Dana. Mr. Viktor Petrov called at quarter to eleven. He is calling about the price of his medicine. He wants to know the co-payment. His call-back number is 555 0173. He can come after six o'clock tomorrow. Please call him back today. Priya."
   },
   {
    "id": "c2",

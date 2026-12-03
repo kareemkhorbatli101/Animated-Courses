@@ -94,7 +94,7 @@ PHRM.page("u4-s12", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Medicine card for Arthur Byrne's wife.\nLisinopril 10 mg tablets. Take one tablet once a day in the morning. Swallow the tablet with water.\nDocusate 100 mg capsules. Take one capsule twice a day with meals. Do not crush the capsule.\nIf you miss a dose, take it when you remember. Do not take two doses."
+   "model": "Target 50–60 words.  This model: 56 words.\nMedicine card for Arthur Byrne's wife.\nLisinopril 10 mg tablets. Take one tablet once a day in the morning. Swallow the tablet with water.\nDocusate 100 mg capsules. Take one capsule twice a day with meals. Do not crush the capsule.\nIf you miss a dose, take it when you remember. Do not take two doses."
   }
  ]
 });

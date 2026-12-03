@@ -165,8 +165,8 @@ PHRM.page("u3-s04", {
     "8": "Take; Don't"
    },
    "bank": [
-    "do",
     "Do",
+    "do",
     "does",
     "does; does",
     "Take; Don't",

@@ -62,7 +62,7 @@ PHRM.page("u4-s19", {
    },
    {
     "ref": "17.7",
-    "what": "Write the label note for Mr. Petrov in 30 to 60 words.: answer in your own words; Show me reveals a sample where the book has one"
+    "what": "Write the label note for Mr. Petrov in 30 to 60 words.: write into the frame, then check your own work against the checklist"
    },
    {
     "ref": "Review B: four skills",
@@ -706,68 +706,69 @@ PHRM.page("u4-s19", {
    "id": "c13",
    "ref": "17.7",
    "bookRef": "Unit 4 · 17.7",
-   "type": "discuss",
+   "type": "writer",
    "title": "Write the label note for Mr. Petrov in 30 to 60 words.",
    "instruction": "Write the label note for Mr. Petrov in 30 to 60 words.",
-   "solo": "The book puts you with a partner. On your own, answer in the boxes - then press <b>Show me</b>, where there is one, to compare with a sample.",
-   "questions": [
+   "paras": [
     {
-     "q": "Mr. Petrov works at night. Write a short note for him. Tell him when to take his tablets and what not to do. Write 30 to 60 words.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Mr. Petrov works at night. Write a short note for him. Tell him when to take his tablets a",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "Do not take two tablets ...",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Write 30–60 words.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "If you miss a dose, ...",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Sentence frames",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I wrote the dose in tablets.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Take one tablet ...",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I wrote when to take the tablets.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Do not take two tablets ...",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I used two imperatives with an object.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I wrote one do not sentence.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I used at least six words from the unit list.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "If you miss a dose, ...",
+     "purpose": "",
+     "rows": 3
     }
    ],
-   "aiCheck": {
-    "task": "Write the label note for Mr. Petrov in 30 to 60 words.: Mr. Petrov works at night. Write a short note for him. Tell him when to take his tablets and what not to do. Write 30 to 60 words.",
-    "grammar": "A2 to A2+ sentences about pharmacy work",
-    "reader": "a colleague at the pharmacy counter",
-    "must": [
-     "an answer to each question"
+   "minWords": 10,
+   "coach": {
+    "title": "CHECK YOUR OWN WORK",
+    "minWords": 10,
+    "task": "Write the label note for Mr. Petrov in 30 to 60 words.",
+    "criteria": [
+     {
+      "t": "it answers the task: write the label note for mr. petrov in 30 to 60 words."
+     },
+     {
+      "t": "it is written in full sentences"
+     },
+     {
+      "t": "it uses this unit's own pharmacy vocabulary"
+     }
     ]
-   }
+   },
+   "aiCheck": {
+    "task": "Write the label note for Mr. Petrov in 30 to 60 words.",
+    "grammar": "A2 to A2+ written English for pharmacy work",
+    "reader": "a patient or a colleague at the pharmacy",
+    "must": [
+     "it answers the task: write the label note for mr. petrov in 30 to 60 words.",
+     "it is written in full sentences",
+     "it uses this unit's own pharmacy vocabulary"
+    ]
+   },
+   "model": "Target 30–60 words.  This model: 52 words.\nDear Mr. Petrov, take one tablet after food when you start your day. Take one tablet with your evening meal. Do not take two tablets at one time. Swallow the tablet with water. Do not crush it. If you miss a dose, take it later, but not at bedtime. Omar Haddad, pharmacist"
   },
   {
    "id": "c14",

@@ -223,7 +223,7 @@ PHRM.page("u8-s11", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Dear Caldwell,\n\nCould you check order 4471, please? How many albuterol inhalers are available for delivery today? We need six boxes, and the unit price is 8 dollars. The children's liquid is on back order, and the lead time is five days. I am going to reorder that one, so will you send the invoice?\n\nThank you,\nPriya Raman"
+   "model": "Target 40–60 words.  This model: 59 words.\nDear Caldwell,\n\nCould you check order 4471, please? How many albuterol inhalers are available for delivery today? We need six boxes, and the unit price is 8 dollars. The children's liquid is on back order, and the lead time is five days. I am going to reorder that one, so will you send the invoice?\n\nThank you,\nPriya Raman"
   }
  ]
 });

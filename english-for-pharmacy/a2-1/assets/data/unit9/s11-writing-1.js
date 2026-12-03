@@ -188,7 +188,7 @@ PHRM.page("u9-s11", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "This is Priya Raman at Riverside Pharmacy. I'm calling about your refill. It will be ready for pick up tomorrow morning. Can you pick it up after ten o'clock? My call-back number is 555-0142, extension 3. Please phone me tomorrow."
+   "model": "Target 35–55 words.  This model: 40 words.\nThis is Priya Raman at Riverside Pharmacy. I'm calling about your refill. It will be ready for pick up tomorrow morning. Can you pick it up after ten o'clock? My call-back number is 555-0142, extension 3. Please phone me tomorrow."
   }
  ]
 });

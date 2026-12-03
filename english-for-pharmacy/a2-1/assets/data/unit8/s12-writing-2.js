@@ -94,7 +94,7 @@ PHRM.page("u8-s12", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Dear Mrs. Thompson, we are sorry. That one is on back order. The delivery is going to arrive on Thursday. We will reserve it for you. This one is available today, and the total price is lower. Could you tell us how many you need? You can pick up the order at the till."
+   "model": "Target 42–57 words.  This model: 54 words.\nDear Mrs. Thompson, we are sorry. That one is on back order. The delivery is going to arrive on Thursday. We will reserve it for you. This one is available today, and the total price is lower. Could you tell us how many you need? You can pick up the order at the till."
   }
  ]
 });

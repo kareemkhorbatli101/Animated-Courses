@@ -94,7 +94,7 @@ PHRM.page("u5-s12", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Mr. Petrov, you work at night, so take the non-drowsy one. That one is cheaper, but it is too drowsy for you. This one is not as cheap as the store brand, and the active ingredient is the same. This pack has more tablets. It is the best value. Any questions?"
+   "model": "Target 42–57 words.  This model: 51 words.\nMr. Petrov, you work at night, so take the non-drowsy one. That one is cheaper, but it is too drowsy for you. This one is not as cheap as the store brand, and the active ingredient is the same. This pack has more tablets. It is the best value. Any questions?"
   }
  ]
 });

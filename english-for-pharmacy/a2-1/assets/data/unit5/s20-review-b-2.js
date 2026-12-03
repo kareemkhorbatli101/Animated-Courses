@@ -18,7 +18,7 @@ PHRM.page("u5-s20", {
    },
    {
     "ref": "17.9",
-    "what": "Write the note in 30 to 60 words.: answer in your own words; Show me reveals a sample where the book has one"
+    "what": "Write the note in 30 to 60 words.: write into the frame, then check your own work against the checklist"
    },
    {
     "ref": "17.10",
@@ -87,74 +87,69 @@ PHRM.page("u5-s20", {
    "id": "c2",
    "ref": "17.9",
    "bookRef": "Unit 5 · 17.9",
-   "type": "discuss",
+   "type": "writer",
    "title": "Write the note in 30 to 60 words.",
    "instruction": "Write the note in 30 to 60 words.",
-   "solo": "The book puts you with a partner. On your own, answer in the boxes - then press <b>Show me</b>, where there is one, to compare with a sample.",
-   "questions": [
+   "paras": [
     {
-     "q": "Write a short note to a patient. Recommend one antihistamine from the shelf card. Use one comparative, and use not as ... as one time.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Write a short note to a patient. Recommend one antihistamine from the shelf card. Use one ",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "The ______ is the milder one.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Write 30–60 words.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "It is not as ______ as the extra strength.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Sentence frames",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "For your ______, the regular strength is enough.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "The ______ is the milder one.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I name the product I recommend.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "It is not as ______ as the extra strength.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I use one comparative, for example milder or cheaper.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I use not as ... as one time.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I use one or ones one time.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I write 30 to 60 words.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "For your ______, the regular strength is enough.",
+     "purpose": "",
+     "rows": 3
     }
    ],
-   "aiCheck": {
-    "task": "Write the note in 30 to 60 words.: Write a short note to a patient. Recommend one antihistamine from the shelf card. Use one comparative, and use not as ... as one time.",
-    "grammar": "A2 to A2+ sentences about pharmacy work",
-    "reader": "a colleague at the pharmacy counter",
-    "must": [
-     "an answer to each question"
+   "minWords": 10,
+   "coach": {
+    "title": "CHECK YOUR OWN WORK",
+    "minWords": 10,
+    "task": "Write the note in 30 to 60 words.",
+    "criteria": [
+     {
+      "t": "it answers the task: write the note in 30 to 60 words."
+     },
+     {
+      "t": "it is written in full sentences"
+     },
+     {
+      "t": "it uses this unit's own pharmacy vocabulary"
+     }
     ]
-   }
+   },
+   "aiCheck": {
+    "task": "Write the note in 30 to 60 words.",
+    "grammar": "A2 to A2+ written English for pharmacy work",
+    "reader": "a patient or a colleague at the pharmacy",
+    "must": [
+     "it answers the task: write the note in 30 to 60 words.",
+     "it is written in full sentences",
+     "it uses this unit's own pharmacy vocabulary"
+    ]
+   },
+   "model": "Target 30–60 words.  This model: 58 words.\nThe regular strength antihistamine is the milder one. It is dye-free and alcohol-free, so it is gentle. The extra strength is not as gentle as the regular strength, and it is not good value. For your runny nose and sneezing, the regular strength is enough. Please ask at the counter if you have a blocked nose all day."
   },
   {
    "id": "c3",

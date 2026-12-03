@@ -164,7 +164,7 @@ PHRM.page("u4-s11", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "This is your new inhaler. Shake the inhaler well before you use it. Inhale two doses every four hours, as needed. Do not take more than twelve doses in one day. The label on the box has the same directions. Bring the inhaler to your next appointment if you use it every day."
+   "model": "Target 35–65 words.  This model: 53 words.\nThis is your new inhaler. Shake the inhaler well before you use it. Inhale two doses every four hours, as needed. Do not take more than twelve doses in one day. The label on the box has the same directions. Bring the inhaler to your next appointment if you use it every day."
   }
  ]
 });

@@ -62,7 +62,7 @@ PHRM.page("u2-s19", {
    },
    {
     "ref": "17.7",
-    "what": "Write a short record note about who the medicine is for.: answer in your own words; Show me reveals a sample where the book has one"
+    "what": "Write a short record note about who the medicine is for.: write into the frame, then check your own work against the checklist"
    },
    {
     "ref": "Review B: four skills",
@@ -619,74 +619,69 @@ PHRM.page("u2-s19", {
    "id": "c13",
    "ref": "17.7",
    "bookRef": "Unit 2 · 17.7",
-   "type": "discuss",
+   "type": "writer",
    "title": "Write a short record note about who the medicine is for.",
    "instruction": "Write a short record note about who the medicine is for.",
-   "solo": "The book puts you with a partner. On your own, answer in the boxes - then press <b>Show me</b>, where there is one, to compare with a sample.",
-   "questions": [
+   "paras": [
     {
-     "q": "Write a short note for a patient record. Say who the medicine is for, the patient's age, the date of birth, and one allergy.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Write a short note for a patient record. Say who the medicine is for, the patient's age, t",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "This medicine is for ...",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Write 30–60 words.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "He / She is ... years old.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Sentence frames",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "His / Her date of birth is ...",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "This medicine is for ...",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "He / She is allergic to ...",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "He / She is ... years old.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I say who the medicine is for.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I give the patient's age in years.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I write the date of birth.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I use one possessive adjective.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "His / Her date of birth is ...",
+     "purpose": "",
+     "rows": 3
     }
    ],
-   "aiCheck": {
-    "task": "Write a short record note about who the medicine is for.: Write a short note for a patient record. Say who the medicine is for, the patient's age, the date of birth, and one allergy.",
-    "grammar": "A2 to A2+ sentences about pharmacy work",
-    "reader": "a colleague at the pharmacy counter",
-    "must": [
-     "an answer to each question"
+   "minWords": 10,
+   "coach": {
+    "title": "CHECK YOUR OWN WORK",
+    "minWords": 10,
+    "task": "Write a short record note about who the medicine is for.",
+    "criteria": [
+     {
+      "t": "it answers the task: write a short record note about who the medicine is for."
+     },
+     {
+      "t": "it is written in full sentences"
+     },
+     {
+      "t": "it uses this unit's own pharmacy vocabulary"
+     }
     ]
-   }
+   },
+   "aiCheck": {
+    "task": "Write a short record note about who the medicine is for.",
+    "grammar": "A2 to A2+ written English for pharmacy work",
+    "reader": "a patient or a colleague at the pharmacy",
+    "must": [
+     "it answers the task: write a short record note about who the medicine is for.",
+     "it is written in full sentences",
+     "it uses this unit's own pharmacy vocabulary"
+    ]
+   },
+   "model": "Target 30–60 words.  This model: 47 words.\nThis medicine is for Leo Dubois. He is four years old. His date of birth is March third, twenty twenty-two. He weighs sixteen kilograms. He is allergic to penicillin. His mother, Claire Dubois, is the caregiver. She has her insurance card and photo ID with her today."
   },
   {
    "id": "c14",

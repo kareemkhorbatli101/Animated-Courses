@@ -94,7 +94,7 @@ PHRM.page("u9-s12", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Omar, three calls. Can you call back Mrs. Thompson about her refill before five o'clock? The line is bad, so I am asking her to repeat the spelling. I am calling Dr. Alvarez's office about a transfer. Could you take a message from the caller at half past two? I will call the last number back before I go."
+   "model": "Target 40–60 words.  This model: 59 words.\nOmar, three calls. Can you call back Mrs. Thompson about her refill before five o'clock? The line is bad, so I am asking her to repeat the spelling. I am calling Dr. Alvarez's office about a transfer. Could you take a message from the caller at half past two? I will call the last number back before I go."
   }
  ]
 });

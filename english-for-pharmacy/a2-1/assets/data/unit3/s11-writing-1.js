@@ -160,7 +160,7 @@ PHRM.page("u3-s11", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "How long does the cough last? How often do you notice it, all day or on and off? What does the sore throat feel like, sharp or dull? When was the headache worse, last night or today? Write the times on this card."
+   "model": "Target 40–60 words.  This model: 43 words.\nHow long does the cough last? How often do you notice it, all day or on and off? What does the sore throat feel like, sharp or dull? When was the headache worse, last night or today? Write the times on this card."
   }
  ]
 });

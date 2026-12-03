@@ -150,7 +150,7 @@ PHRM.page("u10-s11", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Hi Priya, could you swap the early shift with me on Friday? I am seeing the doctor at 10 a.m., so I have to start late. I always finish the expiry check, and the cartons are still in the stockroom. I can cover your late shift on Saturday. Take care, Luis."
+   "model": "Target 40–60 words.  This model: 52 words.\nHi Priya, could you swap the early shift with me on Friday? I am seeing the doctor at 10 a.m., so I have to start late. I always finish the expiry check, and the cartons are still in the stockroom. I can cover your late shift on Saturday. Take care, Luis."
   }
  ]
 });

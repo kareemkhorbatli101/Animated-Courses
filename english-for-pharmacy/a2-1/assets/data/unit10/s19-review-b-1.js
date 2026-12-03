@@ -62,7 +62,7 @@ PHRM.page("u10-s19", {
    },
    {
     "ref": "17.7",
-    "what": "Write a note to Dana about the short-date boxes. Use 30 to 6: answer in your own words; Show me reveals a sample where the book has one"
+    "what": "Write a note to Dana about the short-date boxes. Use 30 to 6: write into the frame, then check your own work against the checklist"
    },
    {
     "ref": "Review B: four skills",
@@ -652,68 +652,69 @@ PHRM.page("u10-s19", {
    "id": "c13",
    "ref": "17.7",
    "bookRef": "Unit 10 · 17.7",
-   "type": "discuss",
+   "type": "writer",
    "title": "Write a note to Dana about the short-date boxes. Use 30 to 60 words.",
    "instruction": "Write a note to Dana about the short-date boxes. Use 30 to 60 words.",
-   "solo": "The book puts you with a partner. On your own, answer in the boxes - then press <b>Show me</b>, where there is one, to compare with a sample.",
-   "questions": [
+   "paras": [
     {
-     "q": "You are Priya. Write a short note to Dana about the boxes with a short date. Say how many boxes you pulled, where they are, and what Dana must do. Use 30 to 60 words.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "You are Priya. Write a short note to Dana about the boxes with a short date. Say how many ",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I pulled ... boxes with a short date.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Write 30–60 words.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "Please check ... before ...",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Sentence frames",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I name the task and the day.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Hi Dana, I ...",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I say how many boxes I pulled.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "I pulled ... boxes with a short date.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I say where the boxes are.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I use one polite request with please.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I write between 30 and 60 words.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Please check ... before ...",
+     "purpose": "",
+     "rows": 3
     }
    ],
-   "aiCheck": {
-    "task": "Write a note to Dana about the short-date boxes. Use 30 to 60 words.: You are Priya. Write a short note to Dana about the boxes with a short date. Say how many boxes you pulled, where they are, and what Dana must do. Use 30 to 60 words.",
-    "grammar": "A2 to A2+ sentences about pharmacy work",
-    "reader": "a colleague at the pharmacy counter",
-    "must": [
-     "an answer to each question"
+   "minWords": 10,
+   "coach": {
+    "title": "CHECK YOUR OWN WORK",
+    "minWords": 10,
+    "task": "Write a note to Dana about the short-date boxes. Use 30 to 60 words.",
+    "criteria": [
+     {
+      "t": "it answers the task: write a note to dana about the short-date boxes. use 30 to 6"
+     },
+     {
+      "t": "it is written in full sentences"
+     },
+     {
+      "t": "it uses this unit's own pharmacy vocabulary"
+     }
     ]
-   }
+   },
+   "aiCheck": {
+    "task": "Write a note to Dana about the short-date boxes. Use 30 to 60 words.",
+    "grammar": "A2 to A2+ written English for pharmacy work",
+    "reader": "a patient or a colleague at the pharmacy",
+    "must": [
+     "it answers the task: write a note to dana about the short-date boxes. use 30 to 6",
+     "it is written in full sentences",
+     "it uses this unit's own pharmacy vocabulary"
+    ]
+   },
+   "model": "Target 30–60 words.  This model: 45 words.\nHi Dana, I did the expiry check this morning. I pulled six boxes with a short date. They are in the stockroom, on the left. Please check them before you order on Tuesday. I also wrote the temperature log. The fridge is fine. Thanks, Priya."
   },
   {
    "id": "c14",

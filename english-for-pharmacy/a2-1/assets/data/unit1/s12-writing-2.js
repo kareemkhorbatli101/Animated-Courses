@@ -94,7 +94,7 @@ PHRM.page("u1-s12", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Riverside Pharmacy. This is the entrance. The counter is at the entrance. The waiting area is at the window. Our opening hours are on the sign. We are open today. We are closed on the weekend. A pharmacist is at the counter. Wait at the counter."
+   "model": "Target 40–50 words.  This model: 46 words.\nRiverside Pharmacy. This is the entrance. The counter is at the entrance. The waiting area is at the window. Our opening hours are on the sign. We are open today. We are closed on the weekend. A pharmacist is at the counter. Wait at the counter."
   }
  ]
 });

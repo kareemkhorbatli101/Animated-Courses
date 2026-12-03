@@ -146,7 +146,7 @@ PHRM.page("u6-s11", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "I take my tablet at breakfast, at midday, and at dinner. I drink a full glass of water. I use a pill organizer for the week. If I forget a dose, I ask the pharmacist. I should not drink grapefruit juice."
+   "model": "Target 30–50 words.  This model: 41 words.\nI take my tablet at breakfast, at midday, and at dinner. I drink a full glass of water. I use a pill organizer for the week. If I forget a dose, I ask the pharmacist. I should not drink grapefruit juice."
   }
  ]
 });

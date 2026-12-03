@@ -94,7 +94,7 @@ PHRM.page("u3-s12", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Drink warm water. Rest your voice. Avoid cold air at night. Ask me: how long did the cough last? Come back if you feel worse in a few days. Do not wait all week at home."
+   "model": "Target 34–46 words.  This model: 36 words.\nDrink warm water. Rest your voice. Avoid cold air at night. Ask me: how long did the cough last? Come back if you feel worse in a few days. Do not wait all week at home."
   }
  ]
 });

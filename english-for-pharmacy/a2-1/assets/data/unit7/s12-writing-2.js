@@ -94,7 +94,7 @@ PHRM.page("u7-s12", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Riverside Pharmacy. Rx number 4471902. Prescriber: Dr. Alvarez. Drug name: metformin 500 mg tablets. Qty: 56 tablets. Take one tablet twice a day, with breakfast and dinner, as directed. Swallow each tablet with a full glass of water. The maximum in 24 hours is two tablets. The day supply is 28 days. Tell us about any symptom."
+   "model": "Target 40–60 words.  This model: 57 words.\nRiverside Pharmacy. Rx number 4471902. Prescriber: Dr. Alvarez. Drug name: metformin 500 mg tablets. Qty: 56 tablets. Take one tablet twice a day, with breakfast and dinner, as directed. Swallow each tablet with a full glass of water. The maximum in 24 hours is two tablets. The day supply is 28 days. Tell us about any symptom."
   }
  ]
 });

@@ -154,7 +154,7 @@ PHRM.page("u1-s11", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "I am at Riverside Pharmacy with a pharmacist and a pharmacy technician. There is a counter at the entrance. There is a shelf at the window. Do we have a consultation room? Yes, we do. There are patients in the waiting area. The sign is for opening hours."
+   "model": "Target 45–60 words.  This model: 48 words.\nI am at Riverside Pharmacy with a pharmacist and a pharmacy technician. There is a counter at the entrance. There is a shelf at the window. Do we have a consultation room? Yes, we do. There are patients in the waiting area. The sign is for opening hours."
   }
  ]
 });

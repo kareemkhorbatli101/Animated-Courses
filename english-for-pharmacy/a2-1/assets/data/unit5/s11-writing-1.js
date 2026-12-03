@@ -152,7 +152,7 @@ PHRM.page("u5-s11", {
      "it uses this unit's own pharmacy vocabulary"
     ]
    },
-   "model": "Jada, the two antihistamine packs have the same active ingredient. The store brand is cheaper, and the pack size is bigger. This one is sugar-free, and the strength is the same as the original brand. The original brand is not as good value as the store brand. Please take one dose once a day."
+   "model": "Target 40–70 words.  This model: 54 words.\nJada, the two antihistamine packs have the same active ingredient. The store brand is cheaper, and the pack size is bigger. This one is sugar-free, and the strength is the same as the original brand. The original brand is not as good value as the store brand. Please take one dose once a day."
   }
  ]
 });

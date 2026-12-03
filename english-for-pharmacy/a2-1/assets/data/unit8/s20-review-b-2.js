@@ -18,7 +18,7 @@ PHRM.page("u8-s20", {
    },
    {
     "ref": "17.9",
-    "what": "Write a short counter note in 30 to 60 words.: answer in your own words; Show me reveals a sample where the book has one"
+    "what": "Write a short counter note in 30 to 60 words.: write into the frame, then check your own work against the checklist"
    },
    {
     "ref": "17.10",
@@ -86,74 +86,69 @@ PHRM.page("u8-s20", {
    "id": "c2",
    "ref": "17.9",
    "bookRef": "Unit 8 · 17.9",
-   "type": "discuss",
+   "type": "writer",
    "title": "Write a short counter note in 30 to 60 words.",
    "instruction": "Write a short counter note in 30 to 60 words.",
-   "solo": "The book puts you with a partner. On your own, answer in the boxes - then press <b>Show me</b>, where there is one, to compare with a sample.",
-   "questions": [
+   "paras": [
     {
-     "q": "Write a counter note for Ms. Dubois. Give the price of this one and that one, the price difference, and the total after her coupon.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Write a counter note for Ms. Dubois. Give the price of this one and that one, the price di",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "This one costs ... dollars.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Write 30–60 words.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "Your coupon takes ... dollars off, so the total is ...",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Sentence frames",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "We can reserve one box for you ...",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "This one costs ... dollars.",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I say the price of this one and that one.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "Your coupon takes ... dollars off, so the total is ...",
+     "purpose": "",
+     "rows": 3
     },
     {
-     "q": "I give the price difference in dollars.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I say the total after the coupon.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I use can or could once.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
-    },
-    {
-     "q": "I write 30 to 60 words.",
-     "minWords": 3,
-     "rows": 2,
-     "evidence": "Answer in your own words - then compare with the sample where there is one."
+     "label": "We can reserve one box for you ...",
+     "purpose": "",
+     "rows": 3
     }
    ],
-   "aiCheck": {
-    "task": "Write a short counter note in 30 to 60 words.: Write a counter note for Ms. Dubois. Give the price of this one and that one, the price difference, and the total after her coupon.",
-    "grammar": "A2 to A2+ sentences about pharmacy work",
-    "reader": "a colleague at the pharmacy counter",
-    "must": [
-     "an answer to each question"
+   "minWords": 10,
+   "coach": {
+    "title": "CHECK YOUR OWN WORK",
+    "minWords": 10,
+    "task": "Write a short counter note in 30 to 60 words.",
+    "criteria": [
+     {
+      "t": "it answers the task: write a short counter note in 30 to 60 words."
+     },
+     {
+      "t": "it is written in full sentences"
+     },
+     {
+      "t": "it uses this unit's own pharmacy vocabulary"
+     }
     ]
-   }
+   },
+   "aiCheck": {
+    "task": "Write a short counter note in 30 to 60 words.",
+    "grammar": "A2 to A2+ written English for pharmacy work",
+    "reader": "a patient or a colleague at the pharmacy",
+    "must": [
+     "it answers the task: write a short counter note in 30 to 60 words.",
+     "it is written in full sentences",
+     "it uses this unit's own pharmacy vocabulary"
+    ]
+   },
+   "model": "Target 30–60 words.  This model: 48 words.\nDear Ms. Dubois, this one costs twelve dollars. That one costs nine dollars. The price difference is three dollars. Your coupon takes two dollars off that one, so the total is seven dollars. We can reserve one box for you today. Please pay at the till. Thank you."
   },
   {
    "id": "c3",
