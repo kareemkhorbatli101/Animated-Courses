@@ -164,6 +164,9 @@ automatically deceive hostile hundredth identical insincere journalist patience 
 addition
 absence commissioned consignment consumption contractor delivery disburses dividend dividends embarrasses inherited instalments kiln maturity recovery risen satisfactory site summarised summarises technicality tolerable tonne tonnes unproven
 accountant brackets deleted
+adverb adverbs appendix awkward bare caution clicks competent counterfoil fades inconsistent instructional keystroke obstacle persuasion persuasive rehearse seminar vigilance
+propped
+courier verdict
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
