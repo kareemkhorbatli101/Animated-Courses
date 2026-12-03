@@ -29,7 +29,8 @@ export const IMPLEMENTS = {
              'saved', 'refused', 'not_permitted', 'unmapped', 'confirm_delete', 'owned_rows_count',
              'required', 'choose_row', 'add_owned', 'expand', 'no_owned_rows', 'frozen_row',
              'run', 'subject', 'parameters', 'produced', 'run_id', 'operation_refused',
-             'operation_succeeded', 'choose_subject', 'no_eligible'],
+             'operation_succeeded', 'choose_subject', 'no_eligible',
+             'runs', 'total', 'print', 'no_runs'],
   process_pages: ['parameter_widget', 'result_link'],
   parameter_widgets: ['entity_key', 'value:text', 'value:code', 'value:number', 'value:boolean', 'value:date'],
 };
@@ -57,11 +58,12 @@ function state() {
   const [version, entity] = path.split('/').map(decodeURIComponent);
   const q = new URLSearchParams(query || '');
   return { version, entity, as: q.get('as') || '', lang: q.get('lang') || '', p: q.get('p') || '',
-           tech: q.get('tech') || '', offset: Number(q.get('offset') || 0), do: q.get('do') || '' };
+           tech: q.get('tech') || '', offset: Number(q.get('offset') || 0), do: q.get('do') || '',
+           r: q.get('r') || '' };
 }
 function hashOf(s) {
   const q = new URLSearchParams();
-  for (const k of ['as', 'lang', 'tech', 'do', 'p']) if (s[k]) q.set(k, s[k]);
+  for (const k of ['as', 'lang', 'tech', 'do', 'p', 'r']) if (s[k]) q.set(k, s[k]);
   if (s.offset) q.set('offset', s.offset);
   return '#/' + [s.version, s.entity].filter(Boolean).map(encodeURIComponent).join('/') +
          (q.toString() ? '?' + q : '');
@@ -175,6 +177,19 @@ function entityNode(n, s) {
   }
   return li;
 }
+// v16.5: a sub-branch of Reports (Financial Statements, Other Reports) and its reports
+function subNode(n, s) {
+  const id = 'e:' + n.entity;
+  const expanded = open.has(id);
+  const li = el('li', { 'data-match': N(n.name, s).toLowerCase() },
+    el('div', { class: 'node', 'data-toggle': id }, el('span', { class: 'twisty', text: expanded ? '▾' : '▸' }),
+       el('span', { class: 'name', text: N(n.name, s) })));
+  if (expanded) li.append(el('ul', {}, ...n.children.map(r =>
+    el('li', { class: 'leaf' + (s.entity === r.entity ? ' on' : ''), 'data-match': (N(r.name, s) + ' ' + r.report).toLowerCase() },
+      el('a', { href: hashOf({ ...s, entity: r.entity, offset: 0, do: '', p: '', r: '' }), text: N(r.name, s) },
+         techOn(s) ? el('span', { class: 'ident', text: ' ' + r.report }) : null)))));
+  return li;
+}
 function drawTree(s) {
   const items = [];
   for (const b of tree.branches) {
@@ -184,7 +199,7 @@ function drawTree(s) {
       el('div', { class: 'node root', 'data-toggle': id },
          el('span', { class: 'twisty', text: expanded ? '▾' : '▸' }),
          el('span', { class: 'name', text: N(b.name, s) })));
-    if (expanded) li.append(el('ul', {}, ...b.children.map(n => n.process
+    if (expanded) li.append(el('ul', {}, ...b.children.map(n => n.sub ? subNode(n, s) : n.process
       ? el('li', { class: 'leaf' + (s.p === n.process ? ' on' : ''), 'data-match': (N(n.name, s) + ' ' + n.process).toLowerCase() },
           el('a', { href: hashOf({ ...s, entity: n.subject_entity, offset: 0, do: 'run', p: n.process }), text: N(n.name, s) },
              techOn(s) ? el('span', { class: 'ident', text: ' ' + n.process }) : null))
@@ -558,6 +573,44 @@ async function openProcess(code, chosen, s) {
   try { await load(); } catch (e) { result.className = 'result bad'; result.textContent = e.message; }
 }
 
+// ---------------------------------------------------------------- documents (v16.5)
+// A produced statement, as the tier serves it (presentation.report_documents): its runs, newest
+// first; the chosen run's lines by depth, names in the page's language, amounts right-aligned.
+const fmtAmount = (v, L) => v === null || v === undefined ? '' :
+  Number(v).toLocaleString(L === 'ar' ? 'ar-SA-u-nu-latn' : 'en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+async function drawDocument(s) {
+  const L = lang(s);
+  const code = s.entity.slice('report:'.length);
+  const q = new URLSearchParams();
+  if (s.as) q.set('as', s.as);
+  if (s.r) q.set('run', s.r);
+  say(W('loading', s));
+  const d = await get(`/${s.version}/document/${encodeURIComponent(code)}?${q}`);
+  $('pager').replaceChildren();
+  if (!d.runs.length) { $('grid').replaceChildren(el('h2', { text: N(d.name, s) }), el('p', { text: W('no_runs', s) })); return say(''); }
+  const runSel = el('select', { class: 'runs' }, ...d.runs.map(r => el('option', {
+    value: JSON.stringify(r.key), text: r.title, selected: JSON.stringify(r.key) === JSON.stringify(d.run) })));
+  runSel.addEventListener('change', () => go({ ...s, r: runSel.value }));
+  const ncol = Math.max(d.columns.length, ...d.lines.map(l => l.amounts.filter(a => a !== null && a !== undefined).length ? l.amounts.length : 0), 1);
+  const cols = d.columns.length ? d.columns : [];
+  const head = el('tr', {}, el('th', { text: '' }), ...cols.map(c => el('th', { class: 'num', text: N(c.name, s) })));
+  const body = d.lines.map(l => {
+    const label = l.kind === 'total' ? W('total', s)
+      : l.kind === 'dimension' ? [l.item_label ? N(l.item_label, s) : '', l.name[L] || l.items[1]].filter(Boolean).join(' · ')
+      : (l.name[L] || l.name.en || l.items[0] || '');
+    const tech = techOn(s) && l.items[0] && l.kind !== 'dimension' ? el('span', { class: 'ident', text: ' ' + l.items[0] }) : null;
+    return el('tr', { class: 'line ' + l.kind },
+      el('td', { class: 'name', style: `padding-inline-start:${0.4 + 1.2 * (l.depth || 0)}em` }, label, tech),
+      ...l.amounts.slice(0, cols.length || ncol).map(a => el('td', { class: 'num', text: fmtAmount(a, L) })));
+  });
+  $('grid').replaceChildren(
+    el('div', { class: 'doc-head' }, el('h2', { text: N(d.name, s) }),
+       el('label', {}, el('span', { text: W('runs', s) + ' ' }), runSel),
+       el('button', { type: 'button', class: 'print', text: W('print', s), onclick: () => window.print() })),
+    el('table', { class: 'statement' }, el('thead', {}, head), el('tbody', {}, ...body)));
+  say('');
+}
+
 // ---------------------------------------------------------------- a version without names
 async function drawPlainList(s) {
   const ents = await get('/' + s.version + '/entities' + (s.as ? '?as=' + encodeURIComponent(s.as) : ''));
@@ -626,6 +679,7 @@ async function render() {
     if (P) drawTree(s); else await drawPlainList(s);
     if (!s.entity) { $('grid').replaceChildren(); $('pager').replaceChildren();
                      return say(P ? W('choose', s) : 'Choose an entity on the left.'); }
+    if (P && s.entity.startsWith('report:')) return await drawDocument(s);
     await drawGrid(s);
   } catch (e) { say(e.message, true); $('grid').replaceChildren(); }
 }

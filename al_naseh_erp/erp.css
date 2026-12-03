@@ -97,3 +97,17 @@ dialog.form .buttons button:disabled{opacity:.5;cursor:not-allowed}
 dialog.form .result{margin-top:12px} dialog.form .result.ok{color:var(--ok)} dialog.form .result.bad{color:var(--bad)}
 dialog.form pre{font-size:11px;max-height:160px;overflow:auto}
 #token{width:130px}
+
+/* v16.5: a produced statement; one statement per printed page */
+.doc-head { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+.doc-head h2 { margin: 0; font-size: 18px; }
+table.statement { border-collapse: collapse; min-width: 560px; }
+table.statement th.num, table.statement td.num { text-align: end; font-variant-numeric: tabular-nums; padding: 3px 10px; white-space: nowrap; }
+table.statement td.name { padding: 3px 10px; }
+table.statement tr.section td, table.statement tr.derived td { font-weight: 600; }
+table.statement tr.total td { font-weight: 700; border-top: 2px solid var(--line); }
+table.statement tr.contra td.name { font-style: italic; }
+@media print {
+  nav, header, #status, #pager, .doc-head label, .doc-head button.print { display: none !important; }
+  table.statement { width: 100%; page-break-after: always; }
+}
