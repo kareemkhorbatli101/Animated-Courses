@@ -88,6 +88,9 @@ CAST_LOOK = {
  # where to keep money are the subject of the whole book.
  'Mrs Suad Rifai':   dict(skin='3', hair='grey',  style='tied',  tunic='plum'),
  'Mr Ihsan Mardini': dict(skin='4', hair='grey',  style='short', tunic='sand'),
+ # Unit 3 is about a decision taken in another country, so somebody has to
+ # take it on the page rather than off it.
+ 'Mr Daniel Fenner': dict(skin='1', hair='brown', style='short', tunic='blue', glasses=True),
 }
 COVER_PEOPLE = ['Yara Dalati', 'Omar Saqqal', 'Dr Rim Barakat', 'Delal Osman']
 
@@ -150,6 +153,8 @@ paraphrase paraphrased paraphrasing pleaded political precedence qualification r
 credibility
 accidental accountant adverse contested decisive demolish departure director expatriates fatal frozen inaccurate institutional legality median monetary narrate narrated neutral outflow panicked realistically reproach sentimental strain stupidity tins unglamorous vacuum withdrawal withdrawals
 catastrophically suppressed
+affairs aggregation appetite border correlation declared emphasis generality glamorous imprecisely inconsistent journalist led mechanical outset overwhelmingly paradox participant periodic probability proportional quibble rational rationalisation scatter solution specificity tactical
+indifferent prudence sincere
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
