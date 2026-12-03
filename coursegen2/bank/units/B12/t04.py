@@ -18,9 +18,9 @@ prepares='Unit 5, where the reply gets written properly — one screen, '
          'complete enough that nobody has to ask again — and formal '
          'register arrives to carry it.',
 core_route='Ninety minutes: warm-up (5), preview and 2.1 (15), grammar rule '
-           'and ASK WHETHER, ASK TO, SAID THAT (10), grammar 3.1 and 3.2 '
+           'and ASK WHETHER, ASK TO, SAID THAT (10), grammar 4.1 and 4.2 '
            '(12), listening 1 (15), speaking 1 (12), reading 2 (12), review '
-           '10.4 and the closing figure (9). Set vocabulary 4.1 to 4.5, '
+           '10.4 and the closing figure (9). Set vocabulary 3.1 to 3.5, '
            'readings 1 and 3, writing 8.1, and case 1 for homework. Case 3 '
            'needs its own lesson.',
 route_steps=['Warm-up: the four words from the correspondent on the board '
@@ -28,7 +28,7 @@ route_steps=['Warm-up: the four words from the correspondent on the board '
              'Preview: the eight terms, with amendment, recall and return '
              'taught as a set of three (15).',
              'Grammar: the rule, then the four frames, left up (10).',
-             'Grammar 3.1 and 3.2, in pairs, aloud (12).',
+             'Grammar 4.1 and 4.2, in pairs, aloud (12).',
              'Listening 1: four lines of bank English turned into four '
              'questions (15).',
              'Speaking 1: carrying the question across, with an observer '
@@ -85,9 +85,9 @@ procedure=[
    'improve. If he said I do not know, the reply says he said he did not '
    'know. Learners trained to write well will want to tidy this into '
    'something that sounds better, and that is the error.',
-   'Task 3.1 and 3.2 in pairs. Task 3.3 — report what the customer '
+   'Task 4.1 and 4.2 in pairs. Task 4.3 — report what the customer '
    'said and say what you left out — is the one to mark properly.',
-   'Task 3.4 is the service task: which sentence goes in the reply. The '
+   'Task 4.4 is the service task: which sentence goes in the reply. The '
    'answer is always the one that carries his words and a date.']),
  ('4 · Listening 1, four lines of bank English (15 minutes)',
   ['Pre-listening questions, thirty seconds.',
@@ -238,15 +238,15 @@ sample_answers=[
   'Amendment: a field is wrong and the payment is still moving. Recall: we '
   'want it back and are asking. Return: it is coming back because it could '
   'not be matched.'],
- ['3.1  which frame',
+ ['4.1  which frame',
   'Ask whether for a yes-or-no question, ask what for an open one, have '
   'asked us to for a request, said that for an answer. Four frames carry '
   'every query in this unit.'],
- ['3.3  what you left out',
+ ['4.3  what you left out',
   'Everything that was yours: the sympathy, the explanation of the rule, '
   'the guess about why he could not answer. The report carries his words '
   'and the date they were given.'],
- ['4.4  “What does your own branch do with a query that arrives on a '
+ ['3.4  “What does your own branch do with a query that arrives on a '
   'Thursday?”',
   'Expect: it waits for somebody. Push for what could be sent the same day '
   'even when incomplete, which is the whole of case 1.'],
@@ -303,14 +303,14 @@ figures=[
  ['FIG 4.1 the query, annotated',
   'The anchor figure: four lines of bank English with the field each one '
   'asks about marked. Come back to it in speaking 1.'],
- ['FIG 4.2 the eight terms as cards',
+ ['FIG 2.1 the eight terms as cards',
   'Cut into sixteen and rematch. Keep amendment, recall and return together '
   'and hand them over as a set of three.'],
- ['FIG 5.1 ASK WHETHER, ASK TO, SAID THAT',
+ ['FIG 4.1 ASK WHETHER, ASK TO, SAID THAT (the mnemonic)',
   'All four frames on the board, left up for the whole lesson.'],
- ['FIG 6.3 amendment against recall',
+ ['FIG 5.3 amendment against recall',
   'What each one changes, what each one costs, and who has to agree. Show '
-  'it before listening 3.'],
+  'it before you play listening 3, not after.'],
  ['FIG 8.1 the reply, four lines',
   'Mark writing 8.1 against it. The fourth line — what is still to '
   'come, with a date — is the one learners leave out.'],
@@ -478,7 +478,7 @@ marking=[['whether, not a question shape',
           'any word in the report that nobody said loses the line'],
          ['what happens after the deadline',
           'a reply with no date in its last line loses the line']],
-homework='Vocabulary 4.1 to 4.5, readings 1 and 3, writing 8.1, and case 1 '
+homework='Vocabulary 3.1 to 3.5, readings 1 and 3, writing 8.1, and case 1 '
          'as a four-line reply. Mark writing 8.1 against the annotated reply '
          'figure, and read out the fourth line of three good ones so the '
          'class hears what what is still to come sounds like.',

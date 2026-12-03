@@ -17,9 +17,9 @@ prepares='Unit 2, where the file gets its hardest question — where the '
          'money came from — and the present perfect arrives to carry '
          'it.',
 core_route='Ninety minutes: warm-up (5), preview and 2.1 (15), grammar rule '
-           'and the mnemonic (10), grammar 3.1 and 3.4 (12), listening 1 '
+           'and the mnemonic (10), grammar 4.1 and 4.4 (12), listening 1 '
            '(15), speaking 1 (12), reading 2 (12), review 10.4 and the '
-           'closing figure (9). Set vocabulary 4.1 to 4.5, readings 1 and '
+           'closing figure (9). Set vocabulary 3.1 to 3.5, readings 1 and '
            '3, writing 8.1, and case 1 for homework. Cases 2 and 3 need a '
            'second lesson; do not squeeze them in.',
 route_steps=['Warm-up: three questions on the board, nothing answered by '
@@ -27,7 +27,7 @@ route_steps=['Warm-up: three questions on the board, nothing answered by '
              'Preview: the eight terms with their sentences, then task 2.1 '
              '(15).',
              'Grammar: the rule, then OPEN, THEN STATE on the board (10).',
-             'Grammar 3.1 and 3.4, standing, in pairs (12).',
+             'Grammar 4.1 and 4.4, standing, in pairs (12).',
              'Listening 1: the three required questions, twice (15).',
              'Speaking 1: four questions asked indirectly, with an observer '
              '(12).',
@@ -89,9 +89,9 @@ procedure=[
    'required question; Can I just check is the opener for something that is '
    'already in the file. Learners who swap those two sound either careless '
    'or suspicious.',
-   'Task 3.1, in pairs, standing, aloud. Task 3.4 is the one to mark '
+   'Task 4.1, in pairs, standing, aloud. Task 4.4 is the one to mark '
    'properly: the opener is given and the learner builds the rest.',
-   'Task 3.3 — which sentence a customer will answer — is the '
+   'Task 4.3 — which sentence a customer will answer — is the '
    'task that justifies the grammar. Insist on the because.']),
  ('4 · Listening 1, the three questions (15 minutes)',
   ['Set the pre-listening questions first and take answers. Thirty seconds, '
@@ -253,11 +253,11 @@ sample_answers=[
  ['2.1  which two of the eight are about a person rather than a paper',
   'The authorised signatory and the declaration. Everything else is a '
   'document; those two are a person and that person’s own words.'],
- ['3.3  which sentence will a customer answer',
+ ['4.3  which sentence will a customer answer',
   'The indirect one, because the opener gives him a second to arrive at the '
   'question. The direct one makes him work out why he is being asked before '
   'he can answer it, and some customers never get past that.'],
- ['4.4  “Which document is missing most often at your desk?”',
+ ['3.4  “Which document is missing most often at your desk?”',
   'Expect the proof of address, and expect the reason to be that customers '
   'bring the wrong kind. Push for what they bring instead: a birth '
   'certificate, a title deed, a letter from the mukhtar.'],
@@ -327,17 +327,17 @@ figures=[
  ['FIG 1.1 the file and what each paper answers',
   'The anchor figure. Come back to it before listening 1 and again before '
   'case 3, where one of the questions has no paper behind it.'],
- ['FIG 1.2 the eight terms as cards',
+ ['FIG 2.1 the eight terms as cards',
   'Photocopy, cut into sixteen, rematch against the definitions. Four '
   'minutes, and better than any gap-fill.'],
- ['FIG 2.1 OPEN, THEN STATE',
+ ['FIG 4.1 OPEN, THEN STATE (the mnemonic)',
   'Put all four openers on the board from this figure and leave them up for '
   'the whole lesson. May I ask against Can I just check is the distinction '
   'that matters.'],
- ['FIG 3.1 the two questions, side by side',
+ ['FIG 4.1 the two questions, side by side',
   'The direct column and the indirect column. Read both aloud in the flat '
   'voice; the figure does nothing on the page and everything out loud.'],
- ['FIG 9.3 the sighting line',
+ ['FIG 8.1 the sighting line',
   'Nine words, annotated. Show it before writing 8.1 and mark against it.'],
 ],
 domain_notes=[
@@ -508,7 +508,7 @@ marking=[['The opener', 'any of the four, correctly formed'],
                                '— a missing date loses the line'],
          ['One sentence of explanation',
           'a second sentence loses the line, however good it is']],
-homework='Vocabulary 4.1 to 4.5, readings 1 and 3, writing 8.1, and case 1 '
+homework='Vocabulary 3.1 to 3.5, readings 1 and 3, writing 8.1, and case 1 '
          'written up as four lines. Mark writing 8.1 properly: it is four '
          'sighting lines, and the dates are the whole point. Reading 3 is '
          'the text that will make the class take the authorised signatory '

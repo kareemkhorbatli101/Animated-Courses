@@ -13,14 +13,14 @@ prepares='Unit 6, where a documentary credit is walked from both ends. Every ste
          'a written instruction that a stranger in another country has to act on, so the register'
          ' learned here is the register the whole of unit 6 is written in.',
 core_route='Ninety minutes: warm-up (5), preview and 2.1 (14), grammar rule and ONE OPENING, THEN'
-           ' FACTS (10), grammar 3.2 and 3.4 (14), listening 1 (14), speaking 1 (12), writing 8.2'
-           ' (13), review 10.6 and the closing figure (8). Set vocabulary 4.1 to 4.5, readings 1 '
+           ' FACTS (10), grammar 4.2 and 4.4 (14), listening 1 (14), speaking 1 (12), writing 8.2'
+           ' (13), review 10.6 and the closing figure (8). Set vocabulary 3.1 to 3.5, readings 1 '
            'and 2, writing 8.3, and case 1 for homework. Case 3 is a lesson of its own and the '
            'best lesson in the unit.',
 route_steps=['Warm-up: the four-question query on the board, three answers under it (5).',
              'Preview: the eight terms, with the sign-off taught last and quickly (14).',
              'Grammar: the rule, then the four frames, left up all lesson (10).',
-             'Grammar 3.2 (cut it short) and 3.4 (the sentence that is only a sound) (14).',
+             'Grammar 4.2 (cut it short) and 4.4 (the sentence that is only a sound) (14).',
              'Listening 1: reading your own reply aloud and striking out (14).',
              'Speaking 1: the same thing done to each other, in threes (12).',
              'Writing 8.2: one line for every question, the gap included (13).',
@@ -84,15 +84,15 @@ procedure=[('1 · Before you start (5 minutes)',
              ' is used once and the other three as often as the facts need. The commonest fault '
              'in real replies is referring three times and answering once.']),
            ('4 · Grammar practice (14 minutes)',
-            ['Do 3.2 first, not 3.1, because cutting is easier than choosing and it builds the '
+            ['Do 4.2 first, not 4.1, because cutting is easier than choosing and it builds the '
              'ear for the rest. Each learner reads the long sentence aloud, then the short one, '
              'and says how many words went.',
              'Keep a running count on the board of words removed. A class of twelve will usually '
              'remove sixty or seventy words in nine minutes. Show them the number.',
-             'Then 3.4, the odd-one-out, which is where the sentence that is only a sound gets '
+             'Then 4.4, the odd-one-out, which is where the sentence that is only a sound gets '
              'named. We trust this is in order is not a sentence, it is a sound. Let them laugh '
              'at it; they will remember it.',
-             'If the class is strong, go back to 3.1 and ask not which sentence is formal but '
+             'If the class is strong, go back to 4.1 and ask not which sentence is formal but '
              'which sentence carries a fact, and what the fact is. That is the real test and it '
              'is harder.',
              'Common fault to correct on the spot: learners cut the facts and keep the '
@@ -219,22 +219,22 @@ sample_answers=[('2.1  the eight terms, matched',
                  'acknowledgement = says it arrived · attachment = the paper that proves it · '
                  'advise = tell, formally · follow up = come back to it · sign-off = who to reply'
                  ' to · house style = what this bank has agreed'),
-                ('3.1  which sentence carries a fact',
+                ('4.1  which sentence carries a fact',
                  'The account was debited on 4 November. The other three are courtesy, intention '
                  'and apology, and the reader can act on none of them.'),
-                ('3.2  cut it short',
+                ('4.2  cut it short',
                  'Confirmation has been obtained from the customer → We have confirmed with the '
                  'customer. (three words gone, and the person is back in the sentence)'),
-                ('3.2  cut it short',
+                ('4.2  cut it short',
                  'We would like to take this opportunity to advise you that the address is '
                  'complete → The address is complete.'),
-                ('3.3  the missing word',
+                ('4.3  the missing word',
                  'Further to your query ____ 12 November → of. The frame is the opening, and it '
                  'is used once.'),
-                ('3.4  the odd one out',
+                ('4.4  the odd one out',
                  'We trust this is in order. It carries no fact. The other three each tell the '
                  'reader something.'),
-                ('4.2  odd one out',
+                ('3.2  odd one out',
                  'the house style does not belong with reply, subject line and sign-off: those '
                  'three are parts of a message, and the house style is the rule they are written '
                  'under.'),
@@ -355,14 +355,18 @@ case_notes=[dict(first='Read Delal’s five lines aloud yourself, in a warm and 
                  poles='She thinks a formal reply is a reply. The class has to see that '
                        'information, not form, is what closes a query — without telling her she '
                        'writes badly, because she does not.',
-                 positions=['The five lines are courtesy and nothing else; the other bank cannot '
-                            'act on one of them.',
-                            'She already has three of the four facts in her own file; the reply '
-                            'does not contain them.',
-                            'This is how formal letters are written — in another tradition, and '
-                            'for another purpose.',
-                            'The real cost is not the letter, it is the three days until the '
-                            'query comes back.'],
+                 positions=[('Courtesy is not an answer.',
+                             'The five lines are courtesy and nothing else; the other bank cannot'
+                             ' act on one of them.'),
+                            ('She already had three of the four facts.',
+                             'She already has three of the four facts in her own file; the reply '
+                             'does not contain them.'),
+                            ('It is another tradition, not a fault.',
+                             'This is how formal letters are written — in another tradition, and '
+                             'for another purpose.'),
+                            ('The real cost is the three days.',
+                             'The real cost is not the letter, it is the three days until the '
+                             'query comes back.')],
                  push=['What exactly could the other bank do tomorrow with those five lines?',
                        'Which facts are already in her file? Write them on the board.',
                        'Say the same thing to her without telling her her English is bad.'],
@@ -379,12 +383,16 @@ case_notes=[dict(first='Read Delal’s five lines aloud yourself, in a warm and 
                  poles='The officer filled in every blank on the template. The template had three'
                        ' blanks and the query had four questions. Who is wrong is the wrong '
                        'question.',
-                 positions=['The question was not answered because it looked too obvious to type.',
-                            'The template is the fault, and templates are a bank’s decision, not '
-                            'an officer’s.',
-                            'Obvious to the writer is invisible to a reader who cannot see the file.',
-                            'It went out twice, so the cost is doubled and the branch is now the '
-                            'branch that does this.'],
+                 positions=[('Too obvious to type.',
+                             'The question was not answered because it looked too obvious to type.'),
+                            ('Blame the template, not the officer.',
+                             'The template is the fault, and templates are a bank’s decision, not'
+                             ' an officer’s.'),
+                            ('Obvious to the writer, invisible to the reader.',
+                             'Obvious to the writer is invisible to a reader who cannot see the file.'),
+                            ('It went out twice.',
+                             'It went out twice, so the cost is doubled and the branch is now the'
+                             ' branch that does this.')],
                  push=['Why is obvious not an answer when the reader cannot see your file?',
                        'Change the standard reply in one sentence. Say the sentence.',
                        'She says she filled in every blank. She did. Answer her.'],
@@ -401,11 +409,15 @@ case_notes=[dict(first='Read Delal’s five lines aloud yourself, in a warm and 
                  poles='Waiting for a complete answer is professional instinct and it was '
                        'honestly meant. At the far end, three days of silence is '
                        'indistinguishable from nobody working on the file.',
-                 positions=['She was right that an incomplete answer invites a second query.',
-                            'A dated holding reply costs two lines and removes the whole problem.',
-                            'Head office wants a name; the branch needs a rule.',
-                            'The rule is the acknowledgement on day one and a holding reply with '
-                            'a date on day two.'],
+                 positions=[('She was right about the second query.',
+                             'She was right that an incomplete answer invites a second query.'),
+                            ('A dated holding reply ends it.',
+                             'A dated holding reply costs two lines and removes the whole problem.'),
+                            ('Head office wants a name.',
+                             'Head office wants a name; the branch needs a rule.'),
+                            ('The rule, in two steps.',
+                             'The rule is the acknowledgement on day one and a holding reply with'
+                             ' a date on day two.')],
                  push=['What was she actually trying to do, and why was it reasonable?',
                        'Write the day-two holding reply. Exactly. Two lines.',
                        'Head office asks who is at fault. Answer in your own words.'],
@@ -448,7 +460,7 @@ marking=[['Four questions, four lines',
          ['One opening, used once',
           'A reply that refers three times and answers once fails even if every sentence is '
           'correct English.']],
-homework='Vocabulary 4.1 to 4.5, written out in full sentences. Readings 1 and 2 with their '
+homework='Vocabulary 3.1 to 3.5, written out in full sentences. Readings 1 and 2 with their '
          'while- and post-tasks. Writing 8.3: the whole reply, one screen, nine lines. This is '
          'the assessed piece; read the marking line to the class before they leave. Case 1, '
          'prepared in writing: the five lines rewritten with the facts she already has. Optional,'

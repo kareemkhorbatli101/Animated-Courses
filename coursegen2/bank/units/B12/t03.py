@@ -19,16 +19,16 @@ prepares='Unit 4, where the payment stops somewhere abroad and a question '
          'comes back to the branch in somebody else’s words — '
          'which is where reported speech arrives.',
 core_route='Ninety minutes: warm-up (5), preview and 2.1 (15), grammar rule '
-           'and DONE TO IT, BY WHOM, WHICH WAY (10), grammar 3.1 and 3.2 '
+           'and DONE TO IT, BY WHOM, WHICH WAY (10), grammar 4.1 and 4.2 '
            '(12), listening 1 (15), speaking 1 (12), reading 1 (12), review '
-           '10.4 and the closing figure (9). Set vocabulary 4.1 to 4.5, '
+           '10.4 and the closing figure (9). Set vocabulary 3.1 to 3.5, '
            'readings 2 and 3, writing 8.1, and case 1 for homework. Case 3 '
            'needs a second lesson of its own.',
 route_steps=['Warm-up: three questions, and the second one argued out (5).',
              'Preview: the eight terms, with the chain drawn on the board '
              '(15).',
              'Grammar: the rule, then the mnemonic, left up (10).',
-             'Grammar 3.1 and 3.2, in pairs, aloud (12).',
+             'Grammar 4.1 and 4.2, in pairs, aloud (12).',
              'Listening 1: three banks and one payment, twice (15).',
              'Speaking 1: naming the three banks to a customer (12).',
              'Reading 1: what happens after you press send (12).',
@@ -87,7 +87,7 @@ procedure=[
    'the agent out can look like hiding. The test is whether you know who '
    'did it. If you know, name them. If you do not, say twenty dollars was '
    'taken on the way and then say how you will find out.',
-   'Tasks 3.1 and 3.2 in pairs. Task 3.4 — which sentence you would '
+   'Tasks 4.1 and 4.2 in pairs. Task 4.4 — which sentence you would '
    'say to a customer — is where the grammar becomes service, so '
    'insist on the because.']),
  ('4 · Listening 1, the chain (15 minutes)',
@@ -239,14 +239,14 @@ sample_answers=[
   'Our correspondent holds our money abroad, so we have an account with '
   'them. An intermediary stands between two banks that have no account with '
   'each other, and is paid for standing there.'],
- ['3.2  by or through',
+ ['4.2  by or through',
   'By for a bank or a person; through for a place or a route. The payment '
   'was routed through Frankfurt and credited by her bank.'],
- ['3.4  which sentence you would say to a customer',
+ ['4.4  which sentence you would say to a customer',
   'The one with a date in it. Twenty dollars was taken on the way, by a '
   'bank in the middle, on the sixth is a sentence he can act on. Somebody '
   'took some of it is not.'],
- ['4.4  “Which of the three charges is argued about most at your own '
+ ['3.4  “Which of the three charges is argued about most at your own '
   'desk?”',
   'Expect the intermediary charge, because it is the one nobody warned the '
   'customer about. Push for what could have been said before he signed.'],
@@ -302,15 +302,15 @@ pronunciation=[
  ['Frankfurt', 'FRANK-furt. Two beats, stress first.'],
 ],
 figures=[
- ['FIG 3.1 the chain of banks',
+ ['FIG 1.1 the chain of banks',
   'The anchor figure. Draw it on the board before you show it, so the class '
   'builds it rather than copies it.'],
- ['FIG 3.2 the eight terms as cards',
+ ['FIG 2.1 the eight terms as cards',
   'Cut into sixteen and rematch. Keep the correspondent and intermediary '
   'cards together and hand them over as a pair.'],
- ['FIG 4.1 DONE TO IT, BY WHOM, WHICH WAY',
+ ['FIG 4.1 DONE TO IT, BY WHOM, WHICH WAY (the mnemonic)',
   'All four lines on the board, left up for the lesson.'],
- ['FIG 5.2 a hundred becomes eighty',
+ ['FIG 7.1 a hundred becomes eighty',
   'Three charges on one payment, with the one that is ours marked. Show it '
   'before case 1.'],
  ['FIG 8.1 the slip, annotated',
@@ -478,7 +478,7 @@ marking=[['was, not is, for a date that has passed',
           'a slip without a reference loses the line'],
          ['no promise about another bank',
           'it will be there tomorrow loses the line, however kindly said']],
-homework='Vocabulary 4.1 to 4.5, readings 2 and 3, writing 8.1, and case 1 '
+homework='Vocabulary 3.1 to 3.5, readings 2 and 3, writing 8.1, and case 1 '
          'as a four-line note. Mark writing 8.1 against the annotated slip '
          'figure and hand it back with the five lines ticked. Reading 3 is '
          'the text that makes the reference feel worth handing over, so set '

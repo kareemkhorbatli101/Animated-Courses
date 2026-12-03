@@ -16,7 +16,11 @@ import render as R
 import art2 as A
 import figs2 as F2
 
-LETTERS = 'ABCDEFGH'
+# Option letters for a matching exercise. Eight was the longest match any
+# book had until bank B1.2 u10 review 10.4, a nine-pair match that walks
+# the whole volume; a tenth or eleventh pair would have failed the same
+# way, on an index error with nothing to say which exercise did it.
+LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
 
 # Pass 0 of the page fit: the closing figures are left out so that the fitting
 # pass can measure how much room each part actually leaves at the foot of its
@@ -172,6 +176,16 @@ def task_visuals(ctx, out, task, label, title_bank, title_pics, note=None):
                                             ['', task.get('bank_head', 'What to look at')],
                                             rows, note=note),
             'What %s turns on.' % label, xref=label)
+    elif task.get('items') and not task.get('pairs'):
+        # A discussion prompt has questions and no answer column, so the
+        # organising visual is the questions themselves, set out where the
+        # class can see all of them at once while they talk.
+        rows = [[str(i + 1), str(q)[:70]] for i, q in enumerate(task['items'], 1)]
+        fig(ctx, out, 'bank', F2.mini_table(task.get('bank_title', title_bank),
+                                            ['', task.get('bank_head',
+                                                           'Questions to answer')],
+                                            rows, note=note),
+            'What %s turns on.' % label, xref=label)
     elif kind in HIDDEN_KEY:
         rows = [[str(i + 1), str(a)[:70]] for i, (a, _b) in
                 enumerate(task.get('pairs', []))]
@@ -315,10 +329,29 @@ def short_items(out, pairs, key, label):
             key.append(('%s %d' % (label, j), a))
 
 
+def discuss_items(out, items):
+    """Questions to talk about, with nothing to mark.
+
+    A pre-listening prompt is a real exercise - it sets the expectation the
+    recording then confirms or breaks - but several of its questions are
+    about the learner's own branch, so there is no answer column and nothing
+    goes into the key. Before this existed, a `pre` block written as a
+    discussion crashed the build on a missing 'pairs'.
+    """
+    out.append(R.body('Talk about these in pairs. There is no single right '
+                      'answer; the recording will show you what one bank did.',
+                      after=60))
+    for i, q in enumerate(items, 1):
+        out.append(R.item('%d.' % i, q))
+
+
 def run_task(ctx, out, key, t, label, bank_title, pic_title):
     """A complete exercise: rubric, example, two visuals, the items."""
     task(out, label, t['rubric'], example=t.get('example'), how=t.get('how'))
     task_visuals(ctx, out, t, label, bank_title, pic_title)
+    if 'pairs' not in t:
+        discuss_items(out, t.get('items', []))
+        return
     kind = t.get('kind', 'short')
     if kind == 'match':
         match_items(out, t['pairs'], key, label)

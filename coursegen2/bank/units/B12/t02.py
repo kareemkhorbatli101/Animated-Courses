@@ -19,9 +19,9 @@ prepares='Unit 3, where the money leaves the bank and the passive arrives '
          'to say what was done to it. The file built here is the file that '
          'has to explain the transfer there.',
 core_route='Ninety minutes: warm-up (5), preview and 2.1 (15), grammar rule '
-           'and STILL, OR FINISHED (10), grammar 3.1 and 3.2 (12), '
+           'and STILL, OR FINISHED (10), grammar 4.1 and 4.2 (12), '
            'listening 1 (15), speaking 1 (12), reading 2 (12), review 10.4 '
-           'and the closing figure (9). Set vocabulary 4.1 to 4.5, readings '
+           'and the closing figure (9). Set vocabulary 3.1 to 3.5, readings '
            '1 and 3, writing 8.1, and case 1 for homework. Cases 2 and 3 '
            'need a second lesson, and case 3 needs the whole of it.',
 route_steps=['Warm-up: three questions on the board, none of them answered '
@@ -29,7 +29,7 @@ route_steps=['Warm-up: three questions on the board, none of them answered '
              'Preview: the eight terms, with the source of funds and the '
              'source of wealth taught as a pair (15).',
              'Grammar: the rule, then the mnemonic on the board (10).',
-             'Grammar 3.1 and 3.2, in pairs, aloud (12).',
+             'Grammar 4.1 and 4.2, in pairs, aloud (12).',
              'Listening 1: the shop he sold in March, twice (15).',
              'Speaking 1: ask once, record, read back (12).',
              'Reading 2: his words, not your words (12).',
@@ -85,7 +85,7 @@ procedure=[
    'source-of-funds answer contains both tenses, and the note has to keep '
    'them apart. He has traded for eleven years and he sold the shop in '
    'March are two different facts, and a note that merges them is wrong.',
-   'Tasks 3.1 and 3.2 in pairs. Task 3.3 — which sentence can go in '
+   'Tasks 4.1 and 4.2 in pairs. Task 4.3 — which sentence can go in '
    'the file — is the one to take slowly: the answer is the one with '
    'the tense that matches the time.']),
  ('4 · Listening 1, asked once (15 minutes)',
@@ -239,11 +239,11 @@ sample_answers=[
   'Funds is this sum, with a date. Wealth is the whole history, with no '
   'date. The tenses follow: past simple for the first, present perfect for '
   'the second.'],
- ['3.3  which sentence can go in the file',
+ ['4.3  which sentence can go in the file',
   'The one whose tense matches its time. I sold the shop in March can. I '
   'have sold the shop in March cannot, and a reader who sees it stops '
   'trusting the rest of the note.'],
- ['4.4  “What answer do you hear most often at your own desk?”',
+ ['3.4  “What answer do you hear most often at your own desk?”',
   'Expect: I sold land, a relative sent it, I had it at home. Push for what '
   'document would support each, and for which of them has no document at '
   'all.'],
@@ -309,13 +309,13 @@ pronunciation=[
  ['supporting', 'suh-POR-ting. Three beats, stress second.'],
 ],
 figures=[
- ['FIG 2.1 funds against wealth',
+ ['FIG 1.1 funds against wealth',
   'The anchor figure. Two columns, one question each. Go back to it every '
   'time a learner uses the wrong one.'],
- ['FIG 2.2 the eight terms as cards',
+ ['FIG 2.1 the eight terms as cards',
   'Cut into sixteen and rematch. Keep the salary certificate card out and '
   'hand it over last, with the question: what does this support?'],
- ['FIG 3.1 STILL, OR FINISHED',
+ ['FIG 4.1 STILL, OR FINISHED (the mnemonic)',
   'All four lines on the board, and left there for the lesson. The two '
   'bottom lines are for and since.'],
  ['FIG 5.2 the two figures, side by side',
@@ -486,7 +486,7 @@ marking=[['The tense matches the time',
           'a salary certificate against a lump sum loses the line'],
          ['No opinion anywhere',
           'any sentence a reader could disagree with loses the line']],
-homework='Vocabulary 4.1 to 4.5, readings 1 and 3, writing 8.1, and case 1 '
+homework='Vocabulary 3.1 to 3.5, readings 1 and 3, writing 8.1, and case 1 '
          'written up as a note. Mark writing 8.1 against the five marking '
          'lines and hand it back with the lines ticked rather than with '
          'comments — learners correct a ticked list and argue with a '
