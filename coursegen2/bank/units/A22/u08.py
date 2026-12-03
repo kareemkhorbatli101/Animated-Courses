@@ -1,0 +1,1391 @@
+# -*- coding: utf-8 -*-
+import figs2 as F
+
+U = dict(
+num=8,
+level='A2.2',
+allow=['the receipt', 'the balance', 'the PIN'],
+title='The Wallet on the Phone',
+strap='CEFR A2.2  ·  Grammar: the present continuous  ·  Describing a '
+      'step while it happens, with your hands off the telephone',
+threads={'domain': ['the wallet', 'the message', 'the confirmation'],
+         'function': ['describing a step as it happens',
+                      'saying what you may not touch',
+                      'telling somebody where to look']},
+can_do=['describe a step on a telephone while it is happening',
+        'say what a confirmation shows, and what it does not',
+        'say plainly what I may not touch, and why',
+        'tell a customer where to check for himself',
+        'route a transfer that has not arrived'],
+recycles='Unit 7, where a no came with a second half. Here the no is '
+         'about touching a telephone, and the second half is pointing at '
+         'it.',
+prepares='Unit 9, where a balance is wrong and the whole conversation is '
+         'in the past tense.',
+
+warm=['A customer puts his telephone in your hand and asks you to do it '
+      'for him. What do you say?',
+      'Why is pointing at a screen better than taking it?',
+      'A message says money has arrived. How do you know whether it '
+      'really has?'],
+warm_fig=F.mini_table('DOING IT, AND WATCHING IT BEING DONE',
+    ['If you take the telephone', 'If you keep your hands down'],
+    [['he learns nothing', 'he can do it alone tomorrow'],
+     ['you have held his wallet', 'his wallet stays his'],
+     ['any mistake is yours', 'any mistake is on his screen'],
+     ['it takes thirty seconds', 'it takes ninety, and it holds']],
+    highlight=[2]),
+warm_fig_cap='Four pairs. The third line is the one that matters if '
+             'anything goes wrong.',
+warm_fig_alt='A teller who has held a customer’s telephone cannot '
+             'say afterwards what was and was not done on it. A teller '
+             'who pointed can.',
+warm_fig2=F.icon_cards('THE WORDS OF THE WALLET',
+    [('the phone', 'phonewallet'), ('the wallet', 'phonewallet'),
+     ('to send', 'transferchain'), ('the message', 'statement'),
+     ('to check', 'tick')], cols=5,
+    note='Five words. By the end of this unit you will talk somebody '
+         'through a transfer without once touching the telephone.'),
+warm_fig2_cap='Five words for money that moves without any notes at all.',
+
+preview_intro='Eight terms carry this unit. Read each one aloud, then '
+              'read the example. Every example is said while something '
+              'is happening on a screen you are not holding.',
+set=[
+ dict(term='the phone', pos='noun', thread='domain',
+      definition='the handset the wallet lives on',
+      example='The phone is his. Point at it and keep your hands down.',
+      collocation='on the phone  ·  his own phone', recycle=[9]),
+ dict(term='the wallet', pos='noun', thread='domain',
+      definition='the money held on a telephone, not in a branch',
+      example='A wallet is an account that fits in a pocket.',
+      collocation='the phone wallet  ·  to open a wallet', recycle=[9, 10]),
+ dict(term='to send', pos='verb', thread='function',
+      definition='to move money from one wallet to another',
+      example='Money sent is gone. That is why we read the number twice.',
+      collocation='to send money  ·  to send it to', recycle=[9]),
+ dict(term='to receive', pos='verb', thread='function',
+      definition='to have money arrive in a wallet',
+      example='Receiving is quick, but it is not always as quick as sending.',
+      collocation='to receive money  ·  when you receive it', recycle=[10]),
+ dict(term='the message', pos='noun', thread='domain',
+      definition='the text that arrives on a telephone',
+      example='A message is a note about money. It is not the money.',
+      collocation='to get a message  ·  the message says', recycle=[9]),
+ dict(term='the confirmation', pos='noun', thread='domain',
+      definition='the record inside the wallet that the transfer happened',
+      example='The confirmation is in the wallet. A message is only a copy.',
+      collocation='the confirmation number  ·  to show the confirmation',
+      recycle=[9, 10]),
+ dict(term='to add money', pos='verb', thread='function',
+      definition='to put cash into a wallet, at a window or an agent',
+      example='Adding money is the one part that still needs a counter.',
+      collocation='to add money to a wallet', recycle=[10]),
+ dict(term='to check', pos='verb', thread='function',
+      definition='to look inside the wallet itself, not at a message',
+      example='Check the wallet, not the message. The wallet cannot be copied.',
+      collocation='to check the wallet  ·  check it yourself', recycle=[9]),
+],
+set_fig=F.icon_cards('EIGHT WORDS FOR MONEY ON A SCREEN',
+    [('the phone', 'phonewallet'), ('the wallet', 'phonewallet'),
+     ('to send', 'transferchain'), ('to receive', 'tillcash'),
+     ('the message', 'statement'), ('the confirmation', 'tick'),
+     ('to add money', 'cashbag'), ('to check', 'kycfolder')], cols=4,
+    note='Eight words. Two are things, four are actions, and two are '
+         'kinds of proof. The two kinds of proof are not equal.'),
+set_fig_title='THE EIGHT WORDS OF THE WALLET',
+set_fig_cap='Eight words. The confirmation and the message sit side by '
+            'side because customers treat them as the same thing.',
+set_note='Learn these eight. The ten words after them are for '
+         'recognition, not for use.',
+preview_task=dict(kind='match',
+    rubric='Match each term with what it means.',
+    how='Use the plate above. Say the whole sentence, in pairs, out loud.',
+    pairs=[['the wallet', 'money held on a telephone'],
+           ['to send', 'to move money to another wallet'],
+           ['to receive', 'to have money arrive'],
+           ['the message', 'the text that arrives on a telephone'],
+           ['the confirmation', 'the record inside the wallet itself'],
+           ['to add money', 'to put cash into a wallet']]),
+p1_ask='Which two of the eight words are kinds of proof, and which of '
+       'the two can be copied?',
+p1_icons=['phonewallet', 'transferchain', 'statement', 'tick'],
+p1_recap=['Two things: the phone and the wallet.',
+          'Four actions: to send, to receive, to add money, to check. '
+          'And two kinds of proof: the message, and the confirmation.'],
+
+receptive=[
+ dict(term='the agent', definition='the shop where cash goes into a wallet',
+      example='An agent is not a branch. Say which one you mean.'),
+ dict(term='the top-up', definition='cash added to a wallet',
+      example='A top-up at a window is counted on the tray, like any cash.'),
+ dict(term='the transfer fee', definition='what the service charges to move money',
+      example='Say the fee before he sends, not when he asks afterwards.'),
+ dict(term='the balance enquiry', definition='looking to see what is in a wallet',
+      example='A balance enquiry costs nothing and answers most questions.'),
+ dict(term='the wrong number', definition='a transfer sent to somebody else',
+      example='A wrong number is why we read the number back, twice.'),
+ dict(term='the reversal', definition='putting a transfer back, if it can be done',
+      example='A reversal is asked for, never promised.'),
+ dict(term='the network', definition='the telephone service carrying the message',
+      example='A slow network delays a message. It does not lose money.'),
+ dict(term='the sender', definition='the person whose wallet the money left',
+      example='The sender has the confirmation. Ask him to look in his wallet.'),
+ dict(term='the recipient', definition='the person whose wallet it is going to',
+      example='Read the recipient’s number back before anybody presses send.'),
+ dict(term='to forward', definition='to pass a message on to somebody else',
+      example='A forwarded message proves nothing at all. Anybody can forward one.'),
+],
+p2_ask='Which three of these ten words would you name out loud before a '
+       'customer presses send?',
+p2_recap=['Eight terms you can now use, from the phone to checking a '
+          'wallet.',
+          'Ten words you can now recognise, from an agent to forwarding '
+          'a message.'],
+
+g_point='the present continuous',
+g_source='Barada Bank, branch induction notes, part 8',
+g_rule=['Use am, is or are with the verb and -ing for something '
+        'happening now.',
+        'Narrate the screen as it changes: it is asking for the number.',
+        'Say what the customer is doing, not what you are doing for him: '
+        'you are entering the number.',
+        'Use now and while to tie the words to the screen: while you '
+        'watch, now it is sending.',
+        'Keep each sentence to one step, so he can follow it with his '
+        'thumb.'],
+g_fig=('TWO WAYS TO TALK SOMEBODY THROUGH IT', 'DOING IT FOR HIM',
+       ['Give me the phone.', 'I am putting the number in.',
+        'There. It is done.', 'What is your code?'],
+       'NARRATING WHILE HE DOES IT',
+       ['Open the wallet. I am not touching it.',
+        'Now it is asking for the number. Read it to yourself.',
+        'It is sending. Watch the top of the screen.',
+        'Now look in the wallet. The confirmation is there.'],
+       'he has learnt nothing, and you held his money',
+       'he can do it alone, and the record is his'),
+g_fig_cap='The right-hand column takes a minute longer and leaves the '
+          'telephone in his hand the whole time.',
+g_mnemonic_title='NOW, WHILE YOU WATCH',
+g_mnemonic=[('is asking', 'what the screen is doing now',
+             'Now it is asking for the number.', 'ticketdisplay'),
+            ('are entering', 'what he is doing, not you',
+             'You are entering the number yourself.', 'phonewallet'),
+            ('is sending', 'the moment it cannot be stopped',
+             'It is sending now. Watch the screen.', 'transferchain'),
+            ('is showing', 'the proof, inside the wallet',
+             'The wallet is showing the confirmation.', 'tick')],
+g_mnemonic_cap='Four frames. The third one is the point of no return, '
+               'and it is worth saying out loud.',
+g_mnemonic_note='Now, while you watch. Narrate the screen, name what he '
+                'is doing, and say out loud the moment it cannot be '
+                'stopped.',
+g_tasks=[
+ dict(kind='gap', rubric='Write the present continuous form.',
+      how='Say each one out loud. Then say why the present continuous '
+          'suits a screen better than the present simple.',
+      example='it / ask / for the number  →  It is asking for the number.',
+      pairs=[['it / ask / for the number', 'It is asking for the number.'],
+             ['you / enter / the number', 'You are entering the number.'],
+             ['it / send / now', 'It is sending now.'],
+             ['the wallet / show / the confirmation',
+              'The wallet is showing the confirmation.'],
+             ['I / wait / here', 'I am waiting here.'],
+             ['the message / arrive / now', 'The message is arriving now.']]),
+ dict(kind='choice', rubric='Which sentence keeps the telephone in his '
+                            'hand, and why?',
+      how='Compare the two out loud. Say what the other one costs you if '
+          'something goes wrong.',
+      example='a) Give me the phone.   b) Open the wallet yourself.  →  b',
+      pairs=[['a) Give me the phone.   b) Open the wallet yourself.', 'b'],
+             ['a) I am putting it in.   b) You are entering it yourself.', 'b'],
+             ['a) What is your code?   b) Read it to yourself, not to me.', 'b'],
+             ['a) It is done.   b) Look in the wallet. The confirmation is there.', 'b'],
+             ['a) Show me the message.   b) Open the wallet and look inside.', 'b'],
+             ['a) I will check for you.   b) Check it yourself while I watch.', 'b']]),
+ dict(kind='order', rubric='Put the words in order to make the sentence.',
+      how='Say it out loud. Then say which word tells him it is '
+          'happening right now.',
+      example='number / asking / it / the / is / for  →  It is asking for the number.',
+      pairs=[['number / asking / it / the / is / for',
+              'It is asking for the number.'],
+             ['sending / now / it / is', 'It is sending now.'],
+             ['touching / I / not / it / am', 'I am not touching it.'],
+             ['watch / while / you', 'While you watch.'],
+             ['wallet / in / look / the / now', 'Now look in the wallet.'],
+             ['yourself / it / check', 'Check it yourself.']]),
+ dict(kind='gap', rubric='Write am, is or are.',
+      how='Alone, then compare out loud. Then explain why the subject '
+          'decides the word, in your own words.',
+      example='It ____________ asking for the number.  →  is',
+      pairs=[['It ____________ asking for the number.', 'is'],
+             ['You ____________ entering it yourself.', 'are'],
+             ['I ____________ not touching your phone.', 'am'],
+             ['The messages ____________ arriving now.', 'are'],
+             ['The wallet ____________ showing the confirmation.', 'is'],
+             ['We ____________ waiting for the network.', 'are']]),
+],
+p3_ask='Why is saying it is sending now, out loud, worth the two seconds '
+       'it costs?',
+p3_icons=['ticketdisplay', 'phonewallet', 'transferchain', 'tick'],
+p3_recap=['The present continuous is for what is happening on the screen '
+          'in front of you.',
+          'Name what he is doing, not what you are doing for him, and '
+          'say the moment it cannot be stopped.'],
+
+vocab_tasks=[
+ dict(kind='gap', rubric='Write the missing term. Each term is used once.',
+      how='The eight terms are on the preview page.',
+      example='The ____________ is his. Keep your hands down.  →  phone',
+      pairs=[['The ____________ is his. Keep your hands down.', 'phone'],
+             ['A ____________ is an account that fits in a pocket.', 'wallet'],
+             ['Money you ____________ is gone, so read the number twice.',
+              'send'],
+             ['You ____________ money more slowly than you send it.',
+              'receive'],
+             ['A ____________ is a note about money, not the money.',
+              'message'],
+             ['The ____________ is inside the wallet itself.',
+              'confirmation'],
+             ['You can ____________ at this window or at an agent.',
+              'add money'],
+             ['____________ the wallet, not the message.', 'Check']]),
+ dict(kind='odd', rubric='One word does not belong. Which, and why?',
+      how='Say the reason out loud before you write it.',
+      example='message / confirmation / wallet / fee  —  a fee is not proof',
+      pairs=[['the message / the confirmation / the wallet / the transfer fee',
+              'the transfer fee'],
+             ['the sender / the recipient / the agent / the network',
+              'the network'],
+             ['to send / to receive / to add money / to forward',
+              'to forward'],
+             ['the top-up / the agent / the window / the reversal',
+              'the reversal']]),
+ dict(kind='gap', rubric='Write the missing word in the collocation.',
+      how='Compare each one with the example on the preview page. Then '
+          'explain why each word goes with that one and no other.',
+      example='the phone ____________  →  wallet',
+      pairs=[['the phone ____________', 'wallet'],
+             ['to ____________ money to a wallet', 'add'],
+             ['the ____________ number', 'confirmation'],
+             ['to ____________ the wallet', 'check'],
+             ['the message ____________', 'says'],
+             ['to send it ____________', 'to']]),
+ dict(kind='short',
+      rubric='Answer about your own window, in a few words.',
+      how='Answer in your own words, about your own branch. Nobody marks '
+          'this one.',
+      example='What do you say when a phone is held out to you?  (point, not take)',
+      pairs=[['What do you say when a customer holds his phone out to you?',
+              'your own answer'],
+             ['Where do you tell people to look for a confirmation?',
+              'your own answer'],
+             ['What do you do when a transfer has not arrived?',
+              'your own answer'],
+             ['Which part of a wallet confuses your customers most?',
+              'your own answer']]),
+ dict(kind='match', rubric='Match the problem with what you say.',
+      how='Say the whole sentence. Then say which one you say most often '
+          'in a week.',
+      example='he holds out the phone  —  keep it, and I will point',
+      pairs=[['he holds out the phone', 'keep it. I will point, not touch'],
+             ['he starts to say a code', 'do not say it out loud, to anybody'],
+             ['he shows a message only',
+              'open the wallet itself and look inside'],
+             ['the money has not arrived yet',
+              'the sender has the confirmation — ask him to look'],
+             ['he sent it to the wrong number',
+              'we ask for a reversal. I cannot promise it'],
+             ['he wants to know the charge',
+              'the fee is here, before you press send']]),
+],
+p4_ask='Which single sentence from part 4 would you put on a card by '
+       'your own window?',
+p4_recap=['Five drills on the eight terms, and one of them is about your '
+          'own window.',
+          'Every sentence here keeps the telephone in the customer’s '
+          'hand.'],
+
+listen_intro='Three recordings. In the first a teller talks a customer '
+             'through a transfer without touching the telephone. In the '
+             'second the money has not arrived yet. In the third a '
+             'customer asks staff to do the whole thing for him.',
+listening=[
+ dict(title='Now, while you watch', genre='help-desk exchange',
+      what='Rana narrating four screens while the customer holds his own '
+           'telephone',
+      speakers=['Rana Khoury', 'Bassel Ayoub'],
+      point='Every sentence names one step, in the present continuous, '
+            'while it happens. Rana’s hands stay down.',
+      pre=dict(kind='choice',
+          rubric='Before you listen, decide whose hands are on the '
+                 'telephone.',
+          how='Look at the step figure. Decide, then listen and check.',
+          example='The phone is held by   a) Rana   b) the customer  →  b',
+          pairs=[['The phone is held by   a) Rana   b) the customer', 'b'],
+                 ['The number is typed by   a) Rana   b) the customer', 'b'],
+                 ['The proof is   a) the message   b) the confirmation', 'b']],
+          bank=['open the wallet', 'it is asking for the number',
+                'it is sending now', 'the confirmation is there'],
+          bank_head='Four things Rana says',
+          pics=['phonewallet', 'ticketdisplay', 'transferchain', 'tick']),
+      script=[['Rana', 'Open the wallet first. I am not touching it.'],
+              ['Bassel', 'It is open. Now what?'],
+              ['Rana', 'Look at the balance before anything else.'],
+              ['Bassel', 'It is what I expected.'],
+              ['Rana', 'Good. Now find send, at the top.'],
+              ['Bassel', 'I am pressing it now.'],
+              ['Rana', 'Now it is asking for the number.'],
+              ['Bassel', 'My brother’s number. I know it.'],
+              ['Rana', 'Type it yourself, then read it out to me.'],
+              ['Bassel', 'Nine, four, one, two, seven, seven, eight.'],
+              ['Rana', 'Nine, four, one, two, seven, seven, eight. Yes?'],
+              ['Bassel', 'Yes. That is him.'],
+              ['Rana', 'Now the amount. You are typing it, not me.'],
+              ['Bassel', 'Done. And there is a fee here.'],
+              ['Rana', 'There is. It is on the screen before you send.'],
+              ['Bassel', 'All right. I am pressing send.'],
+              ['Rana', 'It is sending now. Watch the top of the screen.'],
+              ['Bassel', 'It has gone green.'],
+              ['Rana', 'Now open the history inside the wallet.'],
+              ['Bassel', 'The confirmation is there, with a number.'],
+              ['Rana', 'That is your proof. Not the message — that.'],
+              ['Bassel', 'And I did all of it myself.'],
+              ['Rana', 'You did. Tomorrow you will not need me.'],
+              ['Bassel', 'Write down the name of that history page for me.'],
+              ['Rana', 'I will. It is the same word on every wallet.'],
+              ['Bassel', 'And if the confirmation is not there one day?'],
+              ['Rana', 'Then come to this desk and ask for me by name.'],
+              ['Bassel', 'Rana, at the help desk. I have it.']],
+      **{'while': dict(kind='gap',
+          rubric='Listen. Write the missing word.',
+          how='Listen twice. Write, then compare in pairs.',
+          example='I am not ____________ it.  →  touching',
+          pairs=[['Open the wallet first. I am not ____________ it.',
+                  'touching'],
+                 ['Look at the ____________ before anything else.',
+                  'balance'],
+                 ['Now it is ____________ for the number.', 'asking'],
+                 ['You are ____________ it, not me.', 'typing'],
+                 ['It is ____________ now. Watch the top of the screen.',
+                  'sending'],
+                 ['Now open the ____________ inside the wallet.',
+                  'history']])},
+      post=dict(kind='short',
+          rubric='Think, then answer in a few words.',
+          how='Answer in your own words, then compare in pairs.',
+          example='Why read the number back before send?  (afterwards is too late)',
+          pairs=[['Why does Rana read the number back before he sends?',
+                  'afterwards it cannot be undone'],
+                 ['Why is the confirmation better proof than the message?',
+                  'a message can be forwarded by anybody'],
+                 ['Why does Rana name the fee before he presses send?',
+                  'so it is never a surprise afterwards'],
+                 ['What has Bassel gained besides a transfer?',
+                  'he can do it alone next time']]),
+      fig=F.step_sequence('FOUR SCREENS, HANDS DOWN',
+          ['Open the wallet and read the balance.',
+           'It is asking for the number — he types it.',
+           'He reads the number out; you read it back.',
+           'The amount and the fee, both before send.',
+           'It is sending — say so out loud.',
+           'The history: the confirmation, with its number.'],
+          stop_points=[2],
+          note='Step three is the only one that cannot be undone '
+               'afterwards, so it is the one said twice.'),
+      fig_cap='Six steps. Only one of them is about the teller, and it '
+              'is the reading back.',
+      conv_lines=[['L', 'Open the wallet. I am not touching it.'],
+                  ['R', 'It is open. Now what?'],
+                  ['L', 'Now it is asking for the number.'],
+                  ['R', 'I am typing it now.'],
+                  ['L', 'It is sending. Watch the top of the screen.'],
+                  ['R', 'The confirmation is there.']],
+      conv_cap='Six turns. Every one of them is in the present '
+               'continuous, because every one is about now.',
+      conv_note='Read it twice, then once with the book closed and a pen '
+                'for a telephone.'),
+
+ dict(title='It has not arrived yet', genre='help-desk problem',
+      what='a customer whose money has not come, and where the teller '
+           'sends the question',
+      speakers=['Rana Khoury', 'Mazen Dib'],
+      point='The teller does not promise and does not blame the network. '
+            'She sends the question back to the sender, who holds the '
+            'confirmation.',
+      pre=dict(kind='choice',
+          rubric='Before you listen, decide who holds the proof.',
+          how='Decide in pairs. Then listen and count how often she says '
+              'cannot.',
+          example='The confirmation is held by   a) the man   b) the sender  →  b',
+          pairs=[['The confirmation is held by   a) the man   b) the sender', 'b'],
+                 ['Rana   a) can see his wallet   b) cannot see his wallet', 'b'],
+                 ['A reversal is   a) promised   b) asked for', 'b']],
+          bank=['check the balance', 'I cannot see inside your wallet',
+                'ask him to open his own wallet', 'check again in an hour'],
+          bank_head='Four things Rana says',
+          pics=['phonewallet', 'balance', 'transferchain', 'calendar']),
+      script=[['Mazen', 'My cousin sent me money this morning. It is not here.'],
+              ['Rana', 'Let us look. Open your wallet and check the balance.'],
+              ['Mazen', 'I am looking now. Nothing has come in.'],
+              ['Rana', 'And is there a message on the phone?'],
+              ['Mazen', 'He sent me one. It says it is sent.'],
+              ['Rana', 'His message is his word, not the record.'],
+              ['Mazen', 'So where is my money?'],
+              ['Rana', 'Either it is still moving, or it went elsewhere.'],
+              ['Mazen', 'Can you not see it from here?'],
+              ['Rana', 'I cannot see inside your wallet. Nobody here can.'],
+              ['Mazen', 'Then what do I do?'],
+              ['Rana', 'Call your cousin. Ask him to open his own wallet.'],
+              ['Mazen', 'And look for what?'],
+              ['Rana', 'For the confirmation, and the number he sent to.'],
+              ['Mazen', 'And if the number is wrong?'],
+              ['Rana', 'Then he asks for a reversal. He asks — I cannot promise.'],
+              ['Mazen', 'How long do I wait?'],
+              ['Rana', 'Check again in an hour. Most arrive inside one.'],
+              ['Mazen', 'And if it does not?'],
+              ['Rana', 'Come back with his confirmation number.'],
+              ['Mazen', 'And ask for whom?'],
+              ['Rana', 'For me. Rana, the second window, until three.'],
+              ['Mazen', 'My cousin will say the bank has taken it.'],
+              ['Rana', 'Then tell him to read his own history to you.'],
+              ['Mazen', 'And if there is nothing in his history either?'],
+              ['Rana', 'Then it never left, and he has lost nothing.'],
+              ['Mazen', 'That is the first clear answer I have had.']],
+      **{'while': dict(kind='gap',
+          rubric='Listen. Write the missing word.',
+          how='Listen twice. Write, then compare.',
+          example='Open your wallet and check the ____________.  →  balance',
+          pairs=[['Open your wallet and check the ____________.', 'balance'],
+                 ['His ____________ is his word, not the record.',
+                  'message'],
+                 ['I cannot see inside your ____________.', 'wallet'],
+                 ['Ask him to open his own ____________.', 'wallet'],
+                 ['For the ____________, and the number he sent to.',
+                  'confirmation'],
+                 ['Check again in an ____________.', 'hour']])},
+      post=dict(kind='short',
+          rubric='Think, then answer in a few words.',
+          how='Answer in your own words.',
+          example='Why no promise?  (the answer comes from elsewhere)',
+          pairs=[['Why is a reversal never promised at a window?',
+                  'the answer comes from elsewhere and is sometimes no'],
+                 ['Why does Rana end by giving her own name?',
+                  'so the problem has an owner he can come back to'],
+                 ['Why send him to the sender rather than keep the problem?',
+                  'the sender holds the record that answers it'],
+                 ['Why give an hour rather than say we will see?',
+                  'an hour is something he can check against']]),
+      fig=F.mini_table('WHAT A TELLER CAN AND CANNOT SEE',
+          ['From the counter', 'Only inside his wallet'],
+          [['that the branch is working', 'whether money has arrived'],
+           ['what a top-up was counted as', 'what the sender typed'],
+           ['that a message exists', 'whether the record agrees'],
+           ['who to send him to', 'the confirmation number']],
+          highlight=[1]),
+      fig_cap='Two columns. Everything in the right-hand one has to come '
+              'from the customer’s own screen, or from the sender.',
+      conv_lines=[['L', 'My cousin sent money. It is not here.'],
+                  ['R', 'Open your wallet and check the balance.'],
+                  ['L', 'Nothing has come in.'],
+                  ['R', 'I cannot see inside your wallet.'],
+                  ['L', 'Then what do I do?'],
+                  ['R', 'Call him. Ask for his confirmation number.']],
+      conv_cap='Six turns and no promise in any of them.',
+      conv_note='Practise it until the cannot comes out calmly, in the '
+                'middle of the exchange and not at the end.'),
+
+ dict(title='Do it for me', genre='counter problem',
+      what='a customer holding out his telephone and starting to say his '
+           'code',
+      speakers=['Rana Khoury', 'Nour Tannous'],
+      point='Two refusals, each with its second half: the telephone '
+            'stays in his hand, and the code is never said out loud.',
+      pre=dict(kind='choice',
+          rubric='Before you listen, decide what the teller does with '
+                 'the telephone.',
+          how='Decide, then listen for the reason she gives first.',
+          example='She   a) takes it   b) points at it  →  b',
+          pairs=[['She   a) takes it   b) points at it', 'b'],
+                 ['The code is   a) written down   b) stopped mid-word', 'b'],
+                 ['His eyesight is   a) ignored   b) answered', 'b']],
+          bank=['the phone stays with you', 'stop there, please',
+                'nobody here will ask you for it',
+                'let me make the letters bigger'],
+          bank_head='Four things Rana says',
+          pics=['phonewallet', 'card', 'person', 'ticketdisplay']),
+      script=[['Nour', 'Here, take it. You do it. My eyes are bad.'],
+              ['Rana', 'I will help with every step. The phone stays with you.'],
+              ['Nour', 'Why? It is quicker your way.'],
+              ['Rana', 'Because it is your money, and your wallet is yours.'],
+              ['Nour', 'Fine. The code is four two —'],
+              ['Rana', 'Stop there, please. Not to me, and not to anybody.'],
+              ['Nour', 'Not even to you?'],
+              ['Rana', 'Not to me. Nobody here will ever ask you for it.'],
+              ['Nour', 'And if somebody telephones and asks?'],
+              ['Rana', 'Then it is not us. Put it down and tell us.'],
+              ['Nour', 'All right. I am holding it. Now what?'],
+              ['Rana', 'Hold it where you can see it. I am reading from here.'],
+              ['Nour', 'And my glasses are in the car.'],
+              ['Rana', 'Then let me make the letters bigger for you.'],
+              ['Nour', 'That is better. Much better.'],
+              ['Rana', 'Now press send. It is the word at the top.'],
+              ['Nour', 'I am pressing it.'],
+              ['Rana', 'Now it is asking for the number. Type it slowly.'],
+              ['Nour', 'I am typing. You are patient, for a busy morning.'],
+              ['Rana', 'Take your time. I am not going anywhere.'],
+              ['Nour', 'My daughter does this for me every month.'],
+              ['Rana', 'Next month you can do it beside her instead.'],
+              ['Nour', 'And the letters stay big after today?'],
+              ['Rana', 'They do. Nobody changes them back but you.'],
+              ['Nour', 'Then I will come and tell you how it went.']],
+      **{'while': dict(kind='gap',
+          rubric='Listen. Write the missing word.',
+          how='Listen twice, then read the lines aloud in pairs.',
+          example='The ____________ stays with you.  →  phone',
+          pairs=[['I will help with every step. The ____________ stays with you.',
+                  'phone'],
+                 ['Because it is your money, and your ____________ is yours.',
+                  'wallet'],
+                 ['Stop there, please. Not to me, and not to ____________.',
+                  'anybody'],
+                 ['Nobody here will ever ____________ you for it.', 'ask'],
+                 ['Then let me make the ____________ bigger for you.',
+                  'letters'],
+                 ['Now it is asking for the ____________. Type it slowly.',
+                  'number']])},
+      post=dict(kind='short',
+          rubric='Think, then answer in a few words.',
+          how='Answer in your own words, about your own window.',
+          example='Why the reason first?  (it is about his safety, not her refusal)',
+          pairs=[['Why does Rana give the reason before the instruction?',
+                  'it makes the refusal about his money, not her unwillingness'],
+                 ['Why solve the eyesight problem instead of taking the phone?',
+                  'it removes the reason he asked'],
+                 ['Why stop him in the middle of the word?',
+                  'two people behind him can hear it'],
+                 ['What does he take away besides a transfer?',
+                  'the rule that nobody here ever asks for a code']]),
+      fig=F.contrast('TAKING IT, OR TALKING HIM THROUGH IT',
+          'IF YOU TAKE THE TELEPHONE',
+          ['it is over in thirty seconds',
+           'he learns nothing and comes back',
+           'you have held his wallet',
+           'any mistake is yours to explain'],
+          'IF YOU KEEP YOUR HANDS DOWN',
+          ['it takes two minutes',
+           'he can do it alone tomorrow',
+           'his wallet stays his',
+           'any mistake is on his own screen'],
+          'quick today, and yours to answer for',
+          'slower today, and his from now on'),
+      fig_cap='The left column is faster. The right column is the one '
+              'you can account for afterwards.',
+      conv_lines=[['L', 'Here, take it. You do it.'],
+                  ['R', 'It is your money. The phone stays with you.'],
+                  ['L', 'The code is four two —'],
+                  ['R', 'Stop there. Nobody here will ask you for it.'],
+                  ['L', 'My glasses are in the car.'],
+                  ['R', 'Then let me make the letters bigger.']],
+      conv_cap='Six turns. Two refusals, and neither of them leaves him '
+               'without help.',
+      conv_note='The last turn is the one that matters: the refusal ends '
+                'in an offer.'),
+],
+
+read_intro='Three short texts. The first is the steps as the customer '
+           'meets them on his own screen. The second is what branch '
+           'staff may and may not touch. The third is why a message '
+           'never settles the question.',
+reading=[
+ dict(title='Four screens, in order', genre='customer card',
+      what='the steps as the customer meets them on his own screen',
+      point='The card is written to the customer, and it keeps the '
+            'telephone in his hand from the first screen to the last.',
+      pre=dict(rubric='Look at the step figure. Find two things before '
+                      'you read.',
+          how='Thirty seconds. Do not read every word yet.',
+          items=['Which step cannot be undone afterwards?',
+                 'Which step do people forget?']),
+      text=[
+       'This card is for you, not for the teller. A member of staff will '
+       'read it with you, but the telephone stays in your hand from the '
+       'first screen to the last.',
+       'The first screen is your wallet. Open it and look at the balance '
+       'before you do anything else. If the balance is not what you '
+       'expect, stop and ask. Do not send money from a wallet you have '
+       'not looked inside.',
+       'The second screen is the number. The wallet is asking you who '
+       'the money is going to. Type the number yourself, then read it '
+       'out and ask the member of staff to read it back. Money sent to '
+       'the wrong number is not easy to bring back. We can ask for a '
+       'reversal. We cannot promise one.',
+       'The third screen is the amount and the fee. Both are on the '
+       'screen before you press send, and the fee is never a surprise '
+       'afterwards. If the fee is not what somebody told you, stop and '
+       'ask at the desk.',
+       'The fourth screen is the one people forget. When the wallet has '
+       'finished sending, open the history inside the wallet and look '
+       'for the confirmation. That record, with its own number, is your '
+       'proof. A message on your telephone is a copy of the news, and a '
+       'copy can be written by anybody. The record inside the wallet '
+       'cannot.',
+       'Nobody at this branch will ask you for your code. Not at the '
+       'counter, not at the desk, not on the telephone. If anybody asks '
+       'you for it, that person is not us.'],
+      **{'while': dict(kind='short',
+          rubric='Read. Answer in a few words from the text.',
+          how='Find the line that answers each one.',
+          example='What do you look at first?  (the balance)',
+          pairs=[['What should you look at before anything else?',
+                  'the balance'],
+                 ['Who types the number?', 'type the number yourself'],
+                 ['Which two things are on the third screen?',
+                  'the amount and the fee'],
+                 ['Where is the confirmation kept?',
+                  'the history inside the wallet'],
+                 ['Who at the branch will ask you for your code?',
+                  'nobody at this branch']])},
+      post=dict(kind='short',
+          rubric='Answer in a few words.',
+          how='Answer in your own words, in one or two sentences.',
+          example='Why is the fourth screen the costly one to forget?',
+          pairs=[['Why is the fourth screen the costly one to forget?',
+                  'without it he has only a message, which proves nothing'],
+                 ['Why does the card say we cannot promise a reversal?',
+                  'because the answer is decided elsewhere'],
+                 ['Why is the line about the code at the end?',
+                  'it is the thing he carries away'],
+                 ['Which screen do your own customers ask about most, in '
+                  'your own words?', 'your own answer']]),
+      fig=F.step_sequence('THE FOUR SCREENS',
+          ['The wallet: open it, read the balance.',
+           'The number: type it, then have it read back.',
+           'The amount and the fee: both before send.',
+           'Send: it cannot be undone after this.',
+           'The history: the confirmation, with its number.'],
+          stop_points=[3],
+          note='The stop is at send. Everything before it can be '
+               'changed; nothing after it can.'),
+      fig_cap='Five screens with one stop in them. The stop is the whole '
+              'reason the number is read back twice.'),
+
+ dict(title='What our hands may touch', genre='staff instruction',
+      what='where a teller’s hands stop, and what to do instead',
+      point='A wallet belongs to its owner. Everything a teller may do '
+            'is done with the hands down.',
+      pre=dict(rubric='Look at the two columns. Find two things before '
+                      'you read.',
+          how='Thirty seconds in pairs. Guess, then read and check.',
+          items=['Which column has cash in it?',
+                 'Which column has a telephone in it?']),
+      text=[
+       'A wallet on a telephone belongs to the customer and to nobody '
+       'else. This note says plainly where our hands stop.',
+       'We may count cash. A top-up is cash like any other: it is '
+       'counted on the tray, in sight, and the customer watches the '
+       'count. We may read a screen the customer is holding, from where '
+       'we stand. We may read a number back to him. We may say out loud '
+       'what the screen is doing while he works: it is asking for the '
+       'number, it is sending now.',
+       'We may not hold the telephone. Not for a moment, not to be '
+       'quick, and not because he asks us to. If a customer holds his '
+       'telephone out, we keep our hands down and say why: it is your '
+       'money, and your wallet is yours alone.',
+       'We may not hear a code. If a customer begins to say one, we stop '
+       'him in the middle of the word. We do not write one down and we '
+       'do not keep one in a drawer. We never ask for one, at the '
+       'counter or on the telephone.',
+       'We may not promise a reversal. We ask for one. The answer comes '
+       'from elsewhere and it is sometimes no.',
+       'A customer who cannot see the screen is not a reason to break '
+       'any of this. Make the letters bigger. Stand where he can hear '
+       'you. Read each step as he reaches it. It takes two minutes and '
+       'he goes out able to do it alone.'],
+      **{'while': dict(kind='short',
+          rubric='Read. Answer in a few words from the text.',
+          how='Quote the words of the note where you can.',
+          example='What may a teller count?  (cash)',
+          pairs=[['What may a teller count?', 'cash'],
+                 ['What may a teller never hold?', 'the telephone'],
+                 ['What do we do if a customer begins to say a code?',
+                  'stop him in the middle of the word'],
+                 ['What may we not promise?', 'a reversal'],
+                 ['What does the note say about a customer who cannot see?',
+                  'make the letters bigger']])},
+      post=dict(kind='short',
+          rubric='Answer in a few words.',
+          how='Answer in your own words.',
+          example='Why name the reason and refuse it?',
+          pairs=[['The note says "not because he asks us to". Why name '
+                  'that reason and refuse it?',
+                  'it is the reason staff actually break the rule'],
+                 ['Why is bigger lettering a better answer than a '
+                  'teller’s hands?',
+                  'it solves the difficulty and leaves him in charge'],
+                 ['Why may a teller say what the screen is doing, but '
+                  'not touch it?',
+                  'words help him; hands take the wallet out of his control'],
+                 ['Which line of this note is hardest at a busy window, '
+                  'in your own words?', 'your own answer']]),
+      fig=F.mini_table('WHERE OUR HANDS STOP',
+          ['We may', 'We may not'],
+          [['count cash on the tray', 'hold the telephone'],
+           ['read a screen he is holding', 'hear or write a code'],
+           ['read a number back to him', 'ask for a code, ever'],
+           ['say what the screen is doing', 'promise a reversal'],
+           ['make the letters bigger', 'be quick instead of clear']],
+          highlight=[1]),
+      fig_cap='Five pairs. Everything in the left column can be done '
+              'with both hands flat on the desk.'),
+
+ dict(title='Why a message settles nothing', genre='customer-safety sheet',
+      what='why staff open the wallet instead of reading a message',
+      point='A confirmation is written by the service that moved the '
+            'money. A message is a copy, and anybody can forward a copy.',
+      pre=dict(rubric='Look at the figure. Find two things before you '
+                      'read.',
+          how='Thirty seconds. Decide where you would look to be certain.',
+          items=['Which one can be forwarded?',
+                 'Which one has its own number?']),
+      text=[
+       'Customers come to this desk with a message on the screen and a '
+       'question: has the money arrived? The honest answer is that a '
+       'message cannot tell us, and this sheet says why.',
+       'A confirmation lives inside the wallet, in the history, with its '
+       'own number and its own date. It was written by the service that '
+       'moved the money. Nobody can write one, forward one, or change '
+       'one.',
+       'A message is different. It arrives on the telephone like any '
+       'other text. It may be a true copy of good news. It may also have '
+       'been written by somebody who wants the customer to believe money '
+       'has come. Anybody can forward a message. That is all a teller '
+       'needs to know, and all a customer needs to be told.',
+       'So we never settle the question from a message, however it '
+       'looks. We open the wallet, we go to the history, and we read the '
+       'record there. If the record is there, the money is there. If it '
+       'is not, the money is not, and the next step is the sender and '
+       'his own confirmation number.',
+       'Two things are worth saying out loud at the desk. We do not '
+       'telephone customers to ask for codes, and we do not ask them to '
+       'read numbers back to us over the telephone. Any call that does '
+       'either is not from us.',
+       'If a customer shows you a message and the wallet does not agree '
+       'with it, take it seriously and take it upstairs. Write down what '
+       'the customer was told and who told him. Give it to the '
+       'supervisor the same day, and tell the customer you have done so. '
+       'He came to us because something felt wrong. He should leave '
+       'knowing it has been reported, and by whom.'],
+      **{'while': dict(kind='short',
+          rubric='Read. Answer in a few words from the text.',
+          how='Use the words of the sheet.',
+          example='Where does a confirmation live?  (inside the wallet)',
+          pairs=[['Where does a confirmation live?', 'inside the wallet'],
+                 ['Who can forward a message?', 'anybody'],
+                 ['What do staff open instead of reading a message?',
+                  'the wallet'],
+                 ['What are the two things worth saying out loud?',
+                  'we do not telephone to ask for codes, and we do not '
+                  'ask for numbers over the telephone'],
+                 ['Who gets what is written down, and when?',
+                  'the supervisor, the same day']])},
+      post=dict(kind='short',
+          rubric='Answer in a few words.',
+          how='Answer in your own words, in one or two sentences.',
+          example='Why not call every message false?',
+          pairs=[['Why does the sheet not call every message false?',
+                  'most are honest; the point is that none of them can '
+                  'settle it either way'],
+                 ['Why must the customer be told that it was reported, '
+                  'and by whom?',
+                  'he came because something felt wrong, and a name lets '
+                  'him follow it up'],
+                 ['Why is the history opened even when the message looks '
+                  'right?',
+                  'because looking right is not evidence of anything'],
+                 ['What would you add to this sheet for your own '
+                  'customers, in your own words?', 'your own answer']]),
+      fig=F.contrast('THE RECORD, AND A COPY OF THE NEWS',
+          'THE CONFIRMATION',
+          ['inside the wallet, in the history',
+           'has its own number and date',
+           'written by the service itself',
+           'cannot be forwarded or changed'],
+          'A MESSAGE',
+          ['on the telephone, like any text',
+           'has whatever is written in it',
+           'written by whoever sent it',
+           'can be forwarded by anybody'],
+          'open this one, every time',
+          'read it, but settle nothing by it'),
+      fig_cap='Two kinds of paper, so to speak. Only one of them was '
+              'written by the thing that moved the money.'),
+],
+
+speaking=[
+ dict(title='Four screens, narrated', genre='scripted model',
+      rubric='Talk your partner through a transfer without touching the '
+             'telephone.',
+      how='In pairs. Your partner holds a pen as the telephone. Read the '
+          'model twice, then close the book and narrate it in your own '
+          'words, hands flat on the desk.',
+      model=[['You', 'Open the wallet first. I am not touching it.'],
+             ['Customer', 'It is open.'],
+             ['You', 'Look at the balance. Now it is asking for the number.'],
+             ['Customer', 'I am typing it.'],
+             ['You', 'Read it out and I will read it back to you.'],
+             ['Customer', 'And now?'],
+             ['You', 'The fee is on the screen. Then press send.']],
+      conv=['Rana Khoury', 'Bassel Ayoub'],
+      conv_lines=[['L', 'Open the wallet. I am not touching it.'],
+                  ['R', 'It is open. Now what?'],
+                  ['L', 'Now it is asking for the number.'],
+                  ['R', 'I am typing it now.'],
+                  ['L', 'It is sending. Watch the top of the screen.'],
+                  ['R', 'The confirmation is there.']],
+      frame=[['Change this', 'to this'],
+             ['give me the phone', 'open it yourself — I am not touching it'],
+             ['I am putting it in', 'you are typing it, not me'],
+             ['it is done', 'open the history; the confirmation is there'],
+             ['I will check for you', 'check it yourself while I watch']],
+      fig=F.phrase_box('NARRATING A SCREEN YOU DO NOT HOLD',
+          [('The wallet', ['Open it yourself. I am not touching it.',
+                           'Look at the balance first.']),
+           ('The number', ['Now it is asking for the number.',
+                           'Type it, then read it out to me.']),
+           ('Send', ['The fee is on the screen before you send.',
+                     'It is sending now — watch the top.']),
+           ('The proof', ['Open the history inside the wallet.',
+                          'The confirmation is there, with its number.'])],
+          note='Four boxes, eight lines. Nothing in any of them asks the '
+               'customer to hand anything over.'),
+      fig_cap='Four stages, two lines each. Learn them in this order and '
+              'you will never reach for a telephone.',
+      checklist=['your hands stayed on the desk',
+                 'you named each step while it happened',
+                 'you read the number back before send',
+                 'you sent him to the history, not to a message'],
+      point='A transfer narrated takes a minute longer than a transfer '
+            'done for somebody, and it is the only one you can account '
+            'for afterwards.'),
+
+ dict(title='It has not arrived', genre='role-play',
+      rubric='One of you says money was sent this morning and is not '
+             'there. The other answers.',
+      how='Three minutes each way, then swap. The teller checks the '
+          'wallet and says what cannot be seen from the counter. Then '
+          'the sender, an hour, and a name.',
+      model=[['Customer', 'My cousin sent money this morning. It is not here.'],
+             ['You', 'Open your wallet and check the balance with me.'],
+             ['Customer', 'Nothing has come in. He sent me a message.'],
+             ['You', 'His message is his word, not the record.'],
+             ['Customer', 'Can you not see it from there?'],
+             ['You', 'I cannot. Nobody here can see inside your wallet.'],
+             ['Customer', 'Then what do I do?'],
+             ['You', 'Call him. Ask for his confirmation number.']],
+      conv=['Rana Khoury', 'Mazen Dib'],
+      conv_lines=[['L', 'Nothing has come in.'],
+                  ['R', 'I cannot see inside your wallet.'],
+                  ['L', 'Then what do I do?'],
+                  ['R', 'Call the sender. Ask for his confirmation.'],
+                  ['L', 'And if the number was wrong?'],
+                  ['R', 'He asks for a reversal. I cannot promise it.']],
+      frame=[['Say this', 'never this'],
+             ['I cannot see inside your wallet', 'it has probably arrived'],
+             ['he asks for a reversal', 'we will get it back for you'],
+             ['check again in an hour', 'come back whenever'],
+             ['ask for me, Rana, window two', 'ask at the counter']],
+      fig=F.step_sequence('A TRANSFER THAT HAS NOT COME',
+          ['Open his wallet with him and read the balance.',
+           'Say what you cannot see from the counter.',
+           'Send him to the sender, for the confirmation.',
+           'Name the two things the sender must find.',
+           'Give an hour, not a vague wait.',
+           'Give your own name and your window.'],
+          stop_points=[2],
+          note='Step three is the stop: everything useful is in the '
+               'sender’s wallet, not in yours.'),
+      fig_cap='Six steps. Only the last two are about you, and they are '
+              'what makes him come back to a person.',
+      checklist=['you looked at his balance with him',
+                 'you said plainly what you cannot see',
+                 'you promised nothing about a reversal',
+                 'you gave an hour and your own name'],
+      point='You cannot find the money, but you can hand him the one '
+            'question that finds it, an hour, and a name.'),
+
+ dict(title='Hands down', genre='counter drill',
+      rubric='Your partner holds out a telephone and starts to say a '
+             'code. Answer both, in four sentences.',
+      how='Thirty seconds, standing, six times, swapping each time. '
+          'Reason first, instruction second. Then say in your own words '
+          'why that order works with an older customer.',
+      model=[['Customer', 'Here, take it. You do it.'],
+             ['You', 'It is your money, so the phone stays with you.'],
+             ['Customer', 'The code is four two —'],
+             ['You', 'Stop there, please. Not to me, not to anybody.'],
+             ['Customer', 'Not even to you?'],
+             ['You', 'Nobody here will ever ask you for it.'],
+             ['Customer', 'But I cannot read the screen.'],
+             ['You', 'Then let me make the letters bigger for you.']],
+      conv=['Rana Khoury', 'Nour Tannous'],
+      conv_lines=[['L', 'Here, take it. You do it.'],
+                  ['R', 'It is your money. The phone stays with you.'],
+                  ['L', 'The code is four two —'],
+                  ['R', 'Stop there. Nobody here will ask for it.'],
+                  ['L', 'My glasses are in the car.'],
+                  ['R', 'Then let me make the letters bigger.']],
+      frame=[['The refusal', 'and its second half'],
+             ['the phone stays with you', 'I will read every step from here'],
+             ['do not say the code', 'nobody here will ever ask for it'],
+             ['that call was not us', 'put it down and tell us the same day'],
+             ['I will not take it', 'let me make the letters bigger']],
+      fig=F.mini_table('HELPING WITHOUT TAKING',
+          ['He says', 'You say'],
+          [['take it, you do it', 'it is your money — I will read each step'],
+           ['my eyes are bad', 'let me make the letters bigger'],
+           ['the code is four two', 'stop there — not to me, not to anybody'],
+           ['somebody telephoned and asked', 'that was not us — tell us today'],
+           ['it is quicker your way', 'it is, and it is still your wallet']],
+          highlight=[2]),
+      fig_cap='Five things customers say and five answers, none of which '
+              'needs a hand on the telephone.',
+      checklist=['you gave the reason before the instruction',
+                 'you stopped the code mid-word',
+                 'you answered the eyesight, not only the request',
+                 'he left able to do it himself'],
+      point='A refusal that ends in an offer is not heard as a refusal '
+            'at all — and his wallet stays his.'),
+],
+writing=[
+ dict(title='The card by the screen', genre='script card',
+      rubric='Write six lines for the help desk: the four screens, in '
+             'order, in the present continuous.',
+      how='Six short lines, none over twelve words. Use is asking, is '
+          'sending, is showing. Write it in your own words.',
+      fig=F.form_annotated('THE CARD BY THE SCREEN',
+          'FOUR SCREENS IN SIX LINES',
+          [('1  Open the wallet. I am not ...', 'your hands are named first'),
+           ('2  Look at the ... first.', 'the balance, before anything'),
+           ('3  Now it is ... for the number.', 'the present continuous'),
+           ('4  Read it out and I will ... back.', 'the step you own'),
+           ('5  It is ... — watch the top.', 'the point of no return'),
+           ('6  The wallet is ... the confirmation.', 'where the proof lives')],
+          callouts=[(2, 'Every line about the screen is -ing.'),
+                    (4, 'Say this one out loud, always.')],
+          note='Six lines with a blank in each. The blanks are the '
+               'point: the card is a shape, not a script.'),
+      fig_cap='Six lines with blanks. The shape stays the same for every '
+              'customer who comes to the desk.',
+      model=['Open the wallet. I am not touching it.',
+             'Look at the balance first.',
+             'Now it is asking for the number. Type it yourself.',
+             'Read it out and I will read it back.',
+             'It is sending — watch the top of the screen.',
+             'The wallet is showing the confirmation. That is your proof.'],
+      scaffold=['One numbered line per step',
+                'The present continuous in lines three, five and six',
+                'Line one names what your hands are doing',
+                'No line over twelve words'],
+      checklist=['six lines, numbered',
+                 'three of them in the present continuous',
+                 'the reading back is one of the six',
+                 'the last line names the confirmation'],
+      point='Six lines on a card and the whole desk narrates the same '
+            'way, in the same order, every time.'),
+
+ dict(title='Four lines for the sender', genre='handwritten note',
+      rubric='Write what the customer must tell the person who sent the '
+             'money.',
+      how='Four lines, in block capitals, the way you would hand it '
+          'across a counter. He will read it down the telephone.',
+      fig=F.mini_table('THE NOTE HE READS DOWN THE TELEPHONE',
+          ['The line', 'Why it is there'],
+          [['OPEN YOUR OWN WALLET.', 'the sender, not the receiver'],
+           ['GO TO HISTORY.', 'not the message on his screen'],
+           ['WRITE DOWN THE CONFIRMATION NUMBER.', 'the only useful figure'],
+           ['WRITE DOWN THE NUMBER YOU SENT TO.', 'this is where it went wrong'],
+           ['ASK YOUR AGENT FOR A REVERSAL.', 'asked for, never promised']],
+          highlight=[3]),
+      fig_cap='Five lines, and the fourth one is the one that finds the '
+              'money nine times out of ten.',
+      model=['OPEN YOUR OWN WALLET AND GO TO HISTORY.',
+             'FIND THE CONFIRMATION FOR THIS MORNING.',
+             'WRITE DOWN ITS NUMBER AND THE NUMBER YOU SENT TO.',
+             'IF THE NUMBER IS WRONG, ASK YOUR AGENT FOR A REVERSAL.'],
+      scaffold=['Block capitals, one instruction a line',
+                'Name the place inside the wallet, not the message',
+                'Two numbers in line three',
+                'No promise anywhere on the note'],
+      checklist=['four lines, in capitals',
+                 'the history is named',
+                 'both numbers are asked for',
+                 'the reversal is asked for, not promised'],
+      point='The customer cannot remember four instructions down a '
+            'telephone. On paper he can read them out.'),
+
+ dict(title='One line for the supervisor', genre='record line',
+      rubric='A customer showed a message the wallet did not agree with. '
+             'Write the line you put in the book.',
+      how='One sentence, under thirty words: what was shown, what the '
+          'wallet showed, what you told him, and who it went to.',
+      fig=F.mini_table('ONE LINE, FOUR THINGS IN IT',
+          ['Part', 'What it must say'],
+          [['what was shown', 'a message saying money received'],
+           ['what the wallet showed', 'no entry in the history'],
+           ['what you told him', 'that the wallet decides, not a message'],
+           ['who it went to', 'the supervisor, named, the same day']],
+          highlight=[3]),
+      fig_cap='Four things in one sentence. The last one is the one a '
+              'reader will look for first.',
+      model=['Customer showed a message saying money received; wallet '
+             'history showed no entry; told him the wallet decides; '
+             'reported to supervisor same day and customer informed.'],
+      scaffold=['One sentence, semicolons between the parts',
+                'No names of other customers',
+                'The date and the word supervisor must both appear',
+                'End with the customer having been told'],
+      checklist=['under thirty words',
+                 'all four parts are in it',
+                 'the supervisor is named as the destination',
+                 'it says the customer was told'],
+      point='A line in the book turns something that felt wrong into '
+            'something somebody is now holding.'),
+],
+cases_intro='Three situations at a help desk. Work in threes: customer, '
+            'teller, observer. The observer times it and says afterwards '
+            'where the teller’s hands were.',
+cases=[
+ dict(title='The transfer that has not come', tier='B',
+      who=['Rana Khoury'],
+      situation=['A customer is at the help desk at nine in the morning. '
+                 'His brother sent him money last night, he says, and '
+                 'his wallet shows nothing new this morning.',
+                 'He has a message from his brother saying it was sent. '
+                 'He wants you to look inside the account from your own '
+                 'screen, and he is late for work.'],
+      facts=['His wallet history shows no new entry.',
+             'The only evidence he has is his brother’s message.',
+             'You cannot see inside a customer’s wallet.',
+             'Most transfers arrive within the hour.'],
+      words=['the wallet', 'the message', 'the confirmation', 'to check'],
+      language=[['What you can and cannot see',
+                 ['I cannot see inside your wallet. Nobody here can.',
+                  'His message is his word, and not the record.']],
+                ['Where the answer actually is',
+                 ['Call him and ask him to open his own wallet.',
+                  'He is looking for the confirmation and the number '
+                  'he sent to.']],
+                ['An hour, and a name',
+                 ['Check again in an hour. Most arrive inside one.',
+                  'If it has not, come back and ask for me by name.']]],
+      question='What can you see from your side of the counter, and what '
+               'can you not?',
+      questions=['Why is the sender’s confirmation the only useful '
+                 'next step?',
+                 'Why give an hour rather than say we will see?',
+                 'What does he take away with him when he leaves?'],
+      how='In threes. Five minutes. One is late for work, one is Rana, '
+          'one watches whether any promise was made.',
+      ask='Say the sentence about what you cannot see, and then the next '
+          'step, without a pause between them.',
+      point='He leaves with two instructions, an hour and a name — '
+            'and without a promise anybody would have to break.'),
+
+ dict(title='Sent to the wrong number', tier='B',
+      who=['Rana Khoury'],
+      situation=['A customer has just pressed send at the desk and he '
+                 'knows he typed one digit wrong. The confirmation in '
+                 'his wallet shows the number the money went to, and it '
+                 'is not his sister’s.',
+                 'He is frightened and he wants you to stop it. You '
+                 'cannot stop it, and a reversal is not yours to grant.'],
+      facts=['The transfer has already gone.',
+             'The confirmation shows the number it went to.',
+             'A reversal is decided elsewhere, not at this desk.',
+             'The supervisor is at her desk this morning.'],
+      words=['to send', 'the confirmation', 'to check', 'the message'],
+      language=[['The truth, first and once',
+                 ['It has gone, and I will not tell you otherwise.',
+                  'We will ask for a reversal today. I cannot promise '
+                  'the answer.']],
+                ['What you need from him',
+                 ['Write down the confirmation number from your wallet.',
+                  'Read me the number it went to, slowly.']],
+                ['What happens next, and when',
+                 ['I am taking this to the supervisor now, with your name.',
+                  'I will telephone you today, either way.']]],
+      question='Why is the whole truth said in the first sentence here?',
+      questions=['What exactly do you take upstairs, and what do you not '
+                 'say will happen?',
+                 'Why does the confirmation number matter more than his '
+                 'message?',
+                 'Why promise a telephone call either way, and not only '
+                 'if there is good news?'],
+      how='In threes. Five minutes. One has just lost money, one is '
+          'Rana, one counts every promise that is made.',
+      ask='Say the first sentence out loud, then say what you are doing '
+          'about it in the same breath.',
+      point='No false comfort, and a real next step inside the same '
+            'hour. A promise he can check beats a comfort he cannot.'),
+
+ dict(title='His telephone and his code', tier='C',
+      who=['Rana Khoury'],
+      situation=['The counter is busy. A customer in his seventies holds '
+                 'out his telephone and tells you to do it for him. Then '
+                 'he begins to say his code out loud at the window.',
+                 'Two people behind him can hear every word. He cannot '
+                 'read the screen without his glasses, and his glasses '
+                 'are in the car.'],
+      facts=['He is holding the telephone out to you.',
+             'He has started to say his code at an open counter.',
+             'Two customers behind him can hear it.',
+             'He cannot read the screen as it is.'],
+      words=['the phone', 'the wallet', 'to check', 'the message'],
+      language=[['Stopping the code, kindly',
+                 ['Stop there, please. Not to me, and not to anybody.',
+                  'Nobody here will ever ask you for it.']],
+                ['Refusing the telephone, with a reason',
+                 ['It is your money, so the phone stays in your hand.',
+                  'I will read every step from here. Take your time.']],
+                ['Answering the real difficulty',
+                 ['Let me make the letters bigger for you.',
+                  'Hold it where you can see it. I am not going anywhere.']]],
+      question='Which of the four facts do you deal with first, and why '
+               'that one?',
+      questions=['How do you refuse him without making him feel refused?',
+                 'Why is solving his eyesight part of the answer, rather '
+                 'than a separate favour?',
+                 'What do you say to him about telephone calls asking '
+                 'for codes?'],
+      how='In threes. Six minutes. One is seventy-four and in a hurry, '
+          'one is Rana, one watches the hands and the queue.',
+      ask='Deal with the code first, in one sentence, then the telephone '
+          'and the eyesight together.',
+      point='The hardest case in the unit, because every instinct at a '
+            'busy window says take it and be quick.'),
+],
+review_intro='Five tasks over the whole unit. Do them alone, then '
+             'compare in pairs.',
+review=[
+ dict(title='The eight words', skill='vocabulary', kind='gap',
+      rubric='Write the missing term.',
+      how='Five sentences. Each term is used once.',
+      example='The ____________ is inside the wallet.  →  confirmation',
+      pairs=[['The ____________ is inside the wallet, with its own number.',
+              'confirmation'],
+             ['A ____________ arrives on a telephone and proves nothing.',
+              'message'],
+             ['Money you ____________ cannot easily be brought back.',
+              'send'],
+             ['____________ the wallet, not the text on the screen.',
+              'Check'],
+             ['You can ____________ at this window or at an agent.',
+              'add money']],
+      bank=['the confirmation', 'the message', 'to send', 'to check',
+            'to add money'],
+      bank_head='Five of the eight terms',
+      pics=['tick', 'statement', 'transferchain', 'kycfolder', 'cashbag'],
+      fig=F.mini_table('PROOF, AND SOMETHING THAT LOOKS LIKE IT',
+          ['The confirmation', 'A message'],
+          [['inside the wallet', 'on the telephone'],
+           ['has its own number', 'has whatever is written in it'],
+           ['cannot be forwarded', 'anybody can forward it'],
+           ['settles the question', 'settles nothing at all']],
+          highlight=[2]),
+      fig_cap='Four pairs. The third line is the whole reason the wallet '
+              'is opened every time.'),
+
+ dict(title='From the three texts', skill='reading', kind='short',
+      rubric='Answer from the three texts.',
+      how='One or two words each. Do not look back until you have tried.',
+      example='Where does a confirmation live?  →  in the wallet',
+      pairs=[['Which screen do people forget?', 'the fourth'],
+             ['What may staff count?', 'cash'],
+             ['What may staff never hold?', 'the telephone'],
+             ['Who can forward a message?', 'anybody'],
+             ['Who gets the written note, and when?',
+              'the supervisor, the same day']],
+      bank=['the fourth', 'cash', 'the telephone', 'anybody',
+            'the supervisor'],
+      bank_head='The five answers, out of order',
+      pics=['ticketdisplay', 'tillcash', 'phonewallet', 'statement',
+            'escalladder'],
+      fig=F.step_sequence('THE THREE TEXTS, IN ONE LINE EACH',
+          ['The customer card: four screens, in order.',
+           'The staff note: where our hands stop.',
+           'The safety sheet: a message settles nothing.'],
+          note='Three texts, one audience each: the customer, the '
+               'teller, and both of them together.'),
+      fig_cap='Three texts and three jobs. Only the first one is written '
+              'to be handed over.'),
+
+ dict(title='From the three recordings', skill='listening', kind='short',
+      rubric='Answer from the three recordings.',
+      how='A few words each, from memory where you can.',
+      example='Who typed the amount?  →  the customer',
+      pairs=[['Where did Rana send Bassel to find his proof?',
+              'the history inside the wallet'],
+             ['What did Rana say she could not see?',
+              'inside his wallet'],
+             ['How long did she tell Mazen to wait?', 'an hour'],
+             ['What did Rana do when Nour began to say his code?',
+              'stopped him mid-word'],
+             ['How did she answer his eyesight?',
+              'made the letters bigger']],
+      bank=['the history', 'inside his wallet', 'an hour',
+            'stopped him mid-word', 'bigger letters'],
+      bank_head='The five answers, out of order',
+      pics=['tick', 'phonewallet', 'calendar', 'card', 'ticketdisplay'],
+      fig=F.mini_table('THREE RECORDINGS, THREE PROBLEMS',
+          ['The recording', 'The teller’s hands'],
+          [['a transfer narrated step by step', 'flat on the desk'],
+           ['money that has not arrived', 'flat on the desk'],
+           ['a telephone held out to her', 'flat on the desk']],
+          highlight=[2]),
+      fig_cap='Three different problems and one answer running through '
+              'all of them.'),
+
+ dict(title='Now, while you watch', skill='grammar', kind='gap',
+      rubric='Write the present continuous.',
+      how='Five sentences. Say each one out loud as you write it.',
+      example='It ____________ (send) now.  →  is sending',
+      pairs=[['The wallet ____________ (show) the history now.',
+              'is showing'],
+             ['I ____________ (not touch) your telephone.',
+              'am not touching'],
+             ['He ____________ (type) the amount himself.', 'is typing'],
+             ['You ____________ (hold) it where you can see it.',
+              'are holding'],
+             ['The screen ____________ (go) green now.', 'is going']],
+      bank=['is showing', 'am not touching', 'is typing', 'are holding',
+            'is going'],
+      bank_head='The five forms, out of order',
+      pics=['tick', 'phonewallet', 'ticketdisplay', 'transferchain',
+            'statement'],
+      fig=F.mini_table('AM, IS, ARE',
+          ['Subject', 'The word before -ing'],
+          [['I', 'am'], ['it, he, the wallet', 'is'],
+           ['you, we, they, the messages', 'are']],
+          highlight=[1]),
+      fig_cap='Three rows. The middle one covers nearly everything on a '
+              'screen, because a screen is an it.'),
+
+ dict(title='Two sentences, out loud', skill='speaking', kind='short',
+      rubric='Say the whole answer out loud to a partner.',
+      how='Thirty seconds each, standing, no notes.',
+      example='A phone is held out to you. Say your two sentences.',
+      pairs=[['A customer holds out his telephone. Say two sentences.',
+              'It is your money, so the phone stays with you. I will '
+              'read every step from here.'],
+             ['He starts to say his code. Stop him and give a reason.',
+              'Stop there, please. Nobody here will ever ask you for it.'],
+             ['He shows a message but his wallet shows nothing.',
+              'Let us open the history in your wallet and look together.'],
+             ['He sent to the wrong number. Say the first sentence.',
+              'It has gone, and I will not tell you otherwise.']],
+      bank=['the phone stays with you', 'nobody here will ask for it',
+            'open the history', 'it has gone'],
+      bank_head='Four openings',
+      pics=['phonewallet', 'card', 'tick', 'transferchain'],
+      fig=F.phrase_box('FOUR THINGS SAID AT A COUNTER',
+          [('When a phone is held out',
+            ['It is your money — the phone stays with you.']),
+           ('When a code starts',
+            ['Stop there. Nobody here will ever ask for it.']),
+           ('When only a message is shown',
+            ['Let us open the history in the wallet.']),
+           ('When it has gone to the wrong number',
+            ['It has gone, and I will not tell you otherwise.'])],
+          note='Four openings. Each one is followed by something you can '
+               'actually do, in the same breath.'),
+      fig_cap='Four openings, each of which has to be followed by an '
+              'offer before the customer answers.'),
+
+ dict(title='Three short pieces', skill='writing', kind='short',
+      rubric='Write the lines asked for.',
+      how='Keep every line under twelve words. Then read them to a '
+          'partner.',
+      example='Three lines telling a customer what the sender must do.',
+      pairs=[['Write three lines telling a customer what the sender must do.',
+              'Open your own wallet. Find the confirmation in the '
+              'history. Write down its number and the number you sent to.'],
+             ['Write one line for the supervisor about a message the '
+              'wallet did not agree with.',
+              'Customer shown message saying received; wallet showed no '
+              'entry; reported same day; customer told.'],
+             ['Write two lines of the help-desk card, in the present '
+              'continuous.',
+              'Now it is asking for the number. It is sending — '
+              'watch the top of the screen.']],
+      bank=['open your own wallet', 'find the confirmation',
+            'reported same day', 'it is asking for the number'],
+      bank_head='Four phrases you may use',
+      pics=['phonewallet', 'tick', 'escalladder', 'ticketdisplay'],
+      fig=F.step_sequence('THREE PIECES, THREE READERS',
+          ['The note for the sender: block capitals, read aloud.',
+           'The line for the supervisor: one sentence, four parts.',
+           'The card by the screen: six lines, for you.'],
+          note='Three readers: a stranger on a telephone, a supervisor '
+               'in a hurry, and yourself at a busy desk.'),
+      fig_cap='Three pieces of writing, and not one of them is for the '
+              'customer standing in front of you.'),
+],
+phrase_note='Nine lines that keep a telephone in its owner’s hand. '
+            'Learn them until you do not have to think.',
+phrases=[['Narrating the screen',
+          ['I am not touching it — open it yourself.',
+           'Now it is asking for the number.',
+           'It is sending now. Watch the top of the screen.']],
+         ['Sending him to the proof',
+          ['Open the history inside the wallet.',
+           'The confirmation is there, with its own number.',
+           'A message is a copy. The wallet is the record.']],
+         ['Refusing, and still helping',
+          ['It is your money, so the phone stays with you.',
+           'Stop there — nobody here will ask for your code.',
+           'Let me make the letters bigger instead.']],
+         ['When it has not arrived',
+          ['I cannot see inside your wallet.',
+           'Ask the sender for his confirmation number.',
+           'Check again in an hour, then come back to me.']]],
+phrase_fig_title='TWELVE LINES FOR A TELEPHONE YOU DO NOT TOUCH',
+phrase_fig_cap='Three for the screen, three for the proof, three for the '
+               'refusal that still helps, three for the wait.',
+fluency=dict(title='Hands down, thirty seconds',
+    fig_title='THIRTY SECONDS, HANDS ON THE DESK',
+    rubric='Answer six situations in turn, thirty seconds each, with '
+           'your hands flat on the desk.',
+    how='In pairs, standing. Your partner holds a pen as a telephone and '
+        'does whatever the card says. If your hands leave the desk, you '
+        'start that one again.',
+    content=['He holds the telephone out to you.',
+             'He begins to say his code at the counter.',
+             'He has pressed send and asks what now.',
+             'He shows a message and asks whether it is true.',
+             'He says the money has not arrived.',
+             'He says he typed the wrong number.',
+             'He cannot read the screen at all.',
+             'He asks why you will not just do it for him.'],
+    words=['the phone', 'the wallet', 'to send', 'to receive',
+           'the message', 'the confirmation', 'to check'],
+    icons=['phonewallet', 'transferchain', 'tick', 'statement'],
+    point='You can answer every one of these at the speed of a real '
+          'window without once reaching for a telephone.',
+    ask='Which of the eight was hardest to answer with your hands still '
+        'on the desk?'),
+end_fig_title='FOUR SCREENS, ONE PAIR OF HANDS',
+end_fig_steps=['The wallet: open it and read the balance.',
+               'The number: he types it, you read it back.',
+               'The amount and the fee: both before send.',
+               'Send: say out loud that it is sending.',
+               'The history: the confirmation, with its number.',
+               'Your hands: down, the whole time.'],
+end_fig_cap='Six steps. The last one is the only one that is about you.',
+end_fig_note='Now, while you watch. Narrate it; do not take it.',
+p10_ask='Which one line from this unit will you use tomorrow morning?',
+p10_recap=['Money on a telephone, narrated step by step while its owner '
+           'holds it.',
+           'A message is a copy; the confirmation inside the wallet is '
+           'the record. And no code is ever said out loud at a counter.'],
+)

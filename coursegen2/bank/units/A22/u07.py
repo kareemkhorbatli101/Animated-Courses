@@ -128,7 +128,8 @@ receptive=[
       example='A favour today is an argument next month.'),
  dict(term='the reason', definition='why the rule exists, in one clause',
       example='A rule with its reason attached is argued with half as often.'),
- dict(term='the note', definition='the paper a customer takes away with him',
+ dict(term='the note', definition='the paper a customer takes away with '
+                                 'him — not a banknote, which was in unit 3',
       example='The note is the whole second half, in writing.'),
  dict(term='the referral', definition='sending a question to the person who holds it',
       example='A referral with a name on it is not passing a problem.'),
