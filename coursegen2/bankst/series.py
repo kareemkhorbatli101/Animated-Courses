@@ -171,6 +171,8 @@ argumentative contestable drift obtuse upside
 borne brochure calculable chart contradiction converging creditor crude deception deplored deters domain glossary hollowed importance introduction obligor purified residue residues scandal sincerity steadiness surplus traditional victory
 coordinates corridors disbursing dormancy electronically finality flow geography grocer groceries grocery instant instantly interchange logistics machinery mile negotiation obstacle plentiful pretence prolonging proxy reality registry reliably representative superagents tariff tightened
 bleak cement overwhelmed pace rung superagent
+abdication administers allocation circulation denominator denominators edition estimation obstruct overwhelming preceding responsive scrupulous subset
+alphabetically prospectus
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
