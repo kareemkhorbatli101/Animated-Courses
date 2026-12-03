@@ -158,10 +158,10 @@ receptive=[
  dict(term='the control', definition='a step put in on purpose to stop a '
                                      'known error',
       example='A control that everybody works round is not a control.'),
- dict(term='the value date', definition='the day an entry counts from, '
-                                        'whatever day it was typed',
-      example='A correction posted on Thursday may still carry Tuesday’s '
-              'value date.'),
+ dict(term='the daily balancing', definition='the end-of-day check that '
+                                            'the entries add up',
+      example='Most errors that are caught the same day are caught at the '
+              'daily balancing.'),
  dict(term='the suspense account',
       definition='an account money sits in while somebody works out where '
                  'it belongs',
@@ -171,9 +171,11 @@ receptive=[
                                      'more authority',
       example='You escalate because of what it is, not because of how '
               'angry anybody is.'),
- dict(term='the breach', definition='a rule that has actually been broken',
-      example='A near miss is not a breach, and a report that confuses them '
-              'wastes everybody’s week.'),
+ dict(term='the second pair of eyes',
+      definition='the colleague whose job is to check before something '
+                 'goes out',
+      example='The second pair of eyes is a job, not a favour, and it is '
+              'done before the counter closes.'),
  dict(term='the write-off', definition='money the bank accepts it will not '
                                        'get back',
       example='A write-off is a decision taken upstairs and written down, '
@@ -322,7 +324,7 @@ vocab_tasks=[
       how='Say the whole group aloud first.',
       example='reverse · correct · log · blame  →  blame',
       pairs=[['to reverse · to correct · to log · to blame', 'to blame'],
-             ['the near miss · the error · the entry · the breach',
+             ['the near miss · the error · the correction · the entry',
               'the entry'],
              ['the log · the report · the audit trail · the telephone call',
               'the telephone call'],

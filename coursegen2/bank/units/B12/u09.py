@@ -44,7 +44,7 @@ warm_fig_alt='Raising a concern is not an accusation. It is a question '
 warm_fig2=F.icon_cards('FIVE WORDS OF AN ESCALATION',
     [('the concern', 'flash'), ('the obligation', 'balance'),
      ('the escalation', 'escalladder'), ('the authority', 'signcard'),
-     ('the deadline', 'calendar')], cols=5,
+     ('the second note', 'envelope')], cols=5,
     note='Five words. By the end of this unit you can raise a concern in '
          'writing, to the right person, with a date on it.'),
 warm_fig2_cap='The words of an escalation.',
@@ -92,11 +92,13 @@ set=[
               'threshold is not a target to stay under.',
       collocation='above the threshold  ·  to reach a threshold',
       recycle=[10]),
- dict(term='the deadline', pos='noun', thread='domain',
-      definition='the day or the hour by which something must be done',
-      example='A deadline with nobody name against it is a wish, not a '
-              'deadline.',
-      collocation='to meet a deadline  ·  by the deadline', recycle=[10]),
+ dict(term='the second note', pos='noun', thread='domain',
+      definition='the note you send the day after a deadline has passed, '
+                 'with the first note attached to it',
+      example='A second note is four lines of dates, and sending it is the '
+              'officer own decision.',
+      collocation='to send a second note  ·  the second time of asking',
+      recycle=[10]),
  dict(term='the record', pos='noun', thread='domain',
       definition='what is written down, with dates, that can be read by '
                  'somebody who was not there',
@@ -111,7 +113,7 @@ set_fig=F.set_plate('THE EIGHT WORDS OF AN ESCALATION',
      ('the escalation', 'upwards, because of what it is'),
      ('the authority', 'the right to decide, in writing'),
      ('the threshold', 'where a different rule starts'),
-     ('the deadline', 'by when, with a name against it'),
+     ('the second note', 'the day after the deadline'),
      ('the record', 'what is left when memory has gone')]),
 set_fig_title='THE EIGHT WORDS OF AN ESCALATION',
 set_fig_cap='Three words about what you do, three about who decides and '
@@ -138,10 +140,10 @@ receptive=[
                                               'concern goes up through',
       example='An escalation route with no names on it stops at the first '
               'person who is on leave.'),
- dict(term='the mandate', definition='the written list of what a person or '
-                                     'a committee may decide',
-      example='A mandate is read twice a year and remembered on the day '
-              'somebody asks for something unusual.'),
+ dict(term='the authority list', definition='the written list of who may '
+                                             'decide what, by name',
+      example='An authority list is read twice a year and remembered on '
+              'the day somebody asks for something unusual.'),
  dict(term='the exception', definition='something agreed outside the usual '
                                        'rule, in writing, by somebody with '
                                        'the authority',
@@ -307,8 +309,8 @@ vocab_tasks=[
               'the ____________ .', 'authority'],
              ['The point at which a different rule starts is the '
               '____________ .', 'threshold'],
-             ['The day by which it must be done is the ____________ .',
-              'deadline'],
+             ['The four lines you send the day after a deadline are the '
+              '____________ .', 'second note'],
              ['What is left when everybody who remembers has gone is the '
               '____________ .', 'record']]),
  dict(kind='odd', rubric='Circle the one that does not belong, and say what '
@@ -332,7 +334,7 @@ vocab_tasks=[
              ['the obligation', 'what must you do anyway?'],
              ['the authority', 'who may decide this?'],
              ['the threshold', 'where does a different rule start?'],
-             ['the deadline', 'by when, and whose name is on it?']]),
+             ['the second note', 'what goes out the day after?']]),
  dict(kind='short', rubric='Answer about your own branch, in a few words, '
                            'and say why that is so.',
       how='Answer about the branch you actually work in.',
@@ -1413,7 +1415,7 @@ review=[
       example='The point where a different rule starts.  →  threshold',
       bank=['the concern', 'to raise', 'the obligation',
             'the escalation', 'the authority', 'the threshold',
-            'the deadline', 'the record'],
+            'the second note', 'the record'],
       bank_head='The eight terms',
       pics=['flash', 'balance', 'escalladder', 'signcard'],
       pairs=[['Something you have seen and cannot settle on your own is a '
@@ -1428,8 +1430,8 @@ review=[
               '____________ .', 'authority'],
              ['Ten thousand, above which a different rule starts, is the '
               '____________ .', 'threshold'],
-             ['Thursday, with a name against it, is the ____________ .',
-              'deadline'],
+             ['Four lines of dates, sent on the Friday, are the '
+              '____________ .', 'second note'],
              ['What an examiner reads in three years is the ____________ .',
               'record']],
       fig=F.icon_cards('THE EIGHT TERMS, ONE LAST TIME',
@@ -1437,7 +1439,7 @@ review=[
            ('the obligation', 'balance'),
            ('the escalation', 'escalladder'),
            ('the authority', 'signcard'), ('the threshold', 'counttriangle'),
-           ('the deadline', 'calendar'), ('the record', 'book')],
+           ('the second note', 'envelope'), ('the record', 'book')],
           cols=4,
           note='Cover the words and say them from the pictures.'),
       fig_cap='Eight terms, eight pictures. Say the whole phrase, with its '
@@ -1637,7 +1639,7 @@ fluency=dict(title='A concern in sixty seconds',
              'Deadline: two working days, that is Thursday the sixth.',
              'If nothing comes back, I raise it again on Friday.'],
     words=['the concern', 'to raise', 'the threshold', 'the authority',
-           'the deadline', 'the record'],
+           'the second note', 'the record'],
     icons=['flash', 'balance', 'signcard', 'calendar'],
     ask='Which of the four parts fell out first when you had only sixty '
         'seconds?',
