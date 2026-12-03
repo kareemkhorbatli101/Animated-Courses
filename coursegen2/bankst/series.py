@@ -128,6 +128,7 @@ DOMAIN = DOMAIN + ' waive waives waived waiving waiver waivers signatory signato
 DOMAIN = DOMAIN + ' circular circulars channel channels absolute absolutely'
 DOMAIN = DOMAIN + ' populate populates populated unpopulated mandatory deduct deducts deducted deduction deductions insufficient defective defect defects click clicks clicked clicking tab tabs recovery recoveries removal removals'
 DOMAIN = DOMAIN + ' authenticity authentic carriage chamber chambers commerce collection collections conference conferences court courts expire expires expired expiring extension extensions independence independent independently oral orally production productions reduction reductions reliance warehouse warehouses consequential concession concessions calendar calendars'
+DOMAIN = DOMAIN + ' honour honours honoured honouring dishonour invoice invoices invoiced joint jointly foresee foresees foreseen praise praises praised'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
