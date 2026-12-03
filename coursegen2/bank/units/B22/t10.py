@@ -295,6 +295,30 @@ sample_answers=[
   'or recorded as a dissenting note, because it cannot be left in the prose for the reader to '
   'detect. And the paper has to survive being read in two years by somebody who was not in the '
   'room, which means every number carries the date it was counted.', None),
+ ('2.1, lines 3 and 4 — the recommendation and the rationale',
+  'Line 3 is the recommendation, because it names an action, a person and a date, and a committee '
+  'could refuse it. Line 4 is the rationale, because it gives the reasons that stand behind that '
+  'action and could be refused one by one without the action falling. The pair is the one '
+  'distinction the whole unit rests on.', None),
+ ('3.4 — your own practice: who at your bank may write the bank will',
+  'Expect three kinds of answer and treat all three as useful. Some will name a committee, which '
+  'is the usual arrangement. Some will name a head of department with delegated authority, which '
+  'is the next commonest. Most will say they do not know, and that is the honest answer: reading '
+  '3 is where it is addressed, and the follow-up question for next week is who at their own bank '
+  'holds the house view.', None),
+ ('3.5 — the nine units, matched to what each gave this paper',
+  'Unit 1 gave marking what a document undertakes. Unit 2 gave the limit stated in the present. '
+  'Unit 3 gave the resolution and the recorded dissent. Unit 4 gave size, direction and date. '
+  'Unit 5 gave the concession and the action with an owner. Unit 6 gave the ask separated from '
+  'the pack. Unit 7 gave the hedge that names its own limit. Unit 8 gave the assumption stated '
+  'first. Unit 9 gave the instruction that does not describe the reader. Two of the nine are '
+  'worth arguing about, and the argument is the point.', None),
+ ('4.2, line 4 — rewritten so that a committee could agree it or refuse it',
+  'Original: we recommend reducing the limit because the security has not been revalued since '
+  '2023 and the turnover has fallen. Rewritten: we recommend that the limit be reduced to twelve '
+  'million by the head of treasury before 31 March. The two reasons are at paragraph 6. What the '
+  'original lost: a member who accepted the security point but not the turnover point had nothing '
+  'to vote on, and the reduction had neither a figure, an owner nor a date.', None),
  ('6.1 — three minutes, one position, with one member holding the opposing view',
   'We recommend that the bank decline the mandate. The reason is the ownership structure: two of '
   'the four shareholders cannot be identified to the standard our own policy sets, and that '
