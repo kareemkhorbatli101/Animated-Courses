@@ -159,6 +159,8 @@ affairs aggregation appetite border correlation declared emphasis generality gla
 indifferent prudence sincere
 acquaintance ancillary anxiety arbiter asymmetrical asymmetry capped collide complainant curiosity demonstration detriment discretionary enquiries enquiry evasive formula generous hover irregular litigation loyalty permissive quarrel subjective sue suspensive symmetrical trivial trustee upon
 pedantry
+aside calibrated comfortably composite cosmetic cruder dilution dispersion diverge fiftieth impressively rebuke reducible rigour sensitive
+argumentative contestable drift obtuse upside
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
