@@ -133,6 +133,7 @@ DOMAIN = DOMAIN + ' acceptance acceptances bond bonds bondholder bondholders chr
 DOMAIN = DOMAIN + ' additional attribution attributable unattributable credentials electronic forge forges forged forgery module modules chapter chapters semicolon semicolons terminal terminals initial initials initialled hourly'
 DOMAIN = DOMAIN + ' usage usages rural respondent respondents ministry ministries minister ministers deputy deputies governorate governorates informal formal minority minorities decimal decimals lag lags lagged span spans residential systematic systematically rank ranks ranked ranking proven caution cautious cautiously danger dangers similarity similarities stack stacks stacked stacking motion motions nominal consecutive instrument instruments'
 DOMAIN = DOMAIN + ' acquisition acquisitions acquire acquires acquired consolidate consolidates consolidated consolidating consolidation subsidiary subsidiaries competitor competitors concentration concentrations commentary commentaries expansion expansions causal shrink shrinks shrank shrunk shrinking halve halves halved widen widens widened widening prepositional informative login logins arise arises arose arisen operation operations companion companions educational merger mergers portfolio portfolios'
+DOMAIN = DOMAIN + ' subject subjects response responses'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
