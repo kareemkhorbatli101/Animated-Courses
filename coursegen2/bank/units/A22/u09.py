@@ -1302,26 +1302,22 @@ review=[
       fig_cap='Five pairs you will use every day at a counter. Learn '
               'them as pairs, not as a rule.'),
 
- dict(title='Four sentences, out loud', skill='speaking', kind='short',
-      rubric='Say the whole answer out loud to a partner.',
-      how='Thirty seconds each, standing, no notes.',
-      example='He says his balance is wrong. Say your first sentence.',
-      pairs=[['He says his balance is wrong. Say your first sentence.',
-              'Let us look at it together. Sit down and tell me what '
-              'happened.'],
-             ['He blames a colleague by name. Answer him.',
-              'I will write down exactly what you tell me. What day was '
-              'that?'],
-             ['Read a complaint back in three days, in order.',
-              'Tuesday, cash. Wednesday, the charge. Thursday, your '
-              'call and no answer.'],
-             ['He asks when he will hear. Answer properly.',
-              'Thursday, from Araxi, whatever the answer is.']],
-      bank=['let us look at it together', 'I will write it down',
-            'Tuesday, Wednesday, Thursday', 'Thursday, from Araxi'],
-      bank_head='Four openings',
-      pics=['person', 'openform', 'calendar', 'escalladder'],
-      fig=F.phrase_box('FOUR THINGS SAID AT A COUNTER',
+ dict(title='Four sentences, out loud', skill='speaking',
+       rubric='Say the whole answer out loud to a partner.',
+       how='Thirty seconds each, standing, no notes.',
+       model=[
+              ('You', 'Let us look at it together. Sit down and tell me what happened.'),
+              ('You', 'I will write down exactly what you tell me. What day was that?'),
+              ('You', 'Tuesday, cash. Wednesday, the charge. Thursday, your call and no answer.'),
+              ('You', 'Thursday, from Araxi, whatever the answer is.'),
+              ],
+       checklist=[
+                  'you agreed with nothing and argued with nothing',
+                  'every step was fixed to a day',
+                  'you said out loud that you were writing it down',
+                  'a day and a named person at the end',
+                  ],
+       fig=F.phrase_box('FOUR THINGS SAID AT A COUNTER',
           [('When he says it is wrong',
             ['Let us look at it together. Sit down.']),
            ('When he blames a colleague',
@@ -1332,38 +1328,31 @@ review=[
             ['Thursday, from Araxi, whatever the answer is.'])],
           note='Four openings. None of them agrees and none of them '
                'argues.'),
-      fig_cap='Four openings for the four moments a complaint turns into '
-              'an argument.'),
+       fig_cap='Four openings for the four moments a complaint turns into an argument.',
+       ),
 
- dict(title='Three short pieces', skill='writing', kind='short',
-      rubric='Write the lines asked for.',
-      how='Keep the labels. Then read them to a partner and see what is '
-          'missing.',
-      example='The register entry for the first recording.',
-      pairs=[['Write line two of the register entry: what happened, in '
-              'order.',
-              'What happened: cash in last Tuesday; charge of two '
-              'hundred on Wednesday, no description; telephoned Thursday.'],
-             ['Write the two lines of the slip that name a day and a '
-              'person.',
-              'YOU WILL HEAR ON: THURSDAY. FROM: A. BOGHOSSIAN, '
-              'SUPERVISOR, MORNINGS UNTIL ONE.'],
-             ['Write the apology paragraph of the letter, in one '
-              'sentence.',
-              'You telephoned on the Thursday and nobody called you '
-              'back. I am sorry for that.']],
-      bank=['what happened:', 'you will hear on:', 'from:',
-            'I am sorry for that'],
-      bank_head='Four phrases you may use',
-      pics=['openform', 'slip2', 'calendar', 'statement'],
-      fig=F.step_sequence('THREE PIECES, THREE READERS',
+ dict(title='Three short pieces', skill='writing',
+       rubric='Write the lines asked for.',
+       how='Keep the labels. Then read them to a partner and see what is missing.',
+       model=[
+              'What happened: cash in last Tuesday; charge of two hundred on Wednesday, no description; telephoned Thursday.',
+              'YOU WILL HEAR ON: THURSDAY. FROM: A. BOGHOSSIAN, SUPERVISOR, MORNINGS UNTIL ONE.',
+              'You telephoned on the Thursday and nobody called you back. I am sorry for that.',
+              ],
+       checklist=[
+                  'the days are in the order they happened',
+                  'he says is in front of anything reported',
+                  'one apology only, and for the right thing',
+                  'a reference number, a day and a name',
+                  ],
+       fig=F.step_sequence('THREE PIECES, THREE READERS',
           ['The register entry: for a colleague next week.',
            'The slip: for the customer at nine tonight.',
            'The letter: for the customer, and for the file.'],
           note='Three readers, and not one of them is the person '
                'standing in front of you now.'),
-      fig_cap='Three pieces of writing, each one read by somebody who '
-              'was not at the counter.'),
+       fig_cap='Three pieces of writing, each one read by somebody who was not at the counter.',
+       ),
 ],
 phrase_note='Twelve lines for a morning that began badly. Learn them '
             'until they come out before you have thought.',

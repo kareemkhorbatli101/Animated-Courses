@@ -1326,28 +1326,22 @@ review=[
       fig_cap='Four words. The last one is the one people forget, and it '
               'is the one that carries the signature.'),
 
- dict(title='Four sentences, out loud', skill='speaking', kind='short',
-      rubric='Say the whole answer out loud to a partner.',
-      how='Thirty seconds each, standing, no notes.',
-      example='A customer arrives at two. Say your first sentence.',
-      pairs=[['A customer arrives as the shutter comes down. Answer him.',
-              'Come in. You are the last one, and you are served. The '
-              'door closes behind you, not the window.'],
-             ['Your till is short. Report it in two sentences.',
-              'I counted it twice, the same way. It is short by five '
-              'hundred, and it is written in the book.'],
-             ['Hand over your window in four sentences.',
-              'First, the till agrees. Then, one cheque is waiting. '
-              'After that, the printer is reported. At the end, two '
-              'customers are coming back.'],
-             ['A colleague offers his own money to cover a shortage.',
-              'No. Not a note of your money, and thank you. If we cover '
-              'it, nobody ever finds out why.']],
-      bank=['you are the last one', 'counted twice, the same way',
-            'first, then, after that, at the end', 'not a note of your money'],
-      bank_head='Four openings',
-      pics=['tellerwindow', 'counttriangle', 'openform', 'tillcash'],
-      fig=F.phrase_box('FOUR THINGS SAID IN ONE DAY',
+ dict(title='Four sentences, out loud', skill='speaking',
+       rubric='Say the whole answer out loud to a partner.',
+       how='Thirty seconds each, standing, no notes.',
+       model=[
+              ('You', 'Come in. You are the last one, and you are served. The door closes behind you, not the window.'),
+              ('You', 'I counted it twice, the same way. It is short by five hundred, and it is written in the book.'),
+              ('You', 'First, the till agrees. Then, one cheque is waiting. After that, the printer is reported. At the end, two customers are coming back.'),
+              ('You', 'No. Not a note of your money, and thank you. If we cover it, nobody ever finds out why.'),
+              ],
+       checklist=[
+                  'all four ordering words appeared',
+                  'one step to a sentence',
+                  'the till figure came before any explanation',
+                  'nothing was offered out of your own pocket',
+                  ],
+       fig=F.phrase_box('FOUR THINGS SAID IN ONE DAY',
           [('At two o’clock',
             ['Come in. You are the last one, and you are served.']),
            ('At ten past two',
@@ -1358,37 +1352,31 @@ review=[
             ['No. Not a note of your money, and thank you.'])],
           note='Four moments. Three of them happen after the doors have '
                'closed.'),
-      fig_cap='Four openings for the four moments that decide what kind '
-              'of teller somebody is.'),
+       fig_cap='Four openings for the four moments that decide what kind of teller somebody is.',
+       ),
 
- dict(title='Three short pieces', skill='writing', kind='short',
-      rubric='Write the lines asked for.',
-      how='Keep the labels and the times. Then read them to a partner '
-          'and see what is missing.',
-      example='The till line of a handover note.',
-      pairs=[['Write the till line and the broken line of a handover '
-              'note.',
-              'Till: counted at eight; agrees. Broken: printer at window '
-              'two, stopped at noon, reported in the log book.'],
-             ['Write the log book line for a till short by five hundred, '
-              'before the search.',
-              '14.10 Till window two short by five hundred, counted '
-              'twice, same figure. Written before search. R. Khoury.'],
-             ['Write the last two log book lines of a day.',
-              '15.00 Cash to night safe; keys signed in; printer carried '
-              'forward. 15.05 Shutter down.']],
-      bank=['till:', 'broken:', 'written before search',
-            'carried forward'],
-      bank_head='Four phrases you may use',
-      pics=['tillcash', 'openform', 'ledgerentry', 'vaultdoor'],
-      fig=F.step_sequence('THREE PIECES, THREE READERS',
+ dict(title='Three short pieces', skill='writing',
+       rubric='Write the lines asked for.',
+       how='Keep the labels and the times. Then read them to a partner and see what is missing.',
+       model=[
+              'Till: counted at eight; agrees. Broken: printer at window two, stopped at noon, reported in the log book.',
+              '14.10 Till window two short by five hundred, counted twice, same figure. Written before search. R. Khoury.',
+              '15.00 Cash to night safe; keys signed in; printer carried forward. 15.05 Shutter down.',
+              ],
+       checklist=[
+                  'a time at the start of every line',
+                  'the till line carries a figure',
+                  'anything still open is carried forward',
+                  'facts and figures, no opinions',
+                  ],
+       fig=F.step_sequence('THREE PIECES, THREE READERS',
           ['The handover note: for the next shift, in an hour.',
            'The log book line: for the supervisor, today.',
            'The day’s page: for whoever asks next month.'],
           note='Three readers, and the third one is a stranger who was '
                'not there at all.'),
-      fig_cap='Three pieces of writing. The third is the only one that '
-              'outlives everybody who was in the branch that day.'),
+       fig_cap='Three pieces of writing. The third is the only one that outlives everybody who was in the branch that day.',
+       ),
 ],
 phrase_note='Twelve lines for the two ends of a day. Learn them until '
             'they come out in order without thinking.',

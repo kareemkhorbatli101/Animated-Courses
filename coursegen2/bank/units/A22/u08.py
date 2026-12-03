@@ -1271,24 +1271,22 @@ review=[
       fig_cap='Three rows. The middle one covers nearly everything on a '
               'screen, because a screen is an it.'),
 
- dict(title='Two sentences, out loud', skill='speaking', kind='short',
-      rubric='Say the whole answer out loud to a partner.',
-      how='Thirty seconds each, standing, no notes.',
-      example='A phone is held out to you. Say your two sentences.',
-      pairs=[['A customer holds out his telephone. Say two sentences.',
-              'It is your money, so the phone stays with you. I will '
-              'read every step from here.'],
-             ['He starts to say his code. Stop him and give a reason.',
-              'Stop there, please. Nobody here will ever ask you for it.'],
-             ['He shows a message but his wallet shows nothing.',
-              'Let us open the history in your wallet and look together.'],
-             ['He sent to the wrong number. Say the first sentence.',
-              'It has gone, and I will not tell you otherwise.']],
-      bank=['the phone stays with you', 'nobody here will ask for it',
-            'open the history', 'it has gone'],
-      bank_head='Four openings',
-      pics=['phonewallet', 'card', 'tick', 'transferchain'],
-      fig=F.phrase_box('FOUR THINGS SAID AT A COUNTER',
+ dict(title='Two sentences, out loud', skill='speaking',
+       rubric='Say the whole answer out loud to a partner.',
+       how='Thirty seconds each, standing, no notes.',
+       model=[
+              ('You', 'It is your money, so the phone stays with you. I will read every step from here.'),
+              ('You', 'Stop there, please. Nobody here will ever ask you for it.'),
+              ('You', 'Let us open the history in your wallet and look together.'),
+              ('You', 'It has gone, and I will not tell you otherwise.'),
+              ],
+       checklist=[
+                  'your hands stayed on the desk',
+                  'the reason came before the instruction',
+                  'you sent him to the wallet, not to a message',
+                  'nothing was promised about a reversal',
+                  ],
+       fig=F.phrase_box('FOUR THINGS SAID AT A COUNTER',
           [('When a phone is held out',
             ['It is your money — the phone stays with you.']),
            ('When a code starts',
@@ -1299,37 +1297,31 @@ review=[
             ['It has gone, and I will not tell you otherwise.'])],
           note='Four openings. Each one is followed by something you can '
                'actually do, in the same breath.'),
-      fig_cap='Four openings, each of which has to be followed by an '
-              'offer before the customer answers.'),
+       fig_cap='Four openings, each of which has to be followed by an offer before the customer answers.',
+       ),
 
- dict(title='Three short pieces', skill='writing', kind='short',
-      rubric='Write the lines asked for.',
-      how='Keep every line under twelve words. Then read them to a '
-          'partner.',
-      example='Three lines telling a customer what the sender must do.',
-      pairs=[['Write three lines telling a customer what the sender must do.',
-              'Open your own wallet. Find the confirmation in the '
-              'history. Write down its number and the number you sent to.'],
-             ['Write one line for the supervisor about a message the '
-              'wallet did not agree with.',
-              'Customer shown message saying received; wallet showed no '
-              'entry; reported same day; customer told.'],
-             ['Write two lines of the help-desk card, in the present '
-              'continuous.',
-              'Now it is asking for the number. It is sending — '
-              'watch the top of the screen.']],
-      bank=['open your own wallet', 'find the confirmation',
-            'reported same day', 'it is asking for the number'],
-      bank_head='Four phrases you may use',
-      pics=['phonewallet', 'tick', 'escalladder', 'ticketdisplay'],
-      fig=F.step_sequence('THREE PIECES, THREE READERS',
+ dict(title='Three short pieces', skill='writing',
+       rubric='Write the lines asked for.',
+       how='Keep every line under twelve words. Then read them to a partner.',
+       model=[
+              'Open your own wallet. Find the confirmation in the history. Write down its number and the number you sent to.',
+              'Customer shown message saying received; wallet showed no entry; reported same day; customer told.',
+              'Now it is asking for the number. It is sending \u2014 watch the top of the screen.',
+              ],
+       checklist=[
+                  'the sender is told where to look, not what to hope',
+                  'both numbers are asked for',
+                  'the supervisor line names a day',
+                  'every line is under twelve words',
+                  ],
+       fig=F.step_sequence('THREE PIECES, THREE READERS',
           ['The note for the sender: block capitals, read aloud.',
            'The line for the supervisor: one sentence, four parts.',
            'The card by the screen: six lines, for you.'],
           note='Three readers: a stranger on a telephone, a supervisor '
                'in a hurry, and yourself at a busy desk.'),
-      fig_cap='Three pieces of writing, and not one of them is for the '
-              'customer standing in front of you.'),
+       fig_cap='Three pieces of writing, and not one of them is for the customer standing in front of you.',
+       ),
 ],
 phrase_note='Nine lines that keep a telephone in its owner’s hand. '
             'Learn them until you do not have to think.',

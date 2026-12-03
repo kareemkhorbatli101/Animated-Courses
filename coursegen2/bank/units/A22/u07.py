@@ -1130,29 +1130,31 @@ review=[
           highlight=[4]),
       fig_cap='Each part exists because somebody once left it out.'),
 
- dict(skill='speaking', title='Two halves, out loud', kind='choice',
-      rubric='Choose the refusal with two halves, and say it aloud.',
-      how='In pairs, out loud. Then explain why the weaker one makes the '
-          'customer ask again.',
-      example='a) Nothing I can do.   b) I cannot today, but I can tomorrow.  →  b',
-      bank=['but I can', 'the manager can', 'come back tomorrow',
-            'ask for me'],
-      bank_head='Four second halves',
-      pics=['openform', 'orgchart', 'calendar', 'badge'],
-      pairs=[['a) Nothing I can do.   b) I cannot today, but I can tomorrow.', 'b'],
-             ['a) It is the rule.   b) It is the rule, and here is why.', 'b'],
-             ['a) I will see what I can do.   b) The manager decides. I will ask by four.', 'b'],
-             ['a) Come back another time.   b) Come back tomorrow after two.', 'b'],
-             ['a) Somebody will ring you.   b) I will ring you myself, either way.', 'b']],
-      fig=F.phrase_box('FOUR SECOND HALVES',
+ dict(title='Two halves, out loud', skill='speaking',
+       rubric='Choose the refusal with two halves, and say it aloud.',
+       how='In pairs, out loud. Then explain why the weaker one makes the customer ask again.',
+       model=[
+              ('You', 'b'),
+              ('You', 'b'),
+              ('You', 'b'),
+              ('You', 'b'),
+              ('You', 'b'),
+              ],
+       checklist=[
+                  'the no came in the first sentence',
+                  'the second half was the longer one',
+                  'a person was named, never a department',
+                  'a day and a thing were both in it',
+                  ],
+       fig=F.phrase_box('FOUR SECOND HALVES',
           [('What you can do', ['But I can start the form with you now.']),
            ('Who decides', ['The manager can decide. I will ask by four.']),
            ('A day and a thing', ['Come back tomorrow after two, with the stamp.']),
            ('A name', ['Ask for me — Mazen, second desk.'])],
           note='Four boxes. Use all four and the customer leaves with '
                'more than he came for, even though he did not get it.'),
-      fig_cap='Four second halves. Said together they take twenty '
-              'seconds.'),
+       fig_cap='Four second halves. Said together they take twenty seconds.',
+       ),
 
  dict(skill='listening', title='Who said which sentence', kind='choice',
       rubric='Choose who said it.',
@@ -1204,21 +1206,23 @@ review=[
       fig_cap='Four words. But is the hinge, and a refusal without it is '
               'a door with no handle.'),
 
- dict(skill='writing', title='Four lines from memory', kind='short',
-      rubric='Write the four parts of the second half, from memory.',
-      how='Close the book. Write four lines, then check them against '
-          'your card. Then say which line you forgot, and why that one.',
-      example='line two  →  the manager can decide, I will ask by four',
-      bank=['what you can do', 'who decides', 'a day and a thing',
-            'your own name'],
-      bank_head='The four parts',
-      pics=['openform', 'orgchart', 'calendar', 'badge'],
-      pairs=[['the half that is shorter', 'the no itself'],
-             ['the word that opens the second half', 'but'],
-             ['the part that names an hour', 'I will ask by four'],
-             ['the part that names a thing', 'and bring the stamped paper'],
-             ['the part people leave off', 'ask for me, and my window']],
-      fig=F.step_sequence('FOUR LINES, FROM MEMORY',
+ dict(title='Four lines from memory', skill='writing',
+       rubric='Write the four parts of the second half, from memory.',
+       how='Close the book. Write four lines, then check them against your card. Then say which line you forgot, and why that one.',
+       model=[
+              'the no itself',
+              'but',
+              'I will ask by four',
+              'and bring the stamped paper',
+              'ask for me, and my window',
+              ],
+       checklist=[
+                  'four parts, numbered',
+                  'line one starts something today',
+                  'line two names a person',
+                  'your own name is in line four',
+                  ],
+       fig=F.step_sequence('FOUR LINES, FROM MEMORY',
           ['But I can ... today.',
            '... can decide that. I will ask by ...',
            'Come back ... , and bring ...',
@@ -1227,8 +1231,8 @@ review=[
           note='Write them before you look. The fourth is the one people '
                'leave off, and it is the one that brings him back to a '
                'person.'),
-      fig_cap='Four lines. Writing them from memory is the only way to '
-              'find out which one is not yours yet.'),
+       fig_cap='Four lines. Writing them from memory is the only way to find out which one is not yours yet.',
+       ),
 ],
 phrase_note='Four groups. Learn one phrase from each and keep it. A '
             'phrase you keep is worth four you recognise.',

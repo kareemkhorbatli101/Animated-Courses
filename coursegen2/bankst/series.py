@@ -8,6 +8,10 @@ STRAP = 'The English of the institution, the rulebook and the system'
 FILESTEM = 'English_for_Banking_Students'
 FIELD_PHRASE = 'banking education and banking practice'
 CLINICIAN = 'a banking student'
+FIELD_ADJ = 'about banking'
+FIELD_Q = 'a banking'
+NONEXPERT_HEAD = 'FOR THE TEACHER WHO HAS NEVER WORKED IN A BANK'
+GLOSS_NOTE = ('Syrian branch usage first, where it differs from the standard term.')
 ORDER = ['B11', 'B21', 'C11']
 
 CAST = [
@@ -101,6 +105,20 @@ nominalisation segregation
 treasury custody custodian
 """
 DOMAIN = DOMAIN + ' lecturer seminar coursework posting postings opening closing valuation confirm confirmed procedure procedures process processes routed'
+DOMAIN = DOMAIN + ' administrative advance arithmetic authorise axes chapters compatible compensation contingent currency cushion delivery discouraged dull existence exposure favour favourable file files foolish fund funded halt illiquid insolvency insolvent investor investors lira log noon optimistic owe owed owes owing panic participle performance plus postponed predictability predictably punctuated raw refusal refusals regional rhetorical rumour rumours security shrinking signatures steadily sum sums transit vault vaults verifiable whom'
+DOMAIN = DOMAIN + ' falsified falsify inspection inspections inspect inspected stole stolen examining examined examine'
+DOMAIN = DOMAIN + ' ability altogether apology apologies arithmetical bare comma commas competence courtesy courtesies digit digits distant embarrassing evasion fastened forbidden honesty incompatible instalment instalments insult invisible lapse lapses lapsed loop loops negotiable obey obeyed possession prohibition prohibitions pyramid reasonably responsibility responsibilities rid route routed routing signature suggestion suggestions suspicion temporarily theft thefts tone transaction transactions transposed villain'
+DOMAIN = DOMAIN + ' trustworthy entitled hearing'
+DOMAIN = DOMAIN + ' addition additions adopt adopts adopted alter altered arrival arrivals availability behalf beyond bracket brackets caution certainty chaotic clue clues cluster clusters clustered confusion construction convenience deserve deserves duplicate duplicates eventual eventually formality formalities hint hints identical inherit inherited location locations minus motor property properties prose query queried queries reversal reversals salary salaries shuffle shuffled staff tend tends theoretical truncate truncated unsatisfactory valuably zero'
+DOMAIN = DOMAIN + ' layout layouts laziness objection objections plausible'
+DOMAIN = DOMAIN + ' absurd actual application applications approval approvals automatically central competent creditworthiness criticism daily deleted efficiency factual gross incompetent indefensible investigation investigations mailbox mailboxes merchant merchants mnemonic organisational preference preferences quantify rota rotas satisfactory tolerance'
+DOMAIN = DOMAIN + ' arise arises arising binds bind bore breach breached comfort communication communications conditional consignment consignments conventional cynic cynics cynical elegant financial greedy growth haulage impression impressions lease leases leased lend lent logic mechanics merit merits modal modals negligence negligent permissibility pious possibility possibilities presentational prominence protection protections recur recurs recurring receipt receipts religious religiously spoilage spoil spoiled stock stocks substantive verdict verdicts'
+DOMAIN = DOMAIN + ' actor actors conceal conceals concealed concealment correspondence default defaults defenceless dignity divisible erase erased erasure erasures expiry incorrect independent independently indistinguishable interval intervals invisibly magic motive motives nuisance occasional omit omits omitted omission omissions probable proof proofs sinister slogan slogans spirit successor successors tangled trainee trainees transpose transposes transposition transpositions weaken weakens weakness weaknesses'
+DOMAIN = DOMAIN + ' angrily apologetically assurance assurances awkward bewildered certificate certificates certified clerical compassion concrete confidential cousin cue cues declaration declarations defect defects elderly enemy exemplary hedge hedges hedging hinge identification inability inconvenient intrusive obligation obligations operator operators registration registrations rise risen senior suspicious technicality technicalities tenancy unease unhedged vague'
+DOMAIN = DOMAIN + ' abuse abused abusing analysis analyses analyst analysts author authors bundle bundles bypass bypassed chase chased chasing defence defences delete deleted distribution distributions improper inconvenience junior necessarily obstruction obstructions recipient recipients sensible software substitution substitutions trail trails visibility'
+DOMAIN = DOMAIN + ' annoyance blemish compliant compliance connector connectors defensive deflect deflects deterioration discussion discussions drawee execute executed expression expressions fully grammatical grammatically memorable peak peaks privilege rang regulation regulations sneer upheld uphold upholds'
+DOMAIN = DOMAIN + ' abrupt abruptly maintenance'
+DOMAIN = DOMAIN + ' admission admissions attend attendance calculate calculated calculation calculations circulate circulated considerably distort distortion distortions grown instructive mass mislead misleading misled numerator numerators resist resistance trick tricks violent violently'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
@@ -146,6 +164,8 @@ ICON_FOR = {
  'the mark-up': 'murabaha', 'mark-up': 'murabaha',
  'the ledger': 'ledgerentry', 'ledger': 'ledgerentry',
  'the journal': 'ledgerentry', 'journal': 'ledgerentry',
+ 'the suspense account': 'taccount', 'suspense account': 'taccount',
+ 'the contra entry': 'taccount', 'contra entry': 'taccount',
  'to post': 'pen', 'post': 'pen',
  'to reconcile': 'balance', 'reconcile': 'balance',
  'the t-account': 'taccount', 't-account': 'taccount',

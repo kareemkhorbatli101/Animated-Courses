@@ -79,12 +79,15 @@ out.append(R.rubric('If you have never taught this course before, read this page
 for t in [
  ('You do not need to be %s to teach this book, and you should not try to be one. '
   % getattr(series, 'CLINICIAN', 'a dentist')) +
- 'Everything clinical that a task depends on is printed in the unit, and every unit of this '
- 'teacher’s book has a page headed FOR THE TEACHER WHO IS NOT A CLINICIAN which answers, in '
+ 'Everything %s that a task depends on is printed in the unit, and every unit of this '
+ 'teacher’s book has a page headed %s which answers, in '
  'plain language, the questions a class will actually ask. If a question goes past that '
- 'page, the honest answer is “that is a clinical question, not a language one — ask your '
+ 'page, the honest answer is “that is %s question, not a language one — ask your '
  'supervisor, and tell us next week what they said”. Said once, that answer costs you '
- 'nothing. Guessing costs you the room.',
+ 'nothing. Guessing costs you the room.'
+ % (getattr(series, 'FIELD_ADJ', 'clinical'),
+    getattr(series, 'NONEXPERT_HEAD', 'FOR THE TEACHER WHO IS NOT A CLINICIAN'),
+    getattr(series, 'FIELD_Q', 'a clinical')),
  'Every unit begins with a preview: eight words the learner will be able to say by the end, '
  'each with a definition and a sentence it lives in, and the phrases those words belong to. '
  'Nothing is read or heard in the unit before that page has been done. This is the single '
@@ -113,10 +116,11 @@ if BILINGUAL:
         'The Arabic here is for you, not for the learners’ books. Use it to check that a '
         'definition has landed, to unstick a learner who has stopped, and to settle a term '
         'quickly when two learners are using different Arabic words for the same thing. Where '
-        'Syrian clinical usage differs from the Modern Standard Arabic term that a dictionary '
-        'gives, the Syrian usage is listed first, because that is what a Syrian colleague will '
-        'say at a chairside. Do not conduct the lesson in Arabic. Translate the word, then go '
-        'back to English and make the learner say the English sentence.'))
+        'Syrian ' + getattr(series, 'FIELD_ADJ', 'clinical') + ' usage differs from the '
+        'Modern Standard Arabic term that a dictionary '
+        'gives, the Syrian usage is listed first, because that is what a Syrian colleague '
+        'will actually say at work. Do not conduct the lesson in Arabic. Translate the word, '
+        'then go back to English and make the learner say the English sentence.'))
 else:
     out.append(R.rubric('Using the glossary in this book'))
     out.append(R.readbox(
@@ -215,8 +219,9 @@ for i in (ONLY or range(1, 11)):
 
     if BILINGUAL:
         out.append(R.band_part('THE WORDS OF THIS UNIT, IN ARABIC'))
-        out.append(R.body('Syrian clinical usage first, where it differs from the standard '
-                          'term. Use this to check, not to teach.', after=100))
+        out.append(R.body(getattr(series, 'GLOSS_NOTE',
+                          'Syrian clinical usage first, where it differs from the standard '
+                          'term.') + ' Use this to check, not to teach.', after=100))
         out.append(R.gloss_table(T['glossary']))
     else:
         out.append(R.band_part('THE WORDS OF THIS UNIT, GLOSSED'))
@@ -267,7 +272,8 @@ for i in (ONLY or range(1, 11)):
     for f, use in T['figures']:
         out.append(R.pron(f, use))
 
-    out.append(R.band_part('FOR THE TEACHER WHO IS NOT A CLINICIAN'))
+    out.append(R.band_part(getattr(series, 'NONEXPERT_HEAD',
+                                   'FOR THE TEACHER WHO IS NOT A CLINICIAN')))
     for q, a in T['domain_notes']:
         out.append(R.pron(q, a))
 

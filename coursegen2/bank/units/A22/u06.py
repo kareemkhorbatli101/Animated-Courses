@@ -1124,21 +1124,23 @@ review=[
       fig_cap='Each answer exists because somebody once gave the other '
               'one.'),
 
- dict(skill='speaking', title='Saying it so it can be checked', kind='choice',
-      rubric='Choose the answer a customer can check, and say it aloud.',
-      how='In pairs, out loud. Then explain why the other answer causes '
-          'a second question.',
-      example='a) Soon.   b) About ten minutes.  →  b',
-      bank=['about ten minutes', 'four people ahead',
-            'the system is slow', 'take a seat'],
-      bank_head='Four answers that can be checked',
-      pics=['calendar', 'counttriangle', 'escalladder', 'tellerwindow'],
-      pairs=[['a) Soon.   b) About ten minutes.', 'b'],
-             ['a) A few people.   b) Four people ahead of you.', 'b'],
-             ['a) We are very busy.   b) The system is slow this morning.', 'b'],
-             ['a) Just wait there.   b) Take a seat, I will call you.', 'b'],
-             ['a) It is broken.   b) It is slow this morning.', 'b']],
-      fig=F.phrase_box('WHAT CAN BE CHECKED, AND WHAT CANNOT',
+ dict(title='Saying it so it can be checked', skill='speaking',
+       rubric='Choose the answer a customer can check, and say it aloud.',
+       how='In pairs, out loud. Then explain why the other answer causes a second question.',
+       model=[
+              ('You', 'b'),
+              ('You', 'b'),
+              ('You', 'b'),
+              ('You', 'b'),
+              ('You', 'b'),
+              ],
+       checklist=[
+                  'the answer was one a customer could check',
+                  'there is and there are were right',
+                  'a number of minutes, not soon',
+                  'nothing was called broken',
+                  ],
+       fig=F.phrase_box('WHAT CAN BE CHECKED, AND WHAT CANNOT',
           [('Can be checked', ['Four people ahead of you.',
                                'About ten minutes.']),
            ('Cannot be checked', ['Soon.', 'Not long now.']),
@@ -1147,8 +1149,8 @@ review=[
            ('Cannot be acted on', ['Please be patient.', 'We are doing our best.'])],
           note='Four boxes. The two on the right sound kind and give the '
                'customer nothing at all to do.'),
-      fig_cap='Two kinds of answer. One can be checked and acted on; the '
-              'other can only be believed.'),
+       fig_cap='Two kinds of answer. One can be checked and acted on; the other can only be believed.',
+       ),
 
  dict(skill='listening', title='Who said which sentence', kind='choice',
       rubric='Choose who said it.',
@@ -1200,22 +1202,23 @@ review=[
       fig_cap='Three shapes and one softener. About is the softener, and '
               'it belongs only on times.'),
 
- dict(skill='writing', title='Four lines from memory', kind='short',
-      rubric='Write the four lines of the door card, from memory.',
-      how='Close the book. Write four lines, then check them against '
-          'your card. Then say which line you forgot, and why that one.',
-      example='line two  →  about ten minutes, maybe twelve',
-      bank=['the number of people', 'about and a time',
-            'slow not broken', 'a seat and a call'],
-      bank_head='The four lines of the card',
-      pics=['counttriangle', 'calendar', 'escalladder', 'tellerwindow'],
-      pairs=[['the first line', 'there are ... people ahead of you'],
-             ['the line with about in it', 'about ten minutes, maybe twelve'],
-             ['the line about the system', 'the system is slow this morning'],
-             ['the line that gives him something to do',
-              'take a seat, I will call your number twice'],
-             ['the word nowhere on the card', 'soon']],
-      fig=F.step_sequence('FOUR LINES, FROM MEMORY',
+ dict(title='Four lines from memory', skill='writing',
+       rubric='Write the four lines for your own door, with your own branch’s numbers in them.',
+       how='Close the book. Write four lines, then check them against your card. Then say which line you forgot, and why that one.',
+       model=[
+              'Take a ticket at the door, before you sit down.',
+              'There are usually four people ahead at this hour.',
+              'About fifteen minutes, and I will say if it is longer.',
+              'Your number is called twice, and the display holds it.',
+              'The far line is for anybody who cannot stand.',
+              ],
+       checklist=[
+                  'four lines, from memory',
+                  'the ticket comes before the seat',
+                  'an hour or a number in the third line',
+                  'the priority line is named plainly',
+                  ],
+       fig=F.step_sequence('FOUR LINES, FROM MEMORY',
           ['There are ... people ahead of you.',
            'About ten minutes, maybe twelve.',
            'The system is slow this morning.',
@@ -1224,8 +1227,8 @@ review=[
           note='Write them before you look. Most people forget the '
                'fourth, and the fourth is the one that lets him sit '
                'down.'),
-      fig_cap='Four lines. Writing them from memory is the only way to '
-              'find out which one is not yours yet.'),
+       fig_cap='Four lines. Writing them from memory is the only way to find out which one is not yours yet.',
+       ),
 ],
 phrase_note='Four groups. Learn one phrase from each and keep it. A '
             'phrase you keep is worth four you recognise.',

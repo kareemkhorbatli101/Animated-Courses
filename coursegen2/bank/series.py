@@ -8,6 +8,10 @@ STRAP = 'The English of the counter, the file and the institution'
 FILESTEM = 'English_for_Banking_Professionals'
 FIELD_PHRASE = 'banking practice and banking education'
 CLINICIAN = 'a bank officer'
+FIELD_ADJ = 'about banking'
+FIELD_Q = 'a banking'
+NONEXPERT_HEAD = 'FOR THE TEACHER WHO HAS NEVER WORKED IN A BANK'
+GLOSS_NOTE = ('Syrian branch usage first, where it differs from the standard term.')
 ORDER = ['A22', 'B12', 'B22']
 
 CAST = [
