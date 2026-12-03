@@ -80,6 +80,10 @@ CAST_LOOK = {
  'Rana Khoury':      dict(skin='3', hair='black', style='tied',  tunic='teal'),
  'Bassel Ayoub':     dict(skin='4', hair='black', style='short', tunic='blue'),
  'Nour Tannous':     dict(skin='3', hair='brown', style='tied',  tunic='green', glasses=True),
+ # Book 3 looks outward at the system, so it needs people who do not work in
+ # a branch. They are drawn the same way each time they appear.
+ 'Dr Hind Azzam':    dict(skin='3', hair='grey',  style='tied',  tunic='sand', glasses=True),
+ 'Mr Karam Deeb':    dict(skin='4', hair='black', style='short', tunic='grey'),
 }
 COVER_PEOPLE = ['Yara Dalati', 'Omar Saqqal', 'Dr Rim Barakat', 'Delal Osman']
 
@@ -137,6 +141,9 @@ DOMAIN = DOMAIN + ' subject subjects response responses'
 # LEXADD: words the band list does not carry but these books legitimately
 # use. Appended as each unit is gated, reviewed by hand before it goes in.
 DOMAIN = DOMAIN + ' ' + '''
+admissible association attractive blunt bluntest bluntness collateral collocation decorative delegation disguise drain drained economist elegance endeavour excess fiscal flourish gently governor governorship gradient impersonal inadmissible injects intervention irrational irritates legible legislature lever levers loosened maturity naive national obstacles operative opposing
+paraphrase paraphrased paraphrasing pleaded political precedence qualification readily reluctance risky statute stigma subsection subsidy substitutes tightening timidly wheat
+credibility
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
