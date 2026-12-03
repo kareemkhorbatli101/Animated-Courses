@@ -174,6 +174,7 @@ bleak cement overwhelmed pace rung superagent
 abdication administers allocation circulation denominator denominators edition estimation obstruct overwhelming preceding responsive scrupulous subset
 alphabetically prospectus
 afresh arrow ascending avoidance consistency discovery dismissal doomed graceful identifiable impressive incapable indirect invention luxury objector offensive oppose opposed persuasive procedural promotion remedial secrecy site substitute survival systemic viva weapon
+ambitious anecdotes communiqu comparative constituency controversial counsel degrading diffuse durable flagged hid interface levy mysterious perfection politics presupposition purse stall template tenure transitional
 '''  # LEXADD
 DOMAIN = DOMAIN.split()
 
