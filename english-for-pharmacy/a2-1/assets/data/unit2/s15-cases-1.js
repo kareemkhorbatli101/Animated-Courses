@@ -153,71 +153,6 @@ PHRM.page("u2-s15", {
      ],
      "need": 3,
      "q": "What do you say to Jada? Write two sentences. Then say what you do next."
-    },
-    {
-     "accept": "Model: 'This pack is for patients 12 and over. Your sister is 11, so I cannot sell it for her. I will ask the pharmacist for a product for her age and her weight.' Next: I ask Dana Whitfield for help, and I put the pack back on the shelf.",
-     "keys": [
-      "Model",
-      "pack",
-      "patients",
-      "over",
-      "sister",
-      "cannot"
-     ],
-     "need": 3,
-     "q": "1. Who is the patient for the adult-strength pack?"
-    },
-    {
-     "accept": "Model: 'This pack is for patients 12 and over. Your sister is 11, so I cannot sell it for her. I will ask the pharmacist for a product for her age and her weight.' Next: I ask Dana Whitfield for help, and I put the pack back on the shelf.",
-     "keys": [
-      "Model",
-      "pack",
-      "patients",
-      "over",
-      "sister",
-      "cannot"
-     ],
-     "need": 3,
-     "q": "2. How old is her sister, and how much does she weigh?"
-    },
-    {
-     "accept": "Model: 'This pack is for patients 12 and over. Your sister is 11, so I cannot sell it for her. I will ask the pharmacist for a product for her age and her weight.' Next: I ask Dana Whitfield for help, and I put the pack back on the shelf.",
-     "keys": [
-      "Model",
-      "pack",
-      "patients",
-      "over",
-      "sister",
-      "cannot"
-     ],
-     "need": 3,
-     "q": "3. What does the label on the pack say about age?"
-    },
-    {
-     "accept": "Model: 'This pack is for patients 12 and over. Your sister is 11, so I cannot sell it for her. I will ask the pharmacist for a product for her age and her weight.' Next: I ask Dana Whitfield for help, and I put the pack back on the shelf.",
-     "keys": [
-      "Model",
-      "pack",
-      "patients",
-      "over",
-      "sister",
-      "cannot"
-     ],
-     "need": 3,
-     "q": "4. A classmate says: 'Jada is 19. She is an adult. Sell her the pack.' Is this answer right or wrong? Give a reason."
-    },
-    {
-     "accept": "Model: 'This pack is for patients 12 and over. Your sister is 11, so I cannot sell it for her. I will ask the pharmacist for a product for her age and her weight.' Next: I ask Dana Whitfield for help, and I put the pack back on the shelf.",
-     "keys": [
-      "Model",
-      "pack",
-      "patients",
-      "over",
-      "sister",
-      "cannot"
-     ],
-     "need": 3,
-     "q": "5. What do you say to Jada? Write two sentences. Then say what you do next."
     }
    ]
   },
@@ -324,58 +259,6 @@ PHRM.page("u2-s15", {
      ],
      "need": 3,
      "q": "Write two sentences to Arthur. Explain why the medicine is not ready today."
-    },
-    {
-     "accept": "Model: 'Thank you, Mr. Byrne. The address on the record is different. The pharmacist needs to check it with your wife first. Please wait a few minutes. Then your medicine is ready.'",
-     "keys": [
-      "Model",
-      "Thank",
-      "Byrne",
-      "address",
-      "record",
-      "different"
-     ],
-     "need": 3,
-     "q": "1. Whose prescription is it?"
-    },
-    {
-     "accept": "Model: 'Thank you, Mr. Byrne. The address on the record is different. The pharmacist needs to check it with your wife first. Please wait a few minutes. Then your medicine is ready.'",
-     "keys": [
-      "Model",
-      "Thank",
-      "Byrne",
-      "address",
-      "record",
-      "different"
-     ],
-     "need": 3,
-     "q": "2. Which two things does Arthur give that are different from the record?"
-    },
-    {
-     "accept": "Model: 'Thank you, Mr. Byrne. The address on the record is different. The pharmacist needs to check it with your wife first. Please wait a few minutes. Then your medicine is ready.'",
-     "keys": [
-      "Model",
-      "Thank",
-      "Byrne",
-      "address",
-      "record",
-      "different"
-     ],
-     "need": 3,
-     "q": "3. What does Priya do, and what does she not do?"
-    },
-    {
-     "accept": "Model: 'Thank you, Mr. Byrne. The address on the record is different. The pharmacist needs to check it with your wife first. Please wait a few minutes. Then your medicine is ready.'",
-     "keys": [
-      "Model",
-      "Thank",
-      "Byrne",
-      "address",
-      "record",
-      "different"
-     ],
-     "need": 3,
-     "q": "4. Write two sentences to Arthur. Explain why the medicine is not ready today."
     }
    ]
   }

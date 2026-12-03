@@ -1,0 +1,182 @@
+[
+ {
+  "ord": 1,
+  "sid": "s01-opener",
+  "part": 1,
+  "title": "Unit opener",
+  "label": "Unit opener",
+  "n": 6,
+  "pid": "u5-s01"
+ },
+ {
+  "ord": 2,
+  "sid": "s02-vocab-1",
+  "part": 2,
+  "title": "Vocabulary 1",
+  "label": "Vocabulary 1",
+  "n": 13,
+  "pid": "u5-s02"
+ },
+ {
+  "ord": 3,
+  "sid": "s03-vocab-2",
+  "part": 3,
+  "title": "Vocabulary 2",
+  "label": "Vocabulary 2",
+  "n": 12,
+  "pid": "u5-s03"
+ },
+ {
+  "ord": 4,
+  "sid": "s04-grammar",
+  "part": 4,
+  "title": "Grammar",
+  "label": "Grammar",
+  "n": 10,
+  "pid": "u5-s04"
+ },
+ {
+  "ord": 5,
+  "sid": "s05-listening-1",
+  "part": 5,
+  "title": "Listening 1",
+  "label": "Listening 1",
+  "n": 8,
+  "pid": "u5-s05"
+ },
+ {
+  "ord": 6,
+  "sid": "s06-listening-2",
+  "part": 6,
+  "title": "Listening 2",
+  "label": "Listening 2",
+  "n": 8,
+  "pid": "u5-s06"
+ },
+ {
+  "ord": 7,
+  "sid": "s07-listening-3",
+  "part": 7,
+  "title": "Listening 3",
+  "label": "Listening 3",
+  "n": 10,
+  "pid": "u5-s07"
+ },
+ {
+  "ord": 8,
+  "sid": "s08-reading-1",
+  "part": 8,
+  "title": "Reading 1",
+  "label": "Reading 1",
+  "n": 12,
+  "pid": "u5-s08"
+ },
+ {
+  "ord": 9,
+  "sid": "s09-reading-2",
+  "part": 9,
+  "title": "Reading 2",
+  "label": "Reading 2",
+  "n": 7,
+  "pid": "u5-s09"
+ },
+ {
+  "ord": 10,
+  "sid": "s10-reading-3",
+  "part": 10,
+  "title": "Reading 3",
+  "label": "Reading 3",
+  "n": 11,
+  "pid": "u5-s10"
+ },
+ {
+  "ord": 11,
+  "sid": "s11-writing-1",
+  "part": 11,
+  "title": "Writing 1 and 2",
+  "label": "Writing 1 and 2",
+  "n": 3,
+  "pid": "u5-s11"
+ },
+ {
+  "ord": 12,
+  "sid": "s12-writing-2",
+  "part": 12,
+  "title": "Writing 3",
+  "label": "Writing 3",
+  "n": 1,
+  "pid": "u5-s12"
+ },
+ {
+  "ord": 13,
+  "sid": "s13-speaking-1",
+  "part": 13,
+  "title": "Speaking: discussion",
+  "label": "Speaking: discussion",
+  "n": 2,
+  "pid": "u5-s13"
+ },
+ {
+  "ord": 14,
+  "sid": "s14-speaking-2",
+  "part": 14,
+  "title": "Speaking: role play",
+  "label": "Speaking: role play",
+  "n": 2,
+  "pid": "u5-s14"
+ },
+ {
+  "ord": 15,
+  "sid": "s15-cases-1",
+  "part": 15,
+  "title": "Case studies 1",
+  "label": "Case studies 1",
+  "n": 4,
+  "pid": "u5-s15"
+ },
+ {
+  "ord": 16,
+  "sid": "s16-cases-2",
+  "part": 16,
+  "title": "Case studies 2",
+  "label": "Case studies 2",
+  "n": 2,
+  "pid": "u5-s16"
+ },
+ {
+  "ord": 17,
+  "sid": "s17-the-job",
+  "part": 17,
+  "title": "Do the whole job",
+  "label": "Do the whole job",
+  "n": 1,
+  "pid": "u5-s17"
+ },
+ {
+  "ord": 18,
+  "sid": "s18-review-a",
+  "part": 18,
+  "title": "Review A: language",
+  "label": "Review A: language",
+  "n": 8,
+  "pid": "u5-s18"
+ },
+ {
+  "ord": 19,
+  "sid": "s19-review-b-1",
+  "part": 19,
+  "title": "Review B: four skills 1",
+  "label": "Review B: four skills 1",
+  "n": 15,
+  "pid": "u5-s19"
+ },
+ {
+  "ord": 20,
+  "sid": "s20-review-b-2",
+  "part": 20,
+  "title": "Review B: four skills 2",
+  "label": "Review B: four skills 2",
+  "n": 4,
+  "pid": "u5-s20"
+ }
+]

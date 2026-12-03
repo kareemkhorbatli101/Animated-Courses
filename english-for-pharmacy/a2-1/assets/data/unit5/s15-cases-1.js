@@ -143,58 +143,6 @@ PHRM.page("u5-s15", {
      ],
      "need": 3,
      "q": "What do you say to Arthur, and why? Give two reasons."
-    },
-    {
-     "accept": "Defensible answer: ask the questions first, then choose, and say why. For example: 'The regular strength product is cheaper, and it is gentle. The maximum strength product is the strongest, but I need to check your other medicine first. Please wait two minutes, and I will ask the pharmacist.' If the regular strength product is out of stock, check the pack size and the quantity, or offer the value pack. Defensible wrong answer: sell the maximum strength product now, because Arthur is an adult, the product is over the counter, and he asked for the strongest one. That answer is wrong, because you did not ask about his other medicine.",
-     "keys": [
-      "Defensible",
-      "answer",
-      "questions",
-      "first",
-      "then",
-      "choose"
-     ],
-     "need": 3,
-     "q": "What does Arthur ask for, and which product is the strongest?"
-    },
-    {
-     "accept": "Defensible answer: ask the questions first, then choose, and say why. For example: 'The regular strength product is cheaper, and it is gentle. The maximum strength product is the strongest, but I need to check your other medicine first. Please wait two minutes, and I will ask the pharmacist.' If the regular strength product is out of stock, check the pack size and the quantity, or offer the value pack. Defensible wrong answer: sell the maximum strength product now, because Arthur is an adult, the product is over the counter, and he asked for the strongest one. That answer is wrong, because you did not ask about his other medicine.",
-     "keys": [
-      "Defensible",
-      "answer",
-      "questions",
-      "first",
-      "then",
-      "choose"
-     ],
-     "need": 3,
-     "q": "What do you know about Arthur, and what do you not know?"
-    },
-    {
-     "accept": "Defensible answer: ask the questions first, then choose, and say why. For example: 'The regular strength product is cheaper, and it is gentle. The maximum strength product is the strongest, but I need to check your other medicine first. Please wait two minutes, and I will ask the pharmacist.' If the regular strength product is out of stock, check the pack size and the quantity, or offer the value pack. Defensible wrong answer: sell the maximum strength product now, because Arthur is an adult, the product is over the counter, and he asked for the strongest one. That answer is wrong, because you did not ask about his other medicine.",
-     "keys": [
-      "Defensible",
-      "answer",
-      "questions",
-      "first",
-      "then",
-      "choose"
-     ],
-     "need": 3,
-     "q": "Write three questions to ask Arthur before you choose a product."
-    },
-    {
-     "accept": "Defensible answer: ask the questions first, then choose, and say why. For example: 'The regular strength product is cheaper, and it is gentle. The maximum strength product is the strongest, but I need to check your other medicine first. Please wait two minutes, and I will ask the pharmacist.' If the regular strength product is out of stock, check the pack size and the quantity, or offer the value pack. Defensible wrong answer: sell the maximum strength product now, because Arthur is an adult, the product is over the counter, and he asked for the strongest one. That answer is wrong, because you did not ask about his other medicine.",
-     "keys": [
-      "Defensible",
-      "answer",
-      "questions",
-      "first",
-      "then",
-      "choose"
-     ],
-     "need": 3,
-     "q": "What do you say to Arthur, and why? Give two reasons."
     }
    ]
   },
@@ -293,71 +241,6 @@ PHRM.page("u5-s15", {
       "example",
       "non-drowsy",
       "drowsy"
-     ],
-     "need": 3,
-     "q": "Write two or three sentences to explain the label to Yusuf."
-    },
-    {
-     "accept": "Defensible answer: do not sell the drowsy product today. Ask Dana Whitfield, the pharmacist, to talk with Yusuf, and read the label words and the ingredient list with him. Defensible wrong answers: tell Yusuf that he can never use that product, or sell it because the label only says 'ask a doctor' and Yusuf asks for it. Both answers skip the pharmacist.",
-     "keys": [
-      "Defensible",
-      "answer",
-      "sell",
-      "drowsy",
-      "product",
-      "today"
-     ],
-     "need": 3,
-     "q": "Yusuf still wants the cheaper product. What do you do next, and why?"
-    },
-    {
-     "accept": "Defensible answer: do not sell the drowsy product today. Ask Dana Whitfield, the pharmacist, to talk with Yusuf, and read the label words and the ingredient list with him. Defensible wrong answers: tell Yusuf that he can never use that product, or sell it because the label only says 'ask a doctor' and Yusuf asks for it. Both answers skip the pharmacist.",
-     "keys": [
-      "Defensible",
-      "answer",
-      "sell",
-      "drowsy",
-      "product",
-      "today"
-     ],
-     "need": 3,
-     "q": "What does Yusuf want, and which product is cheaper?"
-    },
-    {
-     "accept": "Defensible answer: do not sell the drowsy product today. Ask Dana Whitfield, the pharmacist, to talk with Yusuf, and read the label words and the ingredient list with him. Defensible wrong answers: tell Yusuf that he can never use that product, or sell it because the label only says 'ask a doctor' and Yusuf asks for it. Both answers skip the pharmacist.",
-     "keys": [
-      "Defensible",
-      "answer",
-      "sell",
-      "drowsy",
-      "product",
-      "today"
-     ],
-     "need": 3,
-     "q": "What does the label on the drowsy product say?"
-    },
-    {
-     "accept": "Defensible answer: do not sell the drowsy product today. Ask Dana Whitfield, the pharmacist, to talk with Yusuf, and read the label words and the ingredient list with him. Defensible wrong answers: tell Yusuf that he can never use that product, or sell it because the label only says 'ask a doctor' and Yusuf asks for it. Both answers skip the pharmacist.",
-     "keys": [
-      "Defensible",
-      "answer",
-      "sell",
-      "drowsy",
-      "product",
-      "today"
-     ],
-     "need": 3,
-     "q": "Why does Yusuf's asthma matter for this choice?"
-    },
-    {
-     "accept": "Defensible answer: do not sell the drowsy product today. Ask Dana Whitfield, the pharmacist, to talk with Yusuf, and read the label words and the ingredient list with him. Defensible wrong answers: tell Yusuf that he can never use that product, or sell it because the label only says 'ask a doctor' and Yusuf asks for it. Both answers skip the pharmacist.",
-     "keys": [
-      "Defensible",
-      "answer",
-      "sell",
-      "drowsy",
-      "product",
-      "today"
      ],
      "need": 3,
      "q": "Write two or three sentences to explain the label to Yusuf."
