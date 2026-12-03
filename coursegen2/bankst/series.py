@@ -127,6 +127,7 @@ DOMAIN = DOMAIN + ' licence licences licensed licenses licensing penalise penali
 DOMAIN = DOMAIN + ' waive waives waived waiving waiver waivers signatory signatories forbid forbids forbidden exceptional unobtainable noticeboard discretion discretions obligation obligations prohibition prohibitions permission permissions entitlement entitlements modality modal modals'
 DOMAIN = DOMAIN + ' circular circulars channel channels absolute absolutely'
 DOMAIN = DOMAIN + ' populate populates populated unpopulated mandatory deduct deducts deducted deduction deductions insufficient defective defect defects click clicks clicked clicking tab tabs recovery recoveries removal removals'
+DOMAIN = DOMAIN + ' authenticity authentic carriage chamber chambers commerce collection collections conference conferences court courts expire expires expired expiring extension extensions independence independent independently oral orally production productions reduction reductions reliance warehouse warehouses consequential concession concessions calendar calendars'
 DOMAIN = DOMAIN.split()
 
 CAST_ROLE = {n: r for n, r in CAST}
