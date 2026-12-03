@@ -494,7 +494,12 @@ def gate_chain(pkg, code, units):
 def gate_bands(pkg, code, series, units):
     """The level each unit declares must be the one the book is built at."""
     import gates2
-    want = {'A21': 'A2.1', 'A22': 'A2.2', 'B11': 'B1.1', 'B12': 'B1.2'}[code]
+    # Every code the three lines use, not only the first four: the banking
+    # line runs to C1.2 and this map stopped at B1.2, so the line QA died
+    # on a KeyError the moment a B2.1 book existed.
+    want = {'A11': 'A1.1', 'A12': 'A1.2', 'A21': 'A2.1', 'A22': 'A2.2',
+            'B11': 'B1.1', 'B12': 'B1.2', 'B21': 'B2.1', 'B22': 'B2.2',
+            'C11': 'C1.1', 'C12': 'C1.2'}[code]
     for U in units:
         if U['level'] != want:
             fail('%s %s u%02d: level "%s", book is %s'
