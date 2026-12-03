@@ -519,15 +519,44 @@ BANK_NAMES = [
     'Paymera', 'Visa', 'Mastercard', 'MoneyGram', 'Western Union',
     'SWIFT', 'Oliver Wyman',
 ]
-# A rate dates a book within days. Spelled-out proportions are fine and
-# deliberate ("the ninety per cent"); a digit with a percentage is not.
-RATE_RE = re.compile(r'\d\s*(%|per\s*cent\b)|\bper\s+annum\b', re.I)
+# A rate dates a book within days: an interest rate, an inflation figure, a
+# commission priced per annum. A bare percentage does not — a shareholding
+# ("an 80% shareholder") and the trend language a whole unit is built on
+# ("turnover increased by 11%") are facts about a case, not prices, and
+# banning them would cost the book its arithmetic. So the rule names the
+# money-rate words rather than the per-cent sign.
+# What dates a book is a priced rate: a rate word with a figure beside it.
+# The word alone teaches a concept ("the lending rate", "the smaller of the
+# two interest rates") and ages no faster than banking itself.
+RATE_WORD = re.compile(
+    r'\b(?:interest|inflation|commission|yield|coupon|lending|deposit'
+    r'|discount|exchange|tax|base|policy)\s+rates?\b'
+    r'|\bper\s+annum\b|\bAPR\b', re.I)
+PCT_FIG = re.compile(r'\d+(?:[.,]\d+)?\s*(?:%|per\s*cent)', re.I)
+
+
+def rate_hit(blob):
+    """A rate word with a figure within sixty characters of it, or None."""
+    for m in RATE_WORD.finditer(blob):
+        window = blob[max(0, m.start() - 60):m.end() + 60]
+        fig = PCT_FIG.search(window)
+        if fig:
+            return '%s / %s' % (m.group(0), fig.group(0))
+    return None
 # An identifier in a live format invites somebody to try it.
 IBAN_RE = re.compile(r'\b[A-Z]{2}\d{2}[A-Z0-9]{10,}\b')
 BIC_RE = re.compile(r'\b[A-Z]{6}[A-Z0-9]{2}([A-Z0-9]{3})?\b')
 LONGNUM_RE = re.compile(r'\b\d[\d\s-]{11,}\b')
 # Language that would make a case resolve by getting round a control rather
-# than by escalating it.
+# than by escalating it. Where it appears decides how hard the finding is:
+# in prescriptive content (a case, a model answer, a checklist, a phrase
+# bank) the book is telling a learner what to do, and that is a failure. In
+# a reading or a listening the book may have to describe the behaviour in
+# order to argue against it — B1.2 readings do exactly that — so there it is
+# a warning for a human to read.
+PRESCRIPTIVE = ('can_do', 'cases', 'speaking', 'writing', 'review',
+                'fluency', 'phrases', 'end_fig_steps', 'g_rule',
+                'g_mnemonic', 'g_tasks', 'vocab_tasks', 'set')
 EVASION = [
     'avoid the check', 'avoid the control', 'split the transfer',
     'split the payment', 'under the limit', 'below the limit so',
@@ -548,19 +577,28 @@ def gate_banking(pkg, code, units, teach):
             if re.search(r'\b%s\b' % re.escape(b), blob, re.I):
                 fail('%s %s u%02d: names the real institution or scheme "%s"'
                      % (pkg, code, n, b))
-        m = RATE_RE.search(blob)
+        m = rate_hit(blob)
         if m:
-            fail('%s %s u%02d: carries a rate ("%s"), which dates the book'
+            fail('%s %s u%02d: carries a priced rate ("%s"), which dates the '
+                 'book'
                  % (pkg, code, n, m.group(0).strip()))
         for rx, what in ((IBAN_RE, 'an IBAN-shaped identifier'),
                          (LONGNUM_RE, 'a long digit run that reads as an account or card number')):
             m = rx.search(blob)
             if m:
                 fail('%s %s u%02d: %s (%r)' % (pkg, code, n, what, m.group(0)[:24]))
+        told = '\n'.join(strings({k: U[k] for k in PRESCRIPTIVE
+                                  if k in U})).lower()
+        rest = blob.lower()
         for phrase in EVASION:
-            if phrase in blob.lower():
-                fail('%s %s u%02d: evasion language "%s" - a case must resolve '
-                     'by escalating, never by getting round a control'
+            if phrase in told:
+                fail('%s %s u%02d: evasion language "%s" in what the book '
+                     'tells a learner to do - a case must resolve by '
+                     'escalating, never by getting round a control'
+                     % (pkg, code, n, phrase))
+            elif phrase in rest:
+                warn('%s %s u%02d: evasion language "%s" in a reading or '
+                     'listening - check the passage argues against it'
                      % (pkg, code, n, phrase))
         # A case that raises a doubt should visibly route it. Reported as a
         # note, not a failure: the words vary, and a human reads it.
@@ -580,9 +618,11 @@ def main():
     for pkg in [p for p in PACKS if p in WANT]:
         for code in PACKS[pkg]['codes']:
             d = os.path.join(HERE, pkg, 'units', code)
-            if not all(os.path.isfile(os.path.join(d, 'u%02d.py' % i))
-                       for i in range(1, 11)):
-                continue      # a book still being written: not yet a series
+            if not all(os.path.isfile(os.path.join(d, '%s%02d.py' % (k, i)))
+                       for k in ('u', 't') for i in range(1, 11)):
+                continue      # a book still being written: not yet a series.
+                              # Teacher files count: a series QA that reads
+                              # half an apparatus reports noise.
             books[(pkg, code)] = load(pkg, code)
     # Cast names per package, grouped by line, so a speaker can be traced to
     # the sibling book they actually belong to.

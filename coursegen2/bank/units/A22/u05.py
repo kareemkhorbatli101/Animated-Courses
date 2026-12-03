@@ -1097,6 +1097,33 @@ review_intro='Five review tasks, one for each skill. Each ends with its '
              'own question, and every answer uses this unit’s eight '
              'terms.',
 review=[
+ dict(title='The eight words', skill='vocabulary', kind='gap',
+      rubric='Write the missing term.',
+      how='Five sentences. Each term is used once.',
+      example='The plastic card that opens an account at a machine.  '
+              '→  card',
+      pairs=[['The plastic card that opens an account at a machine is the '
+              '____________ .', 'card'],
+             ['The secret number that belongs to one card and one person '
+              'is the ____________ .', 'PIN'],
+             ['To put the card into the slot is to ____________ .',
+              'insert'],
+             ['To type the number into the keypad is to ____________ .',
+              'enter'],
+             ['The narrow opening a card or a note goes into is the '
+              '____________ .', 'slot']],
+      bank=['the card', 'the PIN', 'to insert', 'to enter', 'the slot'],
+      bank_head='Five of the eight terms',
+      pics=['bankcard', 'atm', 'ticketdisplay', 'posterm'],
+      fig=F.step_sequence('THE MACHINE, IN ORDER',
+          ['insert the card', 'enter the number', 'read the screen',
+           'take the money', 'take the card', 'take the receipt'],
+          stop_points=[5],
+          note='The stop point is the step people miss, and the one the '
+               'machine will not remind them of twice.'),
+      fig_cap='Six steps, three of them beginning with take. That is why '
+              'the card is left behind.'),
+
  dict(skill='reading', title='What each instruction prevents', kind='match',
       rubric='Match each instruction with what it prevents.',
       how='Say the whole sentence. Then say which one your own customers '

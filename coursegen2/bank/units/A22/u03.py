@@ -1067,6 +1067,34 @@ review_intro='Five review tasks, one for each skill. Each ends with its '
              'own question, and every answer uses this unit’s eight '
              'terms.',
 review=[
+ dict(title='The eight words', skill='vocabulary', kind='gap',
+      rubric='Write the missing term.',
+      how='Five sentences. Each term is used once.',
+      example='Notes and coins, and not a card.  →  cash',
+      pairs=[['Notes and coins, and not a card, are ____________ .',
+              'cash'],
+             ['Money paid into an account is the ____________ .',
+              'deposit'],
+             ['Money taken out of an account is the ____________ .',
+              'withdrawal'],
+             ['What is in the account at this moment is the '
+              '____________ .', 'balance'],
+             ['The printed paper that says what moved and when is the '
+              '____________ .', 'receipt']],
+      bank=['cash', 'the deposit', 'the withdrawal', 'the balance',
+            'the receipt'],
+      bank_head='Five of the eight terms',
+      pics=['tillcash', 'depositslip', 'balance', 'slip2'],
+      fig=F.mini_table('IN, OUT, AND WHAT IS LEFT',
+          ['the word', 'which way the money goes'],
+          [['the deposit', 'in'],
+           ['the withdrawal', 'out'],
+           ['the balance', 'neither — it is what is there now'],
+           ['the receipt', 'neither — it is the proof it happened']],
+          highlight=[3]),
+      fig_cap='Two words about movement and two about the record. '
+              'Learners mix the third with the first.'),
+
  dict(skill='reading', title='What each step prevents', kind='match',
       rubric='Match each step with what it prevents.',
       how='Say the whole sentence. Then say which step you would drop '

@@ -1040,6 +1040,34 @@ cases=[
 review_intro='Five review tasks, one for each skill. Each ends with its '
              'own picture, so the page closes on something to look at.',
 review=[
+ dict(title='The eight words', skill='vocabulary', kind='gap',
+      rubric='Write the missing term.',
+      how='Five sentences. Each term is used once.',
+      example='The record the bank keeps of one customer.  →  account',
+      pairs=[['The record the bank keeps of one customer money is the '
+              '____________ .', 'account'],
+             ['The card that shows who somebody is is the ____________ .',
+              'identity card'],
+             ['The printed page with boxes to fill in is the '
+              '____________ .', 'form'],
+             ['To write your name so it can be compared later is to '
+              '____________ .', 'sign'],
+             ['Where the bank writes to the customer is the '
+              '____________ .', 'address']],
+      bank=['the account', 'the identity card', 'the form', 'to sign',
+            'the address'],
+      bank_head='Five of the eight terms',
+      pics=['openform', 'card', 'civilextract', 'signcard'],
+      fig=F.mini_table('WHAT EACH PAPER ANSWERS',
+          ['the paper', 'the question it answers'],
+          [['the identity card', 'who is he?'],
+           ['the civil register extract', 'is that who he says he is?'],
+           ['the form', 'what has he asked the bank for?'],
+           ['the signature', 'is this the same person next time?']],
+          highlight=[4]),
+      fig_cap='Four papers, four questions. The last one is the only paper '
+              'that works in the future.'),
+
  dict(skill='reading', title='What goes wrong, and why', kind='match',
       rubric='Match each missing thing with what it costs the customer.',
       how='Say the cost as a whole sentence. Then say which of the five a '

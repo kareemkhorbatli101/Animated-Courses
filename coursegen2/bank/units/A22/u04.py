@@ -1086,6 +1086,34 @@ review_intro='Five review tasks, one for each skill. Each ends with its '
              'own question, and every answer uses this unit’s eight '
              'terms.',
 review=[
+ dict(title='The eight words', skill='vocabulary', kind='gap',
+      rubric='Write the missing term.',
+      how='Five sentences. Each term is used once.',
+      example='Paper money, of any size or series.  →  banknote',
+      pairs=[['Paper money, of any size or series, is a ____________ .',
+              'banknote'],
+             ['A note from the series being replaced is the '
+              '____________ .', 'old note'],
+             ['To hand in notes and take other notes for them is to '
+              '____________ .', 'change money'],
+             ['What money is worth, and not what is printed on it, is its '
+              '____________ .', 'value'],
+             ['The figure customers count on a new note is the '
+              '____________ .', 'zero']],
+      bank=['the banknote', 'the old note', 'to change money', 'the value',
+            'the zero'],
+      bank_head='Five of the eight terms',
+      pics=['banknote', 'notepair', 'fxboard', 'statement'],
+      fig=F.mini_table('THE SAME VALUE, WRITTEN TWICE',
+          ['the old note', 'the new note'],
+          [['more zeros', 'fewer zeros'],
+           ['the older series', 'the series that replaces it'],
+           ['the same value', 'the same value'],
+           ['counted carefully', 'counted carefully']],
+          highlight=[3]),
+      fig_cap='The third line is the one customers do not believe, and it '
+              'is the only one that matters.'),
+
  dict(skill='reading', title='Changed, or not changed', kind='match',
       rubric='Match each thing with whether it changed.',
       how='Say the whole sentence. Then say which one customers ask about '

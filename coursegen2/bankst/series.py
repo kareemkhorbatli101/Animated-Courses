@@ -74,9 +74,12 @@ CAST_LOOK = {
  'Omar Saqqal':      dict(skin='4', hair='black', style='short', tunic='blue'),
  'Dr Rim Barakat':   dict(skin='3', hair='grey',  style='tied',  tunic='plum', glasses=True),
  'Delal Osman':      dict(skin='3', hair='dark',  style='tied',  tunic='blue'),
- # Crosses in from the professionals' book, copied unchanged so that she is
- # the same person on the page in both.
+ # Cross in from the professionals' book, copied unchanged so that each one
+ # is the same person on the page in both books.
  'Araxi Boghossian': dict(skin='2', hair='dark',  style='long',  tunic='plum'),
+ 'Rana Khoury':      dict(skin='3', hair='black', style='tied',  tunic='teal'),
+ 'Bassel Ayoub':     dict(skin='4', hair='black', style='short', tunic='blue'),
+ 'Nour Tannous':     dict(skin='3', hair='brown', style='tied',  tunic='green', glasses=True),
 }
 COVER_PEOPLE = ['Yara Dalati', 'Omar Saqqal', 'Dr Rim Barakat', 'Delal Osman']
 

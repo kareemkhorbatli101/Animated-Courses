@@ -1002,6 +1002,35 @@ review_intro='Five review tasks, one for each skill. Each ends with its '
              'own picture, so the page closes on something to look at '
              'rather than on white space.',
 review=[
+ dict(title='The eight words', skill='vocabulary', kind='gap',
+      rubric='Write the missing term.',
+      how='Five sentences. Each term is used once.',
+      example='The front line where the bank meets the public.  →  '
+              'counter',
+      pairs=[['The whole front line where the bank meets the public is the '
+              '____________ .', 'counter'],
+             ['One serving position, with its own screen and tray, is the '
+              '____________ .', 'window'],
+             ['The card you wear so a customer can read who you are is the '
+              '____________ .', 'name badge'],
+             ['To say the first words to a customer is to ____________ .',
+              'greet'],
+             ['To do the thing he actually came for is to ____________ .',
+              'help']],
+      bank=['the counter', 'the window', 'the name badge', 'to greet',
+            'to help'],
+      bank_head='Five of the eight terms',
+      pics=['tellerwindow', 'person', 'badge', 'tick'],
+      fig=F.mini_table('THE COUNTER AND THE WINDOW',
+          ['The counter', 'The window'],
+          [['the whole front line', 'one position'],
+           ['the bank meets the public', 'you serve from it'],
+           ['has many windows', 'has a screen and a tray'],
+           ['a place in the branch', 'a place you stand']],
+          highlight=[2]),
+      fig_cap='Two words learners use for each other. The second line is '
+              'the one that separates them.'),
+
  dict(skill='reading', title='The opening, rebuilt', kind='order',
       rubric='Put the four moves of the opening in order.',
       how='Then say which move people miss out when the branch is busy.',

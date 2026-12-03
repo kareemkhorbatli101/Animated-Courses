@@ -1099,6 +1099,33 @@ review_intro='Five review tasks, one for each skill. Each ends with its '
              'own question, and every answer uses this unit’s eight '
              'terms.',
 review=[
+ dict(title='The eight words', skill='vocabulary', kind='gap',
+      rubric='Write the missing term.',
+      how='Five sentences. Each term is used once.',
+      example='The line of people waiting to be served.  →  queue',
+      pairs=[['The line of people waiting to be served is the '
+              '____________ .', 'queue'],
+             ['The small printed paper that keeps the order is the '
+              '____________ .', 'ticket'],
+             ['The moment when it is somebody time to be served is their '
+              '____________ .', 'turn'],
+             ['The board that shows which number is being served is the '
+              '____________ .', 'display'],
+             ['With many customers at once, the branch is ____________ .',
+              'busy']],
+      bank=['the queue', 'the ticket', 'the turn', 'the display', 'busy'],
+      bank_head='Five of the eight terms',
+      pics=['tellerwindow', 'ticketdisplay', 'counttriangle', 'calendar'],
+      fig=F.mini_table('WHAT KEEPS THE ORDER',
+          ['', 'what it is', 'who looks at it'],
+          [['the queue', 'the people themselves', 'everybody'],
+           ['the ticket', 'a number on paper', 'one customer'],
+           ['the display', 'the number being served', 'the whole hall'],
+           ['the turn', 'a moment, not a thing', 'the customer waiting']],
+          highlight=[4]),
+      fig_cap='Three things you can point at and one you cannot. The '
+              'fourth is the one customers ask about.'),
+
  dict(skill='reading', title='What each answer prevents', kind='match',
       rubric='Match each answer with what it prevents.',
       how='Say the whole sentence. Then say which one you hear most '

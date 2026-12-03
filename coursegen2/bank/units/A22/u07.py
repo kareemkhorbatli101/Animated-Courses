@@ -1106,6 +1106,33 @@ review_intro='Five review tasks, one for each skill. Each ends with its '
              'own question, and every answer uses this unit’s eight '
              'terms.',
 review=[
+ dict(title='The eight words', skill='vocabulary', kind='gap',
+      rubric='Write the missing term.',
+      how='Five sentences. Each term is used once.',
+      example='What the branch must do, whoever is asking.  →  rule',
+      pairs=[['What the branch must do, whoever is asking, is the '
+              '____________ .', 'rule'],
+             ['To say what is missing, as a thing and not a fault, is to '
+              '____________ .', 'need'],
+             ['The next working day, named out loud, is ____________ .',
+              'tomorrow'],
+             ['The person who can decide what you cannot is the '
+              '____________ .', 'manager'],
+             ['In place of the thing you cannot do, you offer this '
+              '____________ .', 'instead']],
+      bank=['the rule', 'to need', 'tomorrow', 'the manager', 'instead'],
+      bank_head='Five of the eight terms',
+      pics=['person', 'book', 'orgchart', 'transferchain'],
+      fig=F.mini_table('THE TWO-PART ANSWER',
+          ['what you cannot do', 'what you can'],
+          [['I cannot do that today', 'I can do it tomorrow at nine'],
+           ['I cannot decide that', 'I can ask the manager now'],
+           ['I cannot take this form', 'I can tell you what is needed'],
+           ['I cannot change the rule', 'I can tell you what it is for']],
+          highlight=[2]),
+      fig_cap='Four answers, each one in two parts. The second part is the '
+              'part the customer leaves with.'),
+
  dict(skill='reading', title='What each second half prevents', kind='match',
       rubric='Match each part of the second half with what it prevents.',
       how='Say the whole sentence. Then say which part you most often '

@@ -198,9 +198,6 @@ sample_answers=[
   'Compliance is a decision, not a room. The branch needs a named officer it can reach the same day '
   'and a written rule about what waits. What it must not have is a local habit of deciding compliance '
   'questions itself because the telephone is slow.', None),
- ('10.4  Four questions, routed cold',
-  'Fee: operations. Missing document: back office. Source of funds: compliance. Limit: the '
-  'relationship officer. And in every case the second sentence is what I am doing now.', None),
  ('10.5  Define your own placement, in two halves',
   'Compliance is the desk that decides whether the bank may proceed at all with a customer or a '
   'payment. It is the desk that may not open the account it has approved, and it reports to the head '
