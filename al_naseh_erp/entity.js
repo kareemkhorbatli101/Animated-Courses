@@ -18,7 +18,7 @@
 // presentation sheet). prove_v16_N.py compares it with the sheet both ways.
 export const IMPLEMENTS = {
   settings: ['default_locale', 'page_size', 'empty_value', 'nav_side', 'technical_names',
-             'state_columns_on_forms'],
+             'state_columns_on_forms', 'saved_pause_ms', 'textarea_rows'],
   entity_nesting: ['owners_collapsed', 'owned_rows_under_owner_row'],
   field_widgets: ['small_text', 'large_text', 'small_number', 'money_amount', 'exchange_rate',
                   'date_and_time', 'bookean', 'date_only', 'reference'],
@@ -31,6 +31,7 @@ export const IMPLEMENTS = {
              'run', 'subject', 'parameters', 'produced', 'run_id', 'operation_refused',
              'operation_succeeded', 'choose_subject', 'no_eligible'],
   process_pages: ['parameter_widget', 'result_link'],
+  parameter_widgets: ['entity_key', 'value:text', 'value:code', 'value:number', 'value:boolean', 'value:date'],
 };
 
 const API = (window.ALNASEH_API || '') + '/api/1';
@@ -91,6 +92,38 @@ const W = (word, s) => {      // a screen word in the page's language
   return r ? r['display_name_' + lang(s)] : word;
 };
 const N = (nm, s) => nm ? nm[lang(s)] : '';
+// v16.4: the page's own numbers, each a settings row since 16.4 (a version before 16.4 carries
+// none and is drawn as it shipped, with these values)
+const PAGE_DEFAULTS = { saved_pause_ms: 600, textarea_rows: 3 };
+const pageNumber = k => Number((P && setting(k)) ?? PAGE_DEFAULTS[k]);
+// the empty choice at the top of a list: the declared empty value (settings.empty_value)
+const noChoice = () => (P ? setting('empty_value') : '—');
+// v16.4: rows the page registered in 16.1-16.3 and never READ (found by the gate "every
+// registered key is read"); each is read now, and a value the page cannot honour is refused
+const nestRule = k => P && P.blocks.entity_nesting?.find(r => r.key === k)?.value;
+const processRule = k => P && P.blocks.process_pages?.find(r => r.key === k)?.value;
+function needOne(block, k, v, allowed) {
+  if (v !== undefined && v !== null && !allowed.includes(v)) throw new Error(block + '.' + k + ' ' + v + ' is not implemented by this page');
+  return v;
+}
+// v16.4: a process parameter's widget, by its kind (parameter_widgets); a kind with no row,
+// or a widget this page does not draw, is refused, never guessed
+const PARAM_WIDGETS = ['list_from_chooser', 'text', 'decimal', 'checkbox', 'date'];
+function paramWidget(pp) {
+  needOne('process_pages', 'parameter_widget', processRule('parameter_widget'), ['by_param_type']);
+  const kind = pp.type === 'entity_key' ? 'entity_key' : 'value:' + pp.value_type;
+  const rows = P.blocks.parameter_widgets;
+  if (!rows) return pp.type === 'entity_key' ? 'list_from_chooser' : pp.rows ? 'decimal' : pp.value_type === 'date' ? 'date' : 'text';
+  const r = rows.find(x => x.key === kind);
+  if (!r || !PARAM_WIDGETS.includes(r.widget)) throw new Error('parameter_widgets: no widget this page draws for ' + kind);
+  return r.widget;
+}
+function paramInput(widget, attrs, value) {
+  if (widget === 'checkbox') return el('input', { ...attrs, type: 'checkbox', checked: value === 'true' });
+  return el('input', { ...attrs, type: widget === 'date' ? 'date' : 'text', inputmode: widget === 'decimal' ? 'decimal' : null,
+                       value: value ?? '' });
+}
+const paramValue = inp => inp.type === 'checkbox' ? String(inp.checked) : inp.value;
 const writes = () => !!P && !!setting('write_mode');
 const token = () => sessionStorage.getItem(TOKEN_KEY) || '';
 
@@ -220,7 +253,8 @@ async function drawGrid(s) {
   const body = [];
   d.rows.forEach((r, i) => {
     const acts = [];
-    if (d.owns) acts.push(el('button', { class: 'plus', title: W('expand', s), text: '+', type: 'button',
+    if (d.owns && needOne('entity_nesting', 'owned_rows_under_owner_row', nestRule('owned_rows_under_owner_row'), ['yes', 'no']) !== 'no')
+      acts.push(el('button', { class: 'plus', title: W('expand', s), text: '+', type: 'button',
                                          onclick: ev => toggleOwned(ev.target, d, r, s) }));
     for (const rn of (d.runs || [])[i] || [])            // a process on a row in its starting state
       acts.push(el('button', { class: 'sc run', type: 'button', text: N(rn.name, s),
@@ -327,9 +361,9 @@ async function openForm(kind, relation, d, row, s, ownerTr, prefill) {
     const wid = widgetOf(f);
     let input;
     if (wid === 'checkbox') input = el('input', { type: 'checkbox', name: c.name, checked: v === true || v === 'true' || (kind === 'add' && String(f.default).toLowerCase() === 'true') });
-    else if (wid === 'textarea') input = el('textarea', { name: c.name, rows: 3 }, v ?? '');
+    else if (wid === 'textarea') input = el('textarea', { name: c.name, rows: pageNumber('textarea_rows') }, v ?? '');
     else if (wid === 'list_from_target_view' && !keyRO && !fixed) {
-      input = el('select', { name: c.name }, el('option', { value: '', text: '—' }));
+      input = el('select', { name: c.name }, el('option', { value: '', text: noChoice() }));
       optionsFor(f.references, c.name, s).then(opts => {
         if (!opts) { const t = el('input', { type: 'text', name: c.name, value: v ?? '' }); input.replaceWith(t); return; }
         input.append(...opts.map(o => el('option', { value: o.value, text: o.value + (o.label && o.label !== String(o.value) ? ' · ' + o.label : ''),
@@ -409,7 +443,7 @@ async function runWrite(mode, actions, box, s, done, retire) {
   try {
     const r = await post(`/${s.version}/write`, { as: s.as, mode, actions }, mode === 'commit' ? token() : '');
     if (r.outcome === 'accepted') {
-      if (r.committed) { box.textContent = W('saved', s); box.className = 'result ok'; setTimeout(done, 600); return; }
+      if (r.committed) { box.textContent = W('saved', s); box.className = 'result ok'; setTimeout(done, pageNumber('saved_pause_ms')); return; }
       box.className = 'result ok';
       box.replaceChildren(el('div', { text: W('accepted_rehearsed', s) }),
         ...r.results.flatMap(x => x.action === 'run' && x.run_id
@@ -419,7 +453,7 @@ async function runWrite(mode, actions, box, s, done, retire) {
     }
     const f = r.refusal;
     box.className = 'result bad';
-    const lines = [el('div', { text: W('refused', s) })];
+    const lines = [el('div', { text: W(f.kind === 'operation' ? 'operation_refused' : 'refused', s) })];
     if (f.kind === 'privilege') lines.push(el('div', { text: W('not_permitted', s) }));
     else if (f.kind === 'operation') lines.push(el('div', {}, el('b', { text: f.name[L] }), ': ', f.message[L] || ''));
     else if (f.kind === 'rule') lines.push(el('div', {}, el('b', { text: f.rule.name[L] }), ': ', f.rule.message[L] || ''));
@@ -464,7 +498,7 @@ async function openProcess(code, chosen, s) {
     let stop = false;
     for (const seg of ch.segments) {
       if (stop) break;
-      const sel = el('select', { name: seg.column }, el('option', { value: '', text: '—' }),
+      const sel = el('select', { name: seg.column }, el('option', { value: '', text: noChoice() }),
         ...seg.options.map(o => el('option', { value: o, selected: String(o) === String(seg.chosen),
           text: o + ((seg.titles || []).find(t => t.value === o)?.title ? ' · ' + seg.titles.find(t => t.value === o).title[L] : '') })));
       sel.addEventListener('change', async () => {
@@ -480,21 +514,22 @@ async function openProcess(code, chosen, s) {
     if (ch.complete && ch.params.length) {
       parts.push(el('h4', { text: W('parameters', s) }));
       for (const pp of ch.params) {
+        const wid = paramWidget(pp);      // parameter_widgets, by the parameter's kind
         if (pp.rows) {                    // a value per row of an entity (repeats_per): a grid
           for (const row of pp.rows) {
-            const inp = el('input', { type: pp.value_type === 'number' ? 'text' : 'text', inputmode: 'decimal',
-                                      'data-param': pp.param_code, 'data-row': row.value, value: values[pp.param_code + '|' + row.value] ?? '' });
-            inp.addEventListener('input', () => { values[pp.param_code + '|' + row.value] = inp.value; });
+            const inp = paramInput(wid, { 'data-param': pp.param_code, 'data-row': row.value }, values[pp.param_code + '|' + row.value]);
+            inp.addEventListener(wid === 'checkbox' ? 'change' : 'input', () => { values[pp.param_code + '|' + row.value] = paramValue(inp); });
             parts.push(el('label', { class: 'field' }, el('span', { text: N(pp.name, s) + ' · ' + row.value + ' ' + row.title[L] }), inp));
           }
-        } else if (pp.options) {
-          const sel = el('select', { 'data-param': pp.param_code }, el('option', { value: '', text: '—' }),
+        } else if (pp.options && wid === 'list_from_chooser') {
+          const sel = el('select', { 'data-param': pp.param_code }, el('option', { value: '', text: noChoice() }),
             ...pp.options.map(o => el('option', { value: o.value, text: o.value + ' · ' + o.title[L] })));
           sel.addEventListener('change', () => { values[pp.param_code + '|'] = sel.value; });
           parts.push(el('label', { class: 'field' }, el('span', { text: N(pp.name, s) }), sel));
         } else {
-          const inp = el('input', { type: pp.value_type === 'date' ? 'date' : 'text', 'data-param': pp.param_code });
-          inp.addEventListener('input', () => { values[pp.param_code + '|'] = inp.value; });
+          // a list the user may not read is typed, as a reference field is (optionsFor)
+          const inp = paramInput(wid === 'list_from_chooser' ? 'text' : wid, { 'data-param': pp.param_code }, values[pp.param_code + '|']);
+          inp.addEventListener(wid === 'checkbox' ? 'change' : 'input', () => { values[pp.param_code + '|'] = paramValue(inp); });
           parts.push(el('label', { class: 'field' }, el('span', { text: N(pp.name, s) + (pp.required ? ' *' : '') }), inp));
         }
       }
@@ -507,7 +542,9 @@ async function openProcess(code, chosen, s) {
       .map(([k, v]) => { const [pc, rk] = k.split('|'); return { param_code: pc, row_key: rk || null, value: v }; });
     return runWrite(mode, [{ action: 'run', process: code, subject: ch.subject, params }], result, s, () => {
       dlg.close(); dlg.remove(); if (s.do) go({ ...s, do: '', p: '' }); else drawGrid(s);
-      if (ch.produces) say(`${W('operation_succeeded', s)} · ${W('produced', s)}: ${N(ch.produces_name, s)}`);
+      // process_pages.result_link = produced_entity: a run that produced rows names what it produced
+      if (needOne('process_pages', 'result_link', processRule('result_link'), ['produced_entity']) && ch.produces)
+        say(`${W('operation_succeeded', s)} · ${W('produced', s)}: ${N(ch.produces_name, s)}`);
     });
   };
   // disabled until the chooser has answered: a click before then has no subject to run
@@ -567,6 +604,11 @@ async function render() {
           return say(/^retired user/.test(e.message) ? W('retired', s) + ': ' + s.as : e.message, true);
         }
         open.add('b:entities'); open.add('b:operations');
+        // entity_nesting.owners_collapsed: yes = an owner in the tree starts collapsed; no = open
+        if (needOne('entity_nesting', 'owners_collapsed', nestRule('owners_collapsed'), ['yes', 'no']) === 'no') {
+          const walk = ns => { for (const n of ns) if (n.children?.length) { open.add('e:' + n.entity); walk(n.children); } };
+          for (const b of tree.branches) walk(b.children.filter(n => !n.process));
+        }
       }
       loaded = { version: s.version, as: s.as };
     }
