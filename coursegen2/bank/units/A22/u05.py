@@ -72,7 +72,8 @@ set=[
       example='Say enter your number, and then look away.',
       collocation='to enter the PIN  ·  to enter an amount', recycle=[8]),
  dict(term='the screen', pos='noun', thread='domain',
-      definition='the part of the machine that shows words',
+      definition='the part of the machine that shows words — not the '
+                 'teller’s own screen, which was in unit 1',
       example='Read the screen to him only if he asks. It is his screen.',
       collocation='on the screen  ·  to read the screen', recycle=[9]),
  dict(term='the slot', pos='noun', thread='domain',
