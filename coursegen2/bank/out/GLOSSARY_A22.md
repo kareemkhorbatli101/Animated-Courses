@@ -55,7 +55,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | **cash** | كاش / نقدي | notes and coins, as opposed to a card or a transfer |
 | **the deposit** | الإيداع | money paid into an account |
 | **to deposit** | يودع / يحطّ بالحساب | to pay money into an account |
-| **the withdrawal** | السحب | money taken out of an account |
+| **the withdrawal** | السحب (سحب نقدي) | money taken out of an account |
 | **to withdraw** | يسحب | to take money out of an account |
 | **the balance** | الرصيد | what is in the account at this moment |
 | **to count** | يعدّ | to say how many notes there are, out loud |
@@ -304,7 +304,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the wallet | المحفظة | 8 |
 | the window | الشبّاك | 1 |
 | to withdraw | يسحب | 3 |
-| the withdrawal | السحب | 3 |
+| the withdrawal | السحب (سحب نقدي) | 3 |
 | to write down | يسجّل / يكتب | 9 |
 | wrong | غلط / مش مزبوط | 9 |
 | the zero | الصفر | 4 |

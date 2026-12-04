@@ -254,6 +254,10 @@ pronunciation=[
   'them.'),
  ('Wait', 'wayt — one beat, falling. Said flat it sounds like a '
           'refusal.'),
+ ('the keypad',
+  'KEE-pad. Two beats, stress first, and the ee is long. Not kay-PAD.'),
+ ('the expiry date',
+  'ik-SPY-ree DATE. Stress the second beat of expiry and then the date; the i in the middle is the long eye sound.'),
 ],
 figures=[
  ('FIG 5.1 the card, the slot, the screen',

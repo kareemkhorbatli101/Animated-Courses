@@ -140,20 +140,16 @@ glossary=[
  ['the beneficiary', 'المستفيد',
   'The person the money is being sent to. The name has to match the account '
   'abroad exactly — case 3 is about what happens when it does not.'],
- ['the ordering customer', 'العميل ال'
-  'أمر بالتحويل',
+ ['the ordering customer', 'العميل الآمر / المُحوِّل',
   'The customer who asks the bank to send the money. The only person in the '
   'chain you can ask anything.'],
- ['the correspondent bank', 'البنك الم'
-  'راسل',
+ ['the correspondent bank', 'المصرف المراسل',
   'A bank abroad that holds an account for your bank. We hold no dollars in '
   'New York ourselves.'],
- ['the intermediary bank', 'البنك الو'
-  'سيط',
+ ['the intermediary bank', 'المصرف الوسيط',
   'A third bank standing between two that have no account with each other. '
   'It is paid for standing there.'],
- ['the value date', 'تاريخ الاس'
-  'تحقاق',
+ ['the value date', 'تاريخ القيمة',
   'The date on which the money counts as having moved. Not the date you '
   'pressed send — often two working days later.'],
  ['the payment reference', 'رقم الحوا'
@@ -256,15 +252,35 @@ sample_answers=[
  ['5.3c  why the payment had not arrived',
   'The cut-off time had passed, so the value date was two working days '
   'later. A date, not a mistake, and the date can be named.'],
+ ['6.2  the figure that arrived short',
+  'Your supplier received nine hundred and sixty of the thousand you sent. Forty was taken on '
+  'the way, and it was not taken by us. It was taken by a bank in the middle, because the '
+  'charge option on your instruction says that the beneficiary pays the banks along the way. '
+  'I can show you where that was chosen, and next time you can choose the other one. The '
+  'amount first, then whose charge it was, then where it was decided — and no apology, no '
+  'denial and nobody blamed.'],
  ['7.1c  what actually crosses the border',
   'A message. Each bank in the chain moves a figure on its own books; no '
   'money travels anywhere.'],
  ['8.1  the five lines of the slip',
   'Reference, amount sent, debit date, value date, who to ask. Five lines, '
   'and the reference goes first because it is the line that works.'],
+ ['8.2  the answer in writing',
+  'Dear Mr Haddad — Your payment of 1,000 euros, reference 4471, was debited on 4 March with '
+  'a value date of 6 March. It was credited to your supplier on 7 March in the sum of 960 '
+  'euros. The 40 euros was deducted by the intermediary bank under the charge option chosen '
+  'on the instruction. If you would rather bear the charges yourself in future, the '
+  'instruction can say so. Sixty-three words: the reference, the two dates, both figures, who '
+  'deducted, and the choice he has next time.'],
  ['10.4  the passive under pressure',
   'Mark two things only: was and not is where the date has passed, and by '
   'against through.'],
+ ['11  fluency: a payment in sixty seconds',
+  'The payment was sent by us on 4 March, through our correspondent in Frankfurt, to the '
+  'beneficiary bank in Istanbul. It was debited on the fourth, and the value date was the '
+  'sixth. The reference is 4471, and that is the number to quote in any question about it. '
+  'Three banks with by for the one that acted and through for the one in the middle, two '
+  'dates, one reference, and not a promise anywhere in it.'],
 ],
 difficulties=[
  ['The passive heard as evasion',

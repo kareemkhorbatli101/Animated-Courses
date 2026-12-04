@@ -216,6 +216,13 @@ sample_answers=[
   'APPEARED TWICE ON 2 MARCH AND HE DID NOT ASK FOR IT · '
   'STATEMENT PRINTED AND ATTACHED · PASSED TO A. BOGHOSSIAN '
   '11:20.', None),
+ ('8.2  The slip he takes away',
+  'YOUR COMPLAINT: A CHARGE OF 2,000 TWICE ON 2 MARCH. / WE HAVE: THE STATEMENT, PRINTED '
+  'TODAY AND ATTACHED. / IT IS WITH: A. BOGHOSSIAN, FROM 11:20 TODAY. / YOU WILL HEAR: BY 9 '
+  'MARCH, BY TELEPHONE. / IF YOU DO NOT: ASK FOR R. KHOURY AT THE SECOND DESK. Five short '
+  'lines, and between them they answer the question he will think of at nine o’clock tonight '
+  'when there is nobody to ask: who is holding it, and when do I hear. The slip is the same '
+  'five facts as the register entry, turned round to face the customer.', None),
  ('9.1  The duplicate charge',
   'This one really is the branch’s. Print the statement, show him '
   'both entries, write it up with the reference, and say who will '

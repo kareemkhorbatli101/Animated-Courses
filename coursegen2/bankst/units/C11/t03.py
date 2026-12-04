@@ -259,7 +259,7 @@ glossary=[
   'Exact and transparent. The teaching point is tactical rather than lexical: هاد حساب، ومكتوب — '
   'فالسؤال المفيد مو «هل تثقوا فينا» بل «شو الحجم يلي عندو يصير الحساب مربح». Drill the English '
   'question itself, because students will have to ask it in a letter.'],
- ['the withdrawal', 'إنهاء العلاقة / سحب الخدمة',
+ ['the withdrawal', 'إنهاء العلاقة (سحب الخدمة من مصرف مراسل)',
   'Arabic has no single noun for it and إنهاء العلاقة is the usual phrase. The feature to teach, '
   'in Arabic as well: بيعطيك مهلة وما بيعطيك سبب — لأن السبب يفتح نقاش قرّروا ما يفتحوه. Students '
   'read the silence as an accusation; it is the avoidance of one.'],

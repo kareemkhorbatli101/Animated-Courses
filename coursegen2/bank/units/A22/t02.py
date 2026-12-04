@@ -201,6 +201,15 @@ sample_answers=[
   'Because an account is a promise that only you can take your money '
   'out. The papers are how the bank keeps that promise on the day '
   'somebody else turns up claiming to be you.', None),
+ ('8.1  The card by the desk',
+  '1 IDENTITY CARD — SO THE NAME ON THE ACCOUNT IS THE NAME ON THE CARD. / 2 CIVIL '
+  'REGISTER EXTRACT, WITH THE STAMP — SO YOUR FATHER’S NAME AND YOUR DATE OF BIRTH COME '
+  'FROM THE REGISTER AND NOT FROM THE FORM. / 3 SOMETHING WITH YOUR ADDRESS ON IT — SO A '
+  'LETTER FROM US REACHES YOU. / 4 THE FORM, SIGNED IN FRONT OF ME — SO WE CAN COMPARE THE '
+  'SIGNATURE IN A YEAR. / 5 ONE PHOTOGRAPH — SO A DESK THAT HAS NEVER MET YOU KNOWS WHO '
+  'SIGNED. Five documents, five reasons, and every reason begins with so and is about the '
+  'customer. A card that lists the five without the reasons is the card the branch already '
+  'has, and it is the reasons that stop the argument.', None),
  ('8.2  A note for the customer to take away',
   'YOU NEED: THE CIVIL REGISTER EXTRACT, WITH THE MUKHTAR STAMP. / '
   'WHERE: THE CIVIL REGISTER, OPEN UNTIL TWO. / COME BACK: TOMORROW, '
@@ -261,6 +270,12 @@ pronunciation=[
  ('Could I have ...',
   'kud-eye-HAV. Three beats run together, stress on HAV. Said as three '
   'separate words it sounds like a complaint.'),
+ ('the photocopy',
+  'FOH-toh-kop-ee. Four beats, stress the first; the middle two are light and quick.'),
+ ('the original',
+  'uh-RIJ-in-ul. Four beats, stress the second. The first beat is almost nothing, and learners put the stress there.'),
+ ('proof of address',
+  'proo-fuh-vuh-DRESS. The three words run into one; the f of proof joins of, and of reduces to uhv.'),
 ],
 figures=[
  ('FIG 2.1 the five documents, and what each one answers',

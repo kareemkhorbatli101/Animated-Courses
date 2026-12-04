@@ -267,6 +267,8 @@ pronunciation=[
              'word.'),
  ('fewer', 'FYOO-er. Two beats. Learners say fewAR; keep the second '
            'beat light.'),
+ ('the watermark',
+  'WAW-tuh-mark. Three beats, stress first, and the t is a soft tap. Hold it up to the light as you say it.'),
 ],
 figures=[
  ('FIG 4.1 the old note and the new, side by side',

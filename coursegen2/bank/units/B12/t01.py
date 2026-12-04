@@ -175,8 +175,7 @@ glossary=[
   'قة',
   'A copy somebody official has confirmed matches the original: a stamp and '
   'a date. A photocopy has neither.'],
- ['the expiry date', 'تاريخ الان'
-  'تهاء',
+ ['the expiry date', 'تاريخ انتهاء الصلاحية / تاريخ الانتهاء',
   'The date after which the document proves nothing. Copy it onto the '
   'checklist while the card is in your hand.'],
 ],
@@ -268,6 +267,19 @@ sample_answers=[
   'A line written by the officer who saw the original, dated on the day '
   'they wrote it. Not the stamp alone, and never a date copied from the '
   'document.'],
+ ['6.1  four questions, asked indirectly',
+  'Could you tell me which document you have brought for the address? Would you mind telling '
+  'me who is authorised to sign on the account? Could I ask when this identity document '
+  'expires? And can you tell me whether anybody else will be giving instructions on it? Four '
+  'questions, no inversion in any of them, and no explanation attached to any of them. The '
+  'explanation waits until it is asked for, which at a counter it usually is not.'],
+ ['6.2  sending a file back',
+  'Could you tell me whether the copy of the identity document was sighted? There is no '
+  'sighting line on it, so I cannot hold it as a certified copy. Could I ask you to send it '
+  'back with the line, the date and the name of whoever saw the original? Everything else in '
+  'the file is in order and I will keep it open here until the copy comes. Four sentences, '
+  'two of them indirect questions, and the fourth is the one that keeps the customer out of '
+  'it altogether.'],
  ['7.1c  what a file is for',
   'So that somebody who was not there can act on it. Every other answer '
   '— the regulator, the audit, the record — is downstream of '
@@ -279,9 +291,23 @@ sample_answers=[
  ['8.1  a sighting line',
   'Original passport sighted at the branch, 11 November, D. Osman. Nine '
   'words, and it is now evidence. A tenth word is usually an opinion.'],
+ ['8.2  the note to compliance',
+  'Mrs Tannous — eleven files opened between 3 and 28 March hold copies of identity '
+  'documents with no sighting line. In each case the officer saw the original at the counter '
+  'and did not write the line. The eleven are listed overleaf with the officer and the date '
+  'for each. No line has been added after the event, and none will be. Could you tell me '
+  'whether these customers are to be asked to attend again, and by when? The eleven files '
+  'stay open until you answer. Seventy-six words: a number, a date range, what was done, '
+  'what was not done, one question and no opinion.'],
  ['10.4  indirect questions under pressure',
   'Accept any correct opener. Mark only two things: statement word order '
   'after the opener, and no do or does inside.'],
+ ['11  fluency: a file in sixty seconds',
+  'The file holds the checklist, and the checklist is signed. The identity document is '
+  'current; the expiry date is in two years. The proof of address is dated last month. The '
+  'authorised signatory is named in the declaration, and the declaration is signed by both '
+  'of them. Each copy carries a sighting line with a date and a name. Nothing in it is a copy '
+  'of a copy. Six sentences, all eight terms, and no hesitation in the middle of one.'],
 ],
 difficulties=[
  ['Question word order survives the rule',

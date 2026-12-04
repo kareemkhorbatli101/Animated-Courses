@@ -256,15 +256,35 @@ sample_answers=[
  ['5.3c  what a recall costs',
   'A charge whether it works or not, and a week of waiting. Say both before '
   'she decides.'],
+ ['6.2  I do not know is an answer',
+  '— I cannot tell you who the ultimate buyer is. I sold to the trader and he sells it on. — '
+  'Then that is what I will write: that you sold to the trader named in the contract and do '
+  'not know who bought it after him. If they need the next name they will have to ask him, '
+  'and I will say so. Is there anything you can give me about the trader — a telephone '
+  'number, the town? The not-knowing is written down as the answer instead of the field being '
+  'left empty, and the last question is where the marks are.'],
  ['7.2c  who decides whether a name matches',
   'A machine, before any person reads it. That is why the name has to be '
   'copied from the account record and not from a bill.'],
  ['8.1  the four lines of a reply',
   'Their reference, their question, his answer in his words, and what is '
   'still to come with a date on it.'],
+ ['8.2  telling the customer in writing',
+  'Dear Mr Haddad — As we discussed at the counter this morning, the receiving bank has asked '
+  'what the payment of 61,000 euros is for. I have told them that it settles your invoice of '
+  '2 February, as you said, and that you do not hold the shipping documents yourself. They '
+  'have asked for an answer by 18 March. Fifty-two words, every one of them reported speech, '
+  'what you said on his behalf, and the deadline as a date rather than as soon as possible.'],
  ['10.4  reported speech under pressure',
   'Mark three things: whether and not a question shape, the to after asked '
   'us, and the step-back on a finished statement.'],
+ ['11  fluency: a query in sixty seconds',
+  'They are asking four things: what the payment is for, who the ultimate buyer is, whether '
+  'the goods have shipped, and which invoice it settles. He says that it is for the invoice '
+  'of 2 February, that he sold to the trader and does not know the next buyer, that the goods '
+  'went last week, and that there is one invoice only. The deadline they have given is the '
+  'eighteenth. Four questions carried across, four answers reported, one date — and not a '
+  'quotation mark anywhere in it.'],
 ],
 difficulties=[
  ['The question shape survives in the report',

@@ -196,7 +196,7 @@ glossary=[
  ['the counterparty', 'الطرف المقابل / الطرف الآخر',
   'الطرف المقابل is the exact term and carries no hostility, which is the point. Say it in Arabic '
   'once: الطرف المقابل مؤسسة عندها تفويض ما قريته، وما هو خصم.'],
- ['the mandate', 'التفويض / حدود التفويض',
+ ['the mandate', 'التفويض / حدود التفويض (تفويض العميل)',
   'حدود التفويض carries the sense better than التفويض alone. The sentence to give in Arabic: '
   'التفويض يحمي الموظف قبل ما يحمي المصرف.'],
  ['the concession', 'التنازل',

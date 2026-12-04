@@ -52,7 +52,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 
 | English | العربية | What it means |
 | --- | --- | --- |
-| **the obligation** | الإلزام / الواجب | what a rule requires somebody to do, with no choice about it |
+| **the obligation** | الالتزام / الواجب | what a rule requires somebody to do, with no choice about it |
 | **the prohibition** | المنع / الحظر | what a rule forbids, so that doing it is a breach however good the reason |
 | **the permission** | الإجازة / السماح | what a rule allows, which nobody is obliged to use |
 | **the discretion** | السلطة التقديرية | a power to decide, given to a named person, who must be able to say why they decided as they did |
@@ -77,7 +77,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | **the payment message** | رسالة الحوالة / الرسالة السويفتية | the instruction one bank sends another to move money, carrying everything the receiving bank needs to act on it |
 | **the tag** | الحقل / الخانة في الرسالة | the named or numbered part of a message that carries one particular kind of information |
 | **the ordering customer** | العميل الآمر / المُحوِّل | the person or company whose money is being sent, named with an address |
-| **the beneficiary bank** | بنك المستفيد | the bank that holds the account of the person being paid |
+| **the beneficiary bank** | مصرف المستفيد | the bank that holds the account of the person being paid |
 | **the remittance information** | بيانات/غرض الحوالة | the part of the message that says what the payment is for |
 | **the charge option** | طريقة احتساب العمولة / من يتحمّل العمولة | which of the two parties pays the banks along the way, chosen when the payment is sent |
 | **to repair** | التصحيح اليدوي / إصلاح الرسالة | to correct or complete a message by hand so that it can be processed after all |
@@ -86,7 +86,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 - **the payment message** — Staff say سويفت for the system and الرسالة for the message. Teach the general English term; it covers more than one network.
 - **the tag** — There is no Arabic for tag. Staff say رقم الحقل. Say once that the tag and the field are the same thing under two naming systems.
 - **the ordering customer** — العميل الآمر is the standard banking Arabic and exactly right.
-- **the beneficiary bank** — Standard. The pair to drill is المستفيد against بنك المستفيد, because learners drop the bank.
+- **the beneficiary bank** — Standard. The pair to drill is المستفيد against مصرف المستفيد, because learners drop the bank.
 - **the remittance information** — Staff say غرض الحوالة. Note that in English the term covers the free-text details and not only the purpose.
 - **the charge option** — No single term. Teach the English, gloss it as مين يتحمّل العمولة, and write the three options on the board.
 - **to repair** — التصحيح اليدوي is the right gloss and carries the cost: a person, by hand, out of a queue.
@@ -98,11 +98,11 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | --- | --- | --- |
 | **the documentary credit** | الاعتماد المستندي | a written promise by a bank to pay a seller against documents, not against goods |
 | **the applicant** | طالب الاعتماد / الآمر | the buyer, who asks his own bank to issue the credit and who owes that bank the money |
-| **the issuing bank** | البنك المُصدِر / بنك الإصدار | the buyer’s bank, which makes the promise and is bound by it whatever the buyer later says |
-| **the advising bank** | البنك المُبلِّغ | a bank in the seller’s country that passes the credit on and confirms that it is genuine |
+| **the issuing bank** | المصرف المُصدِر | the buyer’s bank, which makes the promise and is bound by it whatever the buyer later says |
+| **the advising bank** | المصرف المُبلِّغ | a bank in the seller’s country that passes the credit on and confirms that it is genuine |
 | **the presentation** | التقديم / تقديم المستندات | the act of delivering the documents to the bank, and the set of documents delivered |
-| **the discrepancy** | المخالفة / عدم المطابقة | anything in the documents that does not agree with the credit or with another document |
-| **to honour** | الوفاء بالاعتماد / السداد | to pay, or to accept to pay later, under the terms of the credit |
+| **the discrepancy** | عدم المطابقة | anything in the documents that does not agree with the credit or with another document |
+| **to honour** | الوفاء بالاعتماد | to pay, or to accept to pay later, under the terms of the credit |
 | **the expiry date** | تاريخ انتهاء الصلاحية / تاريخ الانتهاء | the last date on which documents may be presented, after which the promise is simply gone |
 
 - **the documentary credit** — The standard Arabic and completely familiar to anybody in trade finance. Drill the English collocation: to issue, to advise, to amend a credit.
@@ -229,7 +229,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | English | العربية | Unit |
 | --- | --- | --- |
 | to account for | يشكّل / يفسّر جزءاً من | 10 |
-| the advising bank | البنك المُبلِّغ | 5 |
+| the advising bank | المصرف المُبلِّغ | 5 |
 | the aggregate | الإجمالي / المجموع الكلي | 10 |
 | the applicant | طالب الاعتماد / الآمر | 5 |
 | to apply to | ينطبق على / يسري على | 3 |
@@ -239,7 +239,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | to be driven by | مدفوع بـ / ناتج بشكل رئيسي عن | 10 |
 | to be entitled to | يحق له / من حقه | 3 |
 | the benchmark | المعيار المرجعي / المؤشر المرجعي | 10 |
-| the beneficiary bank | بنك المستفيد | 4 |
+| the beneficiary bank | مصرف المستفيد | 4 |
 | the breakdown | التفصيل / التوزيع التفصيلي | 10 |
 | the caveat | التحفّظ / الملاحظة التحذيرية | 9 |
 | the charge option | طريقة احتساب العمولة / من يتحمّل العمولة | 4 |
@@ -252,7 +252,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the contributory factor | العامل المساهم / العامل المساعد | 6 |
 | the corrective action | الإجراء التصحيحي | 6 |
 | credit risk | مخاطر الائتمان / مخاطر التسليف | 1 |
-| the discrepancy | المخالفة / عدم المطابقة | 5 |
+| the discrepancy | عدم المطابقة | 5 |
 | the discretion | السلطة التقديرية | 3 |
 | the documentary credit | الاعتماد المستندي | 5 |
 | the estimate | التقدير | 9 |
@@ -263,17 +263,17 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the file note | مذكرة الملف / المذكرة الداخلية | 6 |
 | the finding | الملاحظة / ملاحظة التدقيق | 8 |
 | guidance | الإرشادات / التوجيهات التفسيرية | 2 |
-| to honour | الوفاء بالاعتماد / السداد | 5 |
+| to honour | الوفاء بالاعتماد | 5 |
 | to indicate | يشير إلى / يدل على | 9 |
 | to issue | يصدر / إصدار | 2 |
-| the issuing bank | البنك المُصدِر / بنك الإصدار | 5 |
+| the issuing bank | المصرف المُصدِر | 5 |
 | istisna | استصناع | 7 |
 | the limitation | القيد / حدود الدراسة | 9 |
 | liquidity risk | مخاطر السيولة | 1 |
 | the management response | رد الإدارة | 8 |
 | market risk | مخاطر السوق | 1 |
 | musharaka | مشاركة | 7 |
-| the obligation | الإلزام / الواجب | 3 |
+| the obligation | الالتزام / الواجب | 3 |
 | operational risk | المخاطر التشغيلية | 1 |
 | the ordering customer | العميل الآمر / المُحوِّل | 4 |
 | the outlook | التوقعات / النظرة المستقبلية | 10 |

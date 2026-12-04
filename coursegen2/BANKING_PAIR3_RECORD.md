@@ -193,6 +193,10 @@ relationship in Pair 3. Four are worth a decision before a print run:
 None of these is an error in a book. All four are places where the line should
 say one thing rather than two.
 
+**Resolved.** All four were decided and carried through the teacher files; see
+*Final remediation round* at the end of this record for what each one is now,
+and for the three terms that deliberately keep two glosses.
+
 ---
 
 ## Build history
@@ -265,3 +269,111 @@ advance. And the recurring guests — Araxi Boghossian, Bassel Ayoub, Nour
 Tannous, Rana Khoury — speak in books whose cast page does not introduce them,
 which is what makes them recurring: they are introduced once, in the book where
 they first appear, and are expected to be recognised afterwards.
+
+---
+
+## Final remediation round
+
+The variances recorded in the section above have been resolved rather than left
+for a print decision, and two other inconsistencies the line gate reports as
+notes have been closed with them. Nothing in this round touched a student
+book: every fix lives in a teacher file or in the glossary tool, so the twelve
+student print volumes are the ones already built and verified, and only the
+twelve teacher volumes were re-rendered.
+
+### One Arabic term, one gloss
+
+Eighteen of the twenty-one terms taught in more than one book now carry exactly
+the same Arabic in every book that teaches them. The line glossary marks them
+**·**; nothing carries **· check** any more, and the legend says so.
+
+| Term | Was | Now |
+| --- | --- | --- |
+| the value date | تاريخ الاستحقاق / تاريخ القيمة | تاريخ القيمة |
+| to honour | الوفاء بالاعتماد / السداد / يُنفِّذ الدفع | الوفاء بالاعتماد |
+| the discrepancy | المخالفة / الاختلاف / عدم المطابقة | عدم المطابقة |
+| a waiver | تنازل عن المخالفة | التنازل عن عدم المطابقة |
+| the applicant | طالب الاعتماد (المشتري) / الآمر | طالب الاعتماد / الآمر |
+| to concede | يسلّم بنقطة / يقبل الملاحظة | يسلّم بالنقطة / يعترف بصحة نقطة |
+| the expiry date | تاريخ الانتهاء | تاريخ انتهاء الصلاحية / تاريخ الانتهاء |
+| the identity document | وثيقة الهوية / الهوية | وثيقة الهوية |
+| the obligation | الإلزام / الواجب | الالتزام / الواجب |
+| the ordering customer | العميل الأمر بالتحويل | العميل الآمر / المُحوِّل |
+| the presentation | تقديم المستندات | التقديم / تقديم المستندات |
+| the record | السجل / القيد الإلكتروني | السجل |
+
+*The discrepancy* is the one with a pedagogical gain beyond consistency: with
+عدم المطابقة as the headline gloss, *to comply* (يُطابق) and *the discrepancy*
+share a root in Arabic exactly as they are a pair in English, and the teacher's
+note in both books still contrasts it with المخالفة, which sounds like an
+offence and is not one.
+
+### House style: مصرف, except in speech
+
+بنك and مصرف were both in use. Terminology is now مصرف throughout — المصرف
+المراسل, المصرف الوسيط, المصرف المُصدِر, المصرف المُبلِّغ, المصرف المجيب,
+مصرف المستفيد, النظام المصرفي الأساسي — and the glossaries, headwords and
+teaching notes follow it. The colloquial prompts a teacher says out loud keep
+بنك, because that is the word a Syrian teacher and class actually use in the
+room: *المشكلة بالبنك ولا بالأداة؟* is not improved by being corrected into
+written Arabic. The distinction is deliberate: written terminology in one
+register, spoken prompts in another.
+
+### Three terms that keep two glosses
+
+Three English headwords do two different jobs in banking, and each book glosses
+the job it teaches. These carry **· two senses** in the line glossary, and each
+gloss now names its sense in brackets so the divergence reads as the point
+rather than as an oversight.
+
+| Term | In one book | In the other |
+| --- | --- | --- |
+| the mandate | التفويض / حدود التفويض (تفويض العميل) — B2.2 u2 | الولاية القانونية (ولاية المصرف المركزي) — C1.1 u1 |
+| the statement | كشف الحساب — A2.2 u9, B1.1 u3 | البيان (بمعنى التصريح، لا كشف الحساب) — B2.2 u7 |
+| the withdrawal | السحب (سحب نقدي) — A2.2 u3 | إنهاء العلاقة (سحب الخدمة من مصرف مراسل) — C1.1 u3 |
+
+### Even support across every book
+
+A teacher's book that models fifteen answers in one unit and eleven in the next
+tells the teacher, wrongly, that the thin unit needs less help. Three books
+were uneven and are now flat:
+
+| Book | Was | Now |
+| --- | --- | --- |
+| bank A2.2 | 4 units at 10, 6 at 11 worked answers | 11 in all ten |
+| bank B1.2 | 11, 12, 14 and 15 across the book | 15 in all ten |
+| bankst B2.1 | 14, 15 and 16 across the book | 16 in all ten |
+| bank A2.2 | pronunciation notes 9 to 12 | 12 in all ten |
+
+Twenty-five worked answers and sixteen pronunciation notes were written for
+this, not padded: the answers model the speaking turns, the written documents
+and the fluency runs that had no model, and the pronunciation notes take the
+receptive items a Syrian learner mispronounces predictably — EN-trunce not
+en-TRANCE, KOL-eeg not kol-LEEG, uh-RIJ-in-ul, di-nom-i-NAY-shun,
+aw-thuh-ry-ZAY-shun, ri-SIP-ee-unt.
+
+### Notes checked and left as they are
+
+Thirty-one notes remain, and each is the gate asking a human to look rather
+than reporting a defect.
+
+- **Four case-routing notes** (bank A2.2 u3 c1 and u9 c3, bankst B2.1 u7 c2,
+  bankst C1.1 u1 c3). Each was read. In all four the doubt is resolved where it
+  arises — a bundle counted at the window, a statement read out at the counter,
+  the ownership of a minute settled by its author, a question of mandate routed
+  to the institution that holds it — and in all four the teacher's case notes
+  carry the routing. Adding an escalation sentence would teach a counter clerk
+  to refer a thirty-second job upwards.
+- **Recurring guests not on a cast page.** The cast page of each book
+  introduces that book's staff. Customers and guests from other books are drawn
+  from their own look and are not re-introduced, which is what makes them
+  recurring; the gate's own tiering treats this as a note and reserves its
+  warning for a named person who appears in three or more units with no look at
+  all. There is none in the line.
+- **One-off guests drawn with the default appearance** (five in bank B1.2, one
+  or two units each). By design: a guest who appears once is a figure at a
+  counter, not a member of the cast.
+- **Sentence-band notes.** One per book, reporting the measured mean sentence
+  length against the band for the seat. All six are inside their bands.
+- **Four evasion-language warnings.** Unchanged and explained above: all four
+  sit in passages that argue against the thing they name.

@@ -101,7 +101,7 @@ glossary=[
   'يحطّ بالحساب',
   'Syrians say يحطّ in speech. The formal verb is '
   'يودع.'],
- ['the withdrawal', 'السحب',
+ ['the withdrawal', 'السحب (سحب نقدي)',
   'Money taken out. The English noun is long and learners avoid it; '
   'drill it.'],
  ['to withdraw', 'يسحب',
@@ -246,6 +246,10 @@ pronunciation=[
   'audible.'),
  ('How much would you like?',
   'how-MUCH-wud-joo-like. The would you runs together as wud-joo.'),
+ ('the coin',
+  'koyn — one beat. Not ko-in. The diphthong is one movement of the mouth, from o towards ee.'),
+ ('the denomination',
+  'di-nom-i-NAY-shun. Five beats, stress the fourth. Say it slowly once, then at speed; the first beat is almost nothing.'),
 ],
 figures=[
  ('FIG 3.1 money in, money out',

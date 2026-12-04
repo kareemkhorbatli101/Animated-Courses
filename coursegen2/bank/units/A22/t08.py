@@ -220,6 +220,12 @@ sample_answers=[
   'DO NOT ASK FOR YOUR PIN. / 3 LOOK AT THE HISTORY, NOT AT A '
   'MESSAGE. / 4 ASK US TO READ THE SCREEN OUT LOUD IF IT IS SMALL.',
   None),
+ ('8.2  Four lines for the sender',
+  '1 TELL HIM THE NUMBER YOU GAVE HIM, DIGIT BY DIGIT, AND ASK HIM TO READ IT BACK. / 2 ASK '
+  'HIM FOR THE SIX FIGURES ON HIS CONFIRMATION AND THE TIME ON IT. / 3 ASK HIM WHICH WALLET '
+  'HE SENT IT FROM. / 4 TELL HIM NOT TO SEND IT AGAIN TODAY. Four lines, four imperatives, '
+  'and the fourth is the one learners leave out: a customer who is frightened asks the sender '
+  'to send it twice, and then there are two payments to find instead of one.', None),
  ('9.1  The telephone held out across the counter',
   'Keep your hands where they are and start narrating. If he insists, '
   'say the rule plainly: we are not allowed to hold a customer’s '
@@ -272,6 +278,10 @@ pronunciation=[
  ('I cannot see it or write it',
   'eye-KAN-not-SEE-it-or-RITE-it. Three stresses. Say it flat, not '
   'apologetically.'),
+ ('the recipient',
+  'ri-SIP-ee-unt. Four beats, stress the second. The c is an s sound; there is no k anywhere in it.'),
+ ('the reversal',
+  'ri-VER-sul. Three beats, stress the middle. The s is a z sound, and the word ends in a swallowed -sul, not -sal.'),
 ],
 figures=[
  ('FIG 8.1 the counter, the telephone, the two hands',

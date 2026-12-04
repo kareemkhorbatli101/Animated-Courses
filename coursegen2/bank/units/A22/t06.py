@@ -208,6 +208,14 @@ sample_answers=[
   'ahead at this hour. / 3 About fifteen minutes, and I will say if it '
   'is longer. / 4 Your number is called twice, and the display holds '
   'it.', None),
+ ('8.2  The announcement, written out',
+  'GOOD MORNING. THE SECOND COUNTER IS CLOSED THIS MORNING, SO WE ARE THREE TODAY AND NOT '
+  'FOUR. / THERE ARE ELEVEN PEOPLE AHEAD OF THE LAST NUMBER ON THE DISPLAY. / THAT IS ABOUT '
+  'FORTY MINUTES FROM NOW, AND I WILL SAY IT AGAIN AT TEN O’CLOCK. / IF YOU ARE HERE ONLY TO '
+  'PAY A BILL, THE MACHINE BY THE DOOR TAKES BILLS AND THERE IS NOBODY AT IT. A number in '
+  'every sentence, the word soon in none of them, a time when the hall will hear again, and '
+  'a last sentence that takes people out of the queue altogether. Four sentences said once '
+  'from the middle of the floor do the work of thirty conversations at the window.', None),
  ('9.1  The slow morning nobody announced',
   'Announce it before anybody asks: one window, the system is slow, '
   'about twenty minutes, and I will say again in ten. Four sentences, '
@@ -257,6 +265,12 @@ pronunciation=[
            'swallowed.'),
  ('There are four ahead of you',
   'thair-uh-FORE-uh-hed-uh-yoo. One long block; drill it as a chant.'),
+ ('the appointment',
+  'uh-POYNT-munt. Three beats, stress the middle. The first beat is a breath, not an a.'),
+ ('the priority line',
+  'pry-OR-i-tee LINE. Four beats then one, stress on OR. Learners say pree-or-i-TEE; the stress is early.'),
+ ('pay day',
+  'PAY DAY. Two equal stresses, a tiny gap between them. Said as one word it sounds like a name and the hall does not hear it.'),
 ],
 figures=[
  ('FIG 6.1 the hall, the ticket, the display',

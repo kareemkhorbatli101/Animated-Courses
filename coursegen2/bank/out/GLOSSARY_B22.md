@@ -9,7 +9,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | English | العربية | What it means |
 | --- | --- | --- |
 | **the questionnaire** | الاستبيان / استمارة أسئلة المصرف المراسل | a standard set of written questions a bank sends to another bank before it will deal with it, or to keep dealing with it |
-| **the respondent bank** | البنك المجيب / البنك المستجيب | the bank that answers the questionnaire, because it holds an account with the bank asking |
+| **the respondent bank** | المصرف المجيب / المصرف المستجيب | the bank that answers the questionnaire, because it holds an account with the bank asking |
 | **the ownership structure** | هيكل الملكية | who owns the bank, who owns those owners, and up to the last named person or state body |
 | **the operating licence** | ترخيص مزاولة العمل المصرفي / رخصة العمل | the permission from the central bank or supervisor that lets a bank do business at all |
 | **the attestation** | الإقرار / الإقرار الموقّع | a signed statement that what has been answered is true, made on behalf of the institution |
@@ -18,7 +18,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | **the undertaking** | التعهّد | a promise about future conduct, given in writing by the institution |
 
 - **the questionnaire** — الاستبيان is the standard word. Give the teaching sentence in Arabic too: مقابلة مكتوبة مع حدا رح يقرأ جوابك وما رح يشوفك أبداً.
-- **the respondent bank** — البنك المجيب is the term used in correspondent documentation. Say which side they are on in Arabic once: نحنا المجيب، والحساب يلي منحتاجه بإيدهم.
+- **the respondent bank** — المصرف المجيب is the term used in correspondent documentation. Say which side they are on in Arabic once: نحنا المجيب، والحساب يلي منحتاجه بإيدهم.
 - **the ownership structure** — Exact and familiar from company law. The rule in Arabic as well: الهيكل لازم يوصل لشخص مسمّى أو جهة حكومية، والصندوق يلي يوقف عند شركة ما هو جواب.
 - **the operating licence** — Both are used; ترخيص is what appears on the document itself. Add the English collocation: to hold a licence, to be licensed by, the licence is at annex 1.
 - **the attestation** — الإقرار is exact. Drill the English verb: to sign an attestation, never to sign on an attestation. The Arabic preposition will pull them towards on.
@@ -31,7 +31,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | English | العربية | What it means |
 | --- | --- | --- |
 | **the counterparty** | الطرف المقابل / الطرف الآخر | the institution on the other side of a transaction or a negotiation |
-| **the mandate** | التفويض / حدود التفويض | the written limits of what an officer may agree to on behalf of the bank |
+| **the mandate** | التفويض / حدود التفويض (تفويض العميل) | the written limits of what an officer may agree to on behalf of the bank |
 | **the concession** | التنازل | something you give up in order to be given something else |
 | **the fallback** | الموقف البديل / خط التراجع | the position you move to if your first position is refused |
 | **the term sheet** | ورقة الشروط / كشف الشروط الأساسية | a short document setting out the main terms agreed, before the full contract is drafted |
@@ -102,7 +102,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | **the remediation plan** | خطة المعالجة / خطة التصحيح | the list of actions the bank will take to fix what was found, each with an owner and a date |
 | **the action owner** | المسؤول عن الإجراء / صاحب الإجراء | the one named person accountable for an action being done |
 | **the target date** | التاريخ المستهدف | the day by which an action is to be completed, as agreed in the plan |
-| **to concede** | يقبل الملاحظة / يسلّم بالنقطة | to accept a point that is against you, deliberately and in one sentence |
+| **to concede** | يسلّم بالنقطة / يعترف بصحة نقطة | to accept a point that is against you, deliberately and in one sentence |
 | **the closure** | الإغلاق / إغلاق الملاحظة | the formal ending of an action or a finding, on evidence that it has been done |
 
 - **the inspection** — التفتيش is the word used for a supervisory visit. Say the distinction in Arabic: التفتيش يفحص شو المصرف يعمل، ما شو مكتوب بالدليل.
@@ -140,7 +140,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 
 | English | العربية | What it means |
 | --- | --- | --- |
-| **the statement** | البيان | the bank’s own account of what happened, issued in its name and quotable in full |
+| **the statement** | البيان (بمعنى التصريح، لا كشف الحساب) | the bank’s own account of what happened, issued in its name and quotable in full |
 | **the holding line** | الموقف المؤقت / الجملة المؤقتة | the short, true thing the bank says while it still does not know enough to say more |
 | **the apology** | الاعتذار | a plain expression of regret for what the bank did, made once and not repeated in every paragraph |
 | **the redress** | رد الحق / التعويض وتصحيح السجل | putting the customer back where they would have been, with the money and the record corrected |
@@ -245,7 +245,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the committee | اللجنة | 3 |
 | the competence check | اختبار الكفاءة العملية | 9 |
 | the completion test | اختبار الإنجاز | 8 |
-| to concede | يقبل الملاحظة / يسلّم بالنقطة | 5 |
+| to concede | يسلّم بالنقطة / يعترف بصحة نقطة | 5 |
 | the concession | التنازل | 2 |
 | to correct the record | تصحيح ما أُعلن / تصحيح الرقم المعلن | 7 |
 | the counter-argument | الحجة المقابلة | 10 |
@@ -270,7 +270,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the intraday limit | الحد خلال اليوم / السقف اللحظي | 4 |
 | the job aid | بطاقة العمل / البطاقة الإرشادية | 9 |
 | the lessons learned | الدروس المستفادة | 7 |
-| the mandate | التفويض / حدود التفويض | 2 |
+| the mandate | التفويض / حدود التفويض (تفويض العميل) | 2 |
 | the maturity ladder | سلّم الاستحقاقات | 4 |
 | the milestone | المحطة الزمنية / المرحلة الرئيسية | 6 |
 | the minute | محضر الجلسة / نص القرار في المحضر | 3 |
@@ -293,13 +293,13 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the remediation plan | خطة المعالجة / خطة التصحيح | 5 |
 | the resolution | نص القرار / القرار بصيغته | 3 |
 | the resourcing | الموارد المخصصة | 6 |
-| the respondent bank | البنك المجيب / البنك المستجيب | 1 |
+| the respondent bank | المصرف المجيب / المصرف المستجيب | 1 |
 | to roll forward | ترحيل إلى فترة لاحقة | 8 |
 | the scope note | مذكرة النطاق / نطاق الفحص | 5 |
 | to second | يؤيّد الاقتراح رسمياً | 3 |
 | the spokesperson | الناطق الرسمي | 7 |
 | to square a position | تصفير المركز / إغلاق المركز | 4 |
-| the statement | البيان | 7 |
+| the statement | البيان (بمعنى التصريح، لا كشف الحساب) | 7 |
 | to table | يطرح رسمياً / يقدّم على الطاولة | 2 |
 | the target date | التاريخ المستهدف | 5 |
 | the term sheet | ورقة الشروط / كشف الشروط الأساسية | 2 |

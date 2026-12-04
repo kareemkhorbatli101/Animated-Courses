@@ -26,6 +26,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BOOKS = [('bank', 'A22'), ('bankst', 'B11'),
          ('bank', 'B12'), ('bankst', 'B21'),
          ('bank', 'B22'), ('bankst', 'C11')]
+
+# The three English headwords that do two different jobs across the line. Each book
+# glosses the job it teaches and names that sense in brackets, so the divergence is
+# the point rather than an inconsistency: a customer's mandate against a central
+# bank's legal mandate, a bank statement against a statement in the sense of an
+# assertion, and a cash withdrawal against the withdrawal of a correspondent service.
+TWO_SENSES = {'the mandate', 'the statement', 'the withdrawal'}
 PRETTY = {'bank': 'Banking Professionals', 'bankst': 'Banking Students'}
 
 
@@ -134,8 +141,12 @@ def main():
     if len(want) == len(BOOKS) and line:
         L = ['# English for Syrian Banking Professionals — the line glossary', '',
              'Every core term taught in the six books, A–Z, with its Arabic and the book and '
-             'unit that teach it. A term glossed in two books is marked, so that the Arabic '
-             'can be held consistent across the line.', '']
+             'unit that teach it. A term taught in more than one book carries **·**: its '
+             'Arabic is the same in every book that teaches it. Three terms carry '
+             '**· two senses**, because the English word does two jobs in banking and each '
+             'book glosses the job it teaches; each of those glosses names its sense in '
+             'brackets. Nothing should carry **· check**: that mark means two books gloss one '
+             'term differently without saying why, and it is a defect to fix, not a note.', '']
         L.append('| English | العربية | Taught in |')
         L.append('| --- | --- | --- |')
         dup = 0
@@ -146,7 +157,12 @@ def main():
             mark = ''
             if len(es) > 1:
                 dup += 1
-                mark = ' **·**' if len(ar) < 2 else ' **· check**'
+                if len(ar) < 2:
+                    mark = ' **·**'
+                elif k in TWO_SENSES:
+                    mark = ' **· two senses**'
+                else:
+                    mark = ' **· check**'
             L.append('| %s%s | %s | %s |'
                      % (es[0]['term'], mark, ' / '.join(ar) or '—', where))
         L.append('')

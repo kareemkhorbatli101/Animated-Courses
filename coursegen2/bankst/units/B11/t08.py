@@ -95,13 +95,13 @@ procedure=[
    'belongs at the end of the next lesson.']),
 ],
 glossary=[
- ['the core system', 'النظام البنكي الأساسي / الكور',
+ ['the core system', 'النظام المصرفي الأساسي / الكور',
   'Branch staff in Syria often say الكور in English letters. Teach the full English phrase and note '
   'that nothing exists for the bank until it is in there.'],
  ['the field', 'الحقل / الخانة',
   'خانة is what staff say about a form. Note that the English field is also what the system calls '
   'it on screen.'],
- ['the record', 'السجل / القيد الإلكتروني',
+ ['the record', 'السجل',
   'السجل is the set of fields for one thing. Keep it distinct from the field, which learners merge '
   'with it.'],
  ['the login', 'اسم المستخدم / الدخول',

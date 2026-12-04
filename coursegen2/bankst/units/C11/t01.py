@@ -232,7 +232,7 @@ procedure=[
    'have already met it.']),
 ],
 glossary=[
- ['the mandate', 'الولاية القانونية / مهام المصرف المركزي',
+ ['the mandate', 'الولاية القانونية (ولاية المصرف المركزي)',
   'الولاية القانونية هي الصيغة الدقيقة، و«مهام المصرف» هي الصيغة الشائعة في الصحافة. The teaching '
   'sentence in Arabic too: الولاية تنقرا مرتين — مرة لشو مطلوب منه، ومرة لشو ما ذكرته. The second '
   'reading is where the limits are, and students will not do it unless told.'],

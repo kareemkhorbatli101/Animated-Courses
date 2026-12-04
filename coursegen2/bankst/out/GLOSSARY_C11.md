@@ -8,7 +8,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 
 | English | العربية | What it means |
 | --- | --- | --- |
-| **the mandate** | الولاية القانونية / مهام المصرف المركزي | the goals a central bank is required by law to pursue, and the boundary of what it may do in pursuing them |
+| **the mandate** | الولاية القانونية (ولاية المصرف المركزي) | the goals a central bank is required by law to pursue, and the boundary of what it may do in pursuing them |
 | **monetary policy** | السياسة النقدية | the use of instruments under the control of the central bank to influence money, credit and prices in an economy |
 | **the reserve requirement** | نسبة الاحتياطي الإلزامي | the proportion of deposits a commercial bank must hold with the central bank and may not lend |
 | **the lender of last resort** | مُقرض الملاذ الأخير | the role of a central bank in lending to a solvent bank that cannot borrow anywhere else |
@@ -56,7 +56,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | **the correspondent relationship** | علاقة المصرف المراسل | an arrangement under which one bank holds an account for another and makes and receives payments on its behalf in a currency or a country where it has no presence of its own |
 | **the compliance cost** | كلفة الامتثال / كلفة الالتزام | the money and the staff time a bank must spend in order to satisfy itself and its supervisor about who its customers are and what their payments are for |
 | **the risk-reward calculation** | حساب المخاطر مقابل العائد | the comparison a bank makes between what a relationship earns and what holding it might cost in work, in capital and in the attention of a supervisor |
-| **the withdrawal** | إنهاء العلاقة / سحب الخدمة | the ending of a correspondent relationship by the bank that was providing it, usually on notice, usually without a reason stated in writing |
+| **the withdrawal** | إنهاء العلاقة (سحب الخدمة من مصرف مراسل) | the ending of a correspondent relationship by the bank that was providing it, usually on notice, usually without a reason stated in writing |
 | **the last mile** | الميل الأخير | the final link in a payment route, from a bank with international reach to the local institution where the money has to arrive |
 | **the alternative channel** | القناة البديلة | whatever route the traffic takes when the banking route is unavailable, which is not chosen for its merits but is the only thing left |
 | **to be cut off** | أن يُقطع عن شبكة المدفوعات | to be left without any correspondent relationship at all, so that a bank can take deposits and lend but cannot make or receive a single payment across a border |
@@ -191,7 +191,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | **the rebuttal** | الرد / دفع الاعتراض | the reason a counter-claim, although it has force, does not defeat the claim |
 | **the qualifier** | القيد / المحدّد | the words that narrow a claim to the scope its evidence can carry, such as a place, a period, a subset or a degree of confidence |
 | **the fallacy** | المغالطة | a pattern of reasoning that looks valid and is not, whether or not the person using it knows |
-| **to concede** | يسلّم بنقطة / يعترف بصحة نقطة | to accept that a particular point against you is right, while continuing to hold the claim it does not defeat |
+| **to concede** | يسلّم بالنقطة / يعترف بصحة نقطة | to accept that a particular point against you is right, while continuing to hold the claim it does not defeat |
 
 - **the claim** — In argumentation Arabic الادّعاء is the term; الدعوى is used in logic and law. The test in Arabic too: جملة وحدة، ممكن إثبات إنها غلط — وإذا ما ممكن تكون غلط، فهي مو ادّعاء، هي وصف لشو شاعر بالموضوع. Note the English: to make, to state, to defend, to withdraw a claim.
 - **the warrant** — There is no settled Arabic term and المبرّر الرابط is the clearest; some writers use الضمانة as a literal rendering of Toulmin. Teach it by the example in Arabic: الدليل إنه المؤونات زادت؛ والمبرّر الرابط إنه المؤونات المُبلّغة تتحرّك مع الخسائر الحقيقية — وهاد المبرّر ممكن يُهاجَم.
@@ -241,7 +241,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the clearing house | غرفة المقاصة | 7 |
 | the comparability | قابلية المقارنة | 8 |
 | the compliance cost | كلفة الامتثال / كلفة الالتزام | 3 |
-| to concede | يسلّم بنقطة / يعترف بصحة نقطة | 9 |
+| to concede | يسلّم بالنقطة / يعترف بصحة نقطة | 9 |
 | the correspondent relationship | علاقة المصرف المراسل | 3 |
 | the counter-claim | الادّعاء المضاد | 9 |
 | the coverage | التغطية | 8 |
@@ -269,7 +269,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the lender of last resort | مُقرض الملاذ الأخير | 1 |
 | the leverage ratio | نسبة الرفع المالي | 5 |
 | loss absorption | استيعاب الخسارة / امتصاص الخسائر | 5 |
-| the mandate | الولاية القانونية / مهام المصرف المركزي | 1 |
+| the mandate | الولاية القانونية (ولاية المصرف المركزي) | 1 |
 | the material omission | الإغفال الجوهري | 8 |
 | the methodology note | إيضاح المنهجية / ملاحظة المنهجية | 8 |
 | monetary policy | السياسة النقدية | 1 |
@@ -307,7 +307,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the unbanked | غير المتعاملين مع المصارف | 7 |
 | the unintended consequence | النتيجة غير المقصودة | 10 |
 | the warrant | المبرّر الرابط / الأساس الضمني | 9 |
-| the withdrawal | إنهاء العلاقة / سحب الخدمة | 3 |
+| the withdrawal | إنهاء العلاقة (سحب الخدمة من مصرف مراسل) | 3 |
 
 ## Recognised, not produced: the receptive items
 

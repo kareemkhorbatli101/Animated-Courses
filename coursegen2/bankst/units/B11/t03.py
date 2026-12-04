@@ -112,7 +112,7 @@ glossary=[
  ['the reference', 'الرقم المرجعي / المرجع',
   'Branch staff often say just المرجع. This is the term the unit wants them to reach for first, so '
   'drill it beyond the point of comfort.'],
- ['the value date', 'تاريخ الاستحقاق / تاريخ القيمة',
+ ['the value date', 'تاريخ القيمة',
   'تاريخ القيمة is the precise translation and many staff use تاريخ الاستحقاق loosely. Say the '
   'distinction out loud: when we wrote it down, and when it counts.'],
 ],

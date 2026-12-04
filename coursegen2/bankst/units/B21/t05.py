@@ -140,17 +140,17 @@ glossary=[
  ['the applicant', 'طالب الاعتماد / الآمر',
   'طالب الاعتماد is exact. The pair to drill is طالب against مستفيد, which learners swap under '
   'pressure.'],
- ['the issuing bank', 'البنك المُصدِر / بنك الإصدار',
+ ['the issuing bank', 'المصرف المُصدِر',
   'Standard. Say once that its promise is its own and survives the buyer changing his mind.'],
- ['the advising bank', 'البنك المُبلِّغ',
+ ['the advising bank', 'المصرف المُبلِّغ',
   'المُبلِّغ carries exactly the right sense: it tells, and it does not promise to pay.'],
  ['the presentation', 'التقديم / تقديم المستندات',
   'Two meanings in English, both needed: the act and the set of documents. Say both in Arabic '
   'too.'],
- ['the discrepancy', 'المخالفة / عدم المطابقة',
+ ['the discrepancy', 'عدم المطابقة',
   'عدم المطابقة is the better gloss because it carries the comparison. المخالفة sounds like '
   'wrongdoing, which is precisely the wrong idea.'],
- ['to honour', 'الوفاء بالاعتماد / السداد',
+ ['to honour', 'الوفاء بالاعتماد',
   'Note the British spelling and the bank sense: to pay, or to accept to pay later, under the '
   'terms.'],
  ['the expiry date', 'تاريخ انتهاء الصلاحية / تاريخ الانتهاء',
@@ -247,6 +247,14 @@ sample_answers=[
   'April; the invoice describes the goods as cotton yarn and the credit requires combed cotton '
   'yarn. We hold the documents at your disposal pending your instructions. This notice is given on '
   '17 April. Four elements and nothing else; a fifth sentence of explanation loses the line.', None),
+ ('10.4  nouns outwards, clauses inwards',
+  'Outwards, to the beneficiary: the examination disclosed a discrepancy, in that the '
+  'presentation was made after the expiry of the credit, and the documents are held at your '
+  'disposal. Inwards, in the report to your own head of department: we examined the '
+  'documents on 14 March, eight days after they reached us, and nobody read the expiry date '
+  'until the second reading. One event, twice. The mark is lost by the student who writes '
+  'the inward report in nouns, because a decision was taken names nobody who can be asked '
+  'why.', None),
  ('Marking line for writing 8.1',
   'Refusal stated, every discrepancy listed, the documents’ position stated, the date given. A '
   'notice missing one of the four loses the whole line, and a discrepancy left out is given '

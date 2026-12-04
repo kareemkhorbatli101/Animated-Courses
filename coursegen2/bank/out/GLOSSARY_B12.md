@@ -15,7 +15,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | **the authorised signatory** | المفوّض بالتوقيع | the person entitled to give the bank instructions on an account |
 | **the declaration** | الإقرار | a statement the customer signs, in their own words |
 | **the certified copy** | نسخة مصدّقة | a copy that somebody official has confirmed matches the original |
-| **the expiry date** | تاريخ الانتهاء | the date after which a document no longer proves anything |
+| **the expiry date** | تاريخ انتهاء الصلاحية / تاريخ الانتهاء | the date after which a document no longer proves anything |
 
 - **the file** — Everything the bank holds about one customer, in one place. Not the folder — the contents, and what they let the bank do.
 - **the checklist** — The written list of what a complete file must contain. Work down it in front of the customer; afterwards is too late.
@@ -53,10 +53,10 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | English | العربية | What it means |
 | --- | --- | --- |
 | **the beneficiary** | المستفيد | the person the money is being sent to |
-| **the ordering customer** | العميل الأمر بالتحويل | the customer who asks the bank to send the money |
-| **the correspondent bank** | البنك المراسل | a bank abroad that holds an account for your bank |
-| **the intermediary bank** | البنك الوسيط | a third bank that stands between two banks that have no account with each other |
-| **the value date** | تاريخ الاستحقاق | the date on which the money counts as having moved |
+| **the ordering customer** | العميل الآمر / المُحوِّل | the customer who asks the bank to send the money |
+| **the correspondent bank** | المصرف المراسل | a bank abroad that holds an account for your bank |
+| **the intermediary bank** | المصرف الوسيط | a third bank that stands between two banks that have no account with each other |
+| **the value date** | تاريخ القيمة | the date on which the money counts as having moved |
 | **the payment reference** | رقم الحوالة المرجعي | the number by which one payment can be found again anywhere |
 | **to credit** | يقيد لصالح / يضيف | to put money into an account |
 | **to debit** | يقيد على / يخصم | to take money out of an account |
@@ -119,13 +119,13 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | English | العربية | What it means |
 | --- | --- | --- |
 | **the documentary credit** | الاعتماد المستندي | a bank’s promise to pay a seller against documents that match exactly what the credit says |
-| **the applicant** | طالب الاعتماد (المشتري) | the buyer, who asks his bank to issue the credit |
+| **the applicant** | طالب الاعتماد / الآمر | the buyer, who asks his bank to issue the credit |
 | **the issuing bank** | المصرف المُصدِر | the buyer’s bank, which makes the promise to pay |
 | **the advising bank** | المصرف المُبلِّغ | the seller’s bank, which tells the seller that the credit has arrived and is genuine |
 | **the shipping documents** | المستندات الشحن | the papers that show the goods were sent as the credit required |
-| **the presentation** | تقديم المستندات | the moment the seller hands the documents in to a bank |
-| **to honour** | يُنفِّذ الدفع | to pay against documents that match the credit |
-| **the discrepancy** | المخالفة / الاختلاف | a difference between a document and what the credit asked for |
+| **the presentation** | التقديم / تقديم المستندات | the moment the seller hands the documents in to a bank |
+| **to honour** | الوفاء بالاعتماد | to pay against documents that match the credit |
+| **the discrepancy** | عدم المطابقة | a difference between a document and what the credit asked for |
 
 - **the documentary credit** — A bank’s promise to pay against papers that match. Teach it by what it replaces: trust between strangers.
 - **the applicant** — The buyer. Our customer, and the only person who may answer a difference.
@@ -134,7 +134,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 - **the shipping documents** — The papers that show the goods went as required. All the bank ever sees.
 - **the presentation** — The moment the papers are handed in. It starts the five banking days.
 - **to honour** — To pay against complying documents. Nobody asks whether the buyer still wants the goods.
-- **the discrepancy** — A difference between a paper and the credit. One word counts.
+- **the discrepancy** — A difference between a paper and the credit. One word counts. عدم المطابقة carries the comparison; المخالفة sounds like an offence, which it is not.
 
 ## Unit 7 · What the Loan File Says
 
@@ -186,7 +186,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | --- | --- | --- |
 | **the concern** | ملاحظة / تحفّظ | something you have noticed that may be wrong and that you cannot settle yourself |
 | **to raise** | يرفع / يطرح | to put a concern in front of somebody, in writing, on a named day |
-| **the obligation** | الالتزام | something you must do, whether you want to or not and whoever asks you not to |
+| **the obligation** | الالتزام / الواجب | something you must do, whether you want to or not and whoever asks you not to |
 | **the escalation** | التحويل إلى مستوى أعلى | passing something up to somebody with more authority, because of what it is |
 | **the authority** | الصلاحية | the right to decide something, given to a named person in writing |
 | **the threshold** | الحد / السقف | the amount or the point at which a different rule starts to apply |
@@ -232,7 +232,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | to advise | يُعلم رسمياً | 5 |
 | the advising bank | المصرف المُبلِّغ | 6 |
 | the amendment | التعديل | 4 |
-| the applicant | طالب الاعتماد (المشتري) | 6 |
+| the applicant | طالب الاعتماد / الآمر | 6 |
 | the arrears | المتأخرات | 7 |
 | to assess | يُقيّم / يدرس | 7 |
 | the attachment | المرفق | 5 |
@@ -244,43 +244,43 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the concern | ملاحظة / تحفّظ | 9 |
 | to confirm | يؤكّد | 4 |
 | the correction | القيد المصحَّح | 8 |
-| the correspondent bank | البنك المراسل | 3 |
+| the correspondent bank | المصرف المراسل | 3 |
 | the covering note | مذكرة الإحالة | 10 |
 | to credit | يقيد لصالح / يضيف | 3 |
 | the credit limit | سقف التسهيلات | 7 |
 | the deadline | الموعد النهائي | 4 |
 | to debit | يقيد على / يخصم | 3 |
 | the declaration | الإقرار | 1 |
-| the discrepancy | المخالفة / الاختلاف | 6 |
+| the discrepancy | عدم المطابقة | 6 |
 | the documentary credit | الاعتماد المستندي | 6 |
 | the entry | القيد | 8 |
 | the error | الخطأ | 8 |
 | the escalation | التحويل إلى مستوى أعلى | 9 |
-| the expiry date | تاريخ الانتهاء | 1 |
+| the expiry date | تاريخ انتهاء الصلاحية / تاريخ الانتهاء | 1 |
 | the file | الملف | 1 |
 | the final check | المراجعة الأخيرة | 10 |
 | to follow up | يتابع | 5 |
 | the handover | تسليم العمل | 10 |
-| to honour | يُنفِّذ الدفع | 6 |
+| to honour | الوفاء بالاعتماد | 6 |
 | the house style | النمط المعتمد في المصرف | 5 |
 | the identity document | وثيقة الهوية | 1 |
 | the incident report | تقرير الحادثة | 8 |
 | the inheritance | الميراث / الإرث | 2 |
 | the instalment | القسط | 7 |
-| the intermediary bank | البنك الوسيط | 3 |
+| the intermediary bank | المصرف الوسيط | 3 |
 | the issuing bank | المصرف المُصدِر | 6 |
 | the loan file | ملف القرض | 7 |
 | the log | سجل الأخطاء | 8 |
 | the near miss | الخطأ الذي أُوقف قبل وقوعه | 8 |
 | the next step | الخطوة التالية | 10 |
 | to notice | يلاحظ | 8 |
-| the obligation | الالتزام | 9 |
-| the ordering customer | العميل الأمر بالتحويل | 3 |
+| the obligation | الالتزام / الواجب | 9 |
+| the ordering customer | العميل الآمر / المُحوِّل | 3 |
 | the original instruction | التعليمات الأصلية | 4 |
 | the outstanding item | البند المعلّق | 10 |
 | to pass on | يمرّر / ينقل السؤال | 4 |
 | the payment reference | رقم الحوالة المرجعي | 3 |
-| the presentation | تقديم المستندات | 6 |
+| the presentation | التقديم / تقديم المستندات | 6 |
 | the proof of address | إطبات العنوان | 1 |
 | the query | الاستعلام | 4 |
 | to raise | يرفع / يطرح | 9 |
@@ -307,7 +307,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the supporting document | المستند المؤيّد | 2 |
 | the threshold | الحد / السقف | 9 |
 | the turnover | حجم الأعمال / الإيرادات | 7 |
-| the value date | تاريخ الاستحقاق | 3 |
+| the value date | تاريخ القيمة | 3 |
 
 ## Recognised, not produced: the receptive items
 

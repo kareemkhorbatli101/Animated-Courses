@@ -212,8 +212,8 @@ glossary=[
  ['the questionnaire', 'الاستبيان / استمارة أسئلة المصرف المراسل',
   'الاستبيان is the standard word. Give the teaching sentence in Arabic too: مقابلة مكتوبة مع '
   'حدا رح يقرأ جوابك وما رح يشوفك أبداً.'],
- ['the respondent bank', 'البنك المجيب / البنك المستجيب',
-  'البنك المجيب is the term used in correspondent documentation. Say which side they are on in '
+ ['the respondent bank', 'المصرف المجيب / المصرف المستجيب',
+  'المصرف المجيب is the term used in correspondent documentation. Say which side they are on in '
   'Arabic once: نحنا المجيب، والحساب يلي منحتاجه بإيدهم.'],
  ['the ownership structure', 'هيكل الملكية',
   'Exact and familiar from company law. The rule in Arabic as well: الهيكل لازم يوصل لشخص مسمّى '

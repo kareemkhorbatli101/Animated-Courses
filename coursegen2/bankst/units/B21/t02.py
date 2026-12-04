@@ -241,6 +241,15 @@ sample_answers=[
   'an account reopened for a former customer is an account opened for this purpose. The bank is '
   'treating a reopened account as covered, which is the stricter reading, pending your reply. We '
   'should be grateful for confirmation of whether paragraph 4 applies to reopened accounts.', None),
+ ('10.4  the answer that cannot be sent',
+  'The branch asks: are we compliant with the March circular? The answer that cannot be sent '
+  'is we are compliant, because nothing in it says who required what, or what would end the '
+  'doubt. The answer that can: the circular was issued by the regulator in March and is '
+  'understood to cover branches as well as head office. The wording appears to permit a '
+  'transition period for accounts opened before January, and a guidance note, which we have '
+  'requested, would settle it. Until it arrives the documents are to be retained for ten '
+  'years in every branch. Three passives, one hedge, and the hedge has a next step attached '
+  'to it.', None),
  ('Marking line for writing 8.1',
   'Four lines, and all four of the date, the scope, the duty and Monday’s change present. A fifth '
   'line loses the line even if it is true.', None),

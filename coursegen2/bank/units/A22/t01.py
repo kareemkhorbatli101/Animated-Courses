@@ -271,6 +271,10 @@ pronunciation=[
   'how-kn-eye-HELP-yuh. Four beats, stress on HELP, can reduced to kn.'),
  ('Welcome to', 'WEL-cum tuh. The to reduces to tuh; drilling it as '
                 'TOO sounds like a tourist guide.'),
+ ('the entrance',
+  'EN-trunce. Stress first, and the second beat is swallowed; en-TRANCE is the verb and means something else entirely.'),
+ ('the colleague',
+  'KOL-eeg. Two beats, stress first. Not kol-LEEG, which is what the French spelling suggests to a reader.'),
 ],
 figures=[
  ('FIG 1.1 the window and its parts',

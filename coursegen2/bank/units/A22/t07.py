@@ -257,6 +257,8 @@ pronunciation=[
   'eye-KAN-not-OH-pn-it-tuh-DAY. Two stresses: KAN and DAY.'),
  ('But I can ...', 'but-eye-KAN. The can is stressed here, which is '
                    'what makes the second half audible.'),
+ ('the authorisation',
+  'aw-thuh-ry-ZAY-shun. Five beats, stress the fourth. The th is the soft one, as in think, and the word is long: say it whole rather than quickly.'),
 ],
 figures=[
  ('FIG 7.1 a no with one half, and a no with two',

@@ -1,6 +1,6 @@
 # English for Syrian Banking Professionals — the line glossary
 
-Every core term taught in the six books, A–Z, with its Arabic and the book and unit that teach it. A term glossed in two books is marked, so that the Arabic can be held consistent across the line.
+Every core term taught in the six books, A–Z, with its Arabic and the book and unit that teach it. A term taught in more than one book carries **·**: its Arabic is the same in every book that teaches it. Three terms carry **· two senses**, because the English word does two jobs in banking and each book glosses the job it teaches; each of those glosses names its sense in brackets. Nothing should carry **· check**: that mark means two books gloss one term differently without saying why, and it is a defect to fix, not a note.
 
 | English | العربية | Taught in |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | to add money | يشحن / يعبّي | A2.2 u8 |
 | the address | العنوان | A2.2 u2 |
 | to advise | يُعلم رسمياً | B1.2 u5 |
-| the advising bank **· check** | البنك المُبلِّغ / المصرف المُبلِّغ | B1.2 u6, B2.1 u5 |
+| the advising bank **·** | المصرف المُبلِّغ | B1.2 u6, B2.1 u5 |
 | the agenda item | بند جدول الأعمال | B2.2 u3 |
 | the agent network | شبكة الوكلاء | C1.1 u7 |
 | the aggregate | الإجمالي / المجموع الكلي | B2.1 u10 |
@@ -25,7 +25,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the annex | المرفق / الملحق | B2.2 u1 |
 | the apology | الاعتذار | B2.2 u7 |
 | the appendix | الملحق | B2.2 u10 |
-| the applicant **· check** | طالب الاعتماد (المشتري) / طالب الاعتماد / الآمر | B1.2 u6, B2.1 u5 |
+| the applicant **·** | طالب الاعتماد / الآمر | B1.2 u6, B2.1 u5 |
 | to apply to | ينطبق على / يسري على | B2.1 u3 |
 | to arise from | ينشأ عن / ناتج عن | B2.1 u6 |
 | the arrears | المتأخرات | B1.2 u7 |
@@ -53,7 +53,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the benchmark | المعيار المرجعي / المؤشر المرجعي | B2.1 u10 |
 | the beneficial owner | المالك المنفعي / المستفيد الحقيقي | B1.1 u7 |
 | the beneficiary | المستفيد | B1.2 u3 |
-| the beneficiary bank | بنك المستفيد | B2.1 u4 |
+| the beneficiary bank | مصرف المستفيد | B2.1 u4 |
 | to borrow | يستقرض / يستدين | B1.1 u1 |
 | a borrower | المقترض / المدين | B1.1 u1 |
 | the branch | الفرع | A2.2 u1 |
@@ -99,7 +99,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the completion test | اختبار الإنجاز | B2.2 u8 |
 | compliance | الالتزام / الرقابة الداخلية | B1.1 u2 |
 | the compliance cost | كلفة الامتثال / كلفة الالتزام | C1.1 u3 |
-| to concede **· check** | يسلّم بنقطة / يعترف بصحة نقطة / يقبل الملاحظة / يسلّم بالنقطة | B2.2 u5, C1.1 u9 |
+| to concede **·** | يسلّم بالنقطة / يعترف بصحة نقطة | B2.2 u5, C1.1 u9 |
 | the concern | ملاحظة / تحفّظ | B1.2 u9 |
 | the concession | التنازل | B2.2 u2 |
 | the condition | الشرط | B2.1 u3 |
@@ -108,11 +108,11 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the consequence | النتيجة / التبعات | B2.1 u6 |
 | the contributory factor | العامل المساهم / العامل المساعد | B2.1 u6 |
 | the conversion | التحويل / الاستبدال | A2.2 u4 |
-| the core system | النظام البنكي الأساسي / الكور | B1.1 u8 |
+| the core system | النظام المصرفي الأساسي / الكور | B1.1 u8 |
 | to correct the record | تصحيح ما أُعلن / تصحيح الرقم المعلن | B2.2 u7 |
 | the correction | القيد المصحَّح | B1.2 u8 |
 | the corrective action | الإجراء التصحيحي | B2.1 u6 |
-| the correspondent bank | البنك المراسل | B1.2 u3 |
+| the correspondent bank | المصرف المراسل | B1.2 u3 |
 | the correspondent relationship | علاقة المصرف المراسل | C1.1 u3 |
 | to count | يعدّ | A2.2 u3 |
 | to count the till | يعدّ الصندوق | A2.2 u10 |
@@ -149,7 +149,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the disbursement | الصرف | B2.2 u8 |
 | to disclose | يُفصح / الإفصاح | B2.2 u1 |
 | the disclosure obligation | واجب الإبلاغ / الالتزام بالإفصاح | C1.1 u4 |
-| the discrepancy **· check** | المخالفة / الاختلاف / المخالفة / عدم المطابقة | B1.2 u6, B2.1 u5 |
+| the discrepancy **·** | عدم المطابقة | B1.2 u6, B2.1 u5 |
 | the discretion | السلطة التقديرية | B2.1 u3 |
 | displaced commercial risk | المخاطر التجارية المنقولة / مخاطر العائد المنقولة | C1.1 u6 |
 | the display | الشاشة / لوحة الأرقام | A2.2 u6 |
@@ -170,7 +170,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the evidence base | قاعدة الأدلة | C1.1 u9 |
 | the exception | الاستثناء | B2.1 u3 |
 | the executive summary | الملخص التنفيذي | B2.2 u10 |
-| the expiry date **· check** | تاريخ الانتهاء / تاريخ انتهاء الصلاحية / تاريخ الانتهاء | B1.2 u1, B2.1 u5 |
+| the expiry date **·** | تاريخ انتهاء الصلاحية / تاريخ الانتهاء | B1.2 u1, B2.1 u5 |
 | the exposure | التعرّض / حجم التعرّض | B2.1 u1 |
 | the fallacy | المغالطة | C1.1 u9 |
 | the fallback | الموقف البديل / خط التراجع | B2.2 u2 |
@@ -198,10 +198,10 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | to help | يساعد | A2.2 u1 |
 | to hold a position | يتمسّك بموقفه / يثبّت على موقفه | B2.2 u2 |
 | the holding line | الموقف المؤقت / الجملة المؤقتة | B2.2 u7 |
-| to honour **· check** | الوفاء بالاعتماد / السداد / يُنفِّذ الدفع | B1.2 u6, B2.1 u5 |
+| to honour **·** | الوفاء بالاعتماد | B1.2 u6, B2.1 u5 |
 | the house style | النمط المعتمد في المصرف | B1.2 u5 |
 | the identity card | الهوية | A2.2 u2 |
-| the identity document **· check** | وثيقة الهوية / وثيقة الهوية / الهوية | B1.1 u7, B1.2 u1 |
+| the identity document **·** | وثيقة الهوية | B1.1 u7, B1.2 u1 |
 | ijara | الإجارة | B1.1 u5 |
 | the implication | الأثر المترتب | B2.2 u10 |
 | the incident report | تقرير الحادثة | B1.2 u8 |
@@ -214,13 +214,13 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the instalment | القسط | B1.2 u7 |
 | instead | بدل / عوضاً عن | A2.2 u7 |
 | interest | الفائدة | B1.1 u5 |
-| the intermediary bank | البنك الوسيط | B1.2 u3 |
+| the intermediary bank | المصرف الوسيط | B1.2 u3 |
 | interoperability | قابلية التشغيل البيني / التشغيل المتبادل | C1.1 u7 |
 | the intraday limit | الحد خلال اليوم / السقف اللحظي | B2.2 u4 |
 | the investment account holder | صاحب حساب الاستثمار | C1.1 u6 |
 | the Islamic window | النافذة الإسلامية | C1.1 u6 |
 | to issue | يصدر / إصدار | B2.1 u2 |
-| the issuing bank **· check** | البنك المُصدِر / بنك الإصدار / المصرف المُصدِر | B1.2 u6, B2.1 u5 |
+| the issuing bank **·** | المصرف المُصدِر | B1.2 u6, B2.1 u5 |
 | istisna | استصناع | B2.1 u7 |
 | the job aid | بطاقة العمل / البطاقة الإرشادية | B2.2 u9 |
 | the journal | دفتر اليومية | B1.1 u6 |
@@ -245,7 +245,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the machine | الصراف الآلي / الماكينة | A2.2 u5 |
 | the management response | رد الإدارة | B2.1 u8 |
 | the manager | المدير | A2.2 u7 |
-| the mandate **· check** | التفويض / حدود التفويض / الولاية القانونية / مهام المصرف المركزي | B2.2 u2, C1.1 u1 |
+| the mandate **· two senses** | التفويض / حدود التفويض (تفويض العميل) / الولاية القانونية (ولاية المصرف المركزي) | B2.2 u2, C1.1 u1 |
 | the mark-up | هامش الربح / الزيادة | B1.1 u5 |
 | market risk | مخاطر السوق | B2.1 u1 |
 | the material omission | الإغفال الجوهري | C1.1 u8 |
@@ -268,7 +268,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the next step | الخطوة التالية | B1.2 u10 |
 | to notice | يلاحظ | B1.2 u8 |
 | the number | رقم الدور | A2.2 u6 |
-| the obligation **· check** | الإلزام / الواجب / الالتزام | B1.2 u9, B2.1 u3 |
+| the obligation **·** | الالتزام / الواجب | B1.2 u9, B2.1 u3 |
 | the observation | الملاحظة الأولية | B2.2 u5 |
 | the old note | العملة القديمة | A2.2 u4 |
 | the one-pager | ورقة الصفحة الواحدة | B2.2 u6 |
@@ -278,7 +278,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the operating licence | ترخيص مزاولة العمل المصرفي / رخصة العمل | B2.2 u1 |
 | operational risk | المخاطر التشغيلية | B2.1 u1 |
 | operations | العمليات / الدائرة التنفيذية | B1.1 u2 |
-| the ordering customer **· check** | العميل الآمر / المُحوِّل / العميل الأمر بالتحويل | B1.2 u3, B2.1 u4 |
+| the ordering customer **·** | العميل الآمر / المُحوِّل | B1.2 u3, B2.1 u4 |
 | the original instruction | التعليمات الأصلية | B1.2 u4 |
 | the outlook | التوقعات / النظرة المستقبلية | B2.1 u10 |
 | the outstanding item | البند المعلّق | B1.2 u10 |
@@ -301,7 +301,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the position paper | ورقة موقف | B2.2 u10 |
 | to post | يُرحّل / يُسجّل بالدفتر | B1.1 u6 |
 | the precondition | الشرط المسبق | C1.1 u10 |
-| the presentation **· check** | التقديم / تقديم المستندات / تقديم المستندات | B1.2 u6, B2.1 u5 |
+| the presentation **·** | التقديم / تقديم المستندات | B1.2 u6, B2.1 u5 |
 | price stability | استقرار الأسعار | C1.1 u1 |
 | the profit equalisation reserve | احتياطي معدّل الأرباح | C1.1 u6 |
 | the profit ratio | نسبة الأرباح / نسبة التوزيع | B2.1 u7 |
@@ -333,7 +333,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the recommendation | التوصية | B2.2 u10 |
 | to reconcile | يُطابق / يُسوّي | B1.1 u6 |
 | the reconstruction | إعادة الإعمار | B2.2 u8 |
-| the record **· check** | السجل / السجل / القيد الإلكتروني | B1.1 u8, B1.2 u9 |
+| the record **·** | السجل | B1.1 u8, B1.2 u9 |
 | to record | يوّثق / يسجّل | B1.2 u2 |
 | the redress | رد الحق / التعويض وتصحيح السجل | B2.2 u7 |
 | the reference | الرقم المرجعي / المرجع | B1.1 u3 |
@@ -356,7 +356,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the reserve requirement | نسبة الاحتياطي الإلزامي | C1.1 u1 |
 | the resolution | نص القرار / القرار بصيغته | B2.2 u3 |
 | the resourcing | الموارد المخصصة | B2.2 u6 |
-| the respondent bank | البنك المجيب / البنك المستجيب | B2.2 u1 |
+| the respondent bank | المصرف المجيب / المصرف المستجيب | B2.2 u1 |
 | the response | الرد | B1.1 u9 |
 | to result in | يؤدي إلى / ينتج عنه | B2.1 u6 |
 | the retention period | مدة الاحتفاظ / فترة الحفظ | B2.1 u8 |
@@ -401,7 +401,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | to square a position | تصفير المركز / إغلاق المركز | B2.2 u4 |
 | the standard | المعيار | B1.2 u10 |
 | the standard-setter | الجهة التي تصدر المعايير | C1.1 u6 |
-| the statement **· check** | البيان / كشف الحساب | A2.2 u9, B1.1 u3, B2.2 u7 |
+| the statement **· two senses** | البيان (بمعنى التصريح، لا كشف الحساب) / كشف الحساب | A2.2 u9, B1.1 u3, B2.2 u7 |
 | to sterilise | تعقيم الأثر النقدي / التعقيم | C1.1 u1 |
 | straight-through processing | المعالجة الآلية الكاملة | B2.1 u4 |
 | to structure | هيكلة / يهيكل الصفقة | B2.1 u7 |
@@ -445,7 +445,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the unintended consequence | النتيجة غير المقصودة | C1.1 u10 |
 | the uptake | نسبة التطبيق الفعلي | B2.2 u9 |
 | the value | القيمة | A2.2 u4 |
-| the value date **· check** | تاريخ الاستحقاق / تاريخ الاستحقاق / تاريخ القيمة | B1.1 u3, B1.2 u3 |
+| the value date **·** | تاريخ القيمة | B1.1 u3, B1.2 u3 |
 | to verify | يتحقق من / يُثبت | B1.1 u7 |
 | the volume | الحجم / عدد العمليات | B1.1 u10 |
 | to wait | ينتطر / يستنّى | A2.2 u6 |
@@ -458,7 +458,7 @@ Every core term taught in the six books, A–Z, with its Arabic and the book and
 | the warrant | المبرّر الرابط / الأساس الضمني | C1.1 u9 |
 | the window | الشبّاك | A2.2 u1 |
 | to withdraw | يسحب | A2.2 u3 |
-| the withdrawal **· check** | إنهاء العلاقة / سحب الخدمة / السحب | A2.2 u3, C1.1 u3 |
+| the withdrawal **· two senses** | إنهاء العلاقة (سحب الخدمة من مصرف مراسل) / السحب (سحب نقدي) | A2.2 u3, C1.1 u3 |
 | to write down | يسجّل / يكتب | A2.2 u9 |
 | wrong | غلط / مش مزبوط | A2.2 u9 |
 | the zero | الصفر | A2.2 u4 |

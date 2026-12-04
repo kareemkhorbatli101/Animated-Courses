@@ -207,7 +207,7 @@ glossary=[
  ['the target date', 'التاريخ المستهدف',
   'Exact and familiar. The Arabic teaching line: التاريخ وعد لطرف تالت، فينزاح قبل ما يفوت، '
   'وأبداً بعد.'],
- ['to concede', 'يقبل الملاحظة / يسلّم بالنقطة',
+ ['to concede', 'يسلّم بالنقطة / يعترف بصحة نقطة',
   'يسلّم بالنقطة carries the deliberate sense. Say the purpose in Arabic: القبول السريع هو يلي '
   'يشتري لك الحق تناقش النقطة الوحيدة يلي تهم.'],
  ['the closure', 'الإغلاق / إغلاق الملاحظة',

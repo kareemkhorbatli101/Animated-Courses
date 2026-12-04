@@ -270,7 +270,13 @@ sample_answers=[('2.1  the eight terms, matched',
                 ('11  fluency: half an hour in sixty seconds',
                  'Was checking at 09:35. Noticed 4471-02 for 4471-20 at 09:38. Reversed 09:40, '
                  'corrected 09:42, told Araxi 09:45. Fifth line: the two numbers sit next to each'
-                 ' other on the screen.')],
+                 ' other on the screen.'),
+                ('Marking line for writing 8.1',
+  'A time in every line, both reference numbers written out in full, who noticed it and how, '
+  'and what was put right before the customer saw anything. The report loses the line that '
+  'names a colleague, and loses the whole of the mark if it says that the entry was posted '
+  'incorrectly without saying which account it went to.'),
+],
 difficulties=[('The class will not report at all until it believes the lesson is not about blame',
                'This is the real difficulty of the unit and it is cultural and professional '
                'rather than linguistic. Say it at the start, prove it by how you treat the first '

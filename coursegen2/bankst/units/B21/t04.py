@@ -137,8 +137,8 @@ glossary=[
   'same thing under two naming systems.'],
  ['the ordering customer', 'العميل الآمر / المُحوِّل',
   'العميل الآمر is the standard banking Arabic and exactly right.'],
- ['the beneficiary bank', 'بنك المستفيد',
-  'Standard. The pair to drill is المستفيد against بنك المستفيد, because learners drop the bank.'],
+ ['the beneficiary bank', 'مصرف المستفيد',
+  'Standard. The pair to drill is المستفيد against مصرف المستفيد, because learners drop the bank.'],
  ['the remittance information', 'بيانات/غرض الحوالة',
   'Staff say غرض الحوالة. Note that in English the term covers the free-text details and not only '
   'the purpose.'],
@@ -228,6 +228,12 @@ sample_answers=[
   'have the full address from you now and I am resending it this morning; it should be with them on '
   'Thursday. I am sorry for the nine days, and the field is being changed so that it cannot happen '
   'again.', None),
+ ('6.3  reporting a failure in three facts',
+  'Payment 4471 was returned because the beneficiary address was truncated in tag 59, and it '
+  'fell out at the receiving bank’s screening on 14 March. What happened, the part, the '
+  'stage, and then the date — and no bank and no person named anywhere in it. A learner who '
+  'says the message was poorly completed has told three departments nothing any of them can '
+  'correct, and the sentence will come back to be written again.', None),
  ('7.1a  before you read: what are the five parts?',
   'Who is sending, who is being paid and through which bank, how much and in what currency, what '
   'it is for, and who pays the charges.', None),
@@ -241,6 +247,14 @@ sample_answers=[
   'March. It is recommended that the address field be made mandatory and structured at entry, which '
   'would prevent this class of return; eleven of the nineteen returns this quarter are of the same '
   'kind.', None),
+ ('8.1  the five-sentence training note',
+  'A payment message consists of five parts. The first names the ordering customer in full, '
+  'with a street, a town and a country. The second carries the beneficiary and the account '
+  'number in international form. The third gives the beneficiary bank by identifier code and '
+  'never by name. The fourth is populated with the remittance information, the invoice '
+  'number and the purpose code each in its own box, and the fifth records the charge option, '
+  'which decides what amount arrives. Five sentences, five verbs, present tense, and the '
+  'test of the note is whether somebody who has read it once can fill a message in.', None),
  ('Marking line for writing 8.2',
   'A part, a stage and a date, in that order, then the fix. A report that names a colleague loses '
   'the whole line however accurate it is.', None),

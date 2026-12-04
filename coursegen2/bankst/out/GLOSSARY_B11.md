@@ -59,7 +59,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | **the opening balance** | الرصيد الافتتاحي | what the account stood at before the first entry of the period |
 | **the closing balance** | الرصيد الختامي | what the account stands at after the last entry of the period |
 | **the reference** | الرقم المرجعي / المرجع | the code that identifies one entry and can be used to find it anywhere in the bank |
-| **the value date** | تاريخ الاستحقاق / تاريخ القيمة | the date from which an entry actually counts, which is not always the date it was written |
+| **the value date** | تاريخ القيمة | the date from which an entry actually counts, which is not always the date it was written |
 
 - **the statement** — The standard term and the one printed on the document. Note that in English it takes the article: the statement, not statement.
 - **an entry** — حركة is what branch staff say to customers; قيد is the accounting word and it returns in Unit 6. Teach both and keep them apart.
@@ -144,7 +144,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | **due diligence** | العناية الواجبة / التحقق الواجب | the checks a bank is required to carry out before and during a relationship |
 | **the beneficial owner** | المالك المنفعي / المستفيد الحقيقي | the person who ultimately owns or controls an account, whoever operates it |
 | **the source of funds** | مصدر الأموال | where a particular sum of money has come from |
-| **the identity document** | وثيقة الهوية / الهوية | an official document that establishes who somebody is |
+| **the identity document** | وثيقة الهوية | an official document that establishes who somebody is |
 | **to verify** | يتحقق من / يُثبت | to confirm a fact against evidence rather than against an assurance |
 | **the risk rating** | درجة المخاطر / التصنيف | the level of attention a bank gives a relationship, recorded and reviewed |
 | **the file** | الملف | the record of everything a bank knows and has verified about a customer |
@@ -162,9 +162,9 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 
 | English | العربية | What it means |
 | --- | --- | --- |
-| **the core system** | النظام البنكي الأساسي / الكور | the software in which a bank holds its accounts and processes its transactions |
+| **the core system** | النظام المصرفي الأساسي / الكور | the software in which a bank holds its accounts and processes its transactions |
 | **the field** | الحقل / الخانة | one box on a screen, holding one piece of information |
-| **the record** | السجل / القيد الإلكتروني | everything the system holds about one account, customer or transaction |
+| **the record** | السجل | everything the system holds about one account, customer or transaction |
 | **the login** | اسم المستخدم / الدخول | the identity a member of staff uses to enter the system |
 | **the authorisation** | التفويض / الموافقة | the approval by a second person that a transaction requires |
 | **the limit** | السقف / الحد | the largest amount one person may process without a second approval |
@@ -244,7 +244,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the closing balance | الرصيد الختامي | 3 |
 | the complaint | الشكوى | 9 |
 | compliance | الالتزام / الرقابة الداخلية | 2 |
-| the core system | النظام البنكي الأساسي / الكور | 8 |
+| the core system | النظام المصرفي الأساسي / الكور | 8 |
 | a credit | دائن / إيداع | 3 |
 | the deadline | الموعد النهائي | 9 |
 | a debit | مدين / خصم | 3 |
@@ -258,7 +258,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the figure | الرقم / القيمة المسجّلة | 10 |
 | the file | الملف | 7 |
 | the front office | الواجهة / القسم الأمامي | 2 |
-| the identity document | وثيقة الهوية / الهوية | 7 |
+| the identity document | وثيقة الهوية | 7 |
 | ijara | الإجارة | 5 |
 | to increase | أن يزيد / أن يرتفع | 10 |
 | interest | الفائدة | 5 |
@@ -283,7 +283,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | the rate | النسبة / سعر الفائدة | 5 |
 | the ratio | النسبة | 10 |
 | to reconcile | يُطابق / يُسوّي | 6 |
-| the record | السجل / القيد الإلكتروني | 8 |
+| the record | السجل | 8 |
 | the reference | الرقم المرجعي / المرجع | 3 |
 | the register | سجل الشكاوى | 9 |
 | a relationship officer | مسؤول العلاقات / مسؤول الحساب | 2 |
@@ -304,7 +304,7 @@ Each entry carries the Arabic a Syrian banker or lecturer would actually use, th
 | a transfer | حوالة / تحويل | 4 |
 | the trend | الاتجاه | 10 |
 | the trial balance | ميزان المراجعة | 6 |
-| the value date | تاريخ الاستحقاق / تاريخ القيمة | 3 |
+| the value date | تاريخ القيمة | 3 |
 | to verify | يتحقق من / يُثبت | 7 |
 | the volume | الحجم / عدد العمليات | 10 |
 | a wallet | محفظة إلكترونية | 4 |

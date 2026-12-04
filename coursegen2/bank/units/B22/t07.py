@@ -195,7 +195,7 @@ procedure=[
    'answers and end there.']),
 ],
 glossary=[
- ['the statement', 'البيان',
+ ['the statement', 'البيان (بمعنى التصريح، لا كشف الحساب)',
   'البيان is exact. The Arabic line to repeat: البيان ينكتب على أساس إنه كل جملة فيه رح تنقل '
   'لحالها، بلا باقي الجمل.'],
  ['the holding line', 'الموقف المؤقت / الجملة المؤقتة',

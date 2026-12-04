@@ -132,7 +132,7 @@ procedure=[
    'is the best warm-up in the book.']),
 ],
 glossary=[
- ['the obligation', 'الإلزام / الواجب',
+ ['the obligation', 'الالتزام / الواجب',
   'إلزامي is the familiar adjective. Teach the noun and the test: no choice about it.'],
  ['the prohibition', 'المنع / الحظر',
   'ممنوع is the everyday word. The point to make: doing it is a breach however good the reason.'],
@@ -238,6 +238,15 @@ sample_answers=[
   'recorded, or name who reviews the record. It is proposed that the discretion be held by the '
   'branch manager, exercised only on the two grounds in the appendix, recorded in the fee register '
   'with a reason in one line, and reviewed monthly by Compliance.', None),
+ ('10.4  clauses that can be read two ways',
+  'Take: the transfer may be released subject to the limit in Annex 2, provided that the '
+  'customer is informed in writing. It can be read as a permission with one condition and a '
+  'courtesy, or as a permission with two conditions, one of which creates work for somebody '
+  'else. The rewrite settles it in two sentences, one duty to each: where the amount is '
+  'within the limit in Annex 2, the officer may release the transfer. The customer must be '
+  'informed in writing before the transfer is released. May stays may, because nobody '
+  'approved a must; the proviso becomes a sentence of its own, because that is what it '
+  'always was.', None),
  ('Marking line for writing 8.1',
   'One duty to a sentence, the condition before the duty, the exception in its own sentence. A '
   'rewrite that keeps the unless inside the main sentence loses the line.', None),

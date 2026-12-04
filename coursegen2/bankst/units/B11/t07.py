@@ -109,7 +109,7 @@ glossary=[
  ['the source of funds', 'مصدر الأموال',
   'Exact and standard. Keep it distinct from مصدر الثروة, the source of wealth, which is a wider '
   'question.'],
- ['the identity document', 'وثيقة الهوية / الهوية',
+ ['the identity document', 'وثيقة الهوية',
   'In practice الهوية alone. The English phrase is what the form says.'],
  ['to verify', 'يتحقق من / يُثبت',
   'يتحقق من is to check a claim against something. Learners use it for يسأل, to ask, which is the '

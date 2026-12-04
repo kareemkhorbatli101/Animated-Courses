@@ -254,6 +254,18 @@ sample_answers=[
  ['5.2c  what each of them may do about the difference',
   'Both may record it. Neither may explain it. The file goes to the officer '
   'whose decision it is, with both figures as they stand.'],
+ ['6.1  asking once, plainly',
+  'Before I record this I have to ask you one question: where did this money come from? — '
+  'Thank you. So: the sale of a shop, in February, and the contract is dated the eleventh. I '
+  'am writing it down as the sale of commercial premises in February, with the contract to '
+  'follow. One question, asked once, in the same words every time, written down while he is '
+  'speaking and read back to him before he leaves.'],
+ ['6.2  the difference you have to mention',
+  'The salary certificate gives a monthly figure of ninety thousand, and the deposit today is '
+  'one million four hundred. I am not saying either of them is wrong. I am saying that I have '
+  'to record where the difference came from. Can you tell me what makes up the rest? Nothing '
+  'in that names the customer as the problem, and the sentence that does the work is the one '
+  'that quotes the document and the figure rather than the one about the rules.'],
  ['7.1c  why the bank asks at all',
   'So that it can say where money came from. The officer establishes; the '
   'bank decides. Learners who answer to catch criminals have the wrong '
@@ -265,9 +277,23 @@ sample_answers=[
   'Two dates, one quoted answer, one document. Asked 11 November. '
   '“I sold my shop in March, for twelve million.” Sale contract '
   'requested, dated March. That is the whole note.'],
+ ['8.3  asking for the one paper',
+  'Dear Mr Osman — To finish opening the account we need one more paper: the contract for the '
+  'sale of the shop, showing the buyer’s name and the date. A photocopy is enough if you '
+  'bring the original to the counter so that we can sight it. Could we have it by Thursday 14 '
+  'March? Fifty-one words, one paper named exactly, what makes the copy acceptable, and one '
+  'date. A letter that asks for supporting documents gets a file back and another journey '
+  'for the customer.'],
  ['10.6  eighty words, no opinion',
   'Mark on one line only: is there a sentence in it that a reader could '
   'disagree with? If so, it is an opinion, however mild, and it comes out.'],
+ ['11  fluency: a source in sixty seconds',
+  'Where did the money come from? — From the sale of my shop. — When was that, and have you '
+  'been paid in full? — In February, and yes, all of it. — So: the sale of a shop in '
+  'February, paid in full, and the contract is dated the eleventh of February. Have I got '
+  'that right? The document I need is the contract itself. Ask, record, read back, name the '
+  'document. Notice the two tenses doing two jobs: have you been paid for the state now, was '
+  'that for the date.'],
 ],
 difficulties=[
  ['Asking twice to be sure',

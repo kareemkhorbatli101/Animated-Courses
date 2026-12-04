@@ -230,6 +230,14 @@ sample_answers=[
   'I cannot do this one, and it is not my judgement of your customer. The appetite for this sector '
   'was set in writing by the board at twelve per cent and we are at twelve. What I can do is put it '
   'to the committee on Tuesday with your file attached, and I will tell you what I am told.', None),
+ ('6.3  two families in one sentence',
+  'A dealer mistypes a currency pair and the position is closed out at a loss of ninety '
+  'thousand. The loss is operational in origin, in so far as the error was made inside the '
+  'bank, and market in effect, in so far as the size of it was decided by the rate at which '
+  'the position was closed. It is recorded against the operational family, and the market '
+  'risk committee is given the amount. The second half of that sentence is where the marks '
+  'are: a learner who stops at operational in origin has classified half the event and will '
+  'file it once when it belongs in two reports.', None),
  ('7.1a  before you read: what separates the four families?',
   'The mechanism. Who or what caused the loss: somebody outside who owed money, a price, something '
   'inside the bank, or the calendar.', None),

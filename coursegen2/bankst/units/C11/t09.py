@@ -264,7 +264,7 @@ glossary=[
   'المغالطة is exact and students will know several by name. The rule is the useful part: '
   'استعملها بمسوّدتك، ما تستعملها بالحلقة — لأن تسمية الحركة الضعيفة عند غيرك طريقة إنك ما '
   'تجاوبها. الجواب أقوى، وبعدو التسمية ما تلزم. Plural: fallacies.'],
- ['to concede', 'يسلّم بنقطة / يعترف بصحة نقطة',
+ ['to concede', 'يسلّم بالنقطة / يعترف بصحة نقطة',
   'يسلّم بـ is the natural Arabic. The whole unit in one Arabic line: التسليم بنقطة هو أرخص طريقة '
   'تخلّي باقي الحجّة مقبولة — وهو الشي يلي الطلاب يهربوا منه أكثر من أي شي. Note the English: to '
   'concede a point, to concede that, and the noun a concession.'],
