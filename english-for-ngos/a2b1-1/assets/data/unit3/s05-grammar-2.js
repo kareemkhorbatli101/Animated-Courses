@@ -18,11 +18,7 @@ NGOC.page("u3-s05", {
    },
    {
     "ref": "P2.17",
-    "what": "Listening - Grammar in Context: read, and press play to hear it in its own voices"
-   },
-   {
-    "ref": "P2.17",
-    "what": "After listening: answer in the box; checked against the book's own answer"
+    "what": "Listening - Grammar in Context: work through the card"
    },
    {
     "ref": "P2.18",
@@ -34,7 +30,7 @@ NGOC.page("u3-s05", {
    "Show me reveals the answer and is never counted as a right answer - it is there for after you have tried."
   ],
   "solo": "Partner tasks carry a solo path on the card itself.",
-  "minutes": "This page takes about 24 minutes.",
+  "minutes": "This page takes about 20 minutes.",
   "arabic": "The العربية button at the top of this page opens the unit's Arabic glossary for Syrian learners.",
   "first": false
  },
@@ -61,73 +57,50 @@ NGOC.page("u3-s05", {
   {
    "id": "c2",
    "ref": "P2.17",
-   "bookRef": "Unit 3 · P2.17 · script",
-   "type": "study",
+   "bookRef": "Unit 3 · P2.17 · recording",
+   "type": "scene",
    "title": "Listening - Grammar in Context",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the task below before you read the script.",
-   "passage": {
-    "title": "The recording",
-    "listenLabel": "Play the whole recording",
-    "paras": [
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u3-p2-17",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P2.17",
+    "bookRef": "Unit 3 · P2.17",
+    "type": "shortanswer",
+    "title": "After listening",
+    "instruction": "Answer from what you heard.",
+    "items": [
      {
-      "h": "<b>Manager:</b> When crises occur, we must mobilize immediately. Our teams should be prepared to leave at any time. If we don't respond quickly, lives may be lost.",
-      "say": "When crises occur, we must mobilize immediately. Our teams should be prepared to leave at any time. If we don't respond quickly, lives may be lost.",
-      "role": "manager",
-      "who": "Manager"
+      "accept": "They must mobilize immediately and respond as quickly as possible. Teams should be prepared to leave at any moment. They prioritize saving lives and helping vulnerable people.",
+      "keys": [
+       "must",
+       "mobilize",
+       "immediately",
+       "respond",
+       "quickly",
+       "possible"
+      ],
+      "need": 3,
+      "q": "What must humanitarian teams do when crises occur?"
      },
      {
-      "h": "<b>Worker:</b> I understand. We have been trained to handle emergency situations. We are told to prioritize helping the most vulnerable people first. Should we also coordinate with government authorities?",
-      "say": "I understand. We have been trained to handle emergency situations. We are told to prioritize helping the most vulnerable people first. Should we also coordinate with government authorities?",
-      "role": "worker",
-      "who": "Worker"
-     },
-     {
-      "h": "<b>Manager:</b> Yes, coordination is essential. We should work together rather than independently. If we coordinate properly, we can serve more people efficiently.",
-      "say": "Yes, coordination is essential. We should work together rather than independently. If we coordinate properly, we can serve more people efficiently.",
-      "role": "manager",
-      "who": "Manager"
+      "accept": "Coordination prevents duplication of efforts and ensures better coverage. When agencies work together, they can serve more people efficiently. It also reduces confusion and improves the overall response to crises.",
+      "keys": [
+       "Coordination",
+       "prevents",
+       "duplication",
+       "efforts",
+       "ensures",
+       "better"
+      ],
+      "need": 3,
+      "q": "Why should humanitarian organizations coordinate with each other?"
      }
     ]
    }
   },
   {
    "id": "c3",
-   "ref": "P2.17",
-   "bookRef": "Unit 3 · P2.17",
-   "type": "shortanswer",
-   "title": "After listening",
-   "instruction": "Answer from what you heard.",
-   "items": [
-    {
-     "accept": "They must mobilize immediately and respond as quickly as possible. Teams should be prepared to leave at any moment. They prioritize saving lives and helping vulnerable people.",
-     "keys": [
-      "must",
-      "mobilize",
-      "immediately",
-      "respond",
-      "quickly",
-      "possible"
-     ],
-     "need": 3,
-     "q": "What must humanitarian teams do when crises occur?"
-    },
-    {
-     "accept": "Coordination prevents duplication of efforts and ensures better coverage. When agencies work together, they can serve more people efficiently. It also reduces confusion and improves the overall response to crises.",
-     "keys": [
-      "Coordination",
-      "prevents",
-      "duplication",
-      "efforts",
-      "ensures",
-      "better"
-     ],
-     "need": 3,
-     "q": "Why should humanitarian organizations coordinate with each other?"
-    }
-   ]
-  },
-  {
-   "id": "c4",
    "ref": "P2.18",
    "bookRef": "Unit 3 · P2.18",
    "type": "discuss",

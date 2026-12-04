@@ -18,11 +18,7 @@ NGOC.page("u5-s05", {
    },
    {
     "ref": "P2.17",
-    "what": "Listening - Grammar of Project Discussion: read, and press play to hear it in its own voices"
-   },
-   {
-    "ref": "P2.17",
-    "what": "After listening: answer in the box; checked against the book's own answer"
+    "what": "Listening - Grammar of Project Discussion: work through the card"
    },
    {
     "ref": "P2.18",
@@ -34,7 +30,7 @@ NGOC.page("u5-s05", {
    "Show me reveals the answer and is never counted as a right answer - it is there for after you have tried."
   ],
   "solo": "Partner tasks carry a solo path on the card itself.",
-  "minutes": "This page takes about 24 minutes.",
+  "minutes": "This page takes about 20 minutes.",
   "arabic": "The العربية button at the top of this page opens the unit's Arabic glossary for Syrian learners.",
   "first": false
  },
@@ -61,67 +57,50 @@ NGOC.page("u5-s05", {
   {
    "id": "c2",
    "ref": "P2.17",
-   "bookRef": "Unit 5 · P2.17 · script",
-   "type": "study",
+   "bookRef": "Unit 5 · P2.17 · recording",
+   "type": "scene",
    "title": "Listening - Grammar of Project Discussion",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the task below before you read the script.",
-   "passage": {
-    "title": "The recording",
-    "listenLabel": "Play the whole recording",
-    "paras": [
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u5-p2-17",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P2.17",
+    "bookRef": "Unit 5 · P2.17",
+    "type": "shortanswer",
+    "title": "After listening",
+    "instruction": "Answer from what you heard.",
+    "items": [
      {
-      "h": "<b>Coordinator:</b> When we plan a project, several grammatical structures help explain our work clearly. We say \"The community must participate in planning\" using modals. We explain \"If we listen to people, they will support the project\" using conditionals. We describe \"Communities are visited by our team\" using passive voice to show the action.",
-      "say": "When we plan a project, several grammatical structures help explain our work clearly. We say \"The community must participate in planning\" using modals. We explain \"If we listen to people, they will support the project\" using conditionals. We describe \"Communities are visited by our team\" using passive voice to show the action.",
-      "role": "coordinator",
-      "who": "Coordinator"
+      "accept": "Modals like \"must\" and \"can\" express obligation, possibility, and what should happen in projects. They help explain requirements like \"Communities must participate\" and options like \"We can choose different approaches.\" Modals make project language precise about what is required versus optional.",
+      "keys": [
+       "Modals",
+       "like",
+       "must",
+       "express",
+       "obligation",
+       "possibility"
+      ],
+      "need": 3,
+      "q": "What purpose do modals serve in project discussion?"
      },
      {
-      "h": "<b>Coordinator:</b> We say \"We visit communities to understand their needs\" showing purpose. We explain order with words like \"First we assess, then we plan, finally we evaluate.\" Using varied grammatical structures helps us communicate project concepts clearly to international donors, local communities, and our staff team.",
-      "say": "We say \"We visit communities to understand their needs\" showing purpose. We explain order with words like \"First we assess, then we plan, finally we evaluate.\" Using varied grammatical structures helps us communicate project concepts clearly to international donors, local communities, and our staff team.",
-      "role": "coordinator",
-      "who": "Coordinator"
+      "accept": "Using varied structures like modals, conditionals, passive voice, and sequencing words helps communicate project concepts clearly to different audiences. Each audience—donors, communities, staff—understands better with different grammatical patterns. Varied language also makes explanations clearer and more interesting than repeating the same structures.",
+      "keys": [
+       "Using",
+       "varied",
+       "structures",
+       "like",
+       "modals",
+       "conditionals"
+      ],
+      "need": 3,
+      "q": "Why does the coordinator use multiple grammatical structures?"
      }
     ]
    }
   },
   {
    "id": "c3",
-   "ref": "P2.17",
-   "bookRef": "Unit 5 · P2.17",
-   "type": "shortanswer",
-   "title": "After listening",
-   "instruction": "Answer from what you heard.",
-   "items": [
-    {
-     "accept": "Modals like \"must\" and \"can\" express obligation, possibility, and what should happen in projects. They help explain requirements like \"Communities must participate\" and options like \"We can choose different approaches.\" Modals make project language precise about what is required versus optional.",
-     "keys": [
-      "Modals",
-      "like",
-      "must",
-      "express",
-      "obligation",
-      "possibility"
-     ],
-     "need": 3,
-     "q": "What purpose do modals serve in project discussion?"
-    },
-    {
-     "accept": "Using varied structures like modals, conditionals, passive voice, and sequencing words helps communicate project concepts clearly to different audiences. Each audience—donors, communities, staff—understands better with different grammatical patterns. Varied language also makes explanations clearer and more interesting than repeating the same structures.",
-     "keys": [
-      "Using",
-      "varied",
-      "structures",
-      "like",
-      "modals",
-      "conditionals"
-     ],
-     "need": 3,
-     "q": "Why does the coordinator use multiple grammatical structures?"
-    }
-   ]
-  },
-  {
-   "id": "c4",
    "ref": "P2.18",
    "bookRef": "Unit 5 · P2.18",
    "type": "discuss",

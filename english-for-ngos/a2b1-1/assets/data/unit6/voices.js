@@ -1,4 +1,4 @@
-/* Unit 6 — device-voice casting. ZERO recordings (free-first): each role is a device-voice PROFILE {v, rate, pitch} spoken on the learner's own machine. Only the roles this unit speaks are here: community member, course, leader, narrator, ngo worker, worker1, worker2. */
+/* Unit 6 — device-voice casting. ZERO recordings (free-first): each role is a device-voice PROFILE {v, rate, pitch} spoken on the learner's own machine. Only the roles this unit speaks are here: community member, course, leader, manager, narrator, ngo worker, worker1, worker2. */
 NGOC.voices({
  "community member": {
   "v": "m",
@@ -14,6 +14,11 @@ NGOC.voices({
   "v": "m",
   "rate": 0.96,
   "pitch": 1.0
+ },
+ "manager": {
+  "v": "f",
+  "rate": 0.98,
+  "pitch": 1.02
  },
  "narrator": {
   "v": "f",

@@ -18,7 +18,7 @@ NGOC.page("u3-s03", {
    },
    {
     "ref": "P1.11",
-    "what": "Listening - Humanitarian Vocabulary in Action: choose an answer for every question; marked against the key"
+    "what": "Listening - Humanitarian Vocabulary in Action: work through the card"
    },
    {
     "ref": "P1.12",
@@ -64,53 +64,62 @@ NGOC.page("u3-s03", {
   {
    "id": "c2",
    "ref": "P1.11",
-   "bookRef": "Unit 3 · P1.11",
-   "type": "quizset",
+   "bookRef": "Unit 3 · P1.11 · recording",
+   "type": "scene",
    "title": "Listening - Humanitarian Vocabulary in Action",
-   "display": "cards",
-   "instruction": "🔊 Audio Track 3.11",
-   "items": [
-    {
-     "q": "What did the workers do immediately after the earthquake?",
-     "options": [
-      {
-       "t": "A) Waited for government instructions",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) Mobilized emergency teams and started assessment",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Evacuated to safety",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    },
-    {
-     "q": "Who were identified as especially vulnerable?",
-     "options": [
-      {
-       "t": "A) Only wealthy people",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) Children and displaced families",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Government officials",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    }
-   ]
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u3-p1-11",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P1.11",
+    "bookRef": "Unit 3 · P1.11",
+    "type": "quizset",
+    "title": "Listening - Humanitarian Vocabulary in Action",
+    "display": "cards",
+    "instruction": "🔊 Audio Track 3.11",
+    "items": [
+     {
+      "q": "What did the workers do immediately after the earthquake?",
+      "options": [
+       {
+        "t": "A) Waited for government instructions",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) Mobilized emergency teams and started assessment",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Evacuated to safety",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     },
+     {
+      "q": "Who were identified as especially vulnerable?",
+      "options": [
+       {
+        "t": "A) Only wealthy people",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) Children and displaced families",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Government officials",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "c3",

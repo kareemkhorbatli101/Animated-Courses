@@ -18,11 +18,7 @@ NGOC.page("u6-s06", {
    },
    {
     "ref": "P3.20",
-    "what": "Listening - Stakeholder Perspectives: read, and press play to hear it in its own voices"
-   },
-   {
-    "ref": "P3.20",
-    "what": "After listening: answer in the box; checked against the book's own answer"
+    "what": "Listening - Stakeholder Perspectives: work through the card"
    },
    {
     "ref": "P3.21",
@@ -34,7 +30,7 @@ NGOC.page("u6-s06", {
    "Show me reveals the answer and is never counted as a right answer - it is there for after you have tried."
   ],
   "solo": "Partner tasks carry a solo path on the card itself.",
-  "minutes": "This page takes about 24 minutes.",
+  "minutes": "This page takes about 20 minutes.",
   "arabic": "The العربية button at the top of this page opens the unit's Arabic glossary for Syrian learners.",
   "first": false
  },
@@ -68,67 +64,50 @@ NGOC.page("u6-s06", {
   {
    "id": "c2",
    "ref": "P3.20",
-   "bookRef": "Unit 6 · P3.20 · script",
-   "type": "study",
+   "bookRef": "Unit 6 · P3.20 · recording",
+   "type": "scene",
    "title": "Listening - Stakeholder Perspectives",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the task below before you read the script.",
-   "passage": {
-    "title": "The recording",
-    "listenLabel": "Play the whole recording",
-    "paras": [
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u6-p3-20",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P3.20",
+    "bookRef": "Unit 6 · P3.20",
+    "type": "shortanswer",
+    "title": "After listening",
+    "instruction": "Answer from what you heard.",
+    "items": [
      {
-      "h": "<b>NGO Worker:</b> From our side, we want to help communities but have limited resources. We cannot fund everything people ask for. We have donor requirements meaning we cannot do exactly what communities want. So we must navigate between community wishes, donor requirements, and realistic budgets. Good partnerships require honest conversations about these constraints. We have learned that communities accept limits when we explain openly. They feel disrespected when we pretend to have resources we do not have.",
-      "say": "From our side, we want to help communities but have limited resources. We cannot fund everything people ask for. We have donor requirements meaning we cannot do exactly what communities want. So we must navigate between community wishes, donor requirements, and realistic budgets. Good partnerships require honest conversations about these constraints. We have learned that communities accept limits when we explain openly. They feel disrespected when we pretend to have resources we do not have.",
-      "role": "ngo worker",
-      "who": "NGO Worker"
+      "accept": "The NGO worker explains that they have limited resources and donor requirements that sometimes conflict with community wishes. They must navigate between all three. The solution is honest conversation about constraints. Communities accept limitations when explained transparently and when decisions include community voice. Communities feel disrespected when NGOs pretend to have resources they lack rather than being honest about limits.",
+      "keys": [
+       "worker",
+       "explains",
+       "limited",
+       "resources",
+       "donor",
+       "requirements"
+      ],
+      "need": 3,
+      "q": "What does the NGO worker say about managing conflicting demands?"
      },
      {
-      "h": "<b>Community Member:</b> From the community, we want respect and honesty. We understand NGOs have constraints. We accept limits when decisions are made fairly including our voice. What frustrates us is when NGOs make decisions claiming they are ours when we never agreed. We want credit for our contribution not to feel like passive recipients. We want to know that our participation actually changes what happens not just listening to no real influence.",
-      "say": "From the community, we want respect and honesty. We understand NGOs have constraints. We accept limits when decisions are made fairly including our voice. What frustrates us is when NGOs make decisions claiming they are ours when we never agreed. We want credit for our contribution not to feel like passive recipients. We want to know that our participation actually changes what happens not just listening to no real influence.",
-      "role": "community member",
-      "who": "Community Member"
+      "accept": "The community member values respect, honesty, and genuine influence. They understand NGO constraints but want their voice to actually matter in decisions. They do not want to be passive recipients treated as if they participated. They want recognition for their contributions. They want to know that their participation actually changes what happens. Being heard matters more than getting everything they want if decisions are fair and include their voice.",
+      "keys": [
+       "community",
+       "member",
+       "values",
+       "respect",
+       "honesty",
+       "genuine"
+      ],
+      "need": 3,
+      "q": "What does the community member value most in partnership?"
      }
     ]
    }
   },
   {
    "id": "c3",
-   "ref": "P3.20",
-   "bookRef": "Unit 6 · P3.20",
-   "type": "shortanswer",
-   "title": "After listening",
-   "instruction": "Answer from what you heard.",
-   "items": [
-    {
-     "accept": "The NGO worker explains that they have limited resources and donor requirements that sometimes conflict with community wishes. They must navigate between all three. The solution is honest conversation about constraints. Communities accept limitations when explained transparently and when decisions include community voice. Communities feel disrespected when NGOs pretend to have resources they lack rather than being honest about limits.",
-     "keys": [
-      "worker",
-      "explains",
-      "limited",
-      "resources",
-      "donor",
-      "requirements"
-     ],
-     "need": 3,
-     "q": "What does the NGO worker say about managing conflicting demands?"
-    },
-    {
-     "accept": "The community member values respect, honesty, and genuine influence. They understand NGO constraints but want their voice to actually matter in decisions. They do not want to be passive recipients treated as if they participated. They want recognition for their contributions. They want to know that their participation actually changes what happens. Being heard matters more than getting everything they want if decisions are fair and include their voice.",
-     "keys": [
-      "community",
-      "member",
-      "values",
-      "respect",
-      "honesty",
-      "genuine"
-     ],
-     "need": 3,
-     "q": "What does the community member value most in partnership?"
-    }
-   ]
-  },
-  {
-   "id": "c4",
    "ref": "P3.21",
    "bookRef": "Unit 6 · P3.21",
    "type": "quizset",

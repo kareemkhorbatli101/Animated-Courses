@@ -14,11 +14,11 @@ NGOC.page("u2-s07", {
   "steps": [
    {
     "ref": "P3.22",
-    "what": "Listening for Details - NGO Challenges: choose an answer for every question; marked against the key"
+    "what": "Listening for Details - NGO Challenges: work through the card"
    },
    {
     "ref": "P3.23",
-    "what": "Extended Dialogue - Career Growth: choose an answer for every question; marked against the key"
+    "what": "Extended Dialogue - Career Growth: work through the card"
    }
   ],
   "marking": [
@@ -34,104 +34,122 @@ NGOC.page("u2-s07", {
   {
    "id": "c1",
    "ref": "P3.22",
-   "bookRef": "Unit 2 · P3.22",
-   "type": "quizset",
+   "bookRef": "Unit 2 · P3.22 · recording",
+   "type": "scene",
    "title": "Listening for Details - NGO Challenges",
-   "display": "cards",
-   "instruction": "🔊 Audio Track 2.22",
-   "items": [
-    {
-     "q": "What is the first major challenge mentioned?",
-     "options": [
-      {
-       "t": "A) Lack of transportation",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) Limited funding and staffing",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Difficult patients",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    },
-    {
-     "q": "How many vehicles does the organization have?",
-     "options": [
-      {
-       "t": "A) One vehicle",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) Three vehicles",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "C) Two vehicles",
-       "ok": true,
-       "why": ""
-      }
-     ]
-    }
-   ]
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u2-p3-22",
+   "quiz": {
+    "id": "c1q",
+    "ref": "P3.22",
+    "bookRef": "Unit 2 · P3.22",
+    "type": "quizset",
+    "title": "Listening for Details - NGO Challenges",
+    "display": "cards",
+    "instruction": "🔊 Audio Track 2.22",
+    "items": [
+     {
+      "q": "What is the first major challenge mentioned?",
+      "options": [
+       {
+        "t": "A) Lack of transportation",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) Limited funding and staffing",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Difficult patients",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     },
+     {
+      "q": "How many vehicles does the organization have?",
+      "options": [
+       {
+        "t": "A) One vehicle",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) Three vehicles",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "C) Two vehicles",
+        "ok": true,
+        "why": ""
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "c2",
    "ref": "P3.23",
-   "bookRef": "Unit 2 · P3.23",
-   "type": "quizset",
+   "bookRef": "Unit 2 · P3.23 · recording",
+   "type": "scene",
    "title": "Extended Dialogue - Career Growth",
-   "display": "cards",
-   "instruction": "🔊 Audio Track 2.23",
-   "items": [
-    {
-     "q": "What position is the youth offered?",
-     "options": [
-      {
-       "t": "A) Coordinator position",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) A promotion opportunity to train for coordinator",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Field assistant forever",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    },
-    {
-     "q": "What skills are mentioned as needed?",
-     "options": [
-      {
-       "t": "A) Only medical knowledge",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) Leadership, project management, and communication",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Only computer skills",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    }
-   ]
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u2-p3-23",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P3.23",
+    "bookRef": "Unit 2 · P3.23",
+    "type": "quizset",
+    "title": "Extended Dialogue - Career Growth",
+    "display": "cards",
+    "instruction": "🔊 Audio Track 2.23",
+    "items": [
+     {
+      "q": "What position is the youth offered?",
+      "options": [
+       {
+        "t": "A) Coordinator position",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) A promotion opportunity to train for coordinator",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Field assistant forever",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     },
+     {
+      "q": "What skills are mentioned as needed?",
+      "options": [
+       {
+        "t": "A) Only medical knowledge",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) Leadership, project management, and communication",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Only computer skills",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     }
+    ]
+   }
   }
  ]
 });

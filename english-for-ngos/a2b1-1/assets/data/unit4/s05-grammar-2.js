@@ -18,11 +18,7 @@ NGOC.page("u4-s05", {
    },
    {
     "ref": "P2.17",
-    "what": "Listening - Grammar in Context About Skills: read, and press play to hear it in its own voices"
-   },
-   {
-    "ref": "P2.17",
-    "what": "After listening: answer in the box; checked against the book's own answer"
+    "what": "Listening - Grammar in Context About Skills: work through the card"
    },
    {
     "ref": "P2.18",
@@ -34,7 +30,7 @@ NGOC.page("u4-s05", {
    "Show me reveals the answer and is never counted as a right answer - it is there for after you have tried."
   ],
   "solo": "Partner tasks carry a solo path on the card itself.",
-  "minutes": "This page takes about 24 minutes.",
+  "minutes": "This page takes about 20 minutes.",
   "arabic": "The العربية button at the top of this page opens the unit's Arabic glossary for Syrian learners.",
   "first": false
  },
@@ -61,67 +57,50 @@ NGOC.page("u4-s05", {
   {
    "id": "c2",
    "ref": "P2.17",
-   "bookRef": "Unit 4 · P2.17 · script",
-   "type": "study",
+   "bookRef": "Unit 4 · P2.17 · recording",
+   "type": "scene",
    "title": "Listening - Grammar in Context About Skills",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the task below before you read the script.",
-   "passage": {
-    "title": "The recording",
-    "listenLabel": "Play the whole recording",
-    "paras": [
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u4-p2-17",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P2.17",
+    "bookRef": "Unit 4 · P2.17",
+    "type": "shortanswer",
+    "title": "After listening",
+    "instruction": "Answer from what you heard.",
+    "items": [
      {
-      "h": "<b>Trainer:</b> When we train new NGO workers, we focus on developing both technical and soft skills. A good nurse must know medical procedures, but must also communicate with patients respectfully. A good coordinator must organize supplies, but must also lead teams with confidence.",
-      "say": "When we train new NGO workers, we focus on developing both technical and soft skills. A good nurse must know medical procedures, but must also communicate with patients respectfully. A good coordinator must organize supplies, but must also lead teams with confidence.",
-      "role": "trainer",
-      "who": "Trainer"
+      "accept": "Technical skills and soft skills. Technical skills are job-specific knowledge like medical procedures or organization. Soft skills include communication, leadership, and resilience. Both are equally important for effective NGO work.",
+      "keys": [
+       "Technical",
+       "skills",
+       "soft",
+       "job-specific",
+       "knowledge",
+       "like"
+      ],
+      "need": 3,
+      "q": "What two types of skills must NGO workers develop?"
      },
      {
-      "h": "<b>Trainer:</b> We teach that resilience is not something you are born with—it is something you develop through practice. Workers learn resilience by handling challenges with support from their teams. Learning from failures is more valuable than avoiding risks completely. We want our workers to be brave enough to try new approaches even when success is not guaranteed.",
-      "say": "We teach that resilience is not something you are born with—it is something you develop through practice. Workers learn resilience by handling challenges with support from their teams. Learning from failures is more valuable than avoiding risks completely. We want our workers to be brave enough to try new approaches even when success is not guaranteed.",
-      "role": "trainer",
-      "who": "Trainer"
+      "accept": "Resilience is developed through practice and handling challenges with team support. Workers learn by facing difficulties and learning from failures. Avoiding risks is not the goal; instead, workers learn to be brave and try new approaches with support.",
+      "keys": [
+       "Resilience",
+       "developed",
+       "through",
+       "practice",
+       "handling",
+       "challenges"
+      ],
+      "need": 3,
+      "q": "How do workers develop resilience according to the trainer?"
      }
     ]
    }
   },
   {
    "id": "c3",
-   "ref": "P2.17",
-   "bookRef": "Unit 4 · P2.17",
-   "type": "shortanswer",
-   "title": "After listening",
-   "instruction": "Answer from what you heard.",
-   "items": [
-    {
-     "accept": "Technical skills and soft skills. Technical skills are job-specific knowledge like medical procedures or organization. Soft skills include communication, leadership, and resilience. Both are equally important for effective NGO work.",
-     "keys": [
-      "Technical",
-      "skills",
-      "soft",
-      "job-specific",
-      "knowledge",
-      "like"
-     ],
-     "need": 3,
-     "q": "What two types of skills must NGO workers develop?"
-    },
-    {
-     "accept": "Resilience is developed through practice and handling challenges with team support. Workers learn by facing difficulties and learning from failures. Avoiding risks is not the goal; instead, workers learn to be brave and try new approaches with support.",
-     "keys": [
-      "Resilience",
-      "developed",
-      "through",
-      "practice",
-      "handling",
-      "challenges"
-     ],
-     "need": 3,
-     "q": "How do workers develop resilience according to the trainer?"
-    }
-   ]
-  },
-  {
-   "id": "c4",
    "ref": "P2.18",
    "bookRef": "Unit 4 · P2.18",
    "type": "discuss",

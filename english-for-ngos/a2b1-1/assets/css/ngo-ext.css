@@ -202,3 +202,17 @@ button.para-say, button.chip-say, button.ord-say,
 .dent-ar-table .en { font-weight: 600; }
 .dent-ar-table .ar { direction: rtl; text-align: right; font-size: 17px; }
 .dent-ar-table .note { color: var(--ink-2, #555); font-size: 14px; }
+
+
+/* ============================================================
+   CineScene transport: 44px tap targets, BOTH control families.
+   app.css ships .tp-btn at 34x34 and the speed segment's buttons at
+   padding:9px 10px over a 12.5px font, which measures 31px tall and 35px
+   wide for "1x". gates/ngo_render R4 requires 44px in both dimensions for
+   every control a learner presses, and the scene player's transport is the
+   densest row of controls in the course.
+   The icon buttons take a fixed size; the segment's buttons take a MINIMUM,
+   so the wider labels ("0.75x") keep their own width.
+   ============================================================ */
+.tp-btn { width:44px; height:44px; }
+.tp-seg button { min-width:44px; min-height:44px; }

@@ -14,7 +14,7 @@ NGOC.page("u2-s03", {
   "steps": [
    {
     "ref": "P1.10",
-    "what": "Listening - NGO Job Descriptions: choose an answer for every question; marked against the key"
+    "what": "Listening - NGO Job Descriptions: work through the card"
    },
    {
     "ref": "P1.11",
@@ -42,53 +42,62 @@ NGOC.page("u2-s03", {
   {
    "id": "c1",
    "ref": "P1.10",
-   "bookRef": "Unit 2 · P1.10",
-   "type": "quizset",
+   "bookRef": "Unit 2 · P1.10 · recording",
+   "type": "scene",
    "title": "Listening - NGO Job Descriptions",
-   "display": "cards",
-   "instruction": "🔊 Audio Track 2.10",
-   "items": [
-    {
-     "q": "What does a doctor do in an NGO health clinic?",
-     "options": [
-      {
-       "t": "A) Teaches children",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) Examines patients and provides medical treatment",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Manages money",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    },
-    {
-     "q": "What is a teacher's main responsibility?",
-     "options": [
-      {
-       "t": "A) Prepare lessons and help students improve",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "B) Manage the organization's budget",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "C) Treat sick people",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    }
-   ]
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u2-p1-10",
+   "quiz": {
+    "id": "c1q",
+    "ref": "P1.10",
+    "bookRef": "Unit 2 · P1.10",
+    "type": "quizset",
+    "title": "Listening - NGO Job Descriptions",
+    "display": "cards",
+    "instruction": "🔊 Audio Track 2.10",
+    "items": [
+     {
+      "q": "What does a doctor do in an NGO health clinic?",
+      "options": [
+       {
+        "t": "A) Teaches children",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) Examines patients and provides medical treatment",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Manages money",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     },
+     {
+      "q": "What is a teacher's main responsibility?",
+      "options": [
+       {
+        "t": "A) Prepare lessons and help students improve",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "B) Manage the organization's budget",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "C) Treat sick people",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "c2",

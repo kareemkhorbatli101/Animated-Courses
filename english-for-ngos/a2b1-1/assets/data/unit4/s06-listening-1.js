@@ -18,11 +18,7 @@ NGOC.page("u4-s06", {
    },
    {
     "ref": "P3.20",
-    "what": "Listening - Different Perspectives on NGO Skills: read, and press play to hear it in its own voices"
-   },
-   {
-    "ref": "P3.20",
-    "what": "After listening: answer in the box; checked against the book's own answer"
+    "what": "Listening - Different Perspectives on NGO Skills: work through the card"
    },
    {
     "ref": "P3.21",
@@ -34,7 +30,7 @@ NGOC.page("u4-s06", {
    "Show me reveals the answer and is never counted as a right answer - it is there for after you have tried."
   ],
   "solo": "Partner tasks carry a solo path on the card itself.",
-  "minutes": "This page takes about 24 minutes.",
+  "minutes": "This page takes about 20 minutes.",
   "arabic": "The العربية button at the top of this page opens the unit's Arabic glossary for Syrian learners.",
   "first": false
  },
@@ -68,73 +64,50 @@ NGOC.page("u4-s06", {
   {
    "id": "c2",
    "ref": "P3.20",
-   "bookRef": "Unit 4 · P3.20 · script",
-   "type": "study",
+   "bookRef": "Unit 4 · P3.20 · recording",
+   "type": "scene",
    "title": "Listening - Different Perspectives on NGO Skills",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the task below before you read the script.",
-   "passage": {
-    "title": "The recording",
-    "listenLabel": "Play the whole recording",
-    "paras": [
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u4-p3-20",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P3.20",
+    "bookRef": "Unit 4 · P3.20",
+    "type": "shortanswer",
+    "title": "After listening",
+    "instruction": "Answer from what you heard.",
+    "items": [
      {
-      "h": "<b>Doctor:</b> As a doctor in our clinic, I must combine medical science with compassion. I treat patients with urgency, but I also take time to explain their illness and treatment. Many patients are traumatized by conflict. I use listening skills to understand their emotional needs alongside physical health. This requires both medical knowledge and human connection.",
-      "say": "As a doctor in our clinic, I must combine medical science with compassion. I treat patients with urgency, but I also take time to explain their illness and treatment. Many patients are traumatized by conflict. I use listening skills to understand their emotional needs alongside physical health. This requires both medical knowledge and human connection.",
-      "role": "doctor",
-      "who": "Doctor"
+      "accept": "The doctor combines medical science with compassion. She treats patients with medical knowledge but also takes time to listen to emotional needs. She understands that trauma from conflict requires both physical and psychological care. This requires both technical medical skills and human connection skills.",
+      "keys": [
+       "doctor",
+       "combines",
+       "medical",
+       "science",
+       "compassion",
+       "treats"
+      ],
+      "need": 3,
+      "q": "What does the doctor combine in her work?"
      },
      {
-      "h": "<b>Manager:</b> As program manager, I coordinate many teams and activities. I must have organizational skills to manage budgets and timelines. I must have leadership to motivate teams who work in difficult conditions. I need problem-solving abilities when we face resource shortages. Perhaps most important, I must have integrity so my team trusts my decisions.",
-      "say": "As program manager, I coordinate many teams and activities. I must have organizational skills to manage budgets and timelines. I must have leadership to motivate teams who work in difficult conditions. I need problem-solving abilities when we face resource shortages. Perhaps most important, I must have integrity so my team trusts my decisions.",
-      "role": "manager",
-      "who": "Manager"
-     },
-     {
-      "h": "<b>Community Worker:</b> Community work requires very different skills than office work. I must develop trusting relationships with families over months and years. I can never be rushed—building trust takes time. I need flexibility because each family's situation is unique. I must be humble to learn from communities instead of imposing outside solutions. This is how we create lasting change.",
-      "say": "Community work requires very different skills than office work. I must develop trusting relationships with families over months and years. I can never be rushed—building trust takes time. I need flexibility because each family's situation is unique. I must be humble to learn from communities instead of imposing outside solutions. This is how we create lasting change.",
-      "role": "community worker",
-      "who": "Community Worker"
+      "accept": "The community worker explains that building trust takes time and cannot be rushed. Lasting change comes from trusting relationships built over months and years. Communities will accept solutions when they come from someone they trust. The worker must be humble to learn from the community rather than imposing outside ideas. Relationship-building is the foundation for all other community development work.",
+      "keys": [
+       "community",
+       "worker",
+       "explains",
+       "building",
+       "trust",
+       "takes"
+      ],
+      "need": 3,
+      "q": "Why does the community worker emphasize relationship-building?"
      }
     ]
    }
   },
   {
    "id": "c3",
-   "ref": "P3.20",
-   "bookRef": "Unit 4 · P3.20",
-   "type": "shortanswer",
-   "title": "After listening",
-   "instruction": "Answer from what you heard.",
-   "items": [
-    {
-     "accept": "The doctor combines medical science with compassion. She treats patients with medical knowledge but also takes time to listen to emotional needs. She understands that trauma from conflict requires both physical and psychological care. This requires both technical medical skills and human connection skills.",
-     "keys": [
-      "doctor",
-      "combines",
-      "medical",
-      "science",
-      "compassion",
-      "treats"
-     ],
-     "need": 3,
-     "q": "What does the doctor combine in her work?"
-    },
-    {
-     "accept": "The community worker explains that building trust takes time and cannot be rushed. Lasting change comes from trusting relationships built over months and years. Communities will accept solutions when they come from someone they trust. The worker must be humble to learn from the community rather than imposing outside ideas. Relationship-building is the foundation for all other community development work.",
-     "keys": [
-      "community",
-      "worker",
-      "explains",
-      "building",
-      "trust",
-      "takes"
-     ],
-     "need": 3,
-     "q": "Why does the community worker emphasize relationship-building?"
-    }
-   ]
-  },
-  {
-   "id": "c4",
    "ref": "P3.21",
    "bookRef": "Unit 4 · P3.21",
    "type": "quizset",

@@ -18,7 +18,7 @@ NGOC.page("u7-s03", {
    },
    {
     "ref": "P1.11",
-    "what": "Listening - Health Worker Stories: choose an answer for every question; marked against the key"
+    "what": "Listening - Health Worker Stories: work through the card"
    },
    {
     "ref": "P1.12",
@@ -64,53 +64,62 @@ NGOC.page("u7-s03", {
   {
    "id": "c2",
    "ref": "P1.11",
-   "bookRef": "Unit 7 · P1.11",
-   "type": "quizset",
+   "bookRef": "Unit 7 · P1.11 · recording",
+   "type": "scene",
    "title": "Listening - Health Worker Stories",
-   "display": "cards",
-   "instruction": "🔊 Audio Track 7.11",
-   "items": [
-    {
-     "q": "What health problems did the health worker identify that affect school attendance?",
-     "options": [
-      {
-       "t": "A) No health problems affect school",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) Malnutrition, parasites, lack of girls' health information prevent attendance",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Health never impacts education",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    },
-    {
-     "q": "Why did nutrition education fail before the partnership?",
-     "options": [
-      {
-       "t": "A) Teaching about nutrition is impossible",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) Students could not practice without actual food and water access in school",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Nutrition education always works alone",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    }
-   ]
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u7-p1-11",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P1.11",
+    "bookRef": "Unit 7 · P1.11",
+    "type": "quizset",
+    "title": "Listening - Health Worker Stories",
+    "display": "cards",
+    "instruction": "🔊 Audio Track 7.11",
+    "items": [
+     {
+      "q": "What health problems did the health worker identify that affect school attendance?",
+      "options": [
+       {
+        "t": "A) No health problems affect school",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) Malnutrition, parasites, lack of girls' health information prevent attendance",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Health never impacts education",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     },
+     {
+      "q": "Why did nutrition education fail before the partnership?",
+      "options": [
+       {
+        "t": "A) Teaching about nutrition is impossible",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) Students could not practice without actual food and water access in school",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Nutrition education always works alone",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "c3",

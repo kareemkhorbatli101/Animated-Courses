@@ -18,11 +18,7 @@ NGOC.page("u7-s05", {
    },
    {
     "ref": "P2.17",
-    "what": "Listening - Service Quality Language: read, and press play to hear it in its own voices"
-   },
-   {
-    "ref": "P2.17",
-    "what": "After listening: answer in the box; checked against the book's own answer"
+    "what": "Listening - Service Quality Language: work through the card"
    },
    {
     "ref": "P2.18",
@@ -34,7 +30,7 @@ NGOC.page("u7-s05", {
    "Show me reveals the answer and is never counted as a right answer - it is there for after you have tried."
   ],
   "solo": "Partner tasks carry a solo path on the card itself.",
-  "minutes": "This page takes about 24 minutes.",
+  "minutes": "This page takes about 20 minutes.",
   "arabic": "The العربية button at the top of this page opens the unit's Arabic glossary for Syrian learners.",
   "first": false
  },
@@ -61,67 +57,50 @@ NGOC.page("u7-s05", {
   {
    "id": "c2",
    "ref": "P2.17",
-   "bookRef": "Unit 7 · P2.17 · script",
-   "type": "study",
+   "bookRef": "Unit 7 · P2.17 · recording",
+   "type": "scene",
    "title": "Listening - Service Quality Language",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the task below before you read the script.",
-   "passage": {
-    "title": "The recording",
-    "listenLabel": "Play the whole recording",
-    "paras": [
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u7-p2-17",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P2.17",
+    "bookRef": "Unit 7 · P2.17",
+    "type": "shortanswer",
+    "title": "After listening",
+    "instruction": "Answer from what you heard.",
+    "items": [
      {
-      "h": "<b>Manager:</b> Quality in health and education services depends on well-trained staff. We invest heavily in training because staff are our main resource. Better training leads to better care. But training is not enough. We must also have essential medicines, clean facilities, and strong supervision. Quality means consistently good service not just good service sometimes. Parents notice quality immediately. They choose services where staff are respectful, competent, and helpful. Quality services create trust that leads to higher usage.",
-      "say": "Quality in health and education services depends on well-trained staff. We invest heavily in training because staff are our main resource. Better training leads to better care. But training is not enough. We must also have essential medicines, clean facilities, and strong supervision. Quality means consistently good service not just good service sometimes. Parents notice quality immediately. They choose services where staff are respectful, competent, and helpful. Quality services create trust that leads to higher usage.",
-      "role": "manager",
-      "who": "Manager"
+      "accept": "Quality services require well-trained staff, essential medicines and supplies, clean facilities, strong supervision, and consistency over time. Quality means good service every time not just sometimes. Quality also requires staff competence combined with respectful attitude. Listening to community perspectives on what quality means helps services meet actual community expectations. Communities judge quality based on both technical skill and how they are treated.",
+      "keys": [
+       "Quality",
+       "services",
+       "require",
+       "well-trained",
+       "staff",
+       "essential"
+      ],
+      "need": 3,
+      "q": "What components create quality health and education services?"
      },
      {
-      "h": "<b>Manager:</b> I learned that quality is also about listening to communities. What we think is quality might not match what communities experience as quality. We conduct regular community feedback surveys. Communities tell us staff attitude matters as much as technical skill. A nurse who hurries or dismisses questions creates poor quality experience even if technically skilled. Quality requires both competence and compassion.",
-      "say": "I learned that quality is also about listening to communities. What we think is quality might not match what communities experience as quality. We conduct regular community feedback surveys. Communities tell us staff attitude matters as much as technical skill. A nurse who hurries or dismisses questions creates poor quality experience even if technically skilled. Quality requires both competence and compassion.",
-      "role": "manager",
-      "who": "Manager"
+      "accept": "Communities experience services differently than staff plan them. What staff thinks is quality might not feel like quality to communities. Communities value staff attitude and respect as much as technical skill. Regular feedback helps services understand what matters to communities and adjust accordingly. Quality that communities do not perceive is not truly quality.",
+      "keys": [
+       "Communities",
+       "experience",
+       "services",
+       "differently",
+       "than",
+       "staff"
+      ],
+      "need": 3,
+      "q": "Why is listening to community feedback important for quality?"
      }
     ]
    }
   },
   {
    "id": "c3",
-   "ref": "P2.17",
-   "bookRef": "Unit 7 · P2.17",
-   "type": "shortanswer",
-   "title": "After listening",
-   "instruction": "Answer from what you heard.",
-   "items": [
-    {
-     "accept": "Quality services require well-trained staff, essential medicines and supplies, clean facilities, strong supervision, and consistency over time. Quality means good service every time not just sometimes. Quality also requires staff competence combined with respectful attitude. Listening to community perspectives on what quality means helps services meet actual community expectations. Communities judge quality based on both technical skill and how they are treated.",
-     "keys": [
-      "Quality",
-      "services",
-      "require",
-      "well-trained",
-      "staff",
-      "essential"
-     ],
-     "need": 3,
-     "q": "What components create quality health and education services?"
-    },
-    {
-     "accept": "Communities experience services differently than staff plan them. What staff thinks is quality might not feel like quality to communities. Communities value staff attitude and respect as much as technical skill. Regular feedback helps services understand what matters to communities and adjust accordingly. Quality that communities do not perceive is not truly quality.",
-     "keys": [
-      "Communities",
-      "experience",
-      "services",
-      "differently",
-      "than",
-      "staff"
-     ],
-     "need": 3,
-     "q": "Why is listening to community feedback important for quality?"
-    }
-   ]
-  },
-  {
-   "id": "c4",
    "ref": "P2.18",
    "bookRef": "Unit 7 · P2.18",
    "type": "discuss",

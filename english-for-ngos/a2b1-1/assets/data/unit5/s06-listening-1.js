@@ -18,11 +18,7 @@ NGOC.page("u5-s06", {
    },
    {
     "ref": "P3.20",
-    "what": "Listening - Project Managers Explain Challenges: read, and press play to hear it in its own voices"
-   },
-   {
-    "ref": "P3.20",
-    "what": "After listening: answer in the box; checked against the book's own answer"
+    "what": "Listening - Project Managers Explain Challenges: work through the card"
    },
    {
     "ref": "P3.21",
@@ -34,7 +30,7 @@ NGOC.page("u5-s06", {
    "Show me reveals the answer and is never counted as a right answer - it is there for after you have tried."
   ],
   "solo": "Partner tasks carry a solo path on the card itself.",
-  "minutes": "This page takes about 24 minutes.",
+  "minutes": "This page takes about 20 minutes.",
   "arabic": "The العربية button at the top of this page opens the unit's Arabic glossary for Syrian learners.",
   "first": false
  },
@@ -68,67 +64,50 @@ NGOC.page("u5-s06", {
   {
    "id": "c2",
    "ref": "P3.20",
-   "bookRef": "Unit 5 · P3.20 · script",
-   "type": "study",
+   "bookRef": "Unit 5 · P3.20 · recording",
+   "type": "scene",
    "title": "Listening - Project Managers Explain Challenges",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the task below before you read the script.",
-   "passage": {
-    "title": "The recording",
-    "listenLabel": "Play the whole recording",
-    "paras": [
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u5-p3-20",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P3.20",
+    "bookRef": "Unit 5 · P3.20",
+    "type": "shortanswer",
+    "title": "After listening",
+    "instruction": "Answer from what you heard.",
+    "items": [
      {
-      "h": "<b>Manager1:</b> In my education project, I faced a challenge when trained teachers left the area because of security concerns. We had invested in their training and then suddenly they were gone. The solution was to improve compensation and security for all staff. We also hired extra teachers and cross-trained them so leaving staff would not stop the program. The lesson was that project planning must account for staff retention and safety.",
-      "say": "In my education project, I faced a challenge when trained teachers left the area because of security concerns. We had invested in their training and then suddenly they were gone. The solution was to improve compensation and security for all staff. We also hired extra teachers and cross-trained them so leaving staff would not stop the program. The lesson was that project planning must account for staff retention and safety.",
-      "role": "manager1",
-      "who": "Manager1"
+      "accept": "The manager improved compensation and security for staff so they would stay. The manager also hired extra teachers and cross-trained them so the program would continue even if some staff left. The learning was that planning must consider staff retention and safety from the beginning.",
+      "keys": [
+       "manager",
+       "improved",
+       "compensation",
+       "security",
+       "staff",
+       "stay"
+      ],
+      "need": 3,
+      "q": "How did the education manager solve the staff retention problem?"
      },
      {
-      "h": "<b>Manager2:</b> My water project faced funding delays. We had promised the community wells would be completed in three months but funding arrived two months late. Communities became frustrated even though the delay was not our fault. The solution was transparent communication explaining the real reasons for delay. We also adjusted timelines and involved community leaders in planning changes. Now I always build extra time into project timelines for unexpected delays.",
-      "say": "My water project faced funding delays. We had promised the community wells would be completed in three months but funding arrived two months late. Communities became frustrated even though the delay was not our fault. The solution was transparent communication explaining the real reasons for delay. We also adjusted timelines and involved community leaders in planning changes. Now I always build extra time into project timelines for unexpected delays.",
-      "role": "manager2",
-      "who": "Manager2"
+      "accept": "The water manager learned that funding may arrive late and communities become frustrated by delays. The solution was transparent communication explaining real reasons and involving community leaders in timeline adjustments. The important lesson was to build extra time into project timelines from the beginning to accommodate unexpected delays.",
+      "keys": [
+       "water",
+       "manager",
+       "learned",
+       "funding",
+       "arrive",
+       "late"
+      ],
+      "need": 3,
+      "q": "What did the water manager learn about planning and timelines?"
      }
     ]
    }
   },
   {
    "id": "c3",
-   "ref": "P3.20",
-   "bookRef": "Unit 5 · P3.20",
-   "type": "shortanswer",
-   "title": "After listening",
-   "instruction": "Answer from what you heard.",
-   "items": [
-    {
-     "accept": "The manager improved compensation and security for staff so they would stay. The manager also hired extra teachers and cross-trained them so the program would continue even if some staff left. The learning was that planning must consider staff retention and safety from the beginning.",
-     "keys": [
-      "manager",
-      "improved",
-      "compensation",
-      "security",
-      "staff",
-      "stay"
-     ],
-     "need": 3,
-     "q": "How did the education manager solve the staff retention problem?"
-    },
-    {
-     "accept": "The water manager learned that funding may arrive late and communities become frustrated by delays. The solution was transparent communication explaining real reasons and involving community leaders in timeline adjustments. The important lesson was to build extra time into project timelines from the beginning to accommodate unexpected delays.",
-     "keys": [
-      "water",
-      "manager",
-      "learned",
-      "funding",
-      "arrive",
-      "late"
-     ],
-     "need": 3,
-     "q": "What did the water manager learn about planning and timelines?"
-    }
-   ]
-  },
-  {
-   "id": "c4",
    "ref": "P3.21",
    "bookRef": "Unit 5 · P3.21",
    "type": "quizset",

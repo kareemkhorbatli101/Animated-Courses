@@ -46,7 +46,7 @@ NGOC.unitMap('unit8', [
   "part": "6",
   "lesson": "Listening 1",
   "label": "§6 Listening 1",
-  "n": 5
+  "n": 3
  },
  {
   "id": "u8-s07",
@@ -54,7 +54,7 @@ NGOC.unitMap('unit8', [
   "part": "7",
   "lesson": "Listening 2",
   "label": "§7 Listening 2",
-  "n": 3
+  "n": 2
  },
  {
   "id": "u8-s08",

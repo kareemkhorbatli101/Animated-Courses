@@ -18,11 +18,7 @@ NGOC.page("u7-s06", {
    },
    {
     "ref": "P3.20",
-    "what": "Listening - Overcoming Access Barriers: read, and press play to hear it in its own voices"
-   },
-   {
-    "ref": "P3.20",
-    "what": "After listening: answer in the box; checked against the book's own answer"
+    "what": "Listening - Overcoming Access Barriers: work through the card"
    },
    {
     "ref": "P3.21",
@@ -34,7 +30,7 @@ NGOC.page("u7-s06", {
    "Show me reveals the answer and is never counted as a right answer - it is there for after you have tried."
   ],
   "solo": "Partner tasks carry a solo path on the card itself.",
-  "minutes": "This page takes about 24 minutes.",
+  "minutes": "This page takes about 20 minutes.",
   "arabic": "The العربية button at the top of this page opens the unit's Arabic glossary for Syrian learners.",
   "first": false
  },
@@ -68,67 +64,50 @@ NGOC.page("u7-s06", {
   {
    "id": "c2",
    "ref": "P3.20",
-   "bookRef": "Unit 7 · P3.20 · script",
-   "type": "study",
+   "bookRef": "Unit 7 · P3.20 · recording",
+   "type": "scene",
    "title": "Listening - Overcoming Access Barriers",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the task below before you read the script.",
-   "passage": {
-    "title": "The recording",
-    "listenLabel": "Play the whole recording",
-    "paras": [
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u7-p3-20",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P3.20",
+    "bookRef": "Unit 7 · P3.20",
+    "type": "shortanswer",
+    "title": "After listening",
+    "instruction": "Answer from what you heard.",
+    "items": [
      {
-      "h": "<b>Worker1:</b> We recognized that distance was our biggest barrier. Families could not reach our clinic easily. So we moved health services closer. We trained community health workers from villages to provide basic services locally. For complex cases, we help families transport to the clinic. This reduced distance barrier immediately. Attendance increased dramatically when services came to people instead of expecting people to find us.",
-      "say": "We recognized that distance was our biggest barrier. Families could not reach our clinic easily. So we moved health services closer. We trained community health workers from villages to provide basic services locally. For complex cases, we help families transport to the clinic. This reduced distance barrier immediately. Attendance increased dramatically when services came to people instead of expecting people to find us.",
-      "role": "worker1",
-      "who": "Worker1"
+      "accept": "Health workers recognized families could not travel to distant clinics easily. They moved services closer by training community health workers in villages to provide basic services locally. They helped families reach main clinic for complex cases. Bringing health services to communities instead of expecting communities to reach the clinic greatly reduced the distance barrier and increased service attendance.",
+      "keys": [
+       "Health",
+       "workers",
+       "recognized",
+       "families",
+       "travel",
+       "distant"
+      ],
+      "need": 3,
+      "q": "How did health workers address the distance barrier?"
      },
      {
-      "h": "<b>Worker2:</b> Cost was our barrier. Families wanted services but could not afford fees. We discovered that flexible payment worked better than free services. Families were more likely to use paid services they valued. We created payment plans so families could pay over time. We provided fee waivers for poorest families. We charged government and NGO staff full price helping subsidize poor families. This mixed model ensured sustainability and ensured respect for services.",
-      "say": "Cost was our barrier. Families wanted services but could not afford fees. We discovered that flexible payment worked better than free services. Families were more likely to use paid services they valued. We created payment plans so families could pay over time. We provided fee waivers for poorest families. We charged government and NGO staff full price helping subsidize poor families. This mixed model ensured sustainability and ensured respect for services.",
-      "role": "worker2",
-      "who": "Worker2"
+      "accept": "Workers found that flexible payment worked better than free services. They created payment plans allowing families to pay over time instead of one lump sum. They provided fee waivers for the poorest families. They charged government staff and NGO staff full price to help subsidize poor community families. This mixed approach sustained services while ensuring poor families could access care.",
+      "keys": [
+       "Workers",
+       "found",
+       "flexible",
+       "payment",
+       "worked",
+       "better"
+      ],
+      "need": 3,
+      "q": "What payment approach did workers find most effective?"
      }
     ]
    }
   },
   {
    "id": "c3",
-   "ref": "P3.20",
-   "bookRef": "Unit 7 · P3.20",
-   "type": "shortanswer",
-   "title": "After listening",
-   "instruction": "Answer from what you heard.",
-   "items": [
-    {
-     "accept": "Health workers recognized families could not travel to distant clinics easily. They moved services closer by training community health workers in villages to provide basic services locally. They helped families reach main clinic for complex cases. Bringing health services to communities instead of expecting communities to reach the clinic greatly reduced the distance barrier and increased service attendance.",
-     "keys": [
-      "Health",
-      "workers",
-      "recognized",
-      "families",
-      "travel",
-      "distant"
-     ],
-     "need": 3,
-     "q": "How did health workers address the distance barrier?"
-    },
-    {
-     "accept": "Workers found that flexible payment worked better than free services. They created payment plans allowing families to pay over time instead of one lump sum. They provided fee waivers for the poorest families. They charged government staff and NGO staff full price to help subsidize poor community families. This mixed approach sustained services while ensuring poor families could access care.",
-     "keys": [
-      "Workers",
-      "found",
-      "flexible",
-      "payment",
-      "worked",
-      "better"
-     ],
-     "need": 3,
-     "q": "What payment approach did workers find most effective?"
-    }
-   ]
-  },
-  {
-   "id": "c4",
    "ref": "P3.21",
    "bookRef": "Unit 7 · P3.21",
    "type": "quizset",

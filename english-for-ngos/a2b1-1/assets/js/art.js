@@ -365,8 +365,8 @@
       /* pathway poster */
       s += '<g id="pathway-poster" opacity="0">';
       s += r(150, 120, 420, 360, '#fff', 10) + r(150, 120, 420, 360, 'none', 10).replace('fill="none"', 'fill="none" stroke="#0b5f6b" stroke-width="8"');
-      s += t(360, 176, 28, 'CYBER PATHWAYS', '#0b5f6b', 'middle', 800);
-      var labs = ['Digital literacy', 'IT fundamentals', 'Certificate', 'College / University', 'Bootcamp'];
+      s += t(360, 176, 28, 'NGO PATHWAYS', '#0b5f6b', 'middle', 800);
+      var labs = ['Community work', 'Project basics', 'Certificate', 'College / University', 'Field training'];
       for (var i = 0; i < 5; i++) {
         s += r(180, 200 + i * 52, 360 - i * 10, 40, i % 2 ? '#dff0f3' : '#fbeee3', 6);
         s += t(196, 227 + i * 52, 20, labs[i], '#3b434e', 'start', 600);
@@ -374,7 +374,7 @@
       s += '</g>';
       /* diploma */
       s += r(640, 150, 230, 170, '#fff', 6) + r(640, 150, 230, 170, 'none', 6).replace('fill="none"', 'fill="none" stroke="#c9a227" stroke-width="7"');
-      s += t(755, 220, 20, 'CERTIFIED', '#8c3f14', 'middle', 800) + t(755, 252, 16, 'SECURITY MENTOR', '#5b6470', 'middle', 600);
+      s += t(755, 220, 20, 'CERTIFIED', '#8c3f14', 'middle', 800) + t(755, 252, 16, 'PROGRAM MENTOR', '#5b6470', 'middle', 600);
       s += r(0, 592, 1600, 18, '#cbbda9');
       return svg('0 0 1600 900', s);
     },
@@ -389,8 +389,8 @@
       /* name placard */
       s += '<g transform="translate(980,700)">';
       s += p('M 0 0 h 300 l -22 -58 h -256 Z', '#f4efe6') + p('M 0 0 h 300 l -8 10 h -284 Z', '#d8cfc0');
-      s += t(150, -34, 21, 'JOSEPH WESTON', '#171a1f', 'middle', 800);
-      s += t(150, -12, 16, 'CYBER CAREER MENTOR', '#b4531a', 'middle', 700);
+      s += t(150, -34, 21, 'TEAM MENTOR', '#171a1f', 'middle', 800);
+      s += t(150, -12, 16, 'NGO CAREER PATHS', '#b4531a', 'middle', 700);
       s += '</g>';
       /* folder */
       s += p('M 150 700 h 250 l 18 -46 h -250 Z', '#e3b04b') + p('M 168 654 h 232 l -10 -14 h -222 Z', '#c9962f');
@@ -809,7 +809,7 @@
     s += r(0, 0, 1000, 330, '#f3ece1');
     s += r(560, 50, 390, 220, '#a9d8ea', 6) + r(560, 50, 390, 220, 'none', 6).replace('fill="none"', 'fill="none" stroke="#9c8f80" stroke-width="9"');
     s += '<g id="clue-poster">' + r(70, 50, 300, 230, '#fff', 8) + r(70, 50, 300, 230, 'none', 8).replace('fill="none"', 'fill="none" stroke="#0b5f6b" stroke-width="6"') +
-      t(220, 92, 20, 'CYBER PATHWAYS', '#0b5f6b', 'middle', 800);
+      t(220, 92, 20, 'NGO PATHWAYS', '#0b5f6b', 'middle', 800);
     for (var i = 0; i < 4; i++) s += r(96, 110 + i * 38, 248 - i * 12, 26, i % 2 ? '#dff0f3' : '#fbeee3', 4);
     s += '</g>';
     s += '<g id="clue-bubble">' + p('M 400 60 q 150 -34 230 10 q 56 40 -10 78 q -70 34 -160 14 l -46 30 l 8 -40 q -56 -40 -22 -92 Z', '#fff') +
@@ -818,7 +818,7 @@
     s += '<g transform="translate(150,200) scale(0.72)">' + A.actor('mo1', 'm-50s-a') + '</g>';
     s += '<g transform="translate(620,205) scale(0.72)">' + A.actor('mo2', 'm-20s-a') + '</g>';
     s += '<g id="clue-placard">' + p('M 400 418 h 230 l -16 -42 h -198 Z', '#f4efe6') +
-      t(515, 398, 16, 'JOSEPH WESTON', '#171a1f', 'middle', 800) + t(515, 412, 11, 'CYBER CAREER MENTOR', '#b4531a', 'middle', 700) + '</g>';
+      t(515, 398, 16, 'TEAM MENTOR', '#171a1f', 'middle', 800) + t(515, 412, 11, 'NGO CAREER PATHS', '#b4531a', 'middle', 700) + '</g>';
     s += '<g id="clue-folder">' + p('M 700 418 h 180 l 14 -36 h -180 Z', '#e3b04b') + '</g>';
     return svgFit('0 0 1000 560', s);
   };

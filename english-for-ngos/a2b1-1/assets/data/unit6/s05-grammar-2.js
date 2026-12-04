@@ -18,11 +18,7 @@ NGOC.page("u6-s05", {
    },
    {
     "ref": "P2.17",
-    "what": "Listening - Partnership Vocabulary in Use: read, and press play to hear it in its own voices"
-   },
-   {
-    "ref": "P2.17",
-    "what": "After listening: answer in the box; checked against the book's own answer"
+    "what": "Listening - Partnership Vocabulary in Use: work through the card"
    },
    {
     "ref": "P2.18",
@@ -34,7 +30,7 @@ NGOC.page("u6-s05", {
    "Show me reveals the answer and is never counted as a right answer - it is there for after you have tried."
   ],
   "solo": "Partner tasks carry a solo path on the card itself.",
-  "minutes": "This page takes about 24 minutes.",
+  "minutes": "This page takes about 20 minutes.",
   "arabic": "The العربية button at the top of this page opens the unit's Arabic glossary for Syrian learners.",
   "first": false
  },
@@ -61,67 +57,50 @@ NGOC.page("u6-s05", {
   {
    "id": "c2",
    "ref": "P2.17",
-   "bookRef": "Unit 6 · P2.17 · script",
-   "type": "study",
+   "bookRef": "Unit 6 · P2.17 · recording",
+   "type": "scene",
    "title": "Listening - Partnership Vocabulary in Use",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the task below before you read the script.",
-   "passage": {
-    "title": "The recording",
-    "listenLabel": "Play the whole recording",
-    "paras": [
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u6-p2-17",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P2.17",
+    "bookRef": "Unit 6 · P2.17",
+    "type": "shortanswer",
+    "title": "After listening",
+    "instruction": "Answer from what you heard.",
+    "items": [
      {
-      "h": "<b>Leader:</b> When NGOs work with us, not for us, the language changes. They use phrases like \"together we decided\" instead of \"we informed them.\" They use passive voice \"the community's ideas were incorporated\" showing respect for our input. They express gratitude \"we deeply appreciate your participation\" making us feel valued. This language reflects genuine partnership.",
-      "say": "When NGOs work with us, not for us, the language changes. They use phrases like \"together we decided\" instead of \"we informed them.\" They use passive voice \"the community's ideas were incorporated\" showing respect for our input. They express gratitude \"we deeply appreciate your participation\" making us feel valued. This language reflects genuine partnership.",
-      "role": "leader",
-      "who": "Leader"
+      "accept": "Real partners use language like \"together we decided\" showing shared decision-making. They use passive voice showing they value community input. They express gratitude making communities feel valued. Their language reveals respect even when discussing disagreements. Command language suggests top-down control while partnership language suggests equals working together. Listening to how people talk reveals whether partnerships are genuine or just words.",
+      "keys": [
+       "Real",
+       "partners",
+       "language",
+       "like",
+       "together",
+       "decided"
+      ],
+      "need": 3,
+      "q": "How does language reflect whether partnerships are genuine?"
      },
      {
-      "h": "<b>Leader:</b> Language reveals whether NGOs truly value partnership or just use the word. Real partners say \"we understand your perspective\" when discussing disagreements. They say \"this was a shared decision\" even when they had more power. Language shapes how people interact. Respectful language creates better relationships than commanding language.",
-      "say": "Language reveals whether NGOs truly value partnership or just use the word. Real partners say \"we understand your perspective\" when discussing disagreements. They say \"this was a shared decision\" even when they had more power. Language shapes how people interact. Respectful language creates better relationships than commanding language.",
-      "role": "leader",
-      "who": "Leader"
+      "accept": "Real partners use respectful language like \"we understand your perspective\" showing they have listened. They acknowledge the other viewpoint as valid even if they see things differently. They work toward solutions saying \"let us find a way to address both concerns.\" They avoid language that dismisses or belittles. Respectful disagreement language maintains partnership even through conflicts.",
+      "keys": [
+       "Real",
+       "partners",
+       "respectful",
+       "language",
+       "like",
+       "understand"
+      ],
+      "need": 3,
+      "q": "What language do real partners use when they disagree?"
      }
     ]
    }
   },
   {
    "id": "c3",
-   "ref": "P2.17",
-   "bookRef": "Unit 6 · P2.17",
-   "type": "shortanswer",
-   "title": "After listening",
-   "instruction": "Answer from what you heard.",
-   "items": [
-    {
-     "accept": "Real partners use language like \"together we decided\" showing shared decision-making. They use passive voice showing they value community input. They express gratitude making communities feel valued. Their language reveals respect even when discussing disagreements. Command language suggests top-down control while partnership language suggests equals working together. Listening to how people talk reveals whether partnerships are genuine or just words.",
-     "keys": [
-      "Real",
-      "partners",
-      "language",
-      "like",
-      "together",
-      "decided"
-     ],
-     "need": 3,
-     "q": "How does language reflect whether partnerships are genuine?"
-    },
-    {
-     "accept": "Real partners use respectful language like \"we understand your perspective\" showing they have listened. They acknowledge the other viewpoint as valid even if they see things differently. They work toward solutions saying \"let us find a way to address both concerns.\" They avoid language that dismisses or belittles. Respectful disagreement language maintains partnership even through conflicts.",
-     "keys": [
-      "Real",
-      "partners",
-      "respectful",
-      "language",
-      "like",
-      "understand"
-     ],
-     "need": 3,
-     "q": "What language do real partners use when they disagree?"
-    }
-   ]
-  },
-  {
-   "id": "c4",
    "ref": "P2.18",
    "bookRef": "Unit 6 · P2.18",
    "type": "discuss",

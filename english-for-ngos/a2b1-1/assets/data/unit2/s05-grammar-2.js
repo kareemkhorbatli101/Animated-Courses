@@ -18,7 +18,7 @@ NGOC.page("u2-s05", {
    },
    {
     "ref": "P2.17",
-    "what": "Present Perfect - Listening: choose an answer for every question; marked against the key"
+    "what": "Present Perfect - Listening: work through the card"
    },
    {
     "ref": "P2.18",
@@ -57,53 +57,62 @@ NGOC.page("u2-s05", {
   {
    "id": "c2",
    "ref": "P2.17",
-   "bookRef": "Unit 2 · P2.17",
-   "type": "quizset",
+   "bookRef": "Unit 2 · P2.17 · recording",
+   "type": "scene",
    "title": "Present Perfect - Listening",
-   "display": "cards",
-   "instruction": "🔊 Audio Track 2.17",
-   "items": [
-    {
-     "q": "How long has the worker been in NGOs?",
-     "options": [
-      {
-       "t": "A) Two years",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) Five years",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "C) Eight years",
-       "ok": true,
-       "why": ""
-      }
-     ]
-    },
-    {
-     "q": "Which countries has the worker visited?",
-     "options": [
-      {
-       "t": "A) Syria only",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) Syria, Lebanon, and Jordan",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Three European countries",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    }
-   ]
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u2-p2-17",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P2.17",
+    "bookRef": "Unit 2 · P2.17",
+    "type": "quizset",
+    "title": "Present Perfect - Listening",
+    "display": "cards",
+    "instruction": "🔊 Audio Track 2.17",
+    "items": [
+     {
+      "q": "How long has the worker been in NGOs?",
+      "options": [
+       {
+        "t": "A) Two years",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) Five years",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "C) Eight years",
+        "ok": true,
+        "why": ""
+       }
+      ]
+     },
+     {
+      "q": "Which countries has the worker visited?",
+      "options": [
+       {
+        "t": "A) Syria only",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) Syria, Lebanon, and Jordan",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Three European countries",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "c3",

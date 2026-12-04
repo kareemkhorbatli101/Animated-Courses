@@ -18,7 +18,7 @@ NGOC.page("u5-s03", {
    },
    {
     "ref": "P1.11",
-    "what": "Listening - Project Managers Explain Planning: choose an answer for every question; marked against the key"
+    "what": "Listening - Project Managers Explain Planning: work through the card"
    },
    {
     "ref": "P1.12",
@@ -64,53 +64,62 @@ NGOC.page("u5-s03", {
   {
    "id": "c2",
    "ref": "P1.11",
-   "bookRef": "Unit 5 · P1.11",
-   "type": "quizset",
+   "bookRef": "Unit 5 · P1.11 · recording",
+   "type": "scene",
    "title": "Listening - Project Managers Explain Planning",
-   "display": "cards",
-   "instruction": "🔊 Audio Track 5.11",
-   "items": [
-    {
-     "q": "Why did the health project manager visit villages?",
-     "options": [
-      {
-       "t": "A) To immediately distribute medicine",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) To listen to problems and understand what communities need",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) To impose predetermined solutions",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    },
-    {
-     "q": "What principle guided the education project budget decision?",
-     "options": [
-      {
-       "t": "A) Spending the most money possible",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) Creating changes that would last beyond NGO funding",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Doing only what donors prefer",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    }
-   ]
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u5-p1-11",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P1.11",
+    "bookRef": "Unit 5 · P1.11",
+    "type": "quizset",
+    "title": "Listening - Project Managers Explain Planning",
+    "display": "cards",
+    "instruction": "🔊 Audio Track 5.11",
+    "items": [
+     {
+      "q": "Why did the health project manager visit villages?",
+      "options": [
+       {
+        "t": "A) To immediately distribute medicine",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) To listen to problems and understand what communities need",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) To impose predetermined solutions",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     },
+     {
+      "q": "What principle guided the education project budget decision?",
+      "options": [
+       {
+        "t": "A) Spending the most money possible",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) Creating changes that would last beyond NGO funding",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Doing only what donors prefer",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "c3",

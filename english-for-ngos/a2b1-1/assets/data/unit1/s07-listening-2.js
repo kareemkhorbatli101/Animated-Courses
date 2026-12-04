@@ -14,7 +14,7 @@ NGOC.page("u1-s07", {
   "steps": [
    {
     "ref": "P3.22",
-    "what": "NGO Types and Focus Areas Matching: match each item with its pair; every pair is marked against the key"
+    "what": "NGO Types and Focus Areas Matching: work through the card"
    },
    {
     "ref": "P3.23",
@@ -34,73 +34,82 @@ NGOC.page("u1-s07", {
   {
    "id": "c1",
    "ref": "P3.22",
-   "bookRef": "Unit 1 · P3.22",
-   "type": "dragmatch",
+   "bookRef": "Unit 1 · P3.22 · recording",
+   "type": "scene",
    "title": "NGO Types and Focus Areas Matching",
-   "instruction": "Listen to descriptions. Match each NGO type with its main focus area.",
-   "poolLabel": "Click a meaning, then click the item it belongs to.",
-   "cols": 2,
-   "say": true,
-   "chips": [
-    {
-     "id": "m-a",
-     "label": "a. Advocating for equality and protecting the rights of women and girls"
-    },
-    {
-     "id": "m-b",
-     "label": "b. Quickly providing food, shelter, and medicine during disasters and wars"
-    },
-    {
-     "id": "m-c",
-     "label": "c. Protecting forests and water teaching communities about sustainability"
-    },
-    {
-     "id": "m-d",
-     "label": "d. Building schools and teaching children and adults reading and skills"
-    },
-    {
-     "id": "m-e",
-     "label": "e. Working in clinics and hospitals to treat sick people and prevent disease"
-    }
-   ],
-   "targets": [
-    {
-     "id": "t1",
-     "num": 1,
-     "label": "Health NGO",
-     "accept": "m-e",
-     "why": "<b>Health NGO</b> &mdash; Working in clinics and hospitals to treat sick people and prevent disease"
-    },
-    {
-     "id": "t2",
-     "num": 2,
-     "label": "Education NGO",
-     "accept": "m-d",
-     "why": "<b>Education NGO</b> &mdash; Building schools and teaching children and adults reading and skills"
-    },
-    {
-     "id": "t3",
-     "num": 3,
-     "label": "Humanitarian NGO",
-     "accept": "m-b",
-     "why": "<b>Humanitarian NGO</b> &mdash; Quickly providing food, shelter, and medicine during disasters and wars"
-    },
-    {
-     "id": "t4",
-     "num": 4,
-     "label": "Environmental NGO",
-     "accept": "m-c",
-     "why": "<b>Environmental NGO</b> &mdash; Protecting forests and water teaching communities about sustainability"
-    },
-    {
-     "id": "t5",
-     "num": 5,
-     "label": "Women's Rights NGO",
-     "accept": "m-a",
-     "why": "<b>Women's Rights NGO</b> &mdash; Advocating for equality and protecting the rights of women and girls"
-    }
-   ],
-   "whyTitle": "Why each pair belongs together"
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u1-p3-22",
+   "quiz": {
+    "id": "c1q",
+    "ref": "P3.22",
+    "bookRef": "Unit 1 · P3.22",
+    "type": "dragmatch",
+    "title": "NGO Types and Focus Areas Matching",
+    "instruction": "Listen to descriptions. Match each NGO type with its main focus area.",
+    "poolLabel": "Click a meaning, then click the item it belongs to.",
+    "cols": 2,
+    "say": true,
+    "chips": [
+     {
+      "id": "m-a",
+      "label": "a. Advocating for equality and protecting the rights of women and girls"
+     },
+     {
+      "id": "m-b",
+      "label": "b. Quickly providing food, shelter, and medicine during disasters and wars"
+     },
+     {
+      "id": "m-c",
+      "label": "c. Protecting forests and water teaching communities about sustainability"
+     },
+     {
+      "id": "m-d",
+      "label": "d. Building schools and teaching children and adults reading and skills"
+     },
+     {
+      "id": "m-e",
+      "label": "e. Working in clinics and hospitals to treat sick people and prevent disease"
+     }
+    ],
+    "targets": [
+     {
+      "id": "t1",
+      "num": 1,
+      "label": "Health NGO",
+      "accept": "m-e",
+      "why": "<b>Health NGO</b> &mdash; Working in clinics and hospitals to treat sick people and prevent disease"
+     },
+     {
+      "id": "t2",
+      "num": 2,
+      "label": "Education NGO",
+      "accept": "m-d",
+      "why": "<b>Education NGO</b> &mdash; Building schools and teaching children and adults reading and skills"
+     },
+     {
+      "id": "t3",
+      "num": 3,
+      "label": "Humanitarian NGO",
+      "accept": "m-b",
+      "why": "<b>Humanitarian NGO</b> &mdash; Quickly providing food, shelter, and medicine during disasters and wars"
+     },
+     {
+      "id": "t4",
+      "num": 4,
+      "label": "Environmental NGO",
+      "accept": "m-c",
+      "why": "<b>Environmental NGO</b> &mdash; Protecting forests and water teaching communities about sustainability"
+     },
+     {
+      "id": "t5",
+      "num": 5,
+      "label": "Women's Rights NGO",
+      "accept": "m-a",
+      "why": "<b>Women's Rights NGO</b> &mdash; Advocating for equality and protecting the rights of women and girls"
+     }
+    ],
+    "whyTitle": "Why each pair belongs together"
+   }
   },
   {
    "id": "c2",

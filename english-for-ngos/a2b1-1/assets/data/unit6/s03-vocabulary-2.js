@@ -18,7 +18,7 @@ NGOC.page("u6-s03", {
    },
    {
     "ref": "P1.11",
-    "what": "Listening - Partnership Stories from Communities: choose an answer for every question; marked against the key"
+    "what": "Listening - Partnership Stories from Communities: work through the card"
    },
    {
     "ref": "P1.12",
@@ -64,53 +64,62 @@ NGOC.page("u6-s03", {
   {
    "id": "c2",
    "ref": "P1.11",
-   "bookRef": "Unit 6 · P1.11",
-   "type": "quizset",
+   "bookRef": "Unit 6 · P1.11 · recording",
+   "type": "scene",
    "title": "Listening - Partnership Stories from Communities",
-   "display": "cards",
-   "instruction": "🔊 Audio Track 6.11",
-   "items": [
-    {
-     "q": "Why did the education community feel proud of their school?",
-     "options": [
-      {
-       "t": "A) The government built it",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) They participated in decisions and took ownership of their school",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Outside experts controlled everything",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    },
-    {
-     "q": "Why did the first water project fail while the new one succeeded?",
-     "options": [
-      {
-       "t": "A) Different amounts of water available",
-       "ok": false,
-       "why": ""
-      },
-      {
-       "t": "B) First failed because community had no input; new one succeeded through community participation",
-       "ok": true,
-       "why": ""
-      },
-      {
-       "t": "C) Water projects always fail",
-       "ok": false,
-       "why": ""
-      }
-     ]
-    }
-   ]
+   "instruction": "Press play and listen. Each person speaks in their own voice, and the transport lets you replay a line, slow it down or follow the subtitles. The script is under the player when you want it — try the questions from listening first.",
+   "scene": "u6-p1-11",
+   "quiz": {
+    "id": "c2q",
+    "ref": "P1.11",
+    "bookRef": "Unit 6 · P1.11",
+    "type": "quizset",
+    "title": "Listening - Partnership Stories from Communities",
+    "display": "cards",
+    "instruction": "🔊 Audio Track 6.11",
+    "items": [
+     {
+      "q": "Why did the education community feel proud of their school?",
+      "options": [
+       {
+        "t": "A) The government built it",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) They participated in decisions and took ownership of their school",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Outside experts controlled everything",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     },
+     {
+      "q": "Why did the first water project fail while the new one succeeded?",
+      "options": [
+       {
+        "t": "A) Different amounts of water available",
+        "ok": false,
+        "why": ""
+       },
+       {
+        "t": "B) First failed because community had no input; new one succeeded through community participation",
+        "ok": true,
+        "why": ""
+       },
+       {
+        "t": "C) Water projects always fail",
+        "ok": false,
+        "why": ""
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "c3",
