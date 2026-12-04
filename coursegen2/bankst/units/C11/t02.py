@@ -344,6 +344,15 @@ sample_answers=[
   'is sourced, and both would be marked as unsupported. The repair reports two checkable things — '
   'what the channel carried and what its users paid — and leaves the evaluation to the four '
   'dimensions.', None),
+ ('3.3 — the three columns, and the sortings that will be argued about',
+  'A quantity: the dormant account, the parallel rate, deposit insurance as a sum, the remittance, '
+  'the cash margin. An event: currency substitution, the confidence shock, the bank run, the '
+  'moratorium, the re-entry. An arrangement: the branch network, deposit insurance as a scheme, '
+  'the holding of value. Two will be argued about and both arguments are worth having. The branch '
+  'network is an arrangement rather than a quantity, although students count branches; and deposit '
+  'insurance is a scheme in one column and a sum of money in another, which is why it is the best '
+  'item on the page. The column the examiner will ask about is the second, because an event has a '
+  'date and a cause and therefore has to be narrated.', None),
  ('6.1 — the decade in four sentences',
   'By the end of the decade the corridor through the banks had closed, and the published figures '
   'show deposits falling over the period while the share of value held in cash rose. What '
