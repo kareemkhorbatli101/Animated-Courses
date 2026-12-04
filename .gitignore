@@ -59,5 +59,12 @@ __pycache__/
 # because they are what a reviewer is most likely to want to read.
 coursegen2/*/media/
 coursegen2/*/out/*.docx
+
+# The first-edition generator caches its rendered PNGs the same way, under
+# coursegen/<series>/media/<CODE>/, and `python3 make.py <CODE>` redraws them
+# from figs.py and art.py whenever a book is rebuilt. Same reasoning, same rule:
+# 15 MB for one book of ten units, derived, and the books themselves are already
+# excluded by *.docx above.
+coursegen/*/media/
 coursegen2/den2/out/English_for_Dentists*In_the_Chair_print.pdf
 coursegen2/dens/out/English_for_Dental_Students*Clinic_print.pdf
