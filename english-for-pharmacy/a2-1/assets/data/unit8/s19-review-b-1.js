@@ -14,7 +14,7 @@ PHRM.page("u8-s19", {
   "steps": [
    {
     "ref": "1.8.4",
-    "what": "Conversation 1.8.4: read, and press play to hear it in its own voices"
+    "what": "Conversation 1.8.4: watch it played by the people who speak it, with the Arabic on every line"
    },
    {
     "ref": "Review B: four skills",
@@ -76,9 +76,9 @@ PHRM.page("u8-s19", {
    "id": "c1",
    "ref": "1.8.4",
    "bookRef": "Unit 8 · Conversation 1.8.4",
-   "type": "study",
+   "type": "scene",
    "title": "Conversation 1.8.4",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the tasks below before you read the script again.",
+   "instruction": "Press play and watch the conversation. Each person speaks in their own voice; use ترجمة AR for the Arabic. Try the tasks below before you read the script again.",
    "passage": {
     "title": "The recording",
     "listenLabel": "Play the whole conversation",
@@ -156,7 +156,8 @@ PHRM.page("u8-s19", {
       "who": "Jada"
      }
     ]
-   }
+   },
+   "scene": "conv-1-8-4"
   },
   {
    "id": "c2",

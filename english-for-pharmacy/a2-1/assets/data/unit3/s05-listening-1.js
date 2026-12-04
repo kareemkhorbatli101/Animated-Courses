@@ -14,7 +14,7 @@ PHRM.page("u3-s05", {
   "steps": [
    {
     "ref": "1.3.1",
-    "what": "Conversation 1.3.1: read, and press play to hear it in its own voices"
+    "what": "Conversation 1.3.1: watch it played by the people who speak it, with the Arabic on every line"
    },
    {
     "ref": "4.1",
@@ -52,9 +52,9 @@ PHRM.page("u3-s05", {
    "id": "c1",
    "ref": "1.3.1",
    "bookRef": "Unit 3 · Conversation 1.3.1",
-   "type": "study",
+   "type": "scene",
    "title": "Conversation 1.3.1",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the tasks below before you read the script again.",
+   "instruction": "Press play and watch the conversation. Each person speaks in their own voice; use ترجمة AR for the Arabic. Try the tasks below before you read the script again.",
    "passage": {
     "title": "The recording",
     "listenLabel": "Play the whole conversation",
@@ -120,7 +120,8 @@ PHRM.page("u3-s05", {
       "who": "Dana"
      }
     ]
-   }
+   },
+   "scene": "conv-1-3-1"
   },
   {
    "id": "c2",
