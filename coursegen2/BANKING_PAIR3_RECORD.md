@@ -1,0 +1,194 @@
+# Banking Pair 3 — Alignment Table and Build Record
+
+**`bank` B2.2 · *The Counterparty and the Board*** — the institution speaking to
+other institutions.
+**`bankst` C1.1 · *The Bank and the System*** — the sector read as a system, and
+read critically.
+
+Book 3 of each track, and the last pair of the line as planned. Ten units in
+each book, each with its own teacher's book; four print volumes in all.
+
+The practitioner's book takes a bank officer from answering a correspondent
+questionnaire to writing a position paper the institution will be held to. The
+student's book takes a final-year student from reading a central bank mandate to
+writing a four-hundred-word answer that argues for an ordering, concedes a cost
+and names its own judgement. The two meet at the same place from opposite
+directions: writing that somebody who was not in the room will act on.
+
+---
+
+## Alignment table
+
+| # | `bank` B2.2 — the practitioner | Grammar | `bankst` C1.1 — the student | Grammar |
+| --- | --- | --- | --- | --- |
+| 1 | The Questionnaire, Answered | formal register; undoing a nominalisation | What a Central Bank Can and Cannot Do | the abstract impersonal |
+| 2 | Across the Table | conditionals for offers and limits | Trust, and the Years the Transfers Stopped | institutional narrative; the past perfect |
+| 3 | The Decision Nobody Makes Alone | advisory modals; *it is recommended that* | Correspondent Banking and De-risking | complex causation; chains kept at length |
+| 4 | Position, Limit, Day | size, direction and time | The Boundary of a Bank's Duty | the precise reading of rules |
+| 5 | The Visit, and the Finding | concession | Capital, and What It Absorbs | technical abstraction: a ratio into a claim |
+| 6 | The Programme, to the Board | cleft sentences and emphasis | Islamic Banking as a System | comparative analysis without ranking |
+| 7 | When We Are the Ones Who Were Wrong | the honest passive; hedging | Payments as Infrastructure | systems description in the present simple |
+| 8 | The Long File: Reconstruction Finance | hypotheticals; the future in the past | A Supervisor's Report | critical reading: hedge, scope note, silence |
+| 9 | The Branch Behind You | instructional and persuasive language | The Argument You Can Defend | academic argument: claim, warrant, rebuttal |
+| 10 | The Written Voice of the Institution | review: the position paper | A System Coming Back | review: the long written answer |
+
+The two books share a spine and never share a text. Unit 3 of the practitioner's
+book is a committee minute; unit 3 of the student's book is the seven-step chain
+from a rule in one country to a closed account in another. Both are about a
+decision nobody in the room took alone.
+
+### Where the pair meets the line
+
+| Thread | Pair 1 | Pair 2 | Pair 3 |
+| --- | --- | --- | --- |
+| The payment | a transfer at the window | the message, field by field | a corridor that closes from the other end |
+| The file | what the loan file says | a credit as a contract | the long file, over a decade |
+| The rule | shall, must, may | the rulebook and where it comes from | the mandate, and what it does not reach |
+| The record | the statement | the audit trail | the methodology note and the footnote |
+| Saying it | the reference, aloud | the finding, in writing | the position, under challenge |
+
+---
+
+## Content conventions held throughout
+
+- **No real institution, scheme or jurisdiction is named**, in either book, in
+  any unit, case or reading. Every case is set in an unnamed system with the
+  features of several, and task 8.1 of `bankst` C1.1 unit 10 says so to the
+  student in the rubric.
+- **No interest rate, exchange rate or percentage figure** in any model text.
+  Proportions where a number would date: *about a seventh of the weighted book*,
+  *roughly a third of the increase*. Where a percentage must be said, it is said
+  in words.
+- **No identifier in a live format.** Account numbers, references and codes in
+  the read-aloud material are plainly synthetic and are never twelve or more
+  consecutive digits.
+- **No case resolves by avoiding a control.** Every case that raises a doubt
+  routes it: to a named officer, a committee, a board or an authority. The line
+  gate in `lbqa.py` checks this, and it is the convention that took the most
+  care in Pair 3, where several cases turn on what may not be said.
+- **The teacher's books are bilingual.** Every one of the eighty core terms a
+  book is glossed in English and Arabic with a teaching note, and every case
+  carries an Arabic line for the moment the discussion stalls.
+- **Three of everything, and a named route.** Three listenings, readings,
+  speakings, writings and cases a unit, so that a trainer can cut without
+  improvising; the teacher's book names which one to keep and which stage never
+  to cut.
+
+---
+
+## Quality gates (all at zero)
+
+| Gate | Scope | Result |
+| --- | --- | --- |
+| `gate.py bank B22 1–10` | lexis bands, length bands, variety, demand, recycling, genre distinctness, case answerability | **ALL CHECKS PASS**, 0 failures, 0 warnings |
+| `gate.py bankst C11 1–10` | the same, at C1 bands | **ALL CHECKS PASS**, 0 failures, 0 warnings |
+| `taudit.py bank B22 1–10` | every teacher file: models, key, script, routes, fluency, glossary, cases, keys, pronunciation | clean, 10/10 units |
+| `taudit.py bankst C11 1–10` | the same | clean, 10/10 units |
+| `lbqa.py banking` | six books, sixty units: anatomy, shape consistency, cast, recycles/prepares chain, bands, and the banking line gate | **ALL SERIES CHECKS PASS**, 0 failures |
+
+Four standing warnings in the line QA, all pre-existing and all deliberate:
+`bank` B2.2 u9 and `bankst` B1.1 u8 contain the phrases *work around*, *bypass*
+and *not report it* inside passages that argue against doing those things. The
+gate flags the words; the passages are the argument for the control.
+
+One note worth recording rather than fixing: `bankst` C1.1 u1 case 3 is flagged
+by the escalation check because its routing is a ministry rather than a named
+officer. The case does route — the price table goes to the ministry that holds
+it, with a date — and the gate's pattern is looking for an internal escalation
+word. Left as a note.
+
+---
+
+## The sample-answer count, and why it is level
+
+Every teacher file in both books carries a worked answer for every open task,
+and the line QA additionally checks that the count is consistent across a book —
+a unit with four worked answers beside nine others is a unit somebody wrote in a
+hurry. `bank` B2.2 runs at nineteen a unit and `bankst` C1.1 at eighteen, each
+level across all ten units.
+
+---
+
+## The recycles/prepares chain
+
+Units 2–10 of `bankst` C1.1 were authored with `recycles` and `prepares` as term
+lists, where every other book in the three lines carries prose that names the
+units the thread runs between. The inconsistency was invisible until the book
+became complete, at which point the line QA's chain gate — which only runs on a
+finished book — read a list where it expected a sentence. Rewritten as prose
+naming the units, with the term threads kept inside the sentences.
+
+---
+
+## Deliverables
+
+Four volumes, eight print files, two glossaries.
+
+| File | What it is |
+| --- | --- |
+| `bank/out/English_for_Banking_Professionals_B2-2_The_Counterparty_and_the_Board.docx` | the student's volume, units 1–10 |
+| `bank/out/…_TEACHER.docx` | the teacher's book, units 1–10 |
+| `bank/out/BPUNITS1-5_…_print.docx` + `…_TEACHER_print.docx` | print sub-book A, slimmed |
+| `bank/out/BPUNITS6-10_…_print.docx` + `…_TEACHER_print.docx` | print sub-book B, slimmed |
+| `bankst/out/English_for_Banking_Students_C1-1_The_Bank_and_the_System.docx` | the student's volume, units 1–10 |
+| `bankst/out/…_TEACHER.docx` | the teacher's book, units 1–10 |
+| `bankst/out/BSUNITS1-5_…_print.docx` + `…_TEACHER_print.docx` | print sub-book A, slimmed |
+| `bankst/out/BSUNITS6-10_…_print.docx` + `…_TEACHER_print.docx` | print sub-book B, slimmed |
+| `bank/out/GLOSSARY_B22.md`, `bankst/out/GLOSSARY_C11.md` | the eighty core terms a book, English and Arabic |
+
+Built in two halves of five units each, because a single ten-unit build of a
+book at this figure density exceeds what the print pipeline will slim in one
+pass. The two halves are the print volumes; the full-length file is the master.
+
+---
+
+## The line, complete
+
+| Pair | Practitioner (`bank`) | Student (`bankst`) |
+| --- | --- | --- |
+| 1 | A2.2 *At the Window* | B1.1 *Inside the Bank* |
+| 2 | B1.2 *The File and the Transfer* | B2.1 *Risk, Rules and the Record* |
+| 3 | **B2.2 *The Counterparty and the Board*** | **C1.1 *The Bank and the System*** |
+
+Six books, sixty units, six teacher's books, twenty-four print volumes, and the
+apparatus the plan called for beyond the books themselves:
+
+- `BANKING_PLACEMENT.md` — twenty minutes a candidate, out to a book, a track
+  and a date, with two overrides that keep the instrument honest.
+- `BANKING_ROLLOUT.md` — cohort size, four cadences, the ten-stage session, what
+  to cut and in what order, and running it in a branch between shifts.
+- `BANKING_READALOUD.md` — the lab for numbers, amounts, references and codes,
+  including the *milliard* rule that is worth three orders of magnitude.
+- `BANKING_L1_TRAPS.md` — the line's contrastive list in one place, by block,
+  with the Arabic reason beside each item.
+- `BANKING_GLOSSARY.md` and six per-book glossaries — 458 terms A–Z, generated
+  from the teacher's books rather than written a second time, with the
+  twenty-one terms taught in two books marked so the Arabic can be held
+  consistent.
+- The `banking` line in `lbqa.py`, with its own four checks.
+
+**Still not produced by this pipeline: audio.** The listening texts are written
+to be recorded, two speakers and a transcript in the teacher's book, and the
+trainer reads them aloud. Said plainly in the plan, in the rollout guide and
+here.
+
+---
+
+## Known variance to review before print
+
+The line glossary marks twenty-one terms taught in two books, and in these the
+Arabic differs between books. Most are legitimately context-bound — *the
+mandate* is التفويض in a practitioner's account of a customer's authority and
+الولاية القانونية in a student's account of a central bank; *the withdrawal* is
+a customer taking money out in Pair 1 and the ending of a correspondent
+relationship in Pair 3. Four are worth a decision before a print run:
+
+| Term | Variants | Note |
+| --- | --- | --- |
+| the value date | تاريخ الاستحقاق / تاريخ القيمة | these are not the same concept; تاريخ القيمة is the accurate one |
+| to honour | الوفاء بالاعتماد / السداد / يُنفِّذ الدفع | all three are used; pick one for the line |
+| the discrepancy | المخالفة / عدم المطابقة | عدم المطابقة is the documentary-credit term |
+| the advising / issuing bank | البنك … / المصرف … | a house-style choice between بنك and مصرف, which should be the same throughout |
+
+None of these is an error in a book. All four are places where the line should
+say one thing rather than two.
