@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al Naseh ERP for Education</title>
+<link rel="stylesheet" href="../style.css">
+<script type="importmap">
+{ "imports": {
+  "node:http": "./node_http.js", "node:fs": "./node_fs.js", "node:path": "./node_path.js",
+  "node:crypto": "./node_crypto.js", "node:url": "./node_url.js", "pg": "./pg.js",
+  "@electric-sql/pglite": "./pglite_durable.js" } }
+</script>
+<style>
+  /* v17.8: what the page shows while the edition loads (boot.js); the spinner turns on the compositor, so it
+     keeps moving while the page's own thread is busy building the database */
+  .boot { max-width: 40rem; margin: 3rem auto; text-align: center; line-height: 1.7; }
+  .boot .spin { width: 2.2rem; height: 2.2rem; margin: 0 auto 1.2rem; border-radius: 50%;
+                border: .25rem solid #d9dde3; border-top-color: #2b6cb0; animation: boot-spin 1s linear infinite; }
+  .boot .step { font-size: 1.1rem; margin: .2rem 0; }
+  .boot .note { color: #5a6270; font-size: .92rem; margin-top: 1.2rem; }
+  .boot .failed { color: #b42318; font-weight: 600; }
+  .boot pre { text-align: left; direction: ltr; white-space: pre-wrap; background: #fdf2f2; padding: .8rem;
+              border-radius: .3rem; font-size: .85rem; }
+  .boot.stopped .spin { display: none; }
+  @keyframes boot-spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="l_product">Al Naseh ERP for Education</h1>
+  <label><span id="l_version">Version</span> <select id="version"></select></label>
+  <label><span id="l_read_as">Read as</span> <select id="as"><option value="">the tier's own login</option></select></label>
+  <label id="company_box" hidden><span id="l_company">Company</span> <select id="company"></select></label>
+  <button id="lang" type="button" hidden></button>
+  <label id="tokenbox" hidden><input id="token" type="password" autocomplete="off" size="14" placeholder="editor token"></label>
+  <label id="techbox" hidden><input id="tech" type="checkbox"> <span id="l_tech">Technical names</span></label>
+  <span id="instance"></span>
+  <span id="where" class="where" hidden></span>
+</header>
+<main>
+  <nav><input id="filter" placeholder="filter" autocomplete="off"><ul id="entities"></ul></nav>
+  <section>
+    <div id="status"></div>
+    <div id="pager"></div>
+    <div id="grid"><div id="boot" class="boot" role="status" aria-live="polite"><div class="spin"></div>
+      <p class="step" dir="rtl" id="boot_ar">…</p><p class="step" dir="ltr" id="boot_en"></p>
+      <p class="note" dir="rtl" id="boot_note_ar"></p><p class="note" dir="ltr" id="boot_note_en"></p>
+      <pre id="boot_error" hidden></pre></div></div>
+  </section>
+</main>
+<script type="module" src="boot.js"></script>
+</body>
+</html>

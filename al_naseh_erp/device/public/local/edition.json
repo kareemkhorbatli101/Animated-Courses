@@ -1,0 +1,40 @@
+{
+ "version": "v17_8",
+ "db_prefix": "alnaseh_edu_",
+ "idb_prefix": "alnaseh_edu_device_",
+ "engine": "pglite 0.6.1",
+ "ui_words": {
+  "load_building": {
+   "ar": "بناء قاعدة البيانات على هذا الجهاز",
+   "en": "Building the database on this device"
+  },
+  "load_engine": {
+   "ar": "تشغيل محرك قاعدة البيانات",
+   "en": "Starting the database engine"
+  },
+  "load_failed": {
+   "ar": "تعذّر فتح النظام على هذا الجهاز",
+   "en": "The ERP could not be opened on this device"
+  },
+  "load_files": {
+   "ar": "تنزيل ملفات النظام",
+   "en": "Downloading the ERP's files"
+  },
+  "load_first_visit": {
+   "ar": "الزيارة الأولى تنزّل نحو ١٠ ميغابايت وتبني قاعدة البيانات، وتستغرق دقيقة أو نحوها؛ الزيارات التالية أسرع بكثير",
+   "en": "The first visit downloads about 10 MB and builds the database, and takes a minute or so; later visits are much faster"
+  },
+  "load_opening": {
+   "ar": "فتح الصفحة",
+   "en": "Opening the page"
+  },
+  "load_seconds": {
+   "ar": "ث",
+   "en": "s"
+  },
+  "load_step": {
+   "ar": "الخطوة",
+   "en": "step"
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "source": "v17.8: the in-browser edition opens visibly, and faster",
+ "source_database": "simplified_erp_v17_8",
+ "role_prefix": "ane17_8_",
+ "built_at": "2026-12-04T21:28:18",
+ "files": [
+  {
+   "file": "v16_5/01_database.sql",
+   "path": "versions/v16_5/01_database.sql",
+   "required": true,
+   "bytes": 1394264,
+   "sha256": "af1fea772ee24ed387ee04249ed7aaea1fbcfb3ebf45a4f442a8d2778bad5eb5"
+  },
+  {
+   "file": "migrations/v16_5__v17_1.sql",
+   "path": "migrations/v16_5__v17_1.sql",
+   "required": true,
+   "bytes": 461795,
+   "sha256": "73e6d8facf7ce9e33a0ce656b225bf2e22eb09c59a33211b72a507e6bafac542"
+  },
+  {
+   "file": "migrations/v17_1__v17_2.sql",
+   "path": "migrations/v17_1__v17_2.sql",
+   "required": true,
+   "bytes": 394836,
+   "sha256": "2af8f43159a819b13e53946124bb4da752e3d66c3aa49326601b6bb374ef6b79"
+  },
+  {
+   "file": "migrations/v17_2__v17_3.sql",
+   "path": "migrations/v17_2__v17_3.sql",
+   "required": true,
+   "bytes": 806815,
+   "sha256": "bd69fdd374bc9d4da406db46b31913beedc3077ce60a36436457246d92b957ab"
+  },
+  {
+   "file": "migrations/v17_3__v17_4.sql",
+   "path": "migrations/v17_3__v17_4.sql",
+   "required": true,
+   "bytes": 444282,
+   "sha256": "1a54169781d1da2507012c2a58acfeec28817c9d96ae71c0623cdc8883dd7a52"
+  },
+  {
+   "file": "migrations/v17_4__v17_5.sql",
+   "path": "migrations/v17_4__v17_5.sql",
+   "required": true,
+   "bytes": 416906,
+   "sha256": "5c520f22325ba4fd1c0a0642a6cd3da047cb7c0c341f6c0acd15b06bfada46ef"
+  },
+  {
+   "file": "migrations/v17_5__v17_6.sql",
+   "path": "migrations/v17_5__v17_6.sql",
+   "required": true,
+   "bytes": 437883,
+   "sha256": "514071ce31645b8d66f1f4bdb26f930369fcd95a6d82aac78f4f2914cd53e2d7"
+  },
+  {
+   "file": "migrations/v17_6__v17_7.sql",
+   "path": "migrations/v17_6__v17_7.sql",
+   "required": true,
+   "bytes": 438180,
+   "sha256": "3c7b147c20684a27b028fc4e20f00b27aa15f0363e5662e5969dc179f8381782"
+  },
+  {
+   "file": "migrations/v17_7__v17_8.sql",
+   "path": "migrations/v17_7__v17_8.sql",
+   "required": true,
+   "bytes": 440958,
+   "sha256": "1cb0eb0901917ac905ccd479a8619c7708f937bab5413062bcb4a995bb9a62d6"
+  },
+  {
+   "file": "02_privileges.sql",
+   "required": false,
+   "bytes": 392118,
+   "sha256": "69dc9ff960453371bf5515a41d211383e5c6ea68b92fdeb77a0b8c1412a10bab"
+  },
+  {
+   "file": "03_meta_privileges.sql",
+   "required": false,
+   "bytes": 2102,
+   "sha256": "5b01fd630068dcaad64e944edf047a6008c648b64c9fb9f5bc6c45da9933e441"
+  }
+ ],
+ "built_from_nothing": {
+  "file": "01_database.sql",
+  "required": true,
+  "bytes": 1633484,
+  "sha256": "13ff8a77fac5ccc8037fa675e2cfc88d0c037a279f8d8016bf6e1aa24d1b2174"
+ },
+ "fingerprint": "fingerprint.json"
+}

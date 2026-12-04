@@ -1,0 +1,14 @@
+{
+ "_": "v17.2: what a database IS, as hashes - read by the tier (src/fingerprint.js) and by the proofs (tools/fingerprint.py), the SAME text, so a database migrated on Render and one built from nothing locally are compared by one definition. {EXCEPT} is a text[] of column names left out of every row (the clock columns); {TABLE} a quoted schema.table. Ordered with COLLATE \"C\" so no server's collation decides the order. v17.3: the schema parts include every company schema co_<n> (a company's partitions); a database before 17.3 has none, so its fingerprint is unchanged.",
+ "tables": "SELECT table_schema, table_name FROM information_schema.tables WHERE table_schema IN ('public', 'meta') AND table_type = 'BASE TABLE' AND table_name <> '_provision' ORDER BY 1, 2",
+ "rows": "SELECT count(*)::text AS n, md5(coalesce(string_agg(x, E'\\n' ORDER BY x COLLATE \"C\"), '')) AS h FROM (SELECT (to_jsonb(t) - {EXCEPT})::text AS x FROM {TABLE} t) q",
+ "schema": {
+  "columns": "SELECT table_schema || '.' || table_name || '.' || column_name || ':' || ordinal_position || ':' || data_type || ':' || is_nullable || ':' || coalesce(column_default, '') AS x FROM information_schema.columns WHERE (table_schema IN ('public', 'meta') OR table_schema ~ '^co_[0-9]+$') AND table_name <> '_provision'",
+  "functions": "SELECT n.nspname || '.' || p.proname || '(' || pg_get_function_identity_arguments(p.oid) || '):' || md5(pg_get_functiondef(p.oid)) AS x FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace WHERE (n.nspname IN ('public', 'meta') OR n.nspname ~ '^co_[0-9]+$') AND p.prokind IN ('f', 'p')",
+  "constraints": "SELECT n.nspname || '.' || c.relname || '.' || k.conname || ':' || pg_get_constraintdef(k.oid) AS x FROM pg_constraint k JOIN pg_class c ON c.oid = k.conrelid JOIN pg_namespace n ON n.oid = c.relnamespace WHERE (n.nspname IN ('public', 'meta') OR n.nspname ~ '^co_[0-9]+$') AND c.relname <> '_provision'",
+  "triggers": "SELECT n.nspname || '.' || c.relname || '.' || t.tgname || ':' || pg_get_triggerdef(t.oid) AS x FROM pg_trigger t JOIN pg_class c ON c.oid = t.tgrelid JOIN pg_namespace n ON n.oid = c.relnamespace WHERE (n.nspname IN ('public', 'meta') OR n.nspname ~ '^co_[0-9]+$') AND NOT t.tgisinternal",
+  "indexes": "SELECT schemaname || '.' || indexname || ':' || indexdef AS x FROM pg_indexes WHERE (schemaname IN ('public', 'meta') OR schemaname ~ '^co_[0-9]+$') AND tablename <> '_provision'",
+  "comments": "SELECT o.type || ' ' || o.identity || ':' || d.description AS x FROM pg_description d, LATERAL pg_identify_object(d.classoid, d.objoid, d.objsubid) o WHERE (o.schema IN ('public', 'meta') OR o.schema ~ '^co_[0-9]+$') OR (o.type = 'schema' AND o.identity IN ('public', 'meta'))"
+ },
+ "schema_hash": "SELECT count(*)::text AS n, md5(coalesce(string_agg(x, E'\\n' ORDER BY x COLLATE \"C\"), '')) AS h FROM ({PART}) q"
+}
