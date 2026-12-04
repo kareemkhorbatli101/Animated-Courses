@@ -30,7 +30,8 @@ export const IMPLEMENTS = {
              'required', 'choose_row', 'add_owned', 'expand', 'no_owned_rows', 'frozen_row',
              'run', 'subject', 'parameters', 'produced', 'run_id', 'operation_refused',
              'operation_succeeded', 'choose_subject', 'no_eligible',
-             'runs', 'total', 'print', 'no_runs'],
+             'runs', 'total', 'print', 'no_runs',
+             'company', 'no_company'],                       // v17.3: the company context
   process_pages: ['parameter_widget', 'result_link'],
   parameter_widgets: ['entity_key', 'value:text', 'value:code', 'value:number', 'value:boolean', 'value:date'],
 };
@@ -39,8 +40,15 @@ const API = (window.ALNASEH_API || '') + '/api/1';
 const $ = id => document.getElementById(id);
 const TOKEN_KEY = 'alnaseh_editor_token';      // session storage only: never a cookie, never the URL
 
+// v17.3: the company the person is looking at (the hash's company=) goes with every request; the
+// tier refuses a company outside theirs, and the database refuses it past the tier
+function withCompany(path) {
+  const co = state().company;
+  if (!co || /[?&]company=/.test(path)) return path;
+  return path + (path.includes('?') ? '&' : '?') + 'company=' + encodeURIComponent(co);
+}
 async function get(path) {
-  const r = await fetch(API + path);
+  const r = await fetch(API + withCompany(path));
   const body = await r.json();
   if (!r.ok) { const e = new Error(body.error || r.statusText); e.status = r.status; throw e; }
   return body;
@@ -48,7 +56,9 @@ async function get(path) {
 async function post(path, body, token) {
   const h = { 'content-type': 'application/json' };
   if (token) h['x-editor-token'] = token;
-  const r = await fetch(API + path, { method: 'POST', headers: h, body: JSON.stringify(body) });
+  const co = state().company;
+  const r = await fetch(API + path, { method: 'POST', headers: h,
+                                     body: JSON.stringify(co && body.company === undefined ? { ...body, company: co } : body) });
   const out = await r.json();
   if (!r.ok) { const e = new Error(out.error || r.statusText); e.status = r.status; throw e; }
   return out;
@@ -59,11 +69,11 @@ function state() {
   const q = new URLSearchParams(query || '');
   return { version, entity, as: q.get('as') || '', lang: q.get('lang') || '', p: q.get('p') || '',
            tech: q.get('tech') || '', offset: Number(q.get('offset') || 0), do: q.get('do') || '',
-           r: q.get('r') || '' };
+           r: q.get('r') || '', company: q.get('company') || '' };
 }
 function hashOf(s) {
   const q = new URLSearchParams();
-  for (const k of ['as', 'lang', 'tech', 'do', 'p', 'r']) if (s[k]) q.set(k, s[k]);
+  for (const k of ['as', 'company', 'lang', 'tech', 'do', 'p', 'r']) if (s[k]) q.set(k, s[k]);
   if (s.offset) q.set('offset', s.offset);
   return '#/' + [s.version, s.entity].filter(Boolean).map(encodeURIComponent).join('/') +
          (q.toString() ? '?' + q : '');
@@ -137,7 +147,7 @@ function applyFrame(s) {
   document.body.classList.toggle('tech', techOn(s));
   if (!P) return;
   for (const [id, word] of [['l_product', 'product'], ['l_version', 'version'],
-                            ['l_read_as', 'read_as'], ['l_tech', 'technical_names']])
+                            ['l_read_as', 'read_as'], ['l_tech', 'technical_names'], ['l_company', 'company']])
     if ($(id)) $(id).textContent = W(word, s);
   $('filter').placeholder = W('filter', s);
   const other = L === 'ar' ? 'en' : 'ar';
@@ -635,7 +645,7 @@ async function render() {
       if (!ready.length) return say('No version database exists yet', true);
       return go({ version: ready[ready.length - 1].version });
     }
-    if (loaded.version !== s.version || loaded.as !== s.as) {
+    if (loaded.version !== s.version || loaded.as !== s.as || loaded.company !== s.company) {
       P = await get('/' + s.version + '/presentation').catch(e => { if (e.status === 404) return null; throw e; });
       const i = meta.instance;
       $('instance').textContent = `PostgreSQL ${i.server_version}`;
@@ -652,9 +662,17 @@ async function render() {
         try { tree = await get('/' + s.version + '/tree' + (s.as ? '?as=' + encodeURIComponent(s.as) : '')); }
         catch (e) {
           $('entities').replaceChildren();
-          loaded = { version: s.version, as: s.as };
+          loaded = { version: s.version, as: s.as, company: s.company };
           applyFrame(s);
           return say(/^retired user/.test(e.message) ? W('retired', s) + ': ' + s.as : e.message, true);
+        }
+        // v17.3: the company context - the person's companies, the one shown
+        const cx = tree.context;
+        if ($('company_box')) $('company_box').hidden = !cx;
+        if (cx && $('company')) {
+          $('company').replaceChildren(...cx.companies.map(code => el('option', { value: code, text: code })));
+          $('company').value = cx.company || '';
+          if (!cx.companies.length) say(W('no_company', s), true);
         }
         open.add('b:entities'); open.add('b:operations');
         // entity_nesting.owners_collapsed: yes = an owner in the tree starts collapsed; no = open
@@ -663,7 +681,7 @@ async function render() {
           for (const b of tree.branches) walk(b.children.filter(n => !n.process));
         }
       }
-      loaded = { version: s.version, as: s.as };
+      loaded = { version: s.version, as: s.as, company: s.company };
     }
     applyFrame(s);
     // old links named a relation (public.currencies); with names, the entity is enough
@@ -696,7 +714,9 @@ $('pager').addEventListener('click', e => {
   e.preventDefault(); go({ ...state(), offset: Number(e.target.dataset.o) });
 });
 $('version').addEventListener('change', () => go({ version: $('version').value, lang: state().lang }));
-$('as').addEventListener('change', () => go({ ...state(), as: $('as').value, offset: 0, do: '' }));
+$('as').addEventListener('change', () => go({ ...state(), as: $('as').value, company: '', offset: 0, do: '' }));
+if ($('company')) $('company').addEventListener('change',
+  () => go({ ...state(), company: $('company').value, offset: 0, do: '' }));
 $('lang').addEventListener('click', () => go({ ...state(), lang: lang(state()) === 'ar' ? 'en' : 'ar' }));
 $('tech').addEventListener('change', () => go({ ...state(), tech: $('tech').checked ? '1' : '0' }));
 $('filter').addEventListener('input', applyFilter);
