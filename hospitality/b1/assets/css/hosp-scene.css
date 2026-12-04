@@ -11,3 +11,98 @@
    ============================================================ */
 .tp-btn { width:44px; height:44px; }
 .tp-seg button { min-width:44px; min-height:44px; }
+
+/* ============================================================
+   AND THE REST OF THE COURSE, which had never been measured at phone
+   width at all.
+
+   gates/hosp_render drove every page at 1280x900 - a desktop, where a
+   tap-target rule cannot fail - so when it was finally given a 390px
+   pass (2026-12-04) it found 6,623 controls under 44px across all 160
+   screens, none of them to do with the scenes: the toolbar's print and
+   theme icons at 22x30, "Check answers" at 148x38, the say / mic / hint
+   buttons at about 78x29.
+
+   This is not a new design decision. Every other course in the family
+   already keeps the 44px floor - the pharmacy and the dentists through
+   their own -ext.css, the NGOs through ngo-ext.css - and hospitality was
+   the outlier because nothing here ever looked. The rules below are the
+   same ones, in the file this COURSE owns: not hosp.css, which other
+   courses lift as their own stylesheet, so an edit there arrives in
+   somebody else's course.
+
+   Height is a MINIMUM, never a fixed height, so a label that wraps still
+   grows instead of spilling out of its box.
+   ============================================================ */
+/* `.stem` is the trap in this list: it is a BUTTON that does not carry the
+   `btn` class at all - a clickable prompt inside a `.stems` flex column -
+   so a selector list built from the donor course's button classes walked
+   straight past it and left "Say it, then write what you said" at 211x29. A
+   control is what the page makes clickable, not what it names `btn`. */
+.btn, .btn-sm, button.chip-say, button.para-say, button.ord-say,
+.ord-block, .chip, select, .pick button, .pick-btn,
+.stem, .stems button {
+  min-height: 44px;
+}
+/* a chip holding a three-letter word comes out one pixel under the floor */
+.chip, .pick button, .pick-btn { min-width: 44px; justify-content: center; }
+/* an icon-only button is only as wide as its icon */
+button.para-say, button.chip-say, button.ord-say,
+.tb-tools .btn, .tb-tools button, .tb-tools a {
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+/* a chip is a word, not a button-shaped word: padding, not a tall box */
+.chip { display: inline-flex; align-items: center; }
+/* the writing coach's own tick boxes: 21x21 role=checkbox buttons in a
+   different panel from the rubric's, and they appear on ONE screen in the
+   whole course - which is why a sample would never have found them */
+.coach-list .coach-tick {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 44px;
+}
+.coach-list .coach-item { min-height: 44px; align-items: center; gap: 10px; }
+/* the rubric's self-tick boxes, which are the whole verdict on a spoken card */
+.rubric input[type="checkbox"] { width: 24px; height: 24px; flex: 0 0 24px; }
+.rubric .rub-row { min-height: 44px; align-items: center; gap: 10px; }
+
+/* ============================================================
+   THE HEADER ON A PHONE, once the tools are 44px.
+
+   Letting `.tb-tools` wrap inside its own box stacked the tools ONE PER
+   LINE and took this header from 161px to 189px - fixing the measurement
+   and making the page worse, which no count would have shown. The
+   pharmacy hit the same wall and solved it: the tools take a full-width
+   line of their own, in ONE row, and the breadcrumb - which repeats the
+   Unit button above it and the page title below it - goes, because on a
+   phone it costs a whole line to say nothing new.
+   ============================================================ */
+@media (max-width: 640px) {
+  .topbar .brand span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 42vw;
+  }
+  .topbar .crumbs { display: none; }
+  .topbar .wrap {
+    flex-wrap: wrap;
+    max-width: 100%;
+    overflow-x: clip;
+    row-gap: 4px;
+  }
+  .topbar .tb-tools {
+    flex: 1 0 100%;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+  .topbar .spacer, .topbar .grow { display: none; }
+}

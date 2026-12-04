@@ -14,7 +14,7 @@ PHRM2.page("u4-s06", {
   "steps": [
    {
     "ref": "2.4.2",
-    "what": "Conversation 2.4.2: read, and press play to hear it in its own voices"
+    "what": "Conversation 2.4.2: watch it played by the people who speak it, with the Arabic on every line"
    },
    {
     "ref": "5.1",
@@ -56,9 +56,9 @@ PHRM2.page("u4-s06", {
    "id": "c1",
    "ref": "2.4.2",
    "bookRef": "Unit 4 · Conversation 2.4.2",
-   "type": "study",
+   "type": "scene",
    "title": "Conversation 2.4.2",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the tasks below before you read the script again.",
+   "instruction": "Press play and watch the conversation. Each person speaks in their own voice; use ترجمة AR for the Arabic. Try the tasks below before you read the script again.",
    "passage": {
     "title": "The recording",
     "listenLabel": "Play the whole conversation",
@@ -124,7 +124,8 @@ PHRM2.page("u4-s06", {
       "who": "Tomas Nowak"
      }
     ]
-   }
+   },
+   "scene": "conv-2-4-2"
   },
   {
    "id": "c2",

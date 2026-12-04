@@ -14,7 +14,7 @@ PHRM2.page("u7-s07", {
   "steps": [
    {
     "ref": "2.7.3",
-    "what": "Conversation 2.7.3: read, and press play to hear it in its own voices"
+    "what": "Conversation 2.7.3: watch it played by the people who speak it, with the Arabic on every line"
    },
    {
     "ref": "6.1",
@@ -68,9 +68,9 @@ PHRM2.page("u7-s07", {
    "id": "c1",
    "ref": "2.7.3",
    "bookRef": "Unit 7 · Conversation 2.7.3",
-   "type": "study",
+   "type": "scene",
    "title": "Conversation 2.7.3",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the tasks below before you read the script again.",
+   "instruction": "Press play and watch the conversation. Each person speaks in their own voice; use ترجمة AR for the Arabic. Try the tasks below before you read the script again.",
    "passage": {
     "title": "The recording",
     "listenLabel": "Play the whole conversation",
@@ -166,7 +166,8 @@ PHRM2.page("u7-s07", {
       "who": "Samuel Adeyemi"
      }
     ]
-   }
+   },
+   "scene": "conv-2-7-3"
   },
   {
    "id": "c2",

@@ -14,7 +14,7 @@ PHRM2.page("u8-s05", {
   "steps": [
    {
     "ref": "2.8.1",
-    "what": "Conversation 2.8.1: read, and press play to hear it in its own voices"
+    "what": "Conversation 2.8.1: watch it played by the people who speak it, with the Arabic on every line"
    },
    {
     "ref": "4.1",
@@ -60,9 +60,9 @@ PHRM2.page("u8-s05", {
    "id": "c1",
    "ref": "2.8.1",
    "bookRef": "Unit 8 · Conversation 2.8.1",
-   "type": "study",
+   "type": "scene",
    "title": "Conversation 2.8.1",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the tasks below before you read the script again.",
+   "instruction": "Press play and watch the conversation. Each person speaks in their own voice; use ترجمة AR for the Arabic. Try the tasks below before you read the script again.",
    "passage": {
     "title": "The recording",
     "listenLabel": "Play the whole conversation",
@@ -128,7 +128,8 @@ PHRM2.page("u8-s05", {
       "who": "Hannah Kessler"
      }
     ]
-   }
+   },
+   "scene": "conv-2-8-1"
   },
   {
    "id": "c2",

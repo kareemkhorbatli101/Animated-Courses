@@ -14,7 +14,7 @@ PHRM2.page("u9-s19", {
   "steps": [
    {
     "ref": "2.9.5",
-    "what": "Conversation 2.9.5: read, and press play to hear it in its own voices"
+    "what": "Conversation 2.9.5: watch it played by the people who speak it, with the Arabic on every line"
    },
    {
     "ref": "Review B: four skills",
@@ -92,9 +92,9 @@ PHRM2.page("u9-s19", {
    "id": "c1",
    "ref": "2.9.5",
    "bookRef": "Unit 9 · Conversation 2.9.5",
-   "type": "study",
+   "type": "scene",
    "title": "Conversation 2.9.5",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the tasks below before you read the script again.",
+   "instruction": "Press play and watch the conversation. Each person speaks in their own voice; use ترجمة AR for the Arabic. Try the tasks below before you read the script again.",
    "passage": {
     "title": "The recording",
     "listenLabel": "Play the whole conversation",
@@ -154,7 +154,8 @@ PHRM2.page("u9-s19", {
       "who": "Hannah Kessler"
      }
     ]
-   }
+   },
+   "scene": "conv-2-9-5"
   },
   {
    "id": "c2",

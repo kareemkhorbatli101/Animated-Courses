@@ -14,7 +14,7 @@ PHRM2.page("u3-s19", {
   "steps": [
    {
     "ref": "2.3.4",
-    "what": "Conversation 2.3.4: read, and press play to hear it in its own voices"
+    "what": "Conversation 2.3.4: watch it played by the people who speak it, with the Arabic on every line"
    },
    {
     "ref": "Review B: four skills",
@@ -92,9 +92,9 @@ PHRM2.page("u3-s19", {
    "id": "c1",
    "ref": "2.3.4",
    "bookRef": "Unit 3 · Conversation 2.3.4",
-   "type": "study",
+   "type": "scene",
    "title": "Conversation 2.3.4",
-   "instruction": "Press play and listen. Each person speaks in their own voice. Try the tasks below before you read the script again.",
+   "instruction": "Press play and watch the conversation. Each person speaks in their own voice; use ترجمة AR for the Arabic. Try the tasks below before you read the script again.",
    "passage": {
     "title": "The recording",
     "listenLabel": "Play the whole conversation",
@@ -148,7 +148,8 @@ PHRM2.page("u3-s19", {
       "who": "Viktor Petrov"
      }
     ]
-   }
+   },
+   "scene": "conv-2-3-4"
   },
   {
    "id": "c2",
