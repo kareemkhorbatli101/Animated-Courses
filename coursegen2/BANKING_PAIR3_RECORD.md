@@ -192,3 +192,76 @@ relationship in Pair 3. Four are worth a decision before a print run:
 
 None of these is an error in a book. All four are places where the line should
 say one thing rather than two.
+
+---
+
+## Build history
+
+Both books are built in two halves, units 1–5 and units 6–10, because a
+single ten-unit render of a book at this figure density does not fit in the
+container's memory. Each half runs the same four passes: a measuring pass with
+no closing figure, two passes that build against the measured targets, and a
+final build that is verified. The closing-figure count is the measure that
+matters — every part of every unit must end on a filling recap visual, and the
+figure must be found on the page, not merely emitted.
+
+| Volume | Half | Pages | Closing figures | Worst white | Figures | Key lines |
+| --- | --- | --- | --- | --- | --- | --- |
+| bank B2.2 *The Counterparty and the Board* | units 1–5 | 441 | 105/105 | 34pt | 678 | 579 |
+| bank B2.2 | units 6–10 | 444 | 105/105 | 34pt | 660 | 621 |
+| bankst C1.1 *The Bank and the System* | units 1–5 | 488 | 105/105 | 34pt | 678 | 700 |
+| bankst C1.1 | units 6–10 | 478 | 105/105 | 34pt | 675 | 663 |
+
+Each half reports `RESULT: ALL CHECKS PASS` from the verified final build.
+Worst white at 34pt in every half means no part anywhere in the pair ends with
+a short page: 34pt is the floor the fitter aims at, the height of the last
+line's descender plus the page's bottom margin, and reaching it in all four
+halves means the measuring loop converged everywhere rather than in most
+places.
+
+Pair 3 is therefore **1,851 printed pages and 2,691 figures** across the two
+student books, with 420 closing recap visuals, and two teacher's books of 27
+figures each.
+
+### Print volumes delivered
+
+Each half is slimmed to 300 dpi for print. The unslimmed book is kept as the
+master.
+
+| File | Size |
+| --- | --- |
+| `bank/out/BPUNITS1-5_English_for_Banking_Professionals_B2-2_print.docx` | 56.4 MB |
+| `bank/out/BPUNITS1-5_English_for_Banking_Professionals_B2-2_TEACHER_print.docx` | 3.1 MB |
+| `bank/out/BPUNITS6-10_English_for_Banking_Professionals_B2-2_print.docx` | 57.5 MB |
+| `bank/out/BPUNITS6-10_English_for_Banking_Professionals_B2-2_TEACHER_print.docx` | 3.1 MB |
+| `bankst/out/BSUNITS1-5_English_for_Banking_Students_C1-1_print.docx` | 67.2 MB |
+| `bankst/out/BSUNITS1-5_English_for_Banking_Students_C1-1_TEACHER_print.docx` | 3.0 MB |
+| `bankst/out/BSUNITS6-10_English_for_Banking_Students_C1-1_print.docx` | 65.9 MB |
+| `bankst/out/BSUNITS6-10_English_for_Banking_Students_C1-1_TEACHER_print.docx` | 3.1 MB |
+
+### Final line gate
+
+With Pair 3 complete, `python3 lbqa.py banking` runs every gate over all six
+books of the line and ends:
+
+```
+RESULT: ALL SERIES CHECKS PASS   (0 failures, 4 warnings)
+```
+
+The four warnings are the evasion-language flags the gate is designed to
+raise for human reading, not failures: *not report it* and *work around* in
+`bank` B2.2 unit 9, and *work around* and *bypass* in `bankst` B1.1 unit 8.
+All four sit inside passages that argue against the thing they name — a
+compliance officer explaining why a colleague's suggestion is the offence, and
+a reading in which a workaround is the fault being traced. The gate cannot
+tell a quotation from an endorsement, so it asks every time, and the answer is
+recorded here rather than silenced in the gate.
+
+Two notes also stand, deliberately unfixed. `bankst` C1.1 unit 1 case 3 routes
+a doubt to a ministry rather than to a named officer, so the escalation pattern
+the gate looks for does not match; at C1.1 the question the case asks *is*
+which institution owns the problem, and naming an officer would answer it in
+advance. And the recurring guests — Araxi Boghossian, Bassel Ayoub, Nour
+Tannous, Rana Khoury — speak in books whose cast page does not introduce them,
+which is what makes them recurring: they are introduced once, in the book where
+they first appear, and are expected to be recognised afterwards.
