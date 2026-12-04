@@ -25,7 +25,8 @@ HSP.page('u10-s06', {
       id: 'c2',
       ref: 'Text',
       bookRef: 'Unit 10 · P3',
-      type: 'study',
+      type: 'scene',
+      scene: 'u10-p3-conv',
       title: 'The conversation',
       instruction: 'Listen and read. Each person has their own voice.',
       passage: {

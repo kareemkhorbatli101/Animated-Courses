@@ -16,5 +16,6 @@ HSP.voices({
     nabil: 'en-US-ChristopherNeural',
     rana: 'en-US-MichelleNeural',
     salma: 'en-US-EmmaNeural',
+    sami: 'en-US-AndrewNeural',
     waiter: 'en-US-BrianNeural'
 });

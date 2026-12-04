@@ -27,7 +27,8 @@ HSP.page('u1-s06', {
       id: 'c2',
       ref: 'Text',
       bookRef: 'Unit 1 · P3',
-      type: 'study',
+      type: 'scene',
+      scene: 'u1-p3-conv',
       title: 'The conversation',
       instruction: 'Listen and read. Each person has their own voice.',
       passage: {
@@ -99,9 +100,10 @@ HSP.page('u1-s06', {
           who: 'Mr. Nabil'
         },
         {
-          h: 'Sami: Nice to meet you, Lina.',
-          say: 'Sami: Nice to meet you, Lina.',
-          role: 'course'
+          h: '<b>Sami:</b> Nice to meet you, Lina.',
+          say: 'Nice to meet you, Lina.',
+          role: 'sami',
+          who: 'Sami'
         },
         {
           h: '<b>Mr. Nabil:</b> And this is Rana. She is our concierge. She books '
