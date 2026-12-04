@@ -18,7 +18,8 @@
 // presentation sheet). prove_v16_N.py compares it with the sheet both ways.
 export const IMPLEMENTS = {
   settings: ['default_locale', 'page_size', 'empty_value', 'nav_side', 'technical_names',
-             'state_columns_on_forms', 'saved_pause_ms', 'textarea_rows'],
+             'state_columns_on_forms', 'saved_pause_ms', 'textarea_rows',
+             'form_columns', 'arrangement_kept_in'],                // v17.6: declared forms
   entity_nesting: ['owners_collapsed', 'owned_rows_under_owner_row'],
   field_widgets: ['small_text', 'large_text', 'small_number', 'money_amount', 'exchange_rate',
                   'date_and_time', 'bookean', 'date_only', 'reference'],
@@ -31,9 +32,15 @@ export const IMPLEMENTS = {
              'run', 'subject', 'parameters', 'produced', 'run_id', 'operation_refused',
              'operation_succeeded', 'choose_subject', 'no_eligible',
              'runs', 'total', 'print', 'no_runs',
-             'company', 'no_company'],                       // v17.3: the company context
+             'company', 'no_company',                        // v17.3: the company context
+             'open_record', 'arrange', 'reset_arrangement', 'move_earlier', 'move_later', 'wider', 'narrower',
+             'arrangement_set_aside',                        // v17.6: forms
+             'on_this_device'],                              // v17.7: the in-browser edition's badge
   process_pages: ['parameter_widget', 'result_link'],
   parameter_widgets: ['entity_key', 'value:text', 'value:code', 'value:number', 'value:boolean', 'value:date'],
+  // v17.6: read generically - every section and every field of any entity the sheet declares a form for
+  form_sections: ['*'],
+  form_layouts: ['*'],
 };
 
 const API = (window.ALNASEH_API || '') + '/api/1';
@@ -162,6 +169,8 @@ function applyFrame(s) {
     $('token').value = token();
   }
   document.title = W('product', s);
+  // v17.7: over the in-browser edition (public/local/boot.js), a badge always says where the data is
+  if ($('where') && window.ALNASEH_LOCAL) { $('where').textContent = W('on_this_device', s); $('where').hidden = false; }
 }
 
 // ---------------------------------------------------------------- the tree
@@ -274,10 +283,13 @@ async function drawGrid(s) {
           (choosing ? ' · ' + W('choose_row', s) : '')
         : `${d.entity}: ${d.total} rows${withheld.length ? ' · withheld from this user: ' +
           withheld.join(', ') : ''}${s.as ? ' · read as ' + s.as : ''}`);
-  const lead = !!(d.shortcuts || d.owns || d.runs);
+  const hasForm = !!declaredForm(modelEntity(d.entity));     // v17.6: Open Record
+  const lead = !!(d.shortcuts || d.owns || d.runs || hasForm);
   const body = [];
   d.rows.forEach((r, i) => {
     const acts = [];
+    if (hasForm) acts.push(el('button', { class: 'sc open', type: 'button', title: W('open_record', s), text: '⤢',
+                                          onclick: () => openRecord(current.relation, d, r, s) }));
     if (d.owns && needOne('entity_nesting', 'owned_rows_under_owner_row', nestRule('owned_rows_under_owner_row'), ['yes', 'no']) !== 'no')
       acts.push(el('button', { class: 'plus', title: W('expand', s), text: '+', type: 'button',
                                          onclick: ev => toggleOwned(ev.target, d, r, s) }));
@@ -347,6 +359,147 @@ async function toggleOwned(btn, d, r, s) {
   tr.after(el('tr', { class: 'owned' }, el('td', { colspan: span }, ...parts)));
 }
 
+
+// ---------------------------------------------------------------- declared forms (v17.6)
+// presentation.form_sections / form_layouts: an entity's form, section by section, field by field, with a span
+// in a grid of settings.form_columns. A person may ARRANGE it (order within a section, span); the arrangement
+// is a preference kept on this device only (settings.arrangement_kept_in = local_storage), keyed by the
+// declaration's hash, so a changed declaration sets a stale arrangement aside instead of misapplying it.
+const modelEntity = name => String(name || '').split('.').pop();
+function declaredForm(entity) {
+  if (!P || !P.blocks.form_sections) return null;
+  const secs = P.blocks.form_sections.filter(x => x.entity === entity)
+    .sort((a, b) => Number(a.section_order) - Number(b.section_order));
+  if (!secs.length) return null;
+  const rows = (P.blocks.form_layouts || []).filter(x => String(x.key).startsWith(entity + '.'));
+  const field = x => String(x.key).slice(entity.length + 1);
+  return { entity,
+           sections: secs.map(sc => ({ key: sc.key, name: { ar: sc.display_name_ar, en: sc.display_name_en },
+             fields: rows.filter(x => x.section === sc.key).sort((a, b) => Number(a.field_order) - Number(b.field_order))
+                         .map(x => ({ name: field(x), span: Number(x.span) })) })),
+           omitted: rows.filter(x => x.section === 'omitted').map(field) };
+}
+const formCols = () => Number(setting('form_columns') || 4);
+function hashOf32(text) {               // FNV-1a: names a declaration, nothing more
+  let h = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) { h ^= text.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h.toString(16).padStart(8, '0');
+}
+const arrKey = (s, f) => 'alnaseh_form:' + s.version + ':' + f.entity + ':' + hashOf32(JSON.stringify(f.sections));
+function arranged(s, f) {
+  needOne('settings', 'arrangement_kept_in', setting('arrangement_kept_in'), ['local_storage']);
+  const mine = arrKey(s, f), prefix = 'alnaseh_form:' + s.version + ':' + f.entity + ':';
+  let setAside = false;
+  for (let i = localStorage.length - 1; i >= 0; i--) {
+    const k = localStorage.key(i);
+    if (k && k.startsWith(prefix) && k !== mine) {       // made for another declaration: set aside, never applied
+      localStorage.setItem('alnaseh_form_set_aside:' + k.slice('alnaseh_form:'.length), localStorage.getItem(k));
+      localStorage.removeItem(k);
+      setAside = true;
+    }
+  }
+  let a = null;
+  try { a = JSON.parse(localStorage.getItem(mine) || 'null'); } catch { a = null; }
+  if (!a) return { form: f, setAside, own: false };
+  const cols = formCols();
+  const sections = f.sections.map(sc => {
+    const mineSec = (a.sections || []).find(x => x.key === sc.key);
+    if (!mineSec) return sc;
+    const byName = Object.fromEntries(sc.fields.map(x => [x.name, x]));
+    const order = mineSec.fields.map(x => x.name).filter(n => byName[n]);
+    for (const x of sc.fields) if (!order.includes(x.name)) order.push(x.name);
+    return { ...sc, fields: order.map(n => {
+      const span = Number((mineSec.fields.find(x => x.name === n) || {}).span || byName[n].span);
+      return { name: n, span: Math.min(Math.max(span, 1), cols) };
+    }) };
+  });
+  return { form: { ...f, sections }, setAside, own: true };
+}
+// the fields as laid out NOW (the DOM order is the order): what Arrange saves
+function saveArrangement(s, f, box) {
+  const out = { sections: [...box.querySelectorAll('fieldset[data-section]')].map(fs => ({
+    key: fs.dataset.section,
+    fields: [...fs.querySelectorAll('[data-field]')].map(x => ({ name: x.dataset.field, span: Number(x.dataset.span) })) })) };
+  localStorage.setItem(arrKey(s, f), JSON.stringify(out));
+}
+// a field's place in the grid; with the arrangement controls when arranging
+function placed(node, name, span) {
+  node.dataset.field = name;
+  node.dataset.span = span;
+  node.style.gridColumn = 'span ' + span;
+  return node;
+}
+function arrangeControls(s, f, box) {
+  const cols = formCols();
+  for (const node of box.querySelectorAll('[data-field]')) {
+    if (node.querySelector('.arr')) continue;
+    const btn = (word, sign, fn) => el('button', { type: 'button', class: 'arr', title: W(word, s), text: sign,
+                                                   onclick: ev => { ev.preventDefault(); fn(); saveArrangement(s, f, box); } });
+    node.append(el('span', { class: 'arrs' },
+      btn('move_earlier', '‹', () => node.previousElementSibling && node.parentNode.insertBefore(node, node.previousElementSibling)),
+      btn('move_later', '›', () => node.nextElementSibling && node.parentNode.insertBefore(node.nextElementSibling, node)),
+      btn('narrower', '−', () => placed(node, node.dataset.field, Math.max(Number(node.dataset.span) - 1, 1))),
+      btn('wider', '+', () => placed(node, node.dataset.field, Math.min(Number(node.dataset.span) + 1, cols)))));
+  }
+}
+// the declared form's frame: sections as fieldsets, each a grid; `make(name)` draws one field or null
+function formFrame(s, f, make) {
+  const L = lang(s), cols = formCols();
+  return f.sections.map(sc => {
+    const cells = sc.fields.map(x => { const n = make(x.name); return n ? placed(n, x.name, x.span) : null; }).filter(Boolean);
+    return cells.length ? el('fieldset', { class: 'sec', 'data-section': sc.key },
+      el('legend', { text: sc.name[L] || sc.key }),
+      el('div', { class: 'formgrid', style: 'grid-template-columns: repeat(' + cols + ', minmax(0, 1fr))' }, ...cells)) : null;
+  }).filter(Boolean);
+}
+function formTools(s, f, box, redraw, setAside) {
+  const arr = el('button', { type: 'button', class: 'tool', text: W('arrange', s),
+                             onclick: () => { box.classList.toggle('arranging'); arrangeControls(s, f, box); } });
+  const reset = el('button', { type: 'button', class: 'tool', text: W('reset_arrangement', s),
+                               onclick: () => { localStorage.removeItem(arrKey(s, f)); redraw(); } });
+  return el('div', { class: 'formtools' }, arr, reset,
+            setAside ? el('span', { class: 'muted', text: ' ' + W('arrangement_set_aside', s) }) : null);
+}
+
+// the record pop-up (D-17.6-4): the whole record laid out as declared, read-only; its owned rows beneath
+async function openRecord(relation, d, row, s) {
+  const L = lang(s);
+  const decl = declaredForm(modelEntity(d.entity));
+  if (!decl) return;
+  const cols = Object.fromEntries(d.columns.map(c => [c.name, c]));
+  const box = el('div', { class: 'record' });
+  const draw = () => {
+    const { form, setAside } = arranged(s, decl);
+    box.replaceChildren(formTools(s, decl, box, draw, setAside), ...formFrame(s, form, name => cols[name]
+      ? el('div', { class: 'field ro' }, el('span', { class: 'lab', text: cols[name].label ? cols[name].label[L] : name },
+          techOn(s) ? el('span', { class: 'ident', text: ' ' + name }) : null),
+          el('output', { dir: 'auto', name, text: cellText(row[name], s) }))
+      : null));
+  };
+  draw();
+  const title = d.titles ? d.titles[d.rows.indexOf(row)]?.[L] : d.key.map(k => row[k]).join(' · ');
+  const owned = el('div', { class: 'ownedrec' });
+  const dlg = el('dialog', { class: 'form wide' },
+    el('h3', { text: N(d.name, s) + (title ? ' · ' + title : '') }), box, owned,
+    el('div', { class: 'buttons' }, el('button', { type: 'button', text: W('cancel', s),
+                                                   onclick: () => { dlg.close(); dlg.remove(); } })));
+  document.body.append(dlg);
+  dlg.showModal();
+  if (d.owns) {
+    const q = new URLSearchParams({ key: JSON.stringify(d.key.map(k => row[k])) });
+    if (s.as) q.set('as', s.as);
+    try {
+      const o = await get(`/${s.version}/owned/${encodeURIComponent(relation)}?${q}`);
+      owned.replaceChildren(...o.owned.map(x => el('div', { class: 'ownedblock' },
+        el('div', { class: 'ownedhead' }, el('b', { text: N(x.name, s) }), ' ',
+           el('span', { class: 'count', text: x.total ? `${x.total} ${W('rows', s)}` : W('no_owned_rows', s) })),
+        x.total ? el('table', { 'data-owned': x.entity }, el('thead', {}, headRow(x.columns, s)), el('tbody', {},
+          ...x.rows.map(rr => el('tr', {}, ...x.columns.map(c => el('td', { dir: 'auto',
+            class: (rr[c.name] === null ? 'null ' : '') + (numType(c.type) ? 'num' : ''), text: cellText(rr[c.name], s) })))))) : null)));
+    } catch (e) { owned.textContent = e.message; }
+  }
+}
+
 // ---------------------------------------------------------------- forms
 function widgetOf(f) {
   if (f?.references) return 'list_from_target_view';
@@ -401,18 +554,31 @@ async function openForm(kind, relation, d, row, s, ownerTr, prefill) {
     }
     if (keyRO || fixed) input.setAttribute('disabled', '');
     const req = f.required && !f.default;
-    fields.push(el('label', { class: 'field' },
+    fields.push(el('label', { class: 'field', 'data-name': c.name },
       el('span', {}, c.label ? c.label[L] : c.name, req ? el('em', { text: ' *', title: W('required', s) }) : null,
          techOn(s) ? el('span', { class: 'ident', text: ' ' + c.name }) : null),
       input));
   }
   const result = el('div', { class: 'result' });
-  const dlg = el('dialog', { class: 'form' },
+  // v17.6: a declared form lays the same fields out by section, in the declared (or arranged) order
+  const decl = declaredForm(modelEntity(d.entity));
+  const formEl = el('form', { method: 'dialog' });
+  if (decl) {
+    const byName = Object.fromEntries(fields.map(x => [x.dataset.name, x]));
+    const draw = () => {
+      const { form, setAside } = arranged(s, decl);
+      const extra = fields.filter(x => !form.sections.some(sc => sc.fields.some(f2 => f2.name === x.dataset.name)) &&
+                                       !decl.omitted.includes(x.dataset.name));
+      formEl.replaceChildren(formTools(s, decl, formEl, draw, setAside), ...formFrame(s, form, n => byName[n] || null), ...extra);
+    };
+    draw();
+  } else formEl.append(...fields);
+  const dlg = el('dialog', { class: 'form' + (decl ? ' wide' : '') },
     el('h3', { text: (kind === 'add' ? W('add_owned', s) : shortcutName('update', s)) + ' · ' + N(d.name, s) }),
-    el('form', { method: 'dialog' }, ...fields), result);
+    formEl, result);
   const collect = () => {
     const values = {};
-    for (const inp of dlg.querySelectorAll('[name]')) {
+    for (const inp of dlg.querySelectorAll('input[name], select[name], textarea[name]')) {
       if (inp.disabled) continue;
       const v = inp.type === 'checkbox' ? inp.checked : inp.value === '' ? null : inp.value;
       if (kind === 'add' && v === null) continue;          // let the database supply its default
