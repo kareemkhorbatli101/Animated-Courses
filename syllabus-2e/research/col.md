@@ -148,4 +148,4 @@ Use the **BAWE 13 genre families** (Nesi & Gardner, *Genres across the Disciplin
 
 **Access note.** Only some hosts resolved. baleap.org, cambridgeinternational.org (520), cambridge.org (403), ibo.org (403), turnitin.com (403), qaa.ac.uk, jisc.ac.uk (403), corestandards.org, britishcouncil.org, pearsonpte.com and rm.coe.int (403) could not be read, and the session's web-search budget ran out part-way through.
 
-*Length: ~4,470 words — about 470 over the 4,000 brief. §4 (31 events) and §9 (60 topics) account for ~1,150 of that and are fixed by the spec; cut further only from §1, §5 or §7.*
+*Length: ~4,500 words — about 500 over the 4,000 brief. §4 (29 events) and §9 (60 topics) account for ~1,150 of that and are fixed by the spec; cut further only from §1, §5 or §7.*
