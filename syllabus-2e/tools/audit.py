@@ -156,7 +156,7 @@ def main(code):
     dupe_titles = {k: v for k, v in titles.items() if len(v) > 1}
     rows.append(('6 · Specificity', 'no title fits another unit',
                  'duplicate titles: %d' % len(dupe_titles)))
-    rows.append(('11 · Variety of task', '24–28 exercises per unit, mixed',
+    rows.append(('11 · Variety of task', '24–36 exercises per unit, mixed',
                  '%d exercises planned across %d units (mean %.1f); units under 22: %s'
                  % (ex_total, n, ex_total / max(n, 1),
                     ', '.join('%s (%d)' % t for t in thin_ex) or 'none')))

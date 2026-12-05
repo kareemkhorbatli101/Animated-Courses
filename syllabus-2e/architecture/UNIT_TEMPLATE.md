@@ -67,7 +67,7 @@ criteria it is marked on.
 | Ex | Part | Task | Visual device | Why this device |
 |---|---|---|---|---|
 | 1.1 | 1 | ... | Numbered callout on F00 | Ties each item to the place in the scene it asks about; no split attention |
-| ... (every exercise in the unit, normally 24–28) |
+| ... (every exercise in the unit, normally 24–36) |
 ```
 
 ## Rules the writer must obey
@@ -87,7 +87,9 @@ criteria it is marked on.
    in this situation. "It can be wrong" is not a failure mode.
 6. **Every figure declares a function**, and the fifteen figures of a unit must
    not all be representational — see the per-book quota.
-7. **Every exercise appears** in the second table. A unit normally has 24–28.
+7. **Every exercise appears** in the second table. A unit normally has 24–36. The worked example has 35; a unit
+   that teaches a written genre runs long because the deconstruct–build–write
+   cycle is itself several exercises.
 8. **Invented institutions, invented place names, no real brands, no real
    people, no real cases.** The situation is precise; the organisation is not
    real.

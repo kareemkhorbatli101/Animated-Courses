@@ -17,7 +17,9 @@ intended, without saying, or seeming to say, that the prescriber has made a
 mistake.
 
 **Event(s) taught.** Clarifying a prescriber's intention by telephone
-(inventory §4.11); documenting a clinical query and its outcome (§4.19).
+(inventory §4, the prescriber call); documenting a clinical query and its
+outcome (inventory §4, the written query record). Cite events by their name in
+your series's own §4 table, not by a row number — the tables differ in length.
 
 **Can-do statements.**
 1. Can open a professional telephone call by identifying self, setting and
