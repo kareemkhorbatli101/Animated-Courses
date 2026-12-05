@@ -175,7 +175,8 @@ export const IMPLEMENTS = {
              // v17.5: the transaction policy (II.7) and how a person signs in (II.15)
              'transaction_scope', 'person_by', 'path_by', 'rehearsal_is', 'signs_in_by',
              'max_choices', 'max_actions_per_write', 'max_body_bytes'],
-  tree_branches: ['entities', 'operations', 'reports', 'financial_statements', 'other_reports'],
+  tree_branches: ['entities', 'operations', 'reports', 'financial_statements', 'other_reports',
+                  'export', 'excel'],                 // v17.9: an edition's own leaf is its module's (export_<e>.js)
   // v16.5: what a produced document is (statements), read generically: the tier knows no accounting
   // v17.3: the company context (decisions_17_3.md D-17.3-7), a narrowing inside the person's companies
   company_context: ['context_column', 'default_company', 'chosen_by', 'outside_the_person'],
@@ -202,14 +203,15 @@ const TIER_FACTS = () => ({
 // ------------------------------------------------------------------ catalogue
 const qi = name => '"' + name.replace(/"/g, '""') + '"';
 
-async function asUser(version, user, fn, company = null) {
+async function asUser(version, user, fn, company = null, opts = {}) {
   const m = manifests().find(x => x.version === version);
   // v17.0: the names are read BEFORE a connection is held: a one-backend engine (PGlite) queues
   // connections, and a second one opened inside a held one would wait on itself
   const meta = await metaOf(version).catch(() => null);
   const c = await poolFor(dbOf(version)).connect();
   try {
-    await c.query('BEGIN READ ONLY');
+    // v17.9: an export reads ONE moment of the database (export_basic export_rules.snapshot)
+    await c.query(opts.snapshot ? 'BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY' : 'BEGIN READ ONLY');
     if (user) {
       if (!m || !m.role_prefix) throw httpError(400, 'this version declares no role prefix');
       if (!/^[A-Za-z0-9_.]+$/.test(user)) throw httpError(400, 'bad user');
@@ -880,6 +882,29 @@ async function treeOf(c, version, ui) {
       subject_entity: p.subject_entity, name: nm(p), entity: 'process:' + p.process_code, children: [], leaves: [] }));
     if (!ops.children.length) branches.splice(branches.indexOf(ops), 1);
   }
+  // v17.9: the Export branch: a sub-branch per format (excel), and under it a leaf per export edition whose module is
+  // present and declares the leaf (tree_branches source export:<edition>; export_<edition>.leafOf). Shown to a person
+  // who reads something, or on the device, where everything may be exported (export_rules.scope_everything_on)
+  const exp = branches.find(b => b.branch === 'export');
+  if (exp) {
+    const tb = cfg.block('tree_branches');
+    const byOrder = (a, b) => a.attrs.branch_order - b.attrs.branch_order;
+    const show = DB_ENGINE === 'pglite' || (!!c.alnasehUser && top.length > 0);
+    exp.children = [];
+    for (const sb of tb.filter(b => IMPLEMENTS.tree_branches.includes(b.row_key) && b.attrs.parent_branch_code === 'export').sort(byOrder)) {
+      const kids = [];
+      for (const lf of tb.filter(b => b.attrs.parent_branch_code === sb.row_key).sort(byOrder)) {
+        const src = String(lf.attrs.source || '');
+        if (!src.startsWith('export:')) throw httpError(501, 'tree_branches.' + lf.row_key + ' source ' + src + ' is not implemented');
+        const mod = await exportModule(src.slice('export:'.length)).catch(() => null);
+        const leaf = mod && mod.leafOf(cfg);
+        if (leaf && leaf.row_key === lf.row_key)
+          kids.push({ export: src.slice('export:'.length), name: nm(lf.attrs), entity: src, children: [], leaves: [] });
+      }
+      if (show && kids.length) exp.children.push({ sub: sb.row_key, name: nm(sb.attrs), entity: 'sub:' + sb.row_key, children: kids, leaves: [] });
+    }
+    if (!exp.children.length) branches.splice(branches.indexOf(exp), 1);
+  }
   return { version, configuration: cfg.code, branches };
 }
 
@@ -890,17 +915,32 @@ async function treeOf(c, version, ui) {
 // domain: the database accepts or refuses, and the refusal is named from meta.rules.
 // rehearse: the writes run, every deferred rule fires (SET CONSTRAINTS ALL
 // IMMEDIATE, what COMMIT would run), then ROLLBACK. commit: the editor token.
-const recent = new Map();             // ip -> timestamps of writes in the last minute
-function rateLimit(req, perMinute) {
+const recent = new Map();             // bucket:ip -> timestamps in the last minute (v17.9: by bucket)
+// true when this visitor has used up its minute in this bucket; otherwise counts this request
+function overLimit(req, perMinute, bucket = 'writes') {
   // a local proof run makes thousands of rehearsals: exempt ONLY outside production, from
   // this machine, without a forwarded address (the proof tests the limiter with one)
   if (process.env.NODE_ENV !== 'production' && process.env.PROOF_NO_RATE_LIMIT === '1' &&
-      !req.headers['x-forwarded-for'] && /^(::1|127\.0\.0\.1|::ffff:127\.0\.0\.1)$/.test(req.socket.remoteAddress || '')) return;
-  const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
-  const now = Date.now();
-  const t = (recent.get(ip) || []).filter(x => now - x < 60000);
-  if (t.length >= perMinute) throw httpError(429, 'settings.rehearsals_per_minute: ' + perMinute + ' writes a minute from one visitor');
-  t.push(now); recent.set(ip, t);
+      !req.headers['x-forwarded-for'] && /^(::1|127\.0\.0\.1|::ffff:127\.0\.0\.1)$/.test((req.socket && req.socket.remoteAddress) || '')) return false;
+  const ip = String(req.headers['x-forwarded-for'] || (req.socket && req.socket.remoteAddress) || '').split(',')[0].trim();
+  const now = Date.now(), k = bucket + ':' + ip;
+  const t = (recent.get(k) || []).filter(x => now - x < 60000);
+  if (t.length >= perMinute) return true;
+  t.push(now); recent.set(k, t);
+  return false;
+}
+function rateLimit(req, perMinute) {
+  if (overLimit(req, perMinute, 'writes')) throw httpError(429, 'settings.rehearsals_per_minute: ' + perMinute + ' writes a minute from one visitor');
+}
+// v17.9: the export editions, each its own module (src/export_<edition>.js), loaded when first asked for; an
+// edition this tier does not carry is not found (a declared leaf without its module is simply not shown)
+const EXPORT_MODULES = new Map();
+async function exportModule(name) {
+  if (!/^[a-z]+$/.test(name)) throw httpError(404, 'no such export edition');
+  if (!EXPORT_MODULES.has(name)) EXPORT_MODULES.set(name, import('./export_' + name + '.js').catch(() => null));
+  const m = await EXPORT_MODULES.get(name);
+  if (!m) throw httpError(404, 'no such export edition: ' + name);
+  return m;
 }
 function tokenOk(req) {
   const t = String(req.headers['x-editor-token'] || '');
@@ -1244,8 +1284,8 @@ const PGLITE_DIST = 'node_modules/@electric-sql/pglite/dist/';
 const EDITION_SENT = new Map();      // v17.8: rel -> { mtime, raw, gz, etag }, read and compressed once
 function editionFile(rel) {
   if (!/^[A-Za-z0-9_.@/-]+$/.test(rel) || rel.includes('..')) return null;     // '@': node_modules/@electric-sql
-  if (/^public\/(app\.js|style\.css|local\/[a-z_]+\.(js|html|json))$/.test(rel)) return rel;
-  if (/^src\/(server\.js|db\.js|fingerprint\.js|fingerprint\.json)$/.test(rel)) return rel;
+  if (/^public\/(app\.js|style\.css|local\/[a-z_]+\.(js|html|json)|export\/[a-z_]+\.js)$/.test(rel)) return rel;   // v17.9: export/
+  if (/^src\/(server\.js|db\.js|fingerprint\.js|fingerprint\.json|export_[a-z]+\.js)$/.test(rel)) return rel;      // v17.9: export_<e>
   if (rel.startsWith(PGLITE_DIST) && /^(fs\/)?[A-Za-z0-9_.-]+\.(js|wasm|data)$/.test(rel.slice(PGLITE_DIST.length))) return rel;
   let ed;
   try { ed = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'local', 'edition.json'), 'utf8')); } catch { return null; }
@@ -1261,6 +1301,12 @@ async function route(req, res) {
   const asNamed = u.searchParams.get('as') || null;
   const company = u.searchParams.get('company');      // v17.3: the company context (company_context.chosen_by)
   if (req.method === 'OPTIONS') return send(res, 204, '', 'text/plain');
+  // v17.9: the export editions' page modules, by pattern (public/export/<name>.js)
+  if (req.method === 'GET' && /^\/export\/[a-z_]+\.js$/.test(u.pathname)) {
+    const f = path.join(ROOT, 'public', u.pathname.slice(1));
+    if (!fs.existsSync(f)) throw httpError(404, 'no such file');
+    return send(res, 200, fs.readFileSync(f, 'utf8'), MIME.js);
+  }
   if (req.method === 'GET' && STATIC[u.pathname]) {
     const f = STATIC[u.pathname];
     return send(res, 200, fs.readFileSync(path.join(ROOT, 'public', f), 'utf8'),
@@ -1309,7 +1355,7 @@ async function route(req, res) {
       return send(res, 200, v);
     }
     const ui = u.searchParams.get('ui') || null;
-    const as = ['tree', 'process', 'document', 'owned', 'entities', 'operations'].includes(what)
+    const as = ['tree', 'process', 'document', 'owned', 'entities', 'operations', 'export'].includes(what)
       ? await personOf(version, ui, req, asNamed) : asNamed;          // v17.5: settings.signs_in_by
     if (what === 'presentation' && req.method === 'GET') {
       const meta = await metaOf(version);
@@ -1357,6 +1403,15 @@ async function route(req, res) {
     }
     if (what === 'operations' && req.method === 'GET' && !name)
       return send(res, 200, await asUser(version, as, operations, company));
+    // v17.9: an export edition (src/export_<edition>.js, declared by its sheet); ?preview=1: the counts and the limit
+    if (what === 'export' && req.method === 'POST' && name) {
+      const mod = await exportModule(name);
+      const meta = await metaOf(version);
+      const body = await readBody(req, meta ? limitOf(configOf(meta, ui), 'max_body_bytes') : LIMITS.max_body_bytes);
+      const t = { version, ui, person: as, company, body, req, engine: DB_ENGINE, httpError, metaOf, configOf, whereOf,
+                  asUser, qi, nm, overLimit };
+      return send(res, 200, u.searchParams.get('preview') === '1' ? await mod.preview(t) : await mod.handle(t));
+    }
     // v17.2: what the database IS, as hashes (src/fingerprint.js); read as the tier's own login,
     // because it describes every table - and holds nothing but counts and md5s
     if (what === 'fingerprint' && req.method === 'GET' && !name) {
@@ -1378,7 +1433,8 @@ async function route(req, res) {
 
 http.createServer((req, res) => {
   res.alnasehOrigin = req.headers.origin || null;
-  route(req, res).catch(e => send(res, e.status || 500, { error: e.message }));
+  // v17.9: a declared refusal (an export edition's) goes with its code, names and messages
+  route(req, res).catch(e => send(res, e.status || 500, e.refusal ? { error: e.message, refusal: e.refusal } : { error: e.message }));
 }).listen(PORT, () => {
   console.log(`alnaseh-edu-api on :${PORT}, databases ${DB_PREFIX}<version>`);
   // provisioning is idempotent: a declared version gets its database and files once

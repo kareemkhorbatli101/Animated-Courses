@@ -206,7 +206,7 @@ function subNode(n, s) {
   if (expanded) li.append(el('ul', {}, ...n.children.map(r =>
     el('li', { class: 'leaf' + (s.entity === r.entity ? ' on' : ''), 'data-match': (N(r.name, s) + ' ' + r.report).toLowerCase() },
       el('a', { href: hashOf({ ...s, entity: r.entity, offset: 0, do: '', p: '', r: '' }), text: N(r.name, s) },
-         techOn(s) ? el('span', { class: 'ident', text: ' ' + r.report }) : null)))));
+         techOn(s) ? el('span', { class: 'ident', text: ' ' + (r.report || r.export) }) : null)))));   // v17.9: an export leaf
   return li;
 }
 function drawTree(s) {
@@ -801,6 +801,20 @@ async function drawPlainList(s) {
   $('entities').replaceChildren(...items);
 }
 
+// ---------------------------------------------------------------- v17.9: an export edition
+// #/<version>/export:<edition>: the edition's own module draws its panel in the main area (package 5.2); the page
+// hands it its helpers and knows nothing else of it, so a later edition adds a module and changes nothing here
+async function drawExport(s) {
+  const name = s.entity.slice('export:'.length);
+  if (!/^[a-z]+$/.test(name)) throw new Error('no such export edition: ' + name);
+  const mod = await import('./export/' + name + '.js');
+  $('pager').replaceChildren();
+  say('');
+  const L = lang(s);
+  await mod.openPanel({ s, P, L, tech: techOn(s), api: API, el, grid: $('grid'), local: !!window.ALNASEH_LOCAL,
+                        company: tree && tree.context ? tree.context.company : null });
+}
+
 // ---------------------------------------------------------------- render
 async function render() {
   const s = state();
@@ -864,6 +878,7 @@ async function render() {
     if (!s.entity) { $('grid').replaceChildren(); $('pager').replaceChildren();
                      return say(P ? W('choose', s) : 'Choose an entity on the left.'); }
     if (P && s.entity.startsWith('report:')) return await drawDocument(s);
+    if (P && s.entity.startsWith('export:')) return await drawExport(s);       // v17.9: an export edition's panel
     await drawGrid(s);
   } catch (e) { say(e.message, true); $('grid').replaceChildren(); }
 }

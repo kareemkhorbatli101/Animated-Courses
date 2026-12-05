@@ -123,3 +123,8 @@ dialog.form .formgrid .field{display:flex;flex-direction:column;align-items:stre
 .arranging .arrs{display:inline-flex;gap:2px}
 .arrs button{padding:0 6px;font-size:12px;line-height:1.4}
 .arranging .formgrid .field{outline:1px dashed var(--border)}
+/* v17.9: the Excel export panel, in the site's palette (the tier's style.css has the light one) */
+.exportpanel{max-width:46rem}
+.exportpanel fieldset{border:1px solid var(--border);margin:.6rem 0;padding:.4rem .8rem}
+.exportpanel .choices label{margin-inline-end:1.2rem;white-space:nowrap}
+.exportpanel .limitnote{background:var(--surface2);color:var(--text);border-inline-start:4px solid var(--accent);padding:.4rem .7rem}
