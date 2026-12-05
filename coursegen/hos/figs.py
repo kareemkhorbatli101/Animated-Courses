@@ -27,8 +27,22 @@ def hero(title, caption_lines, people, props=None):
     H = 1180
     o = [frame(H, title)]
     o.append(desk(140, H - 300, W - 280, 260))
-    for i, (px, shirt, hair) in enumerate(people):
-        o.append(avatar(px, H - 300 - 420, 1.0, shirt, hair))
+    # The cast is spaced by the figure, not by hand. The unit files were
+    # authored against two different coordinate spaces: the first two series
+    # across the full 3000-wide panel, every series forked after them in a
+    # roughly 1000-wide one. Hand-placed x therefore pushed fourteen series'
+    # people into the left third of the frame and stacked them on each other --
+    # all four of a Diplomats hero sit on the same point. The authored ORDER
+    # still carries meaning (who stands beside whom), so keep that and let the
+    # figure place them: evenly across the usable width, which reproduces the
+    # two correctly authored series almost exactly and repairs the rest.
+    n = len(people)
+    if n:
+        slot = (W - 280.0) / n
+        sc = 1.0 if slot >= 340 else max(0.72, slot / 340.0)
+        for i, idx in enumerate(sorted(range(n), key=lambda k: people[k][0])):
+            shirt, hair = people[idx][1], people[idx][2]
+            o.append(avatar(140 + slot * (i + 0.5), H - 300 - 420, sc, shirt, hair))
     for i, L in enumerate(caption_lines):
         o.append(t(W / 2, BAND + 130 + i * 78, L, 60, MUTE))
     if props:
