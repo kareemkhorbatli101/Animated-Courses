@@ -6,6 +6,7 @@
 'use strict';
 
 var TL = null, SEG = [], cur = -1, prevIdx = -1, SETMODE = false;
+var VEIL = 0.94;   /* how far the room fades behind a card section */
 var TR = 0.42;
 var ACCENT_RGB = '245,185,66';                     // panel crossfade
 var $ = function (s) { return document.querySelector(s); };
@@ -308,6 +309,7 @@ function init(tl) {
   SETMODE = tl.meta.visual === 'set';
   if (SETMODE) $('#stage').classList.add('setmode');
   E.setbg = $('#setbg');
+  E.setveil = $('#setveil');
   E.sky.innerHTML = SKY.damascus;
   E.sky.style.color = '#8fb6dd';
 
@@ -554,8 +556,13 @@ function paint(s, lt, t, alpha) {
         var on = act ? 1 : 0;
         var e = eo3(stag(lt, 0, .45));
         var tgt = act ? 1 : .5;
-        S.host.style.opacity = (act ? 1 : .68).toFixed(2);
-        S.frame.style.filter = act ? 'none' : 'saturate(.72) brightness(.88)';
+        /* Off a flat gradient, fading the whole side reads as "dimmed". Over a
+           room it reads as transparent - the shelves come through the frame
+           and the name plate. So in set mode the side stays opaque and is
+           darkened instead. */
+        S.host.style.opacity = (act || SETMODE ? 1 : .68).toFixed(2);
+        S.host.style.filter = SETMODE && !act ? 'saturate(.5) brightness(.6)' : 'none';
+        S.frame.style.filter = act || SETMODE ? 'none' : 'saturate(.72) brightness(.88)';
         S.frame.style.transform = 'scale(' + (act ? 1 : .962) + ')';
         S.ring.style.borderColor = act ? S.s.color : 'transparent';
         S.ring.style.boxShadow = act
@@ -671,6 +678,16 @@ function seek(t) {
 
   if (i !== cur) { enter(i); cur = i; }
   paintRail(s);
+
+  /* The room belongs behind the passage. Behind a card section it is clutter
+     under the text, so it fades to a hint - crossfaded on the same curve as
+     the panels, or the room would snap while the card was still arriving. */
+  if (SETMODE) {
+    var pv = i > 0 ? SEG[i - 1] : null;
+    var bodyPrev = pv ? (pv.type === 'line' || pv.type === 'turn') : body;
+    var from = bodyPrev ? 0 : VEIL, to = body ? 0 : VEIL;
+    E.setveil.style.opacity = (from + (to - from) * eio(clamp(lt / TR, 0, 1))).toFixed(3);
+  }
 
   /* show the active panel, crossfade the previous one out */
   var act = panelOf(s.type);
