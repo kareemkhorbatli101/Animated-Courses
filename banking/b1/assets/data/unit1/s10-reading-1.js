@@ -83,6 +83,31 @@ BNK.page('u1-s10', {
       title: 'Meet a team member',
       instruction: 'Read the short profile. What does Priya do every day, and what is she '
   + 'doing this week?',
+      passage: {
+      title: 'Priya Raman — Relationship Manager',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'Meet Priya Raman, a relationship manager at the Manila branch of '
+  + 'Harbour Bank. Priya works in a busy department where things change '
+  + 'every day. Her main job is to understand the needs of business '
+  + 'clients and to suggest the right services. Many of her clients buy or '
+  + 'sell abroad, so she also works with the transfers team in Rotterdam. '
+  + 'She works with the loan and risk teams too, so clients get fast, '
+  + 'correct answers. This week, Priya is training two new colleagues and '
+  + 'is updating the bank’s client-service guide. She enjoys her work '
+  + 'because she meets many different people.',
+          say: 'Meet Priya Raman, a relationship manager at the Manila branch of '
+  + 'Harbour Bank. Priya works in a busy department where things change '
+  + 'every day. Her main job is to understand the needs of business '
+  + 'clients and to suggest the right services. Many of her clients buy or '
+  + 'sell abroad, so she also works with the transfers team in Rotterdam. '
+  + 'She works with the loan and risk teams too, so clients get fast, '
+  + 'correct answers. This week, Priya is training two new colleagues and '
+  + 'is updating the bank’s client-service guide. She enjoys her work '
+  + 'because she meets many different people.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'Where does Priya work, and what is her job?',
             minWords: 6,

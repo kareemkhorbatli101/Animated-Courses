@@ -14,33 +14,74 @@ BNK.page('u4-s07', {
       ref: '3D',
       bookRef: 'Unit 4 · 3D',
       visual: { spot: 'bank-card' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u4-dlg-3d',
       title: 'A family chooses a product (longer) — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Priya:</b> How can I help you both '
-      + 'today?</p><p><b>Customer A:</b> We are saving for a deposit on a '
-      + 'flat. We have six thousand and can add two hundred a '
-      + 'month.</p><p><b>Priya:</b> For how long?</p><p><b>Customer B:</b> '
-      + 'Three years.</p><p><b>Priya:</b> Then let me compare three. The '
-      + 'Everyday Saver is the most flexible but pays the lowest rate. The '
-      + 'Step Saver pays more, with two withdrawals a year. The Fixed 12 pays '
-      + 'the highest, but the money is locked for a year.</p><p><b>Customer '
-      + 'A:</b> Could we use more than one?</p><p><b>Priya:</b> Yes, and that '
-      + 'is often the best answer. Keep some where you can reach it, and the '
-      + 'rest where it earns more.</p></div>',
-      playable: ['How can I help you both today?',
-      'We are saving for a deposit on a flat. We have six thousand and can '
-        + 'add two hundred a month.',
-      'For how long?',
-      'Three years.',
-      'Then let me compare three. The Everyday Saver is the most flexible '
-        + 'but pays the lowest rate. The Step Saver pays more, with two '
-        + 'withdrawals a year. The Fixed 12 pays the highest, but the money is '
-        + 'locked for a year.',
-      'Could we use more than one?',
-      'Yes, and that is often the best answer. Keep some where you can reach '
-        + 'it, and the rest where it earns more.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Priya:</b> How can I help you both today?',
+          say: 'How can I help you both today?',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Customer A:</b> We are saving for a deposit on a flat. We have six '
+  + 'thousand and can add two hundred a month.',
+          say: 'We are saving for a deposit on a flat. We have six thousand and can '
+  + 'add two hundred a month.',
+          role: 'customera',
+          who: 'Customer A'
+        },
+        {
+          h: '<b>Priya:</b> For how long?',
+          say: 'For how long?',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Customer B:</b> Three years.',
+          say: 'Three years.',
+          role: 'customerb',
+          who: 'Customer B'
+        },
+        {
+          h: '<b>Priya:</b> Then let me compare three. The Everyday Saver is the '
+  + 'most flexible but pays the lowest rate. The Step Saver pays more, '
+  + 'with two withdrawals a year. The Fixed 12 pays the highest, but the '
+  + 'money is locked for a year.',
+          say: 'Then let me compare three. The Everyday Saver is the most flexible '
+  + 'but pays the lowest rate. The Step Saver pays more, with two '
+  + 'withdrawals a year. The Fixed 12 pays the highest, but the money is '
+  + 'locked for a year.',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Customer A:</b> Could we use more than one?',
+          say: 'Could we use more than one?',
+          role: 'customera',
+          who: 'Customer A'
+        },
+        {
+          h: '<b>Priya:</b> Yes, and that is often the best answer. Keep some where '
+  + 'you can reach it, and the rest where it earns more.',
+          say: 'Yes, and that is often the best answer. Keep some where you can reach '
+  + 'it, and the rest where it earns more.',
+          role: 'priya',
+          who: 'Priya'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c2',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c2',

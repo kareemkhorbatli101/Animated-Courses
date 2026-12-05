@@ -40,25 +40,62 @@ BNK.page('u1-s14', {
       id: 'c2',
       ref: '7B',
       bookRef: 'Unit 1 · 7B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u1-dlg-7b',
       title: 'Listening — Day one for a new colleague — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Marta:</b> Welcome aboard, Ana. Let me show '
-      + 'you around the branch.</p><p><b>Ana:</b> Thank you. Where do I '
-      + 'start?</p><p><b>Marta:</b> First, you shadow a teller today. Watch '
-      + 'how she serves customers.</p><p><b>Ana:</b> And after '
-      + 'that?</p><p><b>Marta:</b> Tomorrow you try the counter system with '
-      + 'support. If you’re unsure, just ask. I’ll pair you with Grace for '
-      + 'your first week.</p><p><b>Ana:</b> That sounds good. Thank you, Ms '
-      + 'Nowak.</p></div>',
-      playable: ['Welcome aboard, Ana. Let me show you around the branch.',
-      'Thank you. Where do I start?',
-      'First, you shadow a teller today. Watch how she serves customers.',
-      'And after that?',
-      'Tomorrow you try the counter system with support. If you’re unsure, '
-        + 'just ask. I’ll pair you with Grace for your first week.',
-      'That sounds good. Thank you, Ms Nowak.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Marta:</b> Welcome aboard, Ana. Let me show you around the branch.',
+          say: 'Welcome aboard, Ana. Let me show you around the branch.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Ana:</b> Thank you. Where do I start?',
+          say: 'Thank you. Where do I start?',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Marta:</b> First, you shadow a teller today. Watch how she serves '
+  + 'customers.',
+          say: 'First, you shadow a teller today. Watch how she serves customers.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Ana:</b> And after that?',
+          say: 'And after that?',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Marta:</b> Tomorrow you try the counter system with support. If '
+  + 'you’re unsure, just ask. I’ll pair you with Grace for your first '
+  + 'week.',
+          say: 'Tomorrow you try the counter system with support. If you’re unsure, '
+  + 'just ask. I’ll pair you with Grace for your first week.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Ana:</b> That sounds good. Thank you, Ms Nowak.',
+          say: 'That sounds good. Thank you, Ms Nowak.',
+          role: 'ana',
+          who: 'Ana'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',

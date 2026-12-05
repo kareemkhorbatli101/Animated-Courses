@@ -15,20 +15,46 @@ BNK.page('u9-s04', {
       ref: '2A',
       bookRef: 'Unit 9 · 2A',
       visual: { spot: 'savings-goal' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u9-dlg-2a',
       title: 'Notice the grammar — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Johanna:</b> How long have you been '
-      + 'saving?</p><p><b>Customer:</b> I opened the account in March, so '
-      + 'about eight months.</p><p><b>Johanna:</b> And how much have you saved '
-      + 'so far?</p><p><b>Customer:</b> Two thousand. I added three hundred '
-      + 'last month, which was a good month.</p><p><b>Johanna:</b> You have '
-      + 'done better than you think.</p></div>',
-      playable: ['How long have you been saving?',
-      'I opened the account in March, so about eight months.',
-      'And how much have you saved so far?',
-      'Two thousand. I added three hundred last month, which was a good month.',
-      'You have done better than you think.'],
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Johanna:</b> How long have you been saving?',
+          say: 'How long have you been saving?',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> I opened the account in March, so about eight months.',
+          say: 'I opened the account in March, so about eight months.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> And how much have you saved so far?',
+          say: 'And how much have you saved so far?',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> Two thousand. I added three hundred last month, '
+  + 'which was a good month.',
+          say: 'Two thousand. I added three hundred last month, which was a good month.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> You have done better than you think.',
+          say: 'You have done better than you think.',
+          role: 'johanna',
+          who: 'Johanna'
+        }]
+    },
       doneLabel: 'I have listened'
     },
     {

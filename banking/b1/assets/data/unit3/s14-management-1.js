@@ -43,26 +43,58 @@ BNK.page('u3-s14', {
       id: 'c2',
       ref: '7B',
       bookRef: 'Unit 3 · 7B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u3-dlg-7b',
       title: 'Listening — the shift handover — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Grace:</b> Right, I’m handing over to you '
-      + 'now. The drawer balances — I’ve counted it '
-      + 'twice.</p><p><b>Tomasz:</b> Thanks. How much is in the '
-      + 'float?</p><p><b>Grace:</b> Two thousand, and a little change. There '
-      + 'are only a few large notes left, so order more if the queue '
-      + 'builds.</p><p><b>Tomasz:</b> Anything else I should '
-      + 'know?</p><p><b>Grace:</b> One customer is coming back at three for a '
-      + 'statement. Her name is on the pad.</p></div>',
-      playable: ['Right, I’m handing over to you now. The drawer balances — I’ve '
-        + 'counted it twice.',
-      'Thanks. How much is in the float?',
-      'Two thousand, and a little change. There are only a few large notes '
-        + 'left, so order more if the queue builds.',
-      'Anything else I should know?',
-      'One customer is coming back at three for a statement. Her name is on '
-        + 'the pad.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Grace:</b> Right, I’m handing over to you now. The drawer balances '
+  + '— I’ve counted it twice.',
+          say: 'Right, I’m handing over to you now. The drawer balances — I’ve '
+  + 'counted it twice.',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Tomasz:</b> Thanks. How much is in the float?',
+          say: 'Thanks. How much is in the float?',
+          role: 'tomasz',
+          who: 'Tomasz'
+        },
+        {
+          h: '<b>Grace:</b> Two thousand, and a little change. There are only a few '
+  + 'large notes left, so order more if the queue builds.',
+          say: 'Two thousand, and a little change. There are only a few large notes '
+  + 'left, so order more if the queue builds.',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Tomasz:</b> Anything else I should know?',
+          say: 'Anything else I should know?',
+          role: 'tomasz',
+          who: 'Tomasz'
+        },
+        {
+          h: '<b>Grace:</b> One customer is coming back at three for a statement. '
+  + 'Her name is on the pad.',
+          say: 'One customer is coming back at three for a statement. Her name is on '
+  + 'the pad.',
+          role: 'grace',
+          who: 'Grace'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',

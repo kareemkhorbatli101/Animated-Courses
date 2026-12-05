@@ -17,6 +17,41 @@ BNK.page('u7-s10', {
       type: 'discuss',
       title: 'Stay safe: security tips',
       instruction: 'Read the customer leaflet. Notice the conditionals.<br>Answer the questions.',
+      passage: {
+      title: 'Harbour Bank — Six Rules That Keep Your Money Safe',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'If you follow six simple rules, most fraud will never reach you. One: '
+  + 'never share a one-time code. If somebody asks you for a code, that '
+  + 'person is not from this bank. Two: slow down. If a message or a call '
+  + 'makes you feel you must act within minutes, it is almost certainly a '
+  + 'scam. Fraud works on hurry. Three: use the number on your card. If '
+  + 'you want to check whether a call was real, hang up and call the '
+  + 'number printed on it. A caller can claim any name. Four: cover the '
+  + 'keypad. If you cover your hand when you type your PIN, a camera above '
+  + 'the machine sees nothing. Five: check your statement. If you look at '
+  + 'your payments once a week, you will see a wrong one early, while it '
+  + 'can still be stopped. Six: tell us at once. If you report something '
+  + 'in the first hour, we can usually stop the money; if you wait a week, '
+  + 'it is much harder. We would always rather have a false alarm than a '
+  + 'late one.',
+          say: 'If you follow six simple rules, most fraud will never reach you. One: '
+  + 'never share a one-time code. If somebody asks you for a code, that '
+  + 'person is not from this bank. Two: slow down. If a message or a call '
+  + 'makes you feel you must act within minutes, it is almost certainly a '
+  + 'scam. Fraud works on hurry. Three: use the number on your card. If '
+  + 'you want to check whether a call was real, hang up and call the '
+  + 'number printed on it. A caller can claim any name. Four: cover the '
+  + 'keypad. If you cover your hand when you type your PIN, a camera above '
+  + 'the machine sees nothing. Five: check your statement. If you look at '
+  + 'your payments once a week, you will see a wrong one early, while it '
+  + 'can still be stopped. Six: tell us at once. If you report something '
+  + 'in the first hour, we can usually stop the money; if you wait a week, '
+  + 'it is much harder. We would always rather have a false alarm than a '
+  + 'late one.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What does the leaflet say about anyone who asks for a code?',
             minWords: 6,
@@ -93,6 +128,31 @@ BNK.page('u7-s10', {
       type: 'discuss',
       title: 'A close call',
       instruction: 'Read the short story. What stopped the fraud?',
+      passage: {
+      title: 'One Question Saved It',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'A customer in her seventies received a call. The caller knew her '
+  + 'name, her bank and the last four digits of her card. He said there '
+  + 'had been an unauthorised payment and that her money had to be moved. '
+  + 'She almost agreed. Then she asked one question: “Can I call you back '
+  + 'on the number on my card?” The caller said no, there was no time. '
+  + 'That was the moment she knew. She put the phone down and called the '
+  + 'branch. The money was never moved. She says now that the caller knew '
+  + 'everything except one thing: a real bank is always happy to be called '
+  + 'back.',
+          say: 'A customer in her seventies received a call. The caller knew her '
+  + 'name, her bank and the last four digits of her card. He said there '
+  + 'had been an unauthorised payment and that her money had to be moved. '
+  + 'She almost agreed. Then she asked one question: “Can I call you back '
+  + 'on the number on my card?” The caller said no, there was no time. '
+  + 'That was the moment she knew. She put the phone down and called the '
+  + 'branch. The money was never moved. She says now that the caller knew '
+  + 'everything except one thing: a real bank is always happy to be called '
+  + 'back.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What did the caller already know about her?',
             minWords: 6,

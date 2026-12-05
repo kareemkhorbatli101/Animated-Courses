@@ -17,6 +17,39 @@ BNK.page('u5-s10', {
       type: 'discuss',
       title: 'The new Harbour app (a leaflet)',
       instruction: 'Read the leaflet. Notice the passive verbs.<br>Answer the questions.',
+      passage: {
+      title: 'Harbour Bank — Your Money, Everywhere',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'The Harbour app has been rebuilt, and the new version is available in '
+  + 'every country where we operate. Your balance is shown as soon as you '
+  + 'log in, and your last ten payments below it. Payments are made in '
+  + 'three steps: the person is chosen, the amount is typed, and a code is '
+  + 'sent to your phone. Nothing is paid until that code is entered. Your '
+  + 'details are protected by two-factor authentication. Two different '
+  + 'checks are made before you are let in: something you know, and '
+  + 'something you have. Transfers abroad are now handled in the app as '
+  + 'well. The rate and the fee are shown before you confirm, so nothing '
+  + 'is hidden. Payments are usually received within one working day. A '
+  + 'lost card can be frozen from the main screen in one tap, and unfrozen '
+  + 'later. No data is stored on your phone, so if the phone is lost, your '
+  + 'money is not at risk.',
+          say: 'The Harbour app has been rebuilt, and the new version is available in '
+  + 'every country where we operate. Your balance is shown as soon as you '
+  + 'log in, and your last ten payments below it. Payments are made in '
+  + 'three steps: the person is chosen, the amount is typed, and a code is '
+  + 'sent to your phone. Nothing is paid until that code is entered. Your '
+  + 'details are protected by two-factor authentication. Two different '
+  + 'checks are made before you are let in: something you know, and '
+  + 'something you have. Transfers abroad are now handled in the app as '
+  + 'well. The rate and the fee are shown before you confirm, so nothing '
+  + 'is hidden. Payments are usually received within one working day. A '
+  + 'lost card can be frozen from the main screen in one tap, and unfrozen '
+  + 'later. No data is stored on your phone, so if the phone is lost, your '
+  + 'money is not at risk.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What three steps are a payment made in?',
             minWords: 6,
@@ -98,6 +131,29 @@ BNK.page('u5-s10', {
       title: 'Should you trust the advert?',
       instruction: 'Read the short note. What is the difference between a bank message '
   + 'and a scam message?',
+      passage: {
+      title: 'Two Messages, One Difference',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'A customer received two messages one morning. The first: “Your '
+  + 'payment of 240 has been received. No action is needed.” The second: '
+  + '“Your account has been blocked. Click here within one hour.” Both '
+  + 'looked official. The first was from the bank. The second was not. A '
+  + 'real message tells you what has happened. A false message tells you '
+  + 'to act now, and gives you a link. The bank never asks for a password '
+  + 'or a one-time code, and it never gives a deadline of one hour. If a '
+  + 'message makes you feel in a hurry, that feeling is the warning.',
+          say: 'A customer received two messages one morning. The first: “Your '
+  + 'payment of 240 has been received. No action is needed.” The second: '
+  + '“Your account has been blocked. Click here within one hour.” Both '
+  + 'looked official. The first was from the bank. The second was not. A '
+  + 'real message tells you what has happened. A false message tells you '
+  + 'to act now, and gives you a link. The bank never asks for a password '
+  + 'or a one-time code, and it never gives a deadline of one hour. If a '
+  + 'message makes you feel in a hurry, that feeling is the warning.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What did the first message say had happened?',
             minWords: 6,

@@ -26,22 +26,58 @@ BNK.page('u3-s06', {
       id: 'c2',
       ref: '3B',
       bookRef: 'Unit 3 · 3B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u3-dlg-3b',
       title: 'A simple withdrawal — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Grace:</b> Good morning. How can I help '
-      + 'you?</p><p><b>Customer:</b> I’d like to withdraw three hundred, '
-      + 'please.</p><p><b>Grace:</b> Certainly. May I see your card and your '
-      + 'ID?</p><p><b>Customer:</b> Here you are.</p><p><b>Grace:</b> Thank '
-      + 'you. How many large notes would you like?</p><p><b>Customer:</b> All '
-      + 'large, please. And a receipt.</p></div>',
-      playable: ['Good morning. How can I help you?',
-      'I’d like to withdraw three hundred, please.',
-      'Certainly. May I see your card and your ID?',
-      'Here you are.',
-      'Thank you. How many large notes would you like?',
-      'All large, please. And a receipt.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Grace:</b> Good morning. How can I help you?',
+          say: 'Good morning. How can I help you?',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Customer:</b> I’d like to withdraw three hundred, please.',
+          say: 'I’d like to withdraw three hundred, please.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Grace:</b> Certainly. May I see your card and your ID?',
+          say: 'Certainly. May I see your card and your ID?',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Customer:</b> Here you are.',
+          say: 'Here you are.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Grace:</b> Thank you. How many large notes would you like?',
+          say: 'Thank you. How many large notes would you like?',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Customer:</b> All large, please. And a receipt.',
+          say: 'All large, please. And a receipt.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',
@@ -112,25 +148,61 @@ BNK.page('u3-s06', {
       id: 'c4',
       ref: '3C',
       bookRef: 'Unit 3 · 3C',
-      type: 'study',
+      type: 'scene',
+      scene: 'u3-dlg-3c',
       title: 'A cash deposit — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> Hello. I’d like to deposit '
-      + 'this cash into my current account.</p><p><b>Tomasz:</b> Of course. '
-      + 'How much is it?</p><p><b>Customer:</b> Four hundred and fifty. I '
-      + 'counted it twice.</p><p><b>Tomasz:</b> Thank you. Could you complete '
-      + 'this deposit slip, please? I will count it again in front of '
-      + 'you.</p><p><b>Customer:</b> Will the money be in the account '
-      + 'today?</p><p><b>Tomasz:</b> Yes. Cash deposits are available at '
-      + 'once.</p></div>',
-      playable: ['Hello. I’d like to deposit this cash into my current account.',
-      'Of course. How much is it?',
-      'Four hundred and fifty. I counted it twice.',
-      'Thank you. Could you complete this deposit slip, please? I will count '
-        + 'it again in front of you.',
-      'Will the money be in the account today?',
-      'Yes. Cash deposits are available at once.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> Hello. I’d like to deposit this cash into my current '
+  + 'account.',
+          say: 'Hello. I’d like to deposit this cash into my current account.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Tomasz:</b> Of course. How much is it?',
+          say: 'Of course. How much is it?',
+          role: 'tomasz',
+          who: 'Tomasz'
+        },
+        {
+          h: '<b>Customer:</b> Four hundred and fifty. I counted it twice.',
+          say: 'Four hundred and fifty. I counted it twice.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Tomasz:</b> Thank you. Could you complete this deposit slip, '
+  + 'please? I will count it again in front of you.',
+          say: 'Thank you. Could you complete this deposit slip, please? I will count '
+  + 'it again in front of you.',
+          role: 'tomasz',
+          who: 'Tomasz'
+        },
+        {
+          h: '<b>Customer:</b> Will the money be in the account today?',
+          say: 'Will the money be in the account today?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Tomasz:</b> Yes. Cash deposits are available at once.',
+          say: 'Yes. Cash deposits are available at once.',
+          role: 'tomasz',
+          who: 'Tomasz'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c5',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c5',

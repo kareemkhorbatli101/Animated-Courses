@@ -43,28 +43,62 @@ BNK.page('u7-s14', {
       id: 'c2',
       ref: '7B',
       bookRef: 'Unit 7 · 7B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u7-dlg-7b',
       title: 'Listening — a staff briefing — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Elif:</b> Four cases this week, all the '
-      + 'same. A caller says he is from the fraud team and asks the customer '
-      + 'to move money to a “safe account”.</p><p><b>Tomasz:</b> What should '
-      + 'we do if a customer comes in to make that '
-      + 'transfer?</p><p><b>Elif:</b> If a customer asks to move everything to '
-      + 'a new account, slow down and ask who told them. If the answer is a '
-      + 'phone call, stop the transfer and call me.</p><p><b>Tomasz:</b> And '
-      + 'if we are wrong?</p><p><b>Elif:</b> Nobody will be blamed for a false '
-      + 'alarm. Escalate anything over five thousand to me directly.</p></div>',
-      playable: ['Four cases this week, all the same. A caller says he is from the '
-        + 'fraud team and asks the customer to move money to a “safe account”.',
-      'What should we do if a customer comes in to make that transfer?',
-      'If a customer asks to move everything to a new account, slow down and '
-        + 'ask who told them. If the answer is a phone call, stop the transfer '
-        + 'and call me.',
-      'And if we are wrong?',
-      'Nobody will be blamed for a false alarm. Escalate anything over five '
-        + 'thousand to me directly.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Elif:</b> Four cases this week, all the same. A caller says he is '
+  + 'from the fraud team and asks the customer to move money to a “safe '
+  + 'account”.',
+          say: 'Four cases this week, all the same. A caller says he is from the '
+  + 'fraud team and asks the customer to move money to a “safe account”.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Tomasz:</b> What should we do if a customer comes in to make that '
+  + 'transfer?',
+          say: 'What should we do if a customer comes in to make that transfer?',
+          role: 'tomasz',
+          who: 'Tomasz'
+        },
+        {
+          h: '<b>Elif:</b> If a customer asks to move everything to a new account, '
+  + 'slow down and ask who told them. If the answer is a phone call, stop '
+  + 'the transfer and call me.',
+          say: 'If a customer asks to move everything to a new account, slow down and '
+  + 'ask who told them. If the answer is a phone call, stop the transfer '
+  + 'and call me.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Tomasz:</b> And if we are wrong?',
+          say: 'And if we are wrong?',
+          role: 'tomasz',
+          who: 'Tomasz'
+        },
+        {
+          h: '<b>Elif:</b> Nobody will be blamed for a false alarm. Escalate '
+  + 'anything over five thousand to me directly.',
+          say: 'Nobody will be blamed for a false alarm. Escalate anything over five '
+  + 'thousand to me directly.',
+          role: 'elif',
+          who: 'Elif'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',

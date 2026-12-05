@@ -18,6 +18,41 @@ BNK.page('u8-s10', {
       title: 'A staff compliance guide',
       instruction: 'Read the staff guide. Notice must, mustn’t and don’t have '
   + 'to.<br>Answer the questions.',
+      passage: {
+      title: 'Harbour Bank — What Every Member of Staff Must Know',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'Harbour Bank works in six countries, and each has its own rule book. '
+  + 'Some rules are international; others are local. You must follow both, '
+  + 'and where they differ, the stricter one. Before an account is opened, '
+  + 'you must verify the customer’s identity with a current official '
+  + 'document and screen the name against the sanctions lists. You don’t '
+  + 'have to ask for two documents if the first is current. Above the '
+  + 'local reporting threshold, you must ask about the source of the funds '
+  + 'and complete the form. You mustn’t guess: if you are unsure, escalate '
+  + 'it to the compliance officer. You don’t have to decide alone. If a '
+  + 'report is made, you mustn’t tell the customer. It is a rule in every '
+  + 'country where we operate, and it protects you as well as the case. '
+  + 'Records must be kept for at least five years, longer in some '
+  + 'countries. Nobody has ever been disciplined here for escalating '
+  + 'something that turned out to be nothing.',
+          say: 'Harbour Bank works in six countries, and each has its own rule book. '
+  + 'Some rules are international; others are local. You must follow both, '
+  + 'and where they differ, the stricter one. Before an account is opened, '
+  + 'you must verify the customer’s identity with a current official '
+  + 'document and screen the name against the sanctions lists. You don’t '
+  + 'have to ask for two documents if the first is current. Above the '
+  + 'local reporting threshold, you must ask about the source of the funds '
+  + 'and complete the form. You mustn’t guess: if you are unsure, escalate '
+  + 'it to the compliance officer. You don’t have to decide alone. If a '
+  + 'report is made, you mustn’t tell the customer. It is a rule in every '
+  + 'country where we operate, and it protects you as well as the case. '
+  + 'Records must be kept for at least five years, longer in some '
+  + 'countries. Nobody has ever been disciplined here for escalating '
+  + 'something that turned out to be nothing.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What must you do if an international rule and a local rule differ?',
             minWords: 6,
@@ -93,6 +128,31 @@ BNK.page('u8-s10', {
       type: 'discuss',
       title: 'Why the rules protect you',
       instruction: 'Read the short note. Who do the rules protect?',
+      passage: {
+      title: 'The Rule Is Your Friend',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'New staff often think the compliance rules are there to protect the '
+  + 'bank. They are, but not only. If you follow the rule and complete the '
+  + 'form, nobody can later ask why you did not. If you escalate something '
+  + 'and it turns out to be nothing, no harm is done. If you do not '
+  + 'escalate, and it turns out to be something, the question will be '
+  + 'asked. They also protect you from pressure. A customer who is angry '
+  + 'is arguing with the rule, not with you, and you can say so politely. '
+  + 'In an international bank the rule is the same in every branch, so '
+  + 'nobody has to invent an answer alone.',
+          say: 'New staff often think the compliance rules are there to protect the '
+  + 'bank. They are, but not only. If you follow the rule and complete the '
+  + 'form, nobody can later ask why you did not. If you escalate something '
+  + 'and it turns out to be nothing, no harm is done. If you do not '
+  + 'escalate, and it turns out to be something, the question will be '
+  + 'asked. They also protect you from pressure. A customer who is angry '
+  + 'is arguing with the rule, not with you, and you can say so politely. '
+  + 'In an international bank the rule is the same in every branch, so '
+  + 'nobody has to invent an answer alone.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'Who do new staff think the rules protect?',
             minWords: 6,

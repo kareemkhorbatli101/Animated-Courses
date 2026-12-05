@@ -16,17 +16,39 @@ BNK.page('u2-s04', {
       ref: '2A',
       bookRef: 'Unit 2 · 2A',
       visual: { spot: 'queue' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u2-dlg-2a',
       title: 'Notice the grammar — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Banker:</b> Good morning. How can I help '
-      + 'you?</p><p><b>Customer:</b> Could you check my balance, '
-      + 'please?</p><p><b>Banker:</b> Of course. May I see your '
-      + 'card?</p><p><b>Customer:</b> Here you are.</p></div>',
-      playable: ['Good morning. How can I help you?',
-      'Could you check my balance, please?',
-      'Of course. May I see your card?',
-      'Here you are.'],
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Banker:</b> Good morning. How can I help you?',
+          say: 'Good morning. How can I help you?',
+          role: 'banker',
+          who: 'Banker'
+        },
+        {
+          h: '<b>Customer:</b> Could you check my balance, please?',
+          say: 'Could you check my balance, please?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Banker:</b> Of course. May I see your card?',
+          say: 'Of course. May I see your card?',
+          role: 'banker',
+          who: 'Banker'
+        },
+        {
+          h: '<b>Customer:</b> Here you are.',
+          say: 'Here you are.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
       doneLabel: 'I have listened'
     },
     {

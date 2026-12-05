@@ -167,9 +167,117 @@ BNK.page('u2-s10', {
       id: 'c3',
       ref: '5C',
       bookRef: 'Unit 2 · 5C',
+      type: 'scene',
+      scene: 'u2-dlg-5c',
+      title: 'A training dialogue — the script',
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Marta:</b> Ana, remember to greet every customer first. A smile '
+  + 'helps a lot.',
+          say: 'Ana, remember to greet every customer first. A smile helps a lot.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Ana:</b> Of course. And if a customer is angry?',
+          say: 'Of course. And if a customer is angry?',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Marta:</b> Stay calm. Apologise, and never argue. You can say, '
+  + '“I’m sorry for the wait. How can I help you now?”',
+          say: 'Stay calm. Apologise, and never argue. You can say, “I’m sorry for '
+  + 'the wait. How can I help you now?”',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Ana:</b> What if I don’t know the answer?',
+          say: 'What if I don’t know the answer?',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Marta:</b> That’s fine. Say, “Let me check that for you,” and ask '
+  + 'a colleague. It is better to be correct than fast.',
+          say: 'That’s fine. Say, “Let me check that for you,” and ask a colleague. '
+  + 'It is better to be correct than fast.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Ana:</b> Thank you. That’s very helpful.',
+          say: 'Thank you. That’s very helpful.',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Marta:</b> You’re welcome. Good service is simple: be polite, be '
+  + 'clear, and be honest.',
+          say: 'You’re welcome. Good service is simple: be polite, be clear, and be honest.',
+          role: 'marta',
+          who: 'Marta'
+        }]
+    },
+      doneLabel: 'I have listened'
+    },
+    {
+      id: 'c4',
+      ref: '5C',
+      bookRef: 'Unit 2 · 5C',
       type: 'discuss',
       title: 'A training dialogue',
       instruction: 'Read the short training dialogue between a manager and a new teller.',
+      passage: {
+      title: 'Training at the Counter',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'Marta: Ana, remember to greet every customer first. A smile helps a lot.',
+          say: 'Marta: Ana, remember to greet every customer first. A smile helps a lot.',
+          role: 'course'
+        },
+        {
+          h: 'Ana: Of course. And if a customer is angry?',
+          say: 'Ana: Of course. And if a customer is angry?',
+          role: 'course'
+        },
+        {
+          h: 'Marta: Stay calm. Apologise, and never argue. You can say, “I’m sorry '
+  + 'for the wait. How can I help you now?”',
+          say: 'Marta: Stay calm. Apologise, and never argue. You can say, “I’m sorry '
+  + 'for the wait. How can I help you now?”',
+          role: 'course'
+        },
+        {
+          h: 'Ana: What if I don’t know the answer?',
+          say: 'Ana: What if I don’t know the answer?',
+          role: 'course'
+        },
+        {
+          h: 'Marta: That’s fine. Say, “Let me check that for you,” and ask a '
+  + 'colleague. It is better to be correct than fast.',
+          say: 'Marta: That’s fine. Say, “Let me check that for you,” and ask a '
+  + 'colleague. It is better to be correct than fast.',
+          role: 'course'
+        },
+        {
+          h: 'Ana: Thank you. That’s very helpful.',
+          say: 'Ana: Thank you. That’s very helpful.',
+          role: 'course'
+        },
+        {
+          h: 'Marta: You’re welcome. Good service is simple: be polite, be clear, '
+  + 'and be honest.',
+          say: 'Marta: You’re welcome. Good service is simple: be polite, be clear, '
+  + 'and be honest.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What should Ana do first with every customer?',
             minWords: 6,

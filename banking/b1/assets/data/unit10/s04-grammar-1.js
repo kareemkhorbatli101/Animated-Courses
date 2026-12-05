@@ -15,21 +15,47 @@ BNK.page('u10-s04', {
       ref: '2A',
       bookRef: 'Unit 10 · 2A',
       visual: { spot: 'letter-of-credit' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u10-dlg-2a',
       title: 'Notice the grammar — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Priya:</b> What did the customer '
-      + 'say?</p><p><b>Diego:</b> She said she needed a facility of fifty '
-      + 'thousand.</p><p><b>Priya:</b> Did she say why?</p><p><b>Diego:</b> '
-      + 'She told me that three invoices were overdue, and she asked whether '
-      + 'we could decide by Friday.</p><p><b>Priya:</b> Then I will call her '
-      + 'tomorrow.</p></div>',
-      playable: ['What did the customer say?',
-      'She said she needed a facility of fifty thousand.',
-      'Did she say why?',
-      'She told me that three invoices were overdue, and she asked whether '
-        + 'we could decide by Friday.',
-      'Then I will call her tomorrow.'],
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Priya:</b> What did the customer say?',
+          say: 'What did the customer say?',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Diego:</b> She said she needed a facility of fifty thousand.',
+          say: 'She said she needed a facility of fifty thousand.',
+          role: 'diego',
+          who: 'Diego'
+        },
+        {
+          h: '<b>Priya:</b> Did she say why?',
+          say: 'Did she say why?',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Diego:</b> She told me that three invoices were overdue, and she '
+  + 'asked whether we could decide by Friday.',
+          say: 'She told me that three invoices were overdue, and she asked whether '
+  + 'we could decide by Friday.',
+          role: 'diego',
+          who: 'Diego'
+        },
+        {
+          h: '<b>Priya:</b> Then I will call her tomorrow.',
+          say: 'Then I will call her tomorrow.',
+          role: 'priya',
+          who: 'Priya'
+        }]
+    },
       doneLabel: 'I have listened'
     },
     {

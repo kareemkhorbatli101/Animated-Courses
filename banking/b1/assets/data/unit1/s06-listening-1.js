@@ -27,21 +27,53 @@ BNK.page('u1-s06', {
       id: 'c2',
       ref: '3B',
       bookRef: 'Unit 1 · 3B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u1-dlg-3b',
       title: 'Dialogue 1 — Meeting the manager — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Mr Diallo:</b> Good morning. You must be '
-      + 'Ana, our new teller.</p><p><b>Ana:</b> Yes, sir. It’s great to join '
-      + 'the Warsaw branch.</p><p><b>Mr Diallo:</b> Welcome. Are you familiar '
-      + 'with our teller system?</p><p><b>Ana:</b> I’ve used a similar one in '
-      + 'training.</p><p><b>Mr Diallo:</b> Good. Accuracy and service are the '
-      + 'most important things here.</p></div>',
-      playable: ['Good morning. You must be Ana, our new teller.',
-      'Yes, sir. It’s great to join the Warsaw branch.',
-      'Welcome. Are you familiar with our teller system?',
-      'I’ve used a similar one in training.',
-      'Good. Accuracy and service are the most important things here.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Mr Diallo:</b> Good morning. You must be Ana, our new teller.',
+          say: 'Good morning. You must be Ana, our new teller.',
+          role: 'diallo',
+          who: 'Mr Diallo'
+        },
+        {
+          h: '<b>Ana:</b> Yes, sir. It’s great to join the Warsaw branch.',
+          say: 'Yes, sir. It’s great to join the Warsaw branch.',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Mr Diallo:</b> Welcome. Are you familiar with our teller system?',
+          say: 'Welcome. Are you familiar with our teller system?',
+          role: 'diallo',
+          who: 'Mr Diallo'
+        },
+        {
+          h: '<b>Ana:</b> I’ve used a similar one in training.',
+          say: 'I’ve used a similar one in training.',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Mr Diallo:</b> Good. Accuracy and service are the most important '
+  + 'things here.',
+          say: 'Good. Accuracy and service are the most important things here.',
+          role: 'diallo',
+          who: 'Mr Diallo'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',
@@ -117,21 +149,49 @@ BNK.page('u1-s06', {
       id: 'c4',
       ref: '3C',
       bookRef: 'Unit 1 · 3C',
-      type: 'study',
+      type: 'scene',
+      scene: 'u1-dlg-3c',
       title: 'Dialogue 2 — The IT support visit — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Mei:</b> Hi. Are you the new IT support '
-      + 'person?</p><p><b>Petra:</b> Yes, I’m Petra. I’m installing the new '
-      + 'firewall. It helps with security.</p><p><b>Mei:</b> Great. Our '
-      + 'systems were slow last week.</p><p><b>Petra:</b> I’ll look into that. '
-      + 'I’m also setting up the online terminals today. They will be '
-      + 'faster.</p></div>',
-      playable: ['Hi. Are you the new IT support person?',
-      'Yes, I’m Petra. I’m installing the new firewall. It helps with security.',
-      'Great. Our systems were slow last week.',
-      'I’ll look into that. I’m also setting up the online terminals today. '
-        + 'They will be faster.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Mei:</b> Hi. Are you the new IT support person?',
+          say: 'Hi. Are you the new IT support person?',
+          role: 'mei',
+          who: 'Mei'
+        },
+        {
+          h: '<b>Petra:</b> Yes, I’m Petra. I’m installing the new firewall. It '
+  + 'helps with security.',
+          say: 'Yes, I’m Petra. I’m installing the new firewall. It helps with security.',
+          role: 'petra',
+          who: 'Petra'
+        },
+        {
+          h: '<b>Mei:</b> Great. Our systems were slow last week.',
+          say: 'Great. Our systems were slow last week.',
+          role: 'mei',
+          who: 'Mei'
+        },
+        {
+          h: '<b>Petra:</b> I’ll look into that. I’m also setting up the online '
+  + 'terminals today. They will be faster.',
+          say: 'I’ll look into that. I’m also setting up the online terminals today. '
+  + 'They will be faster.',
+          role: 'petra',
+          who: 'Petra'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c5',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c5',

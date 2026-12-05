@@ -15,22 +15,44 @@ BNK.page('u8-s04', {
       ref: '2A',
       bookRef: 'Unit 8 · 2A',
       visual: { spot: 'kyc-check' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u8-dlg-2a',
       title: 'Notice the grammar — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> Do I have to bring my '
-      + 'passport? I have my driving licence.</p><p><b>Elif:</b> For a new '
-      + 'account you must bring an official photo document, so a licence is '
-      + 'fine.</p><p><b>Customer:</b> And must I come to this '
-      + 'branch?</p><p><b>Elif:</b> No, you don’t have to. Any branch can do '
-      + 'it. But you mustn’t send the documents by email — we are not allowed '
-      + 'to accept them that way.</p></div>',
-      playable: ['Do I have to bring my passport? I have my driving licence.',
-      'For a new account you must bring an official photo document, so a '
-        + 'licence is fine.',
-      'And must I come to this branch?',
-      'No, you don’t have to. Any branch can do it. But you mustn’t send the '
-        + 'documents by email — we are not allowed to accept them that way.'],
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> Do I have to bring my passport? I have my driving licence.',
+          say: 'Do I have to bring my passport? I have my driving licence.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Elif:</b> For a new account you must bring an official photo '
+  + 'document, so a licence is fine.',
+          say: 'For a new account you must bring an official photo document, so a '
+  + 'licence is fine.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Customer:</b> And must I come to this branch?',
+          say: 'And must I come to this branch?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Elif:</b> No, you don’t have to. Any branch can do it. But you '
+  + 'mustn’t send the documents by email — we are not allowed to accept '
+  + 'them that way.',
+          say: 'No, you don’t have to. Any branch can do it. But you mustn’t send the '
+  + 'documents by email — we are not allowed to accept them that way.',
+          role: 'elif',
+          who: 'Elif'
+        }]
+    },
       doneLabel: 'I have listened'
     },
     {

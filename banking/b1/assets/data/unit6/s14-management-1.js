@@ -43,27 +43,59 @@ BNK.page('u6-s14', {
       id: 'c2',
       ref: '7B',
       bookRef: 'Unit 6 · 7B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u6-dlg-7b',
       title: 'Listening — coaching on a rate query — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Kerem:</b> You handled that well, but the '
-      + 'customer left still unsure. May I ask what you told '
-      + 'him?</p><p><b>Zeynep:</b> I said the rate had changed since the '
-      + 'morning.</p><p><b>Kerem:</b> That is true, but it sounds like an '
-      + 'excuse. Tell him what the rate is now, write both numbers down, and '
-      + 'say that the board is updated when the market '
-      + 'moves.</p><p><b>Zeynep:</b> So give him something he can '
-      + 'check.</p><p><b>Kerem:</b> Exactly. A customer who can check a number '
-      + 'does not need to trust you.</p></div>',
-      playable: ['You handled that well, but the customer left still unsure. May I ask '
-        + 'what you told him?',
-      'I said the rate had changed since the morning.',
-      'That is true, but it sounds like an excuse. Tell him what the rate is '
-        + 'now, write both numbers down, and say that the board is updated when '
-        + 'the market moves.',
-      'So give him something he can check.',
-      'Exactly. A customer who can check a number does not need to trust you.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Kerem:</b> You handled that well, but the customer left still '
+  + 'unsure. May I ask what you told him?',
+          say: 'You handled that well, but the customer left still unsure. May I ask '
+  + 'what you told him?',
+          role: 'kerem',
+          who: 'Kerem'
+        },
+        {
+          h: '<b>Zeynep:</b> I said the rate had changed since the morning.',
+          say: 'I said the rate had changed since the morning.',
+          role: 'zeynep',
+          who: 'Zeynep'
+        },
+        {
+          h: '<b>Kerem:</b> That is true, but it sounds like an excuse. Tell him '
+  + 'what the rate is now, write both numbers down, and say that the board '
+  + 'is updated when the market moves.',
+          say: 'That is true, but it sounds like an excuse. Tell him what the rate is '
+  + 'now, write both numbers down, and say that the board is updated when '
+  + 'the market moves.',
+          role: 'kerem',
+          who: 'Kerem'
+        },
+        {
+          h: '<b>Zeynep:</b> So give him something he can check.',
+          say: 'So give him something he can check.',
+          role: 'zeynep',
+          who: 'Zeynep'
+        },
+        {
+          h: '<b>Kerem:</b> Exactly. A customer who can check a number does not '
+  + 'need to trust you.',
+          say: 'Exactly. A customer who can check a number does not need to trust you.',
+          role: 'kerem',
+          who: 'Kerem'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',

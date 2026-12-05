@@ -26,23 +26,55 @@ BNK.page('u6-s06', {
       id: 'c2',
       ref: '3B',
       bookRef: 'Unit 6 · 3B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u6-dlg-3b',
       title: 'Asking about the rate — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> Good morning. Could you tell '
-      + 'me what the rate is today?</p><p><b>Zeynep:</b> Good morning. We are '
-      + 'buying at 4.28 and selling at 4.42.</p><p><b>Customer:</b> Why are '
-      + 'there two numbers?</p><p><b>Zeynep:</b> The difference is called the '
-      + 'spread. It is how the bank is paid for the service. There is no '
-      + 'separate commission for cash.</p><p><b>Customer:</b> I see. That is '
-      + 'clearer than I expected.</p></div>',
-      playable: ['Good morning. Could you tell me what the rate is today?',
-      'Good morning. We are buying at 4.28 and selling at 4.42.',
-      'Why are there two numbers?',
-      'The difference is called the spread. It is how the bank is paid for '
-        + 'the service. There is no separate commission for cash.',
-      'I see. That is clearer than I expected.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> Good morning. Could you tell me what the rate is today?',
+          say: 'Good morning. Could you tell me what the rate is today?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Zeynep:</b> Good morning. We are buying at 4.28 and selling at 4.42.',
+          say: 'Good morning. We are buying at 4.28 and selling at 4.42.',
+          role: 'zeynep',
+          who: 'Zeynep'
+        },
+        {
+          h: '<b>Customer:</b> Why are there two numbers?',
+          say: 'Why are there two numbers?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Zeynep:</b> The difference is called the spread. It is how the '
+  + 'bank is paid for the service. There is no separate commission for '
+  + 'cash.',
+          say: 'The difference is called the spread. It is how the bank is paid for '
+  + 'the service. There is no separate commission for cash.',
+          role: 'zeynep',
+          who: 'Zeynep'
+        },
+        {
+          h: '<b>Customer:</b> I see. That is clearer than I expected.',
+          say: 'I see. That is clearer than I expected.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',
@@ -113,25 +145,60 @@ BNK.page('u6-s06', {
       id: 'c4',
       ref: '3C',
       bookRef: 'Unit 6 · 3C',
-      type: 'study',
+      type: 'scene',
+      scene: 'u6-dlg-3c',
       title: 'Sending a transfer — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> I would like to send three '
-      + 'hundred to my daughter.</p><p><b>Luca:</b> Certainly. May I ask '
-      + 'whether you have her IBAN?</p><p><b>Customer:</b> Yes, here it is. Do '
-      + 'you know how long it will take?</p><p><b>Luca:</b> Usually one '
-      + 'working day. Could you tell me the full name on the account, exactly '
-      + 'as the bank has it?</p><p><b>Customer:</b> Maria Oliveira. Is the fee '
-      + 'the same for any amount?</p><p><b>Luca:</b> Up to a thousand, yes — a '
-      + 'flat twelve.</p></div>',
-      playable: ['I would like to send three hundred to my daughter.',
-      'Certainly. May I ask whether you have her IBAN?',
-      'Yes, here it is. Do you know how long it will take?',
-      'Usually one working day. Could you tell me the full name on the '
-        + 'account, exactly as the bank has it?',
-      'Maria Oliveira. Is the fee the same for any amount?',
-      'Up to a thousand, yes — a flat twelve.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> I would like to send three hundred to my daughter.',
+          say: 'I would like to send three hundred to my daughter.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Luca:</b> Certainly. May I ask whether you have her IBAN?',
+          say: 'Certainly. May I ask whether you have her IBAN?',
+          role: 'luca',
+          who: 'Luca'
+        },
+        {
+          h: '<b>Customer:</b> Yes, here it is. Do you know how long it will take?',
+          say: 'Yes, here it is. Do you know how long it will take?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Luca:</b> Usually one working day. Could you tell me the full name '
+  + 'on the account, exactly as the bank has it?',
+          say: 'Usually one working day. Could you tell me the full name on the '
+  + 'account, exactly as the bank has it?',
+          role: 'luca',
+          who: 'Luca'
+        },
+        {
+          h: '<b>Customer:</b> Maria Oliveira. Is the fee the same for any amount?',
+          say: 'Maria Oliveira. Is the fee the same for any amount?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Luca:</b> Up to a thousand, yes — a flat twelve.',
+          say: 'Up to a thousand, yes — a flat twelve.',
+          role: 'luca',
+          who: 'Luca'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c5',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c5',

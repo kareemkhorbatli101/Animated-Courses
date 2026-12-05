@@ -14,22 +14,47 @@ BNK.page('u4-s04', {
       ref: '2A',
       bookRef: 'Unit 4 · 2A',
       visual: { spot: 'bank-card' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u4-dlg-2a',
       title: 'Notice the grammar — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Diego:</b> The Step Saver pays a higher '
-      + 'rate than the Everyday Saver.</p><p><b>Customer:</b> And which is the '
-      + 'best for me?</p><p><b>Diego:</b> If you can wait a year, the Fixed 12 '
-      + 'is the highest of the three. It is also the least '
-      + 'flexible.</p><p><b>Customer:</b> So it is better for money I don’t '
-      + 'need?</p><p><b>Diego:</b> Exactly. It is the safest choice for '
-      + 'long-term saving.</p></div>',
-      playable: ['The Step Saver pays a higher rate than the Everyday Saver.',
-      'And which is the best for me?',
-      'If you can wait a year, the Fixed 12 is the highest of the three. It '
-        + 'is also the least flexible.',
-      'So it is better for money I don’t need?',
-      'Exactly. It is the safest choice for long-term saving.'],
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Diego:</b> The Step Saver pays a higher rate than the Everyday Saver.',
+          say: 'The Step Saver pays a higher rate than the Everyday Saver.',
+          role: 'diego',
+          who: 'Diego'
+        },
+        {
+          h: '<b>Customer:</b> And which is the best for me?',
+          say: 'And which is the best for me?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Diego:</b> If you can wait a year, the Fixed 12 is the highest of '
+  + 'the three. It is also the least flexible.',
+          say: 'If you can wait a year, the Fixed 12 is the highest of the three. It '
+  + 'is also the least flexible.',
+          role: 'diego',
+          who: 'Diego'
+        },
+        {
+          h: '<b>Customer:</b> So it is better for money I don’t need?',
+          say: 'So it is better for money I don’t need?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Diego:</b> Exactly. It is the safest choice for long-term saving.',
+          say: 'Exactly. It is the safest choice for long-term saving.',
+          role: 'diego',
+          who: 'Diego'
+        }]
+    },
       doneLabel: 'I have listened'
     },
     {

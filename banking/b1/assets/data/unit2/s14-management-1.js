@@ -42,25 +42,62 @@ BNK.page('u2-s14', {
       id: 'c2',
       ref: '7B',
       bookRef: 'Unit 2 · 7B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u2-dlg-7b',
       title: 'Listening — giving feedback after a hard customer — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Marta:</b> Ana, you did well with that '
-      + 'difficult customer. You stayed calm.</p><p><b>Ana:</b> Thank you. I '
-      + 'was a little nervous.</p><p><b>Marta:</b> That’s normal. Your '
-      + 'greeting was friendly, and you apologised nicely.</p><p><b>Ana:</b> '
-      + 'Is there anything I should improve?</p><p><b>Marta:</b> One thing to '
-      + 'try next time is to explain the next step earlier. That helps the '
-      + 'customer feel calm.</p><p><b>Ana:</b> That’s good advice. Thank you, '
-      + 'Ms Nowak.</p></div>',
-      playable: ['Ana, you did well with that difficult customer. You stayed calm.',
-      'Thank you. I was a little nervous.',
-      'That’s normal. Your greeting was friendly, and you apologised nicely.',
-      'Is there anything I should improve?',
-      'One thing to try next time is to explain the next step earlier. That '
-        + 'helps the customer feel calm.',
-      'That’s good advice. Thank you, Ms Nowak.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Marta:</b> Ana, you did well with that difficult customer. You '
+  + 'stayed calm.',
+          say: 'Ana, you did well with that difficult customer. You stayed calm.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Ana:</b> Thank you. I was a little nervous.',
+          say: 'Thank you. I was a little nervous.',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Marta:</b> That’s normal. Your greeting was friendly, and you '
+  + 'apologised nicely.',
+          say: 'That’s normal. Your greeting was friendly, and you apologised nicely.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Ana:</b> Is there anything I should improve?',
+          say: 'Is there anything I should improve?',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Marta:</b> One thing to try next time is to explain the next step '
+  + 'earlier. That helps the customer feel calm.',
+          say: 'One thing to try next time is to explain the next step earlier. That '
+  + 'helps the customer feel calm.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Ana:</b> That’s good advice. Thank you, Ms Nowak.',
+          say: 'That’s good advice. Thank you, Ms Nowak.',
+          role: 'ana',
+          who: 'Ana'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',

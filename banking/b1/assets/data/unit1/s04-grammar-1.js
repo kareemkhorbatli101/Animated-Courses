@@ -15,18 +15,40 @@ BNK.page('u1-s04', {
       ref: '2A',
       bookRef: 'Unit 1 · 2A',
       visual: { spot: 'branch-plan' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u1-dlg-2a',
       title: 'Notice the grammar — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Luca:</b> Hi, I’m Luca. I work in customer '
-      + 'service.</p><p><b>Mei:</b> Nice to meet you. I’m training in the loan '
-      + 'office this week.</p><p><b>Luca:</b> What do you usually do '
-      + 'there?</p><p><b>Mei:</b> I usually help with forms, but now I’m '
-      + 'learning to approve small loans.</p></div>',
-      playable: ['Hi, I’m Luca. I work in customer service.',
-      'Nice to meet you. I’m training in the loan office this week.',
-      'What do you usually do there?',
-      'I usually help with forms, but now I’m learning to approve small loans.'],
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Luca:</b> Hi, I’m Luca. I work in customer service.',
+          say: 'Hi, I’m Luca. I work in customer service.',
+          role: 'luca',
+          who: 'Luca'
+        },
+        {
+          h: '<b>Mei:</b> Nice to meet you. I’m training in the loan office this week.',
+          say: 'Nice to meet you. I’m training in the loan office this week.',
+          role: 'mei',
+          who: 'Mei'
+        },
+        {
+          h: '<b>Luca:</b> What do you usually do there?',
+          say: 'What do you usually do there?',
+          role: 'luca',
+          who: 'Luca'
+        },
+        {
+          h: '<b>Mei:</b> I usually help with forms, but now I’m learning to '
+  + 'approve small loans.',
+          say: 'I usually help with forms, but now I’m learning to approve small loans.',
+          role: 'mei',
+          who: 'Mei'
+        }]
+    },
       doneLabel: 'I have listened'
     },
     {

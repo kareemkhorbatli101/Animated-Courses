@@ -43,26 +43,59 @@ BNK.page('u4-s14', {
       id: 'c2',
       ref: '7B',
       bookRef: 'Unit 4 · 7B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u4-dlg-7b',
       title: 'Listening — briefing the team — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Marta:</b> Good morning, everyone. From '
-      + 'Monday we are offering a new account, the Step Saver '
-      + 'Plus.</p><p><b>Ana:</b> How is it different from the Step '
-      + 'Saver?</p><p><b>Marta:</b> The main difference is the rate: it is '
-      + 'half a point higher, but you may withdraw only once a '
-      + 'year.</p><p><b>Ana:</b> And our target?</p><p><b>Marta:</b> Twenty '
-      + 'new accounts a week across the branch. If a customer asks about fees, '
-      + 'say there are none, but the withdrawal limit is strict.</p></div>',
-      playable: ['Good morning, everyone. From Monday we are offering a new account, '
-        + 'the Step Saver Plus.',
-      'How is it different from the Step Saver?',
-      'The main difference is the rate: it is half a point higher, but you '
-        + 'may withdraw only once a year.',
-      'And our target?',
-      'Twenty new accounts a week across the branch. If a customer asks '
-        + 'about fees, say there are none, but the withdrawal limit is strict.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Marta:</b> Good morning, everyone. From Monday we are offering a '
+  + 'new account, the Step Saver Plus.',
+          say: 'Good morning, everyone. From Monday we are offering a new account, '
+  + 'the Step Saver Plus.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Ana:</b> How is it different from the Step Saver?',
+          say: 'How is it different from the Step Saver?',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Marta:</b> The main difference is the rate: it is half a point '
+  + 'higher, but you may withdraw only once a year.',
+          say: 'The main difference is the rate: it is half a point higher, but you '
+  + 'may withdraw only once a year.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Ana:</b> And our target?',
+          say: 'And our target?',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Marta:</b> Twenty new accounts a week across the branch. If a '
+  + 'customer asks about fees, say there are none, but the withdrawal '
+  + 'limit is strict.',
+          say: 'Twenty new accounts a week across the branch. If a customer asks '
+  + 'about fees, say there are none, but the withdrawal limit is strict.',
+          role: 'marta',
+          who: 'Marta'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',

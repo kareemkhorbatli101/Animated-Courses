@@ -17,6 +17,41 @@ BNK.page('u6-s10', {
       type: 'discuss',
       title: 'Common questions about transfers (FAQ)',
       instruction: 'Read the FAQ page. Notice the indirect questions.<br>Answer the questions.',
+      passage: {
+      title: 'Harbour Bank — Sending Money Abroad',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'Customers often ask us how an international transfer works, so here '
+  + 'are the questions we hear most. Could you tell me what I need before '
+  + 'I start? You need three things: the beneficiary’s full name exactly '
+  + 'as their bank holds it, their IBAN, and the BIC of their bank. A '
+  + 'missing BIC is the most common reason a payment is delayed. Do you '
+  + 'know how long it takes? Most arrive within one working day, but a '
+  + 'payment sent on Friday afternoon may not move until Monday. May I ask '
+  + 'why there are two rates on the board? One is the price at which we '
+  + 'buy a currency, and one is the price at which we sell it. The '
+  + 'difference is called the spread. Could you tell me what the fee is? '
+  + 'It is a flat twelve up to one thousand, and twenty above that. Do you '
+  + 'know where my money is now? Every transfer has a reference number on '
+  + 'your receipt. Bring it to any branch and we can see which bank is '
+  + 'holding the payment.',
+          say: 'Customers often ask us how an international transfer works, so here '
+  + 'are the questions we hear most. Could you tell me what I need before '
+  + 'I start? You need three things: the beneficiary’s full name exactly '
+  + 'as their bank holds it, their IBAN, and the BIC of their bank. A '
+  + 'missing BIC is the most common reason a payment is delayed. Do you '
+  + 'know how long it takes? Most arrive within one working day, but a '
+  + 'payment sent on Friday afternoon may not move until Monday. May I ask '
+  + 'why there are two rates on the board? One is the price at which we '
+  + 'buy a currency, and one is the price at which we sell it. The '
+  + 'difference is called the spread. Could you tell me what the fee is? '
+  + 'It is a flat twelve up to one thousand, and twenty above that. Do you '
+  + 'know where my money is now? Every transfer has a reference number on '
+  + 'your receipt. Bring it to any branch and we can see which bank is '
+  + 'holding the payment.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What is the most common reason a payment is delayed?',
             minWords: 6,
@@ -92,6 +127,33 @@ BNK.page('u6-s10', {
       type: 'discuss',
       title: 'How a transfer moves',
       instruction: 'Read the short note. Which banks touch the money?',
+      passage: {
+      title: 'Three Banks, One Payment',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'When money is sent from one country to another, it usually passes '
+  + 'through three banks, not two. The sender’s bank takes the money and '
+  + 'converts it. A correspondent bank in the middle moves it between the '
+  + 'two countries, because the first and last banks may have no direct '
+  + 'link. The beneficiary’s bank then credits the account. Each bank '
+  + 'checks the payment against its own country’s rules. This is why an '
+  + 'international transfer takes a day, while a payment inside one '
+  + 'country can be instant. It is also why a missing BIC is serious: '
+  + 'without it, the middle bank does not know where to send the money '
+  + 'next.',
+          say: 'When money is sent from one country to another, it usually passes '
+  + 'through three banks, not two. The sender’s bank takes the money and '
+  + 'converts it. A correspondent bank in the middle moves it between the '
+  + 'two countries, because the first and last banks may have no direct '
+  + 'link. The beneficiary’s bank then credits the account. Each bank '
+  + 'checks the payment against its own country’s rules. This is why an '
+  + 'international transfer takes a day, while a payment inside one '
+  + 'country can be instant. It is also why a missing BIC is serious: '
+  + 'without it, the middle bank does not know where to send the money '
+  + 'next.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'How many banks usually touch an international payment?',
             minWords: 6,

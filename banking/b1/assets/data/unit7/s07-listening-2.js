@@ -14,29 +14,62 @@ BNK.page('u7-s07', {
       ref: '3D',
       bookRef: 'Unit 7 · 3D',
       visual: { spot: 'phishing' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u7-dlg-3d',
       title: 'Staying safe — advice (longer) — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Elif:</b> Three rules, and they are the '
-      + 'same in every branch of this bank.</p><p><b>Elif:</b> First, codes. '
-      + 'If someone asks you for a one-time code, that person is not from the '
-      + 'bank. We never ask.</p><p><b>Elif:</b> Second, hurry. If a call makes '
-      + 'you feel you must act within minutes, stop. Fraud works on hurry, and '
-      + 'if you slow down most scams fail.</p><p><b>Elif:</b> Third, the '
-      + 'number. Call the number printed on your card, not the one in the '
-      + 'message. A caller can say any name.</p><p><b>Elif:</b> And if you '
-      + 'make a mistake, tell us at once. If you report it in the first hour, '
-      + 'we can usually stop the money.</p></div>',
-      playable: ['Three rules, and they are the same in every branch of this bank.',
-      'First, codes. If someone asks you for a one-time code, that person is '
-        + 'not from the bank. We never ask.',
-      'Second, hurry. If a call makes you feel you must act within minutes, '
-        + 'stop. Fraud works on hurry, and if you slow down most scams fail.',
-      'Third, the number. Call the number printed on your card, not the one '
-        + 'in the message. A caller can say any name.',
-      'And if you make a mistake, tell us at once. If you report it in the '
-        + 'first hour, we can usually stop the money.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Elif:</b> Three rules, and they are the same in every branch of '
+  + 'this bank.',
+          say: 'Three rules, and they are the same in every branch of this bank.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Elif:</b> First, codes. If someone asks you for a one-time code, '
+  + 'that person is not from the bank. We never ask.',
+          say: 'First, codes. If someone asks you for a one-time code, that person is '
+  + 'not from the bank. We never ask.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Elif:</b> Second, hurry. If a call makes you feel you must act '
+  + 'within minutes, stop. Fraud works on hurry, and if you slow down most '
+  + 'scams fail.',
+          say: 'Second, hurry. If a call makes you feel you must act within minutes, '
+  + 'stop. Fraud works on hurry, and if you slow down most scams fail.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Elif:</b> Third, the number. Call the number printed on your card, '
+  + 'not the one in the message. A caller can say any name.',
+          say: 'Third, the number. Call the number printed on your card, not the one '
+  + 'in the message. A caller can say any name.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Elif:</b> And if you make a mistake, tell us at once. If you '
+  + 'report it in the first hour, we can usually stop the money.',
+          say: 'And if you make a mistake, tell us at once. If you report it in the '
+  + 'first hour, we can usually stop the money.',
+          role: 'elif',
+          who: 'Elif'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c2',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c2',

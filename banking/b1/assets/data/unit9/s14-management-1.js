@@ -43,25 +43,63 @@ BNK.page('u9-s14', {
       id: 'c2',
       ref: '7B',
       bookRef: 'Unit 9 · 7B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u9-dlg-7b',
       title: 'Listening — coaching a customer — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Johanna:</b> You have saved two thousand '
-      + 'since March. That is better than you think.</p><p><b>Customer:</b> It '
-      + 'doesn’t feel like it. I wanted three by now.</p><p><b>Johanna:</b> '
-      + 'May I ask what got in the way?</p><p><b>Customer:</b> My car. It cost '
-      + 'eight hundred in July and I never caught up.</p><p><b>Johanna:</b> '
-      + 'Then the plan was missing a buffer, not the discipline. Shall we move '
-      + 'the date to February and start a small emergency fund '
-      + 'alongside?</p><p><b>Customer:</b> That feels possible.</p></div>',
-      playable: ['You have saved two thousand since March. That is better than you think.',
-      'It doesn’t feel like it. I wanted three by now.',
-      'May I ask what got in the way?',
-      'My car. It cost eight hundred in July and I never caught up.',
-      'Then the plan was missing a buffer, not the discipline. Shall we move '
-        + 'the date to February and start a small emergency fund alongside?',
-      'That feels possible.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Johanna:</b> You have saved two thousand since March. That is '
+  + 'better than you think.',
+          say: 'You have saved two thousand since March. That is better than you think.',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> It doesn’t feel like it. I wanted three by now.',
+          say: 'It doesn’t feel like it. I wanted three by now.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> May I ask what got in the way?',
+          say: 'May I ask what got in the way?',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> My car. It cost eight hundred in July and I never '
+  + 'caught up.',
+          say: 'My car. It cost eight hundred in July and I never caught up.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> Then the plan was missing a buffer, not the '
+  + 'discipline. Shall we move the date to February and start a small '
+  + 'emergency fund alongside?',
+          say: 'Then the plan was missing a buffer, not the discipline. Shall we move '
+  + 'the date to February and start a small emergency fund alongside?',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> That feels possible.',
+          say: 'That feels possible.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',

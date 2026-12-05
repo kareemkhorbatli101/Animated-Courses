@@ -43,29 +43,66 @@ BNK.page('u8-s14', {
       id: 'c2',
       ref: '7B',
       bookRef: 'Unit 8 · 7B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u8-dlg-7b',
       title: 'Listening — handling the escalation — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Ana:</b> I’m sorry to bring you something '
-      + 'so small.</p><p><b>Elif:</b> It isn’t small, and you were right to '
-      + 'bring it to me. Tell me what you saw, in order.</p><p><b>Ana:</b> '
-      + 'Three deposits, nine thousand each, Monday, Wednesday and Thursday. '
-      + 'Same customer, same counter.</p><p><b>Elif:</b> Write that down '
-      + 'exactly as you said it, with the times. Say nothing to the customer, '
-      + 'and serve him normally if he comes back.</p><p><b>Ana:</b> Won’t he '
-      + 'notice?</p><p><b>Elif:</b> Not if nothing changes. That is why the '
-      + 'rule exists. I will file the report today.</p></div>',
-      playable: ['I’m sorry to bring you something so small.',
-      'It isn’t small, and you were right to bring it to me. Tell me what '
-        + 'you saw, in order.',
-      'Three deposits, nine thousand each, Monday, Wednesday and Thursday. '
-        + 'Same customer, same counter.',
-      'Write that down exactly as you said it, with the times. Say nothing '
-        + 'to the customer, and serve him normally if he comes back.',
-      'Won’t he notice?',
-      'Not if nothing changes. That is why the rule exists. I will file the '
-        + 'report today.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Ana:</b> I’m sorry to bring you something so small.',
+          say: 'I’m sorry to bring you something so small.',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Elif:</b> It isn’t small, and you were right to bring it to me. '
+  + 'Tell me what you saw, in order.',
+          say: 'It isn’t small, and you were right to bring it to me. Tell me what '
+  + 'you saw, in order.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Ana:</b> Three deposits, nine thousand each, Monday, Wednesday and '
+  + 'Thursday. Same customer, same counter.',
+          say: 'Three deposits, nine thousand each, Monday, Wednesday and Thursday. '
+  + 'Same customer, same counter.',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Elif:</b> Write that down exactly as you said it, with the times. '
+  + 'Say nothing to the customer, and serve him normally if he comes back.',
+          say: 'Write that down exactly as you said it, with the times. Say nothing '
+  + 'to the customer, and serve him normally if he comes back.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Ana:</b> Won’t he notice?',
+          say: 'Won’t he notice?',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Elif:</b> Not if nothing changes. That is why the rule exists. I '
+  + 'will file the report today.',
+          say: 'Not if nothing changes. That is why the rule exists. I will file the '
+  + 'report today.',
+          role: 'elif',
+          who: 'Elif'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',

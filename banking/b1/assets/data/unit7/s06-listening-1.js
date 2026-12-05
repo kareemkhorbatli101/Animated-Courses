@@ -26,26 +26,63 @@ BNK.page('u7-s06', {
       id: 'c2',
       ref: '3B',
       bookRef: 'Unit 7 · 3B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u7-dlg-3b',
       title: 'A suspicious message — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> I got a text saying my '
-      + 'account will be closed in one hour.</p><p><b>Elif:</b> Thank you for '
-      + 'calling us instead of clicking. That message is not from '
-      + 'us.</p><p><b>Customer:</b> How can you be sure?</p><p><b>Elif:</b> If '
-      + 'a message gives you a deadline of one hour, it is a scam. The bank '
-      + 'never does that, in any country.</p><p><b>Customer:</b> Should I do '
-      + 'anything?</p><p><b>Elif:</b> Delete it. If you clicked the link, tell '
-      + 'me now and we will change your password.</p></div>',
-      playable: ['I got a text saying my account will be closed in one hour.',
-      'Thank you for calling us instead of clicking. That message is not from us.',
-      'How can you be sure?',
-      'If a message gives you a deadline of one hour, it is a scam. The bank '
-        + 'never does that, in any country.',
-      'Should I do anything?',
-      'Delete it. If you clicked the link, tell me now and we will change '
-        + 'your password.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> I got a text saying my account will be closed in one hour.',
+          say: 'I got a text saying my account will be closed in one hour.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Elif:</b> Thank you for calling us instead of clicking. That '
+  + 'message is not from us.',
+          say: 'Thank you for calling us instead of clicking. That message is not from us.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Customer:</b> How can you be sure?',
+          say: 'How can you be sure?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Elif:</b> If a message gives you a deadline of one hour, it is a '
+  + 'scam. The bank never does that, in any country.',
+          say: 'If a message gives you a deadline of one hour, it is a scam. The bank '
+  + 'never does that, in any country.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Customer:</b> Should I do anything?',
+          say: 'Should I do anything?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Elif:</b> Delete it. If you clicked the link, tell me now and we '
+  + 'will change your password.',
+          say: 'Delete it. If you clicked the link, tell me now and we will change '
+  + 'your password.',
+          role: 'elif',
+          who: 'Elif'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',
@@ -116,25 +153,62 @@ BNK.page('u7-s06', {
       id: 'c4',
       ref: '3C',
       bookRef: 'Unit 7 · 3C',
-      type: 'study',
+      type: 'scene',
+      scene: 'u7-dlg-3c',
       title: 'Blocking a lost card — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> I can’t find my card. I think '
-      + 'I left it in a shop.</p><p><b>Grace:</b> I can block it now. May I '
-      + 'ask when you last used it?</p><p><b>Customer:</b> About an hour '
-      + 'ago.</p><p><b>Grace:</b> Good. If a payment appears after that time, '
-      + 'we will refund it. A new card will be posted today and should arrive '
-      + 'in three days.</p><p><b>Customer:</b> And if I find the old '
-      + 'one?</p><p><b>Grace:</b> Once a card is blocked, it cannot be used '
-      + 'again. Please cut it up.</p></div>',
-      playable: ['I can’t find my card. I think I left it in a shop.',
-      'I can block it now. May I ask when you last used it?',
-      'About an hour ago.',
-      'Good. If a payment appears after that time, we will refund it. A new '
-        + 'card will be posted today and should arrive in three days.',
-      'And if I find the old one?',
-      'Once a card is blocked, it cannot be used again. Please cut it up.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> I can’t find my card. I think I left it in a shop.',
+          say: 'I can’t find my card. I think I left it in a shop.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Grace:</b> I can block it now. May I ask when you last used it?',
+          say: 'I can block it now. May I ask when you last used it?',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Customer:</b> About an hour ago.',
+          say: 'About an hour ago.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Grace:</b> Good. If a payment appears after that time, we will '
+  + 'refund it. A new card will be posted today and should arrive in three '
+  + 'days.',
+          say: 'Good. If a payment appears after that time, we will refund it. A new '
+  + 'card will be posted today and should arrive in three days.',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Customer:</b> And if I find the old one?',
+          say: 'And if I find the old one?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Grace:</b> Once a card is blocked, it cannot be used again. Please '
+  + 'cut it up.',
+          say: 'Once a card is blocked, it cannot be used again. Please cut it up.',
+          role: 'grace',
+          who: 'Grace'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c5',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c5',

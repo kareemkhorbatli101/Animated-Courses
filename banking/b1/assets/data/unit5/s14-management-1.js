@@ -43,26 +43,58 @@ BNK.page('u5-s14', {
       id: 'c2',
       ref: '7B',
       bookRef: 'Unit 5 · 7B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u5-dlg-7b',
       title: 'Listening — reassuring the team — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Marta:</b> I know this is a big change, and '
-      + 'some of you are worried about the new screens.</p><p><b>Tomasz:</b> '
-      + 'The old system was slow, but at least we knew it.</p><p><b>Marta:</b> '
-      + 'That is fair. Nothing will be lost — every record has been copied, '
-      + 'and the old screens can still be opened for a '
-      + 'month.</p><p><b>Tomasz:</b> And if a customer asks something we can’t '
-      + 'answer?</p><p><b>Marta:</b> Training will be provided on Thursday. '
-      + 'Until then, write the question down and send it to me.</p></div>',
-      playable: ['I know this is a big change, and some of you are worried about the '
-        + 'new screens.',
-      'The old system was slow, but at least we knew it.',
-      'That is fair. Nothing will be lost — every record has been copied, '
-        + 'and the old screens can still be opened for a month.',
-      'And if a customer asks something we can’t answer?',
-      'Training will be provided on Thursday. Until then, write the question '
-        + 'down and send it to me.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Marta:</b> I know this is a big change, and some of you are '
+  + 'worried about the new screens.',
+          say: 'I know this is a big change, and some of you are worried about the '
+  + 'new screens.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Tomasz:</b> The old system was slow, but at least we knew it.',
+          say: 'The old system was slow, but at least we knew it.',
+          role: 'tomasz',
+          who: 'Tomasz'
+        },
+        {
+          h: '<b>Marta:</b> That is fair. Nothing will be lost — every record has '
+  + 'been copied, and the old screens can still be opened for a month.',
+          say: 'That is fair. Nothing will be lost — every record has been copied, '
+  + 'and the old screens can still be opened for a month.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Tomasz:</b> And if a customer asks something we can’t answer?',
+          say: 'And if a customer asks something we can’t answer?',
+          role: 'tomasz',
+          who: 'Tomasz'
+        },
+        {
+          h: '<b>Marta:</b> Training will be provided on Thursday. Until then, '
+  + 'write the question down and send it to me.',
+          say: 'Training will be provided on Thursday. Until then, write the question '
+  + 'down and send it to me.',
+          role: 'marta',
+          who: 'Marta'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',

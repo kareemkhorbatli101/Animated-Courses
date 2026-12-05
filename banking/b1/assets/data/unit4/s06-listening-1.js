@@ -26,23 +26,55 @@ BNK.page('u4-s06', {
       id: 'c2',
       ref: '3B',
       bookRef: 'Unit 4 · 3B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u4-dlg-3b',
       title: 'Choosing an account — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> I’d like to open a savings '
-      + 'account, but I don’t know which one.</p><p><b>Diego:</b> Of course. '
-      + 'How soon might you need the money?</p><p><b>Customer:</b> Maybe in a '
-      + 'year. Maybe not.</p><p><b>Diego:</b> Then the Step Saver is probably '
-      + 'better than the Fixed 12. It pays a little less, but you can take '
-      + 'money out twice a year.</p><p><b>Customer:</b> That sounds safer for '
-      + 'me.</p></div>',
-      playable: ['I’d like to open a savings account, but I don’t know which one.',
-      'Of course. How soon might you need the money?',
-      'Maybe in a year. Maybe not.',
-      'Then the Step Saver is probably better than the Fixed 12. It pays a '
-        + 'little less, but you can take money out twice a year.',
-      'That sounds safer for me.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> I’d like to open a savings account, but I don’t know '
+  + 'which one.',
+          say: 'I’d like to open a savings account, but I don’t know which one.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Diego:</b> Of course. How soon might you need the money?',
+          say: 'Of course. How soon might you need the money?',
+          role: 'diego',
+          who: 'Diego'
+        },
+        {
+          h: '<b>Customer:</b> Maybe in a year. Maybe not.',
+          say: 'Maybe in a year. Maybe not.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Diego:</b> Then the Step Saver is probably better than the Fixed '
+  + '12. It pays a little less, but you can take money out twice a year.',
+          say: 'Then the Step Saver is probably better than the Fixed 12. It pays a '
+  + 'little less, but you can take money out twice a year.',
+          role: 'diego',
+          who: 'Diego'
+        },
+        {
+          h: '<b>Customer:</b> That sounds safer for me.',
+          say: 'That sounds safer for me.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',
@@ -113,25 +145,57 @@ BNK.page('u4-s06', {
       id: 'c4',
       ref: '3C',
       bookRef: 'Unit 4 · 3C',
-      type: 'study',
+      type: 'scene',
+      scene: 'u4-dlg-3c',
       title: 'A product recommendation — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> My shop is growing. I need to '
-      + 'buy a van, about eight thousand.</p><p><b>Priya:</b> Then a business '
-      + 'loan is better than an overdraft for that amount. An overdraft is '
-      + 'more expensive over a long period.</p><p><b>Customer:</b> How long '
-      + 'would I repay it?</p><p><b>Priya:</b> Up to five years. The longer '
-      + 'the term, the smaller the monthly instalment — but the more interest '
-      + 'you pay in total.</p><p><b>Customer:</b> I see. I’d like the shortest '
-      + 'term I can manage.</p></div>',
-      playable: ['My shop is growing. I need to buy a van, about eight thousand.',
-      'Then a business loan is better than an overdraft for that amount. An '
-        + 'overdraft is more expensive over a long period.',
-      'How long would I repay it?',
-      'Up to five years. The longer the term, the smaller the monthly '
-        + 'instalment — but the more interest you pay in total.',
-      'I see. I’d like the shortest term I can manage.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> My shop is growing. I need to buy a van, about eight '
+  + 'thousand.',
+          say: 'My shop is growing. I need to buy a van, about eight thousand.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Priya:</b> Then a business loan is better than an overdraft for '
+  + 'that amount. An overdraft is more expensive over a long period.',
+          say: 'Then a business loan is better than an overdraft for that amount. An '
+  + 'overdraft is more expensive over a long period.',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Customer:</b> How long would I repay it?',
+          say: 'How long would I repay it?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Priya:</b> Up to five years. The longer the term, the smaller the '
+  + 'monthly instalment — but the more interest you pay in total.',
+          say: 'Up to five years. The longer the term, the smaller the monthly '
+  + 'instalment — but the more interest you pay in total.',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Customer:</b> I see. I’d like the shortest term I can manage.',
+          say: 'I see. I’d like the shortest term I can manage.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c5',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c5',

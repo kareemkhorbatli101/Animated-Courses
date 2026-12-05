@@ -14,33 +14,78 @@ BNK.page('u9-s07', {
       ref: '3D',
       bookRef: 'Unit 9 · 3D',
       visual: { spot: 'savings-goal' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u9-dlg-3d',
       title: 'Saving or investing? (longer) — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> My brother says I should '
-      + 'invest, not save. He has made a lot this year.</p><p><b>Johanna:</b> '
-      + 'May I ask when he will need that money?</p><p><b>Customer:</b> He '
-      + 'doesn’t need it. He already has a house.</p><p><b>Johanna:</b> That '
-      + 'is the difference. Investing can give a better return over many '
-      + 'years, but the value can fall. Saving gives a smaller return, but the '
-      + 'amount does not go down.</p><p><b>Customer:</b> So which should I '
-      + 'do?</p><p><b>Johanna:</b> It depends on your goal. For money you need '
-      + 'in two years, I would save. For twenty years, my answer would '
-      + 'differ.</p><p><b>Customer:</b> And my brother?</p><p><b>Johanna:</b> '
-      + 'He is answering a different question. He already has his '
-      + 'house.</p></div>',
-      playable: ['My brother says I should invest, not save. He has made a lot this year.',
-      'May I ask when he will need that money?',
-      'He doesn’t need it. He already has a house.',
-      'That is the difference. Investing can give a better return over many '
-        + 'years, but the value can fall. Saving gives a smaller return, but the '
-        + 'amount does not go down.',
-      'So which should I do?',
-      'It depends on your goal. For money you need in two years, I would '
-        + 'save. For twenty years, my answer would differ.',
-      'And my brother?',
-      'He is answering a different question. He already has his house.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> My brother says I should invest, not save. He has '
+  + 'made a lot this year.',
+          say: 'My brother says I should invest, not save. He has made a lot this year.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> May I ask when he will need that money?',
+          say: 'May I ask when he will need that money?',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> He doesn’t need it. He already has a house.',
+          say: 'He doesn’t need it. He already has a house.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> That is the difference. Investing can give a better '
+  + 'return over many years, but the value can fall. Saving gives a '
+  + 'smaller return, but the amount does not go down.',
+          say: 'That is the difference. Investing can give a better return over many '
+  + 'years, but the value can fall. Saving gives a smaller return, but the '
+  + 'amount does not go down.',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> So which should I do?',
+          say: 'So which should I do?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> It depends on your goal. For money you need in two '
+  + 'years, I would save. For twenty years, my answer would differ.',
+          say: 'It depends on your goal. For money you need in two years, I would '
+  + 'save. For twenty years, my answer would differ.',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> And my brother?',
+          say: 'And my brother?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> He is answering a different question. He already has '
+  + 'his house.',
+          say: 'He is answering a different question. He already has his house.',
+          role: 'johanna',
+          who: 'Johanna'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c2',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c2',

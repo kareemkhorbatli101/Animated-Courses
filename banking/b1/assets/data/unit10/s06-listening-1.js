@@ -26,25 +26,57 @@ BNK.page('u10-s06', {
       id: 'c2',
       ref: '3B',
       bookRef: 'Unit 10 · 3B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u10-dlg-3b',
       title: 'Opening a business account — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> I have just registered my '
-      + 'company and I need a business account.</p><p><b>Luca:</b> '
-      + 'Congratulations. May I ask what the company '
-      + 'does?</p><p><b>Customer:</b> We import coffee and sell it to '
-      + 'cafés.</p><p><b>Luca:</b> Then you will be paying suppliers abroad. '
-      + 'We should set the account up for international payments from the '
-      + 'start. Could you bring the registration documents and the ID of every '
-      + 'owner?</p><p><b>Customer:</b> There are two of us.</p></div>',
-      playable: ['I have just registered my company and I need a business account.',
-      'Congratulations. May I ask what the company does?',
-      'We import coffee and sell it to cafés.',
-      'Then you will be paying suppliers abroad. We should set the account '
-        + 'up for international payments from the start. Could you bring the '
-        + 'registration documents and the ID of every owner?',
-      'There are two of us.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> I have just registered my company and I need a '
+  + 'business account.',
+          say: 'I have just registered my company and I need a business account.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Luca:</b> Congratulations. May I ask what the company does?',
+          say: 'Congratulations. May I ask what the company does?',
+          role: 'luca',
+          who: 'Luca'
+        },
+        {
+          h: '<b>Customer:</b> We import coffee and sell it to cafés.',
+          say: 'We import coffee and sell it to cafés.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Luca:</b> Then you will be paying suppliers abroad. We should set '
+  + 'the account up for international payments from the start. Could you '
+  + 'bring the registration documents and the ID of every owner?',
+          say: 'Then you will be paying suppliers abroad. We should set the account '
+  + 'up for international payments from the start. Could you bring the '
+  + 'registration documents and the ID of every owner?',
+          role: 'luca',
+          who: 'Luca'
+        },
+        {
+          h: '<b>Customer:</b> There are two of us.',
+          say: 'There are two of us.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',
@@ -115,25 +147,62 @@ BNK.page('u10-s06', {
       id: 'c4',
       ref: '3C',
       bookRef: 'Unit 10 · 3C',
-      type: 'study',
+      type: 'scene',
+      scene: 'u10-dlg-3c',
       title: 'Reporting a meeting — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Priya:</b> How did the meeting '
-      + 'go?</p><p><b>Diego:</b> Well. She said she needed a facility of fifty '
-      + 'thousand.</p><p><b>Priya:</b> Did she say why?</p><p><b>Diego:</b> '
-      + 'She told me that three invoices were overdue by more than sixty days, '
-      + 'and that the payroll runs on the 25th.</p><p><b>Priya:</b> And the '
-      + 'decision?</p><p><b>Diego:</b> She asked whether we could decide by '
-      + 'Friday. I said I would call her tomorrow.</p></div>',
-      playable: ['How did the meeting go?',
-      'Well. She said she needed a facility of fifty thousand.',
-      'Did she say why?',
-      'She told me that three invoices were overdue by more than sixty days, '
-        + 'and that the payroll runs on the 25th.',
-      'And the decision?',
-      'She asked whether we could decide by Friday. I said I would call her '
-        + 'tomorrow.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Priya:</b> How did the meeting go?',
+          say: 'How did the meeting go?',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Diego:</b> Well. She said she needed a facility of fifty thousand.',
+          say: 'Well. She said she needed a facility of fifty thousand.',
+          role: 'diego',
+          who: 'Diego'
+        },
+        {
+          h: '<b>Priya:</b> Did she say why?',
+          say: 'Did she say why?',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Diego:</b> She told me that three invoices were overdue by more '
+  + 'than sixty days, and that the payroll runs on the 25th.',
+          say: 'She told me that three invoices were overdue by more than sixty days, '
+  + 'and that the payroll runs on the 25th.',
+          role: 'diego',
+          who: 'Diego'
+        },
+        {
+          h: '<b>Priya:</b> And the decision?',
+          say: 'And the decision?',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Diego:</b> She asked whether we could decide by Friday. I said I '
+  + 'would call her tomorrow.',
+          say: 'She asked whether we could decide by Friday. I said I would call her '
+  + 'tomorrow.',
+          role: 'diego',
+          who: 'Diego'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c5',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c5',

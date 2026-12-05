@@ -17,6 +17,45 @@ BNK.page('u10-s10', {
       type: 'discuss',
       title: 'Banking for business',
       instruction: 'Read the business page. Notice the reported speech.<br>Answer the questions.',
+      passage: {
+      title: 'Harbour Bank — Banking for Businesses That Trade',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'Every business that banks with us is given one contact, a '
+  + 'relationship manager, who knows what the company does. That matters '
+  + 'most when a business trades across borders. Last year one of our '
+  + 'customers, a coffee importer, told us that her supplier had refused '
+  + 'to ship before payment, while her buyer would not pay until the goods '
+  + 'arrived. She said there were eleven weeks between the two, and she '
+  + 'asked whether we could help. We offered two things. The first was a '
+  + 'facility: an arrangement to borrow up to an agreed limit and repay '
+  + 'when the buyer pays. The second was a letter of credit: a promise by '
+  + 'this bank to pay the seller when the shipping documents are '
+  + 'presented. Each solves a different problem. A facility helps the '
+  + 'customer’s cash flow. A letter of credit reassures a supplier who '
+  + 'does not know the buyer. We also run payroll and pay suppliers in '
+  + 'nine currencies. Our customers tell us that the useful part is having '
+  + 'one person who already knows the business when the difficult week '
+  + 'arrives.',
+          say: 'Every business that banks with us is given one contact, a '
+  + 'relationship manager, who knows what the company does. That matters '
+  + 'most when a business trades across borders. Last year one of our '
+  + 'customers, a coffee importer, told us that her supplier had refused '
+  + 'to ship before payment, while her buyer would not pay until the goods '
+  + 'arrived. She said there were eleven weeks between the two, and she '
+  + 'asked whether we could help. We offered two things. The first was a '
+  + 'facility: an arrangement to borrow up to an agreed limit and repay '
+  + 'when the buyer pays. The second was a letter of credit: a promise by '
+  + 'this bank to pay the seller when the shipping documents are '
+  + 'presented. Each solves a different problem. A facility helps the '
+  + 'customer’s cash flow. A letter of credit reassures a supplier who '
+  + 'does not know the buyer. We also run payroll and pay suppliers in '
+  + 'nine currencies. Our customers tell us that the useful part is having '
+  + 'one person who already knows the business when the difficult week '
+  + 'arrives.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What problem did the coffee importer describe?',
             minWords: 6,
@@ -92,6 +131,31 @@ BNK.page('u10-s10', {
       type: 'discuss',
       title: 'The relationship manager',
       instruction: 'Read the short profile. What does a relationship manager actually do?',
+      passage: {
+      title: 'A Day With Priya',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'Priya Raman has eleven business customers, and she has worked with '
+  + 'some of them for six years. She says most of her day is not banking '
+  + 'at all: she reads, she listens, and she writes things down. In the '
+  + 'morning she met a builder who told her that two of his customers had '
+  + 'stopped paying. In the afternoon she wrote a short note for the '
+  + 'credit team saying exactly what he had said, with the figures and the '
+  + 'dates, and nothing else. “My job,” she says, “is to arrive at the '
+  + 'credit meeting with the business owner’s own words, not my opinion of '
+  + 'them. If I report it well, the decision is fair.”',
+          say: 'Priya Raman has eleven business customers, and she has worked with '
+  + 'some of them for six years. She says most of her day is not banking '
+  + 'at all: she reads, she listens, and she writes things down. In the '
+  + 'morning she met a builder who told her that two of his customers had '
+  + 'stopped paying. In the afternoon she wrote a short note for the '
+  + 'credit team saying exactly what he had said, with the figures and the '
+  + 'dates, and nothing else. “My job,” she says, “is to arrive at the '
+  + 'credit meeting with the business owner’s own words, not my opinion of '
+  + 'them. If I report it well, the decision is fair.”',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'How many business customers does Priya have?',
             minWords: 6,

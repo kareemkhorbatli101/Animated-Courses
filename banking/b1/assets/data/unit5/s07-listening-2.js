@@ -14,33 +14,77 @@ BNK.page('u5-s07', {
       ref: '3D',
       bookRef: 'Unit 5 · 3D',
       visual: { spot: 'atm' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u5-dlg-3d',
       title: 'Learning the app (longer) — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Mei:</b> I understand you would like some '
-      + 'help with the app.</p><p><b>Customer:</b> Yes. My son set it up, but '
-      + 'I don’t know what anything does.</p><p><b>Mei:</b> Let’s start at the '
-      + 'first screen. Your balance is shown at the top, and the last ten '
-      + 'payments are listed below it.</p><p><b>Customer:</b> And this '
-      + 'button?</p><p><b>Mei:</b> That is for transfers. When you tap it, you '
-      + 'choose the person, you type the amount, and then a code is sent to '
-      + 'your phone. The payment is not made until the code is '
-      + 'entered.</p><p><b>Customer:</b> So nothing can be sent by '
-      + 'accident?</p><p><b>Mei:</b> Exactly. And your card can be frozen from '
-      + 'this screen, and unfrozen later.</p><p><b>Customer:</b> That is a '
-      + 'relief.</p></div>',
-      playable: ['I understand you would like some help with the app.',
-      'Yes. My son set it up, but I don’t know what anything does.',
-      'Let’s start at the first screen. Your balance is shown at the top, '
-        + 'and the last ten payments are listed below it.',
-      'And this button?',
-      'That is for transfers. When you tap it, you choose the person, you '
-        + 'type the amount, and then a code is sent to your phone. The payment '
-        + 'is not made until the code is entered.',
-      'So nothing can be sent by accident?',
-      'Exactly. And your card can be frozen from this screen, and unfrozen later.',
-      'That is a relief.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Mei:</b> I understand you would like some help with the app.',
+          say: 'I understand you would like some help with the app.',
+          role: 'mei',
+          who: 'Mei'
+        },
+        {
+          h: '<b>Customer:</b> Yes. My son set it up, but I don’t know what anything does.',
+          say: 'Yes. My son set it up, but I don’t know what anything does.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Mei:</b> Let’s start at the first screen. Your balance is shown at '
+  + 'the top, and the last ten payments are listed below it.',
+          say: 'Let’s start at the first screen. Your balance is shown at the top, '
+  + 'and the last ten payments are listed below it.',
+          role: 'mei',
+          who: 'Mei'
+        },
+        {
+          h: '<b>Customer:</b> And this button?',
+          say: 'And this button?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Mei:</b> That is for transfers. When you tap it, you choose the '
+  + 'person, you type the amount, and then a code is sent to your phone. '
+  + 'The payment is not made until the code is entered.',
+          say: 'That is for transfers. When you tap it, you choose the person, you '
+  + 'type the amount, and then a code is sent to your phone. The payment '
+  + 'is not made until the code is entered.',
+          role: 'mei',
+          who: 'Mei'
+        },
+        {
+          h: '<b>Customer:</b> So nothing can be sent by accident?',
+          say: 'So nothing can be sent by accident?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Mei:</b> Exactly. And your card can be frozen from this screen, '
+  + 'and unfrozen later.',
+          say: 'Exactly. And your card can be frozen from this screen, and unfrozen later.',
+          role: 'mei',
+          who: 'Mei'
+        },
+        {
+          h: '<b>Customer:</b> That is a relief.',
+          say: 'That is a relief.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c2',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c2',

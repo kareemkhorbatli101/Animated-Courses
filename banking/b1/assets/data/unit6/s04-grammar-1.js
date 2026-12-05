@@ -15,19 +15,45 @@ BNK.page('u6-s04', {
       ref: '2A',
       bookRef: 'Unit 6 · 2A',
       visual: { spot: 'rate-board' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u6-dlg-2a',
       title: 'Notice the grammar — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> Could you tell me what '
-      + 'today’s rate is?</p><p><b>Ana:</b> Of course. It is 4.35 to the '
-      + 'euro.</p><p><b>Customer:</b> And do you know how long the transfer '
-      + 'takes?</p><p><b>Ana:</b> One working day. May I ask whether you have '
-      + 'the IBAN with you?</p><p><b>Customer:</b> I do, yes.</p></div>',
-      playable: ['Could you tell me what today’s rate is?',
-      'Of course. It is 4.35 to the euro.',
-      'And do you know how long the transfer takes?',
-      'One working day. May I ask whether you have the IBAN with you?',
-      'I do, yes.'],
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> Could you tell me what today’s rate is?',
+          say: 'Could you tell me what today’s rate is?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Ana:</b> Of course. It is 4.35 to the euro.',
+          say: 'Of course. It is 4.35 to the euro.',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Customer:</b> And do you know how long the transfer takes?',
+          say: 'And do you know how long the transfer takes?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Ana:</b> One working day. May I ask whether you have the IBAN with you?',
+          say: 'One working day. May I ask whether you have the IBAN with you?',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Customer:</b> I do, yes.',
+          say: 'I do, yes.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
       doneLabel: 'I have listened'
     },
     {

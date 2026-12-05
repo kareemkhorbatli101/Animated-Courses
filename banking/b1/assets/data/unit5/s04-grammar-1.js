@@ -15,20 +15,42 @@ BNK.page('u5-s04', {
       ref: '2A',
       bookRef: 'Unit 5 · 2A',
       visual: { spot: 'atm' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u5-dlg-2a',
       title: 'Notice the grammar — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> I didn’t get my '
-      + 'code.</p><p><b>Petra:</b> Let me check. The code is sent to the '
-      + 'number on your file.</p><p><b>Customer:</b> That number is '
-      + 'old.</p><p><b>Petra:</b> Then it must be changed first. Your details '
-      + 'are checked by the system, so the new number will be confirmed by a '
-      + 'text tomorrow.</p></div>',
-      playable: ['I didn’t get my code.',
-      'Let me check. The code is sent to the number on your file.',
-      'That number is old.',
-      'Then it must be changed first. Your details are checked by the '
-        + 'system, so the new number will be confirmed by a text tomorrow.'],
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> I didn’t get my code.',
+          say: 'I didn’t get my code.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Petra:</b> Let me check. The code is sent to the number on your file.',
+          say: 'Let me check. The code is sent to the number on your file.',
+          role: 'petra',
+          who: 'Petra'
+        },
+        {
+          h: '<b>Customer:</b> That number is old.',
+          say: 'That number is old.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Petra:</b> Then it must be changed first. Your details are checked '
+  + 'by the system, so the new number will be confirmed by a text '
+  + 'tomorrow.',
+          say: 'Then it must be changed first. Your details are checked by the '
+  + 'system, so the new number will be confirmed by a text tomorrow.',
+          role: 'petra',
+          who: 'Petra'
+        }]
+    },
       doneLabel: 'I have listened'
     },
     {

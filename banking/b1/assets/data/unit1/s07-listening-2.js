@@ -15,6 +15,94 @@ BNK.page('u1-s07', {
       ref: '3D',
       bookRef: 'Unit 1 · 3D',
       visual: { spot: 'branch-plan' },
+      type: 'scene',
+      scene: 'u1-dlg-3d',
+      title: 'A day in the life (longer listening) — the script',
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Marta:</b> Hello, my name is Marta, and I’m the branch manager '
+  + 'here in Warsaw.',
+          say: 'Hello, my name is Marta, and I’m the branch manager here in Warsaw.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Marta:</b> My days are always busy.',
+          say: 'My days are always busy.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Marta:</b> I usually arrive at 8 a.m. and check the team’s schedule.',
+          say: 'I usually arrive at 8 a.m. and check the team’s schedule.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Marta:</b> Then I open my email and read the messages from head '
+  + 'office in Rotterdam.',
+          say: 'Then I open my email and read the messages from head office in Rotterdam.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Marta:</b> I spend most of my day supporting my staff and making '
+  + 'sure everything runs well.',
+          say: 'I spend most of my day supporting my staff and making sure everything '
+  + 'runs well.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Marta:</b> I also meet important clients to discuss their needs.',
+          say: 'I also meet important clients to discuss their needs.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Marta:</b> But this week is different.',
+          say: 'But this week is different.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Marta:</b> I’m not meeting many clients, because I’m training '
+  + 'three new tellers.',
+          say: 'I’m not meeting many clients, because I’m training three new tellers.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Marta:</b> We are reviewing our procedures together, and I am '
+  + 'watching them at the counter.',
+          say: 'We are reviewing our procedures together, and I am watching them at '
+  + 'the counter.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Marta:</b> It is a very focused week, but I enjoy it.',
+          say: 'It is a very focused week, but I enjoy it.',
+          role: 'marta',
+          who: 'Marta'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c2',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
+    },
+    {
+      id: 'c2',
+      ref: '3D',
+      bookRef: 'Unit 1 · 3D',
       type: 'quizset',
       title: 'A day in the life (longer listening)',
       instruction: 'Read and decide: True, False, or Not Given.',
@@ -114,7 +202,7 @@ BNK.page('u1-s07', {
         }]
     },
     {
-      id: 'c2',
+      id: 'c3',
       ref: '3E',
       bookRef: 'Unit 1 · 3E',
       type: 'dragmatch',

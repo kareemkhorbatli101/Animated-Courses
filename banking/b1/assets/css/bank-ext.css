@@ -1,0 +1,124 @@
+/* Banking B1 — this course's own styling, in its own file.
+   Source of truth: tools/bank_assets/bank-ext.css in the engine repo.
+   NOT bank.css, which is the lifted stylesheet other courses also use. */
+
+/* ------------------------------------------------------------------
+   1. THE LOCKED SCRIPT
+   The box that stands where the script was until the task below has
+   been tried once.
+   ------------------------------------------------------------------ */
+.bank-locked {
+  border: 1px dashed var(--line, #c3cfdd);
+  border-radius: 10px;
+  background: rgba(27, 58, 107, .04);
+  padding: 14px 16px;
+  margin: 10px 0;
+}
+.bank-locked p {
+  margin: 0 0 10px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-2, #4a5768);
+}
+.bank-unlock { min-height: 44px; }
+.bank-unlock[disabled] { opacity: .55; cursor: not-allowed; }
+
+/* while the words are shut, the transcript toggle has nothing to toggle */
+.bank-words-shut .transport .tp-btn[title*="transcript"] {
+  opacity: .35;
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------------
+   2. TAP TARGETS AT PHONE WIDTH
+
+   MEASURED, NOT ASSUMED, at 360px across all 201 screens before any of
+   this was written: 5,536 controls under the 44px floor. This course
+   had never been measured at a phone width at all - the same discovery
+   as hospitality's 6,623 - so the rule was missing rather than broken.
+   The conversion added its own share on top: app.css ships `.tp-btn` at
+   34x34 and the speed segment about 31px tall, so mounting a CineScene
+   put the densest row of controls in the course under the floor on
+   forty-nine screens at once. See [[pharm-44px-transport]].
+
+   Height is set with min-height rather than height so a wrapped label
+   still grows. Every selector below answers a measured failure; the
+   counts are from units 1, 5 and 9.
+   ------------------------------------------------------------------ */
+/* the button families: 25-38px tall before this */
+.btn, .btn-sm, .btn-primary, .btn-ghost, .btn-accent,
+a.btn, a.btn-sm, a.btn-primary, a.btn-ghost, a.btn-accent,
+.pick-btn, .pick button, select,
+/* the draggable chips, 34px tall: a learner picks one up with a finger */
+.chip {
+  min-height: 44px;
+}
+.chip { display: inline-flex; align-items: center; }
+/* an icon-only button is as narrow as its icon: 22x30 for the toolbar */
+.tb-tools .btn, .tb-tools button, .tb-tools a,
+button.mic-btn, button.say-btn, button.para-say, button.chip-say {
+  min-width: 44px;
+  /* AND A HEIGHT. Setting only min-width left the per-paragraph speaker
+     button this conversion added at 44x24 - wide enough and half as tall,
+     which the measurement caught and a reading of the rule would not. */
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+/* A CONTROL IS WHAT THE PAGE MAKES CLICKABLE, NOT WHAT IT NAMES `btn`.
+   `.stem` is a <button> in a `.stems` column carrying no btn class, and a
+   selector list built from button class names walks straight past it. */
+.stem, .stems button { min-height: 44px; }
+/* the self-tick boxes on a writing card: 21x21, and they are the whole
+   verdict on a piece of writing */
+.coach-list .coach-tick,
+.coach-item button {
+  min-width: 44px; min-height: 44px;
+  display: inline-flex; align-items: center; justify-content: center;
+  flex: 0 0 44px;
+}
+/* the breadcrumb link in the top bar: 34x21 */
+.topbar .crumbs a { min-height: 44px; display: inline-flex;
+                    align-items: center; }
+.topbar .brand { min-height: 44px; display: inline-flex;
+                 align-items: center; }
+
+/* THE CINESCENE TRANSPORT. A fixed size for the icon buttons; a MINIMUM
+   for the speed segment, so the wider labels ("0.75x") keep their width. */
+.tp-btn { width: 44px; height: 44px; }
+.tp-seg button { min-width: 44px; min-height: 44px; }
+/* one transcript button per line, and the longest scene has ten */
+.lines-list button { min-height: 44px; }
+
+/* ------------------------------------------------------------------
+   3. THE TOP BAR ON A PHONE
+
+   161px on all 201 screens, measured: the course name wraps to three
+   lines inside `.brand` and `.crumbs` stands 160px tall on its own.
+   The learner scrolls past it on every screen.
+
+   The fix is the one the pharmacy and the dentists already needed, and
+   it is NOT "let the tools wrap": letting `.tb-tools` wrap inside its
+   own box stacks them one per line and makes the header TALLER - the
+   measurement fixed and the page worse, which no count would show. They
+   take a full-width row instead, and the crumbs go.
+   ------------------------------------------------------------------ */
+@media (max-width: 640px) {
+  .topbar .crumbs { display: none; }
+  .topbar .spacer, .topbar .grow { display: none; }
+  .topbar .brand span {
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    max-width: 46vw;
+  }
+  .topbar .wrap {
+    flex-wrap: wrap; max-width: 100%; overflow-x: clip; row-gap: 4px;
+  }
+  .topbar .tb-tools {
+    flex: 1 0 100%;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+}

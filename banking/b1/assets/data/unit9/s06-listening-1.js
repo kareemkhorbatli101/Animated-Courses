@@ -26,25 +26,56 @@ BNK.page('u9-s06', {
       id: 'c2',
       ref: '3B',
       bookRef: 'Unit 9 · 3B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u9-dlg-3b',
       title: 'Setting a savings goal — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> I would like to save for a '
-      + 'deposit on a flat.</p><p><b>Johanna:</b> That is a good goal. How '
-      + 'much have you saved so far?</p><p><b>Customer:</b> About two '
-      + 'thousand. I started in March.</p><p><b>Johanna:</b> Then you have '
-      + 'saved two thousand in eight months — two hundred and fifty a month. '
-      + 'If you keep that up, you will reach six thousand by next '
-      + 'December.</p><p><b>Customer:</b> I hadn’t worked it out like '
-      + 'that.</p></div>',
-      playable: ['I would like to save for a deposit on a flat.',
-      'That is a good goal. How much have you saved so far?',
-      'About two thousand. I started in March.',
-      'Then you have saved two thousand in eight months — two hundred and '
-        + 'fifty a month. If you keep that up, you will reach six thousand by '
-        + 'next December.',
-      'I hadn’t worked it out like that.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> I would like to save for a deposit on a flat.',
+          say: 'I would like to save for a deposit on a flat.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> That is a good goal. How much have you saved so far?',
+          say: 'That is a good goal. How much have you saved so far?',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> About two thousand. I started in March.',
+          say: 'About two thousand. I started in March.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> Then you have saved two thousand in eight months — '
+  + 'two hundred and fifty a month. If you keep that up, you will reach '
+  + 'six thousand by next December.',
+          say: 'Then you have saved two thousand in eight months — two hundred and '
+  + 'fifty a month. If you keep that up, you will reach six thousand by '
+  + 'next December.',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> I hadn’t worked it out like that.',
+          say: 'I hadn’t worked it out like that.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',
@@ -115,25 +146,57 @@ BNK.page('u9-s06', {
       id: 'c4',
       ref: '3C',
       bookRef: 'Unit 9 · 3C',
-      type: 'study',
+      type: 'scene',
+      scene: 'u9-dlg-3c',
       title: 'Saving experience — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Johanna:</b> Have you ever saved regularly '
-      + 'before?</p><p><b>Customer:</b> I tried two years ago, but I stopped '
-      + 'after four months.</p><p><b>Johanna:</b> What '
-      + 'happened?</p><p><b>Customer:</b> My car broke down, and I used all of '
-      + 'it. Then I felt I had failed, so I didn’t start '
-      + 'again.</p><p><b>Johanna:</b> That is very common. It is why we '
-      + 'suggest two accounts: one for the goal, and a small emergency fund so '
-      + 'the goal is not touched.</p></div>',
-      playable: ['Have you ever saved regularly before?',
-      'I tried two years ago, but I stopped after four months.',
-      'What happened?',
-      'My car broke down, and I used all of it. Then I felt I had failed, so '
-        + 'I didn’t start again.',
-      'That is very common. It is why we suggest two accounts: one for the '
-        + 'goal, and a small emergency fund so the goal is not touched.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Johanna:</b> Have you ever saved regularly before?',
+          say: 'Have you ever saved regularly before?',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> I tried two years ago, but I stopped after four months.',
+          say: 'I tried two years ago, but I stopped after four months.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> What happened?',
+          say: 'What happened?',
+          role: 'johanna',
+          who: 'Johanna'
+        },
+        {
+          h: '<b>Customer:</b> My car broke down, and I used all of it. Then I felt '
+  + 'I had failed, so I didn’t start again.',
+          say: 'My car broke down, and I used all of it. Then I felt I had failed, so '
+  + 'I didn’t start again.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Johanna:</b> That is very common. It is why we suggest two '
+  + 'accounts: one for the goal, and a small emergency fund so the goal is '
+  + 'not touched.',
+          say: 'That is very common. It is why we suggest two accounts: one for the '
+  + 'goal, and a small emergency fund so the goal is not touched.',
+          role: 'johanna',
+          who: 'Johanna'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c5',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c5',

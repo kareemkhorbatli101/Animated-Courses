@@ -15,19 +15,40 @@ BNK.page('u3-s04', {
       ref: '2A',
       bookRef: 'Unit 3 · 2A',
       visual: { spot: 'bank-counter' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u3-dlg-2a',
       title: 'Notice the grammar — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Grace:</b> Good morning. How much cash '
-      + 'would you like today?</p><p><b>Customer:</b> Three hundred, please. '
-      + 'And how many notes can I have?</p><p><b>Grace:</b> As many as you '
-      + 'like. There are a few large notes left, and a little '
-      + 'change.</p><p><b>Customer:</b> Large notes, please. I don’t have much '
-      + 'time.</p></div>',
-      playable: ['Good morning. How much cash would you like today?',
-      'Three hundred, please. And how many notes can I have?',
-      'As many as you like. There are a few large notes left, and a little change.',
-      'Large notes, please. I don’t have much time.'],
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Grace:</b> Good morning. How much cash would you like today?',
+          say: 'Good morning. How much cash would you like today?',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Customer:</b> Three hundred, please. And how many notes can I have?',
+          say: 'Three hundred, please. And how many notes can I have?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Grace:</b> As many as you like. There are a few large notes left, '
+  + 'and a little change.',
+          say: 'As many as you like. There are a few large notes left, and a little change.',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Customer:</b> Large notes, please. I don’t have much time.',
+          say: 'Large notes, please. I don’t have much time.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
       doneLabel: 'I have listened'
     },
     {

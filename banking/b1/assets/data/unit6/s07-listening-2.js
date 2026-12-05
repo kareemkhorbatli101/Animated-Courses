@@ -14,32 +14,77 @@ BNK.page('u6-s07', {
       ref: '3D',
       bookRef: 'Unit 6 · 3D',
       visual: { spot: 'rate-board' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u6-dlg-3d',
       title: 'Collecting a transfer from abroad (longer) — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> My brother sent me money from '
-      + 'abroad last Friday, but nothing has arrived.</p><p><b>Luca:</b> Could '
-      + 'you tell me the date and the amount?</p><p><b>Customer:</b> Friday '
-      + 'the fourteenth. Five hundred.</p><p><b>Luca:</b> May I ask whether he '
-      + 'gave the bank your IBAN, or only your account '
-      + 'number?</p><p><b>Customer:</b> I’m not sure. He gave the number from '
-      + 'my card.</p><p><b>Luca:</b> That may be the problem. Money from '
-      + 'abroad needs the IBAN and our BIC. Without them it can sit at a '
-      + 'correspondent bank for days.</p><p><b>Customer:</b> What should I do '
-      + 'now?</p><p><b>Luca:</b> I will write down your IBAN and our BIC. Send '
-      + 'them to your brother today, and if nothing moves by Thursday, come '
-      + 'back.</p></div>',
-      playable: ['My brother sent me money from abroad last Friday, but nothing has arrived.',
-      'Could you tell me the date and the amount?',
-      'Friday the fourteenth. Five hundred.',
-      'May I ask whether he gave the bank your IBAN, or only your account number?',
-      'I’m not sure. He gave the number from my card.',
-      'That may be the problem. Money from abroad needs the IBAN and our '
-        + 'BIC. Without them it can sit at a correspondent bank for days.',
-      'What should I do now?',
-      'I will write down your IBAN and our BIC. Send them to your brother '
-        + 'today, and if nothing moves by Thursday, come back.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> My brother sent me money from abroad last Friday, '
+  + 'but nothing has arrived.',
+          say: 'My brother sent me money from abroad last Friday, but nothing has arrived.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Luca:</b> Could you tell me the date and the amount?',
+          say: 'Could you tell me the date and the amount?',
+          role: 'luca',
+          who: 'Luca'
+        },
+        {
+          h: '<b>Customer:</b> Friday the fourteenth. Five hundred.',
+          say: 'Friday the fourteenth. Five hundred.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Luca:</b> May I ask whether he gave the bank your IBAN, or only '
+  + 'your account number?',
+          say: 'May I ask whether he gave the bank your IBAN, or only your account number?',
+          role: 'luca',
+          who: 'Luca'
+        },
+        {
+          h: '<b>Customer:</b> I’m not sure. He gave the number from my card.',
+          say: 'I’m not sure. He gave the number from my card.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Luca:</b> That may be the problem. Money from abroad needs the '
+  + 'IBAN and our BIC. Without them it can sit at a correspondent bank for '
+  + 'days.',
+          say: 'That may be the problem. Money from abroad needs the IBAN and our '
+  + 'BIC. Without them it can sit at a correspondent bank for days.',
+          role: 'luca',
+          who: 'Luca'
+        },
+        {
+          h: '<b>Customer:</b> What should I do now?',
+          say: 'What should I do now?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Luca:</b> I will write down your IBAN and our BIC. Send them to '
+  + 'your brother today, and if nothing moves by Thursday, come back.',
+          say: 'I will write down your IBAN and our BIC. Send them to your brother '
+  + 'today, and if nothing moves by Thursday, come back.',
+          role: 'luca',
+          who: 'Luca'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c2',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c2',

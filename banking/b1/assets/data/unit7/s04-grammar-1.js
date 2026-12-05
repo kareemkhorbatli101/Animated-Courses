@@ -15,23 +15,54 @@ BNK.page('u7-s04', {
       ref: '2A',
       bookRef: 'Unit 7 · 2A',
       visual: { spot: 'phishing' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u7-dlg-2a',
       title: 'Notice the grammar — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> I think someone has used my '
-      + 'card.</p><p><b>Elif:</b> If you tell us straight away, we can usually '
-      + 'stop the payment.</p><p><b>Customer:</b> And if I had '
-      + 'waited?</p><p><b>Elif:</b> If a customer waits a week, the money is '
-      + 'much harder to recover. That is always true.</p><p><b>Customer:</b> '
-      + 'Then please block it now.</p><p><b>Elif:</b> I will block it, and if '
-      + 'anything else appears, we will call you.</p></div>',
-      playable: ['I think someone has used my card.',
-      'If you tell us straight away, we can usually stop the payment.',
-      'And if I had waited?',
-      'If a customer waits a week, the money is much harder to recover. That '
-        + 'is always true.',
-      'Then please block it now.',
-      'I will block it, and if anything else appears, we will call you.'],
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> I think someone has used my card.',
+          say: 'I think someone has used my card.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Elif:</b> If you tell us straight away, we can usually stop the payment.',
+          say: 'If you tell us straight away, we can usually stop the payment.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Customer:</b> And if I had waited?',
+          say: 'And if I had waited?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Elif:</b> If a customer waits a week, the money is much harder to '
+  + 'recover. That is always true.',
+          say: 'If a customer waits a week, the money is much harder to recover. That '
+  + 'is always true.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Customer:</b> Then please block it now.',
+          say: 'Then please block it now.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Elif:</b> I will block it, and if anything else appears, we will '
+  + 'call you.',
+          say: 'I will block it, and if anything else appears, we will call you.',
+          role: 'elif',
+          who: 'Elif'
+        }]
+    },
       doneLabel: 'I have listened'
     },
     {

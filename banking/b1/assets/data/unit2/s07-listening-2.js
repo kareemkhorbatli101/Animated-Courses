@@ -14,29 +14,69 @@ BNK.page('u2-s07', {
       ref: '3D',
       bookRef: 'Unit 2 · 3D',
       visual: { spot: 'queue' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u2-dlg-3d',
       title: 'A customer inquiry about online banking (longer) — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Banker:</b> Good afternoon, madam. How may '
-      + 'I help you?</p><p><b>Mrs Oyelaran:</b> Good afternoon. I have a '
-      + 'current account here, but I don’t have online banking. Can I register '
-      + 'for it?</p><p><b>Banker:</b> Of course. It’s a great service, and you '
-      + 'can use it from any country.</p><p><b>Banker:</b> Could you show me '
-      + 'your ID and your bank card, please?</p><p><b>Mrs Oyelaran:</b> Here '
-      + 'you are.</p><p><b>Banker:</b> Thank you. I’ll set up your account '
-      + 'now. We will send a security code to your phone. Please enter it to '
-      + 'finish.</p><p><b>Mrs Oyelaran:</b> That sounds easy. Thank you very '
-      + 'much.</p></div>',
-      playable: ['Good afternoon, madam. How may I help you?',
-      'Good afternoon. I have a current account here, but I don’t have '
-        + 'online banking. Can I register for it?',
-      'Of course. It’s a great service, and you can use it from any country.',
-      'Could you show me your ID and your bank card, please?',
-      'Here you are.',
-      'Thank you. I’ll set up your account now. We will send a security code '
-        + 'to your phone. Please enter it to finish.',
-      'That sounds easy. Thank you very much.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Banker:</b> Good afternoon, madam. How may I help you?',
+          say: 'Good afternoon, madam. How may I help you?',
+          role: 'banker',
+          who: 'Banker'
+        },
+        {
+          h: '<b>Mrs Oyelaran:</b> Good afternoon. I have a current account here, '
+  + 'but I don’t have online banking. Can I register for it?',
+          say: 'Good afternoon. I have a current account here, but I don’t have '
+  + 'online banking. Can I register for it?',
+          role: 'oyelaran',
+          who: 'Mrs Oyelaran'
+        },
+        {
+          h: '<b>Banker:</b> Of course. It’s a great service, and you can use it '
+  + 'from any country.',
+          say: 'Of course. It’s a great service, and you can use it from any country.',
+          role: 'banker',
+          who: 'Banker'
+        },
+        {
+          h: '<b>Banker:</b> Could you show me your ID and your bank card, please?',
+          say: 'Could you show me your ID and your bank card, please?',
+          role: 'banker',
+          who: 'Banker'
+        },
+        {
+          h: '<b>Mrs Oyelaran:</b> Here you are.',
+          say: 'Here you are.',
+          role: 'oyelaran',
+          who: 'Mrs Oyelaran'
+        },
+        {
+          h: '<b>Banker:</b> Thank you. I’ll set up your account now. We will send '
+  + 'a security code to your phone. Please enter it to finish.',
+          say: 'Thank you. I’ll set up your account now. We will send a security code '
+  + 'to your phone. Please enter it to finish.',
+          role: 'banker',
+          who: 'Banker'
+        },
+        {
+          h: '<b>Mrs Oyelaran:</b> That sounds easy. Thank you very much.',
+          say: 'That sounds easy. Thank you very much.',
+          role: 'oyelaran',
+          who: 'Mrs Oyelaran'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c2',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c2',

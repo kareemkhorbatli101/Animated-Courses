@@ -26,24 +26,56 @@ BNK.page('u5-s06', {
       id: 'c2',
       ref: '3B',
       bookRef: 'Unit 5 · 3B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u5-dlg-3b',
       title: 'A login problem — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> I can’t log in. It says my '
-      + 'password is wrong.</p><p><b>Petra:</b> I’m sorry about that. Has the '
-      + 'password been changed recently?</p><p><b>Customer:</b> My daughter '
-      + 'changed it for me last month.</p><p><b>Petra:</b> That explains it. '
-      + 'Your account is not blocked — the old password is simply no longer '
-      + 'accepted. A reset link can be sent to your email '
-      + 'now.</p><p><b>Customer:</b> Please do that.</p></div>',
-      playable: ['I can’t log in. It says my password is wrong.',
-      'I’m sorry about that. Has the password been changed recently?',
-      'My daughter changed it for me last month.',
-      'That explains it. Your account is not blocked — the old password is '
-        + 'simply no longer accepted. A reset link can be sent to your email '
-        + 'now.',
-      'Please do that.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> I can’t log in. It says my password is wrong.',
+          say: 'I can’t log in. It says my password is wrong.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Petra:</b> I’m sorry about that. Has the password been changed recently?',
+          say: 'I’m sorry about that. Has the password been changed recently?',
+          role: 'petra',
+          who: 'Petra'
+        },
+        {
+          h: '<b>Customer:</b> My daughter changed it for me last month.',
+          say: 'My daughter changed it for me last month.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Petra:</b> That explains it. Your account is not blocked — the old '
+  + 'password is simply no longer accepted. A reset link can be sent to '
+  + 'your email now.',
+          say: 'That explains it. Your account is not blocked — the old password is '
+  + 'simply no longer accepted. A reset link can be sent to your email '
+  + 'now.',
+          role: 'petra',
+          who: 'Petra'
+        },
+        {
+          h: '<b>Customer:</b> Please do that.',
+          say: 'Please do that.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',
@@ -114,25 +146,61 @@ BNK.page('u5-s06', {
       id: 'c4',
       ref: '3C',
       bookRef: 'Unit 5 · 3C',
-      type: 'study',
+      type: 'scene',
+      scene: 'u5-dlg-3c',
       title: 'A delayed transfer — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> I sent money to my brother '
-      + 'yesterday and it hasn’t arrived.</p><p><b>Mei:</b> Let me look. The '
-      + 'payment was sent at 18:40.</p><p><b>Customer:</b> So where is '
-      + 'it?</p><p><b>Mei:</b> It was received by his bank this morning, and '
-      + 'it is being checked now. Transfers over a certain amount are always '
-      + 'checked.</p><p><b>Customer:</b> How long does that '
-      + 'take?</p><p><b>Mei:</b> Usually a few hours. You will be notified as '
-      + 'soon as it is released.</p></div>',
-      playable: ['I sent money to my brother yesterday and it hasn’t arrived.',
-      'Let me look. The payment was sent at 18:40.',
-      'So where is it?',
-      'It was received by his bank this morning, and it is being checked '
-        + 'now. Transfers over a certain amount are always checked.',
-      'How long does that take?',
-      'Usually a few hours. You will be notified as soon as it is released.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> I sent money to my brother yesterday and it hasn’t arrived.',
+          say: 'I sent money to my brother yesterday and it hasn’t arrived.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Mei:</b> Let me look. The payment was sent at 18:40.',
+          say: 'Let me look. The payment was sent at 18:40.',
+          role: 'mei',
+          who: 'Mei'
+        },
+        {
+          h: '<b>Customer:</b> So where is it?',
+          say: 'So where is it?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Mei:</b> It was received by his bank this morning, and it is being '
+  + 'checked now. Transfers over a certain amount are always checked.',
+          say: 'It was received by his bank this morning, and it is being checked '
+  + 'now. Transfers over a certain amount are always checked.',
+          role: 'mei',
+          who: 'Mei'
+        },
+        {
+          h: '<b>Customer:</b> How long does that take?',
+          say: 'How long does that take?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Mei:</b> Usually a few hours. You will be notified as soon as it '
+  + 'is released.',
+          say: 'Usually a few hours. You will be notified as soon as it is released.',
+          role: 'mei',
+          who: 'Mei'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c5',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c5',

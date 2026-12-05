@@ -14,32 +14,77 @@ BNK.page('u8-s07', {
       ref: '3D',
       bookRef: 'Unit 8 · 3D',
       visual: { spot: 'kyc-check' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u8-dlg-3d',
       title: 'Escalating something unusual (longer) — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Ana:</b> A customer has deposited nine '
-      + 'thousand in cash on three days this week.</p><p><b>Elif:</b> Each one '
-      + 'below the reporting threshold.</p><p><b>Ana:</b> Exactly. Each on its '
-      + 'own is normal. Together they are not.</p><p><b>Elif:</b> You were '
-      + 'right to bring it to me. We call that structuring — breaking a large '
-      + 'amount into smaller ones so each stays below the line. It must be '
-      + 'escalated either way.</p><p><b>Ana:</b> Do I say anything to '
-      + 'him?</p><p><b>Elif:</b> No. You mustn’t tell a customer that a report '
-      + 'has been made. That is a rule in every country we work '
-      + 'in.</p><p><b>Ana:</b> What happens now?</p><p><b>Elif:</b> I file the '
-      + 'report today. Write down exactly what you saw.</p></div>',
-      playable: ['A customer has deposited nine thousand in cash on three days this week.',
-      'Each one below the reporting threshold.',
-      'Exactly. Each on its own is normal. Together they are not.',
-      'You were right to bring it to me. We call that structuring — breaking '
-        + 'a large amount into smaller ones so each stays below the line. It '
-        + 'must be escalated either way.',
-      'Do I say anything to him?',
-      'No. You mustn’t tell a customer that a report has been made. That is '
-        + 'a rule in every country we work in.',
-      'What happens now?',
-      'I file the report today. Write down exactly what you saw.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Ana:</b> A customer has deposited nine thousand in cash on three '
+  + 'days this week.',
+          say: 'A customer has deposited nine thousand in cash on three days this week.',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Elif:</b> Each one below the reporting threshold.',
+          say: 'Each one below the reporting threshold.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Ana:</b> Exactly. Each on its own is normal. Together they are not.',
+          say: 'Exactly. Each on its own is normal. Together they are not.',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Elif:</b> You were right to bring it to me. We call that '
+  + 'structuring — breaking a large amount into smaller ones so each stays '
+  + 'below the line. It must be escalated either way.',
+          say: 'You were right to bring it to me. We call that structuring — breaking '
+  + 'a large amount into smaller ones so each stays below the line. It '
+  + 'must be escalated either way.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Ana:</b> Do I say anything to him?',
+          say: 'Do I say anything to him?',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Elif:</b> No. You mustn’t tell a customer that a report has been '
+  + 'made. That is a rule in every country we work in.',
+          say: 'No. You mustn’t tell a customer that a report has been made. That is '
+  + 'a rule in every country we work in.',
+          role: 'elif',
+          who: 'Elif'
+        },
+        {
+          h: '<b>Ana:</b> What happens now?',
+          say: 'What happens now?',
+          role: 'ana',
+          who: 'Ana'
+        },
+        {
+          h: '<b>Elif:</b> I file the report today. Write down exactly what you saw.',
+          say: 'I file the report today. Write down exactly what you saw.',
+          role: 'elif',
+          who: 'Elif'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c2',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c2',

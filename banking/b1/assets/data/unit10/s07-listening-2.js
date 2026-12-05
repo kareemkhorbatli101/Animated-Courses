@@ -14,34 +14,75 @@ BNK.page('u10-s07', {
       ref: '3D',
       bookRef: 'Unit 10 · 3D',
       visual: { spot: 'letter-of-credit' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u10-dlg-3d',
       title: 'A business loan inquiry (longer) — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> We have an order from a buyer '
-      + 'abroad, the largest we have ever had.</p><p><b>Priya:</b> When do you '
-      + 'have to pay your supplier?</p><p><b>Customer:</b> That is the '
-      + 'problem. He wants paying before shipping, and the buyer will not pay '
-      + 'until the goods arrive. Eleven weeks in between.</p><p><b>Priya:</b> '
-      + 'Common in trade. One answer is a facility: you borrow for eleven '
-      + 'weeks and repay when the buyer pays. The other is a letter of credit, '
-      + 'where our bank pays the seller against the shipping '
-      + 'documents.</p><p><b>Customer:</b> Which is '
-      + 'better?</p><p><b>Priya:</b> A facility helps your cash flow. A letter '
-      + 'of credit reassures a supplier who does not know '
-      + 'you.</p><p><b>Customer:</b> They have already asked for '
-      + 'one.</p></div>',
-      playable: ['We have an order from a buyer abroad, the largest we have ever had.',
-      'When do you have to pay your supplier?',
-      'That is the problem. He wants paying before shipping, and the buyer '
-        + 'will not pay until the goods arrive. Eleven weeks in between.',
-      'Common in trade. One answer is a facility: you borrow for eleven '
-        + 'weeks and repay when the buyer pays. The other is a letter of credit, '
-        + 'where our bank pays the seller against the shipping documents.',
-      'Which is better?',
-      'A facility helps your cash flow. A letter of credit reassures a '
-        + 'supplier who does not know you.',
-      'They have already asked for one.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> We have an order from a buyer abroad, the largest we '
+  + 'have ever had.',
+          say: 'We have an order from a buyer abroad, the largest we have ever had.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Priya:</b> When do you have to pay your supplier?',
+          say: 'When do you have to pay your supplier?',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Customer:</b> That is the problem. He wants paying before '
+  + 'shipping, and the buyer will not pay until the goods arrive. Eleven '
+  + 'weeks in between.',
+          say: 'That is the problem. He wants paying before shipping, and the buyer '
+  + 'will not pay until the goods arrive. Eleven weeks in between.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Priya:</b> Common in trade. One answer is a facility: you borrow '
+  + 'for eleven weeks and repay when the buyer pays. The other is a letter '
+  + 'of credit, where our bank pays the seller against the shipping '
+  + 'documents.',
+          say: 'Common in trade. One answer is a facility: you borrow for eleven '
+  + 'weeks and repay when the buyer pays. The other is a letter of credit, '
+  + 'where our bank pays the seller against the shipping documents.',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Customer:</b> Which is better?',
+          say: 'Which is better?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Priya:</b> A facility helps your cash flow. A letter of credit '
+  + 'reassures a supplier who does not know you.',
+          say: 'A facility helps your cash flow. A letter of credit reassures a '
+  + 'supplier who does not know you.',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Customer:</b> They have already asked for one.',
+          say: 'They have already asked for one.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c2',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c2',

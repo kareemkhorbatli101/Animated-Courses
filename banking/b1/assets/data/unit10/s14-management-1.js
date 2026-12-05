@@ -43,28 +43,64 @@ BNK.page('u10-s14', {
       id: 'c2',
       ref: '7B',
       bookRef: 'Unit 10 · 7B',
-      type: 'study',
+      type: 'scene',
+      scene: 'u10-dlg-7b',
       title: 'Listening — reporting a client meeting — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Marta:</b> How did it go with Okafor '
-      + 'Coffee?</p><p><b>Priya:</b> She said she needed fifty thousand, and '
-      + 'she told me three invoices were overdue by sixty '
-      + 'days.</p><p><b>Marta:</b> Did she say what had '
-      + 'changed?</p><p><b>Priya:</b> She said her largest buyer had moved to '
-      + 'ninety-day terms without asking her.</p><p><b>Marta:</b> That is the '
-      + 'real story, then. Put that in the note, in her '
-      + 'words.</p><p><b>Priya:</b> I will. She also asked whether we could '
-      + 'decide by Friday, and I said I would put the case but could not '
-      + 'promise it.</p></div>',
-      playable: ['How did it go with Okafor Coffee?',
-      'She said she needed fifty thousand, and she told me three invoices '
-        + 'were overdue by sixty days.',
-      'Did she say what had changed?',
-      'She said her largest buyer had moved to ninety-day terms without asking her.',
-      'That is the real story, then. Put that in the note, in her words.',
-      'I will. She also asked whether we could decide by Friday, and I said '
-        + 'I would put the case but could not promise it.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Marta:</b> How did it go with Okafor Coffee?',
+          say: 'How did it go with Okafor Coffee?',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Priya:</b> She said she needed fifty thousand, and she told me '
+  + 'three invoices were overdue by sixty days.',
+          say: 'She said she needed fifty thousand, and she told me three invoices '
+  + 'were overdue by sixty days.',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Marta:</b> Did she say what had changed?',
+          say: 'Did she say what had changed?',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Priya:</b> She said her largest buyer had moved to ninety-day '
+  + 'terms without asking her.',
+          say: 'She said her largest buyer had moved to ninety-day terms without asking her.',
+          role: 'priya',
+          who: 'Priya'
+        },
+        {
+          h: '<b>Marta:</b> That is the real story, then. Put that in the note, in '
+  + 'her words.',
+          say: 'That is the real story, then. Put that in the note, in her words.',
+          role: 'marta',
+          who: 'Marta'
+        },
+        {
+          h: '<b>Priya:</b> I will. She also asked whether we could decide by '
+  + 'Friday, and I said I would put the case but could not promise it.',
+          say: 'I will. She also asked whether we could decide by Friday, and I said '
+  + 'I would put the case but could not promise it.',
+          role: 'priya',
+          who: 'Priya'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c3',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c3',

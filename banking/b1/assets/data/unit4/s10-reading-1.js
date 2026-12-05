@@ -18,6 +18,39 @@ BNK.page('u4-s10', {
       title: 'Our products, compared',
       instruction: 'Read the product page. Notice the comparatives and '
   + 'superlatives.<br>Answer the questions.',
+      passage: {
+      title: 'Harbour Bank — Savings Products Compared',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'Harbour Bank offers three savings accounts, and the right one depends '
+  + 'on when you need your money. The Everyday Saver is the most flexible '
+  + 'of the three. You can withdraw any day, and there is no fee. However, '
+  + 'it pays the lowest rate. The Step Saver pays more than the Everyday '
+  + 'Saver, but you may make only two withdrawals a year. The Fixed 12 '
+  + 'pays the highest rate we offer. The money is locked for twelve '
+  + 'months, and you cannot take it out early without losing the interest. '
+  + 'It is the best choice for money you are sure you will not need. All '
+  + 'three accounts are available in every country where we operate, and '
+  + 'the rate is set locally. Many customers use more than one account: '
+  + 'some money where they can reach it quickly, and the rest where it '
+  + 'earns more. If you are not sure, start with the Everyday Saver. It is '
+  + 'easier to move money later than to take it out early.',
+          say: 'Harbour Bank offers three savings accounts, and the right one depends '
+  + 'on when you need your money. The Everyday Saver is the most flexible '
+  + 'of the three. You can withdraw any day, and there is no fee. However, '
+  + 'it pays the lowest rate. The Step Saver pays more than the Everyday '
+  + 'Saver, but you may make only two withdrawals a year. The Fixed 12 '
+  + 'pays the highest rate we offer. The money is locked for twelve '
+  + 'months, and you cannot take it out early without losing the interest. '
+  + 'It is the best choice for money you are sure you will not need. All '
+  + 'three accounts are available in every country where we operate, and '
+  + 'the rate is set locally. Many customers use more than one account: '
+  + 'some money where they can reach it quickly, and the rest where it '
+  + 'earns more. If you are not sure, start with the Everyday Saver. It is '
+  + 'easier to move money later than to take it out early.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'Which account is the most flexible, and why does it pay less?',
             minWords: 6,
@@ -94,6 +127,29 @@ BNK.page('u4-s10', {
       type: 'discuss',
       title: 'Meet a customer',
       instruction: 'Read the short customer profile. Which account would you recommend?',
+      passage: {
+      title: 'Meet a Customer — Rafael Lima',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'Rafael Lima runs a small printing shop in São Paulo. He has about '
+  + 'nine thousand saved, and he adds three hundred most months. Next year '
+  + 'he wants to buy a second printer, but he is not sure exactly when. He '
+  + 'also keeps two thousand for emergencies, because a machine can break '
+  + 'at any time. Rafael does not like risk. He says, “I would rather earn '
+  + 'a little less and sleep well.” His bank has suggested one account for '
+  + 'everything, but Rafael thinks that two accounts might suit him '
+  + 'better: one he can reach quickly, and one that pays more.',
+          say: 'Rafael Lima runs a small printing shop in São Paulo. He has about '
+  + 'nine thousand saved, and he adds three hundred most months. Next year '
+  + 'he wants to buy a second printer, but he is not sure exactly when. He '
+  + 'also keeps two thousand for emergencies, because a machine can break '
+  + 'at any time. Rafael does not like risk. He says, “I would rather earn '
+  + 'a little less and sleep well.” His bank has suggested one account for '
+  + 'everything, but Rafael thinks that two accounts might suit him '
+  + 'better: one he can reach quickly, and one that pays more.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What does Rafael do, and where?',
             minWords: 6,

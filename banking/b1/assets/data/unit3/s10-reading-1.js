@@ -18,6 +18,41 @@ BNK.page('u3-s10', {
       title: 'Teller guidelines',
       instruction: 'Read the counter guidelines. Notice the quantifiers (much, many, a '
   + 'few, a little).<br>Answer the questions.',
+      passage: {
+      title: 'Harbour Bank — Guidelines for the Counter',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'These guidelines are the same in every Harbour Bank branch. Before '
+  + 'you pay out cash, always check two things: the customer’s ID and the '
+  + 'balance on the account. If the amount is large, ask a colleague to '
+  + 'check with you. It takes a little time, but it prevents mistakes. '
+  + 'Count notes twice. Count them once in the drawer and once in front of '
+  + 'the customer. Many customers like to see the money counted, and a few '
+  + 'will count it again themselves. That is normal, and you should never '
+  + 'hurry them. Ask how many large notes the customer would like. Some '
+  + 'want large notes because they are easier to carry; others want small '
+  + 'notes. Give a receipt for every transaction, even a small one. '
+  + 'Finally, remember that not much goes wrong at a quiet counter; most '
+  + 'mistakes happen when there is a queue and too little time. If you '
+  + 'feel rushed, slow down and say, “One moment, please.” A short pause '
+  + 'is better than a wrong amount.',
+          say: 'These guidelines are the same in every Harbour Bank branch. Before '
+  + 'you pay out cash, always check two things: the customer’s ID and the '
+  + 'balance on the account. If the amount is large, ask a colleague to '
+  + 'check with you. It takes a little time, but it prevents mistakes. '
+  + 'Count notes twice. Count them once in the drawer and once in front of '
+  + 'the customer. Many customers like to see the money counted, and a few '
+  + 'will count it again themselves. That is normal, and you should never '
+  + 'hurry them. Ask how many large notes the customer would like. Some '
+  + 'want large notes because they are easier to carry; others want small '
+  + 'notes. Give a receipt for every transaction, even a small one. '
+  + 'Finally, remember that not much goes wrong at a quiet counter; most '
+  + 'mistakes happen when there is a queue and too little time. If you '
+  + 'feel rushed, slow down and say, “One moment, please.” A short pause '
+  + 'is better than a wrong amount.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What should you do if the amount is large?',
             minWords: 6,
@@ -98,6 +133,31 @@ BNK.page('u3-s10', {
       type: 'discuss',
       title: 'A customer’s bank statement',
       instruction: 'Read the short statement note. What does each line show?',
+      passage: {
+      title: 'Reading a Statement',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'A statement is a list of everything that has happened on an account. '
+  + 'Each line shows the date, a short description, the amount, and the '
+  + 'balance after the transaction. A customer called the branch last week '
+  + 'because she could not understand one line. It said “DD — CITY POWER — '
+  + '85.00”. DD means direct debit: the customer gave the electricity '
+  + 'company permission to collect the payment every month. Another line '
+  + 'said “ATM — 14 MAR — 200.00”: a cash withdrawal from a machine. When '
+  + 'you explain a statement, start with the date and read across the line '
+  + 'slowly.',
+          say: 'A statement is a list of everything that has happened on an account. '
+  + 'Each line shows the date, a short description, the amount, and the '
+  + 'balance after the transaction. A customer called the branch last week '
+  + 'because she could not understand one line. It said “DD — CITY POWER — '
+  + '85.00”. DD means direct debit: the customer gave the electricity '
+  + 'company permission to collect the payment every month. Another line '
+  + 'said “ATM — 14 MAR — 200.00”: a cash withdrawal from a machine. When '
+  + 'you explain a statement, start with the date and read across the line '
+  + 'slowly.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What four things does each line of a statement show?',
             minWords: 6,

@@ -14,31 +14,72 @@ BNK.page('u3-s07', {
       ref: '3D',
       bookRef: 'Unit 3 · 3D',
       visual: { spot: 'bank-counter' },
-      type: 'study',
+      type: 'scene',
+      scene: 'u3-dlg-3d',
       title: 'A customer with several transactions (longer) — the script',
-      instruction: 'Listen to each line, or read the script. Every word is the book\'s own.',
-      html: '<div class="script"><p><b>Customer:</b> Good afternoon. I have a few '
-      + 'things to do today, I’m afraid.</p><p><b>Grace:</b> That’s no '
-      + 'problem. Let’s take them one at a time.</p><p><b>Customer:</b> First, '
-      + 'I’d like to withdraw two hundred. Then I want to pay my electricity '
-      + 'bill. And I need a statement for the last three months, because my '
-      + 'landlord has asked for one.</p><p><b>Grace:</b> Certainly. How much '
-      + 'is the bill?</p><p><b>Customer:</b> Eighty-five. I have the paper '
-      + 'here.</p><p><b>Grace:</b> Thank you. I’ll do the withdrawal first, '
-      + 'then the bill, and I’ll print the statement last. It takes a little '
-      + 'time, but not much.</p><p><b>Customer:</b> That’s fine. I’m not in a '
-      + 'hurry today.</p></div>',
-      playable: ['Good afternoon. I have a few things to do today, I’m afraid.',
-      'That’s no problem. Let’s take them one at a time.',
-      'First, I’d like to withdraw two hundred. Then I want to pay my '
-        + 'electricity bill. And I need a statement for the last three months, '
-        + 'because my landlord has asked for one.',
-      'Certainly. How much is the bill?',
-      'Eighty-five. I have the paper here.',
-      'Thank you. I’ll do the withdrawal first, then the bill, and I’ll '
-        + 'print the statement last. It takes a little time, but not much.',
-      'That’s fine. I’m not in a hurry today.'],
-      doneLabel: 'I have listened'
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'The recording',
+      listenLabel: 'Play the whole recording',
+      paras: [{
+          h: '<b>Customer:</b> Good afternoon. I have a few things to do today, I’m '
+  + 'afraid.',
+          say: 'Good afternoon. I have a few things to do today, I’m afraid.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Grace:</b> That’s no problem. Let’s take them one at a time.',
+          say: 'That’s no problem. Let’s take them one at a time.',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Customer:</b> First, I’d like to withdraw two hundred. Then I want '
+  + 'to pay my electricity bill. And I need a statement for the last three '
+  + 'months, because my landlord has asked for one.',
+          say: 'First, I’d like to withdraw two hundred. Then I want to pay my '
+  + 'electricity bill. And I need a statement for the last three months, '
+  + 'because my landlord has asked for one.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Grace:</b> Certainly. How much is the bill?',
+          say: 'Certainly. How much is the bill?',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Customer:</b> Eighty-five. I have the paper here.',
+          say: 'Eighty-five. I have the paper here.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Grace:</b> Thank you. I’ll do the withdrawal first, then the bill, '
+  + 'and I’ll print the statement last. It takes a little time, but not '
+  + 'much.',
+          say: 'Thank you. I’ll do the withdrawal first, then the bill, and I’ll '
+  + 'print the statement last. It takes a little time, but not much.',
+          role: 'grace',
+          who: 'Grace'
+        },
+        {
+          h: '<b>Customer:</b> That’s fine. I’m not in a hurry today.',
+          say: 'That’s fine. I’m not in a hurry today.',
+          role: 'customer',
+          who: 'Customer'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c2',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
     },
     {
       id: 'c2',

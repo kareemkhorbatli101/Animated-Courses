@@ -18,6 +18,41 @@ BNK.page('u9-s10', {
       title: 'Simple ways to save',
       instruction: 'Read the customer leaflet. Notice the present perfect and the past '
   + 'simple.<br>Answer the questions.',
+      passage: {
+      title: 'Harbour Bank — Five Habits That Build Savings',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'Most people who have built real savings did not earn more than their '
+  + 'neighbours. First, they paid themselves first. They set up a transfer '
+  + 'on payday, so the money left the current account before it could be '
+  + 'spent. Second, they started small. A customer who began with twenty a '
+  + 'month five years ago has saved far more than one who waited for the '
+  + 'perfect moment and never started. Third, they kept an emergency fund. '
+  + 'A saver without a buffer has to take money from the goal, and often '
+  + 'gives up. Fourth, they gave the goal a name and a date. “Six thousand '
+  + 'by December” works; “some savings one day” does not. Fifth, they '
+  + 'reviewed it twice a year, and they were honest when it was not '
+  + 'working. One of our customers has saved for three goals since 2021 '
+  + 'and has missed her target twice. She moved the date and carried on, '
+  + 'and she has now reached the third. That is the real habit: not '
+  + 'perfect saving, but saving that survives a bad month.',
+          say: 'Most people who have built real savings did not earn more than their '
+  + 'neighbours. First, they paid themselves first. They set up a transfer '
+  + 'on payday, so the money left the current account before it could be '
+  + 'spent. Second, they started small. A customer who began with twenty a '
+  + 'month five years ago has saved far more than one who waited for the '
+  + 'perfect moment and never started. Third, they kept an emergency fund. '
+  + 'A saver without a buffer has to take money from the goal, and often '
+  + 'gives up. Fourth, they gave the goal a name and a date. “Six thousand '
+  + 'by December” works; “some savings one day” does not. Fifth, they '
+  + 'reviewed it twice a year, and they were honest when it was not '
+  + 'working. One of our customers has saved for three goals since 2021 '
+  + 'and has missed her target twice. She moved the date and carried on, '
+  + 'and she has now reached the third. That is the real habit: not '
+  + 'perfect saving, but saving that survives a bad month.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What does “paying yourself first” mean in practice?',
             minWords: 6,
@@ -88,6 +123,33 @@ BNK.page('u9-s10', {
       type: 'discuss',
       title: 'Saving and investing — the simple idea',
       instruction: 'Read the short note. What is the one question that decides?',
+      passage: {
+      title: 'One Question Decides',
+      listenLabel: 'Hear the whole text',
+      paras: [{
+          h: 'Customers often ask whether they should save or invest, and they '
+  + 'expect a complicated answer. It is simpler than they think. Saving '
+  + 'means the amount does not go down, and it grows slowly. Investing '
+  + 'means the amount can go up or down, and over many years it has '
+  + 'usually grown more. The one question that decides is: when will you '
+  + 'need this money? If the answer is within about three years, save it, '
+  + 'because a fall in value just before you need it cannot be waited out. '
+  + 'If the answer is ten years or more, investing deserves a '
+  + 'conversation. And if a customer cannot sleep at night, the answer is '
+  + 'saving, whatever the arithmetic says.',
+          say: 'Customers often ask whether they should save or invest, and they '
+  + 'expect a complicated answer. It is simpler than they think. Saving '
+  + 'means the amount does not go down, and it grows slowly. Investing '
+  + 'means the amount can go up or down, and over many years it has '
+  + 'usually grown more. The one question that decides is: when will you '
+  + 'need this money? If the answer is within about three years, save it, '
+  + 'because a fall in value just before you need it cannot be waited out. '
+  + 'If the answer is ten years or more, investing deserves a '
+  + 'conversation. And if a customer cannot sleep at night, the answer is '
+  + 'saving, whatever the arithmetic says.',
+          role: 'course'
+        }]
+    },
       questions: [{
             q: 'What is the difference between saving and investing, in one line each?',
             minWords: 6,
