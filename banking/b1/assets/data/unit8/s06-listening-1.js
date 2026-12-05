@@ -209,11 +209,6 @@ BNK.page('u8-s06', {
             t: 'False',
             ok: false,
             why: ''
-          },
-            {
-            t: 'Not Given',
-            ok: false,
-            why: ''
           }]
         },
       {
@@ -225,11 +220,6 @@ BNK.page('u8-s06', {
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
-          },
-            {
-            t: 'Not Given',
             ok: false,
             why: ''
           }]
@@ -245,11 +235,6 @@ BNK.page('u8-s06', {
             t: 'False',
             ok: false,
             why: ''
-          },
-            {
-            t: 'Not Given',
-            ok: false,
-            why: ''
           }]
         },
       {
@@ -261,11 +246,6 @@ BNK.page('u8-s06', {
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
-          },
-            {
-            t: 'Not Given',
             ok: false,
             why: ''
           }]

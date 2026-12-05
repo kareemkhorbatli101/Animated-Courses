@@ -10,7 +10,7 @@
    Before these existed, every line of all forty-six dialogues
    was read by ONE default voice: the role was hardcoded to
    'course' and the course shipped no voice table at all.
-   4 scene(s). */
+   8 scene(s). */
 BNK.scene("u2-dlg-2a", {
  "set": "counter",
  "cast": {
@@ -63,6 +63,186 @@ BNK.scene("u2-dlg-2a", {
    "who": "customer",
    "en": "Here you are.",
    "ar": "تفضّل."
+  }
+ ]
+});
+BNK.scene("u2-dlg-3b-1", {
+ "set": "counter",
+ "cast": {
+  "customer": {
+   "rig": "m-50s-a",
+   "name": "Customer",
+   "at": [
+    0.3,
+    0.52
+   ],
+   "scale": 1.0,
+   "voice": "m",
+   "rate": 0.93,
+   "pitch": 0.88
+  },
+  "banker": {
+   "rig": "m-30s-a",
+   "name": "Banker",
+   "at": [
+    0.7,
+    0.52
+   ],
+   "scale": 1.0,
+   "voice": "m",
+   "rate": 0.98,
+   "pitch": 0.96
+  }
+ },
+ "lines": [
+  {
+   "who": "customer",
+   "en": "Hi. I think I lost my debit card. I’m worried someone might use it.",
+   "ar": "مرحباً. أظنّ أنني فقدت بطاقة الخصم الخاصة بي. أنا قلق من أن يستخدمها أحدهم.",
+   "face": "warm",
+   "cam": {
+    "shot": "mid"
+   }
+  },
+  {
+   "who": "banker",
+   "en": "I’m sorry to hear that. I can freeze the card right now. May I have your account number?",
+   "ar": "آسف لسماع ذلك. يمكنني تجميد البطاقة فوراً. هل لي أن آخذ رقم حسابك؟"
+  }
+ ]
+});
+BNK.scene("u2-dlg-3b-2", {
+ "set": "desk",
+ "cast": {
+  "customer": {
+   "rig": "f-30s-h",
+   "name": "Customer",
+   "at": [
+    0.3,
+    0.52
+   ],
+   "scale": 1.0,
+   "voice": "f",
+   "rate": 1.0,
+   "pitch": 1.04
+  },
+  "banker": {
+   "rig": "m-30s-a",
+   "name": "Banker",
+   "at": [
+    0.7,
+    0.52
+   ],
+   "scale": 1.0,
+   "voice": "m",
+   "rate": 0.98,
+   "pitch": 0.96
+  }
+ },
+ "lines": [
+  {
+   "who": "customer",
+   "en": "Good morning. I’d like to open a savings account.",
+   "ar": "صباح الخير. أودّ فتح حساب توفير.",
+   "face": "warm",
+   "cam": {
+    "shot": "mid"
+   }
+  },
+  {
+   "who": "banker",
+   "en": "Certainly. I can help you with that. Could I see your ID and proof of address, please?",
+   "ar": "بالتأكيد. يمكنني مساعدتكِ في ذلك. هل لي أن أرى هويتكِ وإثبات عنوانكِ، من فضلكِ؟"
+  }
+ ]
+});
+BNK.scene("u2-dlg-3c-1", {
+ "set": "counter",
+ "cast": {
+  "customer": {
+   "rig": "m-20s-a",
+   "name": "Customer",
+   "at": [
+    0.3,
+    0.52
+   ],
+   "scale": 1.0,
+   "voice": "m",
+   "rate": 1.03,
+   "pitch": 1.06
+  },
+  "banker": {
+   "rig": "m-30s-a",
+   "name": "Banker",
+   "at": [
+    0.7,
+    0.52
+   ],
+   "scale": 1.0,
+   "voice": "m",
+   "rate": 0.98,
+   "pitch": 0.96
+  }
+ },
+ "lines": [
+  {
+   "who": "customer",
+   "en": "Hello, I need to apply for a small personal loan.",
+   "ar": "مرحباً، أحتاج إلى تقديم طلب للحصول على قرض شخصي صغير.",
+   "face": "warm",
+   "cam": {
+    "shot": "mid"
+   }
+  },
+  {
+   "who": "banker",
+   "en": "No problem. You’ll need to speak with a loan officer. Could you take a seat? Someone will be with you shortly.",
+   "ar": "لا مشكلة. ستحتاج إلى التحدّث مع موظّف القروض. هل يمكنك أن تتفضّل بالجلوس؟ سيكون أحدهم معك قريباً."
+  }
+ ]
+});
+BNK.scene("u2-dlg-3c-2", {
+ "set": "counter",
+ "cast": {
+  "customer": {
+   "rig": "f-50s-a",
+   "name": "Customer",
+   "at": [
+    0.3,
+    0.52
+   ],
+   "scale": 1.0,
+   "voice": "f",
+   "rate": 0.94,
+   "pitch": 0.9
+  },
+  "banker": {
+   "rig": "m-30s-a",
+   "name": "Banker",
+   "at": [
+    0.7,
+    0.52
+   ],
+   "scale": 1.0,
+   "voice": "m",
+   "rate": 0.98,
+   "pitch": 0.96
+  }
+ },
+ "lines": [
+  {
+   "who": "customer",
+   "en": "Excuse me, I can’t remember the PIN for my card. Can you reset it?",
+   "ar": "عفواً، لا أتذكّر الرقم السرّي لبطاقتي. هل يمكنك إعادة تعيينه؟",
+   "face": "warm",
+   "cam": {
+    "shot": "mid"
+   }
+  },
+  {
+   "who": "banker",
+   "en": "For security, you’ll need to show your ID. Then we can issue a new PIN. Could you go to window 3, please?",
+   "ar": "لأسباب أمنية، ستحتاجين إلى إظهار هويتكِ. ثم نستطيع إصدار رقم سرّي جديد. هل يمكنكِ التوجّه إلى الشبّاك رقم ٣، من فضلكِ؟"
   }
  ]
 });

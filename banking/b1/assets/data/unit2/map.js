@@ -52,7 +52,7 @@ BNK.unitMap('unit2', [{
       lesson: 'Listening',
       label: '§6 Listening',
       track: 'operator',
-      n: 3
+      n: 7
     },
     {
       id: 'u2-s07',

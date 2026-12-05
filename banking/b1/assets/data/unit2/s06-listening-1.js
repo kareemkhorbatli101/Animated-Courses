@@ -26,37 +26,168 @@ BNK.page('u2-s06', {
       id: 'c2',
       ref: '3B',
       bookRef: 'Unit 2 · 3B',
-      type: 'cloze',
+      type: 'scene',
+      scene: 'u2-dlg-3b-1',
+      title: 'Conversation 1 — the script',
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'Conversation 1',
+      listenLabel: 'Play conversation 1',
+      paras: [{
+          h: '<b>Customer:</b> Hi. I think I lost my debit card. I’m worried '
+  + 'someone might use it.',
+          say: 'Hi. I think I lost my debit card. I’m worried someone might use it.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Banker:</b> I’m sorry to hear that. I can freeze the card right '
+  + 'now. May I have your account number?',
+          say: 'I’m sorry to hear that. I can freeze the card right now. May I have '
+  + 'your account number?',
+          role: 'banker',
+          who: 'Banker'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c4',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
+    },
+    {
+      id: 'c3',
+      ref: '3B',
+      bookRef: 'Unit 2 · 3B',
+      type: 'scene',
+      scene: 'u2-dlg-3b-2',
+      title: 'Conversation 2 — the script',
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'Conversation 2',
+      listenLabel: 'Play conversation 2',
+      paras: [{
+          h: '<b>Customer:</b> Good morning. I’d like to open a savings account.',
+          say: 'Good morning. I’d like to open a savings account.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Banker:</b> Certainly. I can help you with that. Could I see your '
+  + 'ID and proof of address, please?',
+          say: 'Certainly. I can help you with that. Could I see your ID and proof of '
+  + 'address, please?',
+          role: 'banker',
+          who: 'Banker'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c4',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
+    },
+    {
+      id: 'c4',
+      ref: '3B',
+      bookRef: 'Unit 2 · 3B',
+      type: 'dragmatch',
       title: 'Two short conversations — match the purpose',
       instruction: 'Match each conversation to its purpose (one is extra).<br>a) opening '
   + 'an account b) reporting a lost card c) resetting a PIN '
   + '(extra)<br>Useful language: I’m sorry to hear that. · I can… right '
   + 'now. · Could I see…?',
-      text: '<div style="font-size:16px;line-height:2.4">'
-        + '1. Conversation 1: [[1]]'
-        + '<br>'
-        + '2. Conversation 2: [[2]]'
-        + '</div>',
-      answers: {
-        '1': [],
-        '2': []
-      },
-      bank: ['Conversation 1 Customer: Hi. I think I lost my debit card. I’m '
-        + 'worried someone might use it. Banker: I’m sorry to hear that. I can '
-        + 'freeze the card right now. May I have your account number?',
-      'Conversation 2 Customer: Good morning. I’d like to open a savings '
-        + 'account. Banker: Certainly. I can help you with that. Could I see '
-        + 'your ID and proof of address, please?'],
-      whyTitle: 'How each gap is decided',
-      why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
-      }
+      poolLabel: 'Click a meaning, then click the item it belongs to.',
+      cols: 3,
+      say: true,
+      chips: [{ id: 'm-a', label: 'a) opening an account' },
+      { id: 'm-b', label: 'b) reporting a lost card' },
+      { id: 'm-c', label: 'c) resetting a PIN' }],
+      whyTitle: 'What each one means',
+      targets: [{ id: 't1', num: 1, label: 'Conversation 1', accept: 'm-b',
+          why: '<b>Conversation 1</b> &mdash; reporting a lost card' },
+      { id: 't2', num: 2, label: 'Conversation 2', accept: 'm-a',
+          why: '<b>Conversation 2</b> &mdash; opening an account' }]
     },
     {
-      id: 'c3',
+      id: 'c5',
+      ref: '3C',
+      bookRef: 'Unit 2 · 3C',
+      type: 'scene',
+      scene: 'u2-dlg-3c-1',
+      title: 'Conversation 3 — the script',
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'Conversation 3',
+      listenLabel: 'Play conversation 3',
+      paras: [{
+          h: '<b>Customer:</b> Hello, I need to apply for a small personal loan.',
+          say: 'Hello, I need to apply for a small personal loan.',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Banker:</b> No problem. You’ll need to speak with a loan officer. '
+  + 'Could you take a seat? Someone will be with you shortly.',
+          say: 'No problem. You’ll need to speak with a loan officer. Could you take '
+  + 'a seat? Someone will be with you shortly.',
+          role: 'banker',
+          who: 'Banker'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c7',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
+    },
+    {
+      id: 'c6',
+      ref: '3C',
+      bookRef: 'Unit 2 · 3C',
+      type: 'scene',
+      scene: 'u2-dlg-3c-2',
+      title: 'Conversation 4 — the script',
+      instruction: 'Press play and watch the conversation. Each person speaks in their '
+  + 'own voice; use العربية for the Arabic. Every word is the book\'s own.',
+      passage: {
+      title: 'Conversation 4',
+      listenLabel: 'Play conversation 4',
+      paras: [{
+          h: '<b>Customer:</b> Excuse me, I can’t remember the PIN for my card. Can '
+  + 'you reset it?',
+          say: 'Excuse me, I can’t remember the PIN for my card. Can you reset it?',
+          role: 'customer',
+          who: 'Customer'
+        },
+        {
+          h: '<b>Banker:</b> For security, you’ll need to show your ID. Then we can '
+  + 'issue a new PIN. Could you go to window 3, please?',
+          say: 'For security, you’ll need to show your ID. Then we can issue a new '
+  + 'PIN. Could you go to window 3, please?',
+          role: 'banker',
+          who: 'Banker'
+        }]
+    },
+      doneLabel: 'I have listened',
+      lockScript: {
+      untilCard: 'c7',
+      why: 'What you need is in the recording. Play it as many times as you like '
+  + '— the script opens as soon as you have tried the task below, which is '
+  + 'the order the book asks for.'
+    }
+    },
+    {
+      id: 'c7',
       ref: '3C',
       bookRef: 'Unit 2 · 3C',
       type: 'quizset',
@@ -68,53 +199,42 @@ BNK.page('u2-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'The banker does not help with the loan: “You’ll need to speak with a '
+            + 'loan officer.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
-          },
-            {
-            t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'The banker does not help with the loan: “You’ll need to speak with a '
+            + 'loan officer.”'
           }]
         },
       {
           q: 'In Conversation 3, the customer must wait for a loan officer.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Could you take a seat? Someone will be with you shortly” — he waits '
+            + 'for the loan officer.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
-          },
-            {
-            t: 'Not Given',
-            ok: false,
-            why: ''
+            why: '“Could you take a seat? Someone will be with you shortly” — he waits '
+            + 'for the loan officer.'
           }]
         },
       {
           q: 'In Conversation 4, the customer needs to show ID.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“For security, you’ll need to show your ID.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
-          },
-            {
-            t: 'Not Given',
-            ok: false,
-            why: ''
+            why: '“For security, you’ll need to show your ID.”'
           }]
         },
       {
@@ -122,17 +242,12 @@ BNK.page('u2-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'She is sent somewhere else: “Could you go to window 3, please?”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
-          },
-            {
-            t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'She is sent somewhere else: “Could you go to window 3, please?”'
           }]
         }]
     }

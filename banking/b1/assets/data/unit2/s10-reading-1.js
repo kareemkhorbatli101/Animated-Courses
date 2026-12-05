@@ -30,11 +30,6 @@ BNK.page('u2-s10', {
             t: 'False',
             ok: false,
             why: ''
-          },
-            {
-            t: 'Not Given',
-            ok: false,
-            why: ''
           }]
         },
       {
@@ -46,11 +41,6 @@ BNK.page('u2-s10', {
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
-          },
-            {
-            t: 'Not Given',
             ok: false,
             why: ''
           }]
@@ -66,11 +56,6 @@ BNK.page('u2-s10', {
             t: 'False',
             ok: false,
             why: ''
-          },
-            {
-            t: 'Not Given',
-            ok: false,
-            why: ''
           }]
         },
       {
@@ -82,11 +67,6 @@ BNK.page('u2-s10', {
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
-          },
-            {
-            t: 'Not Given',
             ok: false,
             why: ''
           }]
@@ -102,11 +82,6 @@ BNK.page('u2-s10', {
             t: 'False',
             ok: false,
             why: ''
-          },
-            {
-            t: 'Not Given',
-            ok: false,
-            why: ''
           }]
         },
       {
@@ -118,11 +93,6 @@ BNK.page('u2-s10', {
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
-          },
-            {
-            t: 'Not Given',
             ok: false,
             why: ''
           }]
