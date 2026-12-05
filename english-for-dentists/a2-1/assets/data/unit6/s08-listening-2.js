@@ -21,7 +21,7 @@ DENT.page("u6-s08", {
    },
    {
     "ref": "5.2",
-    "what": "The nurse sees the patient’s face change: read it, and press a speaker to hear any line — the script opens once you have tried the task below it"
+    "what": "The nurse sees the patient’s face change: work through it — the script opens once you have tried the task below it"
    },
    {
     "ref": "5.2b",
@@ -127,7 +127,7 @@ DENT.page("u6-s08", {
    "id": "c2",
    "ref": "5.2",
    "bookRef": "Unit 6 · 5.2 · script",
-   "type": "study",
+   "type": "scene",
    "title": "The nurse sees the patient’s face change",
    "instruction": "You will hear: Mei-Ling reports what she saw, and Nadia asks the question that settles it. Press play and listen. Each person speaks in their own voice. The script stays shut until you have tried the task below — that is the book's own rule.",
    "passage": {
@@ -314,7 +314,8 @@ DENT.page("u6-s08", {
     "untilCard": "c3",
     "why": "What you need is in the recording. Play it as many times as you like — the script opens as soon as you have tried the task below, which is the order the book asks for."
    },
-   "doneLabel": "I listened to the whole recording"
+   "doneLabel": "I listened to the whole recording",
+   "scene": "u6-conv-5-2"
   },
   {
    "id": "c3",

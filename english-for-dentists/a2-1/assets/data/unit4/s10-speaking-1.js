@@ -25,7 +25,7 @@ DENT.page("u4-s10", {
    },
    {
     "ref": "6.2",
-    "what": "A patient who asks how long, and how much: read it, and press a speaker to hear any line"
+    "what": "A patient who asks how long, and how much: work through it"
    },
    {
     "ref": "6.2 check",
@@ -137,7 +137,7 @@ DENT.page("u4-s10", {
    "id": "c3",
    "ref": "6.2",
    "bookRef": "Unit 4 · 6.2 · model",
-   "type": "study",
+   "type": "scene",
    "title": "A patient who asks how long, and how much",
    "instruction": "Answer the two questions every patient asks.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner sitting in the chair; you have the patient’s own lines here, in the patient’s voice.",
@@ -189,7 +189,8 @@ DENT.page("u4-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u4-conv-6-2"
   },
   {
    "id": "c4",

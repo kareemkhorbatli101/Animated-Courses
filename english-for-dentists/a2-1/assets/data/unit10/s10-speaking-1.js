@@ -25,7 +25,7 @@ DENT.page("u10-s10", {
    },
    {
     "ref": "6.2",
-    "what": "A patient who will not accept it: read it, and press a speaker to hear any line"
+    "what": "A patient who will not accept it: work through it"
    },
    {
     "ref": "6.2 check",
@@ -137,7 +137,7 @@ DENT.page("u10-s10", {
    "id": "c3",
    "ref": "6.2",
    "bookRef": "Unit 10 · 6.2 · model",
-   "type": "study",
+   "type": "scene",
    "title": "A patient who will not accept it",
    "instruction": "Hold the no with somebody who pushes three times.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner sitting in the chair; you have the patient’s own lines here, in the patient’s voice.",
@@ -187,7 +187,8 @@ DENT.page("u10-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u10-conv-6-2"
   },
   {
    "id": "c4",

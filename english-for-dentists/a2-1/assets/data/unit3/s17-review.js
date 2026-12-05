@@ -25,7 +25,7 @@ DENT.page("u3-s17", {
    },
    {
     "ref": "10.3",
-    "what": "SPEAKING  ·  A patient who answers everything with “a bit”: read it, and press a speaker to hear any line"
+    "what": "SPEAKING  ·  A patient who answers everything with “a bit”: work through it"
    },
    {
     "ref": "10.4",
@@ -193,7 +193,7 @@ DENT.page("u3-s17", {
    "id": "c3",
    "ref": "10.3",
    "bookRef": "Unit 3 · 10.3",
-   "type": "study",
+   "type": "scene",
    "title": "SPEAKING  ·  A patient who answers everything with “a bit”",
    "instruction": "Take a history from a patient who will not give you a number or a day. Student B answers every question with “a bit”, “a while”, or “sometimes”. Student A has to get one day, one length of time and one number out of them. Four minutes, then swap. Use your own practice for the last turn.",
    "solo": "Student B is the patient, and here the patient already has a voice: press the speaker on each of the patient’s lines in the model and answer it out loud before you press the next one. Say the whole thing, not just the hard line.",
@@ -245,7 +245,8 @@ DENT.page("u3-s17", {
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through, out loud"
+   "doneLabel": "I ran it the whole way through, out loud",
+   "scene": "u3-conv-10-3"
   },
   {
    "id": "c4",

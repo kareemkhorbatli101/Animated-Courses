@@ -21,7 +21,7 @@ DENT.page("u4-s09", {
    },
    {
     "ref": "5.3",
-    "what": "Reception asks what to book next time: read it, and press a speaker to hear any line — the script opens once you have tried the task below it"
+    "what": "Reception asks what to book next time: work through it — the script opens once you have tried the task below it"
    },
    {
     "ref": "5.3b",
@@ -127,7 +127,7 @@ DENT.page("u4-s09", {
    "id": "c2",
    "ref": "5.3",
    "bookRef": "Unit 4 · 5.3 · script",
-   "type": "study",
+   "type": "scene",
    "title": "Reception asks what to book next time",
    "instruction": "You will hear: Amara telephones to ask what to put in the book for the next visit. Press play and listen. Each person speaks in their own voice. The script stays shut until you have tried the task below — that is the book's own rule.",
    "passage": {
@@ -356,7 +356,8 @@ DENT.page("u4-s09", {
     "untilCard": "c3",
     "why": "What you need is in the recording. Play it as many times as you like — the script opens as soon as you have tried the task below, which is the order the book asks for."
    },
-   "doneLabel": "I listened to the whole recording"
+   "doneLabel": "I listened to the whole recording",
+   "scene": "u4-conv-5-3"
   },
   {
    "id": "c3",

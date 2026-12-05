@@ -57,6 +57,42 @@ button.para-say, button.chip-say, button.ord-say,
   align-items: center;
   gap: 10px;
 }
+/* THE COURSE NAME IN THE TOP BAR IS A LINK HOME, and it stood 191x30 on a
+   phone on every one of the 181 pages. It had never been measured because
+   this gate had no tap-target rule at all until the scenes went in - the
+   rule was missing, not the fix. */
+.topbar .brand {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+/* and the back link on the eleven hub pages - "← The course" at 85x19, the
+   only way off a unit index on a phone */
+.hub-back {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* THE CINESCENE TRANSPORT. app.css ships `.tp-btn` at 34x34 and the speed
+   segment about 31px tall, and this course never mounted a scene until the
+   fifty conversations were staged - so the densest row of controls in the
+   whole course arrived under the floor on thirty screens at once, and
+   nothing in the course changed to say so. A fixed size for the icon
+   buttons; a MINIMUM for the segment, so the wider labels ("0.75x") keep
+   their own width. See [[pharm-44px-transport]]. */
+.tp-btn { width: 44px; height: 44px; }
+.tp-seg button { min-width: 44px; min-height: 44px; }
+/* the transcript rows are buttons too - one per line, thirty-five of them
+   on the longest scene */
+.lines-list button { min-height: 44px; }
+
+/* A CONTROL IS WHAT THE PAGE MAKES CLICKABLE, NOT WHAT IT NAMES `btn`.
+   `.stem` is a <button> in a `.stems` column carrying no btn class, and a
+   selector list built from button class names walked straight past it in
+   the hospitality course and left a 211x29 control. */
+.stem, .stems button { min-height: 44px; }
+
 /* a chip is a word, not a button-shaped word: padding, not a tall box */
 .chip { display: inline-flex; align-items: center; }
 
@@ -193,6 +229,21 @@ button.para-say, button.chip-say, button.ord-say,
   font-size: 15px; line-height: 1.5;
 }
 .dent-solo b { color: var(--accent, #0e5a63); }
+
+/* ------------------------------------------------------------------
+   6b. A LISTENING WITH ITS WORDS SHUT
+
+   The thirty listening cards mount a CineScene above their own locked
+   script. The scene plays - that is the listening - but while the card
+   is shut its words wait with the paragraphs: dent-ext.js detaches the
+   transcript list and puts the player's own `hide-en` / `hide-ar` on
+   `.subs`. These two rules only hide the BUTTON that would toggle a
+   list which is not there, so pressing it cannot look broken.
+   ------------------------------------------------------------------ */
+.dent-words-shut .transport .tp-btn[title*="transcript"] {
+  opacity: .35;
+  pointer-events: none;
+}
 
 /* ------------------------------------------------------------------
    7. ARABIC

@@ -17,7 +17,7 @@ DENT.page("u3-s10", {
   "steps": [
    {
     "ref": "6.1",
-    "what": "The four questions, one after another: read it, and press a speaker to hear any line"
+    "what": "The four questions, one after another: work through it"
    },
    {
     "ref": "6.1 check",
@@ -25,7 +25,7 @@ DENT.page("u3-s10", {
    },
    {
     "ref": "6.2",
-    "what": "When the patient cannot name the medicine: read it, and press a speaker to hear any line"
+    "what": "When the patient cannot name the medicine: work through it"
    },
    {
     "ref": "6.2 check",
@@ -47,7 +47,7 @@ DENT.page("u3-s10", {
    "id": "c1",
    "ref": "6.1",
    "bookRef": "Unit 3 · 6.1 · model",
-   "type": "study",
+   "type": "scene",
    "title": "The four questions, one after another",
    "instruction": "Ask a partner the four history questions, in order, without looking.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner sitting in the chair; you have the patient’s own lines here, in the patient’s voice.",
@@ -110,7 +110,8 @@ DENT.page("u3-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u3-conv-6-1"
   },
   {
    "id": "c2",
@@ -153,7 +154,7 @@ DENT.page("u3-s10", {
    "id": "c3",
    "ref": "6.2",
    "bookRef": "Unit 3 · 6.2 · model",
-   "type": "study",
+   "type": "scene",
    "title": "When the patient cannot name the medicine",
    "instruction": "Ask about a medicine the patient cannot name.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner sitting in the chair; you have the patient’s own lines here, in the patient’s voice.",
@@ -217,7 +218,8 @@ DENT.page("u3-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u3-conv-6-2"
   },
   {
    "id": "c4",

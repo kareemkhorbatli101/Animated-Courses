@@ -105,7 +105,7 @@ NGOC.scene("u1-p3-21", {
    "scale": 1.0
   },
   "all leaders": {
-   "rig": "f-50s-a",
+   "rig": "f-30s-a",
    "name": "All Leaders",
    "at": [
     0.85,

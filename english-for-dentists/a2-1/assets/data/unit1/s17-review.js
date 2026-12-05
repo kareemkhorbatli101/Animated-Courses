@@ -25,7 +25,7 @@ DENT.page("u1-s17", {
    },
    {
     "ref": "10.3",
-    "what": "SPEAKING  ·  A patient who answers before you ask: read it, and press a speaker to hear any line"
+    "what": "SPEAKING  ·  A patient who answers before you ask: work through it"
    },
    {
     "ref": "10.4",
@@ -193,7 +193,7 @@ DENT.page("u1-s17", {
    "id": "c3",
    "ref": "10.3",
    "bookRef": "Unit 1 · 10.3",
-   "type": "study",
+   "type": "scene",
    "title": "SPEAKING  ·  A patient who answers before you ask",
    "instruction": "Run an opening in which the patient gives the name before you ask for it. Student B walks in and says “Thandiwe Mabaso, nine o’clock.” Student A still has to get both identifiers and still has to say every move first. Three minutes, then swap. Use your own practice and your own nurse’s name.",
    "solo": "Student B is the patient, and here the patient already has a voice: press the speaker on each of the patient’s lines in the model and answer it out loud before you press the next one. Say the whole thing, not just the hard line.",
@@ -244,7 +244,8 @@ DENT.page("u1-s17", {
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through, out loud"
+   "doneLabel": "I ran it the whole way through, out loud",
+   "scene": "u1-conv-10-3"
   },
   {
    "id": "c4",

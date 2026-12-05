@@ -174,12 +174,60 @@
       if (target) target.addEventListener('csb1:attempt', unlock);
       else unlock();
 
+      /* A SUBTITLE IS THE SCRIPT.
+         The thirty listening cards now MOUNT A CINESCENE above their own
+         locked paragraphs, and the scene paints every line in English and in
+         Arabic as it is spoken, with a transcript button that lists all
+         thirty-five of them at once. Detaching the paragraphs and leaving
+         that running would have put the whole script back on the screen a
+         few centimetres higher, in two languages, and the gap-fill below it
+         would have been unfailable again - the exact defect the lock was
+         written to close.
+         So the lock covers the scene's words too, through the SAME DOOR: a
+         class on the card while it is shut, removed when "Show the script"
+         is pressed. The scene still PLAYS - that is the listening - and the
+         speakers still move; only the words wait. */
+      card.classList.add('dent-words-shut');
+
+      /* The TRANSCRIPT is a list of every line, built in full at mount. It
+         is DETACHED, like the paragraphs and for the same reason: a learner
+         can read a hidden element with two taps of the browser's own tools,
+         and a gate cannot tell "collapsed" from "absent".
+         The per-line SUBTITLES are different - one line exists at a time and
+         the player rewrites it as it speaks - so those use the engine's own
+         switch, the `hide-en` / `hide-ar` classes scene.js puts on `.subs`
+         for the learner's subtitle preferences. Using the player's own door
+         means nothing here has to fight it. */
+      var cine = { list: null, at: null, subs: null };
+      function shutWords() {
+        cine.subs = card.querySelector('.subs');
+        if (cine.subs) cine.subs.classList.add('hide-en', 'hide-ar');
+        var lst = card.querySelector('.lines-list');
+        if (lst && lst.parentNode) {
+          cine.list = lst;
+          cine.at = lst.nextSibling;
+          cine.parent = lst.parentNode;
+          lst.remove();
+        }
+      }
+      /* the scene is mounted from a setTimeout inside buildCard, so it may
+         not exist yet when the lock is laid; try now and once after */
+      shutWords();
+      w.setTimeout(shutWords, 0);
+      w.setTimeout(shutWords, 60);
+
       ub.onclick = function () {
         if (ub.disabled) return;
         lock.remove();
         paras.forEach(function (p) { parent.insertBefore(p, lock.nextSibling); });
         /* put them back in the order the book printed them */
         for (var i = 0; i < paras.length; i++) parent.appendChild(paras[i]);
+        card.classList.remove('dent-words-shut');
+        if (cine.subs) cine.subs.classList.remove('hide-en', 'hide-ar');
+        if (cine.list && cine.parent) {
+          cine.parent.insertBefore(cine.list, cine.at);
+          cine.list = null;
+        }
       };
     });
   }

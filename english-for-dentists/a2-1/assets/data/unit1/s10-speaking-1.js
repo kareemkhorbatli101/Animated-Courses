@@ -17,7 +17,7 @@ DENT.page("u1-s10", {
   "steps": [
    {
     "ref": "6.1",
-    "what": "Your name, and your nurse’s name: read it, and press a speaker to hear any line"
+    "what": "Your name, and your nurse’s name: work through it"
    },
    {
     "ref": "6.1 check",
@@ -25,7 +25,7 @@ DENT.page("u1-s10", {
    },
    {
     "ref": "6.2",
-    "what": "Putting the chair back: read it, and press a speaker to hear any line"
+    "what": "Putting the chair back: work through it"
    },
    {
     "ref": "6.2 check",
@@ -47,7 +47,7 @@ DENT.page("u1-s10", {
    "id": "c1",
    "ref": "6.1",
    "bookRef": "Unit 1 · 6.1 · model",
-   "type": "study",
+   "type": "scene",
    "title": "Your name, and your nurse’s name",
    "instruction": "Say the first four sentences of an appointment.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner sitting in the chair; you have the patient’s own lines here, in the patient’s voice.",
@@ -103,7 +103,8 @@ DENT.page("u1-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u1-conv-6-1"
   },
   {
    "id": "c2",
@@ -146,7 +147,7 @@ DENT.page("u1-s10", {
    "id": "c3",
    "ref": "6.2",
    "bookRef": "Unit 1 · 6.2 · model",
-   "type": "study",
+   "type": "scene",
    "title": "Putting the chair back",
    "instruction": "Seat your partner, and say what you are doing before you do it.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner sitting in the chair; you have the patient’s own lines here, in the patient’s voice.",
@@ -202,7 +203,8 @@ DENT.page("u1-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u1-conv-6-2"
   },
   {
    "id": "c4",

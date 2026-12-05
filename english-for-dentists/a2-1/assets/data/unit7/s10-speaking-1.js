@@ -25,7 +25,7 @@ DENT.page("u7-s10", {
    },
    {
     "ref": "6.2",
-    "what": "A patient who asks what could go wrong: read it, and press a speaker to hear any line"
+    "what": "A patient who asks what could go wrong: work through it"
    },
    {
     "ref": "6.2 check",
@@ -137,7 +137,7 @@ DENT.page("u7-s10", {
    "id": "c3",
    "ref": "6.2",
    "bookRef": "Unit 7 · 6.2 · model",
-   "type": "study",
+   "type": "scene",
    "title": "A patient who asks what could go wrong",
    "instruction": "Answer a patient who wants to know everything that could happen.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner sitting in the chair; you have the patient’s own lines here, in the patient’s voice.",
@@ -189,7 +189,8 @@ DENT.page("u7-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u7-conv-6-2"
   },
   {
    "id": "c4",

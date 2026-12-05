@@ -21,7 +21,7 @@ DENT.page("u5-s07", {
    },
    {
     "ref": "5.1",
-    "what": "Agreeing the signal before a filling: read it, and press a speaker to hear any line — the script opens once you have tried the task below it"
+    "what": "Agreeing the signal before a filling: work through it — the script opens once you have tried the task below it"
    },
    {
     "ref": "5.1b",
@@ -127,7 +127,7 @@ DENT.page("u5-s07", {
    "id": "c2",
    "ref": "5.1",
    "bookRef": "Unit 5 · 5.1 · script",
-   "type": "study",
+   "type": "scene",
    "title": "Agreeing the signal before a filling",
    "instruction": "You will hear: Nadia agrees a stop signal with Mrs Mabaso and asks her to try it. Press play and listen. Each person speaks in their own voice. The script stays shut until you have tried the task below — that is the book's own rule.",
    "passage": {
@@ -326,7 +326,8 @@ DENT.page("u5-s07", {
     "untilCard": "c3",
     "why": "What you need is in the recording. Play it as many times as you like — the script opens as soon as you have tried the task below, which is the order the book asks for."
    },
-   "doneLabel": "I listened to the whole recording"
+   "doneLabel": "I listened to the whole recording",
+   "scene": "u5-conv-5-1"
   },
   {
    "id": "c3",

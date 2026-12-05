@@ -25,7 +25,7 @@ DENT.page("u2-s10", {
    },
    {
     "ref": "6.2",
-    "what": "What you can see, and where: read it, and press a speaker to hear any line"
+    "what": "What you can see, and where: work through it"
    },
    {
     "ref": "6.2 check",
@@ -137,7 +137,7 @@ DENT.page("u2-s10", {
    "id": "c3",
    "ref": "6.2",
    "bookRef": "Unit 2 · 6.2 · model",
-   "type": "study",
+   "type": "scene",
    "title": "What you can see, and where",
    "instruction": "Tell your partner what you can see, with a thing and a place.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner sitting in the chair; you have the patient’s own lines here, in the patient’s voice.",
@@ -189,7 +189,8 @@ DENT.page("u2-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u2-conv-6-2"
   },
   {
    "id": "c4",

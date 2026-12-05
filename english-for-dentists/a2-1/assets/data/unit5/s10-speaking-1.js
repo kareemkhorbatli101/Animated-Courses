@@ -25,7 +25,7 @@ DENT.page("u5-s10", {
    },
    {
     "ref": "6.2",
-    "what": "A patient who uses the signal: read it, and press a speaker to hear any line"
+    "what": "A patient who uses the signal: work through it"
    },
    {
     "ref": "6.2 check",
@@ -137,7 +137,7 @@ DENT.page("u5-s10", {
    "id": "c3",
    "ref": "6.2",
    "bookRef": "Unit 5 · 6.2 · model",
-   "type": "study",
+   "type": "scene",
    "title": "A patient who uses the signal",
    "instruction": "Work through a treatment in which the patient stops you twice.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner sitting in the chair; you have the patient’s own lines here, in the patient’s voice.",
@@ -188,7 +188,8 @@ DENT.page("u5-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u5-conv-6-2"
   },
   {
    "id": "c4",
