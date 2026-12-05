@@ -26,25 +26,57 @@ def load(code):
 
 
 def units(text):
-    """Split on '### Unit N · Title', keeping the body of each."""
-    parts = re.split(r'^###\s+Unit\s+(\d+)\s*[·:\-–]\s*(.+?)\s*$', text, flags=re.M)
+    """Split on '### Unit N - Title', keeping the body and the owning book."""
     out = []
-    for i in range(1, len(parts) - 1, 3):
-        out.append((int(parts[i]), parts[i + 1].strip(), parts[i + 2]))
+    books = re.split(r'^##\s+Book\s+(\d+)[^\n]*$', text, flags=re.M)
+    # books = [preamble, '1', body1, '2', body2, ...]
+    for i in range(1, len(books) - 1, 2):
+        bno = int(books[i])
+        parts = re.split(r'^###\s+Unit\s+(\d+)\s*[\u00b7:\-\u2013]\s*(.+?)\s*$',
+                         books[i + 1], flags=re.M)
+        for j in range(1, len(parts) - 1, 3):
+            out.append((bno, int(parts[j]), parts[j + 1].strip(), parts[j + 2]))
+    if not out:   # a file with no book headings yet
+        parts = re.split(r'^###\s+Unit\s+(\d+)\s*[\u00b7:\-\u2013]\s*(.+?)\s*$',
+                         text, flags=re.M)
+        for j in range(1, len(parts) - 1, 3):
+            out.append((0, int(parts[j]), parts[j + 1].strip(), parts[j + 2]))
     return out
 
 
+STOP = {'a', 'an', 'the', 'to', 'and', 'or', 'of', 'in', 'on', 'for'}
+
+
+def _key(item):
+    """Compare lexical items without their leading article or infinitive to."""
+    return re.sub(r'^(?:a|an|the|to)\s+', '', item).strip()
+
+
 def lexis(body):
-    """Items from the 'Set n — name: a, b, c' lines, with P/R status."""
+    """Items from the 'Set n - name: a, b, c' blocks, with P/R status.
+
+    The blocks are wrapped across several physical lines in the source, so the
+    text is unwrapped first; reading line by line truncated every set at its
+    first line break and produced fragments such as 'a chesty'.
+    """
+    flat = re.sub(r'\s+', ' ', body)
+    blocks = re.findall(
+        r'\*?Set\s*\d+[^:]{0,80}:\*?\s*(.*?)(?=\*Set\s*\d+|\*Source:|'
+        r'\*\*Pattern|Eight productive|$)', flat)
     got = []
-    for line in re.findall(r'^\s*\*?Set\s*\d+[^:]*:\*?\s*(.+)$', body, re.M):
-        line = re.sub(r'\*', '', line)
-        for item in line.split(','):
+    for blk in blocks:
+        blk = blk.replace('*', '')
+        for item in blk.split(','):
             item = item.strip().rstrip('.').strip()
             if not item:
                 continue
-            st = 'P' if re.search(r'\bP\b\s*$', item) else ('R' if re.search(r'\bR\b\s*$', item) else '?')
-            got.append((re.sub(r'\s+[PR]$', '', item).strip().lower(), st))
+            st = 'P' if re.search(r'\bP\b\s*$', item) else (
+                 'R' if re.search(r'\bR\b\s*$', item) else '?')
+            item = re.sub(r'\s+[PR]$', '', item).strip().lower()
+            # drop bare function words left behind by an odd comma
+            if len(item) < 3 or item in STOP:
+                continue
+            got.append((item, st))
     return got
 
 
@@ -83,14 +115,17 @@ def main(code):
     fn_count = collections.Counter()
     no_job, ex_total, thin_ex, no_ai, no_cefr, no_med = 0, 0, [], [], [], []
     titles = {}
-    for num, title, body in us:
+    for bno, num, title, body in us:
+        ref = 'Book %d unit %d' % (bno, num) if bno else 'unit %d' % num
+        flat = re.sub(r'\s+', ' ', body)
         key = title.lower().strip()
-        titles.setdefault(key, []).append(num)
+        titles.setdefault(key, []).append(ref)
         for item, st in lexis(body):
-            if item in seen_lex:
-                dup_lex.append((item, seen_lex[item], num))
+            k = _key(item)
+            if k in seen_lex:
+                dup_lex.append((item, seen_lex[k], ref))
             else:
-                seen_lex[item] = num
+                seen_lex[k] = ref
         figs = figure_rows(body)
         for code_, fn, job in figs:
             if fn:
@@ -100,32 +135,32 @@ def main(code):
         ex = exercise_rows(body)
         ex_total += len(ex)
         if len(ex) < 22:
-            thin_ex.append((num, len(ex)))
-        if 'WHAT THIS DOES NOT DO' not in body.upper() and 'does not do' not in body.lower():
-            no_ai.append(num)
-        if 'CEFR scales' not in body:
-            no_cefr.append(num)
-        if not re.search(r'\*\*Mediation', body):
-            no_med.append(num)
+            thin_ex.append((ref, len(ex)))
+        if 'WHAT THIS DOES NOT DO' not in flat.upper():
+            no_ai.append(ref)
+        if 'CEFR scales' not in flat:
+            no_cefr.append(ref)
+        if not re.search(r'\*\*Mediation', flat):
+            no_med.append(ref)
 
     tot_fn = sum(fn_count.values()) or 1
     rows = []
     rows.append(('1 · Needs validity', 'every unit maps to a named event',
                  '%d of %d units specify "Event(s) taught"' %
-                 (sum(1 for _, _, b in us if 'Event(s) taught' in b), n)))
+                 (sum(1 for _, _, _, b in us if 'Event(s) taught' in re.sub(r'\s+', ' ', b)), n)))
     rows.append(('3 · Level integrity', 'budgets from Part Five',
                  'checked at authoring; see per-unit text lengths'))
     rows.append(('5 · Recycling', 'every unit names returning items',
                  '%d of %d units carry a Recycling line' %
-                 (sum(1 for _, _, b in us if '**Recycling' in b), n)))
+                 (sum(1 for _, _, _, b in us if '**Recycling' in re.sub(r'\s+', ' ', b)), n)))
     dupe_titles = {k: v for k, v in titles.items() if len(v) > 1}
     rows.append(('6 · Specificity', 'no title fits another unit',
                  'duplicate titles: %d' % len(dupe_titles)))
     rows.append(('11 · Variety of task', '24–28 exercises per unit, mixed',
                  '%d exercises planned across %d units (mean %.1f); units under 22: %s'
                  % (ex_total, n, ex_total / max(n, 1),
-                    ', '.join('u%d(%d)' % t for t in thin_ex) or 'none')))
-    rows.append(('16 · Visual pedagogy', 'function quota 35/30/25/10/0',
+                    ', '.join('%s (%d)' % t for t in thin_ex) or 'none')))
+    rows.append(('16 · Visual pedagogy', 'org 35 / interp 29 / transf 18 / repr 18 / decor 0',
                  ' · '.join('%s %.0f%%' % (f[:6], 100.0 * fn_count[f] / tot_fn)
                             for f in FUNCS)))
     off = [f for f in FUNCS
@@ -134,11 +169,14 @@ def main(code):
                  'outside tolerance: %s' % (', '.join(off) or 'none')))
     rows.append(('16c · Job statements', 'every figure states its job',
                  'figures with no usable job line: %d of %d' % (no_job, tot_fn)))
+    per = [lexis(b) for _, _, _, b in us]
+    nP = sum(1 for u in per for _, st in u if st == 'P')
+    nR = sum(1 for u in per for _, st in u if st == 'R')
+    nU = sum(1 for u in per for _, st in u if st == '?')
     rows.append(('18 · Lexical defensibility', '8 productive + 6 receptive per unit',
-                 '%d distinct items; marked P/R: %d; duplicates across units: %d'
-                 % (len(seen_lex),
-                    sum(1 for _, _, b in us for _, s in lexis(b) if s in 'PR'),
-                    len(dup_lex))))
+                 'mean %.1f productive and %.1f receptive per unit; %d items carry '
+                 'no P/R mark; %d distinct items; taught twice: %d'
+                 % (nP / max(n, 1), nR / max(n, 1), nU, len(seen_lex), len(dup_lex))))
     rows.append(('24 · Mediation', 'a mediation task in every unit',
                  'units missing one: %s' % (', '.join(map(str, no_med)) or 'none')))
     rows.append(('25 · AI boundary', 'a boundary box in every unit',
@@ -158,7 +196,7 @@ def main(code):
         print('\n**Lexical items appearing in more than one unit** (the series '
               'editor resolves these before build):\n')
         for item, a, b in dup_lex[:40]:
-            print('- *%s* — units %d and %d' % (item, a, b))
+            print('- *%s* \u2014 %s and %s' % (item, a, b))
         if len(dup_lex) > 40:
             print('- … and %d more' % (len(dup_lex) - 40))
         print('')
