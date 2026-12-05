@@ -79,6 +79,73 @@ ICONS = {
                               + path('M %.1f %.1f a 34 34 0 0 0 68 0 Z' % (x - 120, y - 50), fill=c)
                               + path('M %.1f %.1f a 34 34 0 0 0 68 0 Z' % (x + 52, y - 50), fill=c),
 }
+# Sixteen glyphs the unit files ask for by name. Without them
+# ICONS.get(icon, ICONS['doc']) drew a document for a door, a map, a ship and
+# everything else below -- 374 cards across the sixteen series, each one
+# showing a picture that had nothing to do with its word.
+ICONS.update({
+    'door':     lambda x, y, c: rect(x - 66, y - 92, 132, 184, c, rx=10)
+                                + circ(x + 38, y + 10, 13, '#FFFFFF'),
+    'map':      lambda x, y, c: path('M %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                                     % (x - 96, y - 58, x - 32, y - 80, x + 32, y - 58, x + 96, y - 80), fill=c)
+                                + path('M %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                                       % (x - 96, y - 58, x - 32, y - 80, x + 32, y - 58, x + 96, y - 80), fill='none')
+                                + path('M %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                                       % (x - 96, y - 58, x - 32, y - 80, x + 32, y - 58, x + 96, y - 80,
+                                          x + 96, y + 62, x + 32, y + 84, x - 32, y + 62, x - 96, y + 84), fill=c)
+                                + line(x - 32, y - 80, x - 32, y + 62, '#FFFFFF', 9)
+                                + line(x + 32, y - 58, x + 32, y + 84, '#FFFFFF', 9),
+    'speech':   lambda x, y, c: rect(x - 92, y - 76, 184, 128, c, rx=26)
+                                + path('M %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                                       % (x - 46, y + 52, x - 36, y + 104, x + 16, y + 52), fill=c),
+    'box':      lambda x, y, c: rect(x - 88, y - 44, 176, 128, c, rx=8)
+                                + rect(x - 96, y - 76, 192, 36, art._shade(c), rx=8)
+                                + rect(x - 18, y - 44, 36, 128, '#FFFFFF'),
+    'calendar': lambda x, y, c: rect(x - 86, y - 72, 172, 156, c, rx=14)
+                                + rect(x - 86, y - 72, 172, 42, art._shade(c), rx=14)
+                                + ''.join(circ(x - 44 + k * 44, y + 16, 15, '#FFFFFF') for k in range(3)),
+    'camera':   lambda x, y, c: rect(x - 94, y - 48, 188, 124, c, rx=16)
+                                + rect(x - 34, y - 72, 68, 28, c, rx=8)
+                                + circ(x, y + 14, 42, '#FFFFFF') + circ(x, y + 14, 24, c),
+    'coins':    lambda x, y, c: circ(x - 34, y + 10, 56, art._shade(c))
+                                + circ(x + 34, y - 14, 56, c)
+                                + t(x + 34, y + 8, '£', 56, '#FFFFFF', bold=True),
+    'lock':     lambda x, y, c: path('M %.1f %.1f a 46 50 0 0 1 92 0 L %.1f %.1f L %.1f %.1f Z'
+                                     % (x - 46, y - 18, x + 46, y - 18, x - 46, y - 18), fill='none', stroke=c, sw=18)
+                                + rect(x - 76, y - 20, 152, 112, c, rx=14)
+                                + circ(x, y + 30, 17, '#FFFFFF'),
+    'mail':     lambda x, y, c: rect(x - 96, y - 62, 192, 124, c, rx=10)
+                                + path('M %.1f %.1f L %.1f %.1f L %.1f %.1f' % (x - 96, y - 62, x, y + 6, x + 96, y - 62),
+                                       stroke='#FFFFFF', sw=12),
+    'pen':      lambda x, y, c: path('M %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                                     % (x - 72, y + 76, x + 48, y - 72, x + 86, y - 44, x - 34, y + 104), fill=c)
+                                + path('M %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                                       % (x - 72, y + 76, x - 34, y + 104, x - 80, y + 112), fill=art._shade(c)),
+    'phone':    lambda x, y, c: rect(x - 54, y - 92, 108, 184, c, rx=18)
+                                + rect(x - 38, y - 66, 76, 118, '#FFFFFF')
+                                + circ(x, y + 70, 13, '#FFFFFF'),
+    'quote':    lambda x, y, c: ''.join(
+                                rect(x + s * 46 - 34, y - 52, 30, 62, c, rx=10)
+                                + path('M %.1f %.1f q %.1f %.1f %.1f %.1f' % (x + s * 46 - 20, y + 10, 0, 44, -30, 56),
+                                       stroke=c, sw=16)
+                                for s in (-1, 1)),
+    'ruler':    lambda x, y, c: rect(x - 104, y - 34, 208, 68, c, rx=8)
+                                + ''.join(line(x - 70 + k * 35, y - 34, x - 70 + k * 35, y - 4, '#FFFFFF', 9)
+                                          for k in range(5)),
+    'ship':     lambda x, y, c: path('M %.1f %.1f L %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                                     % (x - 104, y + 18, x + 104, y + 18, x + 66, y + 84, x - 66, y + 84), fill=c)
+                                + rect(x - 14, y - 86, 24, 104, c)
+                                + path('M %.1f %.1f L %.1f %.1f L %.1f %.1f Z'
+                                       % (x + 14, y - 80, x + 82, y - 16, x + 14, y - 16), fill=art._shade(c)),
+    'tool':     lambda x, y, c: path('M %.1f %.1f L %.1f %.1f' % (x - 62, y + 70, x + 44, y - 36), stroke=c, sw=30)
+                                + circ(x + 62, y - 54, 44, c)
+                                + circ(x + 76, y - 68, 22, '#F7FAFD'),
+    'key':      lambda x, y, c: circ(x - 52, y, 46, 'none', stroke=c, sw=18)
+                                + rect(x - 10, y - 11, 110, 22, c)
+                                + rect(x + 58, y + 11, 18, 30, c)
+                                + rect(x + 90, y + 11, 18, 30, c),
+})
+
 PALETTE = [BLUE, TEAL, ORANGE, NAVY, GREEN, '#7B5EA7']
 
 
