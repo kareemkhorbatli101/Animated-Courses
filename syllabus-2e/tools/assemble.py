@@ -11,7 +11,28 @@ with a B1-C1 table it never uses.
 import io, os, re, sys, subprocess, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-R = lambda p: io.open(os.path.join(HERE, p), encoding='utf-8').read()
+# --- resume-pack path resolution -------------------------------------------
+# Tools live in tools/; content lives in ../architecture, ../research,
+# ../syllabi. ROOT is the pack root whichever layout is in use.
+_T = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(_T) if os.path.basename(_T) == 'tools' else _T
+_SUBS = ('', 'architecture', 'research', 'syllabi', 'tools')
+
+
+def _find(rel):
+    """Locate a pack file by its name, wherever the layout puts it."""
+    cand = os.path.join(ROOT, rel)
+    if os.path.exists(cand):
+        return cand
+    base = os.path.basename(rel)
+    for s in _SUBS:
+        p = os.path.join(ROOT, s, base) if s else os.path.join(ROOT, base)
+        if os.path.exists(p):
+            return p
+    return cand          # let the caller raise with the obvious path
+# ---------------------------------------------------------------------------
+
+R = lambda p: io.open(_find(p), encoding='utf-8').read()
 
 SERIES = {
  # code : (title, subtitle-suffix, band, research file)
@@ -92,7 +113,7 @@ def main(code):
     out.append(a[cut:])
     dating = ''
     for f in (B, C):
-        if not os.path.exists(os.path.join(HERE, f)):
+        if not os.path.exists(_find(f)):
             continue
         t = R(f)
         # The last writer ends with the series' own list of datable content;
@@ -108,7 +129,7 @@ def main(code):
     try:
         import subprocess
         res = subprocess.check_output([sys.executable,
-                                       os.path.join(HERE, 'audit.py'), code],
+                                       os.path.join(_T, 'audit.py'), code],
                                       stderr=subprocess.STDOUT).decode('utf-8')
     except Exception as e:
         res = '\n_The audit did not run: %s_\n' % e
@@ -127,13 +148,16 @@ def main(code):
     out.append(sources_part(rf))
 
     md = '\n\n'.join(x.strip() + '\n' for x in out)
-    mdp = os.path.join(HERE, 'syllabi', code + '_FULL.md')
+    mdp = os.path.join(ROOT, 'syllabi', code + '_FULL.md')
     io.open(mdp, 'w', encoding='utf-8').write(md)
 
     name = (title + (' — ' + ed if ed else '')).replace(' ', '_').replace('—', '-')
-    docx = os.path.join(HERE, 'docx', name + '_Syllabus_2e.docx')
+    ddir = os.path.join(ROOT, 'docx')
+    if not os.path.isdir(ddir):      # first run in a fresh checkout
+        os.makedirs(ddir)
+    docx = os.path.join(ddir, name + '_Syllabus_2e.docx')
     subprocess.check_call(['pandoc', mdp, '-o', docx,
-                           '--reference-doc=' + os.path.join(HERE, 'reference.docx'),
+                           '--reference-doc=' + _find('reference.docx'),
                            '--toc', '--toc-depth=3',
                            '--metadata', 'lang=en-GB'])
     print('%-5s %7d words  ->  %s' % (code, len(md.split()), os.path.basename(docx)))

@@ -8,13 +8,34 @@ import io, os, subprocess, sys, datetime, zipfile, glob
 import assemble
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, 'docx')
-R = lambda p: io.open(os.path.join(HERE, p), encoding='utf-8').read()
+# --- resume-pack path resolution -------------------------------------------
+# Tools live in tools/; content lives in ../architecture, ../research,
+# ../syllabi. ROOT is the pack root whichever layout is in use.
+_T = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(_T) if os.path.basename(_T) == 'tools' else _T
+_SUBS = ('', 'architecture', 'research', 'syllabi', 'tools')
+
+
+def _find(rel):
+    """Locate a pack file by its name, wherever the layout puts it."""
+    cand = os.path.join(ROOT, rel)
+    if os.path.exists(cand):
+        return cand
+    base = os.path.basename(rel)
+    for s in _SUBS:
+        p = os.path.join(ROOT, s, base) if s else os.path.join(ROOT, base)
+        if os.path.exists(p):
+            return p
+    return cand          # let the caller raise with the obvious path
+# ---------------------------------------------------------------------------
+
+OUT = os.path.join(ROOT, 'docx')
+R = lambda p: io.open(_find(p), encoding='utf-8').read()
 
 
 def pandoc(md_path, docx_path, toc=True):
     cmd = ['pandoc', md_path, '-o', docx_path,
-           '--reference-doc=' + os.path.join(HERE, 'reference.docx'),
+           '--reference-doc=' + _find('reference.docx'),
            '--metadata', 'lang=en-GB']
     if toc:
         cmd += ['--toc', '--toc-depth=3']
@@ -32,7 +53,7 @@ def overview():
         R('ARCH_12_proof.md'),
         R('ARCH_13_production.md'),
     ])
-    p = os.path.join(HERE, 'syllabi', '_OVERVIEW.md')
+    p = os.path.join(ROOT, 'syllabi', '_OVERVIEW.md')
     io.open(p, 'w', encoding='utf-8').write(md)
     d = os.path.join(OUT, '00_Programme_Overview_and_Architecture.docx')
     pandoc(p, d)
@@ -46,7 +67,7 @@ def research_appendix():
     if not os.path.isdir(sub):
         os.makedirs(sub)
     names = {'00_FOUNDATIONS': '00 Pedagogical foundations'}
-    for p in sorted(glob.glob(os.path.join(HERE, 'research', '*.md'))):
+    for p in sorted(glob.glob(os.path.join(ROOT, 'research', '*.md'))):
         code = os.path.splitext(os.path.basename(p))[0]
         title = names.get(code)
         if not title:
@@ -66,7 +87,7 @@ def main():
         os.makedirs(OUT)
     built, skipped = [], []
     for code in assemble.SERIES:
-        a = os.path.join(HERE, 'syllabi', code + '_A.md')
+        a = os.path.join(ROOT, 'syllabi', code + '_A.md')
         if not os.path.exists(a):
             skipped.append(code); continue
         try:
@@ -83,7 +104,7 @@ def main():
     print('research briefs:', len(rb))
 
     stamp = datetime.date.today().strftime('%Y-%m-%d')
-    zpath = os.path.join(HERE, 'English_Programme_Second_Edition_Syllabi_%s.zip' % stamp)
+    zpath = os.path.join(ROOT, 'English_Programme_Second_Edition_Syllabi_%s.zip' % stamp)
     readme = (
         "THE SECOND EDITION - SYLLABUS SPECIFICATIONS\n"
         "============================================\n\n"

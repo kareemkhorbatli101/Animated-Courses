@@ -406,15 +406,14 @@ standard figures plus two domain figures: seventeen per unit, **170 per
 book**. The resulting function profile is organisational 35.3 per cent,
 interpretational 25.9 per cent, representational 21.2 per cent,
 transformational 17.6 per cent, decorational zero. Three of those four sit
-inside the Part Seven quota. **Transformational is a declared deviation**: the
-fixed figure inventory mandates three transformational figures in every unit
-(F02, F04, F12), which is twenty per cent of the base fifteen, so no choice of
-domain figure can bring the share down to the 10 per cent target without
-abandoning the inventory. The series editor has two honest options — raise the
-transformational target to 15–18 per cent, which the evidence ordering would
-support since transformational figures carry the largest effects, or
-reclassify one of the three. The deviation is listed here rather than hidden
-in an average.
+inside the Part Seven quota, and so does the fourth. The transformational
+share is set by the inventory rather than chosen: F02, F04 and F12 are
+transformational in every unit, which is twenty per cent of the base fifteen,
+and the domain figures pull the realised share to 17.6 per cent. Part Seven
+sets the transformational target at 18 per cent with a permitted range of
+14–20, precisely because the inventory cannot produce the lower share the
+prose-reading literature would suggest; the chapter says so in terms. This
+book is therefore compliant on all five functions, with no deviation.
 
 ---
 
@@ -2264,7 +2263,7 @@ The remainder of the A2.2 budget is carried by the placement check, the
 mid-book review and the exit-task briefing, which are specified in Part Ten.
 
 **Figures.** Seventeen per unit, 170 in the book; function profile as stated at
-the head of Part Eight, with the same declared transformational deviation.
+the head of Part Eight; compliant on all five functions.
 
 ### The cast
 

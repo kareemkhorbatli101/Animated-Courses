@@ -9,6 +9,27 @@ Part Twelve. Every number here is counted, not asserted.
 import io, os, re, sys, collections
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# --- resume-pack path resolution -------------------------------------------
+# Tools live in tools/; content lives in ../architecture, ../research,
+# ../syllabi. ROOT is the pack root whichever layout is in use.
+_T = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(_T) if os.path.basename(_T) == 'tools' else _T
+_SUBS = ('', 'architecture', 'research', 'syllabi', 'tools')
+
+
+def _find(rel):
+    """Locate a pack file by its name, wherever the layout puts it."""
+    cand = os.path.join(ROOT, rel)
+    if os.path.exists(cand):
+        return cand
+    base = os.path.basename(rel)
+    for s in _SUBS:
+        p = os.path.join(ROOT, s, base) if s else os.path.join(ROOT, base)
+        if os.path.exists(p):
+            return p
+    return cand          # let the caller raise with the obvious path
+# ---------------------------------------------------------------------------
+
 FUNCS = ('decorational', 'representational', 'organisational',
          'interpretational', 'transformational')
 QUOTA = {'organisational': (32, 40), 'interpretational': (24, 32),
@@ -19,7 +40,7 @@ QUOTA = {'organisational': (32, 40), 'interpretational': (24, 32),
 def load(code):
     t = []
     for suf in ('A', 'B', 'C'):
-        p = os.path.join(HERE, 'syllabi', '%s_%s.md' % (code, suf))
+        p = _find(os.path.join('syllabi', '%s_%s.md' % (code, suf)))
         if os.path.exists(p):
             t.append(io.open(p, encoding='utf-8').read())
     return '\n'.join(t)

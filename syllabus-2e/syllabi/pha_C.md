@@ -751,8 +751,7 @@ both ways, with summarising.
 
 **Working with AI.** The group's meeting-transcription and summary tool, switched
 on by Mr Zahra at the start. Legitimate use: it produces a timestamped transcript
-nobody has to take by hand, and the family are told it is running. **WHAT THIS
-DOES NOT DO:** it attributes speech to whichever microphone is loudest, so two
+nobody has to take by hand, and the family are told it is running. **WHAT THIS DOES NOT DO:** it attributes speech to whichever microphone is loudest, so two
 people at one end of the table are merged into one speaker, and its summary
 extracts action items. An apology is not an action item, so the summary of a
 meeting whose whole purpose was an apology records three actions and no apology —
@@ -1747,8 +1746,7 @@ operation.
 
 **Working with AI.** The pharmacy's electronic controlled-drugs register, which
 maintains the running balance automatically. Legitimate use: it makes arithmetic
-error impossible and timestamps every entry to the second. **WHAT THIS DOES NOT
-DO:** it recalculates the balance from the entries in the order they were
+error impossible and timestamps every entry to the second. **WHAT THIS DOES NOT DO:** it recalculates the balance from the entries in the order they were
 **entered**, not the order the events **happened**. An entry made at 02:40 for an
 event at 23:15 is slotted into the balance at 02:40, so the reconstructed history
 is arithmetically perfect, chronologically plausible and factually wrong — and it
@@ -3615,8 +3613,7 @@ different audience.
 
 **Working with AI.** A transcript-comparison tool run over the two interview
 recordings. Legitimate use: it produces aligned transcripts in minutes and finds
-every point at which the same proper noun appears in both. **WHAT THIS DOES NOT
-DO:** it aligns the accounts by lexical similarity and reports a high agreement
+every point at which the same proper noun appears in both. **WHAT THIS DOES NOT DO:** it aligns the accounts by lexical similarity and reports a high agreement
 score, because both speakers use the same nouns about different moments; and the
 one genuine contradiction — *handed* against *put down* — is expressed in
 different words and is scored as two unmatched segments rather than as a conflict.
@@ -4255,3 +4252,215 @@ learning in these events.
 | **B6 U10** | reflective moves | what I actually did; what I now understand; what I have changed since | the trigger for this reflection; with hindsight |
 |  | evidence attached | the evidence I am attaching; which shows that | independently of my own account; an audit of the change |
 |  | under questioning | you're asking whether it held; it held for six weeks and then; what I'd do next | I would not claim it is embedded; a second cycle |
+
+**Counts.** 280 items across twenty units; 160 productive targets, 120
+receptive-only. No item appears twice within these two books, and none collides
+with any of the 84 items in Book 1 units 1–6 as published in `pha_A.md`. Eleven
+items are marked receptive in one book and productive in another — *a formal
+response in writing* and *a timescale* (Book 5 unit 4, receptive) become
+productive in Book 6 unit 4's correspondence work, and the same applies to *in
+this patient*, *I have not been able to confirm* and *the denominator*. That is
+deliberate and is permitted by Part Five: an item may be met receptively and
+promoted later, provided it is counted once as a productive target. Each such
+promotion is counted in the later book only, so the 160/120 split holds.
+
+### Headline patterns, with their units
+
+No pattern is the headline pattern twice. Each is listed with the contrast it is
+taught against, because in this series the contrast is half the pattern.
+
+| Unit | Headline pattern | Taught against |
+|---|---|---|
+| **B5 U1** | The passive with and without a named agent, in the present perfect and past simple | The agentless passive used as a shelter |
+| **B5 U2** | Settled negative modality (*I'm not able to*, *I can't*, *I won't*) | Over-hedged negative modality (*I'm afraid I might not be able to*) |
+| **B5 U3** | First conditional with the *unless / provided that / as long as* family | The bare present simple used for a conditional |
+| **B5 U4** | Nominal *what*-clauses as subject and complement | The bare restatement, and the bare refusal |
+| **B5 U5** | The second conditional and *would* for a reversible trial | The first conditional and the plain future |
+| **B5 U6** | Concessive clauses (*although*, *even though*, *while*, *granted that*) with an adversative main clause | The bare adversative *but* |
+| **B5 U7** | Nominalisation and non-finite compression | Full-clause narration |
+| **B5 U8** | Epistemic modality through lexical verbs and adverbs | Bare assertion on one side, self-cancelling hedging on the other (a three-way contrast) |
+| **B5 U9** | The past perfect against the past simple, for ordering two past events | All-past-simple narration |
+| **B5 U10** | Contrastive substitution (*rather than*, *not … but*, *it is not X, it is Y*) | Simple negation |
+| **B6 U1** | The infinitive of purpose in the opening formula, with the formulaic *would* request | A narrative or orienting opening |
+| **B6 U2** | Open questions with *would* and a hypothetical past alternative | The leading yes/no question |
+| **B6 U3** | Reported directives (*ask / tell someone to* + infinitive) set against first-person direct address | Addressing the interpreter as if they were the patient |
+| **B6 U4** | Temporal versus causal relation (*following*, *after*, *associated with* against *because of*, *caused by*) | The causal set used for a temporal one |
+| **B6 U5** | Scope adverbials and frequency quantifiers separating an instance from a rule | The unmarked present simple |
+| **B6 U6** | Gradable modification of a claim (*modest*, *marginal*, *substantial*, *at best*) | The absolute adjective on one side and the unqualifiable intensifier on the other |
+| **B6 U7** | Deontic against dynamic modality — what should happen against what does | One form used for both |
+| **B6 U8** | Correlative and negative-scope structures (*neither … nor*, *both … cannot*, *either … or*) | Single negation, and the bare disjunction |
+| **B6 U9** | Mixed and third conditionals for counterfactual argument | The second conditional |
+| **B6 U10** | Perfect infinitives and *having* + participle for retrospective evaluation | The past simple narrative |
+
+**Checked against `pha_A.md`.** The six headline patterns published there —
+present-simple question formation; possessive *-'s* and *whose*; comparative
+quantity bands with *under* and *over*; sequencing with *first* and *after
+that*; present continuous against present simple; identifying relative clauses
+with *that* — appear nowhere in this list. Three of the twenty above use a
+structure from that list as a **recycled** element rather than as a headline,
+which the template permits and Part Twelve factor 5 requires.
+
+### Decision Room dilemmas
+
+Four competing variables in every one, as Part Five requires for both books.
+Book 5 withholds **one document and one motive**; Book 6 supplies
+**contradictory sources**. No dilemma is reused.
+
+| Unit | The dilemma, in one line | The decision | What is withheld or in conflict |
+|---|---|---|---|
+| **B5 U1** | A fourteen-day look-alike error whose start date two reliable records put on different days | Disclose today with the timeline uncertain, disclose and say so, or complete the timeline first | Document: the entry amendment history. Motive: the technician has already told the manager he was rushed |
+| **B5 U2** | A flagged repeat purchase with a plausible explanation and an unread clinic letter | Refuse and refer, refuse and say nothing of the letter, or supply once and refer | Document: the letter's second-page medication list. Motive: he has been refused at two other branches and knows the dashboard exists |
+| **B5 U3** | A non-negotiable intention to fast against one interval that must not move and a nine-day clinic wait | Give a plan with one medicine at an hour he will not eat, give a plan plus a same-day clinic request, or decline to write a plan yet | Document: last Ramadan's clinic note, in the pharmacy's own file. Motive: he has decided to stop the medicine for the month rather than discuss it |
+| **B5 U4** | A family wanting a written admission of understaffing, and a manager's instruction to agree nothing | Commit in writing to a cause, commit to a date for an answer on cause, or decline cause and offer the transcript | Document: the fortnight's branch rota. Motive: the manager has already drafted a response blaming one individual |
+| **B5 U5** | Two medicines with no stateable indication, one of them nine years old, eleven days after an error | Stop one as a trial with monitoring arranged elsewhere, stop neither and write to the prescriber, or stop the newer one only | Document: a nine-year-old discharge summary in the family's folder. Motive: the daughter wants the list shortened because she manages it |
+| **B5 U6** | A clinically correct override with no usable record, and an audit on Thursday | Write the rationale retrospectively, write a statement describing the interface problem, or report the rate as it stands | Document: the engine's local configuration record. Motive: the consultant wants a pharmacist's override rate for his own case about alert volume |
+| **B5 U7** | Three things worth saying and one thirty-second slot | Which single recommendation to lead with, what to put in the note, how to flag the rest | Document: the unfiled laboratory result. Motive: the nurse has already made a social-work referral and has not said so |
+| **B5 U8** | A defensible consultant choice, indirect evidence for the alternative, and a decision already written up | Press the disagreement now, document and raise it privately, or accept and arrange monitoring | Document: the trial's population table in supplementary material. Motive: the pharmacist's own judgement is coloured by an error she has not declared |
+| **B5 U9** | A controlled-drugs count two below a consistent electronic balance, eleven minutes before the superintendent arrives | Recount, interview the technician, or reconstruct the timeline from entry times | Document: the cupboard's electronic access log. Motive: the technician opened the cupboard twice for a colleague and will say so only if asked directly |
+| **B5 U10** | A real incident cluster that identifies one person to everybody in the room | Present by step and refuse the time detail, present with the time detail, or present the rate only | Document: the branch rota, which shows two people work that hour. Motive: the technician reported nine of the eleven himself |
+| **B6 U1** | Three descriptions of one reaction, a nine-week clinic wait, and a prescriber who has recorded it as unrelated | Write to the clinic, write and copy the prescriber, or raise it with the prescriber first | Conflict: the nurse's description and the prescriber's note are mutually exclusive on one observable feature, neither marked as more reliable |
+| **B6 U2** | A trainee who cannot name what went wrong, three weeks before a signed assessment | Name the third party's role yourself, keep asking until she names it, or work on the talk ratio instead | Conflict: the trainee's account and the patient's later telephone call describe the same eight minutes incompatibly, and the tool's numbers support both |
+| **B6 U3** | Forty seconds rendered as eight, an interpreter already late, and one instruction that cannot be shortened | Insist on full interpretation now, convey the red flag only and rebook, or continue and send a written summary | Conflict: the interpreter's rendering and the back-translated recording disagree on whether the red flag was conveyed; the patient's nod supports neither |
+| **B6 U4** | A strong temporal association, two co-suspects, and a colleague who has recorded the reaction as unrelated | Report three suspects, report one and note the others, or ask the prescriber to co-sign first | Conflict: four records split two-and-two on whether onset preceded or followed the start date |
+| **B6 U5** | Four years of off-label individual decisions, now proposed as a protocol, with a four-month formal route | Agree an interim documented-decision standard and start the route, refuse and escalate, or agree the protocol with a review date | Conflict: a chatbot answer, the product documentation and a national guideline all describe the use, and only one is about a licence |
+| **B6 U6** | A marginal benefit on the outcome that matters, a mismatched comparator, and two defensible cost framings | Submit qualified as marginal, submit restricted to a subgroup, or withdraw and resubmit with an indirect comparison | Conflict: the abstract, the outcome table and the summarising tool make three different claims about one trial |
+| **B6 U7** | A department whose actual process is better than its written one, and two records dated after their events | Declare the deviation and the dating, declare the deviation only, or answer only what was asked | Conflict: the procedure, the four records and the compliance dashboard describe three different departments, and only the records were made at the time |
+| **B6 U8** | Two internally consistent and incompatible accounts of a four-minute handover | Report with the point unresolved, delay until the telephone log is checked, or report system conditions only | Conflict: two accounts, a tool's agreement score and a prescriber's non-recollection cannot all be true, and none is marked as more reliable |
+| **B6 U9** | A noisy alert set, four categories suppressed at the night terminal, and eight minutes for two agenda items | Lead with the figures and ask for a retuning trial, lead with the suppression as a safety report, or defer the figures in writing | Conflict: the vendor's report, the department's override extract and the night team's account agree on nothing except the dates |
+| **B6 U10** | A change that held for six weeks and then lapsed, with evidence covering only those six weeks | Report the lapse and the second cycle, report the six weeks only, or postpone and collect more evidence | Conflict: the audit, the near-miss log's week-nine entry and the staff rota cannot all describe a change that held |
+
+**Checked against `pha_A.md`.** None of the six dilemmas published there — the
+eleven-day cough and the mother's existing medicines; two bags and a
+one-digit date mismatch; the eighteen-month-old and the half-used bottle from a
+relative; the aisle question about an absent sister; the short tote against the
+cold-chain line; the unnameable medicine and two matching records — is reused
+above, in substance or in shape.
+
+### Four things the series editor must resolve
+
+**1 · The cross-check against Books 1–4 is incomplete.** `pha_A.md` stopped at
+Book 1 unit 6 and carried no running lists; `pha_B.md` did not exist. So the 280
+items above are verified against 84 of a possible 336 earlier items, the twenty
+patterns against six of a possible twenty-four, and the twenty dilemmas against
+six. The remaining check is mechanical and should be run before the manuscript
+is commissioned: the three lists in this file are in a form a script can
+compare. The levels make large-scale collision unlikely — these are B2
+governance, candour and committee registers, and Books 1–2 are counter
+transactions — but *a referral for review*, *a timescale*, *to put in writing*
+and *in private* are the kind of items a B1.2 writer may also have claimed.
+
+**2 · Four of the research brief's unit-topic candidates have no home.** The
+six-book table in `pha_A.md` is binding on the events of Books 5 and 6, and its
+Book 5 list draws two events forward from the B1.2 candidate band (the error
+that reached the patient, and the codeine refusal) and adds one from the event
+inventory that is not in the candidate list at all (the controlled-drug register
+discrepancy, event 33). The consequence is that **candidates 41, 42, 46 and 50
+are unplaced**: the acne prescribing consultation, the written
+medicines-information answer with two sources and a stated limitation, the
+patient-group-direction consultation where the patient does not meet inclusion
+criteria, and the telephone discharge reconciliation where the letter
+contradicts the ward round. Three of those four matter:
+
+- **The prescribing consultation proper** (candidate 41) is the one the research
+  brief explicitly demands of the B2 books, because prescribing is now the
+  baseline in the jurisdiction the brief describes. It is distributed across
+  Book 5 — saying no immovably in unit 2, shared decision making in unit 5,
+  shared planning in unit 3, prescriber-level governance in Book 6 unit 5 — but
+  it is **not taught as a single event with exclusion criteria and
+  safety-netting**, which is what a prescribing consultation is. I have not
+  invented an eleventh unit for it. The editor's options are to displace Book 5
+  unit 7 or unit 9, or to accept that the series teaches the components without
+  the whole.
+- **The written medicines-information answer** (candidate 42) is the one genre
+  the brief names as standards-governed with a published answer structure and
+  entirely unrepresented in the competition. Book 4 teaches the *intake* (the
+  nurse's telephone enquiry); nothing teaches the *written answer* with its
+  bottom-line-first structure, two-resource minimum and stated limitation. This
+  is the sharpest commercial gap in the six-book table and it is in my half of
+  the series.
+- **The patient-group-direction consultation** (candidate 46) is partly covered
+  by Book 6 unit 5's governance work on scope.
+- **The telephone discharge reconciliation** (candidate 50) overlaps Book 4's
+  reconciliation unit and Book 5 unit 7; losing it costs least.
+
+**3 · The figure-quota deviation declared in `pha_A.md` is against a superseded
+number.** See the note at the end of Book 6 above. Part Seven's prose suggests a
+10 per cent transformational target; Part Seven's quota table sets 18 per cent
+with a 14–20 per cent range. Books 5 and 6 run at 17.6 per cent, which is
+compliant, and so do Books 1 and 2. One of the two statements in Part Seven has
+to go.
+
+**4 · Two jurisdiction-bound items need a local-substitution note in the
+teacher's book.** *A patient group direction* and *an unlicensed special* (Book
+6 unit 5) are categories of one national system. They are taught receptively, as
+categories rather than as names, but the teacher's book must carry the
+substitution instruction for Gulf and Levant markets, and the dating table below
+carries the review date.
+
+---
+
+## What would date this series
+
+Part Twelve factor 7 requires that every datable claim carry a review date, and
+factor 8 requires that no item would be wrong if a named tool disappeared. This
+table is the instrument for both, and it covers **the whole series, not only
+Books 5 and 6**. Three rules were applied in building it.
+
+- **Where a number is needed, the exercise asks the learner to interpret it,
+  never to remember it.** Every figure in a unit's tasks is supplied in the task
+  input; none is in a wordlist, a can-do statement or an answer key.
+- **Tools are taught by function, never by brand.** Every AI box names a
+  category — a dispensing robot's verification log, a decision-support engine's
+  override field, a transcription tool's summary, a translation application, a
+  drafting assistant, a compliance dashboard, a vendor effectiveness report — so
+  that the boundary survives the product. The categories themselves are in the
+  table, because a category can also disappear.
+- **Thresholds, pathway lists, fees and platform names live in a dated
+  appendix**, as the research brief instructs, not in the body of a unit.
+
+| Claim or content | Where it appears | Why it could date | Review by |
+|---|---|---|---|
+| Independent prescribing is the baseline: newly qualified pharmacists registered as prescribers | Part Two design brief; Part Four frameworks; B5 U5 and U8; B6 U5 | A single jurisdiction's policy, newly in force; could be deferred, amended, or adopted at different speeds in the other home nations | Sep 2027, then annually |
+| The community pharmacy funding package agreed for the current contract year, and its headline figure | Part Two; Part Three | A single-year contract settlement; the figure will be superseded at the next round | Apr 2027 |
+| The Pharmacy First prescribing pathway list, including the five added pathways | Part Two; the referral alternatives offered in B5 U2; unplaced candidate 41 | Pathway lists are renegotiated each contract round; the brief names this as one of its fastest-dating items | Apr 2027, then each contract round |
+| The proportion of pharmacists holding an independent prescribing annotation | Part Two, as a statement of trend only | A point-in-time statistic; must never be reprinted as a number a learner is asked to recall | Dec 2027 |
+| The regulator's consultation on a new English-language testing system | Part Four, test alignment; Part Ten | The outcome will change which test is named and what counts as a pass | Jun 2027 |
+| The regulator's consultation on making prescribing training standard on the overseas route | Part Two; Part Four | Same consultation cycle; would change the route this series prepares for | Jun 2027 |
+| The overseas route as a postgraduate diploma plus 52-week foundation training | Part Four | Route structure is under review alongside the two consultations above | Jun 2027 |
+| The IELTS and OET score thresholds, no-component-below rule, and the two-year recency rule | Part Four's dated appendix only | The brief took these from secondary sources and could not reach the primary document; and they are the direct subject of the consultation above | **Verify before first print**, then Mar 2027 |
+| Whether remote delivery of the occupational test is accepted for registration | Part Four's dated appendix | Acceptance of remote delivery has changed before and will again | Mar 2027 |
+| The occupational test as the dominant gate; twelve professions; Listening and Reading common to all | Part Four; Part Ten; B6 exit task | A test redesign would change the exit tasks of Books 4, 5 and 6 | Dec 2027 |
+| The Writing sub-test's six criteria, with Purpose on its own scale | Part Ten rubrics; B6 U1 performance task and F08 | Criteria wording and weighting are revised periodically | Dec 2027 |
+| The Speaking sub-test's shape: two role plays, three minutes' card reading, about five minutes each, two or more assessors | Part Ten; Part 10 of all sixty units; B6 U10's timed reading period | Format change would alter the Rehearsal timings across the series | Dec 2027 |
+| The five clinical-communication criterion names used in the speaking rubrics | Part Ten; the rubrics of B5 and B6 | The brief could not read the official list — the host was blocked — and flags the names as unverified | **Verify before first print**, then Dec 2027 |
+| Gulf licensure: the named authorities' English-language assessments and their delivery vendors | Part Two; Part Four | Authority requirements, portals and test vendors change frequently and are not harmonised | Jun 2027, then every twelve months |
+| The three-attempts-then-two-year-bar rule, and the emirate scope of a single authority's licence | Part Four's dated appendix | Specific regulatory detail from secondary sources | Jun 2027 |
+| Saudi licensure requirements for pharmacists | Part Four — currently a declared gap | The brief's search budget ran out before this was researched at all | **Before first print** |
+| The regulator's own conduct standards: the numbering and wording of the communication standard | Part Four frameworks mapping | The brief could not fetch the document; numbering is unverified | **Before first print** |
+| The Serious Shortage Protocol machinery and the patient-facing shortage guidance built on it | Part Two; Book 4's shortage unit; the alternatives offered in B5 U2 | A national mechanism that could be replaced or renamed; the *conversation* survives, the mechanism may not | Dec 2027 |
+| Shortages as a standing feature of community practice | Part Two; Book 4 | A market condition, currently severe, which could ease | Dec 2028 |
+| The named Saudi e-prescribing service, its nationwide retail rollout, and the current question over its continuation | Part Two; Book 4's portal unit | A named platform and a live political question — the brief records both a rollout and a public denial of cancellation within fifteen months | Jun 2027, then every twelve months |
+| The named UAE health-information exchanges and the count of connected facilities | Part Two; Book 4's portal unit | Named platforms plus a figure that rises monthly | Jun 2027 |
+| E-prescribing as the Gulf default, and the counter conversation that explains a system failure to a patient | Part Two; Book 4 | Structural rather than fragile, but it is stated with platform names attached; keep the behaviour and strip the brands at reprint | Dec 2028 |
+| The 2026 review finding that robotic and AI-assisted dispensing reduce wrong-drug and wrong-dose errors and apply checks more consistently at peak workload | Part Two; B5 U1 and U6; B6 U9 | A single recent review in a field whose evidence base is moving fast | Dec 2027 |
+| The four taught AI failure modes — variability reinforced on fragmented workflows, unreliable calculation, alert fatigue with undocumented overrides, automation bias | Part 8 of all sixty units | Failure modes migrate as products change. The mitigation is that units name behaviours, not products; the named behaviours still need checking | Dec 2027, then annually |
+| Vendor-published effectiveness literature, used as a text to be read critically | B6 U9 Reading 1 and its AI box | The brief marks the quotable sources as substantially vendor-published and requires attribution; if a reprint ever treats them as independent evidence, the unit's argument inverts | Dec 2027 |
+| The confused-drug-name list and the tall-man lettering list, as versioned documents | Part Four lexical sources; Book 1 U2; B5 U1 | Both are republished on a cycle; the *principle* is stable, the version is not | Dec 2027, and at each republication |
+| The proportion of reported medication errors attributed to look-alike and sound-alike names | Part Two; B5 U1 | One advisory's figure. Presented for interpretation only; never in a wordlist or key | Dec 2028 |
+| The international-nonproprietary-name stem examples used to teach drug-class morphology | Part Four lexical sources | The brief states that the stems are from domain knowledge and were not checked against the current published list | **Verify before first print**, then Dec 2029 |
+| The international competency framework's structure — the counts of behaviours, competencies and clusters — and the draft development framework beside it | Part Four frameworks mapping | A second version of the framework, and publication of the draft, will change every number in the mapping table | Jun 2028 |
+| The consultation-skills practice standards and the e-assessment built on them | Part Four; B6 U2 Reading 2 | Programme and assessment versions change; the standards themselves are more stable than the assessment | Dec 2027 |
+| The medication-review consultation assessment tool used as the model for the speaking rating scales | Part Ten rubrics; the rubric design of B5 and B6 | Tool revision would change the rubric criteria the series publishes to learners | Dec 2028 |
+| The medicines-information enquiry-answering guidelines, dated 2019, and the two-resource minimum | Part Four; Book 4's enquiry unit; and the unplaced candidate 42 | Already seven years old at the time of writing and due for revision | Jun 2028 |
+| The three prime questions, and the reported counselling-recall figures attached to them | Part Four; Book 3 | The method is well established; the percentages come from one source and are not for recall | Dec 2028 |
+| The teach-back material and the pharmacy health-literacy toolkit it comes from | Part Four; Book 3; B6 U3 | Toolkit versions and hosting change; teach-back itself does not | Dec 2028 |
+| The categories *patient group direction* and *unlicensed special* | B6 U5 lexis, receptive, and its governance note | Categories of one national system. Taught as categories, but the teacher's book must carry a local-substitution instruction for Gulf and Levant markets | Jun 2027 |
+| The claim that vaccination, blood-pressure case-finding, contraception supply and pharmacy-led long-term condition work are core community roles | Part Two; the cast roles and services of B5 and B6 | Commissioning-dependent, and different in every market the series sells into | Dec 2027 |
+| The claim that hospital practice continues shifting to ward-based reconciliation and antimicrobial stewardship | Part Two; B5 U7 and U8; B6 U6 | Structural but commissioning-dependent | Dec 2028 |
+| Benchmark position: the competitor titles, their publication dates, their unit counts, their levels, and the statement that one is out of print | Part Three | Market statements with a shelf life. One competitor's unit list is explicitly an inference from a catalogue figure, not a verified contents page | Dec 2027, and at each catalogue year |
+| Price points and market-position statements | Part Three | The brief marks all of these as indicative only | Dec 2027 |
+| The regional finding of learner dissatisfaction with locally produced health ESP coursebooks | Part Three | A single study, transferred from the dental literature to pharmacy; a stronger or contrary study would change the argument | Dec 2028 |
+| The verbatim definitions of the five figure functions, and the attribution of the taxonomy | Part Seven | Part Seven itself records that the definitions are reconstructed from secondary sources and must be checked against the primary before external publication | **Before first print** |
+| The transformational-figure quota, and the deviation declared against it | Part Seven prose and quota table; the note in `pha_A.md`; the note at the end of Book 6 in this file | Part Seven's prose and its own quota table give different targets, so one of the two declarations in the series must be wrong | **Before first print** |
+| The named tool categories in the AI boxes — dispensing robot, decision-support engine, transcription and summary tool, translation application, drafting assistant, compliance dashboard, incident dashboard, vendor effectiveness report | Part 8 of all sixty units | Described by function and never by brand, which is the mitigation. But a category can also vanish, and three of these did not exist in a pharmacy a decade ago | Dec 2028 |
+| The requirement that each book name at least four developments from the last two years | Part Twelve factor 7 | The rule guarantees that every book contains datable content by design. The mitigation is that all of it is isolated into dated boxes and the appendix, which is where this table points a reprint | At every reprint |
