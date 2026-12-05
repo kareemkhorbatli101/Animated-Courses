@@ -126,7 +126,7 @@ for n in range(1, 11):
     for x in U['w_check']:
         W('- %s' % x)
     W('')
-    W('### Part 7 · Real-World Skills — %s' % U['t_title'])
+    W('### Part 7 · Working with AI — %s' % U['t_title'])
     W('')
     W('**Figure %d.7** — %s' % (n, U['t_fig_cap'])); W('')
     for p in U['t_body']:

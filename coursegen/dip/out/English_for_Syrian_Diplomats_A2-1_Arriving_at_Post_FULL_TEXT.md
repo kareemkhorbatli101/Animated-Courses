@@ -292,7 +292,7 @@ Purpose: tell the capital that I have arrived and taken up the post. Scope: my a
 - Is there one number?
 - Does line 4 give a date, not the word soon?
 
-### Part 7 · Real-World Skills — A translation you can check, and one you cannot
+### Part 7 · Working with AI — A translation you can check, and one you cannot
 
 **Figure 1.7** — The left column is safe to use today. The right column needs a person.
 
@@ -843,7 +843,7 @@ Purpose: so that a new officer knows who to send an approval to. Scope: the 4 se
 - Are two names given in line 4?
 - Does line 6 say something a chart could not show?
 
-### Part 7 · Real-World Skills — Learning a building: asking for a plain explanation
+### Part 7 · Working with AI — Learning a building: asking for a plain explanation
 
 **Figure 2.7** — The right-hand questions produce a list you can take to a colleague.
 
@@ -1391,7 +1391,7 @@ Purpose: correct one entry on the diplomatic list so that one officer has one re
 - Is there a date in line 4?
 - Is every possessive apostrophe in the right place?
 
-### Part 7 · Real-World Skills — Your name and your title, correct in another language
+### Part 7 · Working with AI — Your name and your title, correct in another language
 
 **Figure 3.7** — The left column invents a person. The right column places a person who exists.
 
@@ -1939,7 +1939,7 @@ Purpose: ask the protocol department to accept two corrected documents today. Sc
 - Is the issuing office named?
 - Is there exactly one polite modal in the note?
 
-### Part 7 · Real-World Skills — Forms and fields: what a system may fill in for you
+### Part 7 · Working with AI — Forms and fields: what a system may fill in for you
 
 **Figure 4.7** — The test is simple: is the answer already written in a document I supplied?
 
@@ -2487,7 +2487,7 @@ Purpose: tell arriving officers what the deposit rule is, so that nobody pays mo
 - Does line 4 say exactly what to ask for?
 - Is a named person given in line 5?
 
-### Part 7 · Real-World Skills — Practical local information, and how to check it
+### Part 7 · Working with AI — Practical local information, and how to check it
 
 **Figure 5.7** — The left column acts on an answer. The right column uses it to make a question.
 
@@ -3035,7 +3035,7 @@ Purpose: so that the consul can return a call about a detained national without 
 - Does line 3 say confirmed or not confirmed?
 - Does line 5 contain a time?
 
-### Part 7 · Real-World Skills — A telephone message written down correctly
+### Part 7 · Working with AI — A telephone message written down correctly
 
 **Figure 6.7** — The system is better at the paragraph. You are better at the seven digits.
 
@@ -3584,7 +3584,7 @@ Purpose: tell the capital what the host ministry said about November dates, so t
 - Is your assessment clearly marked as yours?
 - Is there a date in line 6?
 
-### Part 7 · Real-World Skills — A first email draft that still sounds like you
+### Part 7 · Working with AI — A first email draft that still sounds like you
 
 **Figure 7.7** — The left column saves twenty minutes. The right column costs a correction.
 
@@ -4132,7 +4132,7 @@ Purpose: confirm one appointment so that neither side has to telephone again. Sc
 - Are the names and ranks given?
 - Does line 5 say what you will bring?
 
-### Part 7 · Real-World Skills — Calendars, time zones and the appointment that moved
+### Part 7 · Working with AI — Calendars, time zones and the appointment that moved
 
 **Figure 8.7** — The clock is arithmetic. The country is knowledge, and it is held by people.
 
@@ -4683,7 +4683,7 @@ Purpose: give a citizen in difficulty an address that will be open when they arr
 - Are the night and weekend hours given?
 - Is there a second place for each entry?
 
-### Part 7 · Real-World Skills — Directions, maps and information that is out of date
+### Part 7 · Working with AI — Directions, maps and information that is out of date
 
 **Figure 9.7** — Streets change slowly. Institutions change quietly, and nothing announces it.
 
@@ -5231,7 +5231,7 @@ Purpose: give the capital an early picture of the trade department, with its lim
 - Does line 6 give a number?
 - Does line 7 have a date?
 
-### Part 7 · Real-World Skills — A first report: what the system cannot see
+### Part 7 · Working with AI — A first report: what the system cannot see
 
 **Figure 10.7** — The left column is the service. The right column is the evidence about the service.
 
