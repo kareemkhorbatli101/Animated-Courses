@@ -71,12 +71,29 @@ CASTBIOS = [
                               'answers for it in rooms the Ministry is not in.'),
 ]
 
-TEAM = [('people', '%s\nour guide'),
-        ('envelope', 'Bassel Tannous\nConsul, Ostport'),
-        ('scale', 'Dr Suhair Kanaan\nDeputy Head of Mission'),
-        ('chart', 'Ziad Mikhail\nCommercial Attaché'),
-        ('speech', 'Layla Sayegh\nPress and Culture'),
-        ('flag', 'Amb. Walid Hourani\nHead of Mission')]
+# How each of the cast is drawn: the shirt key fixes skin and hair colour
+# too (art.SKINS / art.HAIRS), so one key is one recognisable person. The
+# people page used to stand an icon in for each of them -- a set of scales for
+# the deputy head of mission, an envelope for the consul -- and a reader who
+# meets these six in every unit had never seen their faces.
+FACES = {
+    'Nour Ajami':               ('purple', 'long'),
+    'Bassel Tannous':           ('blue',   'short'),
+    'Dr Suhair Kanaan':         ('teal',   'long'),
+    'Ziad Mikhail':             ('green',  'short'),
+    'Layla Sayegh':             ('orange', 'long'),
+    'Ambassador Walid Hourani': ('grey',   'short'),
+    'Amb. Walid Hourani':       ('grey',   'short'),
+    'Firas Obeid':              ('navy',   'short'),
+    'Hala Darwish':             ('rust',   'long'),
+}
+
+TEAM = [('people', '%s\nour guide', None, None),
+        ('envelope', 'Bassel Tannous\nConsul, Ostport', 'blue', 'short'),
+        ('scale', 'Dr Suhair Kanaan\nDeputy Head of Mission', 'teal', 'long'),
+        ('chart', 'Ziad Mikhail\nCommercial Attaché', 'green', 'short'),
+        ('speech', 'Layla Sayegh\nPress and Culture', 'orange', 'long'),
+        ('flag', 'Amb. Walid Hourani\nHead of Mission', 'grey', 'short')]
 
 # Invented host states, cities and bodies. Gate 12 checks these are spelled one way.
 WORLD = ['Verenia', 'Astrene', 'Oristan', 'Kavara', 'Lysmark', 'Tarnia',

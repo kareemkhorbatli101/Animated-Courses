@@ -23,10 +23,23 @@ def bubble(x, y, w, h, lines, tail='left', fill='#FFFFFF', stroke=BORDER, size=5
 
 
 # ---------------------------------------------------------------- 1 hero
-def hero(title, caption_lines, people, props=None):
+def hero(title, caption_lines, people, setting=None):
+    """The opening picture of a unit: a scene, the cast standing in it, a caption.
+
+    `setting` names one of art.scene's settings. The unit files predate
+    settings, so when one is not given the scene is guessed from the words
+    printed in the picture -- which beats furnishing a mission gate, a ward
+    and a press conference all with the same office desk. A raw SVG string is
+    still accepted and drawn in front, as the old fourth argument was.
+    """
     H = 1180
-    o = [frame(H, title)]
-    o.append(desk(140, H - 300, W - 280, 260))
+    floor = H - 300
+    extra = setting if (isinstance(setting, str) and setting.startswith('<')) else None
+    kind = None if extra else setting
+    if not kind:
+        kind = guess_scene([title] + list(caption_lines))
+    back, front = scene(kind, floor, H)
+    o = [frame(H, title), back]
     # The cast is spaced by the figure, not by hand. The unit files were
     # authored against two different coordinate spaces: the first two series
     # across the full 3000-wide panel, every series forked after them in a
@@ -42,12 +55,55 @@ def hero(title, caption_lines, people, props=None):
         sc = 1.0 if slot >= 340 else max(0.72, slot / 340.0)
         for i, idx in enumerate(sorted(range(n), key=lambda k: people[k][0])):
             shirt, hair = people[idx][1], people[idx][2]
-            o.append(avatar(140 + slot * (i + 0.5), H - 300 - 420, sc, shirt, hair))
+            o.append(avatar(140 + slot * (i + 0.5), floor - 420, sc, shirt, hair))
+    o.append(front)
+    if caption_lines:
+        wmax = max(art.text_w(L, 60) for L in caption_lines)
+        o.append(rect(W / 2 - wmax / 2 - 70, BAND + 56, wmax + 140,
+                      len(caption_lines) * 78 + 38, '#FFFFFF',
+                      stroke='#D4DEE8', sw=3, rx=20))
     for i, L in enumerate(caption_lines):
         o.append(t(W / 2, BAND + 130 + i * 78, L, 60, MUTE))
-    if props:
-        o.append(props)
+    if extra:
+        o.append(extra)
     return o, H
+
+
+SHIRT_CYCLE = ['blue', 'teal', 'purple', 'green', 'orange', 'grey']
+
+
+def cast_cards(title, items, cols=3):
+    """The people of the book, drawn as people.
+
+    The cast page used to be the vocabulary-card figure with an icon standing
+    in for each person: a set of scales for the deputy head of mission, an
+    envelope for the consul. A reader meets these six again in every unit, so
+    they are drawn here with the same faces, shirts and hair the hero panels
+    give them.
+    """
+    n = len(items)
+    rows = (n + cols - 1) // cols
+    cw, ch, gap = (W - 160 - (cols - 1) * 40) / cols, 430, 40
+    H = BAND + 70 + rows * (ch + gap) + 40
+    o = [frame(H, title)]
+    for i, it in enumerate(items):
+        label = it[1]
+        shirt = it[2] if len(it) > 2 else SHIRT_CYCLE[i % len(SHIRT_CYCLE)]
+        hair = it[3] if len(it) > 3 else ('long' if i % 2 else 'short')
+        r, c = divmod(i, cols)
+        x = 80 + c * (cw + gap); y = BAND + 60 + r * (ch + gap)
+        o.append(rect(x, y, cw, ch, '#FFFFFF', stroke='#C9D6E2', sw=3, rx=22))
+        o.append(rect(x + 3, y + 150, cw - 6, 142, '#EFF4F9'))
+        o.append(avatar(x + cw / 2, y + 16, 0.69, shirt, hair))
+        o.append(line(x + 40, y + 300, x + cw - 40, y + 300, '#E1E9F1', 4))
+        parts = label.split('\n') if '\n' in label else wrap(label, 18)
+        for k, L in enumerate(parts[:2]):
+            size = 48 if k == 0 else 40
+            while art.text_w(L, size, bold=(k == 0)) > cw - 40 and size > 28:
+                size -= 2
+            o.append(t(x + cw / 2, y + 352 + k * 56, L, size,
+                       INK if k == 0 else MUTE, bold=(k == 0)))
+    return o, int(H)
 
 
 # ---------------------------------------------------------------- 2 cards
@@ -219,12 +275,19 @@ def dialogue(line_a, line_b, shirt_a='teal', hair_a='long', shirt_b='blue', hair
     ha = 150 + 70 * len(line_a)
     hb = 150 + 70 * len(line_b)
     H = 60 + ha + 110 + hb + 110 + 560
+    floor = H - 210
     o = [frame(H, None)]
+    # A room, not a gold slab. Two people talking used to stand against bare
+    # paper above a desk-coloured bar that ran the full width of the figure.
+    o.append(rect(8, 8, W - 16, floor - 8, SCENE_WALL))
+    o.append(rect(8, floor, W - 16, H - floor - 8, SCENE_FLOOR))
+    o.append(art._pane(W / 2, floor - 330, 660, 300, cols=2, rows=1))
+    o.append(line(8, floor, W - 8, floor, PROP_D, 5))
+    o.append(avatar(520, floor - 420, 1.0, shirt_a, hair_a))
+    o.append(avatar(W - 620, floor - 420, 1.0, shirt_b, hair_b))
+    o.append(art._table(220, floor - 60, W - 440, H - 52 - floor))
     o.append(bubble(230, 60, 1180, ha, line_a, 'left'))
     o.append(bubble(W - 230 - 1180, 60 + ha + 110, 1180, hb, line_b, 'right'))
-    o.append(desk(120, H - 210, W - 240, 190))
-    o.append(avatar(520, H - 210 - 420, 1.0, shirt_a, hair_a))
-    o.append(avatar(W - 620, H - 210 - 420, 1.0, shirt_b, hair_b))
     return o, int(H)
 
 

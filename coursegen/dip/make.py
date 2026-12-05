@@ -106,10 +106,13 @@ out.append(R.body(
 # ---------------------------------------------------------------- cast
 out.append(R.pagebreak())
 out.append(R.band_part('The people in this book'))
-F('team', figs.cards('THE PEOPLE OF THE MISSION',
-                     [(ic, lbl % B['protagonist'] if '%s' in lbl else lbl)
-                      for ic, lbl in series.TEAM],
-                     cols=3), 'The people you will meet again and again.')
+GUIDE = series.FACES.get(B['protagonist'], ('purple', 'long'))
+F('team', figs.cast_cards('THE PEOPLE OF THE MISSION',
+                          [(ic, lbl % B['protagonist'] if '%s' in lbl else lbl,
+                            GUIDE[0] if '%s' in lbl else sh,
+                            GUIDE[1] if '%s' in lbl else hr)
+                           for ic, lbl, sh, hr in series.TEAM],
+                          cols=3), 'The people you will meet again and again.')
 CASTLINES = series.CASTBIOS
 for who, what in CASTLINES:
     if who == B['protagonist']:
