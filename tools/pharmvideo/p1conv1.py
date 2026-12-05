@@ -1,0 +1,138 @@
+# -*- coding: utf-8 -*-
+"""Unit 1 · Listening 5.1 — two minutes at the counter."""
+R = {"name": "Rosa", "role": "Pharmacist", "roleAr": "صيدلانية",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "counter",
+     "side": "left", "look": "maya", "color": "#2fb9a8",
+     "voice": "en-US-AvaNeural", "rate": "-6%"}
+PT = {"name": "Mrs Demir", "role": "Patient", "roleAr": "مريضة",
+      "place": "the counter", "placeAr": "الكاونتر", "backdrop": "shopfloor",
+      "side": "right", "look": "huda", "color": "#d9a03a",
+      "voice": "en-US-MichelleNeural", "rate": "-8%"}
+SA = {"name": "Samir", "role": "Pharmacy technician", "roleAr": "فني صيدلة",
+      "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "dispensary",
+      "side": "left", "look": "rami", "color": "#6aa9f5",
+      "voice": "en-US-GuyNeural", "rate": "-6%"}
+
+D = [
+ ("rosa", "Good morning. How can I help you?",
+  "صباح الخير. كيف يمكنني مساعدتك؟", "warm", []),
+ ("patient", "Good morning. I have a prescription.",
+  "صباح الخير. معي وصفة طبية.", "neutral",
+  [{"at": "prescription", "prop": "prescription", "label": "a prescription", "tone": "key", "term": True}]),
+ ("rosa", "Thank you. Can I take it?", "شكراً. هل لي أن آخذها؟", "warm", []),
+ ("patient", "Here you are.", "تفضّلي.", "warm", []),
+ ("rosa", "My name is Rosa Almeida. I am the pharmacist today. Can you tell me your name, please?",
+  "اسمي روزا ألميدا. أنا الصيدلانية اليوم. هل يمكنك أن تخبريني باسمك من فضلك؟", "warm",
+  [{"at": "pharmacist", "prop": "pharmacist_badge", "label": "I am the pharmacist today", "tone": "good", "term": True}]),
+ ("patient", "Ayse Demir.", "آيشه دمير.", "neutral", []),
+ ("rosa", "Thank you. And your date of birth?", "شكراً. وتاريخ ميلادك؟", "neutral",
+  [{"at": "date", "prop": "dob_card", "label": "name and date of birth", "tone": "key", "big": True, "term": True}]),
+ ("patient", "The second of May, nineteen fifty-eight.",
+  "الثاني من أيار، تسعة عشر ثمانية وخمسين.", "neutral", []),
+ ("rosa", "Thank you. That is what I have here. Is this your first time with us?",
+  "شكراً. هذا ما لديّ هنا. هل هذه أول مرة تأتين إلينا؟", "warm",
+  [{"at": "here", "prop": "bag_label", "label": "it matches what I have", "tone": "good"}]),
+ ("patient", "No, I come every month.", "لا، آتي كل شهر.", "neutral", []),
+ ("rosa", "Good. Then you are on the screen. It will be about ten minutes.",
+  "جيد. إذن أنت مسجَّلة على الشاشة. سيستغرق الأمر نحو عشر دقائق.", "warm",
+  [{"at": "screen", "prop": "screen", "label": "you are on the screen", "tone": "good"},
+   {"at": "ten", "prop": "clock", "label": "about ten minutes", "tone": "key", "big": True}]),
+ ("patient", "Can I wait here?", "هل يمكنني الانتظار هنا؟", "neutral", []),
+ ("rosa", "Of course. Would you like a seat?", "بالطبع. هل تودّين مقعداً؟", "warm",
+  [{"at": "seat", "prop": "chair", "label": "would you like a seat?", "tone": "good", "term": True}]),
+ ("patient", "Yes, please. My legs are not good today.",
+  "نعم من فضلك. ساقاي ليستا بخير اليوم.", "neutral", []),
+ ("rosa", "The chairs are by the window. I am going to check this with my colleague first.",
+  "المقاعد بجانب النافذة. سأتحقق من هذه مع زميلي أولاً.", "warm",
+  [{"at": "going", "icon": "exchange", "label": "saying what you are going to do", "tone": "key", "big": True, "term": True}]),
+ ("patient", "All right. Thank you.", "حسناً. شكراً لك.", "warm", []),
+ ("rosa", "If anything is not clear, I will come and ask you.",
+  "وإن كان شيء غير واضح، سآتي وأسألك.", "warm",
+  [{"at": "clear", "prop": "query_book", "label": "if anything is not clear", "tone": "warn"}]),
+ ("patient", "That is fine.", "لا بأس.", "neutral", []),
+ ("rosa", "Samir, one to take in, please.", "سمير، واحدة للاستلام من فضلك.", "brisk", []),
+ ("samir", "Thank you. In the basket.", "شكراً. في السلة.", "neutral",
+  [{"at": "basket", "prop": "basket", "label": "in the basket", "tone": "good", "big": True}]),
+ ("rosa", "Mrs Demir, we will call your name.",
+  "سيدة دمير، سننادي على اسمك.", "warm", []),
+ ("patient", "Thank you very much.", "شكراً جزيلاً.", "warm", []),
+ ("rosa", "Is the name Demir with one M?", "هل يُكتب الاسم «دمير» بميم واحدة؟", "neutral",
+  [{"at": "Demir", "prop": "spelling", "label": "checking the spelling", "tone": "key", "term": True}]),
+ ("patient", "Yes, one M. D-E-M-I-R.", "نعم، ميم واحدة. د-م-ي-ر.", "neutral", []),
+ ("rosa", "Thank you. And you still live at the same address?",
+  "شكراً. وهل ما زلتِ تقيمين في العنوان نفسه؟", "neutral",
+  [{"at": "address", "prop": "notepad", "label": "and the same address?", "tone": "good"}]),
+ ("patient", "Yes, the same one.", "نعم، العنوان نفسه.", "neutral", []),
+ ("rosa", "Good. Ten minutes, then. Please take a seat.",
+  "جيد. عشر دقائق إذن. تفضّلي بالجلوس.", "warm",
+  [{"at": "Ten", "prop": "clock", "label": "ten minutes, then", "tone": "good", "big": True}]),
+]
+
+LESSON = {
+ "id": "p1conv1", "kind": "dialogue", "mode": "meeting", "visual": "set",
+ "arabicAudio": False, "speechScale": 0.8,
+ "unit": "Unit 1 · At the Counter", "number": "Listening 1",
+ "title": "Two minutes at the counter", "titleAr": "دقيقتان عند الكاونتر",
+ "level": "CEFR A2.1",
+ "course": "English for Pharmacists — At the Counter",
+ "setting": "face to face · Millbrook Pharmacy · the start of a visit",
+ "settingAr": "وجهاً لوجه · صيدلية ميلبروك · بداية الزيارة",
+ "accent": "teal",
+ "narrator": {"voice": "en-US-BrianNeural", "rate": "-6%"},
+ "extras": [{"name": "Samir", "look": "rami"}],
+ "speakers": {"rosa": R, "patient": PT, "samir": SA},
+
+ "preview": {
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "A patient arrives with a prescription. The pharmacist has never met her today.",
+    "ar": "تصل مريضة ومعها وصفة طبية. والصيدلانية لم تقابلها بعد اليوم.", "icon": "buyer"},
+   {"en": "Listen for the two things the pharmacist asks for before anything else.",
+    "ar": "انتبه للشيئين اللذين تسألهما الصيدلانية قبل أي شيء آخر.", "icon": "role_card"},
+   {"en": "She says what she is going to do before she walks away.",
+    "ar": "تقول ما ستفعله قبل أن تبتعد.", "icon": "exchange"}],
+  "teaser": {"en": "I am going to check this with my colleague first.",
+             "ar": "سأتحقق من هذه مع زميلي أولاً."}},
+
+ "vocab": {
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "How can I help you?", "def": "the first thing you say at the counter",
+    "ar": "كيف يمكنني مساعدتك؟", "arDef": "أول ما تقوله عند الكاونتر", "icon": "thanks"},
+   {"term": "And your date of birth?", "def": "the second identifier, always asked",
+    "ar": "وتاريخ ميلادك؟", "arDef": "المُعرِّف الثاني، ويُسأل دائماً", "icon": "calendar2"},
+   {"term": "It will be about ten minutes.", "def": "a waiting time with a number in it",
+    "ar": "سيستغرق نحو عشر دقائق.", "arDef": "مدة انتظار تحتوي على رقم", "icon": "clock_fast"},
+   {"term": "Would you like a seat?", "def": "an offer, not a question about need",
+    "ar": "هل تودّين مقعداً؟", "arDef": "عرضٌ لا سؤال عن الحاجة", "icon": "thanks"},
+   {"term": "I am going to check this with my colleague.",
+    "def": "saying what you will do before you do it",
+    "ar": "سأتحقق من هذه مع زميلي.", "arDef": "أن تقول ما ستفعله قبل فعله", "icon": "exchange"}]},
+
+ "dialogue": [{"sp": sp, "en": en, "ar": ar, "mood": mood, "cues": cues}
+              for sp, en, ar, mood, cues in D],
+
+ "takeaway": {
+  "en": "Give your own name, ask for theirs and their date of birth, give a waiting time with a number in it, and say what you are going to do before you walk away.",
+  "ar": "اذكر اسمك، واسأل عن اسمه وتاريخ ميلاده، وأعطِ مدة انتظار فيها رقم، وقل ما ستفعله قبل أن تبتعد.",
+  "icon": "handshake"},
+
+ "questions": {
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "Who speaks first, and what does she say?", "ar": "من يتكلم أولاً، وماذا تقول؟"},
+   {"en": "What two things does Rosa ask the patient for?",
+    "ar": "ما الشيئان اللذان تطلبهما روزا من المريضة؟"},
+   {"en": "How long will it be, and where can the patient wait?",
+    "ar": "كم سيستغرق الأمر، وأين يمكن للمريضة أن تنتظر؟"},
+   {"en": "What does Rosa say she is going to do before she walks away?",
+    "ar": "ماذا تقول روزا إنها ستفعله قبل أن تبتعد؟"},
+   {"en": "Who does Rosa give the prescription to, and where does it go?",
+    "ar": "لمن تعطي روزا الوصفة، وأين تذهب؟"},
+   {"en": "Why does Rosa ask about the spelling and the address?",
+    "ar": "لماذا تسأل روزا عن طريقة كتابة الاسم وعن العنوان؟"}]},
+
+ "discussion": {
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A is at the counter with a prescription for the first time. Student B takes it in: name, date of birth, a waiting time with a number, and what happens next. Then run it again with a patient who cannot stand for long.",
+  "ar": "الطالب (أ) عند الكاونتر ومعه وصفة لأول مرة. والطالب (ب) يستلمها: الاسم، وتاريخ الميلاد، ومدة انتظار فيها رقم، وما سيحدث بعد ذلك. ثم أعيدا التمثيل مع مريض لا يستطيع الوقوف طويلاً."}}

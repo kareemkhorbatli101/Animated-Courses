@@ -5,7 +5,7 @@
 (function () {
 'use strict';
 
-var TL = null, SEG = [], cur = -1, prevIdx = -1;
+var TL = null, SEG = [], cur = -1, prevIdx = -1, SETMODE = false;
 var TR = 0.42;
 var ACCENT_RGB = '245,185,66';                     // panel crossfade
 var $ = function (s) { return document.querySelector(s); };
@@ -185,8 +185,10 @@ function cueHTML(c, mode) {
   }
 
   var cls = 'cue' + tone + (c.big ? ' big' : '') + (mode === 'stack' ? ' row' : '');
-  return '<div class="' + cls + '">' + tag +
-    '<span class="ci">' + window.icon(c.icon) + '</span>' +
+  var art = c.prop
+    ? '<span class="pr">' + window.prop(c.prop) + '</span>'
+    : '<span class="ci">' + window.icon(c.icon) + '</span>';
+  return '<div class="' + cls + '">' + tag + art +
     '<span class="cl">' + esc(c.label) + '</span></div>';
 }
 
@@ -270,6 +272,13 @@ function paintRail(s) {
 }
 
 /* ================================================================= init */
+/* in set mode a dialogue has no per-segment scene, so fall back to the room
+   the first speaker stands in */
+function firstBackdrop() {
+  var sp = TL.meta.speakers, k = sp && Object.keys(sp)[0];
+  return k ? sp[k].backdrop : null;
+}
+
 function init(tl) {
   TL = tl; SEG = tl.segments;
   var ACC = { teal: ['var(--teal)', '#04231f'], cyber: ['var(--cyber)', '#06203a'],
@@ -296,6 +305,9 @@ function init(tl) {
   E.unit.textContent = tl.meta.unit;
   E.topTitle.textContent = tl.meta.number + ' — ' + tl.meta.title;
   E.level.textContent = tl.meta.level;
+  SETMODE = tl.meta.visual === 'set';
+  if (SETMODE) $('#stage').classList.add('setmode');
+  E.setbg = $('#setbg');
   E.sky.innerHTML = SKY.damascus;
   E.sky.style.color = '#8fb6dd';
 
@@ -311,8 +323,10 @@ function init(tl) {
     E.sides = {};
     [[E.sideL, L, keys[0], 'left'], [E.sideR, R, keys[1], 'right']].forEach(function (a) {
       var host = a[0], s = a[1], key = a[2], side = a[3];
-      host.querySelector('.sky').innerHTML =
-        SKY[String(s.backdrop || s.place).toLowerCase()] || SKY.shanghai;
+      var bk = String(s.backdrop || s.place).toLowerCase();
+      host.querySelector('.sky').innerHTML = SETMODE
+        ? (window.SETS[bk] || window.SETS.counter)
+        : (SKY[bk] || SKY.shanghai);
       host.querySelector('.sky').style.color = s.color;
       var phone = (tl.meta.mode || 'phone') === 'phone';
       host.querySelector('.fig').innerHTML = '<svg viewBox="0 30 400 430">' +
@@ -646,6 +660,13 @@ function seek(t) {
     E.sky.innerHTML = SKY[String(want).replace('office_', '')] || SKY.damascus;
     E.sky.style.color = '#8fb6dd';
     E.sky._sig = want;
+  }
+  if (SETMODE) {
+    var room = want || (TL.meta.speakers && firstBackdrop()) || 'counter';
+    if (E.setbg._sig !== room) {
+      E.setbg.innerHTML = window.SETS[room] || window.SETS.counter;
+      E.setbg._sig = room;
+    }
   }
 
   if (i !== cur) { enter(i); cur = i; }

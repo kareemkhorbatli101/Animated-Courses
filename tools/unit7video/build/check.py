@@ -27,8 +27,51 @@ def icon_names():
     return set(re.findall(r"^\s*I\.([A-Za-z_][\w]*)\s*=", src, re.M))
 
 
+def prop_names():
+    src = open(os.path.join(ROOT, "lib", "props.js"), encoding="utf-8").read()
+    return set(re.findall(r"^\s*P\.([A-Za-z_][\w]*)\s*=", src, re.M))
+
+
+def set_names():
+    src = open(os.path.join(ROOT, "lib", "sets.js"), encoding="utf-8").read()
+    return set(re.findall(r"^\s*SETS\.([A-Za-z_][\w]*)\s*=", src, re.M))
+
+
 def norm(w):
     return STRIP.sub("", w).lower()
+
+
+PROPS = prop_names()
+SETS = set_names()
+
+# Voices the Edge service actually serves. A name that is not here fails TTS
+# halfway through a build with "No audio was received", which reads like a
+# network fault; catching it at validation time costs nothing.
+VOICES = {
+    "en-US-AnaNeural", "en-US-AndrewMultilingualNeural", "en-US-AndrewNeural",
+    "en-US-AriaNeural", "en-US-AvaMultilingualNeural", "en-US-AvaNeural",
+    "en-US-BrianMultilingualNeural", "en-US-BrianNeural", "en-US-ChristopherNeural",
+    "en-US-EmmaMultilingualNeural", "en-US-EmmaNeural", "en-US-EricNeural",
+    "en-US-GuyNeural", "en-US-JennyNeural", "en-US-MichelleNeural",
+    "en-US-RogerNeural", "en-US-SteffanNeural",
+    "en-GB-LibbyNeural", "en-GB-MaisieNeural", "en-GB-RyanNeural",
+    "en-GB-SoniaNeural", "en-GB-ThomasNeural",
+    "ar-EG-SalmaNeural", "ar-EG-ShakirNeural",
+    "ar-SA-HamedNeural", "ar-SA-ZariyahNeural",
+}
+
+
+def voices_used(c):
+    """Every voice the content asks for, with a label for the error message."""
+    out = []
+    n = c.get("narrator")
+    if isinstance(n, dict) and n.get("voice"):
+        out.append(("narrator", n["voice"]))
+    for key, sp in (c.get("speakers") or {}).items():
+        if isinstance(sp, dict) and sp.get("voice"):
+            out.append((key, sp["voice"]))
+    return out
+
 
 
 def check_content(cid, icons, problems):
@@ -38,6 +81,10 @@ def check_content(cid, icons, problems):
 
     if c.get("speechScale") != 0.8:
         say(f"speechScale is {c.get('speechScale')!r}, expected 0.8")
+
+    for who, v in voices_used(c):
+        if v not in VOICES:
+            say(f"{who} voice {v!r} is not a voice the service serves")
 
     if c["kind"] == "dialogue":
         if c.get("arabicAudio") is not False:
@@ -63,11 +110,23 @@ def check_content(cid, icons, problems):
             n = o.get("icon")
             if isinstance(n, str) and n not in icons:
                 say(f"{where}: icon '{n}' is not defined")
+            n = o.get("prop")
+            if isinstance(n, str) and n not in PROPS:
+                say(f"{where}: prop '{n}' is not defined")
             for v in o.values():
                 walk_icons(v, where)
         elif isinstance(o, list):
             for v in o:
                 walk_icons(v, where)
+
+    if c.get("visual") == "set":
+        rooms = SETS
+        for pi, para in enumerate(c.get("paragraphs", [])):
+            if para.get("scene") not in rooms:
+                say(f"paragraph {pi}: set '{para.get('scene')}' is not defined")
+        for k, sp in (c.get("speakers") or {}).items():
+            if sp.get("backdrop") not in rooms:
+                say(f"speaker {k}: set '{sp.get('backdrop')}' is not defined")
 
     walk_icons(c.get("preview"), "preview")
     walk_icons(c.get("vocab"), "vocab")
@@ -86,6 +145,8 @@ def check_content(cid, icons, problems):
                         say(f"{lid} cue {ci}: compare card has no '{side}' side")
             if cue.get("kind") == "doc" and not cue.get("rows"):
                 say(f"{lid} cue {ci}: doc card has no rows")
+            if not cue.get("kind") and not cue.get("icon") and not cue.get("prop"):
+                say(f"{lid} cue {ci}: no icon and no prop")
     return c
 
 

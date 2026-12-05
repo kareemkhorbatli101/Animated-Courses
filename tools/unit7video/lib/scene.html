@@ -44,6 +44,19 @@ body{font-family:Inter,sans-serif;color:var(--ink);-webkit-font-smoothing:antial
 #bgGlow{position:absolute;inset:0;mix-blend-mode:screen;opacity:.5}
 #vignette{position:absolute;inset:0;pointer-events:none;
   background:radial-gradient(130% 110% at 50% 45%, transparent 48%, rgba(0,0,0,.62) 100%)}
+/* the room is drawn 1200x560, so the box keeps that ratio and nothing is
+   cropped; the stage colour takes over below it, under the subtitle bar */
+#setbg{position:absolute;left:0;right:0;top:0;height:896px;display:none}
+#setbg svg{width:100%;height:100%;display:block}
+#setbg::after{content:'';position:absolute;left:0;right:0;top:0;height:1080px;
+  background:linear-gradient(180deg,rgba(5,16,29,.62) 0%,rgba(5,16,29,.34) 20%,
+    rgba(5,16,29,.42) 56%,rgba(5,16,29,.88) 83%,#05101d 100%)}
+#stage.setmode #setbg{display:block}
+#stage.setmode #bgGrid{opacity:.05}
+#stage.setmode #skyline{display:none}
+/* in set mode the speaker frame holds a room, not a silhouette */
+#stage.setmode .side .sky{opacity:.92}
+#stage.setmode .side .frame{background:#0d2033}
 #skyline{position:absolute;left:520px;right:60px;top:160px;height:492px;opacity:.16}
 #skyline svg{width:100%;height:100%}
 
@@ -163,6 +176,12 @@ body{font-family:Inter,sans-serif;color:var(--ink);-webkit-font-smoothing:antial
   align-items:center;justify-content:center;gap:18px;padding:26px 22px;text-align:center;
   will-change:transform,opacity;backdrop-filter:blur(2px)}
 .cue .ci{font-size:76px;line-height:1;color:var(--accent)}
+/* a prop is a drawn object, not a glyph, so it gets its own box */
+.cue .pr{width:188px;height:141px;flex:0 0 auto}
+.cue .pr svg{width:100%;height:100%;display:block}
+.cue.big .pr{width:228px;height:171px}
+.cue.row .pr{width:132px;height:99px}
+.cue.row.big .pr{width:152px;height:114px}
 .cue .cl{font-size:30px;font-weight:700;line-height:1.22;color:#fff}
 .cue.big .ci{font-size:98px}
 .cue.big .cl{font-size:36px}
@@ -342,6 +361,7 @@ body{font-family:Inter,sans-serif;color:var(--ink);-webkit-font-smoothing:antial
   <div id="bg"></div>
   <div id="bgGrid"></div>
   <div id="bgGlow"></div>
+  <div id="setbg"></div>
   <div id="skyline"></div>
 
   <div id="topbar">
@@ -436,6 +456,8 @@ body{font-family:Inter,sans-serif;color:var(--ink);-webkit-font-smoothing:antial
 
 <script src="icons.js"></script>
 <script src="skylines.js"></script>
+<script src="sets.js"></script>
+<script src="props.js"></script>
 <script src="characters.js"></script>
 <script src="scene.js"></script>
 </body>

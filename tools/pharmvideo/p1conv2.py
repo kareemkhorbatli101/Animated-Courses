@@ -1,0 +1,133 @@
+# -*- coding: utf-8 -*-
+"""Unit 1 · Listening 5.2 — the technician tells you about the morning."""
+SA = {"name": "Samir", "role": "Pharmacy technician", "roleAr": "فني صيدلة",
+      "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "dispensary",
+      "side": "left", "look": "rami", "color": "#2fb9a8",
+      "voice": "en-US-GuyNeural", "rate": "-6%"}
+R = {"name": "Rosa", "role": "Pharmacist", "roleAr": "صيدلانية",
+     "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "counter",
+     "side": "right", "look": "maya", "color": "#d9a03a",
+     "voice": "en-US-AvaNeural", "rate": "-6%"}
+
+D = [
+ ("samir", "Good morning. Shall I tell you about the morning?",
+  "صباح الخير. هل أخبرك عن الصباح؟", "warm", []),
+ ("rosa", "Yes, please.", "نعم من فضلك.", "neutral", []),
+ ("samir", "Four bags are ready on the shelves. They are from yesterday afternoon.",
+  "أربعة أكياس جاهزة على الرفوف. وهي من بعد ظهر أمس.", "brisk",
+  [{"at": "Four", "prop": "bag_shelf", "label": "four bags ready", "tone": "good", "big": True, "term": True}]),
+ ("rosa", "Who checked them?", "من دقّقها؟", "neutral", []),
+ ("samir", "Petra did, before she went home.", "بيترا، قبل أن تذهب إلى بيتها.", "neutral",
+  [{"at": "Petra", "prop": "tick_vs_name", "label": "a name, not a tick", "tone": "key", "term": True}]),
+ ("rosa", "Good. And the basket?", "جيد. وماذا عن السلة؟", "neutral", []),
+ ("samir", "Two prescriptions are waiting in it. Both came in late yesterday.",
+  "وصفتان تنتظران فيها. وكلتاهما وصلتا متأخرتين أمس.", "brisk",
+  [{"at": "Two", "prop": "basket", "label": "two prescriptions waiting", "tone": "warn", "big": True}]),
+ ("rosa", "I will start with those.", "سأبدأ بهما.", "firm", []),
+ ("samir", "The delivery comes at eleven.", "التوصيلة تصل الساعة الحادية عشرة.", "neutral",
+  [{"at": "eleven", "prop": "clock", "label": "the delivery at eleven", "tone": "key", "term": True}]),
+ ("rosa", "From the wholesaler?", "من تاجر الجملة؟", "neutral", []),
+ ("samir", "Yes, the usual van.", "نعم، الشاحنة المعتادة.", "neutral",
+  [{"at": "van", "prop": "van", "label": "the usual van", "tone": "good", "big": True}]),
+ ("rosa", "Who takes it in?", "من يستلمها؟", "neutral", []),
+ ("samir", "I will. It is my turn.", "أنا. إنه دوري.", "warm", []),
+ ("rosa", "Thank you. And the fridge?", "شكراً. وماذا عن الثلاجة؟", "neutral", []),
+ ("samir", "I checked it at eight. I wrote it in the book.",
+  "تحققت منها عند الثامنة. وسجّلت ذلك في الدفتر.", "brisk",
+  [{"at": "checked", "prop": "fridge", "label": "the fridge, checked at eight", "tone": "good", "big": True},
+   {"at": "book", "prop": "query_book", "label": "written in the book", "tone": "key", "term": True}]),
+ ("rosa", "Good. Anything else?", "جيد. هل من شيء آخر؟", "neutral", []),
+ ("samir", "One thing. Mrs Demir is coming this morning.",
+  "أمرٌ واحد. السيدة دمير قادمة هذا الصباح.", "neutral", []),
+ ("rosa", "The lady who comes every month?", "السيدة التي تأتي كل شهر؟", "neutral", []),
+ ("samir", "Yes. Her bag is not ready yet.", "نعم. وكيسها ليس جاهزاً بعد.", "neutral",
+  [{"at": "ready", "prop": "waiting_bag", "label": "her bag is not ready yet", "tone": "bad"}]),
+ ("rosa", "Then I will do her first.", "إذن سأبدأ بها.", "firm", []),
+ ("samir", "Thank you. Shall I open the doors?", "شكراً. هل أفتح الأبواب؟", "neutral", []),
+ ("rosa", "One moment. Is the screen on?", "لحظة واحدة. هل الشاشة تعمل؟", "brisk",
+  [{"at": "screen", "prop": "screen", "label": "is the screen on?", "tone": "warn"}]),
+ ("samir", "It is. I started it at eight.", "نعم. شغّلتها عند الثامنة.", "neutral", []),
+ ("rosa", "And is there anything for the fridge today?",
+  "وهل هناك شيء للثلاجة اليوم؟", "neutral", []),
+ ("samir", "Two things, in the delivery at eleven.",
+  "شيئان، في التوصيلة عند الحادية عشرة.", "neutral", []),
+ ("rosa", "Then they go in first, before the boxes.",
+  "إذن يدخلان أولاً، قبل الصناديق.", "firm",
+  [{"at": "first", "prop": "crate", "label": "cold things before boxes", "tone": "key", "big": True}]),
+ ("samir", "I know. Cold things first, always.", "أعلم. الباردة أولاً، دائماً.", "warm", []),
+ ("rosa", "Who signs for the delivery?", "من يوقّع على التوصيلة؟", "neutral", []),
+ ("samir", "I do, and you count the fridge things with me.",
+  "أنا، وأنتِ تعدّين أشياء الثلاجة معي.", "neutral",
+  [{"at": "count", "prop": "tick_vs_name", "label": "one signs, two count", "tone": "good"}]),
+ ("rosa", "Good. Then we are ready. Open the doors, please.",
+  "جيد. إذن نحن جاهزون. افتح الأبواب من فضلك.", "warm",
+  [{"at": "doors", "prop": "doors_open", "label": "open the doors", "tone": "good", "big": True, "term": True}]),
+]
+
+LESSON = {
+ "id": "p1conv2", "kind": "dialogue", "mode": "inPerson", "visual": "set",
+ "arabicAudio": False, "speechScale": 0.8,
+ "unit": "Unit 1 · At the Counter", "number": "Listening 2",
+ "title": "The morning, before the doors open", "titleAr": "الصباح، قبل فتح الأبواب",
+ "level": "CEFR A2.1",
+ "course": "English for Pharmacists — At the Counter",
+ "setting": "face to face · the dispensary · ten to nine",
+ "settingAr": "وجهاً لوجه · غرفة التحضير · التاسعة إلا عشر دقائق",
+ "accent": "teal",
+ "narrator": {"voice": "en-US-BrianNeural", "rate": "-6%"},
+ "speakers": {"samir": SA, "rosa": R},
+
+ "preview": {
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "The technician hands over the morning to the pharmacist, before the first patient.",
+    "ar": "يسلّم الفنيُّ الصيدلانيةَ أخبار الصباح قبل أول مريض.", "icon": "users_group"},
+   {"en": "He tells her what is ready, what is waiting, and what is coming.",
+    "ar": "يخبرها بما هو جاهز، وما ينتظر، وما سيصل.", "icon": "log_list"},
+   {"en": "Listen for a time, a number and a name in almost every line.",
+    "ar": "انتبه لوجود وقت ورقم واسم في كل سطر تقريباً.", "icon": "schedule"}],
+  "teaser": {"en": "Cold things first, always.",
+             "ar": "الأشياء الباردة أولاً، دائماً."}},
+
+ "vocab": {
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "Shall I tell you about the morning?", "def": "offering a handover",
+    "ar": "هل أخبرك عن الصباح؟", "arDef": "عرض تسليم الوردية", "icon": "exchange"},
+   {"term": "the wholesaler", "def": "the company the pharmacy buys stock from",
+    "ar": "تاجر الجملة", "arDef": "الشركة التي تشتري منها الصيدلية البضاعة", "icon": "lorry"},
+   {"term": "I wrote it in the book.", "def": "a check is not done until it is written",
+    "ar": "سجّلتُه في الدفتر.", "arDef": "لا يكتمل التحقق حتى يُكتب", "icon": "log_list"},
+   {"term": "It is my turn.", "def": "saying whose job it is today",
+    "ar": "إنه دوري.", "arDef": "تحديد صاحب المهمة اليوم", "icon": "role_card"},
+   {"term": "Cold things first.", "def": "the fridge items go in before the boxes",
+    "ar": "الباردة أولاً.", "arDef": "أصناف الثلاجة تدخل قبل الصناديق", "icon": "freeze"}]},
+
+ "dialogue": [{"sp": sp, "en": en, "ar": ar, "mood": mood, "cues": cues}
+              for sp, en, ar, mood, cues in D],
+
+ "takeaway": {
+  "en": "A good handover is short and has numbers in it: what is ready, what is waiting, when the delivery comes, who signs for it, and what must go in the fridge first.",
+  "ar": "التسليم الجيد قصير وفيه أرقام: ما هو جاهز، وما ينتظر، ومتى تصل التوصيلة، ومن يوقّع عليها، وما الذي يدخل الثلاجة أولاً.",
+  "icon": "log_list"},
+
+ "questions": {
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "How many bags are ready, and who checked them?",
+    "ar": "كم كيساً جاهز، ومن دقّقها؟"},
+   {"en": "What is waiting in the basket, and when did it come in?",
+    "ar": "ماذا ينتظر في السلة، ومتى وصل؟"},
+   {"en": "When does the delivery come, and who will take it in?",
+    "ar": "متى تصل التوصيلة، ومن سيستلمها؟"},
+   {"en": "When was the fridge checked, and where was it written?",
+    "ar": "متى جرى التحقق من الثلاجة، وأين سُجِّل ذلك؟"},
+   {"en": "Whose bag is not ready, and what will Rosa do about it?",
+    "ar": "كيس مَن ليس جاهزاً، وماذا ستفعل روزا حياله؟"},
+   {"en": "What goes in before the boxes, and why?",
+    "ar": "ما الذي يدخل قبل الصناديق، ولماذا؟"}]},
+
+ "discussion": {
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A gives the morning handover for their own workplace in six lines, each with a number or a name in it. Student B listens, writes it down, and reads it back. Correct anything that was heard differently.",
+  "ar": "يقدّم الطالب (أ) تسليم الصباح لمكان عمله في ستة أسطر، في كل سطر رقم أو اسم. ويستمع الطالب (ب) ويكتبه ثم يعيد قراءته. وصحّحا ما سُمع بشكل مختلف."}}
