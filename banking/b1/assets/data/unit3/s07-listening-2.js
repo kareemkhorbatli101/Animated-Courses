@@ -94,35 +94,38 @@ BNK.page('u3-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“I need a statement for the last three months.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“I need a statement for the last three months.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“I need a statement for the last three months.”'
           }]
         },
       {
           q: 'The teller does the three transactions in order.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“I’ll do the withdrawal first, then the bill, and I’ll print the '
+            + 'statement last.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“I’ll do the withdrawal first, then the bill, and I’ll print the '
+            + 'statement last.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“I’ll do the withdrawal first, then the bill, and I’ll print the '
+            + 'statement last.”'
           }]
         },
       {
@@ -130,17 +133,17 @@ BNK.page('u3-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“I’m not in a hurry today.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“I’m not in a hurry today.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“I’m not in a hurry today.”'
           }]
         }]
     },
@@ -161,18 +164,15 @@ BNK.page('u3-s07', {
       { id: 'm-d', label: 'd) a request for information' },
       { id: 'm-e', label: 'e) a currency exchange (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: '“I’d like to withdraw three hundred.”', accept: 'm-a',
-          why: '<b>“I’d like to withdraw three hundred.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: '“I’d like to withdraw three hundred.”', accept: 'm-b',
+          why: '<b>“I’d like to withdraw three hundred.”</b> &mdash; a cash withdrawal' },
       { id: 't2', num: 2, label: '“I’d like to deposit this cash.”', accept: 'm-a',
-          why: '<b>“I’d like to deposit this cash.”</b> &mdash; this pairing is not '
-              + 'in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“I want to pay my electricity bill.”', accept: 'm-a',
-          why: '<b>“I want to pay my electricity bill.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“I need a statement for three months.”', accept: 'm-a',
-          why: '<b>“I need a statement for three months.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“I’d like to deposit this cash.”</b> &mdash; a cash deposit' },
+      { id: 't3', num: 3, label: '“I want to pay my electricity bill.”', accept: 'm-c',
+          why: '<b>“I want to pay my electricity bill.”</b> &mdash; a bill payment' },
+      { id: 't4', num: 4, label: '“I need a statement for three months.”', accept: 'm-d',
+          why: '<b>“I need a statement for three months.”</b> &mdash; a request for '
+              + 'information' }]
     }
   ]
 });

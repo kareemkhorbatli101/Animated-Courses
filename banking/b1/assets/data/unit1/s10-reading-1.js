@@ -51,28 +51,50 @@ BNK.page('u1-s10', {
   + 'verbs and two present-continuous verbs.<br>Now complete these '
   + 'sentences about the bank.',
       text: '<div style="font-size:16px;line-height:2.4">'
-        + '1. Present-simple verbs: [[1]] , [[1]]'
+        + '1. Present-simple verbs: [[1]] , [[2]]'
         + '<br>'
-        + '2. Present-continuous verbs: [[2]] , [[2]]'
+        + '2. Present-continuous verbs: [[3]] , [[4]]'
         + '<br>'
-        + '3. Harbour Bank [[3]] (have) branches in five cities.'
+        + '3. Harbour Bank [[5]] (have) branches in five cities.'
         + '<br>'
-        + '4. Right now, the bank [[4]] (invest) in new online tools.'
+        + '4. Right now, the bank [[6]] (invest) in new online tools.'
         + '</div>',
       answers: {
-        '1': ['has'],
-        '2': ['is investing'],
-        '3': ['has'],
-        '4': ['is investing']
+        '1': ['is',
+  'has',
+  'works',
+  'helps',
+  'include',
+  'gives',
+  'wants',
+  'are',
+  'supports',
+  'help'],
+        '2': ['is',
+  'has',
+  'works',
+  'helps',
+  'include',
+  'gives',
+  'wants',
+  'are',
+  'supports',
+  'help'],
+        '3': ['is investing',
+  'is building'],
+        '4': ['is investing',
+  'is building'],
+        '5': ['has'],
+        '6': ['is investing']
       },
-      bank: ['has',
-      'is investing'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': '<b>has</b>.',
-        '2': '<b>is investing</b>.',
-        '3': '<b>has</b>.',
-        '4': '<b>is investing</b>.'
+        '1': 'Any of the text\'s own, for example: <b>is, has, works</b>.',
+        '2': 'Any of the text\'s own, for example: <b>is, has, works</b>.',
+        '3': 'Any of the text\'s own, for example: <b>is investing, is building</b>.',
+        '4': 'Any of the text\'s own, for example: <b>is investing, is building</b>.',
+        '5': '<b>has</b>. A permanent fact about the bank, so the present simple.',
+        '6': '<b>is investing</b>. “Right now” marks something in progress.'
       }
     },
     {

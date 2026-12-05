@@ -99,35 +99,35 @@ BNK.page('u7-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“That message is not from us.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“That message is not from us.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“That message is not from us.”'
           }]
         },
       {
           q: 'A one-hour deadline is a sign of a scam.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“If a message gives you a deadline of one hour, it is a scam.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“If a message gives you a deadline of one hour, it is a scam.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“If a message gives you a deadline of one hour, it is a scam.”'
           }]
         },
       {
@@ -135,17 +135,17 @@ BNK.page('u7-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Elif says “if you clicked the link, tell me now” and he never answers.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'Elif says “if you clicked the link, tell me now” and he never answers.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Elif says “if you clicked the link, tell me now” and he never answers.'
           }]
         }]
     },
@@ -223,25 +223,25 @@ BNK.page('u7-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“Once a card is blocked, it cannot be used again. Please cut it up.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Once a card is blocked, it cannot be used again. Please cut it up.”'
           }]
         },
       {
           q: 'Payments after the lost time will be refunded.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“If a payment appears after that time, we will refund it.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“If a payment appears after that time, we will refund it.”'
           }]
         },
       {
@@ -249,25 +249,25 @@ BNK.page('u7-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“posted today and should arrive in three days.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“posted today and should arrive in three days.”'
           }]
         },
       {
           q: 'Nothing can be spent on a blocked card.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“it cannot be used again.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“it cannot be used again.”'
           }]
         }]
     }

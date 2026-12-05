@@ -72,18 +72,20 @@ BNK.page('u8-s04', {
         + '3. don’t have to — is it a rule or a free choice? [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['yes',
+  'they do',
+  'yes they do'],
+        '2': ['a rule',
+  'rule'],
+        '3': ['a free choice',
+  'free choice',
+  'choice']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>yes</b>.',
+        '2': '<b>a rule</b>.',
+        '3': '<b>a free choice</b>.'
       }
     },
     {
@@ -107,27 +109,29 @@ BNK.page('u8-s04', {
         + '6. Customers [[6]] bring two documents; one is enough.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['mustn\'t',
+  'mustn’t',
+  'must not'],
+        '2': ['don\'t have to',
+  'don’t have to',
+  'do not have to'],
+        '3': ['must'],
+        '4': ['must'],
+        '5': ['mustn\'t',
+  'mustn’t',
+  'must not'],
+        '6': ['don\'t have to',
+  'don’t have to',
+  'do not have to']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>mustn\'t</b>.',
+        '2': '<b>don\'t have to</b>.',
+        '3': '<b>must</b>.',
+        '4': '<b>must</b>.',
+        '5': '<b>mustn\'t</b>.',
+        '6': '<b>don\'t have to</b>.'
       }
     },
     {

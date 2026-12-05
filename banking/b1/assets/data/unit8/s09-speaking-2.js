@@ -46,17 +46,17 @@ BNK.page('u8-s09', {
       { id: 'm-e', label: 'e) “Please take a seat.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Thank you for your patience with the form.”', accept: 'm-a',
-          why: '<b>“Thank you for your patience with the form.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“Everything is in order now.”', accept: 'm-a',
-          why: '<b>“Everything is in order now.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Please bring the new document when you can.”', accept: 'm-a',
-          why: '<b>“Please bring the new document when you can.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“The rule is the same in every branch.”', accept: 'm-a',
-          why: '<b>“The rule is the same in every branch.”</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Thank you for your patience with the form.”</b> &mdash; thanking '
+              + 'the customer' },
+      { id: 't2', num: 2, label: '“Everything is in order now.”', accept: 'm-b',
+          why: '<b>“Everything is in order now.”</b> &mdash; confirming the check is '
+              + 'finished' },
+      { id: 't3', num: 3, label: '“Please bring the new document when you can.”', accept: 'm-c',
+          why: '<b>“Please bring the new document when you can.”</b> &mdash; giving a '
+              + 'clear next step' },
+      { id: 't4', num: 4, label: '“The rule is the same in every branch.”', accept: 'm-d',
+          why: '<b>“The rule is the same in every branch.”</b> &mdash; showing it is '
+              + 'not personal' }]
     }
   ]
 });

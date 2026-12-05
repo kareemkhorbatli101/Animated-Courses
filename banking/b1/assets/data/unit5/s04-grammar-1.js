@@ -72,18 +72,32 @@ BNK.page('u5-s04', {
             + 'system’? [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['passive'],
+        '2': ['the bank',
+  'we do not know',
+  'it is not said',
+  'we are not told',
+  'nobody is named',
+  'not said',
+  'the doer is not named',
+  'it is not important'],
+        '3': ['because it matters',
+  'to say who does it',
+  'to name the doer',
+  'it matters who does it',
+  'to show the doer',
+  'because the doer matters']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>passive</b>.',
+        '2': 'Any of the text\'s own, for example: <b>the bank, we do not know, it '
+          + 'is not said</b>. The passive hides the doer, which is the point of '
+          + 'the form: “use the passive when the doer is obvious, unknown or not '
+          + 'important.”',
+        '3': 'Any of the text\'s own, for example: <b>because it matters, to say '
+          + 'who does it, to name the doer</b>. “Add by + the doer only when it '
+          + 'matters.”'
       }
     },
     {

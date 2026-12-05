@@ -30,11 +30,11 @@ BNK.page('u3-s12', {
         + '5. A printed [[5]] was given to the customer.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['deposited'],
+        '2': ['verified'],
+        '3': ['slip'],
+        '4': ['balance'],
+        '5': ['receipt']
       },
       bank: ['balance',
       'deposited',
@@ -43,16 +43,11 @@ BNK.page('u3-s12', {
       'verified'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>deposited</b>.',
+        '2': '<b>verified</b>.',
+        '3': '<b>slip</b>.',
+        '4': '<b>balance</b>.',
+        '5': '<b>receipt</b>.'
       }
     },
     {

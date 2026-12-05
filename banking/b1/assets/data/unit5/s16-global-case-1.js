@@ -60,18 +60,14 @@ BNK.page('u5-s16', {
       { id: 'm-d', label: 'd) when a customer says something is wrong' },
       { id: 'm-e', label: 'e) a monthly charge (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'app-only bank', accept: 'm-a',
-          why: '<b>app-only bank</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'app-only bank', accept: 'm-b',
+          why: '<b>app-only bank</b> &mdash; a bank with no branches' },
       { id: 't2', num: 2, label: 'identity check', accept: 'm-a',
-          why: '<b>identity check</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'complaint', accept: 'm-a',
-          why: '<b>complaint</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'cash deposit point', accept: 'm-a',
-          why: '<b>cash deposit point</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' }]
+          why: '<b>identity check</b> &mdash; proving who you are' },
+      { id: 't3', num: 3, label: 'complaint', accept: 'm-d',
+          why: '<b>complaint</b> &mdash; when a customer says something is wrong' },
+      { id: 't4', num: 4, label: 'cash deposit point', accept: 'm-c',
+          why: '<b>cash deposit point</b> &mdash; a place where customers can pay in cash' }]
     },
     {
       id: 'c3',

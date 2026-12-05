@@ -27,17 +27,13 @@ BNK.page('u7-s08', {
       { id: 'm-e', label: 'e) “Your card has been declined.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: 'Warn', accept: 'm-a',
-          why: '<b>Warn</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'Advise', accept: 'm-a',
-          why: '<b>Advise</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Reassure', accept: 'm-a',
-          why: '<b>Reassure</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Act', accept: 'm-a',
-          why: '<b>Act</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>Warn</b> &mdash; “If you share that code, anyone can use your account.”' },
+      { id: 't2', num: 2, label: 'Advise', accept: 'm-b',
+          why: '<b>Advise</b> &mdash; “I would call the number on your card.”' },
+      { id: 't3', num: 3, label: 'Reassure', accept: 'm-c',
+          why: '<b>Reassure</b> &mdash; “Nobody here will blame you.”' },
+      { id: 't4', num: 4, label: 'Act', accept: 'm-d',
+          why: '<b>Act</b> &mdash; “I will block the card now.”' }]
     },
     {
       id: 'c2',

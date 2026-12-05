@@ -49,18 +49,16 @@ BNK.page('u8-s01', {
         + '3. Keep the records for the full period: [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['must'],
+        '2': ['mustn\'t',
+  'must not'],
+        '3': ['must']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>must</b>.',
+        '2': '<b>mustn\'t</b>.',
+        '3': '<b>must</b>.'
       }
     }
   ]

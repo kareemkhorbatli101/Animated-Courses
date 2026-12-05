@@ -46,17 +46,16 @@ BNK.page('u3-s09', {
       { id: 'm-e', label: 'e) “Please take a seat.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Here is your receipt.”', accept: 'm-a',
-          why: '<b>“Here is your receipt.”</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“Would you like a statement as well?”', accept: 'm-a',
-          why: '<b>“Would you like a statement as well?”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Please check the amount before you leave.”', accept: 'm-a',
-          why: '<b>“Please check the amount before you leave.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Is there anything else today?”', accept: 'm-a',
-          why: '<b>“Is there anything else today?”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Here is your receipt.”</b> &mdash; giving the customer the record' },
+      { id: 't2', num: 2, label: '“Would you like a statement as well?”', accept: 'm-b',
+          why: '<b>“Would you like a statement as well?”</b> &mdash; offering one '
+              + 'more service' },
+      { id: 't3', num: 3, label: '“Please check the amount before you leave.”', accept: 'm-c',
+          why: '<b>“Please check the amount before you leave.”</b> &mdash; asking the '
+              + 'customer to check' },
+      { id: 't4', num: 4, label: '“Is there anything else today?”', accept: 'm-d',
+          why: '<b>“Is there anything else today?”</b> &mdash; checking there is '
+              + 'nothing more' }]
     }
   ]
 });

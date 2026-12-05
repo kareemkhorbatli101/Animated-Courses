@@ -99,17 +99,17 @@ BNK.page('u8-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“Each one below the reporting threshold.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Each one below the reporting threshold.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“Each one below the reporting threshold.”'
           }]
         },
       {
@@ -117,17 +117,20 @@ BNK.page('u8-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'The opposite is the rule: “You mustn’t tell a customer that a report '
+            + 'has been made.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'The opposite is the rule: “You mustn’t tell a customer that a report '
+            + 'has been made.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: 'The opposite is the rule: “You mustn’t tell a customer that a report '
+            + 'has been made.”'
           }]
         },
       {
@@ -135,17 +138,17 @@ BNK.page('u8-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Nothing is said about what the customer knew.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'Nothing is said about what the customer knew.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Nothing is said about what the customer knew.'
           }]
         }]
     },
@@ -166,18 +169,17 @@ BNK.page('u8-s07', {
       { id: 'm-e', label: 'e) to make the queue shorter (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: 'Every customer must have a current document on file', accept: 'm-a',
-          why: '<b>Every customer must have a current document on file</b> &mdash; '
-              + 'this pairing is not in the key yet; check it against the unit\'s '
-              + 'glossary.' },
-      { id: 't2', num: 2, label: 'Large cash deposits must be explained', accept: 'm-a',
-          why: '<b>Large cash deposits must be explained</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Names must be screened before a transfer', accept: 'm-a',
-          why: '<b>Names must be screened before a transfer</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Records must be kept for five years', accept: 'm-a',
-          why: '<b>Records must be kept for five years</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>Every customer must have a current document on file</b> &mdash; so '
+              + 'the bank knows who it is dealing with' },
+      { id: 't2', num: 2, label: 'Large cash deposits must be explained', accept: 'm-b',
+          why: '<b>Large cash deposits must be explained</b> &mdash; so criminal '
+              + 'money cannot enter the system' },
+      { id: 't3', num: 3, label: 'Names must be screened before a transfer', accept: 'm-c',
+          why: '<b>Names must be screened before a transfer</b> &mdash; so the bank '
+              + 'does not pay a sanctioned person' },
+      { id: 't4', num: 4, label: 'Records must be kept for five years', accept: 'm-d',
+          why: '<b>Records must be kept for five years</b> &mdash; so the regulator '
+              + 'can check later' }]
     }
   ]
 });

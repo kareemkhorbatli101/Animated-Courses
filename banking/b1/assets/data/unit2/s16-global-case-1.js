@@ -61,18 +61,14 @@ BNK.page('u2-s16', {
       { id: 'm-d', label: 'd) when customers stay with the same bank' },
       { id: 'm-e', label: 'e) a fee for a service (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'loyalty', accept: 'm-a',
-          why: '<b>loyalty</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'loyalty', accept: 'm-d',
+          why: '<b>loyalty</b> &mdash; when customers stay with the same bank' },
       { id: 't2', num: 2, label: 'complaint', accept: 'm-a',
-          why: '<b>complaint</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'feedback', accept: 'm-a',
-          why: '<b>feedback</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'first-contact resolution', accept: 'm-a',
-          why: '<b>first-contact resolution</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' }]
+          why: '<b>complaint</b> &mdash; when a customer says something is wrong' },
+      { id: 't3', num: 3, label: 'feedback', accept: 'm-c',
+          why: '<b>feedback</b> &mdash; customers’ opinions about the service' },
+      { id: 't4', num: 4, label: 'first-contact resolution', accept: 'm-b',
+          why: '<b>first-contact resolution</b> &mdash; solving a problem in one visit' }]
     },
     {
       id: 'c3',

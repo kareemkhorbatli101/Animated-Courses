@@ -78,10 +78,15 @@ BNK.page('u10-s04', {
         + '4. “by Friday” — does a time word ever change in reported speech? [[4]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': []
+        '1': ['needed'],
+        '2': ['told'],
+        '3': ['a yes/no question',
+  'yes/no question',
+  'yes/no',
+  'a question with no question word'],
+        '4': ['no',
+  'it does not change',
+  'no it does not']
       },
       bank: ['Direct',
       'He said they had paid.',
@@ -93,14 +98,10 @@ BNK.page('u10-s04', {
       '“We have paid.”'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>needed</b>.',
+        '2': '<b>told</b>.',
+        '3': '<b>a yes/no question</b>.',
+        '4': '<b>no</b>.'
       }
     },
     {

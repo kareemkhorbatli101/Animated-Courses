@@ -76,8 +76,6 @@ BNK.page('u1-s04', {
         '3': ['routine'],
         '4': ['now']
       },
-      bank: ['now',
-      'routine'],
       whyTitle: 'How each gap is decided',
       why: {
         '1': '<b>routine</b>.',

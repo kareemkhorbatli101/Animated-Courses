@@ -32,27 +32,23 @@ BNK.page('u4-s20', {
         + '6. How [[6]] notes would you like? (Unit 3 quantifier)'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['highest'],
+        '2': ['longer'],
+        '3': ['loan',
+  'personal loan'],
+        '4': ['balance'],
+        '5': ['may',
+  'could'],
+        '6': ['many']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>highest</b>.',
+        '2': '<b>longer</b>.',
+        '3': '<b>loan</b>.',
+        '4': '<b>balance</b>.',
+        '5': '<b>may</b>.',
+        '6': '<b>many</b>.'
       }
     },
     {

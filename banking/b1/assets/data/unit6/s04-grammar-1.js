@@ -74,18 +74,28 @@ BNK.page('u6-s04', {
         + '3. whether — what kind of question does it introduce? [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['at the end',
+  'after the subject',
+  'at the end of the clause',
+  'after the subject not before'],
+        '2': ['no',
+  'there is no do/does',
+  'no do/does',
+  'it disappears',
+  'no there is not'],
+        '3': ['a yes/no question',
+  'yes/no question',
+  'yes/no',
+  'a question with no question word']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': 'Any of the text\'s own, for example: <b>at the end, after the '
+          + 'subject, at the end of the clause</b>. In an indirect question the '
+          + 'subject comes before the verb, so the verb moves to the end.',
+        '2': '<b>no</b>.',
+        '3': 'Any of the text\'s own, for example: <b>a yes/no question, yes/no '
+          + 'question, yes/no</b>.'
       }
     },
     {

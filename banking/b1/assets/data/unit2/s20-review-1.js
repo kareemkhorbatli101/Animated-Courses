@@ -36,33 +36,28 @@ BNK.page('u2-s20', {
         + '8. Right now, the new teller [[8]] (learn) the system. (Unit 1 grammar)'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': [],
-        '7': [],
-        '8': []
+        '1': ['could',
+  'can'],
+        '2': ['may'],
+        '3': ['inquiry',
+  'enquiry'],
+        '4': ['verify'],
+        '5': ['apologise',
+  'apologize'],
+        '6': ['can'],
+        '7': ['teller'],
+        '8': ['is learning']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '7': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '8': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>could</b>.',
+        '2': '<b>may</b>.',
+        '3': '<b>inquiry</b>.',
+        '4': '<b>verify</b>.',
+        '5': '<b>apologise</b>.',
+        '6': '<b>can</b>.',
+        '7': '<b>teller</b>.',
+        '8': '<b>is learning</b>.'
       }
     },
     {

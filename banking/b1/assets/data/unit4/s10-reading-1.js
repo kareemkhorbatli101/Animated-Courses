@@ -88,36 +88,61 @@ BNK.page('u4-s10', {
       instruction: 'Look back at the product page. Find two comparatives and two '
   + 'superlatives.<br>Now complete these sentences about the accounts.',
       text: '<div style="font-size:16px;line-height:2.4">'
-        + '1. Comparatives: [[1]] , [[1]]'
+        + '1. Comparatives: [[1]] , [[2]]'
         + '<br>'
-        + '2. Superlatives: [[2]] , [[2]]'
+        + '2. Superlatives: [[3]] , [[4]]'
         + '<br>'
-        + '3. The Fixed 12 pays a [[3]] (high) rate than the Step Saver.'
+        + '3. The Fixed 12 pays a [[5]] (high) rate than the Step Saver.'
         + '<br>'
-        + '4. The Everyday Saver is the [[4]] (flexible) of the three.'
+        + '4. The Everyday Saver is the [[6]] (flexible) of the three.'
         + '<br>'
-        + '5. The Step Saver is [[5]] (good) than the Everyday Saver for '
+        + '5. The Step Saver is [[7]] (good) than the Everyday Saver for '
             + 'two-year savings.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['more',
+  'pays more',
+  'more than the Everyday Saver',
+  'easier',
+  'easier to move money later'],
+        '2': ['more',
+  'pays more',
+  'more than the Everyday Saver',
+  'easier',
+  'easier to move money later'],
+        '3': ['the most flexible',
+  'most flexible',
+  'the lowest',
+  'lowest',
+  'the highest',
+  'highest',
+  'the best',
+  'best'],
+        '4': ['the most flexible',
+  'most flexible',
+  'the lowest',
+  'lowest',
+  'the highest',
+  'highest',
+  'the best',
+  'best'],
+        '5': ['higher'],
+        '6': ['most flexible'],
+        '7': ['better']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': 'Any of the text\'s own, for example: <b>more, pays more, more than '
+          + 'the Everyday Saver</b>.',
+        '2': 'Any of the text\'s own, for example: <b>more, pays more, more than '
+          + 'the Everyday Saver</b>.',
+        '3': 'Any of the text\'s own, for example: <b>the most flexible, most '
+          + 'flexible, the lowest</b>.',
+        '4': 'Any of the text\'s own, for example: <b>the most flexible, most '
+          + 'flexible, the lowest</b>.',
+        '5': '<b>higher</b>.',
+        '6': '<b>most flexible</b>.',
+        '7': '<b>better</b>.'
       }
     },
     {

@@ -76,18 +76,25 @@ BNK.page('u9-s04', {
         + '3. “I added three hundred last month” — finished or continuing? [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['March is a finished time',
+  'it is a finished time',
+  'finished time',
+  'because March is finished',
+  'the time is finished'],
+        '2': ['no',
+  'it is not finished',
+  'not finished',
+  'it continues',
+  'no it is not'],
+        '3': ['finished']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': 'Any of the text\'s own, for example: <b>March is a finished time, it '
+          + 'is a finished time, finished time</b>. A finished time word takes the '
+          + 'past simple.',
+        '2': '<b>no</b>.',
+        '3': '<b>finished</b>.'
       }
     },
     {
@@ -102,36 +109,35 @@ BNK.page('u9-s04', {
         + '<br>'
         + '2. We [[2]] (not reach) the goal yet.'
         + '<br>'
-        + '3. How much [[3]] you [[3]] (put) aside this year?'
+        + '3. How much [[3]] you [[4]] (put) aside this year?'
         + '<br>'
-        + '4. He [[4]] (add) three hundred last month.'
+        + '4. He [[5]] (add) three hundred last month.'
         + '<br>'
-        + '5. I [[5]] (save) for this since January.'
+        + '5. I [[6]] (save) for this since January.'
         + '<br>'
-        + '6. They [[6]] (never invest) in anything before.'
+        + '6. They [[7]] (never invest) in anything before.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['opened'],
+        '2': ['have not reached',
+  'haven\'t reached',
+  'haven’t reached'],
+        '3': ['have'],
+        '4': ['put'],
+        '5': ['added'],
+        '6': ['have saved',
+  'have been saving'],
+        '7': ['have never invested']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>opened</b>.',
+        '2': '<b>have not reached</b>.',
+        '3': '<b>have</b>.',
+        '4': '<b>put</b>.',
+        '5': '<b>added</b>.',
+        '6': '<b>have saved</b>.',
+        '7': '<b>have never invested</b>.'
       }
     },
     {

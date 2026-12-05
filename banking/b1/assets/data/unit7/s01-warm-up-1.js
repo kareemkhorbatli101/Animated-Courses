@@ -49,18 +49,15 @@ BNK.page('u7-s01', {
         + '3. Reading a one-time code aloud on the phone: [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['risky'],
+        '2': ['safe'],
+        '3': ['risky']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>risky</b>.',
+        '2': '<b>safe</b>.',
+        '3': '<b>risky</b>.'
       }
     }
   ]

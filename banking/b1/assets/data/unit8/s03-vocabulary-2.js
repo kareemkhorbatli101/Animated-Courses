@@ -28,21 +28,16 @@ BNK.page('u8-s03', {
       { id: 'm-e', label: 'e) a name' },
       { id: 'm-f', label: 'f) a queue (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'verify', accept: 'm-a',
-          why: '<b>verify</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'keep', accept: 'm-a',
-          why: '<b>keep</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'verify', accept: 'm-b',
+          why: '<b>verify</b> &mdash; the identity' },
+      { id: 't2', num: 2, label: 'keep', accept: 'm-d',
+          why: '<b>keep</b> &mdash; records' },
       { id: 't3', num: 3, label: 'file', accept: 'm-a',
-          why: '<b>file</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'screen', accept: 'm-a',
-          why: '<b>screen</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'escalate', accept: 'm-a',
-          why: '<b>escalate</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>file</b> &mdash; a report' },
+      { id: 't4', num: 4, label: 'screen', accept: 'm-e',
+          why: '<b>screen</b> &mdash; a name' },
+      { id: 't5', num: 5, label: 'escalate', accept: 'm-c',
+          why: '<b>escalate</b> &mdash; a case' }]
     },
     {
       id: 'c2',

@@ -65,8 +65,7 @@ BNK.page('u1-s12', {
         '4': ['Currently'],
         '5': ['meeting']
       },
-      bank: ['Currently',
-      'currently',
+      bank: ['currently',
       'joined',
       'meeting',
       'name',

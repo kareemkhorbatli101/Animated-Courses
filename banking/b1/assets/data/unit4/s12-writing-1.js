@@ -30,11 +30,11 @@ BNK.page('u4-s12', {
         + '5. I believe it would [[5]] your plans for next year.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['compared'],
+        '2': ['suggest'],
+        '3': ['rate'],
+        '4': ['flexible'],
+        '5': ['suit']
       },
       bank: ['compared',
       'flexible',
@@ -43,16 +43,11 @@ BNK.page('u4-s12', {
       'suit'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>compared</b>.',
+        '2': '<b>suggest</b>.',
+        '3': '<b>rate</b>.',
+        '4': '<b>flexible</b>.',
+        '5': '<b>suit</b>.'
       }
     },
     {

@@ -56,18 +56,14 @@ BNK.page('u6-s16', {
       { id: 'm-d', label: 'd) money given by one country to another' },
       { id: 'm-e', label: 'e) a charge for a lost card (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'remittance', accept: 'm-a',
-          why: '<b>remittance</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'remittance', accept: 'm-b',
+          why: '<b>remittance</b> &mdash; money sent home by someone working abroad' },
       { id: 't2', num: 2, label: 'spread', accept: 'm-a',
-          why: '<b>spread</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'foreign aid', accept: 'm-a',
-          why: '<b>foreign aid</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'standing transfer', accept: 'm-a',
-          why: '<b>standing transfer</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' }]
+          why: '<b>spread</b> &mdash; the difference between the buy rate and the sell rate' },
+      { id: 't3', num: 3, label: 'foreign aid', accept: 'm-d',
+          why: '<b>foreign aid</b> &mdash; money given by one country to another' },
+      { id: 't4', num: 4, label: 'standing transfer', accept: 'm-c',
+          why: '<b>standing transfer</b> &mdash; the same payment, set up once and repeated' }]
     },
     {
       id: 'c3',

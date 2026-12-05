@@ -50,18 +50,22 @@ BNK.page('u4-s01', {
         + '3. Someone who needs 5,000 to buy a van for work: [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['account',
+  'a current account',
+  'current account'],
+        '2': ['deposit',
+  'a fixed deposit',
+  'fixed deposit'],
+        '3': ['loan',
+  'a loan',
+  'a personal loan',
+  'business loan']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>account</b>.',
+        '2': '<b>deposit</b>.',
+        '3': '<b>loan</b>.'
       }
     }
   ]

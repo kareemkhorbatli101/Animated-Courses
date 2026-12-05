@@ -33,27 +33,20 @@ BNK.page('u3-s02', {
       { id: 'm-g', label: 'g) permission for a company to collect a payment' },
       { id: 'm-h', label: 'h) a fee the bank charges for a service (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'Deposit', accept: 'm-a',
-          why: '<b>Deposit</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'Deposit', accept: 'm-b',
+          why: '<b>Deposit</b> &mdash; money paid into an account' },
       { id: 't2', num: 2, label: 'Withdrawal', accept: 'm-a',
-          why: '<b>Withdrawal</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Transfer', accept: 'm-a',
-          why: '<b>Transfer</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Balance', accept: 'm-a',
-          why: '<b>Balance</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'Statement', accept: 'm-a',
-          why: '<b>Statement</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't6', num: 6, label: 'Standing order', accept: 'm-a',
-          why: '<b>Standing order</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't7', num: 7, label: 'Direct debit', accept: 'm-a',
-          why: '<b>Direct debit</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' }]
+          why: '<b>Withdrawal</b> &mdash; money taken out of an account' },
+      { id: 't3', num: 3, label: 'Transfer', accept: 'm-c',
+          why: '<b>Transfer</b> &mdash; money moved from one account to another' },
+      { id: 't4', num: 4, label: 'Balance', accept: 'm-d',
+          why: '<b>Balance</b> &mdash; the money in an account at this moment' },
+      { id: 't5', num: 5, label: 'Statement', accept: 'm-e',
+          why: '<b>Statement</b> &mdash; a list of all the transactions on an account' },
+      { id: 't6', num: 6, label: 'Standing order', accept: 'm-f',
+          why: '<b>Standing order</b> &mdash; the same payment, sent again and again' },
+      { id: 't7', num: 7, label: 'Direct debit', accept: 'm-g',
+          why: '<b>Direct debit</b> &mdash; permission for a company to collect a payment' }]
     },
     {
       id: 'c2',
@@ -70,18 +63,21 @@ BNK.page('u3-s02', {
         + '3. Information only: [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['deposit'],
+        '2': ['withdrawal, standing order, direct debit',
+  'withdrawal, direct debit, standing order',
+  'standing order, withdrawal, direct debit',
+  'standing order, direct debit, withdrawal',
+  'direct debit, withdrawal, standing order',
+  'direct debit, standing order, withdrawal'],
+        '3': ['balance, statement',
+  'statement, balance']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>deposit</b>.',
+        '2': '<b>withdrawal, standing order, direct debit</b>.',
+        '3': '<b>balance, statement</b>.'
       }
     },
     {
@@ -105,12 +101,12 @@ BNK.page('u3-s02', {
         + '6. There is a small [[6]] for an international transfer.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['withdraw'],
+        '2': ['balance'],
+        '3': ['limit'],
+        '4': ['deposit'],
+        '5': ['statement'],
+        '6': ['fee']
       },
       bank: ['balance',
       'currency',
@@ -123,18 +119,12 @@ BNK.page('u3-s02', {
       'withdraw'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>withdraw</b>.',
+        '2': '<b>balance</b>.',
+        '3': '<b>limit</b>.',
+        '4': '<b>deposit</b>.',
+        '5': '<b>statement</b>.',
+        '6': '<b>fee</b>.'
       }
     }
   ]

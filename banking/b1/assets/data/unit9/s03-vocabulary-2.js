@@ -28,21 +28,16 @@ BNK.page('u9-s03', {
       { id: 'm-e', label: 'e) the target' },
       { id: 'm-f', label: 'f) a queue (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'set', accept: 'm-a',
-          why: '<b>set</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'reach', accept: 'm-a',
-          why: '<b>reach</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'set', accept: 'm-c',
+          why: '<b>set</b> &mdash; a goal' },
+      { id: 't2', num: 2, label: 'reach', accept: 'm-e',
+          why: '<b>reach</b> &mdash; the target' },
       { id: 't3', num: 3, label: 'earn', accept: 'm-a',
-          why: '<b>earn</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'take', accept: 'm-a',
-          why: '<b>take</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'build up', accept: 'm-a',
-          why: '<b>build up</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>earn</b> &mdash; interest' },
+      { id: 't4', num: 4, label: 'take', accept: 'm-b',
+          why: '<b>take</b> &mdash; a risk' },
+      { id: 't5', num: 5, label: 'build up', accept: 'm-d',
+          why: '<b>build up</b> &mdash; your savings' }]
     },
     {
       id: 'c2',

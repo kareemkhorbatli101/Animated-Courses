@@ -99,17 +99,17 @@ BNK.page('u5-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“Your balance is shown at the top.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Your balance is shown at the top.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“Your balance is shown at the top.”'
           }]
         },
       {
@@ -117,17 +117,17 @@ BNK.page('u5-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“The payment is not made until the code is entered.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“The payment is not made until the code is entered.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“The payment is not made until the code is entered.”'
           }]
         },
       {
@@ -135,17 +135,20 @@ BNK.page('u5-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Her son set it up and she does not know what the buttons do, but '
+            + 'nobody says whether she has opened it before.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'Her son set it up and she does not know what the buttons do, but '
+            + 'nobody says whether she has opened it before.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Her son set it up and she does not know what the buttons do, but '
+            + 'nobody says whether she has opened it before.'
           }]
         }]
     },
@@ -166,17 +169,14 @@ BNK.page('u5-s07', {
       { id: 'm-e', label: 'e) “Your account has been closed.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Your account is not blocked.”', accept: 'm-a',
-          why: '<b>“Your account is not blocked.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“It is being checked now.”', accept: 'm-a',
-          why: '<b>“It is being checked now.”</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“You will be notified.”', accept: 'm-a',
-          why: '<b>“You will be notified.”</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Your card can be frozen.”', accept: 'm-a',
-          why: '<b>“Your card can be frozen.”</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Your account is not blocked.”</b> &mdash; you can still use it' },
+      { id: 't2', num: 2, label: '“It is being checked now.”', accept: 'm-b',
+          why: '<b>“It is being checked now.”</b> &mdash; the work is happening at '
+              + 'this moment' },
+      { id: 't3', num: 3, label: '“You will be notified.”', accept: 'm-c',
+          why: '<b>“You will be notified.”</b> &mdash; we will tell you' },
+      { id: 't4', num: 4, label: '“Your card can be frozen.”', accept: 'm-d',
+          why: '<b>“Your card can be frozen.”</b> &mdash; you can stop it yourself' }]
     }
   ]
 });

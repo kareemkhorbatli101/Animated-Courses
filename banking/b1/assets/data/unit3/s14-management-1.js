@@ -27,17 +27,16 @@ BNK.page('u3-s14', {
       { id: 'm-e', label: 'e) closing an account (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“The drawer balances.”', accept: 'm-a',
-          why: '<b>“The drawer balances.”</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“We are two hundred short.”', accept: 'm-a',
-          why: '<b>“We are two hundred short.”</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“I’m handing over to Tomasz.”', accept: 'm-a',
-          why: '<b>“I’m handing over to Tomasz.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Please countersign the float.”', accept: 'm-a',
-          why: '<b>“Please countersign the float.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“The drawer balances.”</b> &mdash; the cash counted matches the record' },
+      { id: 't2', num: 2, label: '“We are two hundred short.”', accept: 'm-b',
+          why: '<b>“We are two hundred short.”</b> &mdash; the cash counted is less '
+              + 'than the record' },
+      { id: 't3', num: 3, label: '“I’m handing over to Tomasz.”', accept: 'm-c',
+          why: '<b>“I’m handing over to Tomasz.”</b> &mdash; passing the counter to a '
+              + 'colleague' },
+      { id: 't4', num: 4, label: '“Please countersign the float.”', accept: 'm-d',
+          why: '<b>“Please countersign the float.”</b> &mdash; asking a colleague to '
+              + 'check and sign' }]
     },
     {
       id: 'c2',
@@ -135,16 +134,17 @@ BNK.page('u3-s14', {
         + '<br>'
         + '3. We have [[3]] change, so please order more coins.'
         + '<br>'
-        + '4. The [[4]] was counted and [[4]] by a colleague.'
+        + '4. The [[4]] was counted and [[5]] by a colleague.'
         + '<br>'
-        + '5. We are not [[5]] any cash today.'
+        + '5. We are not [[6]] any cash today.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['balances'],
+        '2': ['a few'],
+        '3': ['a little'],
+        '4': ['float'],
+        '5': ['countersigned'],
+        '6': ['short']
       },
       bank: ['a few',
       'a little',
@@ -154,16 +154,12 @@ BNK.page('u3-s14', {
       'short'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>balances</b>.',
+        '2': '<b>a few</b>.',
+        '3': '<b>a little</b>.',
+        '4': '<b>float</b>.',
+        '5': '<b>countersigned</b>.',
+        '6': '<b>short</b>.'
       }
     }
   ]

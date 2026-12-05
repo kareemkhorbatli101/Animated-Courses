@@ -97,53 +97,56 @@ BNK.page('u10-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“the buyer will not pay until the goods arrive” — it is the SUPPLIER '
+            + 'who wants paying before shipping.'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“the buyer will not pay until the goods arrive” — it is the SUPPLIER '
+            + 'who wants paying before shipping.'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“the buyer will not pay until the goods arrive” — it is the SUPPLIER '
+            + 'who wants paying before shipping.'
           }]
         },
       {
           q: 'A letter of credit reassures a supplier who does not know the buyer.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“A letter of credit reassures a supplier who does not know you.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“A letter of credit reassures a supplier who does not know you.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“A letter of credit reassures a supplier who does not know you.”'
           }]
         },
       {
           q: 'The supplier has already asked for a letter of credit.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“They have already asked for one.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“They have already asked for one.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“They have already asked for one.”'
           }]
         }]
     },
@@ -164,17 +167,15 @@ BNK.page('u10-s07', {
       { id: 'm-e', label: 'e) She said she will call us. (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“I need a facility.”', accept: 'm-a',
-          why: '<b>“I need a facility.”</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“We have paid.”', accept: 'm-a',
-          why: '<b>“We have paid.”</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Can you decide by Friday?”', accept: 'm-a',
-          why: '<b>“Can you decide by Friday?”</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“The payroll runs on the 25th.”', accept: 'm-a',
-          why: '<b>“The payroll runs on the 25th.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“I need a facility.”</b> &mdash; She said she needed a facility.' },
+      { id: 't2', num: 2, label: '“We have paid.”', accept: 'm-b',
+          why: '<b>“We have paid.”</b> &mdash; He said they had paid.' },
+      { id: 't3', num: 3, label: '“Can you decide by Friday?”', accept: 'm-c',
+          why: '<b>“Can you decide by Friday?”</b> &mdash; She asked whether we could '
+              + 'decide by Friday.' },
+      { id: 't4', num: 4, label: '“The payroll runs on the 25th.”', accept: 'm-d',
+          why: '<b>“The payroll runs on the 25th.”</b> &mdash; She told me the '
+              + 'payroll ran on the 25th.' }]
     }
   ]
 });

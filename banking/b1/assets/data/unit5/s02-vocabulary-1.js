@@ -29,32 +29,27 @@ BNK.page('u5-s02', {
       { id: 'm-e', label: 'e) a program on a phone' },
       { id: 'm-f', label: 'f) using your bank through a browser' },
       { id: 'm-g', label: 'g) a short message from the bank on your screen' },
-      { id: 'm-h', label: 'h) to stop a card being used, for a short time' }],
+      { id: 'm-h', label: 'h) to stop a card being used, for a short time' },
+      { id: 'm-i', label: 'i) a paper record of a transaction (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'Log in', accept: 'm-a',
-          why: '<b>Log in</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'Password', accept: 'm-a',
-          why: '<b>Password</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'Log in', accept: 'm-c',
+          why: '<b>Log in</b> &mdash; to enter your account with your details' },
+      { id: 't2', num: 2, label: 'Password', accept: 'm-b',
+          why: '<b>Password</b> &mdash; the secret word you type to enter your account' },
       { id: 't3', num: 3, label: 'One-time code', accept: 'm-a',
-          why: '<b>One-time code</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Two-factor authentication', accept: 'm-a',
-          why: '<b>Two-factor authentication</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'App', accept: 'm-a',
-          why: '<b>App</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't6', num: 6, label: 'Online banking', accept: 'm-a',
-          why: '<b>Online banking</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't7', num: 7, label: 'Notification', accept: 'm-a',
-          why: '<b>Notification</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't8', num: 8, label: 'Freeze', accept: 'm-a',
-          why: '<b>Freeze</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>One-time code</b> &mdash; a short number sent to your phone for '
+              + 'one use only' },
+      { id: 't4', num: 4, label: 'Two-factor authentication', accept: 'm-d',
+          why: '<b>Two-factor authentication</b> &mdash; two different checks before '
+              + 'you are let in' },
+      { id: 't5', num: 5, label: 'App', accept: 'm-e',
+          why: '<b>App</b> &mdash; a program on a phone' },
+      { id: 't6', num: 6, label: 'Online banking', accept: 'm-f',
+          why: '<b>Online banking</b> &mdash; using your bank through a browser' },
+      { id: 't7', num: 7, label: 'Notification', accept: 'm-g',
+          why: '<b>Notification</b> &mdash; a short message from the bank on your screen' },
+      { id: 't8', num: 8, label: 'Freeze', accept: 'm-h',
+          why: '<b>Freeze</b> &mdash; to stop a card being used, for a short time' }]
     },
     {
       id: 'c2',
@@ -71,18 +66,30 @@ BNK.page('u5-s02', {
         + '3. Using the service: [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['log in, password, username',
+  'log in, username, password',
+  'password, log in, username',
+  'password, username, log in',
+  'username, log in, password',
+  'username, password, log in'],
+        '2': ['one-time code, two-factor authentication, freeze',
+  'one-time code, freeze, two-factor authentication',
+  'two-factor authentication, one-time code, freeze',
+  'two-factor authentication, freeze, one-time code',
+  'freeze, one-time code, two-factor authentication',
+  'freeze, two-factor authentication, one-time code'],
+        '3': ['app, online banking, notification',
+  'app, notification, online banking',
+  'online banking, app, notification',
+  'online banking, notification, app',
+  'notification, app, online banking',
+  'notification, online banking, app']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>log in, password, username</b>.',
+        '2': '<b>one-time code, two-factor authentication, freeze</b>.',
+        '3': '<b>app, online banking, notification</b>.'
       }
     },
     {
@@ -101,17 +108,18 @@ BNK.page('u5-s02', {
         + '<br>'
         + '4. You will receive a [[4]] when the money arrives.'
         + '<br>'
-        + '5. The [[5]] has been [[5]], so some buttons have moved.'
+        + '5. The [[5]] has been [[6]], so some buttons have moved.'
         + '<br>'
-        + '6. Please confirm the [[6]] on the next screen.'
+        + '6. Please confirm the [[7]] on the next screen.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['code'],
+        '2': ['frozen'],
+        '3': ['password'],
+        '4': ['notification'],
+        '5': ['app'],
+        '6': ['updated'],
+        '7': ['transfer']
       },
       bank: ['app',
       'code',
@@ -124,18 +132,13 @@ BNK.page('u5-s02', {
       'updated'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>code</b>.',
+        '2': '<b>frozen</b>.',
+        '3': '<b>password</b>.',
+        '4': '<b>notification</b>.',
+        '5': '<b>app</b>.',
+        '6': '<b>updated</b>.',
+        '7': '<b>transfer</b>.'
       }
     }
   ]

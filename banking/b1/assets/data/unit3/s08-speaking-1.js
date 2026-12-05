@@ -27,18 +27,14 @@ BNK.page('u3-s08', {
       { id: 'm-d', label: 'd) “Here is your receipt. Anything else?”' },
       { id: 'm-e', label: 'e) “Your card has been blocked.” (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'Greet the customer', accept: 'm-a',
-          why: '<b>Greet the customer</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'Greet the customer', accept: 'm-b',
+          why: '<b>Greet the customer</b> &mdash; “Good morning. How can I help you?”' },
       { id: 't2', num: 2, label: 'Ask about an amount', accept: 'm-a',
-          why: '<b>Ask about an amount</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Ask for a document', accept: 'm-a',
-          why: '<b>Ask for a document</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Confirm and close', accept: 'm-a',
-          why: '<b>Confirm and close</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' }]
+          why: '<b>Ask about an amount</b> &mdash; “How much would you like to withdraw?”' },
+      { id: 't3', num: 3, label: 'Ask for a document', accept: 'm-c',
+          why: '<b>Ask for a document</b> &mdash; “Could I see your ID, please?”' },
+      { id: 't4', num: 4, label: 'Confirm and close', accept: 'm-d',
+          why: '<b>Confirm and close</b> &mdash; “Here is your receipt. Anything else?”' }]
     },
     {
       id: 'c2',

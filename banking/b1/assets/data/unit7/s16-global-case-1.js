@@ -56,18 +56,16 @@ BNK.page('u7-s16', {
       { id: 'm-d', label: 'd) to pass something to a more senior person' },
       { id: 'm-e', label: 'e) a charge for a service (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'campaign', accept: 'm-a',
-          why: '<b>campaign</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'campaign', accept: 'm-b',
+          why: '<b>campaign</b> &mdash; an organised effort to tell people something' },
       { id: 't2', num: 2, label: 'safe-account scam', accept: 'm-a',
-          why: '<b>safe-account scam</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'to escalate', accept: 'm-a',
-          why: '<b>to escalate</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'false alarm', accept: 'm-a',
-          why: '<b>false alarm</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' }]
+          why: '<b>safe-account scam</b> &mdash; a call telling you to move money to '
+              + 'a new account' },
+      { id: 't3', num: 3, label: 'to escalate', accept: 'm-d',
+          why: '<b>to escalate</b> &mdash; to pass something to a more senior person' },
+      { id: 't4', num: 4, label: 'false alarm', accept: 'm-c',
+          why: '<b>false alarm</b> &mdash; a warning about something that turns out '
+              + 'to be fine' }]
     },
     {
       id: 'c3',

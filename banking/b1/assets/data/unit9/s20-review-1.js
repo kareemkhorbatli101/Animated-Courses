@@ -33,27 +33,25 @@ BNK.page('u9-s20', {
         + '6. Staff [[6]] share a customer’s details. (Unit 8 obligation)'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['opened'],
+        '2': ['have not reached',
+  'haven\'t reached',
+  'haven’t reached'],
+        '3': ['emergency'],
+        '4': ['inflation'],
+        '5': ['can'],
+        '6': ['mustn\'t',
+  'mustn’t',
+  'must not']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>opened</b>.',
+        '2': '<b>have not reached</b>.',
+        '3': '<b>emergency</b>.',
+        '4': '<b>inflation</b>.',
+        '5': '<b>can</b>.',
+        '6': '<b>mustn\'t</b>.'
       }
     },
     {

@@ -91,35 +91,35 @@ BNK.page('u6-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“There is no separate commission for cash.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“There is no separate commission for cash.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“There is no separate commission for cash.”'
           }]
         },
       {
           q: 'The bank buys at a lower number than it sells at.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“We are buying at 4.28 and selling at 4.42.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“We are buying at 4.28 and selling at 4.42.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“We are buying at 4.28 and selling at 4.42.”'
           }]
         },
       {
@@ -127,17 +127,20 @@ BNK.page('u6-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'He asks the rate and says it is clearer than he expected; he never '
+            + 'says he changes any money.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'He asks the rate and says it is clearer than he expected; he never '
+            + 'says he changes any money.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'He asks the rate and says it is clearer than he expected; he never '
+            + 'says he changes any money.'
           }]
         }]
     },
@@ -212,26 +215,26 @@ BNK.page('u6-s06', {
           q: 'The customer has the beneficiary’s IBAN.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“May I ask whether you have her IBAN?” — “Yes, here it is.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“May I ask whether you have her IBAN?” — “Yes, here it is.”'
           }]
         },
       {
           q: 'The transfer usually takes one working day.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Usually one working day.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“Usually one working day.”'
           }]
         },
       {
@@ -239,25 +242,25 @@ BNK.page('u6-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“the full name on the account, exactly as the bank has it.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“the full name on the account, exactly as the bank has it.”'
           }]
         },
       {
           q: 'The fee is twelve for amounts up to a thousand.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Up to a thousand, yes — a flat twelve.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“Up to a thousand, yes — a flat twelve.”'
           }]
         }]
     }

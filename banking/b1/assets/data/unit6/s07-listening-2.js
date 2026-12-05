@@ -99,35 +99,35 @@ BNK.page('u6-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“I’m not sure. He gave the number from my card.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“I’m not sure. He gave the number from my card.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“I’m not sure. He gave the number from my card.”'
           }]
         },
       {
           q: 'A payment can wait at a correspondent bank for several days.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Without them it can sit at a correspondent bank for days.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“Without them it can sit at a correspondent bank for days.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“Without them it can sit at a correspondent bank for days.”'
           }]
         },
       {
@@ -135,17 +135,17 @@ BNK.page('u6-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'The money came “from abroad”; no country is named.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'The money came “from abroad”; no country is named.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'The money came “from abroad”; no country is named.'
           }]
         }]
     },
@@ -167,17 +167,17 @@ BNK.page('u6-s07', {
       { id: 'm-e', label: 'e) “Could you tell me your address?” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Could you tell me what the rate is today?”', accept: 'm-a',
-          why: '<b>“Could you tell me what the rate is today?”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“May I ask whether you have her IBAN?”', accept: 'm-a',
-          why: '<b>“May I ask whether you have her IBAN?”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Do you know how long it will take?”', accept: 'm-a',
-          why: '<b>“Do you know how long it will take?”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Could you tell me the full name on the account?”', accept: 'm-a',
-          why: '<b>“Could you tell me the full name on the account?”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Could you tell me what the rate is today?”</b> &mdash; the price '
+              + 'of one currency in another' },
+      { id: 't2', num: 2, label: '“May I ask whether you have her IBAN?”', accept: 'm-b',
+          why: '<b>“May I ask whether you have her IBAN?”</b> &mdash; the account '
+              + 'number abroad' },
+      { id: 't3', num: 3, label: '“Do you know how long it will take?”', accept: 'm-c',
+          why: '<b>“Do you know how long it will take?”</b> &mdash; the time the '
+              + 'transfer needs' },
+      { id: 't4', num: 4, label: '“Could you tell me the full name on the account?”', accept: 'm-d',
+          why: '<b>“Could you tell me the full name on the account?”</b> &mdash; the '
+              + 'beneficiary’s exact name' }]
     }
   ]
 });

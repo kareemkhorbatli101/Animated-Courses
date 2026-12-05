@@ -29,32 +29,26 @@ BNK.page('u4-s02', {
       { id: 'm-e', label: 'e) a card that spends the bank’s money, repaid later' },
       { id: 'm-f', label: 'f) money you borrow and repay in monthly amounts' },
       { id: 'm-g', label: 'g) a long loan to buy a property' },
-      { id: 'm-h', label: 'h) permission to go below zero on a current account' }],
+      { id: 'm-h', label: 'h) permission to go below zero on a current account' },
+      { id: 'm-i', label: 'i) a charge for sending money abroad (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'Current account', accept: 'm-a',
-          why: '<b>Current account</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'Current account', accept: 'm-b',
+          why: '<b>Current account</b> &mdash; an account for everyday payments and bills' },
       { id: 't2', num: 2, label: 'Savings account', accept: 'm-a',
-          why: '<b>Savings account</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Fixed deposit', accept: 'm-a',
-          why: '<b>Fixed deposit</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Debit card', accept: 'm-a',
-          why: '<b>Debit card</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'Credit card', accept: 'm-a',
-          why: '<b>Credit card</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't6', num: 6, label: 'Personal loan', accept: 'm-a',
-          why: '<b>Personal loan</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't7', num: 7, label: 'Mortgage', accept: 'm-a',
-          why: '<b>Mortgage</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't8', num: 8, label: 'Overdraft', accept: 'm-a',
-          why: '<b>Overdraft</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>Savings account</b> &mdash; money you keep and do not spend every day' },
+      { id: 't3', num: 3, label: 'Fixed deposit', accept: 'm-c',
+          why: '<b>Fixed deposit</b> &mdash; money locked away for a fixed time at a '
+              + 'fixed rate' },
+      { id: 't4', num: 4, label: 'Debit card', accept: 'm-d',
+          why: '<b>Debit card</b> &mdash; a card that spends your own money' },
+      { id: 't5', num: 5, label: 'Credit card', accept: 'm-e',
+          why: '<b>Credit card</b> &mdash; a card that spends the bank’s money, repaid later' },
+      { id: 't6', num: 6, label: 'Personal loan', accept: 'm-f',
+          why: '<b>Personal loan</b> &mdash; money you borrow and repay in monthly amounts' },
+      { id: 't7', num: 7, label: 'Mortgage', accept: 'm-g',
+          why: '<b>Mortgage</b> &mdash; a long loan to buy a property' },
+      { id: 't8', num: 8, label: 'Overdraft', accept: 'm-h',
+          why: '<b>Overdraft</b> &mdash; permission to go below zero on a current account' }]
     },
     {
       id: 'c2',
@@ -71,18 +65,40 @@ BNK.page('u4-s02', {
         + '3. For borrowing money: [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['savings account, fixed deposit',
+  'fixed deposit, savings account'],
+        '2': ['current account, debit card',
+  'debit card, current account'],
+        '3': ['credit card, personal loan, mortgage, overdraft',
+  'credit card, personal loan, overdraft, mortgage',
+  'credit card, mortgage, personal loan, overdraft',
+  'credit card, mortgage, overdraft, personal loan',
+  'credit card, overdraft, personal loan, mortgage',
+  'credit card, overdraft, mortgage, personal loan',
+  'personal loan, credit card, mortgage, overdraft',
+  'personal loan, credit card, overdraft, mortgage',
+  'personal loan, mortgage, credit card, overdraft',
+  'personal loan, mortgage, overdraft, credit card',
+  'personal loan, overdraft, credit card, mortgage',
+  'personal loan, overdraft, mortgage, credit card',
+  'mortgage, credit card, personal loan, overdraft',
+  'mortgage, credit card, overdraft, personal loan',
+  'mortgage, personal loan, credit card, overdraft',
+  'mortgage, personal loan, overdraft, credit card',
+  'mortgage, overdraft, credit card, personal loan',
+  'mortgage, overdraft, personal loan, credit card',
+  'overdraft, credit card, personal loan, mortgage',
+  'overdraft, credit card, mortgage, personal loan',
+  'overdraft, personal loan, credit card, mortgage',
+  'overdraft, personal loan, mortgage, credit card',
+  'overdraft, mortgage, credit card, personal loan',
+  'overdraft, mortgage, personal loan, credit card']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>savings account, fixed deposit</b>.',
+        '2': '<b>current account, debit card</b>.',
+        '3': '<b>credit card, personal loan, mortgage, overdraft</b>.'
       }
     },
     {
@@ -106,12 +122,13 @@ BNK.page('u4-s02', {
         + '6. You can [[6]] for a loan online or at the branch.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['rate'],
+        '2': ['fee'],
+        '3': ['instalments',
+  'instalment'],
+        '4': ['term'],
+        '5': ['limit'],
+        '6': ['apply']
       },
       bank: ['apply',
       'balance',
@@ -124,18 +141,12 @@ BNK.page('u4-s02', {
       'term'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>rate</b>.',
+        '2': '<b>fee</b>.',
+        '3': '<b>instalments</b>.',
+        '4': '<b>term</b>.',
+        '5': '<b>limit</b>.',
+        '6': '<b>apply</b>.'
       }
     }
   ]

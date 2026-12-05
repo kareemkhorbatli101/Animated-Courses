@@ -33,27 +33,25 @@ BNK.page('u8-s20', {
             + '7 conditional)'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['mustn\'t',
+  'mustn’t',
+  'must not'],
+        '2': ['don\'t have to',
+  'don’t have to',
+  'do not have to'],
+        '3': ['screening'],
+        '4': ['escalate'],
+        '5': ['is'],
+        '6': ['can']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>mustn\'t</b>.',
+        '2': '<b>don\'t have to</b>.',
+        '3': '<b>screening</b>.',
+        '4': '<b>escalate</b>.',
+        '5': '<b>is</b>.',
+        '6': '<b>can</b>.'
       }
     },
     {

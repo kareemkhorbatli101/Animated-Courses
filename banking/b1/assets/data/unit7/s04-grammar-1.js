@@ -84,9 +84,19 @@ BNK.page('u7-s04', {
         + '3. Which tense comes after if in both sentences? [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['a rule',
+  'rule',
+  'zero',
+  'zero conditional'],
+        '2': ['one occasion',
+  'occasion',
+  'one real possibility',
+  'first',
+  'first conditional'],
+        '3': ['the present',
+  'present',
+  'the present simple',
+  'present simple']
       },
       bank: ['Conditional',
       'Example',
@@ -102,12 +112,9 @@ BNK.page('u7-s04', {
       'one real possibility, now or soon'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>a rule</b>.',
+        '2': '<b>one occasion</b>.',
+        '3': '<b>the present</b>.'
       }
     },
     {
@@ -131,27 +138,23 @@ BNK.page('u7-s04', {
         + '6. If you [[6]] (report) it today, we can still trace the payment.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['can'],
+        '2': ['will block'],
+        '3': ['is'],
+        '4': ['comes'],
+        '5': ['can see',
+  'will see',
+  'sees'],
+        '6': ['report']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>can</b>.',
+        '2': '<b>will block</b>.',
+        '3': '<b>is</b>.',
+        '4': '<b>comes</b>.',
+        '5': '<b>can see</b>.',
+        '6': '<b>report</b>.'
       }
     },
     {

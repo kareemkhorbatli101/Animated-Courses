@@ -68,9 +68,11 @@ BNK.page('u2-s04', {
         + '3. may — formal or informal? [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['Banker',
+  'the banker'],
+        '2': ['more polite',
+  'more'],
+        '3': ['formal']
       },
       bank: ['Can I help you?',
       'Could you sign here, please?',
@@ -86,12 +88,9 @@ BNK.page('u2-s04', {
       'polite request'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>Banker</b>.',
+        '2': '<b>more polite</b>.',
+        '3': '<b>formal</b>.'
       }
     },
     {
@@ -115,27 +114,25 @@ BNK.page('u2-s04', {
         + '5. (a polite instruction) [[5]] you please fill out this deposit slip?'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['may'],
+        '2': ['could',
+  'may'],
+        '3': ['can'],
+        '4': ['may',
+  'could'],
+        '5': ['could',
+  'can']
       },
       bank: ['can',
       'could',
       'may'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>may</b>.',
+        '2': '<b>could</b>.',
+        '3': '<b>can</b>.',
+        '4': '<b>may</b>.',
+        '5': '<b>could</b>.'
       }
     },
     {

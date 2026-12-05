@@ -29,32 +29,26 @@ BNK.page('u6-s02', {
       { id: 'm-e', label: 'e) a bank that passes money between two other banks' },
       { id: 'm-f', label: 'f) money sent home by someone working abroad' },
       { id: 'm-g', label: 'g) the person who receives the money' },
-      { id: 'm-h', label: 'h) what the bank charges for the service' }],
+      { id: 'm-h', label: 'h) what the bank charges for the service' },
+      { id: 'm-i', label: 'i) a card used only inside one country (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: 'Exchange rate', accept: 'm-a',
-          why: '<b>Exchange rate</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'Spread', accept: 'm-a',
-          why: '<b>Spread</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'IBAN', accept: 'm-a',
-          why: '<b>IBAN</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'BIC / SWIFT', accept: 'm-a',
-          why: '<b>BIC / SWIFT</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'Correspondent bank', accept: 'm-a',
-          why: '<b>Correspondent bank</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't6', num: 6, label: 'Remittance', accept: 'm-a',
-          why: '<b>Remittance</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't7', num: 7, label: 'Beneficiary', accept: 'm-a',
-          why: '<b>Beneficiary</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't8', num: 8, label: 'Commission', accept: 'm-a',
-          why: '<b>Commission</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' }]
+          why: '<b>Exchange rate</b> &mdash; what one currency is worth in another' },
+      { id: 't2', num: 2, label: 'Spread', accept: 'm-b',
+          why: '<b>Spread</b> &mdash; the difference between the buy rate and the sell rate' },
+      { id: 't3', num: 3, label: 'IBAN', accept: 'm-c',
+          why: '<b>IBAN</b> &mdash; the international number of a bank account' },
+      { id: 't4', num: 4, label: 'BIC / SWIFT', accept: 'm-d',
+          why: '<b>BIC / SWIFT</b> &mdash; the code that says which bank' },
+      { id: 't5', num: 5, label: 'Correspondent bank', accept: 'm-e',
+          why: '<b>Correspondent bank</b> &mdash; a bank that passes money between '
+              + 'two other banks' },
+      { id: 't6', num: 6, label: 'Remittance', accept: 'm-f',
+          why: '<b>Remittance</b> &mdash; money sent home by someone working abroad' },
+      { id: 't7', num: 7, label: 'Beneficiary', accept: 'm-g',
+          why: '<b>Beneficiary</b> &mdash; the person who receives the money' },
+      { id: 't8', num: 8, label: 'Commission', accept: 'm-h',
+          why: '<b>Commission</b> &mdash; what the bank charges for the service' }]
     },
     {
       id: 'c2',
@@ -71,18 +65,26 @@ BNK.page('u6-s02', {
         + '3. About the people: [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['exchange rate, spread, commission',
+  'exchange rate, commission, spread',
+  'spread, exchange rate, commission',
+  'spread, commission, exchange rate',
+  'commission, exchange rate, spread',
+  'commission, spread, exchange rate'],
+        '2': ['IBAN, BIC, correspondent bank',
+  'IBAN, correspondent bank, BIC',
+  'BIC, IBAN, correspondent bank',
+  'BIC, correspondent bank, IBAN',
+  'correspondent bank, IBAN, BIC',
+  'correspondent bank, BIC, IBAN'],
+        '3': ['beneficiary, remittance',
+  'remittance, beneficiary']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>exchange rate, spread, commission</b>.',
+        '2': '<b>IBAN, BIC, correspondent bank</b>.',
+        '3': '<b>beneficiary, remittance</b>.'
       }
     },
     {
@@ -106,12 +108,12 @@ BNK.page('u6-s02', {
         + '6. The difference between our buy and sell price is called the [[6]].'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['beneficiary'],
+        '2': ['IBAN'],
+        '3': ['fee'],
+        '4': ['working day'],
+        '5': ['currency'],
+        '6': ['spread']
       },
       bank: ['IBAN',
       'abroad',
@@ -124,18 +126,12 @@ BNK.page('u6-s02', {
       'working day'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>beneficiary</b>.',
+        '2': '<b>IBAN</b>.',
+        '3': '<b>fee</b>.',
+        '4': '<b>working day</b>.',
+        '5': '<b>currency</b>.',
+        '6': '<b>spread</b>.'
       }
     }
   ]

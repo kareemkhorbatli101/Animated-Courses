@@ -96,35 +96,35 @@ BNK.page('u4-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“The Everyday Saver is the most flexible but pays the lowest rate.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“The Everyday Saver is the most flexible but pays the lowest rate.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“The Everyday Saver is the most flexible but pays the lowest rate.”'
           }]
         },
       {
           q: 'The customers can save two hundred a month.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“We have six thousand and can add two hundred a month.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“We have six thousand and can add two hundred a month.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“We have six thousand and can add two hundred a month.”'
           }]
         },
       {
@@ -132,17 +132,20 @@ BNK.page('u4-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'They ask whether they could use more than one; no decision is made in '
+            + 'the conversation.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'They ask whether they could use more than one; no decision is made in '
+            + 'the conversation.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'They ask whether they could use more than one; no decision is made in '
+            + 'the conversation.'
           }]
         }]
     },
@@ -162,18 +165,15 @@ BNK.page('u4-s07', {
       { id: 'm-d', label: 'd) the Step Saver' },
       { id: 'm-e', label: 'e) a credit card with a high limit (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'A customer who may need the money in a year', accept: 'm-a',
-          why: '<b>A customer who may need the money in a year</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'A customer who may need the money in a year', accept: 'm-d',
+          why: '<b>A customer who may need the money in a year</b> &mdash; the Step Saver' },
       { id: 't2', num: 2, label: 'A shop owner buying a van', accept: 'm-a',
-          why: '<b>A shop owner buying a van</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'A family saving for three years', accept: 'm-a',
-          why: '<b>A family saving for three years</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Someone who will not touch the money', accept: 'm-a',
-          why: '<b>Someone who will not touch the money</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>A shop owner buying a van</b> &mdash; a business loan over five years' },
+      { id: 't3', num: 3, label: 'A family saving for three years', accept: 'm-c',
+          why: '<b>A family saving for three years</b> &mdash; a mix of two accounts' },
+      { id: 't4', num: 4, label: 'Someone who will not touch the money', accept: 'm-b',
+          why: '<b>Someone who will not touch the money</b> &mdash; the Fixed 12, '
+              + 'locked for a year' }]
     }
   ]
 });

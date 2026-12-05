@@ -56,18 +56,14 @@ BNK.page('u8-s16', {
       { id: 'm-d', label: 'd) the bank’s record of who a customer is' },
       { id: 'm-e', label: 'e) a charge for a service (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'regulator', accept: 'm-a',
-          why: '<b>regulator</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'regulator', accept: 'm-b',
+          why: '<b>regulator</b> &mdash; the body that supervises banks in a country' },
       { id: 't2', num: 2, label: 'rule book', accept: 'm-a',
-          why: '<b>rule book</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'identity file', accept: 'm-a',
-          why: '<b>identity file</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'duplicate check', accept: 'm-a',
-          why: '<b>duplicate check</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' }]
+          why: '<b>rule book</b> &mdash; the set of rules that applies in one place' },
+      { id: 't3', num: 3, label: 'identity file', accept: 'm-d',
+          why: '<b>identity file</b> &mdash; the bank’s record of who a customer is' },
+      { id: 't4', num: 4, label: 'duplicate check', accept: 'm-c',
+          why: '<b>duplicate check</b> &mdash; asking for the same proof twice' }]
     },
     {
       id: 'c3',

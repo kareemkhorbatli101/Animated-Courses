@@ -32,23 +32,20 @@ BNK.page('u2-s02', {
       { id: 'm-g', label: 'g) asking the customer to wait (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“How can I help you today?”', accept: 'm-a',
-          why: '<b>“How can I help you today?”</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“May I see your ID, please?”', accept: 'm-a',
-          why: '<b>“May I see your ID, please?”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“You’ll need to fill out this form.”', accept: 'm-a',
-          why: '<b>“You’ll need to fill out this form.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Would you like a receipt?”', accept: 'm-a',
-          why: '<b>“Would you like a receipt?”</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: '“Could you confirm your address?”', accept: 'm-a',
-          why: '<b>“Could you confirm your address?”</b> &mdash; this pairing is not '
-              + 'in the key yet; check it against the unit\'s glossary.' },
-      { id: 't6', num: 6, label: '“I’m sorry, that service is not available.”', accept: 'm-a',
-          why: '<b>“I’m sorry, that service is not available.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“How can I help you today?”</b> &mdash; greeting a new customer' },
+      { id: 't2', num: 2, label: '“May I see your ID, please?”', accept: 'm-b',
+          why: '<b>“May I see your ID, please?”</b> &mdash; verifying the customer’s '
+              + 'identity' },
+      { id: 't3', num: 3, label: '“You’ll need to fill out this form.”', accept: 'm-c',
+          why: '<b>“You’ll need to fill out this form.”</b> &mdash; explaining the next step' },
+      { id: 't4', num: 4, label: '“Would you like a receipt?”', accept: 'm-d',
+          why: '<b>“Would you like a receipt?”</b> &mdash; offering the customer a choice' },
+      { id: 't5', num: 5, label: '“Could you confirm your address?”', accept: 'm-e',
+          why: '<b>“Could you confirm your address?”</b> &mdash; checking that '
+              + 'information is correct' },
+      { id: 't6', num: 6, label: '“I’m sorry, that service is not available.”', accept: 'm-f',
+          why: '<b>“I’m sorry, that service is not available.”</b> &mdash; ending the '
+              + 'conversation politely' }]
     },
     {
       id: 'c2',
@@ -65,18 +62,17 @@ BNK.page('u2-s02', {
         + '3. Explaining a step: [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['How can I help you today?, Would you like a receipt?',
+  'Would you like a receipt?, How can I help you today?'],
+        '2': ['May I see your ID?, Could you confirm your address?',
+  'Could you confirm your address?, May I see your ID?'],
+        '3': ['You’ll need to fill out this form.']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>How can I help you today?, Would you like a receipt?</b>.',
+        '2': '<b>May I see your ID?, Could you confirm your address?</b>.',
+        '3': '<b>You’ll need to fill out this form.</b>.'
       }
     },
     {
@@ -94,17 +90,18 @@ BNK.page('u2-s02', {
         + '<br>'
         + '3. Banker: Thank you. I just need to [[3]] your details.'
         + '<br>'
-        + '4. Banker: The [[4]] is simple. Please complete this application [[4]].'
+        + '4. Banker: The [[4]] is simple. Please complete this application [[5]].'
         + '<br>'
-        + '5. Banker: Would you like to make your first [[5]], such as a '
+        + '5. Banker: Would you like to make your first [[6]], such as a '
             + 'deposit, today?'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['account'],
+        '2': ['ID'],
+        '3': ['confirm'],
+        '4': ['procedure'],
+        '5': ['form'],
+        '6': ['transaction']
       },
       bank: ['ID',
       'account',
@@ -116,16 +113,12 @@ BNK.page('u2-s02', {
       'verify'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>account</b>.',
+        '2': '<b>ID</b>.',
+        '3': '<b>confirm</b>.',
+        '4': '<b>procedure</b>.',
+        '5': '<b>form</b>.',
+        '6': '<b>transaction</b>.'
       }
     }
   ]

@@ -32,27 +32,22 @@ BNK.page('u3-s20', {
         + '6. At the moment, the teller [[6]] (count) the drawer. (Unit 1 grammar)'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['many'],
+        '2': ['much'],
+        '3': ['deposit'],
+        '4': ['statement'],
+        '5': ['could',
+  'can'],
+        '6': ['is counting']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>many</b>.',
+        '2': '<b>much</b>.',
+        '3': '<b>deposit</b>.',
+        '4': '<b>statement</b>.',
+        '5': '<b>could</b>.',
+        '6': '<b>is counting</b>.'
       }
     },
     {

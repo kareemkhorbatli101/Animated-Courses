@@ -27,17 +27,14 @@ BNK.page('u6-s08', {
       { id: 'm-e', label: 'e) “Your card has been declined.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: 'Ask politely for information', accept: 'm-a',
-          why: '<b>Ask politely for information</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'Give a price', accept: 'm-a',
-          why: '<b>Give a price</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Explain a charge', accept: 'm-a',
-          why: '<b>Explain a charge</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Give a time', accept: 'm-a',
-          why: '<b>Give a time</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' }]
+          why: '<b>Ask politely for information</b> &mdash; “Could you tell me the '
+              + 'beneficiary’s full name?”' },
+      { id: 't2', num: 2, label: 'Give a price', accept: 'm-b',
+          why: '<b>Give a price</b> &mdash; “We are selling at 4.42 today.”' },
+      { id: 't3', num: 3, label: 'Explain a charge', accept: 'm-c',
+          why: '<b>Explain a charge</b> &mdash; “The difference is called the spread.”' },
+      { id: 't4', num: 4, label: 'Give a time', accept: 'm-d',
+          why: '<b>Give a time</b> &mdash; “It usually arrives within one working day.”' }]
     },
     {
       id: 'c2',

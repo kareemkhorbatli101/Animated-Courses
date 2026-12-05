@@ -27,17 +27,14 @@ BNK.page('u5-s14', {
       { id: 'm-e', label: 'e) closing an account (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“I know this is a big change.”', accept: 'm-a',
-          why: '<b>“I know this is a big change.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“Nothing will be lost.”', accept: 'm-a',
-          why: '<b>“Nothing will be lost.”</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Training will be provided on Thursday.”', accept: 'm-a',
-          why: '<b>“Training will be provided on Thursday.”</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Please tell me what is not working.”', accept: 'm-a',
-          why: '<b>“Please tell me what is not working.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“I know this is a big change.”</b> &mdash; recognising how the team feels' },
+      { id: 't2', num: 2, label: '“Nothing will be lost.”', accept: 'm-b',
+          why: '<b>“Nothing will be lost.”</b> &mdash; reassuring about the risk' },
+      { id: 't3', num: 3, label: '“Training will be provided on Thursday.”', accept: 'm-c',
+          why: '<b>“Training will be provided on Thursday.”</b> &mdash; saying what '
+              + 'support is coming' },
+      { id: 't4', num: 4, label: '“Please tell me what is not working.”', accept: 'm-d',
+          why: '<b>“Please tell me what is not working.”</b> &mdash; inviting feedback' }]
     },
     {
       id: 'c2',

@@ -30,32 +30,26 @@ BNK.page('u10-s02', {
       { id: 'm-e', label: 'e) an arrangement to borrow up to a limit' },
       { id: 'm-f', label: 'f) a company that sells goods to a business' },
       { id: 'm-g', label: 'g) a bank promise to pay a seller when documents are shown' },
-      { id: 'm-h', label: 'h) one bank contact who knows the business' }],
+      { id: 'm-h', label: 'h) one bank contact who knows the business' },
+      { id: 'm-i', label: 'i) a card used only inside one country (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: 'Business account', accept: 'm-a',
-          why: '<b>Business account</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'Invoice', accept: 'm-a',
-          why: '<b>Invoice</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Payroll', accept: 'm-a',
-          why: '<b>Payroll</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Cash flow', accept: 'm-a',
-          why: '<b>Cash flow</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'Facility', accept: 'm-a',
-          why: '<b>Facility</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't6', num: 6, label: 'Supplier', accept: 'm-a',
-          why: '<b>Supplier</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't7', num: 7, label: 'Letter of credit', accept: 'm-a',
-          why: '<b>Letter of credit</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't8', num: 8, label: 'Relationship manager', accept: 'm-a',
-          why: '<b>Relationship manager</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' }]
+          why: '<b>Business account</b> &mdash; a bank account for a company' },
+      { id: 't2', num: 2, label: 'Invoice', accept: 'm-b',
+          why: '<b>Invoice</b> &mdash; a bill asking a customer to pay' },
+      { id: 't3', num: 3, label: 'Payroll', accept: 'm-c',
+          why: '<b>Payroll</b> &mdash; the money a company pays its staff' },
+      { id: 't4', num: 4, label: 'Cash flow', accept: 'm-d',
+          why: '<b>Cash flow</b> &mdash; money coming in and going out of a business' },
+      { id: 't5', num: 5, label: 'Facility', accept: 'm-e',
+          why: '<b>Facility</b> &mdash; an arrangement to borrow up to a limit' },
+      { id: 't6', num: 6, label: 'Supplier', accept: 'm-f',
+          why: '<b>Supplier</b> &mdash; a company that sells goods to a business' },
+      { id: 't7', num: 7, label: 'Letter of credit', accept: 'm-g',
+          why: '<b>Letter of credit</b> &mdash; a bank promise to pay a seller when '
+              + 'documents are shown' },
+      { id: 't8', num: 8, label: 'Relationship manager', accept: 'm-h',
+          why: '<b>Relationship manager</b> &mdash; one bank contact who knows the business' }]
     },
     {
       id: 'c2',
@@ -72,18 +66,40 @@ BNK.page('u10-s02', {
         + '3. The bank’s part: [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['invoice, cash flow',
+  'cash flow, invoice'],
+        '2': ['payroll, supplier',
+  'supplier, payroll'],
+        '3': ['business account, facility, letter of credit, relationship manager',
+  'business account, facility, relationship manager, letter of credit',
+  'business account, letter of credit, facility, relationship manager',
+  'business account, letter of credit, relationship manager, facility',
+  'business account, relationship manager, facility, letter of credit',
+  'business account, relationship manager, letter of credit, facility',
+  'facility, business account, letter of credit, relationship manager',
+  'facility, business account, relationship manager, letter of credit',
+  'facility, letter of credit, business account, relationship manager',
+  'facility, letter of credit, relationship manager, business account',
+  'facility, relationship manager, business account, letter of credit',
+  'facility, relationship manager, letter of credit, business account',
+  'letter of credit, business account, facility, relationship manager',
+  'letter of credit, business account, relationship manager, facility',
+  'letter of credit, facility, business account, relationship manager',
+  'letter of credit, facility, relationship manager, business account',
+  'letter of credit, relationship manager, business account, facility',
+  'letter of credit, relationship manager, facility, business account',
+  'relationship manager, business account, facility, letter of credit',
+  'relationship manager, business account, letter of credit, facility',
+  'relationship manager, facility, business account, letter of credit',
+  'relationship manager, facility, letter of credit, business account',
+  'relationship manager, letter of credit, business account, facility',
+  'relationship manager, letter of credit, facility, business account']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>invoice, cash flow</b>.',
+        '2': '<b>payroll, supplier</b>.',
+        '3': '<b>business account, facility, letter of credit, relationship manager</b>.'
       }
     },
     {
@@ -98,22 +114,24 @@ BNK.page('u10-s02', {
         + '<br>'
         + '2. The customer has asked for a [[2]] of fifty thousand.'
         + '<br>'
-        + '3. Three of her [[3]] are now [[3]] by more than sixty days.'
+        + '3. Three of her [[3]] are now [[4]] by more than sixty days.'
         + '<br>'
-        + '4. A letter of [[4]] is used when the buyer and the seller are in '
+        + '4. A letter of [[5]] is used when the buyer and the seller are in '
             + 'different countries.'
         + '<br>'
-        + '5. Her [[5]] is good in summer but weak in January.'
+        + '5. Her [[6]] is good in summer but weak in January.'
         + '<br>'
-        + '6. We pay our main [[6]] in another currency.'
+        + '6. We pay our main [[7]] in another currency.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['payroll'],
+        '2': ['facility'],
+        '3': ['invoices',
+  'invoice'],
+        '4': ['overdue'],
+        '5': ['credit'],
+        '6': ['cash flow'],
+        '7': ['supplier']
       },
       bank: ['cash flow',
       'credit',
@@ -126,18 +144,13 @@ BNK.page('u10-s02', {
       'trade'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>payroll</b>.',
+        '2': '<b>facility</b>.',
+        '3': '<b>invoices</b>.',
+        '4': '<b>overdue</b>.',
+        '5': '<b>credit</b>.',
+        '6': '<b>cash flow</b>.',
+        '7': '<b>supplier</b>.'
       }
     }
   ]

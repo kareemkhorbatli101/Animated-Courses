@@ -27,17 +27,13 @@ BNK.page('u9-s08', {
       { id: 'm-e', label: 'e) “Your card has been declined.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: 'Ask about progress', accept: 'm-a',
-          why: '<b>Ask about progress</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'Ask about the goal', accept: 'm-a',
-          why: '<b>Ask about the goal</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Explain risk', accept: 'm-a',
-          why: '<b>Explain risk</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Encourage', accept: 'm-a',
-          why: '<b>Encourage</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>Ask about progress</b> &mdash; “How much have you saved so far?”' },
+      { id: 't2', num: 2, label: 'Ask about the goal', accept: 'm-b',
+          why: '<b>Ask about the goal</b> &mdash; “When will you need the money?”' },
+      { id: 't3', num: 3, label: 'Explain risk', accept: 'm-c',
+          why: '<b>Explain risk</b> &mdash; “The value can fall as well as rise.”' },
+      { id: 't4', num: 4, label: 'Encourage', accept: 'm-d',
+          why: '<b>Encourage</b> &mdash; “You have done better than you think.”' }]
     },
     {
       id: 'c2',

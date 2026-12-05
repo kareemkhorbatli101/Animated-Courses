@@ -29,11 +29,11 @@ BNK.page('u9-s12', {
         + '5. We will [[5]] the plan in six months.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['goal'],
+        '2': ['reached'],
+        '3': ['aside'],
+        '4': ['payday'],
+        '5': ['review']
       },
       bank: ['aside',
       'goal',
@@ -42,16 +42,11 @@ BNK.page('u9-s12', {
       'review'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>goal</b>.',
+        '2': '<b>reached</b>.',
+        '3': '<b>aside</b>.',
+        '4': '<b>payday</b>.',
+        '5': '<b>review</b>.'
       }
     },
     {

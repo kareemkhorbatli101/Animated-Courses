@@ -18,19 +18,21 @@ BNK.page('u10-s12', {
       title: 'Guided writing — complete the meeting note',
       instruction: 'Complete the note with the words: said, told, asked, overdue, facility.',
       text: '<div style="font-size:16px;line-height:2.4">'
-        + '1. Ms Okafor [[1]] she needed a [[1]] of fifty thousand.'
+        + '1. Ms Okafor [[1]] she needed a [[2]] of fifty thousand.'
         + '<br>'
-        + '2. She [[2]] me that three invoices were [[2]] by sixty days.'
+        + '2. She [[3]] me that three invoices were [[4]] by sixty days.'
         + '<br>'
-        + '3. She [[3]] whether we could decide by Friday.'
+        + '3. She [[5]] whether we could decide by Friday.'
         + '<br>'
-        + '4. I [[4]] her that I would call tomorrow.'
+        + '4. I [[6]] her that I would call tomorrow.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': []
+        '1': ['said'],
+        '2': ['facility'],
+        '3': ['told'],
+        '4': ['overdue'],
+        '5': ['asked'],
+        '6': ['told']
       },
       bank: ['asked',
       'facility',
@@ -39,14 +41,12 @@ BNK.page('u10-s12', {
       'told'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>said</b>.',
+        '2': '<b>facility</b>.',
+        '3': '<b>told</b>.',
+        '4': '<b>overdue</b>.',
+        '5': '<b>asked</b>.',
+        '6': '<b>told</b>.'
       }
     },
     {

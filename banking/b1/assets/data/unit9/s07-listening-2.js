@@ -100,17 +100,20 @@ BNK.page('u9-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“Investing can give a better return over many years, but the value '
+            + 'can fall.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Investing can give a better return over many years, but the value '
+            + 'can fall.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“Investing can give a better return over many years, but the value '
+            + 'can fall.”'
           }]
         },
       {
@@ -118,17 +121,20 @@ BNK.page('u9-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Johanna answers with two timescales — two years and twenty — and the '
+            + 'customer never says which is hers.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'Johanna answers with two timescales — two years and twenty — and the '
+            + 'customer never says which is hers.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Johanna answers with two timescales — two years and twenty — and the '
+            + 'customer never says which is hers.'
           }]
         },
       {
@@ -136,17 +142,17 @@ BNK.page('u9-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“He is answering a different question” is not the same as calling him wrong.'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“He is answering a different question” is not the same as calling him wrong.'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“He is answering a different question” is not the same as calling him wrong.'
           }]
         }]
     },
@@ -167,17 +173,15 @@ BNK.page('u9-s07', {
       { id: 'm-e', label: 'e) “Your card has been blocked.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“How much have you saved so far?”', accept: 'm-a',
-          why: '<b>“How much have you saved so far?”</b> &mdash; this pairing is not '
-              + 'in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“I stopped after four months.”', accept: 'm-a',
-          why: '<b>“I stopped after four months.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“The value can fall.”', accept: 'm-a',
-          why: '<b>“The value can fall.”</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“A small emergency fund”', accept: 'm-a',
-          why: '<b>“A small emergency fund”</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“How much have you saved so far?”</b> &mdash; asking about '
+              + 'progress up to now' },
+      { id: 't2', num: 2, label: '“I stopped after four months.”', accept: 'm-b',
+          why: '<b>“I stopped after four months.”</b> &mdash; a finished event in the past' },
+      { id: 't3', num: 3, label: '“The value can fall.”', accept: 'm-c',
+          why: '<b>“The value can fall.”</b> &mdash; describing risk' },
+      { id: 't4', num: 4, label: '“A small emergency fund”', accept: 'm-d',
+          why: '<b>“A small emergency fund”</b> &mdash; money kept so the goal is not '
+              + 'touched' }]
     }
   ]
 });

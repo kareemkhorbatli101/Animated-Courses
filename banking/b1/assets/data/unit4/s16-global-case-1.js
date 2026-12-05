@@ -56,18 +56,14 @@ BNK.page('u4-s16', {
       { id: 'm-d', label: 'd) how often a customer may take money out' },
       { id: 'm-e', label: 'e) a charge for a service (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'launch', accept: 'm-a',
-          why: '<b>launch</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'launch', accept: 'm-b',
+          why: '<b>launch</b> &mdash; to start selling a new product' },
       { id: 't2', num: 2, label: 'market', accept: 'm-a',
-          why: '<b>market</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'withdrawal rule', accept: 'm-a',
-          why: '<b>withdrawal rule</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'context', accept: 'm-a',
-          why: '<b>context</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>market</b> &mdash; the customers in one country or area' },
+      { id: 't3', num: 3, label: 'withdrawal rule', accept: 'm-d',
+          why: '<b>withdrawal rule</b> &mdash; how often a customer may take money out' },
+      { id: 't4', num: 4, label: 'context', accept: 'm-c',
+          why: '<b>context</b> &mdash; the situation around the product' }]
     },
     {
       id: 'c3',

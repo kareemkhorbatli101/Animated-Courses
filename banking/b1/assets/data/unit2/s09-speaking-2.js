@@ -45,17 +45,14 @@ BNK.page('u2-s09', {
       { id: 'm-e', label: 'e) asking for ID (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Is there anything else I can help with?”', accept: 'm-a',
-          why: '<b>“Is there anything else I can help with?”</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“Thank you for your patience.”', accept: 'm-a',
-          why: '<b>“Thank you for your patience.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Have a nice day!”', accept: 'm-a',
-          why: '<b>“Have a nice day!”</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Please contact us any time.”', accept: 'm-a',
-          why: '<b>“Please contact us any time.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Is there anything else I can help with?”</b> &mdash; checking the '
+              + 'customer has no more needs' },
+      { id: 't2', num: 2, label: '“Thank you for your patience.”', accept: 'm-b',
+          why: '<b>“Thank you for your patience.”</b> &mdash; thanking a customer who waited' },
+      { id: 't3', num: 3, label: '“Have a nice day!”', accept: 'm-c',
+          why: '<b>“Have a nice day!”</b> &mdash; a warm goodbye' },
+      { id: 't4', num: 4, label: '“Please contact us any time.”', accept: 'm-d',
+          why: '<b>“Please contact us any time.”</b> &mdash; inviting future contact' }]
     }
   ]
 });

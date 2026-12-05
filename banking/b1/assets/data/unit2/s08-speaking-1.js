@@ -27,18 +27,14 @@ BNK.page('u2-s08', {
       { id: 'm-d', label: 'd) “I’m sorry for the wait.”' },
       { id: 'm-e', label: 'e) “Have a good weekend.” (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'Offer help', accept: 'm-a',
-          why: '<b>Offer help</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'Offer help', accept: 'm-b',
+          why: '<b>Offer help</b> &mdash; “How can I help you?”' },
       { id: 't2', num: 2, label: 'Ask for information', accept: 'm-a',
-          why: '<b>Ask for information</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Ask the customer to wait', accept: 'm-a',
-          why: '<b>Ask the customer to wait</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Apologise', accept: 'm-a',
-          why: '<b>Apologise</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>Ask for information</b> &mdash; “Could you tell me your account number?”' },
+      { id: 't3', num: 3, label: 'Ask the customer to wait', accept: 'm-c',
+          why: '<b>Ask the customer to wait</b> &mdash; “Could you wait one moment, please?”' },
+      { id: 't4', num: 4, label: 'Apologise', accept: 'm-d',
+          why: '<b>Apologise</b> &mdash; “I’m sorry for the wait.”' }]
     },
     {
       id: 'c2',

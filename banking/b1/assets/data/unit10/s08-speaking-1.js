@@ -27,17 +27,14 @@ BNK.page('u10-s08', {
       { id: 'm-e', label: 'e) “Your card has been declined.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: 'Open a business meeting', accept: 'm-a',
-          why: '<b>Open a business meeting</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'Check a figure', accept: 'm-a',
-          why: '<b>Check a figure</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Report what was said', accept: 'm-a',
-          why: '<b>Report what was said</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Agree a next step', accept: 'm-a',
-          why: '<b>Agree a next step</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' }]
+          why: '<b>Open a business meeting</b> &mdash; “May I ask what the company does?”' },
+      { id: 't2', num: 2, label: 'Check a figure', accept: 'm-b',
+          why: '<b>Check a figure</b> &mdash; “Could you confirm the amount for me?”' },
+      { id: 't3', num: 3, label: 'Report what was said', accept: 'm-c',
+          why: '<b>Report what was said</b> &mdash; “She told me that three invoices '
+              + 'were overdue.”' },
+      { id: 't4', num: 4, label: 'Agree a next step', accept: 'm-d',
+          why: '<b>Agree a next step</b> &mdash; “I will call you tomorrow with an answer.”' }]
     },
     {
       id: 'c2',

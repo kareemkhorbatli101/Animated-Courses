@@ -30,11 +30,11 @@ BNK.page('u5-s12', {
         + '5. Customers will be [[5]] by a message in the app.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['updated'],
+        '2': ['shown'],
+        '3': ['sent'],
+        '4': ['entered'],
+        '5': ['notified']
       },
       bank: ['entered',
       'notified',
@@ -43,16 +43,11 @@ BNK.page('u5-s12', {
       'updated'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>updated</b>.',
+        '2': '<b>shown</b>.',
+        '3': '<b>sent</b>.',
+        '4': '<b>entered</b>.',
+        '5': '<b>notified</b>.'
       }
     },
     {

@@ -120,17 +120,13 @@ BNK.page('u2-s07', {
       { id: 'm-e', label: 'e) ending the call (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“I’m sorry to hear that.”', accept: 'm-a',
-          why: '<b>“I’m sorry to hear that.”</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“I can freeze the card right now.”', accept: 'm-a',
-          why: '<b>“I can freeze the card right now.”</b> &mdash; this pairing is not '
-              + 'in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Could you take a seat?”', accept: 'm-a',
-          why: '<b>“Could you take a seat?”</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Could you go to window 3?”', accept: 'm-a',
-          why: '<b>“Could you go to window 3?”</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“I’m sorry to hear that.”</b> &mdash; showing sympathy' },
+      { id: 't2', num: 2, label: '“I can freeze the card right now.”', accept: 'm-b',
+          why: '<b>“I can freeze the card right now.”</b> &mdash; offering quick action' },
+      { id: 't3', num: 3, label: '“Could you take a seat?”', accept: 'm-c',
+          why: '<b>“Could you take a seat?”</b> &mdash; asking the customer to wait' },
+      { id: 't4', num: 4, label: '“Could you go to window 3?”', accept: 'm-d',
+          why: '<b>“Could you go to window 3?”</b> &mdash; directing the customer politely' }]
     }
   ]
 });

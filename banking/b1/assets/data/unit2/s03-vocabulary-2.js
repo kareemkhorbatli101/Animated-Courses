@@ -66,23 +66,17 @@ BNK.page('u2-s03', {
       { id: 'm-g', label: 'g) a written complaint (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: 'client / customer', accept: 'm-a',
-          why: '<b>client / customer</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'transaction', accept: 'm-a',
-          why: '<b>transaction</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'inquiry', accept: 'm-a',
-          why: '<b>inquiry</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'procedure', accept: 'm-a',
-          why: '<b>procedure</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'to verify', accept: 'm-a',
-          why: '<b>to verify</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't6', num: 6, label: 'to authorise', accept: 'm-a',
-          why: '<b>to authorise</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' }]
+          why: '<b>client / customer</b> &mdash; a person who uses the bank’s services' },
+      { id: 't2', num: 2, label: 'transaction', accept: 'm-b',
+          why: '<b>transaction</b> &mdash; an action like a deposit, withdrawal or transfer' },
+      { id: 't3', num: 3, label: 'inquiry', accept: 'm-c',
+          why: '<b>inquiry</b> &mdash; a question asking for information' },
+      { id: 't4', num: 4, label: 'procedure', accept: 'm-d',
+          why: '<b>procedure</b> &mdash; the official series of steps to do something' },
+      { id: 't5', num: 5, label: 'to verify', accept: 'm-e',
+          why: '<b>to verify</b> &mdash; to check that something is true' },
+      { id: 't6', num: 6, label: 'to authorise', accept: 'm-f',
+          why: '<b>to authorise</b> &mdash; to give official permission' }]
     },
     {
       id: 'c3',

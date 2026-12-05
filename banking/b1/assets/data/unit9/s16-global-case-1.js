@@ -56,18 +56,15 @@ BNK.page('u9-s16', {
       { id: 'm-d', label: 'd) something you do regularly without deciding each time' },
       { id: 'm-e', label: 'e) a charge for a service (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'default', accept: 'm-a',
-          why: '<b>default</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'default', accept: 'm-b',
+          why: '<b>default</b> &mdash; the choice that happens if you do nothing' },
       { id: 't2', num: 2, label: 'to opt out', accept: 'm-a',
-          why: '<b>to opt out</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'habit', accept: 'm-a',
-          why: '<b>habit</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'take-up', accept: 'm-a',
-          why: '<b>take-up</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>to opt out</b> &mdash; to say no to something you were given '
+              + 'automatically' },
+      { id: 't3', num: 3, label: 'habit', accept: 'm-d',
+          why: '<b>habit</b> &mdash; something you do regularly without deciding each time' },
+      { id: 't4', num: 4, label: 'take-up', accept: 'm-c',
+          why: '<b>take-up</b> &mdash; how many people accept something offered' }]
     },
     {
       id: 'c3',

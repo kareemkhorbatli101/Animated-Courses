@@ -32,27 +32,23 @@ BNK.page('u6-s20', {
         + '6. A code [[6]] (send) to your phone every time. (Unit 5 grammar)'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['where the money is now',
+  'where the money is'],
+        '2': ['whether he has the IBAN',
+  'if he has the IBAN'],
+        '3': ['spread'],
+        '4': ['correspondent bank'],
+        '5': ['highest'],
+        '6': ['is sent']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>where the money is now</b>.',
+        '2': '<b>whether he has the IBAN</b>.',
+        '3': '<b>spread</b>.',
+        '4': '<b>correspondent bank</b>.',
+        '5': '<b>highest</b>.',
+        '6': '<b>is sent</b>.'
       }
     },
     {

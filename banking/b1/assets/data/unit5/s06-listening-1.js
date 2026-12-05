@@ -92,35 +92,35 @@ BNK.page('u5-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“Your account is not blocked.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Your account is not blocked.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“Your account is not blocked.”'
           }]
         },
       {
           q: 'The password was changed last month.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“My daughter changed it for me last month.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“My daughter changed it for me last month.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“My daughter changed it for me last month.”'
           }]
         },
       {
@@ -128,17 +128,20 @@ BNK.page('u5-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'A reset link can be sent to the email, and nobody says the address is '
+            + 'out of date.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'A reset link can be sent to the email, and nobody says the address is '
+            + 'out of date.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'A reset link can be sent to the email, and nobody says the address is '
+            + 'out of date.'
           }]
         }]
     },
@@ -214,13 +217,13 @@ BNK.page('u5-s06', {
           q: 'The payment left this customer’s account.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“The payment was sent at 18:40.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“The payment was sent at 18:40.”'
           }]
         },
       {
@@ -228,25 +231,25 @@ BNK.page('u5-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“It was received by his bank this morning.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“It was received by his bank this morning.”'
           }]
         },
       {
           q: 'Large transfers are always checked.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Transfers over a certain amount are always checked.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“Transfers over a certain amount are always checked.”'
           }]
         },
       {
@@ -254,12 +257,12 @@ BNK.page('u5-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“You will be notified as soon as it is released.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“You will be notified as soon as it is released.”'
           }]
         }]
     }

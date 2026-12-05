@@ -46,17 +46,17 @@ BNK.page('u6-s09', {
       { id: 'm-e', label: 'e) “Please take a seat.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Here is your receipt with the reference number.”', accept: 'm-a',
-          why: '<b>“Here is your receipt with the reference number.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“Please keep this in case you need to trace it.”', accept: 'm-a',
-          why: '<b>“Please keep this in case you need to trace it.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“If it has not arrived by Thursday, come back.”', accept: 'm-a',
-          why: '<b>“If it has not arrived by Thursday, come back.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Would you like today’s rate written down?”', accept: 'm-a',
-          why: '<b>“Would you like today’s rate written down?”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Here is your receipt with the reference number.”</b> &mdash; '
+              + 'giving the customer the record' },
+      { id: 't2', num: 2, label: '“Please keep this in case you need to trace it.”', accept: 'm-b',
+          why: '<b>“Please keep this in case you need to trace it.”</b> &mdash; '
+              + 'explaining why the record matters' },
+      { id: 't3', num: 3, label: '“If it has not arrived by Thursday, come back.”', accept: 'm-c',
+          why: '<b>“If it has not arrived by Thursday, come back.”</b> &mdash; giving '
+              + 'a clear next step' },
+      { id: 't4', num: 4, label: '“Would you like today’s rate written down?”', accept: 'm-d',
+          why: '<b>“Would you like today’s rate written down?”</b> &mdash; offering '
+              + 'something extra' }]
     }
   ]
 });

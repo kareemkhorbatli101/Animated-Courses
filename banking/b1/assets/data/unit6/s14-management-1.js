@@ -27,17 +27,13 @@ BNK.page('u6-s14', {
       { id: 'm-e', label: 'e) closing an account (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“The rate on the board is the rate you get.”', accept: 'm-a',
-          why: '<b>“The rate on the board is the rate you get.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“The difference is called the spread.”', accept: 'm-a',
-          why: '<b>“The difference is called the spread.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“I can write both numbers down for you.”', accept: 'm-a',
-          why: '<b>“I can write both numbers down for you.”</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“The rate moves during the day.”', accept: 'm-a',
-          why: '<b>“The rate moves during the day.”</b> &mdash; this pairing is not '
-              + 'in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“The rate on the board is the rate you get.”</b> &mdash; removing a doubt' },
+      { id: 't2', num: 2, label: '“The difference is called the spread.”', accept: 'm-b',
+          why: '<b>“The difference is called the spread.”</b> &mdash; naming the charge' },
+      { id: 't3', num: 3, label: '“I can write both numbers down for you.”', accept: 'm-c',
+          why: '<b>“I can write both numbers down for you.”</b> &mdash; making it checkable' },
+      { id: 't4', num: 4, label: '“The rate moves during the day.”', accept: 'm-d',
+          why: '<b>“The rate moves during the day.”</b> &mdash; explaining why it changed' }]
     },
     {
       id: 'c2',

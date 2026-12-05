@@ -45,17 +45,16 @@ BNK.page('u9-s09', {
       { id: 'm-e', label: 'e) “Please take a seat.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Shall I set up the transfer for payday?”', accept: 'm-a',
-          why: '<b>“Shall I set up the transfer for payday?”</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“You have done better than you think.”', accept: 'm-a',
-          why: '<b>“You have done better than you think.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Come back in six months and we’ll review it.”', accept: 'm-a',
-          why: '<b>“Come back in six months and we’ll review it.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Nothing here is fixed; you can change it.”', accept: 'm-a',
-          why: '<b>“Nothing here is fixed; you can change it.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Shall I set up the transfer for payday?”</b> &mdash; moving to action' },
+      { id: 't2', num: 2, label: '“You have done better than you think.”', accept: 'm-b',
+          why: '<b>“You have done better than you think.”</b> &mdash; encouraging the '
+              + 'customer' },
+      { id: 't3', num: 3, label: '“Come back in six months and we’ll review it.”', accept: 'm-c',
+          why: '<b>“Come back in six months and we’ll review it.”</b> &mdash; '
+              + 'planning the next step' },
+      { id: 't4', num: 4, label: '“Nothing here is fixed; you can change it.”', accept: 'm-d',
+          why: '<b>“Nothing here is fixed; you can change it.”</b> &mdash; leaving '
+              + 'the customer in control' }]
     }
   ]
 });

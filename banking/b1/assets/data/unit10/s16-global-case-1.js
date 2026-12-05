@@ -55,18 +55,14 @@ BNK.page('u10-s16', {
       { id: 'm-d', label: 'd) to allow more time' },
       { id: 'm-e', label: 'e) a charge for a service (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'facility', accept: 'm-a',
-          why: '<b>facility</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'facility', accept: 'm-b',
+          why: '<b>facility</b> &mdash; an arrangement to borrow up to a limit' },
       { id: 't2', num: 2, label: 'credit committee', accept: 'm-a',
-          why: '<b>credit committee</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'to extend', accept: 'm-a',
-          why: '<b>to extend</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'file note', accept: 'm-a',
-          why: '<b>file note</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>credit committee</b> &mdash; the group that decides on lending' },
+      { id: 't3', num: 3, label: 'to extend', accept: 'm-d',
+          why: '<b>to extend</b> &mdash; to allow more time' },
+      { id: 't4', num: 4, label: 'file note', accept: 'm-c',
+          why: '<b>file note</b> &mdash; a written record of what was said' }]
     },
     {
       id: 'c3',

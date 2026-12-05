@@ -29,11 +29,11 @@ BNK.page('u7-s12', {
         + '5. Please [[5]] anything unusual to us at once.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['share'],
+        '2': ['delete'],
+        '3': ['printed'],
+        '4': ['blocked'],
+        '5': ['report']
       },
       bank: ['blocked',
       'delete',
@@ -42,16 +42,11 @@ BNK.page('u7-s12', {
       'share'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>share</b>.',
+        '2': '<b>delete</b>.',
+        '3': '<b>printed</b>.',
+        '4': '<b>blocked</b>.',
+        '5': '<b>report</b>.'
       }
     },
     {

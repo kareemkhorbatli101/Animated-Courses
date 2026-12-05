@@ -27,17 +27,16 @@ BNK.page('u9-s14', {
       { id: 'm-e', label: 'e) closing an account (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“How much have you saved so far?”', accept: 'm-a',
-          why: '<b>“How much have you saved so far?”</b> &mdash; this pairing is not '
-              + 'in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“What got in the way last time?”', accept: 'm-a',
-          why: '<b>“What got in the way last time?”</b> &mdash; this pairing is not '
-              + 'in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Shall we move the date rather than stop?”', accept: 'm-a',
-          why: '<b>“Shall we move the date rather than stop?”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“You have done better than you think.”', accept: 'm-a',
-          why: '<b>“You have done better than you think.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“How much have you saved so far?”</b> &mdash; starting from where '
+              + 'the customer is' },
+      { id: 't2', num: 2, label: '“What got in the way last time?”', accept: 'm-b',
+          why: '<b>“What got in the way last time?”</b> &mdash; finding the real obstacle' },
+      { id: 't3', num: 3, label: '“Shall we move the date rather than stop?”', accept: 'm-c',
+          why: '<b>“Shall we move the date rather than stop?”</b> &mdash; keeping the '
+              + 'goal alive' },
+      { id: 't4', num: 4, label: '“You have done better than you think.”', accept: 'm-d',
+          why: '<b>“You have done better than you think.”</b> &mdash; giving honest '
+              + 'encouragement' }]
     },
     {
       id: 'c2',
@@ -145,24 +144,23 @@ BNK.page('u9-s14', {
         + '5. We [[5]] (agree) a new date today.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['opened'],
+        '2': ['has saved'],
+        '3': ['cost'],
+        '4': ['has not reached',
+  'hasn\'t reached'],
+        '5': ['have agreed',
+  'has agreed']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>opened</b>. “in March” is a finished time, so the past simple.',
+        '2': '<b>has saved</b>. “so far” is unfinished, so the present perfect.',
+        '3': '<b>cost</b>. “in July” is finished. `cost` does not change in the '
+          + 'past simple.',
+        '4': '<b>has not reached</b>. The target is still not reached, so the '
+          + 'present perfect.',
+        '5': '<b>have agreed</b>. “today” is not over yet, so the present perfect.'
       }
     }
   ]

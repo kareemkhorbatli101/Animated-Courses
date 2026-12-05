@@ -28,21 +28,16 @@ BNK.page('u6-s03', {
       { id: 'm-e', label: 'e) the beneficiary’s details' },
       { id: 'm-f', label: 'f) a queue (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'send', accept: 'm-a',
-          why: '<b>send</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'send', accept: 'm-c',
+          why: '<b>send</b> &mdash; a transfer' },
       { id: 't2', num: 2, label: 'check', accept: 'm-a',
-          why: '<b>check</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'charge', accept: 'm-a',
-          why: '<b>charge</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'convert', accept: 'm-a',
-          why: '<b>convert</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'confirm', accept: 'm-a',
-          why: '<b>confirm</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>check</b> &mdash; the rate' },
+      { id: 't3', num: 3, label: 'charge', accept: 'm-b',
+          why: '<b>charge</b> &mdash; a fee' },
+      { id: 't4', num: 4, label: 'convert', accept: 'm-d',
+          why: '<b>convert</b> &mdash; an amount' },
+      { id: 't5', num: 5, label: 'confirm', accept: 'm-e',
+          why: '<b>confirm</b> &mdash; the beneficiary’s details' }]
     },
     {
       id: 'c2',

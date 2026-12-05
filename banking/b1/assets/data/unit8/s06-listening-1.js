@@ -89,35 +89,35 @@ BNK.page('u8-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“every customer must have a current document on file.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“every customer must have a current document on file.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“every customer must have a current document on file.”'
           }]
         },
       {
           q: 'The customer’s document has expired.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“yours expired in March.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“yours expired in March.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“yours expired in March.”'
           }]
         },
       {
@@ -125,17 +125,17 @@ BNK.page('u8-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Ana says “if you bring it tomorrow”; he never says he will.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'Ana says “if you bring it tomorrow”; he never says he will.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Ana says “if you bring it tomorrow”; he never says he will.'
           }]
         }]
     },
@@ -203,25 +203,25 @@ BNK.page('u8-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“We have to ask everyone the same question above a certain amount.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“We have to ask everyone the same question above a certain amount.”'
           }]
         },
       {
           q: 'The form takes about three minutes.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“It takes about three minutes.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“It takes about three minutes.”'
           }]
         },
       {
@@ -229,25 +229,25 @@ BNK.page('u8-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“you don’t have to bring anything extra today.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“you don’t have to bring anything extra today.”'
           }]
         },
       {
           q: 'A rule applies above a certain amount.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“above a certain amount.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“above a certain amount.”'
           }]
         }]
     }

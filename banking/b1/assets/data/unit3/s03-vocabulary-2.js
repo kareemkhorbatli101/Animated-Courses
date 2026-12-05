@@ -29,21 +29,16 @@ BNK.page('u3-s03', {
       { id: 'm-e', label: 'e) the slip' },
       { id: 'm-f', label: 'f) a queue (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'make', accept: 'm-a',
-          why: '<b>make</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'make', accept: 'm-b',
+          why: '<b>make</b> &mdash; a deposit' },
       { id: 't2', num: 2, label: 'withdraw', accept: 'm-a',
-          why: '<b>withdraw</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'check', accept: 'm-a',
-          why: '<b>check</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'send', accept: 'm-a',
-          why: '<b>send</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'sign', accept: 'm-a',
-          why: '<b>sign</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>withdraw</b> &mdash; cash' },
+      { id: 't3', num: 3, label: 'check', accept: 'm-d',
+          why: '<b>check</b> &mdash; the balance' },
+      { id: 't4', num: 4, label: 'send', accept: 'm-c',
+          why: '<b>send</b> &mdash; a transfer' },
+      { id: 't5', num: 5, label: 'sign', accept: 'm-e',
+          why: '<b>sign</b> &mdash; the slip' }]
     },
     {
       id: 'c2',

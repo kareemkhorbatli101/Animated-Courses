@@ -30,11 +30,11 @@ BNK.page('u2-s12', {
         + '5. Kind [[5]], Customer Service Team.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['assist'],
+        '2': ['apologise'],
+        '3': ['confirm'],
+        '4': ['contact'],
+        '5': ['regards']
       },
       bank: ['apologise',
       'assist',
@@ -43,16 +43,11 @@ BNK.page('u2-s12', {
       'regards'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>assist</b>.',
+        '2': '<b>apologise</b>.',
+        '3': '<b>confirm</b>.',
+        '4': '<b>contact</b>.',
+        '5': '<b>regards</b>.'
       }
     },
     {

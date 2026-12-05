@@ -29,32 +29,26 @@ BNK.page('u8-s02', {
       { id: 'm-e', label: 'e) the careful checking the bank must do' },
       { id: 'm-f', label: 'f) to pass something to a more senior person' },
       { id: 'm-g', label: 'g) storing documents for the required period' },
-      { id: 'm-h', label: 'h) the body that supervises banks in a country' }],
+      { id: 'm-h', label: 'h) the body that supervises banks in a country' },
+      { id: 'm-i', label: 'i) the money left in an account (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: 'Compliance', accept: 'm-a',
-          why: '<b>Compliance</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'KYC', accept: 'm-a',
-          why: '<b>KYC</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Anti-money-laundering', accept: 'm-a',
-          why: '<b>Anti-money-laundering</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Sanctions screening', accept: 'm-a',
-          why: '<b>Sanctions screening</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'Due diligence', accept: 'm-a',
-          why: '<b>Due diligence</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't6', num: 6, label: 'To escalate', accept: 'm-a',
-          why: '<b>To escalate</b> &mdash; this pairing is not in the key yet; check '
-              + 'it against the unit\'s glossary.' },
-      { id: 't7', num: 7, label: 'Record keeping', accept: 'm-a',
-          why: '<b>Record keeping</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't8', num: 8, label: 'Regulator', accept: 'm-a',
-          why: '<b>Regulator</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>Compliance</b> &mdash; following the rules that apply to the bank' },
+      { id: 't2', num: 2, label: 'KYC', accept: 'm-b',
+          why: '<b>KYC</b> &mdash; knowing who your customer really is' },
+      { id: 't3', num: 3, label: 'Anti-money-laundering', accept: 'm-c',
+          why: '<b>Anti-money-laundering</b> &mdash; stopping criminal money entering '
+              + 'the system' },
+      { id: 't4', num: 4, label: 'Sanctions screening', accept: 'm-d',
+          why: '<b>Sanctions screening</b> &mdash; checking a name against official lists' },
+      { id: 't5', num: 5, label: 'Due diligence', accept: 'm-e',
+          why: '<b>Due diligence</b> &mdash; the careful checking the bank must do' },
+      { id: 't6', num: 6, label: 'To escalate', accept: 'm-f',
+          why: '<b>To escalate</b> &mdash; to pass something to a more senior person' },
+      { id: 't7', num: 7, label: 'Record keeping', accept: 'm-g',
+          why: '<b>Record keeping</b> &mdash; storing documents for the required period' },
+      { id: 't8', num: 8, label: 'Regulator', accept: 'm-h',
+          why: '<b>Regulator</b> &mdash; the body that supervises banks in a country' }]
     },
     {
       id: 'c2',
@@ -71,18 +65,22 @@ BNK.page('u8-s02', {
         + '3. After the transaction: [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['KYC, due diligence, sanctions screening',
+  'KYC, sanctions screening, due diligence',
+  'due diligence, KYC, sanctions screening',
+  'due diligence, sanctions screening, KYC',
+  'sanctions screening, KYC, due diligence',
+  'sanctions screening, due diligence, KYC'],
+        '2': ['compliance, escalate',
+  'escalate, compliance'],
+        '3': ['record keeping, regulator',
+  'regulator, record keeping']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>KYC, due diligence, sanctions screening</b>.',
+        '2': '<b>compliance, escalate</b>.',
+        '3': '<b>record keeping, regulator</b>.'
       }
     },
     {
@@ -95,23 +93,24 @@ BNK.page('u8-s02', {
       text: '<div style="font-size:16px;line-height:2.4">'
         + '1. Every name is checked by sanctions [[1]] before a transfer leaves.'
         + '<br>'
-        + '2. Please [[2]] anything [[2]] to the compliance officer.'
+        + '2. Please [[2]] anything [[3]] to the compliance officer.'
         + '<br>'
-        + '3. We must keep the [[3]] for at least five years.'
+        + '3. We must keep the [[4]] for at least five years.'
         + '<br>'
-        + '4. Above the reporting [[4]], a form must be completed.'
+        + '4. Above the reporting [[5]], a form must be completed.'
         + '<br>'
-        + '5. The [[5]] can ask to see any file at any time.'
+        + '5. The [[6]] can ask to see any file at any time.'
         + '<br>'
-        + '6. For a large cash deposit, we must ask about the [[6]] of the funds.'
+        + '6. For a large cash deposit, we must ask about the [[7]] of the funds.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['screening'],
+        '2': ['escalate'],
+        '3': ['unusual'],
+        '4': ['records'],
+        '5': ['threshold'],
+        '6': ['regulator'],
+        '7': ['source']
       },
       bank: ['compliance',
       'escalate',
@@ -124,18 +123,13 @@ BNK.page('u8-s02', {
       'unusual'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>screening</b>.',
+        '2': '<b>escalate</b>.',
+        '3': '<b>unusual</b>.',
+        '4': '<b>records</b>.',
+        '5': '<b>threshold</b>.',
+        '6': '<b>regulator</b>.',
+        '7': '<b>source</b>.'
       }
     }
   ]

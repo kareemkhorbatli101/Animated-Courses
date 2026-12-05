@@ -31,11 +31,11 @@ BNK.page('u6-s12', {
         + '5. Please also tell me what fee was [[5]].'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['confirm'],
+        '2': ['reference'],
+        '3': ['whether'],
+        '4': ['arrive'],
+        '5': ['charged']
       },
       bank: ['arrive',
       'charged',
@@ -44,16 +44,11 @@ BNK.page('u6-s12', {
       'whether'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>confirm</b>.',
+        '2': '<b>reference</b>.',
+        '3': '<b>whether</b>.',
+        '4': '<b>arrive</b>.',
+        '5': '<b>charged</b>.'
       }
     },
     {

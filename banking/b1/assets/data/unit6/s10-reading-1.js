@@ -100,24 +100,46 @@ BNK.page('u6-s10', {
         + '5. Where is my money? → [[5]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['Could you tell me what I need before I start?',
+  'Do you know how long it takes?',
+  'May I ask why there are two rates on the board?',
+  'Could you tell me what the fee is?',
+  'Do you know where my money is now?'],
+        '2': ['Could you tell me what I need before I start?',
+  'Do you know how long it takes?',
+  'May I ask why there are two rates on the board?',
+  'Could you tell me what the fee is?',
+  'Do you know where my money is now?'],
+        '3': ['Could you tell me what I need before I start?',
+  'Do you know how long it takes?',
+  'May I ask why there are two rates on the board?',
+  'Could you tell me what the fee is?',
+  'Do you know where my money is now?'],
+        '4': ['Could you tell me what the fee is?',
+  'Could you tell me how much the fee is?',
+  'May I ask what the fee is?'],
+        '5': ['Do you know where my money is now?',
+  'Could you tell me where my money is?',
+  'Could you tell me where my money is now?',
+  'Do you know where my money is?']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': 'Any of the text\'s own, for example: <b>Could you tell me what I need '
+          + 'before I start?, Do you know how long it takes?, May I ask why there '
+          + 'are two rates on the board?</b>.',
+        '2': 'Any of the text\'s own, for example: <b>Could you tell me what I need '
+          + 'before I start?, Do you know how long it takes?, May I ask why there '
+          + 'are two rates on the board?</b>.',
+        '3': 'Any of the text\'s own, for example: <b>Could you tell me what I need '
+          + 'before I start?, Do you know how long it takes?, May I ask why there '
+          + 'are two rates on the board?</b>.',
+        '4': 'Any of the text\'s own, for example: <b>Could you tell me what the '
+          + 'fee is?, Could you tell me how much the fee is?, May I ask what the '
+          + 'fee is?</b>.',
+        '5': 'Any of the text\'s own, for example: <b>Do you know where my money is '
+          + 'now?, Could you tell me where my money is?, Could you tell me where '
+          + 'my money is now?</b>.'
       }
     },
     {

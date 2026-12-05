@@ -104,24 +104,50 @@ BNK.page('u10-s10', {
         + '5. “We can help.” → We told her [[5]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['she told us that her supplier had refused to ship before payment',
+  'told us that her supplier had refused to ship before payment',
+  'She said there were eleven weeks between the two',
+  'she asked whether we could help',
+  'Our customers tell us that the useful part is having one person who '
+    + 'already knows the business when the difficult week arrives'],
+        '2': ['she told us that her supplier had refused to ship before payment',
+  'told us that her supplier had refused to ship before payment',
+  'She said there were eleven weeks between the two',
+  'she asked whether we could help',
+  'Our customers tell us that the useful part is having one person who '
+    + 'already knows the business when the difficult week arrives'],
+        '3': ['she told us that her supplier had refused to ship before payment',
+  'told us that her supplier had refused to ship before payment',
+  'She said there were eleven weeks between the two',
+  'she asked whether we could help',
+  'Our customers tell us that the useful part is having one person who '
+    + 'already knows the business when the difficult week arrives'],
+        '4': ['her supplier would not ship before payment',
+  'that her supplier would not ship before payment',
+  'her supplier would not ship before payment.'],
+        '5': ['we could help',
+  'that we could help',
+  'we could help.']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': 'Any of the text\'s own, for example: <b>she told us that her supplier '
+          + 'had refused to ship before payment, told us that her supplier had '
+          + 'refused to ship before payment, She said there were eleven weeks '
+          + 'between the two</b>.',
+        '2': 'Any of the text\'s own, for example: <b>she told us that her supplier '
+          + 'had refused to ship before payment, told us that her supplier had '
+          + 'refused to ship before payment, She said there were eleven weeks '
+          + 'between the two</b>.',
+        '3': 'Any of the text\'s own, for example: <b>she told us that her supplier '
+          + 'had refused to ship before payment, told us that her supplier had '
+          + 'refused to ship before payment, She said there were eleven weeks '
+          + 'between the two</b>.',
+        '4': 'Any of the text\'s own, for example: <b>her supplier would not ship '
+          + 'before payment, that her supplier would not ship before payment, her '
+          + 'supplier would not ship before payment.</b>.',
+        '5': 'Any of the text\'s own, for example: <b>we could help, that we could '
+          + 'help, we could help.</b>.'
       }
     },
     {

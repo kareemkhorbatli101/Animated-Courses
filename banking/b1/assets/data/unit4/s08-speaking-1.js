@@ -26,18 +26,16 @@ BNK.page('u4-s08', {
       { id: 'm-d', label: 'd) “Does that sound right for you?”' },
       { id: 'm-e', label: 'e) “Your card has been declined.” (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'Compare two products', accept: 'm-a',
-          why: '<b>Compare two products</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'Compare two products', accept: 'm-b',
+          why: '<b>Compare two products</b> &mdash; “The Step Saver pays more than '
+              + 'the Everyday Saver.”' },
       { id: 't2', num: 2, label: 'Recommend one', accept: 'm-a',
-          why: '<b>Recommend one</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Ask about the customer’s need', accept: 'm-a',
-          why: '<b>Ask about the customer’s need</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Check the customer agrees', accept: 'm-a',
-          why: '<b>Check the customer agrees</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' }]
+          why: '<b>Recommend one</b> &mdash; “Based on what you’ve told me, I’d suggest…”' },
+      { id: 't3', num: 3, label: 'Ask about the customer’s need', accept: 'm-c',
+          why: '<b>Ask about the customer’s need</b> &mdash; “How soon might you need '
+              + 'the money?”' },
+      { id: 't4', num: 4, label: 'Check the customer agrees', accept: 'm-d',
+          why: '<b>Check the customer agrees</b> &mdash; “Does that sound right for you?”' }]
     },
     {
       id: 'c2',

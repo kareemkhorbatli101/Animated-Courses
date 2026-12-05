@@ -29,21 +29,16 @@ BNK.page('u10-s03', {
       { id: 'm-e', label: 'e) an overdue payment' },
       { id: 'm-f', label: 'f) a queue (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'raise', accept: 'm-a',
-          why: '<b>raise</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'raise', accept: 'm-c',
+          why: '<b>raise</b> &mdash; an invoice' },
       { id: 't2', num: 2, label: 'run', accept: 'm-a',
-          why: '<b>run</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'chase', accept: 'm-a',
-          why: '<b>chase</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'agree', accept: 'm-a',
-          why: '<b>agree</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'pay', accept: 'm-a',
-          why: '<b>pay</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>run</b> &mdash; payroll' },
+      { id: 't3', num: 3, label: 'chase', accept: 'm-e',
+          why: '<b>chase</b> &mdash; an overdue payment' },
+      { id: 't4', num: 4, label: 'agree', accept: 'm-b',
+          why: '<b>agree</b> &mdash; the facility' },
+      { id: 't5', num: 5, label: 'pay', accept: 'm-d',
+          why: '<b>pay</b> &mdash; a supplier' }]
     },
     {
       id: 'c2',

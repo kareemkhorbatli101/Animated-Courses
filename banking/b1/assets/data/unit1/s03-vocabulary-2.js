@@ -27,15 +27,23 @@ BNK.page('u1-s03', {
         + '2. Back office (behind the scenes): [[2]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': []
+        '1': ['teller, loan officer, customer service rep',
+  'teller, customer service rep, loan officer',
+  'loan officer, teller, customer service rep',
+  'loan officer, customer service rep, teller',
+  'customer service rep, teller, loan officer',
+  'customer service rep, loan officer, teller'],
+        '2': ['IT support, risk analyst, compliance officer',
+  'IT support, compliance officer, risk analyst',
+  'risk analyst, IT support, compliance officer',
+  'risk analyst, compliance officer, IT support',
+  'compliance officer, IT support, risk analyst',
+  'compliance officer, risk analyst, IT support']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>teller, loan officer, customer service rep</b>.',
+        '2': '<b>IT support, risk analyst, compliance officer</b>.'
       }
     },
     {

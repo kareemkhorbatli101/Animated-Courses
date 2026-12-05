@@ -100,27 +100,76 @@ BNK.page('u5-s10', {
         + '6. We do not store any data on your phone. → [[6]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['has been rebuilt',
+  'is shown',
+  'are made',
+  'is chosen',
+  'is typed',
+  'is sent',
+  'is paid',
+  'is entered',
+  'are protected',
+  'are handled',
+  'are shown',
+  'are received',
+  'can be frozen',
+  'is stored',
+  'are let in'],
+        '2': ['has been rebuilt',
+  'is shown',
+  'are made',
+  'is chosen',
+  'is typed',
+  'is sent',
+  'is paid',
+  'is entered',
+  'are protected',
+  'are handled',
+  'are shown',
+  'are received',
+  'can be frozen',
+  'is stored',
+  'are let in'],
+        '3': ['has been rebuilt',
+  'is shown',
+  'are made',
+  'is chosen',
+  'is typed',
+  'is sent',
+  'is paid',
+  'is entered',
+  'are protected',
+  'are handled',
+  'are shown',
+  'are received',
+  'can be frozen',
+  'is stored',
+  'are let in'],
+        '4': ['Your balance is shown at once.',
+  'Your balance is shown at once',
+  'The balance is shown at once.'],
+        '5': ['A code is sent to your phone.',
+  'A code is sent to your phone'],
+        '6': ['No data is stored on your phone.',
+  'No data is stored on your phone',
+  'Data is not stored on your phone.']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': 'Any of the text\'s own, for example: <b>has been rebuilt, is shown, '
+          + 'are made</b>.',
+        '2': 'Any of the text\'s own, for example: <b>has been rebuilt, is shown, '
+          + 'are made</b>.',
+        '3': 'Any of the text\'s own, for example: <b>has been rebuilt, is shown, '
+          + 'are made</b>.',
+        '4': 'Any of the text\'s own, for example: <b>Your balance is shown at '
+          + 'once., Your balance is shown at once, The balance is shown at '
+          + 'once.</b>.',
+        '5': 'Any of the text\'s own, for example: <b>A code is sent to your '
+          + 'phone., A code is sent to your phone</b>.',
+        '6': 'Any of the text\'s own, for example: <b>No data is stored on your '
+          + 'phone., No data is stored on your phone, Data is not stored on your '
+          + 'phone.</b>.'
       }
     },
     {

@@ -28,21 +28,16 @@ BNK.page('u4-s03', {
       { id: 'm-e', label: 'e) the instalments' },
       { id: 'm-f', label: 'f) a queue (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'open', accept: 'm-a',
-          why: '<b>open</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'open', accept: 'm-b',
+          why: '<b>open</b> &mdash; an account' },
       { id: 't2', num: 2, label: 'apply for', accept: 'm-a',
-          why: '<b>apply for</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'pay', accept: 'm-a',
-          why: '<b>pay</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'earn', accept: 'm-a',
-          why: '<b>earn</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'repay', accept: 'm-a',
-          why: '<b>repay</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>apply for</b> &mdash; a loan' },
+      { id: 't3', num: 3, label: 'pay', accept: 'm-d',
+          why: '<b>pay</b> &mdash; a fee' },
+      { id: 't4', num: 4, label: 'earn', accept: 'm-c',
+          why: '<b>earn</b> &mdash; interest' },
+      { id: 't5', num: 5, label: 'repay', accept: 'm-e',
+          why: '<b>repay</b> &mdash; the instalments' }]
     },
     {
       id: 'c2',

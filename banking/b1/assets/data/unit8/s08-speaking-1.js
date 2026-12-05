@@ -26,18 +26,16 @@ BNK.page('u8-s08', {
       { id: 'm-d', label: 'd) “You don’t have to bring anything else today.”' },
       { id: 'm-e', label: 'e) “Your card has been declined.” (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'Soften the rule', accept: 'm-a',
-          why: '<b>Soften the rule</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'Soften the rule', accept: 'm-b',
+          why: '<b>Soften the rule</b> &mdash; “I understand — it does feel like a lot.”' },
       { id: 't2', num: 2, label: 'Say it is not personal', accept: 'm-a',
-          why: '<b>Say it is not personal</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Say what is needed', accept: 'm-a',
-          why: '<b>Say what is needed</b> &mdash; this pairing is not in the key yet; '
-              + 'check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Say what is not needed', accept: 'm-a',
-          why: '<b>Say what is not needed</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' }]
+          why: '<b>Say it is not personal</b> &mdash; “We have to ask everyone the '
+              + 'same question.”' },
+      { id: 't3', num: 3, label: 'Say what is needed', accept: 'm-c',
+          why: '<b>Say what is needed</b> &mdash; “We must see an official photo document.”' },
+      { id: 't4', num: 4, label: 'Say what is not needed', accept: 'm-d',
+          why: '<b>Say what is not needed</b> &mdash; “You don’t have to bring '
+              + 'anything else today.”' }]
     },
     {
       id: 'c2',

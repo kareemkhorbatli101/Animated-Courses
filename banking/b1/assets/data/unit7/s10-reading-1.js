@@ -101,24 +101,46 @@ BNK.page('u7-s10', {
         + '5. If you report it today, we [[5]] (can) stop the payment.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['If somebody asks you for a code, that person is not from this bank.',
+  'If a message or a call makes you feel you must act within minutes, it '
+    + 'is almost certainly a scam.',
+  'If you cover your hand when you type your PIN, a camera above the '
+    + 'machine sees nothing.',
+  'If you want to check whether a call was real, hang up and call the '
+    + 'number printed on it.'],
+        '2': ['If somebody asks you for a code, that person is not from this bank.',
+  'If a message or a call makes you feel you must act within minutes, it '
+    + 'is almost certainly a scam.',
+  'If you cover your hand when you type your PIN, a camera above the '
+    + 'machine sees nothing.',
+  'If you want to check whether a call was real, hang up and call the '
+    + 'number printed on it.'],
+        '3': ['If you look at your payments once a week, you will see a wrong one early.',
+  'If you look at your payments once a week, you will see a wrong one '
+    + 'early, while it can still be stopped.',
+  'If you follow six simple rules, most fraud will never reach you.'],
+        '4': ['cover'],
+        '5': ['can']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': 'Any of the text\'s own, for example: <b>If somebody asks you for a '
+          + 'code, that person is not from this bank., If a message or a call '
+          + 'makes you feel you must act within minutes, it is almost certainly a '
+          + 'scam., If you cover your hand when you type your PIN, a camera above '
+          + 'the machine sees nothing.</b>.',
+        '2': 'Any of the text\'s own, for example: <b>If somebody asks you for a '
+          + 'code, that person is not from this bank., If a message or a call '
+          + 'makes you feel you must act within minutes, it is almost certainly a '
+          + 'scam., If you cover your hand when you type your PIN, a camera above '
+          + 'the machine sees nothing.</b>.',
+        '3': 'Any of the text\'s own, for example: <b>If you look at your payments '
+          + 'once a week, you will see a wrong one early., If you look at your '
+          + 'payments once a week, you will see a wrong one early, while it can '
+          + 'still be stopped., If you follow six simple rules, most fraud will '
+          + 'never reach you.</b>.',
+        '4': '<b>cover</b>.',
+        '5': '<b>can</b>.'
       }
     },
     {

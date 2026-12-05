@@ -27,17 +27,17 @@ BNK.page('u10-s14', {
       { id: 'm-e', label: 'e) closing an account (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Let me read my notes back to you.”', accept: 'm-a',
-          why: '<b>“Let me read my notes back to you.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“I cannot promise it, but I will put the case.”', accept: 'm-a',
-          why: '<b>“I cannot promise it, but I will put the case.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“What would worry you most about next year?”', accept: 'm-a',
-          why: '<b>“What would worry you most about next year?”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“I will take that to the credit meeting myself.”', accept: 'm-a',
-          why: '<b>“I will take that to the credit meeting myself.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Let me read my notes back to you.”</b> &mdash; checking you have '
+              + 'understood' },
+      { id: 't2', num: 2, label: '“I cannot promise it, but I will put the case.”', accept: 'm-b',
+          why: '<b>“I cannot promise it, but I will put the case.”</b> &mdash; being '
+              + 'honest about a decision' },
+      { id: 't3', num: 3, label: '“What would worry you most about next year?”', accept: 'm-c',
+          why: '<b>“What would worry you most about next year?”</b> &mdash; asking a '
+              + 'question that opens up' },
+      { id: 't4', num: 4, label: '“I will take that to the credit meeting myself.”', accept: 'm-d',
+          why: '<b>“I will take that to the credit meeting myself.”</b> &mdash; '
+              + 'taking responsibility' }]
     },
     {
       id: 'c2',

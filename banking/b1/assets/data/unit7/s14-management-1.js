@@ -27,17 +27,17 @@ BNK.page('u7-s14', {
       { id: 'm-e', label: 'e) closing an account (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“We have seen four cases this week.”', accept: 'm-a',
-          why: '<b>“We have seen four cases this week.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“If a customer hesitates, slow down.”', accept: 'm-a',
-          why: '<b>“If a customer hesitates, slow down.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Nobody will be blamed for a false alarm.”', accept: 'm-a',
-          why: '<b>“Nobody will be blamed for a false alarm.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Escalate anything over five thousand.”', accept: 'm-a',
-          why: '<b>“Escalate anything over five thousand.”</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“We have seen four cases this week.”</b> &mdash; giving the team '
+              + 'the current picture' },
+      { id: 't2', num: 2, label: '“If a customer hesitates, slow down.”', accept: 'm-b',
+          why: '<b>“If a customer hesitates, slow down.”</b> &mdash; giving staff a '
+              + 'rule to follow' },
+      { id: 't3', num: 3, label: '“Nobody will be blamed for a false alarm.”', accept: 'm-c',
+          why: '<b>“Nobody will be blamed for a false alarm.”</b> &mdash; making it '
+              + 'safe to report' },
+      { id: 't4', num: 4, label: '“Escalate anything over five thousand.”', accept: 'm-d',
+          why: '<b>“Escalate anything over five thousand.”</b> &mdash; setting the '
+              + 'line for referral' }]
     },
     {
       id: 'c2',

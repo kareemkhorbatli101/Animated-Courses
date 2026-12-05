@@ -27,17 +27,14 @@ BNK.page('u4-s14', {
       { id: 'm-e', label: 'e) closing a complaint (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“From Monday we are offering…”', accept: 'm-a',
-          why: '<b>“From Monday we are offering…”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“The main difference is…”', accept: 'm-a',
-          why: '<b>“The main difference is…”</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Our target is twenty a week.”', accept: 'm-a',
-          why: '<b>“Our target is twenty a week.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“If a customer asks about fees, say…”', accept: 'm-a',
-          why: '<b>“If a customer asks about fees, say…”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“From Monday we are offering…”</b> &mdash; announcing something new' },
+      { id: 't2', num: 2, label: '“The main difference is…”', accept: 'm-b',
+          why: '<b>“The main difference is…”</b> &mdash; naming what has changed' },
+      { id: 't3', num: 3, label: '“Our target is twenty a week.”', accept: 'm-c',
+          why: '<b>“Our target is twenty a week.”</b> &mdash; setting a goal for the team' },
+      { id: 't4', num: 4, label: '“If a customer asks about fees, say…”', accept: 'm-d',
+          why: '<b>“If a customer asks about fees, say…”</b> &mdash; giving staff the '
+              + 'exact words' }]
     },
     {
       id: 'c2',
@@ -141,11 +138,11 @@ BNK.page('u4-s14', {
         + '5. The Fixed 12 is still [[5]] generous account we offer.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['higher'],
+        '2': ['less'],
+        '3': ['better'],
+        '4': ['strictest'],
+        '5': ['the most']
       },
       bank: ['better',
       'higher',
@@ -154,16 +151,11 @@ BNK.page('u4-s14', {
       'the most'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>higher</b>.',
+        '2': '<b>less</b>.',
+        '3': '<b>better</b>.',
+        '4': '<b>strictest</b>.',
+        '5': '<b>the most</b>.'
       }
     }
   ]

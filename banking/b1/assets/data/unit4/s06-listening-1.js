@@ -91,35 +91,38 @@ BNK.page('u4-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'The other way round: the Step Saver “pays a little less” than the Fixed 12.'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'The other way round: the Step Saver “pays a little less” than the Fixed 12.'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: 'The other way round: the Step Saver “pays a little less” than the Fixed 12.'
           }]
         },
       {
           q: 'The customer may need the money within a year.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“How soon might you need the money?” — “Maybe in a year.” That is why '
+            + 'Diego steers her away from the twelve-month fix.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“How soon might you need the money?” — “Maybe in a year.” That is why '
+            + 'Diego steers her away from the twelve-month fix.'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“How soon might you need the money?” — “Maybe in a year.” That is why '
+            + 'Diego steers her away from the twelve-month fix.'
           }]
         },
       {
@@ -127,17 +130,17 @@ BNK.page('u4-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Nobody says whether she already banks here.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'Nobody says whether she already banks here.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Nobody says whether she already banks here.'
           }]
         }]
     },
@@ -210,38 +213,38 @@ BNK.page('u4-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“An overdraft is more expensive over a long period.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“An overdraft is more expensive over a long period.”'
           }]
         },
       {
           q: 'The customer wants to buy a vehicle for the business.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“My shop is growing. I need to buy a van.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“My shop is growing. I need to buy a van.”'
           }]
         },
       {
           q: 'A longer term means a smaller monthly payment.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“The longer the term, the smaller the monthly instalment.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“The longer the term, the smaller the monthly instalment.”'
           }]
         },
       {
@@ -249,12 +252,12 @@ BNK.page('u4-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“I’d like the shortest term I can manage.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“I’d like the shortest term I can manage.”'
           }]
         }]
     }

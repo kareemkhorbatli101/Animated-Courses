@@ -93,35 +93,38 @@ BNK.page('u10-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'They import coffee and sell it to cafés; where those cafés are is '
+            + 'never said.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'They import coffee and sell it to cafés; where those cafés are is '
+            + 'never said.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'They import coffee and sell it to cafés; where those cafés are is '
+            + 'never said.'
           }]
         },
       {
           q: 'The bank needs the ID of each owner.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Could you bring the registration documents and the ID of every owner?”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“Could you bring the registration documents and the ID of every owner?”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“Could you bring the registration documents and the ID of every owner?”'
           }]
         },
       {
@@ -129,17 +132,17 @@ BNK.page('u10-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Documents are still to be brought in.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'Documents are still to be brought in.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Documents are still to be brought in.'
           }]
         }]
     },
@@ -216,13 +219,13 @@ BNK.page('u10-s06', {
           q: 'The customer asked for fifty thousand.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“She said she needed a facility of fifty thousand.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“She said she needed a facility of fifty thousand.”'
           }]
         },
       {
@@ -230,25 +233,25 @@ BNK.page('u10-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“three invoices were overdue by more than sixty days.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“three invoices were overdue by more than sixty days.”'
           }]
         },
       {
           q: 'The payroll runs on the 25th.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“the payroll runs on the 25th.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“the payroll runs on the 25th.”'
           }]
         },
       {
@@ -256,12 +259,12 @@ BNK.page('u10-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'She asked for a decision by Friday; Diego said he would call her tomorrow.'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'She asked for a decision by Friday; Diego said he would call her tomorrow.'
           }]
         }]
     }

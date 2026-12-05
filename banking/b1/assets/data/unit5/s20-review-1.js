@@ -32,27 +32,23 @@ BNK.page('u5-s20', {
         + '6. The Fixed 12 pays the [[6]] (high) rate of the three. (Unit 4 grammar)'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['are checked'],
+        '2': ['was blocked'],
+        '3': ['two-factor authentication',
+  'two factor authentication'],
+        '4': ['one-time code',
+  'one time code'],
+        '5': ['many'],
+        '6': ['highest']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>are checked</b>.',
+        '2': '<b>was blocked</b>.',
+        '3': '<b>two-factor authentication</b>.',
+        '4': '<b>one-time code</b>.',
+        '5': '<b>many</b>.',
+        '6': '<b>highest</b>.'
       }
     },
     {

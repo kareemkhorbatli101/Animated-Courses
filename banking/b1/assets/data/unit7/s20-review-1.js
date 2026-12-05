@@ -32,27 +32,22 @@ BNK.page('u7-s20', {
         + '6. Could you tell me what the rate [[6]]? (Unit 6 indirect question)'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['click'],
+        '2': ['will block'],
+        '3': ['phishing'],
+        '4': ['unauthorised',
+  'unauthorized'],
+        '5': ['is sent'],
+        '6': ['is']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>click</b>.',
+        '2': '<b>will block</b>.',
+        '3': '<b>phishing</b>.',
+        '4': '<b>unauthorised</b>.',
+        '5': '<b>is sent</b>.',
+        '6': '<b>is</b>.'
       }
     },
     {

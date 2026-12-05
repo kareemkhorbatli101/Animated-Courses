@@ -24,38 +24,40 @@ BNK.page('u2-s10', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'The guidelines say the opposite: “Instead of ‘Give me your ID’, say '
+            + '‘Could I see your ID, please?’”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'The guidelines say the opposite: “Instead of ‘Give me your ID’, say '
+            + '‘Could I see your ID, please?’”'
           }]
         },
       {
           q: '‘Please’ and ‘thank you’ are important.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Small words like ‘please’ and ‘thank you’ make a big difference.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“Small words like ‘please’ and ‘thank you’ make a big difference.”'
           }]
         },
       {
           q: 'Staff should explain the next step to customers.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“explain each step clearly … tell them what will happen next.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“explain each step clearly … tell them what will happen next.”'
           }]
         },
       {
@@ -63,38 +65,40 @@ BNK.page('u2-s10', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“Never argue with a customer.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Never argue with a customer.”'
           }]
         },
       {
           q: 'Staff should stay calm if there is a problem.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“if there is a problem, stay calm.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“if there is a problem, stay calm.”'
           }]
         },
       {
           q: 'A warm goodbye leaves a good impression.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“end the conversation warmly. A simple ‘Have a nice day’ leaves a '
+            + 'good final impression.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“end the conversation warmly. A simple ‘Have a nice day’ leaves a '
+            + 'good final impression.”'
           }]
         }]
     },
@@ -116,21 +120,29 @@ BNK.page('u2-s10', {
         + '4. “Wait here.” → [[4]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': []
+        '1': ['Could I see your ID, please?'],
+        '2': ['How may I help you?',
+  'Good morning. How may I help you?'],
+        '3': ['Could I see your card, please?',
+  'May I see your card, please?',
+  'Could you give me your card, please?',
+  'Could I see your card?'],
+        '4': ['Could you wait here, please?',
+  'Could you wait a moment, please?',
+  'May I ask you to wait here, please?',
+  'Could you wait here?']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': 'Any of the text\'s own, for example: <b>Could I see your ID, please?</b>.',
+        '2': 'Any of the text\'s own, for example: <b>How may I help you?, Good '
+          + 'morning. How may I help you?</b>.',
+        '3': 'Any of the text\'s own, for example: <b>Could I see your card, '
+          + 'please?, May I see your card, please?, Could you give me your card, '
+          + 'please?</b>.',
+        '4': 'Any of the text\'s own, for example: <b>Could you wait here, please?, '
+          + 'Could you wait a moment, please?, May I ask you to wait here, '
+          + 'please?</b>.'
       }
     },
     {

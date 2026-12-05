@@ -33,27 +33,23 @@ BNK.page('u10-s20', {
             + '7 conditional)'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['needed'],
+        '2': ['had'],
+        '3': ['have saved'],
+        '4': ['mustn\'t',
+  'mustn’t',
+  'must not'],
+        '5': ['is'],
+        '6': ['can']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>needed</b>.',
+        '2': '<b>had</b>.',
+        '3': '<b>have saved</b>.',
+        '4': '<b>mustn\'t</b>.',
+        '5': '<b>is</b>.',
+        '6': '<b>can</b>.'
       }
     },
     {

@@ -84,17 +84,20 @@ BNK.page('u7-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“If someone asks you for a one-time code, that person is not from the '
+            + 'bank. We never ask.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“If someone asks you for a one-time code, that person is not from the '
+            + 'bank. We never ask.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“If someone asks you for a one-time code, that person is not from the '
+            + 'bank. We never ask.”'
           }]
         },
       {
@@ -102,17 +105,20 @@ BNK.page('u7-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'The other way round: “Call the number printed on your card, not the '
+            + 'one in the message.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'The other way round: “Call the number printed on your card, not the '
+            + 'one in the message.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: 'The other way round: “Call the number printed on your card, not the '
+            + 'one in the message.”'
           }]
         },
       {
@@ -120,17 +126,20 @@ BNK.page('u7-s07', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Elif gives three rules to the room and says nothing about who has '
+            + 'been defrauded.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'Elif gives three rules to the room and says nothing about who has '
+            + 'been defrauded.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Elif gives three rules to the room and says nothing about who has '
+            + 'been defrauded.'
           }]
         }]
     },
@@ -151,17 +160,16 @@ BNK.page('u7-s07', {
       { id: 'm-e', label: 'e) send the code to the caller (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: 'A text gives you a one-hour deadline', accept: 'm-a',
-          why: '<b>A text gives you a one-hour deadline</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'A caller asks for your one-time code', accept: 'm-a',
-          why: '<b>A caller asks for your one-time code</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'You cannot find your card', accept: 'm-a',
-          why: '<b>You cannot find your card</b> &mdash; this pairing is not in the '
-              + 'key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'You clicked a link and typed your password', accept: 'm-a',
-          why: '<b>You clicked a link and typed your password</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>A text gives you a one-hour deadline</b> &mdash; delete it and '
+              + 'call the bank' },
+      { id: 't2', num: 2, label: 'A caller asks for your one-time code', accept: 'm-b',
+          why: '<b>A caller asks for your one-time code</b> &mdash; end the call; the '
+              + 'bank never asks' },
+      { id: 't3', num: 3, label: 'You cannot find your card', accept: 'm-c',
+          why: '<b>You cannot find your card</b> &mdash; call and have it blocked' },
+      { id: 't4', num: 4, label: 'You clicked a link and typed your password', accept: 'm-d',
+          why: '<b>You clicked a link and typed your password</b> &mdash; tell the '
+              + 'bank at once and change it' }]
     }
   ]
 });

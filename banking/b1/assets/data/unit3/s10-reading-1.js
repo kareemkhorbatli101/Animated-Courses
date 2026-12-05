@@ -106,24 +106,31 @@ BNK.page('u3-s10', {
         + '5. There isn’t [[5]] time when the queue is long.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['not much goes wrong at a quiet counter',
+  'not much',
+  'much'],
+        '2': ['Many customers like to see the money counted',
+  'many customers',
+  'how many large notes',
+  'many'],
+        '3': ['a few will count it again themselves',
+  'a few'],
+        '4': ['It takes a little time',
+  'a little time',
+  'a little'],
+        '5': ['much']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': 'Any of the text\'s own, for example: <b>not much goes wrong at a '
+          + 'quiet counter, not much, much</b>.',
+        '2': 'Any of the text\'s own, for example: <b>Many customers like to see '
+          + 'the money counted, many customers, how many large notes</b>.',
+        '3': 'Any of the text\'s own, for example: <b>a few will count it again '
+          + 'themselves, a few</b>.',
+        '4': 'Any of the text\'s own, for example: <b>It takes a little time, a '
+          + 'little time, a little</b>.',
+        '5': '<b>much</b>.'
       }
     },
     {

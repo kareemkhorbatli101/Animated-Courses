@@ -91,18 +91,18 @@ BNK.page('u9-s06', {
           q: 'The customer started saving in March.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“About two thousand. I started in March.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“About two thousand. I started in March.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“About two thousand. I started in March.”'
           }]
         },
       {
@@ -110,17 +110,17 @@ BNK.page('u9-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Two thousand so far; six thousand is what she will reach “by next December”.'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Two thousand so far; six thousand is what she will reach “by next December”.'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: 'Two thousand so far; six thousand is what she will reach “by next December”.'
           }]
         },
       {
@@ -128,17 +128,17 @@ BNK.page('u9-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'She is saving for a deposit; no purchase date is mentioned.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'She is saving for a deposit; no purchase date is mentioned.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'She is saving for a deposit; no purchase date is mentioned.'
           }]
         }]
     },
@@ -210,26 +210,26 @@ BNK.page('u9-s06', {
           q: 'The customer has saved regularly before.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“I tried two years ago, but I stopped after four months.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“I tried two years ago, but I stopped after four months.”'
           }]
         },
       {
           q: 'She stopped because of an unexpected cost.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“My car broke down, and I used all of it.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“My car broke down, and I used all of it.”'
           }]
         },
       {
@@ -237,25 +237,25 @@ BNK.page('u9-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“Then I felt I had failed, so I didn’t start again.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Then I felt I had failed, so I didn’t start again.”'
           }]
         },
       {
           q: 'The adviser suggests keeping two accounts.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“we suggest two accounts: one for the goal, and a small emergency fund.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“we suggest two accounts: one for the goal, and a small emergency fund.”'
           }]
         }]
     }

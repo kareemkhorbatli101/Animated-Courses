@@ -90,30 +90,66 @@ BNK.page('u9-s10', {
       instruction: 'Look back at the leaflet. Find two present perfect verbs and two past '
   + 'simple verbs.<br>Now complete these sentences about the customer.',
       text: '<div style="font-size:16px;line-height:2.4">'
-        + '1. Present perfect: [[1]] , [[1]]'
+        + '1. Present perfect: [[1]] , [[2]]'
         + '<br>'
-        + '2. Past simple: [[2]] , [[2]]'
+        + '2. Past simple: [[3]] , [[4]]'
         + '<br>'
-        + '3. She [[3]] (save) for three goals since 2021.'
+        + '3. She [[5]] (save) for three goals since 2021.'
         + '<br>'
-        + '4. She [[4]] (miss) her target twice.'
+        + '4. She [[6]] (miss) her target twice.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': []
+        '1': ['have built',
+  'has saved',
+  'has missed',
+  'has now reached',
+  'has reached'],
+        '2': ['have built',
+  'has saved',
+  'has missed',
+  'has now reached',
+  'has reached'],
+        '3': ['did not earn',
+  'paid',
+  'set up',
+  'left',
+  'started',
+  'began',
+  'waited',
+  'kept',
+  'gave',
+  'reviewed',
+  'were',
+  'moved',
+  'carried on',
+  'carried'],
+        '4': ['did not earn',
+  'paid',
+  'set up',
+  'left',
+  'started',
+  'began',
+  'waited',
+  'kept',
+  'gave',
+  'reviewed',
+  'were',
+  'moved',
+  'carried on',
+  'carried'],
+        '5': ['has saved'],
+        '6': ['has missed']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': 'Any of the text\'s own, for example: <b>have built, has saved, has '
+          + 'missed</b>.',
+        '2': 'Any of the text\'s own, for example: <b>have built, has saved, has '
+          + 'missed</b>.',
+        '3': 'Any of the text\'s own, for example: <b>did not earn, paid, set up</b>.',
+        '4': 'Any of the text\'s own, for example: <b>did not earn, paid, set up</b>.',
+        '5': '<b>has saved</b>.',
+        '6': '<b>has missed</b>.'
       }
     },
     {

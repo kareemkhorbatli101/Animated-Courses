@@ -29,11 +29,11 @@ BNK.page('u8-s12', {
         + '5. [[5]] must be kept for at least five years.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['verify'],
+        '2': ['threshold'],
+        '3': ['escalate'],
+        '4': ['disclose'],
+        '5': ['records']
       },
       bank: ['disclose',
       'escalate',
@@ -42,16 +42,11 @@ BNK.page('u8-s12', {
       'verify'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>verify</b>.',
+        '2': '<b>threshold</b>.',
+        '3': '<b>escalate</b>.',
+        '4': '<b>disclose</b>.',
+        '5': '<b>records</b>.'
       }
     },
     {

@@ -94,17 +94,17 @@ BNK.page('u3-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Grace asks for two: “May I see your card and your ID?”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Grace asks for two: “May I see your card and your ID?”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: 'Grace asks for two: “May I see your card and your ID?”'
           }]
         },
       {
@@ -112,17 +112,17 @@ BNK.page('u3-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“All large, please.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“All large, please.”'
           },
             {
             t: 'Not Given',
             ok: false,
-            why: ''
+            why: '“All large, please.”'
           }]
         },
       {
@@ -130,17 +130,17 @@ BNK.page('u3-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Nothing in the conversation says whether he has been here before.'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: 'Nothing in the conversation says whether he has been here before.'
           },
             {
             t: 'Not Given',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Nothing in the conversation says whether he has been here before.'
           }]
         }]
     },
@@ -216,13 +216,13 @@ BNK.page('u3-s06', {
           q: 'The customer is paying money into an account.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“I’d like to deposit this cash into my current account.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“I’d like to deposit this cash into my current account.”'
           }]
         },
       {
@@ -230,25 +230,25 @@ BNK.page('u3-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: 'Tomasz does count it again: “I will count it again in front of you.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: 'Tomasz does count it again: “I will count it again in front of you.”'
           }]
         },
       {
           q: 'The customer must complete a slip.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Could you complete this deposit slip, please?”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“Could you complete this deposit slip, please?”'
           }]
         },
       {
@@ -256,25 +256,25 @@ BNK.page('u3-s06', {
           options: [{
             t: 'True',
             ok: false,
-            why: ''
+            why: '“Cash deposits are available at once.”'
           },
             {
             t: 'False',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Cash deposits are available at once.”'
           }]
         },
       {
           q: 'The customer counted the money before coming.',
           options: [{
             t: 'True',
-            ok: false,
-            why: ''
+            ok: true,
+            why: '“Four hundred and fifty. I counted it twice.”'
           },
             {
             t: 'False',
             ok: false,
-            why: ''
+            why: '“Four hundred and fifty. I counted it twice.”'
           }]
         }]
     }

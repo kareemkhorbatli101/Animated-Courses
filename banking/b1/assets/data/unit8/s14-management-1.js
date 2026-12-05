@@ -27,17 +27,15 @@ BNK.page('u8-s14', {
       { id: 'm-e', label: 'e) closing an account (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“You were right to bring this to me.”', accept: 'm-a',
-          why: '<b>“You were right to bring this to me.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“Write down exactly what you saw.”', accept: 'm-a',
-          why: '<b>“Write down exactly what you saw.”</b> &mdash; this pairing is not '
-              + 'in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“Say nothing to the customer.”', accept: 'm-a',
-          why: '<b>“Say nothing to the customer.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“I will file the report today.”', accept: 'm-a',
-          why: '<b>“I will file the report today.”</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“You were right to bring this to me.”</b> &mdash; supporting the '
+              + 'person who reported' },
+      { id: 't2', num: 2, label: '“Write down exactly what you saw.”', accept: 'm-b',
+          why: '<b>“Write down exactly what you saw.”</b> &mdash; preserving the evidence' },
+      { id: 't3', num: 3, label: '“Say nothing to the customer.”', accept: 'm-c',
+          why: '<b>“Say nothing to the customer.”</b> &mdash; protecting the investigation' },
+      { id: 't4', num: 4, label: '“I will file the report today.”', accept: 'm-d',
+          why: '<b>“I will file the report today.”</b> &mdash; taking responsibility '
+              + 'for the next step' }]
     },
     {
       id: 'c2',

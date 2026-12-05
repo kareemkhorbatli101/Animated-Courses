@@ -47,17 +47,17 @@ BNK.page('u10-s09', {
       { id: 'm-e', label: 'e) “Please take a seat.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Let me read my notes back to you.”', accept: 'm-a',
-          why: '<b>“Let me read my notes back to you.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“I will call you tomorrow with an answer.”', accept: 'm-a',
-          why: '<b>“I will call you tomorrow with an answer.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“I cannot promise it, but I will put the case.”', accept: 'm-a',
-          why: '<b>“I cannot promise it, but I will put the case.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Could you send the last three statements?”', accept: 'm-a',
-          why: '<b>“Could you send the last three statements?”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Let me read my notes back to you.”</b> &mdash; checking you have '
+              + 'understood' },
+      { id: 't2', num: 2, label: '“I will call you tomorrow with an answer.”', accept: 'm-b',
+          why: '<b>“I will call you tomorrow with an answer.”</b> &mdash; agreeing '
+              + 'the next step' },
+      { id: 't3', num: 3, label: '“I cannot promise it, but I will put the case.”', accept: 'm-c',
+          why: '<b>“I cannot promise it, but I will put the case.”</b> &mdash; being '
+              + 'honest about the decision' },
+      { id: 't4', num: 4, label: '“Could you send the last three statements?”', accept: 'm-d',
+          why: '<b>“Could you send the last three statements?”</b> &mdash; asking for '
+              + 'what is missing' }]
     }
   ]
 });

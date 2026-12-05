@@ -101,24 +101,41 @@ BNK.page('u8-s10', {
         + '5. You [[5]] decide alone; you can escalate.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': []
+        '1': ['you must verify the customer\'s identity',
+  'you must verify the customer’s identity',
+  'You must follow both',
+  'Records must be kept',
+  'you must ask about the source of the funds',
+  'must'],
+        '2': ['You mustn\'t guess',
+  'You mustn’t guess',
+  'you mustn\'t tell the customer',
+  'you mustn’t tell the customer',
+  'mustn\'t',
+  'mustn’t'],
+        '3': ['You don\'t have to ask for two documents',
+  'You don’t have to ask for two documents',
+  'You don\'t have to decide alone',
+  'You don’t have to decide alone',
+  'don\'t have to',
+  'don’t have to'],
+        '4': ['must'],
+        '5': ['don\'t have to',
+  'don’t have to',
+  'do not have to']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': 'Any of the text\'s own, for example: <b>you must verify the '
+          + 'customer\'s identity, you must verify the customer’s identity, You '
+          + 'must follow both</b>.',
+        '2': 'Any of the text\'s own, for example: <b>You mustn\'t guess, You '
+          + 'mustn’t guess, you mustn\'t tell the customer</b>.',
+        '3': 'Any of the text\'s own, for example: <b>You don\'t have to ask for '
+          + 'two documents, You don’t have to ask for two documents, You don\'t '
+          + 'have to decide alone</b>.',
+        '4': '<b>must</b>.',
+        '5': '<b>don\'t have to</b>.'
       }
     },
     {

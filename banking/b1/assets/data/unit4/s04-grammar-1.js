@@ -76,18 +76,21 @@ BNK.page('u4-s04', {
         + '3. less flexible / the least flexible — which compares two? [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['comparative'],
+        '2': ['all of them',
+  'all',
+  'three',
+  'all three',
+  'more than two'],
+        '3': ['less flexible',
+  'less']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>comparative</b>.',
+        '2': 'Any of the text\'s own, for example: <b>all of them, all, three</b>. '
+          + 'A superlative compares all of them, not two.',
+        '3': '<b>less flexible</b>.'
       }
     },
     {
@@ -111,27 +114,21 @@ BNK.page('u4-s04', {
         + '6. The Everyday Saver is the [[6]] (flexible) of the three.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['more expensive'],
+        '2': ['best'],
+        '3': ['longer'],
+        '4': ['fastest'],
+        '5': ['safer'],
+        '6': ['most flexible']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>more expensive</b>.',
+        '2': '<b>best</b>.',
+        '3': '<b>longer</b>.',
+        '4': '<b>fastest</b>.',
+        '5': '<b>safer</b>.',
+        '6': '<b>most flexible</b>.'
       }
     },
     {

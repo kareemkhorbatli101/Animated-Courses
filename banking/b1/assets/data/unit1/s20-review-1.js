@@ -45,14 +45,6 @@ BNK.page('u1-s20', {
         '7': ['apply'],
         '8': ['is investing']
       },
-      bank: ['ATM',
-      'am learning',
-      'apply',
-      'are training',
-      'arrives',
-      'checks',
-      'is investing',
-      'teller'],
       whyTitle: 'How each gap is decided',
       why: {
         '1': '<b>teller</b>.',

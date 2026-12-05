@@ -69,9 +69,9 @@ BNK.page('u3-s04', {
         + '3. a few / a little — which one goes with notes? [[3]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': []
+        '1': ['uncountable'],
+        '2': ['countable'],
+        '3': ['a few']
       },
       bank: ['Example',
       'How many notes would you like?',
@@ -87,12 +87,9 @@ BNK.page('u3-s04', {
       'uncountable nouns, mostly in questions and negatives'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>uncountable</b>.',
+        '2': '<b>countable</b>.',
+        '3': '<b>a few</b>.'
       }
     },
     {
@@ -116,12 +113,14 @@ BNK.page('u3-s04', {
         + '6. She put [[6]] money into her savings account.'
         + '</div>',
       answers: {
-        '1': [],
-        '2': [],
-        '3': [],
-        '4': [],
-        '5': [],
-        '6': []
+        '1': ['how many',
+  'many'],
+        '2': ['a little'],
+        '3': ['much'],
+        '4': ['how many',
+  'many'],
+        '5': ['a few'],
+        '6': ['a little']
       },
       bank: ['a few',
       'a little',
@@ -131,18 +130,12 @@ BNK.page('u3-s04', {
       'much'],
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '3': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '4': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '5': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '6': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>how many</b>.',
+        '2': '<b>a little</b>.',
+        '3': '<b>much</b>.',
+        '4': '<b>how many</b>.',
+        '5': '<b>a few</b>.',
+        '6': '<b>a little</b>.'
       }
     },
     {

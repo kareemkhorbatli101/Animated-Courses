@@ -45,17 +45,16 @@ BNK.page('u7-s09', {
       { id: 'm-e', label: 'e) “Please take a seat.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Your card is blocked, and nothing can be spent.”', accept: 'm-a',
-          why: '<b>“Your card is blocked, and nothing can be spent.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“A new card will arrive in three days.”', accept: 'm-a',
-          why: '<b>“A new card will arrive in three days.”</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“If anything else appears, call this number.”', accept: 'm-a',
-          why: '<b>“If anything else appears, call this number.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“You did the right thing by calling.”', accept: 'm-a',
-          why: '<b>“You did the right thing by calling.”</b> &mdash; this pairing is '
-              + 'not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Your card is blocked, and nothing can be spent.”</b> &mdash; '
+              + 'confirming the action' },
+      { id: 't2', num: 2, label: '“A new card will arrive in three days.”', accept: 'm-b',
+          why: '<b>“A new card will arrive in three days.”</b> &mdash; saying what '
+              + 'happens next' },
+      { id: 't3', num: 3, label: '“If anything else appears, call this number.”', accept: 'm-c',
+          why: '<b>“If anything else appears, call this number.”</b> &mdash; giving a '
+              + 'clear next step' },
+      { id: 't4', num: 4, label: '“You did the right thing by calling.”', accept: 'm-d',
+          why: '<b>“You did the right thing by calling.”</b> &mdash; reassuring the customer' }]
     }
   ]
 });

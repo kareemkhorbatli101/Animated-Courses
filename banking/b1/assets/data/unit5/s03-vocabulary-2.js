@@ -28,21 +28,16 @@ BNK.page('u5-s03', {
       { id: 'm-e', label: 'e) a notification' },
       { id: 'm-f', label: 'f) a queue (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'download', accept: 'm-a',
-          why: '<b>download</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'download', accept: 'm-b',
+          why: '<b>download</b> &mdash; the app' },
       { id: 't2', num: 2, label: 'reset', accept: 'm-a',
-          why: '<b>reset</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'enter', accept: 'm-a',
-          why: '<b>enter</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'freeze', accept: 'm-a',
-          why: '<b>freeze</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'receive', accept: 'm-a',
-          why: '<b>receive</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>reset</b> &mdash; your password' },
+      { id: 't3', num: 3, label: 'enter', accept: 'm-d',
+          why: '<b>enter</b> &mdash; the code' },
+      { id: 't4', num: 4, label: 'freeze', accept: 'm-c',
+          why: '<b>freeze</b> &mdash; a card' },
+      { id: 't5', num: 5, label: 'receive', accept: 'm-e',
+          why: '<b>receive</b> &mdash; a notification' }]
     },
     {
       id: 'c2',

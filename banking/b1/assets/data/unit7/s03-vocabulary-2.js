@@ -28,21 +28,16 @@ BNK.page('u7-s03', {
       { id: 'm-e', label: 'e) your password' },
       { id: 'm-f', label: 'f) a queue (extra)' }],
       whyTitle: 'What each one means',
-      targets: [{ id: 't1', num: 1, label: 'block', accept: 'm-a',
-          why: '<b>block</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'report', accept: 'm-a',
-          why: '<b>report</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'cover', accept: 'm-a',
-          why: '<b>cover</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
+      targets: [{ id: 't1', num: 1, label: 'block', accept: 'm-c',
+          why: '<b>block</b> &mdash; a card' },
+      { id: 't2', num: 2, label: 'report', accept: 'm-d',
+          why: '<b>report</b> &mdash; fraud' },
+      { id: 't3', num: 3, label: 'cover', accept: 'm-b',
+          why: '<b>cover</b> &mdash; the PIN' },
       { id: 't4', num: 4, label: 'spot', accept: 'm-a',
-          why: '<b>spot</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't5', num: 5, label: 'change', accept: 'm-a',
-          why: '<b>change</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' }]
+          why: '<b>spot</b> &mdash; a scam' },
+      { id: 't5', num: 5, label: 'change', accept: 'm-e',
+          why: '<b>change</b> &mdash; your password' }]
     },
     {
       id: 'c2',

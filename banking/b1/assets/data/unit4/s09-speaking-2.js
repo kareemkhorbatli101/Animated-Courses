@@ -46,17 +46,15 @@ BNK.page('u4-s09', {
       { id: 'm-e', label: 'e) “Please take a seat.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Shall I open that for you now?”', accept: 'm-a',
-          why: '<b>“Shall I open that for you now?”</b> &mdash; this pairing is not '
-              + 'in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“You can change this later if your plans change.”', accept: 'm-a',
-          why: '<b>“You can change this later if your plans change.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“I’ll send you the details in writing.”', accept: 'm-a',
-          why: '<b>“I’ll send you the details in writing.”</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Take your time and come back if you wish.”', accept: 'm-a',
-          why: '<b>“Take your time and come back if you wish.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Shall I open that for you now?”</b> &mdash; moving to action' },
+      { id: 't2', num: 2, label: '“You can change this later if your plans change.”', accept: 'm-b',
+          why: '<b>“You can change this later if your plans change.”</b> &mdash; '
+              + 'reassuring the customer' },
+      { id: 't3', num: 3, label: '“I’ll send you the details in writing.”', accept: 'm-c',
+          why: '<b>“I’ll send you the details in writing.”</b> &mdash; confirming afterwards' },
+      { id: 't4', num: 4, label: '“Take your time and come back if you wish.”', accept: 'm-d',
+          why: '<b>“Take your time and come back if you wish.”</b> &mdash; giving the '
+              + 'customer space' }]
     }
   ]
 });

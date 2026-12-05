@@ -46,17 +46,16 @@ BNK.page('u5-s09', {
       { id: 'm-e', label: 'e) “Please take a seat.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: '“Shall I write the steps down for you?”', accept: 'm-a',
-          why: '<b>“Shall I write the steps down for you?”</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: '“You can always freeze the card yourself.”', accept: 'm-a',
-          why: '<b>“You can always freeze the card yourself.”</b> &mdash; this '
-              + 'pairing is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: '“If it happens again, call this number.”', accept: 'm-a',
-          why: '<b>“If it happens again, call this number.”</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: '“Would you like to try it once with me?”', accept: 'm-a',
-          why: '<b>“Would you like to try it once with me?”</b> &mdash; this pairing '
-              + 'is not in the key yet; check it against the unit\'s glossary.' }]
+          why: '<b>“Shall I write the steps down for you?”</b> &mdash; giving the '
+              + 'customer something to keep' },
+      { id: 't2', num: 2, label: '“You can always freeze the card yourself.”', accept: 'm-b',
+          why: '<b>“You can always freeze the card yourself.”</b> &mdash; leaving the '
+              + 'customer in control' },
+      { id: 't3', num: 3, label: '“If it happens again, call this number.”', accept: 'm-c',
+          why: '<b>“If it happens again, call this number.”</b> &mdash; giving a '
+              + 'clear next step' },
+      { id: 't4', num: 4, label: '“Would you like to try it once with me?”', accept: 'm-d',
+          why: '<b>“Would you like to try it once with me?”</b> &mdash; practising together' }]
     }
   ]
 });

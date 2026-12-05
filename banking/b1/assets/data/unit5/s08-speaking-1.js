@@ -27,17 +27,13 @@ BNK.page('u5-s08', {
       { id: 'm-e', label: 'e) “Your card has been declined.” (extra)' }],
       whyTitle: 'What each one means',
       targets: [{ id: 't1', num: 1, label: 'Start an explanation', accept: 'm-a',
-          why: '<b>Start an explanation</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' },
-      { id: 't2', num: 2, label: 'Describe what the system does', accept: 'm-a',
-          why: '<b>Describe what the system does</b> &mdash; this pairing is not in '
-              + 'the key yet; check it against the unit\'s glossary.' },
-      { id: 't3', num: 3, label: 'Reassure', accept: 'm-a',
-          why: '<b>Reassure</b> &mdash; this pairing is not in the key yet; check it '
-              + 'against the unit\'s glossary.' },
-      { id: 't4', num: 4, label: 'Check understanding', accept: 'm-a',
-          why: '<b>Check understanding</b> &mdash; this pairing is not in the key '
-              + 'yet; check it against the unit\'s glossary.' }]
+          why: '<b>Start an explanation</b> &mdash; “Let’s start at the first screen.”' },
+      { id: 't2', num: 2, label: 'Describe what the system does', accept: 'm-b',
+          why: '<b>Describe what the system does</b> &mdash; “A code is sent to your phone.”' },
+      { id: 't3', num: 3, label: 'Reassure', accept: 'm-c',
+          why: '<b>Reassure</b> &mdash; “Nothing can be sent by accident.”' },
+      { id: 't4', num: 4, label: 'Check understanding', accept: 'm-d',
+          why: '<b>Check understanding</b> &mdash; “Shall I show you that again?”' }]
     },
     {
       id: 'c2',

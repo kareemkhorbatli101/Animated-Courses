@@ -27,15 +27,18 @@ BNK.page('u2-s14', {
         + '2. Suggestion: [[2]]'
         + '</div>',
       answers: {
-        '1': [],
-        '2': []
+        '1': ['You handled that very well., Your greeting was friendly.',
+  'Your greeting was friendly., You handled that very well.'],
+        '2': ['One thing to try next time is…, Let’s work on staying calm with upset '
+    + 'customers.',
+  'Let’s work on staying calm with upset customers., One thing to try '
+    + 'next time is…']
       },
       whyTitle: 'How each gap is decided',
       why: {
-        '1': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.',
-        '2': 'The book prints this sentence for you to complete from the unit\'s '
-          + 'own word list.'
+        '1': '<b>You handled that very well., Your greeting was friendly.</b>.',
+        '2': '<b>One thing to try next time is…, Let’s work on staying calm with '
+          + 'upset customers.</b>.'
       }
     },
     {
