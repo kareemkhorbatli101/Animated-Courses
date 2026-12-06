@@ -1,0 +1,335 @@
+{
+  "visual": "set",
+  "unit": "Unit 2 · The First Two Minutes",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d2conv3",
+  "number": "Listening 3",
+  "title": "We are thirty minutes late",
+  "titleAr": "نحن متأخّرون ثلاثين دقيقة",
+  "setting": "surgery two · between patients · eleven o'clock",
+  "settingAr": "غرفة العلاج الثانية · بين مريضين · الساعة الحادية عشرة",
+  "speakers": {
+    "meiling": {
+      "name": "Mei-Ling",
+      "role": "Dental nurse",
+      "roleAr": "ممرّضة أسنان",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "meiling",
+      "color": "#6aa9f5",
+      "voice": "en-US-JennyNeural",
+      "rate": "-6%"
+    },
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "It is eleven o'clock and the morning is thirty minutes behind.",
+        "ar": "الساعة الحادية عشرة والصباح متأخّر ثلاثين دقيقة.",
+        "icon": "clock_late"
+      },
+      {
+        "en": "Four of those minutes belong to one rule.",
+        "ar": "أربع من تلك الدقائق تعود إلى قاعدة واحدة.",
+        "icon": "countdown"
+      },
+      {
+        "en": "Listen for what Nadia is and is not willing to trade.",
+        "ar": "انتبه لما تقبل نادية المساومة عليه وما لا تقبله.",
+        "icon": "scale_fair"
+      }
+    ],
+    "teaser": {
+      "en": "The morning I would drop it is the morning I am too rushed to notice that I have the wrong patient in front of me.",
+      "ar": "الصباح الذي أتخلّى فيه عنها هو الصباح الذي أكون فيه من العجلة بحيث لا ألاحظ أن أمامي المريض الخطأ."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "We are thirty minutes behind.",
+        "def": "how to state the position without blaming anybody for it",
+        "ar": "نحن متأخّرون ثلاثين دقيقة.",
+        "arDef": "كيف تذكر الوضع دون أن تلوم أحداً عليه",
+        "icon": "clock_late"
+      },
+      {
+        "term": "I am not arguing with the rule. I am telling you what it costs.",
+        "def": "the sentence that separates a report from an objection",
+        "ar": "أنا لا أجادل في القاعدة. أنا أخبرك بما تكلّفه.",
+        "arDef": "الجملة التي تفصل بين الإبلاغ والاعتراض",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "Even this morning. — Especially this morning.",
+        "def": "a check is worth most when it is least convenient",
+        "ar": "حتى هذا الصباح. — بل خصوصاً هذا الصباح.",
+        "arDef": "يكون التحقّق أثمن ما يكون حين يكون أقل ملاءمة",
+        "icon": "shield"
+      },
+      {
+        "term": "I will tell her now, not at ten to twelve.",
+        "def": "bad news early is a different thing from the same news late",
+        "ar": "سأخبرها الآن، لا عند الثانية عشرة إلا عشر دقائق.",
+        "arDef": "الخبر السيئ مبكراً شيء، والخبر نفسه متأخراً شيء آخر",
+        "icon": "phone_early"
+      },
+      {
+        "term": "A patient who knows she will catch her bus can listen to me.",
+        "def": "why you settle the worry before you start the explanation",
+        "ar": "المريضة التي تعرف أنها ستلحق بحافلتها تستطيع أن تصغي إليّ.",
+        "arDef": "لماذا تطمئن المريض على همّه قبل أن تبدأ الشرح",
+        "icon": "users_group"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "meiling",
+      "en": "It is eleven, and we are thirty minutes behind.",
+      "ar": "الساعة الحادية عشرة، ونحن متأخّرون ثلاثين دقيقة.",
+      "mood": "brisk",
+      "cues": [
+        {
+          "at": "thirty",
+          "prop": "thirty_late",
+          "label": "eleven o'clock, thirty minutes behind",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "I know.",
+      "ar": "أعرف.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "Four of those thirty minutes are the chair. Four mornings a week, four minutes.",
+      "ar": "أربع من تلك الدقائق الثلاثين سببها الكرسي. أربعة صباحات في الأسبوع، أربع دقائق.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Four",
+          "prop": "four_seconds",
+          "label": "what the rule costs, counted honestly",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Four of them are, yes.",
+      "ar": "أربع منها، نعم.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "I am not arguing with the rule. I am telling you what it costs, because you asked me to tell you.",
+      "ar": "أنا لا أجادل في القاعدة. أنا أخبرك بما تكلّفه، لأنك طلبتِ مني أن أخبرك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "arguing",
+          "icon": "scale_fair",
+          "label": "the cost, not an objection",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "I did ask. Go on.",
+      "ar": "نعم طلبت. تابعي.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "Mrs Idris has been in the waiting room since twenty past ten, and she has a bus at twelve.",
+      "ar": "السيدة إدريس في صالة الانتظار منذ العاشرة وعشرين دقيقة، ولديها حافلة عند الثانية عشرة.",
+      "mood": "brisk",
+      "cues": [
+        {
+          "at": "bus",
+          "prop": "bus_twelve",
+          "label": "a bus at twelve",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Then we will not finish her second filling today. And I will tell her that now, not at ten to twelve.",
+      "ar": "إذن لن نُنهي حشوتها الثانية اليوم. وسأخبرها بذلك الآن، لا عند الثانية عشرة إلا عشر دقائق.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "now",
+          "icon": "clock_fast",
+          "label": "told now, not at ten to twelve",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "meiling",
+      "en": "And the chair?",
+      "ar": "وماذا عن الكرسي؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "The chair stays up until I have said what I am going to do and she has said yes.",
+      "ar": "يبقى الكرسي مرفوعاً حتى أقول ما الذي سأفعله وتقول هي: نعم.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "stays",
+          "prop": "chair_up",
+          "label": "the chair waits for the answer",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "meiling",
+      "en": "Even this morning.",
+      "ar": "حتى هذا الصباح.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Especially this morning. The morning I would drop it is the morning I am too rushed to notice that I have the wrong patient in front of me.",
+      "ar": "بل خصوصاً هذا الصباح. فالصباح الذي أتخلّى فيه عنها هو الصباح الذي أكون فيه من العجلة بحيث لا ألاحظ أن أمامي المريض الخطأ.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "wrong",
+          "prop": "two_people_same_name",
+          "label": "worth most when it is least convenient",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "meiling",
+      "en": "That is fair.",
+      "ar": "هذا منصف.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Tell Mrs Idris about the bus before you bring her in, not after she is in the room.",
+      "ar": "أخبري السيدة إدريس بأمر الحافلة قبل أن تُدخليها، لا بعد أن تصبح في الغرفة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "before",
+          "prop": "plan_then_ask",
+          "label": "tell her before, not after",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "A patient who knows she is going to catch her bus can listen to me.",
+      "ar": "المريضة التي تعرف أنها ستلحق بحافلتها تستطيع أن تصغي إليّ.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "listen",
+          "icon": "handshake",
+          "label": "a settled patient can listen",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Count what a rule costs, out loud and honestly — and then decide which part of a late morning you are willing to trade. Nadia trades the second filling. She does not trade the check.",
+    "ar": "احسب ما تكلّفه القاعدة، بصوت عالٍ وبصدق — ثم قرّر أي جزء من الصباح المتأخّر أنت مستعدّ للمساومة عليه. تساوم نادية على الحشوة الثانية، ولا تساوم على التحقّق.",
+    "icon": "scale_fair"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How far behind are they, and how much of that does Mei-Ling attribute to the chair?",
+        "ar": "كم مقدار تأخّرهم، وكم منه تعزوه مي-لينغ إلى الكرسي؟"
+      },
+      {
+        "en": "What does Mei-Ling say she is doing, and what does she say she is not doing?",
+        "ar": "ماذا تقول مي-لينغ إنها تفعله، وماذا تقول إنها لا تفعله؟"
+      },
+      {
+        "en": "What is Mrs Idris's problem?",
+        "ar": "ما مشكلة السيدة إدريس؟"
+      },
+      {
+        "en": "What does Nadia decide about the second filling, and when will she say so?",
+        "ar": "بماذا تقرّر نادية بشأن الحشوة الثانية، ومتى ستقول ذلك؟"
+      },
+      {
+        "en": "Why does Nadia say “especially this morning”?",
+        "ar": "لماذا تقول نادية: «بل خصوصاً هذا الصباح»؟"
+      },
+      {
+        "en": "What does Nadia ask Mei-Ling to do about the bus, and what is her reason?",
+        "ar": "ماذا تطلب نادية من مي-لينغ بشأن الحافلة، وما سببها؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is running forty minutes late with five patients waiting and wants to drop one step of the greeting to catch up. Student B holds the step. Both must agree, in the end, on one thing they will actually drop or move instead — and on what each waiting patient is told, in one sentence each.",
+    "ar": "الطالب (أ) متأخّر أربعين دقيقة وخمسة مرضى في الانتظار، ويريد إسقاط خطوة من خطوات الاستقبال ليعوّض الوقت. والطالب (ب) متمسّك بالخطوة. وعليهما في النهاية أن يتفقا على شيء واحد يُسقطانه أو يؤجّلانه بدلاً منها — وعلى ما يُقال لكل مريض منتظر، في جملة واحدة لكلٍّ منهم."
+  }
+}

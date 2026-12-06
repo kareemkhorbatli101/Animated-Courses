@@ -1,0 +1,137 @@
+# -*- coding: utf-8 -*-
+"""Text 2 — The chair that was already back."""
+import common
+
+P = [
+ ("dental_surgery", "Four seconds", "أربع ثوانٍ", [
+   ("Mr Oyelaran came to Fairgate for the first time in November.",
+    "جاء السيد أويلاران إلى فيرغيت للمرة الأولى في تشرين الثاني.",
+    [{"at": "first", "icon": "door_open", "label": "a first visit", "tone": "neutral"}]),
+   ("The nurse had put the chair back before he came in.",
+    "كانت الممرّضة قد أمالت الكرسي إلى الخلف قبل أن يدخل.",
+    [{"at": "back", "prop": "chair_back_early", "label": "flat before anybody had spoken",
+      "tone": "warn", "big": True}]),
+   ("She had done that at every practice she had ever worked in, and it saves about four seconds.",
+    "كانت تفعل ذلك في كل عيادة عملت فيها، وهو يوفّر نحو أربع ثوانٍ.",
+    [{"at": "four", "prop": "four_seconds", "label": "what it saves", "tone": "key", "big": True}]),
+ ]),
+ ("dental_surgery", "Twenty seconds", "عشرون ثانية", [
+   ("He came in, was told to pop himself down, and was lying flat within twenty seconds of entering the room — before anybody had said their name to him.",
+    "دخل، وقيل له أن يستلقي، فكان مستلقياً تماماً خلال عشرين ثانية من دخوله الغرفة — قبل أن يذكر له أحد اسمه.",
+    [{"at": "flat", "icon": "clock_fast", "label": "flat in twenty seconds", "tone": "warn"}]),
+   ("The dentist greeted him from above and behind. He could hear her and he could not see her.",
+    "حيّته طبيبة الأسنان من فوقه ومن خلفه. كان يسمعها ولا يراها.",
+    [{"at": "see", "prop": "ceiling_talk", "label": "he could talk only to the ceiling",
+      "tone": "warn", "big": True}]),
+   ("His coat was still over his knees.",
+    "وكان معطفه لا يزال على ركبتيه.",
+    [{"at": "coat", "prop": "coat_knees", "label": "nobody had settled him at all", "tone": "warn"}]),
+ ]),
+ ("dental_surgery", "Forty minutes of nothing", "أربعون دقيقة من الصمت", [
+   ("He said nothing for forty minutes.",
+    "لم ينطق بكلمة طوال أربعين دقيقة.",
+    [{"at": "nothing", "icon": "phone_off", "label": "silence is not agreement", "tone": "warn"}]),
+   ("He did not ask what the treatment would cost, although he had meant to.",
+    "لم يسأل كم سيكلّف العلاج، مع أنه كان ينوي أن يسأل.",
+    [{"at": "cost", "icon": "price_gap", "label": "the question he had come with", "tone": "warn"}]),
+   ("He did not say that what he really wanted was to talk about whether to have it done at all.",
+    "ولم يقل إن ما كان يريده حقاً هو أن يتحدّث عمّا إذا كان ينبغي إجراؤه أصلاً.",
+    [{"at": "whether", "icon": "split", "label": "whether, not only how", "tone": "key", "big": True}]),
+   ("Afterwards he said he had meant to ask both things. “You stop asking questions when you are flat,” he said. “I do not know why.”",
+    "قال بعد ذلك إنه كان ينوي أن يسأل عن الأمرين. وقال: «تتوقّف عن طرح الأسئلة حين تكون مستلقياً. لا أدري لماذا».",
+    [{"at": "stop", "icon": "question", "label": "You stop asking questions when you are flat.",
+      "tone": "key", "big": True}]),
+ ]),
+ ("practice_office", "Three weeks later", "بعد ثلاثة أسابيع", [
+   ("Nothing went wrong clinically.",
+    "لم يحدث أي خطأ من الناحية السريرية.",
+    [{"at": "wrong", "icon": "shield", "label": "the treatment itself was fine", "tone": "good"}]),
+   ("The complaint arrived three weeks later, and it was not about the treatment: it was about the cost, which he had never asked about, and which could not now be undone.",
+    "وصلت الشكوى بعد ثلاثة أسابيع، ولم تكن عن العلاج: كانت عن التكلفة التي لم يسأل عنها قط، والتي لم يعد ممكناً التراجع عنها.",
+    [{"at": "complaint", "prop": "complaint", "label": "three weeks later, and not about the treatment",
+      "tone": "warn", "big": True}]),
+   ("In the same month Fairgate counted its 220 appointments. In 41 of them the chair was already back before the patient walked in, and in 96 the nurse was never introduced by name.",
+    "وفي الشهر نفسه أحصت فيرغيت مواعيدها المئتين والعشرين. في واحد وأربعين منها كان الكرسي مائلاً قبل دخول المريض، وفي ستة وتسعين لم يُعرَّف المريض بالممرّضة بالاسم إطلاقاً.",
+    [{"at": "41", "prop": "count_220", "label": "41 chairs, 96 unnamed nurses", "tone": "warn", "big": True}]),
+ ]),
+ ("staff_room", "What they say now", "ما يقولونه الآن", [
+   ("Mei-Ling Chen put it in one sentence at the staff meeting. “A patient who lies down before anybody has spoken to them has agreed to nothing.”",
+    "لخّصتها مي-لينغ تشن في جملة واحدة في اجتماع الموظفين: «المريض الذي يستلقي قبل أن يكلّمه أحد لم يوافق على شيء».",
+    [{"at": "agreed", "icon": "no_stamp", "label": "has agreed to nothing", "tone": "key", "big": True}]),
+   ("“And the ones who are frightened go very quiet lying down — and we call that cooperation.”",
+    "«والخائفون يصمتون تماماً حين يستلقون — ونحن نسمّي ذلك تعاوناً».",
+    [{"at": "cooperation", "icon": "alert_mail", "label": "cooperation · silence we read as agreement",
+      "tone": "key", "big": True, "term": True}]),
+   ("Fairgate changed two things. The dentist says what is going to happen first, and then asks permission for the chair.",
+    "غيّرت فيرغيت أمرين. تقول طبيبة الأسنان أولاً ما الذي سيحدث، ثم تستأذن بشأن الكرسي.",
+    [{"at": "permission", "prop": "plan_then_ask", "label": "the plan first, the permission second",
+      "tone": "good", "big": True}]),
+   ("And the chair does not move until the patient has answered. The morning now runs about four minutes later than it used to.",
+    "ولا يتحرّك الكرسي حتى يجيب المريض. وصار الصباح يتأخّر الآن نحو أربع دقائق عمّا كان عليه.",
+    [{"at": "answered", "prop": "chair_up", "label": "the chair waits for the answer", "tone": "good"}]),
+ ]),
+]
+
+LESSON = common.reading(
+ id="d2text2", unit=common.UNIT2, number="Text 2",
+ title="The chair that was already back", titleAr="الكرسي الذي كان مائلاً أصلاً",
+ preview={
+  "headline": "Before you read", "headlineAr": "قبل القراءة",
+  "lines": [
+   {"en": "A patient is lying flat before anybody has spoken to him.",
+    "ar": "مريض مستلقٍ تماماً قبل أن يكلّمه أحد.", "icon": "clock_fast"},
+   {"en": "He says nothing for forty minutes and does not complain once.",
+    "ar": "لا ينطق بكلمة طوال أربعين دقيقة ولا يشتكي مرة واحدة.", "icon": "phone_off"},
+   {"en": "Listen for what that silence actually was.",
+    "ar": "انتبه لما كان عليه ذلك الصمت في حقيقته.", "icon": "question"}],
+  "teaser": {"en": "A patient who lies down before anybody has spoken to them has agreed to nothing.",
+             "ar": "المريض الذي يستلقي قبل أن يكلّمه أحد لم يوافق على شيء."}},
+ vocab={
+  "headline": "Words in the text", "headlineAr": "كلمات في النص",
+  "items": [
+   {"term": "flat", "ipa": "/flæt/",
+    "def": "lying completely level, with the chair fully back",
+    "ar": "مستلقٍ تماماً", "arDef": "مستلقٍ بشكل مستوٍ والكرسي مائل بالكامل", "icon": "split"},
+   {"term": "cooperation", "ipa": "/kəʊˌɒp.əˈreɪ.ʃən/",
+    "def": "here: silence that a practice wrongly reads as agreement",
+    "ar": "تعاون", "arDef": "هنا: صمت تقرؤه العيادة خطأً على أنه موافقة", "icon": "alert_mail"},
+   {"term": "to consent", "ipa": "/kənˈsent/",
+    "def": "to give permission for something to be done to you",
+    "ar": "أن يوافق", "arDef": "أن يأذن بإجراء شيء له", "icon": "approve"},
+   {"term": "a complaint", "ipa": "/kəmˈpleɪnt/",
+    "def": "a formal statement that you are unhappy with a service",
+    "ar": "شكوى", "arDef": "بيان رسمي بعدم الرضا عن خدمة", "icon": "alert_mail"},
+   {"term": "May I put the chair back?", "ipa": "",
+    "def": "the question that comes after the plan, never before it",
+    "ar": "هل لي أن أُميل الكرسي؟", "arDef": "السؤال الذي يأتي بعد شرح الخطة، لا قبلها",
+    "icon": "role_card"}]},
+ paragraphs=[{"scene": s, "chapter": c, "chapterAr": ca,
+              "lines": [{"en": e, "ar": a, "cues": q} for e, a, q in ls]}
+             for s, c, ca, ls in P],
+ takeaway={
+  "en": "Four seconds a morning is what the old way saved. The complaint cost very much more than four seconds — and the patient who made it never once said he was unhappy while he was in the room.",
+  "ar": "أربع ثوانٍ في الصباح: هذا ما كانت توفّره الطريقة القديمة. أما الشكوى فكلّفت أضعاف ذلك بكثير — ولم يقل المريض الذي قدّمها ولو مرة واحدة، وهو في الغرفة، إنه غير راضٍ.",
+  "icon": "price_gap"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "Why did the nurse put the chair back before the patient came in?",
+    "ar": "لماذا أمالت الممرّضة الكرسي قبل دخول المريض؟"},
+   {"en": "Describe the first twenty seconds of Mr Oyelaran’s appointment.",
+    "ar": "صف العشرين ثانية الأولى من موعد السيد أويلاران."},
+   {"en": "What two things had he meant to ask, and why did he not ask them?",
+    "ar": "ما الأمران اللذان كان ينوي السؤال عنهما، ولماذا لم يسأل؟"},
+   {"en": "What was the complaint actually about?",
+    "ar": "عمّ كانت الشكوى في حقيقتها؟"},
+   {"en": "What did Fairgate find in the 220 appointments?",
+    "ar": "ماذا وجدت فيرغيت في المواعيد المئتين والعشرين؟"},
+   {"en": "In Fairgate’s new order, what has to be said before the chair moves, and why that way round?",
+    "ar": "في الترتيب الجديد في فيرغيت، ما الذي يجب أن يُقال قبل تحريك الكرسي، ولماذا بهذا الترتيب؟"}]},
+ discussion={
+  "headline": "Talk about it", "headlineAr": "تحدّثوا عن ذلك",
+  "en": "Fairgate’s morning now runs four minutes later, every morning. Mr Oyelaran’s complaint cost very much more than four minutes. How would you explain that trade to a colleague who wants the chair ready before the patient comes in?",
+  "ar": "صار صباح فيرغيت يتأخّر أربع دقائق، كل صباح. أما شكوى السيد أويلاران فكلّفت أكثر من أربع دقائق بكثير. كيف تشرح هذه المقايضة لزميل يريد أن يكون الكرسي جاهزاً قبل دخول المريض؟"},
+)
+
+if __name__ == "__main__":
+    common.write(LESSON, "d2text2")

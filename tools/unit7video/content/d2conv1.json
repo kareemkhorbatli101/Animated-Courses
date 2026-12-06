@@ -1,0 +1,371 @@
+{
+  "visual": "set",
+  "unit": "Unit 2 · The First Two Minutes",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d2conv1",
+  "number": "Listening 1",
+  "title": "You have known me for eleven years",
+  "titleAr": "أنتِ تعرفينني منذ إحدى عشرة سنة",
+  "setting": "surgery two · the start of an appointment · a patient of eleven years",
+  "settingAr": "غرفة العلاج الثانية · بداية الموعد · مريضة منذ إحدى عشرة سنة",
+  "speakers": {
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "thandiwe": {
+      "name": "Thandiwe",
+      "role": "Patient, eleven years",
+      "roleAr": "مريضة منذ إحدى عشرة سنة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "thandiwe",
+      "color": "#e0a23c",
+      "voice": "en-US-AriaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A patient of eleven years is asked to say her own name again.",
+        "ar": "يُطلب من مريضة منذ إحدى عشرة سنة أن تذكر اسمها من جديد.",
+        "icon": "loyalty"
+      },
+      {
+        "en": "She does not see why she should have to.",
+        "ar": "وهي لا ترى سبباً يوجب عليها ذلك.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for how many times Nadia explains the rule.",
+        "ar": "انتبه لعدد المرات التي تشرح فيها نادية القاعدة.",
+        "icon": "no_edit"
+      }
+    ],
+    "teaser": {
+      "en": "I am still going to ask. I will tell you why once, and then I will not explain it again.",
+      "ar": "ومع ذلك سأسأل. سأخبرك بالسبب مرة واحدة، ثم لن أشرحه مرة أخرى."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Would you tell me your name and your date of birth, please?",
+        "def": "the open check — she has to say it, you do not say it for her",
+        "ar": "هل تتفضّلين بذكر اسمك وتاريخ ميلادك من فضلك؟",
+        "arDef": "التحقّق المفتوح — عليها هي أن تقوله، لا أن تقوله أنت نيابةً عنها",
+        "icon": "role_card"
+      },
+      {
+        "term": "I will tell you why once, and then I will not explain it again.",
+        "def": "a rule you re-argue every visit is not a rule",
+        "ar": "سأخبرك بالسبب مرة واحدة، ثم لن أشرحه مرة أخرى.",
+        "arDef": "القاعدة التي تُناقش من جديد في كل زيارة ليست قاعدة",
+        "icon": "no_edit"
+      },
+      {
+        "term": "She was not being careless.",
+        "def": "put the fault in the question, not in the patient",
+        "ar": "لم تكن مهملة.",
+        "arDef": "ضع الخطأ في السؤال، لا في المريض",
+        "icon": "shield"
+      },
+      {
+        "term": "I am going to look first, and then I will tell you what I can see.",
+        "def": "the plan — it comes before you ask for anything",
+        "ar": "سأنظر أولاً، ثم أخبرك بما أراه.",
+        "arDef": "الخطة — وتأتي قبل أن تطلب أي شيء",
+        "icon": "agenda"
+      },
+      {
+        "term": "May I put the chair back now?",
+        "def": "the permission — and the chair does not move until she answers",
+        "ar": "هل لي أن أُميل الكرسي الآن؟",
+        "arDef": "الإذن — ولا يتحرّك الكرسي حتى تجيب",
+        "icon": "approve"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "nadia",
+      "en": "Good morning. My name is Nadia Haddad, and this is Mei-Ling Chen, who is working with me today.",
+      "ar": "صباح الخير. اسمي نادية حدّاد، وهذه مي-لينغ تشن، التي تعمل معي اليوم.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Mei-Ling",
+          "prop": "nurse_named",
+          "label": "the nurse, by name, before anything else",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "thandiwe",
+      "en": "I know who you are. I was here in July.",
+      "ar": "أعرف من أنتِ. كنت هنا في تموز.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "You were. Would you tell me your name and your date of birth, please?",
+      "ar": "صحيح. هل تتفضّلين بذكر اسمك وتاريخ ميلادك من فضلك؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Would",
+          "prop": "open_question",
+          "label": "Would you tell me …? · she has to say it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "thandiwe",
+      "en": "You have my notes open in front of you.",
+      "ar": "ملفّي مفتوح أمامك.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "I do.",
+      "ar": "صحيح.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "thandiwe",
+      "en": "And you have known me for eleven years.",
+      "ar": "وأنتِ تعرفينني منذ إحدى عشرة سنة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "eleven",
+          "icon": "loyalty",
+          "label": "eleven years of being known",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Eleven in February. I am still going to ask. I will tell you why once, and then I will not explain it again.",
+      "ar": "إحدى عشرة في شباط. ومع ذلك سأسأل. سأخبرك بالسبب مرة واحدة، ثم لن أشرحه مرة أخرى.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "once",
+          "icon": "no_edit",
+          "label": "explained once · a check you can argue away is not a check",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "thandiwe",
+      "en": "Go on, then.",
+      "ar": "تفضّلي إذن.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "In October a patient in this practice was started on the wrong treatment. Somebody read a name out, and the wrong person said yes.",
+      "ar": "في تشرين الأول بُدئ علاج خاطئ لمريضة في هذه العيادة. قرأ أحدهم اسماً بصوت عالٍ، فقالت الشخص الخطأ: نعم.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "read",
+          "prop": "two_people_same_name",
+          "label": "two patients, one family name",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "thandiwe",
+      "en": "That happened here?",
+      "ar": "حدث ذلك هنا؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "That happened here. She was not being careless. People agree with their own family name.",
+      "ar": "حدث هنا. ولم تكن مهملة. الناس يوافقون على اسم عائلتهم.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "careless",
+          "prop": "closed_question",
+          "label": "the fault is in the question, not the patient",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "So now the patient says it and we listen.",
+      "ar": "لذلك صار المريض هو من يقوله ونحن نصغي.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "says",
+          "prop": "say_own_name",
+          "label": "the patient says it and we listen",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "thandiwe",
+      "en": "Thandiwe Mabaso. The fourth of July, nineteen sixty-eight.",
+      "ar": "ثانديوي مابازو. الرابع من تموز، ألف وتسعمئة وثمانية وستين.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "fourth",
+          "prop": "dob_card",
+          "label": "name and date of birth, in her own words",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Thank you. I am going to look first, and then I will tell you what I can see. May I put the chair back now?",
+      "ar": "شكراً لك. سأنظر أولاً، ثم أخبرك بما أراه. هل لي أن أُميل الكرسي الآن؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "May",
+          "prop": "plan_then_ask",
+          "label": "the plan first, then the permission",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "thandiwe",
+      "en": "You may. It does feel more formal than it used to.",
+      "ar": "تفضّلي. لكنه يبدو أكثر رسميةً ممّا كان.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "formal",
+          "prop": "chair_up",
+          "label": "the chair waited for the answer",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "It does. Would you rather we did not do it?",
+      "ar": "هذا صحيح. هل تفضّلين ألّا نفعل ذلك؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "rather",
+          "icon": "question",
+          "label": "she offers her the way out",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "sp": "thandiwe",
+      "en": "No. I would rather you got the right Mabaso.",
+      "ar": "لا. أفضّل أن تصلي إلى مابازو الصحيحة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "right",
+          "icon": "handshake",
+          "label": "I would rather you got the right Mabaso.",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Explain the check once, properly, and then stop explaining it. Thandiwe did not want an apology for the rule — she wanted a reason, and then she wanted the rule.",
+    "ar": "اشرح التحقّق مرة واحدة شرحاً وافياً، ثم توقّف عن شرحه. لم تكن ثانديوي تريد اعتذاراً عن القاعدة — كانت تريد سبباً، ثم أرادت القاعدة نفسها.",
+    "icon": "role_card"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Who does Nadia introduce, and in what order?",
+        "ar": "بمن تعرّف نادية، وبأي ترتيب؟"
+      },
+      {
+        "en": "Give the three reasons Thandiwe offers for not having to say her own name.",
+        "ar": "اذكر الأسباب الثلاثة التي تقدّمها ثانديوي لعدم وجوب ذكرها اسمها."
+      },
+      {
+        "en": "Nadia says she will explain it once and not again. Why once, and why not again?",
+        "ar": "تقول نادية إنها ستشرحه مرة واحدة لا أكثر. لماذا مرة واحدة، ولماذا لا تكرّره؟"
+      },
+      {
+        "en": "How does Nadia describe the patient who said yes to the wrong name?",
+        "ar": "كيف تصف نادية المريضة التي قالت «نعم» للاسم الخطأ؟"
+      },
+      {
+        "en": "What does Nadia say before she asks about the chair?",
+        "ar": "ماذا تقول نادية قبل أن تسأل عن الكرسي؟"
+      },
+      {
+        "en": "Thandiwe says it feels more formal. What does Nadia do with that, and what does Thandiwe decide?",
+        "ar": "تقول ثانديوي إن الأمر يبدو أكثر رسمية. كيف تتعامل نادية مع ذلك، وبماذا تقرّر ثانديوي؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is a patient of fifteen years who is mildly offended at being asked to say their own name and date of birth again. Student B is the clinician. Student B must explain it once, in two sentences, without apologising for the rule and without blaming the patient — and must still get the name and the date of birth before anything else happens.",
+    "ar": "الطالب (أ) مريض منذ خمس عشرة سنة، وقد انزعج قليلاً لأنه طُلب منه ذكر اسمه وتاريخ ميلاده من جديد. والطالب (ب) هو المعالج. على الطالب (ب) أن يشرح الأمر مرة واحدة في جملتين، دون اعتذار عن القاعدة ودون لوم المريض — وعليه مع ذلك أن يحصل على الاسم وتاريخ الميلاد قبل أي شيء آخر."
+  }
+}

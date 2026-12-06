@@ -1,0 +1,135 @@
+# -*- coding: utf-8 -*-
+"""Text 3 — What has changed since July?"""
+import common
+
+P = [
+ ("dental_surgery", "Twice, the same question", "السؤال نفسه مرّتين", [
+   ("Thandiwe Mabaso had been coming to Fairgate for eleven years.",
+    "كانت ثانديوي مابازو تتردّد على فيرغيت منذ إحدى عشرة سنة.",
+    [{"at": "eleven", "icon": "loyalty", "label": "eleven years a patient", "tone": "neutral"}]),
+   ("At her visit in March, and again at her visit in July, she was asked the same question at the start: “Everything the same as usual?”",
+    "في زيارتها في آذار، ثم في زيارتها في تموز، طُرح عليها السؤال نفسه في البداية: «كل شيء كالمعتاد؟»",
+    [{"at": "usual", "prop": "closed_question", "label": "a question that invites yes",
+      "tone": "warn", "big": True, "term": True}]),
+   ("She said yes both times. The question invited yes, and she did not want to be a nuisance.",
+    "قالت نعم في المرّتين. فالسؤال كان يدعو إلى «نعم»، ولم تكن تريد أن تكون مصدر إزعاج.",
+    [{"at": "nuisance", "icon": "question", "label": "she did not want to be a nuisance", "tone": "warn"}]),
+ ]),
+ ("dental_surgery", "A different question", "سؤال مختلف", [
+   ("In October, Nadia Haddad asked her a different question. “What has changed since July?”",
+    "في تشرين الأول طرحت عليها نادية حدّاد سؤالاً مختلفاً: «ما الذي تغيّر منذ تموز؟»",
+    [{"at": "changed", "prop": "open_question", "label": "an open question · the answer is hers",
+      "tone": "key", "big": True, "term": True}]),
+   ("Thandiwe said nothing for a moment.",
+    "صمتت ثانديوي لحظة.",
+    [{"at": "nothing", "icon": "clock_late", "label": "the pause before the answer", "tone": "neutral"}]),
+   ("Then she said that it had been sore on the left side since about Easter, and that she had not telephoned.",
+    "ثم قالت إن الجهة اليسرى تؤلمها منذ عيد الفصح تقريباً، وإنها لم تتصل هاتفياً.",
+    [{"at": "Easter", "prop": "since_easter", "label": "sore since Easter · and never reported",
+      "tone": "warn", "big": True}]),
+ ]),
+ ("dental_surgery", "Easter was before March", "عيد الفصح كان قبل آذار", [
+   ("Easter was before March. She had had it at both visits, and she had been asked at both visits, and she had said yes at both visits.",
+    "كان عيد الفصح قبل آذار. أي أن الألم كان موجوداً في الزيارتين، وقد سُئلت في الزيارتين، وقالت نعم في الزيارتين.",
+    [{"at": "both", "prop": "count_220", "label": "two visits, two yeses, one missed thing",
+      "tone": "warn", "big": True}]),
+   ("Nadia did not say anything about the two missed visits. There would have been no point: Thandiwe had answered the question she was asked, both times, and answered it honestly.",
+    "لم تقل نادية شيئاً عن الزيارتين الفائتتين. فلا جدوى من ذلك: فثانديوي أجابت عن السؤال الذي طُرح عليها، في المرّتين، وأجابت بصدق.",
+    [{"at": "honestly", "icon": "shield", "label": "she answered the question she was asked",
+      "tone": "key", "big": True}]),
+   ("Nadia said, “Most people nearly do not say.” Thandiwe said, “I nearly did not say.”",
+    "قالت نادية: «معظم الناس يكادون لا يقولون». فقالت ثانديوي: «كدت ألّا أقول».",
+    [{"at": "nearly", "icon": "handshake", "label": "Most people nearly do not say.",
+      "tone": "good", "big": True}]),
+ ]),
+ ("dental_surgery", "What it changed", "ما الذي تغيّر", [
+   ("It changed what Nadia looked at first.",
+    "غيّر ذلك ما نظرت إليه نادية أولاً.",
+    [{"at": "first", "icon": "swap", "label": "a different thing examined first", "tone": "good"}]),
+   ("It changed how long the appointment took, and it changed what she wrote down at the end of it.",
+    "وغيّر طول الموعد، وغيّر ما دوّنته في نهايته.",
+    [{"at": "wrote", "prop": "wall_page", "label": "and what went into the notes", "tone": "good"}]),
+ ]),
+ ("practice_office", "The half that is left out", "النصف الذي يُهمَل", [
+   ("There is a second half to the question, and most practices leave it out.",
+    "للسؤال نصف ثانٍ، ومعظم العيادات تُهمله.",
+    [{"at": "second", "prop": "ask_twice", "label": "the second ask", "tone": "key", "big": True}]),
+   ("If the patient says that nothing has changed, you ask once more — not in the same words, and not suspiciously, simply once more.",
+    "إذا قال المريض إن شيئاً لم يتغيّر، تسأل مرة أخرى — لا بالكلمات نفسها، ولا بارتياب، بل مرة أخرى فحسب.",
+    [{"at": "suspiciously", "icon": "role_card", "label": "once more · not the same words",
+      "tone": "key", "big": True}]),
+   ("“And nothing that has been coming and going?” is enough.",
+    "ويكفي أن تقول: «ولا شيء يأتي ويذهب؟»",
+    [{"at": "enough", "prop": "open_question", "label": "And nothing that has been coming and going?",
+      "tone": "good", "big": True}]),
+   ("Fairgate added that second ask in November, and in the first month it found two things that the first ask had not. It is the half that would have found Thandiwe’s Easter in March.",
+    "أضافت فيرغيت هذا السؤال الثاني في تشرين الثاني، وفي الشهر الأول كشف أمرين لم يكشفهما السؤال الأول. وهو النصف الذي كان سيكشف ألم ثانديوي منذ عيد الفصح في آذار.",
+    [{"at": "found", "prop": "since_easter", "label": "six months earlier than anybody heard",
+      "tone": "key", "big": True}]),
+ ]),
+]
+
+LESSON = common.reading(
+ id="d2text3", unit=common.UNIT2, number="Text 3",
+ title="What has changed since July?", titleAr="ما الذي تغيّر منذ تموز؟",
+ preview={
+  "headline": "Before you read", "headlineAr": "قبل القراءة",
+  "lines": [
+   {"en": "You ask a returning patient “Everything the same as usual?”",
+    "ar": "تسأل مريضاً عائداً: «كل شيء كالمعتاد؟»", "icon": "two_clocks"},
+   {"en": "She says yes. She has said yes twice before.",
+    "ar": "تقول: نعم. وقد قالت نعم مرّتين من قبل.", "icon": "duplicate"},
+   {"en": "Listen for what you have actually learnt.",
+    "ar": "انتبه لما عرفته فعلاً.", "icon": "question"}],
+  "teaser": {"en": "Most people nearly do not say. — I nearly did not say.",
+             "ar": "معظم الناس يكادون لا يقولون. — كدت ألّا أقول."}},
+ vocab={
+  "headline": "Words in the text", "headlineAr": "كلمات في النص",
+  "items": [
+   {"term": "a closed question", "ipa": "/kləʊzd ˈkwes.tʃən/",
+    "def": "a question that invites the answer yes",
+    "ar": "سؤال مغلق", "arDef": "سؤال يدعو إلى الجواب بـ«نعم»", "icon": "no_edit"},
+   {"term": "an open question", "ipa": "/ˈəʊ.pən ˈkwes.tʃən/",
+    "def": "a question the patient has to fill in themselves",
+    "ar": "سؤال مفتوح", "arDef": "سؤال على المريض أن يملأه بنفسه", "icon": "question"},
+   {"term": "a nuisance", "ipa": "/ˈnjuː.səns/",
+    "def": "a person who is a small, constant trouble to others — what patients fear being",
+    "ar": "مصدر إزعاج", "arDef": "شخص يسبّب للآخرين عناءً صغيراً متكرّراً — وهو ما يخشى المرضى أن يكونوه",
+    "icon": "alert_mail"},
+   {"term": "sore", "ipa": "/sɔː/",
+    "def": "painful, especially when touched or used",
+    "ar": "مؤلم", "arDef": "مؤلم، خاصة عند لمسه أو استعماله", "icon": "flag_alert"},
+   {"term": "What has changed since …?", "ipa": "",
+    "def": "the question that finds what “the same as usual?” never finds",
+    "ar": "ما الذي تغيّر منذ…؟", "arDef": "السؤال الذي يكشف ما لا يكشفه «كل شيء كالمعتاد؟» أبداً",
+    "icon": "role_card"}]},
+ paragraphs=[{"scene": s, "chapter": c, "chapterAr": ca,
+              "lines": [{"en": e, "ar": a, "cues": q} for e, a, q in ls]}
+             for s, c, ca, ls in P],
+ takeaway={
+  "en": "Thandiwe was not hiding anything. She answered the question she was asked, honestly, twice — and the question was built so that an honest answer told the practice nothing.",
+  "ar": "لم تكن ثانديوي تُخفي شيئاً. لقد أجابت عن السؤال الذي طُرح عليها بصدق، مرّتين — لكن السؤال كان مصاغاً بحيث لا يفيد العيادة شيئاً حتى لو كان الجواب صادقاً.",
+  "icon": "question"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What question was Thandiwe asked in March and July, and what did she answer?",
+    "ar": "ما السؤال الذي طُرح على ثانديوي في آذار وتموز، وبماذا أجابت؟"},
+   {"en": "Give two reasons why she answered that way.",
+    "ar": "اذكر سببين لإجابتها بتلك الطريقة."},
+   {"en": "What was different about the question Nadia asked in October?",
+    "ar": "ما الذي كان مختلفاً في السؤال الذي طرحته نادية في تشرين الأول؟"},
+   {"en": "Why does the date of Easter matter in this story?",
+    "ar": "لماذا يهمّ تاريخ عيد الفصح في هذه القصة؟"},
+   {"en": "What did Nadia say instead of commenting on the two missed visits, and what effect did it have?",
+    "ar": "ماذا قالت نادية بدل التعليق على الزيارتين الفائتتين، وما أثر ذلك؟"},
+   {"en": "What is the second half of the question, and how should it be asked?",
+    "ar": "ما النصف الثاني من السؤال، وكيف ينبغي طرحه؟"}]},
+ discussion={
+  "headline": "Talk about it", "headlineAr": "تحدّثوا عن ذلك",
+  "en": "Thandiwe had been a patient for eleven years and still did not report pain that had lasted six months. What, in a practice, teaches patients not to tell you things? Name three specific things, and say how you would remove one of them.",
+  "ar": "كانت ثانديوي مريضة منذ إحدى عشرة سنة، ومع ذلك لم تُبلّغ عن ألم استمرّ ستة أشهر. ما الذي يعلّم المرضى، داخل العيادة، ألّا يخبروك بالأشياء؟ اذكر ثلاثة أمور محدّدة، وبيّن كيف تزيل واحداً منها."},
+)
+
+if __name__ == "__main__":
+    common.write(LESSON, "d2text3")

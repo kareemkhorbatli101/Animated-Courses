@@ -2,6 +2,7 @@
 """Shared metadata for the Fairgate case-pack videos."""
 
 UNIT = "Unit 1 · Who Does What"
+UNIT2 = "Unit 2 · The First Two Minutes"
 COURSE = "English for Dentists — In the Chair"
 LEVEL = "CEFR A2+"
 

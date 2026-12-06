@@ -547,5 +547,265 @@
     '<circle cx="48" cy="106" r="5"/><circle cx="48" cy="122" r="5"/></g>' +
     '<rect x="58" y="66" width="104" height="16" fill="' + BAD + '" opacity=".2"/>' +
     '<rect x="58" y="82" width="104" height="16" fill="' + BAD + '" opacity=".2"/>';
+  /* ============================================ Unit 2: the first two
+     minutes. One more face (a patient, not staff) and eighteen more
+     objects. Additive, like everything above it.                       */
+
+  /* Thandiwe Mabaso: a patient of eleven years, not in a tunic - the
+     garment colour is what tells a class at a glance who is staff.     */
+  L.thandiwe = {
+    skin: '#7a4f33', skinShade: '#633e26', hair: '#3b3330', hairLight: '#6d625c',
+    shirt: '#fdf3e2', jacket: '#c08a2e', jacketDark: '#9a6c1f', tie: null,
+    style: 'short', beard: false, glasses: false, earring: true
+  };
+
+  /* the patient says it: an open mouth speaking a name onto the card */
+  P.say_own_name =
+    '<rect x="96" y="30" width="92" height="66" rx="8" fill="' + PAPER + '"/>' +
+    '<rect x="96" y="30" width="92" height="15" rx="8" fill="' + KEY + '"/>' +
+    '<rect x="96" y="39" width="92" height="6" fill="' + KEY + '"/>' +
+    '<g fill="' + RULE + '"><rect x="108" y="58" width="56" height="6"/>' +
+    '<rect x="108" y="76" width="42" height="6"/></g>' +
+    '<g fill="#8fa9c4"><circle cx="48" cy="48" r="19"/>' +
+    '<path d="M18 112c0-17 13-30 30-30s30 13 30 30z"/></g>' +
+    '<path fill="' + GOOD + '" d="M74 60l20-8v22z"/>' +
+    '<path d="M120 118l10 11 22-26" stroke="' + GOOD + '" stroke-width="8" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>';
+
+  /* a question that hands the patient the answer: a pre-ticked yes */
+  P.closed_question =
+    '<path fill="' + PAPER + '" d="M20 22h160a8 8 0 018 8v62a8 8 0 01-8 8H70l-26 22v-22H20a8 8 0 01-8-8V30a8 8 0 018-8z"/>' +
+    '<g fill="' + RULE + '"><rect x="30" y="40" width="98" height="6"/>' +
+    '<rect x="30" y="56" width="74" height="6"/></g>' +
+    '<rect x="30" y="72" width="22" height="22" rx="4" fill="' + BAD + '" opacity=".2"/>' +
+    '<rect x="30" y="72" width="22" height="22" rx="4" fill="none" stroke="' + BAD + '" stroke-width="3"/>' +
+    '<path d="M35 83l5 6 9-11" stroke="' + BAD + '" stroke-width="5" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<text x="62" y="90" font-family="Inter,sans-serif" font-size="18" font-weight="800" ' +
+    'fill="' + BAD + '">YES</text>';
+
+  /* a question that leaves the answer blank for the patient to fill */
+  P.open_question =
+    '<path fill="' + PAPER + '" d="M20 22h160a8 8 0 018 8v62a8 8 0 01-8 8H70l-26 22v-22H20a8 8 0 01-8-8V30a8 8 0 018-8z"/>' +
+    '<g fill="' + RULE + '"><rect x="30" y="40" width="112" height="6"/>' +
+    '<rect x="30" y="56" width="86" height="6"/></g>' +
+    '<rect x="30" y="72" width="130" height="22" rx="4" fill="none" stroke="' + GOOD +
+    '" stroke-width="3" stroke-dasharray="8 6"/>' +
+    '<text x="168" y="52" font-family="Inter,sans-serif" font-size="34" font-weight="800" ' +
+    'fill="' + GOOD + '" text-anchor="middle">?</text>';
+
+  /* ask once more: the second bubble, smaller and behind */
+  P.ask_twice =
+    '<path fill="#cfd9e0" opacity=".55" d="M26 16h110a8 8 0 018 8v42a8 8 0 01-8 8H70l-20 17V74H26a8 8 0 01-8-8V24a8 8 0 018-8z"/>' +
+    '<g fill="#9fb0c0" opacity=".8"><rect x="36" y="34" width="66" height="5"/>' +
+    '<rect x="36" y="48" width="48" height="5"/></g>' +
+    '<path fill="' + PAPER + '" d="M64 70h110a8 8 0 018 8v44a8 8 0 01-8 8h-66l-20 17v-17H64a8 8 0 01-8-8V78a8 8 0 018-8z"/>' +
+    '<g fill="' + RULE + '"><rect x="74" y="90" width="74" height="6"/>' +
+    '<rect x="74" y="106" width="52" height="6"/></g>' +
+    '<circle cx="170" cy="78" r="16" fill="' + GOOD + '"/>' +
+    '<path d="M170 70v16M162 78h16" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>';
+
+  /* three visits on a strip, and the pain that was there before all of them */
+  P.since_easter =
+    '<rect x="14" y="52" width="172" height="46" rx="6" fill="' + PAPER + '"/>' +
+    '<g font-family="Inter,sans-serif" font-size="13" font-weight="800" fill="' + RULE + '" ' +
+    'text-anchor="middle"><text x="54" y="82">MAR</text><text x="100" y="82">JUL</text>' +
+    '<text x="146" y="82">OCT</text></g>' +
+    '<g fill="' + BAD + '"><circle cx="54" cy="40" r="7"/><circle cx="100" cy="40" r="7"/></g>' +
+    '<circle cx="146" cy="40" r="7" fill="' + GOOD + '"/>' +
+    '<path d="M14 118h156" stroke="' + BAD + '" stroke-width="7" stroke-linecap="round"/>' +
+    '<path d="M22 108v20" stroke="' + BAD + '" stroke-width="7" stroke-linecap="round"/>' +
+    '<text x="22" y="30" font-family="Inter,sans-serif" font-size="14" font-weight="800" ' +
+    'fill="' + BAD + '">EASTER</text>';
+
+  /* the chair still up, and the patient sitting in it */
+  P.chair_up =
+    '<rect x="70" y="120" width="76" height="12" rx="5" fill="#9fb3c2"/>' +
+    '<rect x="100" y="86" width="14" height="36" fill="#b8c6d1"/>' +
+    '<rect x="74" y="72" width="68" height="18" rx="7" fill="#4e86b0"/>' +
+    '<rect x="78" y="18" width="24" height="58" rx="10" fill="#4e86b0"/>' +
+    '<rect x="74" y="8" width="32" height="16" rx="7" fill="#376a90"/>' +
+    '<circle cx="132" cy="62" r="13" fill="#e0ab7f"/>' +
+    '<path fill="#f0f6fa" d="M112 92c0-13 9-22 20-22s20 9 20 22z"/>' +
+    '<circle cx="168" cy="38" r="18" fill="' + GOOD + '"/>' +
+    '<path d="M160 38l6 7 11-14" stroke="#ffffff" stroke-width="5" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>';
+
+  /* the chair already back, before anybody has spoken */
+  P.chair_back_early =
+    '<rect x="26" y="118" width="60" height="11" rx="5" fill="#9fb3c2"/>' +
+    '<rect x="48" y="92" width="14" height="28" fill="#b8c6d1"/>' +
+    '<rect x="26" y="78" width="140" height="18" rx="8" fill="#4e86b0"/>' +
+    '<rect x="150" y="70" width="34" height="16" rx="7" fill="#376a90"/>' +
+    '<circle cx="166" cy="66" r="12" fill="#e0ab7f"/>' +
+    '<path fill="#f0f6fa" d="M74 78c0-10 10-16 30-16s34 6 34 16z"/>' +
+    '<circle cx="64" cy="34" r="22" fill="' + BAD + '" opacity=".18"/>' +
+    '<circle cx="64" cy="34" r="22" fill="none" stroke="' + BAD + '" stroke-width="4"/>' +
+    '<path d="M54 24l20 20M74 24l-20 20" stroke="' + BAD + '" stroke-width="5" stroke-linecap="round"/>';
+
+  /* flat, and talking to the ceiling */
+  P.ceiling_talk =
+    '<path d="M12 20h176" stroke="#9fb3c2" stroke-width="7" stroke-linecap="round"/>' +
+    '<g stroke="#9fb3c2" stroke-width="4" opacity=".5"><path d="M30 20v8M60 20v8M90 20v8M120 20v8M150 20v8M174 20v8"/></g>' +
+    '<rect x="20" y="118" width="150" height="14" rx="6" fill="#4e86b0"/>' +
+    '<circle cx="158" cy="106" r="13" fill="#e0ab7f"/>' +
+    '<path fill="#f0f6fa" d="M56 118c0-10 12-17 42-17s44 7 44 17z"/>' +
+    '<path fill="' + PAPER + '" d="M120 40h58a6 6 0 016 6v26a6 6 0 01-6 6h-30l-14 13V78h-14a6 6 0 01-6-6V46a6 6 0 016-6z"/>' +
+    '<g fill="' + RULE + '"><rect x="130" y="54" width="38" height="5"/>' +
+    '<rect x="130" y="65" width="26" height="5"/></g>' +
+    '<path d="M160 100v-14" stroke="' + RULE + '" stroke-width="4" stroke-dasharray="5 5"/>';
+
+  /* a coat still over the knees: nobody ever settled him */
+  P.coat_knees =
+    '<rect x="52" y="112" width="96" height="12" rx="5" fill="#9fb3c2"/>' +
+    '<rect x="62" y="56" width="20" height="58" rx="8" fill="#4e86b0"/>' +
+    '<rect x="62" y="98" width="78" height="16" rx="7" fill="#4e86b0"/>' +
+    '<circle cx="104" cy="44" r="15" fill="#e0ab7f"/>' +
+    '<path fill="#f0f6fa" d="M82 82c0-14 10-24 22-24s22 10 22 24z"/>' +
+    '<path fill="#8c6a4a" d="M74 88h68c6 0 9 5 7 10l-5 14H72l-5-14c-2-5 1-10 7-10z"/>' +
+    '<path d="M108 88v24" stroke="#6d5038" stroke-width="4"/>' +
+    '<circle cx="152" cy="36" r="17" fill="' + BAD + '" opacity=".18"/>' +
+    '<circle cx="152" cy="36" r="17" fill="none" stroke="' + BAD + '" stroke-width="4"/>' +
+    '<path d="M152 27v12M152 44v2" stroke="' + BAD + '" stroke-width="5" stroke-linecap="round"/>';
+
+  /* the plan first, the permission second */
+  P.plan_then_ask =
+    '<rect x="10" y="40" width="74" height="60" rx="8" fill="' + PAPER + '"/>' +
+    '<g fill="' + RULE + '"><rect x="22" y="58" width="50" height="6"/>' +
+    '<rect x="22" y="72" width="38" height="6"/><rect x="22" y="86" width="46" height="6"/></g>' +
+    '<text x="22" y="34" font-family="Inter,sans-serif" font-size="14" font-weight="800" ' +
+    'fill="' + KEY + '">1</text>' +
+    '<path d="M92 70h20" stroke="' + KEY + '" stroke-width="6" stroke-linecap="round"/>' +
+    '<path d="M106 62l10 8-10 8" stroke="' + KEY + '" stroke-width="6" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<path fill="' + PAPER + '" d="M128 40h58a6 6 0 016 6v40a6 6 0 01-6 6h-30l-14 13V92h-14a6 6 0 01-6-6V46a6 6 0 016-6z"/>' +
+    '<text x="140" y="34" font-family="Inter,sans-serif" font-size="14" font-weight="800" ' +
+    'fill="' + GOOD + '">2</text>' +
+    '<text x="157" y="76" font-family="Inter,sans-serif" font-size="30" font-weight="800" ' +
+    'fill="' + GOOD + '" text-anchor="middle">?</text>';
+
+  /* may I: an open hand beside the chair control, asking */
+  P.may_i =
+    '<circle cx="100" cy="76" r="58" fill="' + GOOD + '" opacity=".14"/>' +
+    '<circle cx="100" cy="76" r="58" fill="none" stroke="' + GOOD + '" stroke-width="5"/>' +
+    '<path fill="#e0ab7f" d="M80 110V66c0-6 8-6 8 0V52c0-6 8-6 8 0v-4c0-6 8-6 8 0v6c0-6 8-6 8 0v12' +
+    'c6-2 9 2 9 8v16c0 11-8 20-20 20h-9c-8 0-12-5-12-10z"/>' +
+    '<path d="M100 32v-8M78 42l-6-6M122 42l6-6" stroke="' + GOOD + '" stroke-width="5" ' +
+    'stroke-linecap="round"/>';
+
+  /* 168 of 220: a block of appointments, most of them the wrong way round */
+  P.count_220 =
+    '<rect x="14" y="20" width="172" height="78" rx="7" fill="#17293a"/>' +
+    '<g fill="' + BAD + '" opacity=".85">' +
+    '<rect x="24" y="30" width="14" height="14" rx="3"/><rect x="44" y="30" width="14" height="14" rx="3"/>' +
+    '<rect x="64" y="30" width="14" height="14" rx="3"/><rect x="84" y="30" width="14" height="14" rx="3"/>' +
+    '<rect x="104" y="30" width="14" height="14" rx="3"/><rect x="124" y="30" width="14" height="14" rx="3"/>' +
+    '<rect x="144" y="30" width="14" height="14" rx="3"/><rect x="164" y="30" width="14" height="14" rx="3"/>' +
+    '<rect x="24" y="50" width="14" height="14" rx="3"/><rect x="44" y="50" width="14" height="14" rx="3"/>' +
+    '<rect x="64" y="50" width="14" height="14" rx="3"/><rect x="84" y="50" width="14" height="14" rx="3"/>' +
+    '<rect x="104" y="50" width="14" height="14" rx="3"/><rect x="124" y="50" width="14" height="14" rx="3"/>' +
+    '</g><g fill="#3d5668">' +
+    '<rect x="144" y="50" width="14" height="14" rx="3"/><rect x="164" y="50" width="14" height="14" rx="3"/>' +
+    '<rect x="24" y="70" width="14" height="14" rx="3"/><rect x="44" y="70" width="14" height="14" rx="3"/>' +
+    '<rect x="64" y="70" width="14" height="14" rx="3"/><rect x="84" y="70" width="14" height="14" rx="3"/>' +
+    '<rect x="104" y="70" width="14" height="14" rx="3"/><rect x="124" y="70" width="14" height="14" rx="3"/>' +
+    '<rect x="144" y="70" width="14" height="14" rx="3"/><rect x="164" y="70" width="14" height="14" rx="3"/></g>' +
+    '<text x="100" y="130" text-anchor="middle" font-family="Inter,sans-serif" font-size="26" ' +
+    'font-weight="800" fill="' + BAD + '">168 / 220</text>';
+
+  /* four seconds: what putting the chair back early actually saves */
+  P.four_seconds =
+    '<circle cx="100" cy="82" r="52" fill="#17293a" stroke="#f5b942" stroke-width="7"/>' +
+    '<path d="M100 82V48" stroke="#f5b942" stroke-width="7" stroke-linecap="round"/>' +
+    '<rect x="86" y="14" width="28" height="12" rx="5" fill="#f5b942"/>' +
+    '<rect x="94" y="24" width="12" height="10" fill="#f5b942"/>' +
+    '<text x="100" y="108" text-anchor="middle" font-family="Inter,sans-serif" font-size="25" ' +
+    'font-weight="800" fill="#f5b942">4s</text>';
+
+  /* thirty minutes behind */
+  P.thirty_late =
+    '<circle cx="100" cy="74" r="56" fill="#f3f7fa"/>' +
+    '<circle cx="100" cy="74" r="56" fill="none" stroke="#9fb3c2" stroke-width="7"/>' +
+    '<g fill="#c3ccd6"><rect x="97" y="26" width="6" height="12" rx="3"/>' +
+    '<rect x="97" y="110" width="6" height="12" rx="3"/><rect x="52" y="71" width="12" height="6" rx="3"/>' +
+    '<rect x="136" y="71" width="12" height="6" rx="3"/></g>' +
+    '<path stroke="' + BAD + '" stroke-width="8" stroke-linecap="round" d="M100 74V40"/>' +
+    '<path stroke="' + BAD + '" stroke-width="8" stroke-linecap="round" d="M100 74h30"/>' +
+    '<circle cx="100" cy="74" r="7" fill="' + BAD + '"/>' +
+    '<rect x="52" y="124" width="96" height="24" rx="10" fill="' + BAD + '"/>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="17" ' +
+    'font-weight="800" fill="#ffffff">-30 MIN</text>';
+
+  /* a bus at twelve */
+  P.bus_twelve =
+    '<rect x="14" y="44" width="126" height="68" rx="10" fill="#4e86b0"/>' +
+    '<rect x="22" y="54" width="34" height="26" rx="4" fill="#cfe7f5"/>' +
+    '<rect x="64" y="54" width="34" height="26" rx="4" fill="#cfe7f5"/>' +
+    '<rect x="106" y="54" width="26" height="26" rx="4" fill="#cfe7f5"/>' +
+    '<rect x="14" y="92" width="126" height="10" fill="#376a90"/>' +
+    '<circle cx="42" cy="116" r="12" fill="#2c3a47"/><circle cx="112" cy="116" r="12" fill="#2c3a47"/>' +
+    '<circle cx="42" cy="116" r="5" fill="#9fb3c2"/><circle cx="112" cy="116" r="5" fill="#9fb3c2"/>' +
+    '<circle cx="164" cy="48" r="30" fill="' + PAPER + '" stroke="' + BAD + '" stroke-width="5"/>' +
+    '<path d="M164 48V30M164 48h12" stroke="' + BAD + '" stroke-width="5" stroke-linecap="round"/>' +
+    '<text x="164" y="104" text-anchor="middle" font-family="Inter,sans-serif" font-size="20" ' +
+    'font-weight="800" fill="' + BAD + '">12:00</text>';
+
+  /* the card new staff get on their first morning: six lines, one of them
+     the line that cannot be obeyed */
+  P.induction_card =
+    '<rect x="26" y="14" width="148" height="124" rx="6" fill="' + PAPER + '"/>' +
+    '<rect x="26" y="14" width="148" height="20" rx="6" fill="#4e86b0"/>' +
+    '<rect x="26" y="26" width="148" height="8" fill="#4e86b0"/>' +
+    '<g fill="' + RULE + '"><rect x="38" y="46" width="112" height="6"/>' +
+    '<rect x="38" y="90" width="104" height="6"/><rect x="38" y="104" width="86" height="6"/>' +
+    '<rect x="38" y="118" width="110" height="6"/></g>' +
+    '<rect x="32" y="60" width="136" height="22" rx="4" fill="' + BAD + '" opacity=".2"/>' +
+    '<g fill="' + BAD + '"><rect x="38" y="64" width="118" height="6"/>' +
+    '<rect x="38" y="74" width="72" height="6"/></g>' +
+    '<text x="46" y="30" font-family="Inter,sans-serif" font-size="13" font-weight="800" ' +
+    'fill="#d8e9f5">FIRST MORNING</text>';
+
+  /* "in the usual way" - a phrase with nothing inside it */
+  P.usual_way =
+    '<rect x="12" y="44" width="176" height="62" rx="8" fill="' + PAPER + '"/>' +
+    '<text x="100" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="21" ' +
+    'font-weight="800" fill="#2c3a47">the usual way</text>' +
+    '<path d="M38 94h124" stroke="' + BAD + '" stroke-width="5" stroke-linecap="round" ' +
+    'stroke-dasharray="9 7"/>' +
+    '<circle cx="168" cy="34" r="22" fill="' + BAD + '"/>' +
+    '<text x="168" y="44" text-anchor="middle" font-family="Inter,sans-serif" font-size="27" ' +
+    'font-weight="800" fill="#ffffff">?</text>';
+
+  /* the replacement: one line somebody can actually obey */
+  P.one_line_rule =
+    '<rect x="14" y="40" width="172" height="70" rx="8" fill="' + PAPER + '"/>' +
+    '<rect x="14" y="40" width="9" height="70" rx="4" fill="' + GOOD + '"/>' +
+    '<g fill="#2c3a47"><rect x="36" y="58" width="132" height="7" rx="3"/>' +
+    '<rect x="36" y="74" width="106" height="7" rx="3"/></g>' +
+    '<rect x="36" y="90" width="84" height="7" rx="3" fill="' + GOOD + '"/>' +
+    '<path d="M146 92l8 9 16-19" stroke="' + GOOD + '" stroke-width="7" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>';
+
+  /* a complaint, three weeks later */
+  P.complaint =
+    '<rect x="22" y="38" width="156" height="98" rx="7" fill="' + PAPER + '"/>' +
+    '<path fill="' + PAPER_D + '" d="M22 45l78 50 78-50v-7H22z"/>' +
+    '<path fill="none" stroke="' + RULE + '" stroke-width="4" d="M22 45l78 50 78-50"/>' +
+    '<circle cx="158" cy="34" r="24" fill="' + BAD + '"/>' +
+    '<path d="M158 22v16M158 44v3" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>' +
+    '<text x="86" y="126" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" ' +
+    'font-weight="800" fill="' + RULE + '">3 WEEKS LATER</text>';
+
+  /* a nurse with a name, said out loud - the answer to blank_name */
+  P.nurse_named =
+    '<g fill="#3f9ec4"><circle cx="66" cy="50" r="21"/>' +
+    '<path d="M32 118c0-19 15-34 34-34s34 15 34 34z"/></g>' +
+    '<path fill="' + PAPER + '" d="M112 40h66a7 7 0 017 7v32a7 7 0 01-7 7h-32l-16 15V86h-2a7 7 0 01-7-7V47a7 7 0 017-7z"/>' +
+    '<g fill="' + RULE + '"><rect x="124" y="56" width="44" height="6"/>' +
+    '<rect x="124" y="68" width="30" height="6"/></g>' +
+    '<rect x="44" y="96" width="44" height="15" rx="4" fill="' + PAPER + '"/>' +
+    '<rect x="50" y="101" width="32" height="5" fill="' + KEY + '"/>' +
+    '<path d="M112 112l8 9 16-19" stroke="' + GOOD + '" stroke-width="7" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>';
 
 })(window);

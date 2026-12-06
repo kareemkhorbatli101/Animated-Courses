@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render a problem pack to a Word document.
 
-    python3 build_docx.py out/pack.docx
+    python3 build_docx.py out/pack.docx [pack-module]
 """
 import os
 import sys
@@ -11,7 +11,8 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.shared import Pt, RGBColor, Inches
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import pack  # noqa: E402
+# One builder, one pack module per unit: build_docx.py <out.docx> [module]
+pack = __import__(sys.argv[2] if len(sys.argv) > 2 else "pack")  # noqa: E402
 
 INK = RGBColor(0x1A, 0x1A, 0x1A)
 ACCENT = RGBColor(0x1F, 0x4E, 0x79)
