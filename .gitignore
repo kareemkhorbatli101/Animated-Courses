@@ -79,5 +79,6 @@ tools/alhasan9pack/out/
 # Unit 10 pack build output (docx is regenerated from pack.py)
 tools/alhasan10pack/out/
 tools/bookextract/out/
+tools/dentistpack/out/
 tools/unit7video/out/*_focus/
 tools/unit7video/out/*_focus.mp4
