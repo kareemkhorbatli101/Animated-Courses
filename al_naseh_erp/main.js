@@ -19,19 +19,22 @@ async function get(path) {
 }
 const fact = (k, v, cls = '') => [el('dt', { text: k }), el('dd', { text: v, class: cls })];
 
+// v17.10 (page_facts.newest_version = highest_ready): the fact this page sets, compared with the sheet by the proof
+window.ALNASEH_PAGE_FACTS = { newest_version: 'highest_ready' };
 try {
   const meta = await get('');
-  const ready = meta.versions.filter(v => v.exists);
+  // the tier lists versions in numeric order (17.10); the newest is the last one READY, never one still provisioning
+  const ready = meta.versions.filter(v => v.provisioning && v.provisioning.state === 'ready');
   const v = ready[ready.length - 1];
   const i = meta.instance;
   $('facts').replaceChildren(
-    ...fact('status', v ? 'running' : 'no version database yet', v ? 'ok' : 'bad'),
+    ...fact('status', v ? 'running' : 'no version ready yet', v ? 'ok' : 'bad'),
     ...fact('version', v ? `${v.version} — ${v.source}` : '—'),
     ...fact('database', `PostgreSQL ${i.server_version}`),
     ...fact('connections', `${i.connections_in_use} of ${i.max_connections} on the shared server, ${i.connections_ours} ours`),
     ...(v?.applied || []).map(a => fact('loaded ' + a.file, a.outcome + (a.detail ? ': ' + a.detail : ''),
                                         a.outcome === 'applied' ? '' : 'bad')).flat());
-  if (!v) throw new Error('no version database exists yet');
+  if (!v) throw new Error('no version is ready yet');
   $('vname').textContent = v.version;
   $('open').href = `entity.html#/${v.version}?lang=ar`;
   $('open_en').href = `entity.html#/${v.version}?lang=en`;

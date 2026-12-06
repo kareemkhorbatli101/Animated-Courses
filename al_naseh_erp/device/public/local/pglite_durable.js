@@ -24,12 +24,19 @@ export class PGlite extends real.PGlite {
     const db = await real.PGlite.create(dataDir, options);
     if (!db.fs || typeof db.fs.syncToFs !== 'function') return db;        // in memory: nothing to save
     let running = null, queued = null;
+    // v17.10 (F-17.10-4, found by the proof's parity of the two stacks, run 3): a save that fails is tried once more
+    // (a background save runs beside the statements by design; a file the database removes while the save reads the
+    // folder makes it fail, and is gone the second time), and the NEXT save waits for the running one whatever its
+    // outcome. 17.8 chained the next save with .then, so one failed background save failed the commit that came
+    // after it: the commit was in the database but the person got an error, and the save that would have kept it
+    // never ran (lost at the next reload).
+    const attempt = () => db.fs.syncToFs().catch(() => db.fs.syncToFs());
     // a save that STARTS after this call: the one already queued, or a new one after the one running
     const save = () => {
       if (queued) return queued;
-      queued = (running || Promise.resolve()).then(() => {
+      queued = (running || Promise.resolve()).catch(() => {}).then(() => {
         queued = null;
-        running = db.fs.syncToFs().finally(() => { running = null; });
+        running = attempt().finally(() => { running = null; });
         return running;
       });
       return queued;

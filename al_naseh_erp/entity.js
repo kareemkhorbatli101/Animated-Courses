@@ -76,11 +76,16 @@ function state() {
   const q = new URLSearchParams(query || '');
   return { version, entity, as: q.get('as') || '', lang: q.get('lang') || '', p: q.get('p') || '',
            tech: q.get('tech') || '', offset: Number(q.get('offset') || 0), do: q.get('do') || '',
-           r: q.get('r') || '', company: q.get('company') || '' };
+           r: q.get('r') || '', company: q.get('company') || '', e: q.get('e') || '' };
 }
+// v17.10 (page_facts): the facts of this page the proof compares with the sheet's page_facts rows, both ways.
+// newest_version: the highest version that is READY (render); edition_state_key: an export edition keeps its own
+// state in the address under `e`, kept only while the address stays on an export page (hashOf)
+window.ALNASEH_PAGE_FACTS = { newest_version: 'highest_ready', edition_state_key: 'e' };
 function hashOf(s) {
   const q = new URLSearchParams();
   for (const k of ['as', 'company', 'lang', 'tech', 'do', 'p', 'r']) if (s[k]) q.set(k, s[k]);
+  if (s.e && s.entity && s.entity.startsWith('export:')) q.set('e', s.e);     // v17.10: cleared by leaving the page
   if (s.offset) q.set('offset', s.offset);
   return '#/' + [s.version, s.entity].filter(Boolean).map(encodeURIComponent).join('/') +
          (q.toString() ? '?' + q : '');
@@ -205,7 +210,7 @@ function subNode(n, s) {
        el('span', { class: 'name', text: N(n.name, s) })));
   if (expanded) li.append(el('ul', {}, ...n.children.map(r =>
     el('li', { class: 'leaf' + (s.entity === r.entity ? ' on' : ''), 'data-match': (N(r.name, s) + ' ' + r.report).toLowerCase() },
-      el('a', { href: hashOf({ ...s, entity: r.entity, offset: 0, do: '', p: '', r: '' }), text: N(r.name, s) },
+      el('a', { href: hashOf({ ...s, entity: r.entity, offset: 0, do: '', p: '', r: '', e: '' }), text: N(r.name, s) },
          techOn(s) ? el('span', { class: 'ident', text: ' ' + (r.report || r.export) }) : null)))));   // v17.9: an export leaf
   return li;
 }
@@ -821,8 +826,10 @@ async function render() {
   try {
     const meta = await get('');
     if (!s.version) {
-      const ready = meta.versions.filter(v => v.exists);
-      if (!ready.length) return say('No version database exists yet', true);
+      // v17.10 (page_facts.newest_version = highest_ready): the tier lists versions in numeric order; the newest is
+      // the last one READY (17.9 took the last that exists, which may still be provisioning, or have failed)
+      const ready = meta.versions.filter(v => v.provisioning && v.provisioning.state === 'ready');
+      if (!ready.length) return say('No version is ready yet', true);
       return go({ version: ready[ready.length - 1].version });
     }
     if (loaded.version !== s.version || loaded.as !== s.as || loaded.company !== s.company) {
@@ -895,9 +902,9 @@ $('pager').addEventListener('click', e => {
   e.preventDefault(); go({ ...state(), offset: Number(e.target.dataset.o) });
 });
 $('version').addEventListener('change', () => go({ version: $('version').value, lang: state().lang }));
-$('as').addEventListener('change', () => go({ ...state(), as: $('as').value, company: '', offset: 0, do: '' }));
+$('as').addEventListener('change', () => go({ ...state(), as: $('as').value, company: '', offset: 0, do: '', e: '' }));
 if ($('company')) $('company').addEventListener('change',
-  () => go({ ...state(), company: $('company').value, offset: 0, do: '' }));
+  () => go({ ...state(), company: $('company').value, offset: 0, do: '', e: '' }));   // v17.10: `e` never follows
 $('lang').addEventListener('click', () => go({ ...state(), lang: lang(state()) === 'ar' ? 'en' : 'ar' }));
 $('tech').addEventListener('change', () => go({ ...state(), tech: $('tech').checked ? '1' : '0' }));
 $('filter').addEventListener('input', applyFilter);

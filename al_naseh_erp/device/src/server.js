@@ -58,6 +58,15 @@ const STATEMENT_TIMEOUT_S = envInt('STATEMENT_TIMEOUT_S', 30);
 const IDLE_IN_TRANSACTION_TIMEOUT_S = envInt('IDLE_IN_TRANSACTION_TIMEOUT_S', 60);
 const IDLE_CLOSE_S = envInt('IDLE_CLOSE_S', 10);
 const APPLICATION_NAME = process.env.APPLICATION_NAME || 'alnaseh-edu-api';
+// v17.10: /healthz waits for the boot provisioning, once, at most this long (tier.health_wait_cap_s)
+const HEALTH_WAIT_CAP_S = envInt('HEALTH_WAIT_CAP_S', 600);
+// v17.10 (AU-1): where the visitor's address is read (tier.visitor_address). The first X-Forwarded-For entry is the
+// client's own (measured live, 6 Dec), so it is never the key. cf_connecting_ip | true_client_ip |
+// forwarded_from_right:<n> (the n-th entry from the right); with the chosen source absent, the socket's address.
+const VISITOR_ADDRESS = process.env.VISITOR_ADDRESS || 'cf_connecting_ip';
+if (!/^(cf_connecting_ip|true_client_ip|forwarded_from_right:[1-9])$/.test(VISITOR_ADDRESS)) throw new Error('bad VISITOR_ADDRESS');
+// v17.10 (AU-2): an address whose times are all older than a minute is forgotten, at most once this often
+const VISITOR_FORGET_S = envInt('VISITOR_FORGET_S', 60);
 // the contract gives every timestamptz in UTC, whatever the server's TimeZone: Render's is UTC,
 // a local one may be Asia/Damascus (F-16S-4); a DATE is text, not an instant (both: src/db.js)
 const DB = DB_ENGINE === 'pglite'
@@ -76,13 +85,18 @@ const dbOf = version => {
 // each declared version gets its database and its files, once. What happened is
 // recorded IN that database (table _provision), so the tier can report it.
 const VERSIONS_DIR = path.join(ROOT, 'versions');
+// v17.10 (tier.version_order = numeric): by number, major then minor, a name with no minor (v16) before its minors.
+// As text, v17_10 sorted before v17_9, and the pages took the last as the newest (C-5 of the 17.10 package).
+const versionKey = v => { const m = /^v(\d+)(?:_(\d+))?$/.exec(v); return [Number(m[1]), m[2] === undefined ? -1 : Number(m[2])]; };
+const byVersion = (a, b) => { const x = versionKey(a), y = versionKey(b); return x[0] - y[0] || x[1] - y[1]; };
 const manifests = () => fs.existsSync(VERSIONS_DIR)
   ? fs.readdirSync(VERSIONS_DIR).filter(v => VERSION_RE.test(v) &&
-      fs.existsSync(path.join(VERSIONS_DIR, v, 'manifest.json'))).sort().map(v => ({   // v17.7: a version has its manifest
+      fs.existsSync(path.join(VERSIONS_DIR, v, 'manifest.json'))).sort(byVersion).map(v => ({   // v17.7: a version has its manifest
       version: v, ...JSON.parse(fs.readFileSync(path.join(VERSIONS_DIR, v, 'manifest.json'), 'utf8')),
     }))
   : [];
 const provisionState = new Map();   // version -> {state, detail}
+const BOOT = { started: Date.now(), done: false };   // v17.10: the boot loop over every declared version (/healthz)
 // v17.2: a version may be provisioned BY MIGRATION - an earlier version's database file, then the
 // migrations (migrations/<from>__<to>.sql, emit_migration_17.py), then its own privileges. Such a
 // file names its `path` under versions/ or migrations/; every other file is the version's own.
@@ -98,6 +112,7 @@ async function provision(m) {
   const db = dbOf(m.version);
   const st = { state: 'provisioning', steps: [] };
   provisionState.set(m.version, st);
+  metaCache.delete(m.version);        // v17.10: a re-provision never leaves the old meta behind (C-2)
   try {
     if (!(await DB.databaseExists(db))) {
       await DB.createDatabase(db);                    // name checked by VERSION_RE + DB_PREFIX
@@ -198,6 +213,9 @@ const TIER_FACTS = () => ({
   statement_timeout_s: String(STATEMENT_TIMEOUT_S), idle_in_transaction_timeout_s: String(IDLE_IN_TRANSACTION_TIMEOUT_S),
   idle_close_s: String(IDLE_CLOSE_S), application_name: APPLICATION_NAME, database_prefix: DB_PREFIX,
   allowed_origins: ORIGINS.filter(o => o.startsWith('https://')).join(', '),
+  // v17.10: R-5 and the visitor's address (each a `tier` row; the proof compares both ways)
+  serves_version_when: 'ready', health_waits_for: 'boot_provisioning', health_wait_cap_s: String(HEALTH_WAIT_CAP_S),
+  version_order: 'numeric', visitor_address: VISITOR_ADDRESS, visitor_forget_s: String(VISITOR_FORGET_S),
 });
 
 // ------------------------------------------------------------------ catalogue
@@ -433,7 +451,11 @@ async function users(version) {
 // Read as the tier's own login: meta describes the model and holds no business
 // data. Cached per version: a version's database is loaded once and never changes.
 const metaCache = new Map();
+// v17.10 (tier.serves_version_when = ready): a version not ready has no meta to give, and nothing is cached before
+// it is ready; the readiness is checked BEFORE the cache (17.9's deploy cached a half-built meta for the process's life)
+const readyOf = version => (provisionState.get(version) || {}).state === 'ready';
 async function metaOf(version) {
+  if (!readyOf(version)) throw httpError(503, 'version ' + version + ' is not ready');
   if (metaCache.has(version)) return metaCache.get(version);
   const pool = poolFor(dbOf(version));
   const has = (await pool.query("SELECT to_regclass('meta.entities') IS NOT NULL AS has")).rows[0].has;
@@ -528,8 +550,12 @@ function configOf(meta, ui) {
     throw httpError(501, 'configuration ' + cfg.row_key + ' is declared but this tier does not implement it');
   // a version's database says which sub-version it is (SPEC_VERSION, '16_1'); rows
   // declared for a LATER sub-version are not served to it, so v16_1 stays as shipped
-  const level = Number(String(meta.about.spec_version || '0').replace('_', '.'));
-  const rows = P.filter(r => r.config_code === cfg.row_key && Number(r.from_version) <= level + 1e-9);
+  // v17.10 (F-17.10-2): compared as (major, minor) NUMBERS. As a decimal, '17_10' read 17.1, so a v17_10 database
+  // would have been served none of the rows declared from 17.3 to 17.9 (the class of C-5, found before it shipped)
+  const vnum = x => { const m = /^(\d+)(?:[._](\d+))?$/.exec(String(x || '0').trim()); return m ? [Number(m[1]), Number(m[2] || 0)] : [0, 0]; };
+  const level = vnum(meta.about.spec_version);
+  const notLater = f => f[0] < level[0] || (f[0] === level[0] && f[1] <= level[1]);
+  const rows = P.filter(r => r.config_code === cfg.row_key && notLater(vnum(r.from_version)));
   const block = b => rows.filter(r => r.block === b);
   const settings = Object.fromEntries(block('settings').map(r => [r.row_key, r.attrs.value]));
   // the choices this tier cannot vary: a sheet that asks for another value is
@@ -915,15 +941,36 @@ async function treeOf(c, version, ui) {
 // domain: the database accepts or refuses, and the refusal is named from meta.rules.
 // rehearse: the writes run, every deferred rule fires (SET CONSTRAINTS ALL
 // IMMEDIATE, what COMMIT would run), then ROLLBACK. commit: the editor token.
-const recent = new Map();             // bucket:ip -> timestamps in the last minute (v17.9: by bucket)
+const recent = new Map();             // bucket:address -> timestamps in the last minute (v17.9: by bucket)
+let lastSweep = Date.now();
+const CANDIDATE_HEADERS = ['x-forwarded-for', 'cf-connecting-ip', 'true-client-ip'];
+// v17.10 (AU-1): the visitor's address, from the source tier.visitor_address names; the socket's when it is absent
+function visitorOf(req) {
+  const h = req.headers;
+  let v = null;
+  if (VISITOR_ADDRESS === 'cf_connecting_ip') v = h['cf-connecting-ip'];
+  else if (VISITOR_ADDRESS === 'true_client_ip') v = h['true-client-ip'];
+  else {
+    const n = Number(VISITOR_ADDRESS.split(':')[1]);
+    const xs = String(h['x-forwarded-for'] || '').split(',').map(x => x.trim()).filter(Boolean);
+    v = xs.length >= n ? xs[xs.length - n] : null;
+  }
+  v = String(v || '').trim();
+  return v ? { address: v, from: VISITOR_ADDRESS } : { address: String((req.socket && req.socket.remoteAddress) || ''), from: 'socket' };
+}
 // true when this visitor has used up its minute in this bucket; otherwise counts this request
 function overLimit(req, perMinute, bucket = 'writes') {
-  // a local proof run makes thousands of rehearsals: exempt ONLY outside production, from
-  // this machine, without a forwarded address (the proof tests the limiter with one)
+  // a local proof run makes thousands of rehearsals: exempt ONLY outside production, from this machine, and only
+  // when NO candidate header is sent (v17.10: a planted header of any kind is a visitor the proof is testing)
   if (process.env.NODE_ENV !== 'production' && process.env.PROOF_NO_RATE_LIMIT === '1' &&
-      !req.headers['x-forwarded-for'] && /^(::1|127\.0\.0\.1|::ffff:127\.0\.0\.1)$/.test((req.socket && req.socket.remoteAddress) || '')) return false;
-  const ip = String(req.headers['x-forwarded-for'] || (req.socket && req.socket.remoteAddress) || '').split(',')[0].trim();
-  const now = Date.now(), k = bucket + ':' + ip;
+      !CANDIDATE_HEADERS.some(k => req.headers[k]) &&
+      /^(::1|127\.0\.0\.1|::ffff:127\.0\.0\.1)$/.test((req.socket && req.socket.remoteAddress) || '')) return false;
+  const now = Date.now(), k = bucket + ':' + visitorOf(req).address;
+  // v17.10 (AU-2, tier.visitor_forget_s): an address with nothing in its last minute is forgotten
+  if (now - lastSweep >= VISITOR_FORGET_S * 1000) {
+    for (const [key, ts] of recent) if (!ts.some(x => now - x < 60000)) recent.delete(key);
+    lastSweep = now;
+  }
   const t = (recent.get(k) || []).filter(x => now - x < 60000);
   if (t.length >= perMinute) return true;
   t.push(now); recent.set(k, t);
@@ -1254,9 +1301,9 @@ function httpError(status, message) { const e = new Error(message); e.status = s
 const ORIGINS = (process.env.CORS_ORIGINS ||
   'https://learnactively.com,https://www.learnactively.com').split(',').map(s => s.trim());
 if (process.env.NODE_ENV !== 'production') ORIGINS.push('http://localhost:8787', 'http://127.0.0.1:8787');
-function send(res, status, body, type = 'application/json; charset=utf-8') {
+function send(res, status, body, type = 'application/json; charset=utf-8', extra = {}) {
   const data = type.startsWith('application/json') ? JSON.stringify(body, null, 1) : body;
-  const h = { 'content-type': type, 'cache-control': 'no-store', vary: 'Origin' };
+  const h = { 'content-type': type, 'cache-control': 'no-store', vary: 'Origin', ...extra };
   const origin = res.alnasehOrigin;
   if (origin && ORIGINS.includes(origin)) {
     h['access-control-allow-origin'] = origin;
@@ -1338,8 +1385,13 @@ async function route(req, res) {
   }
   if (u.pathname === '/healthz') {
     const r = await DB.version().then(v => ({ v }), e => ({ error: e.message }));
-    return send(res, r.error ? 503 : 200, { ok: !r.error, database: r.v || r.error,
-                                            commit: (process.env.RENDER_GIT_COMMIT || 'local').slice(0, 7) });
+    // v17.10 (tier.health_waits_for = boot_provisioning): until the boot loop has finished every declared version
+    // (each ready or failed), or health_wait_cap_s has passed, the instance is not healthy, so Render keeps the old
+    // instance serving; after that it never follows provisioning again (a later re-provision answers 503 per version)
+    const waiting = !BOOT.done && Date.now() - BOOT.started < HEALTH_WAIT_CAP_S * 1000;
+    return send(res, r.error || waiting ? 503 : 200, { ok: !r.error && !waiting, database: r.v || r.error,
+                                                       provisioning: waiting ? 'boot' : 'done',
+                                                       commit: (process.env.RENDER_GIT_COMMIT || 'local').slice(0, 7) });
   }
   if (parts[0] === 'api' && parts[1] === '1') {
     const [, , version, what, name] = parts;
@@ -1353,6 +1405,15 @@ async function route(req, res) {
       const v = (await versions()).find(x => x.version === version);
       if (!v) throw httpError(404, 'undeclared version');
       return send(res, 200, v);
+    }
+    // v17.10 (R-5, tier.serves_version_when = ready): ONE guard before anything reads the version's database. An
+    // undeclared version is not found (its database is never named); a version not ready answers 503 from the
+    // in-memory provisioning state, never from a database read
+    if (!manifests().some(x => x.version === version)) throw httpError(404, 'undeclared version');
+    if (!readyOf(version)) {
+      const st = provisionState.get(version) || { state: 'not_started', steps: [] };
+      return send(res, 503, { error: 'version ' + version + ' is not ready', version, state: st.state, steps: st.steps },
+                  undefined, { 'retry-after': '10' });
     }
     const ui = u.searchParams.get('ui') || null;
     const as = ['tree', 'process', 'document', 'owned', 'entities', 'operations', 'export'].includes(what)
@@ -1421,6 +1482,14 @@ async function route(req, res) {
       try { return send(res, 200, { version, ...(await fingerprint(c, except)) }); } finally { c.release(); }
     }
   }
+  // v17.10 (AU-1): what the edge sent and the address the limiter uses, for the operator (behind the admin token)
+  if (parts[0] === 'admin' && parts[1] === 'visitor' && !parts[2] && req.method === 'GET') {
+    admin(req);
+    const vis = visitorOf(req);
+    return send(res, 200, { visitor_address: VISITOR_ADDRESS, key: vis.address, from: vis.from,
+                            headers: Object.fromEntries(CANDIDATE_HEADERS.map(k => [k, req.headers[k] || null])),
+                            socket: (req.socket && req.socket.remoteAddress) || null, visitors_remembered: recent.size });
+  }
   if (parts[0] === 'admin' && parts[1] === 'versions' && parts[3] === 'provision' &&
       req.method === 'POST') {
     admin(req);
@@ -1441,5 +1510,5 @@ http.createServer((req, res) => {
   (async () => { for (const m of manifests()) {
     const st = await provision(m);
     console.log(m.version, st.state, st.steps.join(' | '));
-  } })();
+  } BOOT.done = true; console.log('boot provisioning done'); })();
 });

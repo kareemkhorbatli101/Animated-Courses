@@ -9,7 +9,8 @@
 // and every key registered here must be read in this file's code.
 export const IMPLEMENTS = {
   export_rules: ['edition', 'level', 'scopes', 'scope_everything_on', 'person_scope_needs', 'snapshot',
-                 'company_rows_everything', 'entity_order', 'column_order', 'shared_entities'],
+                 'company_rows_everything', 'entity_order', 'column_order', 'shared_entities',
+                 'entities_not_read'],          // v17.10 (AU-7): a sheet that declares it gets the entities left out
   export_limits: ['export_max_rows', 'exports_per_minute'],
   definition_grammar: ['level', 'scope', 'headings.language', 'headings.names'],
   export_refusals: ['EXPORT_NEEDS_A_PERSON', 'EVERYTHING_ONLY_ON_THE_DEVICE', 'DEFINITION_LEVEL_TOO_HIGH',
@@ -46,44 +47,54 @@ export function declarations(cfg, httpError) {
   const grammar = cfg.block('definition_grammar').map(r => ({ key: r.row_key, ...r.attrs }));
   const refusals = Object.fromEntries(cfg.block('export_refusals').map(r => [r.row_key, r.attrs]));
   for (const k of IMPLEMENTS.export_refusals) if (!refusals[k]) throw httpError(501, 'export_refusals.' + k + ' is not declared');
+  // v17.10 (AU-7): declared by a later sheet only (the compatibility rule); one behaviour when it is
+  if (rules.entities_not_read !== undefined && String(rules.entities_not_read) !== 'listed')
+    throw httpError(501, 'export_rules.entities_not_read ' + rules.entities_not_read + ' is not implemented');
   return { rules, level, maxRows: Number(limits.export_max_rows), perMinute: Number(limits.exports_per_minute),
-           grammar, refusals, scopes: rules.scopes.split(',').map(s => s.trim()) };
+           grammar, refusals, scopes: rules.scopes.split(',').map(s => s.trim()),
+           leftOut: rules.entities_not_read !== undefined };
 }
 
-// a declared refusal: the code, both names, both messages with their placeholders filled
+// a declared refusal: the code, both names, both messages with their placeholders filled. v17.10 (AU-12): a number is
+// written as the panel writes it (Latin digits, grouped: "50,000"), in both languages
 function refusal(D, httpError, status, code, vars = {}) {
   const r = D.refusals[code];
-  const fill = s => String(s || '').replace(/\{([a-z_]+)\}/g, (m, k) => k in vars ? String(vars[k]) : m);
+  const shown = v => typeof v === 'number' ? v.toLocaleString('en-US') : String(v);
+  const fill = s => String(s || '').replace(/\{([a-z_]+)\}/g, (m, k) => k in vars ? shown(vars[k]) : m);
   const e = httpError(status, code + ': ' + fill(r.message_en));
   e.refusal = { code, name: { ar: r.display_name_ar, en: r.display_name_en },
                 message: { ar: fill(r.message_ar), en: fill(r.message_en) }, ...vars };
   return e;
 }
 
-// the definition, checked against the declared grammar BEFORE anything is read
-export function validate(def, D, httpError) {
-  if (!def || typeof def !== 'object' || Array.isArray(def)) throw refusal(D, httpError, 400, 'DEFINITION_VALUE_NOT_ALLOWED', { key: 'definition', value: typeof def });
+// the definition, checked against the declared grammar BEFORE anything is read. v17.10 (AU-5): each value by its
+// declared TYPE: an integer is a JSON integer, an enum a JSON string (17.9 compared Number(v) and String(v), so "1",
+// true, [1] and ["ar"] passed). partial: the preview's body, whose keys need not all be present (AU-14)
+export function validate(def, D, httpError, partial = false) {
+  const shown = v => typeof v === 'string' ? v : JSON.stringify(v);
+  if (!def || typeof def !== 'object' || Array.isArray(def)) throw refusal(D, httpError, 400, 'DEFINITION_VALUE_NOT_ALLOWED', { key: 'definition', value: Array.isArray(def) ? 'list' : typeof def });
   const flat = {};
   for (const [k, v] of Object.entries(def)) {
     if (v && typeof v === 'object' && !Array.isArray(v)) for (const [k2, v2] of Object.entries(v)) flat[k + '.' + k2] = v2;
     else flat[k] = v;
   }
-  const level = Number(flat.level);
-  if (Number.isInteger(level) && level > D.level) throw refusal(D, httpError, 400, 'DEFINITION_LEVEL_TOO_HIGH', { level, max: D.level });
+  if (typeof flat.level === 'number' && Number.isInteger(flat.level) && flat.level > D.level)
+    throw refusal(D, httpError, 400, 'DEFINITION_LEVEL_TOO_HIGH', { level: flat.level, max: D.level });
   const known = Object.fromEntries(D.grammar.map(g => [g.key, g]));
   for (const k of Object.keys(flat)) if (!known[k]) throw refusal(D, httpError, 400, 'DEFINITION_KEY_UNKNOWN', { key: k });
   for (const g of D.grammar) {
     const v = flat[g.key];
     if (v === undefined || v === null) {
-      if (g.required === 'yes') throw refusal(D, httpError, 400, 'DEFINITION_VALUE_NOT_ALLOWED', { key: g.key, value: 'nothing' });
+      if (g.required === 'yes' && !partial) throw refusal(D, httpError, 400, 'DEFINITION_VALUE_NOT_ALLOWED', { key: g.key, value: 'nothing' });
       continue;
     }
     if (Number(g.level) > D.level) throw refusal(D, httpError, 400, 'DEFINITION_LEVEL_TOO_HIGH', { level: g.level, max: D.level });
-    const ok = g.type === 'integer' ? Number.isInteger(Number(v)) && String(g.allowed).split('|').includes(String(Number(v)))
-             : g.type === 'enum' ? String(g.allowed).split('|').includes(String(v)) : false;
-    if (!ok) throw refusal(D, httpError, 400, 'DEFINITION_VALUE_NOT_ALLOWED', { key: g.key, value: v });
+    const allowed = String(g.allowed).split('|');
+    const ok = g.type === 'integer' ? typeof v === 'number' && Number.isInteger(v) && allowed.includes(String(v))
+             : g.type === 'enum' ? typeof v === 'string' && allowed.includes(v) : false;
+    if (!ok) throw refusal(D, httpError, 400, 'DEFINITION_VALUE_NOT_ALLOWED', { key: g.key, value: shown(v) });
   }
-  return { level, scope: flat.scope, language: flat['headings.language'], names: flat['headings.names'] };
+  return { level: flat.level, scope: flat.scope, language: flat['headings.language'], names: flat['headings.names'] };
 }
 
 // every column of a relation, and whether the session may read it (the person's grants, past this tier)
@@ -119,12 +130,13 @@ export async function handle(t) {
     // export_rules.entity_order = display_order (meta.entities is read in that order)
     const ents = [...meta.entities].sort((a, b) => a.display_order - b.display_order);
     let plan = [], companyCode = null;
+    const leftOut = [];                // v17.10 (AU-7): the entities this person has no readable relation for
     if (def.scope === 'person') {
       const where = await t.whereOf(c, meta);
       companyCode = c.alnasehCtx ? c.alnasehCtx.company : null;
       for (const e of ents) {
         const w = where[e.entity_name];
-        if (!w) continue;
+        if (!w) { leftOut.push({ entity: e.entity_name, name: t.nm(e) }); continue; }
         plan.push({ e, rel: t.qi(w.schema) + '.' + t.qi(w.relation), relation: w.schema + '.' + w.relation, where: '', params: [] });
       }
     } else {
@@ -169,7 +181,8 @@ export async function handle(t) {
       });
     }
     return { edition: D.rules.edition, level: D.level, scope: def.scope, definition: body, engine, version,
-             person: asWho, company: companyCode, snapshot_at: iso.at, limit: D.maxRows, total, entities: out };
+             person: asWho, company: companyCode, snapshot_at: iso.at, limit: D.maxRows, total, entities: out,
+             ...(D.leftOut ? { left_out: leftOut } : {}) };    // only where the version declares entities_not_read
   }, def.scope === 'person' ? company : null, { snapshot: true });
 }
 
@@ -180,7 +193,11 @@ export async function preview(t) {
   const meta = await t.metaOf(version);
   if (!meta) throw httpError(404, 'version ' + version + ' carries no names (no meta schema)');
   const D = declarations(t.configOf(meta, ui), httpError);
-  const scope = body && body.scope === 'everything' ? 'everything' : 'person';
+  // v17.10 (AU-14): the preview's body is checked by the same grammar as the export (its keys optional), so it never
+  // reads a scope the export would refuse (17.9 took any scope but everything as person)
+  const pv = validate(body, D, httpError, true);
+  const scope = pv.scope || 'person';
+  if (!D.scopes.includes(scope)) throw refusal(D, httpError, 400, 'DEFINITION_VALUE_NOT_ALLOWED', { key: 'scope', value: scope });
   if (scope === 'everything' && engine !== D.rules.scope_everything_on) throw refusal(D, httpError, 403, 'EVERYTHING_ONLY_ON_THE_DEVICE');
   if (scope === 'person' && !person) throw refusal(D, httpError, 400, 'EXPORT_NEEDS_A_PERSON');
   return t.asUser(version, scope === 'person' ? person : null, async c => {
