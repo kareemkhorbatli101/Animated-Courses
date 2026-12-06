@@ -1,0 +1,375 @@
+{
+  "visual": "set",
+  "unit": "Unit 1 · Who Does What",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "reading",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "nadia"
+  },
+  "id": "d1text3",
+  "number": "Text 3",
+  "title": "A name on the day list and nothing behind it",
+  "titleAr": "اسم على قائمة اليوم ولا شيء خلفه",
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A nurse you have never met arrives on Monday to cover somebody off sick.",
+        "ar": "ممرّضة لم تقابلها من قبل تصل يوم الاثنين لتحلّ محلّ شخص مريض.",
+        "icon": "clerk"
+      },
+      {
+        "en": "Her name is already on the day list, against three surgeries.",
+        "ar": "واسمها على قائمة اليوم سلفاً، مقابل ثلاث غرف علاج.",
+        "icon": "schedule"
+      },
+      {
+        "en": "What do you check before the first patient sits down?",
+        "ar": "ماذا تتحقّق منه قبل أن يجلس أول مريض؟",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "The list says who is expected. The file says who may.",
+      "ar": "القائمة تقول من هو متوقَّع. والملف يقول من يجوز له."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "an agency",
+        "ipa": "/ˈeɪ.dʒən.si/",
+        "def": "a company that sends staff to a practice for a day or a week",
+        "ar": "وكالة توظيف",
+        "arDef": "شركة ترسل موظفين إلى العيادة ليوم أو لأسبوع",
+        "icon": "delegate"
+      },
+      {
+        "term": "registration",
+        "ipa": "/ˌredʒ.ɪˈstreɪ.ʃən/",
+        "def": "the official record that says a person may work in their profession",
+        "ar": "تسجيل مهني",
+        "arDef": "السجلّ الرسمي الذي يفيد بأن الشخص يجوز له العمل في مهنته",
+        "icon": "role_card"
+      },
+      {
+        "term": "evidence",
+        "ipa": "/ˈev.ɪ.dəns/",
+        "def": "papers or facts that show something is true",
+        "ar": "دليل",
+        "arDef": "أوراق أو وقائع تُثبت أن شيئاً ما صحيح",
+        "icon": "two_docs"
+      },
+      {
+        "term": "to skip something",
+        "ipa": "/skɪp/",
+        "def": "to leave it out — usually when there is no time for it",
+        "ar": "يتجاوز",
+        "arDef": "أن تتركه — غالباً حين لا يوجد وقت له",
+        "icon": "rush"
+      },
+      {
+        "term": "the day list",
+        "ipa": "/ðə deɪ lɪst/",
+        "def": "who is expected in which surgery, and when",
+        "ar": "قائمة اليوم",
+        "arDef": "من المتوقَّع في أي غرفة علاج، ومتى",
+        "icon": "schedule"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "reception",
+      "chapter": "A name printed on Friday",
+      "chapterAr": "اسم طُبع يوم الجمعة",
+      "lines": [
+        {
+          "en": "On the first Monday in May, Mei-Ling Chen was away with a broken wrist.",
+          "ar": "في أول اثنين من أيار، كانت مي-لينغ تشن غائبة بسبب كسر في المعصم.",
+          "cues": [
+            {
+              "at": "wrist",
+              "prop": "arm_cast",
+              "label": "away, with a broken wrist",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "en": "The agency — a company that sends staff to a practice for a day or a week — said it would send a nurse called Sofia Marchetti.",
+          "ar": "قالت الوكالة — وهي شركة ترسل موظفين إلى العيادات ليوم أو لأسبوع — إنها سترسل ممرّضة اسمها صوفيا مارشيتي.",
+          "cues": [
+            {
+              "at": "agency",
+              "prop": "agency_letter",
+              "label": "an agency · staff for a day or a week",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "The day list had been printed on the Friday evening with Sofia’s name already on it: surgery one at nine, surgery two at eleven, surgery three after lunch.",
+          "ar": "وكانت قائمة اليوم قد طُبعت مساء الجمعة واسم صوفيا عليها سلفاً: غرفة العلاج الأولى في التاسعة، والثانية في الحادية عشرة، والثالثة بعد الغداء.",
+          "cues": [
+            {
+              "at": "printed",
+              "prop": "day_list",
+              "label": "printed on Friday, for a Monday",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "reception",
+      "chapter": "Early, friendly, and empty-handed",
+      "chapterAr": "مبكّرة ولطيفة وخالية الوفاض",
+      "lines": [
+        {
+          "en": "Sofia arrived at ten to nine, early and friendly, and said she had six years of experience.",
+          "ar": "وصلت صوفيا عند التاسعة إلا عشر دقائق، مبكّرةً ولطيفة، وقالت إن لديها ست سنوات من الخبرة.",
+          "cues": []
+        },
+        {
+          "en": "What she did not have with her was any evidence — any paper that shows something is true.",
+          "ar": "لكن ما لم يكن معها هو أي دليل — أي ورقة تُثبت أن شيئاً ما صحيح.",
+          "cues": [
+            {
+              "at": "evidence",
+              "icon": "two_docs",
+              "label": "evidence · the paper that shows it is true",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "No registration number, which is the official record that says a person may work in their profession. No proof of training. No letter from the agency.",
+          "ar": "لا رقم تسجيل، وهو السجلّ الرسمي الذي يفيد بأن الشخص يجوز له العمل في مهنته. ولا إثبات تدريب. ولا رسالة من الوكالة.",
+          "cues": [
+            {
+              "at": "registration",
+              "prop": "registration_card",
+              "label": "registration · who may work",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "She had been told the agency sends all of that straight to the practice, and it had not arrived.",
+          "ar": "وقد قيل لها إن الوكالة ترسل ذلك كله مباشرة إلى العيادة، لكنه لم يصل.",
+          "cues": [
+            {
+              "at": "arrived",
+              "prop": "drafts_folder",
+              "label": "sent, they said",
+              "tone": "warn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "reception",
+      "chapter": "The moment the question gets skipped",
+      "chapterAr": "اللحظة التي يُتجاوز فيها السؤال",
+      "lines": [
+        {
+          "en": "Nadia Haddad was the first dentist who needed her. There were four people in the waiting room.",
+          "ar": "كانت نادية حدّاد أول طبيبة تحتاج إليها. وكان في غرفة الانتظار أربعة أشخاص.",
+          "cues": [
+            {
+              "at": "four",
+              "prop": "queue",
+              "label": "four people, already waiting",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "en": "“Anybody could see what asking Sofia to sit in the staff room was going to cost us,” Nadia said afterwards.",
+          "ar": "قالت نادية بعد ذلك: «كان بوسع أي شخص أن يرى ما سيكلّفنا طلبُنا من صوفيا أن تجلس في غرفة الموظفين».",
+          "cues": []
+        },
+        {
+          "en": "“That is exactly the moment the question gets skipped.”",
+          "ar": "«وتلك هي بالضبط اللحظة التي يُتجاوز فيها السؤال».",
+          "cues": [
+            {
+              "at": "skipped",
+              "prop": "stop_hand",
+              "label": "the moment the question gets skipped",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Four minutes",
+      "chapterAr": "أربع دقائق",
+      "lines": [
+        {
+          "en": "Nadia telephoned Beatriz, who was not due in until ten. Beatriz telephoned the agency.",
+          "ar": "اتصلت نادية ببياتريس، التي لم يكن موعد حضورها قبل العاشرة. فاتصلت بياتريس بالوكالة.",
+          "cues": [
+            {
+              "at": "telephoned",
+              "prop": "handset",
+              "label": "one call, then another",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "en": "The agency found the documents sitting in a drafts folder and sent them in four minutes.",
+          "ar": "وجدت الوكالة المستندات في مجلّد المسوّدات وأرسلتها في أربع دقائق.",
+          "cues": [
+            {
+              "at": "drafts",
+              "prop": "drafts_folder",
+              "label": "in a drafts folder, unsent",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Sofia’s registration was current and her training record was better than Fairgate needed.",
+          "ar": "كان تسجيل صوفيا سارياً وسجلّ تدريبها أفضل مما تحتاجه فيرغيت.",
+          "cues": [
+            {
+              "at": "current",
+              "prop": "registration_card",
+              "label": "current, and better than needed",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The first patient went in at nine twenty — twenty minutes late, and the practice ran late for the rest of the morning.",
+          "ar": "دخل أول مريض عند التاسعة وعشرين دقيقة — متأخراً عشرين دقيقة، وتأخّرت العيادة بقية الصباح.",
+          "cues": [
+            {
+              "at": "late",
+              "prop": "clock_530",
+              "label": "twenty minutes, and the whole morning",
+              "tone": "warn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "reception",
+      "chapter": "A blank space instead",
+      "chapterAr": "فراغ بدلاً من ذلك",
+      "lines": [
+        {
+          "en": "Fairgate changed one thing afterwards.",
+          "ar": "غيّرت فيرغيت شيئاً واحداً بعد ذلك.",
+          "cues": []
+        },
+        {
+          "en": "The day list is still printed on the Friday, but where a name has no evidence behind it there is now a blank space instead.",
+          "ar": "ما زالت قائمة اليوم تُطبع يوم الجمعة، لكن حيث لا يوجد دليل خلف اسمٍ ما صار هناك فراغ بدلاً منه.",
+          "cues": [
+            {
+              "at": "blank",
+              "prop": "blank_name",
+              "label": "a blank space, not a name",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The blank space is filled in by Beatriz on the morning, or it is not filled in at all.",
+          "ar": "وتملأ بياتريس ذلك الفراغ في الصباح، أو لا يُملأ إطلاقاً.",
+          "cues": [
+            {
+              "at": "Beatriz",
+              "prop": "who_you_ask",
+              "label": "one person fills it in",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "en": "She wrote one line at the bottom of the page: “The list says who is expected. The file says who may.”",
+          "ar": "وكتبت سطراً واحداً في أسفل الصفحة: «القائمة تقول من هو متوقَّع. والملف يقول من يجوز له».",
+          "cues": [
+            {
+              "at": "file",
+              "prop": "roles_list",
+              "label": "the list says who is expected · the file says who may",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "The twenty minutes you lose checking are the cheapest twenty minutes of the week. A name on a list is who is expected; only the file says who may.",
+    "ar": "العشرون دقيقةً التي تخسرها في التحقّق هي أرخص عشرين دقيقة في الأسبوع. فالاسم على القائمة هو من هو متوقَّع؛ والملف وحده يقول من يجوز له.",
+    "icon": "role_card"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Why was Mei-Ling Chen away, and who was sent instead?",
+        "ar": "لماذا كانت مي-لينغ تشن غائبة، ومن أُرسل بدلاً منها؟"
+      },
+      {
+        "en": "What did Sofia bring with her, and what did she not bring?",
+        "ar": "ماذا أحضرت صوفيا معها، وماذا لم تُحضر؟"
+      },
+      {
+        "en": "Give two reasons why it was tempting to let Sofia start work straight away.",
+        "ar": "اذكر سببين جعلا السماح لصوفيا بالبدء فوراً مغرياً."
+      },
+      {
+        "en": "What happened when Beatriz telephoned the agency?",
+        "ar": "ماذا حدث حين اتصلت بياتريس بالوكالة؟"
+      },
+      {
+        "en": "How late did the first patient go in, and what effect did that have?",
+        "ar": "كم تأخّر دخول أول مريض، وما الأثر الذي ترتّب على ذلك؟"
+      },
+      {
+        "en": "What change did Fairgate make to the day list, and what does Beatriz’s line mean?",
+        "ar": "ما التغيير الذي أجرته فيرغيت على قائمة اليوم، وماذا يعني سطر بياتريس؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "Fairgate lost twenty minutes and ran late all morning. Another practice would have let Sofia start and checked the papers at lunchtime. What would you do, and what exactly would you say to the four patients in the waiting room?",
+    "ar": "خسرت فيرغيت عشرين دقيقة وتأخّرت طوال الصباح. وكانت عيادة أخرى ستدع صوفيا تبدأ وتتحقّق من الأوراق وقت الغداء. ماذا ستفعل أنت، وماذا ستقول بالضبط للمرضى الأربعة في غرفة الانتظار؟"
+  }
+}

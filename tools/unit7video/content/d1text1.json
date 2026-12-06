@@ -1,0 +1,376 @@
+{
+  "visual": "set",
+  "unit": "Unit 1 · Who Does What",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "reading",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "nadia"
+  },
+  "id": "d1text1",
+  "number": "Text 1",
+  "title": "Just this once, at half past five",
+  "titleAr": "مرة واحدة فقط، عند الخامسة والنصف",
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "It is the end of a long day and the last patient is in pain.",
+        "ar": "إنها نهاية يوم طويل، وآخر مريض يتألّم.",
+        "icon": "clock_late"
+      },
+      {
+        "en": "A dentist asks a nurse to take one radiograph. She has never been trained to.",
+        "ar": "يطلب طبيب الأسنان من ممرّض التقاط صورة أشعة واحدة، وهو غير مدرَّب على ذلك إطلاقاً.",
+        "icon": "training"
+      },
+      {
+        "en": "Listen for the question the dentist should have asked first.",
+        "ar": "انتبه للسؤال الذي كان ينبغي لطبيب الأسنان أن يطرحه أولاً.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "You were not dishonest. You did something nobody can show was safe.",
+      "ar": "لم تكن غير أمين. لقد فعلت شيئاً لا يستطيع أحد أن يُثبت أنه كان آمناً."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "a locum",
+        "ipa": "/ˈləʊ.kəm/",
+        "def": "a dentist or nurse who works for a few days to cover somebody who is away",
+        "ar": "بديل مؤقت",
+        "arDef": "طبيب أو ممرّض يعمل بضعة أيام ليحلّ محلّ شخص غائب",
+        "icon": "clerk"
+      },
+      {
+        "term": "a radiograph",
+        "ipa": "/ˈreɪ.di.əʊ.ɡrɑːf/",
+        "def": "the picture that shows what is under the surface of a tooth",
+        "ar": "صورة أشعة",
+        "arDef": "الصورة التي تُظهر ما تحت سطح السنّ",
+        "icon": "two_docs"
+      },
+      {
+        "term": "a training record",
+        "ipa": "/ˈtreɪ.nɪŋ ˈrek.ɔːd/",
+        "def": "the file that shows what a person has been taught to do",
+        "ar": "سجلّ تدريب",
+        "arDef": "الملف الذي يبيّن ما تدرّب عليه الشخص",
+        "icon": "training"
+      },
+      {
+        "term": "an inspection",
+        "ipa": "/ɪnˈspek.ʃən/",
+        "def": "an official visit that checks how a practice works",
+        "ar": "تفتيش",
+        "arDef": "زيارة رسمية تتحقّق من طريقة عمل العيادة",
+        "icon": "inspect"
+      },
+      {
+        "term": "I am not trained for that.",
+        "ipa": "",
+        "def": "a sentence, not an apology — and the question that follows it is “Who is?”",
+        "ar": "لستُ مدرَّباً على ذلك.",
+        "arDef": "جملة لا اعتذار — ويتبعها سؤال: «فمن هو المدرَّب؟»",
+        "icon": "role_card"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "dental_surgery",
+      "chapter": "The last patient",
+      "chapterAr": "آخر مريض",
+      "lines": [
+        {
+          "en": "Fairgate closes at six. On a Thursday in March, the last patient of the day arrived at half past five.",
+          "ar": "تغلق فيرغيت في السادسة. في يوم خميس من آذار، وصل آخر مريض في ذلك اليوم عند الخامسة والنصف.",
+          "cues": [
+            {
+              "at": "half",
+              "prop": "clock_530",
+              "label": "half past five, and the day nearly over",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "He had a broken tooth and a great deal of pain.",
+          "ar": "كان لديه سنّ مكسور وألم شديد.",
+          "cues": [
+            {
+              "at": "broken",
+              "prop": "tooth_crack",
+              "label": "a broken tooth, and pain",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "en": "The dentist on duty was a locum — a dentist who works for a few days to cover somebody who is away — and he had never worked at Fairgate before.",
+          "ar": "كان طبيب الأسنان المناوب بديلاً مؤقتاً — أي طبيب يعمل بضعة أيام ليحلّ محلّ شخص غائب — ولم يسبق له العمل في فيرغيت.",
+          "cues": [
+            {
+              "at": "locum",
+              "icon": "clerk",
+              "label": "a locum · here for a few days",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dental_surgery",
+      "chapter": "Two people are trained",
+      "chapterAr": "شخصان مدرَّبان",
+      "lines": [
+        {
+          "en": "He needed a radiograph, which is the picture that shows a dentist what is under the surface of a tooth.",
+          "ar": "كان يحتاج إلى صورة أشعة، وهي الصورة التي تُظهر لطبيب الأسنان ما تحت سطح السنّ.",
+          "cues": [
+            {
+              "at": "radiograph",
+              "prop": "xray_film",
+              "label": "a radiograph · what is under the surface",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Two people at Fairgate are trained to take radiographs: Mei-Ling Chen and Nadia Haddad. Both had gone home at five.",
+          "ar": "شخصان في فيرغيت مدرَّبان على التقاط صور الأشعة: مي-لينغ تشن ونادية حدّاد. وكلتاهما غادرت إلى البيت عند الخامسة.",
+          "cues": [
+            {
+              "at": "trained",
+              "prop": "xray_arm",
+              "label": "two people, and both gone home",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "en": "The nurse still in the building was Pedro Lima, who has been at Fairgate for four years and is very good at his job. He is not trained to take radiographs.",
+          "ar": "الممرّض الذي بقي في المبنى هو بيدرو ليما، وهو في فيرغيت منذ أربع سنوات وبارع في عمله. لكنه غير مدرَّب على التقاط صور الأشعة.",
+          "cues": [
+            {
+              "at": "not",
+              "prop": "training_record",
+              "label": "good at the job is not the same as trained",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dental_surgery",
+      "chapter": "Just this once",
+      "chapterAr": "مرة واحدة فقط",
+      "lines": [
+        {
+          "en": "“It is one picture,” the locum said. “I will tell you exactly where to stand. Just this once.”",
+          "ar": "قال البديل المؤقت: «إنها صورة واحدة. سأدلّك تماماً على مكان وقوفك. مرة واحدة فقط».",
+          "cues": [
+            {
+              "at": "once",
+              "prop": "stop_hand",
+              "label": "the sentence that gets the work done wrongly",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Pedro set the machine up and took the radiograph.",
+          "ar": "فأعدّ بيدرو الجهاز والتقط الصورة.",
+          "cues": []
+        },
+        {
+          "en": "The tooth was treated, the patient went home comfortable at ten past six, and everybody agreed it had been a good end to a hard day.",
+          "ar": "عولج السنّ، وعاد المريض إلى بيته مرتاحاً عند السادسة وعشر دقائق، واتفق الجميع على أنها نهاية طيبة ليوم شاقّ.",
+          "cues": [
+            {
+              "at": "agreed",
+              "icon": "handshake",
+              "label": "nothing went wrong that evening",
+              "tone": "good"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Eleven days later",
+      "chapterAr": "بعد أحد عشر يوماً",
+      "lines": [
+        {
+          "en": "Beatriz Alves found it eleven days later.",
+          "ar": "اكتشفت بياتريس ألفيس الأمر بعد أحد عشر يوماً.",
+          "cues": [
+            {
+              "at": "found",
+              "prop": "procedure_doc",
+              "label": "found, not reported",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "en": "She was preparing the practice for an inspection — an official visit that checks how a practice works — and she was comparing every radiograph taken that month with the training records.",
+          "ar": "كانت تجهّز العيادة لتفتيش — وهو زيارة رسمية تتحقّق من طريقة عمل العيادة — وكانت تقارن كل صورة أشعة التُقطت ذلك الشهر بسجلات التدريب.",
+          "cues": [
+            {
+              "at": "inspection",
+              "icon": "inspect",
+              "label": "an inspection · an official visit",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "One radiograph had Pedro’s name against it. Pedro’s training record had no radiography in it at all.",
+          "ar": "كانت إحدى الصور تحمل اسم بيدرو. وسجلّ تدريب بيدرو لا يتضمّن التصوير الشعاعي إطلاقاً.",
+          "cues": [
+            {
+              "at": "record",
+              "prop": "training_record",
+              "label": "a name on the work, nothing in the file",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "She asked him, and he told her the whole story in about forty seconds. He had not tried to hide anything.",
+          "ar": "سألته، فروى لها القصة كاملة في نحو أربعين ثانية. ولم يحاول إخفاء أي شيء.",
+          "cues": [
+            {
+              "at": "hide",
+              "icon": "audit_trail",
+              "label": "told in forty seconds, nothing hidden",
+              "tone": "good"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "What they say now",
+      "chapterAr": "ما يقولونه الآن",
+      "lines": [
+        {
+          "en": "“You were not dishonest,” Beatriz told him. “You did something nobody can show was safe, and that is a different problem.”",
+          "ar": "قالت له بياتريس: «لم تكن غير أمين. لقد فعلت شيئاً لا يستطيع أحد أن يُثبت أنه كان آمناً، وتلك مشكلة من نوع آخر».",
+          "cues": [
+            {
+              "at": "safe",
+              "icon": "shield",
+              "label": "nobody can show it was safe",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The practice wrote down what had happened and told the group.",
+          "ar": "دوّنت العيادة ما حدث وأبلغت المجموعة.",
+          "cues": [
+            {
+              "at": "wrote",
+              "prop": "wall_page",
+              "label": "written down, and sent on",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "en": "Pedro now has a sentence he uses, and he used it twice in the first month: “I am not trained for that. Who is?”",
+          "ar": "صار لدى بيدرو جملة يستعملها، وقد استعملها مرتين في الشهر الأول: «لستُ مدرَّباً على ذلك. فمن هو المدرَّب؟»",
+          "cues": [
+            {
+              "at": "sentence",
+              "prop": "who_you_ask",
+              "label": "I am not trained for that. Who is?",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Beatriz gave the locum a sentence too, in writing, before he worked at Fairgate again: a dentist asks who may, before he asks who is free.",
+          "ar": "وأعطت بياتريس البديل المؤقت جملةً أيضاً، مكتوبةً، قبل أن يعمل في فيرغيت مرة أخرى: يسأل طبيب الأسنان «من يجوز له» قبل أن يسأل «من المتفرّغ».",
+          "cues": [
+            {
+              "at": "may",
+              "prop": "roles_list",
+              "label": "who may, before who is free",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Nothing went wrong that evening, and that is the hardest part: the only thing missing was the training record, and nobody misses a record until somebody asks for it.",
+    "ar": "لم يحدث أي خطأ تلك الأمسية، وهذا هو أصعب ما في الأمر: الشيء الوحيد الناقص كان سجلّ التدريب، ولا يفتقد أحد سجلّاً حتى يطلبه أحد.",
+    "icon": "training"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Why did the last patient of the day need a radiograph?",
+        "ar": "لماذا احتاج آخر مريض في اليوم إلى صورة أشعة؟"
+      },
+      {
+        "en": "Who at Fairgate is trained to take radiographs, and where were they at half past five?",
+        "ar": "من في فيرغيت مدرَّب على التقاط صور الأشعة، وأين كانوا عند الخامسة والنصف؟"
+      },
+      {
+        "en": "What did the locum say to persuade Pedro?",
+        "ar": "ماذا قال البديل المؤقت ليقنع بيدرو؟"
+      },
+      {
+        "en": "How did Beatriz discover what had happened, eleven days later?",
+        "ar": "كيف اكتشفت بياتريس ما حدث بعد أحد عشر يوماً؟"
+      },
+      {
+        "en": "Why did Beatriz say that Pedro had not been dishonest but had still done something wrong?",
+        "ar": "لماذا قالت بياتريس إن بيدرو لم يكن غير أمين لكنه مع ذلك فعل شيئاً خاطئاً؟"
+      },
+      {
+        "en": "What sentence does Pedro use now, and what sentence did Beatriz give the locum?",
+        "ar": "ما الجملة التي يستعملها بيدرو الآن، وما الجملة التي أعطتها بياتريس للبديل المؤقت؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "Pedro told Beatriz everything immediately and hid nothing. Should a practice treat a person who reports their own mistake differently from a person who is found out? What happens, over five years, in a practice where nobody reports?",
+    "ar": "أخبر بيدرو بياتريس بكل شيء فوراً ولم يُخفِ شيئاً. هل ينبغي أن تعامل العيادة من يُبلّغ عن خطئه بطريقة مختلفة عمّن يُكتشف خطؤه؟ وماذا يحدث، على مدى خمس سنوات، في عيادة لا يُبلّغ فيها أحد؟"
+  }
+}

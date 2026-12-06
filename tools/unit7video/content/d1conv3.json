@@ -1,0 +1,331 @@
+{
+  "visual": "set",
+  "unit": "Unit 1 · Who Does What",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d1conv3",
+  "mode": "inPerson",
+  "number": "Listening 3",
+  "title": "What do you understand the rule to be?",
+  "titleAr": "ما الذي تفهمه أنت من القاعدة؟",
+  "setting": "in the staff room · the day after Beatriz read the procedure",
+  "settingAr": "في غرفة الموظفين · في اليوم التالي لقراءة بياتريس الإجراء",
+  "speakers": {
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "the staff room",
+      "placeAr": "غرفة الموظفين",
+      "backdrop": "staff_room",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "hugo": {
+      "name": "Hugo",
+      "role": "Dental hygienist",
+      "roleAr": "أخصائي صحة الفم",
+      "place": "the staff room",
+      "placeAr": "غرفة الموظفين",
+      "backdrop": "staff_room",
+      "side": "right",
+      "look": "hugo",
+      "color": "#6aa9f5",
+      "voice": "en-US-GuyNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The written procedure says one thing. A colleague has believed another for two years.",
+        "ar": "الإجراء المكتوب يقول شيئاً. وزميل ظلّ يعتقد شيئاً آخر طوال سنتين.",
+        "icon": "no_edit"
+      },
+      {
+        "en": "Nadia asks him what he understands the rule to be, and does not read his file.",
+        "ar": "تسأله نادية عمّا يفهمه من القاعدة، ولا تقرأ ملفّه.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for the thing Hugo minds, which is not the rule.",
+        "ar": "انتبه للأمر الذي يزعج هوغو، وهو ليس القاعدة.",
+        "icon": "flag_alert"
+      }
+    ],
+    "teaser": {
+      "en": "I would have been wrong, and I would have sounded completely certain.",
+      "ar": "كنت سأكون مخطئاً، وكنت سأبدو واثقاً تماماً."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "May I ask you something? It is not a complaint.",
+        "def": "saying what the question is not, so it can be answered honestly",
+        "ar": "هل لي أن أسألك شيئاً؟ ليست شكوى.",
+        "arDef": "أن تقول ما ليس عليه السؤال، ليُجاب عنه بصدق",
+        "icon": "handshake"
+      },
+      {
+        "term": "What do you understand the rule to be?",
+        "def": "asks what a person believes, which is what they will actually do",
+        "ar": "ما الذي تفهمه أنت من القاعدة؟",
+        "arDef": "يسأل عمّا يعتقده الشخص، وهو ما سيفعله فعلاً",
+        "icon": "question"
+      },
+      {
+        "term": "Nobody ever told me otherwise.",
+        "def": "how a wrong practice survives for years without anybody lying",
+        "ar": "لم يخبرني أحد بغير ذلك قطّ.",
+        "arDef": "كيف تدوم ممارسة خاطئة سنوات دون أن يكذب أحد",
+        "icon": "history_good"
+      },
+      {
+        "term": "What I mind is not … What I mind is …",
+        "def": "separating the rule from the thing that actually worries you",
+        "ar": "ما يزعجني ليس… ما يزعجني هو…",
+        "arDef": "أن تفصل القاعدة عمّا يقلقك فعلاً",
+        "icon": "split"
+      },
+      {
+        "term": "what we actually do, not what the paper says",
+        "def": "the gap a new starter can still see, and you cannot",
+        "ar": "ما نفعله فعلاً، لا ما تقوله الورقة",
+        "arDef": "الفجوة التي ما زال الموظف الجديد يراها وأنت لا تراها",
+        "icon": "variance"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "nadia",
+      "en": "Hugo, may I ask you something about surgery three? It is not a complaint.",
+      "ar": "هوغو، هل لي أن أسألك عن غرفة العلاج الثالثة؟ ليست شكوى.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "complaint",
+          "icon": "handshake",
+          "label": "saying what it is not, first",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "hugo",
+      "en": "Go on.",
+      "ar": "تفضّلي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "When you treat on your own in the afternoons, what do you understand the rule to be?",
+      "ar": "حين تعالج بمفردك بعد الظهر، ما الذي تفهمه أنت من القاعدة؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "understand",
+          "prop": "query_book",
+          "label": "what do you understand the rule to be?",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "hugo",
+      "en": "That a hygienist works alone. That is what a hygienist is. I have done it at three practices.",
+      "ar": "أن أخصائي صحة الفم يعمل بمفرده. فهذا ما يعنيه أن تكون أخصائي صحة فم. وقد فعلت ذلك في ثلاث عيادات.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "alone",
+          "prop": "working_alone",
+          "label": "three practices, the same way",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "And our second-person rule here — who did you think it covered?",
+      "ar": "وقاعدة الشخص الثاني عندنا هنا — من ظننت أنها تشمل؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "covered",
+          "prop": "second_person",
+          "label": "who did you think it covered?",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "sp": "hugo",
+      "en": "Dentists. Nobody ever told me otherwise, and nobody ever asked me either.",
+      "ar": "أطباء الأسنان. لم يخبرني أحد بغير ذلك قطّ، ولم يسألني أحد أيضاً قطّ.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "asked",
+          "icon": "question",
+          "label": "nobody told me, nobody asked me",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Beatriz read the procedure yesterday. It says clinical staff, and two of the treatments on its list are yours.",
+      "ar": "قرأت بياتريس الإجراء أمس. إنه يقول «الطاقم السريري»، واثنان من العلاجات في قائمته من علاجاتك أنت.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "clinical",
+          "prop": "procedure_doc",
+          "label": "clinical staff · two of them are his",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "hugo",
+      "en": "Then I have been doing it wrong for two years, and so has everybody who watched me do it.",
+      "ar": "إذن كنت أفعلها خطأً طوال سنتين، وكذلك كل من رآني أفعلها.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "That is almost exactly what Beatriz said about herself.",
+      "ar": "هذا تقريباً ما قالته بياتريس عن نفسها بالضبط.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "hugo",
+      "en": "What I mind is not the rule. What I mind is that I would have told anybody who asked me that I was working properly.",
+      "ar": "ما يزعجني ليس القاعدة. ما يزعجني أنني كنت سأخبر أي شخص يسألني بأنني أعمل على الوجه الصحيح.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "mind",
+          "icon": "flag_alert",
+          "label": "what I mind is not the rule",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "hugo",
+      "en": "I would have been wrong, and I would have sounded completely certain.",
+      "ar": "وكنت سأكون مخطئاً، وكنت سأبدو واثقاً تماماً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "certain",
+          "prop": "stop_hand",
+          "label": "wrong, and sounding certain",
+          "tone": "warn",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "That is why I asked you instead of reading your file.",
+      "ar": "لهذا سألتك بدلاً من أن أقرأ ملفّك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "file",
+          "prop": "training_record",
+          "label": "the file says what he may · he says what he does",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "hugo",
+      "en": "Ask the new nurse the same question in six months. She will tell you what we actually do, which is not always what the paper says.",
+      "ar": "اسألي الممرّضة الجديدة السؤال نفسه بعد ستة أشهر. ستخبرك بما نفعله فعلاً، وهو ليس دائماً ما تقوله الورقة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "actually",
+          "prop": "roles_list",
+          "label": "what we actually do, not what the paper says",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "A file tells you what somebody may do. Only asking them tells you what they believe they may do — and that is what they will do on a busy afternoon.",
+    "ar": "الملف يخبرك بما يجوز للشخص أن يفعله. والسؤال وحده يخبرك بما يعتقد أنه يجوز له — وهذا هو ما سيفعله في فترة بعد ظهر مزدحمة.",
+    "icon": "role_card"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Why does Nadia say “It is not a complaint” before she asks her question?",
+        "ar": "لماذا تقول نادية «ليست شكوى» قبل أن تطرح سؤالها؟"
+      },
+      {
+        "en": "What did Hugo understand the rule about working alone to be, and why?",
+        "ar": "ما الذي فهمه هوغو من قاعدة العمل بمفرده، ولماذا؟"
+      },
+      {
+        "en": "Who did Hugo think the second-person rule covered, and what does the procedure actually say?",
+        "ar": "من ظنّ هوغو أن قاعدة الشخص الثاني تشمل، وماذا يقول الإجراء فعلاً؟"
+      },
+      {
+        "en": "What does Hugo say he minds, and what does he say he does not mind?",
+        "ar": "ما الذي يقول هوغو إنه يزعجه، وما الذي يقول إنه لا يزعجه؟"
+      },
+      {
+        "en": "Why did Nadia ask Hugo rather than read his file?",
+        "ar": "لماذا سألت نادية هوغو بدل أن تقرأ ملفّه؟"
+      },
+      {
+        "en": "What does Hugo advise Nadia to do in six months, and why?",
+        "ar": "بماذا ينصح هوغو نادية أن تفعل بعد ستة أشهر، ولماذا؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A has done a task the same way for years and is sure it is correct. Student B has just read the written procedure and it says something different. Have the conversation without either of you becoming defensive, and agree what happens before the next patient.",
+    "ar": "الطالب (أ) يؤدّي مهمة بالطريقة نفسها منذ سنوات وهو واثق من صحتها. والطالب (ب) قرأ للتوّ الإجراء المكتوب فوجده يقول شيئاً مختلفاً. أجريا الحوار دون أن يتّخذ أيٌّ منكما موقفاً دفاعياً، واتفقا على ما سيحدث قبل المريض التالي."
+  }
+}

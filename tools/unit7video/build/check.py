@@ -27,13 +27,22 @@ def icon_names():
     return set(re.findall(r"^\s*I\.([A-Za-z_][\w]*)\s*=", src, re.M))
 
 
+def _lib(*names):
+    """Read several library files as one string. dental.js adds rooms, objects
+    and faces to the same globals, so the names it defines count too."""
+    out = []
+    for n in names:
+        out.append(open(os.path.join(ROOT, "lib", n), encoding="utf-8").read())
+    return "\n".join(out)
+
+
 def prop_names():
-    src = open(os.path.join(ROOT, "lib", "props.js"), encoding="utf-8").read()
+    src = _lib("props.js", "dental.js")
     return set(re.findall(r"^\s*P\.([A-Za-z_][\w]*)\s*=", src, re.M))
 
 
 def set_names():
-    src = open(os.path.join(ROOT, "lib", "sets.js"), encoding="utf-8").read()
+    src = _lib("sets.js", "dental.js")
     return set(re.findall(r"^\s*SETS\.([A-Za-z_][\w]*)\s*=", src, re.M))
 
 

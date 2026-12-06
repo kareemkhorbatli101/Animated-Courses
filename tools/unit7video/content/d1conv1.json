@@ -1,0 +1,337 @@
+{
+  "visual": "set",
+  "unit": "Unit 1 · Who Does What",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d1conv1",
+  "mode": "phone",
+  "number": "Listening 1",
+  "title": "Can we run the list with a trainee?",
+  "titleAr": "هل نُجري القائمة بمتدرّبة؟",
+  "setting": "by telephone · surgery two ↔ the office · ten past eight",
+  "settingAr": "عبر الهاتف · غرفة العلاج الثانية ↔ المكتب · الثامنة وعشر دقائق",
+  "speakers": {
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "beatriz": {
+      "name": "Beatriz",
+      "role": "Practice manager",
+      "roleAr": "مديرة العيادة",
+      "place": "the office",
+      "placeAr": "المكتب",
+      "backdrop": "practice_office",
+      "side": "right",
+      "look": "beatriz",
+      "color": "#d9789a",
+      "voice": "en-US-MichelleNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A nurse has telephoned in sick, and there are eleven patients from nine.",
+        "ar": "اتصل ممرّض ليقول إنه مريض، وهناك أحد عشر مريضاً من التاسعة.",
+        "icon": "cash_tight"
+      },
+      {
+        "en": "There is a trainee in the building, three months into her training.",
+        "ar": "وهناك متدرّبة في المبنى، في الشهر الثالث من تدريبها.",
+        "icon": "training"
+      },
+      {
+        "en": "Listen for how Nadia asks her question, and why that matters.",
+        "ar": "انتبه لكيفية طرح نادية سؤالها، ولماذا يهمّ ذلك.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "I am asking what she may do, not what I would like her to do.",
+      "ar": "أنا أسأل عمّا يجوز لها أن تفعله، لا عمّا أودّ أنا أن تفعله."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I am asking what she may do.",
+        "def": "the question that keeps the practice safe when you are busy",
+        "ar": "أنا أسأل عمّا يجوز لها أن تفعله.",
+        "arDef": "السؤال الذي يحفظ سلامة العيادة حين تكون مشغولاً",
+        "icon": "role_card"
+      },
+      {
+        "term": "She may assist. She may not …",
+        "def": "two halves of one answer — say both",
+        "ar": "يجوز لها أن تساعد. ولا يجوز لها أن…",
+        "arDef": "نصفا جواب واحد — قل النصفين معاً",
+        "icon": "split"
+      },
+      {
+        "term": "able to act, not only stand there",
+        "def": "what a second person in the room is actually for",
+        "ar": "قادر على التصرّف، لا أن يقف فحسب",
+        "arDef": "الغاية الحقيقية من وجود شخص ثانٍ في الغرفة",
+        "icon": "users_group"
+      },
+      {
+        "term": "In one sentence, not a paragraph.",
+        "def": "how to tell a patient why their appointment moved",
+        "ar": "في جملة واحدة، لا في فقرة.",
+        "arDef": "كيف تخبر المريض بسبب تأجيل موعده",
+        "icon": "email_doc"
+      },
+      {
+        "term": "The answer is still Thursday.",
+        "def": "being sorry and not changing the answer",
+        "ar": "يبقى الجواب: الخميس.",
+        "arDef": "أن تعتذر دون أن تغيّر الجواب",
+        "icon": "no_edit"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "nadia",
+      "en": "Beatriz, it is Nadia. Pedro has telephoned in sick, and I have a full list from nine.",
+      "ar": "بياتريس، معك نادية. اتصل بيدرو ليقول إنه مريض، ولديّ قائمة كاملة من التاسعة.",
+      "mood": "brisk",
+      "cues": [
+        {
+          "at": "full",
+          "prop": "full_list",
+          "label": "a full list, and no nurse",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "beatriz",
+      "en": "How full?",
+      "ar": "كم هي ممتلئة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Eleven patients. Two of them are treatments that need a second person in the room.",
+      "ar": "أحد عشر مريضاً. اثنان منها علاجات تتطلّب وجود شخص ثانٍ في الغرفة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "second",
+          "prop": "second_person",
+          "label": "two need a second person",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "beatriz",
+      "en": "Then those two do not happen today, unless I can find you a nurse.",
+      "ar": "إذن هذان الاثنان لا يجريان اليوم، إلا إذا استطعت أن أجد لك ممرّضاً.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Amina is in the building. She is three months into her training.",
+      "ar": "أمينة موجودة في المبنى. وهي في الشهر الثالث من تدريبها.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "training",
+          "prop": "trainee_badge",
+          "label": "three months into her training",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "beatriz",
+      "en": "Three months into her training is not the same as trained, and you know that.",
+      "ar": "الشهر الثالث من التدريب ليس كالتدرّب الكامل، وأنتِ تعرفين ذلك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "trained",
+          "prop": "training_record",
+          "label": "in training is not trained",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "I do. I am asking what she may do, not what I would like her to do.",
+      "ar": "أعرف. أنا أسأل عمّا يجوز لها أن تفعله، لا عمّا أودّ أنا أن تفعله.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "may",
+          "prop": "roles_list",
+          "label": "what she may do, not what I would like",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "beatriz",
+      "en": "She may assist. She may not be the second person for those two treatments, because the second person has to be able to act, not only stand there.",
+      "ar": "يجوز لها أن تساعد. ولا يجوز أن تكون الشخص الثاني في هذين العلاجين، لأن الشخص الثاني عليه أن يكون قادراً على التصرّف، لا أن يقف هناك فحسب.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "act",
+          "prop": "second_person",
+          "label": "able to act, not only stand there",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "So I move the two, and run the other nine with Amina assisting.",
+      "ar": "إذن أؤجّل الاثنين، وأُجري التسعة الباقية بمساعدة أمينة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "nine",
+          "prop": "full_list",
+          "label": "nine today, two on Thursday",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "sp": "beatriz",
+      "en": "Yes. Move them to Thursday, and tell the patients why — in one sentence, not a paragraph.",
+      "ar": "نعم. أجّليهما إلى الخميس، وأخبري المرضى بالسبب — في جملة واحدة، لا في فقرة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "sentence",
+          "icon": "email_doc",
+          "label": "in one sentence, not a paragraph",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "What do I say?",
+      "ar": "ماذا أقول؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "beatriz",
+      "en": "That the treatment needs two trained people in the room and today we have one. Patients understand that better than we expect them to.",
+      "ar": "أن العلاج يحتاج إلى شخصين مدرَّبين في الغرفة وأنّ لدينا اليوم شخصاً واحداً. المرضى يفهمون ذلك أفضل مما نتوقّع.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "understand",
+          "icon": "handshake",
+          "label": "patients understand it better than we expect",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "And if somebody says they have come a long way?",
+      "ar": "وإن قال أحدهم إنه قطع مسافة طويلة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "beatriz",
+      "en": "Then they have come a long way, and we are very sorry, and the answer is still Thursday.",
+      "ar": "عندئذ يكون قد قطع مسافة طويلة، ونحن آسفون جداً، ويبقى الجواب: الخميس.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "still",
+          "prop": "stop_hand",
+          "label": "the answer is still Thursday",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "When you are short-staffed, ask what each person may do before you ask who is free — then move what cannot happen, and tell the patient why in one sentence.",
+    "ar": "حين ينقص الطاقم، اسأل عمّا يجوز لكل شخص أن يفعله قبل أن تسأل من المتفرّغ — ثم أجّل ما لا يمكن إجراؤه، وأخبر المريض بالسبب في جملة واحدة.",
+    "icon": "role_card"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Why does Nadia telephone Beatriz at ten past eight?",
+        "ar": "لماذا تتصل نادية ببياتريس عند الثامنة وعشر دقائق؟"
+      },
+      {
+        "en": "How many patients are on the list, and how many of the treatments need a second person?",
+        "ar": "كم مريضاً على القائمة، وكم علاجاً يتطلّب شخصاً ثانياً؟"
+      },
+      {
+        "en": "What may Amina do, and what may she not do?",
+        "ar": "ماذا يجوز لأمينة أن تفعل، وماذا لا يجوز لها؟"
+      },
+      {
+        "en": "What reason does Beatriz give for that limit?",
+        "ar": "ما السبب الذي تعطيه بياتريس لذلك الحدّ؟"
+      },
+      {
+        "en": "What does Beatriz tell Nadia to say to the patients whose appointments move?",
+        "ar": "ماذا تطلب بياتريس من نادية أن تقول للمرضى الذين تُؤجَّل مواعيدهم؟"
+      },
+      {
+        "en": "What does Beatriz say about a patient who has come a long way?",
+        "ar": "ماذا تقول بياتريس عن مريض قطع مسافة طويلة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is a dentist whose nurse has gone home ill at two o’clock, with four patients still on the list. Student B is the practice manager. Decide together which appointments happen, which move, and what each patient is told — in one sentence each.",
+    "ar": "الطالب (أ) طبيب أسنان غادرت ممرّضته إلى البيت مريضةً عند الثانية، وما زال على القائمة أربعة مرضى. والطالب (ب) مدير العيادة. قرّرا معاً أي المواعيد تُجرى وأيها يُؤجَّل، وماذا يُقال لكل مريض — في جملة واحدة لكلٍّ منهم."
+  }
+}
