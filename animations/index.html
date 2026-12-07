@@ -117,9 +117,10 @@ footer{max-width:1000px;margin:0 auto;padding:20px 14px 40px;color:var(--muted);
     tabs.appendChild(tMp4); tabs.appendChild(tTxt); card.appendChild(tabs);
     var pMp4 = el('div', { role: 'tabpanel', id: id + '-mp4', 'aria-labelledby': id + '-tmp4', 'class': 'panel' });
     var media = el('div', { 'class': 'media' });
-    // The same MP4 can appear on two cards (Sam is the default learner). Two elements pre-loading one address make the
-    // browser wait on itself, so a repeat loads only when it is played; its poster still shows.
-    var v = el('video', { controls: '', preload: seenMp4[s.mp4] ? 'none' : 'metadata', playsinline: '', crossorigin: 'anonymous', poster: HOST + s.poster, src: HOST + s.mp4, 'class': 'mp4v' });
+    // No video pre-loads. Measured on a slow line (1 MB took 7-9 s): with every card fetching its opening at page load,
+    // the first video a visitor pressed waited ~16 s for the other downloads; with none, it starts at once. The poster
+    // still shows, and the download button states the length and size.
+    var v = el('video', { controls: '', preload: 'none', playsinline: '', crossorigin: 'anonymous', poster: HOST + s.poster, src: HOST + s.mp4, 'class': 'mp4v' });
     seenMp4[s.mp4] = true;
     media.appendChild(v); pMp4.appendChild(media);
     var r1 = el('div', { 'class': 'row' });
