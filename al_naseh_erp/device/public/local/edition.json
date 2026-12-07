@@ -1,5 +1,5 @@
 {
- "version": "v17_10",
+ "version": "v17_11",
  "db_prefix": "alnaseh_edu_",
  "idb_prefix": "alnaseh_edu_device_",
  "engine": "pglite 0.6.1",

@@ -816,8 +816,17 @@ async function drawExport(s) {
   $('pager').replaceChildren();
   say('');
   const L = lang(s);
+  // v17.11 (Basic 2): the page's own helpers an edition may use: a reference's values as the forms offer them
+  // (optionsFor), the order of an entity's form as this person arranged it (17.6), and the edition's state kept in the
+  // address under `e` (page_facts.edition_state_key) without redrawing the page (replaceState fires no hashchange)
+  const formOrder = ent => {
+    const decl = declaredForm(ent);
+    return decl ? arranged(s, decl).form.sections.flatMap(sc => sc.fields.map(x => x.name)) : null;
+  };
   await mod.openPanel({ s, P, L, tech: techOn(s), api: API, el, grid: $('grid'), local: !!window.ALNASEH_LOCAL,
-                        company: tree && tree.context ? tree.context.company : null });
+                        company: tree && tree.context ? tree.context.company : null,
+                        optionsFor: (target, attr) => optionsFor(target, attr, s), formOrder,
+                        setState: e => history.replaceState(null, '', hashOf({ ...s, e })) });
 }
 
 // ---------------------------------------------------------------- render

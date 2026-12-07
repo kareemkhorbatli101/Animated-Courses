@@ -1469,9 +1469,11 @@ async function route(req, res) {
       const mod = await exportModule(name);
       const meta = await metaOf(version);
       const body = await readBody(req, meta ? limitOf(configOf(meta, ui), 'max_body_bytes') : LIMITS.max_body_bytes);
+      // v17.11: ?preview=offer also answers what the panel may offer (Basic 2's columns, kinds and conditions)
+      const pv = u.searchParams.get('preview');
       const t = { version, ui, person: as, company, body, req, engine: DB_ENGINE, httpError, metaOf, configOf, whereOf,
-                  asUser, qi, nm, overLimit };
-      return send(res, 200, u.searchParams.get('preview') === '1' ? await mod.preview(t) : await mod.handle(t));
+                  asUser, qi, nm, overLimit, offer: pv === 'offer' };
+      return send(res, 200, pv === '1' || pv === 'offer' ? await mod.preview(t) : await mod.handle(t));
     }
     // v17.2: what the database IS, as hashes (src/fingerprint.js); read as the tier's own login,
     // because it describes every table - and holds nothing but counts and md5s
