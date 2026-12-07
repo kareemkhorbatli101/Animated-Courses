@@ -101,7 +101,7 @@ footer{max-width:1000px;margin:0 auto;padding:20px 14px 40px;color:var(--muted);
   var HOST = CAT.host;
   function el(tag, attrs, html) { var e = document.createElement(tag); for (var k in (attrs || {})) e.setAttribute(k, attrs[k]); if (html != null) e.innerHTML = html; return e; }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
-  var n = 0;
+  var n = 0, seenMp4 = {};
   CAT.samples.forEach(function (s) {
     var host = document.querySelector('[data-group="' + s.group + '"]');
     if (!host) return;
@@ -117,7 +117,10 @@ footer{max-width:1000px;margin:0 auto;padding:20px 14px 40px;color:var(--muted);
     tabs.appendChild(tMp4); tabs.appendChild(tTxt); card.appendChild(tabs);
     var pMp4 = el('div', { role: 'tabpanel', id: id + '-mp4', 'aria-labelledby': id + '-tmp4', 'class': 'panel' });
     var media = el('div', { 'class': 'media' });
-    var v = el('video', { controls: '', preload: 'metadata', playsinline: '', crossorigin: 'anonymous', poster: HOST + s.poster, src: HOST + s.mp4, 'class': 'mp4v' });
+    // The same MP4 can appear on two cards (Sam is the default learner). Two elements pre-loading one address make the
+    // browser wait on itself, so a repeat loads only when it is played; its poster still shows.
+    var v = el('video', { controls: '', preload: seenMp4[s.mp4] ? 'none' : 'metadata', playsinline: '', crossorigin: 'anonymous', poster: HOST + s.poster, src: HOST + s.mp4, 'class': 'mp4v' });
+    seenMp4[s.mp4] = true;
     media.appendChild(v); pMp4.appendChild(media);
     var r1 = el('div', { 'class': 'row' });
     r1.appendChild(el('a', { 'class': 'btn', href: HOST + s.mp4, download: s.id + '.mp4' }, 'Download the MP4 (' + (s.mp4_bytes / 1e6).toFixed(1) + ' MB, ' + Math.round(s.seconds) + ' s)'));
