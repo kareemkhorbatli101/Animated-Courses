@@ -1,0 +1,387 @@
+{
+  "visual": "set",
+  "unit": "Unit 3 · Before the Mirror",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "reading",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "nadia"
+  },
+  "id": "d3text3",
+  "number": "Text 3",
+  "title": "Six lines that will mean nothing in a year",
+  "titleAr": "ستة أسطر لن تعني شيئاً بعد سنة",
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "Open your own notes from a year ago.",
+        "ar": "افتح ملاحظاتك أنت من قبل سنة.",
+        "icon": "history_good"
+      },
+      {
+        "en": "How many of the sentences still tell you anything at all?",
+        "ar": "كم جملة منها ما زالت تخبرك بشيء أصلاً؟",
+        "icon": "three_docs"
+      },
+      {
+        "en": "Listen for why a true sentence can still be empty.",
+        "ar": "انتبه لماذا يمكن لجملة صحيحة أن تبقى فارغة.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Nothing in it is untrue. That is what makes it hard to fix.",
+      "ar": "لا شيء فيه غير صحيح. وهذا ما يجعل إصلاحه صعباً."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "an unbounded quantity",
+        "ipa": "/ʌnˈbaʊn.dɪd ˈkwɒn.tɪ.ti/",
+        "def": "an amount with no number stated: a while, a few, several",
+        "ar": "كمّية غير محدّدة",
+        "arDef": "مقدار دون ذكر عدد: منذ فترة، بضعة، عدّة",
+        "icon": "variance"
+      },
+      {
+        "term": "an unscoped set",
+        "ipa": "/ʌnˈskəʊpt set/",
+        "def": "a group with no edges, so you cannot tell who or what is in it",
+        "ar": "مجموعة غير محدّدة النطاق",
+        "arDef": "مجموعة بلا حدود، فلا تعرف من أو ما الذي يدخل فيها",
+        "icon": "no_name"
+      },
+      {
+        "term": "an unstated criterion",
+        "ipa": "/ʌnˈsteɪ.tɪd kraɪˈtɪə.ri.ən/",
+        "def": "a standard nobody has written down, so each reader supplies their own",
+        "ar": "معيار غير مذكور",
+        "arDef": "معيار لم يدوّنه أحد، فيأتي كل قارئ بمعياره هو",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "verbatim",
+        "ipa": "/vɜːˈbeɪ.tɪm/",
+        "def": "in quotation marks, exactly as somebody said it",
+        "ar": "حرفياً",
+        "arDef": "بين علامتي اقتباس، تماماً كما قاله صاحبه",
+        "icon": "handwritten"
+      },
+      {
+        "term": "Read it as a stranger in a year.",
+        "ipa": "",
+        "def": "the only test of a note that actually works",
+        "ar": "اقرأه كغريب بعد سنة.",
+        "arDef": "الاختبار الوحيد للملاحظة الذي ينجح فعلاً",
+        "icon": "history_good"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "practice_office",
+      "chapter": "Forty seconds of writing",
+      "chapterAr": "أربعون ثانية من الكتابة",
+      "lines": [
+        {
+          "en": "This is a real history from Fairgate, recorded for a new patient, with the name taken off.",
+          "ar": "هذا سجلّ مرضي حقيقي من فيرغيت، دُوّن لمريض جديد، بعد حذف الاسم.",
+          "cues": [
+            {
+              "at": "real",
+              "prop": "six_line_brief",
+              "label": "six lines, as they were written",
+              "tone": "neutral",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "It is six lines long, and it took about forty seconds to write.",
+          "ar": "طوله ستة أسطر، واستغرقت كتابته نحو أربعين ثانية.",
+          "cues": [
+            {
+              "at": "forty",
+              "icon": "clock_fast",
+              "label": "forty seconds",
+              "tone": "neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "The six lines",
+      "chapterAr": "الأسطر الستة",
+      "lines": [
+        {
+          "en": "Patient reports some discomfort in the upper right for a while. Several teeth are sensitive according to the patient.",
+          "ar": "يفيد المريض بشيء من الانزعاج في الجهة اليمنى العليا منذ فترة. وعدّة أسنان حسّاسة بحسب قول المريض.",
+          "cues": [
+            {
+              "at": "while",
+              "prop": "a_while",
+              "label": "no month in it anywhere",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "No significant problems reported otherwise. Form completed and checked at reception.",
+          "ar": "ولم يُبلَّغ عن مشكلات ذات شأن عدا ذلك. وقد اكتُملت الاستمارة وجرى التحقّق منها في الاستقبال.",
+          "cues": [
+            {
+              "at": "significant",
+              "icon": "no_name",
+              "label": "significant to whom?",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "en": "Patient takes a few things for a long-standing condition. Generally fine and happy to proceed today.",
+          "ar": "ويتناول المريض بضعة أشياء لحالة مزمنة. وهو بخير عموماً ومستعدّ للمضيّ اليوم.",
+          "cues": [
+            {
+              "at": "fine",
+              "prop": "fine_word",
+              "label": "the word he used to close the conversation",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Nothing in it is untrue",
+      "chapterAr": "لا شيء فيه غير صحيح",
+      "lines": [
+        {
+          "en": "Nothing in it is untrue. That is what makes it hard to fix: there is no error in it for anybody to correct.",
+          "ar": "لا شيء فيه غير صحيح. وهذا ما يجعل إصلاحه صعباً: لا يوجد فيه خطأ ليصحّحه أحد.",
+          "cues": [
+            {
+              "at": "error",
+              "icon": "no_edit",
+              "label": "no error in it to correct",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "But read it as a stranger in a year. For a while is not a date. Several teeth does not say which.",
+          "ar": "لكن اقرأه كغريب بعد سنة. «منذ فترة» ليست تاريخاً. و«عدّة أسنان» لا تقول أيّها.",
+          "cues": [
+            {
+              "at": "stranger",
+              "prop": "year_later",
+              "label": "read it as a stranger, in a year",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "A few things is not a list of what the patient takes. No significant problems does not say who decided what was significant.",
+          "ar": "و«بضعة أشياء» ليست قائمة بما يتناوله المريض. و«لا مشكلات ذات شأن» لا تقول من الذي قرّر ما هو ذو شأن.",
+          "cues": [
+            {
+              "at": "decided",
+              "prop": "gap_list",
+              "label": "every phrase, and what it hides",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "en": "And generally fine is the word the patient used to close the conversation, written down as though it were an answer.",
+          "ar": "و«بخير عموماً» هي الكلمة التي استعملها المريض لإنهاء الحديث، وقد دُوّنت وكأنها جواب.",
+          "cues": [
+            {
+              "at": "answer",
+              "prop": "fine_word",
+              "label": "a polite word, written down as an answer",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Three names for it",
+      "chapterAr": "ثلاثة أسماء لذلك",
+      "lines": [
+        {
+          "en": "Lena Brandt gave the practice three names for what is wrong with those phrases, and the same three cover almost every one.",
+          "ar": "أعطت لينا برانت العيادة ثلاثة أسماء لما هو خاطئ في تلك العبارات، وهذه الثلاثة نفسها تغطّي كل عبارة تقريباً.",
+          "cues": [
+            {
+              "at": "three",
+              "prop": "six_line_brief",
+              "label": "three faults, over and over",
+              "tone": "key"
+            }
+          ]
+        },
+        {
+          "en": "An unbounded quantity: a while, a few, several — a number nobody has stated.",
+          "ar": "كمّية غير محدّدة: «منذ فترة»، «بضعة»، «عدّة» — عدد لم يذكره أحد.",
+          "cues": [
+            {
+              "at": "unbounded",
+              "prop": "a_while",
+              "label": "an unbounded quantity",
+              "tone": "warn",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "An unscoped set: which teeth, which conditions.",
+          "ar": "ومجموعة غير محدّدة النطاق: أي أسنان، وأي حالات.",
+          "cues": [
+            {
+              "at": "unscoped",
+              "icon": "no_name",
+              "label": "an unscoped set",
+              "tone": "warn",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "An unstated criterion: significant to whom, fine by whose standard.",
+          "ar": "ومعيار غير مذكور: ذو شأن بالنسبة لمن، وبخير وفق معيار من.",
+          "cues": [
+            {
+              "at": "unstated",
+              "prop": "fine_word",
+              "label": "an unstated criterion",
+              "tone": "warn",
+              "big": true,
+              "term": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Ninety seconds",
+      "chapterAr": "تسعون ثانية",
+      "lines": [
+        {
+          "en": "The rewrite took ninety seconds. It gave a season for the onset, named the teeth, listed what he takes, and put his own word in quotation marks.",
+          "ar": "استغرقت إعادة الكتابة تسعين ثانية. أعطت فصلاً لبداية الأعراض، وسمّت الأسنان، وعدّدت ما يتناوله، ووضعت كلمته هو بين علامتي اقتباس.",
+          "cues": [
+            {
+              "at": "rewrite",
+              "prop": "one_line_rule",
+              "label": "ninety seconds, and it is readable",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Across the next 90 new patients, histories that added nothing beyond the form fell from 61 to 9.",
+          "ar": "وعلى مدى التسعين مريضاً الجدد التاليين، انخفضت السجلات التي لا تضيف شيئاً على الاستمارة من إحدى وستين إلى تسعة.",
+          "cues": [
+            {
+              "at": "61",
+              "prop": "empty_history",
+              "label": "61 down to 9",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Onsets written as a feeling rather than a date fell from 38 to 3.",
+          "ar": "وانخفضت بدايات الأعراض المكتوبة كشعور بدل تاريخ من ثمانية وثلاثين إلى ثلاثة.",
+          "cues": [
+            {
+              "at": "38",
+              "prop": "give_me_a_month",
+              "label": "38 down to 3",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The average time added per new patient was three minutes.",
+          "ar": "وكان متوسّط الوقت المضاف لكل مريض جديد ثلاث دقائق.",
+          "cues": [
+            {
+              "at": "three",
+              "prop": "four_minutes",
+              "label": "three minutes each",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "A wrong sentence gets corrected by the next person who reads it. A sentence that is true and empty is approved by everybody, passed on, and still sitting there in a year when somebody needs it.",
+    "ar": "الجملة الخاطئة يصحّحها أول من يقرؤها. أما الجملة الصحيحة الفارغة فيوافق عليها الجميع، وتُمرَّر، وتبقى في مكانها بعد سنة حين يحتاجها أحد.",
+    "icon": "no_edit"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How long is the history, and how long did it take to write?",
+        "ar": "كم طول السجلّ، وكم استغرقت كتابته؟"
+      },
+      {
+        "en": "Why does the text say that nothing in it being untrue makes it hard to fix?",
+        "ar": "لماذا يقول النص إن كون لا شيء فيه غير صحيح يجعل إصلاحه صعباً؟"
+      },
+      {
+        "en": "Take any three phrases from the six lines and say what a stranger would not learn from them.",
+        "ar": "خذ ثلاث عبارات من الأسطر الستة وبيّن ما الذي لن يعرفه الغريب منها."
+      },
+      {
+        "en": "What does Lena mean by an unbounded quantity? Give an example from the text.",
+        "ar": "ماذا تقصد لينا بـ«كمّية غير محدّدة»؟ أعطِ مثالاً من النص."
+      },
+      {
+        "en": "What four things did the rewrite put in, and how long did it take?",
+        "ar": "ما الأمور الأربعة التي أضافتها إعادة الكتابة، وكم استغرقت؟"
+      },
+      {
+        "en": "What changed across the next 90 new patients, and at what cost in time?",
+        "ar": "ما الذي تغيّر على مدى التسعين مريضاً الجدد التاليين، وبأي كلفة من الوقت؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "The rewrite cost ninety seconds, and three minutes per new patient. Where in your own working day would those three minutes have to come from? Name the thing you would stop doing, not the thing you would do faster.",
+    "ar": "كلّفت إعادة الكتابة تسعين ثانية، وثلاث دقائق لكل مريض جديد. من أين ستأتي هذه الدقائق الثلاث في يوم عملك أنت؟ اذكر الشيء الذي ستتوقّف عن فعله، لا الشيء الذي ستفعله أسرع."
+  }
+}

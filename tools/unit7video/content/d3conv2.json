@@ -1,0 +1,373 @@
+{
+  "visual": "set",
+  "unit": "Unit 3 · Before the Mirror",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d3conv2",
+  "number": "Listening 2",
+  "title": "Fine is a polite word",
+  "titleAr": "«بخير» كلمة مجاملة",
+  "setting": "the staff room · after a morning list · a hygienist and a dentist",
+  "settingAr": "غرفة الموظفين · بعد قائمة الصباح · أخصائي صحة فم وطبيبة أسنان",
+  "speakers": {
+    "hugo": {
+      "name": "Hugo",
+      "role": "Dental hygienist",
+      "roleAr": "أخصائي صحة الفم",
+      "place": "the staff room",
+      "placeAr": "غرفة الموظفين",
+      "backdrop": "staff_room",
+      "side": "left",
+      "look": "hugo",
+      "color": "#6aa9f5",
+      "voice": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "the staff room",
+      "placeAr": "غرفة الموظفين",
+      "backdrop": "staff_room",
+      "side": "right",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A patient told the dentist everything was fine.",
+        "ar": "أخبرت مريضة طبيبة الأسنان أن كل شيء بخير.",
+        "icon": "thanks"
+      },
+      {
+        "en": "She told the hygienist three things, an hour later.",
+        "ar": "ثم أخبرت أخصائي صحة الفم بثلاثة أمور، بعد ساعة.",
+        "icon": "two_docs"
+      },
+      {
+        "en": "Listen for the question he asks that she does not.",
+        "ar": "انتبه للسؤال الذي يطرحه هو ولا تطرحه هي.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "People do not say it hurts. They say they have stopped eating apples.",
+      "ar": "الناس لا يقولون إنه يؤلم. بل يقولون إنهم توقّفوا عن أكل التفاح."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I get the second version.",
+        "def": "what a longer appointment hears that a shorter one never does",
+        "ar": "أحصل على النسخة الثانية.",
+        "arDef": "ما يسمعه الموعد الأطول ولا يسمعه الأقصر أبداً",
+        "icon": "two_docs"
+      },
+      {
+        "term": "Fine is a polite word, not an answer.",
+        "def": "why asking the same question twice gets the same politeness",
+        "ar": "«بخير» كلمة مجاملة، لا جواب.",
+        "arDef": "لماذا يعطيك تكرار السؤال نفسه المجاملة نفسها",
+        "icon": "no_edit"
+      },
+      {
+        "term": "I ask what she has stopped doing.",
+        "def": "the question that works on people who will not complain",
+        "ar": "أسأل عمّا توقّفت عن فعله.",
+        "arDef": "السؤال الذي ينجح مع من لا يشتكون",
+        "icon": "role_card"
+      },
+      {
+        "term": "I will take one of your questions and lose one of mine.",
+        "def": "adding a question honestly, by naming what it displaces",
+        "ar": "سآخذ أحد أسئلتك وأتخلّى عن أحد أسئلتي.",
+        "arDef": "إضافة سؤال بصدق، بتسمية ما سيحلّ محلّه",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "… than pretend I have time for both.",
+        "def": "the sentence that stops a good idea becoming an impossible list",
+        "ar": "…على أن أتظاهر بأن لديّ وقتاً للاثنين.",
+        "arDef": "الجملة التي تمنع الفكرة الجيدة من أن تصير قائمة مستحيلة",
+        "icon": "shield"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "hugo",
+      "en": "Your patient at ten told me three things she did not tell you.",
+      "ar": "مريضتك في العاشرة أخبرتني بثلاثة أمور لم تخبرك بها.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "three",
+          "prop": "gap_list",
+          "label": "three things, to him and not to her",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Mrs Penhale? She told me everything was fine.",
+      "ar": "السيدة بنهيل؟ قالت لي إن كل شيء بخير.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "fine",
+          "prop": "fine_word",
+          "label": "everything was fine",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "hugo",
+      "en": "She tells everybody that. I see her every six months, so I get the second version.",
+      "ar": "تقول ذلك للجميع. أنا أراها كل ستة أشهر، فأحصل على النسخة الثانية.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "second",
+          "icon": "two_docs",
+          "label": "the second version",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Then I should ask twice.",
+      "ar": "إذن عليّ أن أسأل مرّتين.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "twice",
+          "prop": "ask_twice",
+          "label": "ask twice?",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "sp": "hugo",
+      "en": "You should ask differently. Fine is a polite word, not an answer.",
+      "ar": "بل عليك أن تسألي بطريقة مختلفة. «بخير» كلمة مجاملة، لا جواب.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "polite",
+          "prop": "fine_word",
+          "label": "Fine is a polite word, not an answer.",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "What do you ask?",
+      "ar": "وماذا تسأل أنت؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "hugo",
+      "en": "I ask what she has stopped doing. People do not say it hurts. They say they have stopped eating apples.",
+      "ar": "أسأل عمّا توقّفت عن فعله. الناس لا يقولون إنه يؤلم. بل يقولون إنهم توقّفوا عن أكل التفاح.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "apples",
+          "prop": "stopped_apples",
+          "label": "what have you stopped doing?",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "And she had?",
+      "ar": "وهل توقّفت فعلاً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "hugo",
+      "en": "Since about June. On that side only. She had not thought it was worth mentioning, because she can still eat everything else.",
+      "ar": "منذ حزيران تقريباً. وعلى ذلك الجانب فقط. ولم تظنّ أن الأمر يستحقّ الذكر، لأنها ما زالت تستطيع أكل كل شيء آخر.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "June",
+          "prop": "give_me_a_month",
+          "label": "since June · and a month, at last",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "That is a very good question.",
+      "ar": "هذا سؤال جيد جداً.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "hugo",
+      "en": "It is a question for a hygienist with a half hour. You have twenty minutes and a tray.",
+      "ar": "إنه سؤال يناسب أخصائي صحة فم لديه نصف ساعة. أما أنتِ فلديك عشرون دقيقة وصينية أدوات.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "twenty",
+          "prop": "four_minutes",
+          "label": "half an hour, against twenty minutes",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Then I will take one of your questions and lose one of mine.",
+      "ar": "إذن سآخذ أحد أسئلتك وأتخلّى عن أحد أسئلتي.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "lose",
+          "icon": "scale_fair",
+          "label": "one in, one out",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "hugo",
+      "en": "Which one will you lose?",
+      "ar": "وأيّها ستتخلّين عنه؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "I do not know yet. I would rather think about that properly than pretend I have time for both.",
+      "ar": "لا أعرف بعد. وأفضّل أن أفكّر في ذلك جيداً على أن أتظاهر بأن لديّ وقتاً للاثنين.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "pretend",
+          "icon": "shield",
+          "label": "than pretend I have time for both",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "hugo",
+      "en": "Tell me when you decide. And write the apples down in her words, not as reduced function on the left.",
+      "ar": "أخبريني حين تقرّرين. ودوّني أمر التفاح بكلماتها هي، لا كـ«قصور وظيفي في الجهة اليسرى».",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "words",
+          "prop": "their_word",
+          "label": "in her words, not yours",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Right side.",
+      "ar": "الجهة اليمنى.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "hugo",
+      "en": "Right side. That is my point exactly.",
+      "ar": "الجهة اليمنى. وهذا بالضبط ما أقصده.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "point",
+          "prop": "year_later",
+          "label": "translate it and nobody can check you",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Asking the same question twice gets the same politeness twice. Ask about what the patient does instead — what they have stopped eating, which side they chew on — and the people who never complain will tell you everything.",
+    "ar": "تكرار السؤال نفسه مرّتين يعطيك المجاملة نفسها مرّتين. اسأل بدلاً من ذلك عمّا يفعله المريض — ما الذي توقّف عن أكله، وعلى أي جانب يمضغ — فيخبرك من لا يشتكون أبداً بكل شيء.",
+    "icon": "role_card"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What had the patient told Nadia, and what had she told Hugo?",
+        "ar": "بماذا أخبرت المريضة نادية، وبماذا أخبرت هوغو؟"
+      },
+      {
+        "en": "Why does Hugo get what he calls the second version?",
+        "ar": "لماذا يحصل هوغو على ما يسمّيه النسخة الثانية؟"
+      },
+      {
+        "en": "Hugo corrects Nadia’s plan to ask twice. What does he say instead?",
+        "ar": "يصحّح هوغو خطة نادية بأن تسأل مرّتين. فماذا يقول بدلاً من ذلك؟"
+      },
+      {
+        "en": "What is his question, and why does it work on people who do not complain?",
+        "ar": "ما سؤاله، ولماذا ينجح مع من لا يشتكون؟"
+      },
+      {
+        "en": "What had Mrs Penhale stopped doing, since when, and why had she not mentioned it?",
+        "ar": "عمّ توقّفت السيدة بنهيل، ومنذ متى، ولماذا لم تذكر ذلك؟"
+      },
+      {
+        "en": "What does Hugo catch at the very end of the conversation, and what is his point?",
+        "ar": "ما الذي يلتقطه هوغو في نهاية الحديث تماماً، وما مقصده؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is a patient who does not like to make a fuss and says everything is fine. Student B may not ask whether anything hurts. Student B must find out what has changed by asking only about what the patient does — what they eat, which side they chew on, what they have stopped. Three questions, then swap.",
+    "ar": "الطالب (أ) مريض لا يحبّ إثارة الضجّة ويقول إن كل شيء بخير. ولا يجوز للطالب (ب) أن يسأل إن كان هناك ألم. بل عليه أن يكتشف ما تغيّر بالسؤال فقط عمّا يفعله المريض — ماذا يأكل، وعلى أي جانب يمضغ، وعمّ توقّف. ثلاثة أسئلة، ثم تبادلا الدورين."
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "visual": "set",
+  "unit": "Unit 3 · Before the Mirror",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d3conv3",
+  "number": "Listening 3",
+  "title": "Twenty-four minutes a session",
+  "titleAr": "أربع وعشرون دقيقة في الجلسة",
+  "setting": "the Fairgate office · the audit of 90 new patients on the screen",
+  "settingAr": "مكتب فيرغيت · مراجعة التسعين مريضاً الجدد على الشاشة",
+  "speakers": {
+    "beatriz": {
+      "name": "Beatriz",
+      "role": "Practice manager",
+      "roleAr": "مديرة العيادة",
+      "place": "the Fairgate office",
+      "placeAr": "مكتب فيرغيت",
+      "backdrop": "practice_office",
+      "side": "left",
+      "look": "beatriz",
+      "color": "#d9789a",
+      "voice": "en-US-MichelleNeural",
+      "rate": "-6%"
+    },
+    "lena": {
+      "name": "Lena",
+      "role": "Clinical governance lead",
+      "roleAr": "مسؤولة الحوكمة السريرية",
+      "place": "the Fairgate office",
+      "placeAr": "مكتب فيرغيت",
+      "backdrop": "practice_office",
+      "side": "right",
+      "look": "lena",
+      "color": "#6aa9f5",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Asking the history properly adds four minutes to every new patient.",
+        "ar": "أخذ السجلّ المرضي كما ينبغي يضيف أربع دقائق لكل مريض جديد.",
+        "icon": "countdown"
+      },
+      {
+        "en": "The manager has worked out what that is per session.",
+        "ar": "وقد حسبت المديرة ما يعنيه ذلك في الجلسة الواحدة.",
+        "icon": "cash_tight"
+      },
+      {
+        "en": "Listen for where the time finally comes from.",
+        "ar": "انتبه لمن أين يأتي الوقت في النهاية.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "You are already paying for those ninety seconds twice.",
+      "ar": "أنتم تدفعون ثمن تلك التسعين ثانية مرّتين أصلاً."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "That is the right way to put it. Say the other number too.",
+        "def": "accepting an objection and then widening it",
+        "ar": "هذه هي الطريقة الصحيحة لعرض الأمر. واذكري الرقم الآخر أيضاً.",
+        "arDef": "قبول الاعتراض ثم توسيع الصورة",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "The mean gap was eleven weeks.",
+        "def": "a mean is an average — say which, and over how many",
+        "ar": "كان متوسّط الفارق أحد عشر أسبوعاً.",
+        "arDef": "المتوسّط هو المعدّل — قل أيّ شيء، وعلى كم حالة",
+        "icon": "variance"
+      },
+      {
+        "term": "I am not disputing the numbers. I am telling you what it costs.",
+        "def": "the sentence that separates a report from an objection",
+        "ar": "أنا لا أجادل في الأرقام. أنا أخبرك بما يكلّفه الأمر.",
+        "arDef": "الجملة التي تفصل بين الإبلاغ والاعتراض",
+        "icon": "split"
+      },
+      {
+        "term": "Then give me something I can put in a rota.",
+        "def": "how to ask for a decision instead of a principle",
+        "ar": "إذن أعطيني شيئاً أستطيع وضعه في جدول المناوبات.",
+        "arDef": "كيف تطلب قراراً بدل مبدأ",
+        "icon": "schedule"
+      },
+      {
+        "term": "You are already paying for those ninety seconds twice.",
+        "def": "find the time in what is being wasted before you take it from the work",
+        "ar": "أنتم تدفعون ثمن تلك التسعين ثانية مرّتين أصلاً.",
+        "arDef": "ابحث عن الوقت في المهدور قبل أن تقتطعه من العمل",
+        "icon": "two_clocks"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "beatriz",
+      "en": "Four minutes a new patient. Six new patients in a session. That is twenty-four minutes a session we do not have.",
+      "ar": "أربع دقائق لكل مريض جديد. وستة مرضى جدد في الجلسة. أي أربع وعشرون دقيقة في الجلسة لا نملكها.",
+      "mood": "brisk",
+      "cues": [
+        {
+          "at": "twenty-four",
+          "prop": "four_minutes",
+          "label": "four minutes, six times over",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "lena",
+      "en": "That is the right way to put it. Say the other number too.",
+      "ar": "هذه هي الطريقة الصحيحة لعرض الأمر. واذكري الرقم الآخر أيضاً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "beatriz",
+      "en": "Which other number?",
+      "ar": "أي رقم آخر؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "lena",
+      "en": "In 24 of 90 cases the form and the spoken history disagreed about how long a problem had lasted. The mean gap was eleven weeks.",
+      "ar": "في أربع وعشرين من تسعين حالة اختلفت الاستمارة والسجلّ المنطوق حول مدّة استمرار المشكلة. وكان متوسّط الفارق أحد عشر أسبوعاً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "eleven",
+          "prop": "eleven_weeks",
+          "label": "a mean gap of eleven weeks",
+          "tone": "warn",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "beatriz",
+      "en": "Eleven weeks either way?",
+      "ar": "أحد عشر أسبوعاً في الاتجاهين؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "lena",
+      "en": "No. In 21 of those 24 the spoken answer was the longer one. The form is not just different from the history. It is shorter, nearly every time.",
+      "ar": "لا. في واحد وعشرين من تلك الأربع والعشرين كان الجواب المنطوق هو الأطول. فالاستمارة ليست مجرّد مختلفة عن السجلّ، بل هي أقصر، في كل مرة تقريباً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "shorter",
+          "icon": "variance",
+          "label": "shorter nearly every time",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "beatriz",
+      "en": "Because people tick when it got bad.",
+      "ar": "لأن الناس يؤشّرون على اللحظة التي ساء فيها الأمر.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "tick",
+          "prop": "tick_form",
+          "label": "they tick when it got bad",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "lena",
+      "en": "Because people tick when it got bad. And 38 of the 90 had the onset written as a feeling — a while, ages, some months. Those are not records. They are placeholders.",
+      "ar": "لأن الناس يؤشّرون على اللحظة التي ساء فيها الأمر. وفي ثمانية وثلاثين من التسعين كُتبت بداية الأعراض كشعور — «منذ فترة»، «منذ زمن»، «بضعة أشهر». وهذه ليست سجلات. إنها فراغات محجوزة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "placeholders",
+          "prop": "a_while",
+          "label": "not records · placeholders",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "beatriz",
+      "en": "I am not disputing the numbers. I am telling you what the four minutes costs, because somebody has to say it out loud and it is my job.",
+      "ar": "أنا لا أجادل في الأرقام. أنا أخبرك بما تكلّفه الدقائق الأربع، لأن على أحد أن يقول ذلك بصوت عالٍ، وهذا عملي.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "costs",
+          "icon": "scale_fair",
+          "label": "the cost, said out loud",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "lena",
+      "en": "It is, and I would rather hear it from you than find it in a year as a reason nobody does it.",
+      "ar": "نعم هو عملك، وأفضّل أن أسمعه منك على أن أجده بعد سنة سبباً لعدم التزام أحد به.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "year",
+          "prop": "year_later",
+          "label": "an objection nobody says becomes a reason",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "beatriz",
+      "en": "Then give me something I can put in a rota.",
+      "ar": "إذن أعطيني شيئاً أستطيع وضعه في جدول المناوبات.",
+      "mood": "brisk",
+      "cues": []
+    },
+    {
+      "sp": "lena",
+      "en": "Three minutes, not four. The four was the first week. Once the questions are a habit it settles at three, and 52 of the 61 empty histories go away.",
+      "ar": "ثلاث دقائق لا أربع. الأربع كانت في الأسبوع الأول. وما إن تصير الأسئلة عادةً حتى تستقرّ عند ثلاث، ويختفي اثنان وخمسون من السجلات الفارغة الإحدى والستين.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "52",
+          "prop": "empty_history",
+          "label": "52 of the 61 go away",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "beatriz",
+      "en": "Three minutes I can find. Where does it come from?",
+      "ar": "ثلاث دقائق أستطيع تدبيرها. من أين تأتي؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "lena",
+      "en": "From the form being read before the patient comes in, instead of in front of them. You are already paying for those ninety seconds twice.",
+      "ar": "من قراءة الاستمارة قبل دخول المريض، بدل قراءتها أمامه. فأنتم تدفعون ثمن تلك التسعين ثانية مرّتين أصلاً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "twice",
+          "prop": "tick_form",
+          "label": "ninety seconds you pay for twice",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "beatriz",
+      "en": "That I did not know.",
+      "ar": "هذا لم أكن أعرفه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "lena",
+      "en": "Nobody did. It is the only part of this that is free.",
+      "ar": "لم يعرفه أحد. وهو الجزء الوحيد المجاني في كل هذا.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "free",
+          "icon": "handshake",
+          "label": "the only part that is free",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Beatriz was right about the cost and Lena was right about the gap, and neither of them had to lose. The three minutes came out of ninety seconds the practice was already spending twice without noticing.",
+    "ar": "كانت بياتريس محقّة في الكلفة، وكانت لينا محقّة في الفارق، ولم يكن على أيٍّ منهما أن تخسر. فالدقائق الثلاث جاءت من تسعين ثانية كانت العيادة تنفقها مرّتين دون أن تنتبه.",
+    "icon": "two_clocks"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How does Beatriz work out twenty-four minutes a session?",
+        "ar": "كيف تحسب بياتريس أربعاً وعشرين دقيقة في الجلسة؟"
+      },
+      {
+        "en": "What is the first number Lena gives her, and what does it mean?",
+        "ar": "ما الرقم الأول الذي تعطيها إياه لينا، وماذا يعني؟"
+      },
+      {
+        "en": "Why does Lena say the form is not just different from the history?",
+        "ar": "لماذا تقول لينا إن الاستمارة ليست مجرّد مختلفة عن السجلّ؟"
+      },
+      {
+        "en": "What does Lena mean by calling 38 of the records placeholders?",
+        "ar": "ماذا تقصد لينا بوصف ثمانية وثلاثين من السجلات بأنها فراغات محجوزة؟"
+      },
+      {
+        "en": "Why does Lena say she would rather hear the objection from Beatriz?",
+        "ar": "لماذا تقول لينا إنها تفضّل سماع الاعتراض من بياتريس؟"
+      },
+      {
+        "en": "Where do the three minutes come from in the end?",
+        "ar": "من أين تأتي الدقائق الثلاث في النهاية؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A has a change that is clearly right and adds time to every appointment. Student B runs the diary and must say what it costs. Neither may give way completely. Together, find the time from somewhere that is already being wasted — and if you cannot, agree out loud on what will be dropped instead.",
+    "ar": "لدى الطالب (أ) تغيير صحيح بوضوح لكنه يضيف وقتاً إلى كل موعد. والطالب (ب) يدير جدول المواعيد وعليه أن يقول ما يكلّفه ذلك. ولا يجوز لأيٍّ منهما أن يتنازل تماماً. وعليهما معاً أن يجدا الوقت من شيء مهدور أصلاً — وإن عجزا، فليتفقا بصوت عالٍ على ما سيُسقَط بدلاً منه."
+  }
+}

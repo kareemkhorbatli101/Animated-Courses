@@ -1,0 +1,388 @@
+{
+  "visual": "set",
+  "unit": "Unit 3 · Before the Mirror",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d3conv1",
+  "number": "Listening 1",
+  "title": "Can you give me a month?",
+  "titleAr": "هل تعطيني شهراً؟",
+  "setting": "surgery two · a new patient · the four minutes before the mirror goes in",
+  "settingAr": "غرفة العلاج الثانية · مريض جديد · الدقائق الأربع قبل إدخال المرآة",
+  "speakers": {
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "teodor": {
+      "name": "Teodor",
+      "role": "New patient",
+      "roleAr": "مريض جديد",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "teodor",
+      "color": "#c08a2e",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A new patient has filled in the form and thinks that is that.",
+        "ar": "ملأ مريض جديد الاستمارة ويظنّ أن الأمر انتهى.",
+        "icon": "two_docs"
+      },
+      {
+        "en": "Every answer he gives about time is a feeling.",
+        "ar": "وكل جواب يعطيه عن الوقت هو شعور.",
+        "icon": "two_clocks"
+      },
+      {
+        "en": "Listen for the question that finally gets a month.",
+        "ar": "انتبه للسؤال الذي يحصل أخيراً على شهر.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Then try it the other way round. What were you doing, the first time you noticed it?",
+      "ar": "إذن لنجرّب الأمر بالعكس. ماذا كنت تفعل حين لاحظته أول مرة؟"
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "The form tells me what you ticked. I would like to hear it from you.",
+        "def": "how to use the form without letting it replace the history",
+        "ar": "الاستمارة تخبرني بما أشّرت عليه. وأودّ أن أسمعه منك.",
+        "arDef": "كيف تستعمل الاستمارة دون أن تدعها تحلّ محلّ السجلّ",
+        "icon": "two_docs"
+      },
+      {
+        "term": "Have you ever had trouble on that side before?",
+        "def": "have you ever — for anything in the past",
+        "ar": "هل سبق أن عانيت من مشكلة في ذلك الجانب؟",
+        "arDef": "«هل سبق» — لأي شيء في الماضي",
+        "icon": "history_good"
+      },
+      {
+        "term": "Can you give me a month?",
+        "def": "when did, made easier — a month is a date, a while is not",
+        "ar": "هل تعطيني شهراً؟",
+        "arDef": "«متى» بصيغة أسهل — الشهر تاريخ، و«منذ فترة» ليست كذلك",
+        "icon": "calendar2"
+      },
+      {
+        "term": "What were you doing, the first time you noticed it?",
+        "def": "the way round that works when the patient has no date",
+        "ar": "ماذا كنت تفعل حين لاحظته أول مرة؟",
+        "arDef": "الطريقة المعكوسة التي تنجح حين لا يملك المريض تاريخاً",
+        "icon": "swap"
+      },
+      {
+        "term": "I am going to write that word down, because it is better than mine.",
+        "def": "what to say when the patient gives you their own word",
+        "ar": "سأدوّن هذه الكلمة، لأنها أفضل من كلمتي.",
+        "arDef": "ما تقوله حين يعطيك المريض كلمته هو",
+        "icon": "handwritten"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "nadia",
+      "en": "Before I look at anything, may I ask you a few things? Four minutes, and then I will have a look.",
+      "ar": "قبل أن أنظر إلى أي شيء، هل لي أن أسألك بعض الأسئلة؟ أربع دقائق، ثم ألقي نظرة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Four",
+          "prop": "four_minutes",
+          "label": "four minutes, before the mirror",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "teodor",
+      "en": "I filled in the form outside.",
+      "ar": "لقد ملأت الاستمارة في الخارج.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "form",
+          "prop": "tick_form",
+          "label": "the form at the desk",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "You did, and I have read it. The form tells me what you ticked. I would like to hear it from you.",
+      "ar": "نعم، وقد قرأتها. الاستمارة تخبرني بما أشّرت عليه. وأنا أودّ أن أسمعه منك أنت.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "ticked",
+          "prop": "empty_history",
+          "label": "what you ticked, against what you say",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "teodor",
+      "en": "All right.",
+      "ar": "حسناً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Have you ever had trouble on that side before?",
+      "ar": "هل سبق أن عانيت من مشكلة في ذلك الجانب من قبل؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "ever",
+          "icon": "history_good",
+          "label": "Have you ever …? · anything in the past",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "teodor",
+      "en": "Once. Years ago. It settled by itself.",
+      "ar": "مرة واحدة. قبل سنوات. وزال من تلقاء نفسه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "And this time — when did it start?",
+      "ar": "وهذه المرة — متى بدأ؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "when",
+          "prop": "give_me_a_month",
+          "label": "When did …? · a date",
+          "tone": "key",
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "teodor",
+      "en": "Oh, a while now.",
+      "ar": "آه، منذ فترة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "while",
+          "prop": "a_while",
+          "label": "a feeling, not a date",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Can you give me a month?",
+      "ar": "هل تعطيني شهراً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "teodor",
+      "en": "I could not say, really. It has just been there.",
+      "ar": "لا أستطيع أن أحدّد، في الحقيقة. كان موجوداً فحسب.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Then try it the other way round. What were you doing, the first time you noticed it?",
+      "ar": "إذن لنجرّب الأمر بالعكس. ماذا كنت تفعل حين لاحظته أول مرة؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "doing",
+          "icon": "swap",
+          "label": "ask what they were doing, not when",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "teodor",
+      "en": "We were away. So — Easter. It was Easter, because I remember the hotel.",
+      "ar": "كنا مسافرين. إذن — عيد الفصح. كان الفصح، لأنني أذكر الفندق.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Easter",
+          "prop": "give_me_a_month",
+          "label": "a month, anchored to a memory",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Thank you. That is four months, and the form says three weeks.",
+      "ar": "شكراً لك. هذه أربعة أشهر، والاستمارة تقول ثلاثة أسابيع.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "months",
+          "prop": "eleven_weeks",
+          "label": "eleven weeks apart",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "teodor",
+      "en": "I put three weeks because that is when it got bad.",
+      "ar": "كتبت ثلاثة أسابيع لأن ذلك حين ساء الأمر.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Then I will write both. Four months, worse for three weeks. Those are two different things and I want them both in there.",
+      "ar": "إذن سأدوّن الاثنين. أربعة أشهر، ازداد سوءاً منذ ثلاثة أسابيع. فهما أمران مختلفان وأريدهما كليهما في الملف.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "both",
+          "icon": "split",
+          "label": "two answers, two sentences",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "One more. Does it hurt when you bite on it?",
+      "ar": "سؤال أخير. هل يؤلمك حين تعضّ عليه؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Does",
+          "icon": "question",
+          "label": "Does it …? · a present fact, yes or no",
+          "tone": "key",
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "teodor",
+      "en": "Not hurt, exactly. It is more that it complains.",
+      "ar": "ليس ألماً بالضبط. الأقرب أنه يشتكي.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "complains",
+          "prop": "their_word",
+          "label": "his word for it",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Complains. I am going to write that word down, because it is better than mine.",
+      "ar": "«يشتكي». سأدوّن هذه الكلمة، لأنها أفضل من كلمتي أنا.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "write",
+          "prop": "their_word",
+          "label": "I am going to write that word down.",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "When a patient cannot give you a date, stop asking for one. Ask where they were or what they were doing, and the date arrives on its own — attached to something they actually remember.",
+    "ar": "حين يعجز المريض عن إعطائك تاريخاً، توقّف عن طلبه. اسأله أين كان أو ماذا كان يفعل، فيأتي التاريخ من تلقاء نفسه — مرتبطاً بشيء يذكره فعلاً.",
+    "icon": "swap"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How much time does Nadia ask for, and what does she promise at the end of it?",
+        "ar": "كم من الوقت تطلب نادية، وبماذا تعد في نهايته؟"
+      },
+      {
+        "en": "What does she say the form does, and what does she want instead?",
+        "ar": "ماذا تقول عمّا تفعله الاستمارة، وماذا تريد بدلاً منها؟"
+      },
+      {
+        "en": "What does Teodor answer when she first asks when it started?",
+        "ar": "بماذا يجيب تيودور حين تسأله أول مرة متى بدأ؟"
+      },
+      {
+        "en": "When he cannot give a month, what does Nadia do differently?",
+        "ar": "حين يعجز عن تحديد شهر، ما الذي تفعله نادية بطريقة مختلفة؟"
+      },
+      {
+        "en": "Why does she write down both three weeks and four months?",
+        "ar": "لماذا تدوّن الثلاثة أسابيع والأربعة أشهر معاً؟"
+      },
+      {
+        "en": "What does she do with the word “complains”, and why?",
+        "ar": "ماذا تفعل بكلمة «يشتكي»، ولماذا؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is a patient who answers every question about time with a feeling — a while, ages, not long, on and off. Student B must get a month or a season out of them without ever saying that their answer is not good enough. Student B may ask what the patient was doing, where they were, or what the weather was like — anything but “be more specific”.",
+    "ar": "الطالب (أ) مريض يجيب عن كل سؤال عن الوقت بشعور — «منذ فترة»، «منذ زمن»، «ليس طويلاً»، «بين حين وآخر». وعلى الطالب (ب) أن يستخرج منه شهراً أو فصلاً دون أن يقول أبداً إن جوابه غير كافٍ. ويجوز للطالب (ب) أن يسأل عمّا كان المريض يفعله، أو أين كان، أو كيف كان الطقس — أي شيء إلا «كن أكثر تحديداً»."
+  }
+}

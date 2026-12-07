@@ -807,5 +807,194 @@
     '<rect x="50" y="101" width="32" height="5" fill="' + KEY + '"/>' +
     '<path d="M112 112l8 9 16-19" stroke="' + GOOD + '" stroke-width="7" fill="none" ' +
     'stroke-linecap="round" stroke-linejoin="round"/>';
+  /* ============================================ Unit 3: the four minutes
+     before the mirror. One more patient and twelve more objects.      */
+
+  /* Teodor Varga: a new patient. Not a tunic, so the class can see at a
+     glance that he is not staff.                                      */
+  L.teodor = {
+    skin: '#e3bb93', skinShade: '#c79c74', hair: '#6b5747', hairLight: '#8a7260',
+    shirt: '#eef2f6', jacket: '#7b5e46', jacketDark: '#5c4532', tie: null,
+    style: 'short', beard: true, glasses: false
+  };
+
+  /* the form the patient filled in at the desk: useful, and not a history */
+  P.tick_form =
+    '<rect x="34" y="10" width="132" height="130" rx="6" fill="' + PAPER + '"/>' +
+    '<rect x="34" y="10" width="132" height="18" rx="6" fill="#4e86b0"/>' +
+    '<rect x="34" y="22" width="132" height="6" fill="#4e86b0"/>' +
+    '<g fill="' + GOOD + '">' +
+    '<path d="M48 44l6 7 11-13" stroke="' + GOOD + '" stroke-width="5" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<path d="M48 70l6 7 11-13" stroke="' + GOOD + '" stroke-width="5" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<path d="M48 96l6 7 11-13" stroke="' + GOOD + '" stroke-width="5" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<path d="M48 122l6 7 11-13" stroke="' + GOOD + '" stroke-width="5" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/></g>' +
+    '<g fill="' + RULE + '"><rect x="76" y="42" width="76" height="6"/>' +
+    '<rect x="76" y="68" width="60" height="6"/><rect x="76" y="94" width="76" height="6"/>' +
+    '<rect x="76" y="120" width="52" height="6"/></g>';
+
+  /* once the mirror is in, the patient cannot answer */
+  P.mirror_too_late =
+    /* the silenced question, first, because it is the point */
+    '<path fill="' + PAPER + '" d="M96 26h84a8 8 0 018 8v50a8 8 0 01-8 8h-52l-20 18V92h-12a8 8 0 01-8-8V34a8 8 0 018-8z"/>' +
+    '<g fill="' + RULE + '"><rect x="110" y="46" width="56" height="6"/>' +
+    '<rect x="110" y="62" width="40" height="6"/></g>' +
+    '<path d="M104 34l72 54M176 34l-72 54" stroke="' + BAD + '" stroke-width="7" ' +
+    'stroke-linecap="round"/>' +
+    /* a dental mirror: a long slim handle and a small round head */
+    '<rect x="26" y="78" width="11" height="62" rx="5" fill="#b8c6d1" ' +
+    'transform="rotate(-22 31 109)"/>' +
+    '<rect x="33" y="60" width="9" height="30" rx="4" fill="#8fa3b2" ' +
+    'transform="rotate(-22 37 75)"/>' +
+    '<circle cx="48" cy="48" r="20" fill="#9fb3c2"/>' +
+    '<circle cx="48" cy="48" r="15" fill="#dfeaf2"/>' +
+    '<path fill="#ffffff" opacity=".75" d="M38 42a15 15 0 0115-7 15 15 0 00-8 19z"/>';
+
+  /* "a while" - a date that is a feeling */
+  P.a_while =
+    '<rect x="12" y="46" width="176" height="58" rx="8" fill="' + PAPER + '"/>' +
+    '<text x="94" y="84" text-anchor="middle" font-family="Inter,sans-serif" font-size="23" ' +
+    'font-weight="800" fill="#2c3a47">a while now</text>' +
+    '<path d="M30 112h128" stroke="' + BAD + '" stroke-width="5" stroke-linecap="round" ' +
+    'stroke-dasharray="9 7"/>' +
+    '<rect x="150" y="18" width="42" height="34" rx="6" fill="' + BAD + '"/>' +
+    '<path d="M158 26v8M158 40v2" stroke="#ffffff" stroke-width="5" stroke-linecap="round" ' +
+    'transform="translate(13 0)"/>';
+
+  /* give me a month: a year strip with one month circled */
+  P.give_me_a_month =
+    '<rect x="10" y="54" width="180" height="44" rx="6" fill="' + PAPER + '"/>' +
+    '<g font-family="Inter,sans-serif" font-size="12" font-weight="800" fill="' + RULE + '" ' +
+    'text-anchor="middle"><text x="28" y="82">J</text><text x="52" y="82">F</text>' +
+    '<text x="76" y="82">M</text><text x="100" y="82">A</text><text x="124" y="82">M</text>' +
+    '<text x="148" y="82">J</text><text x="172" y="82">J</text></g>' +
+    '<circle cx="100" cy="76" r="19" fill="none" stroke="' + GOOD + '" stroke-width="5"/>' +
+    '<text x="100" y="36" text-anchor="middle" font-family="Inter,sans-serif" font-size="17" ' +
+    'font-weight="800" fill="' + GOOD + '">EASTER</text>' +
+    '<path d="M100 42v12" stroke="' + GOOD + '" stroke-width="4" stroke-linecap="round"/>' +
+    '<path d="M74 120l10 11 24-28" stroke="' + GOOD + '" stroke-width="7" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>';
+
+  /* their word, and yours: one kept, one struck out */
+  P.their_word =
+    '<rect x="8" y="22" width="184" height="46" rx="8" fill="' + PAPER + '"/>' +
+    '<rect x="8" y="22" width="9" height="46" rx="4" fill="' + GOOD + '"/>' +
+    '<text x="108" y="54" text-anchor="middle" font-family="Inter,sans-serif" font-size="22" ' +
+    'font-weight="800" fill="#2c3a47">“grumbles”</text>' +
+    '<rect x="8" y="84" width="184" height="46" rx="8" fill="#ddd6c6"/>' +
+    '<rect x="8" y="84" width="9" height="46" rx="4" fill="' + BAD + '"/>' +
+    '<text x="108" y="116" text-anchor="middle" font-family="Inter,sans-serif" font-size="22" ' +
+    'font-weight="800" fill="#5c6670">aching</text>' +
+    '<path d="M36 107h136" stroke="' + BAD + '" stroke-width="6" stroke-linecap="round"/>';
+
+  /* what they have stopped doing */
+  P.stopped_apples =
+    '<path fill="#d4584d" d="M100 44c16 0 30 14 30 36 0 24-14 42-30 42s-30-18-30-42c0-22 14-36 30-36z"/>' +
+    '<path fill="#e8766a" d="M100 44c-9 0-17 5-22 14 7 4 14 6 22 6s15-2 22-6c-5-9-13-14-22-14z"/>' +
+    '<path d="M100 44V26" stroke="#6d5038" stroke-width="6" stroke-linecap="round"/>' +
+    '<path fill="#4f9d6b" d="M100 32c8-12 22-12 26-8-3 10-16 14-26 8z"/>' +
+    '<circle cx="100" cy="80" r="62" fill="none" stroke="' + BAD + '" stroke-width="8" ' +
+    'opacity=".9"/>' +
+    '<path d="M58 40l84 80" stroke="' + BAD + '" stroke-width="8" stroke-linecap="round"/>';
+
+  /* "fine" - a polite word, not an answer */
+  P.fine_word =
+    '<path fill="' + PAPER + '" d="M20 24h130a8 8 0 018 8v54a8 8 0 01-8 8H76l-24 20V94H20a8 8 0 01-8-8V32a8 8 0 018-8z"/>' +
+    '<text x="85" y="72" text-anchor="middle" font-family="Inter,sans-serif" font-size="32" ' +
+    'font-weight="800" fill="#2c3a47">“fine”</text>' +
+    '<circle cx="168" cy="34" r="24" fill="' + BAD + '"/>' +
+    '<text x="168" y="44" text-anchor="middle" font-family="Inter,sans-serif" font-size="29" ' +
+    'font-weight="800" fill="#ffffff">?</text>';
+
+  /* eleven weeks between what was ticked and what was said */
+  P.eleven_weeks =
+    '<text x="12" y="36" font-family="Inter,sans-serif" font-size="13" font-weight="800" ' +
+    'fill="' + RULE + '">FORM</text>' +
+    '<rect x="12" y="44" width="40" height="18" rx="8" fill="#6f8ba4"/>' +
+    '<text x="12" y="86" font-family="Inter,sans-serif" font-size="13" font-weight="800" ' +
+    'fill="' + RULE + '">SAID</text>' +
+    '<rect x="12" y="94" width="168" height="18" rx="8" fill="' + KEY + '"/>' +
+    '<path d="M56 53h124" stroke="' + BAD + '" stroke-width="4" stroke-dasharray="6 5"/>' +
+    '<path d="M56 68v38M180 60v38" stroke="' + BAD + '" stroke-width="3" stroke-dasharray="5 5"/>' +
+    '<text x="118" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="20" ' +
+    'font-weight="800" fill="' + BAD + '">11 WEEKS</text>';
+
+  /* a history that added nothing the form did not already say */
+  P.empty_history =
+    '<rect x="16" y="14" width="78" height="122" rx="5" fill="' + PAPER + '"/>' +
+    '<rect x="16" y="14" width="78" height="14" fill="#4e86b0"/>' +
+    '<g fill="' + RULE + '"><rect x="26" y="42" width="56" height="5"/>' +
+    '<rect x="26" y="58" width="44" height="5"/><rect x="26" y="74" width="56" height="5"/>' +
+    '<rect x="26" y="90" width="38" height="5"/></g>' +
+    '<rect x="106" y="14" width="78" height="122" rx="5" fill="' + PAPER + '"/>' +
+    '<rect x="106" y="14" width="78" height="14" fill="#2f8f84"/>' +
+    '<g fill="' + RULE + '"><rect x="116" y="42" width="56" height="5"/>' +
+    '<rect x="116" y="58" width="44" height="5"/><rect x="116" y="74" width="56" height="5"/>' +
+    '<rect x="116" y="90" width="38" height="5"/></g>' +
+    '<rect x="106" y="100" width="78" height="36" rx="5" fill="' + BAD + '" opacity=".16"/>' +
+    '<text x="145" y="126" text-anchor="middle" font-family="Inter,sans-serif" font-size="22" ' +
+    'font-weight="800" fill="' + BAD + '">61/90</text>';
+
+  /* four minutes before the mirror */
+  P.four_minutes =
+    '<circle cx="100" cy="74" r="56" fill="#f3f7fa"/>' +
+    '<circle cx="100" cy="74" r="56" fill="none" stroke="#9fb3c2" stroke-width="7"/>' +
+    '<g fill="#c3ccd6"><rect x="97" y="26" width="6" height="12" rx="3"/>' +
+    '<rect x="97" y="110" width="6" height="12" rx="3"/><rect x="52" y="71" width="12" height="6" rx="3"/>' +
+    '<rect x="136" y="71" width="12" height="6" rx="3"/></g>' +
+    '<path fill="' + KEY + '" opacity=".25" d="M100 74V26a48 48 0 0133 13z"/>' +
+    '<path stroke="' + KEY + '" stroke-width="8" stroke-linecap="round" d="M100 74V34"/>' +
+    '<path stroke="' + KEY + '" stroke-width="8" stroke-linecap="round" d="M100 74l24 14"/>' +
+    '<circle cx="100" cy="74" r="7" fill="' + KEY + '"/>' +
+    '<rect x="56" y="124" width="88" height="24" rx="10" fill="' + KEY + '"/>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="17" ' +
+    'font-weight="800" fill="#ffffff">4 MIN</text>';
+
+  /* the questions with no answer against them */
+  P.gap_list =
+    '<rect x="26" y="12" width="148" height="126" rx="6" fill="' + PAPER + '"/>' +
+    '<rect x="26" y="12" width="148" height="18" rx="6" fill="#2f8f84"/>' +
+    '<rect x="26" y="24" width="148" height="6" fill="#2f8f84"/>' +
+    '<g fill="' + RULE + '"><rect x="38" y="44" width="78" height="6"/>' +
+    '<rect x="38" y="74" width="78" height="6"/><rect x="38" y="118" width="64" height="6"/></g>' +
+    '<g stroke="' + GOOD + '" stroke-width="5" fill="none" stroke-linecap="round" ' +
+    'stroke-linejoin="round"><path d="M128 44l6 7 12-14"/><path d="M128 74l6 7 12-14"/>' +
+    '<path d="M128 118l6 7 12-14"/></g>' +
+    '<rect x="32" y="88" width="136" height="22" rx="4" fill="' + BAD + '" opacity=".2"/>' +
+    '<rect x="38" y="96" width="78" height="6" fill="' + BAD + '"/>' +
+    '<rect x="126" y="92" width="22" height="16" rx="4" fill="none" stroke="' + BAD +
+    '" stroke-width="3" stroke-dasharray="5 4"/>';
+
+  /* six lines, and what is wrong with each of them */
+  P.six_line_brief =
+    '<rect x="20" y="12" width="160" height="126" rx="6" fill="' + PAPER + '"/>' +
+    '<g fill="' + RULE + '"><rect x="34" y="28" width="118" height="6"/>' +
+    '<rect x="34" y="68" width="112" height="6"/><rect x="34" y="108" width="98" height="6"/></g>' +
+    '<g fill="' + BAD + '" opacity=".2"><rect x="30" y="42" width="140" height="16" rx="3"/>' +
+    '<rect x="30" y="82" width="140" height="16" rx="3"/>' +
+    '<rect x="30" y="122" width="140" height="12" rx="3"/></g>' +
+    '<g fill="' + BAD + '"><rect x="34" y="47" width="86" height="6"/>' +
+    '<rect x="34" y="87" width="64" height="6"/><rect x="34" y="125" width="74" height="6"/></g>' +
+    '<text x="166" y="54" font-family="Inter,sans-serif" font-size="15" font-weight="800" ' +
+    'fill="' + BAD + '" text-anchor="middle">?</text>' +
+    '<text x="166" y="94" font-family="Inter,sans-serif" font-size="15" font-weight="800" ' +
+    'fill="' + BAD + '" text-anchor="middle">?</text>';
+
+  /* read a year later, by somebody who was not there */
+  P.year_later =
+    '<rect x="14" y="26" width="118" height="110" rx="6" fill="' + PAPER + '"/>' +
+    '<g fill="' + RULE + '"><rect x="28" y="48" width="86" height="6"/>' +
+    '<rect x="28" y="66" width="68" height="6"/><rect x="28" y="84" width="86" height="6"/>' +
+    '<rect x="28" y="102" width="52" height="6"/></g>' +
+    '<g fill="#8fa9c4"><circle cx="156" cy="50" r="18"/>' +
+    '<path d="M128 112c0-16 13-28 28-28s28 12 28 28z"/></g>' +
+    '<circle cx="156" cy="128" r="17" fill="' + BAD + '"/>' +
+    '<text x="156" y="137" text-anchor="middle" font-family="Inter,sans-serif" font-size="21" ' +
+    'font-weight="800" fill="#ffffff">?</text>' +
+    '<text x="24" y="20" font-family="Inter,sans-serif" font-size="14" font-weight="800" ' +
+    'fill="' + RULE + '">A YEAR LATER</text>';
 
 })(window);

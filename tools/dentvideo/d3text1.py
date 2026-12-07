@@ -1,0 +1,138 @@
+# -*- coding: utf-8 -*-
+"""Text 1 — Three weeks or four months."""
+import common
+
+P = [
+ ("reception", "The form at the desk", "الاستمارة عند الاستقبال", [
+   ("Teodor Varga filled in the form at the desk, the way every new patient at Fairgate does.",
+    "ملأ تيودور فارغا الاستمارة عند الاستقبال، كما يفعل كل مريض جديد في فيرغيت.",
+    [{"at": "form", "prop": "tick_form", "label": "a form · useful, and not a history",
+      "tone": "neutral", "big": True}]),
+   ("Against the question about how long the problem had lasted he wrote: three weeks.",
+    "وأمام السؤال عن مدّة استمرار المشكلة كتب: ثلاثة أسابيع.",
+    [{"at": "three", "icon": "calendar2", "label": "three weeks, in his own handwriting", "tone": "neutral"}]),
+ ]),
+ ("dental_surgery", "Before the mirror", "قبل المرآة", [
+   ("Nadia Haddad read the form before she called him in. Then she asked him the same thing out loud.",
+    "قرأت نادية حدّاد الاستمارة قبل أن تناديه. ثم سألته الشيء نفسه بصوت عالٍ.",
+    [{"at": "loud", "prop": "four_minutes", "label": "four minutes, before the mirror goes in",
+      "tone": "key", "big": True}]),
+   ("A form tells you what a patient ticked. A history tells you what a patient says when somebody asks them and waits.",
+    "الاستمارة تخبرك بما أشّر عليه المريض. أما السجلّ المرضي فيخبرك بما يقوله المريض حين يسأله أحد وينتظر الجواب.",
+    [{"at": "history", "prop": "empty_history", "label": "a history · what he says, not what he ticked",
+      "tone": "key", "big": True, "term": True}]),
+   ("Once the mirror is in, the patient cannot answer, and you will not ask again.",
+    "وما إن تدخل المرآة حتى يعجز المريض عن الإجابة، ولن تسأل مرة أخرى.",
+    [{"at": "cannot", "prop": "mirror_too_late", "label": "too late to ask", "tone": "warn", "big": True}]),
+ ]),
+ ("dental_surgery", "Can you give me a month?", "هل تعطيني شهراً؟", [
+   ("“When did it start?” she asked. “Oh, a while now,” he said.",
+    "سألته: «متى بدأ الأمر؟» فقال: «منذ فترة».",
+    [{"at": "while", "prop": "a_while", "label": "a feeling, not a date", "tone": "warn", "big": True}]),
+   ("A while is not a date. In a year’s time it will mean nothing to anybody reading it.",
+    "«منذ فترة» ليست تاريخاً. وبعد سنة لن تعني شيئاً لأي قارئ.",
+    [{"at": "nothing", "prop": "year_later", "label": "read by a stranger in a year", "tone": "warn"}]),
+   ("So she asked again. “Can you give me a month?” He thought about it. “Around Easter. Yes — Easter, because we were away.”",
+    "فسألت مرة أخرى: «هل تعطيني شهراً؟» ففكّر قليلاً ثم قال: «حوالي عيد الفصح. نعم، الفصح، لأننا كنا مسافرين».",
+    [{"at": "Easter", "prop": "give_me_a_month", "label": "a month · anchored to something he remembers",
+      "tone": "good", "big": True}]),
+ ]),
+ ("dental_surgery", "Two true answers", "جوابان صادقان", [
+   ("That is four months, and the form said three weeks.",
+    "هذه أربعة أشهر، والاستمارة قالت ثلاثة أسابيع.",
+    [{"at": "months", "prop": "eleven_weeks", "label": "eleven weeks apart", "tone": "warn", "big": True}]),
+   ("He had not got it wrong. He had written down when it got bad; she had asked when it started.",
+    "لم يكن مخطئاً. فقد كتب هو متى ساء الأمر؛ وسألت هي متى بدأ.",
+    [{"at": "started", "icon": "split", "label": "two different questions", "tone": "key", "big": True}]),
+   ("Nadia wrote both, as two sentences rather than one: four months, worse for three weeks.",
+    "فدوّنت نادية الاثنين، في جملتين لا في جملة واحدة: أربعة أشهر، ازداد سوءاً منذ ثلاثة أسابيع.",
+    [{"at": "both", "prop": "their_word", "label": "both, so nobody later has to guess", "tone": "good"}]),
+   ("Then she asked the thing the form had no box for: what he had stopped doing since Easter. He had stopped chewing on that side, without ever deciding to.",
+    "ثم سألت عمّا لا خانة له في الاستمارة: ما الذي توقّف عن فعله منذ الفصح. كان قد توقّف عن المضغ على ذلك الجانب، دون أن يقرّر ذلك أصلاً.",
+    [{"at": "stopped", "prop": "stopped_apples", "label": "what he had stopped doing",
+      "tone": "key", "big": True}]),
+ ]),
+ ("practice_office", "Ninety new patients", "تسعون مريضاً جديداً", [
+   ("Fairgate then compared the forms with the histories for 90 new patients in a row.",
+    "ثم قارنت فيرغيت الاستمارات بالسجلات المرضية لتسعين مريضاً جديداً على التوالي.",
+    [{"at": "90", "prop": "empty_history", "label": "ninety new patients", "tone": "neutral"}]),
+   ("In 61 of the 90 the dentist had recorded nothing that was not already on the form.",
+    "في إحدى وستين من التسعين لم يسجّل طبيب الأسنان شيئاً لم يكن موجوداً أصلاً في الاستمارة.",
+    [{"at": "61", "prop": "empty_history", "label": "61 of 90 added nothing", "tone": "warn", "big": True}]),
+   ("In 24 the two disagreed about how long a problem had lasted, by eleven weeks on average.",
+    "وفي أربعة وعشرين اختلف الاثنان حول مدّة استمرار المشكلة، بفارق أحد عشر أسبوعاً في المتوسّط.",
+    [{"at": "eleven", "prop": "eleven_weeks", "label": "a mean gap of eleven weeks",
+      "tone": "warn", "big": True, "term": True}]),
+   ("And in 21 of those 24 it was the spoken answer that was the longer one. The form is not just different from the history. It is shorter, nearly every time.",
+    "وفي واحد وعشرين من تلك الأربعة والعشرين كان الجواب المنطوق هو الأطول. فالاستمارة ليست مجرّد مختلفة عن السجلّ، بل هي أقصر، في كل مرة تقريباً.",
+    [{"at": "shorter", "icon": "variance", "label": "shorter nearly every time", "tone": "key", "big": True}]),
+ ]),
+]
+
+LESSON = common.reading(
+ id="d3text1", unit=common.UNIT3, number="Text 1",
+ title="Three weeks or four months", titleAr="ثلاثة أسابيع أم أربعة أشهر",
+ preview={
+  "headline": "Before you read", "headlineAr": "قبل القراءة",
+  "lines": [
+   {"en": "A patient ticks three weeks on the form at the desk.",
+    "ar": "يؤشّر مريض على «ثلاثة أسابيع» في الاستمارة عند الاستقبال.", "icon": "two_docs"},
+   {"en": "Then he tells you it started at Easter. Neither is a lie.",
+    "ar": "ثم يخبرك أنه بدأ في عيد الفصح. وليس أيٌّ منهما كذباً.", "icon": "two_clocks"},
+   {"en": "Listen for which one goes in the notes.",
+    "ar": "انتبه لأيّهما يُدوَّن في الملف.", "icon": "question"}],
+  "teaser": {"en": "He wrote down when it got bad. She asked when it started.",
+             "ar": "كتب هو متى ساء الأمر. وسألت هي متى بدأ."}},
+ vocab={
+  "headline": "Words in the text", "headlineAr": "كلمات في النص",
+  "items": [
+   {"term": "a history", "ipa": "/ˈhɪs.tər.i/",
+    "def": "the spoken questions and answers a clinician takes before examining",
+    "ar": "سجلّ مرضي", "arDef": "الأسئلة والأجوبة المنطوقة التي يأخذها المعالج قبل الفحص",
+    "icon": "agenda"},
+   {"term": "the onset", "ipa": "/ˈɒn.set/",
+    "def": "the moment a problem began — a month or a season, never a feeling",
+    "ar": "بداية الأعراض", "arDef": "اللحظة التي بدأت فيها المشكلة — شهر أو فصل، لا شعور",
+    "icon": "calendar2"},
+   {"term": "a form", "ipa": "/fɔːm/",
+    "def": "the sheet of boxes a patient ticks at the desk — useful, and not a history",
+    "ar": "استمارة", "arDef": "ورقة الخانات التي يؤشّر عليها المريض عند الاستقبال — مفيدة، وليست سجلّاً",
+    "icon": "two_docs"},
+   {"term": "a mean", "ipa": "/miːn/",
+    "def": "the usual size of a set of numbers, found by adding them and dividing",
+    "ar": "متوسّط", "arDef": "القيمة المعتادة لمجموعة أرقام، تُحسب بجمعها وقسمتها",
+    "icon": "variance"},
+   {"term": "Can you give me a month?", "ipa": "",
+    "def": "the question that turns a feeling into something still readable in a year",
+    "ar": "هل تعطيني شهراً؟",
+    "arDef": "السؤال الذي يحوّل الشعور إلى شيء يبقى مقروءاً بعد سنة", "icon": "role_card"}]},
+ paragraphs=[{"scene": s, "chapter": c, "chapterAr": ca,
+              "lines": [{"en": e, "ar": a, "cues": q} for e, a, q in ls]}
+             for s, c, ca, ls in P],
+ takeaway={
+  "en": "Teodor answered every question he was asked, correctly. The form and the dentist asked him two different questions, and only one of them was written down as though it were the whole answer.",
+  "ar": "أجاب تيودور عن كل سؤال طُرح عليه إجابةً صحيحة. لكن الاستمارة وطبيبة الأسنان طرحتا عليه سؤالين مختلفين، ولم يُدوَّن إلا أحدهما وكأنه الجواب كلّه.",
+  "icon": "split"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What did Teodor write on the form, and what question was he answering?",
+    "ar": "ماذا كتب تيودور في الاستمارة، وعن أي سؤال كان يجيب؟"},
+   {"en": "Why did Nadia ask him the same thing out loud?",
+    "ar": "لماذا سألته نادية الشيء نفسه بصوت عالٍ؟"},
+   {"en": "What was wrong with his first answer, “a while now”?",
+    "ar": "ما الخطأ في جوابه الأول: «منذ فترة»؟"},
+   {"en": "What made him able to give a month in the end?",
+    "ar": "ما الذي مكّنه في النهاية من تحديد شهر؟"},
+   {"en": "Why does the text say that neither answer was wrong?",
+    "ar": "لماذا يقول النص إن أيّاً من الجوابين لم يكن خاطئاً؟"},
+   {"en": "What did the audit of 90 new patients find?",
+    "ar": "ماذا وجدت مراجعة التسعين مريضاً جديداً؟"}]},
+ discussion={
+  "headline": "Talk about it", "headlineAr": "تحدّثوا عن ذلك",
+  "en": "Sixty-one of ninety histories added nothing to the form. What would a dentist have to believe about forms for that to happen without anybody being lazy? And what one question would you add to break the habit?",
+  "ar": "إحدى وستون من تسعين سجلّاً لم تُضف شيئاً إلى الاستمارة. ما الذي ينبغي أن يعتقده طبيب الأسنان عن الاستمارات لكي يحدث ذلك دون أن يكون أحد متهاوناً؟ وما السؤال الواحد الذي تضيفه لكسر هذه العادة؟"},
+)
+
+if __name__ == "__main__":
+    common.write(LESSON, "d3text1")
