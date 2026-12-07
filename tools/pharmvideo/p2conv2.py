@@ -1,0 +1,105 @@
+# -*- coding: utf-8 -*-
+"""Unit 2 · Listening 2 — A note the next person can use."""
+import pcommon as P
+
+S = {"name": "Samir", "role": "Pharmacy technician", "roleAr": "فني صيدلة",
+     "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "dispensary",
+     "side": "left", "look": "rami", "color": "#6aa9f5",
+     "voice": "en-US-GuyNeural", "rate": "-6%"}
+PE = {"name": "Petra", "role": "Counter assistant", "roleAr": "مساعدة كاونتر",
+      "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "dispensary",
+      "side": "right", "look": "lina", "color": "#d9a03a",
+      "voice": "en-US-EmmaNeural", "rate": "-6%"}
+
+D = [
+ ("petra", "There is a note in this basket. It says: query — waiting.",
+  "هناك ملاحظة في هذه السلة. تقول: استفسار — في الانتظار.", "neutral",
+  [{"at": "note", "prop": "basket_note", "label": "query — waiting", "tone": "warn", "big": True, "term": True}]),
+ ("samir", "That is mine. I wrote it this morning.", "هذه لي. كتبتها هذا الصباح.", "neutral", []),
+ ("petra", "Waiting for what?", "في انتظار ماذا؟", "firm", []),
+ ("samir", "The surgery.", "العيادة.", "neutral", []),
+ ("petra", "Waiting for what, Samir? I am the one standing here at three o'clock.",
+  "في انتظار ماذا يا سمير؟ أنا من يقف هنا في الثالثة.", "firm",
+  [{"at": "three", "prop": "clock", "label": "she is the one here at three", "tone": "key", "big": True}]),
+ ("samir", "The strength on the second item.", "الجرعة على البند الثاني.", "neutral",
+  [{"at": "strength", "prop": "two_readings", "label": "the strength on item two", "tone": "neutral"}]),
+ ("petra", "And who telephoned them?", "ومن اتصل بهم؟", "firm", []),
+ ("samir", "I did. At half past nine.", "أنا. في التاسعة والنصف.", "neutral", []),
+ ("petra", "None of that is on the note. The note says four words and two of them are query and waiting.",
+  "لا شيء من هذا على الملاحظة. الملاحظة فيها أربع كلمات، اثنتان منها «استفسار» و«انتظار».", "firm",
+  [{"at": "four", "prop": "basket_note", "label": "four words, and no information", "tone": "bad", "big": True}]),
+ ("samir", "You could have asked me.", "كان بإمكانك أن تسأليني.", "neutral", []),
+ ("petra", "You are here today. On Thursday you are not, and the note is the same note.",
+  "أنت هنا اليوم. أما الخميس فلست هنا، والملاحظة هي الملاحظة نفسها.", "firm",
+  [{"at": "Thursday", "prop": "promise_handover", "label": "on Thursday the note is all there is", "tone": "key", "big": True}]),
+ ("samir", "Fair.", "عادل.", "neutral", []),
+ ("petra", "Write me the one I could use on Thursday.", "اكتب لي تلك التي أستطيع استعمالها يوم الخميس.", "warm", []),
+ ("samir", "Query on item two, the strength. Telephoned the surgery nine thirty, spoke to nobody, holding. Samir.",
+  "استفسار على البند الثاني، الجرعة. اتصلت بالعيادة التاسعة والنصف، لم أكلّم أحداً، في الانتظار. سمير.", "neutral",
+  [{"at": "Samir", "prop": "tick_vs_name", "label": "a name, not a tick", "tone": "good", "big": True}]),
+ ("petra", "Now the time you are waiting to hear back.", "والآن الوقت الذي تنتظر فيه ردّهم.", "firm", []),
+ ("samir", "They said before one.", "قالوا قبل الواحدة.", "neutral", []),
+ ("petra", "Then that goes on it too, because at ten past one somebody has to do something, and the note should be what tells them.",
+  "إذن يُكتب ذلك أيضاً، لأنه في الواحدة وعشر دقائق على أحدهم أن يفعل شيئاً، والملاحظة هي ما ينبغي أن يخبره.", "firm",
+  [{"at": "somebody", "prop": "honest_time", "label": "at 1.10 somebody must act", "tone": "key", "big": True}]),
+ ("samir", "Query item two, strength. Rang nine thirty. They will call before one. Samir.",
+  "استفسار البند الثاني، الجرعة. اتصلت التاسعة والنصف. سيتصلون قبل الواحدة. سمير.", "neutral",
+  [{"at": "Query", "prop": "basket_note", "label": "the note, rewritten", "tone": "good", "big": True}]),
+ ("petra", "That I can use. I could use that if you were in Lisbon.",
+  "هذه أستطيع استعمالها. أستطيع استعمالها حتى لو كنت في لشبونة.", "warm",
+  [{"at": "Lisbon", "icon": "globe_scan", "label": "it works without its writer", "tone": "good", "big": True}]),
+]
+
+P.write(P.dialogue(
+ id="p2conv2", unit=P.UNIT2, number="Listening 2",
+ title="A note the next person can use", titleAr="ملاحظة يستطيع التالي استعمالها",
+ setting="the dispensary · a basket with a four-word note in it",
+ settingAr="غرفة التحضير · سلة فيها ملاحظة من أربع كلمات",
+ speakers={"samir": S, "petra": PE},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "A note in a basket says four words.", "ar": "ملاحظة في سلة تقول أربع كلمات.", "icon": "handwritten"},
+   {"en": "Its writer is standing right there — today.", "ar": "وكاتبها واقف هناك — اليوم.", "icon": "users_group"},
+   {"en": "Listen for the question Petra keeps asking.", "ar": "انتبه للسؤال الذي تكرّره بيترا.", "icon": "question"}],
+  "teaser": {"en": "I could use that if you were in Lisbon.", "ar": "أستطيع استعمالها حتى لو كنت في لشبونة."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "Waiting for what?", "def": "the question a vague note cannot answer",
+    "ar": "في انتظار ماذا؟", "arDef": "السؤال الذي لا تجيب عنه ملاحظة مبهمة", "icon": "question"},
+   {"term": "I am the one standing here at three o'clock.",
+    "def": "who the note is actually written for",
+    "ar": "أنا من يقف هنا في الثالثة.",
+    "arDef": "لمن تُكتب الملاحظة فعلاً", "icon": "schedule"},
+   {"term": "You are here today. On Thursday you are not.",
+    "def": "why asking the writer is not a system",
+    "ar": "أنت هنا اليوم. أما الخميس فلست هنا.",
+    "arDef": "لماذا سؤال الكاتب ليس نظاماً", "icon": "calendar2"},
+   {"term": "Write me the one I could use on Thursday.",
+    "def": "the test any note has to pass",
+    "ar": "اكتب لي تلك التي أستطيع استعمالها يوم الخميس.",
+    "arDef": "الاختبار الذي يجب أن تجتازه أي ملاحظة", "icon": "no_edit"},
+   {"term": "They will call before one.",
+    "def": "the time that tells the next person when to act",
+    "ar": "سيتصلون قبل الواحدة.",
+    "arDef": "الوقت الذي يخبر الشخص التالي متى يتحرّك", "icon": "due_date"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "A note is written for the person who is there when its writer is not. What the query is, who rang, when, what is expected and by when — and a name at the end, because a name can be asked a question.",
+  "ar": "تُكتب الملاحظة لمن يكون حاضراً حين يغيب كاتبها. ما الاستفسار، ومن اتصل، ومتى، وما المتوقّع ومتى — واسم في النهاية، لأن الاسم يمكن سؤاله.",
+  "icon": "log_list"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What did the first note say, and what was wrong with it?", "ar": "ماذا قالت الملاحظة الأولى، وما الخطأ فيها؟"},
+   {"en": "What is Petra's answer to “you could have asked me”?", "ar": "بماذا تردّ بيترا على «كان بإمكانك أن تسأليني»؟"},
+   {"en": "List what Samir adds, in order.", "ar": "اذكر ما يضيفه سمير بالترتيب."},
+   {"en": "Why does Petra want the call-back time on it?", "ar": "لماذا تريد بيترا وقت الردّ عليها؟"},
+   {"en": "What does “if you were in Lisbon” mean?", "ar": "ماذا تعني «لو كنت في لشبونة»؟"},
+   {"en": "Why does the note end with a name?", "ar": "لماذا تنتهي الملاحظة باسم؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A writes a four-word note about a job that is waiting. Student B asks “waiting for what?” and then four more questions, and Student A rewrites the note after each one. Stop when the note would work for somebody who has never met either of you.",
+  "ar": "يكتب الطالب (أ) ملاحظة من أربع كلمات عن عمل في الانتظار. ويسأل الطالب (ب): «في انتظار ماذا؟» ثم أربعة أسئلة أخرى، ويعيد الطالب (أ) كتابة الملاحظة بعد كل سؤال. توقّفا حين تصلح الملاحظة لشخص لم يلتقِ أياً منكما."},
+), "p2conv2")

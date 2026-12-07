@@ -1,0 +1,406 @@
+{
+  "id": "p4conv3",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 4 · The Three Questions",
+  "number": "Conversation 3",
+  "title": "Your answer comes first",
+  "titleAr": "جوابك يأتي أولاً",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "Millbrook Pharmacy, the counter. Two boxes in a bag, and a question asked before it is picked up.",
+  "settingAr": "صيدلية ميلبروك، الكاونتر. علبتان في كيس، وسؤال يُطرح قبل أن يُرفع.",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "R": {
+      "name": "Rosa",
+      "role": "Pharmacist",
+      "roleAr": "صيدلانية",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "counter",
+      "side": "left",
+      "look": "maya",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "W": {
+      "name": "Mrs Demir",
+      "role": "Patient",
+      "roleAr": "مريضة",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "shopfloor",
+      "side": "right",
+      "look": "huda",
+      "color": "#d9a03a",
+      "voice": "en-US-MichelleNeural",
+      "rate": "-8%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A patient asks a yes-or-no question.",
+        "ar": "مريضة تسأل سؤالاً بنعم أو لا.",
+        "icon": "question"
+      },
+      {
+        "en": "The true answer needs a condition attached.",
+        "ar": "والجواب الصحيح يحتاج شرطاً معه.",
+        "icon": "contract"
+      },
+      {
+        "en": "Listen for which comes out of Rosa's mouth first.",
+        "ar": "انتبه إلى ما يخرج من فم روزا أولاً.",
+        "icon": "clock_fast"
+      }
+    ],
+    "teaser": {
+      "en": "If you had explained first I would have stopped listening at “well”.",
+      "ar": "لو شرحتِ أولاً لكنت توقّفت عن الاستماع عند «حسناً»."
+    }
+  },
+  "vocab": {
+    "headline": "Useful language",
+    "headlineAr": "لغة مفيدة",
+    "items": [
+      {
+        "term": "Is it safe with the other one?",
+        "ipa": "",
+        "def": "the commonest counter question",
+        "ar": "هل هو آمن مع الآخر؟",
+        "arDef": "أكثر أسئلة الكاونتر شيوعاً",
+        "icon": "question"
+      },
+      {
+        "term": "Yes. Now may I tell you why?",
+        "ipa": "",
+        "def": "the answer, then the reason",
+        "ar": "نعم. والآن أتسمح أن أخبرك بالسبب؟",
+        "arDef": "الجواب ثم السبب",
+        "icon": "agenda"
+      },
+      {
+        "term": "two hours apart",
+        "ipa": "",
+        "def": "the condition that makes the yes true",
+        "ar": "بفارق ساعتين",
+        "arDef": "الشرط الذي يجعل «نعم» صحيحة",
+        "icon": "two_clocks"
+      },
+      {
+        "term": "less use",
+        "ipa": "",
+        "def": "weaker in effect, not dangerous",
+        "ar": "أقل نفعاً",
+        "arDef": "أضعف أثراً، لا خطيراً",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "She was right to ask.",
+        "ipa": "",
+        "def": "crediting the person who raised the doubt",
+        "ar": "كانت محقّة في السؤال.",
+        "arDef": "تقدير من أثار الشكّ",
+        "icon": "thanks"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "W",
+      "en": "Before I take it. Is it safe with the other one?",
+      "ar": "قبل أن آخذه. هل هو آمن مع الآخر؟",
+      "mood": "concerned",
+      "cues": [
+        {
+          "at": "safe",
+          "prop": "answer_first",
+          "label": "a yes-or-no question",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Yes.",
+      "ar": "نعم.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Yes",
+          "prop": "answer_first",
+          "label": "the answer, first",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "W",
+      "en": "Oh.",
+      "ar": "آه.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Now may I tell you why, and one thing to watch for?",
+      "ar": "والآن أتسمحين أن أخبرك بالسبب، وبأمر واحد تراقبينه؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "why",
+          "icon": "agenda",
+          "label": "then the why",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "sp": "W",
+      "en": "Please.",
+      "ar": "تفضّلي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "They work in different ways, so they do not fight each other.",
+      "ar": "إنهما يعملان بطريقتين مختلفتين، فلا يتعارضان.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "different",
+          "icon": "split",
+          "label": "different ways, no clash",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "sp": "W",
+      "en": "My daughter looked it up and she was not sure.",
+      "ar": "ابنتي بحثت عنه ولم تكن متأكدة.",
+      "mood": "concerned",
+      "cues": [
+        {
+          "at": "looked",
+          "prop": "third_reader",
+          "label": "a third reader at home",
+          "tone": "warn",
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "She will have found the warning about taking them in the same hour. That is a real warning.",
+      "ar": "ستكون قد وجدت التحذير من تناولهما في الساعة نفسها. وهو تحذير حقيقي.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "hour",
+          "icon": "two_clocks",
+          "label": "the same hour is the issue",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "W",
+      "en": "So it is not safe.",
+      "ar": "إذاً هو ليس آمناً.",
+      "mood": "concerned",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "It is safe. Two hours apart, it is safe. In the same hour, it is less use.",
+      "ar": "هو آمن. بفارق ساعتين، آمن. وفي الساعة نفسها، أقل نفعاً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "apart",
+          "prop": "answer_first",
+          "label": "safe · two hours apart",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "W",
+      "en": "Less use is not the same as dangerous.",
+      "ar": "أقل نفعاً ليس كالخطر.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "same",
+          "icon": "scale_fair",
+          "label": "less use ≠ dangerous",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "That is exactly the difference, and it is why I said yes first.",
+      "ar": "هذا هو الفرق بالضبط، وهو سبب قولي «نعم» أولاً.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "first",
+          "prop": "answer_first",
+          "label": "why the answer came first",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "W",
+      "en": "If you had explained first I would have stopped listening at “well”.",
+      "ar": "لو شرحتِ أولاً لكنت توقّفت عن الاستماع عند «حسناً».",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "well",
+          "icon": "block_rule",
+          "label": "I would have stopped at “well”",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Everyone does. So: one at breakfast, the other at ten.",
+      "ar": "الجميع يفعل. فإذاً: واحد مع الفطور، والآخر في العاشرة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "ten",
+          "prop": "first_then",
+          "label": "breakfast, then ten",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "W",
+      "en": "Breakfast and ten. And if I forget and take them together?",
+      "ar": "الفطور والعاشرة. وإن نسيت وتناولتهما معاً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Nothing bad happens. You carry on as normal the next day.",
+      "ar": "لا يحدث شيء سيئ. وتستمرين كالمعتاد في اليوم التالي.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Nothing",
+          "icon": "shield",
+          "label": "nothing bad happens",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "W",
+      "en": "May I tell my daughter you said that?",
+      "ar": "أتسمحين أن أخبر ابنتي أنك قلت ذلك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Tell her I said two hours, and tell her she was right to ask.",
+      "ar": "أخبريها أني قلت ساعتين، وأخبريها أنها كانت محقّة في السؤال.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "right",
+          "prop": "third_reader",
+          "label": "she was right to ask",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "W",
+      "en": "She will like that more than the two hours.",
+      "ar": "ستُعجبها هذه أكثر من الساعتين.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Most people do.",
+      "ar": "معظم الناس كذلك.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Give the answer, then the reason. A patient who hears “well …” first stops listening before the yes arrives — and a yes with a condition on it is still a yes.",
+    "ar": "أعطِ الجواب ثم السبب. فالمريض الذي يسمع «حسناً…» أولاً يتوقف عن الاستماع قبل أن تصل «نعم» — و«نعم» المشروطة ما زالت «نعم».",
+    "icon": "clock_fast"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Mrs Demir ask before she takes the bag?",
+        "ar": "ماذا تسأل السيدة دمير قبل أن تأخذ الكيس؟"
+      },
+      {
+        "en": "What is Rosa's first word?",
+        "ar": "ما أول كلمة تقولها روزا؟"
+      },
+      {
+        "en": "What had her daughter found?",
+        "ar": "ماذا وجدت ابنتها؟"
+      },
+      {
+        "en": "What is the difference between less use and dangerous?",
+        "ar": "ما الفرق بين «أقل نفعاً» و«خطير»؟"
+      },
+      {
+        "en": "What times does Rosa give her?",
+        "ar": "ما الأوقات التي تعطيها لها روزا؟"
+      },
+      {
+        "en": "What does Rosa ask her to tell her daughter?",
+        "ar": "ماذا تطلب روزا منها أن تخبر ابنتها؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Take three questions whose honest answer is “yes, if …”. Say each one twice, condition first and condition last, and have the listener say where they stopped believing you.",
+    "ar": "خذوا ثلاثة أسئلة جوابها الصادق «نعم، إذا…». قولوا كل واحد مرتين، بالشرط أولاً وبالشرط آخراً، ودعوا المستمع يقول عند أي نقطة توقف عن تصديقكم."
+  }
+}

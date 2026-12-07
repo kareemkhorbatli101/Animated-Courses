@@ -1,0 +1,366 @@
+{
+  "id": "p5text2",
+  "kind": "reading",
+  "visual": "set",
+  "unit": "Unit 5 · Handing It Over",
+  "number": "Text 2",
+  "title": "The words are my job, not yours",
+  "titleAr": "الكلمات عملي، لا عملك",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "rana"
+  },
+  "accent": "teal",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A patient is told to take it on an empty stomach.",
+        "ar": "يُقال لمريض أن يتناوله على معدة فارغة.",
+        "icon": "pouch"
+      },
+      {
+        "en": "He takes it with breakfast for eleven days.",
+        "ar": "فيتناوله مع فطوره أحد عشر يوماً.",
+        "icon": "flag_alert"
+      },
+      {
+        "en": "Listen for the question that would have caught it.",
+        "ar": "انتبه للسؤال الذي كان سيكشف ذلك.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "The box may say empty stomach. I am not a box.",
+      "ar": "قد تقول العلبة «معدة فارغة». وأنا لست علبة."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "on an empty stomach",
+        "ipa": "",
+        "def": "with no food inside you — but patients read it narrowly",
+        "ar": "على معدة فارغة",
+        "arDef": "بلا طعام في جوفك — لكن المرضى يقرؤونها بضيق",
+        "icon": "pouch"
+      },
+      {
+        "term": "to avoid",
+        "ipa": "/əˈvɔɪd/",
+        "def": "to keep away from completely",
+        "ar": "يتجنّب",
+        "arDef": "أن يبتعد عنه تماماً",
+        "icon": "block_rule"
+      },
+      {
+        "term": "deliberately",
+        "ipa": "/dɪˈlɪb.ər.ət.li/",
+        "def": "on purpose, not by accident",
+        "ar": "عن قصد",
+        "arDef": "بإرادة لا بالخطأ",
+        "icon": "approve"
+      },
+      {
+        "term": "plain words",
+        "ipa": "",
+        "def": "longer, simpler wording chosen for the person in front of you",
+        "ar": "كلمات بسيطة",
+        "arDef": "صياغة أطول وأبسط تُختار لمن أمامك",
+        "icon": "handwritten"
+      },
+      {
+        "term": "Tell me when you are going to take it.",
+        "ipa": "",
+        "def": "a test of understanding that cannot be passed by nodding",
+        "ar": "قل لي متى ستتناوله.",
+        "arDef": "اختبار فهم لا يُجتاز بالإيماء",
+        "icon": "question"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "counter",
+      "chapter": "Take it on an empty stomach",
+      "chapterAr": "تناوله على معدة فارغة",
+      "lines": [
+        {
+          "en": "Petra handed over a box and said, “Take it on an empty stomach, and avoid grapefruit.”",
+          "ar": "سلّمت بيترا علبة وقالت: «تناوله على معدة فارغة، وتجنّب الجريب فروت».",
+          "cues": [
+            {
+              "at": "empty",
+              "prop": "words_my_job",
+              "label": "take it on an empty stomach",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Every word of that is correct. It is printed on the box in those words.",
+          "ar": "كل كلمة فيها صحيحة. وهي مطبوعة على العلبة بهذه الكلمات.",
+          "cues": [
+            {
+              "at": "printed",
+              "icon": "stamp_ok",
+              "label": "correct, and printed",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "The patient nodded and went home and took it with his breakfast for eleven days.",
+          "ar": "أومأ المريض وذهب إلى بيته وتناوله مع فطوره أحد عشر يوماً.",
+          "cues": [
+            {
+              "at": "breakfast",
+              "icon": "flag_alert",
+              "label": "with breakfast, for eleven days",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "He did not think breakfast was food. He thought food meant a meal.",
+          "ar": "فلم يحسب الفطور طعاماً. وحسب أن الطعام يعني وجبة.",
+          "cues": [
+            {
+              "at": "meal",
+              "prop": "two_readings",
+              "label": "food meant a meal to him",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dispensary",
+      "chapter": "Whose job the words are",
+      "chapterAr": "لمن تُعدّ الكلمات",
+      "lines": [
+        {
+          "en": "There is a sentence that ends every argument about this, and Rosa says it to new staff on the first day.",
+          "ar": "هناك جملة تحسم كل جدال في هذا، وتقولها روزا للموظفين الجدد في اليوم الأول.",
+          "cues": [
+            {
+              "at": "sentence",
+              "prop": "words_my_job",
+              "label": "the sentence for the first day",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "“The words are my job, not the patient's.”",
+          "ar": "«الكلمات عملي، لا عمل المريض».",
+          "cues": [
+            {
+              "at": "my",
+              "prop": "words_my_job",
+              "label": "the words are my job",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "If he misunderstands empty stomach, that is not his failure of vocabulary. It is my choice of phrase.",
+          "ar": "فإن أخطأ فهم «معدة فارغة» فليس ذلك فشلاً في مفرداته. بل خيار في عبارتي.",
+          "cues": [
+            {
+              "at": "choice",
+              "icon": "scale_fair",
+              "label": "my phrase, not his vocabulary",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The box may say empty stomach. I am not a box.",
+          "ar": "قد تقول العلبة «معدة فارغة». وأنا لست علبة.",
+          "cues": [
+            {
+              "at": "box",
+              "icon": "pouch",
+              "label": "I am not a box",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "An hour before you eat",
+      "chapterAr": "ساعة قبل أن تأكل",
+      "lines": [
+        {
+          "en": "So the counter words are different from the box words, deliberately.",
+          "ar": "فكلمات الكاونتر تختلف عن كلمات العلبة، عن قصد.",
+          "cues": [
+            {
+              "at": "different",
+              "prop": "plain_words",
+              "label": "counter words ≠ box words",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Not “on an empty stomach” but “an hour before you eat anything at all, including tea with milk in it”.",
+          "ar": "لا «على معدة فارغة» بل «ساعة قبل أن تأكل أي شيء إطلاقاً، بما في ذلك الشاي بالحليب».",
+          "cues": [
+            {
+              "at": "hour",
+              "prop": "plain_words",
+              "label": "an hour before you eat anything",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Not “avoid grapefruit” but “no grapefruit and no grapefruit juice, not even a small glass”.",
+          "ar": "ولا «تجنّب الجريب فروت» بل «لا جريب فروت ولا عصير جريب فروت، ولا كأس صغير».",
+          "cues": [
+            {
+              "at": "juice",
+              "prop": "plain_words",
+              "label": "and no juice either",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "en": "Longer, plainer, and it closes the two doors a patient walks through without noticing.",
+          "ar": "أطول وأبسط، وتُغلق البابين الذين يمرّ المريض منهما دون أن يلاحظ.",
+          "cues": [
+            {
+              "at": "doors",
+              "icon": "door_open",
+              "label": "two doors, closed",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "Tell me when you will take it",
+      "chapterAr": "قل لي متى ستتناوله",
+      "lines": [
+        {
+          "en": "And one question at the end, which is the only test there is.",
+          "ar": "وسؤال واحد في النهاية، وهو الاختبار الوحيد الموجود.",
+          "cues": [
+            {
+              "at": "test",
+              "prop": "read_together",
+              "label": "the only test there is",
+              "tone": "key"
+            }
+          ]
+        },
+        {
+          "en": "Not “is that clear?” — nobody has ever answered no to that in the history of pharmacy.",
+          "ar": "لا «هل هذا واضح؟» — فلم يُجب أحد بـ«لا» على ذلك في تاريخ الصيدلة.",
+          "cues": [
+            {
+              "at": "clear",
+              "prop": "yes_i_know",
+              "label": "nobody answers no to that",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "But: “Tell me when you are going to take tomorrow's one.”",
+          "ar": "بل: «قل لي متى ستتناول قرص الغد».",
+          "cues": [
+            {
+              "at": "Tell",
+              "prop": "words_my_job",
+              "label": "tell me when you will take it",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Eleven days of breakfast would have been caught in the first four seconds by that one question.",
+          "ar": "لكان ذلك السؤال الواحد كشف أحد عشر يوماً من الفطور في أول أربع ثوانٍ.",
+          "cues": [
+            {
+              "at": "four",
+              "prop": "four_sec_wait",
+              "label": "four seconds, eleven days saved",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "The words are your job, not the patient's. Say an hour before you eat anything at all, not on an empty stomach — and never ask “is that clear?”. Ask when he is going to take tomorrow's one.",
+    "ar": "الكلمات عملك لا عمل المريض. قل «ساعة قبل أن تأكل أي شيء إطلاقاً» لا «على معدة فارغة» — ولا تسأل أبداً «هل هذا واضح؟». اسأل متى سيتناول قرص الغد.",
+    "icon": "handwritten"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What did Petra say, and was it correct?",
+        "ar": "ماذا قالت بيترا، وهل كان صحيحاً؟"
+      },
+      {
+        "en": "What did the patient do for eleven days, and why?",
+        "ar": "ماذا فعل المريض أحد عشر يوماً، ولماذا؟"
+      },
+      {
+        "en": "What sentence does Rosa tell new staff?",
+        "ar": "ما الجملة التي تقولها روزا للموظفين الجدد؟"
+      },
+      {
+        "en": "Rewrite “avoid grapefruit” in counter words.",
+        "ar": "أعد كتابة «تجنّب الجريب فروت» بكلمات الكاونتر."
+      },
+      {
+        "en": "Why is “is that clear?” useless?",
+        "ar": "لماذا تُعدّ «هل هذا واضح؟» بلا فائدة؟"
+      },
+      {
+        "en": "What question should be asked instead?",
+        "ar": "ما السؤال الذي يجب أن يُسأل بدلاً منها؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Take four phrases straight off boxes in your shop and rewrite each in counter words. Then read your version to a partner who must find one door you left open.",
+    "ar": "خذوا أربع عبارات من علب متجركم مباشرةً وأعيدوا كتابة كل واحدة بكلمات الكاونتر. ثم اقرؤوا نسختكم على زميل عليه أن يجد باباً واحداً تركتموه مفتوحاً."
+  }
+}

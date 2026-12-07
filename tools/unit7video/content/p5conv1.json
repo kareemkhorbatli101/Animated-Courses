@@ -1,0 +1,407 @@
+{
+  "id": "p5conv1",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 5 · Handing It Over",
+  "number": "Conversation 1",
+  "title": "Shall we read the line together?",
+  "titleAr": "هل نقرأ السطر معاً؟",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "Millbrook Pharmacy, the counter, late morning. A leaflet in grey six point type, both sides.",
+  "settingAr": "صيدلية ميلبروك، الكاونتر، آخر الصباح. منشور بخطّ رمادي بحجم ستّ نقاط على الوجهين.",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "R": {
+      "name": "Rosa",
+      "role": "Pharmacist",
+      "roleAr": "صيدلانية",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "counter",
+      "side": "left",
+      "look": "maya",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "M": {
+      "name": "Mr Oyelaran",
+      "role": "Patient",
+      "roleAr": "مريض",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "shopfloor",
+      "side": "right",
+      "look": "omar",
+      "color": "#d9a03a",
+      "voice": "en-US-GuyNeural",
+      "rate": "-8%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A patient says “yes, yes, I know” twice.",
+        "ar": "مريض يقول «نعم، نعم، أعرف» مرتين.",
+        "icon": "hold_back"
+      },
+      {
+        "en": "Rosa does not ask whether he can read it.",
+        "ar": "ولا تسأله روزا هل يستطيع قراءته.",
+        "icon": "shield"
+      },
+      {
+        "en": "Listen for what she blames instead.",
+        "ar": "انتبه إلى ما تحمّله المسؤولية بدلاً من ذلك.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "I cannot read it either, and I know what it says.",
+      "ar": "وأنا أيضاً لا أستطيع قراءته وأنا أعرف ما فيه."
+    }
+  },
+  "vocab": {
+    "headline": "Useful language",
+    "headlineAr": "لغة مفيدة",
+    "items": [
+      {
+        "term": "appalling",
+        "ipa": "/əˈpɔː.lɪŋ/",
+        "def": "very bad indeed",
+        "ar": "سيئ للغاية",
+        "arDef": "سيئ جداً حقاً",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "six point",
+        "ipa": "",
+        "def": "a very small size of printed type",
+        "ar": "حجم ستّ نقاط",
+        "arDef": "حجم صغير جداً للخطّ المطبوع",
+        "icon": "handwritten"
+      },
+      {
+        "term": "I cannot read it either.",
+        "ipa": "",
+        "def": "standing beside the patient, not above",
+        "ar": "وأنا أيضاً لا أستطيع قراءته.",
+        "arDef": "الوقوف إلى جانب المريض لا فوقه",
+        "icon": "thanks"
+      },
+      {
+        "term": "Shall we read the important line together?",
+        "ipa": "",
+        "def": "an offer of one line, not a whole leaflet",
+        "ar": "هل نقرأ السطر المهم معاً؟",
+        "arDef": "عرض سطر واحد لا منشور كامل",
+        "icon": "users_group"
+      },
+      {
+        "term": "Tell me when you are going to take it.",
+        "ipa": "",
+        "def": "the only check that cannot be nodded through",
+        "ar": "قل لي متى ستتناوله.",
+        "arDef": "الفحص الوحيد الذي لا يُجتاز بالإيماء",
+        "icon": "question"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "R",
+      "en": "This one is new, so there is a little about food —",
+      "ar": "هذا جديد، فهناك شيء بسيط عن الطعام —",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "M",
+      "en": "Yes, yes, I know.",
+      "ar": "نعم، نعم، أعرف.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "know",
+          "prop": "yes_i_know",
+          "label": "yes, yes, I know",
+          "tone": "bad",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "It is all in the leaflet as well, but —",
+      "ar": "وكل هذا في المنشور أيضاً، لكن —",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "leaflet",
+          "prop": "notice",
+          "label": "it is all in the leaflet",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "Yes. I know. Thank you.",
+      "ar": "نعم. أعرف. شكراً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "know",
+          "prop": "yes_i_know",
+          "label": "twice now",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Mr Oyelaran, the print on this one is appalling.",
+      "ar": "سيد أويلاران، الخطّ في هذا سيئ للغاية.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "print",
+          "prop": "read_together",
+          "label": "blame the print",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "It is small.",
+      "ar": "إنه صغير.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "It is six point, on both sides, in grey. I cannot read it either and I know what it says.",
+      "ar": "إنه بحجم ستّ نقاط، على الوجهين، بالرمادي. وأنا أيضاً لا أستطيع قراءته وأنا أعرف ما فيه.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "either",
+          "icon": "thanks",
+          "label": "I cannot read it either",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "Hah.",
+      "ar": "هاه.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Shall we read the one important line together?",
+      "ar": "هل نقرأ السطر المهم الواحد معاً؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "together",
+          "prop": "read_together",
+          "label": "shall we read it together?",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "One line.",
+      "ar": "سطر واحد.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "One. The rest of it is lawyers.",
+      "ar": "واحد. وبقيته للمحامين.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "lawyers",
+          "icon": "contract",
+          "label": "the rest is lawyers",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "Go on then.",
+      "ar": "تفضّلي إذاً.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Here. “Take one hour before food or two hours after.”",
+      "ar": "هنا. «تناوله ساعة قبل الطعام أو ساعتين بعده».",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "hour",
+          "prop": "plain_words",
+          "label": "one hour before, two hours after",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "Before food. So with my tea in the morning is fine.",
+      "ar": "قبل الطعام. فمع شايي في الصباح لا بأس.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "tea",
+          "prop": "two_readings",
+          "label": "he does not count tea as food",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Tea with milk in it counts as food.",
+      "ar": "الشاي بالحليب يُحسب طعاماً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "milk",
+          "prop": "plain_words",
+          "label": "tea with milk counts",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "Does it. Nobody has ever told me that.",
+      "ar": "حقاً. لم يخبرني أحد بذلك قط.",
+      "mood": "concerned",
+      "cues": [
+        {
+          "at": "Nobody",
+          "icon": "clock_late",
+          "label": "nobody has ever told me",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Four times, on paper, in grey. Tell me when you are going to take tomorrow's one.",
+      "ar": "أربع مرات، على ورق، بالرمادي. قل لي متى ستتناول قرص الغد.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Tell",
+          "prop": "words_my_job",
+          "label": "tell me when you will take it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "Six o'clock. Before the tea.",
+      "ar": "السادسة. قبل الشاي.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Before",
+          "prop": "first_then",
+          "label": "six, then the tea",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Six o'clock. And bring the leaflet back if you want the lawyers' half.",
+      "ar": "السادسة. وأحضر المنشور إن أردت نصف المحامين.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "M",
+      "en": "I will leave the lawyers.",
+      "ar": "سأترك المحامين.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Blame the print, offer one line, and stand beside him — I cannot read it either. Then ask when he will take tomorrow's one, and listen for the word tea.",
+    "ar": "حمّل الخطّ المسؤولية، واعرض سطراً واحداً، وقف إلى جانبه — «وأنا أيضاً لا أستطيع قراءته». ثم اسأل متى سيتناول قرص الغد، وانتبه لكلمة «الشاي».",
+    "icon": "users_group"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How many times does Mr Oyelaran interrupt?",
+        "ar": "كم مرة يقاطع السيد أويلاران؟"
+      },
+      {
+        "en": "How does Rosa describe the print?",
+        "ar": "كيف تصف روزا الخطّ المطبوع؟"
+      },
+      {
+        "en": "What does she admit about herself?",
+        "ar": "بماذا تعترف عن نفسها؟"
+      },
+      {
+        "en": "What is the important line?",
+        "ar": "ما السطر المهم؟"
+      },
+      {
+        "en": "What mistake does he nearly make about tea?",
+        "ar": "ما الخطأ الذي كاد يقع فيه بشأن الشاي؟"
+      },
+      {
+        "en": "What time does he say he will take it?",
+        "ar": "في أي وقت يقول إنه سيتناوله؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Rosa says the rest of it is lawyers. Is that fair to say to a patient? Argue both sides, then decide what you would actually say in your own shop.",
+    "ar": "تقول روزا إن بقيته للمحامين. هل من العدل قول ذلك لمريض؟ ناقشوا الرأيين، ثم قرّروا ما ستقولونه فعلاً في متجركم."
+  }
+}

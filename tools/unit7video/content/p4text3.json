@@ -1,0 +1,367 @@
+{
+  "id": "p4text3",
+  "kind": "reading",
+  "visual": "set",
+  "unit": "Unit 4 · The Three Questions",
+  "number": "Text 3",
+  "title": "They cannot both be whole truths",
+  "titleAr": "لا يمكن أن يكونا حقيقتين كاملتين",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "rana"
+  },
+  "accent": "teal",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A patient gives two answers that conflict.",
+        "ar": "مريضة تعطي جوابين متناقضين.",
+        "icon": "two_docs"
+      },
+      {
+        "en": "She is not lying in either of them.",
+        "ar": "وهي لا تكذب في أي منهما.",
+        "icon": "approve"
+      },
+      {
+        "en": "Listen for the one question Rosa asks.",
+        "ar": "انتبه للسؤال الواحد الذي تسأله روزا.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "A date is found. A frequency is guessed.",
+      "ar": "التاريخ يُوجَد. والتكرار يُخمَّن."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "a fortnight",
+        "ipa": "/ˈfɔːt.naɪt/",
+        "def": "two weeks",
+        "ar": "أسبوعان",
+        "arDef": "أربعة عشر يوماً",
+        "icon": "calendar2"
+      },
+      {
+        "term": "to run out",
+        "ipa": "",
+        "def": "to have none left",
+        "ar": "ينفد",
+        "arDef": "أن لا يبقى منه شيء",
+        "icon": "empty_account"
+      },
+      {
+        "term": "a contradiction",
+        "ipa": "/ˌkɒn.trəˈdɪk.ʃən/",
+        "def": "two statements that cannot both be whole",
+        "ar": "تناقض",
+        "arDef": "عبارتان لا يمكن أن تكونا كاملتين معاً",
+        "icon": "two_docs"
+      },
+      {
+        "term": "a frequency",
+        "ipa": "/ˈfriː.kwən.si/",
+        "def": "how often something happens",
+        "ar": "تكرار",
+        "arDef": "عدد مرات حدوث الشيء",
+        "icon": "two_clocks"
+      },
+      {
+        "term": "When was the last one you took?",
+        "ipa": "",
+        "def": "asking for a date instead of a habit",
+        "ar": "متى آخر واحد تناولته؟",
+        "arDef": "طلب تاريخ بدل عادة",
+        "icon": "due_date"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "counter",
+      "chapter": "Every morning, and I ran out",
+      "chapterAr": "كل صباح، ونفد مني",
+      "lines": [
+        {
+          "en": "Mrs Demir answered the second question and the third one, and the two answers did not fit together.",
+          "ar": "أجابت السيدة دمير عن السؤال الثاني والثالث، ولم يتّفق الجوابان.",
+          "cues": [
+            {
+              "at": "fit",
+              "prop": "both_true",
+              "label": "the two answers do not fit",
+              "tone": "bad",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "She said she takes it every morning without fail.",
+          "ar": "قالت إنها تتناوله كل صباح دون أن تفوّت.",
+          "cues": [
+            {
+              "at": "fail",
+              "icon": "approve",
+              "label": "every morning, without fail",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "She also said she ran out a fortnight ago and has been waiting for this one.",
+          "ar": "وقالت أيضاً إنه نفد منها قبل أسبوعين وإنها تنتظر هذا.",
+          "cues": [
+            {
+              "at": "fortnight",
+              "icon": "clock_late",
+              "label": "ran out a fortnight ago",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "en": "Both sentences were said calmly, two minutes apart, by a woman telling the truth as she understood it.",
+          "ar": "قيلت الجملتان بهدوء، بفارق دقيقتين، من امرأة تقول الحق كما تفهمه.",
+          "cues": [
+            {
+              "at": "truth",
+              "prop": "both_true",
+              "label": "both said in good faith",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "Not a trap",
+      "chapterAr": "ليس فخاً",
+      "lines": [
+        {
+          "en": "They cannot both be whole truths. One of them is a habit described, not a fortnight counted.",
+          "ar": "لا يمكن أن يكون الجوابان حقيقتين كاملتين. فأحدهما عادة موصوفة، لا أسبوعان محسوبان.",
+          "cues": [
+            {
+              "at": "habit",
+              "prop": "both_true",
+              "label": "a habit described, not days counted",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "When a patient says every morning, they often mean that is what I do, not that is what happened.",
+          "ar": "فحين يقول المريض «كل صباح»، يعني غالباً «هذا ما أفعله»، لا «هذا ما حدث».",
+          "cues": [
+            {
+              "at": "mean",
+              "icon": "variance",
+              "label": "what I do ≠ what happened",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The wrong move is to point out the contradiction, because that turns a question into an accusation.",
+          "ar": "والحركة الخاطئة هي الإشارة إلى التناقض، لأن ذلك يحوّل السؤال إلى اتهام.",
+          "cues": [
+            {
+              "at": "accusation",
+              "icon": "alert_mail",
+              "label": "a question becomes an accusation",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Once accused, a patient defends the first answer, and the first answer was the vague one.",
+          "ar": "وإذا اتُّهم المريض دافع عن جوابه الأول، والجواب الأول هو الغامض.",
+          "cues": [
+            {
+              "at": "defends",
+              "icon": "block_rule",
+              "label": "and defends the vaguer answer",
+              "tone": "bad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "The last one you took",
+      "chapterAr": "آخر واحد تناولتِه",
+      "lines": [
+        {
+          "en": "So Rosa does not mention the two sentences at all. She asks about one morning.",
+          "ar": "فلا تذكر روزا الجملتين إطلاقاً. بل تسأل عن صباح واحد.",
+          "cues": [
+            {
+              "at": "one",
+              "prop": "honest_time",
+              "label": "ask about one morning",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "“When was the last one you took?” Not how often. Not do you remember. When.",
+          "ar": "«متى آخر واحد تناولتِه؟» لا كم مرة. لا هل تتذكّرين. بل متى.",
+          "cues": [
+            {
+              "at": "When",
+              "prop": "ask_everybody",
+              "label": "when, not how often",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "A date is a thing a person can look for. A frequency is a thing a person estimates.",
+          "ar": "فالتاريخ شيء يستطيع المرء أن يبحث عنه. والتكرار شيء يقدّره المرء.",
+          "cues": [
+            {
+              "at": "estimates",
+              "icon": "two_clocks",
+              "label": "a date is found · a frequency is guessed",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Mrs Demir thought, and said, “The Tuesday before last. The one with the storm.”",
+          "ar": "فكّرت السيدة دمير وقالت: «الثلاثاء قبل الماضي. يوم العاصفة».",
+          "cues": [
+            {
+              "at": "storm",
+              "prop": "honest_time",
+              "label": "the Tuesday with the storm",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dispensary",
+      "chapter": "Thirteen days",
+      "chapterAr": "ثلاثة عشر يوماً",
+      "lines": [
+        {
+          "en": "Thirteen days. Not a fortnight and not every morning, and neither of her sentences had been a lie.",
+          "ar": "ثلاثة عشر يوماً. لا أسبوعان ولا كل صباح، ولم تكن أي من جملتيها كذباً.",
+          "cues": [
+            {
+              "at": "Thirteen",
+              "prop": "honest_time",
+              "label": "thirteen days, found not guessed",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Thirteen days changes what Rosa does next. It is long enough to matter for this particular tablet.",
+          "ar": "وثلاثة عشر يوماً تغيّر ما تفعله روزا بعد ذلك. فهي مدة تكفي لتكون مهمة لهذا القرص بعينه.",
+          "cues": [
+            {
+              "at": "matter",
+              "icon": "flag_alert",
+              "label": "long enough to matter",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "She telephoned the surgery before she handed anything over.",
+          "ar": "فاتصلت بالعيادة قبل أن تسلّم أي شيء.",
+          "cues": [
+            {
+              "at": "before",
+              "prop": "channel_surgery",
+              "label": "ring before you hand over",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Two sentences that did not fit became one number, and the number was the thing the doctor needed.",
+          "ar": "جملتان لم تتّفقا صارتا رقماً واحداً، وكان الرقم هو ما يحتاجه الطبيب.",
+          "cues": [
+            {
+              "at": "number",
+              "icon": "scale_fair",
+              "label": "two sentences → one number",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Never point out the contradiction — it turns a question into an accusation. Ask for a date, not a frequency: “When was the last one you took?” Dates are found; frequencies are guessed.",
+    "ar": "لا تشر إلى التناقض أبداً — فذلك يحوّل السؤال إلى اتهام. اطلب تاريخاً لا تكراراً: «متى آخر واحد تناولته؟» فالتواريخ تُوجَد والتكرارات تُخمَّن.",
+    "icon": "due_date"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What were Mrs Demir's two answers?",
+        "ar": "ما جوابا السيدة دمير؟"
+      },
+      {
+        "en": "Why is neither of them a lie?",
+        "ar": "لماذا لا يُعدّ أي منهما كذباً؟"
+      },
+      {
+        "en": "What happens if you point out the contradiction?",
+        "ar": "ماذا يحدث إذا أشرت إلى التناقض؟"
+      },
+      {
+        "en": "Which answer does an accused patient defend?",
+        "ar": "أي جواب يدافع عنه المريض المتّهم؟"
+      },
+      {
+        "en": "What is the difference between a date and a frequency?",
+        "ar": "ما الفرق بين التاريخ والتكرار؟"
+      },
+      {
+        "en": "What did Rosa do once she had the number?",
+        "ar": "ماذا فعلت روزا بعد أن حصلت على الرقم؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Mrs Demir found the date by remembering a storm. Collect three anchors people really use — a birthday, a match, a power cut — and write a question for each that uses the anchor instead of the calendar.",
+    "ar": "وجدت السيدة دمير التاريخ بتذكّر عاصفة. اجمعوا ثلاث علامات يستخدمها الناس فعلاً — عيد ميلاد، مباراة، انقطاع كهرباء — واكتبوا لكل واحدة سؤالاً يستخدم العلامة بدل التقويم."
+  }
+}

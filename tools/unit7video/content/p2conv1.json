@@ -1,0 +1,363 @@
+{
+  "id": "p2conv1",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 2 · Taking In a Prescription",
+  "number": "Listening 1",
+  "title": "There is no date on it",
+  "titleAr": "ليس عليها تاريخ",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "face to face · Millbrook Pharmacy · a paper with one line missing",
+  "settingAr": "وجهاً لوجه · صيدلية ميلبروك · ورقة ينقصها سطر واحد",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "rosa": {
+      "name": "Rosa",
+      "role": "Pharmacist",
+      "roleAr": "صيدلانية",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "counter",
+      "side": "left",
+      "look": "maya",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "mr": {
+      "name": "Mr Oyelaran",
+      "role": "Patient",
+      "roleAr": "مريض",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "shopfloor",
+      "side": "right",
+      "look": "omar",
+      "color": "#d9a03a",
+      "voice": "en-US-GuyNeural",
+      "rate": "-8%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A man has come fifty minutes by bus.",
+        "ar": "جاء رجل بالحافلة في خمسين دقيقة.",
+        "icon": "lorry"
+      },
+      {
+        "en": "His prescription has no date on it.",
+        "ar": "وصفته ليس عليها تاريخ.",
+        "icon": "invoice"
+      },
+      {
+        "en": "Listen for what Rosa says before she says what is missing.",
+        "ar": "انتبه لما تقوله روزا قبل أن تذكر الناقص.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "It is not bad. It is a job.",
+      "ar": "ليس سيّئاً. إنه عمل علينا إنجازه."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Let me read this through with you.",
+        "def": "reading the paper out in order, with the patient",
+        "ar": "دعني أقرأها معك.",
+        "arDef": "قراءة الورقة بالترتيب مع المريض",
+        "icon": "invoice"
+      },
+      {
+        "term": "Everything is on this except one line.",
+        "def": "what is there, said before what is missing",
+        "ar": "كل شيء موجود عليها إلا سطراً واحداً.",
+        "arDef": "ما هو موجود، يُقال قبل ما هو ناقص",
+        "icon": "approve"
+      },
+      {
+        "term": "It is not bad. It is a job.",
+        "def": "taking the fear out of a gap",
+        "ar": "ليس سيّئاً. إنه عمل علينا إنجازه.",
+        "arDef": "نزع الخوف من النقص",
+        "icon": "shield"
+      },
+      {
+        "term": "The date says when the doctor wrote it, not when I read it.",
+        "def": "why the pharmacy cannot fill the gap itself",
+        "ar": "التاريخ يبيّن متى كتبها الطبيبة، لا متى قرأتها أنا.",
+        "arDef": "لماذا لا تستطيع الصيدلية سدّ النقص بنفسها",
+        "icon": "handwritten"
+      },
+      {
+        "term": "I will come back within five minutes, even if I am still holding.",
+        "def": "a promise about contact, not about news",
+        "ar": "سأعود خلال خمس دقائق، حتى لو كنت ما زلت أنتظر على الخط.",
+        "arDef": "وعد بالتواصل لا بالأخبار",
+        "icon": "clock_fast"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "rosa",
+      "en": "Let me read this through with you. There is your name. There is your address.",
+      "ar": "دعني أقرأها معك. هذا اسمك. وهذا عنوانك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "read",
+          "prop": "prescription",
+          "label": "reading it through, in order",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "It is all there. I watched her write it.",
+      "ar": "كل شيء موجود. رأيتها تكتبها.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "There is one item on it, and there is a signature, and the printed name underneath.",
+      "ar": "عليها بند واحد، وتوقيع، واسم مطبوع تحته.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "item",
+          "prop": "medicine_box",
+          "label": "one item",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "Good.",
+      "ar": "جيد.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Everything is on this except one line. There is no date on it.",
+      "ar": "كل شيء موجود عليها إلا سطراً واحداً. ليس عليها تاريخ.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "except",
+          "prop": "one_line_missing",
+          "label": "everything except one line",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "Is that bad?",
+      "ar": "هل هذا سيّئ؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "It is not bad. It is a job. When did she write it?",
+      "ar": "ليس سيّئاً. إنه عمل علينا إنجازه. متى كتبتها؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "job",
+          "icon": "approve",
+          "label": "not bad · a job",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "Recently.",
+      "ar": "مؤخراً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Recently",
+          "prop": "no_date",
+          "label": "“recently”",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "rosa",
+      "en": "Was it this week?",
+      "ar": "هل كان هذا الأسبوع؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "mr",
+      "en": "I think so. Perhaps last week. I come in on the bus, it takes fifty minutes, so I do not come often.",
+      "ar": "أظن ذلك. ربما الأسبوع الماضي. آتي بالحافلة وتستغرق خمسين دقيقة، فلا آتي كثيراً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "fifty",
+          "prop": "clock",
+          "label": "fifty minutes each way",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "rosa",
+      "en": "I understand. The trouble is that I cannot write recently in the place where a date goes.",
+      "ar": "أفهم. المشكلة أنني لا أستطيع كتابة «مؤخراً» في مكان التاريخ.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "cannot",
+          "prop": "no_date",
+          "label": "“recently” does not fit where a date goes",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "You could put today.",
+      "ar": "يمكنك وضع تاريخ اليوم.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "I could not. The date says when the doctor wrote it, not when I read it.",
+      "ar": "لا أستطيع. فالتاريخ يبيّن متى كتبها الطبيبة، لا متى قرأتها أنا.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "doctor",
+          "prop": "prescriber_only",
+          "label": "the doctor’s date, not mine",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "So I came for nothing.",
+      "ar": "إذن جئت بلا طائل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "No. I am going to telephone the surgery now, while you are here. Would you like to wait while I ask?",
+      "ar": "لا. سأتصل بالعيادة الآن وأنت هنا. هل تودّ الانتظار ريثما أسأل؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "telephone",
+          "prop": "handset",
+          "label": "I am going to telephone now",
+          "tone": "good",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "How long?",
+      "ar": "كم من الوقت؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "I do not know yet. I will come back and tell you within five minutes, even if the answer is that I am still holding.",
+      "ar": "لا أعرف بعد. سأعود وأخبرك خلال خمس دقائق، حتى لو كان الجواب أنني ما زلت أنتظر على الخط.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "five",
+          "prop": "honest_time",
+          "label": "back in five, news or no news",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "Then I will sit down.",
+      "ar": "إذن سأجلس.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Rosa reads the whole paper out loud, names the one missing line without alarm, explains why she cannot fill it herself, and promises to come back in five minutes whether or not she has news.",
+    "ar": "تقرأ روزا الورقة كلها بصوت مسموع، وتسمّي السطر الناقص دون إثارة قلق، وتشرح لماذا لا تستطيع سدّه بنفسها، وتعد بالعودة خلال خمس دقائق سواء كان لديها خبر أم لا.",
+    "icon": "role_card"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "In what order does Rosa read the paper out?",
+        "ar": "بأي ترتيب تقرأ روزا الورقة؟"
+      },
+      {
+        "en": "What comes before “there is no date on it”?",
+        "ar": "ما الذي يسبق «ليس عليها تاريخ»؟"
+      },
+      {
+        "en": "What does Mr Oyelaran mean by “recently”?",
+        "ar": "ماذا يعني السيد أويلاران بـ«مؤخراً»؟"
+      },
+      {
+        "en": "Why does Rosa refuse to write today's date?",
+        "ar": "لماذا ترفض روزا كتابة تاريخ اليوم؟"
+      },
+      {
+        "en": "What does he fear, and how does she answer it?",
+        "ar": "ممّ يخاف، وكيف تردّ عليه؟"
+      },
+      {
+        "en": "What exactly does Rosa promise about the five minutes?",
+        "ar": "بماذا تعد روزا بالضبط بشأن الدقائق الخمس؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A hands over a paper with one line missing and is in a hurry. Student B must say what is there before what is missing, give the reason the line matters, offer one next step, and promise a time to come back — without using the word “cannot” more than once.",
+    "ar": "يسلّم الطالب (أ) ورقة ينقصها سطر وهو مستعجل. وعلى الطالب (ب) أن يذكر الموجود قبل الناقص، ويعطي سبب أهمية السطر، ويعرض خطوة تالية واحدة، ويعد بموعد للعودة — دون استعمال كلمة «لا أستطيع» أكثر من مرة."
+  }
+}

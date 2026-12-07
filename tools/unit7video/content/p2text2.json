@@ -1,0 +1,366 @@
+{
+  "id": "p2text2",
+  "kind": "reading",
+  "visual": "set",
+  "unit": "Unit 2 · Taking In a Prescription",
+  "number": "Text 2",
+  "title": "Close is not the same",
+  "titleAr": "المتقارب ليس المتطابق",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "rana"
+  },
+  "accent": "teal",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "Two people you trust read the same line.",
+        "ar": "شخصان تثق بهما يقرآن السطر نفسه.",
+        "icon": "two_docs"
+      },
+      {
+        "en": "They get two different answers.",
+        "ar": "فيخرجان بجوابين مختلفين.",
+        "icon": "variance"
+      },
+      {
+        "en": "Listen for who is allowed to decide it.",
+        "ar": "انتبه لمن يحقّ له الحسم.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Close is not the same.",
+      "ar": "المتقارب ليس المتطابق."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "the strength",
+        "ipa": "/streŋθ/",
+        "def": "how much medicine is in each dose",
+        "ar": "الجرعة",
+        "arDef": "كمية الدواء في كل جرعة",
+        "icon": "price_tag"
+      },
+      {
+        "term": "a query",
+        "ipa": "/ˈkwɪə.ri/",
+        "def": "a question sent to the surgery about something on a paper",
+        "ar": "استفسار",
+        "arDef": "سؤال يُرسل إلى العيادة عن شيء على الورقة",
+        "icon": "question"
+      },
+      {
+        "term": "the record",
+        "ipa": "/ˈrek.ɔːd/",
+        "def": "the written history of what a patient has had before",
+        "ar": "السجل",
+        "arDef": "التاريخ المكتوب لما تناوله المريض سابقاً",
+        "icon": "ledger"
+      },
+      {
+        "term": "the prescriber",
+        "ipa": "/prɪˈskraɪ.bər/",
+        "def": "the person who wrote the prescription",
+        "ar": "الواصف",
+        "arDef": "الشخص الذي كتب الوصفة",
+        "icon": "handwritten"
+      },
+      {
+        "term": "I cannot give you a time until it is.",
+        "ipa": "",
+        "def": "the honest answer, and the hard one",
+        "ar": "لا أستطيع أن أعطيك موعداً حتى يتمّ ذلك.",
+        "arDef": "الجواب الصادق، وهو الصعب",
+        "icon": "clock_late"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "dispensary",
+      "chapter": "Two readings",
+      "chapterAr": "قراءتان",
+      "lines": [
+        {
+          "en": "Samir read the strength line one way. Grace read the same line the other way.",
+          "ar": "قرأ سمير سطر الجرعة بطريقة. وقرأت غريس السطر نفسه بالطريقة الأخرى.",
+          "cues": [
+            {
+              "at": "strength",
+              "prop": "two_readings",
+              "label": "one line, two readings",
+              "tone": "warn",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "The writing was small and the two readings were close.",
+          "ar": "كان الخط صغيراً والقراءتان متقاربتين.",
+          "cues": [
+            {
+              "at": "close",
+              "prop": "two_readings",
+              "label": "close — and not the same",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "en": "Rosa looked at it and could see both. That is the detail that matters.",
+          "ar": "نظرت روزا إليه فرأت الاثنتين. وهذه هي التفصيلة المهمّة.",
+          "cues": [
+            {
+              "at": "both",
+              "icon": "inspect",
+              "label": "she could see both",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Not that one of them was careless. The line really does support two readings.",
+          "ar": "ليست المسألة أن أحدهما كان مهملاً. فالسطر يحتمل فعلاً قراءتين.",
+          "cues": [
+            {
+              "at": "careless",
+              "icon": "shield",
+              "label": "nobody was careless",
+              "tone": "good"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dispensary",
+      "chapter": "A third reader cannot decide it",
+      "chapterAr": "القارئ الثالث لا يحسمها",
+      "lines": [
+        {
+          "en": "There is a habit of settling this with a third reader. Ask the most careful person on the team.",
+          "ar": "هناك عادة بحسم هذا عبر قارئ ثالث. اسأل أكثر الفريق حرصاً.",
+          "cues": [
+            {
+              "at": "third",
+              "prop": "third_reader",
+              "label": "ask the most careful person",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "A third reader cannot decide it. Nor can a fourth.",
+          "ar": "القارئ الثالث لا يستطيع حسمها. ولا الرابع.",
+          "cues": [
+            {
+              "at": "cannot",
+              "prop": "stop_hand",
+              "label": "a third reader cannot decide",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The question is not what the line looks like. The question is what the person who wrote it meant.",
+          "ar": "فالسؤال ليس كيف يبدو السطر. السؤال هو ماذا قصد من كتبه.",
+          "cues": [
+            {
+              "at": "meant",
+              "prop": "prescriber_only",
+              "label": "what the writer meant",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "No amount of looking at the paper will produce that.",
+          "ar": "ولن ينتج ذلك مهما حدّقت في الورقة.",
+          "cues": [
+            {
+              "at": "looking",
+              "icon": "inspect",
+              "label": "looking harder does not help",
+              "tone": "warn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dispensary",
+      "chapter": "A query, and a busy line",
+      "chapterAr": "استفسار وخطّ مشغول",
+      "lines": [
+        {
+          "en": "The record can help and cannot settle it either. It shows what this patient has had before.",
+          "ar": "والسجل قد يساعد لكنه لا يحسمها أيضاً. فهو يبيّن ما تناولته المريضة سابقاً.",
+          "cues": [
+            {
+              "at": "record",
+              "prop": "screen",
+              "label": "what she has had before",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "It does not show what this paper says today, and today is the only thing being asked.",
+          "ar": "ولا يبيّن ما تقوله هذه الورقة اليوم، واليوم هو كل ما يُسأل عنه.",
+          "cues": [
+            {
+              "at": "today",
+              "prop": "prescription",
+              "label": "today is what is being asked",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "So it is a query — a question sent to the surgery about something on a paper.",
+          "ar": "إذن فهو استفسار — سؤال يُرسل إلى العيادة عن شيء على الورقة.",
+          "cues": [
+            {
+              "at": "query",
+              "prop": "query_book",
+              "label": "a query",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "And the surgery's telephone had been busy for twenty minutes.",
+          "ar": "وكان هاتف العيادة مشغولاً منذ عشرين دقيقة.",
+          "cues": [
+            {
+              "at": "busy",
+              "prop": "handset",
+              "label": "busy for twenty minutes",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "The patient by the window",
+      "chapterAr": "المريضة عند النافذة",
+      "lines": [
+        {
+          "en": "Meanwhile there was a patient by the window, and she could see three people looking at her paper.",
+          "ar": "وفي تلك الأثناء كانت هناك مريضة عند النافذة، وكانت ترى ثلاثة أشخاص ينظرون إلى ورقتها.",
+          "cues": [
+            {
+              "at": "three",
+              "prop": "queue",
+              "label": "she can see them looking",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Rosa went to her and said two things. “One line on this is being checked.”",
+          "ar": "ذهبت إليها روزا وقالت أمرين: «يجري التحقق من سطر واحد فيها».",
+          "cues": [
+            {
+              "at": "checked",
+              "prop": "query_book",
+              "label": "one line is being checked",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "en": "And: “I cannot give you a time until it is.”",
+          "ar": "و: «ولا أستطيع أن أعطيك موعداً حتى يتمّ ذلك».",
+          "cues": [
+            {
+              "at": "cannot",
+              "prop": "honest_time",
+              "label": "no time until it is settled",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "A pharmacy that says twenty minutes because it sounds reassuring has made an appointment to disappoint somebody.",
+          "ar": "والصيدلية التي تقول عشرين دقيقة لأنها تبدو مطمئنة إنما حدّدت موعداً لخيبة أمل.",
+          "cues": [
+            {
+              "at": "disappoint",
+              "icon": "clock_late",
+              "label": "a comforting guess is a broken promise",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Looking harder at a line cannot tell you what its writer meant. Only the writer can. Meanwhile, a time you invent to be kind is a promise you have already broken.",
+    "ar": "التحديق في السطر لا يخبرك بما قصده كاتبه. الكاتب وحده يستطيع. وفي الأثناء، الموعد الذي تخترعه لطفاً وعدٌ نقضته سلفاً.",
+    "icon": "scale_fair"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What was the disagreement about, and who disagreed?",
+        "ar": "فيمَ كان الخلاف، ومن اختلف؟"
+      },
+      {
+        "en": "Why is it important that Rosa could see both readings?",
+        "ar": "لماذا يهمّ أن روزا رأت القراءتين؟"
+      },
+      {
+        "en": "What is the habit the text rejects, and why?",
+        "ar": "ما العادة التي يرفضها النص، ولماذا؟"
+      },
+      {
+        "en": "What can the record show, and what can it not show?",
+        "ar": "ماذا يبيّن السجل، وماذا لا يبيّن؟"
+      },
+      {
+        "en": "Give the two sentences Rosa said to the patient.",
+        "ar": "اذكر الجملتين اللتين قالتهما روزا للمريضة."
+      },
+      {
+        "en": "Why is the second sentence the only honest one?",
+        "ar": "لماذا الجملة الثانية هي الصادقة الوحيدة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Rosa told the patient she could not give a time. Many counters would have said twenty minutes to keep the peace. List what the pharmacy gains and loses from each answer, then decide which one your own counter actually gives.",
+    "ar": "قالت روزا للمريضة إنها لا تستطيع تحديد موعد. وكثير من الكاونترات كانت ستقول عشرين دقيقة حفاظاً على الهدوء. اذكروا ما تكسبه الصيدلية وما تخسره من كل جواب، ثم قرّروا أيهما يقوله كاونتركم فعلاً."
+  }
+}

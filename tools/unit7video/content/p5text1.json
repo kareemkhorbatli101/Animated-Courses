@@ -1,0 +1,365 @@
+{
+  "id": "p5text1",
+  "kind": "reading",
+  "visual": "set",
+  "unit": "Unit 5 · Handing It Over",
+  "number": "Text 1",
+  "title": "Yes, yes, I know",
+  "titleAr": "نعم، نعم، أعرف",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "rana"
+  },
+  "accent": "teal",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A patient says “yes, yes, I know” twice.",
+        "ar": "مريض يقول «نعم، نعم، أعرف» مرتين.",
+        "icon": "users_group"
+      },
+      {
+        "en": "He is not in a hurry.",
+        "ar": "وهو ليس مستعجلاً.",
+        "icon": "clock_fast"
+      },
+      {
+        "en": "Listen for what Rosa offers instead of asking.",
+        "ar": "انتبه لما تعرضه روزا بدل أن تسأل.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "The print on this is very small. Shall we read the important line together?",
+      "ar": "الخطّ هنا صغير جداً. هل نقرأ السطر المهم معاً؟"
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "a leaflet",
+        "ipa": "/ˈliː.flət/",
+        "def": "the printed paper folded inside a medicine box",
+        "ar": "منشور",
+        "arDef": "الورقة المطبوعة المطوية داخل علبة الدواء",
+        "icon": "three_docs"
+      },
+      {
+        "term": "Yes, yes, I know.",
+        "ipa": "",
+        "def": "a polite request to stop talking",
+        "ar": "نعم، نعم، أعرف.",
+        "arDef": "طلب لطيف بالتوقف عن الكلام",
+        "icon": "hold_back"
+      },
+      {
+        "term": "embarrassed",
+        "ipa": "/ɪmˈbær.əst/",
+        "def": "ashamed of something small, in front of someone",
+        "ar": "محرَج",
+        "arDef": "يخجل من أمر صغير أمام أحد",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "the print",
+        "ipa": "/prɪnt/",
+        "def": "the letters as printed, and their size",
+        "ar": "الخطّ المطبوع",
+        "arDef": "الحروف كما طُبعت وحجمها",
+        "icon": "handwritten"
+      },
+      {
+        "term": "Shall we read it together?",
+        "ipa": "",
+        "def": "an offer that blames the paper",
+        "ar": "هل نقرأه معاً؟",
+        "arDef": "عرض يحمّل الورقة المسؤولية",
+        "icon": "users_group"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "counter",
+      "chapter": "Three words that close a counter",
+      "chapterAr": "ثلاث كلمات تُغلق الكاونتر",
+      "lines": [
+        {
+          "en": "“Yes, yes, I know.” It is the politest way a patient has of asking you to stop talking.",
+          "ar": "«نعم، نعم، أعرف». إنها أكثر الطرق لطفاً ليطلب المريض منك أن تتوقف عن الكلام.",
+          "cues": [
+            {
+              "at": "stop",
+              "prop": "yes_i_know",
+              "label": "yes, yes, I know",
+              "tone": "bad",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Mr Oyelaran said it twice while Rosa was explaining the new tablet.",
+          "ar": "قالها السيد أويلاران مرتين وروزا تشرح القرص الجديد.",
+          "cues": [
+            {
+              "at": "twice",
+              "prop": "yes_i_know",
+              "label": "he said it twice",
+              "tone": "warn"
+            }
+          ]
+        },
+        {
+          "en": "He was not being rude and he was not in a hurry. There was nobody behind him.",
+          "ar": "لم يكن وقحاً ولم يكن مستعجلاً. ولم يكن أحد خلفه.",
+          "cues": [
+            {
+              "at": "nobody",
+              "icon": "shop",
+              "label": "nobody behind him",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "He was embarrassed, and the thing he was embarrassed about was not the tablet.",
+          "ar": "كان محرجاً، وما أحرجه لم يكن القرص.",
+          "cues": [
+            {
+              "at": "embarrassed",
+              "icon": "flag_alert",
+              "label": "embarrassed, not impatient",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "What he was hiding",
+      "chapterAr": "ما كان يخفيه",
+      "lines": [
+        {
+          "en": "Rosa had handed him the leaflet and said, “It is all in here as well.”",
+          "ar": "كانت روزا قد سلّمته المنشور وقالت: «كل هذا موجود هنا أيضاً».",
+          "cues": [
+            {
+              "at": "leaflet",
+              "prop": "notice",
+              "label": "it is all in the leaflet",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "That sentence is kind and it is a trap, because it assumes the leaflet can be read.",
+          "ar": "هذه الجملة لطيفة وهي فخّ، لأنها تفترض أن المنشور يمكن قراءته.",
+          "cues": [
+            {
+              "at": "assumes",
+              "prop": "third_reader",
+              "label": "it assumes he can read it",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Six point type, both sides, and he had left his glasses in the car.",
+          "ar": "خطّ بحجم ستّ نقاط، على الوجهين، وقد ترك نظارته في السيارة.",
+          "cues": [
+            {
+              "at": "glasses",
+              "prop": "notice",
+              "label": "six point type, both sides",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "en": "Some patients leave their glasses in the car every day of their lives.",
+          "ar": "وبعض المرضى يتركون نظاراتهم في السيارة كل يوم من حياتهم.",
+          "cues": [
+            {
+              "at": "every",
+              "icon": "variance",
+              "label": "and some leave them every day",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "Do not ask whether",
+      "chapterAr": "لا تسأل هل",
+      "lines": [
+        {
+          "en": "You cannot ask a man whether he can read. He will say yes, and he will be telling you to stop.",
+          "ar": "لا يمكنك أن تسأل رجلاً هل يستطيع القراءة. سيقول نعم، وسيكون يطلب منك أن تتوقف.",
+          "cues": [
+            {
+              "at": "whether",
+              "prop": "yes_i_know",
+              "label": "never ask whether",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "So you do not ask. You offer, and you make the offer about the print.",
+          "ar": "فلا تسأل. بل تعرض، وتجعل العرض عن الخطّ.",
+          "cues": [
+            {
+              "at": "print",
+              "prop": "read_together",
+              "label": "make it about the print",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "“The print on this is very small. Shall we read the important line together?”",
+          "ar": "«الخطّ هنا صغير جداً. هل نقرأ السطر المهم معاً؟»",
+          "cues": [
+            {
+              "at": "together",
+              "prop": "read_together",
+              "label": "shall we read it together?",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Nothing in that sentence is about him. Everything in it is about the leaflet.",
+          "ar": "لا شيء في هذه الجملة عنه. وكل ما فيها عن المنشور.",
+          "cues": [
+            {
+              "at": "leaflet",
+              "icon": "shield",
+              "label": "about the leaflet, not the man",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "The one line",
+      "chapterAr": "السطر الواحد",
+      "lines": [
+        {
+          "en": "And notice the word important. Rosa does not offer to read two sides of a leaflet aloud.",
+          "ar": "ولاحظ كلمة «المهم». فروزا لا تعرض قراءة وجهَي منشور بصوت عالٍ.",
+          "cues": [
+            {
+              "at": "important",
+              "icon": "inspect",
+              "label": "one line, not two sides",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "One line, chosen by her, is a small favour. A whole leaflet is a scene in a shop.",
+          "ar": "فسطر واحد تختاره هي خدمة صغيرة. أما منشور كامل فمَشهد في متجر.",
+          "cues": [
+            {
+              "at": "scene",
+              "icon": "shop",
+              "label": "a whole leaflet is a scene",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "en": "He said yes. They read nine words about food, and he said, “Nobody has ever told me that.”",
+          "ar": "قال نعم. فقرآ تسع كلمات عن الطعام، فقال: «لم يخبرني أحد بذلك قط».",
+          "cues": [
+            {
+              "at": "nine",
+              "prop": "read_together",
+              "label": "nine words, read together",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Somebody had, four times, on paper he could not read.",
+          "ar": "وقد أخبره أحد، أربع مرات، على ورق لم يستطع قراءته.",
+          "cues": [
+            {
+              "at": "four",
+              "icon": "clock_late",
+              "label": "four times, on paper",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Never ask whether someone can read it — he will say yes to make you stop. Blame the print instead, and offer one important line, not two sides.",
+    "ar": "لا تسأل أبداً هل يستطيع أحد قراءته — فسيقول نعم ليُسكتك. حمّل الخطّ المسؤولية بدلاً من ذلك، واعرض سطراً مهماً واحداً، لا وجهين.",
+    "icon": "users_group"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How many times did Mr Oyelaran say the three words?",
+        "ar": "كم مرة قال السيد أويلاران الكلمات الثلاث؟"
+      },
+      {
+        "en": "Why was he not in a hurry?",
+        "ar": "لماذا لم يكن مستعجلاً؟"
+      },
+      {
+        "en": "Why is “it is all in here as well” a trap?",
+        "ar": "لماذا تُعدّ «كل هذا موجود هنا أيضاً» فخاً؟"
+      },
+      {
+        "en": "Why can you not ask whether he can read?",
+        "ar": "لماذا لا يمكنك أن تسأل هل يستطيع القراءة؟"
+      },
+      {
+        "en": "What does Rosa's offer blame?",
+        "ar": "على من يُحمّل عرض روزا المسؤولية؟"
+      },
+      {
+        "en": "Why one line and not the whole leaflet?",
+        "ar": "لماذا سطر واحد لا المنشور كله؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Take a leaflet you have in the shop and choose the one line you would read aloud. Compare with a partner. If you chose different lines, argue it out — only one of you gets nine words.",
+    "ar": "خذوا منشوراً موجوداً في المتجر واختاروا السطر الواحد الذي ستقرؤونه بصوت عالٍ. قارنوا مع زميل. وإن اخترتم سطرين مختلفين فتناقشوا — فواحد منكم فقط يحصل على تسع كلمات."
+  }
+}

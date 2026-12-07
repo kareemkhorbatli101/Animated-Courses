@@ -1,0 +1,107 @@
+# -*- coding: utf-8 -*-
+"""Unit 2 · Listening 1 — There is no date on it."""
+import pcommon as P
+
+R = {"name": "Rosa", "role": "Pharmacist", "roleAr": "صيدلانية",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "counter",
+     "side": "left", "look": "maya", "color": "#2fb9a8",
+     "voice": "en-US-AvaNeural", "rate": "-6%"}
+M = {"name": "Mr Oyelaran", "role": "Patient", "roleAr": "مريض",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "shopfloor",
+     "side": "right", "look": "omar", "color": "#d9a03a",
+     "voice": "en-US-GuyNeural", "rate": "-8%"}
+
+D = [
+ ("rosa", "Let me read this through with you. There is your name. There is your address.",
+  "دعني أقرأها معك. هذا اسمك. وهذا عنوانك.", "warm",
+  [{"at": "read", "prop": "prescription", "label": "reading it through, in order", "tone": "key"}]),
+ ("mr", "It is all there. I watched her write it.", "كل شيء موجود. رأيتها تكتبها.", "neutral", []),
+ ("rosa", "There is one item on it, and there is a signature, and the printed name underneath.",
+  "عليها بند واحد، وتوقيع، واسم مطبوع تحته.", "neutral",
+  [{"at": "item", "prop": "medicine_box", "label": "one item", "tone": "neutral"}]),
+ ("mr", "Good.", "جيد.", "neutral", []),
+ ("rosa", "Everything is on this except one line. There is no date on it.",
+  "كل شيء موجود عليها إلا سطراً واحداً. ليس عليها تاريخ.", "neutral",
+  [{"at": "except", "prop": "one_line_missing", "label": "everything except one line", "tone": "key", "big": True, "term": True}]),
+ ("mr", "Is that bad?", "هل هذا سيّئ؟", "neutral", []),
+ ("rosa", "It is not bad. It is a job. When did she write it?",
+  "ليس سيّئاً. إنه عمل علينا إنجازه. متى كتبتها؟", "warm",
+  [{"at": "job", "icon": "approve", "label": "not bad · a job", "tone": "good", "big": True}]),
+ ("mr", "Recently.", "مؤخراً.", "neutral",
+  [{"at": "Recently", "prop": "no_date", "label": "“recently”", "tone": "warn", "big": True}]),
+ ("rosa", "Was it this week?", "هل كان هذا الأسبوع؟", "neutral", []),
+ ("mr", "I think so. Perhaps last week. I come in on the bus, it takes fifty minutes, so I do not come often.",
+  "أظن ذلك. ربما الأسبوع الماضي. آتي بالحافلة وتستغرق خمسين دقيقة، فلا آتي كثيراً.", "neutral",
+  [{"at": "fifty", "prop": "clock", "label": "fifty minutes each way", "tone": "warn"}]),
+ ("rosa", "I understand. The trouble is that I cannot write recently in the place where a date goes.",
+  "أفهم. المشكلة أنني لا أستطيع كتابة «مؤخراً» في مكان التاريخ.", "warm",
+  [{"at": "cannot", "prop": "no_date", "label": "“recently” does not fit where a date goes", "tone": "key", "big": True}]),
+ ("mr", "You could put today.", "يمكنك وضع تاريخ اليوم.", "neutral", []),
+ ("rosa", "I could not. The date says when the doctor wrote it, not when I read it.",
+  "لا أستطيع. فالتاريخ يبيّن متى كتبها الطبيبة، لا متى قرأتها أنا.", "firm",
+  [{"at": "doctor", "prop": "prescriber_only", "label": "the doctor’s date, not mine", "tone": "key", "big": True}]),
+ ("mr", "So I came for nothing.", "إذن جئت بلا طائل.", "neutral", []),
+ ("rosa", "No. I am going to telephone the surgery now, while you are here. Would you like to wait while I ask?",
+  "لا. سأتصل بالعيادة الآن وأنت هنا. هل تودّ الانتظار ريثما أسأل؟", "warm",
+  [{"at": "telephone", "prop": "handset", "label": "I am going to telephone now", "tone": "good", "big": True, "term": True}]),
+ ("mr", "How long?", "كم من الوقت؟", "neutral", []),
+ ("rosa", "I do not know yet. I will come back and tell you within five minutes, even if the answer is that I am still holding.",
+  "لا أعرف بعد. سأعود وأخبرك خلال خمس دقائق، حتى لو كان الجواب أنني ما زلت أنتظر على الخط.", "firm",
+  [{"at": "five", "prop": "honest_time", "label": "back in five, news or no news", "tone": "good", "big": True}]),
+ ("mr", "Then I will sit down.", "إذن سأجلس.", "warm", []),
+]
+
+P.write(P.dialogue(
+ id="p2conv1", unit=P.UNIT2, number="Listening 1",
+ title="There is no date on it", titleAr="ليس عليها تاريخ",
+ setting="face to face · Millbrook Pharmacy · a paper with one line missing",
+ settingAr="وجهاً لوجه · صيدلية ميلبروك · ورقة ينقصها سطر واحد",
+ speakers={"rosa": R, "mr": M},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "A man has come fifty minutes by bus.", "ar": "جاء رجل بالحافلة في خمسين دقيقة.", "icon": "lorry"},
+   {"en": "His prescription has no date on it.", "ar": "وصفته ليس عليها تاريخ.", "icon": "invoice"},
+   {"en": "Listen for what Rosa says before she says what is missing.", "ar": "انتبه لما تقوله روزا قبل أن تذكر الناقص.", "icon": "question"}],
+  "teaser": {"en": "It is not bad. It is a job.", "ar": "ليس سيّئاً. إنه عمل علينا إنجازه."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "Let me read this through with you.",
+    "def": "reading the paper out in order, with the patient",
+    "ar": "دعني أقرأها معك.", "arDef": "قراءة الورقة بالترتيب مع المريض", "icon": "invoice"},
+   {"term": "Everything is on this except one line.",
+    "def": "what is there, said before what is missing",
+    "ar": "كل شيء موجود عليها إلا سطراً واحداً.",
+    "arDef": "ما هو موجود، يُقال قبل ما هو ناقص", "icon": "approve"},
+   {"term": "It is not bad. It is a job.",
+    "def": "taking the fear out of a gap",
+    "ar": "ليس سيّئاً. إنه عمل علينا إنجازه.",
+    "arDef": "نزع الخوف من النقص", "icon": "shield"},
+   {"term": "The date says when the doctor wrote it, not when I read it.",
+    "def": "why the pharmacy cannot fill the gap itself",
+    "ar": "التاريخ يبيّن متى كتبها الطبيبة، لا متى قرأتها أنا.",
+    "arDef": "لماذا لا تستطيع الصيدلية سدّ النقص بنفسها", "icon": "handwritten"},
+   {"term": "I will come back within five minutes, even if I am still holding.",
+    "def": "a promise about contact, not about news",
+    "ar": "سأعود خلال خمس دقائق، حتى لو كنت ما زلت أنتظر على الخط.",
+    "arDef": "وعد بالتواصل لا بالأخبار", "icon": "clock_fast"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Rosa reads the whole paper out loud, names the one missing line without alarm, explains why she cannot fill it herself, and promises to come back in five minutes whether or not she has news.",
+  "ar": "تقرأ روزا الورقة كلها بصوت مسموع، وتسمّي السطر الناقص دون إثارة قلق، وتشرح لماذا لا تستطيع سدّه بنفسها، وتعد بالعودة خلال خمس دقائق سواء كان لديها خبر أم لا.",
+  "icon": "role_card"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "In what order does Rosa read the paper out?", "ar": "بأي ترتيب تقرأ روزا الورقة؟"},
+   {"en": "What comes before “there is no date on it”?", "ar": "ما الذي يسبق «ليس عليها تاريخ»؟"},
+   {"en": "What does Mr Oyelaran mean by “recently”?", "ar": "ماذا يعني السيد أويلاران بـ«مؤخراً»؟"},
+   {"en": "Why does Rosa refuse to write today's date?", "ar": "لماذا ترفض روزا كتابة تاريخ اليوم؟"},
+   {"en": "What does he fear, and how does she answer it?", "ar": "ممّ يخاف، وكيف تردّ عليه؟"},
+   {"en": "What exactly does Rosa promise about the five minutes?", "ar": "بماذا تعد روزا بالضبط بشأن الدقائق الخمس؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A hands over a paper with one line missing and is in a hurry. Student B must say what is there before what is missing, give the reason the line matters, offer one next step, and promise a time to come back — without using the word “cannot” more than once.",
+  "ar": "يسلّم الطالب (أ) ورقة ينقصها سطر وهو مستعجل. وعلى الطالب (ب) أن يذكر الموجود قبل الناقص، ويعطي سبب أهمية السطر، ويعرض خطوة تالية واحدة، ويعد بموعد للعودة — دون استعمال كلمة «لا أستطيع» أكثر من مرة."},
+), "p2conv1")

@@ -1,0 +1,428 @@
+{
+  "id": "p4conv1",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 4 · The Three Questions",
+  "number": "Conversation 1",
+  "title": "I ask everybody",
+  "titleAr": "أسأل الجميع",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "Millbrook Pharmacy, the counter, a quiet Thursday morning. A bag is on the counter between them.",
+  "settingAr": "صيدلية ميلبروك، الكاونتر، صباح خميس هادئ. كيس على الكاونتر بينهما.",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "R": {
+      "name": "Rosa",
+      "role": "Pharmacist",
+      "roleAr": "صيدلانية",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "counter",
+      "side": "left",
+      "look": "maya",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "M": {
+      "name": "Mr Oyelaran",
+      "role": "Patient of ten years",
+      "roleAr": "مريض منذ عشر سنوات",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "shopfloor",
+      "side": "right",
+      "look": "omar",
+      "color": "#d9a03a",
+      "voice": "en-US-GuyNeural",
+      "rate": "-8%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A patient of ten years is asked the three questions.",
+        "ar": "مريض من عشر سنوات يُسأل الأسئلة الثلاثة.",
+        "icon": "users_group"
+      },
+      {
+        "en": "He takes it as an insult.",
+        "ar": "ويأخذها إهانة.",
+        "icon": "flag_alert"
+      },
+      {
+        "en": "Listen for whose fault Rosa makes the reason.",
+        "ar": "انتبه إلى من تجعل روزا السبب خطأه.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "With you I think I already know, so I guess.",
+      "ar": "معك أظن أني أعرف، فأخمّن."
+    }
+  },
+  "vocab": {
+    "headline": "Useful language",
+    "headlineAr": "لغة مفيدة",
+    "items": [
+      {
+        "term": "Is this for yourself?",
+        "ipa": "",
+        "def": "the first of the three questions",
+        "ar": "هل هذا لك؟",
+        "arDef": "أول الأسئلة الثلاثة",
+        "icon": "question"
+      },
+      {
+        "term": "I ask everybody.",
+        "ipa": "",
+        "def": "making the rule the reason",
+        "ar": "أسأل الجميع.",
+        "arDef": "جعل القاعدة هي السبب",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "Anything at all.",
+        "ipa": "",
+        "def": "widening the question after a short answer",
+        "ar": "أي شيء على الإطلاق.",
+        "arDef": "توسيع السؤال بعد جواب قصير",
+        "icon": "inspect"
+      },
+      {
+        "term": "Let me be the judge of that.",
+        "ipa": "",
+        "def": "asking to hear even what seems unimportant",
+        "ar": "دعني أنا أحكم في ذلك.",
+        "arDef": "طلب سماع ما يبدو غير مهم",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "The reason is about me, not about you.",
+        "ipa": "",
+        "def": "taking the sting out of a question",
+        "ar": "السبب يتعلق بي، لا بك.",
+        "arDef": "إزالة اللسعة من السؤال",
+        "icon": "shield"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "R",
+      "en": "Mr Oyelaran. Two tablets and the cream. Before I hand them over — is this for yourself?",
+      "ar": "سيد أويلاران. قرصان والكريم. قبل أن أسلّمهما — هل هذا لك؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "yourself",
+          "prop": "three_questions",
+          "label": "question one: who for",
+          "tone": "key",
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "Rosa. I have been coming here ten years.",
+      "ar": "روزا. أتردّد على هنا عشر سنوات.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "ten",
+          "prop": "ten_years",
+          "label": "ten years",
+          "tone": "neutral",
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "You have.",
+      "ar": "نعم.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "M",
+      "en": "Ten years, and you ask me as if I walked in off the street.",
+      "ar": "عشر سنوات، وتسألينني كأني دخلت من الشارع.",
+      "mood": "concerned",
+      "cues": [
+        {
+          "at": "street",
+          "icon": "flag_alert",
+          "label": "as if I were a stranger",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "I ask everybody.",
+      "ar": "أسأل الجميع.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "everybody",
+          "prop": "ask_everybody",
+          "label": "I ask everybody",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "You could look at your screen.",
+      "ar": "يمكنك النظر إلى شاشتك.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "screen",
+          "prop": "screen",
+          "label": "look at the screen",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "The screen tells me what I gave you. It does not tell me what you took.",
+      "ar": "الشاشة تخبرني بما أعطيتك. ولا تخبرني بما تناولته.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "took",
+          "prop": "ten_years",
+          "label": "given ≠ taken",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "It is the same thing.",
+      "ar": "هذا الشيء نفسه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Usually. And I ask the people I have known longest most carefully.",
+      "ar": "غالباً. وأسأل من أعرفهم أطول مدة بأشدّ عناية.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "longest",
+          "prop": "ask_everybody",
+          "label": "the ones I know best, most carefully",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "That makes no sense at all.",
+      "ar": "هذا لا معنى له إطلاقاً.",
+      "mood": "concerned",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "It does. With a stranger I have no idea, so I listen. With you I think I already know, so I guess.",
+      "ar": "بل له معنى. فمع الغريب لا أعرف شيئاً، فأستمع. ومعك أظن أني أعرف، فأخمّن.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "guess",
+          "icon": "inspect",
+          "label": "with you, I guess",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "Ah.",
+      "ar": "آه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "The reason is about me, not about you.",
+      "ar": "السبب يتعلق بي، لا بك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "me",
+          "prop": "ask_everybody",
+          "label": "the reason is about me",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "Go on then. Ask.",
+      "ar": "تفضّلي إذاً. اسألي.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Is this for yourself?",
+      "ar": "هل هذا لك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "M",
+      "en": "It is.",
+      "ar": "نعم.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Have you had both of these before?",
+      "ar": "هل تناولت كليهما قبلاً؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "before",
+          "prop": "three_questions",
+          "label": "question two: had it before",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "For years.",
+      "ar": "منذ سنوات.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "And is there anything else going in at the moment? Anything at all.",
+      "ar": "وهل هناك شيء آخر تتناوله حالياً؟ أي شيء.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "anything",
+          "prop": "three_questions",
+          "label": "question three: anything else",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "Nothing. Well. There is a cough syrup my neighbour gave me, but that is not medicine.",
+      "ar": "لا شيء. حسناً. هناك شراب كحة أعطانيه جاري، لكنه ليس دواءً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "syrup",
+          "prop": "neighbour_gift",
+          "label": "a syrup from a neighbour",
+          "tone": "bad",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Mr Oyelaran. Let me be the judge of that.",
+      "ar": "سيد أويلاران. دعني أنا أحكم في ذلك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "judge",
+          "prop": "prescriber_only",
+          "label": "let me be the judge",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "M",
+      "en": "Ten years, and you have never asked me that one properly.",
+      "ar": "عشر سنوات، ولم تسأليني هذا السؤال كما ينبغي قط.",
+      "mood": "concerned",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "No. Bring me the bottle tomorrow.",
+      "ar": "لا. أحضر لي القارورة غداً.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Do not defend the questions and do not drop them. Say “I ask everybody”, then make the reason your own: with people you know, you guess. Nobody argues with that.",
+    "ar": "لا تدافع عن الأسئلة ولا تتركها. قل «أسأل الجميع»، ثم اجعل السبب يتعلق بك: فمع من تعرفهم، تخمّن. ولا يجادل أحد في ذلك.",
+    "icon": "scale_fair"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What is on the counter, and what does Rosa ask first?",
+        "ar": "ما الموجود على الكاونتر، وما تسأله روزا أولاً؟"
+      },
+      {
+        "en": "Why does Mr Oyelaran object?",
+        "ar": "لماذا يعترض السيد أويلاران؟"
+      },
+      {
+        "en": "What does the screen tell Rosa, and what does it not?",
+        "ar": "بماذا تخبرها الشاشة، وبماذا لا تخبرها؟"
+      },
+      {
+        "en": "Why does she question long-standing patients most carefully?",
+        "ar": "لماذا تسأل المرضى القدامى بأشدّ عناية؟"
+      },
+      {
+        "en": "What comes out at the third question?",
+        "ar": "ما الذي يظهر عند السؤال الثالث؟"
+      },
+      {
+        "en": "What are Rosa's five words in reply?",
+        "ar": "ما كلمات روزا الخمس في الرد؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "In pairs, ask the three questions of someone who has known you for years and is offended by them. The questioner may not say “it is the rules” — the reason must be about themselves.",
+    "ar": "في أزواج، اسألوا الأسئلة الثلاثة لشخص يعرفكم منذ سنوات ويستاء منها. ولا يجوز للسائل أن يقول «هذه القواعد» — بل يجب أن يكون السبب متعلقاً به هو."
+  }
+}

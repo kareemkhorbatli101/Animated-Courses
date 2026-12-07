@@ -1,0 +1,404 @@
+{
+  "id": "p3conv1",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 3 · What Is Written, and What Is Missing",
+  "number": "Conversation 1",
+  "title": "The query passes to me",
+  "titleAr": "الاستفسار ينتقل إليّ",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "Millbrook Pharmacy, the dispensary, twenty to six on a Tuesday. Grace has her coat on.",
+  "settingAr": "صيدلية ميلبروك، غرفة التحضير، السادسة إلا عشرين مساء الثلاثاء. غريس بمعطفها.",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "G": {
+      "name": "Grace",
+      "role": "Counter assistant, Millbrook",
+      "roleAr": "مساعدة الكاونتر، ميلبروك",
+      "place": "the dispensary",
+      "placeAr": "غرفة التحضير",
+      "backdrop": "dispensary",
+      "side": "left",
+      "look": "chen",
+      "color": "#6aa9f5",
+      "voice": "en-US-JennyNeural",
+      "rate": "-6%"
+    },
+    "R": {
+      "name": "Rosa",
+      "role": "Pharmacist",
+      "roleAr": "صيدلانية",
+      "place": "the dispensary",
+      "placeAr": "غرفة التحضير",
+      "backdrop": "dispensary",
+      "side": "right",
+      "look": "maya",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A question to the surgery has had no answer.",
+        "ar": "سؤال إلى العيادة لم يأتِ جوابه.",
+        "icon": "phone_off"
+      },
+      {
+        "en": "The person who asked it is going on leave.",
+        "ar": "ومن سأله ذاهب في عطلة.",
+        "icon": "calendar2"
+      },
+      {
+        "en": "Listen for the four things Grace writes down.",
+        "ar": "انتبه للأمور الأربعة التي تكتبها غريس.",
+        "icon": "ledger"
+      }
+    ],
+    "teaser": {
+      "en": "Your name on a Wednesday means nobody.",
+      "ar": "اسمك يوم الأربعاء يعني لا أحد."
+    }
+  },
+  "vocab": {
+    "headline": "Useful language",
+    "headlineAr": "لغة مفيدة",
+    "items": [
+      {
+        "term": "I have one query open.",
+        "ipa": "",
+        "def": "declaring an unfinished question",
+        "ar": "عندي استفسار واحد مفتوح.",
+        "arDef": "الإعلان عن سؤال لم يُحسم",
+        "icon": "hold_back"
+      },
+      {
+        "term": "It passes to you.",
+        "ipa": "",
+        "def": "naming the new holder out loud",
+        "ar": "ينتقل إليك.",
+        "arDef": "تسمية الحامل الجديد بصوت مسموع",
+        "icon": "delegate"
+      },
+      {
+        "term": "I accept it.",
+        "ipa": "",
+        "def": "the other half of a handover",
+        "ar": "أقبله.",
+        "arDef": "النصف الآخر من التسليم",
+        "icon": "approve"
+      },
+      {
+        "term": "Say what I am waiting for.",
+        "ipa": "",
+        "def": "asking for the exact thing expected",
+        "ar": "قل ما أنتظره.",
+        "arDef": "طلب الشيء المنتظر بدقة",
+        "icon": "question"
+      },
+      {
+        "term": "And if it has not come by ten?",
+        "ipa": "",
+        "def": "fixing a time to act",
+        "ar": "وإن لم يأتِ حتى العاشرة؟",
+        "arDef": "تحديد وقت للتصرف",
+        "icon": "clock_fast"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "G",
+      "en": "Rosa, before I go. I have one query open.",
+      "ar": "روزا، قبل أن أذهب. عندي استفسار واحد مفتوح.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "open",
+          "prop": "query_book",
+          "label": "one query open",
+          "tone": "key",
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Go on.",
+      "ar": "تفضّلي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "G",
+      "en": "Mrs Demir. There is no date on her prescription, so I rang Riverside at two.",
+      "ar": "السيدة دمير. لا تاريخ على وصفتها، فاتصلت بريفرسايد في الثانية.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "date",
+          "prop": "no_date",
+          "label": "no date on the paper",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "And?",
+      "ar": "و؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "G",
+      "en": "They said they would ring back today. They have not.",
+      "ar": "قالوا إنهم سيتصلون اليوم. ولم يتصلوا.",
+      "mood": "concerned",
+      "cues": [
+        {
+          "at": "not",
+          "icon": "phone_off",
+          "label": "no answer yet",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "And you are off tomorrow.",
+      "ar": "وأنت في عطلة غداً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "off",
+          "icon": "calendar2",
+          "label": "off tomorrow",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "G",
+      "en": "Thursday too.",
+      "ar": "والخميس أيضاً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Then say the sentence.",
+      "ar": "إذاً قولي الجملة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "sentence",
+          "prop": "promise_handover",
+          "label": "say it out loud",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "G",
+      "en": "The query on Mrs Demir's prescription passes to you.",
+      "ar": "الاستفسار على وصفة السيدة دمير ينتقل إليك.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "passes",
+          "prop": "query_held",
+          "label": "it passes to you",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "I accept it. Say what I am waiting for.",
+      "ar": "أقبله. قولي ما أنتظره.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "accept",
+          "icon": "approve",
+          "label": "I accept it",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "G",
+      "en": "A date from Riverside Surgery, by telephone or in writing.",
+      "ar": "تاريخاً من عيادة ريفرسايد، بالهاتف أو كتابةً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "date",
+          "prop": "channel_surgery",
+          "label": "from the surgery, not the patient",
+          "tone": "key",
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "And if it has not come by ten tomorrow?",
+      "ar": "وإن لم يأتِ حتى العاشرة غداً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "G",
+      "en": "Ring them again, and ring her.",
+      "ar": "اتصلي بهم مرة أخرى، واتصلي بها.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "her",
+          "prop": "handset",
+          "label": "ring her as well",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Good. Write all four lines in the book under my name, not yours.",
+      "ar": "جيد. اكتبي الأسطر الأربعة في الدفتر تحت اسمي، لا اسمك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "name",
+          "prop": "tick_vs_name",
+          "label": "under my name, not yours",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "G",
+      "en": "Why under yours? I raised it.",
+      "ar": "لماذا تحت اسمك؟ أنا من رفعه.",
+      "mood": "concerned",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Because your name on a Wednesday means nobody.",
+      "ar": "لأن اسمك يوم الأربعاء يعني لا أحد.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "nobody",
+          "prop": "query_held",
+          "label": "her name on a Wednesday means nobody",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "G",
+      "en": "That is a horrible way to put it.",
+      "ar": "طريقة بشعة في القول.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "It is. It is also why she waited a day last month.",
+      "ar": "نعم. وهو أيضاً سبب انتظارها يوماً كاملاً الشهر الماضي.",
+      "mood": "concerned",
+      "cues": [
+        {
+          "at": "waited",
+          "icon": "clock_late",
+          "label": "a day, last month",
+          "tone": "bad"
+        }
+      ]
+    },
+    {
+      "sp": "G",
+      "en": "It is written. Your name, ten o'clock, two calls.",
+      "ar": "كُتب. اسمك، العاشرة، مكالمتان.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "written",
+          "prop": "query_book",
+          "label": "written, with a time and a plan",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Then enjoy your two days.",
+      "ar": "إذاً استمتعي بيوميك.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "A handover has two halves: it passes to you, and I accept it. Then four lines in the book — whose it is, what is awaited, from whom, and by when.",
+    "ar": "التسليم نصفان: ينتقل إليك، وأقبله. ثم أربعة أسطر في الدفتر — لمن هو، وما المنتظر، وممّن، وحتى متى.",
+    "icon": "delegate"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What is missing from Mrs Demir's prescription?",
+        "ar": "ما الناقص في وصفة السيدة دمير؟"
+      },
+      {
+        "en": "When did Grace ring, and what was she promised?",
+        "ar": "متى اتصلت غريس، وبماذا وُعِدت؟"
+      },
+      {
+        "en": "Which two days is Grace away?",
+        "ar": "في أي يومين تغيب غريس؟"
+      },
+      {
+        "en": "What are the two halves of the handover sentence?",
+        "ar": "ما نصفا جملة التسليم؟"
+      },
+      {
+        "en": "Why must the entry carry Rosa's name?",
+        "ar": "لماذا يجب أن يحمل التدوين اسم روزا؟"
+      },
+      {
+        "en": "What happens if no date has arrived by ten?",
+        "ar": "ماذا يحدث إن لم يصل تاريخ حتى العاشرة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "In threes, hand over one open query at the end of a shift. The holder must name four things; the receiver must repeat them back wrong once, so the holder has to correct them.",
+    "ar": "في مجموعات ثلاثية، سلّموا استفساراً مفتوحاً واحداً في نهاية الدوام. على الحامل تسمية أربعة أمور، وعلى المستلم إعادتها خطأً مرة واحدة ليصحّحها الحامل."
+  }
+}

@@ -306,3 +306,369 @@
   global.PROPS = P;
   global.prop = svg;
 })(window);
+
+/* ---- pharmacy units 2 to 5 ------------------------------------------
+   This block only adds. It writes new keys into global.PROPS, which the
+   block above has already created, so every lesson that rendered before
+   it existed draws exactly the same pixels.
+
+   Objects are viewBox 200x150 like the ones above, with a caption on the
+   bottom line at y=142 and the picture kept inside x 10..190 so nothing
+   is clipped at the card edge.                                         */
+(function (global) {
+  var P = global.PROPS;
+  var PAPER = '#fbf7ec', PAPER_D = '#e6dfd0', RULE = '#9aa7b4', INK = '#2c3a47',
+      GOOD = '#3fae8f', BAD = '#ef6e57', KEY = '#2f8f84', WARN = '#f5b942',
+      SKIN = '#e0a878', SKIN_D = '#c98d5f';
+
+  function cap(t) {
+    return '<text x="100" y="143" text-anchor="middle" font-family="Inter,sans-serif" ' +
+      'font-size="12" font-weight="700" fill="' + RULE + '">' + t + '</text>';
+  }
+  function lbl(x, y, t, s, c, anchor, w) {
+    return '<text x="' + x + '" y="' + y + '" text-anchor="' + (anchor || 'middle') +
+      '" font-family="Inter,sans-serif" font-size="' + s + '" font-weight="' + (w || 800) +
+      '" fill="' + c + '">' + t + '</text>';
+  }
+  function sheet(x, y, w, h) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h +
+      '" rx="5" fill="' + PAPER + '"/>';
+  }
+  function rule(x, y, w, c) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="5" rx="2" fill="' +
+      (c || RULE) + '"/>';
+  }
+  function pill(x, y, w, h, t, s, bg) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' +
+      (h / 2) + '" fill="' + bg + '"/>' +
+      lbl(x + w / 2, y + h / 2 + s * 0.36, t, s, '#ffffff');
+  }
+  function num(cx, cy, n, c) {
+    return '<circle cx="' + cx + '" cy="' + cy + '" r="13" fill="' + (c || KEY) + '"/>' +
+      lbl(cx, cy + 5, n, 15, '#ffffff');
+  }
+  function tick(cx, cy, r, c) {
+    return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="' + (c || GOOD) + '"/>' +
+      '<path d="M' + (cx - r * 0.42) + ' ' + cy + 'l' + (r * 0.32) + ' ' + (r * 0.34) + 'l' +
+      (r * 0.56) + ' -' + (r * 0.62) + '" stroke="#ffffff" stroke-width="' + (r * 0.26) +
+      '" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
+  }
+  function cross(cx, cy, r, c) {
+    return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="' + (c || BAD) + '"/>' +
+      '<path d="M' + (cx - r * 0.38) + ' ' + (cy - r * 0.38) + 'l' + (r * 0.76) + ' ' + (r * 0.76) +
+      'M' + (cx + r * 0.38) + ' ' + (cy - r * 0.38) + 'l-' + (r * 0.76) + ' ' + (r * 0.76) +
+      '" stroke="#ffffff" stroke-width="' + (r * 0.26) + '" stroke-linecap="round"/>';
+  }
+  function head(cx, cy, r, f, h) {
+    return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="' + f + '"/>' +
+      '<path fill="' + h + '" d="M' + (cx - r) + ' ' + (cy - r * 0.18) + 'a' + r + ' ' + r +
+      ' 0 0 1 ' + (r * 2) + ' 0z"/>' +
+      '<path fill="' + f + '" d="M' + (cx - r * 1.3) + ' ' + (cy + r * 2.5) + 'c0-' + (r * 1.2) +
+      ' ' + (r * 0.5) + '-' + (r * 1.5) + ' ' + (r * 1.3) + '-' + (r * 1.5) + 's' + (r * 1.3) +
+      ' ' + (r * 0.3) + ' ' + (r * 1.3) + ' ' + (r * 1.5) + 'z"/>';
+  }
+  function palm(x, y, s, f, d) {
+    return '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')">' +
+      '<path fill="' + d + '" d="M-24 14h48v12h-48z"/>' +
+      '<path fill="' + f + '" d="M-24-10c0-7 5-12 12-12h18c9 0 16 7 16 15v12c0 8-7 15-16 15h-18' +
+      'c-7 0-12-5-12-12z"/>' +
+      '<g fill="' + f + '"><rect x="-9" y="-34" width="9" height="16" rx="4"/>' +
+      '<rect x="3" y="-37" width="9" height="19" rx="4"/>' +
+      '<rect x="15" y="-33" width="9" height="15" rx="4"/></g>' +
+      '</g>';
+  }
+
+  /* ---- unit 2: taking in a prescription ----------------------------- */
+
+  P.no_date =
+    sheet(42, 10, 116, 122) +
+    '<path fill="' + PAPER_D + '" d="M47 10h106v14H47z" />' +
+    lbl(56, 44, 'Date', 13, INK, 'start') +
+    '<rect x="96" y="31" width="52" height="19" rx="4" fill="none" stroke="' + BAD +
+    '" stroke-width="4" stroke-dasharray="7 6"/>' +
+    rule(56, 66, 92) + rule(56, 82, 70) + rule(56, 98, 92) +
+    '<path fill="none" stroke="#3f6f8c" stroke-width="4" stroke-linecap="round" ' +
+    'd="M58 118c7-8 12 5 19-2s10 7 19-3"/>' +
+    cross(158, 40, 14) +
+    cap('no date on the paper');
+
+  P.one_line_missing =
+    sheet(30, 14, 140, 114) +
+    rule(44, 32, 112) + rule(44, 50, 88) +
+    '<rect x="42" y="64" width="116" height="20" rx="5" fill="' + BAD + '" opacity=".16"/>' +
+    '<rect x="42" y="64" width="116" height="20" rx="5" fill="none" stroke="' + BAD +
+    '" stroke-width="4" stroke-dasharray="7 6"/>' +
+    rule(44, 96, 112) + rule(44, 112, 66) +
+    cap('four lines, one of them blank');
+
+  P.two_readings =
+    '<path fill="none" stroke="#3f6f8c" stroke-width="5" stroke-linecap="round" ' +
+    'd="M82 36c6-9 12 7 18-2s12 8 18-3"/>' +
+    '<rect x="74" y="20" width="54" height="30" rx="6" fill="none" stroke="' + WARN +
+    '" stroke-width="4"/>' +
+    '<path d="M86 54L52 74M116 54l34 20" stroke="' + RULE +
+    '" stroke-width="4" stroke-linecap="round"/>' +
+    sheet(16, 76, 68, 38) + lbl(50, 102, '50 mg', 17, INK) +
+    sheet(118, 76, 68, 38) + lbl(152, 102, '500 mg', 17, INK) +
+    cap('one squiggle, two readings');
+
+  P.third_reader =
+    head(42, 44, 15, SKIN, '#3b3a42') +
+    head(100, 44, 15, SKIN, '#6d4a2f') +
+    '<circle cx="158" cy="44" r="20" fill="none" stroke="' + BAD + '" stroke-width="4"/>' +
+    head(158, 44, 15, SKIN, '#8a6a4a') +
+    lbl(42, 104, 'me', 13, RULE) + lbl(100, 104, 'patient', 13, RULE) +
+    lbl(158, 104, 'at home', 13, BAD) +
+    '<path d="M62 120h76" stroke="' + RULE + '" stroke-width="3" stroke-dasharray="6 5"/>' +
+    cap('somebody else reads it later');
+
+  P.prescriber_only =
+    sheet(28, 16, 144, 102) +
+    '<path fill="none" stroke="#3f6f8c" stroke-width="5" stroke-linecap="round" ' +
+    'd="M46 58c9-12 16 7 25-2s14 9 25-4"/>' +
+    rule(46, 72, 84) +
+    '<circle cx="146" cy="48" r="22" fill="none" stroke="' + KEY + '" stroke-width="5"/>' +
+    lbl(146, 54, 'Dr', 17, KEY) +
+    '<rect x="60" y="84" width="34" height="26" rx="5" fill="' + KEY + '"/>' +
+    '<path d="M70 84v-7a7 7 0 0 1 14 0v7" stroke="' + KEY +
+    '" stroke-width="4" fill="none"/>' +
+    '<circle cx="77" cy="96" r="4" fill="#ffffff"/>' +
+    cap('only the writer may change it');
+
+  P.honest_time =
+    '<circle cx="50" cy="62" r="36" fill="#eef3f7" stroke="' + KEY + '" stroke-width="5"/>' +
+    '<path d="M50 62V38M50 62l17 10" stroke="' + INK +
+    '" stroke-width="5" stroke-linecap="round"/>' +
+    tick(108, 42, 13) +
+    lbl(156, 48, 'by 2 pm', 14, GOOD) +
+    cross(108, 94, 13) +
+    lbl(152, 100, 'soon', 15, RULE) +
+    cap('a time, not a word');
+
+  P.basket_note =
+    '<path fill="#8fa9c4" d="M30 54h140l-14 62H44z"/>' +
+    '<path fill="#7d95ae" d="M30 54h140v10H30z"/>' +
+    '<g fill="#6f87a0"><rect x="56" y="64" width="6" height="46"/>' +
+    '<rect x="97" y="64" width="6" height="46"/><rect x="138" y="64" width="6" height="46"/></g>' +
+    sheet(58, 14, 84, 44) +
+    rule(68, 26, 64, KEY) + rule(68, 38, 44, KEY) +
+    '<path d="M100 58v-4" stroke="' + KEY + '" stroke-width="4"/>' +
+    cap('four words in the basket');
+
+  P.promise_handover =
+    palm(50, 72, 1, SKIN, SKIN_D) +
+    '<g transform="scale(-1 1) translate(-150 0)">' + palm(0, 72, 1, SKIN, SKIN_D) + '</g>' +
+    '<circle cx="84" cy="55" r="13" fill="' + WARN + '"/>' +
+    '<circle cx="84" cy="55" r="5" fill="#0d1b28"/>' +
+    '<rect x="95" y="50" width="30" height="10" rx="3" fill="' + WARN + '"/>' +
+    '<rect x="109" y="60" width="7" height="9" rx="2" fill="' + WARN + '"/>' +
+    '<rect x="119" y="60" width="7" height="13" rx="2" fill="' + WARN + '"/>' +
+    '<path d="M74 24h52" stroke="' + GOOD + '" stroke-width="4" stroke-linecap="round"/>' +
+    lbl(100, 20, 'passes to you', 13, GOOD) +
+    '<path d="M64 102h72" stroke="' + GOOD + '" stroke-width="4" stroke-linecap="round"/>' +
+    lbl(100, 122, 'I accept it', 13, GOOD) +
+    cap('said out loud, both halves');
+
+  P.taxi_meter =
+    '<rect x="42" y="38" width="116" height="66" rx="8" fill="#39434f"/>' +
+    '<rect x="54" y="52" width="92" height="36" rx="5" fill="#101820"/>' +
+    lbl(100, 80, '7.40', 25, '#f7d55a') +
+    '<rect x="78" y="20" width="44" height="18" rx="6" fill="' + WARN + '"/>' +
+    lbl(100, 34, 'TAXI', 12, '#39434f') +
+    '<path d="M100 112v14" stroke="' + BAD + '" stroke-width="4" stroke-linecap="round"/>' +
+    '<path d="M94 118l6-8 6 8" fill="' + BAD + '"/>' +
+    cap('the meter is still running');
+
+  P.we_said =
+    '<path fill="' + PAPER + '" d="M18 20h100v48H18z"/>' +
+    '<path fill="' + PAPER + '" d="M34 68l6 14 14-14z"/>' +
+    lbl(68, 50, 'after four', 17, INK) +
+    '<circle cx="152" cy="80" r="34" fill="#eef3f7" stroke="' + BAD + '" stroke-width="5"/>' +
+    '<path d="M152 80V58M152 80l16 10" stroke="' + INK +
+    '" stroke-width="5" stroke-linecap="round"/>' +
+    lbl(152, 128, '4:10', 13, BAD) +
+    cap('what we said, and the clock');
+
+  /* ---- unit 3: what is written, and what is missing ----------------- */
+
+  P.query_held =
+    sheet(26, 16, 92, 72) +
+    lbl(72, 62, '?', 38, KEY) +
+    '<rect x="26" y="96" width="92" height="26" rx="6" fill="' + KEY + '"/>' +
+    lbl(72, 114, 'held by —', 14, '#ffffff') +
+    palm(154, 78, 0.8, SKIN, SKIN_D) +
+    '<path d="M124 56h22" stroke="' + RULE + '" stroke-width="4" stroke-dasharray="6 5"/>' +
+    cap('a name that is in the building');
+
+  P.and_not_but =
+    sheet(14, 18, 54, 34) + sheet(132, 18, 54, 34) +
+    pill(76, 20, 48, 30, 'and', 16, GOOD) +
+    '<path d="M68 35h8M124 35h8" stroke="' + GOOD + '" stroke-width="4"/>' +
+    sheet(14, 72, 54, 34) + sheet(132, 72, 54, 34) +
+    '<rect x="76" y="74" width="48" height="30" rx="15" fill="#e3e9ef"/>' +
+    lbl(100, 95, 'but', 16, RULE) +
+    '<path d="M78 89h44" stroke="' + BAD + '" stroke-width="4" stroke-linecap="round"/>' +
+    '<path d="M68 89h8M124 89h8" stroke="' + RULE + '" stroke-width="4" stroke-dasharray="4 4"/>' +
+    cap('and keeps it, but cancels it');
+
+  P.channel_surgery =
+    '<rect x="12" y="20" width="56" height="30" rx="6" fill="' + KEY + '"/>' +
+    lbl(40, 40, 'surgery', 13, '#ffffff') +
+    '<rect x="128" y="20" width="58" height="30" rx="6" fill="' + KEY + '"/>' +
+    lbl(157, 40, 'pharmacy', 11, '#ffffff') +
+    '<path d="M72 35h52" stroke="' + GOOD + '" stroke-width="5" stroke-linecap="round"/>' +
+    '<path d="M118 29l8 6-8 6" fill="' + GOOD + '"/>' +
+    tick(100, 15, 11) +
+    '<rect x="12" y="78" width="56" height="30" rx="6" fill="#b9c6d2"/>' +
+    lbl(40, 98, 'surgery', 13, '#ffffff') +
+    '<rect x="78" y="78" width="44" height="30" rx="6" fill="#b9c6d2"/>' +
+    lbl(100, 98, 'patient', 12, '#ffffff') +
+    '<rect x="128" y="78" width="58" height="30" rx="6" fill="#b9c6d2"/>' +
+    lbl(157, 98, 'pharmacy', 11, '#ffffff') +
+    '<path d="M70 93h6M124 93h2" stroke="' + BAD + '" stroke-width="4"/>' +
+    cross(100, 118, 12) +
+    cap('not through the patient');
+
+  P.safe_meanwhile =
+    num(30, 36, '1') +
+    sheet(50, 18, 80, 36) + rule(60, 34, 60, KEY) +
+    tick(158, 36, 15) +
+    num(30, 94, '2') +
+    sheet(50, 76, 80, 36) + rule(60, 92, 60, RULE) +
+    '<rect x="144" y="80" width="28" height="28" rx="6" fill="' + WARN + '"/>' +
+    '<g fill="#8a6300"><rect x="152" y="86" width="5" height="16"/>' +
+    '<rect x="161" y="86" width="5" height="16"/></g>' +
+    cap('one goes now, one waits');
+
+  P.as_practicable =
+    '<circle cx="100" cy="62" r="44" fill="#eef3f7" stroke="' + BAD + '" stroke-width="5"/>' +
+    '<circle cx="100" cy="62" r="5" fill="' + RULE + '"/>' +
+    '<g fill="' + RULE + '"><rect x="97" y="22" width="6" height="8" rx="3"/>' +
+    '<rect x="97" y="94" width="6" height="8" rx="3"/>' +
+    '<rect x="60" y="59" width="8" height="6" rx="3"/>' +
+    '<rect x="132" y="59" width="8" height="6" rx="3"/></g>' +
+    lbl(100, 124, 'as soon as practicable', 13, BAD) +
+    cap('a clock with no hands');
+
+  /* ---- unit 4: the three questions ---------------------------------- */
+
+  P.ten_years =
+    '<rect x="20" y="30" width="72" height="76" rx="8" fill="' + PAPER + '"/>' +
+    '<path fill="' + KEY + '" d="M20 38a8 8 0 0 1 8-8h56a8 8 0 0 1 8 8v12H20z"/>' +
+    lbl(56, 82, '10', 34, INK) + lbl(56, 100, 'years', 12, RULE) +
+    '<rect x="108" y="30" width="72" height="76" rx="8" fill="' + PAPER + '"/>' +
+    '<g>' + rule(118, 48, 52) + rule(118, 62, 40) + rule(118, 76, 52) + rule(118, 90, 34) + '</g>' +
+    '<path d="M92 68h12" stroke="' + RULE + '" stroke-width="4"/>' +
+    lbl(100, 126, 'what I handed over', 12, RULE) +
+    cap('ten years of record');
+
+  P.three_questions =
+    sheet(12, 24, 52, 74) + num(38, 44, '1') + rule(22, 68, 32) + rule(22, 80, 24) +
+    sheet(74, 24, 52, 74) + num(100, 44, '2') + rule(84, 68, 32) + rule(84, 80, 24) +
+    sheet(136, 24, 52, 74) + num(162, 44, '3') + rule(146, 68, 32) + rule(146, 80, 24) +
+    lbl(38, 118, 'who for', 12, RULE) + lbl(100, 118, 'had it', 12, RULE) +
+    lbl(162, 118, 'else?', 12, RULE) +
+    cap('all three, every time');
+
+  P.neighbour_gift =
+    '<g fill="#b08968"><rect x="92" y="34" width="10" height="92"/>' +
+    '<rect x="26" y="52" width="148" height="9"/><rect x="26" y="80" width="148" height="9"/></g>' +
+    '<rect x="40" y="18" width="34" height="56" rx="6" fill="#8f6ad0"/>' +
+    '<rect x="48" y="8" width="18" height="12" rx="3" fill="#6f4fb0"/>' +
+    '<rect x="45" y="36" width="24" height="20" rx="3" fill="' + PAPER + '"/>' +
+    palm(140, 48, 0.78, SKIN, SKIN_D) +
+    '<path d="M126 26h-32" stroke="' + BAD + '" stroke-width="4" stroke-linecap="round"/>' +
+    '<path d="M100 20l-8 6 8 6" fill="' + BAD + '"/>' +
+    cap('over the fence, no record');
+
+  P.both_true =
+    '<path fill="' + PAPER + '" d="M12 16h82v44H12z"/>' +
+    '<path fill="' + PAPER + '" d="M30 60l5 12 12-12z"/>' +
+    lbl(53, 44, 'every day', 14, INK) +
+    tick(104, 36, 12) +
+    '<path fill="' + PAPER + '" d="M106 86h82v44h-82z"/>' +
+    '<path fill="' + PAPER + '" d="M170 86l-5-12-12 12z"/>' +
+    lbl(147, 114, 'I ran out', 14, INK) +
+    tick(84, 108, 12) +
+    '<path d="M96 60l-12 14 16 8-14 12" stroke="' + BAD +
+    '" stroke-width="5" fill="none" stroke-linecap="round"/>' +
+    cap('both said in good faith');
+
+  P.ask_everybody =
+    head(32, 72, 14, SKIN, '#3b3a42') +
+    head(78, 72, 14, SKIN, '#6d4a2f') +
+    head(124, 72, 14, SKIN, '#8a6a4a') +
+    head(170, 72, 14, SKIN, '#2f2f38') +
+    '<g>' + lbl(32, 36, '?', 24, KEY) + lbl(78, 36, '?', 24, KEY) +
+    lbl(124, 36, '?', 24, KEY) + lbl(170, 36, '?', 24, KEY) + '</g>' +
+    '<path d="M18 46h164" stroke="' + KEY + '" stroke-width="3" stroke-dasharray="6 5"/>' +
+    cap('the same questions for all');
+
+  P.answer_first =
+    num(28, 36, '1') +
+    '<rect x="48" y="16" width="86" height="40" rx="8" fill="' + GOOD + '"/>' +
+    lbl(91, 46, 'Yes', 27, '#ffffff') +
+    num(28, 94, '2', '#b9c6d2') +
+    sheet(48, 72, 138, 44) +
+    rule(60, 86, 112) + rule(60, 100, 82) +
+    lbl(160, 42, 'first', 13, GOOD) +
+    cap('the answer, then the reason');
+
+  /* ---- unit 5: handing it over -------------------------------------- */
+
+  P.yes_i_know =
+    '<path fill="' + PAPER + '" d="M14 20h118v54H14z"/>' +
+    '<path fill="' + PAPER + '" d="M36 74l6 14 14-14z"/>' +
+    lbl(73, 44, 'yes, yes,', 16, INK) + lbl(73, 64, 'I know', 16, INK) +
+    palm(160, 68, 0.82, SKIN, SKIN_D) +
+    '<path d="M138 96h44" stroke="' + BAD + '" stroke-width="4" stroke-linecap="round"/>' +
+    lbl(160, 122, 'please stop', 12, BAD) +
+    cap('a polite way to say stop');
+
+  P.read_together =
+    head(30, 56, 15, SKIN, '#3b3a42') +
+    head(170, 56, 15, SKIN, '#6d4a2f') +
+    sheet(62, 18, 76, 94) +
+    '<g fill="#c3ccd6"><rect x="70" y="30" width="60" height="4"/>' +
+    '<rect x="70" y="40" width="48" height="4"/><rect x="70" y="70" width="60" height="4"/>' +
+    '<rect x="70" y="80" width="40" height="4"/><rect x="70" y="90" width="60" height="4"/></g>' +
+    '<rect x="66" y="50" width="68" height="14" rx="4" fill="' + WARN + '" opacity=".45"/>' +
+    rule(70, 55, 60, KEY) +
+    '<path d="M48 58h10M152 58h-10" stroke="' + KEY + '" stroke-width="4"/>' +
+    cap('one line, read out loud');
+
+  P.words_my_job =
+    '<rect x="14" y="30" width="72" height="62" rx="6" fill="#4f7fb5"/>' +
+    '<rect x="22" y="44" width="56" height="34" rx="4" fill="' + PAPER + '"/>' +
+    '<g fill="#c3ccd6"><rect x="27" y="50" width="46" height="3"/>' +
+    '<rect x="27" y="57" width="38" height="3"/><rect x="27" y="64" width="46" height="3"/>' +
+    '<rect x="27" y="71" width="30" height="3"/></g>' +
+    '<path d="M92 60h18" stroke="' + KEY + '" stroke-width="5" stroke-linecap="round"/>' +
+    '<path d="M106 54l8 6-8 6" fill="' + KEY + '"/>' +
+    '<path fill="' + PAPER + '" d="M118 24h68v62h-68z"/>' +
+    '<path fill="' + PAPER + '" d="M130 86l5 12 12-12z"/>' +
+    lbl(152, 48, 'an hour', 16, INK) + lbl(152, 70, 'before food', 14, KEY) +
+    cap('box words, then my words');
+
+  P.who_at_nine =
+    '<circle cx="54" cy="58" r="38" fill="#eef3f7" stroke="' + KEY + '" stroke-width="5"/>' +
+    '<path d="M54 58V32M54 58h18" stroke="' + INK +
+    '" stroke-width="5" stroke-linecap="round"/>' +
+    lbl(54, 114, '9 pm', 14, KEY) +
+    '<path fill="#8fa9c4" d="M112 50h66v58h-66z"/>' +
+    '<path fill="#7d95ae" d="M112 50h66v10h-66z"/>' +
+    '<rect x="126" y="68" width="38" height="28" rx="4" fill="#101820"/>' +
+    lbl(145, 92, '?', 22, BAD) +
+    lbl(145, 124, 'who is there', 12, BAD) +
+    cap('a name, or nobody');
+
+  P.who_at_home =
+    '<path fill="#8fa9c4" d="M100 20l72 48v62H28V68z"/>' +
+    '<path fill="#7d95ae" d="M100 20l72 48H28z"/>' +
+    '<rect x="62" y="86" width="32" height="44" rx="3" fill="#6f87a0"/>' +
+    '<circle cx="88" cy="108" r="3" fill="' + PAPER + '"/>' +
+    '<rect x="110" y="86" width="34" height="28" rx="3" fill="' + PAPER + '"/>' +
+    lbl(127, 108, '?', 22, BAD) +
+    cap('who is at home with her');
+
+})(window);

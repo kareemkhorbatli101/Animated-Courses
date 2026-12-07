@@ -1,0 +1,365 @@
+{
+  "id": "p3text1",
+  "kind": "reading",
+  "visual": "set",
+  "unit": "Unit 3 · What Is Written, and What Is Missing",
+  "number": "Text 1",
+  "title": "The query nobody was holding",
+  "titleAr": "الاستفسار الذي لم يحمله أحد",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "rana"
+  },
+  "accent": "teal",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A question was sent to the surgery yesterday.",
+        "ar": "أُرسل سؤال إلى العيادة أمس.",
+        "icon": "email_doc"
+      },
+      {
+        "en": "No answer came back, and nobody noticed.",
+        "ar": "ولم يأتِ جواب، ولم يلاحظ أحد.",
+        "icon": "phone_off"
+      },
+      {
+        "en": "Listen for whose fault the text says it is.",
+        "ar": "انتبه لمن يقول النص إن الخطأ خطؤه.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Grace's name on a Wednesday means nobody.",
+      "ar": "اسم غريس يوم الأربعاء يعني لا أحد."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "a query",
+        "ipa": "/ˈkwɪə.ri/",
+        "def": "a question sent to the surgery about something on a paper",
+        "ar": "استفسار",
+        "arDef": "سؤال يُرسل إلى العيادة عن شيء على الورقة",
+        "icon": "question"
+      },
+      {
+        "term": "the query book",
+        "ipa": "",
+        "def": "the book where open questions are written down",
+        "ar": "دفتر الاستفسارات",
+        "arDef": "الدفتر الذي تُكتب فيه الأسئلة المفتوحة",
+        "icon": "ledger"
+      },
+      {
+        "term": "open",
+        "ipa": "/ˈəʊ.pən/",
+        "def": "still waiting for an answer",
+        "ar": "مفتوح",
+        "arDef": "ما زال ينتظر جواباً",
+        "icon": "hold_back"
+      },
+      {
+        "term": "to hold a query",
+        "ipa": "",
+        "def": "to be the named person responsible for it today",
+        "ar": "أن يحمل استفساراً",
+        "arDef": "أن تكون الشخص المسمّى المسؤول عنه اليوم",
+        "icon": "role_card"
+      },
+      {
+        "term": "You should have heard from us yesterday.",
+        "ipa": "",
+        "def": "apologising for the silence, not for the gap",
+        "ar": "كان ينبغي أن تسمعي منا أمس.",
+        "arDef": "الاعتذار عن الصمت، لا عن النقص",
+        "icon": "phone_call"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "counter",
+      "chapter": "A day of silence",
+      "chapterAr": "يوم من الصمت",
+      "lines": [
+        {
+          "en": "Mrs Demir came to the counter on Wednesday morning. Her paper had been in the pharmacy since Tuesday afternoon.",
+          "ar": "جاءت السيدة دمير إلى الكاونتر صباح الأربعاء. وكانت ورقتها في الصيدلية منذ بعد ظهر الثلاثاء.",
+          "cues": [
+            {
+              "at": "Tuesday",
+              "prop": "clock",
+              "label": "in the pharmacy since Tuesday",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "On Tuesday Grace had raised a query — a question sent to the surgery about something on a paper.",
+          "ar": "يوم الثلاثاء رفعت غريس استفساراً — سؤالاً يُرسل إلى العيادة عن شيء على الورقة.",
+          "cues": [
+            {
+              "at": "query",
+              "prop": "query_book",
+              "label": "a query",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "There was no date on the prescription. The query book said the surgery would telephone back the same day.",
+          "ar": "لم يكن على الوصفة تاريخ. وقال دفتر الاستفسارات إن العيادة ستتصل في اليوم نفسه.",
+          "cues": [
+            {
+              "at": "same",
+              "prop": "query_book",
+              "label": "they would ring back the same day",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "Nobody did. And nobody at Millbrook noticed, because Wednesday was Grace's day off.",
+          "ar": "لم يتصل أحد. ولم يلاحظ أحد في ميلبروك، لأن الأربعاء كان يوم عطلة غريس.",
+          "cues": [
+            {
+              "at": "noticed",
+              "prop": "query_held",
+              "label": "nobody noticed · nobody was holding it",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dispensary",
+      "chapter": "She did everything right",
+      "chapterAr": "فعلت كل شيء صحيحاً",
+      "lines": [
+        {
+          "en": "That is the whole fault, and it is not Grace's.",
+          "ar": "هذا هو الخلل كله، وهو ليس خلل غريس.",
+          "cues": [
+            {
+              "at": "not",
+              "icon": "shield",
+              "label": "not her fault",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "She raised the query, she wrote it in the book, she put her name on it, and then she went home for two days.",
+          "ar": "رفعت الاستفسار، وكتبته في الدفتر، ووضعت اسمها عليه، ثم ذهبت إلى بيتها ليومين.",
+          "cues": [
+            {
+              "at": "name",
+              "prop": "tick_vs_name",
+              "label": "a name, written properly",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "en": "An open query must be held by somebody who is in the building.",
+          "ar": "والاستفسار المفتوح يجب أن يحمله شخص موجود في المبنى.",
+          "cues": [
+            {
+              "at": "held",
+              "prop": "query_held",
+              "label": "held by somebody who is here",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "When the person holding it goes off, it has to change hands out loud, the way a key changes hands.",
+          "ar": "وحين ينصرف من يحمله، يجب أن ينتقل بصوت مسموع، كما ينتقل المفتاح.",
+          "cues": [
+            {
+              "at": "hands",
+              "prop": "promise_handover",
+              "label": "it changes hands out loud",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "Grace's name on a Wednesday",
+      "chapterAr": "اسم غريس يوم الأربعاء",
+      "lines": [
+        {
+          "en": "At Millbrook on Tuesday evening it did not change hands at all.",
+          "ar": "في ميلبروك مساء الثلاثاء لم ينتقل إطلاقاً.",
+          "cues": [
+            {
+              "at": "not",
+              "prop": "query_held",
+              "label": "it did not change hands",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "It stayed in the book with Grace's name on it, and Grace's name on a Wednesday means nobody.",
+          "ar": "بقي في الدفتر باسم غريس، واسم غريس يوم الأربعاء يعني لا أحد.",
+          "cues": [
+            {
+              "at": "nobody",
+              "prop": "query_held",
+              "label": "her name on a Wednesday means nobody",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Mrs Demir had been told nothing for a day.",
+          "ar": "ولم تُخبَر السيدة دمير بشيء طوال يوم.",
+          "cues": [
+            {
+              "at": "nothing",
+              "icon": "phone_off",
+              "label": "a day, and no word",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "That is the part she will remember, and it is separate from the missing date, which was never the pharmacy's doing.",
+          "ar": "وهذا ما ستتذكّره، وهو منفصل عن التاريخ الناقص الذي لم يكن من صنع الصيدلية قط.",
+          "cues": [
+            {
+              "at": "separate",
+              "icon": "split",
+              "label": "two different faults",
+              "tone": "key"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "The silence first",
+      "chapterAr": "الصمت أولاً",
+      "lines": [
+        {
+          "en": "Rosa said two things to her, in this order.",
+          "ar": "قالت لها روزا أمرين، بهذا الترتيب.",
+          "cues": [
+            {
+              "at": "order",
+              "icon": "agenda",
+              "label": "in this order",
+              "tone": "key"
+            }
+          ]
+        },
+        {
+          "en": "“You should have heard from us yesterday. I am sorry.”",
+          "ar": "«كان ينبغي أن تسمعي منا أمس. أنا آسفة».",
+          "cues": [
+            {
+              "at": "sorry",
+              "prop": "we_said",
+              "label": "the silence, apologised for",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Then: “Here is where it stands now, and I am going to telephone them while you are standing here.”",
+          "ar": "ثم: «وهذا هو الوضع الآن، وسأتصل بهم وأنت واقفة هنا».",
+          "cues": [
+            {
+              "at": "telephone",
+              "prop": "handset",
+              "label": "and here is the plan",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The silence first, because the silence is the thing the pharmacy did. A plan offered before an apology sounds like an excuse.",
+          "ar": "الصمت أولاً، لأن الصمت هو ما فعلته الصيدلية. والخطة التي تُعرض قبل الاعتذار تبدو عذراً.",
+          "cues": [
+            {
+              "at": "excuse",
+              "icon": "clock_late",
+              "label": "a plan before an apology is an excuse",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Grace followed the procedure exactly and a patient still heard nothing for a day. A query that is recorded but not held by anybody who is in the building is a query nobody is chasing.",
+    "ar": "اتّبعت غريس الإجراء بدقة ومع ذلك لم تسمع المريضة شيئاً طوال يوم. فالاستفسار المدوَّن الذي لا يحمله أحد موجود في المبنى استفسار لا يلاحقه أحد.",
+    "icon": "role_card"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "When was the query raised, and what did the book say?",
+        "ar": "متى رُفع الاستفسار، وماذا قال الدفتر؟"
+      },
+      {
+        "en": "Why did nobody notice that no answer had come?",
+        "ar": "لماذا لم يلاحظ أحد أن الجواب لم يأتِ؟"
+      },
+      {
+        "en": "Why does the text say the fault is not Grace's?",
+        "ar": "لماذا يقول النص إن الخطأ ليس خطأ غريس؟"
+      },
+      {
+        "en": "What must happen when the holder of a query goes off?",
+        "ar": "ماذا يجب أن يحدث حين ينصرف حامل الاستفسار؟"
+      },
+      {
+        "en": "Which two things did Rosa say, and in what order?",
+        "ar": "ما الأمران اللذان قالتهما روزا، وبأي ترتيب؟"
+      },
+      {
+        "en": "Why must the apology come before the plan?",
+        "ar": "لماذا يجب أن يسبق الاعتذار الخطة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Grace followed the procedure exactly and a patient still heard nothing for a day. What single line would you add to the procedure? Write it, then read it to the class and let them try to obey it wrongly.",
+    "ar": "اتّبعت غريس الإجراء بدقة ومع ذلك لم تسمع المريضة شيئاً طوال يوم. أي سطر واحد تضيفه إلى الإجراء؟ اكتبه، ثم اقرأه على الصف ودعهم يحاولون تطبيقه بشكل خاطئ."
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "id": "p5conv3",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 5 · Handing It Over",
+  "number": "Conversation 3",
+  "title": "May I ask who is at home?",
+  "titleAr": "أتسمح أن أسأل من في البيت؟",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "Millbrook Pharmacy, the counter, ten past four. A nephew double parked outside, keys in hand.",
+  "settingAr": "صيدلية ميلبروك، الكاونتر، الرابعة وعشر دقائق. ابن أخ سيارته في صفّ ثانٍ، والمفاتيح في يده.",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "R": {
+      "name": "Rosa",
+      "role": "Pharmacist",
+      "roleAr": "صيدلانية",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "counter",
+      "side": "left",
+      "look": "maya",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "N": {
+      "name": "Tunde",
+      "role": "Collecting for his aunt",
+      "roleAr": "يستلم لعمّته",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "shopfloor",
+      "side": "right",
+      "look": "kamau",
+      "color": "#d9a03a",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Somebody collects for a patient who is not here.",
+        "ar": "شخص يستلم لمريضة غير موجودة.",
+        "icon": "lorry"
+      },
+      {
+        "en": "He is double parked and defensive.",
+        "ar": "وهو في صفّ ثانٍ ومتحفّز.",
+        "icon": "rush"
+      },
+      {
+        "en": "Listen for the one question Rosa asks.",
+        "ar": "انتبه للسؤال الواحد الذي تسأله روزا.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "I would rather the hour suited her evening than her evening suited the hour.",
+      "ar": "أفضّل أن تلائم الساعة مساءها، لا أن يلائم مساؤها الساعة."
+    }
+  },
+  "vocab": {
+    "headline": "Useful language",
+    "headlineAr": "لغة مفيدة",
+    "items": [
+      {
+        "term": "double parked",
+        "ipa": "",
+        "def": "stopped beside parked cars, unable to wait",
+        "ar": "في صفّ ثانٍ",
+        "arDef": "متوقف بجانب سيارات متوقفة، ولا يستطيع الانتظار",
+        "icon": "lorry"
+      },
+      {
+        "term": "May I ask who is at home?",
+        "ipa": "",
+        "def": "a question about the house, not about the patient",
+        "ar": "أتسمح أن أسأل من في البيت؟",
+        "arDef": "سؤال عن البيت لا عن المريضة",
+        "icon": "question"
+      },
+      {
+        "term": "It is nothing to do with …",
+        "ipa": "",
+        "def": "removing an insult the other person heard",
+        "ar": "لا علاقة للأمر بـ…",
+        "arDef": "إزالة إهانة سمعها الآخر",
+        "icon": "shield"
+      },
+      {
+        "term": "Can you give me four minutes?",
+        "ipa": "",
+        "def": "asking for a named, small amount of time",
+        "ar": "أتعطيني أربع دقائق؟",
+        "arDef": "طلب قدر صغير محدد من الوقت",
+        "icon": "clock_fast"
+      },
+      {
+        "term": "I will telephone you before five.",
+        "ipa": "",
+        "def": "a promise with a time in it",
+        "ar": "سأتصل بك قبل الخامسة.",
+        "arDef": "وعد فيه وقت",
+        "icon": "due_date"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "N",
+      "en": "I am collecting for my aunt. Demir. I am double parked.",
+      "ar": "أستلم لعمّتي. دمير. سيارتي واقفة في صفّ ثانٍ.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "parked",
+          "icon": "rush",
+          "label": "double parked",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Two minutes. There is one new tablet in here, so I have one question.",
+      "ar": "دقيقتان. هناك قرص جديد هنا، فعندي سؤال واحد.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "one",
+          "prop": "who_at_home",
+          "label": "one question only",
+          "tone": "key",
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "N",
+      "en": "She manages fine, if that is it.",
+      "ar": "إنها تتدبّر جيداً، إن كان هذا هو.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "manages",
+          "prop": "yes_i_know",
+          "label": "she manages fine",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "I am sure she does. That is not my question.",
+      "ar": "لا شكّ في ذلك. وليس هذا سؤالي.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "N",
+      "en": "Go on.",
+      "ar": "تفضّلي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "This one has to be taken at nine at night. May I ask who is at home at nine?",
+      "ar": "هذا يجب تناوله في التاسعة ليلاً. أتسمح أن أسأل من يكون في البيت في التاسعة؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "who",
+          "prop": "who_at_home",
+          "label": "who is at home at nine?",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "N",
+      "en": "At nine? Nobody. I bring her shopping at eight and then I am on nights.",
+      "ar": "في التاسعة؟ لا أحد. أحضر لها الحاجيات عند الثامنة ثم أعمل ليلاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Nobody",
+          "prop": "who_at_nine",
+          "label": "nobody, at nine",
+          "tone": "bad",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Thank you. That is exactly what I needed.",
+      "ar": "شكراً. هذا بالضبط ما احتجته.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "needed",
+          "icon": "thanks",
+          "label": "exactly what I needed",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "sp": "N",
+      "en": "Is that a problem? She is not helpless.",
+      "ar": "هل هذه مشكلة؟ إنها ليست عاجزة.",
+      "mood": "concerned",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "It is nothing to do with helpless. It is a tablet with an hour printed on it.",
+      "ar": "لا علاقة للأمر بالعجز. إنه قرص مطبوع عليه ساعة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "hour",
+          "prop": "first_then",
+          "label": "a tablet with an hour on it",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "N",
+      "en": "She will take it. She is good with her tablets.",
+      "ar": "ستتناوله. إنها جيدة مع أقراصها.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "I believe you. And I would rather the hour suited her evening than her evening suited the hour.",
+      "ar": "أصدّقك. وأفضّل أن تلائم الساعة مساءها، لا أن يلائم مساؤها الساعة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "suited",
+          "prop": "words_my_job",
+          "label": "fit the hour to the evening",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "N",
+      "en": "You can do that?",
+      "ar": "أتستطيعين ذلك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "I can ask. Her doctor decides. Can you give me four minutes?",
+      "ar": "أستطيع أن أسأل. وطبيبها يقرّر. أتعطيني أربع دقائق؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "decides",
+          "prop": "prescriber_only",
+          "label": "her doctor decides",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "N",
+      "en": "I am double parked.",
+      "ar": "سيارتي في صفّ ثانٍ.",
+      "mood": "concerned",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Then take the other two now and I will telephone you about this one before five.",
+      "ar": "إذاً خذ الاثنين الآخرين الآن وسأتصل بك عن هذا قبل الخامسة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "before",
+          "prop": "honest_time",
+          "label": "a time, not “later”",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "N",
+      "en": "You will actually ring?",
+      "ar": "أستتصلين فعلاً؟",
+      "mood": "concerned",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Before five. Your number, and your name for my book?",
+      "ar": "قبل الخامسة. رقمك، واسمك لدفتري؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "name",
+          "prop": "tick_vs_name",
+          "label": "a name, written down",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "N",
+      "en": "Tunde. And it is on her record, the number.",
+      "ar": "تونده. والرقم موجود في سجلها.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "I would rather have it from you than from the record. Tunde, thank you.",
+      "ar": "أفضّل أن آخذه منك لا من السجل. تونده، شكراً.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "you",
+          "prop": "channel_surgery",
+          "label": "from the person, not the record",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Ask who is at home, not whether she manages. Then fit the hour to the evening rather than the evening to the hour — and leave with a promise that has a time in it.",
+    "ar": "اسأل من في البيت، لا هل تتدبّر. ثم لاءم الساعة مع المساء لا المساء مع الساعة — واخرج بوعد فيه وقت.",
+    "icon": "handshake"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Why is Tunde in a hurry?",
+        "ar": "لماذا تونده مستعجل؟"
+      },
+      {
+        "en": "What does he offer before Rosa asks anything?",
+        "ar": "ما الذي يقدّمه قبل أن تسأل روزا شيئاً؟"
+      },
+      {
+        "en": "What is Rosa's one question?",
+        "ar": "ما سؤال روزا الواحد؟"
+      },
+      {
+        "en": "What is his answer?",
+        "ar": "ما جوابه؟"
+      },
+      {
+        "en": "What does Rosa say the problem has nothing to do with?",
+        "ar": "بماذا تقول روزا إن المشكلة لا علاقة لها؟"
+      },
+      {
+        "en": "What does he leave with, and what does she keep?",
+        "ar": "بماذا يخرج، وبماذا تحتفظ هي؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Rosa asks for his number although it is already on the record. Say why, in one sentence. Then name one other thing you would take from the person in front of you rather than the screen.",
+    "ar": "تطلب روزا رقمه وإن كان في السجل أصلاً. بيّنوا السبب في جملة واحدة. ثم اذكروا أمراً آخر تأخذونه من الشخص أمامكم لا من الشاشة."
+  }
+}

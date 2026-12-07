@@ -1,0 +1,392 @@
+{
+  "id": "p5conv2",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 5 · Handing It Over",
+  "number": "Conversation 2",
+  "title": "Could we telephone him now?",
+  "titleAr": "أنتصل به الآن؟",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "Millbrook Pharmacy, beside the counter. A nephew waiting with his car keys in his hand.",
+  "settingAr": "صيدلية ميلبروك، بجانب الكاونتر. ابن أخ ينتظر ومفاتيح سيارته في يده.",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "PE": {
+      "name": "Petra",
+      "role": "Counter assistant",
+      "roleAr": "مساعدة كاونتر",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "counter",
+      "side": "left",
+      "look": "lina",
+      "color": "#6aa9f5",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-6%"
+    },
+    "R": {
+      "name": "Rosa",
+      "role": "Pharmacist",
+      "roleAr": "صيدلانية",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "dispensary",
+      "side": "right",
+      "look": "maya",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "An assistant thinks she has made a mistake.",
+        "ar": "مساعدة تظن أنها أخطأت.",
+        "icon": "flag_alert"
+      },
+      {
+        "en": "She has actually found the real problem.",
+        "ar": "وهي في الحقيقة وجدت المشكلة الحقيقية.",
+        "icon": "approve"
+      },
+      {
+        "en": "Listen for what moves, and what does not.",
+        "ar": "انتبه لما يتحرّك ولما لا يتحرّك.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Nobody can answer that. Somebody can answer eight.",
+      "ar": "لا أحد يستطيع الإجابة عن ذاك. وأحدٌ يستطيع الإجابة عن الثامنة."
+    }
+  },
+  "vocab": {
+    "headline": "Useful language",
+    "headlineAr": "لغة مفيدة",
+    "items": [
+      {
+        "term": "to volunteer something",
+        "ipa": "/ˌvɒl.ənˈtɪər/",
+        "def": "to say it without being asked",
+        "ar": "يتطوّع بقول شيء",
+        "arDef": "أن يقوله دون أن يُسأل",
+        "icon": "broadcast"
+      },
+      {
+        "term": "That is not his to carry.",
+        "ipa": "",
+        "def": "the duty does not belong to him",
+        "ar": "ليس ذلك حملاً له.",
+        "arDef": "الواجب لا يقع عليه",
+        "icon": "shield"
+      },
+      {
+        "term": "Could we telephone him now?",
+        "ipa": "",
+        "def": "proposing the call while the person is still here",
+        "ar": "أنتصل به الآن؟",
+        "arDef": "اقتراح المكالمة والشخص ما زال هنا",
+        "icon": "phone_call"
+      },
+      {
+        "term": "Will eight o'clock do instead?",
+        "ipa": "",
+        "def": "asking for one named change",
+        "ar": "هل تكفي الثامنة بدلاً منها؟",
+        "arDef": "طلب تغيير واحد محدد",
+        "icon": "two_clocks"
+      },
+      {
+        "term": "Ask him to sit down.",
+        "ipa": "",
+        "def": "keeping someone while you solve it",
+        "ar": "اطلب منه أن يجلس.",
+        "arDef": "إبقاء الشخص بينما تحلّ الأمر",
+        "icon": "schedule"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "PE",
+      "en": "Rosa. The nephew is here for Mrs Demir's and I have said something wrong.",
+      "ar": "روزا. ابن الأخ هنا من أجل وصفة السيدة دمير وقد قلت شيئاً خاطئاً.",
+      "mood": "concerned",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Tell me what you said.",
+      "ar": "قولي لي ما قلتِه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "PE",
+      "en": "I said take it at nine at night. He said fine and picked the bag up.",
+      "ar": "قلت تناوله في التاسعة ليلاً. قال حسناً ورفع الكيس.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "nine",
+          "prop": "first_then",
+          "label": "nine at night",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "That is not wrong. What is worrying you?",
+      "ar": "هذا ليس خطأ. فما الذي يقلقك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "PE",
+      "en": "He is not there at nine. He said he drops them off at eight and goes to work.",
+      "ar": "إنه ليس هناك في التاسعة. قال إنه يوصلها عند الثامنة ويذهب إلى العمل.",
+      "mood": "concerned",
+      "cues": [
+        {
+          "at": "eight",
+          "prop": "who_at_nine",
+          "label": "nobody is there at nine",
+          "tone": "bad",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Did you ask him that, or did he volunteer it?",
+      "ar": "هل سألتِه ذلك أم تطوّع به؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "PE",
+      "en": "I asked who would be with her. He said nobody.",
+      "ar": "سألت من سيكون معها. قال لا أحد.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "nobody",
+          "prop": "who_at_nine",
+          "label": "a name, or nobody",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Then you did not say anything wrong. You found the only thing that mattered.",
+      "ar": "إذاً لم تقولي شيئاً خاطئاً. بل وجدتِ الأمر الوحيد المهم.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "found",
+          "icon": "approve",
+          "label": "you found the thing that mattered",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "PE",
+      "en": "So do I tell him to go back at nine?",
+      "ar": "فهل أقول له أن يعود في التاسعة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "No. He has a job. That is not his to carry.",
+      "ar": "لا. عنده عمل. وليس ذلك حملاً له.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "not",
+          "icon": "shield",
+          "label": "not his to carry",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "PE",
+      "en": "Then what moves?",
+      "ar": "فما الذي يتحرّك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "The nine o'clock moves, if the surgery agrees. Could we telephone him now?",
+      "ar": "التاسعة هي التي تتحرّك، إن وافقت العيادة. أنتصل به الآن؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "telephone",
+          "prop": "channel_surgery",
+          "label": "ask the one who may agree",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "PE",
+      "en": "While the nephew waits?",
+      "ar": "وابن الأخ ينتظر؟",
+      "mood": "concerned",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Four minutes now, or a wasted fortnight. Ask him to sit down.",
+      "ar": "أربع دقائق الآن، أو أسبوعان مهدوران. اطلبي منه أن يجلس.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "fortnight",
+          "prop": "honest_time",
+          "label": "four minutes, not a fortnight",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "PE",
+      "en": "And what exactly do I ask them?",
+      "ar": "وماذا أسألهم بالضبط؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Whether eight o'clock will do instead of nine, for this tablet, for this patient.",
+      "ar": "هل تكفي الثامنة بدل التاسعة، لهذا القرص، لهذه المريضة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "eight",
+          "prop": "plain_words",
+          "label": "one hour, named exactly",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "PE",
+      "en": "Not whether she can manage at nine.",
+      "ar": "لا هل تستطيع التدبّر في التاسعة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "manage",
+          "prop": "yes_i_know",
+          "label": "never ask whether she can manage",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Nobody can answer that. Somebody can answer eight.",
+      "ar": "لا أحد يستطيع الإجابة عن ذاك. وأحدٌ يستطيع الإجابة عن الثامنة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "answer",
+          "prop": "who_at_nine",
+          "label": "ask what can be answered",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "PE",
+      "en": "Right. And if they say no?",
+      "ar": "حسناً. وإن قالوا لا؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Then we are back here with a harder problem, and we will still be here.",
+      "ar": "إذاً نعود إلى هنا بمشكلة أصعب، وسنكون ما زلنا هنا.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "still",
+          "prop": "promise_handover",
+          "label": "and we will still be here",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Do not move the nephew; move the nine o'clock. Ask the surgery one answerable question — will eight do? — and keep him sitting for four minutes rather than losing a fortnight.",
+    "ar": "لا تحرّك ابن الأخ؛ حرّك التاسعة. اسأل العيادة سؤالاً واحداً قابلاً للإجابة — هل تكفي الثامنة؟ — وأبقِه جالساً أربع دقائق بدل خسارة أسبوعين.",
+    "icon": "phone_call"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Petra think she did wrong?",
+        "ar": "ما الذي تظن بيترا أنها أخطأت فيه؟"
+      },
+      {
+        "en": "What question had she asked the nephew?",
+        "ar": "ما السؤال الذي سألته لابن الأخ؟"
+      },
+      {
+        "en": "Why does Rosa say she did nothing wrong?",
+        "ar": "لماذا تقول روزا إنها لم تخطئ؟"
+      },
+      {
+        "en": "Why must the nephew not be asked to return?",
+        "ar": "لماذا لا يجوز أن يُطلب من ابن الأخ أن يعود؟"
+      },
+      {
+        "en": "What exactly will they ask the surgery?",
+        "ar": "ماذا سيسألون العيادة بالضبط؟"
+      },
+      {
+        "en": "What must they not ask?",
+        "ar": "ما الذي لا يجوز أن يسألوه؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Rosa keeps the nephew waiting four minutes. How long is too long to hold somebody who is on his way to work? Give a number, then defend it against somebody who gives a smaller one.",
+    "ar": "تُبقي روزا ابن الأخ منتظراً أربع دقائق. كم المدة التي تُعدّ طويلة لإبقاء شخص في طريقه إلى العمل؟ أعطوا رقماً، ثم دافعوا عنه أمام من يعطي رقماً أصغر."
+  }
+}

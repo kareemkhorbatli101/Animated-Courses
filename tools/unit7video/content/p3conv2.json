@@ -1,0 +1,427 @@
+{
+  "id": "p3conv2",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 3 · What Is Written, and What Is Missing",
+  "number": "Conversation 2",
+  "title": "Everything you say is true",
+  "titleAr": "كل ما تقوله صحيح",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "Millbrook Pharmacy, the dispensary, a little after eleven. A queue outside, a surgery line engaged.",
+  "settingAr": "صيدلية ميلبروك، غرفة التحضير، بعد الحادية عشرة قليلاً. طابور في الخارج، وخط العيادة مشغول.",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "S": {
+      "name": "Samir",
+      "role": "Pharmacy technician",
+      "roleAr": "فني صيدلة",
+      "place": "the dispensary",
+      "placeAr": "غرفة التحضير",
+      "backdrop": "dispensary",
+      "side": "left",
+      "look": "rami",
+      "color": "#6aa9f5",
+      "voice": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "R": {
+      "name": "Rosa",
+      "role": "Pharmacist",
+      "roleAr": "صيدلانية",
+      "place": "the dispensary",
+      "placeAr": "غرفة التحضير",
+      "backdrop": "dispensary",
+      "side": "right",
+      "look": "maya",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A technician makes a sensible case.",
+        "ar": "فنّي يطرح حجّة معقولة.",
+        "icon": "users_group"
+      },
+      {
+        "en": "Every fact in it is correct.",
+        "ar": "وكل حقيقة فيها صحيحة.",
+        "icon": "approve"
+      },
+      {
+        "en": "Listen for the word that joins Rosa's two sentences.",
+        "ar": "انتبه للكلمة التي تربط جملتَي روزا.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Everything you say is true. And the line is still unclear.",
+      "ar": "كل ما تقوله صحيح. والسطر ما زال غير واضح."
+    }
+  },
+  "vocab": {
+    "headline": "Useful language",
+    "headlineAr": "لغة مفيدة",
+    "items": [
+      {
+        "term": "Show me what you are reading it as.",
+        "ipa": "",
+        "def": "asking for the other person's reading first",
+        "ar": "أرني كيف تقرأه.",
+        "arDef": "طلب قراءة الآخر أولاً",
+        "icon": "inspect"
+      },
+      {
+        "term": "Everything you say is true. And …",
+        "ipa": "",
+        "def": "agreeing without giving way",
+        "ar": "كل ما تقوله صحيح. و…",
+        "arDef": "الموافقة دون التنازل",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "engaged",
+        "ipa": "/ɪnˈɡeɪdʒd/",
+        "def": "the telephone line is busy",
+        "ar": "مشغول",
+        "arDef": "الخط الهاتفي مشغول",
+        "icon": "phone_off"
+      },
+      {
+        "term": "We hold the second item only.",
+        "ipa": "",
+        "def": "narrowing what is stopped",
+        "ar": "نوقف البند الثاني وحده.",
+        "arDef": "تضييق ما يتوقف",
+        "icon": "split"
+      },
+      {
+        "term": "Write why on the front.",
+        "ipa": "",
+        "def": "so the next person needs no explanation",
+        "ar": "اكتب السبب على الوجه.",
+        "arDef": "لكي لا يحتاج التالي إلى شرح",
+        "icon": "handwritten"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "S",
+      "en": "Rosa, this strength line. It is the usual one. It must be.",
+      "ar": "روزا، سطر الجرعة هذا. إنه المعتاد. لا بدّ أنه كذلك.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "usual",
+          "prop": "two_readings",
+          "label": "the line could read two ways",
+          "tone": "warn",
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Show me what you are reading it as.",
+      "ar": "أرني كيف تقرأه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "S",
+      "en": "Five hundred. She has had five hundred every month for three years. It is on the screen.",
+      "ar": "خمس مئة. تتناول خمس مئة كل شهر منذ ثلاث سنوات. وهذا على الشاشة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "screen",
+          "prop": "screen",
+          "label": "three years of record",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "I have seen the screen.",
+      "ar": "رأيت الشاشة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "S",
+      "en": "And their line has been engaged for an hour. I have tried four times.",
+      "ar": "وخطّهم مشغول منذ ساعة. حاولت أربع مرات.",
+      "mood": "concerned",
+      "cues": [
+        {
+          "at": "engaged",
+          "prop": "handset",
+          "label": "engaged for an hour",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Four?",
+      "ar": "أربع؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "S",
+      "en": "Four. And there are six people waiting out there.",
+      "ar": "أربع. وهناك ستة أشخاص ينتظرون في الخارج.",
+      "mood": "concerned",
+      "cues": [
+        {
+          "at": "six",
+          "prop": "queue",
+          "label": "six waiting",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Samir. Everything you say is true.",
+      "ar": "سمير. كل ما تقوله صحيح.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "true",
+          "icon": "approve",
+          "label": "everything you say is true",
+          "tone": "good",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "S",
+      "en": "Then —",
+      "ar": "إذاً —",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "And the line is still unclear.",
+      "ar": "والسطر ما زال غير واضح.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "And",
+          "prop": "and_not_but",
+          "label": "and, not but",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "S",
+      "en": "You said and, not but.",
+      "ar": "قلت «و»، لا «لكن».",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "but",
+          "prop": "and_not_but",
+          "label": "but cancels · and keeps",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Because nothing you said is cancelled. The record tells me what she has had.",
+      "ar": "لأن لا شيء ممّا قلته مُلغى. السجل يخبرني بما تناولته.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "record",
+          "prop": "screen",
+          "label": "the record: what she has had",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "sp": "S",
+      "en": "And the paper tells you what she is to have.",
+      "ar": "والورقة تخبرك بما ستتناوله.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "paper",
+          "prop": "prescriber_only",
+          "label": "only the writer decides this",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "And only the person who wrote it can say which. So the query stays open.",
+      "ar": "والشخص الذي كتبها وحده يستطيع أن يحسم. فيبقى الاستفسار مفتوحاً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "open",
+          "prop": "query_held",
+          "label": "the query stays open",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "S",
+      "en": "So we hold the whole thing and six people wait.",
+      "ar": "فنوقف كل شيء وينتظر ستة أشخاص.",
+      "mood": "concerned",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "No. We hold the second item only. The first one is perfectly clear.",
+      "ar": "لا. نوقف البند الثاني وحده. أما الأول فواضح تماماً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "second",
+          "prop": "safe_meanwhile",
+          "label": "hold one item, not the basket",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "S",
+      "en": "Make up half a bag?",
+      "ar": "أجهّز نصف الكيس؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "half",
+          "prop": "waiting_bag",
+          "label": "half now, half later",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "sp": "R",
+      "en": "Half a bag at eleven beats a whole bag at three. Label it, and write why on the front.",
+      "ar": "نصف كيس في الحادية عشرة خير من كيس كامل في الثالثة. علّمه، واكتب السبب على الوجه.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "why",
+          "prop": "basket_note",
+          "label": "write why on the front",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "S",
+      "en": "And if they say five hundred when they ring?",
+      "ar": "وإن قالوا خمس مئة عندما يتصلون؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Then you were right about the answer. You were still not the one who gets to give it.",
+      "ar": "إذاً كنت محقاً في الجواب. ومع ذلك لم تكن أنت من يحقّ له أن يعطيه.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "give",
+          "prop": "prescriber_only",
+          "label": "right about the answer, not the authority",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "S",
+      "en": "That is going to annoy me all afternoon.",
+      "ar": "هذا سيزعجني طوال الظهيرة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "R",
+      "en": "Good. Go and do the first item.",
+      "ar": "جيد. اذهب وجهّز البند الأول.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Agree with the word and, never but — his facts stay facts and the line stays unclear. Then hold the smallest thing you can: the second item, not the whole basket.",
+    "ar": "وافق بكلمة «و» لا «لكن» — فتبقى حقائقه حقائق ويبقى السطر غير واضح. ثم أوقف أصغر شيء ممكن: البند الثاني، لا السلة كلها.",
+    "icon": "scale_fair"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Give Samir's three reasons.",
+        "ar": "اذكر أسباب سمير الثلاثة."
+      },
+      {
+        "en": "What does Rosa ask him to do before she answers?",
+        "ar": "ما الذي تطلبه منه روزا قبل أن تجيب؟"
+      },
+      {
+        "en": "What does Samir notice about Rosa's wording?",
+        "ar": "ما الذي يلاحظه سمير في صياغة روزا؟"
+      },
+      {
+        "en": "What does the record tell them, and what does the paper?",
+        "ar": "بماذا يخبرهم السجل، وبماذا تخبرهم الورقة؟"
+      },
+      {
+        "en": "What exactly is held, and what is prepared?",
+        "ar": "ما الذي يُوقَف بالضبط، وما الذي يُجهَّز؟"
+      },
+      {
+        "en": "What must be written on the front of the bag?",
+        "ar": "ماذا يجب أن يُكتب على وجه الكيس؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Take a decision of your own and defend it twice: once joining your sentences with but, once with and. Let the class say which version they would rather be on the receiving end of, and why.",
+    "ar": "خذوا قراراً خاصاً بكم ودافعوا عنه مرتين: مرة بالربط بـ«لكن»، ومرة بـ«و». ودعوا الصف يقول أي النسختين يفضّل أن يتلقّاها، ولماذا."
+  }
+}

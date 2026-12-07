@@ -1,0 +1,108 @@
+# -*- coding: utf-8 -*-
+"""Unit 2 · Listening 3 — We said after four."""
+import pcommon as P
+
+R = {"name": "Rosa", "role": "Pharmacist", "roleAr": "صيدلانية",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "counter",
+     "side": "left", "look": "maya", "color": "#2fb9a8",
+     "voice": "en-US-AvaNeural", "rate": "-6%"}
+W = {"name": "Mrs Demir", "role": "Patient, taxi waiting", "roleAr": "مريضة وسيارة أجرة تنتظر",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "shopfloor",
+     "side": "right", "look": "huda", "color": "#d9a03a",
+     "voice": "en-US-MichelleNeural", "rate": "-8%"}
+
+D = [
+ ("woman", "Demir. It was promised for after four. It is four.",
+  "دمير. وُعدت بما بعد الرابعة. والساعة الرابعة.", "firm",
+  [{"at": "promised", "prop": "clock", "label": "promised for after four", "tone": "warn"}]),
+ ("rosa", "We said after four, and it is not ready. I am sorry.",
+  "نحن قلنا بعد الرابعة، وهو ليس جاهزاً. أنا آسفة.", "warm",
+  [{"at": "We", "prop": "we_said", "label": "we said · not she said", "tone": "key", "big": True, "term": True}]),
+ ("woman", "The girl this morning was quite certain.", "الفتاة هذا الصباح كانت واثقة تماماً.", "firm", []),
+ ("rosa", "She was right to be. The surgery answered us at three, later than we expected, and the bench is still on it.",
+  "وكان حقّها أن تكون. أجابتنا العيادة في الثالثة، متأخرة عمّا توقّعنا، وما زال المنضد يعمل عليه.", "neutral",
+  [{"at": "right", "icon": "shield", "label": "defending the colleague", "tone": "good", "big": True}]),
+ ("woman", "How long?", "كم من الوقت؟", "firm", []),
+ ("rosa", "About twenty more minutes.", "نحو عشرين دقيقة أخرى.", "neutral", []),
+ ("woman", "About.", "«نحو».", "firm", []),
+ ("rosa", "Twenty. I would rather say a number you can be annoyed with than a word you cannot plan around.",
+  "عشرون. أفضّل أن أقول رقماً يمكن أن ينزعجك على كلمة لا يمكنك التخطيط حولها.", "firm",
+  [{"at": "number", "prop": "honest_time", "label": "a number you can be annoyed with", "tone": "key", "big": True}]),
+ ("woman", "I have a taxi outside with the meter running.",
+  "لديّ سيارة أجرة في الخارج وعدّادها يعمل.", "firm",
+  [{"at": "meter", "prop": "taxi_meter", "label": "the meter is running", "tone": "bad", "big": True}]),
+ ("rosa", "Then let me give you two things to choose between, and neither of them is waiting.",
+  "إذن دعيني أعطيك خيارين، وليس أحدهما الانتظار.", "warm",
+  [{"at": "two", "icon": "split", "label": "two choices · neither is waiting", "tone": "key", "big": True}]),
+ ("woman", "Go on.", "تفضّلي.", "neutral", []),
+ ("rosa", "We can deliver it to you this evening, and you keep your taxi and go now.",
+  "يمكننا توصيله إليك هذا المساء، وتحتفظين بسيارتك وتذهبين الآن.", "neutral",
+  [{"at": "deliver", "prop": "van", "label": "delivered this evening", "tone": "good"}]),
+ ("woman", "And the other?", "والآخر؟", "neutral", []),
+ ("rosa", "You let the taxi go, you sit down, and when it is ready we telephone you a cab and we pay for it.",
+  "تصرفين السيارة وتجلسين، وحين يجهز نطلب لك سيارة وندفع ثمنها.", "neutral",
+  [{"at": "pay", "prop": "card_reader", "label": "and we pay for it", "tone": "good", "big": True}]),
+ ("woman", "You would do that?", "أتفعلون ذلك؟", "neutral", []),
+ ("rosa", "We would. It was our time that slipped, not yours.",
+  "نفعل. فوقتنا نحن هو الذي تأخّر، لا وقتك.", "firm",
+  [{"at": "our", "prop": "we_said", "label": "our time slipped, not yours", "tone": "key", "big": True}]),
+ ("woman", "The delivery. I would rather be at home.", "التوصيل. أفضّل أن أكون في البيت.", "warm", []),
+ ("rosa", "Then it will reach you between six and eight, and if anything changes, somebody telephones you before six.",
+  "إذن سيصلك بين السادسة والثامنة، وإن تغيّر أي شيء فسيتصل بك أحدنا قبل السادسة.", "warm",
+  [{"at": "six", "prop": "handset", "label": "and a call before six if anything changes", "tone": "good", "big": True}]),
+]
+
+P.write(P.dialogue(
+ id="p2conv3", unit=P.UNIT2, number="Listening 3",
+ title="We said after four", titleAr="نحن قلنا بعد الرابعة",
+ setting="the counter · four o'clock · a taxi outside with its meter running",
+ settingAr="الكاونتر · الرابعة · سيارة أجرة في الخارج وعدّادها يعمل",
+ speakers={"rosa": R, "woman": W},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "A colleague promised a time this morning and has gone home.", "ar": "وعدت زميلة بموعد هذا الصباح وذهبت إلى بيتها.", "icon": "clock_late"},
+   {"en": "The bag is not ready and a meter is running.", "ar": "الكيس ليس جاهزاً والعدّاد يعمل.", "icon": "cash_tight"},
+   {"en": "Listen for the first word Rosa uses.", "ar": "انتبه لأول كلمة تستعملها روزا.", "icon": "question"}],
+  "teaser": {"en": "It was our time that slipped, not yours.", "ar": "وقتنا نحن هو الذي تأخّر، لا وقتك."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "We said after four, and it is not ready. I am sorry.",
+    "def": "owning a promise somebody else made",
+    "ar": "نحن قلنا بعد الرابعة، وهو ليس جاهزاً. أنا آسفة.",
+    "arDef": "تحمّل وعد قطعه شخص آخر", "icon": "role_card"},
+   {"term": "She was right to be.", "def": "defending a colleague who is not there",
+    "ar": "وكان حقّها أن تكون.",
+    "arDef": "الدفاع عن زميلة غائبة", "icon": "shield"},
+   {"term": "A number you can be annoyed with, not a word you cannot plan around.",
+    "def": "why twenty beats soon",
+    "ar": "رقم يمكن أن ينزعجك، لا كلمة لا يمكنك التخطيط حولها.",
+    "arDef": "لماذا «عشرون» أفضل من «قريباً»", "icon": "clock_fast"},
+   {"term": "Two things to choose between, and neither of them is waiting.",
+    "def": "what to offer when sorry is not enough",
+    "ar": "خياران، وليس أحدهما الانتظار.",
+    "arDef": "ما تعرضه حين لا يكفي الاعتذار", "icon": "split"},
+   {"term": "It was our time that slipped, not yours.",
+    "def": "who pays for a pharmacy's delay",
+    "ar": "وقتنا نحن هو الذي تأخّر، لا وقتك.",
+    "arDef": "من يدفع ثمن تأخير الصيدلية", "icon": "scale_fair"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Own it with we, defend the colleague who is not there, give a number instead of a hedge, and offer two choices that cost the pharmacy rather than the patient.",
+  "ar": "تحمّليه بـ«نحن»، ودافعي عن الزميلة الغائبة، وأعطي رقماً لا تحفّظاً، واعرضي خيارين يكلّفان الصيدلية لا المريضة.",
+  "icon": "handshake"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What is Rosa's first sentence, and what does she not do in it?", "ar": "ما جملة روزا الأولى، وما الذي لا تفعله فيها؟"},
+   {"en": "How does Rosa talk about the colleague who promised?", "ar": "كيف تتحدث روزا عن الزميلة التي وعدت؟"},
+   {"en": "What happens when the woman repeats “about”?", "ar": "ماذا يحدث حين تكرّر المرأة «نحو»؟"},
+   {"en": "What two choices are offered, and what do they share?", "ar": "ما الخياران المعروضان، وما المشترك بينهما؟"},
+   {"en": "What reason does Rosa give for paying for a cab?", "ar": "ما السبب الذي تعطيه روزا لدفع ثمن السيارة؟"},
+   {"en": "What does Rosa add at the end, and why does it matter?", "ar": "ماذا تضيف روزا في النهاية، ولماذا يهمّ ذلك؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A is a patient whose medicine is late and who has somewhere to be. Student B must own the promise with “we”, give a number, and offer two real choices — neither of which is waiting. Student A refuses the first offer.",
+  "ar": "الطالب (أ) مريض تأخّر دواؤه وعليه أن يكون في مكان ما. وعلى الطالب (ب) أن يتحمّل الوعد بـ«نحن»، ويعطي رقماً، ويعرض خيارين حقيقيين ليس أحدهما الانتظار. ويرفض الطالب (أ) العرض الأول."},
+), "p2conv3")
