@@ -997,4 +997,349 @@
     '<text x="24" y="20" font-family="Inter,sans-serif" font-size="14" font-weight="800" ' +
     'fill="' + RULE + '">A YEAR LATER</text>';
 
+
+  // ---- Units 4 & 5 ------------------------------------------------------
+  L.colm = {
+    skin: '#eccaa8', skinShade: '#d0a983', hair: '#8e8178', hairLight: '#a99c92',
+    shirt: '#dfe6ec', jacket: '#4f6472', jacketDark: '#3a4b57', tie: null,
+    style: 'short', beard: false, glasses: false
+  };
+  L.priya = {
+    skin: '#c89468', skinShade: '#a9784f', hair: '#2b2220', hairLight: '#453733',
+    shirt: '#f3e7ef', jacket: '#8c4f6d', jacketDark: '#6b3a53', tie: null,
+    style: 'bob', beard: false, glasses: true
+  };
+
+  // --- a raised hand, as the patient's one instrument ---
+  function handShape(cx, cy, fill, shade) {
+    return '<g>' +
+      '<path fill="' + fill + '" d="M' + (cx - 26) + ' ' + (cy + 44) +
+        'c-4-18 0-32 8-40l0-30a7 7 0 0114 0l0 22 0-30a7 7 0 0114 0l0 30 0-26' +
+        'a7 7 0 0114 0l0 26 0-18a7 7 0 0113 0l0 46c0 16-8 28-20 34z"/>' +
+      '<rect x="' + (cx - 24) + '" y="' + (cy + 40) + '" width="48" height="12" rx="5" fill="' + shade + '"/>' +
+      '</g>';
+  }
+
+  P.raised_hand =
+    handShape(92, 44, '#f0c89b', '#d3a87b') +
+    '<circle cx="158" cy="42" r="19" fill="' + GOOD + '"/>' +
+    '<path d="M149 42l6 7 12-14" stroke="#ffffff" stroke-width="4.5" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<text x="20" y="142" font-family="Inter,sans-serif" font-size="14" font-weight="800" ' +
+    'fill="' + RULE + '">A HAND GOES UP</text>';
+
+  P.stop_hand =
+    '<circle cx="78" cy="72" r="54" fill="' + BAD + '" opacity=".16"/>' +
+    handShape(78, 34, '#f0c89b', '#d3a87b') +
+    '<text x="144" y="66" text-anchor="middle" font-family="Inter,sans-serif" font-size="22" ' +
+    'font-weight="800" fill="' + BAD + '">STOP</text>' +
+    '<text x="144" y="90" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" ' +
+    'font-weight="700" fill="' + RULE + '">at once</text>';
+
+  P.left_hand_signal =
+    '<rect x="8" y="100" width="184" height="42" rx="8" fill="' + PAPER + '"/>' +
+    '<g transform="translate(50 36) scale(.78)">' + handShape(0, 0, '#f0c89b', '#d3a87b') + '</g>' +
+    '<path d="M98 54h34" stroke="' + KEY + '" stroke-width="5" stroke-linecap="round"/>' +
+    '<path d="M124 46l10 8-10 8" stroke="' + KEY + '" stroke-width="5" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<text x="164" y="46" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" ' +
+    'font-weight="800" fill="' + KEY + '">11</text>' +
+    '<text x="164" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="700" fill="' + RULE + '">words</text>' +
+    '<text x="100" y="127" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" ' +
+    'font-weight="800" fill="' + KEY + '">left hand = I will stop</text>';
+
+  // --- the patient who tried to speak ---
+  P.tried_to_speak =
+    '<path fill="' + PAPER + '" d="M18 20h120a8 8 0 018 8v50a8 8 0 01-8 8H66l-24 20v-20H18a8 8 0 01-8-8V28a8 8 0 018-8z"/>' +
+    '<g fill="' + RULE + '" opacity=".5"><rect x="30" y="40" width="80" height="7" rx="3"/>' +
+    '<rect x="30" y="58" width="58" height="7" rx="3"/></g>' +
+    '<path d="M24 26l110 62" stroke="' + BAD + '" stroke-width="7" stroke-linecap="round"/>' +
+    '<g transform="translate(150 86)">' +
+    '<ellipse cx="0" cy="0" rx="26" ry="18" fill="#c9566a"/>' +
+    '<ellipse cx="0" cy="2" rx="17" ry="11" fill="#5d2630"/>' +
+    '<rect x="-4" y="-34" width="8" height="34" rx="4" fill="#9fb0c0"/>' +
+    '<circle cx="0" cy="-40" r="10" fill="#dfe8f0" stroke="#9fb0c0" stroke-width="3"/>' +
+    '</g>' +
+    '<text x="100" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" ' +
+    'font-weight="800" fill="' + BAD + '">a sound, not a sentence</text>';
+
+  // --- nobody told them they could ---
+  P.no_signal =
+    '<path fill="none" stroke="' + RULE + '" stroke-width="5" stroke-dasharray="9 8" ' +
+    'd="M48 118c-4-18 0-32 8-40l0-30a7 7 0 0114 0l0 22 0-30a7 7 0 0114 0l0 30 0-26' +
+    'a7 7 0 0114 0l0 26 0-18a7 7 0 0113 0l0 46c0 16-8 28-20 34z"/>' +
+    '<circle cx="152" cy="62" r="27" fill="' + BAD + '"/>' +
+    '<text x="152" y="76" text-anchor="middle" font-family="Inter,sans-serif" font-size="36" ' +
+    'font-weight="800" fill="#ffffff">?</text>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" ' +
+    'font-weight="800" fill="' + RULE + '">nobody said it was allowed</text>';
+
+  // --- four seconds between the hand and the stop ---
+  P.four_sec_wait =
+    '<circle cx="62" cy="70" r="42" fill="' + PAPER + '" stroke="' + RULE + '" stroke-width="5"/>' +
+    '<rect x="54" y="16" width="16" height="12" rx="3" fill="' + RULE + '"/>' +
+    '<path d="M62 70V40" stroke="#44515e" stroke-width="6" stroke-linecap="round"/>' +
+    '<path d="M62 70l25 15" stroke="' + BAD + '" stroke-width="6" stroke-linecap="round"/>' +
+    '<text x="62" y="104" text-anchor="middle" font-family="Inter,sans-serif" font-size="19" ' +
+    'font-weight="800" fill="' + BAD + '">4 s</text>' +
+    '<g transform="translate(150 34) scale(.72)">' + handShape(0, 0, '#f0c89b', '#d3a87b') + '</g>' +
+    '<text x="100" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="800" fill="' + RULE + '">hand up, still waiting</text>';
+
+  // --- the hand that will never go up again ---
+  P.wont_again =
+    '<g opacity=".4">' + handShape(62, 30, '#d8c3ad', '#bda98f') + '</g>' +
+    '<path d="M24 30l84 84" stroke="' + BAD + '" stroke-width="9" stroke-linecap="round"/>' +
+    '<text x="156" y="62" text-anchor="middle" font-family="Inter,sans-serif" font-size="34" ' +
+    'font-weight="800" fill="' + BAD + '">9</text>' +
+    '<rect x="132" y="70" width="48" height="4" rx="2" fill="' + RULE + '"/>' +
+    '<text x="156" y="96" text-anchor="middle" font-family="Inter,sans-serif" font-size="24" ' +
+    'font-weight="800" fill="' + RULE + '">14</text>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="800" fill="' + BAD + '">would not raise it again</text>';
+
+  // --- everything out of the mouth before the question ---
+  P.out_first =
+    // the patient, mouth open
+    '<g fill="#8fa9c4"><circle cx="52" cy="54" r="30"/>' +
+    '<path d="M10 124c0-23 19-42 42-42s42 19 42 42z"/></g>' +
+    '<ellipse cx="52" cy="66" rx="14" ry="9" fill="#5d2630"/>' +
+    '<rect x="41" y="58" width="22" height="6" rx="2" fill="#f4f7fa"/>' +
+    // the instruments on their way out, with an arrow away from the mouth
+    '<g stroke="#9fb0c0" stroke-width="7" stroke-linecap="round">' +
+    '<path d="M74 52l26-20"/><path d="M78 80l26 20"/></g>' +
+    '<circle cx="104" cy="28" r="9" fill="#dfe8f0" stroke="#9fb0c0" stroke-width="3"/>' +
+    '<circle cx="108" cy="104" r="8" fill="#dfe8f0" stroke="#9fb0c0" stroke-width="3"/>' +
+    '<g stroke="' + KEY + '" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M118 22h20"/><path d="M131 15l8 7-8 7"/></g>' +
+    '<circle cx="24" cy="24" r="14" fill="' + KEY + '"/>' +
+    '<text x="24" y="30" text-anchor="middle" font-family="Inter,sans-serif" font-size="16" ' +
+    'font-weight="800" fill="#ffffff">1</text>' +
+    // then, and only then, the question
+    '<path fill="' + GOOD + '" d="M124 56h62a7 7 0 017 7v32a7 7 0 01-7 7h-30l-16 14V102h-16a7 7 0 01-7-7V63a7 7 0 017-7z"/>' +
+    '<text x="155" y="89" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" ' +
+    'font-weight="800" fill="#ffffff">?</text>' +
+    '<circle cx="128" cy="52" r="12" fill="' + KEY + '"/>' +
+    '<text x="128" y="57" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" ' +
+    'font-weight="800" fill="#ffffff">2</text>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" ' +
+    'font-weight="800" fill="' + KEY + '">out first, then the question</text>';
+
+  // --- the line in the notes ---
+  P.notes_line =
+    '<rect x="10" y="14" width="180" height="122" rx="6" fill="' + PAPER + '"/>' +
+    '<rect x="10" y="14" width="180" height="16" rx="6" fill="' + PAPER_D + '"/>' +
+    '<g fill="' + RULE + '" opacity=".55"><rect x="24" y="42" width="104" height="6" rx="3"/>' +
+    '<rect x="24" y="56" width="78" height="6" rx="3"/>' +
+    '<rect x="24" y="118" width="96" height="6" rx="3"/></g>' +
+    '<rect x="18" y="70" width="164" height="38" rx="5" fill="' + GOOD + '" opacity=".22"/>' +
+    '<rect x="18" y="70" width="5" height="38" fill="' + GOOD + '"/>' +
+    '<text x="32" y="88" font-family="Inter,sans-serif" font-size="14" font-weight="800" ' +
+    'fill="#2c6b57">Stop signal agreed:</text>' +
+    '<text x="32" y="103" font-family="Inter,sans-serif" font-size="14" font-weight="800" ' +
+    'fill="#2c6b57">left hand</text>';
+
+  // --- the fallback: not the left hand, the agreed hand ---
+  P.other_hand =
+    '<g opacity=".45" transform="translate(50 40) scale(.72)">' +
+      handShape(0, 0, '#d8c3ad', '#bda98f') + '</g>' +
+    '<path d="M26 22l50 68" stroke="' + BAD + '" stroke-width="8" stroke-linecap="round"/>' +
+    '<g transform="translate(144 40) scale(-.72 .72)">' +
+      handShape(0, 0, '#f0c89b', '#d3a87b') + '</g>' +
+    '<circle cx="176" cy="30" r="16" fill="' + GOOD + '"/>' +
+    '<path d="M169 30l5 6 10-12" stroke="#ffffff" stroke-width="4" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="800" fill="' + RULE + '">whichever hand they can lift</text>';
+
+  // --- stop me as often as you like ---
+  P.never_nuisance =
+    '<g transform="translate(34 46) scale(.5)">' + handShape(0, 0, '#f0c89b', '#d3a87b') + '</g>' +
+    '<g transform="translate(78 46) scale(.5)">' + handShape(0, 0, '#f0c89b', '#d3a87b') + '</g>' +
+    '<g transform="translate(122 46) scale(.5)">' + handShape(0, 0, '#f0c89b', '#d3a87b') + '</g>' +
+    '<circle cx="172" cy="40" r="20" fill="' + GOOD + '"/>' +
+    '<path d="M162 40l6 7 13-15" stroke="#ffffff" stroke-width="5" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<text x="100" y="122" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" ' +
+    'font-weight="800" fill="' + GOOD + '">as often as you like</text>' +
+    '<text x="100" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" ' +
+    'font-weight="700" fill="' + RULE + '">never a nuisance</text>';
+
+  // --- the word that approves whatever you already do ---
+  P.appropriately =
+    '<rect x="12" y="24" width="176" height="94" rx="6" fill="' + PAPER + '"/>' +
+    '<g fill="' + RULE + '" opacity=".5"><rect x="26" y="40" width="60" height="6" rx="3"/>' +
+    '<rect x="26" y="94" width="110" height="6" rx="3"/></g>' +
+    '<text x="30" y="76" font-family="Inter,sans-serif" font-size="17" font-weight="800" ' +
+    'fill="#5c6670">appropriately</text>' +
+    '<ellipse cx="78" cy="69" rx="62" ry="22" fill="none" stroke="' + BAD + '" stroke-width="5"/>' +
+    '<circle cx="166" cy="60" r="19" fill="' + BAD + '"/>' +
+    '<text x="166" y="68" text-anchor="middle" font-family="Inter,sans-serif" font-size="24" ' +
+    'font-weight="800" fill="#ffffff">?</text>' +
+    '<text x="100" y="138" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" ' +
+    'font-weight="800" fill="' + BAD + '">by whom? in what words? when?</text>';
+
+  // --- 40 interruptions became 46 ---
+  P.interruptions_46 =
+    '<rect x="26" y="64" width="54" height="58" rx="4" fill="' + RULE + '" opacity=".55"/>' +
+    '<rect x="120" y="54" width="54" height="68" rx="4" fill="' + GOOD + '"/>' +
+    '<text x="53" y="52" text-anchor="middle" font-family="Inter,sans-serif" font-size="25" ' +
+    'font-weight="800" fill="' + RULE + '">40</text>' +
+    '<text x="147" y="42" text-anchor="middle" font-family="Inter,sans-serif" font-size="25" ' +
+    'font-weight="800" fill="' + GOOD + '">46</text>' +
+    '<path d="M86 88h26" stroke="' + KEY + '" stroke-width="5" stroke-linecap="round"/>' +
+    '<path d="M104 81l9 7-9 7" stroke="' + KEY + '" stroke-width="5" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="800" fill="' + RULE + '">six more interruptions</text>';
+
+  // --- the locum who read the line ---
+  P.locum_card =
+    '<rect x="20" y="30" width="96" height="94" rx="6" fill="' + PAPER + '"/>' +
+    '<g fill="' + RULE + '" opacity=".5"><rect x="32" y="50" width="62" height="6" rx="3"/>' +
+    '<rect x="32" y="84" width="48" height="6" rx="3"/></g>' +
+    '<rect x="28" y="62" width="80" height="14" rx="4" fill="' + GOOD + '" opacity=".3"/>' +
+    '<g fill="#8fa9c4"><circle cx="152" cy="54" r="19"/>' +
+    '<path d="M124 118c0-17 13-30 28-30s28 13 28 30z"/></g>' +
+    '<rect x="130" y="96" width="44" height="15" rx="4" fill="' + KEY + '"/>' +
+    '<text x="152" y="107" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" ' +
+    'font-weight="800" fill="#ffffff">LOCUM</text>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="800" fill="' + RULE + '">he read the line first</text>';
+
+  // --- first … then …: the order, with the numbers on it ---
+  P.first_then =
+    '<rect x="14" y="24" width="172" height="42" rx="6" fill="' + PAPER + '"/>' +
+    '<rect x="14" y="80" width="172" height="42" rx="6" fill="' + PAPER + '"/>' +
+    '<circle cx="40" cy="45" r="15" fill="' + KEY + '"/>' +
+    '<text x="40" y="51" text-anchor="middle" font-family="Inter,sans-serif" font-size="17" ' +
+    'font-weight="800" fill="#ffffff">1</text>' +
+    '<circle cx="40" cy="101" r="15" fill="' + KEY + '"/>' +
+    '<text x="40" y="107" text-anchor="middle" font-family="Inter,sans-serif" font-size="17" ' +
+    'font-weight="800" fill="#ffffff">2</text>' +
+    '<text x="64" y="51" font-family="Inter,sans-serif" font-size="15" font-weight="800" ' +
+    'fill="#44515e">First — look</text>' +
+    '<text x="64" y="107" font-family="Inter,sans-serif" font-size="15" font-weight="800" ' +
+    'fill="#44515e">Then — tell</text>' +
+    '<path d="M40 66v8" stroke="' + KEY + '" stroke-width="4" stroke-linecap="round"/>' +
+    '<text x="100" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" ' +
+    'font-weight="700" fill="' + RULE + '">in order, with a number</text>';
+
+  // --- nothing is happening today ---
+  P.not_today =
+    '<rect x="34" y="20" width="132" height="110" rx="7" fill="' + PAPER + '"/>' +
+    '<rect x="34" y="20" width="132" height="22" rx="7" fill="' + PAPER_D + '"/>' +
+    '<g fill="' + RULE + '" opacity=".45">' +
+    '<rect x="48" y="54" width="24" height="18" rx="3"/><rect x="88" y="54" width="24" height="18" rx="3"/>' +
+    '<rect x="128" y="54" width="24" height="18" rx="3"/><rect x="48" y="82" width="24" height="18" rx="3"/>' +
+    '<rect x="128" y="82" width="24" height="18" rx="3"/></g>' +
+    '<circle cx="100" cy="91" r="34" fill="none" stroke="' + GOOD + '" stroke-width="7"/>' +
+    '<path d="M77 68l46 46" stroke="' + GOOD + '" stroke-width="7" stroke-linecap="round"/>' +
+    '<text x="100" y="146" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" ' +
+    'font-weight="800" fill="' + GOOD + '">no treatment today</text>';
+
+  // --- something he can repeat at home ---
+  P.tell_at_home =
+    '<path fill="' + PAPER_D + '" d="M14 74L54 40l40 34v54H14z"/>' +
+    '<rect x="40" y="94" width="26" height="34" rx="2" fill="' + RULE + '" opacity=".5"/>' +
+    '<path fill="' + PAPER + '" d="M96 26h92a8 8 0 018 8v46a8 8 0 01-8 8h-52l-22 18V88H96a8 8 0 01-8-8V34a8 8 0 018-8z"/>' +
+    '<g fill="' + KEY + '"><rect x="108" y="44" width="62" height="7" rx="3"/>' +
+    '<rect x="108" y="62" width="44" height="7" rx="3"/></g>' +
+    '<text x="100" y="146" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="800" fill="' + RULE + '">it has to leave the room</text>';
+
+  // --- words a patient can repeat ---
+  P.plain_words =
+    '<rect x="14" y="22" width="172" height="44" rx="6" fill="' + PAPER + '"/>' +
+    '<text x="28" y="51" font-family="Inter,sans-serif" font-size="16" font-weight="700" ' +
+    'fill="#8a939c">periapical</text>' +
+    '<path d="M24 44h86" stroke="' + BAD + '" stroke-width="5" stroke-linecap="round"/>' +
+    '<circle cx="164" cy="44" r="15" fill="' + BAD + '"/>' +
+    '<path d="M158 38l12 12M170 38l-12 12" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>' +
+    '<rect x="14" y="80" width="172" height="46" rx="6" fill="' + PAPER + '"/>' +
+    '<text x="28" y="110" font-family="Inter,sans-serif" font-size="16" font-weight="800" ' +
+    'fill="#2c6b57">at the root</text>' +
+    '<circle cx="164" cy="103" r="15" fill="' + GOOD + '"/>' +
+    '<path d="M157 103l5 6 11-13" stroke="#ffffff" stroke-width="4" fill="none" ' +
+    'stroke-linecap="round" stroke-linejoin="round"/>';
+
+  // --- the feeling, named before it arrives ---
+  P.feel_cold =
+    '<path fill="#f2f6f9" stroke="#c6d3dd" stroke-width="3" ' +
+    'd="M100 32c16 0 26 10 26 26 0 18-6 24-8 44-2 16-6 24-18 24s-16-8-18-24c-2-20-8-26-8-44 0-16 10-26 26-26z"/>' +
+    '<g stroke="#4f9fd8" stroke-width="5" stroke-linecap="round">' +
+    '<path d="M36 50v44"/><path d="M18 60l36 24"/><path d="M54 60L18 84"/>' +
+    '<path d="M164 50v44"/><path d="M146 60l36 24"/><path d="M182 60l-36 24"/></g>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" ' +
+    'font-weight="800" fill="#4f9fd8">it will feel cold</text>';
+
+  // --- nodding is not asking ---
+  P.nodding =
+    '<g fill="#8fa9c4"><circle cx="70" cy="52" r="26"/>' +
+    '<path d="M32 124c0-22 17-38 38-38s38 16 38 38z"/></g>' +
+    '<g stroke="' + RULE + '" stroke-width="5" stroke-linecap="round" fill="none">' +
+    '<path d="M104 38c10 4 10 12 0 16"/><path d="M104 66c10 4 10 12 0 16"/></g>' +
+    '<path fill="' + PAPER + '" d="M128 28h58a6 6 0 016 6v40a6 6 0 01-6 6h-28l-16 14V80h-14a6 6 0 01-6-6V34a6 6 0 016-6z"/>' +
+    '<rect x="140" y="46" width="34" height="6" rx="3" fill="' + RULE + '" opacity=".5"/>' +
+    '<rect x="140" y="60" width="22" height="6" rx="3" fill="' + RULE + '" opacity=".5"/>' +
+    '<path d="M132 30l56 50" stroke="' + BAD + '" stroke-width="6" stroke-linecap="round"/>' +
+    '<text x="100" y="144" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="800" fill="' + BAD + '">nodding is not asking</text>';
+
+  // --- ninety seconds ---
+  P.ninety_seconds =
+    '<circle cx="100" cy="74" r="52" fill="' + PAPER + '" stroke="' + RULE + '" stroke-width="6"/>' +
+    '<rect x="90" y="12" width="20" height="13" rx="3" fill="' + RULE + '"/>' +
+    '<path d="M100 74V36" stroke="#44515e" stroke-width="6" stroke-linecap="round"/>' +
+    '<path d="M100 74l30 18" stroke="' + KEY + '" stroke-width="6" stroke-linecap="round"/>' +
+    '<text x="100" y="112" text-anchor="middle" font-family="Inter,sans-serif" font-size="23" ' +
+    'font-weight="800" fill="' + KEY + '">90 s</text>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="700" fill="' + RULE + '">before the chair goes back</text>';
+
+  // --- I may find more than I can see now ---
+  P.may_find_more =
+    '<path fill="#f2f6f9" stroke="#c6d3dd" stroke-width="3" ' +
+    'd="M72 34c14 0 22 9 22 23 0 16-5 21-7 39-2 14-5 21-15 21s-13-7-15-21c-2-18-7-23-7-39 0-14 8-23 22-23z"/>' +
+    '<circle cx="134" cy="62" r="30" fill="none" stroke="#6f8496" stroke-width="7"/>' +
+    '<path d="M155 84l22 24" stroke="#6f8496" stroke-width="9" stroke-linecap="round"/>' +
+    '<text x="134" y="73" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" ' +
+    'font-weight="800" fill="' + KEY + '">+?</text>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="800" fill="' + KEY + '">more than I can see now</text>';
+
+  // --- a noise nobody mentioned ---
+  P.noise_warn =
+    '<g fill="#6f8496"><path d="M30 60h22l26-22v72L52 88H30z"/></g>' +
+    '<g stroke="' + BAD + '" stroke-width="6" stroke-linecap="round" fill="none">' +
+    '<path d="M92 56c9 10 9 28 0 38"/><path d="M110 42c17 18 17 48 0 66"/></g>' +
+    '<path fill="' + BAD + '" d="M160 32l30 54h-60z"/>' +
+    '<text x="160" y="80" text-anchor="middle" font-family="Inter,sans-serif" font-size="24" ' +
+    'font-weight="800" fill="#ffffff">!</text>' +
+    '<text x="100" y="140" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="800" fill="' + BAD + '">a noise nobody mentioned</text>';
+
+  // --- the suction: the thin tube ---
+  P.suction =
+    '<path fill="none" stroke="#9fb0c0" stroke-width="12" stroke-linecap="round" ' +
+    'd="M28 124c0-44 26-66 58-66h34"/>' +
+    '<path fill="none" stroke="#dfe8f0" stroke-width="5" stroke-linecap="round" ' +
+    'd="M28 124c0-44 26-66 58-66h34"/>' +
+    '<rect x="118" y="44" width="40" height="28" rx="7" fill="#c6d3dd" stroke="#9fb0c0" stroke-width="3"/>' +
+    '<g fill="#5aa6dd"><circle cx="150" cy="96" r="7"/><circle cx="168" cy="112" r="5"/>' +
+    '<circle cx="136" cy="116" r="4"/></g>' +
+    '<text x="100" y="142" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" ' +
+    'font-weight="800" fill="' + RULE + '">the suction · the thin tube</text>';
+
+  // --- twenty-two raised hands ---
+  P.hands_22 =
+    '<g transform="translate(26 50) scale(.46)">' + handShape(0, 0, '#f0c89b', '#d3a87b') + '</g>' +
+    '<g transform="translate(66 50) scale(.46)">' + handShape(0, 0, '#f0c89b', '#d3a87b') + '</g>' +
+    '<g transform="translate(106 50) scale(.46)">' + handShape(0, 0, '#f0c89b', '#d3a87b') + '</g>' +
+    '<text x="163" y="72" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" ' +
+    'font-weight="800" fill="' + BAD + '">22</text>' +
+    '<text x="100" y="134" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" ' +
+    'font-weight="800" fill="' + RULE + '">hands up, in 150 appointments</text>';
+
 })(window);
