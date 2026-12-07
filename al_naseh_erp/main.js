@@ -3,6 +3,8 @@
 // from the tier. No storage keys, no course runtime.
 // v16.1: a version with names lists its entities by NAME, as a tree (an owner
 // holding what it owns); a version without names lists its relations.
+// v17.12 (R-4): the list is the MODEL's (/names: every entity, by name), never a reading as the tier's own login; which
+// entities a person reads is shown on the ERP page once they choose who they read as.
 const API = window.ALNASEH_API + '/api/1';
 const $ = id => document.getElementById(id);
 const el = (tag, attrs = {}, ...kids) => {
@@ -41,20 +43,20 @@ try {
   const P = await get(`/${v.version}/presentation`).catch(e => { if (e.status === 404) return null; throw e; });
   if (P) {
     $('config').textContent = `· ${P.name.en} (${P.configuration})`;
-    const tree = await get(`/${v.version}/tree`);
-    const item = n => el('li', {},
-      el('a', { href: `entity.html#/${v.version}/${n.entity}?lang=ar`, text: n.name.ar }),
+    const names = await get(`/${v.version}/names`);
+    const ents = [...names.entities].sort((a, b) => a.display_order - b.display_order);
+    const nm = e => ({ ar: e.display_name_ar, en: e.display_name_en });
+    const item = e => el('li', {},
+      el('a', { href: `entity.html#/${v.version}/${e.entity_name}?lang=ar`, text: nm(e).ar }),
       el('span', { class: 'en', text: ' · ' }),
-      el('a', { href: `entity.html#/${v.version}/${n.entity}?lang=en`, class: 'en', text: n.name.en }),
-      n.children.length ? el('ul', {}, ...n.children.map(item)) : null,
+      el('a', { href: `entity.html#/${v.version}/${e.entity_name}?lang=en`, class: 'en', text: nm(e).en }),
       // v16.2: an owned entity opens with + under each row of its owner
-      (n.owns || []).length ? el('ul', {}, ...n.owns.map(o => el('li', { class: 'en' },
-        o.name.ar + ' · ' + o.name.en + '  (+)'))) : null);
-    $('tree').replaceChildren(...tree.branches[0].children.map(item));
+      ents.some(o => o.owner_entity === e.entity_name) ? el('ul', {}, ...ents.filter(o => o.owner_entity === e.entity_name)
+        .map(o => el('li', { class: 'en' }, nm(o).ar + ' · ' + nm(o).en + '  (+)'))) : null);
+    $('tree').replaceChildren(...ents.filter(e => !e.owner_entity).map(item));
   } else {
-    const ents = await get(`/${v.version}/entities`);
-    $('tree').replaceChildren(...ents.map(e =>
-      el('li', {}, el('a', { href: `entity.html#/${v.version}/${e.name}`, text: e.name }))));
+    // a version without names: nothing is read as the tier's own login (v17.12); the ERP page lists its relations to a person
+    $('tree').replaceChildren(el('li', { text: 'this version carries no names: open the ERP page and choose a person' }));
   }
 } catch (e) {
   $('facts').replaceChildren(...fact('status', 'the ERP did not answer: ' + e.message, 'bad'));

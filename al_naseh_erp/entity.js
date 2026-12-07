@@ -81,7 +81,8 @@ function state() {
 // v17.10 (page_facts): the facts of this page the proof compares with the sheet's page_facts rows, both ways.
 // newest_version: the highest version that is READY (render); edition_state_key: an export edition keeps its own
 // state in the address under `e`, kept only while the address stays on an export page (hashOf)
-window.ALNASEH_PAGE_FACTS = { newest_version: 'highest_ready', edition_state_key: 'e' };
+// v17.12 (R-4): reads_without_person = device_only: on the hosted stack the page never reads as the tier's own login
+window.ALNASEH_PAGE_FACTS = { newest_version: 'highest_ready', edition_state_key: 'e', reads_without_person: 'device_only' };
 function hashOf(s) {
   const q = new URLSearchParams();
   for (const k of ['as', 'company', 'lang', 'tech', 'do', 'p', 'r']) if (s[k]) q.set(k, s[k]);
@@ -179,6 +180,9 @@ function applyFrame(s) {
 }
 
 // ---------------------------------------------------------------- the tree
+// v17.12: an edition action's target: the edition's page, the entity chosen (an edition reads `e` as its own state)
+const editionHref = (s, source, entity) => hashOf({ ...s, entity: source, offset: 0, do: '', p: '', r: '',
+                                                    e: JSON.stringify({ entities: [{ entity }] }) });
 function entityNode(n, s) {
   const id = 'e:' + n.entity;
   const expanded = open.has(id);
@@ -191,6 +195,9 @@ function entityNode(n, s) {
   if (expanded) {
     const kids = el('ul', {});
     for (const l of n.leaves) {
+      // v17.12: an edition's leaf opens the edition with this entity chosen (its state in the address, `e`)
+      if (l.source) { kids.append(el('li', { class: 'leaf' }, el('a', { href: editionHref(s, l.source, n.entity), text: N(l.name, s) })));
+                      continue; }
       const doIt = l.leaf === 'show_all' ? '' : l.leaf;
       const on = s.entity === n.entity && s.do === doIt;
       kids.append(el('li', { class: 'leaf' + (on ? ' on' : '') },
@@ -324,6 +331,10 @@ async function drawGrid(s) {
   if (s.offset > 0) pages.push(el('a', { href: '#', text: prev, 'data-o': Math.max(s.offset - PAGE, 0) }));
   pages.push(el('span', { text: ` ${d.total ? s.offset + 1 : 0}–${s.offset + d.rows.length} ${P ? W('of', s) : 'of'} ${d.total} ` }));
   if (s.offset + d.rows.length < d.total) pages.push(el('a', { href: '#', text: next, 'data-o': s.offset + PAGE }));
+  // v17.12: an edition's action on this grid (edition_actions where = grid), as the tier placed it on the entity's node
+  const node = found ? found.path[found.path.length - 1] : null;
+  for (const a of (node && node.actions) || [])
+    pages.push(el('a', { class: 'edition_action', href: editionHref(s, a.source, node.entity), 'data-action': a.action, text: N(a.name, s) }));
   $('pager').replaceChildren(...pages);
   if (s.do === 'add') openForm('add', relation, d, null, s);
   if (s.do === 'run' && s.p) openProcess(s.p, {}, s);
@@ -841,7 +852,7 @@ async function render() {
       if (!ready.length) return say('No version is ready yet', true);
       return go({ version: ready[ready.length - 1].version });
     }
-    if (loaded.version !== s.version || loaded.as !== s.as || loaded.company !== s.company) {
+    if (loaded.version !== s.version || loaded.as !== s.as || loaded.company !== s.company || loaded.chooser) {
       P = await get('/' + s.version + '/presentation').catch(e => { if (e.status === 404) return null; throw e; });
       const i = meta.instance;
       $('instance').textContent = `PostgreSQL ${i.server_version}`;
@@ -849,11 +860,22 @@ async function render() {
         el('option', { value: v.version, text: `${v.version}${v.exists ? '' : ' (—)'}` })));
       $('version').value = s.version;
       const users = await get('/' + s.version + '/users').catch(() => []);
-      $('as').replaceChildren(el('option', { value: '', text: P ? W('tier_login', s) : "the tier's own login" }),
+      // v17.12 (R-4): on the hosted stack "Read as" begins with an empty choice (the word choose), never the tier's own
+      // login; on the device the device's login is still offered (everything there is the device's own)
+      const device = !!window.ALNASEH_LOCAL;
+      $('as').replaceChildren(el('option', { value: '', text: device ? (P ? W('tier_login', s) : "the tier's own login")
+                                                                     : (P ? W('choose', s) : 'Choose a person') }),
         ...users.map(u => el('option', { value: u.user_code,
           text: u.user_code + (u.can_login ? '' : ' — ' + (P ? W('retired', s) : 'retired')) })));
       $('as').value = s.as;
       tree = null;
+      // v17.12 (R-4): hosted, with no person, the page draws only the chooser and asks nothing of the person routes
+      if (!s.as && !device) {
+        $('entities').replaceChildren(); $('grid').replaceChildren(); $('pager').replaceChildren();
+        loaded = { version: s.version, as: s.as, company: s.company, chooser: true };
+        applyFrame(s);
+        return say(P ? W('choose', s) + ': ' + W('read_as', s) : 'Choose a person to read as', false);
+      }
       if (P) {
         try { tree = await get('/' + s.version + '/tree' + (s.as ? '?as=' + encodeURIComponent(s.as) : '')); }
         catch (e) {
