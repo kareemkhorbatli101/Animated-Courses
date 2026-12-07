@@ -1,0 +1,367 @@
+{
+  "visual": "set",
+  "unit": "Unit 5 · Eleven Words",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "reading",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "nadia"
+  },
+  "id": "d5text2",
+  "number": "Text 2",
+  "title": "The nine who will not do it again",
+  "titleAr": "التسعة الذين لن يفعلوها ثانية",
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A patient raises a hand.",
+        "ar": "يرفع مريض يده.",
+        "icon": "alert_mail"
+      },
+      {
+        "en": "You are four seconds from a safe pause.",
+        "ar": "وأنت على بعد أربع ثوانٍ من توقّف آمن.",
+        "icon": "clock_fast"
+      },
+      {
+        "en": "Listen for what the patient sees.",
+        "ar": "انتبه لما يراه المريض.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "From down there, four seconds is a long time.",
+      "ar": "من هناك في الأسفل، أربع ثوانٍ وقت طويل."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "a step",
+        "ipa": "/step/",
+        "def": "one part of a treatment, done in one go",
+        "ar": "خطوة",
+        "arDef": "جزء واحد من العلاج، يُؤدَّى دفعة واحدة",
+        "icon": "split"
+      },
+      {
+        "term": "to ignore",
+        "ipa": "/ɪɡˈnɔː/",
+        "def": "to take no notice of somebody",
+        "ar": "أن يتجاهل",
+        "arDef": "ألّا يعير أحداً أي انتباه",
+        "icon": "hold_back"
+      },
+      {
+        "term": "a pause",
+        "ipa": "/pɔːz/",
+        "def": "a short break in the middle of something",
+        "ar": "توقّف قصير",
+        "arDef": "استراحة قصيرة في منتصف شيء ما",
+        "icon": "clock_fast"
+      },
+      {
+        "term": "to wait it out",
+        "ipa": "/weɪt ɪt aʊt/",
+        "def": "to wait calmly for something to finish, because you know how long it is",
+        "ar": "أن ينتظرها حتى تنتهي",
+        "arDef": "أن ينتظر بهدوء انتهاء شيء، لأنه يعرف مدّته",
+        "icon": "clock_fast"
+      },
+      {
+        "term": "I will tell you when we are in it.",
+        "ipa": "",
+        "def": "the half of the warning that keeps the promise honest",
+        "ar": "سأخبرك حين نكون فيه.",
+        "arDef": "نصف التحذير الذي يُبقي الوعد صادقاً",
+        "icon": "role_card"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "dental_surgery",
+      "chapter": "Four seconds",
+      "chapterAr": "أربع ثوانٍ",
+      "lines": [
+        {
+          "en": "Stefan Horvat raised his hand. The dentist saw it, and finished the step she was in the middle of, and then stopped.",
+          "ar": "رفع ستيفان هورفات يده. رأتها طبيبة الأسنان، فأنهت الخطوة التي كانت في منتصفها، ثم توقّفت.",
+          "cues": [
+            {
+              "at": "raised",
+              "prop": "raised_hand",
+              "label": "the hand goes up",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "It took four seconds.",
+          "ar": "استغرق ذلك أربع ثوانٍ.",
+          "cues": [
+            {
+              "at": "four",
+              "prop": "four_sec_wait",
+              "label": "four seconds",
+              "tone": "neutral",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "She was not ignoring him. Stopping in the middle of that step would have been worse for him than finishing it.",
+          "ar": "لم تكن تتجاهله. فالتوقّف في منتصف تلك الخطوة كان سيضرّه أكثر من إتمامها.",
+          "cues": [
+            {
+              "at": "ignoring",
+              "icon": "shield",
+              "label": "not ignoring · a clinical reason",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "She knew that and he did not. What he experienced was lifting his hand and nothing happening.",
+          "ar": "كانت تعرف ذلك وهو لا يعرفه. وما عاشه هو أنه رفع يده ولم يحدث شيء.",
+          "cues": [
+            {
+              "at": "nothing",
+              "prop": "no_signal",
+              "label": "he lifted his hand · nothing happened",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dental_surgery",
+      "chapter": "From down there",
+      "chapterAr": "من هناك في الأسفل",
+      "lines": [
+        {
+          "en": "From down there, four seconds is a long time.",
+          "ar": "من هناك في الأسفل، أربع ثوانٍ وقت طويل.",
+          "cues": [
+            {
+              "at": "long",
+              "prop": "four_sec_wait",
+              "label": "from down there · a long time",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "He is lying flat, he cannot see her face, he cannot speak.",
+          "ar": "هو مستلقٍ، لا يرى وجهها، ولا يستطيع الكلام.",
+          "cues": [
+            {
+              "at": "flat",
+              "prop": "ceiling_talk",
+              "label": "flat · no face · no speech",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "And he has just used the only thing he has.",
+          "ar": "وقد استعمل للتوّ الشيء الوحيد الذي يملكه.",
+          "cues": [
+            {
+              "at": "only",
+              "prop": "raised_hand",
+              "label": "the only thing he has",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Nine of fourteen",
+      "chapterAr": "تسعة من أربعة عشر",
+      "lines": [
+        {
+          "en": "The group asked 40 patients who had raised a hand during treatment what had happened next.",
+          "ar": "سألت المجموعة أربعين مريضاً رفعوا أيديهم أثناء العلاج عمّا حدث بعد ذلك.",
+          "cues": [
+            {
+              "at": "40",
+              "prop": "hands_22",
+              "label": "40 raised hands",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "Fourteen said the dentist had finished the step first.",
+          "ar": "قال أربعة عشر إن طبيب الأسنان أنهى الخطوة أولاً.",
+          "cues": [
+            {
+              "at": "Fourteen",
+              "prop": "four_sec_wait",
+              "label": "14 · the step was finished first",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Nine of those 14 said they would not raise a hand again.",
+          "ar": "وقال تسعة من هؤلاء الأربعة عشر إنهم لن يرفعوا أيديهم مرة أخرى.",
+          "cues": [
+            {
+              "at": "Nine",
+              "prop": "wont_again",
+              "label": "9 will not raise a hand again",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "That is the real cost, and it does not appear on the day.",
+          "ar": "هذه هي الكلفة الحقيقية، وهي لا تظهر في ذلك اليوم.",
+          "cues": [
+            {
+              "at": "cost",
+              "icon": "clock_late",
+              "label": "the cost arrives later",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "It appears at the next appointment, in a patient who has quietly decided that the signal does not work and has gone back to having nothing.",
+          "ar": "بل تظهر في الموعد التالي، في مريض قرّر بصمت أن الإشارة لا تعمل فعاد إلى ألّا يملك شيئاً.",
+          "cues": [
+            {
+              "at": "nothing",
+              "prop": "no_signal",
+              "label": "back to having nothing",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Say the number first",
+      "chapterAr": "قل الرقم أولاً",
+      "lines": [
+        {
+          "en": "The fix is not to stop mid-step.",
+          "ar": "العلاج ليس أن تتوقّف في منتصف الخطوة.",
+          "cues": [
+            {
+              "at": "not",
+              "icon": "shield",
+              "label": "not: stop mid-step",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "It is to say the number before you begin: there is one part of this where it takes about four seconds to stop safely, and I will tell you when we are in it.",
+          "ar": "بل أن تقول الرقم قبل أن تبدأ: في هذا العلاج جزء يستغرق التوقّف فيه بأمان نحو أربع ثوانٍ، وسأخبرك حين نكون فيه.",
+          "cues": [
+            {
+              "at": "before",
+              "prop": "four_sec_wait",
+              "label": "the number · said beforehand",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "A patient who knows about the four seconds can wait them out.",
+          "ar": "والمريض الذي يعرف بالثواني الأربع يستطيع أن ينتظرها.",
+          "cues": [
+            {
+              "at": "wait",
+              "prop": "left_hand_signal",
+              "label": "he can wait them out",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "A patient who does not know thinks their hand was ignored.",
+          "ar": "أما الذي لا يعرف فيظنّ أن يده قد تُجوهلت.",
+          "cues": [
+            {
+              "at": "ignored",
+              "prop": "wont_again",
+              "label": "he thinks he was ignored",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "The dentist made the right clinical decision and lost the patient anyway. Four seconds that are explained in advance are a pause. Four seconds that are not are a broken promise.",
+    "ar": "اتّخذت طبيبة الأسنان القرار السريري الصحيح وخسرت المريض رغم ذلك. فأربع ثوانٍ مشروحة مسبقاً هي توقّف. وأربع ثوانٍ غير مشروحة هي وعد مكسور.",
+    "icon": "clock_late"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What did the dentist do when Stefan raised his hand, and how long did it take?",
+        "ar": "ماذا فعلت طبيبة الأسنان حين رفع ستيفان يده، وكم استغرق ذلك؟"
+      },
+      {
+        "en": "Why does the text say she was not ignoring him?",
+        "ar": "لماذا يقول النص إنها لم تكن تتجاهله؟"
+      },
+      {
+        "en": "What did Stefan experience, as opposed to what happened?",
+        "ar": "ما الذي عاشه ستيفان، في مقابل ما حدث فعلاً؟"
+      },
+      {
+        "en": "Give three reasons why four seconds is long from the chair.",
+        "ar": "اذكر ثلاثة أسباب لكون أربع ثوانٍ وقتاً طويلاً من الكرسي."
+      },
+      {
+        "en": "What did the survey of 40 patients find?",
+        "ar": "ماذا وجد استطلاع المرضى الأربعين؟"
+      },
+      {
+        "en": "What is the fix, and why does it work?",
+        "ar": "ما العلاج، ولماذا ينجح؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "The dentist made the right clinical decision and lost the patient’s trust doing it. Think of a moment in your own work where the correct action looks wrong from where the other person is sitting. What one sentence, said beforehand, would fix it?",
+    "ar": "اتّخذت طبيبة الأسنان القرار السريري الصحيح وخسرت ثقة المريض وهي تفعل ذلك. فكّر في موقف في عملك يبدو فيه التصرّف الصحيح خاطئاً من موضع الشخص الآخر. ما الجملة الواحدة التي، لو قيلت مسبقاً، لأصلحت الأمر؟"
+  }
+}

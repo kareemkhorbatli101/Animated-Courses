@@ -1,0 +1,356 @@
+{
+  "visual": "set",
+  "unit": "Unit 4 · Ninety Seconds",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d4conv2",
+  "number": "Listening 2",
+  "title": "Nodding is the opposite of asking",
+  "titleAr": "الإيماء نقيض السؤال",
+  "setting": "surgery two · after a patient has left · a nurse and a dentist",
+  "settingAr": "غرفة العلاج الثانية · بعد مغادرة المريضة · ممرّضة وطبيبة أسنان",
+  "speakers": {
+    "meiling": {
+      "name": "Mei-Ling",
+      "role": "Lead dental nurse",
+      "roleAr": "رئيسة ممرّضات الأسنان",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "meiling",
+      "color": "#6aa9f5",
+      "voice": "en-US-JennyNeural",
+      "rate": "-6%"
+    },
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A dentist explained a procedure twice, carefully.",
+        "ar": "شرحت طبيبة أسنان إجراءً مرّتين، بعناية.",
+        "icon": "duplicate"
+      },
+      {
+        "en": "The patient nodded through both of them.",
+        "ar": "وأومأت المريضة برأسها خلالهما معاً.",
+        "icon": "thanks"
+      },
+      {
+        "en": "Listen for the nurse’s ten-second check.",
+        "ar": "انتبه لاختبار الممرّضة الذي يستغرق عشر ثوانٍ.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "You explained it twice using the same word twice. She does not know that word.",
+      "ar": "شرحته مرّتين مستعملةً الكلمة نفسها مرّتين. وهي لا تعرف تلك الكلمة."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "You explained it twice using the same word twice.",
+        "def": "why a careful second attempt can change nothing at all",
+        "ar": "شرحته مرّتين مستعملةً الكلمة نفسها مرّتين.",
+        "arDef": "لماذا قد لا تغيّر المحاولة الثانية الحريصة شيئاً إطلاقاً",
+        "icon": "duplicate"
+      },
+      {
+        "term": "something she cannot name",
+        "def": "what a patient takes home when the only word offered was the technical one",
+        "ar": "شيء لا تستطيع تسميته",
+        "arDef": "ما يأخذه المريض إلى بيته حين تكون الكلمة الوحيدة المعروضة هي الفنّية",
+        "icon": "no_name"
+      },
+      {
+        "term": "It is close enough for a person who has to decide.",
+        "def": "the standard a patient explanation is actually held to",
+        "ar": "إنه قريب بما يكفي لشخص عليه أن يقرّر.",
+        "arDef": "المعيار الذي يُقاس به شرح المريض فعلاً",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "Nodding is the opposite of asking.",
+        "def": "a nod is not understanding — it is the end of questions",
+        "ar": "الإيماء نقيض السؤال.",
+        "arDef": "الإيماء ليس فهماً — إنه نهاية الأسئلة",
+        "icon": "no_edit"
+      },
+      {
+        "term": "Ask them to tell you what is going to happen — in their words.",
+        "def": "ten seconds, and it tells you everything the nod did not",
+        "ar": "اطلب منه أن يخبرك بما سيحدث — بكلماته هو.",
+        "arDef": "عشر ثوانٍ، وتخبرك بكل ما لم يخبرك به الإيماء",
+        "icon": "role_card"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "meiling",
+      "en": "She did not understand a word of that, and she nodded through all of it.",
+      "ar": "لم تفهم كلمة واحدة من ذلك، وأومأت برأسها طوال الوقت.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "nodded",
+          "prop": "nodding",
+          "label": "nodded through all of it",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "I explained it twice.",
+      "ar": "لقد شرحته مرّتين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "You explained it twice using the same word twice. She does not know that word.",
+      "ar": "شرحته مرّتين مستعملةً الكلمة نفسها مرّتين. وهي لا تعرف تلك الكلمة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "same",
+          "icon": "duplicate",
+          "label": "the same word, twice",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "It is the correct word.",
+      "ar": "إنها الكلمة الصحيحة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "correct",
+          "prop": "plain_words",
+          "label": "correct, and not understood",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "meiling",
+      "en": "It is. And she will go home and tell her daughter that you are going to do something she cannot name.",
+      "ar": "نعم هي كذلك. وستعود إلى بيتها وتخبر ابنتها أنك ستفعلين شيئاً لا تستطيع تسميته.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "name",
+          "prop": "tell_at_home",
+          "label": "something she cannot name",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "What would you have said?",
+      "ar": "وماذا كنتِ ستقولين أنتِ؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "I would have said we are going to clean out the soft part and put a filling in. Nine words.",
+      "ar": "كنت سأقول: «سننظّف الجزء اللين ونضع حشوة». تسع كلمات.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Nine",
+          "prop": "plain_words",
+          "label": "nine words",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "That is not exactly what it is.",
+      "ar": "لكن هذا ليس وصفاً دقيقاً لما هو عليه.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "It is close enough for a person who has to decide, and the exact word is in your notes, where it belongs.",
+      "ar": "إنه قريب بما يكفي لشخص عليه أن يقرّر، والكلمة الدقيقة في ملفّك، حيث مكانها.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "notes",
+          "prop": "year_later",
+          "label": "the exact word, where it belongs",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Some patients want the proper word.",
+      "ar": "بعض المرضى يريدون الكلمة الصحيحة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "Some do, and they ask for it. She nodded. Nodding is the opposite of asking.",
+      "ar": "بعضهم نعم، وهم يطلبونها. أما هي فأومأت. والإيماء نقيض السؤال.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "opposite",
+          "prop": "nodding",
+          "label": "Nodding is the opposite of asking.",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "That is a hard sentence.",
+      "ar": "هذه جملة قاسية.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "It is meant to be. I have watched people nod for eleven years.",
+      "ar": "وهي مقصودة كذلك. فقد شاهدت الناس يومئون طوال إحدى عشرة سنة.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Then I will say the plain version first and the proper word after, for the ones who want it.",
+      "ar": "إذن سأقول الصيغة المبسّطة أولاً والكلمة الصحيحة بعدها، لمن يريدها.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "first",
+          "prop": "first_then",
+          "label": "plain first, proper word after",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "meiling",
+      "en": "And when somebody nods, ask them to tell you what is going to happen.",
+      "ar": "وحين يومئ أحدهم، اطلبي منه أن يخبرك بما سيحدث.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "ask",
+          "prop": "ask_twice",
+          "label": "the ten-second check",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "In their words.",
+      "ar": "بكلماته هو.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "In their words. If they cannot, I have not lost anything and you have found out in ten seconds.",
+      "ar": "بكلماته هو. فإن عجز، لم أخسر شيئاً وتكونين قد عرفت في عشر ثوانٍ.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "ten",
+          "prop": "ninety_seconds",
+          "label": "ten seconds to find out",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Neither of them is wrong about the word. Mei-Ling’s point is about which room the word is for: the plain one is for the person deciding, the exact one is for the colleague reading the notes next year.",
+    "ar": "ليست أيٌّ منهما مخطئة بشأن الكلمة. فمقصد مي-لينغ هو: لأي غرفة هذه الكلمة؟ المبسّطة لمن سيقرّر، والدقيقة للزميل الذي سيقرأ الملف العام المقبل.",
+    "icon": "split"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What two things does Mei-Ling say the patient did?",
+        "ar": "ما الأمران اللذان تقول مي-لينغ إن المريضة فعلتهما؟"
+      },
+      {
+        "en": "Nadia says she explained it twice. What is Mei-Ling’s objection to that?",
+        "ar": "تقول نادية إنها شرحته مرّتين. فما اعتراض مي-لينغ على ذلك؟"
+      },
+      {
+        "en": "What will the patient tell her daughter?",
+        "ar": "بماذا ستخبر المريضة ابنتها؟"
+      },
+      {
+        "en": "Give Mei-Ling’s nine-word version, and her reason for it being good enough.",
+        "ar": "اذكر صيغة مي-لينغ من تسع كلمات، وسببها في أنها كافية."
+      },
+      {
+        "en": "Where does Mei-Ling say the exact word belongs?",
+        "ar": "أين تقول مي-لينغ إن مكان الكلمة الدقيقة؟"
+      },
+      {
+        "en": "What is the check they agree on at the end, and how long does it cost?",
+        "ar": "ما الاختبار الذي يتفقان عليه في النهاية، وكم يكلّف من الوقت؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A gives Student B a technical term from their own field. Student B must say it in nine plain words or fewer, without using any part of the original word. Then Student A nods — and Student B must run the check: ask Student A to say back what is going to happen, in their own words.",
+    "ar": "يعطي الطالب (أ) الطالبَ (ب) مصطلحاً فنّياً من مجاله. وعلى الطالب (ب) أن يقوله في تسع كلمات مبسّطة أو أقلّ، دون استعمال أي جزء من الكلمة الأصلية. ثم يومئ الطالب (أ) — فيجري الطالب (ب) الاختبار: يطلب منه أن يعيد ما سيحدث، بكلماته هو."
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "visual": "set",
+  "unit": "Unit 4 · Ninety Seconds",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "reading",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "nadia"
+  },
+  "id": "d4text1",
+  "number": "Text 1",
+  "title": "Seventeen of twenty-two",
+  "titleAr": "سبعة عشر من اثنين وعشرين",
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A patient puts her hand up four minutes into a treatment.",
+        "ar": "ترفع مريضة يدها بعد أربع دقائق من بدء العلاج.",
+        "icon": "alert_mail"
+      },
+      {
+        "en": "Nothing has gone wrong, and nothing has hurt.",
+        "ar": "لم يحدث أي خطأ، ولم يؤلمها شيء.",
+        "icon": "shield"
+      },
+      {
+        "en": "Listen for what has actually happened.",
+        "ar": "انتبه لما حدث فعلاً.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "She apologised to us for not having been told something.",
+      "ar": "اعتذرت لنا لأننا لم نخبرها بشيء."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "a sensation",
+        "ipa": "/senˈseɪ.ʃən/",
+        "def": "a feeling in the body, which may not be painful at all",
+        "ar": "إحساس",
+        "arDef": "شعور في الجسد، وقد لا يكون مؤلماً إطلاقاً",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "the suction",
+        "ipa": "/ˈsʌk.ʃən/",
+        "def": "the thin tube that takes the water out of a patient’s mouth",
+        "ar": "الشفّاط",
+        "arDef": "الأنبوب الرفيع الذي يسحب الماء من فم المريض",
+        "icon": "valve"
+      },
+      {
+        "term": "a warning",
+        "ipa": "/ˈwɔː.nɪŋ/",
+        "def": "telling somebody about something before it happens — after it, it is only an explanation",
+        "ar": "تحذير",
+        "arDef": "إخبار أحدهم بشيء قبل حدوثه — أما بعده فهو مجرّد شرح",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "to interrupt",
+        "ipa": "/ˌɪn.təˈrʌpt/",
+        "def": "to stop somebody in the middle of what they are doing",
+        "ar": "أن يقاطع",
+        "arDef": "أن يوقف أحداً في منتصف ما يفعله",
+        "icon": "hold_back"
+      },
+      {
+        "term": "Neither of those should hurt.",
+        "ipa": "",
+        "def": "the half of a warning that makes it usable",
+        "ar": "ولا ينبغي أن يؤلمك أيٌّ منهما.",
+        "arDef": "نصف التحذير الذي يجعله قابلاً للاستعمال",
+        "icon": "role_card"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "dental_surgery",
+      "chapter": "The raised hand",
+      "chapterAr": "اليد المرفوعة",
+      "lines": [
+        {
+          "en": "Halina Nowak raised her hand four minutes into a filling.",
+          "ar": "رفعت هالينا نوفاك يدها بعد أربع دقائق من بدء الحشوة.",
+          "cues": [
+            {
+              "at": "raised",
+              "prop": "raised_hand",
+              "label": "a hand, four minutes in",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The dentist stopped at once, which is what the raised hand is for.",
+          "ar": "توقّفت طبيبة الأسنان فوراً، وهذا هو الغرض من اليد المرفوعة.",
+          "cues": [
+            {
+              "at": "stopped",
+              "prop": "stop_hand",
+              "label": "stopped at once",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "en": "Nothing had gone wrong and nothing had hurt.",
+          "ar": "لم يحدث أي خطأ ولم يؤلمها شيء.",
+          "cues": [
+            {
+              "at": "hurt",
+              "icon": "shield",
+              "label": "not pain · something else",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dental_surgery",
+      "chapter": "What is that noise?",
+      "chapterAr": "ما هذا الصوت؟",
+      "lines": [
+        {
+          "en": "What she said, when she could speak, was: “What is that noise?”",
+          "ar": "وما قالته حين استطاعت الكلام كان: «ما هذا الصوت؟»",
+          "cues": [
+            {
+              "at": "noise",
+              "prop": "noise_warn",
+              "label": "a noise nobody had mentioned",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "It was the suction — the thin tube that takes the water out of your mouth — and it had started without anybody saying it was going to.",
+          "ar": "كان الشفّاط — وهو الأنبوب الرفيع الذي يسحب الماء من فمك — وقد بدأ دون أن يقول أحد إنه سيبدأ.",
+          "cues": [
+            {
+              "at": "suction",
+              "prop": "suction",
+              "label": "the suction · the thin tube",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "She had been lying flat with her eyes shut, and something had begun making a noise beside her head.",
+          "ar": "كانت مستلقية وعيناها مغمضتان، وإذا بشيء يبدأ بإصدار صوت بجانب رأسها.",
+          "cues": [
+            {
+              "at": "beside",
+              "prop": "ceiling_talk",
+              "label": "flat, eyes shut, and a sound arrives",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dental_surgery",
+      "chapter": "She apologised twice",
+      "chapterAr": "اعتذرت مرّتين",
+      "lines": [
+        {
+          "en": "The treatment took another nineteen minutes after that, and she did not put her hand up again.",
+          "ar": "استغرق العلاج تسع عشرة دقيقة أخرى بعد ذلك، ولم ترفع يدها مرة ثانية.",
+          "cues": [
+            {
+              "at": "nineteen",
+              "icon": "clock_fast",
+              "label": "nineteen quiet minutes",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "Afterwards she apologised, twice, for interrupting.",
+          "ar": "وبعد ذلك اعتذرت، مرّتين، عن المقاطعة.",
+          "cues": [
+            {
+              "at": "apologised",
+              "prop": "fine_word",
+              "label": "she apologised, twice",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Mei-Ling Chen said the thing worth remembering. “She apologised to us for not having been told something.”",
+          "ar": "قالت مي-لينغ تشن الجملة الجديرة بالتذكّر: «اعتذرت لنا لأننا لم نخبرها بشيء».",
+          "cues": [
+            {
+              "at": "told",
+              "icon": "handshake",
+              "label": "she apologised for our omission",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "A hundred and fifty",
+      "chapterAr": "مئة وخمسون",
+      "lines": [
+        {
+          "en": "Fairgate reviewed 150 appointments at which treatment had been started, and what had been said before the chair went back.",
+          "ar": "راجعت فيرغيت مئة وخمسين موعداً بُدئ فيها العلاج، وما قيل قبل أن يُمال الكرسي.",
+          "cues": [
+            {
+              "at": "150",
+              "prop": "count_220",
+              "label": "150 appointments",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "In 104 of them the procedure had been described in under twenty words.",
+          "ar": "في مئة وأربعة منها وُصف الإجراء بأقل من عشرين كلمة.",
+          "cues": [
+            {
+              "at": "104",
+              "prop": "empty_history",
+              "label": "104 of 150 · under twenty words",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "In 58 nothing at all had been said about what would not happen.",
+          "ar": "وفي ثمانية وخمسين لم يُقل شيء إطلاقاً عمّا لن يحدث.",
+          "cues": [
+            {
+              "at": "58",
+              "prop": "not_today",
+              "label": "58 heard nothing about what would not happen",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Seventeen of twenty-two",
+      "chapterAr": "سبعة عشر من اثنين وعشرين",
+      "lines": [
+        {
+          "en": "Across those same 150 appointments a patient raised a hand to stop treatment 22 times.",
+          "ar": "وعلى مدى تلك المواعيد المئة والخمسين نفسها رفع المرضى أيديهم لإيقاف العلاج اثنتين وعشرين مرة.",
+          "cues": [
+            {
+              "at": "22",
+              "prop": "hands_22",
+              "label": "22 raised hands",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "In 17 of the 22, the reason given afterwards was a noise or a sensation — a feeling in the body — that nobody had told the patient to expect.",
+          "ar": "وفي سبعة عشر من الاثنتين والعشرين كان السبب المذكور لاحقاً صوتاً أو إحساساً — شعوراً في الجسد — لم يخبر أحد المريض بتوقّعه.",
+          "cues": [
+            {
+              "at": "sensation",
+              "prop": "feel_cold",
+              "label": "a sensation · a feeling in the body",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Not pain. A surprise.",
+          "ar": "ليس ألماً. بل مفاجأة.",
+          "cues": [
+            {
+              "at": "surprise",
+              "prop": "noise_warn",
+              "label": "not pain · a surprise",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Fairgate’s rule now names both: every noise and every sensation the patient will notice is said in the sentence before it happens, and never after it.",
+          "ar": "وقاعدة فيرغيت الآن تسمّي الاثنين: كل صوت وكل إحساس سيلاحظه المريض يُذكر في الجملة التي تسبقه، لا بعده أبداً.",
+          "cues": [
+            {
+              "at": "before",
+              "prop": "noise_warn",
+              "label": "named in the sentence before it happens",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "A warning after the event is not a warning. It is an explanation, and the patient is already frightened by then.",
+          "ar": "والتحذير بعد الحدث ليس تحذيراً. إنه شرح، ويكون المريض قد خاف أصلاً عندها.",
+          "cues": [
+            {
+              "at": "explanation",
+              "icon": "clock_late",
+              "label": "a warning after the event is not a warning",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Seventeen patients stopped a treatment that was not hurting them. A surprise does the work of pain, and the fix costs one sentence said thirty seconds earlier.",
+    "ar": "سبعة عشر مريضاً أوقفوا علاجاً لم يكن يؤلمهم. فالمفاجأة تفعل ما يفعله الألم، وعلاجها جملة واحدة تُقال قبل ثلاثين ثانية.",
+    "icon": "flag_alert"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What happened four minutes into Halina Nowak’s filling, and what did the dentist do?",
+        "ar": "ماذا حدث بعد أربع دقائق من حشوة هالينا نوفاك، وماذا فعلت طبيبة الأسنان؟"
+      },
+      {
+        "en": "What had actually caused it?",
+        "ar": "ما الذي سبّب ذلك فعلاً؟"
+      },
+      {
+        "en": "Why does the text point out that nothing had hurt?",
+        "ar": "لماذا يشير النص إلى أن شيئاً لم يؤلمها؟"
+      },
+      {
+        "en": "What did Halina do afterwards, and what did Mei-Ling say about it?",
+        "ar": "ماذا فعلت هالينا بعد ذلك، وماذا قالت مي-لينغ عن ذلك؟"
+      },
+      {
+        "en": "What did the review of 150 appointments find about what was said beforehand?",
+        "ar": "ماذا وجدت مراجعة المواعيد المئة والخمسين بشأن ما قيل مسبقاً؟"
+      },
+      {
+        "en": "Of the 22 raised hands, how many followed a surprise, and what is Fairgate’s rule now?",
+        "ar": "من بين الأيدي المرفوعة الاثنتين والعشرين، كم واحدة تلت مفاجأة، وما قاعدة فيرغيت الآن؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "Halina apologised twice for raising her hand. What does a practice do, over years, that teaches patients to apologise for stopping a treatment? Name two things, and say what you would say to a patient who apologises.",
+    "ar": "اعتذرت هالينا مرّتين عن رفع يدها. ما الذي تفعله العيادة، على مرّ السنين، فيعلّم المرضى أن يعتذروا عن إيقاف العلاج؟ اذكر أمرين، وبيّن ماذا تقول لمريض يعتذر."
+  }
+}

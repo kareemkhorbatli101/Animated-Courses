@@ -4,6 +4,8 @@
 UNIT = "Unit 1 · Who Does What"
 UNIT2 = "Unit 2 · The First Two Minutes"
 UNIT3 = "Unit 3 · Before the Mirror"
+UNIT4 = "Unit 4 · Ninety Seconds"
+UNIT5 = "Unit 5 · Eleven Words"
 COURSE = "English for Dentists — In the Chair"
 LEVEL = "CEFR A2+"
 

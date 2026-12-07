@@ -1,0 +1,351 @@
+{
+  "visual": "set",
+  "unit": "Unit 5 · Eleven Words",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d5conv2",
+  "number": "Listening 2",
+  "title": "From down there, four seconds is a long time",
+  "titleAr": "من هناك في الأسفل، أربع ثوانٍ وقت طويل",
+  "setting": "surgery two · after a difficult appointment · the nurse saw what the dentist could not",
+  "settingAr": "غرفة العلاج الثانية · بعد موعد صعب · الممرضة رأت ما لم تره الطبيبة",
+  "speakers": {
+    "meiling": {
+      "name": "Mei-Ling",
+      "role": "Lead dental nurse",
+      "roleAr": "ممرضة أسنان أولى",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "meiling",
+      "color": "#d8744f",
+      "voice": "en-US-JennyNeural",
+      "rate": "-6%"
+    },
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The dentist made the right clinical decision.",
+        "ar": "اتّخذت طبيبة الأسنان القرار السريري الصحيح.",
+        "icon": "shield"
+      },
+      {
+        "en": "The nurse disagrees about something else entirely.",
+        "ar": "والممرضة تعترض على شيء آخر تماماً.",
+        "icon": "alert_mail"
+      },
+      {
+        "en": "Listen for the sentence that solves it.",
+        "ar": "انتبه للجملة التي تحلّ المسألة.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "I would rather state it than break it.",
+      "ar": "أفضّل أن أذكره على أن أنقضه."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Clinically, perhaps.",
+        "def": "conceding the point you are not arguing about",
+        "ar": "سريرياً، ربما.",
+        "arDef": "تسليم بالنقطة التي لا تجادل فيها",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "He could feel that you had not stopped.",
+        "def": "what the patient can perceive, not what was true",
+        "ar": "كان يستطيع أن يشعر أنكِ لم تتوقّفي.",
+        "arDef": "ما يستطيع المريض إدراكه، لا ما كان صحيحاً",
+        "icon": "question"
+      },
+      {
+        "term": "it sounds like a condition on the promise",
+        "def": "why the honest sentence is the hard one to say",
+        "ar": "تبدو كشرط على الوعد",
+        "arDef": "لماذا تكون الجملة الصادقة هي الأصعب",
+        "icon": "contract"
+      },
+      {
+        "term": "I would rather state it than break it.",
+        "def": "the whole argument for saying the awkward half out loud",
+        "ar": "أفضّل أن أذكره على أن أنقضه.",
+        "arDef": "الحجّة كلها لقول النصف المحرج بصوت مسموع",
+        "icon": "role_card"
+      },
+      {
+        "term": "Ask them something specific, or they will all say it was fine.",
+        "def": "the rule for any question you ask a patient afterwards",
+        "ar": "اسأليهم سؤالاً محدّداً، وإلا قالوا جميعاً إن الأمر كان على ما يُرام.",
+        "arDef": "قاعدة كل سؤال تطرحه على مريض بعد العلاج",
+        "icon": "inspect"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "meiling",
+      "en": "He put his hand up and you finished what you were doing first.",
+      "ar": "رفع يده وأنتِ أنهيتِ ما كنتِ تفعلينه أولاً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "finished",
+          "prop": "four_sec_wait",
+          "label": "the step was finished first",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "It was four seconds. Stopping in the middle of that step is worse for him.",
+      "ar": "كانت أربع ثوانٍ. والتوقّف في منتصف تلك الخطوة أسوأ له.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "worse",
+          "icon": "shield",
+          "label": "a clinical reason",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "sp": "meiling",
+      "en": "Clinically, perhaps. He did not know it was four seconds.",
+      "ar": "سريرياً، ربما. لكنه لم يكن يعرف أنها أربع ثوانٍ.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "know",
+          "prop": "no_signal",
+          "label": "he did not know the number",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "He could feel I was nearly finished.",
+      "ar": "كان يستطيع أن يشعر أنني أوشكت على الانتهاء.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "He could feel that you had not stopped. From down there, four seconds is a long time.",
+      "ar": "كان يستطيع أن يشعر أنكِ لم تتوقّفي. ومن هناك في الأسفل، أربع ثوانٍ وقت طويل.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "down",
+          "prop": "ceiling_talk",
+          "label": "from down there · a long time",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "So I should stop mid-step and start again.",
+      "ar": "إذن عليّ أن أتوقّف في منتصف الخطوة وأبدأ من جديد.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "Or you should say, before you start, that there may be a few seconds before you can stop safely.",
+      "ar": "أو عليكِ أن تقولي، قبل أن تبدئي، إنه قد تمرّ ثوانٍ قليلة قبل أن تستطيعي التوقّف بأمان.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "before",
+          "prop": "four_sec_wait",
+          "label": "say it before, not after",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "That is a better answer than either of mine.",
+      "ar": "هذا جواب أفضل من جوابيّ أنا.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "meiling",
+      "en": "It is also a harder sentence to say, because it sounds like a condition on the promise.",
+      "ar": "وهي أيضاً جملة أصعب، لأنها تبدو كشرط على الوعد.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "condition",
+          "prop": "their_word",
+          "label": "it sounds like a condition on the promise",
+          "tone": "warn",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "It is a condition on the promise. I would rather state it than break it.",
+      "ar": "إنها شرط على الوعد فعلاً. وأفضّل أن أذكره على أن أنقضه.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "state",
+          "prop": "one_line_rule",
+          "label": "state it rather than break it",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "meiling",
+      "en": "Some dentists would say that is over-explaining.",
+      "ar": "بعض أطباء الأسنان سيقولون إن هذا إفراط في الشرح.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Some would. I will try it for a month and ask the patients what they thought.",
+      "ar": "سيقولون. سأجرّبها شهراً وأسأل المرضى عن رأيهم.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "month",
+          "prop": "give_me_a_month",
+          "label": "try it for a month",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "meiling",
+      "en": "Ask them something specific, or they will all say it was fine.",
+      "ar": "اسأليهم سؤالاً محدّداً، وإلا قالوا جميعاً إن الأمر كان على ما يُرام.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "fine",
+          "prop": "fine_word",
+          "label": "“fine” is what a vague question gets",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Then I will ask whether they would raise a hand again.",
+      "ar": "إذن سأسألهم إن كانوا سيرفعون أيديهم مرة أخرى.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "again",
+          "prop": "wont_again",
+          "label": "the one question that measures it",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "meiling",
+      "en": "That is the question. Nine of fourteen said they would not.",
+      "ar": "هذا هو السؤال. تسعة من أربعة عشر قالوا إنهم لن يفعلوا.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Nine",
+          "prop": "wont_again",
+          "label": "9 of 14",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Mei-Ling never disputes the clinical decision. She keeps moving the conversation to what the patient could perceive, and the answer turns out to be a sentence said thirty seconds earlier.",
+    "ar": "لم تجادل مي-لينغ في القرار السريري قط. بل ظلّت تعيد الحديث إلى ما كان يستطيع المريض إدراكه، فتبيّن أن الجواب جملة تُقال قبل ثلاثين ثانية.",
+    "icon": "scale_fair"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What is Mei-Ling’s complaint, in one sentence?",
+        "ar": "ما اعتراض مي-لينغ، في جملة واحدة؟"
+      },
+      {
+        "en": "What is Nadia’s clinical reason, and does Mei-Ling dispute it?",
+        "ar": "ما السبب السريري عند نادية، وهل تجادل فيه مي-لينغ؟"
+      },
+      {
+        "en": "Explain the difference between “he could feel I was nearly finished” and Mei-Ling’s version.",
+        "ar": "اشرح الفرق بين «كان يشعر أنني أوشكت على الانتهاء» وصيغة مي-لينغ."
+      },
+      {
+        "en": "What does Mei-Ling suggest instead, and why does she say it is a hard sentence?",
+        "ar": "بماذا تقترح مي-لينغ بدلاً من ذلك، ولماذا تقول إنها جملة صعبة؟"
+      },
+      {
+        "en": "How does Nadia answer the charge of over-explaining?",
+        "ar": "كيف تردّ نادية على تهمة الإفراط في الشرح؟"
+      },
+      {
+        "en": "What does Mei-Ling say about how to ask patients, and what question do they settle on?",
+        "ar": "ماذا تقول مي-لينغ عن كيفية سؤال المرضى، وعلى أي سؤال يستقرّان؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A defends something they do that is correct and looks wrong from the outside. Student B describes it only from the other person’s point of view, and may not argue about whether it is correct. Together, write the one sentence that would be said beforehand to fix it — and then decide what question you would ask afterwards to find out whether it worked.",
+    "ar": "الطالب (أ) يدافع عن أمر يفعله صحيحٍ لكنه يبدو خاطئاً من الخارج. وعلى الطالب (ب) أن يصفه من وجهة نظر الشخص الآخر فقط، دون أن يجادل في صحّته. ثم يكتبان معاً الجملة الواحدة التي ستُقال مسبقاً لإصلاح الأمر — ويقرّران أي سؤال سيطرحانه بعد ذلك لمعرفة إن كانت قد نجحت."
+  }
+}

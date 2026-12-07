@@ -1,0 +1,131 @@
+# -*- coding: utf-8 -*-
+"""Text 1 — Seventy-seven would have tried to speak."""
+import common
+
+P = [
+ ("dental_surgery", "What came out was a sound", "ما خرج كان صوتاً", [
+   ("Agnes Boateng wanted the dentist to stop. What she did was try to say so.",
+    "أرادت أغنيس بواتينغ أن تتوقّف طبيبة الأسنان. وما فعلته أنها حاولت أن تقول ذلك.",
+    [{"at": "say", "prop": "tried_to_speak", "label": "she tried to speak",
+      "tone": "warn", "big": True}]),
+   ("What came out was a sound, and the dentist took it for discomfort and worked a little faster to be finished.",
+    "وما خرج كان صوتاً، فحسبته طبيبة الأسنان انزعاجاً فأسرعت قليلاً لتنتهي.",
+    [{"at": "discomfort", "prop": "mirror_too_late", "label": "read as discomfort · answered with speed",
+      "tone": "warn", "big": True}]),
+   ("She had wanted to say that she thought she was going to be sick. She was not in pain at all.",
+    "كانت تريد أن تقول إنها تظنّ أنها ستتقيّأ. ولم تكن تتألّم إطلاقاً.",
+    [{"at": "sick", "icon": "shield", "label": "not pain · something else entirely",
+      "tone": "key", "big": True}]),
+ ]),
+ ("dental_surgery", "The whole of what they have", "كل ما يملكونه", [
+   ("A patient in the chair cannot speak. There is a mirror in the mouth, or water, or a hand.",
+    "المريض في الكرسي لا يستطيع الكلام. ففي الفم مرآة، أو ماء، أو يد.",
+    [{"at": "cannot", "prop": "tried_to_speak", "label": "speech is not available",
+      "tone": "warn", "big": True}]),
+   ("They can lift a hand, and that is the whole of what they have.",
+    "يستطيعون رفع يد، وهذا كل ما يملكونه.",
+    [{"at": "lift", "prop": "raised_hand", "label": "one hand · the whole of it",
+      "tone": "key", "big": True}]),
+   ("Unless somebody has told them that lifting it is allowed.",
+    "ما لم يكن أحد قد أخبرهم أن رفعها مسموح.",
+    [{"at": "allowed", "prop": "no_signal", "label": "unless somebody said so",
+      "tone": "warn", "big": True}]),
+ ]),
+ ("practice_office", "Two hundred patients", "مئتا مريض", [
+   ("The dental group that owns Fairgate asked 200 patients, after their treatment, how they would have stopped the dentist if they had needed to.",
+    "سألت المجموعة المالكة لفيرغيت مئتي مريض، بعد علاجهم، كيف كانوا سيوقفون طبيب الأسنان لو احتاجوا لذلك.",
+    [{"at": "200", "prop": "count_220", "label": "200 patients, asked afterwards",
+      "tone": "neutral"}]),
+   ("Only 64 of the 200 could name a signal that had been agreed with them that day.",
+    "أربعة وستون فقط من المئتين استطاعوا تسمية إشارة اتُّفق عليها معهم ذلك اليوم.",
+    [{"at": "64", "prop": "left_hand_signal", "label": "64 could name an agreed signal",
+      "tone": "good", "big": True}]),
+   ("Another 77 said they would have tried to speak, as Agnes did.",
+    "وقال سبعة وسبعون آخرون إنهم كانوا سيحاولون الكلام، كما فعلت أغنيس.",
+    [{"at": "77", "prop": "tried_to_speak", "label": "77 would have tried to speak",
+      "tone": "warn", "big": True}]),
+   ("Fifty-nine said they did not know what they would have done at all — and 11 of those 59 said they would have waited until the end.",
+    "وقال تسعة وخمسون إنهم لا يعرفون ماذا كانوا سيفعلون إطلاقاً — وأحد عشر من هؤلاء التسعة والخمسين قالوا إنهم كانوا سينتظرون حتى النهاية.",
+    [{"at": "know", "prop": "no_signal", "label": "59 did not know · 11 would have waited",
+      "tone": "warn", "big": True}]),
+ ]),
+ ("practice_office", "A signal you have assumed", "إشارة افترضتها", [
+   ("A signal you have assumed is not a signal.",
+    "الإشارة التي تفترضها ليست إشارة.",
+    [{"at": "assumed", "prop": "no_signal", "label": "assumed is not agreed",
+      "tone": "key", "big": True, "term": True}]),
+   ("Most patients will not interrupt a dentist unless they have been told, in words, that they may.",
+    "معظم المرضى لن يقاطعوا طبيب الأسنان ما لم يُقَل لهم، بالكلمات، إن لهم ذلك.",
+    [{"at": "words", "prop": "plain_words", "label": "told · in words · out loud",
+      "tone": "key", "big": True}]),
+   ("The agreement takes one sentence and eleven words: if you lift your left hand, I will stop.",
+    "والاتفاق يستغرق جملة واحدة وإحدى عشرة كلمة: إن رفعت يدك اليسرى، سأتوقّف.",
+    [{"at": "eleven", "prop": "left_hand_signal", "label": "eleven words · the whole agreement",
+      "tone": "good", "big": True}]),
+ ]),
+]
+
+LESSON = common.reading(
+ id="d5text1", unit=common.UNIT5, number="Text 1",
+ title="Seventy-seven would have tried to speak",
+ titleAr="سبعة وسبعون كانوا سيحاولون الكلام",
+ preview={
+  "headline": "Before you read", "headlineAr": "قبل القراءة",
+  "lines": [
+   {"en": "You are lying in a dental chair with your mouth open.",
+    "ar": "أنت مستلقٍ في كرسي الأسنان وفمك مفتوح.", "icon": "alert_mail"},
+   {"en": "You need the dentist to stop. What exactly do you do?",
+    "ar": "وتحتاج أن يتوقّف طبيب الأسنان. فماذا تفعل بالضبط؟", "icon": "question"},
+   {"en": "Listen for how many patients had an answer.",
+    "ar": "انتبه لعدد المرضى الذين كان لديهم جواب.", "icon": "shield"}],
+  "teaser": {"en": "A signal you have assumed is not a signal.",
+             "ar": "الإشارة التي تفترضها ليست إشارة."}},
+ vocab={
+  "headline": "Words in the text", "headlineAr": "كلمات في النص",
+  "items": [
+   {"term": "a stop signal", "ipa": "/stɒp ˈsɪɡ.nəl/",
+    "def": "an agreed movement that means stop",
+    "ar": "إشارة إيقاف", "arDef": "حركة متّفق عليها تعني: توقّف", "icon": "flag_alert"},
+   {"term": "to interrupt", "ipa": "/ˌɪn.təˈrʌpt/",
+    "def": "to stop somebody in the middle of what they are doing",
+    "ar": "أن يقاطع", "arDef": "أن يوقف أحداً في منتصف ما يفعله", "icon": "hold_back"},
+   {"term": "to assume", "ipa": "/əˈsjuːm/",
+    "def": "to believe something is true without ever checking it",
+    "ar": "أن يفترض", "arDef": "أن يصدّق شيئاً دون أن يتحقّق منه قط", "icon": "question"},
+   {"term": "discomfort", "ipa": "/dɪsˈkʌm.fət/",
+    "def": "an uncomfortable feeling that is not quite pain",
+    "ar": "انزعاج", "arDef": "شعور غير مريح لا يبلغ درجة الألم", "icon": "flag_alert"},
+   {"term": "If you lift your left hand, I will stop.", "ipa": "",
+    "def": "eleven words, said before the chair goes back",
+    "ar": "إن رفعت يدك اليسرى، سأتوقّف.",
+    "arDef": "إحدى عشرة كلمة، تُقال قبل أن يُمال الكرسي", "icon": "role_card"}]},
+ paragraphs=[{"scene": s, "chapter": c, "chapterAr": ca,
+              "lines": [{"en": e, "ar": a, "cues": q} for e, a, q in ls]}
+             for s, c, ca, ls in P],
+ takeaway={
+  "en": "Agnes was not in pain. She had no way to say so, because nobody had given her one. A hundred and thirty-six patients out of two hundred were in the same position and did not know it.",
+  "ar": "لم تكن أغنيس تتألّم. ولم يكن لديها سبيل لقول ذلك، لأن أحداً لم يمنحها سبيلاً. وكان مئة وستة وثلاثون مريضاً من أصل مئتين في الموقف نفسه دون أن يدروا.",
+  "icon": "flag_alert"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What did Agnes Boateng do, and how did the dentist read it?",
+    "ar": "ماذا فعلت أغنيس بواتينغ، وكيف فهمتها طبيبة الأسنان؟"},
+   {"en": "What had she actually wanted to say?",
+    "ar": "ماذا كانت تريد أن تقول فعلاً؟"},
+   {"en": "Why can a patient in the chair not speak? Give two reasons.",
+    "ar": "لماذا لا يستطيع المريض في الكرسي الكلام؟ اذكر سببين."},
+   {"en": "What did the group ask 200 patients, and when did they ask it?",
+    "ar": "ماذا سألت المجموعة مئتي مريض، ومتى سألتهم؟"},
+   {"en": "Give the three groups of answers, with their numbers.",
+    "ar": "اذكر مجموعات الإجابات الثلاث، مع أرقامها."},
+   {"en": "What does the text mean by “a signal you have assumed is not a signal”?",
+    "ar": "ماذا يقصد النص بقوله: «الإشارة التي تفترضها ليست إشارة»؟"}]},
+ discussion={
+  "headline": "Talk about it", "headlineAr": "تحدّثوا عن ذلك",
+  "en": "Eleven of the fifty-nine said they would have waited until the end. What has to be true about a person, or about a dental practice, for waiting until the end to feel like the reasonable choice? Say what you would want a patient to believe instead, and the one sentence that would get them there.",
+  "ar": "قال أحد عشر من التسعة والخمسين إنهم كانوا سينتظرون حتى النهاية. ما الذي يجب أن يكون صحيحاً بشأن شخص، أو بشأن عيادة أسنان، حتى يبدو الانتظار حتى النهاية هو الخيار المعقول؟ بيّن ما تريد أن يعتقده المريض بدلاً من ذلك، والجملة الواحدة التي توصله إليه."},
+)
+
+if __name__ == "__main__":
+    common.write(LESSON, "d5text1")

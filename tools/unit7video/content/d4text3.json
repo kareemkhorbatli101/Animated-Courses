@@ -1,0 +1,402 @@
+{
+  "visual": "set",
+  "unit": "Unit 4 · Ninety Seconds",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "reading",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "nadia"
+  },
+  "id": "d4text3",
+  "number": "Text 3",
+  "title": "Six sentences, no order, no number",
+  "titleAr": "ست جمل، بلا ترتيب وبلا رقم",
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "Everything a dentist said before one treatment, written down by the nurse.",
+        "ar": "كل ما قالته طبيبة أسنان قبل علاج واحد، دوّنته الممرّضة.",
+        "icon": "handwritten"
+      },
+      {
+        "en": "It is friendly, and it is meant kindly.",
+        "ar": "إنها ودودة، ومقصودة بلطف.",
+        "icon": "thanks"
+      },
+      {
+        "en": "Listen for what the patient actually knew.",
+        "ar": "انتبه لما كانت المريضة تعرفه فعلاً.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "There is no first and no then, so there is no order.",
+      "ar": "لا يوجد «أولاً» ولا «ثم»، فلا يوجد ترتيب."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "an unbounded quantity",
+        "ipa": "/ʌnˈbaʊn.dɪd ˈkwɒn.tɪ.ti/",
+        "def": "an amount with no number stated: too long, quite a lot, a bit",
+        "ar": "كمّية غير محدّدة",
+        "arDef": "مقدار دون ذكر عدد: «طويلاً»، «الكثير»، «شيء ما»",
+        "icon": "variance"
+      },
+      {
+        "term": "an unscoped set",
+        "ipa": "/ʌnˈskəʊpt set/",
+        "def": "a group with no edges, so you cannot tell what is in it",
+        "ar": "مجموعة غير محدّدة النطاق",
+        "arDef": "مجموعة بلا حدود، فلا تعرف ما الذي يدخل فيها",
+        "icon": "no_name"
+      },
+      {
+        "term": "an unstated criterion",
+        "ipa": "/ʌnˈsteɪ.tɪd kraɪˈtɪə.ri.ən/",
+        "def": "a standard nobody has written down — nothing to worry about, decided by whom?",
+        "ar": "معيار غير مذكور",
+        "arDef": "معيار لم يدوّنه أحد — «لا داعي للقلق»، قرّره من؟",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "a warning",
+        "ipa": "/ˈwɔː.nɪŋ/",
+        "def": "a sound or feeling named in the sentence before it arrives, never after",
+        "ar": "تحذير",
+        "arDef": "صوت أو إحساس يُسمّى في الجملة التي تسبقه، لا بعده أبداً",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "I am not going to …",
+        "ipa": "",
+        "def": "the last sentence — often the only one a frightened patient hears",
+        "ar": "لن أفعل…",
+        "arDef": "الجملة الأخيرة — وغالباً هي الوحيدة التي يسمعها المريض الخائف",
+        "icon": "role_card"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "dental_surgery",
+      "chapter": "Written down afterwards",
+      "chapterAr": "دُوّنت بعد ذلك",
+      "lines": [
+        {
+          "en": "Mei-Ling Chen wrote down, immediately afterwards, everything a dentist had said to a patient before starting treatment.",
+          "ar": "دوّنت مي-لينغ تشن، فور انتهاء الموعد، كل ما قالته طبيبة أسنان لمريضة قبل بدء العلاج.",
+          "cues": [
+            {
+              "at": "wrote",
+              "prop": "six_line_brief",
+              "label": "everything that was said, written down",
+              "tone": "neutral",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "There were six sentences. The patient raised a hand four minutes in.",
+          "ar": "كانت ست جمل. ورفعت المريضة يدها بعد أربع دقائق.",
+          "cues": [
+            {
+              "at": "hand",
+              "prop": "raised_hand",
+              "label": "six sentences, and a raised hand",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dental_surgery",
+      "chapter": "The six sentences",
+      "chapterAr": "الجمل الست",
+      "lines": [
+        {
+          "en": "Right, we are going to sort that tooth out for you today. It should not take too long at all, I should think.",
+          "ar": "«حسناً، سنعالج لك ذلك السنّ اليوم. ولا أظنّ أن الأمر سيستغرق وقتاً طويلاً إطلاقاً».",
+          "cues": [
+            {
+              "at": "long",
+              "prop": "a_while",
+              "label": "no number anywhere in it",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "You may feel a bit of something now and again. There is quite a lot we could do in there, really.",
+          "ar": "«وقد تشعرين بشيء ما بين حين وآخر. وهناك الكثير ممّا يمكن عمله هناك في الحقيقة».",
+          "cues": [
+            {
+              "at": "something",
+              "prop": "feel_cold",
+              "label": "a bit of something is not a feeling",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "We will see how we get on and take it from there. Nothing to worry about, so just relax for me.",
+          "ar": "«سنرى كيف تسير الأمور ثم ننطلق من هناك. لا داعي للقلق، فاسترخي من فضلك».",
+          "cues": [
+            {
+              "at": "worry",
+              "icon": "no_name",
+              "label": "nothing to worry about · decided by whom?",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Now count what is in it",
+      "chapterAr": "والآن أحصِ ما فيها",
+      "lines": [
+        {
+          "en": "It is friendly, and it is meant kindly, and the dentist who said it is good at her job.",
+          "ar": "إنها ودودة، ومقصودة بلطف، والطبيبة التي قالتها بارعة في عملها.",
+          "cues": [
+            {
+              "at": "good",
+              "icon": "shield",
+              "label": "not a competence problem",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Now count what is in it. There is no first and no then, so there is no order.",
+          "ar": "والآن أحصِ ما فيها. لا يوجد «أولاً» ولا «ثم»، فلا يوجد ترتيب.",
+          "cues": [
+            {
+              "at": "order",
+              "prop": "first_then",
+              "label": "no first, no then, no order",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "There is no number anywhere, so there is no length. No noise is named, and no feeling is named — a bit of something is not a feeling.",
+          "ar": "ولا يوجد رقم في أي موضع، فلا توجد مدّة. ولم يُسمَّ أي صوت، ولم يُسمَّ أي إحساس — و«شيء ما» ليس إحساساً.",
+          "cues": [
+            {
+              "at": "noise",
+              "prop": "noise_warn",
+              "label": "no noise named, no feeling named",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "And there is no sentence about what will not happen.",
+          "ar": "ولا توجد جملة عمّا لن يحدث.",
+          "cues": [
+            {
+              "at": "not",
+              "prop": "not_today",
+              "label": "and nothing about what will not happen",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Three names for it",
+      "chapterAr": "ثلاثة أسماء لذلك",
+      "lines": [
+        {
+          "en": "Lena Brandt named the faults with the same three words she uses for every document.",
+          "ar": "سمّت لينا برانت العيوب بالكلمات الثلاث نفسها التي تستعملها لكل وثيقة.",
+          "cues": [
+            {
+              "at": "three",
+              "prop": "six_line_brief",
+              "label": "the same three faults, again",
+              "tone": "key"
+            }
+          ]
+        },
+        {
+          "en": "An unbounded quantity: too long, quite a lot, a bit, now and again — amounts with no number in them.",
+          "ar": "كمّية غير محدّدة: «طويلاً»، «الكثير»، «شيء ما»، «بين حين وآخر» — مقادير لا عدد فيها.",
+          "cues": [
+            {
+              "at": "unbounded",
+              "prop": "a_while",
+              "label": "an unbounded quantity",
+              "tone": "warn",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "An unscoped set: what is the lot we could do, and which teeth?",
+          "ar": "ومجموعة غير محدّدة النطاق: ما هو «الكثير» الذي يمكن عمله، وأي أسنان؟",
+          "cues": [
+            {
+              "at": "unscoped",
+              "icon": "no_name",
+              "label": "an unscoped set",
+              "tone": "warn",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "An unstated criterion: nothing to worry about, decided by whom?",
+          "ar": "ومعيار غير مذكور: «لا داعي للقلق» — قرّره من؟",
+          "cues": [
+            {
+              "at": "unstated",
+              "icon": "scale_fair",
+              "label": "an unstated criterion",
+              "tone": "warn",
+              "big": true,
+              "term": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dental_surgery",
+      "chapter": "The same length",
+      "chapterAr": "بالطول نفسه",
+      "lines": [
+        {
+          "en": "The rewrite is the same length. First I am going to look, for about two minutes.",
+          "ar": "إعادة الصياغة بالطول نفسه: «أولاً سأنظر، لمدّة دقيقتين تقريباً».",
+          "cues": [
+            {
+              "at": "First",
+              "prop": "first_then",
+              "label": "first · and a number",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Then I am going to clean one tooth, and that takes about ten.",
+          "ar": "«ثم سأنظّف سنّاً واحداً، وهذا يستغرق نحو عشر دقائق».",
+          "cues": [
+            {
+              "at": "Then",
+              "prop": "ninety_seconds",
+              "label": "then · and a number",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "en": "There will be a buzzing sound, like a small motor, and cold water on the tooth, and neither of them should hurt.",
+          "ar": "«سيكون هناك صوت طنين، كمحرّك صغير، وماء بارد على السنّ، ولا ينبغي أن يؤلمك أيٌّ منهما».",
+          "cues": [
+            {
+              "at": "buzzing",
+              "prop": "noise_warn",
+              "label": "the noise, named before it starts",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "I will stop halfway and tell you what I can see. I am not going to take anything out today.",
+          "ar": "«سأتوقّف في منتصف الطريق وأخبرك بما أراه. ولن أخلع أي شيء اليوم».",
+          "cues": [
+            {
+              "at": "not",
+              "prop": "not_today",
+              "label": "the last sentence · what will not happen",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Across the next 150 appointments, hands raised to stop treatment fell from 22 to 7, and only 2 of those 7 followed a noise or feeling nobody had mentioned. The average time added was seventy seconds.",
+          "ar": "وعلى مدى المواعيد المئة والخمسين التالية، انخفضت الأيدي المرفوعة لإيقاف العلاج من اثنتين وعشرين إلى سبع، ولم تتبع إلا اثنتان منها صوتاً أو إحساساً لم يُذكر. وكان متوسّط الوقت المضاف سبعين ثانية.",
+          "cues": [
+            {
+              "at": "22",
+              "prop": "hands_22",
+              "label": "22 down to 7, for seventy seconds",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "The rewrite is not longer than what it replaces. It is the same ninety seconds spent on an order, two numbers, two warnings and one promise, instead of on friendliness alone.",
+    "ar": "إعادة الصياغة ليست أطول ممّا حلّت محلّه. إنها التسعون ثانية نفسها، أُنفقت على ترتيب ورقمين وتحذيرين ووعد واحد، بدل أن تُنفق على الودّ وحده.",
+    "icon": "swap"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Who wrote the six sentences down, and when?",
+        "ar": "من دوّن الجمل الست، ومتى؟"
+      },
+      {
+        "en": "Name the four things the text counts as missing from them.",
+        "ar": "اذكر الأمور الأربعة التي يعدّها النص ناقصة منها."
+      },
+      {
+        "en": "Why does the text say the dentist is good at her job?",
+        "ar": "لماذا يقول النص إن طبيبة الأسنان بارعة في عملها؟"
+      },
+      {
+        "en": "Give Lena’s three names for the faults, with an example of each.",
+        "ar": "اذكر أسماء لينا الثلاثة للعيوب، مع مثال على كل منها."
+      },
+      {
+        "en": "In the rewrite, find the order, the numbers, the two warnings and the last sentence.",
+        "ar": "في إعادة الصياغة، جد الترتيب والأرقام والتحذيرين والجملة الأخيرة."
+      },
+      {
+        "en": "What changed over the next 150 appointments, and what did it cost?",
+        "ar": "ما الذي تغيّر على مدى المواعيد المئة والخمسين التالية، وبأي كلفة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "The six sentences were friendly, and the rewrite is not unfriendly, but it is flatter. Does a patient want warmth or information? Try saying the rewrite out loud in a way that is both, and decide as a class whether it can be done.",
+    "ar": "كانت الجمل الست ودودة، وإعادة الصياغة ليست غير ودودة، لكنها أقلّ دفئاً. فهل يريد المريض الدفء أم المعلومة؟ جرّبوا قراءة إعادة الصياغة بصوت عالٍ بطريقة تجمع الاثنين، وقرّروا كصفّ هل ذلك ممكن."
+  }
+}

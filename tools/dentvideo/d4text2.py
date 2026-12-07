@@ -1,0 +1,138 @@
+# -*- coding: utf-8 -*-
+"""Text 2 — Nine words."""
+import common
+
+P = [
+ ("dental_surgery", "She nodded twice", "أومأت مرّتين", [
+   ("Esperanza Cruz nodded through the whole explanation.",
+    "أومأت إسبيرانسا كروز برأسها طوال الشرح كلّه.",
+    [{"at": "nodded", "prop": "nodding", "label": "nodding, all the way through",
+      "tone": "warn", "big": True}]),
+   ("When the dentist was not sure she had followed it, she explained it a second time, carefully and slowly.",
+    "ولمّا لم تتأكّد طبيبة الأسنان من أنها فهمت، شرحت لها مرة ثانية، بعناية وببطء.",
+    [{"at": "second", "prop": "ask_twice", "label": "the same explanation, slower", "tone": "warn"}]),
+   ("And Mrs Cruz nodded through that too.",
+    "وأومأت السيدة كروز برأسها طوال ذلك أيضاً.",
+    [{"at": "too", "prop": "nodding", "label": "and nodded again", "tone": "warn", "big": True}]),
+ ]),
+ ("reception", "Something beginning with p", "شيء يبدأ بحرف الباء", [
+   ("Her daughter telephoned the next morning to ask what was going to be done to her mother.",
+    "اتصلت ابنتها في صباح اليوم التالي لتسأل عمّا سيُجرى لوالدتها.",
+    [{"at": "daughter", "icon": "phone_call", "label": "the telephone call, next morning",
+      "tone": "warn", "big": True}]),
+   ("Mrs Cruz had gone home able to say only that it was something beginning with p, and that it would be on Thursday.",
+    "كانت السيدة كروز قد عادت إلى بيتها ولا تستطيع أن تقول إلا إنه شيء يبدأ بحرف الباء، وإنه سيكون يوم الخميس.",
+    [{"at": "only", "prop": "tell_at_home", "label": "what she could repeat at home",
+      "tone": "warn", "big": True}]),
+ ]),
+ ("dental_surgery", "The one word she did not have", "الكلمة الوحيدة التي لم تملكها", [
+   ("The second explanation had used the same technical word as the first one — a technical word is the exact professional name for something.",
+    "استعمل الشرح الثاني الكلمة الفنّية نفسها التي استعملها الأول — والكلمة الفنّية هي الاسم المهني الدقيق للشيء.",
+    [{"at": "technical", "prop": "plain_words", "label": "a technical word · the exact name",
+      "tone": "key", "big": True, "term": True}]),
+   ("Saying it twice does not teach it.",
+    "وقولها مرّتين لا يعلّمها.",
+    [{"at": "twice", "icon": "duplicate", "label": "repeating is not teaching", "tone": "warn", "big": True}]),
+   ("It was the correct word, and it was the only word, and it was the one word in the sentence she did not have.",
+    "كانت الكلمة الصحيحة، وكانت الكلمة الوحيدة، وكانت الكلمة الوحيدة في الجملة التي لا تملكها هي.",
+    [{"at": "only", "prop": "plain_words", "label": "correct, and the only one offered",
+      "tone": "key", "big": True}]),
+ ]),
+ ("staff_room", "Nine words", "تسع كلمات", [
+   ("Mei-Ling Chen’s version was nine words long: we are going to clean out the soft part and put a filling in.",
+    "كانت صيغة مي-لينغ تشن من تسع كلمات: «سننظّف الجزء اللين ونضع حشوة».",
+    [{"at": "nine", "prop": "plain_words", "label": "nine words", "tone": "good", "big": True}]),
+   ("It is not exactly what the procedure is. It is close enough for a person who has to make a decision.",
+    "وهي ليست وصفاً دقيقاً تماماً للإجراء. لكنها قريبة بما يكفي لشخص عليه أن يتّخذ قراراً.",
+    [{"at": "decision", "icon": "scale_fair", "label": "close enough to decide on",
+      "tone": "key", "big": True}]),
+   ("And the exact word belongs in the notes, where a colleague will read it.",
+    "أما الكلمة الدقيقة فمكانها الملف، حيث سيقرؤها زميل.",
+    [{"at": "notes", "prop": "year_later", "label": "the exact word, where it belongs", "tone": "good"}]),
+ ]),
+ ("practice_office", "Nodding is the opposite of asking", "الإيماء نقيض السؤال", [
+   ("Of the 150 appointments Fairgate reviewed, 31 used a technical term with a patient and gave no plain version of it.",
+    "من المواعيد المئة والخمسين التي راجعتها فيرغيت، استُعمل في واحد وثلاثين مصطلح فنّي مع المريض دون إعطاء صيغة مبسّطة له.",
+    [{"at": "31", "prop": "count_220", "label": "31 of 150 · no plain version", "tone": "warn", "big": True}]),
+   ("After the change, the practice says the plain version first and the technical word after it, for the patients who want it.",
+    "وبعد التغيير صارت العيادة تقول الصيغة المبسّطة أولاً والكلمة الفنّية بعدها، لمن يريدها من المرضى.",
+    [{"at": "first", "prop": "first_then", "label": "plain first, technical after", "tone": "good", "big": True}]),
+   ("Nine patients asked for it in the following 150 appointments, and got it.",
+    "وطلبها تسعة مرضى في المواعيد المئة والخمسين التالية، فحصلوا عليها.",
+    [{"at": "Nine", "icon": "handshake", "label": "nine asked, nine got it", "tone": "good"}]),
+   ("The other thing the review found is harder. Mrs Cruz had nodded — and nodding was read as understanding.",
+    "أما الأمر الآخر الذي وجدته المراجعة فأصعب. فقد أومأت السيدة كروز — وقُرئ الإيماء على أنه فهم.",
+    [{"at": "understanding", "prop": "nodding", "label": "nodding read as understanding",
+      "tone": "warn", "big": True}]),
+   ("Mei-Ling’s sentence about it has gone up in the staff room: nodding is the opposite of asking.",
+    "وقد عُلّقت جملة مي-لينغ عن ذلك في غرفة الموظفين: الإيماء نقيض السؤال.",
+    [{"at": "opposite", "prop": "nodding", "label": "Nodding is the opposite of asking.",
+      "tone": "key", "big": True}]),
+ ]),
+]
+
+LESSON = common.reading(
+ id="d4text2", unit=common.UNIT4, number="Text 2",
+ title="Nine words", titleAr="تسع كلمات",
+ preview={
+  "headline": "Before you read", "headlineAr": "قبل القراءة",
+  "lines": [
+   {"en": "A patient nods all the way through your explanation. Twice.",
+    "ar": "تومئ مريضة برأسها طوال شرحك. مرّتين.", "icon": "thanks"},
+   {"en": "Her daughter telephones the next morning.",
+    "ar": "وتتصل ابنتها في صباح اليوم التالي.", "icon": "phone_call"},
+   {"en": "Listen for what she went home with.",
+    "ar": "انتبه لما عادت به إلى بيتها.", "icon": "question"}],
+  "teaser": {"en": "It was the correct word, and it was the one word in the sentence she did not have.",
+             "ar": "كانت الكلمة الصحيحة، وكانت الكلمة الوحيدة في الجملة التي لا تملكها."}},
+ vocab={
+  "headline": "Words in the text", "headlineAr": "كلمات في النص",
+  "items": [
+   {"term": "a technical term", "ipa": "/ˈtek.nɪ.kəl tɜːm/",
+    "def": "the exact professional name for something — correct, and often the only word offered",
+    "ar": "مصطلح فنّي",
+    "arDef": "الاسم المهني الدقيق للشيء — صحيح، وغالباً الكلمة الوحيدة المعروضة", "icon": "two_docs"},
+   {"term": "plain words", "ipa": "/pleɪn wɜːdz/",
+    "def": "everyday words a person outside the profession already knows",
+    "ar": "كلمات مبسّطة", "arDef": "كلمات يومية يعرفها من هو خارج المهنة أصلاً", "icon": "handwritten"},
+   {"term": "to nod", "ipa": "/nɒd/",
+    "def": "to move your head up and down — which is not the same as to understand",
+    "ar": "أن يومئ", "arDef": "أن يحرّك رأسه إلى أعلى وأسفل — وهذا ليس كالفهم", "icon": "thanks"},
+   {"term": "the notes", "ipa": "/nəʊts/",
+    "def": "the written record a colleague will read later — where the exact word belongs",
+    "ar": "الملف", "arDef": "السجلّ المكتوب الذي سيقرؤه زميل لاحقاً — ومكان الكلمة الدقيقة",
+    "icon": "three_docs"},
+   {"term": "Nodding is the opposite of asking.", "ipa": "",
+    "def": "the sentence that stops you reading silence as agreement",
+    "ar": "الإيماء نقيض السؤال.",
+    "arDef": "الجملة التي تمنعك من قراءة الصمت على أنه موافقة", "icon": "no_edit"}]},
+ paragraphs=[{"scene": s, "chapter": c, "chapterAr": ca,
+              "lines": [{"en": e, "ar": a, "cues": q} for e, a, q in ls]}
+             for s, c, ca, ls in P],
+ takeaway={
+  "en": "Explaining it twice is the thing a careful person does, and it is the thing that does not work. The second attempt has to use different words, or it is the first attempt again, more slowly.",
+  "ar": "الشرح مرّتين هو ما يفعله الشخص الحريص، وهو بالضبط ما لا ينفع. فالمحاولة الثانية عليها أن تستعمل كلمات مختلفة، وإلا فهي المحاولة الأولى نفسها، لكن أبطأ.",
+  "icon": "duplicate"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "How many times was the explanation given, and what did Mrs Cruz do each time?",
+    "ar": "كم مرة أُعطي الشرح، وماذا فعلت السيدة كروز في كل مرة؟"},
+   {"en": "What could she tell her daughter the next morning?",
+    "ar": "بماذا استطاعت أن تخبر ابنتها في صباح اليوم التالي؟"},
+   {"en": "What was wrong with the second explanation?",
+    "ar": "ما الخطأ في الشرح الثاني؟"},
+   {"en": "Give Mei-Ling’s nine-word version. Why does the text say it is good enough?",
+    "ar": "اذكر صيغة مي-لينغ من تسع كلمات. ولماذا يقول النص إنها كافية؟"},
+   {"en": "Where does the exact word belong, and who is it for?",
+    "ar": "أين مكان الكلمة الدقيقة، ولمن هي؟"},
+   {"en": "What does “nodding is the opposite of asking” mean, in your own words?",
+    "ar": "ماذا تعني عبارة «الإيماء نقيض السؤال»، بكلماتك أنت؟"}]},
+ discussion={
+  "headline": "Talk about it", "headlineAr": "تحدّثوا عن ذلك",
+  "en": "Mei-Ling’s nine words are not exactly what the procedure is. Is a slightly inexact sentence that a patient understands better than an exact one they do not? Where is the line, and who decides where it is?",
+  "ar": "كلمات مي-لينغ التسع ليست وصفاً دقيقاً تماماً للإجراء. فهل الجملة غير الدقيقة قليلاً التي يفهمها المريض أفضل من الجملة الدقيقة التي لا يفهمها؟ أين يقع الحدّ، ومن يقرّر أين يقع؟"},
+)
+
+if __name__ == "__main__":
+    common.write(LESSON, "d4text2")

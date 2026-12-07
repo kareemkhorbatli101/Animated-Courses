@@ -136,10 +136,13 @@ def build(path):
             p.paragraph_format.left_indent = Inches(0.95)
             p.paragraph_format.first_line_indent = Inches(-0.95)
             p.paragraph_format.space_after = Pt(5)
-            r = p.add_run(who + ":  ")
+            # one tab stop at the hanging indent, so every speech starts in the
+            # same column whatever the speaker's name is, and wraps line up
+            p.paragraph_format.tab_stops.add_tab_stop(Inches(0.95))
+            r = p.add_run(who + ":")
             r.bold = True
             r.font.color.rgb = ACCENT
-            p.add_run(line)
+            p.add_run("\t" + line)
         heading(doc, "Comprehension", size=11.5, before=8, after=4)
         numbered(doc, c["comp"])
         lead(doc, "Useful phrases.", c["phrases"])

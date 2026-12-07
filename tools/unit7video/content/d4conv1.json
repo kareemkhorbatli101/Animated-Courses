@@ -1,0 +1,352 @@
+{
+  "visual": "set",
+  "unit": "Unit 4 · Ninety Seconds",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d4conv1",
+  "number": "Listening 1",
+  "title": "First, then, and not today",
+  "titleAr": "أولاً، ثم، ولا شيء اليوم",
+  "setting": "surgery two · a patient who has not been for six years · the chair still up",
+  "settingAr": "غرفة العلاج الثانية · مريض لم يأتِ منذ ست سنوات · والكرسي ما زال مرفوعاً",
+  "speakers": {
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "colm": {
+      "name": "Colm",
+      "role": "Patient, six years away",
+      "roleAr": "مريض غائب منذ ست سنوات",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "colm",
+      "color": "#c08a2e",
+      "voice": "en-US-RogerNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A patient has not been to a dentist for six years.",
+        "ar": "مريض لم يزر طبيب أسنان منذ ست سنوات.",
+        "icon": "clock_late"
+      },
+      {
+        "en": "He walks in expecting to be told off.",
+        "ar": "ويدخل متوقّعاً أن يُوبَّخ.",
+        "icon": "alert_mail"
+      },
+      {
+        "en": "Listen for the sentence he repeats back.",
+        "ar": "انتبه للجملة التي يعيدها هو.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Let me tell you what I am going to do, which is a different thing.",
+      "ar": "دعني أخبرك بما سأفعله أنا، وهذا شيء مختلف."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "First I am going to look … About four minutes.",
+        "def": "the step, and the number of minutes on it",
+        "ar": "أولاً سأنظر… نحو أربع دقائق.",
+        "arDef": "الخطوة، ومعها عدد الدقائق",
+        "icon": "agenda"
+      },
+      {
+        "term": "Then I am going to stop and tell you what I can see.",
+        "def": "the second step — and where the patient will be sitting for it",
+        "ar": "ثم سأتوقّف وأخبرك بما أراه.",
+        "arDef": "الخطوة الثانية — وأين سيكون المريض جالساً حينها",
+        "icon": "split"
+      },
+      {
+        "term": "I am not going to do any treatment at all.",
+        "def": "the sentence a frightened patient actually hears",
+        "ar": "لن أجري أي علاج إطلاقاً.",
+        "arDef": "الجملة التي يسمعها المريض الخائف فعلاً",
+        "icon": "role_card"
+      },
+      {
+        "term": "so that you can tell somebody at home what happened",
+        "def": "the test of an explanation: can it leave the room?",
+        "ar": "لتستطيع أن تخبر أحداً في البيت بما حدث",
+        "arDef": "اختبار الشرح: هل يستطيع أن يخرج من الغرفة؟",
+        "icon": "users_group"
+      },
+      {
+        "term": "It will feel cold. Neither of those should hurt.",
+        "def": "the warning, and the half of it that makes it bearable",
+        "ar": "ستشعر ببرودة. ولا ينبغي أن يؤلمك أيٌّ منهما.",
+        "arDef": "التحذير، والنصف الذي يجعله محتملاً",
+        "icon": "flag_alert"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "colm",
+      "en": "I have not been for six years. I know what you are going to say.",
+      "ar": "لم آتِ منذ ست سنوات. وأعرف ماذا ستقولين.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "six",
+          "icon": "clock_late",
+          "label": "six years, and he expects a telling-off",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Then let me tell you what I am going to do, which is a different thing.",
+      "ar": "إذن دعني أخبرك بما سأفعله أنا، وهذا شيء مختلف.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "do",
+          "prop": "first_then",
+          "label": "what I am going to do",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "Go on.",
+      "ar": "تفضّلي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "First I am going to look, with a mirror and a light. That is all. About four minutes.",
+      "ar": "أولاً سأنظر، بمرآة ومصباح. هذا كل شيء. نحو أربع دقائق.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "First",
+          "prop": "first_then",
+          "label": "First … · and a number",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "And then?",
+      "ar": "ثم؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Then I am going to stop and tell you what I can see. You will be sitting up.",
+      "ar": "ثم سأتوقّف وأخبرك بما أراه. وستكون جالساً معتدلاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Then",
+          "prop": "chair_up",
+          "label": "Then … · and sitting up for it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "And then you start drilling.",
+      "ar": "ثم تبدئين بالحفر.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "No. Today I am not going to do any treatment at all. Nothing is coming out and nothing is going in.",
+      "ar": "لا. اليوم لن أجري أي علاج إطلاقاً. لن يُخلع شيء ولن يوضع شيء.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "not",
+          "prop": "not_today",
+          "label": "I am not going to · the sentence he came for",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "Nothing today.",
+      "ar": "لا شيء اليوم.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Nothing",
+          "prop": "tell_at_home",
+          "label": "he repeats it back",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Nothing today. Today is looking and talking. The treatment is a decision you make afterwards.",
+      "ar": "لا شيء اليوم. اليوم للنظر والحديث. أما العلاج فقرار تتّخذه أنت بعد ذلك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "decision",
+          "icon": "scale_fair",
+          "label": "the treatment is your decision",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "Nobody has ever said that to me.",
+      "ar": "لم يقل لي أحد هذا من قبل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Then I will say it again at the end, so that you can tell somebody at home what happened.",
+      "ar": "إذن سأقولها مرة أخرى في النهاية، لتستطيع أن تخبر أحداً في البيت بما حدث.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "home",
+          "prop": "tell_at_home",
+          "label": "something he can repeat at home",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "And if you find something bad?",
+      "ar": "وإن وجدتِ شيئاً سيّئاً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Then I will tell you what it is, sitting up, in words you can repeat. And it still will not happen today.",
+      "ar": "عندها سأخبرك ما هو، وأنت جالس معتدل، بكلمات تستطيع إعادتها. ومع ذلك لن يحدث اليوم.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "repeat",
+          "prop": "plain_words",
+          "label": "in words you can repeat",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "Right.",
+      "ar": "حسناً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "May I put the chair back now? The light is bright, and it will feel cold where I touch the tooth. Neither of those should hurt.",
+      "ar": "هل لي أن أُميل الكرسي الآن؟ المصباح ساطع، وستشعر ببرودة حيث ألمس السنّ. ولا ينبغي أن يؤلمك أيٌّ منهما.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "cold",
+          "prop": "feel_cold",
+          "label": "the feeling, named before it arrives",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Nadia never tells him off and never defends herself. She replaces the conversation he expected with a different one: three steps, two numbers, and the sentence he can carry home.",
+    "ar": "لم توبّخه نادية ولم تدافع عن نفسها قط. بل استبدلت بالحديث الذي توقّعه حديثاً آخر: ثلاث خطوات، ورقمان، والجملة التي يستطيع حملها معه إلى البيت.",
+    "icon": "role_card"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Colm think Nadia is going to say to him?",
+        "ar": "ماذا يظنّ كولم أن نادية ستقوله له؟"
+      },
+      {
+        "en": "How does Nadia turn that round in her first answer?",
+        "ar": "كيف تقلب نادية ذلك في جوابها الأول؟"
+      },
+      {
+        "en": "List the three steps she gives, in order, with the time.",
+        "ar": "اذكر الخطوات الثلاث التي تعطيها، بالترتيب، مع الوقت."
+      },
+      {
+        "en": "Which sentence does Colm repeat back to her, and why does that matter?",
+        "ar": "أي جملة يعيدها كولم عليها، ولماذا يهمّ ذلك؟"
+      },
+      {
+        "en": "Why does Nadia say she will say it again at the end?",
+        "ar": "لماذا تقول نادية إنها ستكرّرها في النهاية؟"
+      },
+      {
+        "en": "What two warnings does she give in the last line, and when does she give them?",
+        "ar": "ما التحذيران اللذان تعطيهما في السطر الأخير، ومتى تعطيهما؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is a patient who has not been to a dentist in years and expects to be told off. Student B must get through ninety seconds without one word of reproach: three steps in order, a number of minutes on each, one noise, one feeling, and a last sentence about what will not happen today. Student A may interrupt once with “and then you start drilling”.",
+    "ar": "الطالب (أ) مريض لم يزر طبيب أسنان منذ سنوات ويتوقّع أن يُوبَّخ. وعلى الطالب (ب) أن يتجاوز تسعين ثانية دون كلمة عتاب واحدة: ثلاث خطوات مرتّبة، وعدد دقائق لكل منها، وصوت واحد، وإحساس واحد، وجملة أخيرة عمّا لن يحدث اليوم. ويجوز للطالب (أ) أن يقاطع مرة واحدة بقوله: «ثم تبدأ بالحفر»."
+  }
+}

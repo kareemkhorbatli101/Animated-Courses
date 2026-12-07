@@ -1,0 +1,375 @@
+{
+  "visual": "set",
+  "unit": "Unit 5 · Eleven Words",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d5conv1",
+  "number": "Listening 1",
+  "title": "Eleven words",
+  "titleAr": "إحدى عشرة كلمة",
+  "setting": "surgery two · before the chair goes back · the treatment he was promised would not happen that first day",
+  "settingAr": "غرفة العلاج الثانية · قبل أن يُمال الكرسي · العلاج الذي وُعد بألّا يحدث في ذلك اليوم الأول",
+  "speakers": {
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "colm": {
+      "name": "Colm",
+      "role": "Patient, back for the treatment",
+      "roleAr": "مريض عاد للعلاج",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "colm",
+      "color": "#c08a2e",
+      "voice": "en-US-RogerNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "In a moment he will not be able to speak.",
+        "ar": "بعد لحظات لن يستطيع الكلام.",
+        "icon": "alert_mail"
+      },
+      {
+        "en": "One sentence is said before the chair moves.",
+        "ar": "جملة واحدة تُقال قبل أن يتحرّك الكرسي.",
+        "icon": "handshake"
+      },
+      {
+        "en": "Listen for the three words he does not have to do.",
+        "ar": "انتبه للأشياء الثلاثة التي لا يلزمه فعلها.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "You cannot shout with a mirror in your mouth.",
+      "ar": "لا تستطيع أن تصرخ وفي فمك مرآة."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "If you lift your left hand, I will stop.",
+        "def": "the agreement, in eleven words, before the chair goes back",
+        "ar": "إن رفعت يدك اليسرى، سأتوقّف.",
+        "arDef": "الاتفاق، في إحدى عشرة كلمة، قبل أن يُمال الكرسي",
+        "icon": "handshake"
+      },
+      {
+        "term": "You do not need to wave, or sit up, or say anything.",
+        "def": "removing the three things that make a patient hesitate",
+        "ar": "لا تحتاج أن تلوّح، ولا أن تجلس، ولا أن تقول شيئاً.",
+        "arDef": "إزالة الأشياء الثلاثة التي تجعل المريض يتردّد",
+        "icon": "approve"
+      },
+      {
+        "term": "You can stop me as often as you like. It is never a nuisance.",
+        "def": "permission, given before it is asked for",
+        "ar": "تستطيع أن توقفني كلما شئت. وهذا لا يكون إزعاجاً أبداً.",
+        "arDef": "إذن يُمنح قبل أن يُطلب",
+        "icon": "role_card"
+      },
+      {
+        "term": "I take everything out of your mouth first and then ask.",
+        "def": "what at once actually means in a dental chair",
+        "ar": "أُخرج كل شيء من فمك أولاً ثم أسأل.",
+        "arDef": "ما تعنيه كلمة «فوراً» فعلاً في كرسي الأسنان",
+        "icon": "split"
+      },
+      {
+        "term": "I will write it in your notes.",
+        "def": "the six words that make the agreement outlast the appointment",
+        "ar": "سأدوّنها في سجلك.",
+        "arDef": "الكلمات الست التي تجعل الاتفاق يتجاوز الموعد",
+        "icon": "log_list"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "nadia",
+      "en": "One more thing before we start. If you lift your left hand, I will stop.",
+      "ar": "أمر أخير قبل أن نبدأ. إن رفعت يدك اليسرى، سأتوقّف.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "lift",
+          "prop": "left_hand_signal",
+          "label": "eleven words · the whole agreement",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "Right.",
+      "ar": "حسناً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "Just lift it. You do not need to wave, or sit up, or say anything.",
+      "ar": "ارفعها فقط. لا تحتاج أن تلوّح، ولا أن تجلس، ولا أن تقول شيئاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Just",
+          "prop": "raised_hand",
+          "label": "just lift it · nothing else",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "And you will see it?",
+      "ar": "وهل سترينها؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "I will be watching for it. And Mei-Ling will see it before I do.",
+      "ar": "سأكون منتبهة لها. ومي-لينغ ستراها قبلي.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Mei-Ling",
+          "prop": "nurse_named",
+          "label": "two people watching for it",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "What if it is nothing much?",
+      "ar": "وماذا لو لم يكن الأمر مهمّاً؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "nothing",
+          "prop": "tried_to_speak",
+          "label": "the question every patient asks",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "Then I stop, you tell me it was nothing much, and we carry on. It costs ten seconds.",
+      "ar": "عندها أتوقّف، وتقول لي إنه لم يكن مهمّاً، ونكمل. الأمر يكلّف عشر ثوانٍ.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "ten",
+          "prop": "four_sec_wait",
+          "label": "it costs ten seconds",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "I do not want to be a nuisance.",
+      "ar": "لا أريد أن أكون مصدر إزعاج.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "You cannot be. You can stop me as often as you like. It is never a nuisance.",
+      "ar": "لا يمكنك أن تكون كذلك. تستطيع أن توقفني كلما شئت. وهذا لا يكون إزعاجاً أبداً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "often",
+          "prop": "never_nuisance",
+          "label": "as often as you like · never a nuisance",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "The last dentist said to shout.",
+      "ar": "الطبيب السابق قال لي أن أصرخ.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "shout",
+          "prop": "tried_to_speak",
+          "label": "advice he could not follow",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "You cannot shout with a mirror in your mouth. That is why we are using a hand.",
+      "ar": "لا تستطيع أن تصرخ وفي فمك مرآة. ولهذا نستعمل اليد.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "mirror",
+          "prop": "mirror_too_late",
+          "label": "you cannot shout with a mirror in your mouth",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "That makes sense.",
+      "ar": "هذا منطقي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "And when I stop, I take everything out of your mouth first and then ask. Not the other way round.",
+      "ar": "وحين أتوقّف، أُخرج كل شيء من فمك أولاً ثم أسأل. لا العكس.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "first",
+          "prop": "out_first",
+          "label": "everything out first · then the question",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "So I will be able to talk.",
+      "ar": "إذن سأستطيع الكلام.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nadia",
+      "en": "You will be able to talk. That is what at once means here.",
+      "ar": "ستستطيع الكلام. هذا ما تعنيه «فوراً» هنا.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "once",
+          "prop": "out_first",
+          "label": "what at once means here",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nadia",
+      "en": "I will write it in your notes. Then whoever sees you next knows it is the left hand.",
+      "ar": "وسأدوّنها في سجلك. فيعرف من يراك بعدي أنها اليد اليسرى.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "notes",
+          "prop": "notes_line",
+          "label": "written down · for whoever is next",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "colm",
+      "en": "Left hand.",
+      "ar": "اليد اليسرى.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Left",
+          "prop": "left_hand_signal",
+          "label": "he repeats it back",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Nadia never asks him whether he has any questions. She gives him the signal, removes every reason not to use it, says what will happen when he does, and writes it down. Thirty seconds, and he repeats it back.",
+    "ar": "لم تسأله نادية قط إن كان لديه أسئلة. بل منحته الإشارة، وأزالت كل سبب يمنعه من استعمالها، وبيّنت ما سيحدث حين يستعملها، ودوّنتها. ثلاثون ثانية، وهو يعيدها عليها.",
+    "icon": "handshake"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Give Nadia’s agreement in full. How many words is it?",
+        "ar": "اذكر اتفاق نادية كاملاً. كم كلمة فيه؟"
+      },
+      {
+        "en": "What three things does she say he does not need to do?",
+        "ar": "ما الأشياء الثلاثة التي تقول إنه لا يحتاج لفعلها؟"
+      },
+      {
+        "en": "Who does Nadia say will see the signal first?",
+        "ar": "من تقول نادية إنه سيرى الإشارة أولاً؟"
+      },
+      {
+        "en": "What does Nadia say happens if it turns out to be nothing much?",
+        "ar": "ماذا تقول نادية إنه سيحدث لو تبيّن أن الأمر غير مهمّ؟"
+      },
+      {
+        "en": "What is wrong with the last dentist’s advice to shout?",
+        "ar": "ما الخطأ في نصيحة الطبيب السابق بالصراخ؟"
+      },
+      {
+        "en": "What does Nadia say at once means, and what does she do with the agreement afterwards?",
+        "ar": "ماذا تقول نادية إن «فوراً» تعني، وماذا تفعل بالاتفاق بعد ذلك؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is a patient who says some version of “I do not want to make a fuss” six times, in six different ways. Student B must answer each one in a single sentence, and may not repeat an answer. Then swap. The class collects the twelve answers and keeps the best four.",
+    "ar": "الطالب (أ) مريض يقول صيغة ما من «لا أريد أن أثير ضجّة» ستّ مرّات، بستّ طرق مختلفة. وعلى الطالب (ب) أن يجيب عن كل واحدة بجملة واحدة، دون أن يكرّر جواباً. ثم يتبادلان. ويجمع الصف الأجوبة الاثني عشر ويحتفظ بأفضل أربعة."
+  }
+}
