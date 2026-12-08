@@ -9,6 +9,11 @@ UNIT2 = "Unit 2 · Taking In a Prescription"
 UNIT3 = "Unit 3 · What Is Written, and What Is Missing"
 UNIT4 = "Unit 4 · The Three Questions"
 UNIT5 = "Unit 5 · Handing It Over"
+UNIT6 = "Unit 6 · Saying No"
+UNIT7 = "Unit 7 · The Medicine Is Not Here"
+UNIT8 = "Unit 8 · The Thing That Should Not Happen"
+UNIT9 = "Unit 9 · Every Day, for Years"
+UNIT10 = "Unit 10 · When It Goes Wrong"
 
 
 def reading(id, unit, number, title, titleAr, preview, vocab, paragraphs,

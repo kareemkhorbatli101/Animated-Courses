@@ -1,0 +1,378 @@
+{
+  "id": "p7conv2",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 7 · The Medicine Is Not Here",
+  "number": "Listening 2",
+  "title": "It is the same medicine, in a different coat",
+  "titleAr": "إنه الدواء نفسه بمعطف مختلف",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "face to face · Millbrook Pharmacy · he has opened the bag at the counter",
+  "settingAr": "وجهاً لوجه · صيدلية ميلبروك · وقد فتح الكيس على الكاونتر",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "petra": {
+      "name": "Petra",
+      "role": "Counter assistant",
+      "roleAr": "مساعدة كاونتر",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "counter",
+      "side": "left",
+      "look": "lina",
+      "color": "#d9a03a",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-6%"
+    },
+    "mr": {
+      "name": "Mr Lindqvist",
+      "role": "Patient",
+      "roleAr": "مريض",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "shopfloor",
+      "side": "right",
+      "look": "omar",
+      "color": "#6aa9f5",
+      "voice": "en-US-GuyNeural",
+      "rate": "-8%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "He has had pink tablets for six years.",
+        "ar": "تناول أقراصاً وردية ست سنوات.",
+        "icon": "duplicate"
+      },
+      {
+        "en": "Today they are white.",
+        "ar": "واليوم هي بيضاء.",
+        "icon": "swap"
+      },
+      {
+        "en": "Listen for what Petra agrees with first.",
+        "ar": "انتبه لما توافق عليه بيترا أولاً.",
+        "icon": "handshake"
+      }
+    ],
+    "teaser": {
+      "en": "Then do not take my word for it.",
+      "ar": "إذن لا تأخذ بكلامي."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "You are right that they are different.",
+        "def": "agreeing with the true half first",
+        "ar": "أنت محقّ أنها مختلفة.",
+        "arDef": "الموافقة على الشطر الصحيح أولاً",
+        "icon": "approve"
+      },
+      {
+        "term": "Same medicine, same strength, different coat.",
+        "def": "the change named in three parts",
+        "ar": "الدواء نفسه، والقوة نفسها، ومعطف مختلف.",
+        "arDef": "تسمية التغيير في ثلاثة أجزاء",
+        "icon": "swap"
+      },
+      {
+        "term": "Then do not take my word for it.",
+        "def": "showing instead of telling",
+        "ar": "إذن لا تأخذ بكلامي.",
+        "arDef": "الإراءة بدل الإخبار",
+        "icon": "match_docs"
+      },
+      {
+        "term": "The colour is the box, not the medicine.",
+        "def": "what to check and what to ignore",
+        "ar": "اللون هو العلبة لا الدواء.",
+        "arDef": "ما تتحقق منه وما تتجاهله",
+        "icon": "inspect"
+      },
+      {
+        "term": "Would you rather I wrote on the boxes, or made you a card?",
+        "def": "two choices instead of one solution",
+        "ar": "أتفضّل أن أكتب على العلب أم أصنع لك بطاقة؟",
+        "arDef": "خياران بدل حلّ واحد",
+        "icon": "handshake"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "mr",
+      "en": "These are the wrong ones.",
+      "ar": "هذه ليست الصحيحة.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "You are right that they are different. May I show you why?",
+      "ar": "أنت محقّ أنها مختلفة. هل أريك لماذا؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "right",
+          "prop": "and_not_but",
+          "label": "agree first",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "They have always been pink.",
+      "ar": "لطالما كانت وردية.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "They have. A different company makes these — same medicine, same strength, different coat.",
+      "ar": "صحيح. شركة أخرى تصنع هذه — الدواء نفسه، والقوة نفسها، ومعطف مختلف.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "coat",
+          "prop": "different_coat",
+          "label": "same medicine, different coat",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "That is what they say.",
+      "ar": "هذا ما يقولونه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Then do not take my word for it. Look here, on the label — that is the name of the medicine.",
+      "ar": "إذن لا تأخذ بكلامي. انظر هنا على الملصق — هذا اسم الدواء.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "label",
+          "prop": "bag_label",
+          "label": "do not take my word",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "The same.",
+      "ar": "الاسم نفسه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "The same word, and the same number after it. The colour is the box, not the medicine.",
+      "ar": "الكلمة نفسها، والرقم نفسه بعدها. اللون هو العلبة لا الدواء.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "colour",
+          "prop": "different_coat",
+          "label": "the colour is the box",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "Why does it change at all?",
+      "ar": "ولمَ يتغيّر أصلاً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Because we buy from whoever has it that week. I cannot promise the next lot will be white either.",
+      "ar": "لأننا نشتري ممن لديه ذلك الأسبوع. ولا أستطيع أن أعدك بأن الدفعة التالية ستكون بيضاء.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "week",
+          "prop": "van",
+          "label": "whoever had it that week",
+          "tone": "warn"
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "So next month it could be blue.",
+      "ar": "إذن قد تكون زرقاء الشهر القادم.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "It could. The name and the number will not change, and those are the two things to check.",
+      "ar": "قد تكون. أما الاسم والرقم فلن يتغيّرا، وهما الشيئان اللذان تتحقق منهما.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "two",
+          "prop": "tick_vs_name",
+          "label": "the two things to check",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "I take four things in the morning.",
+      "ar": "أتناول أربعة أشياء في الصباح.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "That is the part I would worry about. Are any of the others white and round?",
+      "ar": "هذا ما يقلقني. هل أيّ من الأخرى بيضاء ومستديرة؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "others",
+          "prop": "full_list",
+          "label": "four in the morning",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "Two of them.",
+      "ar": "اثنان منها.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Then let us fix that now rather than at six tomorrow morning. Would you rather I wrote on the boxes, or made you a card?",
+      "ar": "إذن لنحلّ ذلك الآن لا في السادسة صباح الغد. أتفضّل أن أكتب على العلب أم أصنع لك بطاقة؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "rather",
+          "prop": "what_i_can_do",
+          "label": "two choices, not one solution",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "On the boxes.",
+      "ar": "على العلب.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Big letters. MORNING on this one. And shall I put the strength on as well?",
+      "ar": "بحروف كبيرة. «الصباح» على هذه. وهل أضيف القوة أيضاً؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Big",
+          "prop": "bag_label",
+          "label": "big letters, MORNING",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mr",
+      "en": "Go on, then.",
+      "ar": "حسناً، افعلي.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "And if you open it tonight and it worries you, ring us. That is not a nuisance, that is the number being for something.",
+      "ar": "وإن فتحتها الليلة وأقلقتك فاتصل بنا. ذلك ليس إزعاجاً، بل هو الغرض من الرقم.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "nuisance",
+          "prop": "never_nuisance",
+          "label": "that is not a nuisance",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Petra agrees that they are different, shows him the name and the number rather than asking to be believed, admits the next lot may differ again, and then solves the problem the change created at six in the morning.",
+    "ar": "توافق بيترا على أنها مختلفة، وتريه الاسم والرقم بدل أن تطلب تصديقها، وتعترف بأن الدفعة التالية قد تختلف أيضاً، ثم تحلّ المشكلة التي صنعها التغيير في السادسة صباحاً.",
+    "icon": "swap"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What is the first thing Petra agrees with?",
+        "ar": "ما أول ما توافق عليه بيترا؟"
+      },
+      {
+        "en": "What two things does she tell him to compare?",
+        "ar": "ما الشيئان اللذان تطلب منه مقارنتهما؟"
+      },
+      {
+        "en": "Why can she not promise the next ones will be white?",
+        "ar": "لماذا لا تستطيع أن تعده بأن التالية ستكون بيضاء؟"
+      },
+      {
+        "en": "What problem does her question find?",
+        "ar": "أيّ مشكلة يكتشفها سؤالها؟"
+      },
+      {
+        "en": "What two choices does she offer?",
+        "ar": "ما الخياران اللذان تعرضهما؟"
+      },
+      {
+        "en": "What does she say about ringing in the evening?",
+        "ar": "ماذا تقول عن الاتصال مساءً؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is sure a mistake has been made. Student B may not say “it is the same medicine” as a first sentence, must show rather than tell, must find out what else Student A takes in the morning, and must offer two choices.",
+    "ar": "الطالب (أ) متيقن من وقوع خطأ. ولا يجوز لـ(ب) أن يبدأ بـ«إنه الدواء نفسه»، بل عليه أن يُري لا أن يُخبر، وأن يعرف ماذا يتناول (أ) أيضاً صباحاً، وأن يعرض خيارين."
+  }
+}

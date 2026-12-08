@@ -1,0 +1,105 @@
+# -*- coding: utf-8 -*-
+"""Unit 6 · Listening 3 — You could have just sold it."""
+import pcommon as P
+
+SA = {"name": "Samir", "role": "Pharmacy technician", "roleAr": "فني صيدلة",
+      "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "dispensary",
+      "side": "right", "look": "rami", "color": "#6aa9f5",
+      "voice": "en-US-GuyNeural", "rate": "-6%"}
+R = {"name": "Rosa", "role": "Pharmacist", "roleAr": "صيدلانية",
+     "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "dispensary",
+     "side": "left", "look": "maya", "color": "#2fb9a8",
+     "voice": "en-US-AvaNeural", "rate": "-6%"}
+
+D = [
+ ("samir", "I was right, though. Eleven days is eleven days.", "لكنني كنت محقاً. أحد عشر يوماً هي أحد عشر يوماً.", "firm", []),
+ ("rosa", "You were right about the date. Everything you said about the date is true.",
+  "كنت محقاً بشأن التاريخ. كل ما قلته عن التاريخ صحيح.", "warm",
+  [{"at": "true", "prop": "and_not_but", "label": "agree with every fact", "tone": "good", "big": True}]),
+ ("samir", "And?", "و؟", "neutral", []),
+ ("rosa", "And she still flies on Friday. Both of those are true at the same time.",
+  "وهي مع ذلك تسافر يوم الجمعة. وكلاهما صحيح في الوقت نفسه.", "firm",
+  [{"at": "Both", "prop": "both_true", "label": "both true at once", "tone": "key", "big": True, "term": True}]),
+ ("samir", "So I should have sold it.", "إذن كان عليّ بيعها.", "neutral", []),
+ ("rosa", "You should have asked why today. The selling is my decision, not yours — but the question is anybody's.",
+  "كان عليك أن تسأل «لماذا اليوم». البيع قراري أنا لا قرارك — أما السؤال فهو لأيّ أحد.", "firm",
+  [{"at": "why", "prop": "why_today", "label": "the question belongs to anybody", "tone": "key", "big": True}]),
+ ("samir", "It felt like I was asking her to justify herself.", "شعرت وكأنني أطلب منها أن تبرّر نفسها.", "neutral", []),
+ ("rosa", "That is why the sentence has the words it is not a test in it. They are not decoration.",
+  "لهذا تتضمن الجملة عبارة «ليس اختباراً». إنها ليست زينة.", "warm",
+  [{"at": "test", "prop": "not_a_test", "label": "not decoration", "tone": "good", "big": True}]),
+ ("samir", "If I ask everybody that, I will be asking it four times a day.", "إن سألت الجميع ذلك فسأسأله أربع مرات يومياً.", "neutral", []),
+ ("rosa", "You will. It takes eight seconds, and three of those four times the answer will be nothing, no reason.",
+  "ستفعل. يستغرق ثماني ثوانٍ، وفي ثلاث من تلك المرات الأربع سيكون الجواب: لا شيء، بلا سبب.", "neutral",
+  [{"at": "eight", "prop": "eight_seconds", "label": "eight seconds, four times a day", "tone": "good"}]),
+ ("samir", "And the fourth?", "والرابعة؟", "neutral", []),
+ ("rosa", "The fourth is Friday.", "الرابعة هي الجمعة.", "firm",
+  [{"at": "Friday", "prop": "bus_twelve", "label": "the fourth is Friday", "tone": "key", "big": True}]),
+ ("samir", "What if the reason is a bad one?", "وماذا لو كان السبب سيئاً؟", "neutral", []),
+ ("rosa", "Then you know something you did not know before, and the no gets firmer rather than softer. Asking is not agreeing.",
+  "عندها تعرف شيئاً لم تكن تعرفه، ويصبح الرفض أكثر حزماً لا أقلّ. فالسؤال ليس موافقة.", "firm",
+  [{"at": "Asking", "prop": "ask_everybody", "label": "asking is not agreeing", "tone": "key", "big": True}]),
+ ("samir", "I did read the procedure. Last year.", "لقد قرأت الإجراء. العام الماضي.", "neutral", []),
+ ("rosa", "You read the rule. The exception is four lines underneath it, in the same paragraph.",
+  "قرأت القاعدة. أما الاستثناء فهو على بعد أربعة أسطر تحتها، في الفقرة نفسها.", "neutral",
+  [{"at": "exception", "prop": "one_line_rule", "label": "four lines underneath", "tone": "bad", "big": True}]),
+ ("samir", "That is a bad place to put it.", "هذا مكان سيئ لوضعه.", "neutral", []),
+ ("rosa", "It is. I have written that on the review sheet, and I would like you to be the one who says it at the meeting.",
+  "بالفعل. كتبت ذلك في ورقة المراجعة، وأودّ أن تكون أنت من يقوله في الاجتماع.", "warm",
+  [{"at": "meeting", "prop": "six_line_brief", "label": "say it at the meeting", "tone": "good"}]),
+ ("samir", "Why me?", "لماذا أنا؟", "neutral", []),
+ ("rosa", "Because you are the one who stopped reading at the rule, and so will everybody else in that room.",
+  "لأنك أنت من توقف عن القراءة عند القاعدة، وكذلك سيفعل كل من في تلك الغرفة.", "firm",
+  [{"at": "everybody", "prop": "wall_page", "label": "so will everybody else", "tone": "key", "big": True}]),
+]
+
+P.write(P.dialogue(
+ id="p6conv3", unit=P.UNIT6, number="Listening 3",
+ title="You could have just sold it", titleAr="كان بإمكانك ببساطة أن تبيعها",
+ setting="face to face · the dispensary · after the shutter has come down",
+ settingAr="وجهاً لوجه · غرفة التحضير · بعد إنزال الستار",
+ speakers={"samir": SA, "rosa": R},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "A refusal was correct by the procedure.", "ar": "كان الرفض صحيحاً بحسب الإجراء.", "icon": "contract"},
+   {"en": "One question was never asked.", "ar": "وسؤال واحد لم يُطرح قط.", "icon": "question"},
+   {"en": "Listen for the word Rosa joins her sentences with.", "ar": "انتبه للكلمة التي تربط بها روزا جملتيها.", "icon": "handshake"}],
+  "teaser": {"en": "Asking is not agreeing.", "ar": "السؤال ليس موافقة."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "Everything you said about the date is true.",
+    "def": "conceding every fact before disagreeing",
+    "ar": "كل ما قلته عن التاريخ صحيح.", "arDef": "التسليم بكل حقيقة قبل الاعتراض", "icon": "approve"},
+   {"term": "Both of those are true at the same time.",
+    "def": "two facts that do not cancel each other",
+    "ar": "كلاهما صحيح في الوقت نفسه.", "arDef": "حقيقتان لا تلغي إحداهما الأخرى", "icon": "scale_fair"},
+   {"term": "The selling is my decision — the question is anybody's.",
+    "def": "separating the decision from the asking",
+    "ar": "البيع قراري — أما السؤال فلأيّ أحد.", "arDef": "الفصل بين القرار والسؤال", "icon": "delegate"},
+   {"term": "Asking is not agreeing.",
+    "def": "a reason may make the refusal firmer",
+    "ar": "السؤال ليس موافقة.", "arDef": "قد يجعل السبب الرفض أكثر حزماً", "icon": "shield"},
+   {"term": "You read the rule — the exception is four lines underneath.",
+    "def": "where people stop reading",
+    "ar": "قرأت القاعدة — والاستثناء أربعة أسطر تحتها.", "arDef": "أين يتوقف الناس عن القراءة", "icon": "log_list"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Rosa agrees with every fact and joins it with and, separates the decision from the question, shows that asking is not agreeing, and asks Samir to raise the badly placed exception himself.",
+  "ar": "توافق روزا على كل حقيقة وتربطها بـ«و»، وتفصل القرار عن السؤال، وتبيّن أن السؤال ليس موافقة، وتطلب من سمير أن يثير بنفسه مسألة الاستثناء الموضوع في مكان سيئ.",
+  "icon": "role_card"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What does Rosa agree with, and with what word?", "ar": "بمَ توافق روزا، وبأيّ كلمة؟"},
+   {"en": "What should Samir have done?", "ar": "ماذا كان على سمير أن يفعل؟"},
+   {"en": "Why does the sentence contain “it is not a test”?", "ar": "لماذا تتضمن الجملة «ليس اختباراً»؟"},
+   {"en": "How often will he ask, and what is the usual answer?", "ar": "كم مرة سيسأل، وما الجواب المعتاد؟"},
+   {"en": "What happens if the reason is a bad one?", "ar": "ماذا يحدث إن كان السبب سيئاً؟"},
+   {"en": "Why does Rosa want Samir to speak at the meeting?", "ar": "لماذا تريد روزا أن يتكلم سمير في الاجتماع؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A defends a correct refusal. Student B must agree with every fact, join the halves with and rather than but, and name one question that was not asked — without once saying Student A was wrong.",
+  "ar": "يدافع الطالب (أ) عن رفض صحيح. وعلى (ب) أن يوافق على كل حقيقة، ويربط الشطرين بـ«و» لا «لكن»، ويسمّي سؤالاً واحداً لم يُطرح — دون أن يقول مرة واحدة إن (أ) كان مخطئاً."},
+), "p6conv3")

@@ -1,0 +1,370 @@
+{
+  "id": "p7conv1",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 7 · The Medicine Is Not Here",
+  "number": "Listening 1",
+  "title": "We have none today, and I can have it Thursday",
+  "titleAr": "ليس لدينا اليوم، ويمكنني إحضارها الخميس",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "face to face · Millbrook Pharmacy · she has already been to two other pharmacies",
+  "settingAr": "وجهاً لوجه · صيدلية ميلبروك · وقد زارت صيدليتين أخريين",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "samir": {
+      "name": "Samir",
+      "role": "Pharmacy technician",
+      "roleAr": "فني صيدلة",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "counter",
+      "side": "left",
+      "look": "rami",
+      "color": "#6aa9f5",
+      "voice": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "mrs": {
+      "name": "Mrs Sowande",
+      "role": "Patient",
+      "roleAr": "مريضة",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "shopfloor",
+      "side": "right",
+      "look": "nadia",
+      "color": "#d9a03a",
+      "voice": "en-US-MichelleNeural",
+      "rate": "-8%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "She has been to two pharmacies already.",
+        "ar": "زارت صيدليتين من قبل.",
+        "icon": "shop"
+      },
+      {
+        "en": "Both told her they could not get it.",
+        "ar": "وقالت كلتاهما إنهما لا تستطيعان الحصول عليها.",
+        "icon": "empty_account"
+      },
+      {
+        "en": "Listen for what Samir does before he speaks.",
+        "ar": "انتبه لما يفعله سمير قبل أن يتكلم.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "On the van is a hope. On the shelf is a fact.",
+      "ar": "في الشاحنة أمل. وعلى الرفّ حقيقة."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Let me check the screen before I say anything.",
+        "def": "looking, instead of remembering",
+        "ar": "دعيني أتحقق من الشاشة قبل أن أقول شيئاً.",
+        "arDef": "النظر بدل التذكّر",
+        "icon": "inspect"
+      },
+      {
+        "term": "It can be ordered.",
+        "def": "naming which kind of nothing it is",
+        "ar": "يمكن طلبها.",
+        "arDef": "تحديد أيّ نوع من العدم هو",
+        "icon": "crate"
+      },
+      {
+        "term": "There is none in this drawer, which is a different thing.",
+        "def": "here, not everywhere",
+        "ar": "لا يوجد منها في هذا الدرج، وهذا أمر مختلف.",
+        "arDef": "هنا، لا في كل مكان",
+        "icon": "shop"
+      },
+      {
+        "term": "How many have you got left?",
+        "def": "finding out whether she is covered until then",
+        "ar": "كم بقي لديك؟",
+        "arDef": "معرفة هل تكفيها حتى ذلك الحين",
+        "icon": "countdown"
+      },
+      {
+        "term": "I will ring you when it is on the shelf.",
+        "def": "a promise about a fact, not a hope",
+        "ar": "سأتصل بك حين تكون على الرفّ.",
+        "arDef": "وعد بحقيقة لا بأمل",
+        "icon": "phone_call"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "samir",
+      "en": "Let me check the screen before I say anything. We have none today.",
+      "ar": "دعيني أتحقق من الشاشة قبل أن أقول شيئاً. ليس لدينا منها اليوم.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "screen",
+          "prop": "screen",
+          "label": "check before you speak",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mrs",
+      "en": "That is what the last two said.",
+      "ar": "هذا ما قالته آخر صيدليتين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "samir",
+      "en": "I know. Did either of them say whether it could be ordered?",
+      "ar": "أعلم. هل قالت أيّ منهما هل يمكن طلبها؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "ordered",
+          "prop": "which_nothing",
+          "label": "which kind of nothing?",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mrs",
+      "en": "They said they could not get it.",
+      "ar": "قالتا إنهما لا تستطيعان الحصول عليها.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "samir",
+      "en": "That is the sentence that sent you walking. It can be ordered. I can have it here Thursday morning.",
+      "ar": "تلك هي الجملة التي أرسلتك تمشين. يمكن طلبها. ويمكنني إحضارها صباح الخميس.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "walking",
+          "prop": "which_nothing",
+          "label": "the sentence that sent her walking",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mrs",
+      "en": "So there is some.",
+      "ar": "إذن توجد منها.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "samir",
+      "en": "There is plenty. There is none in this drawer, which is a different thing.",
+      "ar": "يوجد الكثير. ولا يوجد منها في هذا الدرج، وهذا أمر مختلف.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "drawer",
+          "prop": "bag_shelf",
+          "label": "none in this drawer",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mrs",
+      "en": "Nobody said that.",
+      "ar": "لم يقل أحد ذلك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "samir",
+      "en": "Then I am sorry about the hill and the station. Could I put it on today's order?",
+      "ar": "إذن أعتذر عن التلّة والمحطة. هل أضعها في طلبية اليوم؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "sorry",
+          "prop": "four_part_no",
+          "label": "sorry, then the next step",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "sp": "mrs",
+      "en": "How sure is Thursday?",
+      "ar": "ما مدى تأكّد الخميس؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "samir",
+      "en": "The order goes at half past five tonight and comes before nine on Thursday.",
+      "ar": "تُرسل الطلبية في الخامسة والنصف الليلة وتصل قبل التاسعة يوم الخميس.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "half",
+          "prop": "honest_time",
+          "label": "a time out and a time in",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mrs",
+      "en": "And if I run out before then?",
+      "ar": "وماذا لو نفدت مني قبل ذلك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "samir",
+      "en": "How many have you got left?",
+      "ar": "كم بقي لديك؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "many",
+          "prop": "count_220",
+          "label": "ask for a number",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mrs",
+      "en": "Enough for tomorrow and Wednesday.",
+      "ar": "ما يكفي للغد والأربعاء.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "samir",
+      "en": "Then you are covered, and Thursday morning is before your next one is due.",
+      "ar": "إذن أنت مغطّاة، وصباح الخميس قبل موعد جرعتك التالية.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "covered",
+          "icon": "approve",
+          "label": "she is covered",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "sp": "mrs",
+      "en": "I would rather not come back for nothing again.",
+      "ar": "أفضّل ألا أعود بلا طائل مرة أخرى.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "samir",
+      "en": "You will not. I will ring you when it is on the shelf, not when it is on the van.",
+      "ar": "لن تفعلي. سأتصل بك حين تكون على الرفّ، لا حين تكون في الشاحنة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "shelf",
+          "prop": "on_the_shelf",
+          "label": "on the shelf, not on the van",
+          "tone": "good",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "mrs",
+      "en": "That is a different thing too, I suppose.",
+      "ar": "وهذا أيضاً أمر مختلف، على ما أظن.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "samir",
+      "en": "It is. On the van is a hope. On the shelf is a fact.",
+      "ar": "بالفعل. في الشاحنة أمل. وعلى الرفّ حقيقة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "fact",
+          "prop": "on_the_shelf",
+          "label": "a hope and a fact",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Samir checks before speaking, names which kind of nothing it is, gives a time out and a time in, finds out whether she is covered until then, and promises to ring when it is on the shelf rather than on the van.",
+    "ar": "يتحقق سمير قبل أن يتكلم، ويحدّد أيّ نوع من العدم هو، ويعطي وقت الإرسال ووقت الوصول، ويعرف هل تكفيها حتى ذلك الحين، ويعد بالاتصال حين تكون على الرفّ لا في الشاحنة.",
+    "icon": "role_card"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Samir do before he says anything?",
+        "ar": "ماذا يفعل سمير قبل أن يقول شيئاً؟"
+      },
+      {
+        "en": "Which sentence “sent her walking”?",
+        "ar": "أيّ جملة «أرسلتها تمشي»؟"
+      },
+      {
+        "en": "How does he explain the two kinds of nothing?",
+        "ar": "كيف يشرح نوعَي العدم؟"
+      },
+      {
+        "en": "What does he promise about Thursday?",
+        "ar": "بماذا يعد بشأن الخميس؟"
+      },
+      {
+        "en": "What does he check before agreeing she is covered?",
+        "ar": "ممّ يتحقق قبل أن يوافق أنها مغطّاة؟"
+      },
+      {
+        "en": "What is the difference between the van and the shelf?",
+        "ar": "ما الفرق بين الشاحنة والرفّ؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A has been refused twice and is not in the mood. Student B must check before speaking, distinguish the two kinds of nothing in plain words, give a day and an hour, and find out whether Student A has enough to last — without saying “unfortunately”.",
+    "ar": "رُفض طلب الطالب (أ) مرتين وهو ليس في مزاج جيد. وعلى (ب) أن يتحقق قبل الكلام، ويميّز نوعَي العدم بكلمات بسيطة، ويعطي يوماً وساعة، ويعرف هل لدى (أ) ما يكفيه — دون قول «للأسف»."
+  }
+}

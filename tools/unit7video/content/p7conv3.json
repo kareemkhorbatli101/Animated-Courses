@@ -1,0 +1,371 @@
+{
+  "id": "p7conv3",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 7 · The Medicine Is Not Here",
+  "number": "Listening 3",
+  "title": "Just tell him to try the station",
+  "titleAr": "قولي له فقط أن يجرّب المحطة",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "face to face · the dispensary · a father waiting with a child in the car",
+  "settingAr": "وجهاً لوجه · غرفة التحضير · أب ينتظر وطفله في السيارة",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "grace": {
+      "name": "Grace",
+      "role": "Counter assistant",
+      "roleAr": "مساعدة الكاونتر",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "counter",
+      "side": "right",
+      "look": "rana",
+      "color": "#2fb9a8",
+      "voice": "en-US-JennyNeural",
+      "rate": "-6%"
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Pharmacist",
+      "roleAr": "صيدلانية",
+      "place": "the dispensary",
+      "placeAr": "غرفة التحضير",
+      "backdrop": "dispensary",
+      "side": "left",
+      "look": "maya",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "It is twenty past six on a Friday.",
+        "ar": "الساعة السادسة وعشرون مساء جمعة.",
+        "icon": "clock_late"
+      },
+      {
+        "en": "A father is waiting with a child in the car.",
+        "ar": "أب ينتظر وطفله في السيارة.",
+        "icon": "lorry"
+      },
+      {
+        "en": "Listen for what Rosa asks before anything else.",
+        "ar": "انتبه لما تسأله روزا قبل أيّ شيء.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "A second wrong address is worse than the first.",
+      "ar": "عنوان خاطئ ثانٍ أسوأ من الأول."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Have you rung them?",
+        "def": "the question before any recommendation",
+        "ar": "هل اتصلتِ بهم؟",
+        "arDef": "السؤال قبل أيّ توصية",
+        "icon": "phone_call"
+      },
+      {
+        "term": "Usually is doing a lot of work in that sentence.",
+        "def": "naming a guess as a guess",
+        "ar": "«عادةً» تحمل عبئاً كبيراً في تلك الجملة.",
+        "arDef": "تسمية التخمين تخميناً",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "You are asking about a medicine, not about a patient.",
+        "def": "what may be said on that call",
+        "ar": "أنت تسألين عن دواء لا عن مريض.",
+        "arDef": "ما يجوز قوله في تلك المكالمة",
+        "icon": "no_name"
+      },
+      {
+        "term": "A second wrong address is worse than the first.",
+        "def": "why you ring twice before speaking once",
+        "ar": "عنوان خاطئ ثانٍ أسوأ من الأول.",
+        "arDef": "لماذا تتصل مرتين قبل أن تتكلم مرة",
+        "icon": "restart"
+      },
+      {
+        "term": "Tell him what you are doing while you do it.",
+        "def": "keeping a waiting person informed",
+        "ar": "أخبريه بما تفعلينه وأنت تفعلينه.",
+        "arDef": "إبقاء المنتظر على علم",
+        "icon": "broadcast"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "grace",
+      "en": "We have none. Shall I tell him to try the station?",
+      "ar": "ليس لدينا منها. هل أقول له أن يجرّب المحطة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Have you rung the station?",
+      "ar": "هل اتصلتِ بالمحطة؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "rung",
+          "prop": "ring_first",
+          "label": "have you rung them?",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "No, but they usually keep it.",
+      "ar": "لا، لكنهم عادةً يحتفظون بها.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Usually is doing a lot of work in that sentence. He has a child in the car.",
+      "ar": "«عادةً» تحمل عبئاً كبيراً في تلك الجملة. ولديه طفل في السيارة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Usually",
+          "prop": "a_while",
+          "label": "“usually” is a guess",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "It is twenty past six, they shut at seven.",
+      "ar": "الساعة السادسة وعشرون، ويغلقون في السابعة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Then ringing takes ninety seconds and saves him the forty minutes he has not got.",
+      "ar": "إذن الاتصال يستغرق تسعين ثانية ويوفّر عليه أربعين دقيقة لا يملكها.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "ninety",
+          "prop": "ninety_seconds",
+          "label": "ninety seconds against forty minutes",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "And if they have it, I tell him to go.",
+      "ar": "وإن كانت لديهم أقول له أن يذهب.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "You tell him more than that. Who you spoke to, how many they have, that it is behind the counter in his name, and what time they close.",
+      "ar": "تقولين له أكثر من ذلك. مع من تحدثتِ، وكم لديهم، وأنها خلف الكاونتر باسمه، ومتى يغلقون.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Who",
+          "prop": "name_number_action",
+          "label": "name, number, action, deadline",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "What do I say about him on the phone?",
+      "ar": "وماذا أقول عنه على الهاتف؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Nothing about him. You are asking about a medicine, not about a patient.",
+      "ar": "لا شيء عنه. أنت تسألين عن دواء لا عن مريض.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Nothing",
+          "prop": "blank_name",
+          "label": "nothing about him",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Not even his name?",
+      "ar": "ولا حتى اسمه؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Not even his name. If they are putting one aside, say it is for a customer coming from Millbrook.",
+      "ar": "ولا حتى اسمه. وإن كانوا سيحجزون واحدة فقولي إنها لزبون قادم من ميلبروك.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "customer",
+          "prop": "channel_surgery",
+          "label": "a customer from Millbrook",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "And if the station has none?",
+      "ar": "وإن لم تكن لدى المحطة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Then you ring the hill before you tell him anything, because a second wrong address is worse than the first.",
+      "ar": "عندها تتصلين بالتلّة قبل أن تخبريه بشيء، لأن عنواناً خاطئاً ثانياً أسوأ من الأول.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "second",
+          "prop": "ring_first",
+          "label": "a second wrong address",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "He is standing there watching me.",
+      "ar": "إنه واقف هناك يراقبني.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Tell him what you are doing while you do it. I am ringing two pharmacies, it will take three minutes, please do not go yet.",
+      "ar": "أخبريه بما تفعلينه وأنت تفعلينه. أنا أتصل بصيدليتين، سيستغرق ذلك ثلاث دقائق، أرجو ألا تذهب بعد.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "three",
+          "prop": "honest_time",
+          "label": "say what you are doing",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "The hill shuts at eight.",
+      "ar": "التلّة تغلق في الثامنة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Then start with the station, because it shuts first.",
+      "ar": "إذن ابدئي بالمحطة لأنها تغلق أولاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "first",
+          "prop": "first_then",
+          "label": "start with the one that shuts first",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "sp": "rosa",
+      "en": "And Grace — if both have none, that is not a failure, that is an answer, and he still needs one.",
+      "ar": "وغرايس — إن لم تكن لدى أيّ منهما، فهذا ليس فشلاً بل جواب، وهو ما زال يحتاج إلى جواب.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "failure",
+          "prop": "which_nothing",
+          "label": "not a failure, an answer",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Never recommend a pharmacy you have not rung. Say nothing about the patient on that call, give the father a name, a number, an action and a closing time — and ring the second branch before giving a second address.",
+    "ar": "لا توصِ بصيدلية لم تتصل بها. ولا تقل شيئاً عن المريض في تلك المكالمة، وأعطِ الأب اسماً ورقماً وإجراءً ووقت إغلاق — واتصل بالفرع الثاني قبل أن تعطي عنواناً ثانياً.",
+    "icon": "phone_call"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Rosa ask first?",
+        "ar": "ما أول ما تسأله روزا؟"
+      },
+      {
+        "en": "What does she say about the word “usually”?",
+        "ar": "ماذا تقول عن كلمة «عادةً»؟"
+      },
+      {
+        "en": "What four things must Grace tell the father?",
+        "ar": "ما الأمور الأربعة التي يجب أن تخبر غرايس الأب بها؟"
+      },
+      {
+        "en": "What may Grace say about the patient?",
+        "ar": "ماذا يجوز لغرايس أن تقول عن المريض؟"
+      },
+      {
+        "en": "What should she do if the station has none?",
+        "ar": "ماذا تفعل إن لم تكن لدى المحطة؟"
+      },
+      {
+        "en": "Why start with the station?",
+        "ar": "لماذا تبدأ بالمحطة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A wants to send a patient somewhere on a guess and is in a hurry. Student B must insist on the call, say exactly what may and may not be said about the patient, and give the waiting person a sentence to hold on to.",
+    "ar": "يريد الطالب (أ) إرسال مريض إلى مكان بناءً على تخمين وهو مستعجل. وعلى (ب) أن يصرّ على المكالمة، ويحدد بدقة ما يجوز وما لا يجوز قوله عن المريض، ويعطي المنتظر جملة يتمسك بها."
+  }
+}

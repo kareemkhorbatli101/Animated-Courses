@@ -1,0 +1,105 @@
+# -*- coding: utf-8 -*-
+"""Unit 7 · Listening 1 — We have none today, and I can have it Thursday."""
+import pcommon as P
+
+SA = {"name": "Samir", "role": "Pharmacy technician", "roleAr": "فني صيدلة",
+      "place": "the counter", "placeAr": "الكاونتر", "backdrop": "counter",
+      "side": "left", "look": "rami", "color": "#6aa9f5",
+      "voice": "en-US-GuyNeural", "rate": "-6%"}
+S = {"name": "Mrs Sowande", "role": "Patient", "roleAr": "مريضة",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "shopfloor",
+     "side": "right", "look": "nadia", "color": "#d9a03a",
+     "voice": "en-US-MichelleNeural", "rate": "-8%"}
+
+D = [
+ ("samir", "Let me check the screen before I say anything. We have none today.",
+  "دعيني أتحقق من الشاشة قبل أن أقول شيئاً. ليس لدينا منها اليوم.", "neutral",
+  [{"at": "screen", "prop": "screen", "label": "check before you speak", "tone": "good", "big": True}]),
+ ("mrs", "That is what the last two said.", "هذا ما قالته آخر صيدليتين.", "neutral", []),
+ ("samir", "I know. Did either of them say whether it could be ordered?",
+  "أعلم. هل قالت أيّ منهما هل يمكن طلبها؟", "neutral",
+  [{"at": "ordered", "prop": "which_nothing", "label": "which kind of nothing?", "tone": "key", "big": True}]),
+ ("mrs", "They said they could not get it.", "قالتا إنهما لا تستطيعان الحصول عليها.", "neutral", []),
+ ("samir", "That is the sentence that sent you walking. It can be ordered. I can have it here Thursday morning.",
+  "تلك هي الجملة التي أرسلتك تمشين. يمكن طلبها. ويمكنني إحضارها صباح الخميس.", "firm",
+  [{"at": "walking", "prop": "which_nothing", "label": "the sentence that sent her walking", "tone": "bad", "big": True}]),
+ ("mrs", "So there is some.", "إذن توجد منها.", "neutral", []),
+ ("samir", "There is plenty. There is none in this drawer, which is a different thing.",
+  "يوجد الكثير. ولا يوجد منها في هذا الدرج، وهذا أمر مختلف.", "warm",
+  [{"at": "drawer", "prop": "bag_shelf", "label": "none in this drawer", "tone": "key", "big": True}]),
+ ("mrs", "Nobody said that.", "لم يقل أحد ذلك.", "neutral", []),
+ ("samir", "Then I am sorry about the hill and the station. Could I put it on today's order?",
+  "إذن أعتذر عن التلّة والمحطة. هل أضعها في طلبية اليوم؟", "warm",
+  [{"at": "sorry", "prop": "four_part_no", "label": "sorry, then the next step", "tone": "good"}]),
+ ("mrs", "How sure is Thursday?", "ما مدى تأكّد الخميس؟", "neutral", []),
+ ("samir", "The order goes at half past five tonight and comes before nine on Thursday.",
+  "تُرسل الطلبية في الخامسة والنصف الليلة وتصل قبل التاسعة يوم الخميس.", "neutral",
+  [{"at": "half", "prop": "honest_time", "label": "a time out and a time in", "tone": "good", "big": True}]),
+ ("mrs", "And if I run out before then?", "وماذا لو نفدت مني قبل ذلك؟", "neutral", []),
+ ("samir", "How many have you got left?", "كم بقي لديك؟", "neutral",
+  [{"at": "many", "prop": "count_220", "label": "ask for a number", "tone": "key", "big": True}]),
+ ("mrs", "Enough for tomorrow and Wednesday.", "ما يكفي للغد والأربعاء.", "neutral", []),
+ ("samir", "Then you are covered, and Thursday morning is before your next one is due.",
+  "إذن أنت مغطّاة، وصباح الخميس قبل موعد جرعتك التالية.", "warm",
+  [{"at": "covered", "icon": "approve", "label": "she is covered", "tone": "good"}]),
+ ("mrs", "I would rather not come back for nothing again.", "أفضّل ألا أعود بلا طائل مرة أخرى.", "neutral", []),
+ ("samir", "You will not. I will ring you when it is on the shelf, not when it is on the van.",
+  "لن تفعلي. سأتصل بك حين تكون على الرفّ، لا حين تكون في الشاحنة.", "firm",
+  [{"at": "shelf", "prop": "on_the_shelf", "label": "on the shelf, not on the van", "tone": "good", "big": True, "term": True}]),
+ ("mrs", "That is a different thing too, I suppose.", "وهذا أيضاً أمر مختلف، على ما أظن.", "warm", []),
+ ("samir", "It is. On the van is a hope. On the shelf is a fact.",
+  "بالفعل. في الشاحنة أمل. وعلى الرفّ حقيقة.", "firm",
+  [{"at": "fact", "prop": "on_the_shelf", "label": "a hope and a fact", "tone": "key", "big": True}]),
+]
+
+P.write(P.dialogue(
+ id="p7conv1", unit=P.UNIT7, number="Listening 1",
+ title="We have none today, and I can have it Thursday", titleAr="ليس لدينا اليوم، ويمكنني إحضارها الخميس",
+ setting="face to face · Millbrook Pharmacy · she has already been to two other pharmacies",
+ settingAr="وجهاً لوجه · صيدلية ميلبروك · وقد زارت صيدليتين أخريين",
+ speakers={"samir": SA, "mrs": S},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "She has been to two pharmacies already.", "ar": "زارت صيدليتين من قبل.", "icon": "shop"},
+   {"en": "Both told her they could not get it.", "ar": "وقالت كلتاهما إنهما لا تستطيعان الحصول عليها.", "icon": "empty_account"},
+   {"en": "Listen for what Samir does before he speaks.", "ar": "انتبه لما يفعله سمير قبل أن يتكلم.", "icon": "question"}],
+  "teaser": {"en": "On the van is a hope. On the shelf is a fact.",
+             "ar": "في الشاحنة أمل. وعلى الرفّ حقيقة."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "Let me check the screen before I say anything.",
+    "def": "looking, instead of remembering",
+    "ar": "دعيني أتحقق من الشاشة قبل أن أقول شيئاً.", "arDef": "النظر بدل التذكّر", "icon": "inspect"},
+   {"term": "It can be ordered.",
+    "def": "naming which kind of nothing it is",
+    "ar": "يمكن طلبها.", "arDef": "تحديد أيّ نوع من العدم هو", "icon": "crate"},
+   {"term": "There is none in this drawer, which is a different thing.",
+    "def": "here, not everywhere",
+    "ar": "لا يوجد منها في هذا الدرج، وهذا أمر مختلف.", "arDef": "هنا، لا في كل مكان", "icon": "shop"},
+   {"term": "How many have you got left?",
+    "def": "finding out whether she is covered until then",
+    "ar": "كم بقي لديك؟", "arDef": "معرفة هل تكفيها حتى ذلك الحين", "icon": "countdown"},
+   {"term": "I will ring you when it is on the shelf.",
+    "def": "a promise about a fact, not a hope",
+    "ar": "سأتصل بك حين تكون على الرفّ.", "arDef": "وعد بحقيقة لا بأمل", "icon": "phone_call"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Samir checks before speaking, names which kind of nothing it is, gives a time out and a time in, finds out whether she is covered until then, and promises to ring when it is on the shelf rather than on the van.",
+  "ar": "يتحقق سمير قبل أن يتكلم، ويحدّد أيّ نوع من العدم هو، ويعطي وقت الإرسال ووقت الوصول، ويعرف هل تكفيها حتى ذلك الحين، ويعد بالاتصال حين تكون على الرفّ لا في الشاحنة.",
+  "icon": "role_card"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What does Samir do before he says anything?", "ar": "ماذا يفعل سمير قبل أن يقول شيئاً؟"},
+   {"en": "Which sentence “sent her walking”?", "ar": "أيّ جملة «أرسلتها تمشي»؟"},
+   {"en": "How does he explain the two kinds of nothing?", "ar": "كيف يشرح نوعَي العدم؟"},
+   {"en": "What does he promise about Thursday?", "ar": "بماذا يعد بشأن الخميس؟"},
+   {"en": "What does he check before agreeing she is covered?", "ar": "ممّ يتحقق قبل أن يوافق أنها مغطّاة؟"},
+   {"en": "What is the difference between the van and the shelf?", "ar": "ما الفرق بين الشاحنة والرفّ؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A has been refused twice and is not in the mood. Student B must check before speaking, distinguish the two kinds of nothing in plain words, give a day and an hour, and find out whether Student A has enough to last — without saying “unfortunately”.",
+  "ar": "رُفض طلب الطالب (أ) مرتين وهو ليس في مزاج جيد. وعلى (ب) أن يتحقق قبل الكلام، ويميّز نوعَي العدم بكلمات بسيطة، ويعطي يوماً وساعة، ويعرف هل لدى (أ) ما يكفيه — دون قول «للأسف»."},
+), "p7conv1")

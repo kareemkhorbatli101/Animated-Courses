@@ -1,0 +1,367 @@
+{
+  "id": "p7text2",
+  "kind": "reading",
+  "visual": "set",
+  "unit": "Unit 7 · The Medicine Is Not Here",
+  "number": "Text 2",
+  "title": "The same medicine in a different coat",
+  "titleAr": "الدواء نفسه بمعطف مختلف",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "rana"
+  },
+  "accent": "teal",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "The tablet in the box is white.",
+        "ar": "القرص في العلبة أبيض.",
+        "icon": "pouch"
+      },
+      {
+        "en": "The one he has taken for six years is pink.",
+        "ar": "والذي يتناوله منذ ست سنوات وردي.",
+        "icon": "duplicate"
+      },
+      {
+        "en": "He has already decided somebody made a mistake.",
+        "ar": "وقد قرّر سلفاً أن أحدهم أخطأ.",
+        "icon": "flag_alert"
+      }
+    ],
+    "teaser": {
+      "en": "The colour is the box, not the medicine.",
+      "ar": "اللون هو العلبة، لا الدواء."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "the manufacturer",
+        "ipa": "/ˌmæn.jʊˈfæk.tʃər.ər/",
+        "def": "the company that makes a medicine",
+        "ar": "الشركة المصنّعة",
+        "arDef": "الشركة التي تصنع الدواء",
+        "icon": "factory"
+      },
+      {
+        "term": "a generic",
+        "ipa": "/dʒəˈner.ɪk/",
+        "def": "a medicine sold under the name of what is in it",
+        "ar": "دواء جنيس",
+        "arDef": "دواء يُباع باسم مادته",
+        "icon": "duplicate"
+      },
+      {
+        "term": "the strength",
+        "ipa": "/streŋθ/",
+        "def": "how much of the drug is in each tablet",
+        "ar": "القوة",
+        "arDef": "مقدار المادة في كل قرص",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "to verify",
+        "ipa": "/ˈver.ɪ.faɪ/",
+        "def": "to check something for yourself",
+        "ar": "يتحقق",
+        "arDef": "أن تتأكد بنفسك",
+        "icon": "match_docs"
+      },
+      {
+        "term": "Same medicine, different coat.",
+        "ipa": "",
+        "def": "the change said out loud, first",
+        "ar": "الدواء نفسه بمعطف مختلف.",
+        "arDef": "ذكر التغيير بصوت عالٍ أولاً",
+        "icon": "swap"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "counter",
+      "chapter": "These are the wrong ones",
+      "chapterAr": "هذه ليست الصحيحة",
+      "lines": [
+        {
+          "en": "Mr Lindqvist opened his bag at the counter and said, “These are the wrong ones.”",
+          "ar": "فتح السيد ليندكفيست كيسه على الكاونتر وقال: «هذه ليست الصحيحة».",
+          "cues": [
+            {
+              "at": "wrong",
+              "prop": "different_coat",
+              "label": "“these are the wrong ones”",
+              "tone": "bad",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "They were not. They were the same medicine from a different manufacturer.",
+          "ar": "لم تكن كذلك. كانت الدواء نفسه من شركة مصنّعة أخرى.",
+          "cues": [
+            {
+              "at": "manufacturer",
+              "prop": "different_coat",
+              "label": "a different manufacturer",
+              "tone": "neutral",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Same drug, same strength, different colour, different shape, different name on the box.",
+          "ar": "الدواء نفسه، والقوة نفسها، ولون مختلف، وشكل مختلف، واسم مختلف على العلبة.",
+          "cues": [
+            {
+              "at": "strength",
+              "prop": "medicine_box",
+              "label": "same strength, different coat",
+              "tone": "key"
+            }
+          ]
+        },
+        {
+          "en": "To the pharmacy this is nothing. To the patient it is everything.",
+          "ar": "بالنسبة للصيدلية هذا لا شيء. وبالنسبة للمريض هو كل شيء.",
+          "cues": [
+            {
+              "at": "everything",
+              "icon": "flag_alert",
+              "label": "nothing to you, everything to him",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "Six years of pink",
+      "chapterAr": "ست سنوات من اللون الوردي",
+      "lines": [
+        {
+          "en": "A generic is a medicine sold under the name of what is in it rather than a brand name.",
+          "ar": "الدواء الجنيس هو دواء يُباع باسم مادته لا باسم تجاري.",
+          "cues": [
+            {
+              "at": "generic",
+              "prop": "different_coat",
+              "label": "a generic",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Which generic arrives depends on what the wholesaler sent that week.",
+          "ar": "وأيّ جنيس يصل يعتمد على ما أرسله المورّد ذلك الأسبوع.",
+          "cues": [
+            {
+              "at": "wholesaler",
+              "prop": "van",
+              "label": "whatever came on the van",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "For six years the pink one has been his proof that he is taking the right thing.",
+          "ar": "فلست سنوات كان القرص الوردي دليله على أنه يتناول الشيء الصحيح.",
+          "cues": [
+            {
+              "at": "proof",
+              "prop": "tick_vs_name",
+              "label": "the colour was his proof",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The wrong answer is the true one: “It is the same medicine.” He has heard that.",
+          "ar": "والجواب الخاطئ هو الجواب الصحيح: «إنه الدواء نفسه». فقد سمع ذلك.",
+          "cues": [
+            {
+              "at": "heard",
+              "icon": "hold_back",
+              "label": "true, and it does not work",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "Say it before he does",
+      "chapterAr": "قلها قبله",
+      "lines": [
+        {
+          "en": "What works is to say the change out loud before he does, and to say why.",
+          "ar": "ما ينفع هو أن تذكر التغيير بصوت عالٍ قبله، وأن تقول لماذا.",
+          "cues": [
+            {
+              "at": "before",
+              "prop": "out_first",
+              "label": "say it first",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "“You will see these look different. Same medicine, same strength — different company makes them.”",
+          "ar": "«سترى أن شكلها مختلف. الدواء نفسه، والقوة نفسها — لكن تصنعها شركة أخرى».",
+          "cues": [
+            {
+              "at": "different",
+              "prop": "different_coat",
+              "label": "same medicine, different coat",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Then show him where to check: the name on the label, and the number after it.",
+          "ar": "ثم أرِه أين يتحقق: الاسم على الملصق، والرقم بعده.",
+          "cues": [
+            {
+              "at": "number",
+              "prop": "bag_label",
+              "label": "the name and the number",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "If he can verify it at home at ten at night, he does not need to believe you.",
+          "ar": "فإن استطاع التحقق في بيته في العاشرة ليلاً، فلن يحتاج إلى تصديقك.",
+          "cues": [
+            {
+              "at": "verify",
+              "prop": "tell_at_home",
+              "label": "he does not need to believe you",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "Four white tablets",
+      "chapterAr": "أربعة أقراص بيضاء",
+      "lines": [
+        {
+          "en": "Then the question that is not about belief at all: will you be able to tell these apart from your others?",
+          "ar": "ثم السؤال الذي لا علاقة له بالتصديق إطلاقاً: هل ستستطيع تمييزها عن بقية أدويتك؟",
+          "cues": [
+            {
+              "at": "apart",
+              "prop": "two_people_same_name",
+              "label": "can you tell them apart?",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "A man with four white tablets in four boxes has a different problem from a man with one pink one.",
+          "ar": "فمن لديه أربعة أقراص بيضاء في أربع علب لديه مشكلة تختلف عمن لديه قرص وردي واحد.",
+          "cues": [
+            {
+              "at": "four",
+              "prop": "full_list",
+              "label": "four white, four boxes",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "And that problem is yours to solve, not his, because the pharmacy created it.",
+          "ar": "وتلك المشكلة عليك حلّها لا عليه، لأن الصيدلية هي التي صنعتها.",
+          "cues": [
+            {
+              "at": "created",
+              "icon": "shield",
+              "label": "the pharmacy created it",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "He went home with the white ones and MORNING taped to the box in Petra's handwriting.",
+          "ar": "عاد إلى بيته بالأقراص البيضاء وكلمة «الصباح» ملصقة على العلبة بخطّ بيترا.",
+          "cues": [
+            {
+              "at": "handwriting",
+              "prop": "bag_label",
+              "label": "MORNING, in big letters",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Say the change before the patient does, show him the name and the number rather than asking him to believe you, and then solve the problem the pharmacy created: four white tablets in four boxes.",
+    "ar": "اذكر التغيير قبل أن يذكره المريض، وأرِه الاسم والرقم بدل أن تطلب منه تصديقك، ثم حُلّ المشكلة التي صنعتها الصيدلية: أربعة أقراص بيضاء في أربع علب.",
+    "icon": "swap"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What did Mr Lindqvist say, and was he right?",
+        "ar": "ماذا قال السيد ليندكفيست، وهل كان محقاً؟"
+      },
+      {
+        "en": "What is a generic, and what decides which one arrives?",
+        "ar": "ما الدواء الجنيس، وما الذي يحدد أيّه يصل؟"
+      },
+      {
+        "en": "Why is “it is the same medicine” the wrong answer?",
+        "ar": "لماذا «إنه الدواء نفسه» جواب خاطئ؟"
+      },
+      {
+        "en": "What two things should he be shown?",
+        "ar": "ما الشيئان اللذان يجب أن يُريا له؟"
+      },
+      {
+        "en": "What is the last question, and what does it find?",
+        "ar": "ما السؤال الأخير، وماذا يكتشف؟"
+      },
+      {
+        "en": "Whose problem is it, and why?",
+        "ar": "مشكلة مَن هي، ولماذا؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Count the white round tablets in a typical patient's bag. How would somebody with poor eyesight tell them apart at six in the morning? Design the cheapest thing your counter could do.",
+    "ar": "عُدّ الأقراص البيضاء المستديرة في كيس مريض عادي. كيف يميّزها ضعيف البصر في السادسة صباحاً؟ صمّم أرخص ما يستطيع كاونترك فعله."
+  }
+}

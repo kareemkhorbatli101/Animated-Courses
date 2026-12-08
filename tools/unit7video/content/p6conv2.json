@@ -1,0 +1,377 @@
+{
+  "id": "p6conv2",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 6 · Saying No",
+  "number": "Listening 2",
+  "title": "I ask everybody who looks under twenty-five",
+  "titleAr": "أسأل كل من يبدو دون الخامسة والعشرين",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "face to face · Millbrook Pharmacy · a friend standing beside him",
+  "settingAr": "وجهاً لوجه · صيدلية ميلبروك · صديق يقف بجانبه",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "petra": {
+      "name": "Petra",
+      "role": "Counter assistant",
+      "roleAr": "مساعدة كاونتر",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "counter",
+      "side": "left",
+      "look": "lina",
+      "color": "#d9a03a",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-6%"
+    },
+    "dan": {
+      "name": "Dan",
+      "role": "Customer",
+      "roleAr": "زبون",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "shopfloor",
+      "side": "right",
+      "look": "omar",
+      "color": "#6aa9f5",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A young man asks for three packets.",
+        "ar": "شاب يطلب ثلاث عبوات.",
+        "icon": "pouch"
+      },
+      {
+        "en": "Petra has to ask him two awkward questions.",
+        "ar": "على بيترا أن تسأله سؤالين محرجين.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for whose fault she makes each one.",
+        "ar": "انتبه لمن تُحمّل مسؤولية كلٍّ منهما.",
+        "icon": "shield"
+      }
+    ],
+    "teaser": {
+      "en": "It is not about how you look — it is about what I am allowed to sell.",
+      "ar": "الأمر لا يتعلق بشكلك — بل بما يُسمح لي ببيعه."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I am not allowed to sell more than two.",
+        "def": "the rule restricts me, and you are not in the sentence",
+        "ar": "لا يُسمح لي ببيع أكثر من اثنتين.",
+        "arDef": "القاعدة تقيّدني ولست أنت في الجملة",
+        "icon": "shield"
+      },
+      {
+        "term": "I ask everybody who looks under twenty-five.",
+        "def": "taking the opinion about his face out of it",
+        "ar": "أسأل كل من يبدو دون الخامسة والعشرين.",
+        "arDef": "إخراج الرأي في وجهه من الأمر",
+        "icon": "users_group"
+      },
+      {
+        "term": "I would rather ask you than guess.",
+        "def": "the reason is mine, not yours",
+        "ar": "أفضّل أن أسألك على أن أخمّن.",
+        "arDef": "السبب سببي لا سببك",
+        "icon": "handshake"
+      },
+      {
+        "term": "Not to be nosy — it changes what I would suggest.",
+        "def": "why a personal question is being asked",
+        "ar": "ليس تطفّلاً — بل لأنه يغيّر ما سأقترحه.",
+        "arDef": "لماذا يُطرح سؤال شخصي",
+        "icon": "question"
+      },
+      {
+        "term": "Nobody can tell you that from behind a counter.",
+        "def": "naming the limit of what a counter may say",
+        "ar": "لا أحد يستطيع إخبارك بذلك من خلف كاونتر.",
+        "arDef": "تحديد حدود ما يقوله الكاونتر",
+        "icon": "delegate"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "dan",
+      "en": "Three of these, please.",
+      "ar": "ثلاث من هذه من فضلك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "I am not allowed to sell more than two at a time. The limit is two.",
+      "ar": "لا يُسمح لي ببيع أكثر من اثنتين في المرة. الحدّ اثنتان.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "allowed",
+          "prop": "rule_at_front",
+          "label": "the rule at the front",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "dan",
+      "en": "Two, then.",
+      "ar": "اثنتان إذن.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Thank you. One more thing before I ring them through — do you have anything with your age on it?",
+      "ar": "شكراً. أمر أخير قبل أن أحاسبك — هل لديك ما يثبت عمرك؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "age",
+          "prop": "dob_card",
+          "label": "proof of age",
+          "tone": "key",
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "dan",
+      "en": "Are you serious?",
+      "ar": "أأنتِ جادّة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "I ask everybody who looks under twenty-five. I would rather ask you than guess.",
+      "ar": "أسأل كل من يبدو دون الخامسة والعشرين. وأفضّل أن أسألك على أن أخمّن.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "everybody",
+          "prop": "ask_everybody",
+          "label": "I ask everybody",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "dan",
+      "en": "My friend is older than me and you did not ask him.",
+      "ar": "صديقي أكبر مني ولم تسأليه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "He is not buying it. If he were, I would ask him the same question in the same words.",
+      "ar": "إنه لا يشتريها. ولو كان يشتريها لسألته السؤال نفسه بالكلمات نفسها.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "same",
+          "prop": "usual_way",
+          "label": "the same question, the same words",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "sp": "dan",
+      "en": "I have got a provisional licence.",
+      "ar": "لديّ رخصة قيادة مؤقتة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "That is exactly right, thank you.",
+      "ar": "هذا تماماً ما يلزم، شكراً لك.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "dan",
+      "en": "People usually make a face about it.",
+      "ar": "عادةً يعبس الناس حين يطلبونها.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "That is the part I try not to do. It is not about how you look — it is about what I am allowed to sell.",
+      "ar": "هذا ما أحاول ألا أفعله. الأمر لا يتعلق بشكلك — بل بما يُسمح لي ببيعه.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "look",
+          "prop": "rule_at_front",
+          "label": "not your face, my rule",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "dan",
+      "en": "Fine.",
+      "ar": "حسناً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "May I ask what they are for? Not to be nosy — it changes what I would suggest.",
+      "ar": "هل لي أن أسأل لِمَ هي؟ ليس تطفّلاً — بل لأن ذلك يغيّر ما سأقترحه.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "nosy",
+          "prop": "not_a_test",
+          "label": "not to be nosy",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "dan",
+      "en": "Headaches. Three or four a week.",
+      "ar": "صداع. ثلاث أو أربع مرات أسبوعياً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Three",
+          "prop": "count_220",
+          "label": "three or four a week",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "Three or four a week is quite a lot. How long has that been going on?",
+      "ar": "ثلاث أو أربع أسبوعياً كثير نوعاً ما. منذ متى وهذا يحدث؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "long",
+          "prop": "why_today",
+          "label": "how long has it been going on?",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "sp": "dan",
+      "en": "A couple of months.",
+      "ar": "منذ شهرين تقريباً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Then two packets is the right amount for today, and I would rather you saw somebody about the headaches.",
+      "ar": "إذن عبوتان هي الكمية المناسبة لليوم، وأفضّل أن يراك أحد بشأن الصداع.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "somebody",
+          "prop": "as_practicable",
+          "label": "see somebody about it",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "dan",
+      "en": "It is not that bad.",
+      "ar": "ليس بهذا السوء.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "It may not be. But nobody can tell you that from behind a counter, and I would rather you heard it from somebody who can.",
+      "ar": "قد لا يكون. لكن لا أحد يستطيع أن يخبرك بذلك من خلف كاونتر، وأفضّل أن تسمعه ممن يستطيع.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "counter",
+          "prop": "prescriber_only",
+          "label": "not from behind a counter",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Petra puts the rule at the front of every refusal, asks for proof of age by asking everybody, gives the reason for the personal question before she asks it, and finds a referral inside a sale.",
+    "ar": "تضع بيترا القاعدة في مقدمة كل رفض، وتطلب إثبات العمر بسؤال الجميع، وتعطي سبب السؤال الشخصي قبل أن تسأله، وتجد في عملية بيع إحالةً إلى طبيب.",
+    "icon": "shield"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How does Petra refuse the third packet?",
+        "ar": "كيف ترفض بيترا العبوة الثالثة؟"
+      },
+      {
+        "en": "How does she ask for proof of age?",
+        "ar": "كيف تطلب إثبات العمر؟"
+      },
+      {
+        "en": "What is her answer about his friend?",
+        "ar": "ما جوابها بشأن صديقه؟"
+      },
+      {
+        "en": "Why does she ask what they are for?",
+        "ar": "لماذا تسأل لِمَ هي؟"
+      },
+      {
+        "en": "What does she find out about the headaches?",
+        "ar": "ماذا تعرف عن الصداع؟"
+      },
+      {
+        "en": "How does she answer “it is not that bad”?",
+        "ar": "كيف تردّ على «ليس بهذا السوء»؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A is offended at being asked anything. Student B must refuse the quantity, ask for proof of age and ask what it is for — and may not use you, your or look in any sentence that contains the rule.",
+    "ar": "ينزعج الطالب (أ) من أيّ سؤال. وعلى (ب) أن يرفض الكمية، ويطلب إثبات العمر، ويسأل عن الغرض — دون استعمال «أنت» أو «تبدو» في أيّ جملة فيها القاعدة."
+  }
+}

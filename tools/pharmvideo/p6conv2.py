@@ -1,0 +1,106 @@
+# -*- coding: utf-8 -*-
+"""Unit 6 · Listening 2 — I ask everybody who looks under twenty-five."""
+import pcommon as P
+
+PE = {"name": "Petra", "role": "Counter assistant", "roleAr": "مساعدة كاونتر",
+      "place": "the counter", "placeAr": "الكاونتر", "backdrop": "counter",
+      "side": "left", "look": "lina", "color": "#d9a03a",
+      "voice": "en-US-EmmaNeural", "rate": "-6%"}
+Y = {"name": "Dan", "role": "Customer", "roleAr": "زبون",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "shopfloor",
+     "side": "right", "look": "omar", "color": "#6aa9f5",
+     "voice": "en-US-AndrewNeural", "rate": "-4%"}
+
+D = [
+ ("dan", "Three of these, please.", "ثلاث من هذه من فضلك.", "neutral", []),
+ ("petra", "I am not allowed to sell more than two at a time. The limit is two.",
+  "لا يُسمح لي ببيع أكثر من اثنتين في المرة. الحدّ اثنتان.", "firm",
+  [{"at": "allowed", "prop": "rule_at_front", "label": "the rule at the front", "tone": "key", "big": True, "term": True}]),
+ ("dan", "Two, then.", "اثنتان إذن.", "neutral", []),
+ ("petra", "Thank you. One more thing before I ring them through — do you have anything with your age on it?",
+  "شكراً. أمر أخير قبل أن أحاسبك — هل لديك ما يثبت عمرك؟", "warm",
+  [{"at": "age", "prop": "dob_card", "label": "proof of age", "tone": "key", "term": True}]),
+ ("dan", "Are you serious?", "أأنتِ جادّة؟", "neutral", []),
+ ("petra", "I ask everybody who looks under twenty-five. I would rather ask you than guess.",
+  "أسأل كل من يبدو دون الخامسة والعشرين. وأفضّل أن أسألك على أن أخمّن.", "warm",
+  [{"at": "everybody", "prop": "ask_everybody", "label": "I ask everybody", "tone": "good", "big": True}]),
+ ("dan", "My friend is older than me and you did not ask him.", "صديقي أكبر مني ولم تسأليه.", "neutral", []),
+ ("petra", "He is not buying it. If he were, I would ask him the same question in the same words.",
+  "إنه لا يشتريها. ولو كان يشتريها لسألته السؤال نفسه بالكلمات نفسها.", "firm",
+  [{"at": "same", "prop": "usual_way", "label": "the same question, the same words", "tone": "good"}]),
+ ("dan", "I have got a provisional licence.", "لديّ رخصة قيادة مؤقتة.", "neutral", []),
+ ("petra", "That is exactly right, thank you.", "هذا تماماً ما يلزم، شكراً لك.", "warm", []),
+ ("dan", "People usually make a face about it.", "عادةً يعبس الناس حين يطلبونها.", "neutral", []),
+ ("petra", "That is the part I try not to do. It is not about how you look — it is about what I am allowed to sell.",
+  "هذا ما أحاول ألا أفعله. الأمر لا يتعلق بشكلك — بل بما يُسمح لي ببيعه.", "warm",
+  [{"at": "look", "prop": "rule_at_front", "label": "not your face, my rule", "tone": "key", "big": True}]),
+ ("dan", "Fine.", "حسناً.", "neutral", []),
+ ("petra", "May I ask what they are for? Not to be nosy — it changes what I would suggest.",
+  "هل لي أن أسأل لِمَ هي؟ ليس تطفّلاً — بل لأن ذلك يغيّر ما سأقترحه.", "warm",
+  [{"at": "nosy", "prop": "not_a_test", "label": "not to be nosy", "tone": "good", "big": True}]),
+ ("dan", "Headaches. Three or four a week.", "صداع. ثلاث أو أربع مرات أسبوعياً.", "neutral",
+  [{"at": "Three", "prop": "count_220", "label": "three or four a week", "tone": "warn", "big": True}]),
+ ("petra", "Three or four a week is quite a lot. How long has that been going on?",
+  "ثلاث أو أربع أسبوعياً كثير نوعاً ما. منذ متى وهذا يحدث؟", "neutral",
+  [{"at": "long", "prop": "why_today", "label": "how long has it been going on?", "tone": "key"}]),
+ ("dan", "A couple of months.", "منذ شهرين تقريباً.", "neutral", []),
+ ("petra", "Then two packets is the right amount for today, and I would rather you saw somebody about the headaches.",
+  "إذن عبوتان هي الكمية المناسبة لليوم، وأفضّل أن يراك أحد بشأن الصداع.", "firm",
+  [{"at": "somebody", "prop": "as_practicable", "label": "see somebody about it", "tone": "good", "big": True}]),
+ ("dan", "It is not that bad.", "ليس بهذا السوء.", "neutral", []),
+ ("petra", "It may not be. But nobody can tell you that from behind a counter, and I would rather you heard it from somebody who can.",
+  "قد لا يكون. لكن لا أحد يستطيع أن يخبرك بذلك من خلف كاونتر، وأفضّل أن تسمعه ممن يستطيع.", "warm",
+  [{"at": "counter", "prop": "prescriber_only", "label": "not from behind a counter", "tone": "key", "big": True}]),
+]
+
+P.write(P.dialogue(
+ id="p6conv2", unit=P.UNIT6, number="Listening 2",
+ title="I ask everybody who looks under twenty-five", titleAr="أسأل كل من يبدو دون الخامسة والعشرين",
+ setting="face to face · Millbrook Pharmacy · a friend standing beside him",
+ settingAr="وجهاً لوجه · صيدلية ميلبروك · صديق يقف بجانبه",
+ speakers={"petra": PE, "dan": Y},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "A young man asks for three packets.", "ar": "شاب يطلب ثلاث عبوات.", "icon": "pouch"},
+   {"en": "Petra has to ask him two awkward questions.", "ar": "على بيترا أن تسأله سؤالين محرجين.", "icon": "question"},
+   {"en": "Listen for whose fault she makes each one.", "ar": "انتبه لمن تُحمّل مسؤولية كلٍّ منهما.", "icon": "shield"}],
+  "teaser": {"en": "It is not about how you look — it is about what I am allowed to sell.",
+             "ar": "الأمر لا يتعلق بشكلك — بل بما يُسمح لي ببيعه."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "I am not allowed to sell more than two.",
+    "def": "the rule restricts me, and you are not in the sentence",
+    "ar": "لا يُسمح لي ببيع أكثر من اثنتين.", "arDef": "القاعدة تقيّدني ولست أنت في الجملة", "icon": "shield"},
+   {"term": "I ask everybody who looks under twenty-five.",
+    "def": "taking the opinion about his face out of it",
+    "ar": "أسأل كل من يبدو دون الخامسة والعشرين.", "arDef": "إخراج الرأي في وجهه من الأمر", "icon": "users_group"},
+   {"term": "I would rather ask you than guess.",
+    "def": "the reason is mine, not yours",
+    "ar": "أفضّل أن أسألك على أن أخمّن.", "arDef": "السبب سببي لا سببك", "icon": "handshake"},
+   {"term": "Not to be nosy — it changes what I would suggest.",
+    "def": "why a personal question is being asked",
+    "ar": "ليس تطفّلاً — بل لأنه يغيّر ما سأقترحه.", "arDef": "لماذا يُطرح سؤال شخصي", "icon": "question"},
+   {"term": "Nobody can tell you that from behind a counter.",
+    "def": "naming the limit of what a counter may say",
+    "ar": "لا أحد يستطيع إخبارك بذلك من خلف كاونتر.", "arDef": "تحديد حدود ما يقوله الكاونتر", "icon": "delegate"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Petra puts the rule at the front of every refusal, asks for proof of age by asking everybody, gives the reason for the personal question before she asks it, and finds a referral inside a sale.",
+  "ar": "تضع بيترا القاعدة في مقدمة كل رفض، وتطلب إثبات العمر بسؤال الجميع، وتعطي سبب السؤال الشخصي قبل أن تسأله، وتجد في عملية بيع إحالةً إلى طبيب.",
+  "icon": "shield"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "How does Petra refuse the third packet?", "ar": "كيف ترفض بيترا العبوة الثالثة؟"},
+   {"en": "How does she ask for proof of age?", "ar": "كيف تطلب إثبات العمر؟"},
+   {"en": "What is her answer about his friend?", "ar": "ما جوابها بشأن صديقه؟"},
+   {"en": "Why does she ask what they are for?", "ar": "لماذا تسأل لِمَ هي؟"},
+   {"en": "What does she find out about the headaches?", "ar": "ماذا تعرف عن الصداع؟"},
+   {"en": "How does she answer “it is not that bad”?", "ar": "كيف تردّ على «ليس بهذا السوء»؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A is offended at being asked anything. Student B must refuse the quantity, ask for proof of age and ask what it is for — and may not use you, your or look in any sentence that contains the rule.",
+  "ar": "ينزعج الطالب (أ) من أيّ سؤال. وعلى (ب) أن يرفض الكمية، ويطلب إثبات العمر، ويسأل عن الغرض — دون استعمال «أنت» أو «تبدو» في أيّ جملة فيها القاعدة."},
+), "p6conv2")

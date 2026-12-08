@@ -1,0 +1,363 @@
+{
+  "id": "p6text2",
+  "kind": "reading",
+  "visual": "set",
+  "unit": "Unit 6 · Saying No",
+  "number": "Text 2",
+  "title": "Whose name is at the front of the sentence",
+  "titleAr": "اسم مَن في مقدمة الجملة",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "rana"
+  },
+  "accent": "teal",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "Two refusals carry the same rule.",
+        "ar": "رفضان يحملان القاعدة نفسها.",
+        "icon": "two_docs"
+      },
+      {
+        "en": "One of them sounds like an accusation.",
+        "ar": "وأحدهما يبدو كاتهام.",
+        "icon": "flag_alert"
+      },
+      {
+        "en": "Listen for the first word of each sentence.",
+        "ar": "انتبه للكلمة الأولى في كل جملة.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "I am not allowed to sell more than two. The limit is two.",
+      "ar": "لا يُسمح لي ببيع أكثر من اثنتين. الحدّ اثنتان."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "a quantity limit",
+        "ipa": "",
+        "def": "a fixed amount that may be sold at one time",
+        "ar": "حدّ كمّي",
+        "arDef": "مقدار ثابت يجوز بيعه في المرة الواحدة",
+        "icon": "block_rule"
+      },
+      {
+        "term": "the subject",
+        "ipa": "/ˈsʌb.dʒɪkt/",
+        "def": "the person or thing a sentence is about",
+        "ar": "الفاعل",
+        "arDef": "الشخص أو الشيء الذي تدور حوله الجملة",
+        "icon": "handwritten"
+      },
+      {
+        "term": "proof of age",
+        "ipa": "",
+        "def": "something that shows how old a person is",
+        "ar": "إثبات العمر",
+        "arDef": "ما يبيّن عمر الشخص",
+        "icon": "role_card"
+      },
+      {
+        "term": "a judgement",
+        "ipa": "/ˈdʒʌdʒ.mənt/",
+        "def": "an opinion about somebody, said as a fact",
+        "ar": "حكم",
+        "arDef": "رأي في شخص يُقال وكأنه حقيقة",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "I am not allowed to …",
+        "ipa": "",
+        "def": "the rule restricts me, not you",
+        "ar": "لا يُسمح لي بـ…",
+        "arDef": "القاعدة تقيّدني أنا لا أنت",
+        "icon": "shield"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "counter",
+      "chapter": "The same rule, twice",
+      "chapterAr": "القاعدة نفسها، مرّتين",
+      "lines": [
+        {
+          "en": "Petra had to tell a young man that he could not buy three packets of a painkiller.",
+          "ar": "كان على بيترا أن تخبر شاباً أنه لا يستطيع شراء ثلاث عبوات من مسكّن للألم.",
+          "cues": [
+            {
+              "at": "three",
+              "prop": "medicine_box",
+              "label": "he asked for three",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "There is a quantity limit on it — a fixed amount that may be sold at one time.",
+          "ar": "عليه حدّ كمّي — مقدار ثابت يجوز بيعه في المرة الواحدة.",
+          "cues": [
+            {
+              "at": "limit",
+              "prop": "one_line_rule",
+              "label": "a quantity limit",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "There are two ways to say this, and they are nearly the same sentence.",
+          "ar": "وهناك طريقتان لقول ذلك، وهما جملة واحدة تقريباً.",
+          "cues": [
+            {
+              "at": "two",
+              "prop": "two_readings",
+              "label": "two ways to say it",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "“I am not allowed to sell more than two.” And: “You can only have two.”",
+          "ar": "«لا يُسمح لي ببيع أكثر من اثنتين». و«لا يمكنك أن تأخذ إلا اثنتين».",
+          "cues": [
+            {
+              "at": "allowed",
+              "prop": "rule_at_front",
+              "label": "two sentences, one rule",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "Look at the first word",
+      "chapterAr": "انظر إلى الكلمة الأولى",
+      "lines": [
+        {
+          "en": "In the first sentence the subject is I, and the verb is not allowed.",
+          "ar": "في الجملة الأولى الفاعل هو «أنا»، والفعل هو «لا يُسمح».",
+          "cues": [
+            {
+              "at": "subject",
+              "prop": "rule_at_front",
+              "label": "the subject is I",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Nobody in that sentence has done anything wrong, and the person restricted is Petra.",
+          "ar": "لم يفعل أحد في تلك الجملة شيئاً خاطئاً، والمقيَّدة فيها هي بيترا.",
+          "cues": [
+            {
+              "at": "wrong",
+              "icon": "approve",
+              "label": "nobody is accused",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "en": "In the second the subject is you. Same rule — and it sounds like a decision about him.",
+          "ar": "أما في الثانية فالفاعل «أنت». القاعدة نفسها — لكنها تبدو قراراً بشأنه هو.",
+          "cues": [
+            {
+              "at": "decision",
+              "prop": "second_person",
+              "label": "“you” sounds like a judgement",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "A man who feels accused argues, and an argument takes four minutes instead of one.",
+          "ar": "والرجل الذي يشعر بالاتهام يجادل، والجدال يستغرق أربع دقائق بدل دقيقة.",
+          "cues": [
+            {
+              "at": "argues",
+              "prop": "four_minutes",
+              "label": "four minutes instead of one",
+              "tone": "bad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "Put the rule at the front",
+      "chapterAr": "ضع القاعدة في المقدمة",
+      "lines": [
+        {
+          "en": "The same move works for everything a pharmacy cannot do.",
+          "ar": "الحركة نفسها تنفع في كل ما لا تستطيع الصيدلية فعله.",
+          "cues": [
+            {
+              "at": "same",
+              "prop": "rule_at_front",
+              "label": "the same move every time",
+              "tone": "key"
+            }
+          ]
+        },
+        {
+          "en": "“I am not allowed to.” “We are not able to supply that.” “The limit is two.”",
+          "ar": "«لا يُسمح لي». «لا يمكننا صرف ذلك». «الحدّ اثنتان».",
+          "cues": [
+            {
+              "at": "limit",
+              "prop": "plain_words",
+              "label": "the rule goes first",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The rule goes at the front, and the customer does not appear in the sentence at all.",
+          "ar": "القاعدة تأتي في المقدمة، ولا يظهر الزبون في الجملة إطلاقاً.",
+          "cues": [
+            {
+              "at": "appear",
+              "icon": "shield",
+              "label": "the customer is not in it",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "This is not politeness for its own sake. It is the shortest route to the right answer.",
+          "ar": "وهذا ليس تهذيباً لذاته. بل هو أقصر طريق إلى الجواب الصحيح.",
+          "cues": [
+            {
+              "at": "shortest",
+              "icon": "clock_fast",
+              "label": "the shortest route",
+              "tone": "key"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "And then the harder one",
+      "chapterAr": "ثم الأصعب",
+      "lines": [
+        {
+          "en": "Then comes proof of age — something that shows how old a person is.",
+          "ar": "ثم يأتي إثبات العمر — شيء يبيّن كم عمر الشخص.",
+          "cues": [
+            {
+              "at": "proof",
+              "prop": "dob_card",
+              "label": "proof of age",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "“You don't look eighteen” is a judgement about a face, and he will carry it all day.",
+          "ar": "«لا تبدو في الثامنة عشرة» حكم على وجه، وسيحمله طوال اليوم.",
+          "cues": [
+            {
+              "at": "judgement",
+              "icon": "flag_alert",
+              "label": "never judge a face",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "What you can do is make it about everybody. “I ask everybody who looks under twenty-five.”",
+          "ar": "ما تستطيع فعله هو أن تجعله عن الجميع: «أسأل كل من يبدو دون الخامسة والعشرين».",
+          "cues": [
+            {
+              "at": "everybody",
+              "prop": "ask_everybody",
+              "label": "I ask everybody",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "“I would rather ask you than guess.” The reason is yours, and there is no opinion about him in it.",
+          "ar": "«أفضّل أن أسألك على أن أخمّن». السبب سببك، وليس فيه رأي عنه.",
+          "cues": [
+            {
+              "at": "guess",
+              "prop": "ask_everybody",
+              "label": "the reason is mine, not yours",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Put the rule at the front of the sentence and keep the customer out of it. For age, ask everybody who looks under twenty-five, and make the reason your own: I would rather ask than guess.",
+    "ar": "ضع القاعدة في مقدمة الجملة وأبقِ الزبون خارجها. وفي العمر، اسأل كل من يبدو دون الخامسة والعشرين، واجعل السبب سببك: أفضّل أن أسأل على أن أخمّن.",
+    "icon": "shield"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What is a quantity limit?",
+        "ar": "ما الحدّ الكمّي؟"
+      },
+      {
+        "en": "Write the two sentences and name each subject.",
+        "ar": "اكتب الجملتين وسمِّ فاعل كلّ منهما."
+      },
+      {
+        "en": "What happens when a man feels accused?",
+        "ar": "ماذا يحدث حين يشعر الرجل بالاتهام؟"
+      },
+      {
+        "en": "Where should the rule go, and who should not appear?",
+        "ar": "أين توضع القاعدة، ومَن يجب ألا يظهر؟"
+      },
+      {
+        "en": "Why is “you don't look eighteen” wrong?",
+        "ar": "لماذا «لا تبدو في الثامنة عشرة» خطأ؟"
+      },
+      {
+        "en": "What does Petra say instead?",
+        "ar": "ماذا تقول بيترا بدلاً من ذلك؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Take three things your pharmacy cannot do. Write each twice — once with you at the front, once with the rule at the front. Read both aloud and ask a partner which they would argue with.",
+    "ar": "خذ ثلاثة أشياء لا تستطيع صيدليتك فعلها. اكتب كلّاً منها مرتين — مرة بـ«أنت» في المقدمة، ومرة بالقاعدة في المقدمة. اقرأ الاثنتين بصوت عالٍ واسأل زميلاً أيّهما سيجادل فيها."
+  }
+}

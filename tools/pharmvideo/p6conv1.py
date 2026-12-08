@@ -1,0 +1,105 @@
+# -*- coding: utf-8 -*-
+"""Unit 6 · Listening 1 — What I can do is Thursday."""
+import pcommon as P
+
+G = {"name": "Grace", "role": "Counter assistant", "roleAr": "مساعدة الكاونتر",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "counter",
+     "side": "left", "look": "rana", "color": "#2fb9a8",
+     "voice": "en-US-AvaNeural", "rate": "-6%"}
+M = {"name": "Mr Hollis", "role": "Customer", "roleAr": "زبون",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "shopfloor",
+     "side": "right", "look": "omar", "color": "#d9a03a",
+     "voice": "en-US-GuyNeural", "rate": "-8%"}
+
+D = [
+ ("mr", "The same as last time, please. The blue box.", "نفس المرة الماضية من فضلك. العلبة الزرقاء.", "neutral", []),
+ ("grace", "Let me look at when the last one went out. I can't sell you that one today.",
+  "دعني أرى متى صُرفت آخر مرة. لا أستطيع بيعك هذه اليوم.", "firm",
+  [{"at": "can't", "prop": "four_part_no", "label": "the no, said clearly", "tone": "key", "big": True, "term": True}]),
+ ("mr", "Why not? You sold it to me before.", "ولمَ لا؟ لقد بعتِها لي من قبل.", "neutral", []),
+ ("grace", "I did. The reason is how much of it has gone out this month, and that is a limit I am not allowed to go past.",
+  "فعلت. السبب هو كمّ ما صُرف منها هذا الشهر، وذلك حدّ لا يُسمح لي بتجاوزه.", "warm",
+  [{"at": "allowed", "prop": "rule_at_front", "label": "the rule, not the man", "tone": "key", "big": True}]),
+ ("mr", "So that is it, is it.", "إذن انتهى الأمر، أليس كذلك.", "neutral", []),
+ ("grace", "No, that is the first part. What I can do is ring the surgery this afternoon and ask them.",
+  "لا، هذا هو الجزء الأول. وما أستطيع فعله هو الاتصال بالعيادة بعد الظهر وسؤالهم.", "warm",
+  [{"at": "What", "prop": "what_i_can_do", "label": "what I can do is", "tone": "good", "big": True, "term": True}]),
+ ("mr", "They will not ring back.", "لن يعاودوا الاتصال.", "neutral", []),
+ ("grace", "They ring us back most days. If they have not by five, I will ring them again tomorrow morning.",
+  "يعاودون الاتصال في معظم الأيام. وإن لم يفعلوا حتى الخامسة، سأتصل بهم مجدداً صباح الغد.", "firm",
+  [{"at": "five", "prop": "handset", "label": "and if they do not, I ring again", "tone": "good"}]),
+ ("mr", "And if they say yes?", "وإن قالوا نعم؟", "neutral", []),
+ ("grace", "Then it will be here Thursday morning, and I will put your name on it.",
+  "عندها ستكون هنا صباح الخميس، وسأضع اسمك عليها.", "warm",
+  [{"at": "Thursday", "prop": "honest_time", "label": "a day and a half-day", "tone": "good", "big": True}]),
+ ("mr", "Thursday.", "الخميس.", "neutral", []),
+ ("grace", "Thursday morning. Not later in the week — Thursday.",
+  "صباح الخميس. ليس في وقت لاحق من الأسبوع — بل الخميس.", "firm",
+  [{"at": "later", "prop": "honest_time", "label": "“later in the week” is not a time", "tone": "key", "big": True}]),
+ ("mr", "And if they say no?", "وإن قالوا لا؟", "neutral", []),
+ ("grace", "Then I will ring you and tell you that they said no, and what they suggested instead.",
+  "عندها سأتصل بك وأخبرك أنهم قالوا لا، وبما اقترحوه بدلاً من ذلك.", "warm",
+  [{"at": "ring", "prop": "promise_handover", "label": "a promise that holds either way", "tone": "good", "big": True}]),
+ ("mr", "You will actually ring?", "هل ستتصلين فعلاً؟", "neutral", []),
+ ("grace", "Either way, and before Thursday closing. Could I take the best number for you?",
+  "في الحالتين، وقبل إغلاق الخميس. هل لي بأفضل رقم لديك؟", "warm",
+  [{"at": "number", "prop": "handset", "label": "take the number now", "tone": "good"}]),
+ ("mr", "It is on the file.", "إنه في الملف.", "neutral", []),
+ ("grace", "Is it still the one ending four-one-six?", "أما زال المنتهي بأربعة-واحد-ستة؟", "neutral",
+  [{"at": "ending", "prop": "read_back", "label": "read it back, do not trust the file", "tone": "good", "big": True}]),
+ ("mr", "That is the one.", "هو ذاته.", "neutral", []),
+ ("grace", "Then that is what happens. I am sorry it is not today.",
+  "إذن هذا ما سيحدث. آسفة لأنها ليست اليوم.", "warm", []),
+]
+
+P.write(P.dialogue(
+ id="p6conv1", unit=P.UNIT6, number="Listening 1",
+ title="What I can do is Thursday", titleAr="ما أستطيع فعله هو الخميس",
+ setting="face to face · Millbrook Pharmacy · two people waiting behind him",
+ settingAr="وجهاً لوجه · صيدلية ميلبروك · شخصان ينتظران خلفه",
+ speakers={"grace": G, "mr": M},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "A man asks for something Grace cannot sell him.", "ar": "رجل يطلب شيئاً لا تستطيع غرايس بيعه له.", "icon": "block_rule"},
+   {"en": "Two people are waiting behind him.", "ar": "شخصان ينتظران خلفه.", "icon": "queue"},
+   {"en": "Listen for all four parts of the refusal.", "ar": "انتبه لأجزاء الرفض الأربعة كلها.", "icon": "question"}],
+  "teaser": {"en": "No, that is the first part. What I can do is …",
+             "ar": "لا، هذا هو الجزء الأول. وما أستطيع فعله هو…"}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "Let me look at when the last one went out.",
+    "def": "checking before you say anything at all",
+    "ar": "دعني أرى متى صُرفت آخر مرة.", "arDef": "التحقق قبل أن تقول أيّ شيء", "icon": "inspect"},
+   {"term": "That is a limit I am not allowed to go past.",
+    "def": "the rule restricts me, not you",
+    "ar": "ذلك حدّ لا يُسمح لي بتجاوزه.", "arDef": "القاعدة تقيّدني أنا لا أنت", "icon": "shield"},
+   {"term": "No, that is the first part.",
+    "def": "the refusal is not the whole answer",
+    "ar": "لا، هذا هو الجزء الأول.", "arDef": "الرفض ليس الجواب كله", "icon": "split"},
+   {"term": "What I can do is …",
+    "def": "the alternative, offered without being asked",
+    "ar": "ما أستطيع فعله هو…", "arDef": "البديل يُعرض دون أن يُطلب", "icon": "handshake"},
+   {"term": "Either way, and before Thursday closing.",
+    "def": "a promise that holds whether the news is good or bad",
+    "ar": "في الحالتين، وقبل إغلاق الخميس.", "arDef": "وعد يصمد سواء كان الخبر جيداً أم سيئاً", "icon": "clock_fast"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Grace checks before she speaks, refuses plainly, puts the rule and not the man in the sentence, offers what she can do, names a day and a half-day, and promises a call whether the answer is yes or no.",
+  "ar": "تتحقق غرايس قبل أن تتكلم، وترفض بوضوح، وتضع القاعدة لا الرجل في الجملة، وتعرض ما تستطيع فعله، وتسمّي يوماً ونصف يوم، وتعد بمكالمة سواء كان الجواب نعم أم لا.",
+  "icon": "role_card"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What does Grace do before she refuses?", "ar": "ماذا تفعل غرايس قبل أن ترفض؟"},
+   {"en": "Who is the subject of her reason?", "ar": "مَن فاعل جملة السبب عندها؟"},
+   {"en": "What are the two things she offers to do?", "ar": "ما الأمران اللذان تعرض القيام بهما؟"},
+   {"en": "What does she promise if the answer is no?", "ar": "بماذا تعد إن كان الجواب لا؟"},
+   {"en": "Why “Thursday morning” and not “later in the week”?", "ar": "لماذا «صباح الخميس» لا «لاحقاً هذا الأسبوع»؟"},
+   {"en": "What is the last thing she checks?", "ar": "ما آخر ما تتحقق منه؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A asks for something Student B cannot supply, and argues twice. Student B must use all four parts, may not say “policy” or “I'm not sure”, and must finish with something that will happen whether the answer is yes or no.",
+  "ar": "يطلب الطالب (أ) شيئاً لا يستطيع الطالب (ب) صرفه، ويجادل مرتين. وعلى (ب) استعمال الأجزاء الأربعة كلها، دون قول «سياسة» أو «لست متأكداً»، وأن ينهي بشيء سيحدث سواء كان الجواب نعم أم لا."},
+), "p6conv1")

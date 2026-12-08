@@ -1,0 +1,106 @@
+# -*- coding: utf-8 -*-
+"""Unit 7 · Listening 3 — Just tell him to try the station."""
+import pcommon as P
+
+G = {"name": "Grace", "role": "Counter assistant", "roleAr": "مساعدة الكاونتر",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "counter",
+     "side": "right", "look": "rana", "color": "#2fb9a8",
+     "voice": "en-US-JennyNeural", "rate": "-6%"}
+R = {"name": "Rosa", "role": "Pharmacist", "roleAr": "صيدلانية",
+     "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "dispensary",
+     "side": "left", "look": "maya", "color": "#2fb9a8",
+     "voice": "en-US-AvaNeural", "rate": "-6%"}
+
+D = [
+ ("grace", "We have none. Shall I tell him to try the station?",
+  "ليس لدينا منها. هل أقول له أن يجرّب المحطة؟", "neutral", []),
+ ("rosa", "Have you rung the station?", "هل اتصلتِ بالمحطة؟", "neutral",
+  [{"at": "rung", "prop": "ring_first", "label": "have you rung them?", "tone": "key", "big": True, "term": True}]),
+ ("grace", "No, but they usually keep it.", "لا، لكنهم عادةً يحتفظون بها.", "neutral", []),
+ ("rosa", "Usually is doing a lot of work in that sentence. He has a child in the car.",
+  "«عادةً» تحمل عبئاً كبيراً في تلك الجملة. ولديه طفل في السيارة.", "firm",
+  [{"at": "Usually", "prop": "a_while", "label": "“usually” is a guess", "tone": "bad", "big": True}]),
+ ("grace", "It is twenty past six, they shut at seven.", "الساعة السادسة وعشرون، ويغلقون في السابعة.", "neutral", []),
+ ("rosa", "Then ringing takes ninety seconds and saves him the forty minutes he has not got.",
+  "إذن الاتصال يستغرق تسعين ثانية ويوفّر عليه أربعين دقيقة لا يملكها.", "firm",
+  [{"at": "ninety", "prop": "ninety_seconds", "label": "ninety seconds against forty minutes", "tone": "good", "big": True}]),
+ ("grace", "And if they have it, I tell him to go.", "وإن كانت لديهم أقول له أن يذهب.", "neutral", []),
+ ("rosa", "You tell him more than that. Who you spoke to, how many they have, that it is behind the counter in his name, and what time they close.",
+  "تقولين له أكثر من ذلك. مع من تحدثتِ، وكم لديهم، وأنها خلف الكاونتر باسمه، ومتى يغلقون.", "firm",
+  [{"at": "Who", "prop": "name_number_action", "label": "name, number, action, deadline", "tone": "key", "big": True, "term": True}]),
+ ("grace", "What do I say about him on the phone?", "وماذا أقول عنه على الهاتف؟", "neutral", []),
+ ("rosa", "Nothing about him. You are asking about a medicine, not about a patient.",
+  "لا شيء عنه. أنت تسألين عن دواء لا عن مريض.", "firm",
+  [{"at": "Nothing", "prop": "blank_name", "label": "nothing about him", "tone": "key", "big": True}]),
+ ("grace", "Not even his name?", "ولا حتى اسمه؟", "neutral", []),
+ ("rosa", "Not even his name. If they are putting one aside, say it is for a customer coming from Millbrook.",
+  "ولا حتى اسمه. وإن كانوا سيحجزون واحدة فقولي إنها لزبون قادم من ميلبروك.", "neutral",
+  [{"at": "customer", "prop": "channel_surgery", "label": "a customer from Millbrook", "tone": "good"}]),
+ ("grace", "And if the station has none?", "وإن لم تكن لدى المحطة؟", "neutral", []),
+ ("rosa", "Then you ring the hill before you tell him anything, because a second wrong address is worse than the first.",
+  "عندها تتصلين بالتلّة قبل أن تخبريه بشيء، لأن عنواناً خاطئاً ثانياً أسوأ من الأول.", "firm",
+  [{"at": "second", "prop": "ring_first", "label": "a second wrong address", "tone": "bad", "big": True}]),
+ ("grace", "He is standing there watching me.", "إنه واقف هناك يراقبني.", "neutral", []),
+ ("rosa", "Tell him what you are doing while you do it. I am ringing two pharmacies, it will take three minutes, please do not go yet.",
+  "أخبريه بما تفعلينه وأنت تفعلينه. أنا أتصل بصيدليتين، سيستغرق ذلك ثلاث دقائق، أرجو ألا تذهب بعد.", "warm",
+  [{"at": "three", "prop": "honest_time", "label": "say what you are doing", "tone": "good", "big": True}]),
+ ("grace", "The hill shuts at eight.", "التلّة تغلق في الثامنة.", "neutral", []),
+ ("rosa", "Then start with the station, because it shuts first.",
+  "إذن ابدئي بالمحطة لأنها تغلق أولاً.", "neutral",
+  [{"at": "first", "prop": "first_then", "label": "start with the one that shuts first", "tone": "good"}]),
+ ("rosa", "And Grace — if both have none, that is not a failure, that is an answer, and he still needs one.",
+  "وغرايس — إن لم تكن لدى أيّ منهما، فهذا ليس فشلاً بل جواب، وهو ما زال يحتاج إلى جواب.", "warm",
+  [{"at": "failure", "prop": "which_nothing", "label": "not a failure, an answer", "tone": "key", "big": True}]),
+]
+
+P.write(P.dialogue(
+ id="p7conv3", unit=P.UNIT7, number="Listening 3",
+ title="Just tell him to try the station", titleAr="قولي له فقط أن يجرّب المحطة",
+ setting="face to face · the dispensary · a father waiting with a child in the car",
+ settingAr="وجهاً لوجه · غرفة التحضير · أب ينتظر وطفله في السيارة",
+ speakers={"grace": G, "rosa": R},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "It is twenty past six on a Friday.", "ar": "الساعة السادسة وعشرون مساء جمعة.", "icon": "clock_late"},
+   {"en": "A father is waiting with a child in the car.", "ar": "أب ينتظر وطفله في السيارة.", "icon": "lorry"},
+   {"en": "Listen for what Rosa asks before anything else.", "ar": "انتبه لما تسأله روزا قبل أيّ شيء.", "icon": "question"}],
+  "teaser": {"en": "A second wrong address is worse than the first.",
+             "ar": "عنوان خاطئ ثانٍ أسوأ من الأول."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "Have you rung them?",
+    "def": "the question before any recommendation",
+    "ar": "هل اتصلتِ بهم؟", "arDef": "السؤال قبل أيّ توصية", "icon": "phone_call"},
+   {"term": "Usually is doing a lot of work in that sentence.",
+    "def": "naming a guess as a guess",
+    "ar": "«عادةً» تحمل عبئاً كبيراً في تلك الجملة.", "arDef": "تسمية التخمين تخميناً", "icon": "flag_alert"},
+   {"term": "You are asking about a medicine, not about a patient.",
+    "def": "what may be said on that call",
+    "ar": "أنت تسألين عن دواء لا عن مريض.", "arDef": "ما يجوز قوله في تلك المكالمة", "icon": "no_name"},
+   {"term": "A second wrong address is worse than the first.",
+    "def": "why you ring twice before speaking once",
+    "ar": "عنوان خاطئ ثانٍ أسوأ من الأول.", "arDef": "لماذا تتصل مرتين قبل أن تتكلم مرة", "icon": "restart"},
+   {"term": "Tell him what you are doing while you do it.",
+    "def": "keeping a waiting person informed",
+    "ar": "أخبريه بما تفعلينه وأنت تفعلينه.", "arDef": "إبقاء المنتظر على علم", "icon": "broadcast"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Never recommend a pharmacy you have not rung. Say nothing about the patient on that call, give the father a name, a number, an action and a closing time — and ring the second branch before giving a second address.",
+  "ar": "لا توصِ بصيدلية لم تتصل بها. ولا تقل شيئاً عن المريض في تلك المكالمة، وأعطِ الأب اسماً ورقماً وإجراءً ووقت إغلاق — واتصل بالفرع الثاني قبل أن تعطي عنواناً ثانياً.",
+  "icon": "phone_call"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What does Rosa ask first?", "ar": "ما أول ما تسأله روزا؟"},
+   {"en": "What does she say about the word “usually”?", "ar": "ماذا تقول عن كلمة «عادةً»؟"},
+   {"en": "What four things must Grace tell the father?", "ar": "ما الأمور الأربعة التي يجب أن تخبر غرايس الأب بها؟"},
+   {"en": "What may Grace say about the patient?", "ar": "ماذا يجوز لغرايس أن تقول عن المريض؟"},
+   {"en": "What should she do if the station has none?", "ar": "ماذا تفعل إن لم تكن لدى المحطة؟"},
+   {"en": "Why start with the station?", "ar": "لماذا تبدأ بالمحطة؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A wants to send a patient somewhere on a guess and is in a hurry. Student B must insist on the call, say exactly what may and may not be said about the patient, and give the waiting person a sentence to hold on to.",
+  "ar": "يريد الطالب (أ) إرسال مريض إلى مكان بناءً على تخمين وهو مستعجل. وعلى (ب) أن يصرّ على المكالمة، ويحدد بدقة ما يجوز وما لا يجوز قوله عن المريض، ويعطي المنتظر جملة يتمسك بها."},
+), "p7conv3")

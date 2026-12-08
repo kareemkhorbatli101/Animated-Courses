@@ -1,0 +1,106 @@
+# -*- coding: utf-8 -*-
+"""Unit 7 · Listening 2 — It is the same medicine, in a different coat."""
+import pcommon as P
+
+PE = {"name": "Petra", "role": "Counter assistant", "roleAr": "مساعدة كاونتر",
+      "place": "the counter", "placeAr": "الكاونتر", "backdrop": "counter",
+      "side": "left", "look": "lina", "color": "#d9a03a",
+      "voice": "en-US-EmmaNeural", "rate": "-6%"}
+L = {"name": "Mr Lindqvist", "role": "Patient", "roleAr": "مريض",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "shopfloor",
+     "side": "right", "look": "omar", "color": "#6aa9f5",
+     "voice": "en-US-GuyNeural", "rate": "-8%"}
+
+D = [
+ ("mr", "These are the wrong ones.", "هذه ليست الصحيحة.", "firm", []),
+ ("petra", "You are right that they are different. May I show you why?",
+  "أنت محقّ أنها مختلفة. هل أريك لماذا؟", "warm",
+  [{"at": "right", "prop": "and_not_but", "label": "agree first", "tone": "good", "big": True}]),
+ ("mr", "They have always been pink.", "لطالما كانت وردية.", "neutral", []),
+ ("petra", "They have. A different company makes these — same medicine, same strength, different coat.",
+  "صحيح. شركة أخرى تصنع هذه — الدواء نفسه، والقوة نفسها، ومعطف مختلف.", "warm",
+  [{"at": "coat", "prop": "different_coat", "label": "same medicine, different coat", "tone": "key", "big": True, "term": True}]),
+ ("mr", "That is what they say.", "هذا ما يقولونه.", "neutral", []),
+ ("petra", "Then do not take my word for it. Look here, on the label — that is the name of the medicine.",
+  "إذن لا تأخذ بكلامي. انظر هنا على الملصق — هذا اسم الدواء.", "warm",
+  [{"at": "label", "prop": "bag_label", "label": "do not take my word", "tone": "good", "big": True}]),
+ ("mr", "The same.", "الاسم نفسه.", "neutral", []),
+ ("petra", "The same word, and the same number after it. The colour is the box, not the medicine.",
+  "الكلمة نفسها، والرقم نفسه بعدها. اللون هو العلبة لا الدواء.", "firm",
+  [{"at": "colour", "prop": "different_coat", "label": "the colour is the box", "tone": "key", "big": True}]),
+ ("mr", "Why does it change at all?", "ولمَ يتغيّر أصلاً؟", "neutral", []),
+ ("petra", "Because we buy from whoever has it that week. I cannot promise the next lot will be white either.",
+  "لأننا نشتري ممن لديه ذلك الأسبوع. ولا أستطيع أن أعدك بأن الدفعة التالية ستكون بيضاء.", "neutral",
+  [{"at": "week", "prop": "van", "label": "whoever had it that week", "tone": "warn"}]),
+ ("mr", "So next month it could be blue.", "إذن قد تكون زرقاء الشهر القادم.", "neutral", []),
+ ("petra", "It could. The name and the number will not change, and those are the two things to check.",
+  "قد تكون. أما الاسم والرقم فلن يتغيّرا، وهما الشيئان اللذان تتحقق منهما.", "firm",
+  [{"at": "two", "prop": "tick_vs_name", "label": "the two things to check", "tone": "good", "big": True}]),
+ ("mr", "I take four things in the morning.", "أتناول أربعة أشياء في الصباح.", "neutral", []),
+ ("petra", "That is the part I would worry about. Are any of the others white and round?",
+  "هذا ما يقلقني. هل أيّ من الأخرى بيضاء ومستديرة؟", "neutral",
+  [{"at": "others", "prop": "full_list", "label": "four in the morning", "tone": "warn", "big": True}]),
+ ("mr", "Two of them.", "اثنان منها.", "neutral", []),
+ ("petra", "Then let us fix that now rather than at six tomorrow morning. Would you rather I wrote on the boxes, or made you a card?",
+  "إذن لنحلّ ذلك الآن لا في السادسة صباح الغد. أتفضّل أن أكتب على العلب أم أصنع لك بطاقة؟", "warm",
+  [{"at": "rather", "prop": "what_i_can_do", "label": "two choices, not one solution", "tone": "good", "big": True}]),
+ ("mr", "On the boxes.", "على العلب.", "neutral", []),
+ ("petra", "Big letters. MORNING on this one. And shall I put the strength on as well?",
+  "بحروف كبيرة. «الصباح» على هذه. وهل أضيف القوة أيضاً؟", "warm",
+  [{"at": "Big", "prop": "bag_label", "label": "big letters, MORNING", "tone": "good", "big": True}]),
+ ("mr", "Go on, then.", "حسناً، افعلي.", "warm", []),
+ ("petra", "And if you open it tonight and it worries you, ring us. That is not a nuisance, that is the number being for something.",
+  "وإن فتحتها الليلة وأقلقتك فاتصل بنا. ذلك ليس إزعاجاً، بل هو الغرض من الرقم.", "warm",
+  [{"at": "nuisance", "prop": "never_nuisance", "label": "that is not a nuisance", "tone": "good", "big": True}]),
+]
+
+P.write(P.dialogue(
+ id="p7conv2", unit=P.UNIT7, number="Listening 2",
+ title="It is the same medicine, in a different coat", titleAr="إنه الدواء نفسه بمعطف مختلف",
+ setting="face to face · Millbrook Pharmacy · he has opened the bag at the counter",
+ settingAr="وجهاً لوجه · صيدلية ميلبروك · وقد فتح الكيس على الكاونتر",
+ speakers={"petra": PE, "mr": L},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "He has had pink tablets for six years.", "ar": "تناول أقراصاً وردية ست سنوات.", "icon": "duplicate"},
+   {"en": "Today they are white.", "ar": "واليوم هي بيضاء.", "icon": "swap"},
+   {"en": "Listen for what Petra agrees with first.", "ar": "انتبه لما توافق عليه بيترا أولاً.", "icon": "handshake"}],
+  "teaser": {"en": "Then do not take my word for it.", "ar": "إذن لا تأخذ بكلامي."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "You are right that they are different.",
+    "def": "agreeing with the true half first",
+    "ar": "أنت محقّ أنها مختلفة.", "arDef": "الموافقة على الشطر الصحيح أولاً", "icon": "approve"},
+   {"term": "Same medicine, same strength, different coat.",
+    "def": "the change named in three parts",
+    "ar": "الدواء نفسه، والقوة نفسها، ومعطف مختلف.", "arDef": "تسمية التغيير في ثلاثة أجزاء", "icon": "swap"},
+   {"term": "Then do not take my word for it.",
+    "def": "showing instead of telling",
+    "ar": "إذن لا تأخذ بكلامي.", "arDef": "الإراءة بدل الإخبار", "icon": "match_docs"},
+   {"term": "The colour is the box, not the medicine.",
+    "def": "what to check and what to ignore",
+    "ar": "اللون هو العلبة لا الدواء.", "arDef": "ما تتحقق منه وما تتجاهله", "icon": "inspect"},
+   {"term": "Would you rather I wrote on the boxes, or made you a card?",
+    "def": "two choices instead of one solution",
+    "ar": "أتفضّل أن أكتب على العلب أم أصنع لك بطاقة؟", "arDef": "خياران بدل حلّ واحد", "icon": "handshake"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Petra agrees that they are different, shows him the name and the number rather than asking to be believed, admits the next lot may differ again, and then solves the problem the change created at six in the morning.",
+  "ar": "توافق بيترا على أنها مختلفة، وتريه الاسم والرقم بدل أن تطلب تصديقها، وتعترف بأن الدفعة التالية قد تختلف أيضاً، ثم تحلّ المشكلة التي صنعها التغيير في السادسة صباحاً.",
+  "icon": "swap"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What is the first thing Petra agrees with?", "ar": "ما أول ما توافق عليه بيترا؟"},
+   {"en": "What two things does she tell him to compare?", "ar": "ما الشيئان اللذان تطلب منه مقارنتهما؟"},
+   {"en": "Why can she not promise the next ones will be white?", "ar": "لماذا لا تستطيع أن تعده بأن التالية ستكون بيضاء؟"},
+   {"en": "What problem does her question find?", "ar": "أيّ مشكلة يكتشفها سؤالها؟"},
+   {"en": "What two choices does she offer?", "ar": "ما الخياران اللذان تعرضهما؟"},
+   {"en": "What does she say about ringing in the evening?", "ar": "ماذا تقول عن الاتصال مساءً؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A is sure a mistake has been made. Student B may not say “it is the same medicine” as a first sentence, must show rather than tell, must find out what else Student A takes in the morning, and must offer two choices.",
+  "ar": "الطالب (أ) متيقن من وقوع خطأ. ولا يجوز لـ(ب) أن يبدأ بـ«إنه الدواء نفسه»، بل عليه أن يُري لا أن يُخبر، وأن يعرف ماذا يتناول (أ) أيضاً صباحاً، وأن يعرض خيارين."},
+), "p7conv2")
