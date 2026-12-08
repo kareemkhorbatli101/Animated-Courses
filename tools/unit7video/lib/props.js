@@ -1120,3 +1120,295 @@
     cap('it cannot be reused');
 
 })(window);
+
+/* ---- dentistry units 6 to 10 ----------------------------------------
+   Additive only. New keys into global.PROPS, which earlier blocks have
+   already created, so every lesson that rendered before this block
+   existed still draws exactly the same pixels.
+
+   viewBox 200x150, caption on the bottom line at y=143, picture inside
+   x 10..190 and y 10..134.                                             */
+(function (global) {
+  var P = global.PROPS;
+  var PAPER = '#fbf7ec', PAPER_D = '#e6dfd0', RULE = '#9aa7b4', INK = '#2c3a47',
+      GOOD = '#3fae8f', BAD = '#ef6e57', KEY = '#2f8f84', WARN = '#f5b942',
+      DARK = '#17293a', ENAMEL = '#f4f1e8', ENAMEL_D = '#d9d4c4', GUM = '#e89a9a';
+
+  function cap(t) {
+    return '<text x="100" y="143" text-anchor="middle" font-family="Inter,sans-serif" ' +
+      'font-size="12" font-weight="700" fill="' + RULE + '">' + t + '</text>';
+  }
+  function lbl(x, y, t, s, c, anchor, w) {
+    return '<text x="' + x + '" y="' + y + '" text-anchor="' + (anchor || 'middle') +
+      '" font-family="Inter,sans-serif" font-size="' + s + '" font-weight="' + (w || 800) +
+      '" fill="' + c + '">' + t + '</text>';
+  }
+  function sheet(x, y, w, h) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h +
+      '" rx="5" fill="' + PAPER + '"/>';
+  }
+  function rule(x, y, w, c, h) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + (h || 5) +
+      '" rx="2" fill="' + (c || RULE) + '"/>';
+  }
+  function pill(x, y, w, h, t, s, bg) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' +
+      (h / 2) + '" fill="' + bg + '"/>' +
+      lbl(x + w / 2, y + h / 2 + s * 0.36, t, s, '#ffffff');
+  }
+  function tick(x, y, s, c) {
+    return '<path fill="none" stroke="' + (c || GOOD) + '" stroke-width="' + (s / 4) +
+      '" stroke-linecap="round" stroke-linejoin="round" d="M' + (x - s / 2) + ' ' + y +
+      'l' + (s / 3) + ' ' + (s / 3) + 'l' + (s * 0.66) + ' -' + (s * 0.8) + '"/>';
+  }
+  function cross(x, y, s, c) {
+    return '<path fill="none" stroke="' + (c || BAD) + '" stroke-width="' + (s / 4) +
+      '" stroke-linecap="round" d="M' + (x - s / 2) + ' ' + (y - s / 2) + 'l' + s + ' ' + s +
+      'M' + (x + s / 2) + ' ' + (y - s / 2) + 'l-' + s + ' ' + s + '"/>';
+  }
+  /* a molar seen from the front: crown, two roots */
+  function tooth(x, y, s, c, cd) {
+    var w = s, h = s * 0.95;
+    return '<path fill="' + (c || ENAMEL) + '" d="M' + (x - w / 2) + ' ' + (y - h / 2) +
+      'q0 -' + (h * 0.28) + ' ' + (w / 2) + ' -' + (h * 0.28) +
+      'q' + (w / 2) + ' 0 ' + (w / 2) + ' ' + (h * 0.28) +
+      'l-' + (w * 0.1) + ' ' + (h * 0.6) +
+      'q-' + (w * 0.06) + ' ' + (h * 0.4) + ' -' + (w * 0.2) + ' ' + (h * 0.4) +
+      'q-' + (w * 0.12) + ' 0 -' + (w * 0.16) + ' -' + (h * 0.34) +
+      'l-' + (w * 0.08) + ' 0' +
+      'q-' + (w * 0.04) + ' ' + (h * 0.34) + ' -' + (w * 0.16) + ' ' + (h * 0.34) +
+      'q-' + (w * 0.14) + ' 0 -' + (w * 0.2) + ' -' + (h * 0.4) + 'z"/>' +
+      '<path fill="' + (cd || ENAMEL_D) + '" d="M' + (x - w / 2) + ' ' + (y - h / 2) +
+      'q0 -' + (h * 0.28) + ' ' + (w / 2) + ' -' + (h * 0.28) +
+      'q' + (w / 2) + ' 0 ' + (w / 2) + ' ' + (h * 0.28) +
+      'l-' + (w * 0.04) + ' ' + (h * 0.22) + 'l-' + (w * 0.92) + ' 0z"/>';
+  }
+  /* a dental chair in profile: base, seat, back at an angle */
+  function chair(x, y, s, back) {
+    var ang = back ? -28 : -82;
+    return '<rect x="' + (x - s * 0.1) + '" y="' + (y) + '" width="' + (s * 0.2) +
+      '" height="' + (s * 0.3) + '" rx="3" fill="' + DARK + '"/>' +
+      '<rect x="' + (x - s * 0.34) + '" y="' + (y + s * 0.3) + '" width="' + (s * 0.68) +
+      '" height="' + (s * 0.1) + '" rx="4" fill="' + DARK + '"/>' +
+      '<rect x="' + (x - s * 0.42) + '" y="' + (y - s * 0.12) + '" width="' + (s * 0.84) +
+      '" height="' + (s * 0.16) + '" rx="6" fill="' + KEY + '"/>' +
+      '<g transform="translate(' + (x + s * 0.36) + ',' + (y - s * 0.06) + ') rotate(' +
+      ang + ')"><rect x="0" y="-' + (s * 0.08) + '" width="' + (s * 0.72) + '" height="' +
+      (s * 0.16) + '" rx="6" fill="' + KEY + '"/></g>';
+  }
+
+  /* ====================================== unit 6 - the price first ==== */
+
+  /* a written estimate handed over before anything starts */
+  P.estimate_card =
+    sheet(20, 14, 160, 104) +
+    rule(32, 26, 74, INK) +
+    rule(32, 40, 62, RULE, 4) + lbl(168, 45, '£', 15, INK, 'end') +
+    rule(32, 54, 80, RULE, 4) + lbl(168, 59, '£', 15, INK, 'end') +
+    rule(32, 68, 56, RULE, 4) + lbl(168, 73, '£', 15, INK, 'end') +
+    rule(32, 84, 136, INK, 3) +
+    lbl(36, 104, 'TOTAL', 13, RULE, 'start') +
+    '<rect x="104" y="90" width="64" height="20" rx="5" fill="' + KEY + '"/>' +
+    lbl(136, 105, '£  £  £', 13, '#ffffff') +
+    cap('in writing, first');
+
+  /* the number said while the chair is still upright */
+  P.chair_up_money =
+    chair(78, 56, 92, false) +
+    '<circle cx="146" cy="44" r="25" fill="' + WARN + '"/>' +
+    lbl(146, 52, '£', 26, DARK) +
+    tick(60, 112, 18, GOOD) +
+    lbl(118, 118, 'chair still up', 13, KEY) +
+    cap('say it sitting up');
+
+  /* the patient repeating the number back */
+  P.say_it_back =
+    '<circle cx="54" cy="52" r="20" fill="' + KEY + '"/>' +
+    '<path fill="' + KEY + '" d="M74 46h50a7 7 0 0 1 7 7v16a7 7 0 0 1 -7 7H92l-10 9v-9h-8a7 7 0 0 1 -7 -7V53a7 7 0 0 1 7 -7z"/>' +
+    lbl(107, 67, '£ ?', 15, '#ffffff') +
+    '<path fill="' + GOOD + '" d="M126 92h50a7 7 0 0 1 7 7v16a7 7 0 0 1 -7 7h-32l-10 9v-9h-8a7 7 0 0 1 -7 -7V99a7 7 0 0 1 7 -7z"/>' +
+    lbl(151, 113, '£ !', 15, '#ffffff') +
+    cap('they say the number');
+
+  /* two columns: on the plan, and not on the plan */
+  P.plan_or_private =
+    sheet(14, 14, 84, 104) + sheet(102, 14, 84, 104) +
+    '<rect x="14" y="14" width="84" height="22" rx="5" fill="' + GOOD + '"/>' +
+    lbl(56, 30, 'ON PLAN', 12, '#ffffff') +
+    '<rect x="102" y="14" width="84" height="22" rx="5" fill="' + WARN + '"/>' +
+    lbl(144, 30, 'PRIVATE', 12, DARK) +
+    rule(26, 48, 58, RULE, 4) + rule(26, 62, 44, RULE, 4) + rule(26, 76, 52, RULE, 4) +
+    tick(40, 100, 16, GOOD) +
+    rule(114, 48, 58, RULE, 4) + rule(114, 62, 48, RULE, 4) +
+    lbl(144, 104, '£', 20, BAD) +
+    cap('which column');
+
+  /* ==================================== unit 7 - the word for pain ==== */
+
+  /* sharp against an ache: a spike and a slow wave */
+  P.sharp_or_ache =
+    sheet(14, 14, 84, 104) + sheet(102, 14, 84, 104) +
+    lbl(56, 32, 'SHARP', 13, BAD) +
+    '<path fill="none" stroke="' + BAD + '" stroke-width="4" stroke-linejoin="round" ' +
+    'd="M24 94l10 0l8 -46l9 46l8 -28l9 28l8 0"/>' +
+    lbl(56, 112, 'seconds', 11, RULE, 'middle', 700) +
+    lbl(144, 32, 'ACHE', 13, KEY) +
+    '<path fill="none" stroke="' + KEY + '" stroke-width="4" stroke-linecap="round" ' +
+    'd="M112 80q16 -22 32 0q16 22 32 0"/>' +
+    lbl(144, 112, 'hours', 11, RULE, 'middle', 700) +
+    cap('sharp, or an ache');
+
+  /* a nought to ten scale with four marked */
+  P.ten_scale =
+    rule(16, 70, 168, PAPER_D, 10) +
+    '<rect x="16" y="70" width="67" height="10" rx="5" fill="' + WARN + '"/>' +
+    '<circle cx="83" cy="75" r="14" fill="' + BAD + '"/>' +
+    lbl(83, 81, '4', 16, '#ffffff') +
+    lbl(18, 54, '0', 13, RULE, 'start') + lbl(182, 54, '10', 13, RULE, 'end') +
+    lbl(100, 110, 'four out of ten', 14, INK) +
+    cap('a number, not a word');
+
+  /* woke at three: a clock in the dark */
+  P.woke_at_three =
+    '<rect x="14" y="14" width="172" height="104" rx="8" fill="' + DARK + '"/>' +
+    '<circle cx="70" cy="64" r="30" fill="none" stroke="' + PAPER + '" stroke-width="5"/>' +
+    '<path fill="none" stroke="' + BAD + '" stroke-width="5" stroke-linecap="round" ' +
+    'd="M70 64l0 -18M70 64l17 0"/>' +
+    lbl(142, 56, '3 a.m.', 20, WARN) +
+    lbl(142, 80, 'nine nights', 12, PAPER, 'middle', 700) +
+    cap('does it wake you');
+
+  /* a history line: weeks along the bottom, pain marked on it */
+  P.history_line =
+    rule(18, 92, 164, RULE, 4) +
+    '<circle cx="34" cy="94" r="6" fill="' + GOOD + '"/>' +
+    '<circle cx="76" cy="94" r="6" fill="' + WARN + '"/>' +
+    '<circle cx="118" cy="94" r="6" fill="' + BAD + '"/>' +
+    '<circle cx="164" cy="94" r="9" fill="' + BAD + '"/>' +
+    rule(32, 70, 5, GOOD, 20) + rule(74, 54, 5, WARN, 36) +
+    rule(116, 38, 5, BAD, 52) + rule(161, 24, 7, BAD, 66) +
+    lbl(34, 112, 'wk 1', 10, RULE, 'middle', 700) +
+    lbl(164, 112, 'wk 9', 10, RULE, 'middle', 700) +
+    cap('how long, and worse');
+
+  /* ==================================== unit 8 - the child in chair ==== */
+
+  /* show it on the hand before the mouth */
+  P.hand_first =
+    '<path fill="#e8b48a" d="M58 118V72q0 -10 9 -10t9 10v-20q0 -10 9 -10t9 10v-6q0 -10 9 -10' +
+    't9 10v8q0 -9 9 -9t9 9v46q0 18 -18 18z"/>' +
+    '<rect x="26" y="40" width="22" height="46" rx="8" fill="' + KEY + '"/>' +
+    '<rect x="32" y="84" width="10" height="20" rx="4" fill="' + RULE + '"/>' +
+    '<path fill="none" stroke="' + GOOD + '" stroke-width="4" stroke-linecap="round" ' +
+    'stroke-dasharray="5 6" d="M52 96q14 -14 30 -12"/>' +
+    lbl(120, 32, 'hand', 14, KEY) +
+    cap('on the hand first');
+
+  /* counting to twenty out loud */
+  P.count_twenty =
+    '<circle cx="100" cy="64" r="44" fill="none" stroke="' + PAPER_D + '" stroke-width="10"/>' +
+    '<path fill="none" stroke="' + KEY + '" stroke-width="10" stroke-linecap="round" ' +
+    'd="M100 20a44 44 0 0 1 38 66"/>' +
+    lbl(100, 72, '20', 30, INK) +
+    lbl(100, 120, 'out loud, together', 13, KEY) +
+    cap('count to twenty');
+
+  /* the hands tell you, not the words */
+  P.tight_hands =
+    '<path fill="#e8b48a" d="M48 108V58q0 -11 11 -11t11 11v38z"/>' +
+    '<path fill="#e8b48a" d="M130 108V58q0 -11 11 -11t11 11v38z"/>' +
+    '<rect x="42" y="92" width="34" height="26" rx="10" fill="#e8b48a"/>' +
+    '<rect x="124" y="92" width="34" height="26" rx="10" fill="#e8b48a"/>' +
+    '<rect x="80" y="86" width="40" height="32" rx="8" fill="' + KEY + '"/>' +
+    '<path fill="none" stroke="' + BAD + '" stroke-width="4" stroke-linecap="round" ' +
+    'd="M58 42l0 -10M100 36l0 -12M142 42l0 -10"/>' +
+    lbl(100, 68, '"fine"', 18, BAD) +
+    cross(100, 68, 34, BAD) +
+    cap('watch the hands');
+
+  /* where the parent sits: in view, not behind */
+  P.where_you_sit =
+    chair(72, 50, 86, true) +
+    '<circle cx="150" cy="44" r="15" fill="' + GOOD + '"/>' +
+    tick(150, 44, 14, '#ffffff') +
+    lbl(150, 74, 'in view', 12, GOOD) +
+    '<circle cx="40" cy="108" r="13" fill="' + BAD + '"/>' +
+    cross(40, 108, 12, '#ffffff') +
+    lbl(90, 124, 'not behind the head', 12, BAD) +
+    cap('where you sit');
+
+  /* ==================================== unit 9 - afterwards ========== */
+
+  /* three things on a card, and only three */
+  P.three_on_card =
+    sheet(20, 16, 160, 100) +
+    pill(32, 26, 22, 18, '1', 12, KEY) + rule(62, 32, 92, INK) +
+    pill(32, 52, 22, 18, '2', 12, KEY) + rule(62, 58, 76, INK) +
+    lbl(146, 65, '2 p.m.', 12, BAD, 'end') +
+    pill(32, 78, 22, 18, '3', 12, KEY) + rule(62, 84, 84, INK) +
+    lbl(100, 110, 'three — not nine', 12, RULE, 'middle', 700) +
+    cap('three, in the chair');
+
+  /* the clot: do not rinse */
+  P.the_clot =
+    tooth(62, 62, 46, ENAMEL, ENAMEL_D) +
+    '<path fill="' + GUM + '" d="M30 86h66q4 0 4 6v14H26z"/>' +
+    '<circle cx="138" cy="66" r="24" fill="' + BAD + '"/>' +
+    '<circle cx="138" cy="66" r="12" fill="' + DARK + '" opacity="0.25"/>' +
+    '<path fill="none" stroke="' + KEY + '" stroke-width="5" stroke-linecap="round" ' +
+    'd="M166 36q10 14 0 28"/>' +
+    cross(138, 110, 18, BAD) +
+    lbl(100, 128, 'do not rinse', 12, BAD) +
+    cap('leave it alone');
+
+  /* three reasons to ring us */
+  P.ring_us_three =
+    '<circle cx="46" cy="64" r="26" fill="' + KEY + '"/>' +
+    '<path fill="#ffffff" d="M36 50a4 4 0 0 1 6 0l5 6a4 4 0 0 1 -1 5l-3 2q3 7 9 12l2 -3a4 4 0 0 1 5 -1l6 5a4 4 0 0 1 0 6q-5 5 -12 2q-11 -5 -17 -17q-3 -7 0 -12z"/>' +
+    pill(84, 24, 96, 20, 'bleeding again', 11, BAD) +
+    pill(84, 52, 96, 20, 'swelling, day 3', 11, BAD) +
+    pill(84, 80, 96, 20, 'pain getting worse', 11, BAD) +
+    lbl(100, 124, 'any one of these', 12, RULE, 'middle', 700) +
+    cap('ring us if…');
+
+  /* ==================================== unit 10 - when it goes wrong = */
+
+  /* upper right against upper left, and the chart is reversed */
+  P.upper_lr =
+    sheet(14, 14, 172, 86) +
+    rule(100, 22, 3, RULE, 70) + rule(22, 56, 156, RULE, 3) +
+    lbl(58, 36, 'UR', 18, GOOD) + lbl(142, 36, 'UL', 18, BAD) +
+    lbl(58, 84, 'LR', 15, RULE) + lbl(142, 84, 'LL', 15, RULE) +
+    tooth(58, 46, 22, ENAMEL, ENAMEL_D) +
+    '<circle cx="142" cy="44" r="15" fill="none" stroke="' + BAD + '" stroke-width="4"/>' +
+    cross(142, 44, 14, BAD) +
+    lbl(100, 118, 'as you see it, not as they feel it', 11, BAD) +
+    cap('upper right · upper left');
+
+  /* stop: one word, a flat palm */
+  P.stop_one_word =
+    '<circle cx="100" cy="60" r="42" fill="' + BAD + '"/>' +
+    '<path fill="#ffffff" d="M84 86V40q0 -8 8 -8t8 8v-6q0 -8 8 -8t8 8v4q0 -7 7 -7t7 7v24q0 20 -20 20z"/>' +
+    lbl(100, 122, 'STOP', 20, BAD) +
+    cap('one word · not a question');
+
+  /* hands away from the mouth */
+  P.hands_off =
+    tooth(100, 52, 40, ENAMEL, ENAMEL_D) +
+    '<path fill="#e8b48a" d="M26 108V72q0 -9 9 -9t9 9v-14q0 -9 9 -9t9 9v22q0 15 -15 15z"/>' +
+    '<path fill="#e8b48a" d="M174 108V72q0 -9 -9 -9t-9 9v-14q0 -9 -9 -9t-9 9v22q0 15 15 15z"/>' +
+    '<path fill="none" stroke="' + GOOD + '" stroke-width="4" stroke-linecap="round" ' +
+    'd="M62 96l-16 0M138 96l16 0"/>' +
+    '<path fill="none" stroke="' + GOOD + '" stroke-width="4" stroke-linejoin="round" ' +
+    'd="M50 90l-6 6l6 6M150 90l6 6l-6 6"/>' +
+    lbl(100, 128, 'hands away, then ask', 12, GOOD) +
+    cap('hands away first');
+
+  /* nothing to pay */
+  P.no_charge =
+    '<circle cx="100" cy="60" r="40" fill="' + GOOD + '"/>' +
+    lbl(100, 72, '£0', 32, '#ffffff') +
+    pill(34, 106, 132, 20, 'nothing to pay', 12, KEY) +
+    cap('say it first');
+
+}(typeof window !== 'undefined' ? window : global));
