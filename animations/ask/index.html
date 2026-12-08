@@ -255,7 +255,7 @@
     a.download = 'animation.xml'; a.click();
   };
   // ---- Download as MP4 (route B: this browser makes the file; ask-mp4.js loads only when the panel opens)
-  var MP4 = {"src": "https://kareemkhorbatli101.github.io/Animated-Courses-Animations/ask/mp4-696204171204/ask-mp4.js", "assets": {"lib": "https://kareemkhorbatli101.github.io/Animated-Courses-Animations/ask/mp4-696204171204/mp4lib/"}}, mp4 = { mod: null, lim: null, abort: null, busy: false };
+  var MP4 = {"src": "https://kareemkhorbatli101.github.io/Animated-Courses-Animations/ask/mp4-bcef7f3363de/ask-mp4.js", "assets": {"lib": "https://kareemkhorbatli101.github.io/Animated-Courses-Animations/ask/mp4-bcef7f3363de/mp4lib/"}}, mp4 = { mod: null, lim: null, abort: null, busy: false };
   // shown where it was tested (MP4-D23): desktop Chrome and Edge; = SVQAsk.mp4.supported(), which loads only on demand
   var mp4ok = !!MP4 && /Chrome\/|Edg\//.test(navigator.userAgent) && !/Android|Mobile|iPhone|iPad|OPR\/|SamsungBrowser/.test(navigator.userAgent) && typeof VideoEncoder !== 'undefined';
   $('mp4btn').hidden = !mp4ok; $('mp4where').hidden = !MP4 || mp4ok;
