@@ -181,8 +181,10 @@ function applyFrame(s) {
 
 // ---------------------------------------------------------------- the tree
 // v17.12: an edition action's target: the edition's page, the entity chosen (an edition reads `e` as its own state)
-const editionHref = (s, source, entity) => hashOf({ ...s, entity: source, offset: 0, do: '', p: '', r: '',
-                                                    e: JSON.stringify({ entities: [{ entity }] }) });
+// v17.13 (6.4): from a grid, "export what I see": the grid's entity and its columns in the grid's order (columns);
+// from the leaf, the entity with all its readable columns (no columns)
+const editionHref = (s, source, entity, columns = null) => hashOf({ ...s, entity: source, offset: 0, do: '', p: '', r: '',
+                                                    e: JSON.stringify({ entities: [{ entity, ...(columns ? { columns } : {}) }] }) });
 function entityNode(n, s) {
   const id = 'e:' + n.entity;
   const expanded = open.has(id);
@@ -334,7 +336,8 @@ async function drawGrid(s) {
   // v17.12: an edition's action on this grid (edition_actions where = grid), as the tier placed it on the entity's node
   const node = found ? found.path[found.path.length - 1] : null;
   for (const a of (node && node.actions) || [])
-    pages.push(el('a', { class: 'edition_action', href: editionHref(s, a.source, node.entity), 'data-action': a.action, text: N(a.name, s) }));
+    pages.push(el('a', { class: 'edition_action', href: editionHref(s, a.source, node.entity, d.columns.map(c => c.name)),
+                         'data-action': a.action, text: N(a.name, s) }));
   $('pager').replaceChildren(...pages);
   if (s.do === 'add') openForm('add', relation, d, null, s);
   if (s.do === 'run' && s.p) openProcess(s.p, {}, s);

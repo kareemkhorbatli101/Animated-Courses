@@ -8,23 +8,31 @@
 // grammar is recursive (entities[], columns, where[], follow_owner), conditions run in SQL under the person's role
 // with every value bound, and compileSource is the one place the SQL is written. ONE module serves every Basic sheet
 // as shipped (the compatibility rule, 4.8): a sheet whose grammar declares no `entities` is served exactly as 17.10.
+// v17.13: Basic 3 (package section 6; decisions_17_13.md): every export served is LOGGED (one row of exports, written
+// after the read and before the answer by the recorder the sheet declares, through t.record, in a transaction of its
+// own; a log that cannot be written refuses the export), and a file may hold EVERY company the person may enter (one
+// snapshot). Both only where the sheet declares them (export_rules logged, companies): an older sheet is served as 17.12.
+import { dataHash } from '../public/export/basic.js';
 
 // The rows THIS module implements (read_by 'export_tier'); the proof compares them with the sheet both ways,
 // and every key registered here must be read in this file's code.
 export const IMPLEMENTS = {
   export_rules: ['edition', 'level', 'scopes', 'scope_everything_on', 'person_scope_needs', 'snapshot',
                  'company_rows_everything', 'entity_order', 'column_order', 'shared_entities',
-                 'entities_not_read'],          // v17.10 (AU-7): a sheet that declares it gets the entities left out
+                 'entities_not_read',           // v17.10 (AU-7): a sheet that declares it gets the entities left out
+                 'logged', 'log_written_by', 'log_rows', 'companies'],   // v17.13: the log; every company
   export_limits: ['export_max_rows', 'exports_per_minute'],
   definition_grammar: ['level', 'scope', 'headings.language', 'headings.names',
                        // v17.11 (4.7)
                        'entities', 'entities[].entity', 'entities[].columns', 'entities[].where', 'entities[].where[].column',
-                       'entities[].where[].condition', 'entities[].where[].values', 'entities[].follow_owner'],
+                       'entities[].where[].condition', 'entities[].where[].values', 'entities[].follow_owner',
+                       'companies'],                                                   // v17.13 (6.3)
   export_refusals: ['EXPORT_NEEDS_A_PERSON', 'EVERYTHING_ONLY_ON_THE_DEVICE', 'DEFINITION_LEVEL_TOO_HIGH',
                     'DEFINITION_KEY_UNKNOWN', 'DEFINITION_VALUE_NOT_ALLOWED', 'EXPORT_TOO_LARGE', 'EXPORTS_TOO_FREQUENT',
                     // v17.11: Basic 2's, declared by a sheet whose grammar declares entities
                     'FILTER_ON_WITHHELD_COLUMN', 'CONDITION_NOT_FOR_KIND', 'VALUE_NOT_OF_KIND', 'COLUMN_NOT_READABLE',
-                    'ENTITY_NOT_IN_SCOPE'],
+                    'ENTITY_NOT_IN_SCOPE',
+                    'EXPORT_NOT_LOGGED'],       // v17.13: declared by a sheet that declares export_rules logged
   // v17.11 (4.1): every condition this module runs, by kind
   filter_conditions: ['small_text:equals', 'small_text:contains', 'small_text:starts_with', 'small_text:empty',
                       'small_text:not_empty', 'large_text:contains', 'large_text:empty', 'large_text:not_empty',
@@ -66,6 +74,11 @@ const FILTER_ONE = {
   one_of_cast: 'column_type', state_values: 'stored_value', reference_values: 'first_page_of_target', instant_zone: 'utc',
 };
 const CHOICE_ONE = { offered: 'readable', keys: 'readable_kept_and_reported' };
+// v17.13 (6.2): the log has one behaviour each, where a sheet declares it
+//   logged every_export            handle: after the read, before the answer; refused (EXPORT_NOT_LOGGED) if not written
+//   log_written_by system_recorder handle: t.record(<the sheet's one recorder for export:basic>), never a door
+//   log_rows one_per_export        handle: one call of the recorder, in the company the export was asked in
+const LOG_ONE = { logged: 'every_export', log_written_by: 'system_recorder', log_rows: 'one_per_export' };
 // each condition: how many values it takes (filter_conditions.values) and its SQL, given the column x and a binder $
 const CONDITIONS = {
   equals: { values: '1' }, contains: { values: '1' }, starts_with: { values: '1' }, empty: { values: '0' },
@@ -109,14 +122,29 @@ export function declarations(cfg, httpError) {
   const order = basic2 ? 'declared_or_chosen' : 'display_order';
   if (String(rules.column_order) !== order) throw httpError(501, 'export_rules.column_order ' + rules.column_order + ' is not implemented');
   const refusals = Object.fromEntries(cfg.block('export_refusals').map(r => [r.row_key, r.attrs]));
-  const needed = basic2 ? IMPLEMENTS.export_refusals : IMPLEMENTS.export_refusals.slice(0, 7);
+  const needed = basic2 ? IMPLEMENTS.export_refusals.slice(0, 12) : IMPLEMENTS.export_refusals.slice(0, 7);
   for (const k of needed) if (!refusals[k]) throw httpError(501, 'export_refusals.' + k + ' is not declared');
   // v17.10 (AU-7): declared by a later sheet only (the compatibility rule); one behaviour when it is
   if (rules.entities_not_read !== undefined && String(rules.entities_not_read) !== 'listed')
     throw httpError(501, 'export_rules.entities_not_read ' + rules.entities_not_read + ' is not implemented');
+  // v17.13 (D-17.13-2): the log, only where the sheet declares it (the compatibility rule): v17_9 to v17_12 have no
+  // exports table, and their exports are not logged. Where declared: one behaviour each, the refusal, ONE recorder
+  let recorder = null;
+  if (rules.logged !== undefined) {
+    for (const [k, v] of Object.entries(LOG_ONE))
+      if (String(rules[k]) !== v) throw httpError(501, 'export_rules.' + k + ' ' + rules[k] + ' is not implemented');
+    if (!refusals.EXPORT_NOT_LOGGED) throw httpError(501, 'export_refusals.EXPORT_NOT_LOGGED is not declared');
+    const recs = cfg.block('edition_recorders').filter(r => String(r.attrs.source) === 'export:' + ONE_BEHAVIOUR.edition);
+    if (recs.length !== 1) throw httpError(501, 'edition_recorders: export:basic declares ' + recs.length + ' recorders (exactly one)');
+    recorder = String(recs[0].attrs.function);
+  }
+  // v17.13 (6.3): a file of every company, where the sheet declares the choice
+  if (rules.companies !== undefined && String(rules.companies) !== 'one, all')
+    throw httpError(501, 'export_rules.companies ' + rules.companies + ' is not implemented');
   const D = { rules, level, maxRows: Number(limits.export_max_rows), perMinute: Number(limits.exports_per_minute),
               grammar, refusals, scopes: rules.scopes.split(',').map(s => s.trim()),
-              leftOut: rules.entities_not_read !== undefined, basic2, conds: {}, arity: {} };
+              leftOut: rules.entities_not_read !== undefined, basic2, conds: {}, arity: {},
+              recorder, companies: rules.companies !== undefined };
   if (basic2) {
     const fr = Object.fromEntries(cfg.block('filter_rules').map(r => [r.row_key, r.attrs.value]));
     for (const [k, v] of Object.entries(FILTER_ONE))
@@ -224,7 +252,8 @@ export function validate(def, D, httpError, partial = false) {
   }
   // the values, each read by its declared key
   return { level: at(def, 'level'), scope: at(def, 'scope'), language: at(def, 'headings.language'),
-           names: at(def, 'headings.names'), entities: at(def, 'entities') || null };
+           names: at(def, 'headings.names'), entities: at(def, 'entities') || null,
+           companies: at(def, 'companies') || 'one' };       // v17.13: absent, one (17.9's)
 }
 
 // every column of a relation, and whether the session may read it (the person's grants, past this tier)
@@ -350,8 +379,9 @@ async function planOf(t, c, meta, D, def) {
     if (t.company != null && !cos.includes(t.company)) throw httpError(404, 'no such company: ' + t.company);
     for (const e of ents) {
       const hasCo = !!(meta.attr[e.entity_name] || {}).company_code;
+      // v17.13 (6.3): on the device, every company of scope everything is every row of every table
       scope.push({ e, rel: 'public.' + qi(e.entity_name), relation: 'public.' + e.entity_name,
-                   base: hasCo && companyCode ? { column: 'company_code', value: companyCode } : null });
+                   base: hasCo && companyCode && def.companies !== 'all' ? { column: 'company_code', value: companyCode } : null });
     }
   }
   // the definition's entities (absent: every entity in scope, as 17.9); ENTITY_NOT_IN_SCOPE before any read
@@ -417,8 +447,8 @@ async function planOf(t, c, meta, D, def) {
   }
   for (const p of chosen) {
     const order = p.key.length ? p.key : p.visible.map(v => v.name);
-    p.sql = compileSource({ rel: p.rel, columns: p.visible, order, typeOf: p.typeOf, base: p.base, conditions: p.conditions,
-                            owner: p.owner }, qi);
+    p.src = { rel: p.rel, columns: p.visible, order, typeOf: p.typeOf, base: p.base, conditions: p.conditions, owner: p.owner };
+    p.sql = compileSource(p.src, qi);
   }
   return { plan: chosen, scope, leftOut, companyCode };
 }
@@ -432,6 +462,61 @@ function checkScope(t, D, scope) {
   if (scope === 'person' && !person) throw refusal(D, httpError, 400, 'EXPORT_NEEDS_A_PERSON');
 }
 
+// v17.13 (6.3): what an export reads, as groups: one per entity, each read once or once per company. companies one
+// (17.9's): one group per entity of the plan, read once. companies all, scope person: in the ONE snapshot the context is
+// set to each company the person may enter (the context's own list, by default_order), its prefix from
+// companies.company_schema_no read as the person, and whereOf answers that company's relations; an entity read through
+// the same relation in every company (shared, or not kept per company) is read once, the others once per company with
+// company_code first. Their columns must be the same in every company (a person's roles have no company): refused,
+// never assumed. companies all, scope everything (the device): every row of every table, read once
+async function groupsOf(t, c, meta, D, def) {
+  const { httpError, qi } = t;
+  const ctx = c.alnasehCtx;
+  if (def.companies !== 'all' || def.scope !== 'person' || !ctx || !ctx.companies.length) {
+    const P = await planOf(t, c, meta, D, def);
+    let companies = [P.companyCode];
+    if (def.companies === 'all' && def.scope === 'everything') companies = (await c.query(`SELECT company_code FROM public.companies
+        ORDER BY default_order, company_code`)).rows.map(r => r.company_code);
+    return { ...P, groups: P.plan.map(p => ({ reads: [p], perCompany: false })), companies };
+  }
+  // v17.13 (D-17.13-11): each company's prefix from the context's own list (contextOf read every company of the person,
+  // with its schema number, from their own rows before the role was taken). Read as the person, companies holds only
+  // the company in context (a company view), so the numbers cannot come from there (found by G3, 8 Dec)
+  const col = ctx.column;
+  const parts = [];
+  try {
+    for (const code of ctx.companies) {
+      const n = (ctx.schema_nos || {})[code];
+      if (n === undefined || n === null) throw httpError(500, 'companies all: no schema number for ' + code + ' in the context');
+      c.alnasehCtx = { ...ctx, company: code, prefix: 'co_' + n + '_' };
+      parts.push({ company: code, ...(await planOf(t, c, meta, D, def)) });
+    }
+  } finally { c.alnasehCtx = ctx; }
+  const home = parts.find(x => x.company === ctx.company) || parts[0];
+  const groups = [];
+  for (const p0 of parts[0].plan) {
+    const reads = parts.map(x => {
+      const p = x.plan.find(q => q.e.entity_name === p0.e.entity_name);
+      if (!p) throw httpError(501, 'companies all: ' + p0.e.entity_name + ' is not in scope in every company');
+      p.company = x.company;
+      return p;
+    });
+    if (reads.every(p => p.relation === p0.relation)) { groups.push({ reads: [p0], perCompany: false }); continue; }
+    const names = p => p.visible.map(v => v.name).join(',');
+    if (reads.some(p => names(p) !== names(p0)))
+      throw httpError(501, 'companies all: the columns of ' + p0.e.entity_name + ' differ between companies');
+    for (const p of reads) {
+      if (!p.visible.some(v => v.name === col))
+        throw httpError(501, 'companies all: ' + p0.e.entity_name + ' cannot say whose company a row is (' + col + ' withheld)');
+      p.visible = [...p.visible.filter(v => v.name === col), ...p.visible.filter(v => v.name !== col)];
+      p.sql = compileSource({ ...p.src, columns: p.visible }, qi);
+    }
+    groups.push({ reads, perCompany: true });
+  }
+  return { plan: parts[0].plan, scope: home.scope, leftOut: home.leftOut, companyCode: ctx.company, groups,
+           companies: ctx.companies };
+}
+
 // The handler. t: the tier's own helpers, handed over by src/server.js (so this module imports nothing of it).
 export async function handle(t) {
   const { version, ui, person, company, body, req, engine, httpError } = t;
@@ -443,23 +528,26 @@ export async function handle(t) {
   if (t.overLimit(req, D.perMinute, 'exports')) throw refusal(D, httpError, 429, 'EXPORTS_TOO_FREQUENT', { limit: D.perMinute });
   checkScope(t, D, def.scope);
   const asWho = def.scope === 'person' ? person : null;
-  return t.asUser(version, asWho, async c => {
+  const ans = await t.asUser(version, asWho, async c => {
     // export_rules.snapshot: asUser began this transaction REPEATABLE READ READ ONLY; now() is its moment
     const iso = (await c.query(`SELECT current_setting('transaction_isolation') AS iso,
         to_char(now() AT TIME ZONE 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS.MS"Z"') AS at`)).rows[0];
     if (iso.iso !== 'repeatable read') throw httpError(500, 'export_rules.snapshot: the transaction is ' + iso.iso);
-    const { plan, leftOut, companyCode } = await planOf(t, c, meta, D, def);
-    // the count first: export_limits.export_max_rows, refused before any row is read (after the conditions)
+    const { groups, leftOut, companyCode, companies } = await groupsOf(t, c, meta, D, def);
+    // the count first: export_limits.export_max_rows, refused before any row is read (after the conditions); v17.13:
+    // the limit applies to the total of every company
     let total = 0;
-    for (const p of plan) {
+    for (const g of groups) for (const p of g.reads) {
       p.count = Number((await c.query(p.sql.count.text, p.sql.count.params)).rows[0].n);
       total += p.count;
     }
     if (total > D.maxRows) throw refusal(D, httpError, 413, 'EXPORT_TOO_LARGE', { count: total, limit: D.maxRows });
     const out = [];
-    for (const p of plan) {
+    for (const g of groups) {
+      const p = g.reads[0];
       const A = meta.attr[p.e.entity_name] || {};
-      const rows = p.sql.rows.text ? (await c.query(p.sql.rows.text, p.sql.rows.params)).rows : [];
+      const rows = [];
+      for (const q of g.reads) if (q.sql.rows.text) rows.push(...(await c.query(q.sql.rows.text, q.sql.rows.params)).rows);
       out.push({
         entity: p.e.entity_name, relation: p.relation, name: t.nm(p.e), key: p.key,
         // export_rules.shared_entities = included_marked: no company_code column, shared by every company
@@ -468,13 +556,37 @@ export async function handle(t) {
                                        model_type: A[v.name]?.model_type || null })),
         withheld: p.cols.filter(x => !x.readable).map(x => ({ name: x.name, label: A[x.name] ? t.nm(A[x.name]) : null })),
         ...(p.keysKept ? { keys_kept: p.keysKept } : {}),          // v17.11: only where the person chose columns
+        // v17.13: About's rows per company, for an entity read once per company
+        ...(g.perCompany ? { per_company: g.reads.map(q => ({ company: q.company, rows: q.count })) } : {}),
         rows,
       });
     }
     return { edition: D.rules.edition, level: D.level, scope: def.scope, definition: body, engine, version,
              person: asWho, company: companyCode, snapshot_at: iso.at, limit: D.maxRows, total, entities: out,
-             ...(D.leftOut ? { left_out: leftOut } : {}) };    // only where the version declares entities_not_read
+             ...(D.leftOut ? { left_out: leftOut } : {}),     // only where the version declares entities_not_read
+             ...(def.companies === 'all' ? { companies } : {}) };          // v17.13: only an export of every company
   }, def.scope === 'person' ? company : null, { snapshot: true });
+  if (!D.recorder) return ans;
+  // v17.13 (6.2): export_rules logged = every_export. After the read (its transaction is over: the row is never inside
+  // the export it records, G6), before the answer, in a transaction of its own (t.record), by the sheet's one recorder
+  // (log_written_by = system_recorder), one row (log_rows = one_per_export) in the company the export was asked in. The
+  // data hash is About's: the page module's own function, on the answer as the page receives it (JSON)
+  const sha = async text => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text))))
+    .map(b => b.toString(16).padStart(2, '0')).join('');
+  let row;
+  try {
+    row = await t.record(D.recorder, {
+      company_code: ans.company, edition: D.rules.edition, level: def.level, scope: def.scope,
+      companies_in_export: ans.companies ? ans.companies.length : 1,
+      definition_sha256: await sha(JSON.stringify(body)), data_sha256: await dataHash(JSON.parse(JSON.stringify(ans.entities))),
+      snapshot_at: ans.snapshot_at, entities_exported: ans.entities.length, rows_exported: ans.total,
+      stack: engine === 'pglite' ? 'device' : 'hosted' });
+  } catch (e) {
+    // the reason is the operator's (the log); the person is told the declared refusal, and nothing is sent
+    console.log('EXPORT_NOT_LOGGED', version, e.message);
+    throw refusal(D, httpError, 503, 'EXPORT_NOT_LOGGED');
+  }
+  return { ...ans, logged: { export_id: row.export_id, logged_at: row.logged_at } };
 }
 
 // what the panel shows BEFORE the person exports: the counts, and the limit (the operator, 5 Dec: the 50,000 limit
@@ -491,12 +603,16 @@ export async function preview(t) {
   const scope = pv.scope || 'person';
   checkScope(t, D, scope);
   return t.asUser(version, scope === 'person' ? person : null, async c => {
-    const { plan, scope: inScope } = await planOf(t, c, meta, D, { ...pv, scope });
+    const { plan, scope: inScope, groups, companies } = await groupsOf(t, c, meta, D, { ...pv, scope });
     let total = 0;
-    for (const p of plan) { p.count = Number((await c.query(p.sql.count.text, p.sql.count.params)).rows[0].n); total += p.count; }
-    const out = { scope, entities: plan.length, rows: total, limit: D.maxRows, over: total > D.maxRows };
+    for (const g of groups) for (const p of g.reads) {
+      p.count = Number((await c.query(p.sql.count.text, p.sql.count.params)).rows[0].n);
+      total += p.count;
+    }
+    const out = { scope, entities: plan.length, rows: total, limit: D.maxRows, over: total > D.maxRows,
+                  ...(pv.companies === 'all' ? { companies } : {}) };           // v17.13
     if (!D.basic2) return out;
-    out.counts = plan.map(p => ({ entity: p.e.entity_name, rows: p.count }));
+    out.counts = groups.map(g => ({ entity: g.reads[0].e.entity_name, rows: g.reads.reduce((n, p) => n + p.count, 0) }));
     if (t.offer) {
       out.offered = [];
       for (const p of inScope) {

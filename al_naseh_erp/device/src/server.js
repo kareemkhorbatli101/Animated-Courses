@@ -282,7 +282,10 @@ async function contextOf(c, meta, user, company) {
   if (company != null && !pick && rules.outside_the_person === 'refuse')
     throw httpError(403, 'company_context.outside_the_person: ' + user + ' may not enter company ' + company);
   return { column: col, company: pick ? pick.code : null, prefix: pick ? 'co_' + pick.n + '_' : null,
-           companies: mine.map(x => x.code) };
+           companies: mine.map(x => x.code),
+           // v17.13 (D-17.13-11): each of THEIR companies' schema number, read here (the person's own rows, before the
+           // role is taken); an export of every company sets the context to each. Never answered (contextOut)
+           schema_nos: Object.fromEntries(mine.map(x => [x.code, x.n])) };
 }
 // a company's schema of views is offered only in its context; every other schema as before
 const inContext = (c, schema) => !c.alnasehCtx || !/^co_[0-9]+_/.test(schema) ||
@@ -1022,11 +1025,13 @@ function recorderOf(version, cfg, edition, person) {
     const row = cfg.block('edition_recorders').find(r => String(r.attrs.source) === 'export:' + edition && String(r.attrs.function) === String(fn));
     if (!row || !/^op_recorder_[a-z0-9_]+$/.test(String(fn)))
       throw httpError(403, 'edition_recorders: ' + fn + ' is not a recorder export:' + edition + ' declares');
-    if (!person) throw httpError(400, 'a record is made as a person (as=)');
+    // v17.13 (R-7): on the device a record may name nobody (its export of everything reads as no one; the log's actor
+    // is then empty, which the log's own check allows for scope everything only); on the hosted stack, a person
+    if (!person && DB_ENGINE !== 'pglite') throw httpError(400, 'a record is made as a person (as=)');
     const c = await poolFor(dbOf(version)).connect();
     try {
       await c.query('BEGIN');
-      await c.query("SELECT set_config('app.actor', $1, true)", [person]);
+      await c.query("SELECT set_config('app.actor', $1, true)", [person || '']);
       const r = await c.query('SELECT ' + qi(String(fn)) + '($1::jsonb) AS out', [JSON.stringify(values || {})]);
       await c.query('COMMIT');
       return r.rows[0].out;

@@ -12,13 +12,17 @@
 // v17.11: Basic 2, choose rows and columns (v17_10_to_17_13_package.docx section 4; decisions_17_11.md): where the
 // version's grammar declares `entities`, the panel offers entities, columns, their order, conditions and following an
 // owner, and keeps the whole definition in the address (export_rules.definition_in_address); elsewhere it is 17.10's.
+// v17.13: Basic 3 (package section 6; decisions_17_13.md): where the sheet declares them, a file of every company the
+// person may enter (export_rules companies; the definition key companies), and the log: About gives the export's id in
+// the log and the log's one limit (export_rules logged, log_rows). An older sheet is served as 17.12.
 import { buildParts, zipParts, canDeflate, colName } from './xlsx.js';
 
 // The rows THIS module implements (read_by 'export_page'); prove_v17_10.py compares them with the sheet both ways,
 // and every word this module reads is listed here (the registry, two-way for words since 17.10: AU-6).
 export const IMPLEMENTS = {
   export_rules: ['level', 'scopes', 'shared_entities', 'writes_file', 'formulas', 'compression', 'file_name',
-                 'entities_not_read', 'definition_in_address'],
+                 'entities_not_read', 'definition_in_address',
+                 'logged', 'log_rows', 'companies'],                         // v17.13
   heading_options: ['language_ar', 'language_en', 'language_both', 'names_display', 'names_technical', 'names_both'],
   sheet_layout: ['first_sheets', 'title_lines', 'subtitle', 'blank_lines', 'first_language_of_both', 'direction',
                  'table_header', 'as_table', 'freeze', 'print_landscape_over', 'fit_to_width', 'repeat_headings',
@@ -33,7 +37,8 @@ export const IMPLEMENTS = {
   definition_grammar: ['level', 'scope', 'headings.language', 'headings.names',
                        // v17.11 (4.7)
                        'entities', 'entities[].entity', 'entities[].columns', 'entities[].where', 'entities[].where[].column',
-                       'entities[].where[].condition', 'entities[].where[].values', 'entities[].follow_owner'],
+                       'entities[].where[].condition', 'entities[].where[].values', 'entities[].follow_owner',
+                       'companies'],                                                   // v17.13 (6.3)
   // v17.11 (4.1): the conditions the panel offers, by the kinds the tier says a column is filtered as
   filter_conditions: ['small_text:equals', 'small_text:contains', 'small_text:starts_with', 'small_text:empty',
                       'small_text:not_empty', 'large_text:contains', 'large_text:empty', 'large_text:not_empty',
@@ -60,7 +65,9 @@ export const IMPLEMENTS = {
              'export_entities', 'export_all_entities', 'export_choose', 'export_columns', 'export_order', 'order_declared',
              'order_mine', 'order_form', 'export_conditions', 'add_condition', 'remove_condition', 'filter_values',
              'value_from', 'value_to', 'keys_kept', 'follow_owner', 'arabic_match_note', 'about_keys_kept',
-             'move_earlier', 'move_later'],
+             'move_earlier', 'move_later',
+             // v17.13: every company; the log
+             'export_companies', 'companies_one', 'companies_all', 'about_companies', 'about_logged', 'about_log_limit'],
 };
 // a word read only under a rule the version declares (AU-6: a word needed by no declared rule is not needed)
 const BASIC2 = ['definition_grammar', 'entities'];
@@ -68,7 +75,10 @@ const WORD_NEEDS = { about_left_out: ['export_rules', 'entities_not_read'],
   ...Object.fromEntries(['export_entities', 'export_all_entities', 'export_choose', 'export_columns', 'export_order',
     'order_declared', 'order_mine', 'order_form', 'export_conditions', 'add_condition', 'remove_condition', 'filter_values',
     'value_from', 'value_to', 'keys_kept', 'follow_owner', 'arabic_match_note', 'about_keys_kept', 'move_earlier',
-    'move_later'].map(k => [k, BASIC2])) };
+    'move_later'].map(k => [k, BASIC2])),
+  // v17.13: each read only where the sheet declares its rule
+  ...Object.fromEntries(['export_companies', 'companies_one', 'companies_all', 'about_companies'].map(k => [k, ['export_rules', 'companies']])),
+  about_logged: ['export_rules', 'logged'], about_log_limit: ['export_rules', 'log_rows'] };
 // v17.11: a value set or read by its declared grammar key ('entities[].columns' is the key columns of an element)
 const last = key => key.split(/\[\]\.|\./).pop();
 const put = (o, key, v) => { o[last(key)] = v; return o; };
@@ -153,6 +163,9 @@ export function declarations(P) {
     kindNames: Object.fromEntries(B('kind_names').map(r => [r.key, { ar: r.display_name_ar, en: r.display_name_en }])),
     // v17.11: Basic 2, where the grammar declares entities (the compatibility rule)
     basic2: !!row(...BASIC2), conds: {}, inAddress: opt('export_rules', 'definition_in_address', 'yes'),
+    // v17.13: where declared, one behaviour each
+    companies: opt('export_rules', 'companies', 'one, all'),
+    logged: opt('export_rules', 'logged', 'every_export'), logRows: opt('export_rules', 'log_rows', 'one_per_export'),
   };
   if (D.basic2) {
     for (const [k, v] of Object.entries(FILTER_ONE)) one('filter_rules', k, v);
@@ -173,10 +186,12 @@ export function declarations(P) {
 
 // the definition, built by the declared grammar's own keys (definition_grammar). v17.11: entities (a list built by
 // the panel, its elements by the grammar's [] keys) only where the grammar declares it, and only when a choice is made
-export function definition(D, scope, language, names, entities = null) {
+// v17.13: companies only where the grammar declares it, and only for every company (absent: one, 17.9's)
+export function definition(D, scope, language, names, entities = null, companies = null) {
   const def = {};
   const set = (path, v) => { const ks = path.split('.'); let o = def; ks.slice(0, -1).forEach(k => { o = (o[k] ||= {}); }); o[ks[ks.length - 1]] = v; };
-  const given = { 'level': D.level, 'scope': scope, 'headings.language': language, 'headings.names': names, 'entities': entities };
+  const given = { 'level': D.level, 'scope': scope, 'headings.language': language, 'headings.names': names, 'entities': entities,
+                  'companies': companies === 'all' ? 'all' : null };
   for (const g of D.grammar) if (given[g.key] !== undefined && given[g.key] !== null) set(g.key, given[g.key]);
   return def;
 }
@@ -218,6 +233,14 @@ export function wordsOf(P) {
 
 // ---------------------------------------------------------------- the workbook
 // ans: the tier's answer; ch: { language, names, pageLang }; local: on the device
+// the data's hash (About's): sha256 of the answer's entities, canonical (entity, columns, rows in order). v17.13: the tier
+// imports it to write the export log's data_sha256 (6.1), so the two are one function, never two copies
+export async function dataHash(entities) {
+  const canon = JSON.stringify(entities.map(e => [e.entity, e.columns.map(c => c.name), e.rows.map(r => e.columns.map(c => r[c.name] ?? null))]));
+  return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(canon))))
+    .map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
 export async function buildWorkbook(ans, ch, P, local) {
   const D = declarations(P);
   const w = wordsOf(P);
@@ -352,10 +375,9 @@ export async function buildWorkbook(ans, ch, P, local) {
     });
     counts.push([sname, e.rows.length]);
   }
-  // the data's hash: sha256 of the answer's data, canonical (entity, columns, rows in order)
-  const canon = JSON.stringify(ans.entities.map(e => [e.entity, e.columns.map(c => c.name), e.rows.map(r => e.columns.map(c => r[c.name] ?? null))]));
-  const hash = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(canon))))
-    .map(b => b.toString(16).padStart(2, '0')).join('');
+  // the data's hash: sha256 of the answer's data, canonical (entity, columns, rows in order). v17.13: one function,
+  // which the tier calls too, so the log's data_sha256 is About's hash (G5)
+  const hash = await dataHash(ans.entities);
   // the Dictionary: every exported column, both names, its kind, how it was written. v17.10 (AU-11): the kind by its
   // declared name where the sheet names kinds (kind_names); the code itself (bookean is the model's canary) otherwise
   const kindOf = k => (k && D.kindNames[k] && D.kindNames[k][L1]) || k || '';
@@ -392,6 +414,15 @@ export async function buildWorkbook(ans, ch, P, local) {
   // v17.11 (column_choice.keys): where the person chose columns, the key columns kept, entity by entity
   const kk = ans.entities.filter(e => e.keys_kept);
   if (D.basic2 && kk.length) ab('about_keys_kept', kk.map(e => e.entity + ': ' + e.keys_kept.join(', ')).join(' | '));
+  // v17.13 (6.3): an export of every company names them, and gives the rows per company of each entity read per company
+  if (D.companies && ans.companies) {
+    ab('export_companies', ans.companies.join(' | '));
+    const pc = ans.entities.filter(e => e.per_company);
+    ab('about_companies', pc.length ? pc.map(e => e.entity + ': ' + e.per_company.map(c => c.company + ' ' + c.rows).join(', ')).join(' | ')
+                                    : w('about_none', L1));
+  }
+  // v17.13 (6.1, 6.2): the export's row in the log, and the log's one limit (log_rows = one_per_export)
+  if (D.logged && ans.logged) ab('about_logged', ans.logged.export_id + (D.logRows ? ' · ' + w('about_log_limit', L1) : ''));
   const firedAt = abRows.length;
   ab('about_blank', '—'); ab('about_times', 'UTC'); ab('about_hash', hash);
   // the fired rules, last fired included (a cut of About's own cell above is among them), placed before the tail lines
@@ -466,9 +497,13 @@ export async function openPanel(x) {
                          D.names.some(h => h.value === kh.names) ? kh.names : (x.tech ? 'both' : 'display'));
   const pick = n => (box.querySelector('input[name="' + n + '"]:checked') || {}).value;
   const chooser = el('div', { id: 'export_choice' });          // v17.11: Basic 2's choice (none on an older sheet)
+  // v17.13 (6.3): which companies the file holds, where the sheet declares the choice (kept in the address with the rest)
+  const coSel = D.companies ? radios('companies', [{ value: 'one', label: w('companies_one', L) }, { value: 'all', label: w('companies_all', L) }],
+                                     kept && kept.companies === 'all' ? 'all' : 'one') : null;
   box.append(el('h2', { text: w('export_title', L) }),
              el('p', {}, el('b', { text: w('company', L) + ': ' }), x.company || '—'),
              el('fieldset', {}, el('legend', { text: w('export_scope', L) }), scopeSel),
+             ...(coSel ? [el('fieldset', { id: 'export_companies' }, el('legend', { text: w('export_companies', L) }), coSel)] : []),
              el('fieldset', {}, el('legend', { text: w('export_heading_language', L) }), langSel),
              el('fieldset', {}, el('legend', { text: w('export_names', L) }), nameSel),
              ...(D.basic2 ? [el('fieldset', { id: 'export_entities' }, el('legend', { text: w('export_entities', L) }), chooser),
@@ -513,7 +548,7 @@ export async function openPanel(x) {
     }
     return out;                                                // [] is the tier's to refuse (an export of nothing)
   };
-  const defNow = () => definition(D, pick('scope'), pick('language'), pick('names'), entitiesDef());
+  const defNow = () => definition(D, pick('scope'), pick('language'), pick('names'), entitiesDef(), pick('companies'));
   const keep = () => { if (D.basic2 && D.inAddress && x.setState) x.setState(JSON.stringify(defNow())); };
   // the definition kept in the address, put back into the choice (a reload or a link reproduces the export)
   const restore = k => {
@@ -637,6 +672,7 @@ export async function openPanel(x) {
     try {
       // v17.11: Basic 2's preview takes the whole definition (its counts are the filtered ones); 17.10's the scope
       const pv = await post('/' + x.s.version + '/export/basic' + q({ preview: '1' }), D.basic2 ? defNow() : { scope: pick('scope') });
+      // v17.13: defNow carries companies, so an export of every company is counted whole (the limit is on the total)
       counts.textContent = w('export_counts', L).replace('{entities}', fmt(pv.entities)).replace('{rows}', fmt(pv.rows));
       if (pv.over) {
         status.textContent = w('export_over_limit', L).replace('{count}', fmt(pv.rows)).replace('{limit}', fmt(pv.limit));
@@ -646,6 +682,7 @@ export async function openPanel(x) {
   };
   // the panel waits until the person stops changing the choice before asking (4.9)
   const changed = redraw => { if (redraw) drawChoice(); keep(); clearTimeout(timer); timer = setTimeout(refresh, 400); };
+  box.querySelectorAll('input[name="companies"]').forEach(i => i.addEventListener('change', () => changed(false)));   // v17.13
   box.querySelectorAll('input[name="scope"]').forEach(i => i.addEventListener('change', async () => {
     if (!D.basic2) return refresh();
     try { await loadOffer(); } catch (e) { status.textContent = e.message; status.className = 'bad'; }
