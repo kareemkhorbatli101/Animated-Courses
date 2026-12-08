@@ -115,7 +115,7 @@ LESSON = common.dialogue(
     "def": "what turns a promise into something they can hold",
     "ar": "دعني أكتب ذلك لك.",
     "arDef": "ما يحوّل الوعد إلى شيء يمسكونه", "icon": "contract"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "When the first question is about money, answer it in the first sentence and give the reason in the second. Name the guarantee number, count the failed work and the days of worry as two separate faults, fix the second one with a date, and write the restarted guarantee down — most complaints are not about the work at all.",

@@ -102,7 +102,7 @@ LESSON = common.dialogue(
     "def": "what at once actually means",
     "ar": "لا بعد الجزء الذي أفعله — بل فوراً.",
     "arDef": "ما تعنيه «فوراً» فعلاً", "icon": "rush"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Nadia gives a length in counting, shows the handpiece on his hand, refuses to repeat the promise without criticising his mother for making it, and makes him practise the stop signal before anything begins.",

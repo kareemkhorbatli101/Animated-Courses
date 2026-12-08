@@ -105,7 +105,7 @@ LESSON = common.dialogue(
     "def": "the check that three of three were actually heard",
     "ar": "الآن كرّر الثلاثة لي.",
     "arDef": "التحقّق من أن الثلاثة سُمعت فعلاً", "icon": "match_docs"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Three instructions, given before the chair comes up. One corrects a word, one contains a clock time with its reason attached, and one attaches a reason to a prohibition. Then the patient says all three back, and the other six go on a card.",

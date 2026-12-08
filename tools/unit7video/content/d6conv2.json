@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "dimitar",
+      "sp": "dimitar",
       "en": "Four hundred and sixty? I am on the plan.",
       "ar": "أربعمئة وستون؟ أنا في الخطة.",
       "mood": "firm",
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "You are, and the plan does not cover crowns. I am sorry — you should have been told that in March.",
       "ar": "أنت كذلك، والخطة لا تشمل التيجان. أعتذر — كان يجب أن تُخبر بذلك في مارس.",
       "mood": "firm",
@@ -148,14 +148,14 @@
       ]
     },
     {
-      "speaker": "dimitar",
+      "sp": "dimitar",
       "en": "Should have been. So I was not.",
       "ar": "كان يجب. إذن لم أُخبر.",
       "mood": "firm",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "No, you were not. That is ours, not yours.",
       "ar": "لا، لم تُخبر. وهذه مسؤوليتنا، لا مسؤوليتك.",
       "mood": "firm",
@@ -171,14 +171,14 @@
       ]
     },
     {
-      "speaker": "dimitar",
+      "sp": "dimitar",
       "en": "Then why am I holding the bill?",
       "ar": "فلماذا أحمل الفاتورة؟",
       "mood": "firm",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "Because the crown is on your tooth and the laboratory has been paid. I am not going to pretend otherwise.",
       "ar": "لأن التاج على سنّك والمعمل قد دُفع له. ولن أتظاهر بغير ذلك.",
       "mood": "firm",
@@ -193,14 +193,14 @@
       ]
     },
     {
-      "speaker": "dimitar",
+      "sp": "dimitar",
       "en": "So what are you offering me?",
       "ar": "فماذا تعرضين عليّ؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "Four instalments, no charge for spreading it, and the first one in January rather than today.",
       "ar": "أربعة أقساط، بلا رسم على التقسيط، والأول في يناير لا اليوم.",
       "mood": "warm",
@@ -215,14 +215,14 @@
       ]
     },
     {
-      "speaker": "dimitar",
+      "sp": "dimitar",
       "en": "And that is it?",
       "ar": "وهذا كل شيء؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "No. I am writing down what happened, with today's date, and you get a copy of that too.",
       "ar": "لا. سأكتب ما حدث، بتاريخ اليوم، وستحصل على نسخة من ذلك أيضاً.",
       "mood": "firm",
@@ -237,14 +237,14 @@
       ]
     },
     {
-      "speaker": "dimitar",
+      "sp": "dimitar",
       "en": "What good does a copy do me?",
       "ar": "وما نفع النسخة لي؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "If you want to take this further, you should not have to remember it. It should be written down by us.",
       "ar": "إن أردت المضيّ بالأمر، فلا ينبغي أن تضطرّ لتذكّره. بل ينبغي أن نكتبه نحن.",
       "mood": "firm",
@@ -259,14 +259,14 @@
       ]
     },
     {
-      "speaker": "dimitar",
+      "sp": "dimitar",
       "en": "Hm.",
       "ar": "همم.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "And one more thing. Your check-up and your cleaning are on the plan.",
       "ar": "وأمر آخر. فحصك وتنظيفك مشمولان بالخطة.",
       "mood": "warm",
@@ -280,14 +280,14 @@
       ]
     },
     {
-      "speaker": "dimitar",
+      "sp": "dimitar",
       "en": "And what is not?",
       "ar": "وما غير المشمول؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "A crown, a bridge, a white filling at the back, and hygienist visits beyond two a year.",
       "ar": "تاج، وجسر، وحشوة بيضاء في الخلف، وزيارات أخصائي التنظيف بعد اثنتين في السنة.",
       "mood": "firm",
@@ -302,14 +302,14 @@
       ]
     },
     {
-      "speaker": "dimitar",
+      "sp": "dimitar",
       "en": "Nobody has ever said that to me in four years.",
       "ar": "لم يقل لي أحد ذلك في أربع سنوات.",
       "mood": "firm",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "I know. It is on a card now, and every patient gets one at their check-up. I would like you to have the first.",
       "ar": "أعلم. وهو على بطاقة الآن، وكل مريض يحصل عليها في فحصه. وأريدك أن تأخذ الأولى.",
       "mood": "warm",
@@ -324,7 +324,7 @@
       ]
     },
     {
-      "speaker": "dimitar",
+      "sp": "dimitar",
       "en": "Give it here, then.",
       "ar": "أعطيني إياها، إذن.",
       "mood": "warm",

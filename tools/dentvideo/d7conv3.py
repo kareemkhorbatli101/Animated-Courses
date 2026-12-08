@@ -98,7 +98,7 @@ LESSON = common.dialogue(
     "def": "making the homework impossible to fail",
     "ar": "فلا تكتب شيئاً، وسنكون قد تعلّمنا ذلك أيضاً.",
     "arDef": "جعل الواجب مستحيل الفشل", "icon": "approve"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Nadia says she believes him before she asks anything, examines the history rather than the mouth, names the direction out loud, and sets homework that cannot be failed — if the pain stops, the empty telephone is also an answer.",

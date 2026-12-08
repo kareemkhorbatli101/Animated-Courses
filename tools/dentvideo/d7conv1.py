@@ -106,7 +106,7 @@ LESSON = common.dialogue(
     "def": "the check that the description is his and not yours",
     "ar": "دعني أكرّر ما أخبرتني به.",
     "arDef": "التحقّق من أن الوصف وصفه لا وصفك", "icon": "match_docs"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Five facts come out of a man whose only word was hurts, and not one open question is asked. Every answer that is too vague is narrowed with another pair, and the whole description is read back to him at the end in his own words.",

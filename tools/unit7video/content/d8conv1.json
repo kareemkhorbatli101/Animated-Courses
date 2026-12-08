@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Jonah, three things before we start. Can you count to twenty?",
       "ar": "جونا، ثلاثة أمور قبل أن نبدأ. هل تستطيع العدّ إلى عشرين؟",
       "mood": "warm",
@@ -133,14 +133,14 @@
       ]
     },
     {
-      "speaker": "jonah",
+      "sp": "jonah",
       "en": "Easy.",
       "ar": "سهل.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Good, because that is how long this is. Not minutes. Counting to twenty.",
       "ar": "جيد، لأن هذه هي المدة. لا دقائق. العدّ إلى عشرين.",
       "mood": "warm",
@@ -156,14 +156,14 @@
       ]
     },
     {
-      "speaker": "jonah",
+      "sp": "jonah",
       "en": "Twice?",
       "ar": "مرتين؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Maybe twice. I will tell you if it is twice. Second thing — hold out your hand.",
       "ar": "ربما مرتين. وسأخبرك إن كانت مرتين. الأمر الثاني — مُدّ يدك.",
       "mood": "warm",
@@ -178,14 +178,14 @@
       ]
     },
     {
-      "speaker": "jonah",
+      "sp": "jonah",
       "en": "What is that?",
       "ar": "ما هذا؟",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "This is the buzzy one. Feel it on the back of your hand. That is the noise, and that is the feeling.",
       "ar": "هذه الطنّانة. أحسّها على ظهر يدك. هذا هو الصوت، وهذا هو الإحساس.",
       "mood": "warm",
@@ -200,14 +200,14 @@
       ]
     },
     {
-      "speaker": "jonah",
+      "sp": "jonah",
       "en": "It tickles.",
       "ar": "إنها تدغدغ.",
       "mood": "warm",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "It does. In your tooth it is a push and cold water as well. Not a tickle — a push.",
       "ar": "نعم. وفي سنّك تكون دفعة وماءً بارداً أيضاً. لا دغدغة — بل دفعة.",
       "mood": "firm",
@@ -222,14 +222,14 @@
       ]
     },
     {
-      "speaker": "jonah",
+      "sp": "jonah",
       "en": "Will it hurt?",
       "ar": "هل سيؤلم؟",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "It might hurt a bit in the middle. I am not going to tell you it will not.",
       "ar": "قد يؤلم قليلاً في الوسط. ولن أقول لك إنه لن يؤلم.",
       "mood": "firm",
@@ -244,14 +244,14 @@
       ]
     },
     {
-      "speaker": "jonah",
+      "sp": "jonah",
       "en": "Mum said it would not hurt.",
       "ar": "أمي قالت إنه لن يؤلم.",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "I know. She wanted you not to worry. I would rather tell you the truth and give you the stopping hand.",
       "ar": "أعلم. أرادت ألّا تقلق. وأنا أفضّل أن أقول لك الحقّ وأعطيك يد التوقّف.",
       "mood": "warm",
@@ -266,14 +266,14 @@
       ]
     },
     {
-      "speaker": "jonah",
+      "sp": "jonah",
       "en": "What is the stopping hand?",
       "ar": "ما يد التوقّف؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Third thing. Put your hand up. Go on, now.",
       "ar": "الأمر الثالث. ارفع يدك. تفضّل، الآن.",
       "mood": "firm",
@@ -288,14 +288,14 @@
       ]
     },
     {
-      "speaker": "jonah",
+      "sp": "jonah",
       "en": "Like this?",
       "ar": "هكذا؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Exactly like that. And when you do that, I stop. Not after the bit I am doing — straight away.",
       "ar": "هكذا بالضبط. وعندما تفعل ذلك، أتوقّف. لا بعد الجزء الذي أفعله — بل فوراً.",
       "mood": "firm",
@@ -310,14 +310,14 @@
       ]
     },
     {
-      "speaker": "jonah",
+      "sp": "jonah",
       "en": "Even if you are in the middle?",
       "ar": "حتى إن كنتِ في الوسط؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Even in the middle. Try it on me once while I am counting, so you know it works.",
       "ar": "حتى في الوسط. جرّبها عليّ مرة وأنا أعدّ، لتعلم أنها تنجح.",
       "mood": "warm",

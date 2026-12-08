@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "ernest",
+      "sp": "ernest",
       "en": "It is not hurting now. I am sorry.",
       "ar": "لا يؤلم الآن. أعتذر.",
       "mood": "worried",
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "I know it is not hurting now, and I believe you. Do not apologise to me for a tooth.",
       "ar": "أعلم أنه لا يؤلم الآن، وأنا أصدّقك. ولا تعتذر لي عن سنّ.",
       "mood": "warm",
@@ -149,14 +149,14 @@
       ]
     },
     {
-      "speaker": "ernest",
+      "sp": "ernest",
       "en": "The last three times, nobody found anything.",
       "ar": "في المرات الثلاث الماضية، لم يجد أحد شيئاً.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "I may not find anything today either. I am going to ask about the times I was not here instead.",
       "ar": "قد لا أجد شيئاً اليوم أيضاً. وسأسأل عن الأوقات التي لم أكن فيها هنا بدلاً من ذلك.",
       "mood": "firm",
@@ -171,49 +171,49 @@
       ]
     },
     {
-      "speaker": "ernest",
+      "sp": "ernest",
       "en": "All right.",
       "ar": "حسناً.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "When did it start?",
       "ar": "متى بدأ؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "ernest",
+      "sp": "ernest",
       "en": "August. The bank holiday.",
       "ar": "أغسطس. عطلة البنوك.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "How often at the start?",
       "ar": "كم مرة في البداية؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "ernest",
+      "sp": "ernest",
       "en": "Twice a week, about.",
       "ar": "مرتين أسبوعياً، نحو ذلك.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "And now?",
       "ar": "والآن؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "ernest",
+      "sp": "ernest",
       "en": "Most days. Some days twice.",
       "ar": "معظم الأيام. وبعض الأيام مرتين.",
       "mood": "neutral",
@@ -228,35 +228,35 @@
       ]
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "How long each time?",
       "ar": "كم يطول كل مرة؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "ernest",
+      "sp": "ernest",
       "en": "Twenty minutes. Longer lately.",
       "ar": "عشرون دقيقة. وأطول مؤخّراً.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "What sets it off?",
       "ar": "وما يُحرّضه؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "ernest",
+      "sp": "ernest",
       "en": "Cold. Always cold. Water from the tap.",
       "ar": "البرد. البرد دائماً. ماء الصنبور.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Stop there. Twice a week in August, most days now, and longer each time.",
       "ar": "توقّف هنا. مرتين أسبوعياً في أغسطس، ومعظم الأيام الآن، وأطول كل مرة.",
       "mood": "firm",
@@ -271,14 +271,14 @@
       ]
     },
     {
-      "speaker": "ernest",
+      "sp": "ernest",
       "en": "Is that enough?",
       "ar": "هل هذا كافٍ؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "It is a direction, and a direction is almost as good as a finding. Now I want two weeks of dates and times on your telephone.",
       "ar": "إنه اتجاه، والاتجاه يكاد يعادل الموجودة السريرية. والآن أريد أسبوعين من التواريخ والأوقات على هاتفك.",
       "mood": "firm",
@@ -293,14 +293,14 @@
       ]
     },
     {
-      "speaker": "ernest",
+      "sp": "ernest",
       "en": "And if it stops?",
       "ar": "وإن توقّف؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Then you write nothing, and we will have learned that too. Either way, you are not coming back in three months to say sorry again.",
       "ar": "فلا تكتب شيئاً، وسنكون قد تعلّمنا ذلك أيضاً. وفي الحالتين، لن تعود بعد ثلاثة أشهر لتعتذر مرة أخرى.",
       "mood": "warm",

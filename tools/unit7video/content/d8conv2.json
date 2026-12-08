@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Mrs Pryce, can I ask you to sit here? Where he can see you, not behind him.",
       "ar": "سيدة برايس، هل أطلب منك الجلوس هنا؟ حيث يراك، لا خلفه.",
       "mood": "warm",
@@ -134,14 +134,14 @@
       ]
     },
     {
-      "speaker": "denise",
+      "sp": "denise",
       "en": "I was going to hold his hand.",
       "ar": "كنت سأحمل يده.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "You can, from there. But I want him to see your face rather than feel your grip.",
       "ar": "تستطيعين، من هناك. لكنني أريده أن يرى وجهك لا أن يحسّ قبضتك.",
       "mood": "warm",
@@ -156,14 +156,14 @@
       ]
     },
     {
-      "speaker": "denise",
+      "sp": "denise",
       "en": "Is that a hint?",
       "ar": "هل هذا تلميح؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "It is. He will read your face about forty times in the next ten minutes.",
       "ar": "نعم. سيقرأ وجهك نحو أربعين مرة في العشر دقائق القادمة.",
       "mood": "firm",
@@ -178,7 +178,7 @@
       ]
     },
     {
-      "speaker": "denise",
+      "sp": "denise",
       "en": "I am terrible at this. I have not been in one of these chairs since 1998.",
       "ar": "أنا سيّئة في هذا. لم أجلس في أحد هذه الكراسي منذ 1998.",
       "mood": "worried",
@@ -193,7 +193,7 @@
       ]
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Thank you for telling me. That is useful, and it is not a criticism.",
       "ar": "شكراً لإخباري. هذا مفيد، وليس نقداً.",
       "mood": "warm",
@@ -208,14 +208,14 @@
       ]
     },
     {
-      "speaker": "denise",
+      "sp": "denise",
       "en": "What do you want me to do?",
       "ar": "ماذا تريدينني أن أفعل؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "One job. Count with him, out loud, when Nadia says counting. That is all.",
       "ar": "مهمّة واحدة. عُدّي معه، بصوت مسموع، عندما تقول نادية «نعدّ». هذا كل شيء.",
       "mood": "firm",
@@ -230,14 +230,14 @@
       ]
     },
     {
-      "speaker": "denise",
+      "sp": "denise",
       "en": "Not talk to him about it?",
       "ar": "ولا أتحدّث معه عنه؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Not about whether it hurts. If he asks you that, say ask Nadia, she will tell you the truth.",
       "ar": "لا عمّا إن كان يؤلم. فإن سألك ذلك، قولي: اسأل نادية، ستقول لك الحقّ.",
       "mood": "firm",
@@ -252,14 +252,14 @@
       ]
     },
     {
-      "speaker": "denise",
+      "sp": "denise",
       "en": "And if he cries?",
       "ar": "وإن بكى؟",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Then he cries, and we stop, and nothing has gone wrong. Crying is not failing.",
       "ar": "فيبكي، ونتوقّف، ولم يحدث أيّ خطأ. فالبكاء ليس فشلاً.",
       "mood": "warm",
@@ -274,14 +274,14 @@
       ]
     },
     {
-      "speaker": "denise",
+      "sp": "denise",
       "en": "I said it would not hurt. I should not have, should I?",
       "ar": "قلت إنه لن يؤلم. ما كان ينبغي، أليس كذلك؟",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "You said it because you love him. Nadia will put it right with him, and she will not say you were wrong in front of him.",
       "ar": "قلتِها لأنك تحبّينه. وستصلحها نادية معه، ولن تقول إنك كنت مخطئة أمامه.",
       "mood": "warm",
@@ -296,14 +296,14 @@
       ]
     },
     {
-      "speaker": "denise",
+      "sp": "denise",
       "en": "Thank you.",
       "ar": "شكراً لك.",
       "mood": "warm",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "One more thing. If you need to leave the room, leave before he notices, not after.",
       "ar": "أمر آخر. إن احتجت مغادرة الغرفة، فاغادري قبل أن يلاحظ، لا بعد.",
       "mood": "firm",
@@ -318,14 +318,14 @@
       ]
     },
     {
-      "speaker": "denise",
+      "sp": "denise",
       "en": "You have done this before.",
       "ar": "لقد فعلتِ هذا من قبل.",
       "mood": "warm",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Every day. Counting, face where he can see it, and ask Nadia. That is your three.",
       "ar": "كل يوم. العدّ، والوجه حيث يراه، و«اسأل نادية». هذه ثلاثتك.",
       "mood": "warm",

@@ -107,7 +107,7 @@ LESSON = common.dialogue(
     "def": "what a parent needs to hear before anything starts",
     "ar": "البكاء ليس فشلاً.",
     "arDef": "ما يحتاج الوالد سماعه قبل أن يبدأ أيّ شيء", "icon": "shield"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Mei-Ling moves the parent to where the child can read her face, thanks her for naming her own fear, gives her exactly one job, routes the question about pain to one person, tells her crying is not failing, and repeats her three instructions at the end.",

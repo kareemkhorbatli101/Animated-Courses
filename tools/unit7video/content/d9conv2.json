@@ -118,14 +118,14 @@
   },
   "dialogue": [
     {
-      "speaker": "marguerite",
+      "sp": "marguerite",
       "en": "Am I allowed a cup of tea? I am gasping.",
       "ar": "هل يُسمح لي بفنجان شاي؟ أنا متعطّشة.",
       "mood": "warm",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Not a hot one for a few hours, because heat makes it bleed again. Cold or lukewarm is fine.",
       "ar": "لا ساخناً لبضع ساعات، لأن الحرارة تجعله ينزف مرة أخرى. والبارد أو الفاتر مقبول.",
       "mood": "warm",
@@ -140,28 +140,28 @@
       ]
     },
     {
-      "speaker": "marguerite",
+      "sp": "marguerite",
       "en": "Lukewarm tea. Lovely.",
       "ar": "شاي فاتر. رائع.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "I know. And can I tell you one more thing about the numbness?",
       "ar": "أعلم. وهل أخبرك أمراً آخر عن التخدير؟",
       "mood": "warm",
       "cues": []
     },
     {
-      "speaker": "marguerite",
+      "sp": "marguerite",
       "en": "I know, it wears off.",
       "ar": "أعلم، يزول.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "It does, in about three hours. But while it is numb, you cannot feel your own lip.",
       "ar": "نعم، في نحو ثلاث ساعات. لكن وهي مخدَّرة، لا تحسّين شفتك.",
       "mood": "firm",
@@ -176,14 +176,14 @@
       ]
     },
     {
-      "speaker": "marguerite",
+      "sp": "marguerite",
       "en": "So?",
       "ar": "وماذا في ذلك؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "So people bite it. In a sandwich, usually. And they do not notice until it wears off.",
       "ar": "فيعضّها الناس. في شطيرة، عادةً. ولا يلاحظون حتى يزول التخدير.",
       "mood": "firm",
@@ -198,14 +198,14 @@
       ]
     },
     {
-      "speaker": "marguerite",
+      "sp": "marguerite",
       "en": "That sounds unlikely.",
       "ar": "يبدو هذا مستبعداً.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "It happened twice last month. One of them was a nurse.",
       "ar": "حدث مرتين الشهر الماضي. وإحداهما كانت ممرّضة.",
       "mood": "firm",
@@ -220,14 +220,14 @@
       ]
     },
     {
-      "speaker": "marguerite",
+      "sp": "marguerite",
       "en": "Right. No sandwich.",
       "ar": "حسناً. لا شطيرة.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Nothing that needs biting until you can feel your lip again. And if you do bite it, ring us.",
       "ar": "لا شيء يحتاج عضّاً حتى تحسّي شفتك مرة أخرى. وإن عضضتِها، فاتّصلي بنا.",
       "mood": "firm",
@@ -242,14 +242,14 @@
       ]
     },
     {
-      "speaker": "marguerite",
+      "sp": "marguerite",
       "en": "Why would I ring about my own clumsiness?",
       "ar": "ولماذا أتّصل عن حمقي أنا؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Because everybody thinks that, so nobody rings, and then it takes a fortnight instead of three days.",
       "ar": "لأن الجميع يظنّ ذلك، فلا يتّصل أحد، فيستغرق الأمر أسبوعين بدل ثلاثة أيام.",
       "mood": "firm",
@@ -264,14 +264,14 @@
       ]
     },
     {
-      "speaker": "marguerite",
+      "sp": "marguerite",
       "en": "Noted.",
       "ar": "فهمت.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Here is your card. Three things on the front, six on the back, our number in large print.",
       "ar": "هذه بطاقتك. ثلاثة أمور على الوجه، وستة على الظهر، ورقمنا بخطّ كبير.",
       "mood": "warm",
@@ -286,14 +286,14 @@
       ]
     },
     {
-      "speaker": "marguerite",
+      "sp": "marguerite",
       "en": "And the small number underneath?",
       "ar": "والرقم الصغير تحته؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Out of hours. You probably will not need it. But at eleven o'clock at night, nobody can find one.",
       "ar": "خارج ساعات العمل. وربما لا تحتاجينه. لكن في الحادية عشرة ليلاً، لا أحد يجد رقماً.",
       "mood": "warm",

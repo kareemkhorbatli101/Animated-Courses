@@ -110,7 +110,7 @@ LESSON = common.dialogue(
     "def": "praise for the action, not for being brave",
     "ar": "أخبرتِنا أنه البرد. هذا هو الجزء الذي ساعد.",
     "arDef": "مدح الفعل، لا الشجاعة", "icon": "thanks"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Mei-Ling stops because of the hands rather than the words, says so out loud, offers two short pairs instead of are you all right, owns the suction as her own mistake, changes two things before carrying on, and praises what Amira actually did.",

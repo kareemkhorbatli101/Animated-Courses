@@ -109,7 +109,7 @@ LESSON = common.dialogue(
     "def": "a call back whether it worked or not",
     "ar": "اتّصل بي في الحالتين عند الثلث.",
     "arDef": "اتصال في الحالتين، نجح أو لم ينجح", "icon": "due_date"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Nadia refuses the apology in her first sentence, gets two facts with numbers in them, says he was right to ring before giving any instruction, gives three actions with a time, asks about alcohol and aspirin plainly, and asks for a call back whether it works or not.",

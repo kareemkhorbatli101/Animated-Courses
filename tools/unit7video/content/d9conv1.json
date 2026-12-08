@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Before I sit you up, three things. Not nine — three.",
       "ar": "قبل أن أُجلسك، ثلاثة أمور. لا تسعة — ثلاثة.",
       "mood": "firm",
@@ -134,14 +134,14 @@
       ]
     },
     {
-      "speaker": "peter",
+      "sp": "peter",
       "en": "Go on.",
       "ar": "تفضّلي.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "One. Bite on this gauze for an hour. Not chew — bite, and leave it.",
       "ar": "واحد. اعضض على هذا الشاش ساعة. لا تمضغ — اعضض واتركه.",
       "mood": "firm",
@@ -156,14 +156,14 @@
       ]
     },
     {
-      "speaker": "peter",
+      "sp": "peter",
       "en": "An hour.",
       "ar": "ساعة.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Two. Take two painkillers at two o'clock, whether it hurts or not.",
       "ar": "اثنان. خُذ مسكّنين في الثانية، سواء آلمك أم لا.",
       "mood": "firm",
@@ -178,14 +178,14 @@
       ]
     },
     {
-      "speaker": "peter",
+      "sp": "peter",
       "en": "Even if it is fine?",
       "ar": "حتى إن كان بخير؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Even if it is fine. Catching up with pain is harder than staying ahead of it.",
       "ar": "حتى إن كان بخير. فاللحاق بالألم أصعب من البقاء أمامه.",
       "mood": "firm",
@@ -200,14 +200,14 @@
       ]
     },
     {
-      "speaker": "peter",
+      "sp": "peter",
       "en": "Two o'clock. All right.",
       "ar": "الثانية. حسناً.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Three. Do not rinse until tomorrow, because there is a clot in the socket and rinsing washes it out.",
       "ar": "ثلاثة. لا تمضمض حتى الغد، لأن في الجُحر خَثرة والمضمضة تجرفها.",
       "mood": "firm",
@@ -223,14 +223,14 @@
       ]
     },
     {
-      "speaker": "peter",
+      "sp": "peter",
       "en": "There is something in there?",
       "ar": "هناك شيء في الداخل؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "There is. That is what the healing is built on. Leave it alone.",
       "ar": "نعم. وهو ما يُبنى عليه الشفاء. اتركه وشأنه.",
       "mood": "firm",
@@ -245,14 +245,14 @@
       ]
     },
     {
-      "speaker": "peter",
+      "sp": "peter",
       "en": "Nobody has ever told me that.",
       "ar": "لم يخبرني أحد بذلك قطّ.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Now say the three back to me.",
       "ar": "الآن كرّر الثلاثة لي.",
       "mood": "warm",
@@ -267,14 +267,14 @@
       ]
     },
     {
-      "speaker": "peter",
+      "sp": "peter",
       "en": "Bite for an hour. Painkillers at two. Do not rinse until tomorrow.",
       "ar": "اعضض ساعة. مسكّنات في الثانية. لا تمضمض حتى الغد.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Perfect. Now I am sitting you up, and Mei-Ling will give you a card at the desk with six more on it.",
       "ar": "ممتاز. الآن سأُجلسك، ومي-لينغ ستعطيك بطاقة عند المكتب عليها ستة أخرى.",
       "mood": "warm",
@@ -289,14 +289,14 @@
       ]
     },
     {
-      "speaker": "peter",
+      "sp": "peter",
       "en": "Six more?",
       "ar": "ستة أخرى؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Six you can read this evening. Hot drinks, alcohol, exercise, sleeping propped up, and two others. None of them is urgent.",
       "ar": "ستة تستطيع قراءتها هذا المساء. المشروبات الساخنة، والكحول، والرياضة، والنوم مسنوداً، واثنان آخران. ولا شيء منها عاجل.",
       "mood": "firm",
@@ -311,14 +311,14 @@
       ]
     },
     {
-      "speaker": "peter",
+      "sp": "peter",
       "en": "Why not tell me now?",
       "ar": "ولماذا لا تخبرينني الآن؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Because you would remember one of nine. I would rather you remembered three of three.",
       "ar": "لأنك ستتذكّر واحدة من تسع. وأفضّل أن تتذكّر ثلاثاً من ثلاث.",
       "mood": "warm",

@@ -99,7 +99,7 @@ LESSON = common.dialogue(
     "def": "what a card is for",
     "ar": "ثلاثة أمور على الوجه، وستة على الظهر.",
     "arDef": "ما الغرض من البطاقة", "icon": "two_docs"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Every refusal carries its reason. The numb-lip warning takes five seconds and saves a fortnight. Mei-Ling gives evidence rather than insisting, says in advance why Marguerite might not ring, and explains why the out-of-hours number is printed at all.",

@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "oyelaran",
+      "sp": "oyelaran",
       "en": "I will come straight to it. Am I getting my money back?",
       "ar": "سأدخل في الموضوع مباشرة. هل أستردّ مالي؟",
       "mood": "firm",
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "You are not paying anything again. That is the answer, and I will explain why.",
       "ar": "لن تدفع شيئاً مرة أخرى. هذا هو الجواب، وسأشرح السبب.",
       "mood": "calm",
@@ -148,14 +148,14 @@
       ]
     },
     {
-      "speaker": "oyelaran",
+      "sp": "oyelaran",
       "en": "That is not what I was expecting to hear.",
       "ar": "لم أكن أتوقّع سماع هذا.",
       "mood": "surprised",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "No. Most people expect an argument. Our guarantee on a crown is twelve months.",
       "ar": "لا. معظم الناس يتوقّعون جدالاً. وضماننا على التاج اثنا عشر شهراً.",
       "mood": "calm",
@@ -171,14 +171,14 @@
       ]
     },
     {
-      "speaker": "oyelaran",
+      "sp": "oyelaran",
       "en": "And mine was fitted in July.",
       "ar": "وتاجي ثُبّت في يوليو.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "Five months ago. So you are well inside it, and there was never any question.",
       "ar": "قبل خمسة أشهر. فأنت داخله تماماً، ولم يكن هناك سؤال أصلاً.",
       "mood": "warm",
@@ -193,7 +193,7 @@
       ]
     },
     {
-      "speaker": "oyelaran",
+      "sp": "oyelaran",
       "en": "Then why did nobody say that on Saturday when I rang?",
       "ar": "فلماذا لم يقل أحد ذلك يوم السبت حين هاتفت؟",
       "mood": "firm",
@@ -208,21 +208,21 @@
       ]
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "They should have. The person on the phone did not know the number, and she did not want to guess.",
       "ar": "كان ينبغي. فمن كان على الهاتف لم تعرف الرقم، ولم ترد أن تخمّن.",
       "mood": "flat",
       "cues": []
     },
     {
-      "speaker": "oyelaran",
+      "sp": "oyelaran",
       "en": "So I spent four days thinking it was six hundred pounds.",
       "ar": "فأمضيت أربعة أيام أحسبها ستمئة جنيه.",
       "mood": "firm",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "I am sorry. Four days of that is our fault, separately from the crown.",
       "ar": "أنا آسفة. أربعة أيام من ذلك ذنبنا، منفصلاً عن التاج.",
       "mood": "calm",
@@ -237,28 +237,28 @@
       ]
     },
     {
-      "speaker": "oyelaran",
+      "sp": "oyelaran",
       "en": "You are counting them as two things.",
       "ar": "أنت تعدّينهما شيئين.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "They are two things. One is a crown that failed. The other is four days you should not have had.",
       "ar": "هما شيئان. أحدهما تاج فشل. والآخر أربعة أيام لم يكن ينبغي أن تمرّ بها.",
       "mood": "firm",
       "cues": []
     },
     {
-      "speaker": "oyelaran",
+      "sp": "oyelaran",
       "en": "And what happens about the second one?",
       "ar": "وما يحدث في الثاني؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "The guarantee number goes on the card in reception and on the phone script, by Friday.",
       "ar": "رقم الضمان يوضع على البطاقة في الاستقبال وعلى نصّ الهاتف، قبل الجمعة.",
       "mood": "calm",
@@ -273,14 +273,14 @@
       ]
     },
     {
-      "speaker": "oyelaran",
+      "sp": "oyelaran",
       "en": "That helps the next person, not me.",
       "ar": "هذا يفيد الشخص القادم لا أنا.",
       "mood": "flat",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "It does. For you, there is nothing to pay and Nadia will see you on Thursday at half past two.",
       "ar": "صحيح. أمّا أنت، فلا شيء تدفعه، وستراك نادية الخميس في الثانية والنصف.",
       "mood": "warm",
@@ -295,14 +295,14 @@
       ]
     },
     {
-      "speaker": "oyelaran",
+      "sp": "oyelaran",
       "en": "And if it fails again in March?",
       "ar": "وإن فشل مرة أخرى في مارس؟",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "Then the twelve months runs from the new one, not from July. Let me write that down for you.",
       "ar": "فالاثنا عشر شهراً تبدأ من الجديد لا من يوليو. دعني أكتب ذلك لك.",
       "mood": "calm",
@@ -317,14 +317,14 @@
       ]
     },
     {
-      "speaker": "oyelaran",
+      "sp": "oyelaran",
       "en": "Put it in writing and I have no complaint.",
       "ar": "اكتبيها ولا شكوى لي.",
       "mood": "warm",
       "cues": []
     },
     {
-      "speaker": "beatriz",
+      "sp": "beatriz",
       "en": "That is why I am writing it. Most complaints are not about the work at all.",
       "ar": "لهذا أكتبها. فمعظم الشكاوى ليست عن العمل أبداً.",
       "mood": "calm",

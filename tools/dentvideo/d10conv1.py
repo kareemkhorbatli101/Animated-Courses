@@ -117,7 +117,7 @@ LESSON = common.dialogue(
     "def": "the money does not depend on the verdict",
     "ar": "يبقى لا بما تجده.",
     "arDef": "المال لا يتعلّق بالحكم", "icon": "shield"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Open before they ask, with the chair still up and the coat still on. Sorry, then the money, then what you know. Separate that from what you do not know, name the colleague who is checking you and the day you will ring, and say the money does not depend on the answer.",

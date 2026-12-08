@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Fiona, I am stopping for a minute. Everything out, and the chair is coming up.",
       "ar": "فيونا، سأتوقّف لدقيقة. كل شيء خارج، والكرسي يرتفع.",
       "mood": "firm",
@@ -133,14 +133,14 @@
       ]
     },
     {
-      "speaker": "fiona",
+      "sp": "fiona",
       "en": "Is something wrong?",
       "ar": "هل هناك خطأ؟",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Nothing has gone wrong. I have found more than I expected, and I want you sitting up before I tell you.",
       "ar": "لم يحدث أيّ خطأ. وجدت أكثر مما توقّعت، وأريدك جالسة قبل أن أخبرك.",
       "mood": "firm",
@@ -155,14 +155,14 @@
       ]
     },
     {
-      "speaker": "fiona",
+      "sp": "fiona",
       "en": "Go on.",
       "ar": "تفضّلي.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "The decay under the old filling runs further than the x-ray showed. It is four surfaces, not two.",
       "ar": "التسوّس تحت الحشوة القديمة يمتدّ أبعد مما أظهرته الصورة. إنها أربعة أسطح، لا اثنان.",
       "mood": "firm",
@@ -177,14 +177,14 @@
       ]
     },
     {
-      "speaker": "fiona",
+      "sp": "fiona",
       "en": "Does that cost more?",
       "ar": "هل يكلّف ذلك أكثر؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Yes. A hundred and fifty instead of ninety. That is why the chair is up.",
       "ar": "نعم. مئة وخمسون بدلاً من تسعين. ولهذا الكرسي مرتفع.",
       "mood": "firm",
@@ -199,14 +199,14 @@
       ]
     },
     {
-      "speaker": "fiona",
+      "sp": "fiona",
       "en": "You could have carried on and told me at the desk.",
       "ar": "كان يمكنك المتابعة وإخباري عند المكتب.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "I could. Then you would be paying for something you never agreed to, and you would be right to be angry.",
       "ar": "كان يمكنني. وحينها ستدفعين ثمن شيء لم توافقي عليه قطّ، وسيكون غضبك محقّاً.",
       "mood": "firm",
@@ -221,14 +221,14 @@
       ]
     },
     {
-      "speaker": "fiona",
+      "sp": "fiona",
       "en": "What are my choices?",
       "ar": "ما خياراتي؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Three. I finish today at a hundred and fifty. Or a temporary filling now, you go home and think, and we do it next week.",
       "ar": "ثلاثة. أُنهي اليوم بمئة وخمسين. أو حشوة مؤقتة الآن، تعودين إلى البيت وتفكّرين، ونفعلها الأسبوع القادم.",
       "mood": "firm",
@@ -244,14 +244,14 @@
       ]
     },
     {
-      "speaker": "fiona",
+      "sp": "fiona",
       "en": "Does the temporary cost anything?",
       "ar": "وهل تكلّف المؤقتة شيئاً؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Nothing. It would be a strange charge for asking you to think.",
       "ar": "لا شيء. فسيكون رسماً غريباً مقابل أن أطلب منك التفكير.",
       "mood": "warm",
@@ -266,14 +266,14 @@
       ]
     },
     {
-      "speaker": "fiona",
+      "sp": "fiona",
       "en": "And the third?",
       "ar": "والثالث؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "I do only the two surfaces you paid for, and leave decay under a new filling. I will not do that one.",
       "ar": "أفعل السطحين الذين دفعتِ ثمنهما فقط، وأترك تسوّساً تحت حشوة جديدة. ولن أفعل ذلك.",
       "mood": "firm",
@@ -288,14 +288,14 @@
       ]
     },
     {
-      "speaker": "fiona",
+      "sp": "fiona",
       "en": "Why not?",
       "ar": "لماذا لا؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Because the tooth would fail in about two years, and my notes would say I knew.",
       "ar": "لأن السنّ سيفشل في نحو سنتين، وملاحظاتي ستقول إنني كنت أعلم.",
       "mood": "firm",
@@ -310,14 +310,14 @@
       ]
     },
     {
-      "speaker": "fiona",
+      "sp": "fiona",
       "en": "Then carry on. Today.",
       "ar": "إذن تابعي. اليوم.",
       "mood": "firm",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Thank you. Say the new figure back to me first.",
       "ar": "شكراً لك. كرّري لي الرقم الجديد أولاً.",
       "mood": "warm",
@@ -332,7 +332,7 @@
       ]
     },
     {
-      "speaker": "fiona",
+      "sp": "fiona",
       "en": "A hundred and fifty.",
       "ar": "مئة وخمسون.",
       "mood": "neutral",

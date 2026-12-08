@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "colm",
+      "sp": "colm",
       "en": "I am sorry to ring this late. It is probably nothing.",
       "ar": "أعتذر للاتصال في هذا الوقت المتأخّر. ربما لا شيء.",
       "mood": "worried",
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Tell me what is happening and let me decide whether it is nothing.",
       "ar": "أخبرني بما يحدث ودعني أقرّر هل هو لا شيء.",
       "mood": "firm",
@@ -148,21 +148,21 @@
       ]
     },
     {
-      "speaker": "colm",
+      "sp": "colm",
       "en": "It has started bleeding again. I have changed the gauze three times.",
       "ar": "بدأ ينزف مرة أخرى. وقد غيّرت الشاش ثلاث مرات.",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "In how long?",
       "ar": "في كم وقت؟",
       "mood": "firm",
       "cues": []
     },
     {
-      "speaker": "colm",
+      "sp": "colm",
       "en": "Half an hour. It goes through in about ten minutes.",
       "ar": "نصف ساعة. ويتشبّع في نحو عشر دقائق.",
       "mood": "worried",
@@ -177,7 +177,7 @@
       ]
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Then you were right to ring, and I am glad you did. That is one of the three.",
       "ar": "إذن كنت محقّاً في الاتصال، وأنا مسرورة أنك فعلت. وهذه إحدى الثلاث.",
       "mood": "warm",
@@ -192,14 +192,14 @@
       ]
     },
     {
-      "speaker": "colm",
+      "sp": "colm",
       "en": "I nearly did not.",
       "ar": "كدت لا أفعل.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "I know. Everybody nearly does not. Are you sitting or lying down?",
       "ar": "أعلم. الجميع يكاد لا يفعل. هل أنت جالس أم مستلقٍ؟",
       "mood": "firm",
@@ -214,14 +214,14 @@
       ]
     },
     {
-      "speaker": "colm",
+      "sp": "colm",
       "en": "Lying on the sofa.",
       "ar": "مستلقٍ على الأريكة.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Sit up, upright, and stay upright. Have you got clean gauze, or a clean handkerchief?",
       "ar": "اجلس، منتصباً، وابقَ منتصباً. هل لديك شاش نظيف، أو منديل نظيف؟",
       "mood": "firm",
@@ -236,14 +236,14 @@
       ]
     },
     {
-      "speaker": "colm",
+      "sp": "colm",
       "en": "A handkerchief.",
       "ar": "منديل.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Fold it into a pad, put it straight on the socket — not next to it — and bite firmly for twenty minutes.",
       "ar": "اثنِه وسادةً، وضعه على الجُحر مباشرةً — لا بجانبه — واعضض بقوة عشرين دقيقة.",
       "mood": "firm",
@@ -258,14 +258,14 @@
       ]
     },
     {
-      "speaker": "colm",
+      "sp": "colm",
       "en": "Twenty minutes.",
       "ar": "عشرون دقيقة.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Without looking at it. Looking is what undoes it — every time you lift it off to check, you start again.",
       "ar": "دون أن تنظر إليه. فالنظر هو ما يُفسده — فكل مرة ترفعه لتتحقّق، تبدأ من جديد.",
       "mood": "firm",
@@ -280,14 +280,14 @@
       ]
     },
     {
-      "speaker": "colm",
+      "sp": "colm",
       "en": "And if it is still going after twenty minutes?",
       "ar": "وإن استمرّ بعد عشرين دقيقة؟",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Ring me back on this number and I will come in and see you. Not tomorrow — tonight.",
       "ar": "اتّصل بي على هذا الرقم وسآتي وأراك. لا غداً — بل الليلة.",
       "mood": "firm",
@@ -302,14 +302,14 @@
       ]
     },
     {
-      "speaker": "colm",
+      "sp": "colm",
       "en": "You would come in?",
       "ar": "ستأتين؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "That is what the number is for. Have you had any alcohol this evening, or any aspirin?",
       "ar": "هذا هو الغرض من الرقم. هل تناولت أيّ كحول هذا المساء، أو أيّ أسبرين؟",
       "mood": "firm",
@@ -324,14 +324,14 @@
       ]
     },
     {
-      "speaker": "colm",
+      "sp": "colm",
       "en": "Two glasses of wine.",
       "ar": "كأسا نبيذ.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Thank you for being honest. No more tonight. Sit up, bite twenty minutes, ring me either way at twenty past.",
       "ar": "شكراً لصدقك. لا مزيد الليلة. اجلس، واعضض عشرين دقيقة، واتّصل بي في الحالتين عند الثلث.",
       "mood": "firm",

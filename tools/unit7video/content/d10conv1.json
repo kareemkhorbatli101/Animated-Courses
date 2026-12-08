@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Mrs Enright, keep your coat on a moment. I want to tell you something before you ask me.",
       "ar": "سيدة إنرايت، أبقي معطفك لحظة. أريد أن أخبرك بشيء قبل أن تسأليني.",
       "mood": "calm",
@@ -133,14 +133,14 @@
       ]
     },
     {
-      "speaker": "enright",
+      "sp": "enright",
       "en": "That is not a sentence anybody enjoys hearing.",
       "ar": "هذه ليست جملة يسرّ أحداً سماعها.",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "No. I am sorry. The crown we fitted in June has come away, and it has come away early.",
       "ar": "لا. أنا آسفة. التاج الذي ثبّتناه في يونيو انفصل، وانفصل مبكّراً.",
       "mood": "calm",
@@ -155,14 +155,14 @@
       ]
     },
     {
-      "speaker": "enright",
+      "sp": "enright",
       "en": "I know. It came away on Saturday, into my hand.",
       "ar": "أعرف. انفصل يوم السبت، في يدي.",
       "mood": "flat",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "There is nothing to pay today, and nothing to pay for the new one.",
       "ar": "لا شيء يُدفع اليوم، ولا شيء على الجديد.",
       "mood": "warm",
@@ -178,7 +178,7 @@
       ]
     },
     {
-      "speaker": "enright",
+      "sp": "enright",
       "en": "I have spent four days at home working out what it was going to cost me.",
       "ar": "أمضيت أربعة أيام في البيت أحسب كم سيكلّفني.",
       "mood": "worried",
@@ -193,14 +193,14 @@
       ]
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "I know. That is exactly why I said it first and not last.",
       "ar": "أعرف. لهذا قلتها أولاً لا آخراً.",
       "mood": "warm",
       "cues": []
     },
     {
-      "speaker": "enright",
+      "sp": "enright",
       "en": "So why did it come away? Did somebody do it wrong?",
       "ar": "فلماذا انفصل؟ هل أخطأ أحد؟",
       "mood": "firm",
@@ -214,7 +214,7 @@
       ]
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "I am not going to guess at you. I will tell you what I know, and then what I do not.",
       "ar": "لن أخمّن لك. سأقول ما أعرفه، ثم ما لا أعرفه.",
       "mood": "calm",
@@ -229,14 +229,14 @@
       ]
     },
     {
-      "speaker": "enright",
+      "sp": "enright",
       "en": "Go on, then.",
       "ar": "تابعي إذن.",
       "mood": "flat",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "What I know is that there was less tooth left under it than the June picture suggested.",
       "ar": "ما أعرفه أن ما تبقّى من السنّ تحته كان أقلّ مما أوحت صورة يونيو.",
       "mood": "calm",
@@ -251,14 +251,14 @@
       ]
     },
     {
-      "speaker": "enright",
+      "sp": "enright",
       "en": "And what you do not know.",
       "ar": "وما لا تعرفينه.",
       "mood": "firm",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Whether I should have seen that in June. I cannot be the person who decides that about myself.",
       "ar": "هل كان عليّ أن أرى ذلك في يونيو. ولا يمكن أن أكون أنا من يحكم في ذلك على نفسي.",
       "mood": "calm",
@@ -273,14 +273,14 @@
       ]
     },
     {
-      "speaker": "enright",
+      "sp": "enright",
       "en": "So who does decide it?",
       "ar": "فمن يحكم فيه؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "I have asked a colleague to look at the June pictures this week and tell me straight.",
       "ar": "طلبت من زميلة أن تنظر في صور يونيو هذا الأسبوع وتخبرني بصراحة.",
       "mood": "firm",
@@ -295,14 +295,14 @@
       ]
     },
     {
-      "speaker": "enright",
+      "sp": "enright",
       "en": "You are allowed to do that? Ask somebody to check you?",
       "ar": "يُسمح لك بهذا؟ أن تطلبي من أحد مراجعتك؟",
       "mood": "surprised",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "I am expected to. And if she tells me I missed it, I will ring you on Friday and say so.",
       "ar": "مطلوب منّي ذلك. وإن قالت لي إنني أخطأت، سأهاتفك الجمعة وأقول.",
       "mood": "firm",
@@ -317,14 +317,14 @@
       ]
     },
     {
-      "speaker": "enright",
+      "sp": "enright",
       "en": "And if you did miss it, does the money change?",
       "ar": "وإن أخطأت، هل يتغيّر المال؟",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "No. The answer about money was already no, and it stays no whatever she finds.",
       "ar": "لا. جواب المال كان لا أصلاً، ويبقى لا بما تجده.",
       "mood": "warm",
@@ -339,7 +339,7 @@
       ]
     },
     {
-      "speaker": "enright",
+      "sp": "enright",
       "en": "Right. Then take the coat and let us get on with it.",
       "ar": "حسناً. فخذي المعطف ولنبدأ.",
       "mood": "warm",

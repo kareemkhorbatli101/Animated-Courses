@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Amira, I am stopping. Everything is coming out of your mouth now.",
       "ar": "أميرة، أنا أتوقّف. كل شيء يخرج من فمك الآن.",
       "mood": "firm",
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "speaker": "amira",
+      "sp": "amira",
       "en": "I am fine.",
       "ar": "أنا بخير.",
       "mood": "neutral",
@@ -148,7 +148,7 @@
       ]
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "I know you said fine. I stopped because your hands went tight, not because of what you said.",
       "ar": "أعلم أنك قلت «بخير». توقّفت لأن يديك شدّتا، لا لما قلتِه.",
       "mood": "warm",
@@ -164,14 +164,14 @@
       ]
     },
     {
-      "speaker": "amira",
+      "sp": "amira",
       "en": "Sorry.",
       "ar": "آسفة.",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "You have nothing to be sorry for.",
       "ar": "ليس لديك ما تعتذرين عنه.",
       "mood": "warm",
@@ -186,14 +186,14 @@
       ]
     },
     {
-      "speaker": "amira",
+      "sp": "amira",
       "en": "Can we just get it over with?",
       "ar": "هل يمكننا أن ننهيه فقط؟",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "In a moment. Is it the cold, or is it the noise?",
       "ar": "بعد لحظة. هل هو البرد، أم هو الصوت؟",
       "mood": "firm",
@@ -208,14 +208,14 @@
       ]
     },
     {
-      "speaker": "amira",
+      "sp": "amira",
       "en": "The cold.",
       "ar": "البرد.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Good. That I can fix. Is it your tooth, or is it your lip?",
       "ar": "جيد. هذا أستطيع إصلاحه. هل هو سنّك، أم هي شفتك؟",
       "mood": "warm",
@@ -230,14 +230,14 @@
       ]
     },
     {
-      "speaker": "amira",
+      "sp": "amira",
       "en": "My lip. It is all squashed.",
       "ar": "شفتي. إنها مضغوطة كلها.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "That is the suction, and I was holding it against your lip. That is mine, and I will move it.",
       "ar": "هذا الشافط، وكنت أضغطه على شفتك. وهذه مسؤوليتي، وسأحرّكه.",
       "mood": "firm",
@@ -252,14 +252,14 @@
       ]
     },
     {
-      "speaker": "amira",
+      "sp": "amira",
       "en": "I did not want to say.",
       "ar": "لم أرد أن أقول.",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "I know. You have been answering fine for ten minutes to be helpful. You were being helpful to the wrong person.",
       "ar": "أعلم. كنت تجيبين «بخير» عشر دقائق لتساعدي. لكنك كنت تساعدين الشخص الخطأ.",
       "mood": "warm",
@@ -274,14 +274,14 @@
       ]
     },
     {
-      "speaker": "amira",
+      "sp": "amira",
       "en": "Can we carry on now?",
       "ar": "هل نتابع الآن؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Two things change first. Warmer water, and the suction off your lip. Then we count to fifteen, not twenty.",
       "ar": "يتغيّر أمران أولاً. ماء أدفأ، والشافط بعيد عن شفتك. ثم نعدّ إلى خمسة عشر، لا عشرين.",
       "mood": "firm",
@@ -296,14 +296,14 @@
       ]
     },
     {
-      "speaker": "amira",
+      "sp": "amira",
       "en": "Fifteen is better.",
       "ar": "خمسة عشر أفضل.",
       "mood": "warm",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "And if the cold comes back, you do not have to say anything. Just put your hand up.",
       "ar": "وإن عاد البرد، فلا تحتاجين لقول شيء. ارفعي يدك فقط.",
       "mood": "warm",
@@ -318,14 +318,14 @@
       ]
     },
     {
-      "speaker": "amira",
+      "sp": "amira",
       "en": "What if it is only a little bit cold?",
       "ar": "وإن كان بارداً قليلاً فقط؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Then put your hand up for a little bit cold. There is no size of cold I do not want to know about.",
       "ar": "فارفعي يدك لبرد قليل. فليس هناك حجم من البرد لا أريد معرفته.",
       "mood": "firm",
@@ -340,7 +340,7 @@
       ]
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "And afterwards, remember — you told us it was the cold. That is the bit that helped.",
       "ar": "وبعد ذلك، تذكّري — أخبرتِنا أنه البرد. هذا هو الجزء الذي ساعد.",
       "mood": "warm",

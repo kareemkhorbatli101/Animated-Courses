@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Stop.",
       "ar": "توقّف.",
       "mood": "firm",
@@ -134,7 +134,7 @@
       ]
     },
     {
-      "speaker": "hugo",
+      "sp": "hugo",
       "en": "Hands away. What is it?",
       "ar": "يداي بعيداً. ما الأمر؟",
       "mood": "neutral",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "The chart says upper right. You are at the upper left.",
       "ar": "المخطّط يقول الأيمن الأعلى. وأنت في الأيسر الأعلى.",
       "mood": "firm",
@@ -164,21 +164,21 @@
       ]
     },
     {
-      "speaker": "hugo",
+      "sp": "hugo",
       "en": "Say it again slowly. Chart, upper right.",
       "ar": "قوليها ببطء مرة أخرى. المخطّط، الأيمن الأعلى.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Chart, upper right. First molar. And your bur is on the left side of her mouth.",
       "ar": "المخطّط، الأيمن الأعلى. الرحى الأولى. وسنّ حفرك في الجانب الأيسر من فمها.",
       "mood": "firm",
       "cues": []
     },
     {
-      "speaker": "hugo",
+      "sp": "hugo",
       "en": "She is numb on the left. I anaesthetised the left.",
       "ar": "هي مخدَّرة في اليسار. أنا خدّرت اليسار.",
       "mood": "worried",
@@ -193,14 +193,14 @@
       ]
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "I know. That is why I am saying it now and not in three minutes.",
       "ar": "أعرف. لهذا أقولها الآن لا بعد ثلاث دقائق.",
       "mood": "calm",
       "cues": []
     },
     {
-      "speaker": "hugo",
+      "sp": "hugo",
       "en": "Right. Nothing has been cut. Let me look at the chart myself.",
       "ar": "حسناً. لم يُقطع شيء. دعيني أنظر في المخطّط بنفسي.",
       "mood": "neutral",
@@ -216,14 +216,14 @@
       ]
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Here. And here is Hugo's note from six weeks ago. He wrote the words in full.",
       "ar": "هنا. وهذه ملاحظة هيوغو من ستة أسابيع. كتب الكلمات كاملة.",
       "mood": "calm",
       "cues": []
     },
     {
-      "speaker": "hugo",
+      "sp": "hugo",
       "en": "Upper right first molar, in words. So the diagnosis was never wrong.",
       "ar": "الرحى الأولى اليمنى العليا، بالكلمات. فالتشخيص لم يكن خطأً أبداً.",
       "mood": "neutral",
@@ -238,7 +238,7 @@
       ]
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "No. The appointment was typed as U L instead of U R. Two letters.",
       "ar": "لا. الموعد أُدخل «ي ع» بدل «أ ع». حرفان.",
       "mood": "flat",
@@ -253,21 +253,21 @@
       ]
     },
     {
-      "speaker": "hugo",
+      "sp": "hugo",
       "en": "And I read the appointment, not the note. That is mine to own.",
       "ar": "وأنا قرأت الموعد لا الملاحظة. وهذا ذنبي أنا.",
       "mood": "calm",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "It is also mine. I set the tray up from the same line.",
       "ar": "وهو ذنبي أيضاً. فقد هيّأت الصينية من السطر نفسه.",
       "mood": "flat",
       "cues": []
     },
     {
-      "speaker": "hugo",
+      "sp": "hugo",
       "en": "Then we both write it up. Do we tell her? Nothing happened to her.",
       "ar": "فلنكتبه كلانا. هل نخبرها؟ لم يحدث لها شيء.",
       "mood": "neutral",
@@ -281,7 +281,7 @@
       ]
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "We tell her. She is numb on a side that did not need it, and she will work that out by lunchtime.",
       "ar": "نخبرها. فهي مخدَّرة في جانب لم يكن يحتاج، وستدرك ذلك قبل الغداء.",
       "mood": "firm",
@@ -296,14 +296,14 @@
       ]
     },
     {
-      "speaker": "hugo",
+      "sp": "hugo",
       "en": "Then I say it, not you. I am the one who picked the handpiece up.",
       "ar": "فأقولها أنا لا أنت. فأنا من رفع قبضة الحفر.",
       "mood": "firm",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "Agreed. And the near-miss line goes in the book with no name in it.",
       "ar": "موافقة. وسطر الخطأ الذي كاد يقع يدخل الدفتر بلا اسم فيه.",
       "mood": "calm",
@@ -318,14 +318,14 @@
       ]
     },
     {
-      "speaker": "hugo",
+      "sp": "hugo",
       "en": "Date, the two teeth, and the room. Nothing else.",
       "ar": "التاريخ، والسنّان، والغرفة. ولا شيء غير ذلك.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "meiling",
+      "sp": "meiling",
       "en": "And from today we read the tooth out loud to each other before the chair goes back.",
       "ar": "ومن اليوم نقرأ السنّ بصوت مسموع لبعضنا قبل أن يُمال الكرسي.",
       "mood": "firm",
@@ -340,7 +340,7 @@
       ]
     },
     {
-      "speaker": "hugo",
+      "sp": "hugo",
       "en": "Both of us saying it. Not me saying it and you nodding.",
       "ar": "كلانا يقولها. لا أنا أقولها وأنت تومئين.",
       "mood": "calm",

@@ -118,7 +118,7 @@ LESSON = common.dialogue(
     "def": "who tells the patient, and why it is the one who acted",
     "ar": "أقولها أنا لا أنت.",
     "arDef": "من يخبر المريض، ولماذا هو من فعل", "icon": "users_group"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Stop is one word and not a question, and the answer to it is hands away before any explanation. Ask for the words again slowly, own only your own part, let whoever picked up the instrument tell the patient, write one line with no name in it, and from then on both of you say the tooth out loud — nodding is not saying.",

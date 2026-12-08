@@ -105,7 +105,7 @@ LESSON = common.dialogue(
     "def": "the promise that makes the rest believable",
     "ar": "لن أضيف قرشاً وأنت مستلقية.",
     "arDef": "الوعد الذي يجعل الباقي مصدَّقاً", "icon": "hold_back"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Nadia gives two items and a total before anything moves, shows the decay on the screen rather than only naming it, makes Ruth say the total out loud, defines the word private as she uses it, hands over a copy, and promises nothing will be added while she is lying down.",

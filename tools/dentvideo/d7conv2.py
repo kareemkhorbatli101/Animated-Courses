@@ -106,7 +106,7 @@ LESSON = common.dialogue(
     "def": "teaching the patient what to say first",
     "ar": "في المرة القادمة، ابدئي بالليالي.",
     "arDef": "تعليم المريض بماذا يبدأ", "icon": "training"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Hugo never tells Grace her number is wrong. He asks about sleep, chewing and painkillers, turns every answer into a figure, explains why her four is not a four, and names the three answers that moved her appointment forward.",

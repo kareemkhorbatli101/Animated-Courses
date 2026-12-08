@@ -118,7 +118,7 @@
   },
   "dialogue": [
     {
-      "speaker": "tomasz",
+      "sp": "tomasz",
       "en": "It just hurts.",
       "ar": "إنه يؤلم فقط.",
       "mood": "neutral",
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Right. Is it sharp, like a needle, or is it an ache that sits there?",
       "ar": "حسناً. هل هو حادّ، كإبرة، أم وجع يمكث هناك؟",
       "mood": "warm",
@@ -149,14 +149,14 @@
       ]
     },
     {
-      "speaker": "tomasz",
+      "sp": "tomasz",
       "en": "An ache. It sits there.",
       "ar": "وجع. يمكث هناك.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Good. Does it come when you bite, or does it come on its own?",
       "ar": "جيد. هل يأتي عند العضّ، أم يأتي من تلقاء نفسه؟",
       "mood": "warm",
@@ -171,7 +171,7 @@
       ]
     },
     {
-      "speaker": "tomasz",
+      "sp": "tomasz",
       "en": "On its own. At night mostly.",
       "ar": "من تلقاء نفسه. في الليل غالباً.",
       "mood": "neutral",
@@ -186,14 +186,14 @@
       ]
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "How long does it last when it comes?",
       "ar": "كم يطول عندما يأتي؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "tomasz",
+      "sp": "tomasz",
       "en": "I do not know. A while.",
       "ar": "لا أعرف. فترة.",
       "mood": "neutral",
@@ -208,7 +208,7 @@
       ]
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Longer than a minute, or less?",
       "ar": "أطول من دقيقة، أم أقلّ؟",
       "mood": "warm",
@@ -223,28 +223,28 @@
       ]
     },
     {
-      "speaker": "tomasz",
+      "sp": "tomasz",
       "en": "Oh, longer. Half an hour. More, some nights.",
       "ar": "أوه، أطول. نصف ساعة. وأكثر، في بعض الليالي.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "And does anything stop it?",
       "ar": "وهل يوقفه شيء؟",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "tomasz",
+      "sp": "tomasz",
       "en": "Walking around. Sitting up.",
       "ar": "التمشّي. والجلوس.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Sitting up helps. That is worth knowing — thank you.",
       "ar": "الجلوس يساعد. هذا جديرٌ بالمعرفة — شكراً لك.",
       "mood": "warm",
@@ -259,14 +259,14 @@
       ]
     },
     {
-      "speaker": "tomasz",
+      "sp": "tomasz",
       "en": "Is that bad?",
       "ar": "هل هذا سيّئ؟",
       "mood": "worried",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "It is useful. Now show me with one finger, not your whole hand.",
       "ar": "إنه مفيد. الآن أشر لي بإصبع واحدة، لا بيدك كلها.",
       "mood": "firm",
@@ -281,14 +281,14 @@
       ]
     },
     {
-      "speaker": "tomasz",
+      "sp": "tomasz",
       "en": "Here. This one at the back.",
       "ar": "هنا. هذا في الخلف.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Let me read back what you have told me. An ache, not sharp. On its own, not when you bite.",
       "ar": "دعني أكرّر ما أخبرتني به. وجع لا حادّ. من تلقاء نفسه لا عند العضّ.",
       "mood": "firm",
@@ -303,14 +303,14 @@
       ]
     },
     {
-      "speaker": "tomasz",
+      "sp": "tomasz",
       "en": "Yes.",
       "ar": "نعم.",
       "mood": "neutral",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "Half an hour or more. At night. Better sitting up. This tooth at the back.",
       "ar": "نصف ساعة أو أكثر. في الليل. أفضل جلوساً. هذا السنّ في الخلف.",
       "mood": "firm",
@@ -325,14 +325,14 @@
       ]
     },
     {
-      "speaker": "tomasz",
+      "sp": "tomasz",
       "en": "That is it exactly.",
       "ar": "هذا هو بالضبط.",
       "mood": "warm",
       "cues": []
     },
     {
-      "speaker": "nadia",
+      "sp": "nadia",
       "en": "You had all of that ten minutes ago. You just did not have the words, and the words are my job, not yours.",
       "ar": "كان كل ذلك عندك قبل عشر دقائق. لكنك لم تملك الكلمات، والكلمات مهمّتي أنا، لا مهمّتك.",
       "mood": "warm",

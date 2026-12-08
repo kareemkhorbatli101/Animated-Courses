@@ -107,7 +107,7 @@ LESSON = common.dialogue(
     "def": "why the cheap option is the dangerous one",
     "ar": "ملاحظاتي ستقول إنني كنت أعلم.",
     "arDef": "لماذا الخيار الأرخص هو الخطر", "icon": "audit_trail"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "The chair comes up in the first sentence, nothing has gone wrong comes in the third, and money comes only after that. Three choices are named, the cheap one is refused out loud with a reason, and the new figure is said back before the chair goes down.",

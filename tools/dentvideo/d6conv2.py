@@ -107,7 +107,7 @@ LESSON = common.dialogue(
     "def": "why a written record is given before it is asked for",
     "ar": "لا ينبغي أن تضطرّ لتذكّره.",
     "arDef": "لماذا يُعطى السجل المكتوب قبل أن يُطلب", "icon": "living_doc"}]},
- dialogue=[{"speaker": sp, "en": e, "ar": a, "mood": m, "cues": q}
+ dialogue=[{"sp": sp, "en": e, "ar": a, "mood": m, "cues": q}
            for sp, e, a, m, q in D],
  takeaway={
   "en": "Beatriz says sorry with no but after it, puts the fault on the practice in four words, refuses to pretend the bill will vanish, makes one offer with a date in it, writes the whole thing down before being asked, and names four treatments that are not covered.",
