@@ -1,0 +1,399 @@
+{
+  "visual": "set",
+  "unit": "Unit 10 · When Something Goes Wrong",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d10conv2",
+  "number": "Listening 2",
+  "title": "Stop. The chart says upper right",
+  "titleAr": "توقّف. المخطّط يقول الأيمن الأعلى",
+  "setting": "surgery two · the patient is numb and the handpiece is already in his hand · Mei-Ling is at the chart screen",
+  "settingAr": "غرفة العلاج الثانية · المريضة مخدَّرة وقبضة الحفر في يده بالفعل · ومي-لينغ عند شاشة المخطّط",
+  "speakers": {
+    "meiling": {
+      "name": "Mei-Ling",
+      "role": "Lead dental nurse",
+      "roleAr": "رئيسة ممرّضات الأسنان",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "meiling",
+      "color": "#2f7fb9",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%"
+    },
+    "hugo": {
+      "name": "Hugo",
+      "role": "Dentist, mid-list",
+      "roleAr": "طبيب أسنان، في منتصف قائمته",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "hugo",
+      "color": "#c08a2e",
+      "voice": "en-US-BrianNeural",
+      "rate": "-5%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The patient is numb and the handpiece is up.",
+        "ar": "المريضة مخدَّرة وقبضة الحفر مرفوعة.",
+        "icon": "flag_alert"
+      },
+      {
+        "en": "A nurse says one word to a dentist.",
+        "ar": "وممرّضة تقول كلمة واحدة لطبيب.",
+        "icon": "hold_back"
+      },
+      {
+        "en": "Listen for what he does with his hands.",
+        "ar": "انتبه ماذا يفعل بيديه.",
+        "icon": "approve"
+      }
+    ],
+    "teaser": {
+      "en": "Two letters. U L instead of U R.",
+      "ar": "حرفان. «ي ع» بدل «أ ع»."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Stop.",
+        "ipa": "/stɒp/",
+        "def": "one word, and never a question",
+        "ar": "توقّف.",
+        "arDef": "كلمة واحدة، وليست سؤالاً أبداً",
+        "icon": "hold_back"
+      },
+      {
+        "term": "Hands away. What is it?",
+        "ipa": "",
+        "def": "the right order: move first, ask second",
+        "ar": "يداي بعيداً. ما الأمر؟",
+        "arDef": "الترتيب الصحيح: ابعد أولاً، واسأل ثانياً",
+        "icon": "approve"
+      },
+      {
+        "term": "Say it again slowly.",
+        "ipa": "",
+        "def": "asking for the words a second time, not for a reason",
+        "ar": "قوليها ببطء مرة أخرى.",
+        "arDef": "طلب الكلمات مرة ثانية، لا طلب سبب",
+        "icon": "two_docs"
+      },
+      {
+        "term": "That is mine to own.",
+        "ipa": "",
+        "def": "taking your part without taking everybody's",
+        "ar": "هذا ذنبي أنا.",
+        "arDef": "تحمّل نصيبك دون تحمّل نصيب الجميع",
+        "icon": "role_card"
+      },
+      {
+        "term": "I say it, not you.",
+        "ipa": "",
+        "def": "who tells the patient, and why it is the one who acted",
+        "ar": "أقولها أنا لا أنت.",
+        "arDef": "من يخبر المريض، ولماذا هو من فعل",
+        "icon": "users_group"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "meiling",
+      "en": "Stop.",
+      "ar": "توقّف.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Stop",
+          "prop": "stop_one_word",
+          "label": "one word · not a question",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "speaker": "hugo",
+      "en": "Hands away. What is it?",
+      "ar": "يداي بعيداً. ما الأمر؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "away",
+          "prop": "hands_off",
+          "label": "hands away first, ask second",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "meiling",
+      "en": "The chart says upper right. You are at the upper left.",
+      "ar": "المخطّط يقول الأيمن الأعلى. وأنت في الأيسر الأعلى.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "left",
+          "prop": "upper_lr",
+          "label": "upper right · upper left",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "hugo",
+      "en": "Say it again slowly. Chart, upper right.",
+      "ar": "قوليها ببطء مرة أخرى. المخطّط، الأيمن الأعلى.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "Chart, upper right. First molar. And your bur is on the left side of her mouth.",
+      "ar": "المخطّط، الأيمن الأعلى. الرحى الأولى. وسنّ حفرك في الجانب الأيسر من فمها.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "speaker": "hugo",
+      "en": "She is numb on the left. I anaesthetised the left.",
+      "ar": "هي مخدَّرة في اليسار. أنا خدّرت اليسار.",
+      "mood": "worried",
+      "cues": [
+        {
+          "at": "anaesthetised",
+          "prop": "the_gap",
+          "label": "numb on the wrong side",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "meiling",
+      "en": "I know. That is why I am saying it now and not in three minutes.",
+      "ar": "أعرف. لهذا أقولها الآن لا بعد ثلاث دقائق.",
+      "mood": "calm",
+      "cues": []
+    },
+    {
+      "speaker": "hugo",
+      "en": "Right. Nothing has been cut. Let me look at the chart myself.",
+      "ar": "حسناً. لم يُقطع شيء. دعيني أنظر في المخطّط بنفسي.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Nothing",
+          "prop": "near_miss",
+          "label": "nothing cut — a near miss",
+          "tone": "good",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "speaker": "meiling",
+      "en": "Here. And here is Hugo's note from six weeks ago. He wrote the words in full.",
+      "ar": "هنا. وهذه ملاحظة هيوغو من ستة أسابيع. كتب الكلمات كاملة.",
+      "mood": "calm",
+      "cues": []
+    },
+    {
+      "speaker": "hugo",
+      "en": "Upper right first molar, in words. So the diagnosis was never wrong.",
+      "ar": "الرحى الأولى اليمنى العليا، بالكلمات. فالتشخيص لم يكن خطأً أبداً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "words",
+          "prop": "upper_lr",
+          "label": "words in full, not letters",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "meiling",
+      "en": "No. The appointment was typed as U L instead of U R. Two letters.",
+      "ar": "لا. الموعد أُدخل «ي ع» بدل «أ ع». حرفان.",
+      "mood": "flat",
+      "cues": [
+        {
+          "at": "typed",
+          "prop": "no_date",
+          "label": "two letters, typed",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "hugo",
+      "en": "And I read the appointment, not the note. That is mine to own.",
+      "ar": "وأنا قرأت الموعد لا الملاحظة. وهذا ذنبي أنا.",
+      "mood": "calm",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "It is also mine. I set the tray up from the same line.",
+      "ar": "وهو ذنبي أيضاً. فقد هيّأت الصينية من السطر نفسه.",
+      "mood": "flat",
+      "cues": []
+    },
+    {
+      "speaker": "hugo",
+      "en": "Then we both write it up. Do we tell her? Nothing happened to her.",
+      "ar": "فلنكتبه كلانا. هل نخبرها؟ لم يحدث لها شيء.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "tell",
+          "icon": "question",
+          "label": "nothing happened — still tell?",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "speaker": "meiling",
+      "en": "We tell her. She is numb on a side that did not need it, and she will work that out by lunchtime.",
+      "ar": "نخبرها. فهي مخدَّرة في جانب لم يكن يحتاج، وستدرك ذلك قبل الغداء.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "work",
+          "prop": "rule_at_front",
+          "label": "she will work it out anyway",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "hugo",
+      "en": "Then I say it, not you. I am the one who picked the handpiece up.",
+      "ar": "فأقولها أنا لا أنت. فأنا من رفع قبضة الحفر.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "Agreed. And the near-miss line goes in the book with no name in it.",
+      "ar": "موافقة. وسطر الخطأ الذي كاد يقع يدخل الدفتر بلا اسم فيه.",
+      "mood": "calm",
+      "cues": [
+        {
+          "at": "name",
+          "prop": "no_blame",
+          "label": "no name — a rule, not a kindness",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "hugo",
+      "en": "Date, the two teeth, and the room. Nothing else.",
+      "ar": "التاريخ، والسنّان، والغرفة. ولا شيء غير ذلك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "And from today we read the tooth out loud to each other before the chair goes back.",
+      "ar": "ومن اليوم نقرأ السنّ بصوت مسموع لبعضنا قبل أن يُمال الكرسي.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "loud",
+          "prop": "read_together",
+          "label": "out loud, to each other",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "hugo",
+      "en": "Both of us saying it. Not me saying it and you nodding.",
+      "ar": "كلانا يقولها. لا أنا أقولها وأنت تومئين.",
+      "mood": "calm",
+      "cues": [
+        {
+          "at": "nodding",
+          "prop": "say_it_back",
+          "label": "both say it — nodding is not saying",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Stop is one word and not a question, and the answer to it is hands away before any explanation. Ask for the words again slowly, own only your own part, let whoever picked up the instrument tell the patient, write one line with no name in it, and from then on both of you say the tooth out loud — nodding is not saying.",
+    "ar": "«توقّف» كلمة واحدة لا سؤال، وجوابها إبعاد اليدين قبل أيّ تفسير. اطلب الكلمات ببطء مرة أخرى، وتحمّل نصيبك وحدك، وليخبر المريض من رفع الأداة، واكتب سطراً بلا اسم، ومن ثمّ يقول كلاكما السنّ بصوت مسموع — فالإيماء ليس قولاً.",
+    "icon": "hold_back"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What is the first word, and what does Hugo do before asking why?",
+        "ar": "ما أول كلمة، وماذا يفعل هيوغو قبل أن يسأل عن السبب؟"
+      },
+      {
+        "en": "What does the chart say, and where is the bur?",
+        "ar": "ماذا يقول المخطّط، وأين سنّ الحفر؟"
+      },
+      {
+        "en": "Where was the error made, and where was it not?",
+        "ar": "أين وقع الخطأ، وأين لم يقع؟"
+      },
+      {
+        "en": "Which two letters caused it?",
+        "ar": "أيّ حرفين سبّباه؟"
+      },
+      {
+        "en": "Why do they tell the patient although nothing was cut?",
+        "ar": "لماذا يخبرون المريضة وإن لم يُقطع شيء؟"
+      },
+      {
+        "en": "Who tells her, and what goes in the book?",
+        "ar": "من يخبرها، وما يدخل الدفتر؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "One of you picks up an instrument at the wrong tooth. The other says Stop and nothing else. Practise the reply — hands away, then the question — then agree out loud who tells the patient and what the one line in the book says.",
+    "ar": "ليرفع أحدكما أداة عند السنّ الخطأ. ويقول الآخر «توقّف» ولا شيء غيرها. تدرّبا على الردّ — إبعاد اليدين، ثم السؤال — ثم اتّفقا بصوت مسموع على من يخبر المريض وما يقوله السطر الواحد في الدفتر."
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "visual": "set",
+  "unit": "Unit 6 · The Price Before the Drill",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d6conv1",
+  "number": "Listening 1",
+  "title": "Could you say that back to me?",
+  "titleAr": "هل يمكنك أن تكرّريه لي؟",
+  "setting": "surgery two · the chair is still upright · a patient who was given a figure in a corridor last time",
+  "settingAr": "غرفة العلاج الثانية · الكرسي لا يزال منتصباً · مريضة أُعطيت رقماً في ممرّ آخر مرة",
+  "speakers": {
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "ruth": {
+      "name": "Ruth",
+      "role": "Patient, back after her letter",
+      "roleAr": "مريضة عادت بعد خطابها",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "thandiwe",
+      "color": "#c08a2e",
+      "voice": "en-US-MichelleNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Two fillings, and a patient who does not trust the price.",
+        "ar": "حشوتان، ومريضة لا تثق بالسعر.",
+        "icon": "price_tag"
+      },
+      {
+        "en": "Nothing has moved yet. The chair is upright.",
+        "ar": "ولم يتحرّك شيء بعد. الكرسي منتصب.",
+        "icon": "hold_back"
+      },
+      {
+        "en": "Listen for the one question she asks twice.",
+        "ar": "انتبه للسؤال الذي تسأله مرتين.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "I would rather hear you say it than hope you heard it.",
+      "ar": "أفضّل أن أسمعك تقولينه على أن آمل أنك سمعتِه."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Before I start, I want you to see the number.",
+        "ipa": "",
+        "def": "money, while the patient is still sitting up",
+        "ar": "قبل أن أبدأ، أريدك أن تري الرقم.",
+        "arDef": "المال، والمريض لا يزال جالساً",
+        "icon": "contract"
+      },
+      {
+        "term": "Could you say that back to me?",
+        "ipa": "",
+        "def": "the check that the number was actually heard",
+        "ar": "هل يمكنك أن تكرّريه لي؟",
+        "arDef": "التحقّق من أن الرقم سُمع فعلاً",
+        "icon": "role_card"
+      },
+      {
+        "term": "All of it is private — that means you pay it yourself.",
+        "ipa": "",
+        "def": "the word, and its definition in the same breath",
+        "ar": "كلّه خاصّ — أي أنك تدفعينه بنفسك.",
+        "arDef": "الكلمة وتعريفها في النَفَس نفسه",
+        "icon": "price_tag"
+      },
+      {
+        "term": "Here is your copy.",
+        "ipa": "",
+        "def": "what makes the conversation provable",
+        "ar": "هذه نسختك.",
+        "arDef": "ما يجعل الحوار قابلاً للإثبات",
+        "icon": "two_docs"
+      },
+      {
+        "term": "I will not add a penny while you are lying down.",
+        "ipa": "",
+        "def": "the promise that makes the rest believable",
+        "ar": "لن أضيف قرشاً وأنت مستلقية.",
+        "arDef": "الوعد الذي يجعل الباقي مصدَّقاً",
+        "icon": "hold_back"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "nadia",
+      "en": "Before I start, I want you to see the number. Is that all right?",
+      "ar": "قبل أن أبدأ، أريدك أن تري الرقم. هل هذا مقبول؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "number",
+          "prop": "estimate_card",
+          "label": "the number, before anything",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "ruth",
+      "en": "You did not do that last time.",
+      "ar": "لم تفعلي ذلك في المرة الماضية.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "No. That is exactly why we are doing it now.",
+      "ar": "لا. ولهذا بالضبط نفعله الآن.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "speaker": "ruth",
+      "en": "Go on, then.",
+      "ar": "تفضّلي، إذن.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Two teeth. The upper right is one surface, sixty-five pounds.",
+      "ar": "سنّان. الأيمن الأعلى سطح واحد، خمسة وستون جنيهاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "sixty-five",
+          "prop": "estimate_card",
+          "label": "item one, with a figure",
+          "tone": "neutral",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "ruth",
+      "en": "And the other one?",
+      "ar": "والآخر؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "The lower left is three surfaces, a hundred and forty-five. You can see the decay on the screen — this grey shadow.",
+      "ar": "الأيسر الأسفل ثلاثة أسطح، مئة وخمسة وأربعون. ويمكنك رؤية التسوّس على الشاشة — هذا الظلّ الرمادي.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "shadow",
+          "prop": "xray_film",
+          "label": "shown, not just said",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "ruth",
+      "en": "Why three?",
+      "ar": "لماذا ثلاثة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "It runs across the biting edge and down the side. Two would leave some behind.",
+      "ar": "يمتدّ عبر حافة العضّ وينزل على الجانب. واثنان سيتركان بعضه.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "behind",
+          "prop": "may_find_more",
+          "label": "why three, not two",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "ruth",
+      "en": "So the total is?",
+      "ar": "فالمجموع هو؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Two hundred and ten. Could you say that back to me?",
+      "ar": "مئتان وعشرة. هل يمكنك أن تكرّريه لي؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "back",
+          "prop": "say_it_back",
+          "label": "say it back to me",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "speaker": "ruth",
+      "en": "Two hundred and ten. Why do I have to say it?",
+      "ar": "مئتان وعشرة. ولماذا عليّ أن أقوله؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Because I would rather hear you say it than hope you heard it.",
+      "ar": "لأنني أفضّل أن أسمعك تقولينه على أن آمل أنك سمعتِه.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "hope",
+          "prop": "say_it_back",
+          "label": "heard, not hoped",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "ruth",
+      "en": "And is any of it on the plan?",
+      "ar": "وهل أيّ منه مشمول بالخطة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "No. Fillings are not on the Fairgate plan. All two hundred and ten is private — that means you pay it yourself.",
+      "ar": "لا. الحشوات غير مشمولة بخطة فيرغيت. والمئتان وعشرة كلها خاصّة — أي أنك تدفعينها بنفسك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "private",
+          "prop": "plan_or_private",
+          "label": "private, and what it means",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "speaker": "ruth",
+      "en": "Last time nobody used that word at all.",
+      "ar": "في المرة الماضية لم يستعمل أحد تلك الكلمة إطلاقاً.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "I know. Here is your copy. The date is on it and my name is on it.",
+      "ar": "أعلم. هذه نسختك. التاريخ عليها واسمي عليها.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "copy",
+          "prop": "estimate_card",
+          "label": "a copy, with a name and a date",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "ruth",
+      "en": "And if it turns out to be more once you are in there?",
+      "ar": "وإن تبيّن أنه أكثر بعد أن تبدئي؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Then I stop, sit you up, take everything out, and tell you. I will not add a penny while you are lying down.",
+      "ar": "فأتوقّف، وأُجلسك، وأخرج كل شيء، وأخبرك. ولن أضيف قرشاً وأنت مستلقية.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "penny",
+          "prop": "chair_up_money",
+          "label": "not a penny, lying down",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Nadia gives two items and a total before anything moves, shows the decay on the screen rather than only naming it, makes Ruth say the total out loud, defines the word private as she uses it, hands over a copy, and promises nothing will be added while she is lying down.",
+    "ar": "تعطي نادية بندين ومجموعاً قبل أن يتحرّك شيء، وتُظهر التسوّس على الشاشة لا تسمّيه فقط، وتجعل روث تقول المجموع بصوت مسموع، وتعرّف كلمة «خاصّ» أثناء استعمالها، وتسلّمها نسخة، وتَعِد بألّا يُضاف شيء وهي مستلقية.",
+    "icon": "contract"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Nadia do before anything else, and what does she ask first?",
+        "ar": "ماذا تفعل نادية قبل أيّ شيء، وبماذا تسأل أولاً؟"
+      },
+      {
+        "en": "What are the two figures, and what is the total?",
+        "ar": "ما الرقمان، وما المجموع؟"
+      },
+      {
+        "en": "How does she explain why one tooth needs three surfaces?",
+        "ar": "كيف تشرح لماذا يحتاج سنّ واحد ثلاثة أسطح؟"
+      },
+      {
+        "en": "Why does she ask Ruth to repeat the total?",
+        "ar": "لماذا تطلب من روث تكرار المجموع؟"
+      },
+      {
+        "en": "What does she say about the plan, and how does she define private?",
+        "ar": "ماذا تقول عن الخطة، وكيف تعرّف «خاصّ»؟"
+      },
+      {
+        "en": "What does she promise about the price changing?",
+        "ar": "بماذا تَعِد بشأن تغيّر السعر؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "Give a partner two items and a total for a treatment you do, with the chair upright. Make them say the total back without it sounding like a test, define any money word you use in the same sentence, and finish by saying what happens if the price changes.",
+    "ar": "أعطِ زميلاً بندين ومجموعاً لعلاج تجريه، والكرسي منتصب. واجعله يكرّر المجموع دون أن يبدو اختباراً، وعرّف أيّ كلمة مال تستعملها في الجملة نفسها، واختم ببيان ما يحدث إن تغيّر السعر."
+  }
+}

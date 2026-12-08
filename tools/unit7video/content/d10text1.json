@@ -1,0 +1,316 @@
+{
+  "visual": "set",
+  "unit": "Unit 10 · When Something Goes Wrong",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "reading",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "nadia"
+  },
+  "id": "d10text1",
+  "number": "Text 1",
+  "title": "The sorry with a but in it",
+  "titleAr": "الاعتذار الذي فيه «لكن»",
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "Two apologies at the same desk on the same morning.",
+        "ar": "اعتذاران على المكتب نفسه في الصباح نفسه.",
+        "icon": "duplicate"
+      },
+      {
+        "en": "One of them had the word but in it.",
+        "ar": "وفي أحدهما كلمة «لكن».",
+        "icon": "flag_alert"
+      },
+      {
+        "en": "Listen for the three sentences.",
+        "ar": "انتبه للجمل الثلاث.",
+        "icon": "agenda"
+      }
+    ],
+    "teaser": {
+      "en": "People do not complain about the mistake. They complain about being managed afterwards.",
+      "ar": "الناس لا يشتكون من الخطأ. بل من أن يُداروا بعده."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "an excuse",
+        "ipa": "/ɪkˈskjuːs/",
+        "def": "a reason given to move the blame",
+        "ar": "عذر",
+        "arDef": "سبب يُقال لنقل اللوم",
+        "icon": "variance"
+      },
+      {
+        "term": "an admission",
+        "ipa": "/ədˈmɪʃ.ən/",
+        "def": "accepting that you did something wrong",
+        "ar": "إقرار",
+        "arDef": "قبول أنك أخطأت",
+        "icon": "stamp_ok"
+      },
+      {
+        "term": "a complaint",
+        "ipa": "/kəmˈpleɪnt/",
+        "def": "a formal statement that something was wrong",
+        "ar": "شكوى",
+        "arDef": "بيان رسمي بأن شيئاً كان خطأً",
+        "icon": "block_rule"
+      },
+      {
+        "term": "a laboratory",
+        "ipa": "/ləˈbɒr.ə.tər.i/",
+        "def": "the place where a crown or denture is made",
+        "ar": "معمل",
+        "arDef": "المكان الذي يُصنع فيه التاج أو الطقم",
+        "icon": "factory"
+      },
+      {
+        "term": "I am sorry. This is what happened. This is what I am doing now.",
+        "ipa": "",
+        "def": "the whole apology, in order",
+        "ar": "أنا آسف. هذا ما حدث. هذا ما أفعله الآن.",
+        "arDef": "الاعتذار كله، بالترتيب",
+        "icon": "agenda"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "reception",
+      "chapter": "Two apologies, one morning",
+      "chapterAr": "اعتذاران، صباح واحد",
+      "lines": [
+        {
+          "en": "On the same Tuesday, two patients were told sorry at the same desk.",
+          "ar": "في الثلاثاء نفسه، قيل لمريضين «آسف» على المكتب نفسه.",
+          "cues": [
+            {
+              "at": "sorry",
+              "prop": "apology_excuse",
+              "label": "two apologies, one desk",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "The first was: I am sorry, but the laboratory let us down.",
+          "ar": "الأول كان: أنا آسف، لكن المعمل أخلف بنا.",
+          "cues": [
+            {
+              "at": "but",
+              "prop": "apology_excuse",
+              "label": "sorry, but…",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The second was: I am sorry. We said Thursday, and it was not here.",
+          "ar": "والثاني كان: أنا آسف. قلنا الخميس، ولم يكن هنا.",
+          "cues": [
+            {
+              "at": "sorry.",
+              "prop": "three_sentences",
+              "label": "sorry. full stop.",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "What but does",
+      "chapterAr": "ما تفعله «لكن»",
+      "lines": [
+        {
+          "en": "The word but takes everything in front of it back.",
+          "ar": "كلمة «لكن» تسحب كل ما قبلها.",
+          "cues": [
+            {
+              "at": "back",
+              "prop": "apology_excuse",
+              "label": "but cancels the sorry",
+              "tone": "bad",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Sorry, but the laboratory means the problem is ours and the fault is not.",
+          "ar": "«آسف، لكن المعمل» تعني أن المشكلة لنا والذنب ليس كذلك.",
+          "cues": [
+            {
+              "at": "fault",
+              "prop": "two_readings",
+              "label": "our problem · not our fault",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The patient did not ask whose fault it was. An excuse answers a question nobody put.",
+          "ar": "والمريض لم يسأل عن ذنب من. والعذر يجيب عن سؤال لم يطرحه أحد.",
+          "cues": [
+            {
+              "at": "excuse",
+              "prop": "blank_name",
+              "label": "answering nothing",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "reception",
+      "chapter": "Three sentences, in order",
+      "chapterAr": "ثلاث جمل، بالترتيب",
+      "lines": [
+        {
+          "en": "A real apology at a desk is three sentences and no more.",
+          "ar": "الاعتذار الحقيقي على المكتب ثلاث جمل لا أكثر.",
+          "cues": [
+            {
+              "at": "three",
+              "prop": "three_sentences",
+              "label": "three sentences, no more",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "I am sorry. This is what happened. This is what I am doing now.",
+          "ar": "أنا آسف. هذا ما حدث. هذا ما أفعله الآن.",
+          "cues": [
+            {
+              "at": "now",
+              "prop": "name_number_action",
+              "label": "sorry · what happened · what now",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Sentence two has no names in it, and no department either. Sentence three has a time in it, or it is not sentence three.",
+          "ar": "والجملة الثانية لا أسماء فيها، ولا قسم أيضاً. والجملة الثالثة فيها وقت، وإلّا فليست الثالثة.",
+          "cues": [
+            {
+              "at": "time",
+              "prop": "honest_time",
+              "label": "a time, or it is not an action",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Sorry is not an admission",
+      "chapterAr": "«آسف» ليست إقراراً",
+      "lines": [
+        {
+          "en": "Some clinicians will not say sorry because they believe it is a confession.",
+          "ar": "وبعض الأطبّاء لا يقولون «آسف» لأنهم يحسبونها إقراراً.",
+          "cues": [
+            {
+              "at": "confession",
+              "icon": "block_rule",
+              "label": "it feels like a confession",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "In most places the law says the opposite, and so does every complaints body.",
+          "ar": "وفي معظم الأماكن يقول القانون العكس، وكذلك كل جهة شكاوى.",
+          "cues": [
+            {
+              "at": "opposite",
+              "prop": "rule_at_front",
+              "label": "the law says the opposite",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "What people complain about is not the mistake. It is being managed afterwards.",
+          "ar": "وما يشتكي منه الناس ليس الخطأ. بل أن يُداروا بعده.",
+          "cues": [
+            {
+              "at": "managed",
+              "prop": "apology_excuse",
+              "label": "they complain about the handling",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "But takes the sorry back, and an excuse answers a question nobody asked. Say three sentences: sorry, what happened with no names in it, and what you are doing now with a time in it.",
+    "ar": "«لكن» تسحب الاعتذار، والعذر يجيب عن سؤال لم يسأله أحد. قل ثلاث جمل: آسف، وما حدث بلا أسماء، وما تفعله الآن وفيه وقت.",
+    "icon": "agenda"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What were the two apologies?",
+        "ar": "ما الاعتذاران؟"
+      },
+      {
+        "en": "What does the word but do?",
+        "ar": "ماذا تفعل كلمة «لكن»؟"
+      },
+      {
+        "en": "What had the patient actually asked for?",
+        "ar": "ما الذي طلبه المريض فعلاً؟"
+      },
+      {
+        "en": "Name the three sentences, in order.",
+        "ar": "اذكر الجمل الثلاث بالترتيب."
+      },
+      {
+        "en": "What must not be in sentence two, and what must be in sentence three?",
+        "ar": "ما لا يجوز في الجملة الثانية، وما يجب في الثالثة؟"
+      },
+      {
+        "en": "Why do some clinicians refuse to say sorry, and are they right?",
+        "ar": "لماذا يرفض بعض الأطبّاء قول «آسف»، وهل هم محقّون؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "Take a sentence you have actually said that began I am sorry, but. Rewrite it as three sentences with no but, no names, and a time in the last one. Say both versions out loud and hear the difference.",
+    "ar": "خُذ جملة قلتها فعلاً وبدأت بـ«أنا آسف، لكن». وأعد كتابتها في ثلاث جمل بلا «لكن» وبلا أسماء وبوقت في الأخيرة. وقل النسختين بصوت مسموع واسمع الفرق."
+  }
+}

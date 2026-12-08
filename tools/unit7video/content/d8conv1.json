@@ -1,0 +1,376 @@
+{
+  "visual": "set",
+  "unit": "Unit 8 · The Child in the Chair",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d8conv1",
+  "number": "Listening 1",
+  "title": "I am going to show you on your hand first",
+  "titleAr": "سأعرضها على يدك أولاً",
+  "setting": "surgery two · a seven-year-old, second visit · his mother is in the room",
+  "settingAr": "غرفة العلاج الثانية · طفل في السابعة، ثاني زيارة · وأمه في الغرفة",
+  "speakers": {
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "jonah": {
+      "name": "Jonah",
+      "role": "Patient, seven years old",
+      "roleAr": "مريض، سبع سنوات",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "rami",
+      "color": "#c08a2e",
+      "voice": "en-US-GuyNeural",
+      "rate": "-2%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "He has been promised it will not hurt.",
+        "ar": "وُعد بأنه لن يؤلم.",
+        "icon": "handshake"
+      },
+      {
+        "en": "Nadia will not repeat that promise.",
+        "ar": "ولن تكرّر نادية ذلك الوعد.",
+        "icon": "no_stamp"
+      },
+      {
+        "en": "Listen for the three things, and the order.",
+        "ar": "انتبه للأمور الثلاثة، وللترتيب.",
+        "icon": "agenda"
+      }
+    ],
+    "teaser": {
+      "en": "Try it on me once while I am counting, so you know it works.",
+      "ar": "جرّبها عليّ مرة وأنا أعدّ، لتعلم أنها تنجح."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "That is how long this is — counting to twenty.",
+        "ipa": "",
+        "def": "a length a seven-year-old can actually measure",
+        "ar": "هذه هي المدة — العدّ إلى عشرين.",
+        "arDef": "مدة يستطيع طفل في السابعة قياسها فعلاً",
+        "icon": "countdown"
+      },
+      {
+        "term": "Feel it on the back of your hand.",
+        "ipa": "",
+        "def": "show, before do",
+        "ar": "أحسّها على ظهر يدك.",
+        "arDef": "«أرِ» قبل «افعل»",
+        "icon": "inspect"
+      },
+      {
+        "term": "It might hurt a bit in the middle.",
+        "ipa": "",
+        "def": "the honest sentence that keeps you believable",
+        "ar": "قد يؤلم قليلاً في الوسط.",
+        "arDef": "الجملة الصادقة التي تُبقيك مصدَّقاً",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "She wanted you not to worry.",
+        "ipa": "",
+        "def": "correcting a parent without blaming them in front of the child",
+        "ar": "أرادت ألّا تقلق.",
+        "arDef": "تصحيح والد دون لومه أمام الطفل",
+        "icon": "users_group"
+      },
+      {
+        "term": "Not after the bit I am doing — straight away.",
+        "ipa": "",
+        "def": "what at once actually means",
+        "ar": "لا بعد الجزء الذي أفعله — بل فوراً.",
+        "arDef": "ما تعنيه «فوراً» فعلاً",
+        "icon": "rush"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "nadia",
+      "en": "Jonah, three things before we start. Can you count to twenty?",
+      "ar": "جونا، ثلاثة أمور قبل أن نبدأ. هل تستطيع العدّ إلى عشرين؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "three",
+          "prop": "count_twenty",
+          "label": "three things, first",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "jonah",
+      "en": "Easy.",
+      "ar": "سهل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Good, because that is how long this is. Not minutes. Counting to twenty.",
+      "ar": "جيد، لأن هذه هي المدة. لا دقائق. العدّ إلى عشرين.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "minutes",
+          "prop": "count_twenty",
+          "label": "counting, not minutes",
+          "tone": "good",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "speaker": "jonah",
+      "en": "Twice?",
+      "ar": "مرتين؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Maybe twice. I will tell you if it is twice. Second thing — hold out your hand.",
+      "ar": "ربما مرتين. وسأخبرك إن كانت مرتين. الأمر الثاني — مُدّ يدك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "hand",
+          "prop": "hand_first",
+          "label": "hold out your hand",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "jonah",
+      "en": "What is that?",
+      "ar": "ما هذا؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "This is the buzzy one. Feel it on the back of your hand. That is the noise, and that is the feeling.",
+      "ar": "هذه الطنّانة. أحسّها على ظهر يدك. هذا هو الصوت، وهذا هو الإحساس.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "feeling",
+          "prop": "hand_first",
+          "label": "noise and feeling, together",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "jonah",
+      "en": "It tickles.",
+      "ar": "إنها تدغدغ.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "It does. In your tooth it is a push and cold water as well. Not a tickle — a push.",
+      "ar": "نعم. وفي سنّك تكون دفعة وماءً بارداً أيضاً. لا دغدغة — بل دفعة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "push",
+          "prop": "plain_words",
+          "label": "true words, not nicer ones",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "jonah",
+      "en": "Will it hurt?",
+      "ar": "هل سيؤلم؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "It might hurt a bit in the middle. I am not going to tell you it will not.",
+      "ar": "قد يؤلم قليلاً في الوسط. ولن أقول لك إنه لن يؤلم.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "not",
+          "prop": "we_said",
+          "label": "the promise she refuses to make",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "jonah",
+      "en": "Mum said it would not hurt.",
+      "ar": "أمي قالت إنه لن يؤلم.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "I know. She wanted you not to worry. I would rather tell you the truth and give you the stopping hand.",
+      "ar": "أعلم. أرادت ألّا تقلق. وأنا أفضّل أن أقول لك الحقّ وأعطيك يد التوقّف.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "truth",
+          "prop": "and_not_but",
+          "label": "she meant well · and here is the truth",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "jonah",
+      "en": "What is the stopping hand?",
+      "ar": "ما يد التوقّف؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Third thing. Put your hand up. Go on, now.",
+      "ar": "الأمر الثالث. ارفع يدك. تفضّل، الآن.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "now",
+          "prop": "raised_hand",
+          "label": "do it now, not later",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "jonah",
+      "en": "Like this?",
+      "ar": "هكذا؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Exactly like that. And when you do that, I stop. Not after the bit I am doing — straight away.",
+      "ar": "هكذا بالضبط. وعندما تفعل ذلك، أتوقّف. لا بعد الجزء الذي أفعله — بل فوراً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "away",
+          "prop": "raised_hand",
+          "label": "straight away, not after",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "jonah",
+      "en": "Even if you are in the middle?",
+      "ar": "حتى إن كنتِ في الوسط؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Even in the middle. Try it on me once while I am counting, so you know it works.",
+      "ar": "حتى في الوسط. جرّبها عليّ مرة وأنا أعدّ، لتعلم أنها تنجح.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Try",
+          "prop": "hand_first",
+          "label": "practise it, before we start",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Nadia gives a length in counting, shows the handpiece on his hand, refuses to repeat the promise without criticising his mother for making it, and makes him practise the stop signal before anything begins.",
+    "ar": "تعطي نادية المدة بالعدّ، وتعرض قبضة الحفر على يده، وترفض تكرار الوعد دون أن تلوم أمه على قوله، وتجعله يتمرّن على إشارة التوقّف قبل أن يبدأ أيّ شيء.",
+    "icon": "training"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What are the three things, in order?",
+        "ar": "ما الأمور الثلاثة، بالترتيب؟"
+      },
+      {
+        "en": "How does she say how long it will take, and why that way?",
+        "ar": "كيف تقول المدة، ولماذا بهذه الطريقة؟"
+      },
+      {
+        "en": "What does she show him, and where?",
+        "ar": "ماذا تعرض عليه، وأين؟"
+      },
+      {
+        "en": "What does she say when he asks if it will hurt?",
+        "ar": "ماذا تقول عندما يسأل إن كان سيؤلم؟"
+      },
+      {
+        "en": "How does she answer the fact that his mother promised otherwise?",
+        "ar": "كيف تردّ على أن أمه وعدت بغير ذلك؟"
+      },
+      {
+        "en": "What does she ask him to try, and why?",
+        "ar": "ماذا تطلب منه أن يجرّب، ولماذا؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "A partner is seven and has been promised it will not hurt. Give a length they can measure, show one instrument on their hand, refuse to repeat the promise without criticising whoever made it, and get them to practise the stop signal once.",
+    "ar": "زميلك في السابعة ووُعد بأنه لن يؤلم. أعطِه مدة يستطيع قياسها، واعرض أداة واحدة على يده، وارفض تكرار الوعد دون نقد من قاله، واجعله يتمرّن على إشارة التوقّف مرة."
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "visual": "set",
+  "unit": "Unit 7 · Pain, and the Word for It",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d7conv3",
+  "number": "Listening 3",
+  "title": "I believe you",
+  "titleAr": "أنا أصدّقك",
+  "setting": "surgery two · fourth visit · the tooth has gone quiet again",
+  "settingAr": "غرفة العلاج الثانية · رابع زيارة · والسنّ سكن مرة أخرى",
+  "speakers": {
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "ernest": {
+      "name": "Ernest",
+      "role": "Patient, fourth visit",
+      "roleAr": "مريض، رابع زيارة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "kamau",
+      "color": "#c08a2e",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The symptom never appears in the chair.",
+        "ar": "العرَض لا يظهر في الكرسي أبداً.",
+        "icon": "no_stamp"
+      },
+      {
+        "en": "He apologises for it, every time.",
+        "ar": "ويعتذر عنه، كل مرة.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for the five things she asks.",
+        "ar": "انتبه للأمور الخمسة التي تسألها.",
+        "icon": "audit_trail"
+      }
+    ],
+    "teaser": {
+      "en": "A direction is almost as good as a finding.",
+      "ar": "الاتجاه يكاد يعادل الموجودة السريرية."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I know it is not hurting now, and I believe you.",
+        "ipa": "",
+        "def": "the first thing to say to a patient whose symptom has stopped",
+        "ar": "أعلم أنه لا يؤلم الآن، وأنا أصدّقك.",
+        "arDef": "أول ما يُقال لمريض توقّف عرَضه",
+        "icon": "approve"
+      },
+      {
+        "term": "Do not apologise to me for a tooth.",
+        "ipa": "",
+        "def": "removing the thing that makes patients stop reporting",
+        "ar": "لا تعتذر لي عن سنّ.",
+        "arDef": "إزالة ما يجعل المرضى يتوقّفون عن الإبلاغ",
+        "icon": "thanks"
+      },
+      {
+        "term": "I am going to ask about the times I was not here.",
+        "ipa": "",
+        "def": "examining the history instead of the mouth",
+        "ar": "سأسأل عن الأوقات التي لم أكن فيها هنا.",
+        "arDef": "فحص السيرة بدلاً من الفم",
+        "icon": "audit_trail"
+      },
+      {
+        "term": "a direction",
+        "ipa": "/dɪˈrek.ʃən/",
+        "def": "a symptom that is clearly getting worse or better",
+        "ar": "اتجاه",
+        "arDef": "عرَض يسوء أو يتحسّن بوضوح",
+        "icon": "growth_arrow"
+      },
+      {
+        "term": "Then you write nothing, and we will have learned that too.",
+        "ipa": "",
+        "def": "making the homework impossible to fail",
+        "ar": "فلا تكتب شيئاً، وسنكون قد تعلّمنا ذلك أيضاً.",
+        "arDef": "جعل الواجب مستحيل الفشل",
+        "icon": "approve"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "ernest",
+      "en": "It is not hurting now. I am sorry.",
+      "ar": "لا يؤلم الآن. أعتذر.",
+      "mood": "worried",
+      "cues": [
+        {
+          "at": "sorry",
+          "prop": "never_nuisance",
+          "label": "apologising for a symptom",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "nadia",
+      "en": "I know it is not hurting now, and I believe you. Do not apologise to me for a tooth.",
+      "ar": "أعلم أنه لا يؤلم الآن، وأنا أصدّقك. ولا تعتذر لي عن سنّ.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "believe",
+          "prop": "their_word",
+          "label": "I believe you — first",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "speaker": "ernest",
+      "en": "The last three times, nobody found anything.",
+      "ar": "في المرات الثلاث الماضية، لم يجد أحد شيئاً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "I may not find anything today either. I am going to ask about the times I was not here instead.",
+      "ar": "قد لا أجد شيئاً اليوم أيضاً. وسأسأل عن الأوقات التي لم أكن فيها هنا بدلاً من ذلك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "times",
+          "prop": "history_line",
+          "label": "ask about the times you were absent",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "ernest",
+      "en": "All right.",
+      "ar": "حسناً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "When did it start?",
+      "ar": "متى بدأ؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "ernest",
+      "en": "August. The bank holiday.",
+      "ar": "أغسطس. عطلة البنوك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "How often at the start?",
+      "ar": "كم مرة في البداية؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "ernest",
+      "en": "Twice a week, about.",
+      "ar": "مرتين أسبوعياً، نحو ذلك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "And now?",
+      "ar": "والآن؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "ernest",
+      "en": "Most days. Some days twice.",
+      "ar": "معظم الأيام. وبعض الأيام مرتين.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Most",
+          "prop": "history_line",
+          "label": "twice a week → most days",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "nadia",
+      "en": "How long each time?",
+      "ar": "كم يطول كل مرة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "ernest",
+      "en": "Twenty minutes. Longer lately.",
+      "ar": "عشرون دقيقة. وأطول مؤخّراً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "What sets it off?",
+      "ar": "وما يُحرّضه؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "ernest",
+      "en": "Cold. Always cold. Water from the tap.",
+      "ar": "البرد. البرد دائماً. ماء الصنبور.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Stop there. Twice a week in August, most days now, and longer each time.",
+      "ar": "توقّف هنا. مرتين أسبوعياً في أغسطس، ومعظم الأيام الآن، وأطول كل مرة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "longer",
+          "prop": "first_then",
+          "label": "the direction, said out loud",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "ernest",
+      "en": "Is that enough?",
+      "ar": "هل هذا كافٍ؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "It is a direction, and a direction is almost as good as a finding. Now I want two weeks of dates and times on your telephone.",
+      "ar": "إنه اتجاه، والاتجاه يكاد يعادل الموجودة السريرية. والآن أريد أسبوعين من التواريخ والأوقات على هاتفك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "dates",
+          "prop": "history_line",
+          "label": "dates and times, nothing else",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "ernest",
+      "en": "And if it stops?",
+      "ar": "وإن توقّف؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Then you write nothing, and we will have learned that too. Either way, you are not coming back in three months to say sorry again.",
+      "ar": "فلا تكتب شيئاً، وسنكون قد تعلّمنا ذلك أيضاً. وفي الحالتين، لن تعود بعد ثلاثة أشهر لتعتذر مرة أخرى.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "nothing",
+          "prop": "not_today",
+          "label": "no entries is also an answer",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Nadia says she believes him before she asks anything, examines the history rather than the mouth, names the direction out loud, and sets homework that cannot be failed — if the pain stops, the empty telephone is also an answer.",
+    "ar": "تقول نادية إنها تصدّقه قبل أن تسأل شيئاً، وتفحص السيرة لا الفم، وتسمّي الاتجاه بصوت مسموع، وتكلّفه واجباً لا يمكن الفشل فيه — فإن توقّف الألم، كان الهاتف الفارغ جواباً أيضاً.",
+    "icon": "audit_trail"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What are Nadia's first two sentences?",
+        "ar": "ما جملتا نادية الأوليان؟"
+      },
+      {
+        "en": "What does she say she will ask about instead?",
+        "ar": "عمّ تقول إنها ستسأل بدلاً من ذلك؟"
+      },
+      {
+        "en": "What are the five things she asks?",
+        "ar": "ما الأمور الخمسة التي تسألها؟"
+      },
+      {
+        "en": "What has changed since August?",
+        "ar": "ما الذي تغيّر منذ أغسطس؟"
+      },
+      {
+        "en": "What does she call the thing she now has?",
+        "ar": "بماذا تسمّي ما صار لديها الآن؟"
+      },
+      {
+        "en": "What is the homework, and what if the pain stops?",
+        "ar": "ما الواجب، وماذا إن توقّف الألم؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "A partner has a symptom that never appears in the chair and keeps apologising for it. Say you believe them in your first two sentences, take a five-item history without examining anything, name what is changing, and set one piece of homework with no judgement in it.",
+    "ar": "زميلك لديه عرَض لا يظهر في الكرسي أبداً ويواصل الاعتذار عنه. قل إنك تصدّقه في جملتيك الأوليين، وخُذ سيرة من خمسة بنود دون فحص أيّ شيء، وسمِّ ما يتغيّر، وكلّفه واجباً واحداً لا حكم فيه."
+  }
+}

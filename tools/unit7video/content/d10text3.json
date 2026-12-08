@@ -1,0 +1,316 @@
+{
+  "visual": "set",
+  "unit": "Unit 10 · When Something Goes Wrong",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "reading",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "nadia"
+  },
+  "id": "d10text3",
+  "number": "Text 3",
+  "title": "Sorry, and the question about money",
+  "titleAr": "الاعتذار، وسؤال المال",
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A crown failed after five months.",
+        "ar": "فشل تاج بعد خمسة أشهر.",
+        "icon": "flag_alert"
+      },
+      {
+        "en": "The patient asked one question and meant two.",
+        "ar": "وسأل المريض سؤالاً وقصد اثنين.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for which one gets answered first.",
+        "ar": "انتبه أيّهما يُجاب أولاً.",
+        "icon": "agenda"
+      }
+    ],
+    "teaser": {
+      "en": "He spent four days believing he owed six hundred pounds.",
+      "ar": "أمضى أربعة أيام يحسب أنه مدين بستمئة جنيه."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "a guarantee period",
+        "ipa": "/ˌɡær.ənˈtiː/",
+        "def": "the time inside which work is redone for nothing",
+        "ar": "مدة ضمان",
+        "arDef": "المدة التي يُعاد فيها العمل بلا مقابل",
+        "icon": "shield"
+      },
+      {
+        "term": "evasive",
+        "ipa": "/ɪˈveɪ.sɪv/",
+        "def": "seeming to avoid the real question",
+        "ar": "متهرّب",
+        "arDef": "يبدو كأنه يتجنّب السؤال الحقيقي",
+        "icon": "phone_off"
+      },
+      {
+        "term": "There is no charge for this.",
+        "ipa": "",
+        "def": "you are not paying — said plainly, and early",
+        "ar": "لا رسوم على هذا.",
+        "arDef": "لن تدفع — بوضوح، ومبكّراً",
+        "icon": "stamp_ok"
+      },
+      {
+        "term": "to redo",
+        "ipa": "/riːˈduː/",
+        "def": "to do the same work again",
+        "ar": "يعيد العمل",
+        "arDef": "يفعل العمل نفسه مرة أخرى",
+        "icon": "two_docs"
+      },
+      {
+        "term": "to owe",
+        "ipa": "/əʊ/",
+        "def": "to have money that you must pay",
+        "ar": "يكون مديناً",
+        "arDef": "أن يكون عليه مال يجب أن يدفعه",
+        "icon": "invoice"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "reception",
+      "chapter": "The question underneath",
+      "chapterAr": "السؤال الذي تحت",
+      "lines": [
+        {
+          "en": "When a crown fails early, the patient asks two questions, and only says one of them.",
+          "ar": "حين يفشل التاج مبكّراً، يسأل المريض سؤالين، ولا يقول إلا واحداً.",
+          "cues": [
+            {
+              "at": "two",
+              "prop": "two_readings",
+              "label": "two questions, one spoken",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The spoken one is: what are you going to do about it.",
+          "ar": "والمنطوق هو: ماذا ستفعلون في الأمر.",
+          "cues": [
+            {
+              "at": "spoken",
+              "icon": "question",
+              "label": "what are you going to do",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "The unspoken one is: am I paying twice.",
+          "ar": "وغير المنطوق هو: هل أدفع مرتين.",
+          "cues": [
+            {
+              "at": "twice",
+              "prop": "chair_up_money",
+              "label": "am I paying twice?",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Answering only one of them",
+      "chapterAr": "الإجابة عن واحد فقط",
+      "lines": [
+        {
+          "en": "A clinician who answers only the spoken question sounds evasive, although they have told the truth.",
+          "ar": "والطبيب الذي يجيب عن المنطوق وحده يبدو متهرّباً، وإن قال الحق.",
+          "cues": [
+            {
+              "at": "evasive",
+              "prop": "apology_excuse",
+              "label": "true, and still evasive",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Beatriz Alves answers both in one breath, and she answers the money first.",
+          "ar": "وبياتريس ألفيس تجيب عنهما بنفس واحد، وتجيب عن المال أولاً.",
+          "cues": [
+            {
+              "at": "first",
+              "prop": "chair_up_money",
+              "label": "money first, then clinical",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Her sentence is: there is no charge for this, and here is what I want to do.",
+          "ar": "وجملتها: لا رسوم على هذا، وهذا ما أريد أن أفعله.",
+          "cues": [
+            {
+              "at": "charge",
+              "prop": "no_charge",
+              "label": "no charge · and the plan",
+              "tone": "good",
+              "big": true,
+              "term": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "reception",
+      "chapter": "A guarantee is not a promise",
+      "chapterAr": "الضمان ليس وعداً",
+      "lines": [
+        {
+          "en": "Most practices have a guarantee period, which is the time inside which they redo work for nothing.",
+          "ar": "ومعظم العيادات لديها مدة ضمان، وهي المدة التي يعيدون فيها العمل بلا مقابل.",
+          "cues": [
+            {
+              "at": "guarantee",
+              "prop": "no_charge",
+              "label": "a guarantee period",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "At this practice it is twelve months, and the crown had been in for five.",
+          "ar": "وفي هذه العيادة اثنا عشر شهراً، وكان التاج قد مضى عليه خمسة.",
+          "cues": [
+            {
+              "at": "five",
+              "prop": "honest_time",
+              "label": "5 of 12 months",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Nobody told Mr Oyelaran the number, so he spent four days believing he owed six hundred pounds.",
+          "ar": "ولم يخبر أحد السيد أويلاران بالرقم، فأمضى أربعة أيام يحسب أنه مدين بستمئة جنيه.",
+          "cues": [
+            {
+              "at": "four",
+              "prop": "the_gap",
+              "label": "4 days of a wrong belief",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Two sentences and nothing else",
+      "chapterAr": "جملتان ولا شيء غيرهما",
+      "lines": [
+        {
+          "en": "Lena's instruction to the group is two sentences, and she will not accept a longer version.",
+          "ar": "وتوجيه لينا للمجموعة جملتان، ولا تقبل نسخة أطول.",
+          "cues": [
+            {
+              "at": "two",
+              "prop": "three_sentences",
+              "label": "two sentences, no more",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "I am sorry this has happened, and it is inside our guarantee, so there is nothing to pay.",
+          "ar": "آسفة لحدوث هذا، وهو داخل ضماننا، فلا شيء يُدفع.",
+          "cues": [
+            {
+              "at": "nothing",
+              "prop": "no_charge",
+              "label": "nothing to pay — said early",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Said at minute one, it costs the practice a crown. Said at week three, it costs them the patient and the review.",
+          "ar": "وإن قيلت في الدقيقة الأولى كلّفت العيادة تاجاً. وإن قيلت في الأسبوع الثالث كلّفتهم المريض والتقييم.",
+          "cues": [
+            {
+              "at": "week",
+              "prop": "two_readings",
+              "label": "minute one · week three",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "When work fails, the patient asks what you will do and silently asks whether they are paying twice. Answer the money first and in one sentence — there is no charge for this — then the plan. The same sentence at week three costs you the patient.",
+    "ar": "حين يفشل العمل، يسأل المريض ماذا ستفعل ويسأل بصمت هل يدفع مرتين. أجب عن المال أولاً وبجملة واحدة — لا رسوم على هذا — ثم الخطة. والجملة نفسها في الأسبوع الثالث تكلّفك المريض.",
+    "icon": "stamp_ok"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What are the two questions, and which one is spoken?",
+        "ar": "ما السؤالان، وأيّهما منطوق؟"
+      },
+      {
+        "en": "Why does answering only the spoken one sound evasive?",
+        "ar": "لماذا تبدو الإجابة عن المنطوق وحده تهرّباً؟"
+      },
+      {
+        "en": "Which one does Beatriz answer first?",
+        "ar": "عن أيّهما تجيب بياتريس أولاً؟"
+      },
+      {
+        "en": "What is a guarantee period, and what was it here?",
+        "ar": "ما مدة الضمان، وكم كانت هنا؟"
+      },
+      {
+        "en": "What did Mr Oyelaran believe for four days?",
+        "ar": "بماذا كان السيد أويلاران يعتقد أربعة أيام؟"
+      },
+      {
+        "en": "What does the same sentence cost at minute one, and at week three?",
+        "ar": "ماذا تكلّف الجملة نفسها في الدقيقة الأولى، وفي الأسبوع الثالث؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "Say your practice's guarantee period out loud. If you had to look it up, that is the finding. Then say the two-sentence version to a partner, with the money in the first one.",
+    "ar": "قل مدة ضمان عيادتك بصوت مسموع. فإن احتجت أن تبحث عنها، فتلك هي النتيجة. ثم قل النسخة ذات الجملتين لزميل، والمال في الأولى."
+  }
+}

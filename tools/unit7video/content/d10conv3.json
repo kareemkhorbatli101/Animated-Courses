@@ -1,0 +1,383 @@
+{
+  "visual": "set",
+  "unit": "Unit 10 · When Something Goes Wrong",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d10conv3",
+  "number": "Listening 3",
+  "title": "Am I getting my money back?",
+  "titleAr": "هل أستردّ مالي؟",
+  "setting": "the front office, door shut · he has come in without an appointment and has not sat down",
+  "settingAr": "المكتب الأمامي، والباب مغلق · جاء بلا موعد ولم يجلس",
+  "speakers": {
+    "beatriz": {
+      "name": "Beatriz",
+      "role": "Practice manager",
+      "roleAr": "مديرة العيادة",
+      "place": "the front office",
+      "placeAr": "المكتب الأمامي",
+      "backdrop": "practice_office",
+      "side": "left",
+      "look": "beatriz",
+      "color": "#b9542f",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%"
+    },
+    "oyelaran": {
+      "name": "Mr Oyelaran",
+      "role": "Patient, crown failed after five months",
+      "roleAr": "مريض، فشل تاجه بعد خمسة أشهر",
+      "place": "the front office",
+      "placeAr": "المكتب الأمامي",
+      "backdrop": "practice_office",
+      "side": "right",
+      "look": "kamau",
+      "color": "#2f7fb9",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-5%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A crown fitted in July failed in December.",
+        "ar": "تاج ثُبّت في يوليو فشل في ديسمبر.",
+        "icon": "flag_alert"
+      },
+      {
+        "en": "He asks about money in his first sentence.",
+        "ar": "ويسأل عن المال في جملته الأولى.",
+        "icon": "invoice"
+      },
+      {
+        "en": "Listen for how many sentences the answer takes.",
+        "ar": "انتبه كم جملة يستغرق الجواب.",
+        "icon": "agenda"
+      }
+    ],
+    "teaser": {
+      "en": "Most complaints are not about the work at all.",
+      "ar": "معظم الشكاوى ليست عن العمل أبداً."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "You are not paying anything again.",
+        "ipa": "",
+        "def": "the answer, before the reason",
+        "ar": "لن تدفع شيئاً مرة أخرى.",
+        "arDef": "الجواب، قبل السبب",
+        "icon": "stamp_ok"
+      },
+      {
+        "term": "our guarantee is twelve months",
+        "ipa": "",
+        "def": "the number that ends the argument",
+        "ar": "ضماننا اثنا عشر شهراً",
+        "arDef": "الرقم الذي ينهي الجدال",
+        "icon": "shield"
+      },
+      {
+        "term": "well inside it",
+        "ipa": "",
+        "def": "comfortably within the time, not borderline",
+        "ar": "داخله تماماً",
+        "arDef": "داخل المدة بأريحية، لا على الحدّ",
+        "icon": "approve"
+      },
+      {
+        "term": "separately from the crown",
+        "ipa": "",
+        "def": "naming two faults instead of blurring them into one",
+        "ar": "منفصلاً عن التاج",
+        "arDef": "تسمية خطأين بدل دمجهما في واحد",
+        "icon": "two_docs"
+      },
+      {
+        "term": "Let me write that down for you.",
+        "ipa": "",
+        "def": "what turns a promise into something they can hold",
+        "ar": "دعني أكتب ذلك لك.",
+        "arDef": "ما يحوّل الوعد إلى شيء يمسكونه",
+        "icon": "contract"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "oyelaran",
+      "en": "I will come straight to it. Am I getting my money back?",
+      "ar": "سأدخل في الموضوع مباشرة. هل أستردّ مالي؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "money",
+          "prop": "chair_up_money",
+          "label": "the question, asked first",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "beatriz",
+      "en": "You are not paying anything again. That is the answer, and I will explain why.",
+      "ar": "لن تدفع شيئاً مرة أخرى. هذا هو الجواب، وسأشرح السبب.",
+      "mood": "calm",
+      "cues": [
+        {
+          "at": "anything",
+          "prop": "no_charge",
+          "label": "answer first, reason second",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "oyelaran",
+      "en": "That is not what I was expecting to hear.",
+      "ar": "لم أكن أتوقّع سماع هذا.",
+      "mood": "surprised",
+      "cues": []
+    },
+    {
+      "speaker": "beatriz",
+      "en": "No. Most people expect an argument. Our guarantee on a crown is twelve months.",
+      "ar": "لا. معظم الناس يتوقّعون جدالاً. وضماننا على التاج اثنا عشر شهراً.",
+      "mood": "calm",
+      "cues": [
+        {
+          "at": "twelve",
+          "prop": "no_charge",
+          "label": "a guarantee period · 12 months",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "speaker": "oyelaran",
+      "en": "And mine was fitted in July.",
+      "ar": "وتاجي ثُبّت في يوليو.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "beatriz",
+      "en": "Five months ago. So you are well inside it, and there was never any question.",
+      "ar": "قبل خمسة أشهر. فأنت داخله تماماً، ولم يكن هناك سؤال أصلاً.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Five",
+          "prop": "honest_time",
+          "label": "5 of 12 months",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "oyelaran",
+      "en": "Then why did nobody say that on Saturday when I rang?",
+      "ar": "فلماذا لم يقل أحد ذلك يوم السبت حين هاتفت؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Saturday",
+          "prop": "the_gap",
+          "label": "the gap nobody filled",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "beatriz",
+      "en": "They should have. The person on the phone did not know the number, and she did not want to guess.",
+      "ar": "كان ينبغي. فمن كان على الهاتف لم تعرف الرقم، ولم ترد أن تخمّن.",
+      "mood": "flat",
+      "cues": []
+    },
+    {
+      "speaker": "oyelaran",
+      "en": "So I spent four days thinking it was six hundred pounds.",
+      "ar": "فأمضيت أربعة أيام أحسبها ستمئة جنيه.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "speaker": "beatriz",
+      "en": "I am sorry. Four days of that is our fault, separately from the crown.",
+      "ar": "أنا آسفة. أربعة أيام من ذلك ذنبنا، منفصلاً عن التاج.",
+      "mood": "calm",
+      "cues": [
+        {
+          "at": "separately",
+          "prop": "two_readings",
+          "label": "two faults, named separately",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "oyelaran",
+      "en": "You are counting them as two things.",
+      "ar": "أنت تعدّينهما شيئين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "beatriz",
+      "en": "They are two things. One is a crown that failed. The other is four days you should not have had.",
+      "ar": "هما شيئان. أحدهما تاج فشل. والآخر أربعة أيام لم يكن ينبغي أن تمرّ بها.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "speaker": "oyelaran",
+      "en": "And what happens about the second one?",
+      "ar": "وما يحدث في الثاني؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "beatriz",
+      "en": "The guarantee number goes on the card in reception and on the phone script, by Friday.",
+      "ar": "رقم الضمان يوضع على البطاقة في الاستقبال وعلى نصّ الهاتف، قبل الجمعة.",
+      "mood": "calm",
+      "cues": [
+        {
+          "at": "Friday",
+          "prop": "rule_at_front",
+          "label": "the number, at the front",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "oyelaran",
+      "en": "That helps the next person, not me.",
+      "ar": "هذا يفيد الشخص القادم لا أنا.",
+      "mood": "flat",
+      "cues": []
+    },
+    {
+      "speaker": "beatriz",
+      "en": "It does. For you, there is nothing to pay and Nadia will see you on Thursday at half past two.",
+      "ar": "صحيح. أمّا أنت، فلا شيء تدفعه، وستراك نادية الخميس في الثانية والنصف.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Thursday",
+          "prop": "three_on_card",
+          "label": "no charge · and a time",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "oyelaran",
+      "en": "And if it fails again in March?",
+      "ar": "وإن فشل مرة أخرى في مارس؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "speaker": "beatriz",
+      "en": "Then the twelve months runs from the new one, not from July. Let me write that down for you.",
+      "ar": "فالاثنا عشر شهراً تبدأ من الجديد لا من يوليو. دعني أكتب ذلك لك.",
+      "mood": "calm",
+      "cues": [
+        {
+          "at": "new",
+          "prop": "no_charge",
+          "label": "the clock restarts",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "oyelaran",
+      "en": "Put it in writing and I have no complaint.",
+      "ar": "اكتبيها ولا شكوى لي.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "speaker": "beatriz",
+      "en": "That is why I am writing it. Most complaints are not about the work at all.",
+      "ar": "لهذا أكتبها. فمعظم الشكاوى ليست عن العمل أبداً.",
+      "mood": "calm",
+      "cues": [
+        {
+          "at": "complaints",
+          "prop": "apology_excuse",
+          "label": "not about the work",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "When the first question is about money, answer it in the first sentence and give the reason in the second. Name the guarantee number, count the failed work and the days of worry as two separate faults, fix the second one with a date, and write the restarted guarantee down — most complaints are not about the work at all.",
+    "ar": "إذا كان السؤال الأول عن المال، فأجب عنه في الجملة الأولى واذكر السبب في الثانية. وسمّ رقم الضمان، وعُدّ العمل الفاشل وأيام القلق خطأين منفصلين، وأصلح الثاني بتاريخ، واكتب الضمان المستأنف — فمعظم الشكاوى ليست عن العمل أبداً.",
+    "icon": "stamp_ok"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What is his first sentence, and what is hers?",
+        "ar": "ما جملته الأولى، وما جملتها؟"
+      },
+      {
+        "en": "How long is the guarantee, and how old was the crown?",
+        "ar": "كم مدة الضمان، وكم عمر التاج؟"
+      },
+      {
+        "en": "Why did nobody tell him on Saturday?",
+        "ar": "لماذا لم يخبره أحد يوم السبت؟"
+      },
+      {
+        "en": "Which two faults does Beatriz count separately?",
+        "ar": "أيّ خطأين تعدّهما بياتريس منفصلين؟"
+      },
+      {
+        "en": "What is being changed, and by when?",
+        "ar": "ما الذي يُغيَّر، وقبل متى؟"
+      },
+      {
+        "en": "If the new crown fails in March, when does the guarantee run from?",
+        "ar": "إن فشل التاج الجديد في مارس، فمن متى تبدأ مدة الضمان؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "Your partner opens with am I getting my money back. Answer in one sentence, then give the guarantee number from memory. Then name the two faults separately, and say the one thing you will write down before they leave.",
+    "ar": "يبدأ زميلك بـ«هل أستردّ مالي». أجب بجملة واحدة، ثم اذكر رقم الضمان من الذاكرة. ثم سمِّ الخطأين منفصلين، وقل الشيء الواحد الذي ستكتبه قبل أن يخرج."
+  }
+}

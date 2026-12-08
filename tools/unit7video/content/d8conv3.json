@@ -1,0 +1,399 @@
+{
+  "visual": "set",
+  "unit": "Unit 8 · The Child in the Chair",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d8conv3",
+  "number": "Listening 3",
+  "title": "Is it the cold, or is it the noise?",
+  "titleAr": "هل هو البرد، أم هو الصوت؟",
+  "setting": "surgery two · mid-appointment · she is crying and still saying fine",
+  "settingAr": "غرفة العلاج الثانية · منتصف الموعد · وهي تبكي ولا تزال تقول «بخير»",
+  "speakers": {
+    "meiling": {
+      "name": "Mei-Ling",
+      "role": "Lead dental nurse",
+      "roleAr": "رئيسة ممرّضات الأسنان",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "meiling",
+      "color": "#2fb9a8",
+      "voice": "en-US-AriaNeural",
+      "rate": "-6%"
+    },
+    "amira": {
+      "name": "Amira",
+      "role": "Patient, nine years old",
+      "roleAr": "مريضة، تسع سنوات",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "huda",
+      "color": "#c08a2e",
+      "voice": "en-US-JennyNeural",
+      "rate": "-2%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "She has said fine to every question.",
+        "ar": "قالت «بخير» لكل سؤال.",
+        "icon": "question"
+      },
+      {
+        "en": "Mei-Ling stops anyway.",
+        "ar": "وتتوقّف مي-لينغ رغم ذلك.",
+        "icon": "hold_back"
+      },
+      {
+        "en": "Listen for what she stopped because of.",
+        "ar": "انتبه لما توقّفت بسببه.",
+        "icon": "inspect"
+      }
+    ],
+    "teaser": {
+      "en": "There is no size of cold I do not want to know about.",
+      "ar": "ليس هناك حجم من البرد لا أريد معرفته."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I stopped because your hands went tight.",
+        "ipa": "",
+        "def": "stopping for what you can see, not what you were told",
+        "ar": "توقّفت لأن يديك شدّتا.",
+        "arDef": "التوقّف لما ترى، لا لما قيل لك",
+        "icon": "inspect"
+      },
+      {
+        "term": "Is it the cold, or is it the noise?",
+        "ipa": "",
+        "def": "a pair a child cannot answer with fine",
+        "ar": "هل هو البرد، أم هو الصوت؟",
+        "arDef": "زوج لا يستطيع طفل أن يجيبه بـ«بخير»",
+        "icon": "two_docs"
+      },
+      {
+        "term": "That is mine, and I will move it.",
+        "ipa": "",
+        "def": "owning the part that was yours",
+        "ar": "هذه مسؤوليتي، وسأحرّكه.",
+        "arDef": "تحمّل الجزء الذي كان لك",
+        "icon": "role_card"
+      },
+      {
+        "term": "You were being helpful to the wrong person.",
+        "ipa": "",
+        "def": "naming why she kept saying fine",
+        "ar": "كنت تساعدين الشخص الخطأ.",
+        "arDef": "تسمية سبب قولها «بخير»",
+        "icon": "users_group"
+      },
+      {
+        "term": "You told us it was the cold. That is the bit that helped.",
+        "ipa": "",
+        "def": "praise for the action, not for being brave",
+        "ar": "أخبرتِنا أنه البرد. هذا هو الجزء الذي ساعد.",
+        "arDef": "مدح الفعل، لا الشجاعة",
+        "icon": "thanks"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "meiling",
+      "en": "Amira, I am stopping. Everything is coming out of your mouth now.",
+      "ar": "أميرة، أنا أتوقّف. كل شيء يخرج من فمك الآن.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "stopping",
+          "prop": "tight_hands",
+          "label": "stop · everything out",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "amira",
+      "en": "I am fine.",
+      "ar": "أنا بخير.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "fine",
+          "prop": "yes_i_know",
+          "label": "“fine”, with tears",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "meiling",
+      "en": "I know you said fine. I stopped because your hands went tight, not because of what you said.",
+      "ar": "أعلم أنك قلت «بخير». توقّفت لأن يديك شدّتا، لا لما قلتِه.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "hands",
+          "prop": "tight_hands",
+          "label": "I stopped for your hands",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "speaker": "amira",
+      "en": "Sorry.",
+      "ar": "آسفة.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "You have nothing to be sorry for.",
+      "ar": "ليس لديك ما تعتذرين عنه.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "nothing",
+          "prop": "never_nuisance",
+          "label": "nothing to be sorry for",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "amira",
+      "en": "Can we just get it over with?",
+      "ar": "هل يمكننا أن ننهيه فقط؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "In a moment. Is it the cold, or is it the noise?",
+      "ar": "بعد لحظة. هل هو البرد، أم هو الصوت؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "cold",
+          "prop": "sharp_or_ache",
+          "label": "a pair, not “are you all right?”",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "amira",
+      "en": "The cold.",
+      "ar": "البرد.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "Good. That I can fix. Is it your tooth, or is it your lip?",
+      "ar": "جيد. هذا أستطيع إصلاحه. هل هو سنّك، أم هي شفتك؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "lip",
+          "prop": "sharp_or_ache",
+          "label": "a second pair",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "amira",
+      "en": "My lip. It is all squashed.",
+      "ar": "شفتي. إنها مضغوطة كلها.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "That is the suction, and I was holding it against your lip. That is mine, and I will move it.",
+      "ar": "هذا الشافط، وكنت أضغطه على شفتك. وهذه مسؤوليتي، وسأحرّكه.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "mine",
+          "prop": "rule_at_front",
+          "label": "that is mine, and I will move it",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "amira",
+      "en": "I did not want to say.",
+      "ar": "لم أرد أن أقول.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "I know. You have been answering fine for ten minutes to be helpful. You were being helpful to the wrong person.",
+      "ar": "أعلم. كنت تجيبين «بخير» عشر دقائق لتساعدي. لكنك كنت تساعدين الشخص الخطأ.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "wrong",
+          "prop": "their_word",
+          "label": "helpful to the wrong person",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "amira",
+      "en": "Can we carry on now?",
+      "ar": "هل نتابع الآن؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "Two things change first. Warmer water, and the suction off your lip. Then we count to fifteen, not twenty.",
+      "ar": "يتغيّر أمران أولاً. ماء أدفأ، والشافط بعيد عن شفتك. ثم نعدّ إلى خمسة عشر، لا عشرين.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "fifteen",
+          "prop": "count_twenty",
+          "label": "fifteen, not twenty",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "amira",
+      "en": "Fifteen is better.",
+      "ar": "خمسة عشر أفضل.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "And if the cold comes back, you do not have to say anything. Just put your hand up.",
+      "ar": "وإن عاد البرد، فلا تحتاجين لقول شيء. ارفعي يدك فقط.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Just",
+          "prop": "raised_hand",
+          "label": "no words needed",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "amira",
+      "en": "What if it is only a little bit cold?",
+      "ar": "وإن كان بارداً قليلاً فقط؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "meiling",
+      "en": "Then put your hand up for a little bit cold. There is no size of cold I do not want to know about.",
+      "ar": "فارفعي يدك لبرد قليل. فليس هناك حجم من البرد لا أريد معرفته.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "size",
+          "prop": "never_nuisance",
+          "label": "no size too small",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "meiling",
+      "en": "And afterwards, remember — you told us it was the cold. That is the bit that helped.",
+      "ar": "وبعد ذلك، تذكّري — أخبرتِنا أنه البرد. هذا هو الجزء الذي ساعد.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "helped",
+          "icon": "thanks",
+          "label": "praise the thing she did",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Mei-Ling stops because of the hands rather than the words, says so out loud, offers two short pairs instead of are you all right, owns the suction as her own mistake, changes two things before carrying on, and praises what Amira actually did.",
+    "ar": "تتوقّف مي-لينغ بسبب اليدين لا الكلمات، وتقول ذلك بصوت مسموع، وتعرض زوجين قصيرين بدلاً من «هل أنت بخير؟»، وتتحمّل خطأ الشافط، وتغيّر أمرين قبل المتابعة، وتمدح ما فعلته أميرة فعلاً.",
+    "icon": "inspect"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Why does Mei-Ling stop?",
+        "ar": "لماذا تتوقّف مي-لينغ؟"
+      },
+      {
+        "en": "What does she tell Amira about why she stopped?",
+        "ar": "بماذا تخبر أميرة عن سبب توقّفها؟"
+      },
+      {
+        "en": "What are the two pairs, and what are the answers?",
+        "ar": "ما الزوجان، وما الأجوبة؟"
+      },
+      {
+        "en": "What was causing the lip problem, and who owns it?",
+        "ar": "ما الذي سبّب مشكلة الشفة، ومسؤولية مَن هي؟"
+      },
+      {
+        "en": "What two things change before they carry on?",
+        "ar": "أيّ أمرين يتغيّران قبل المتابعة؟"
+      },
+      {
+        "en": "What does Mei-Ling praise at the end?",
+        "ar": "ماذا تمدح مي-لينغ في النهاية؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "A partner is nine and answers every question fine. Stop because of something visible and say so, offer two closed pairs, own one thing that was your own fault, and praise the specific thing they did rather than calling them brave.",
+    "ar": "زميلك في التاسعة ويجيب كل سؤال بـ«بخير». توقّف بسبب شيء مرئي وقل ذلك، واعرض زوجين مغلقين، وتحمّل أمراً واحداً كان خطأك، وامدح ما فعله بالتحديد بدلاً من تسميته شجاعاً."
+  }
+}

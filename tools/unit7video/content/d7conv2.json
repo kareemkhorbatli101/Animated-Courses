@@ -1,0 +1,384 @@
+{
+  "visual": "set",
+  "unit": "Unit 7 · Pain, and the Word for It",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d7conv2",
+  "number": "Listening 2",
+  "title": "Does it wake you up?",
+  "titleAr": "هل يوقظك؟",
+  "setting": "surgery three · the end of a cleaning appointment · she has already given her pain a number",
+  "settingAr": "غرفة العلاج الثالثة · نهاية موعد تنظيف · وقد أعطت ألمها رقماً",
+  "speakers": {
+    "hugo": {
+      "name": "Hugo",
+      "role": "Dental hygienist",
+      "roleAr": "أخصائي صحة الأسنان",
+      "place": "surgery three",
+      "placeAr": "غرفة العلاج الثالثة",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "hugo",
+      "color": "#2fb9a8",
+      "voice": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "grace": {
+      "name": "Grace",
+      "role": "Patient, end of a cleaning",
+      "roleAr": "مريضة، نهاية تنظيف",
+      "place": "surgery three",
+      "placeAr": "غرفة العلاج الثالثة",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "thandiwe",
+      "color": "#c08a2e",
+      "voice": "en-US-MichelleNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "She scored her pain four out of ten.",
+        "ar": "أعطت ألمها أربعة من عشرة.",
+        "icon": "scale_fair"
+      },
+      {
+        "en": "Hugo does not argue with the number.",
+        "ar": "ولا يجادل هيوغو الرقم.",
+        "icon": "approve"
+      },
+      {
+        "en": "Listen for the three questions, and the order.",
+        "ar": "انتبه للأسئلة الثلاثة، وللترتيب.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "The number four did not get you seen. Those three did.",
+      "ar": "الرقم أربعة لم يُحضرك. بل هذه الثلاثة."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Does it wake you up?",
+        "ipa": "",
+        "def": "sleep, which cannot be exaggerated",
+        "ar": "هل يوقظك؟",
+        "arDef": "النوم، الذي لا يمكن تهويله",
+        "icon": "clock_late"
+      },
+      {
+        "term": "What have you stopped eating?",
+        "ipa": "",
+        "def": "behaviour, which cannot be exaggerated either",
+        "ar": "ما الذي توقّفت عن أكله؟",
+        "arDef": "السلوك، وهو أيضاً لا يمكن تهويله",
+        "icon": "hold_back"
+      },
+      {
+        "term": "How many painkillers this week?",
+        "ipa": "",
+        "def": "a number the patient has actually counted",
+        "ar": "كم مسكّناً هذا الأسبوع؟",
+        "arDef": "رقم عدّه المريض فعلاً",
+        "icon": "log_list"
+      },
+      {
+        "term": "That is more than you should be taking for a four.",
+        "ipa": "",
+        "def": "challenging the number without calling it wrong",
+        "ar": "هذا أكثر مما ينبغي أن تأخذيه لأربعة.",
+        "arDef": "مساءلة الرقم دون تخطئته",
+        "icon": "variance"
+      },
+      {
+        "term": "Next time, lead with the nights.",
+        "ipa": "",
+        "def": "teaching the patient what to say first",
+        "ar": "في المرة القادمة، ابدئي بالليالي.",
+        "arDef": "تعليم المريض بماذا يبدأ",
+        "icon": "training"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "hugo",
+      "en": "You said four out of ten earlier. Can I ask three more things?",
+      "ar": "قلتِ أربعة من عشرة سابقاً. هل أسأل ثلاثة أمور أخرى؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "three",
+          "prop": "ten_scale",
+          "label": "the number, and then three questions",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "grace",
+      "en": "Go on.",
+      "ar": "تفضّل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "hugo",
+      "en": "Does it wake you up?",
+      "ar": "هل يوقظك؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "wake",
+          "prop": "woke_at_three",
+          "label": "question one",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "speaker": "grace",
+      "en": "Every night. Two, three o'clock.",
+      "ar": "كل ليلة. الثانية أو الثالثة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Every",
+          "prop": "woke_at_three",
+          "label": "every night, at three",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "hugo",
+      "en": "Every night. Since when?",
+      "ar": "كل ليلة. منذ متى؟",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "speaker": "grace",
+      "en": "The last week of October.",
+      "ar": "الأسبوع الأخير من أكتوبر.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "hugo",
+      "en": "That is nine weeks. What have you stopped eating?",
+      "ar": "هذه تسعة أسابيع. وما الذي توقّفت عن أكله؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "stopped",
+          "prop": "how_many_left",
+          "label": "question two",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "grace",
+      "en": "Anything cold. I watched other people eat ice cream at Christmas.",
+      "ar": "أيّ شيء بارد. وشاهدت الآخرين يأكلون المثلّجات في عيد الميلاد.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "hugo",
+      "en": "And how many painkillers this week?",
+      "ar": "وكم مسكّناً هذا الأسبوع؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "many",
+          "prop": "how_many_left",
+          "label": "question three",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "grace",
+      "en": "Fourteen. Is that a lot?",
+      "ar": "أربعة عشر. هل هذا كثير؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Fourteen",
+          "prop": "count_220",
+          "label": "fourteen, in six days",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "hugo",
+      "en": "It is more than you should be taking for a four.",
+      "ar": "إنه أكثر مما ينبغي أن تأخذيه لأربعة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "four",
+          "prop": "two_readings",
+          "label": "the number, against the behaviour",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "grace",
+      "en": "I did not want to make a fuss. I have had two babies, so.",
+      "ar": "لم أرد إثارة ضجّة. فقد ولدت مرتين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "hugo",
+      "en": "That is exactly why your four is not a four. Ten is the worst pain you can imagine, and you can imagine a great deal.",
+      "ar": "ولهذا بالضبط أربعتك ليست أربعة. فالعشرة أسوأ ألم تتخيّلينه، وأنت تتخيّلين الكثير.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "imagine",
+          "prop": "ten_scale",
+          "label": "ten is imagined",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "grace",
+      "en": "I never thought of it like that.",
+      "ar": "لم أفكّر فيه هكذا قطّ.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "hugo",
+      "en": "I am going to change your appointment. Not three weeks — this week.",
+      "ar": "سأغيّر موعدك. لا ثلاثة أسابيع — هذا الأسبوع.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "week",
+          "prop": "not_today",
+          "label": "three weeks becomes this week",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "grace",
+      "en": "Because of the fourteen?",
+      "ar": "بسبب الأربعة عشر؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "hugo",
+      "en": "Because of every night, nine weeks, and fourteen. The number four did not get you seen. Those three did.",
+      "ar": "بسبب «كل ليلة»، وتسعة أسابيع، وأربعة عشر. فالرقم أربعة لم يُحضرك. بل هذه الثلاثة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "three",
+          "prop": "name_number_action",
+          "label": "what actually moved it",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "grace",
+      "en": "Thank you.",
+      "ar": "شكراً لك.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "speaker": "hugo",
+      "en": "And next time, lead with the nights.",
+      "ar": "وفي المرة القادمة، ابدئي بالليالي.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "nights",
+          "prop": "first_then",
+          "label": "lead with the nights",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Hugo never tells Grace her number is wrong. He asks about sleep, chewing and painkillers, turns every answer into a figure, explains why her four is not a four, and names the three answers that moved her appointment forward.",
+    "ar": "لا يقول هيوغو لغريس إن رقمها خطأ. بل يسأل عن النوم والمضغ والمسكّنات، ويحوّل كل جواب إلى رقم، ويشرح لماذا أربعتها ليست أربعة، ويسمّي الأجوبة الثلاثة التي قدّمت موعدها.",
+    "icon": "scale_fair"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What are Hugo's three questions?",
+        "ar": "ما أسئلة هيوغو الثلاثة؟"
+      },
+      {
+        "en": "How long has she been waking up, and since when?",
+        "ar": "منذ متى تستيقظ، ومن أيّ وقت؟"
+      },
+      {
+        "en": "What has she stopped eating?",
+        "ar": "ما الذي توقّفت عن أكله؟"
+      },
+      {
+        "en": "How many painkillers, and what does Hugo say about that?",
+        "ar": "كم مسكّناً، وماذا يقول هيوغو عن ذلك؟"
+      },
+      {
+        "en": "Why does Hugo say her four is not a four?",
+        "ar": "لماذا يقول هيوغو إن أربعتها ليست أربعة؟"
+      },
+      {
+        "en": "What moves her appointment, and what does not?",
+        "ar": "ما الذي يقدّم موعدها، وما الذي لا يقدّمه؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "A partner gives their pain a low number and apologises for making a fuss. Ask the three behaviour questions in order, do not challenge the number directly, and say out loud which of their answers changes what happens next.",
+    "ar": "زميلك يعطي ألمه رقماً منخفضاً ويعتذر عن إثارة الضجّة. اسأل أسئلة السلوك الثلاثة بالترتيب، ولا تجادل الرقم مباشرةً، وقل بصوت مسموع أيّ أجوبته يغيّر ما سيحدث تالياً."
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "visual": "set",
+  "unit": "Unit 7 · Pain, and the Word for It",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "reading",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "nadia"
+  },
+  "id": "d7text3",
+  "number": "Text 3",
+  "title": "It never hurts when I am here",
+  "titleAr": "لا يؤلم أبداً عندما أكون هنا",
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A patient apologises because his tooth has gone quiet.",
+        "ar": "مريض يعتذر لأن سنّه سكن.",
+        "icon": "question"
+      },
+      {
+        "en": "Three clinicians have found nothing.",
+        "ar": "وثلاثة أطبّاء لم يجدوا شيئاً.",
+        "icon": "no_stamp"
+      },
+      {
+        "en": "Listen for what can be examined instead.",
+        "ar": "انتبه لما يمكن فحصه بدلاً من ذلك.",
+        "icon": "audit_trail"
+      }
+    ],
+    "teaser": {
+      "en": "You cannot tap the pain. You can take a history of it.",
+      "ar": "لا تستطيع أن تنقر الألم. وتستطيع أن تأخذ سيرته."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "intermittent",
+        "ipa": "/ˌɪn.təˈmɪt.ənt/",
+        "def": "coming and going rather than constant",
+        "ar": "متقطّع",
+        "arDef": "يأتي ويذهب لا مستمرّ",
+        "icon": "two_clocks"
+      },
+      {
+        "term": "a history",
+        "ipa": "/ˈhɪs.tər.i/",
+        "def": "the shape of a symptom over time",
+        "ar": "سيرة مرضية",
+        "arDef": "شكل العرَض عبر الزمن",
+        "icon": "audit_trail"
+      },
+      {
+        "term": "to tap a tooth",
+        "ipa": "/tæp/",
+        "def": "to strike it lightly as a test",
+        "ar": "أن ينقر سنّاً",
+        "arDef": "أن يضربه ضربة خفيفة اختباراً",
+        "icon": "inspect"
+      },
+      {
+        "term": "a finding",
+        "ipa": "/ˈfaɪn.dɪŋ/",
+        "def": "something you can see or feel in the mouth today",
+        "ar": "موجودة سريرية",
+        "arDef": "ما تراه أو تحسّه في الفم اليوم",
+        "icon": "match_docs"
+      },
+      {
+        "term": "and getting longer",
+        "ipa": "",
+        "def": "the three words that gave the symptom a direction",
+        "ar": "ويطول",
+        "arDef": "الكلمات التي أعطت العرَض اتجاهاً",
+        "icon": "growth_arrow"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "dental_surgery",
+      "chapter": "Apologising for a tooth",
+      "chapterAr": "الاعتذار عن سنّ",
+      "lines": [
+        {
+          "en": "Ernest Chikondi has been in four times, and every time he says the same sentence.",
+          "ar": "حضر إرنست تشيكوندي أربع مرات، وفي كل مرة يقول الجملة نفسها.",
+          "cues": [
+            {
+              "at": "four",
+              "prop": "history_line",
+              "label": "four visits, same sentence",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "It is not hurting now, I am sorry. He is apologising to a clinician for his own symptom.",
+          "ar": "لا يؤلم الآن، أعتذر. إنه يعتذر لطبيب عن عرَضه هو.",
+          "cues": [
+            {
+              "at": "sorry",
+              "prop": "never_nuisance",
+              "label": "apologising for a symptom",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "What usually follows is a tap, nothing found, let us keep an eye on it, and three months.",
+          "ar": "وما يتبع عادةً هو نقرة، ولا شيء يُوجد، و«لنراقبه»، وثلاثة أشهر.",
+          "cues": [
+            {
+              "at": "months",
+              "prop": "not_today",
+              "label": "tapped · nothing · three months",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "practice_office",
+      "chapter": "Intermittent is not mild",
+      "chapterAr": "المتقطّع ليس خفيفاً",
+      "lines": [
+        {
+          "en": "Intermittent means it comes and goes. Intermittent pain is not the same as mild pain.",
+          "ar": "«متقطّع» تعني أنه يأتي ويذهب. والألم المتقطّع ليس كالألم الخفيف.",
+          "cues": [
+            {
+              "at": "Intermittent",
+              "prop": "history_line",
+              "label": "intermittent",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Some of the worst things a tooth does, it does intermittently, for months.",
+          "ar": "فبعض أسوأ ما يفعله السنّ يفعله متقطّعاً، لأشهر.",
+          "cues": [
+            {
+              "at": "worst",
+              "prop": "may_find_more",
+              "label": "the worst things, intermittently",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Twenty minutes twice a week and nothing in between is a tooth with something wrong with it. The gaps are not evidence of health.",
+          "ar": "عشرون دقيقة مرتين في الأسبوع ولا شيء بينهما يعني سنّاً فيه خلل. والفجوات ليست دليل صحة.",
+          "cues": [
+            {
+              "at": "gaps",
+              "prop": "the_gap",
+              "label": "gaps are not evidence",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dental_surgery",
+      "chapter": "A memory can be examined",
+      "chapterAr": "الذاكرة يمكن فحصها",
+      "lines": [
+        {
+          "en": "The chair is the one place the symptom is never available, so the clinician has nothing to examine.",
+          "ar": "الكرسي هو المكان الوحيد الذي لا يتوفّر فيه العرَض أبداً، فلا يبقى للطبيب ما يفحصه.",
+          "cues": [
+            {
+              "at": "nothing",
+              "prop": "mirror_too_late",
+              "label": "nothing to examine",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "But a memory can be examined. You cannot tap the pain. You can take a history of it.",
+          "ar": "لكن الذاكرة يمكن فحصها. فلا تستطيع أن تنقر الألم. وتستطيع أن تأخذ سيرته.",
+          "cues": [
+            {
+              "at": "history",
+              "prop": "history_line",
+              "label": "take a history of it",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "A history here is the shape of the symptom over time: when it started, how often, how long, what sets it off, and whether it is changing.",
+          "ar": "والسيرة هنا هي شكل العرَض عبر الزمن: متى بدأ، وكم مرة، وكم يطول، وما يُحرّضه، وهل يتغيّر.",
+          "cues": [
+            {
+              "at": "shape",
+              "prop": "full_list",
+              "label": "five questions, in order",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dental_surgery",
+      "chapter": "Eleven entries on a telephone",
+      "chapterAr": "أحد عشر سجلاً على هاتف",
+      "lines": [
+        {
+          "en": "Ernest's answers were: August, twice a week then, most days now, twenty minutes, cold, and getting longer.",
+          "ar": "كانت أجوبة إرنست: أغسطس، ومرتين أسبوعياً حينها، ومعظم الأيام الآن، وعشرين دقيقة، والبرد، ويطول.",
+          "cues": [
+            {
+              "at": "longer",
+              "prop": "history_line",
+              "label": "and getting longer",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "A symptom that is growing has a direction, and a direction is almost as good as a finding.",
+          "ar": "والعرَض الذي ينمو له اتجاه، والاتجاه يكاد يعادل الموجودة السريرية.",
+          "cues": [
+            {
+              "at": "direction",
+              "prop": "first_then",
+              "label": "a direction, not a finding",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Then she asked him to write the date and time on his telephone every time, for two weeks. He came back with eleven entries.",
+          "ar": "ثم طلبت منه أن يكتب التاريخ والوقت على هاتفه كل مرة، لأسبوعين. فعاد بأحد عشر سجلاً.",
+          "cues": [
+            {
+              "at": "eleven",
+              "prop": "count_220",
+              "label": "eleven entries · not a memory",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Intermittent is not mild, and the gaps between episodes are not evidence of health. When the symptom will not appear in the chair, take a history of five items and send the patient home to collect dates — eleven entries is data, not a memory.",
+    "ar": "المتقطّع ليس خفيفاً، والفجوات بين النوبات ليست دليل صحة. وحين لا يظهر العرَض في الكرسي، خُذ سيرة من خمسة بنود وأرسل المريض ليجمع التواريخ — فأحد عشر سجلاً بيانات لا ذاكرة.",
+    "icon": "audit_trail"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What sentence does Ernest say every time?",
+        "ar": "ما الجملة التي يقولها إرنست كل مرة؟"
+      },
+      {
+        "en": "What usually happens after a patient says that?",
+        "ar": "ما الذي يحدث عادةً بعد أن يقول المريض ذلك؟"
+      },
+      {
+        "en": "What does intermittent mean, and why is it not mild?",
+        "ar": "ماذا تعني «متقطّع»، ولماذا ليست خفيفاً؟"
+      },
+      {
+        "en": "Why can the chair not help here?",
+        "ar": "لماذا لا يساعد الكرسي هنا؟"
+      },
+      {
+        "en": "What are the five things a history asks?",
+        "ar": "ما الأمور الخمسة التي تسألها السيرة؟"
+      },
+      {
+        "en": "Which of Ernest's answers mattered most, and what did she ask him to do?",
+        "ar": "أيّ أجوبة إرنست كان الأهمّ، وماذا طلبت منه أن يفعل؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "A patient apologises because their pain has stopped. Say the two sentences you will reply with, then take a five-item history out loud without touching anything, and finish with the one piece of homework you would set.",
+    "ar": "مريض يعتذر لأن ألمه توقّف. قل الجملتين التي ستردّ بهما، ثم خُذ سيرة من خمسة بنود بصوت مسموع دون أن تلمس شيئاً، واختم بالواجب الواحد الذي ستكلّفه به."
+  }
+}

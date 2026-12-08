@@ -1,0 +1,383 @@
+{
+  "visual": "set",
+  "unit": "Unit 6 · The Price Before the Drill",
+  "level": "CEFR A2+",
+  "course": "English for Dentists — In the Chair",
+  "accent": "teal",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "id": "d6conv3",
+  "number": "Listening 3",
+  "title": "I would rather stop and tell you",
+  "titleAr": "أفضّل أن أتوقّف وأخبرك",
+  "setting": "surgery two · two minutes into a filling · the patient is numb and the chair comes up on the first line",
+  "settingAr": "غرفة العلاج الثانية · بعد دقيقتين من حشوة · المريضة مخدَّرة والكرسي يرتفع في السطر الأول",
+  "speakers": {
+    "nadia": {
+      "name": "Nadia",
+      "role": "Associate dentist",
+      "roleAr": "طبيبة أسنان مشاركة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "fiona": {
+      "name": "Fiona",
+      "role": "Patient, numb, two minutes in",
+      "roleAr": "مريضة، مخدَّرة، بعد دقيقتين",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "priya",
+      "color": "#c08a2e",
+      "voice": "en-US-JennyNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Ninety pounds was agreed. The tooth needs more.",
+        "ar": "اتُّفق على تسعين جنيهاً. والسنّ يحتاج أكثر.",
+        "icon": "variance"
+      },
+      {
+        "en": "She is numb and cannot easily say no.",
+        "ar": "وهي مخدَّرة ولا تستطيع الرفض بسهولة.",
+        "icon": "freeze"
+      },
+      {
+        "en": "Listen for the choice Nadia refuses.",
+        "ar": "انتبه للخيار الذي ترفضه نادية.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "It would be a strange charge for asking you to think.",
+      "ar": "سيكون رسماً غريباً مقابل أن أطلب منك التفكير."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I am stopping for a minute. Everything out.",
+        "ipa": "",
+        "def": "what comes before any sentence about money",
+        "ar": "سأتوقّف لدقيقة. كل شيء خارج.",
+        "arDef": "ما يأتي قبل أيّ جملة عن المال",
+        "icon": "hold_back"
+      },
+      {
+        "term": "Nothing has gone wrong.",
+        "ipa": "",
+        "def": "the three words that stop the patient frightening themselves",
+        "ar": "لم يحدث أيّ خطأ.",
+        "arDef": "الكلمات التي تمنع المريض من إخافة نفسه",
+        "icon": "shield"
+      },
+      {
+        "term": "You would be right to be angry.",
+        "ipa": "",
+        "def": "agreeing with the complaint she has not made yet",
+        "ar": "سيكون غضبك محقّاً.",
+        "arDef": "الموافقة على شكوى لم تقدّمها بعد",
+        "icon": "approve"
+      },
+      {
+        "term": "a temporary filling",
+        "ipa": "/ˈtem.pə.rər.i/",
+        "def": "a filling that buys the patient a week to decide",
+        "ar": "حشوة مؤقتة",
+        "arDef": "حشوة تشتري للمريض أسبوعاً للقرار",
+        "icon": "patch"
+      },
+      {
+        "term": "My notes would say I knew.",
+        "ipa": "",
+        "def": "why the cheap option is the dangerous one",
+        "ar": "ملاحظاتي ستقول إنني كنت أعلم.",
+        "arDef": "لماذا الخيار الأرخص هو الخطر",
+        "icon": "audit_trail"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "speaker": "nadia",
+      "en": "Fiona, I am stopping for a minute. Everything out, and the chair is coming up.",
+      "ar": "فيونا، سأتوقّف لدقيقة. كل شيء خارج، والكرسي يرتفع.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "chair",
+          "prop": "chair_up_money",
+          "label": "stop · out · chair up",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "fiona",
+      "en": "Is something wrong?",
+      "ar": "هل هناك خطأ؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Nothing has gone wrong. I have found more than I expected, and I want you sitting up before I tell you.",
+      "ar": "لم يحدث أيّ خطأ. وجدت أكثر مما توقّعت، وأريدك جالسة قبل أن أخبرك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Nothing",
+          "prop": "safe_meanwhile",
+          "label": "“nothing has gone wrong” — first",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "fiona",
+      "en": "Go on.",
+      "ar": "تفضّلي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "The decay under the old filling runs further than the x-ray showed. It is four surfaces, not two.",
+      "ar": "التسوّس تحت الحشوة القديمة يمتدّ أبعد مما أظهرته الصورة. إنها أربعة أسطح، لا اثنان.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "further",
+          "prop": "may_find_more",
+          "label": "further than the x-ray showed",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "fiona",
+      "en": "Does that cost more?",
+      "ar": "هل يكلّف ذلك أكثر؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Yes. A hundred and fifty instead of ninety. That is why the chair is up.",
+      "ar": "نعم. مئة وخمسون بدلاً من تسعين. ولهذا الكرسي مرتفع.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "fifty",
+          "icon": "price_gap",
+          "label": "ninety · a hundred and fifty",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "fiona",
+      "en": "You could have carried on and told me at the desk.",
+      "ar": "كان يمكنك المتابعة وإخباري عند المكتب.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "I could. Then you would be paying for something you never agreed to, and you would be right to be angry.",
+      "ar": "كان يمكنني. وحينها ستدفعين ثمن شيء لم توافقي عليه قطّ، وسيكون غضبك محقّاً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "agreed",
+          "prop": "estimate_card",
+          "label": "never agreed to it",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "fiona",
+      "en": "What are my choices?",
+      "ar": "ما خياراتي؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Three. I finish today at a hundred and fifty. Or a temporary filling now, you go home and think, and we do it next week.",
+      "ar": "ثلاثة. أُنهي اليوم بمئة وخمسين. أو حشوة مؤقتة الآن، تعودين إلى البيت وتفكّرين، ونفعلها الأسبوع القادم.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "temporary",
+          "prop": "safe_meanwhile",
+          "label": "a way to go home and think",
+          "tone": "good",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "speaker": "fiona",
+      "en": "Does the temporary cost anything?",
+      "ar": "وهل تكلّف المؤقتة شيئاً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Nothing. It would be a strange charge for asking you to think.",
+      "ar": "لا شيء. فسيكون رسماً غريباً مقابل أن أطلب منك التفكير.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Nothing",
+          "prop": "what_i_can_do",
+          "label": "no charge for thinking",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "fiona",
+      "en": "And the third?",
+      "ar": "والثالث؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "I do only the two surfaces you paid for, and leave decay under a new filling. I will not do that one.",
+      "ar": "أفعل السطحين الذين دفعتِ ثمنهما فقط، وأترك تسوّساً تحت حشوة جديدة. ولن أفعل ذلك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "not",
+          "prop": "one_line_missing",
+          "label": "the choice she refuses",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "fiona",
+      "en": "Why not?",
+      "ar": "لماذا لا؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Because the tooth would fail in about two years, and my notes would say I knew.",
+      "ar": "لأن السنّ سيفشل في نحو سنتين، وملاحظاتي ستقول إنني كنت أعلم.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "notes",
+          "prop": "notes_line",
+          "label": "my notes would say I knew",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "fiona",
+      "en": "Then carry on. Today.",
+      "ar": "إذن تابعي. اليوم.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "speaker": "nadia",
+      "en": "Thank you. Say the new figure back to me first.",
+      "ar": "شكراً لك. كرّري لي الرقم الجديد أولاً.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "back",
+          "prop": "say_it_back",
+          "label": "the new number, said back",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "speaker": "fiona",
+      "en": "A hundred and fifty.",
+      "ar": "مئة وخمسون.",
+      "mood": "neutral",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "The chair comes up in the first sentence, nothing has gone wrong comes in the third, and money comes only after that. Three choices are named, the cheap one is refused out loud with a reason, and the new figure is said back before the chair goes down.",
+    "ar": "يرتفع الكرسي في الجملة الأولى، و«لم يحدث خطأ» في الثالثة، ولا يأتي المال إلا بعدها. وتُسمّى ثلاثة خيارات، ويُرفض الأرخص بصوت مسموع مع سبب، ويُكرَّر الرقم الجديد قبل أن ينزل الكرسي.",
+    "icon": "hold_back"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What are the first things Nadia does, in order?",
+        "ar": "ما أول ما تفعله نادية، بالترتيب؟"
+      },
+      {
+        "en": "What has she found, and what had the x-ray not shown?",
+        "ar": "ماذا وجدت، وما الذي لم تُظهره الصورة؟"
+      },
+      {
+        "en": "What does the price change from and to?",
+        "ar": "من كم إلى كم يتغيّر السعر؟"
+      },
+      {
+        "en": "How does she answer “you could have told me at the desk”?",
+        "ar": "كيف تردّ على «كان يمكنك إخباري عند المكتب»؟"
+      },
+      {
+        "en": "What are the three choices, and which does she refuse and why?",
+        "ar": "ما الخيارات الثلاثة، وأيّها ترفض ولماذا؟"
+      },
+      {
+        "en": "What does she ask for before the chair goes back down?",
+        "ar": "ماذا تطلب قبل أن ينزل الكرسي؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Talk about it",
+    "headlineAr": "تحدّثوا عن ذلك",
+    "en": "A partner is numb and two minutes into treatment, and you have found more work than was agreed. Say out loud the first four sentences in order, name three choices, refuse one of them with a reason, and finish by asking for the new figure back.",
+    "ar": "زميلك مخدَّر ومضت دقيقتان على العلاج، وقد وجدت عملاً أكثر مما اتُّفق عليه. قل بصوت مسموع أول أربع جمل بالترتيب، وسمِّ ثلاثة خيارات، وارفض أحدها مع سبب، واختم بطلب تكرار الرقم الجديد."
+  }
+}
