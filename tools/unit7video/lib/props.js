@@ -672,3 +672,451 @@
     cap('who is at home with her');
 
 })(window);
+
+/* ---- pharmacy units 6 to 10 -----------------------------------------
+   This block only adds. It writes new keys into global.PROPS, which the
+   blocks above have already created, so every lesson that rendered
+   before it existed draws exactly the same pixels.
+
+   Objects are viewBox 200x150, caption on the bottom line at y=143, the
+   picture kept inside x 10..190 and y 10..134.                         */
+(function (global) {
+  var P = global.PROPS;
+  var PAPER = '#fbf7ec', PAPER_D = '#e6dfd0', RULE = '#9aa7b4', INK = '#2c3a47',
+      GOOD = '#3fae8f', BAD = '#ef6e57', KEY = '#2f8f84', WARN = '#f5b942',
+      DARK = '#17293a', SKIN = '#e0a878';
+
+  function cap(t) {
+    return '<text x="100" y="143" text-anchor="middle" font-family="Inter,sans-serif" ' +
+      'font-size="12" font-weight="700" fill="' + RULE + '">' + t + '</text>';
+  }
+  function lbl(x, y, t, s, c, anchor, w) {
+    return '<text x="' + x + '" y="' + y + '" text-anchor="' + (anchor || 'middle') +
+      '" font-family="Inter,sans-serif" font-size="' + s + '" font-weight="' + (w || 800) +
+      '" fill="' + c + '">' + t + '</text>';
+  }
+  function sheet(x, y, w, h) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h +
+      '" rx="5" fill="' + PAPER + '"/>';
+  }
+  function rule(x, y, w, c, h) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + (h || 5) +
+      '" rx="2" fill="' + (c || RULE) + '"/>';
+  }
+  function pill(x, y, w, h, t, s, bg) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' +
+      (h / 2) + '" fill="' + bg + '"/>' +
+      lbl(x + w / 2, y + h / 2 + s * 0.36, t, s, '#ffffff');
+  }
+  function box(x, y, w, h, c, cd) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h +
+      '" rx="4" fill="' + c + '"/>' +
+      '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + Math.round(h * 0.3) +
+      '" rx="4" fill="' + (cd || c) + '"/>';
+  }
+  function tick(x, y, s, c) {
+    return '<path fill="none" stroke="' + (c || GOOD) + '" stroke-width="' + (s / 4) +
+      '" stroke-linecap="round" stroke-linejoin="round" d="M' + (x - s / 2) + ' ' + y +
+      'l' + (s / 3) + ' ' + (s / 3) + 'l' + (s * 0.66) + ' -' + (s * 0.8) + '"/>';
+  }
+  function cross(x, y, s, c) {
+    return '<path fill="none" stroke="' + (c || BAD) + '" stroke-width="' + (s / 4) +
+      '" stroke-linecap="round" d="M' + (x - s / 2) + ' ' + (y - s / 2) + 'l' + s + ' ' + s +
+      'M' + (x + s / 2) + ' ' + (y - s / 2) + 'l-' + s + ' ' + s + '"/>';
+  }
+
+  /* ============================================ unit 6 - saying no ==== */
+
+  /* the four parts of a refusal that works, stacked and numbered */
+  P.four_part_no =
+    sheet(16, 12, 168, 118) +
+    pill(26, 20, 24, 18, '1', 12, BAD) + rule(58, 26, 86, INK) + rule(58, 34, 56, RULE, 4) +
+    pill(26, 46, 24, 18, '2', 12, KEY) + rule(58, 52, 100, INK) + rule(58, 60, 44, RULE, 4) +
+    pill(26, 72, 24, 18, '3', 12, KEY) + rule(58, 78, 72, INK) + rule(58, 86, 88, RULE, 4) +
+    pill(26, 98, 24, 18, '4', 12, GOOD) + rule(58, 104, 92, GOOD) + rule(58, 112, 36, RULE, 4) +
+    cap('no, reason, what instead, and a time');
+
+  /* the door that is shut and the door that is open on Thursday */
+  P.what_i_can_do =
+    '<rect x="18" y="16" width="70" height="106" rx="4" fill="' + PAPER_D + '"/>' +
+    '<rect x="26" y="24" width="54" height="90" rx="3" fill="#cbbfa9"/>' +
+    cross(53, 68, 26, BAD) +
+    '<rect x="112" y="16" width="70" height="106" rx="4" fill="' + KEY + '"/>' +
+    '<rect x="120" y="24" width="54" height="90" rx="3" fill="' + PAPER + '"/>' +
+    lbl(147, 62, 'Thu', 19, KEY) + lbl(147, 84, '2 pm', 15, GOOD) +
+    '<circle cx="168" cy="70" r="4" fill="' + KEY + '"/>' +
+    cap('not that — this, on Thursday');
+
+  /* whose name is at the front of the sentence */
+  P.rule_at_front =
+    sheet(14, 22, 172, 96) +
+    '<rect x="24" y="34" width="52" height="24" rx="5" fill="' + KEY + '"/>' +
+    lbl(50, 51, 'I', 17, '#ffffff') +
+    rule(84, 40, 86, INK) + rule(84, 50, 62, RULE, 4) +
+    '<rect x="24" y="74" width="52" height="24" rx="5" fill="' + PAPER_D + '"/>' +
+    lbl(50, 91, 'they', 13, RULE) +
+    rule(84, 80, 86, PAPER_D) + rule(84, 90, 62, PAPER_D, 4) +
+    cross(50, 86, 20, BAD) +
+    cap('“I” at the front, not “they”');
+
+  /* why today, when the box says the eleventh */
+  P.why_today =
+    '<rect x="22" y="18" width="156" height="104" rx="6" fill="' + PAPER + '"/>' +
+    '<rect x="22" y="18" width="156" height="22" rx="6" fill="' + KEY + '"/>' +
+    lbl(100, 34, 'due the 22nd', 13, '#ffffff') +
+    '<g fill="' + PAPER_D + '">' +
+    '<rect x="32" y="50" width="26" height="20" rx="3"/><rect x="64" y="50" width="26" height="20" rx="3"/>' +
+    '<rect x="96" y="50" width="26" height="20" rx="3"/><rect x="128" y="50" width="26" height="20" rx="3"/>' +
+    '<rect x="32" y="76" width="26" height="20" rx="3"/><rect x="96" y="76" width="26" height="20" rx="3"/>' +
+    '<rect x="128" y="76" width="26" height="20" rx="3"/></g>' +
+    '<rect x="64" y="76" width="26" height="20" rx="3" fill="' + WARN + '"/>' +
+    lbl(77, 91, '11', 13, INK) +
+    lbl(100, 116, 'eleven days early — why?', 12, BAD) +
+    cap('a date, and a reason nobody asked for');
+
+  /* it is a rule, not a judgement about you */
+  P.not_a_test =
+    sheet(20, 20, 160, 100) +
+    '<rect x="32" y="32" width="54" height="36" rx="4" fill="' + PAPER_D + '"/>' +
+    '<circle cx="59" cy="46" r="8" fill="' + SKIN + '"/>' +
+    '<path fill="' + KEY + '" d="M47 64c2-9 6-12 12-12s10 3 12 12z"/>' +
+    rule(98, 38, 62, INK) + rule(98, 48, 46, RULE, 4) + rule(98, 58, 54, RULE, 4) +
+    '<rect x="32" y="78" width="136" height="30" rx="5" fill="' + KEY + '" opacity=".14"/>' +
+    lbl(100, 98, 'everybody who looks under 25', 12, KEY) +
+    cap('a rule for everybody, not a test of you');
+
+  /* the question that collects a yes and tells you nothing */
+  P.yes_no_trap =
+    '<path fill="' + PAPER + '" d="M24 18h152v62H112l-18 18-4-18H24z"/>' +
+    lbl(100, 46, 'All right?', 18, INK) +
+    '<rect x="62" y="56" width="76" height="16" rx="8" fill="' + PAPER_D + '"/>' +
+    lbl(100, 68, 'yes', 12, RULE) +
+    '<path fill="' + DARK + '" d="M44 104h112c0 16-25 24-56 24s-56-8-56-24z"/>' +
+    '<path fill="none" stroke="' + BAD + '" stroke-width="5" stroke-linecap="round" ' +
+    'd="M100 82v22"/><path fill="' + BAD + '" d="M100 112l-7-12h14z"/>' +
+    cap('a yes that falls straight through');
+
+  /* ============================================ unit 7 - out of stock = */
+
+  /* two kinds of nothing, and they are not the same */
+  P.which_nothing =
+    box(18, 24, 74, 72, PAPER, PAPER_D) +
+    lbl(55, 60, 'none', 15, WARN) + lbl(55, 78, 'today', 13, INK) +
+    box(108, 24, 74, 72, PAPER, PAPER_D) +
+    lbl(145, 60, 'none', 15, BAD) + lbl(145, 78, 'at all', 13, INK) +
+    '<path fill="none" stroke="' + RULE + '" stroke-width="4" stroke-linecap="round" ' +
+    'd="M100 14v96"/>' +
+    lbl(55, 118, 'Thursday', 12, GOOD) + lbl(145, 118, 'discontinued', 12, BAD) +
+    cap('which kind of nothing?');
+
+  /* the same medicine in a different coat */
+  P.different_coat =
+    box(18, 22, 70, 74, '#4a7fb5', '#3a6694') +
+    lbl(53, 50, 'Brand', 12, '#ffffff') +
+    '<circle cx="53" cy="74" r="13" fill="' + PAPER + '"/>' +
+    '<rect x="46" y="71" width="14" height="6" rx="3" fill="' + KEY + '"/>' +
+    box(112, 22, 70, 74, '#b56a4a', '#94543a') +
+    lbl(147, 50, 'Generic', 11, '#ffffff') +
+    '<circle cx="147" cy="74" r="13" fill="' + PAPER + '"/>' +
+    '<rect x="140" y="71" width="14" height="6" rx="3" fill="' + KEY + '"/>' +
+    '<rect x="62" y="104" width="76" height="18" rx="9" fill="' + GOOD + '"/>' +
+    lbl(100, 117, 'same inside', 11, '#ffffff') +
+    cap('same medicine, different coat');
+
+  /* telephone first, then send them */
+  P.ring_first =
+    '<rect x="16" y="40" width="58" height="58" rx="10" fill="' + KEY + '"/>' +
+    '<path fill="#ffffff" d="M35 58c0-4 3-7 7-6l5 1c3 1 4 4 3 7l-2 4c4 6 7 9 13 12l4-2c3-1 6 0 7 3l1 5c1 4-2 7-6 7-15-1-32-17-32-31z"/>' +
+    tick(45, 86, 0, GOOD) +
+    '<path fill="none" stroke="' + GOOD + '" stroke-width="6" stroke-linecap="round" ' +
+    'd="M82 69h26"/><path fill="' + GOOD + '" d="M118 69l-14-8v16z"/>' +
+    '<path fill="' + PAPER_D + '" d="M128 96h54V56l-27-18-27 18z"/>' +
+    '<rect x="142" y="70" width="26" height="26" rx="3" fill="' + KEY + '"/>' +
+    '<rect x="148" y="78" width="14" height="5" rx="2" fill="' + PAPER + '"/>' +
+    '<rect x="152" y="74" width="6" height="13" rx="2" fill="' + PAPER + '"/>' +
+    lbl(100, 122, 'never send before you ring', 12, KEY) +
+    cap('ring first, then send');
+
+  /* the shelf, and what is actually on it */
+  P.on_the_shelf =
+    '<rect x="16" y="22" width="168" height="90" rx="4" fill="#d9cfbb"/>' +
+    '<rect x="16" y="64" width="168" height="7" fill="#b9ad95"/>' +
+    '<rect x="16" y="105" width="168" height="7" fill="#b9ad95"/>' +
+    '<g>' + box(26, 32, 30, 32, '#4a7fb5', '#3a6694') + '</g>' +
+    '<g>' + box(62, 32, 30, 32, '#4a7fb5', '#3a6694') + '</g>' +
+    '<rect x="98" y="32" width="30" height="32" rx="4" fill="none" stroke="' + BAD +
+    '" stroke-width="4" stroke-dasharray="6 5"/>' +
+    '<g>' + box(134, 32, 30, 32, '#b56a4a', '#94543a') + '</g>' +
+    '<g>' + box(26, 73, 30, 32, '#7a9e58', '#5f7f42') + '</g>' +
+    '<g>' + box(62, 73, 30, 32, '#7a9e58', '#5f7f42') + '</g>' +
+    '<g>' + box(98, 73, 30, 32, '#7a9e58', '#5f7f42') + '</g>' +
+    cap('what is really on the shelf');
+
+  /* a name, a number and one action - the whole handover */
+  P.name_number_action =
+    sheet(18, 16, 164, 108) +
+    '<rect x="18" y="16" width="164" height="18" rx="5" fill="' + KEY + '"/>' +
+    lbl(100, 30, 'three lines', 12, '#ffffff') +
+    '<circle cx="36" cy="52" r="7" fill="' + KEY + '"/>' + rule(50, 48, 118, INK) +
+    lbl(50, 68, 'a name', 12, RULE, 'start', 700) +
+    '<circle cx="36" cy="82" r="7" fill="' + KEY + '"/>' + rule(50, 78, 96, INK) +
+    lbl(50, 98, 'a number', 12, RULE, 'start', 700) +
+    '<circle cx="36" cy="112" r="7" fill="' + GOOD + '"/>' + rule(50, 108, 110, GOOD) +
+    cap('a name, a number, one action');
+
+  /* a box with nothing in it */
+  P.zero_box =
+    box(50, 20, 100, 92, PAPER, PAPER_D) +
+    '<rect x="62" y="44" width="76" height="56" rx="4" fill="#efe7d6"/>' +
+    lbl(100, 86, '0', 46, BAD) +
+    lbl(100, 36, 'in stock', 12, RULE) +
+    cap('none, here, today');
+
+  /* the gap between what was promised and what is here */
+  P.the_gap =
+    '<rect x="14" y="56" width="62" height="40" rx="5" fill="' + KEY + '"/>' +
+    lbl(45, 81, 'said', 14, '#ffffff') +
+    '<rect x="124" y="56" width="62" height="40" rx="5" fill="' + PAPER_D + '"/>' +
+    lbl(155, 81, 'here', 14, RULE) +
+    '<rect x="80" y="50" width="40" height="52" rx="5" fill="none" stroke="' + BAD +
+    '" stroke-width="4" stroke-dasharray="7 6"/>' +
+    lbl(100, 82, '?', 26, BAD) +
+    lbl(100, 124, 'nobody told her', 12, BAD) +
+    cap('the gap nobody mentioned');
+
+  /* the card you write the telephone number on */
+  P.phone_card =
+    sheet(20, 28, 160, 88) +
+    '<rect x="20" y="28" width="160" height="20" rx="5" fill="' + KEY + '"/>' +
+    lbl(100, 43, 'Millbrook Pharmacy', 11, '#ffffff') +
+    '<path fill="' + KEY + '" d="M36 70c0-4 3-7 7-6l4 1c3 1 4 4 3 6l-2 4c3 5 6 7 11 10l3-2c3-1 5 0 6 3l1 4c1 3-2 6-5 6-13-1-28-14-28-26z"/>' +
+    rule(78, 62, 90, INK) + rule(78, 72, 68, RULE, 4) +
+    rule(36, 92, 132, PAPER_D) + rule(36, 102, 94, PAPER_D) +
+    cap('the number, in her hand');
+
+  /* ============================================ unit 8 - reactions ==== */
+
+  /* two dates, one day apart */
+  P.since_tuesday =
+    '<rect x="16" y="52" width="168" height="6" rx="3" fill="' + RULE + '"/>' +
+    '<circle cx="62" cy="55" r="11" fill="' + KEY + '"/>' +
+    '<circle cx="134" cy="55" r="11" fill="' + BAD + '"/>' +
+    lbl(62, 36, 'Mon', 13, KEY) + lbl(134, 36, 'Tue', 13, BAD) +
+    lbl(62, 84, 'started', 12, INK) + lbl(62, 100, 'the tablets', 12, RULE) +
+    lbl(134, 84, 'the rash', 12, INK) + lbl(134, 100, 'began', 12, RULE) +
+    '<path fill="none" stroke="' + WARN + '" stroke-width="4" stroke-linecap="round" ' +
+    'stroke-dasharray="6 5" d="M62 118h72"/>' +
+    lbl(98, 134, 'one day', 11, WARN) +
+    cap('when did it start?');
+
+  /* the route: say it, and write it down */
+  P.the_route =
+    '<circle cx="34" cy="48" r="13" fill="' + KEY + '"/>' + lbl(34, 53, '1', 14, '#ffffff') +
+    '<circle cx="100" cy="48" r="13" fill="' + KEY + '"/>' + lbl(100, 53, '2', 14, '#ffffff') +
+    '<circle cx="166" cy="48" r="13" fill="' + GOOD + '"/>' + lbl(166, 53, '3', 14, '#ffffff') +
+    '<path fill="none" stroke="' + RULE + '" stroke-width="4" stroke-linecap="round" ' +
+    'd="M49 48h36M115 48h36"/>' +
+    lbl(34, 80, 'ring at', 11, INK) + lbl(34, 94, 'two', 12, KEY) +
+    lbl(100, 80, 'say the', 11, INK) + lbl(100, 94, 'words', 12, KEY) +
+    lbl(166, 80, 'if no —', 11, INK) + lbl(166, 94, 'come back', 11, GOOD) +
+    '<rect x="20" y="106" width="160" height="20" rx="5" fill="' + PAPER + '"/>' +
+    rule(28, 114, 144, PAPER_D) +
+    cap('the route, said and written');
+
+  /* the net under the whole conversation */
+  P.safety_net =
+    '<circle cx="100" cy="34" r="13" fill="' + BAD + '"/>' +
+    '<path fill="none" stroke="' + BAD + '" stroke-width="4" stroke-linecap="round" ' +
+    'stroke-dasharray="5 6" d="M100 50v22"/>' +
+    '<path fill="none" stroke="' + GOOD + '" stroke-width="5" stroke-linecap="round" ' +
+    'd="M22 80c26 26 130 26 156 0"/>' +
+    '<g fill="none" stroke="' + GOOD + '" stroke-width="3" opacity=".75">' +
+    '<path d="M44 85c18 14 94 14 112 0"/><path d="M62 92c12 10 64 10 76 0"/>' +
+    '<path d="M52 82v9M76 88v10M100 90v12M124 88v10M148 82v9"/></g>' +
+    lbl(100, 122, 'if it gets worse, do not wait', 12, GOOD) +
+    cap('the safety net');
+
+  /* the yellow card: suspected, not proved */
+  P.suspected_card =
+    '<rect x="26" y="18" width="148" height="104" rx="6" fill="' + WARN + '"/>' +
+    '<rect x="36" y="30" width="128" height="80" rx="4" fill="' + PAPER + '"/>' +
+    lbl(100, 52, 'SUSPECTED', 16, BAD) +
+    rule(48, 64, 104, PAPER_D) + rule(48, 76, 78, PAPER_D) +
+    '<rect x="48" y="88" width="48" height="14" rx="3" fill="none" stroke="' + RULE +
+    '" stroke-width="2" stroke-dasharray="4 4"/>' +
+    '<rect x="104" y="88" width="48" height="14" rx="3" fill="none" stroke="' + RULE +
+    '" stroke-width="2" stroke-dasharray="4 4"/>' +
+    cap('might have — not did');
+
+  /* ============================================ unit 9 - repeats ====== */
+
+  /* the drawer at home, full of what nobody uses */
+  P.drawer_84 =
+    '<path fill="#b9ad95" d="M16 44h168v72H16z"/>' +
+    '<path fill="#d9cfbb" d="M16 44l18-16h132l18 16z"/>' +
+    '<g>' + box(28, 52, 32, 30, '#4a7fb5', '#3a6694') + '</g>' +
+    '<g>' + box(66, 52, 32, 30, '#b56a4a', '#94543a') + '</g>' +
+    '<g>' + box(104, 52, 32, 30, '#4a7fb5', '#3a6694') + '</g>' +
+    '<g>' + box(142, 52, 32, 30, '#7a9e58', '#5f7f42') + '</g>' +
+    '<g>' + box(44, 86, 32, 26, '#4a7fb5', '#3a6694') + '</g>' +
+    '<g>' + box(84, 86, 32, 26, '#4a7fb5', '#3a6694') + '</g>' +
+    '<g>' + box(124, 86, 32, 26, '#b56a4a', '#94543a') + '</g>' +
+    '<rect x="62" y="116" width="76" height="20" rx="10" fill="' + BAD + '"/>' +
+    lbl(100, 131, '84 unopened', 12, '#ffffff') +
+    cap('the drawer at home');
+
+  /* the question that asks for a number */
+  P.how_many_left =
+    '<path fill="' + PAPER + '" d="M20 16h160v70H112l-18 18-4-18H20z"/>' +
+    lbl(100, 44, 'How many', 17, INK) +
+    lbl(100, 68, 'have you got left?', 14, KEY) +
+    '<rect x="36" y="112" width="40" height="24" rx="5" fill="' + PAPER_D + '"/>' +
+    lbl(56, 130, 'yes', 12, RULE) + cross(56, 124, 18, BAD) +
+    '<rect x="124" y="112" width="40" height="24" rx="5" fill="' + GOOD + '"/>' +
+    lbl(144, 131, '7', 16, '#ffffff') +
+    cap('a number, not a yes');
+
+  /* the patient who is never in the room */
+  P.not_in_room =
+    '<path fill="#b9ad95" d="M24 108h152v8H24z"/>' +
+    '<circle cx="62" cy="48" r="15" fill="' + SKIN + '"/>' +
+    '<path fill="' + KEY + '" d="M36 108c3-22 12-30 26-30s23 8 26 30z"/>' +
+    lbl(62, 128, 'the daughter', 11, KEY) +
+    '<g fill="none" stroke="' + RULE + '" stroke-width="4" stroke-dasharray="7 6">' +
+    '<circle cx="140" cy="48" r="15"/>' +
+    '<path d="M114 106c3-22 12-30 26-30s23 8 26 30"/></g>' +
+    lbl(140, 128, 'the patient', 11, RULE) +
+    cap('the person who is not here');
+
+  /* eleven items, five of them new since 2018 */
+  P.eleven_items =
+    sheet(30, 12, 140, 118) +
+    '<g fill="' + INK + '">' +
+    '<rect x="42" y="24" width="92" height="5" rx="2"/><rect x="42" y="36" width="104" height="5" rx="2"/>' +
+    '<rect x="42" y="48" width="86" height="5" rx="2"/><rect x="42" y="60" width="98" height="5" rx="2"/>' +
+    '<rect x="42" y="72" width="80" height="5" rx="2"/></g>' +
+    '<g fill="' + BAD + '">' +
+    '<rect x="42" y="84" width="100" height="5" rx="2"/><rect x="42" y="96" width="88" height="5" rx="2"/>' +
+    '<rect x="42" y="108" width="94" height="5" rx="2"/></g>' +
+    '<rect x="128" y="14" width="40" height="22" rx="11" fill="' + BAD + '"/>' +
+    lbl(148, 30, '11', 14, '#ffffff') +
+    cap('five in 2018, eleven now');
+
+  /* the seven-day box, and the evenings that are not empty */
+  P.blister_box =
+    '<rect x="14" y="40" width="172" height="70" rx="6" fill="#dcd3c0"/>' +
+    '<g fill="' + PAPER + '">' +
+    '<rect x="22" y="48" width="36" height="24" rx="3"/><rect x="62" y="48" width="36" height="24" rx="3"/>' +
+    '<rect x="102" y="48" width="36" height="24" rx="3"/><rect x="142" y="48" width="36" height="24" rx="3"/>' +
+    '<rect x="22" y="78" width="36" height="24" rx="3"/><rect x="62" y="78" width="36" height="24" rx="3"/>' +
+    '<rect x="102" y="78" width="36" height="24" rx="3"/><rect x="142" y="78" width="36" height="24" rx="3"/></g>' +
+    '<g fill="' + BAD + '">' +
+    '<circle cx="80" cy="90" r="7"/><circle cx="120" cy="90" r="7"/><circle cx="160" cy="90" r="7"/></g>' +
+    lbl(100, 32, 'morning · empty', 11, GOOD) +
+    lbl(100, 124, 'evening · not empty', 11, BAD) +
+    cap('who fills the box?');
+
+  /* taking one off the list, on purpose */
+  P.deprescribe =
+    sheet(26, 14, 148, 112) +
+    '<g fill="' + INK + '">' +
+    '<rect x="40" y="28" width="90" height="5" rx="2"/><rect x="40" y="42" width="102" height="5" rx="2"/>' +
+    '<rect x="40" y="84" width="88" height="5" rx="2"/><rect x="40" y="98" width="96" height="5" rx="2"/></g>' +
+    '<rect x="40" y="58" width="100" height="5" rx="2" fill="' + RULE + '" opacity=".4"/>' +
+    '<rect x="34" y="52" width="112" height="18" rx="4" fill="' + GOOD + '" opacity=".12"/>' +
+    '<path fill="none" stroke="' + GOOD + '" stroke-width="4" stroke-linecap="round" ' +
+    'd="M34 61h112"/>' +
+    '<path fill="none" stroke="' + KEY + '" stroke-width="4" stroke-linecap="round" ' +
+    'd="M152 50l18 22M152 72l18-22"/>' +
+    '<circle cx="152" cy="48" r="5" fill="none" stroke="' + KEY + '" stroke-width="3"/>' +
+    '<circle cx="152" cy="74" r="5" fill="none" stroke="' + KEY + '" stroke-width="3"/>' +
+    cap('one off, on purpose, with a plan');
+
+  /* ============================================ unit 10 - afterwards == */
+
+  /* the apology with an excuse inside it */
+  P.apology_excuse =
+    '<path fill="' + PAPER + '" d="M18 18h164v58H112l-18 18-4-18H18z"/>' +
+    lbl(66, 52, 'I am sorry', 17, INK) +
+    '<rect x="120" y="34" width="50" height="26" rx="5" fill="' + BAD + '"/>' +
+    lbl(145, 54, 'but', 15, '#ffffff') +
+    '<path fill="none" stroke="' + BAD + '" stroke-width="5" stroke-linecap="round" ' +
+    'd="M26 56h88"/>' +
+    '<rect x="30" y="100" width="140" height="22" rx="5" fill="' + PAPER_D + '"/>' +
+    lbl(100, 115, 'we are two staff down', 12, RULE) +
+    cap('“but” takes the sorry back');
+
+  /* three sentences, in order, nothing else */
+  P.three_sentences =
+    pill(20, 20, 160, 28, 'I am sorry.', 14, KEY) +
+    pill(20, 58, 160, 28, 'This is what happened.', 13, KEY) +
+    pill(20, 96, 160, 28, 'This is what I am doing.', 13, GOOD) +
+    cap('three sentences, in that order');
+
+  /* the error that was caught before the counter */
+  P.near_miss =
+    '<g>' + box(16, 48, 54, 56, '#b56a4a', '#94543a') + '</g>' +
+    lbl(43, 90, '5 mg', 12, '#ffffff') +
+    '<path fill="none" stroke="' + GOOD + '" stroke-width="7" stroke-linecap="round" ' +
+    'd="M92 28v96"/>' +
+    '<path fill="none" stroke="' + BAD + '" stroke-width="5" stroke-linecap="round" ' +
+    'd="M72 76h12"/><path fill="' + BAD + '" d="M88 76l-12-7v14z"/>' +
+    '<path fill="' + PAPER_D + '" d="M116 56h62v58h-62z"/>' +
+    '<path fill="' + PAPER + '" d="M116 56l31-14 31 14z"/>' +
+    lbl(147, 92, 'the bag', 12, RULE) +
+    tick(104, 40, 18, GOOD) +
+    lbl(100, 136, 'caught at the final check', 11, GOOD) +
+    cap('a near miss');
+
+  /* the book with no names in it */
+  P.no_blame =
+    sheet(20, 16, 160, 106) +
+    '<rect x="20" y="16" width="160" height="20" rx="5" fill="' + DARK + '"/>' +
+    lbl(100, 31, 'what happened', 12, '#ffffff') +
+    '<rect x="32" y="46" width="60" height="18" rx="4" fill="' + PAPER_D + '"/>' +
+    lbl(62, 60, 'name', 11, RULE) + cross(62, 55, 20, BAD) +
+    rule(100, 52, 68, PAPER_D) +
+    '<g fill="' + INK + '">' +
+    '<rect x="32" y="76" width="42" height="5" rx="2"/><rect x="84" y="76" width="84" height="5" rx="2"/>' +
+    '<rect x="32" y="92" width="42" height="5" rx="2"/><rect x="84" y="92" width="72" height="5" rx="2"/>' +
+    '<rect x="32" y="108" width="42" height="5" rx="2"/><rect x="84" y="108" width="80" height="5" rx="2"/></g>' +
+    cap('the date and the two things — no name');
+
+  /* the first ten minutes decide everything after */
+  P.first_ten =
+    '<circle cx="100" cy="68" r="52" fill="' + PAPER + '"/>' +
+    '<circle cx="100" cy="68" r="52" fill="none" stroke="' + PAPER_D + '" stroke-width="6"/>' +
+    '<path fill="' + GOOD + '" opacity=".35" d="M100 68V16a52 52 0 0 1 30 10z"/>' +
+    '<path fill="none" stroke="' + INK + '" stroke-width="5" stroke-linecap="round" ' +
+    'd="M100 68V30"/>' +
+    '<path fill="none" stroke="' + BAD + '" stroke-width="5" stroke-linecap="round" ' +
+    'd="M100 68l26 14"/>' +
+    '<circle cx="100" cy="68" r="6" fill="' + INK + '"/>' +
+    lbl(142, 34, '10', 16, GOOD) +
+    lbl(100, 134, 'the first ten minutes', 12, KEY) +
+    cap('the first ten minutes');
+
+  /* box and label, checked against each other */
+  P.double_check =
+    '<g>' + box(20, 32, 72, 76, '#4a7fb5', '#3a6694') + '</g>' +
+    lbl(56, 76, '10 mg', 13, '#ffffff') + tick(56, 98, 18, GOOD) +
+    sheet(108, 32, 72, 76) +
+    lbl(144, 62, '10 mg', 13, INK) + rule(118, 72, 52, PAPER_D) + rule(118, 82, 38, PAPER_D) +
+    tick(144, 100, 18, GOOD) +
+    '<path fill="none" stroke="' + KEY + '" stroke-width="4" stroke-linecap="round" ' +
+    'stroke-dasharray="6 5" d="M94 70h12"/>' +
+    cap('the box against the label');
+
+  /* returned medicine: destroyed, all of it */
+  P.bin_waste =
+    '<path fill="#7f8c99" d="M46 46h108l-10 80H56z"/>' +
+    '<rect x="38" y="34" width="124" height="14" rx="5" fill="#64717d"/>' +
+    '<g fill="' + PAPER_D + '" opacity=".9">' +
+    '<rect x="62" y="60" width="24" height="18" rx="3"/><rect x="94" y="66" width="24" height="18" rx="3"/>' +
+    '<rect x="74" y="88" width="24" height="18" rx="3"/><rect x="106" y="92" width="24" height="18" rx="3"/></g>' +
+    '<g fill="' + BAD + '"><circle cx="70" cy="26" r="7"/><circle cx="100" cy="18" r="7"/>' +
+    '<circle cx="130" cy="26" r="7"/></g>' +
+    lbl(100, 138, 'destroyed, by law', 11, BAD) +
+    cap('it cannot be reused');
+
+})(window);

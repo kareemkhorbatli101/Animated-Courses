@@ -1,0 +1,105 @@
+# -*- coding: utf-8 -*-
+"""Unit 8 · Listening 1 — Have you noticed anything since you started them?"""
+import pcommon as P
+
+G = {"name": "Grace", "role": "Counter assistant", "roleAr": "مساعدة الكاونتر",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "counter",
+     "side": "left", "look": "rana", "color": "#2fb9a8",
+     "voice": "en-US-JennyNeural", "rate": "-6%"}
+W = {"name": "Mrs Pike", "role": "Patient", "roleAr": "مريضة",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "shopfloor",
+     "side": "right", "look": "nadia", "color": "#d9a03a",
+     "voice": "en-US-MichelleNeural", "rate": "-8%"}
+
+D = [
+ ("mrs", "Right, thank you, love. This weather. Or the new washing powder.",
+  "حسناً، شكراً يا عزيزتي. هذا الطقس. أو مسحوق الغسيل الجديد.", "warm", []),
+ ("grace", "Is something itching?", "هل هناك ما يسبب حكّة؟", "warm",
+  [{"at": "itching", "prop": "since_tuesday", "label": "noticing the scratch", "tone": "key"}]),
+ ("mrs", "My arms. It is nothing, it is the powder.", "ذراعاي. ليس شيئاً، إنه المسحوق.", "neutral", []),
+ ("grace", "It might well be. When did it start?",
+  "قد يكون كذلك فعلاً. متى بدأ؟", "warm",
+  [{"at": "When", "prop": "since_tuesday", "label": "when did it start?", "tone": "key", "big": True, "term": True}]),
+ ("mrs", "Tuesday. Tuesday or Wednesday.", "الثلاثاء. الثلاثاء أو الأربعاء.", "neutral", []),
+ ("grace", "And you picked the new tablets up on the Monday.",
+  "وقد استلمتِ الأقراص الجديدة يوم الاثنين.", "neutral",
+  [{"at": "Monday", "prop": "no_date", "label": "two dates, side by side", "tone": "key", "big": True}]),
+ ("mrs", "Oh. No, that will not be it. I have taken tablets all my life.",
+  "أوه. لا، لن يكون ذلك السبب. فأنا أتناول الأقراص طوال حياتي.", "neutral", []),
+ ("grace", "You may be quite right. Have you noticed anything else different since you started them?",
+  "قد تكونين محقّة تماماً. هل لاحظتِ أيّ شيء آخر مختلف منذ أن بدأتِ بها؟", "warm",
+  [{"at": "since", "prop": "since_tuesday", "label": "anything · different · since", "tone": "good", "big": True}]),
+ ("mrs", "Different how?", "مختلف كيف؟", "neutral", []),
+ ("grace", "Anything at all. Sleeping, your stomach, feeling dizzy when you stand up.",
+  "أيّ شيء إطلاقاً. النوم، أو معدتك، أو الدوار حين تقفين.", "warm",
+  [{"at": "Anything", "prop": "open_question", "label": "give examples, not a label", "tone": "good", "big": True}]),
+ ("mrs", "I have been a bit light-headed. I put that down to the heat.",
+  "كنت أشعر بدوار خفيف. ظننته من الحرّ.", "neutral",
+  [{"at": "light-headed", "prop": "suspected_card", "label": "a second thing appears", "tone": "warn", "big": True}]),
+ ("grace", "That may be the heat. Could I ask Rosa to have a look at your arm before you go?",
+  "قد يكون الحرّ. هل أطلب من روزا أن تلقي نظرة على ذراعك قبل أن تذهبي؟", "warm",
+  [{"at": "Rosa", "prop": "as_practicable", "label": "take it to the pharmacist", "tone": "good", "big": True}]),
+ ("mrs", "I do not want to make a fuss.", "لا أريد إثارة ضجة.", "neutral", []),
+ ("grace", "You are not making it — I am. It will take her four minutes.",
+  "لستِ أنت من يثيرها — بل أنا. ستستغرق منها أربع دقائق.", "firm",
+  [{"at": "making", "prop": "never_nuisance", "label": "you are not making a fuss", "tone": "good", "big": True}]),
+ ("mrs", "Should I stop taking them?", "هل أتوقف عن تناولها؟", "neutral", []),
+ ("grace", "That is not my decision and I would not want to guess at it. That is exactly why I want Rosa.",
+  "ذلك ليس قراري ولا أريد أن أخمّنه. ولهذا بالضبط أريد روزا.", "firm",
+  [{"at": "decision", "prop": "prescriber_only", "label": "not my decision to guess", "tone": "key", "big": True}]),
+ ("mrs", "Go on, then.", "حسناً، افعلي.", "warm", []),
+ ("grace", "Thank you. And whatever she says, you were right to scratch your arm in front of me.",
+  "شكراً لك. ومهما قالت، فقد أحسنتِ حين حككتِ ذراعك أمامي.", "warm",
+  [{"at": "right", "icon": "thanks", "label": "thank the person who mentioned it", "tone": "good", "big": True}]),
+]
+
+P.write(P.dialogue(
+ id="p8conv1", unit=P.UNIT8, number="Listening 1",
+ title="Have you noticed anything since you started them?", titleAr="هل لاحظتِ شيئاً منذ أن بدأتِ بها؟",
+ setting="face to face · Millbrook Pharmacy · she is already turned towards the door",
+ settingAr="وجهاً لوجه · صيدلية ميلبروك · وقد استدارت نحو الباب",
+ speakers={"grace": G, "mrs": W},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "She mentions it on her way out.", "ar": "تذكره وهي تغادر.", "icon": "door_open"},
+   {"en": "She blames the weather and her washing powder.", "ar": "وتلوم الطقس ومسحوق الغسيل.", "icon": "variance"},
+   {"en": "Listen for the words Grace does not use.", "ar": "انتبه للكلمات التي لا تستعملها غرايس.", "icon": "question"}],
+  "teaser": {"en": "You are not making a fuss — I am.", "ar": "لستِ أنت من يثير ضجة — بل أنا."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "When did it start?",
+    "def": "a date, which can be checked against a date",
+    "ar": "متى بدأ؟", "arDef": "تاريخ يمكن مقارنته بتاريخ", "icon": "calendar2"},
+   {"term": "You may be quite right.",
+    "def": "agreeing, instead of arguing with her theory",
+    "ar": "قد تكونين محقّة تماماً.", "arDef": "الموافقة بدل مجادلة تفسيرها", "icon": "approve"},
+   {"term": "Have you noticed anything different since you started them?",
+    "def": "time, not cause, and no claim in it",
+    "ar": "هل لاحظتِ أيّ شيء مختلف منذ أن بدأتِ بها؟", "arDef": "زمن لا سبب، وبلا ادّعاء", "icon": "history_good"},
+   {"term": "Anything at all — sleeping, your stomach, dizzy when you stand up.",
+    "def": "examples, so “different how?” has an answer",
+    "ar": "أيّ شيء إطلاقاً — النوم، معدتك، الدوار عند الوقوف.", "arDef": "أمثلة ليكون لـ«مختلف كيف؟» جواب", "icon": "log_list"},
+   {"term": "That is not my decision and I would not want to guess at it.",
+    "def": "naming the limit of the counter",
+    "ar": "ذلك ليس قراري ولا أريد تخمينه.", "arDef": "تحديد حدود الكاونتر", "icon": "delegate"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Grace never says side effect or reaction. She asks when it started, puts two dates side by side, offers examples when asked “different how?”, takes the fuss onto herself, and refuses to guess about stopping.",
+  "ar": "لا تقول غرايس «عرَض جانبي» ولا «تفاعل». تسأل متى بدأ، وتضع تاريخين جنباً إلى جنب، وتعطي أمثلة حين تُسأل «مختلف كيف؟»، وتحمل الضجة عن المريضة، وترفض التخمين بشأن التوقف.",
+  "icon": "role_card"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "How does the subject come up?", "ar": "كيف يُطرح الموضوع؟"},
+   {"en": "What is Grace's first question?", "ar": "ما أول سؤال لغرايس؟"},
+   {"en": "How does Grace answer “I have taken tablets all my life”?", "ar": "كيف تردّ غرايس على «أتناول الأقراص طوال حياتي»؟"},
+   {"en": "What does she do when asked “different how?”", "ar": "ماذا تفعل حين تُسأل «مختلف كيف؟»"},
+   {"en": "What does she say about making a fuss?", "ar": "ماذا تقول عن إثارة الضجة؟"},
+   {"en": "How does she answer “should I stop taking them?”", "ar": "كيف تردّ على «هل أتوقف عن تناولها؟»"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A mentions a symptom on the way out and blames the weather. Student B may not use the words side effect or reaction, must put the two dates side by side without claiming a cause, and must get Student A to stay.",
+  "ar": "يذكر الطالب (أ) عرَضاً وهو يغادر ويلوم الطقس. ولا يجوز لـ(ب) استعمال «عرَض جانبي» أو «تفاعل»، وعليه أن يضع التاريخين جنباً إلى جنب دون ادّعاء سبب، وأن يُبقي (أ) في المكان."},
+), "p8conv1")

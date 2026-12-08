@@ -1,0 +1,365 @@
+{
+  "id": "p8text1",
+  "kind": "reading",
+  "visual": "set",
+  "unit": "Unit 8 · The Thing That Should Not Happen",
+  "number": "Text 1",
+  "title": "Since Tuesday",
+  "titleAr": "منذ الثلاثاء",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "rana"
+  },
+  "accent": "teal",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "A woman mentions a rash on her way out.",
+        "ar": "امرأة تذكر طفحاً وهي تغادر.",
+        "icon": "flag_alert"
+      },
+      {
+        "en": "She blames her washing powder.",
+        "ar": "وتُحمّل مسحوق الغسيل المسؤولية.",
+        "icon": "variance"
+      },
+      {
+        "en": "She started a new medicine on the Tuesday.",
+        "ar": "وقد بدأت دواءً جديداً يوم الثلاثاء.",
+        "icon": "calendar2"
+      }
+    ],
+    "teaser": {
+      "en": "Have you noticed anything different since you started them?",
+      "ar": "هل لاحظتِ أيّ شيء مختلف منذ أن بدأتِ بها؟"
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "a side effect",
+        "ipa": "",
+        "def": "something a medicine does that nobody wanted",
+        "ar": "عرَض جانبي",
+        "arDef": "ما يفعله الدواء ولم يُرده أحد",
+        "icon": "bottle_bad"
+      },
+      {
+        "term": "to report",
+        "ipa": "/rɪˈpɔːt/",
+        "def": "to tell somebody about something that has happened",
+        "ar": "يبلّغ",
+        "arDef": "أن تخبر أحداً بما حدث",
+        "icon": "alert_mail"
+      },
+      {
+        "term": "a rash",
+        "ipa": "/ræʃ/",
+        "def": "red marks or spots on the skin",
+        "ar": "طفح جلدي",
+        "arDef": "علامات أو بقع حمراء على الجلد",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "the cause",
+        "ipa": "/kɔːz/",
+        "def": "the thing that made something else happen",
+        "ar": "السبب",
+        "arDef": "ما جعل شيئاً آخر يحدث",
+        "icon": "variance"
+      },
+      {
+        "term": "since you started them",
+        "ipa": "",
+        "def": "time, not cause — and no claim in it",
+        "ar": "منذ أن بدأتِ بها",
+        "arDef": "زمن لا سبب — وبلا ادّعاء",
+        "icon": "history_good"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "counter",
+      "chapter": "On the way to the door",
+      "chapterAr": "في الطريق إلى الباب",
+      "lines": [
+        {
+          "en": "She had her bag in her hand and one foot pointed at the door.",
+          "ar": "كانت حقيبتها في يدها وقدمها متجهة نحو الباب.",
+          "cues": [
+            {
+              "at": "door",
+              "icon": "door_open",
+              "label": "one foot at the door",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "“This weather,” she said, scratching her arm. “Or the new washing powder.”",
+          "ar": "قالت وهي تحكّ ذراعها: «هذا الطقس. أو مسحوق الغسيل الجديد».",
+          "cues": [
+            {
+              "at": "scratching",
+              "prop": "since_tuesday",
+              "label": "mentioned as a joke",
+              "tone": "warn",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Grace asked one question. “When did it start?”",
+          "ar": "سألت غرايس سؤالاً واحداً: «متى بدأ؟»",
+          "cues": [
+            {
+              "at": "start",
+              "prop": "since_tuesday",
+              "label": "when did it start?",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "“Tuesday, I think.” She had collected a new medicine on the Monday.",
+          "ar": "«الثلاثاء، على ما أظن». وكانت قد استلمت دواءً جديداً يوم الاثنين.",
+          "cues": [
+            {
+              "at": "Monday",
+              "prop": "no_date",
+              "label": "the new medicine was Monday",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "A box and an arm",
+      "chapterAr": "علبة وذراع",
+      "lines": [
+        {
+          "en": "A side effect is something a medicine does that nobody wanted it to do.",
+          "ar": "العرَض الجانبي هو ما يفعله الدواء ولم يُرده أحد.",
+          "cues": [
+            {
+              "at": "effect",
+              "prop": "since_tuesday",
+              "label": "a side effect",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Patients very often do not report them, and the reason is not stubbornness.",
+          "ar": "وكثيراً ما لا يبلّغ المرضى عنها، والسبب ليس العناد.",
+          "cues": [
+            {
+              "at": "stubbornness",
+              "icon": "question",
+              "label": "not stubbornness",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "They have not connected the two things at all.",
+          "ar": "فهم لم يربطوا بين الأمرين إطلاقاً.",
+          "cues": [
+            {
+              "at": "connected",
+              "prop": "two_readings",
+              "label": "they have not connected them",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The medicine is a box in the kitchen. The rash is on an arm. Nothing joins them.",
+          "ar": "الدواء علبة في المطبخ. والطفح على ذراع. ولا شيء يربطهما.",
+          "cues": [
+            {
+              "at": "rash",
+              "prop": "arm_cast",
+              "label": "a box, and an arm",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "The question that cannot work",
+      "chapterAr": "السؤال الذي لا ينفع",
+      "lines": [
+        {
+          "en": "This is why the useful question is never “are you having any side effects?”",
+          "ar": "لهذا فإن السؤال المفيد ليس أبداً: «هل تعانين من آثار جانبية؟»",
+          "cues": [
+            {
+              "at": "never",
+              "prop": "closed_question",
+              "label": "never ask that",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "That asks the patient to do the joining-up for you.",
+          "ar": "فذلك يطلب من المريضة أن تقوم بالربط نيابةً عنك.",
+          "cues": [
+            {
+              "at": "joining",
+              "prop": "closed_question",
+              "label": "it asks her to join it up",
+              "tone": "bad"
+            }
+          ]
+        },
+        {
+          "en": "If she could have done that, she would have said so at the start.",
+          "ar": "ولو كانت تستطيع ذلك لقالته من البداية.",
+          "cues": [
+            {
+              "at": "start",
+              "icon": "variance",
+              "label": "she would have said so",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "The question that works asks about time, not about cause.",
+          "ar": "والسؤال الناجح يسأل عن الزمن لا عن السبب.",
+          "cues": [
+            {
+              "at": "time",
+              "prop": "since_tuesday",
+              "label": "ask about time, not cause",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "The word since",
+      "chapterAr": "كلمة «منذ»",
+      "lines": [
+        {
+          "en": "“Have you noticed anything different since you started them?” Anything. Different. Since.",
+          "ar": "«هل لاحظتِ أيّ شيء مختلف منذ أن بدأتِ بها؟» أيّ شيء. مختلف. منذ.",
+          "cues": [
+            {
+              "at": "since",
+              "prop": "since_tuesday",
+              "label": "anything · different · since",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Since puts the medicine and the rash on the same line without claiming one caused the other.",
+          "ar": "فـ«منذ» تضع الدواء والطفح على السطر نفسه دون ادّعاء أن أحدهما سبب الآخر.",
+          "cues": [
+            {
+              "at": "claiming",
+              "prop": "prescriber_only",
+              "label": "not Grace's claim to make",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Then: “When exactly did it start?” A date can be checked. “Recently” cannot.",
+          "ar": "ثم: «متى بدأ بالضبط؟» فالتاريخ يمكن التحقق منه. أما «مؤخراً» فلا.",
+          "cues": [
+            {
+              "at": "date",
+              "prop": "no_date",
+              "label": "a date can be checked",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Grace did not say reaction, did not say stop, and did not guess. It took four minutes.",
+          "ar": "لم تقل غرايس «تفاعل»، ولم تقل «توقّفي»، ولم تخمّن. استغرق الأمر أربع دقائق.",
+          "cues": [
+            {
+              "at": "four",
+              "prop": "four_minutes",
+              "label": "four minutes",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Patients do not connect a box in the kitchen with an arm. Ask about time rather than cause — anything different since you started them — then ask for an exact date, and take it to the pharmacist.",
+    "ar": "المرضى لا يربطون بين علبة في المطبخ وذراع. اسأل عن الزمن لا عن السبب — أيّ شيء مختلف منذ أن بدأت بها — ثم اطلب تاريخاً محدداً، واعرض الأمر على الصيدلاني.",
+    "icon": "role_card"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How did the rash come up, and what did she blame?",
+        "ar": "كيف ذُكر الطفح، وبمَ ألقت اللوم؟"
+      },
+      {
+        "en": "What two questions did Grace ask?",
+        "ar": "ما السؤالان اللذان طرحتهما غرايس؟"
+      },
+      {
+        "en": "Why do patients not report side effects?",
+        "ar": "لماذا لا يبلّغ المرضى عن الأعراض الجانبية؟"
+      },
+      {
+        "en": "Why is “are you having any side effects?” wrong?",
+        "ar": "لماذا «هل تعانين من آثار جانبية؟» سؤال خاطئ؟"
+      },
+      {
+        "en": "What work is the word “since” doing?",
+        "ar": "ما الدور الذي تؤديه كلمة «منذ»؟"
+      },
+      {
+        "en": "What did Grace not do?",
+        "ar": "ما الذي لم تفعله غرايس؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Think of the last time a patient mentioned something at the door. What were they holding, and where were they looking? Write the one question your counter could ask thirty seconds earlier.",
+    "ar": "تذكّر آخر مرة ذكر فيها مريض شيئاً عند الباب. ماذا كان يحمل، وإلى أين كان ينظر؟ اكتب السؤال الواحد الذي كان بوسع كاونترك طرحه قبل ثلاثين ثانية."
+  }
+}

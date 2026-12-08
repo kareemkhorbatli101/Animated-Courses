@@ -1,0 +1,107 @@
+# -*- coding: utf-8 -*-
+"""Unit 10 · Listening 1 — I am going to tell you exactly what happened."""
+import pcommon as P
+
+R = {"name": "Rosa", "role": "Pharmacist", "roleAr": "صيدلانية",
+     "place": "the pharmacy", "placeAr": "الصيدلية", "backdrop": "phone_corner",
+     "side": "left", "look": "maya", "color": "#2fb9a8",
+     "voice": "en-US-AvaNeural", "rate": "-6%"}
+DT = {"name": "Mrs Hollis", "role": "The patient's daughter", "roleAr": "ابنة المريضة",
+      "place": "at home", "placeAr": "في البيت", "backdrop": "phone_corner",
+      "side": "right", "look": "nadia", "color": "#d9a03a",
+      "voice": "en-US-MichelleNeural", "rate": "-4%"}
+
+D = [
+ ("rosa", "Mrs Hollis, this is Rosa, the pharmacist. Eleven minutes, I said ten. I am sorry.",
+  "سيدة هوليس، أنا روزا، الصيدلانية. إحدى عشرة دقيقة، وقد قلت عشراً. أعتذر.", "firm",
+  [{"at": "sorry", "prop": "three_sentences", "label": "the promise, and the apology", "tone": "good", "big": True}]),
+ ("daughter", "She is sitting up. She says she feels fine.",
+  "هي جالسة. وتقول إنها بخير.", "worried", []),
+ ("rosa", "Good. I want her blood pressure and her pulse, and then I will tell you what to do.",
+  "جيد. أريد ضغطها ونبضها، ثم سأخبرك بما تفعلينه.", "firm",
+  [{"at": "pulse", "prop": "name_number_action", "label": "the patient first, twice", "tone": "key", "big": True}]),
+ ("daughter", "We have a machine. One moment. A hundred and ten over seventy. Pulse fifty-eight.",
+  "لدينا جهاز. لحظة. مئة وعشرة على سبعين. والنبض ثمانية وخمسون.", "neutral", []),
+ ("rosa", "Thank you. That is not dangerous. She does not need an ambulance and she does not need to go anywhere tonight.",
+  "شكراً لك. هذا ليس خطيراً. لا تحتاج إلى إسعاف ولا إلى الذهاب إلى أيّ مكان الليلة.", "firm",
+  [{"at": "dangerous", "prop": "safety_net", "label": "say plainly what is not needed", "tone": "good", "big": True}]),
+ ("daughter", "And how did this happen?", "وكيف حدث هذا؟", "neutral", []),
+ ("rosa", "I am going to tell you exactly what happened. Two strengths of that tablet sit next to each other on our shelf in the same box.",
+  "سأخبرك بالضبط بما حدث. عيارَان من ذلك القرص يوضعان متجاورين على رفّنا في العلبة نفسها.", "firm",
+  [{"at": "exactly", "prop": "first_ten", "label": "tell them, exactly", "tone": "key", "big": True, "term": True}]),
+ ("daughter", "So somebody grabbed the wrong one.", "فأخذ أحدهم الخطأ.", "neutral", []),
+ ("rosa", "The wrong box left this pharmacy and my final check did not stop it. That is mine.",
+  "العلبة الخطأ خرجت من هذه الصيدلية وفحصي النهائي لم يوقفها. وهذه مسؤوليتي.", "firm",
+  [{"at": "mine", "prop": "rule_at_front", "label": "whose name is at the front", "tone": "key", "big": True}]),
+ ("daughter", "Who was it? I want to know who did it.",
+  "من كان؟ أريد أن أعرف من فعلها.", "firm", []),
+ ("rosa", "I am not going to give you a name, and I would not give yours to anybody either. The shelf is what I am changing tonight.",
+  "لن أعطيك اسماً، ولا كنت لأعطي اسمك لأحد. والرفّ هو ما سأغيّره الليلة.", "firm",
+  [{"at": "name", "prop": "no_blame", "label": "no names, and say why", "tone": "key", "big": True}]),
+ ("daughter", "That is not really an answer.", "هذا ليس جواباً حقيقياً.", "firm", []),
+ ("rosa", "It is the honest one. A name would give you somebody to be angry with. It would not make the shelf safe.",
+  "إنه الجواب الصادق. فالاسم يعطيك من تغضبين عليه. ولا يجعل الرفّ آمناً.", "firm",
+  [{"at": "honest", "prop": "two_readings", "label": "a name, or a safer shelf", "tone": "key", "big": True}]),
+ ("daughter", "And what now?", "وماذا الآن؟", "neutral", []),
+ ("rosa", "Three things. Keep the box and everything in it. Give her nothing from it. I will be at your door at nine with the right one.",
+  "ثلاثة أمور. احتفظي بالعلبة وبكل ما فيها. ولا تعطيها شيئاً منها. وسأكون على بابك في التاسعة بالصنف الصحيح.", "firm",
+  [{"at": "nine", "prop": "honest_time", "label": "three things, one with a time", "tone": "good", "big": True}]),
+ ("daughter", "And is somebody told about this? Officially?",
+  "وهل يُبلَّغ أحد بهذا؟ رسمياً؟", "neutral", []),
+ ("rosa", "Tonight, by me, in writing, and her doctor tomorrow morning. You will get a copy if you want one.",
+  "الليلة، منّي، كتابةً، وطبيبها صباح الغد. وستحصلين على نسخة إن أردت.", "firm",
+  [{"at": "writing", "prop": "wall_page", "label": "written down, and a copy offered", "tone": "good", "big": True}]),
+ ("daughter", "Nine o'clock, then.", "في التاسعة إذن.", "warm", []),
+]
+
+P.write(P.dialogue(
+ id="p10conv1", unit=P.UNIT10, number="Listening 1",
+ title="I am going to tell you exactly what happened", titleAr="سأخبرك بالضبط بما حدث",
+ setting="telephone · the pharmacy to her kitchen · eleven minutes after the first call",
+ settingAr="هاتف · من الصيدلية إلى مطبخها · إحدى عشرة دقيقة بعد الاتصال الأول",
+ speakers={"rosa": R, "daughter": DT},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "The wrong tablets went out from here.", "ar": "الأقراص الخطأ خرجت من هنا.", "icon": "flag_alert"},
+   {"en": "The daughter wants a name.", "ar": "والابنة تريد اسماً.", "icon": "users_group"},
+   {"en": "Listen for what Rosa will and will not give her.", "ar": "انتبه لما تعطيه روزا ولما لا تعطيه.", "icon": "question"}],
+  "teaser": {"en": "A name would give you somebody to be angry with. It would not make the shelf safe.",
+             "ar": "الاسم يعطيك من تغضبين عليه. ولا يجعل الرفّ آمناً."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "Eleven minutes, I said ten. I am sorry.",
+    "def": "keeping a promise, and owning the minute you missed it by",
+    "ar": "إحدى عشرة دقيقة، وقد قلت عشراً. أعتذر.", "arDef": "الوفاء بوعد، وتحمّل الدقيقة التي تأخّرتها", "icon": "due_date"},
+   {"term": "She does not need an ambulance.",
+    "def": "saying plainly what is not needed, early",
+    "ar": "لا تحتاج إلى إسعاف.", "arDef": "قول ما لا يُحتاج إليه بوضوح ومبكراً", "icon": "shield"},
+   {"term": "That is mine.",
+    "def": "one sentence of ownership, with no but after it",
+    "ar": "وهذه مسؤوليتي.", "arDef": "جملة تحمّل مسؤولية، بلا «لكن» بعدها", "icon": "role_card"},
+   {"term": "I am not going to give you a name.",
+    "def": "refusing, and saying what you will change instead",
+    "ar": "لن أعطيك اسماً.", "arDef": "الرفض، مع بيان ما ستغيّره بدلاً منه", "icon": "no_name"},
+   {"term": "I will be at your door at nine.",
+    "def": "the ending every complaint call needs",
+    "ar": "سأكون على بابك في التاسعة.", "arDef": "الخاتمة التي تحتاجها كل مكالمة شكوى", "icon": "due_date"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Rosa checks the patient before she explains anything, owns it in one sentence with no but, refuses to name a colleague and says why, then ends with three actions and a time. She offers the written record before she is asked for it.",
+  "ar": "تتحقق روزا من المريضة قبل أن تشرح شيئاً، وتتحمّل المسؤولية في جملة واحدة بلا «لكن»، وترفض تسمية زميل وتبيّن السبب، ثم تختم بثلاثة إجراءات ووقت. وتعرض السجل المكتوب قبل أن يُطلب منها.",
+  "icon": "rush"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What are Rosa's first two sentences, and why in that order?", "ar": "ما جملتا روزا الأوليان، ولماذا بهذا الترتيب؟"},
+   {"en": "What does she ask for before she explains anything?", "ar": "ما تطلبه قبل أن تشرح شيئاً؟"},
+   {"en": "How does she explain how it happened?", "ar": "كيف تشرح كيف حدث الأمر؟"},
+   {"en": "What does she say is hers?", "ar": "ما الذي تقول إنه مسؤوليتها؟"},
+   {"en": "Why does she refuse to give a name?", "ar": "لماذا ترفض إعطاء اسم؟"},
+   {"en": "What are the three things at the end?", "ar": "ما الأمور الثلاثة في النهاية؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A is a relative who demands a name and will not accept “I cannot give you that.” Student B must check the patient first, own it once with no but, refuse the name while saying what will change, and finish with an action and a time.",
+  "ar": "الطالب (أ) قريب يطالب باسم ولا يقبل «لا أستطيع إعطاءك ذلك». وعلى (ب) أن يتحقق من المريضة أولاً، ويتحمّل المسؤولية مرة واحدة بلا «لكن»، ويرفض الاسم مع بيان ما سيتغيّر، ويختم بإجراء ووقت."},
+), "p10conv1")

@@ -1,0 +1,368 @@
+{
+  "id": "p9text3",
+  "kind": "reading",
+  "visual": "set",
+  "unit": "Unit 9 · Every Day, for Years",
+  "number": "Text 3",
+  "title": "Eleven items, and nobody has stopped anything since 2021",
+  "titleAr": "أحد عشر صنفاً، ولم يُوقف أحد شيئاً منذ 2021",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "rana"
+  },
+  "accent": "teal",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "Five items became eleven.",
+        "ar": "خمسة أصناف صارت أحد عشر.",
+        "icon": "three_docs"
+      },
+      {
+        "en": "Every addition was correct.",
+        "ar": "وكل إضافة كانت صحيحة.",
+        "icon": "approve"
+      },
+      {
+        "en": "Listen for what the pharmacy can see.",
+        "ar": "انتبه لما تستطيع الصيدلية رؤيته.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "Adding one takes ten minutes. Taking one off is nobody's ten minutes.",
+      "ar": "إضافة واحد تستغرق عشر دقائق. وحذف واحد ليس عشر دقائق أحد."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "polypharmacy",
+        "ipa": "/ˌpɒl.iˈfɑː.mə.si/",
+        "def": "taking many medicines at the same time",
+        "ar": "تعدّد الأدوية",
+        "arDef": "تناول أدوية كثيرة في وقت واحد",
+        "icon": "three_docs"
+      },
+      {
+        "term": "deprescribing",
+        "ipa": "",
+        "def": "stopping a medicine on purpose, with a plan",
+        "ar": "إنقاص الوصف",
+        "arDef": "إيقاف دواء عن قصد وبخطة",
+        "icon": "scissors"
+      },
+      {
+        "term": "a record",
+        "ipa": "/ˈrek.ɔːd/",
+        "def": "what was collected, with dates",
+        "ar": "سجلّ",
+        "arDef": "ما استُلم، مع التواريخ",
+        "icon": "living_doc"
+      },
+      {
+        "term": "a suspicion",
+        "ipa": "/səˈspɪʃ.ən/",
+        "def": "a feeling with no dates in it",
+        "ar": "شكّ",
+        "arDef": "إحساس بلا تواريخ فيه",
+        "icon": "variance"
+      },
+      {
+        "term": "to add to a list",
+        "ipa": "",
+        "def": "the easy half of the decision",
+        "ar": "يضيف إلى قائمة",
+        "arDef": "النصف السهل من القرار",
+        "icon": "growth_arrow"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "dispensary",
+      "chapter": "A list that only grows",
+      "chapterAr": "قائمة لا تنمو إلّا",
+      "lines": [
+        {
+          "en": "Mr Oyelaran's prescription has eleven items on it. He is seventy-nine.",
+          "ar": "وصفة السيد أويلاران تحتوي أحد عشر صنفاً. وهو في التاسعة والسبعين.",
+          "cues": [
+            {
+              "at": "eleven",
+              "prop": "eleven_items",
+              "label": "eleven items",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Rosa looked back through the records. In 2018 there were five.",
+          "ar": "عادت روزا إلى السجلات. في 2018 كانت خمسة.",
+          "cues": [
+            {
+              "at": "five",
+              "prop": "count_220",
+              "label": "five, in 2018",
+              "tone": "neutral",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Every one of the six new ones was added by somebody doing the right thing.",
+          "ar": "وكل واحد من الستة الجديدة أضافه شخص يفعل الصواب.",
+          "cues": [
+            {
+              "at": "right",
+              "icon": "approve",
+              "label": "each one was correct",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "Nobody has taken anything off the list since 2021.",
+          "ar": "ولم يحذف أحد شيئاً من القائمة منذ 2021.",
+          "cues": [
+            {
+              "at": "off",
+              "prop": "deprescribe",
+              "label": "nothing removed since 2021",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dispensary",
+      "chapter": "Why nothing comes off",
+      "chapterAr": "لماذا لا يُحذف شيء",
+      "lines": [
+        {
+          "en": "Polypharmacy means taking many medicines at the same time.",
+          "ar": "تعدّد الأدوية يعني تناول أدوية كثيرة في الوقت نفسه.",
+          "cues": [
+            {
+              "at": "Polypharmacy",
+              "prop": "eleven_items",
+              "label": "polypharmacy",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Adding one is a decision somebody makes in ten minutes with a patient in front of them.",
+          "ar": "وإضافة واحد قرار يتخذه أحد في عشر دقائق والمريض أمامه.",
+          "cues": [
+            {
+              "at": "Adding",
+              "prop": "honest_time",
+              "label": "adding takes ten minutes",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "Taking one off is a decision nobody is in the room for.",
+          "ar": "وحذف واحد قرار لا يحضره أحد.",
+          "cues": [
+            {
+              "at": "nobody",
+              "prop": "not_in_room",
+              "label": "nobody is in the room for it",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "So it does not get made. Not because anyone is careless — because it is nobody's ten minutes.",
+          "ar": "فلا يُتخذ. ليس لأن أحداً مهمل — بل لأنه ليس عشر دقائق أحد.",
+          "cues": [
+            {
+              "at": "nobody's",
+              "prop": "the_gap",
+              "label": "nobody's ten minutes",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "What the pharmacy can see",
+      "chapterAr": "ما تستطيع الصيدلية رؤيته",
+      "lines": [
+        {
+          "en": "The pharmacy sees one thing the surgery does not: what is actually collected.",
+          "ar": "الصيدلية ترى أمراً لا تراه العيادة: ما يُستلَم فعلاً.",
+          "cues": [
+            {
+              "at": "collected",
+              "prop": "on_the_shelf",
+              "label": "what is actually collected",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Mr Oyelaran had not collected two of the eleven for over a year.",
+          "ar": "ولم يكن السيد أويلاران قد استلم اثنين من الأحد عشر لأكثر من سنة.",
+          "cues": [
+            {
+              "at": "two",
+              "prop": "drawer_84",
+              "label": "two, not collected for a year",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "That is not a suspicion. That is a record, with dates in it.",
+          "ar": "وهذا ليس شكّاً. بل سجلّ، وفيه تواريخ.",
+          "cues": [
+            {
+              "at": "record",
+              "prop": "wall_page",
+              "label": "a record, with dates",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "A record with dates is the only thing that gets a prescriber to look again.",
+          "ar": "والسجل بتواريخ هو الشيء الوحيد الذي يدفع واصف الدواء إلى النظر مرة أخرى.",
+          "cues": [
+            {
+              "at": "look",
+              "prop": "deprescribe",
+              "label": "dates get a second look",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dispensary",
+      "chapter": "Deprescribing is not refusing",
+      "chapterAr": "إنقاص الوصف ليس رفضاً",
+      "lines": [
+        {
+          "en": "Deprescribing means stopping a medicine on purpose, with a plan.",
+          "ar": "إنقاص الوصف يعني إيقاف دواء عن قصد، وبخطة.",
+          "cues": [
+            {
+              "at": "purpose",
+              "prop": "deprescribe",
+              "label": "stopping on purpose, with a plan",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "It is not the pharmacy deciding. It is the pharmacy asking, with evidence.",
+          "ar": "وليس قرار الصيدلية. بل سؤال الصيدلية، بدليل.",
+          "cues": [
+            {
+              "at": "asking",
+              "prop": "prescriber_only",
+              "label": "asking, not deciding",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Rosa wrote four lines: the two items, the last collection dates, and one question.",
+          "ar": "كتبت روزا أربعة أسطر: الصنفان، وتاريخا آخر استلام، وسؤال واحد.",
+          "cues": [
+            {
+              "at": "four",
+              "prop": "name_number_action",
+              "label": "four lines, one question",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Nine items came back on the next prescription. He noticed, and said thank you.",
+          "ar": "فعادت الوصفة التالية بتسعة أصناف. ولاحظ ذلك، وقال شكراً.",
+          "cues": [
+            {
+              "at": "Nine",
+              "prop": "count_220",
+              "label": "nine, not eleven",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Lists grow because adding is somebody's ten minutes and stopping is nobody's. The pharmacy can see what was actually collected, and a record with dates in it is what gets a prescriber to look again.",
+    "ar": "تنمو القوائم لأن الإضافة عشر دقائق لأحد، والإيقاف ليس عشر دقائق لأحد. والصيدلية ترى ما استُلم فعلاً، والسجل بتواريخ هو ما يدفع واصف الدواء إلى النظر مجدداً.",
+    "icon": "scissors"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How many items in 2018, and how many now?",
+        "ar": "كم صنفاً في 2018، وكم الآن؟"
+      },
+      {
+        "en": "What is polypharmacy?",
+        "ar": "ما تعدّد الأدوية؟"
+      },
+      {
+        "en": "Why does nothing come off the list?",
+        "ar": "لماذا لا يُحذف شيء من القائمة؟"
+      },
+      {
+        "en": "What can the pharmacy see that the surgery cannot?",
+        "ar": "ما الذي تراه الصيدلية ولا تراه العيادة؟"
+      },
+      {
+        "en": "What is the difference between a suspicion and a record?",
+        "ar": "ما الفرق بين الشكّ والسجل؟"
+      },
+      {
+        "en": "What did Rosa write, and what happened?",
+        "ar": "ماذا كتبت روزا، وما الذي حدث؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Write Rosa's four lines for a patient on nine items who has not collected two of them since March. Use dates. End with one question a prescriber can answer in a minute.",
+    "ar": "اكتب أسطر روزا الأربعة لمريض على تسعة أصناف لم يستلم اثنين منها منذ مارس. استخدم التواريخ. واختم بسؤال واحد يستطيع واصف الدواء أن يجيبه في دقيقة."
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "id": "p9conv2",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 9 · Every Day, for Years",
+  "number": "Listening 2",
+  "title": "Who fills your box?",
+  "titleAr": "من يملأ علبتك؟",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "face to face · Millbrook Pharmacy · the patient is at home, as always",
+  "settingAr": "وجهاً لوجه · صيدلية ميلبروك · والمريض في البيت، كما دائماً",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "petra": {
+      "name": "Petra",
+      "role": "Counter assistant",
+      "roleAr": "مساعدة الكاونتر",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "counter",
+      "side": "left",
+      "look": "lina",
+      "color": "#d9a03a",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-6%"
+    },
+    "daughter": {
+      "name": "Mrs Addai",
+      "role": "The patient's daughter",
+      "roleAr": "ابنة المريض",
+      "place": "the counter",
+      "placeAr": "الكاونتر",
+      "backdrop": "shopfloor",
+      "side": "right",
+      "look": "nadia",
+      "color": "#6aa9f5",
+      "voice": "en-US-MichelleNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The daughter collects for her father.",
+        "ar": "الابنة تستلم لوالدها.",
+        "icon": "users_group"
+      },
+      {
+        "en": "Petra asks two questions before she goes.",
+        "ar": "تسأل بيترا سؤالين قبل أن تذهب.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for what she may not agree to.",
+        "ar": "انتبه لما لا يجوز لها الموافقة عليه.",
+        "icon": "block_rule"
+      }
+    ],
+    "teaser": {
+      "en": "That is a design problem, not a behaviour problem.",
+      "ar": "هذه مشكلة تصميم لا مشكلة سلوك."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Who fills his box?",
+        "def": "finds out who is actually doing it",
+        "ar": "من يملأ علبته؟",
+        "arDef": "يكشف من يفعلها فعلاً",
+        "icon": "crate"
+      },
+      {
+        "term": "Are all the compartments empty?",
+        "def": "asks about a thing she can look at",
+        "ar": "هل كل الحجيرات فارغة؟",
+        "arDef": "يسأل عن شيء يمكنها رؤيته",
+        "icon": "question"
+      },
+      {
+        "term": "Nobody could have told me that but you.",
+        "def": "thanks the carer for what only she sees",
+        "ar": "لا أحد كان ليخبرني بذلك سواك.",
+        "arDef": "شكر المرافق على ما تراه هي وحدها",
+        "icon": "thanks"
+      },
+      {
+        "term": "Nor can you on his behalf.",
+        "def": "the limit, said kindly and once",
+        "ar": "ولا أنتِ نيابةً عنه.",
+        "arDef": "الحدّ، يُقال بلطف ومرة واحدة",
+        "icon": "delegate"
+      },
+      {
+        "term": "Could the night dose be reviewed?",
+        "def": "one question a prescriber can answer",
+        "ar": "هل يمكن مراجعة جرعة الليل؟",
+        "arDef": "سؤال واحد يستطيع واصف الدواء إجابته",
+        "icon": "log_list"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "petra",
+      "en": "Mrs Addai — everything is here. Before you go, may I ask you two things about your father?",
+      "ar": "سيدة أدّاي — كل شيء هنا. قبل أن تذهبي، هل أسألك أمرين عن والدك؟",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "daughter",
+      "en": "Of course.",
+      "ar": "بالطبع.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Who fills his box? You, or does he do it himself?",
+      "ar": "من يملأ علبته؟ أنتِ، أم يفعل هو بنفسه؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Who",
+          "prop": "blister_box",
+          "label": "who fills the box?",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "daughter",
+      "en": "I do it on a Sunday. Seven days at a time.",
+      "ar": "أنا أفعلها يوم الأحد. سبعة أيام في المرة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "And when you come back on a Saturday, are all the little compartments empty?",
+      "ar": "وحين تعودين يوم السبت، هل تكون كل الحجيرات الصغيرة فارغة؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "empty",
+          "prop": "blister_box",
+          "label": "are they all empty?",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "daughter",
+      "en": "Mostly. The evening ones, sometimes not.",
+      "ar": "في الغالب. أما حجيرات المساء فأحياناً لا.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "evening",
+          "prop": "the_gap",
+          "label": "the evenings are not empty",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "How many evenings in a week, roughly?",
+      "ar": "كم مساءً في الأسبوع، تقريباً؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "many",
+          "prop": "count_220",
+          "label": "turn it into a number",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "daughter",
+      "en": "Three. Maybe four.",
+      "ar": "ثلاثة. ربما أربعة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Thank you. That is worth knowing — nobody could have told me that but you.",
+      "ar": "شكراً لك. هذا جديرٌ بالمعرفة — ولا أحد كان يمكن أن يخبرني به سواك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "nobody",
+          "prop": "not_in_room",
+          "label": "only she could know this",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "daughter",
+      "en": "Is he doing something wrong?",
+      "ar": "هل يفعل شيئاً خطأً؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "No. It may be that four tablets at night is simply too many to get through.",
+      "ar": "لا. قد يكون أن أربعة أقراص ليلاً كثيرة جداً على أن تُتناول.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "many",
+          "prop": "eleven_items",
+          "label": "four at night may be too many",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "daughter",
+      "en": "Then take one off. He hates the big white one.",
+      "ar": "إذن احذفوا واحداً. فهو يكره القرص الأبيض الكبير.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "I cannot do that, and nor can you on his behalf. But I can ask the right person.",
+      "ar": "لا أستطيع ذلك، ولا أنتِ نيابةً عنه. لكن أستطيع أن أسأل الشخص المناسب.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "behalf",
+          "icon": "block_rule",
+          "label": "not hers to decide either",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "daughter",
+      "en": "Will you tell them he is skipping them?",
+      "ar": "هل ستخبرينهم أنه يتخطّاها؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "daughter",
+      "en": "I do not want him in trouble.",
+      "ar": "لا أريده في مشكلة.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Nobody gets in trouble for not managing four tablets at ten at night. That is a design problem, not a behaviour problem.",
+      "ar": "لا أحد يُؤاخَذ على عدم قدرته على أربعة أقراص في العاشرة مساءً. هذه مشكلة تصميم لا مشكلة سلوك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "design",
+          "prop": "deprescribe",
+          "label": "a design problem, not a behaviour one",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "daughter",
+      "en": "What will you say exactly?",
+      "ar": "ماذا ستقولين بالضبط؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Four tablets at night, three or four evenings a week not taken, reported by his daughter. Could the night dose be reviewed?",
+      "ar": "أربعة أقراص ليلاً، وثلاثة أو أربعة أمسية في الأسبوع لا تُتناول، بإبلاغ ابنته. هل يمكن مراجعة جرعة الليل؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "reviewed",
+          "prop": "name_number_action",
+          "label": "numbers, source, one question",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "daughter",
+      "en": "That sounds fair.",
+      "ar": "يبدو هذا منصفاً.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "The carer is the only person who can see inside the box. Ask who fills it and whether it empties, turn “sometimes” into a number, refuse to take a decision that is not yours or hers, and hand the prescriber numbers with one question at the end.",
+    "ar": "المرافق هو الوحيد الذي يرى داخل العلبة. اسأل من يملأها وهل تفرغ، وحوّل «أحياناً» إلى رقم، وارفض قراراً ليس لك ولا لها، وسلّم واصف الدواء أرقاماً وسؤالاً واحداً في النهاية.",
+    "icon": "crate"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What are Petra's two questions?",
+        "ar": "ما سؤالا بيترا؟"
+      },
+      {
+        "en": "Which compartments are not empty, and how often?",
+        "ar": "أيّ الحجيرات ليست فارغة، وكم مرة؟"
+      },
+      {
+        "en": "What does Petra say only the daughter could have told her?",
+        "ar": "ماذا تقول بيترا إن الابنة وحدها كان يمكن أن تخبرها به؟"
+      },
+      {
+        "en": "Why can neither of them take a tablet off the list?",
+        "ar": "لماذا لا يستطيع أيّ منهما حذف قرص من القائمة؟"
+      },
+      {
+        "en": "What does Petra mean by a design problem?",
+        "ar": "ماذا تعني بيترا بمشكلة التصميم؟"
+      },
+      {
+        "en": "What exactly will Petra say to the prescriber?",
+        "ar": "ماذا ستقول بيترا بالضبط لواصف الدواء؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A collects for a relative and asks you to take one tablet off because the relative hates it. Student B must refuse that, must get one number out of Student A, and must read back out loud the sentence they will send to the prescriber.",
+    "ar": "يستلم الطالب (أ) لأحد أقاربه ويطلب حذف قرص لأن قريبه يكرهه. وعلى (ب) أن يرفض ذلك، وأن يحصّل رقماً واحداً من (أ)، وأن يقرأ بصوت مسموع الجملة التي سيرسلها إلى واصف الدواء."
+  }
+}

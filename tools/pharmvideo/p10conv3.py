@@ -1,0 +1,105 @@
+# -*- coding: utf-8 -*-
+"""Unit 10 · Listening 3 — Am I going to lose my job over this?"""
+import pcommon as P
+
+G = {"name": "Grace", "role": "Counter assistant", "roleAr": "مساعدة الكاونتر",
+     "place": "the staff room", "placeAr": "غرفة الموظفين", "backdrop": "staff_room",
+     "side": "left", "look": "rana", "color": "#2fb9a8",
+     "voice": "en-US-JennyNeural", "rate": "-6%"}
+R = {"name": "Rosa", "role": "Pharmacist", "roleAr": "صيدلانية",
+     "place": "the staff room", "placeAr": "غرفة الموظفين", "backdrop": "staff_room",
+     "side": "right", "look": "maya", "color": "#2fb9a8",
+     "voice": "en-US-AvaNeural", "rate": "-6%"}
+
+D = [
+ ("grace", "It was me. I handed Mrs Hollis's bag over. Am I going to lose my job over this?",
+  "كنت أنا. أنا من سلّم كيس السيدة هوليس. هل سأفقد عملي بسبب هذا؟", "worried",
+  [{"at": "lose", "prop": "no_blame", "label": "the question everybody asks", "tone": "key", "big": True}]),
+ ("rosa", "No. Sit down.", "لا. اجلسي.", "firm", []),
+ ("grace", "You are only saying that because I am upset.",
+  "تقولين ذلك فقط لأنني مستاءة.", "worried", []),
+ ("rosa", "I am saying it because the bag was sealed and labelled before it reached you.",
+  "أقوله لأن الكيس كان مغلقاً وموسوماً قبل أن يصلك.", "firm",
+  [{"at": "sealed", "prop": "rule_at_front", "label": "where your part began", "tone": "key", "big": True}]),
+ ("grace", "I still gave it to her.", "ومع ذلك أعطيتها إياه.", "worried", []),
+ ("rosa", "You did the four things you are meant to do. Name, date of birth, address, and you asked if she had questions.",
+  "لقد فعلتِ الأمور الأربعة المفترضة. الاسم، وتاريخ الميلاد، والعنوان، وسألتِ إن كان لديها أسئلة.", "firm",
+  [{"at": "four", "prop": "name_number_action", "label": "the four things she did do", "tone": "good", "big": True}]),
+ ("grace", "I did not open the box.", "لم أفتح العلبة.", "neutral", []),
+ ("rosa", "You are not meant to. The final check is mine and it was mine that failed.",
+  "ولا يُفترض بك. فالفحص النهائي لي، وهو ما فشل.", "firm",
+  [{"at": "mine", "prop": "rule_at_front", "label": "the check that failed was hers", "tone": "key", "big": True}]),
+ ("grace", "Is there going to be an investigation?", "هل سيكون هناك تحقيق؟", "worried", []),
+ ("rosa", "There is going to be a written report tonight, and you will be in it, by role, not by name.",
+  "سيكون هناك تقرير مكتوب الليلة، وستكونين فيه، بالدور لا بالاسم.", "firm",
+  [{"at": "role", "prop": "no_blame", "label": "by role, not by name", "tone": "key", "big": True, "term": True}]),
+ ("grace", "What will it say about me?", "ماذا سيقول عنّي؟", "worried", []),
+ ("rosa", "That the counter check was done. If I left that out, the report would be a lie.",
+  "أن فحص الكاونتر قد أُجري. فلو حذفت ذلك، لكان التقرير كذبة.", "firm",
+  [{"at": "lie", "prop": "wall_page", "label": "what she did right goes in too", "tone": "good", "big": True}]),
+ ("grace", "People are going to find out it was my shift.",
+  "سيعرف الناس أنها كانت نوبتي.", "worried", []),
+ ("rosa", "Some will. And what they will also find out is that we moved a box off a shelf the same night.",
+  "بعضهم سيعرف. وما سيعرفونه أيضاً أننا نقلنا علبة عن رفّ في الليلة نفسها.", "firm",
+  [{"at": "moved", "prop": "what_i_can_do", "label": "what people remember instead", "tone": "good", "big": True}]),
+ ("grace", "Should I ring her? To say sorry?", "هل أتصل بها؟ لأعتذر؟", "neutral", []),
+ ("rosa", "Not tonight, and not alone. One voice, one message, or she hears three different stories.",
+  "ليس الليلة، ولا وحدك. صوت واحد ورسالة واحدة، وإلّا سمعت ثلاث روايات مختلفة.", "firm",
+  [{"at": "One", "prop": "three_sentences", "label": "one voice, one message", "tone": "key", "big": True}]),
+ ("grace", "Then what do I do tomorrow?", "فماذا أفعل غداً؟", "neutral", []),
+ ("rosa", "You come in at nine and you work the counter. And if somebody asks you, you say: Rosa is dealing with it.",
+  "تحضرين في التاسعة وتعملين على الكاونتر. وإن سألك أحد، تقولين: روزا تتولّى الأمر.", "firm",
+  [{"at": "dealing", "prop": "what_i_can_do", "label": "one sentence to use tomorrow", "tone": "good", "big": True}]),
+]
+
+P.write(P.dialogue(
+ id="p10conv3", unit=P.UNIT10, number="Listening 3",
+ title="Am I going to lose my job over this?", titleAr="هل سأفقد عملي بسبب هذا؟",
+ setting="face to face · the staff room · twenty minutes after the telephone call",
+ settingAr="وجهاً لوجه · غرفة الموظفين · عشرون دقيقة بعد الاتصال الهاتفي",
+ speakers={"grace": G, "rosa": R},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "Grace handed the bag over.", "ar": "غرايس هي من سلّم الكيس.", "icon": "handshake"},
+   {"en": "She thinks it is her fault.", "ar": "وتظن أن الذنب ذنبها.", "icon": "flag_alert"},
+   {"en": "Listen for where her part began and ended.", "ar": "انتبه لأين بدأ دورها وانتهى.", "icon": "question"}],
+  "teaser": {"en": "You will be in it, by role, not by name.",
+             "ar": "ستكونين فيه، بالدور لا بالاسم."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "The bag was sealed and labelled before it reached you.",
+    "def": "showing somebody where their part began",
+    "ar": "كان الكيس مغلقاً وموسوماً قبل أن يصلك.", "arDef": "بيان أين بدأ دور الشخص", "icon": "padlock"},
+   {"term": "The final check is mine.",
+    "def": "the senior saying which step was theirs",
+    "ar": "الفحص النهائي لي.", "arDef": "قول المسؤول أيّ خطوة كانت له", "icon": "role_card"},
+   {"term": "by role, not by name",
+    "def": "how a person appears in a report",
+    "ar": "بالدور لا بالاسم", "arDef": "كيف يظهر الشخص في تقرير", "icon": "no_name"},
+   {"term": "One voice, one message.",
+    "def": "why you do not ring the patient on your own",
+    "ar": "صوت واحد ورسالة واحدة.", "arDef": "لماذا لا تتصل بالمريض وحدك", "icon": "three_docs"},
+   {"term": "Rosa is dealing with it.",
+    "def": "the sentence to give somebody for tomorrow",
+    "ar": "روزا تتولّى الأمر.", "arDef": "الجملة التي تعطيها لشخص لغده", "icon": "stamp_ok"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Rosa answers “am I going to lose my job?” with a flat no and then a reason — the bag was sealed before it reached Grace. She names the four things Grace did do, says which check was her own, and sends her home with one sentence to use tomorrow.",
+  "ar": "تجيب روزا «هل سأفقد عملي؟» بـ«لا» قاطعة ثم بسبب — فالكيس كان مغلقاً قبل أن يصل غرايس. وتسمّي الأمور الأربعة التي فعلتها غرايس، وتقول أيّ فحص كان لها هي، وتصرفها بجملة واحدة تستعملها غداً.",
+  "icon": "no_name"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What is Grace's first question, and Rosa's answer?", "ar": "ما أول سؤال لغرايس، وما جواب روزا؟"},
+   {"en": "Why does Rosa say it is not Grace's fault?", "ar": "لماذا تقول روزا إن الذنب ليس ذنب غرايس؟"},
+   {"en": "What four things had Grace done at the counter?", "ar": "ما الأمور الأربعة التي فعلتها غرايس على الكاونتر؟"},
+   {"en": "How will Grace appear in the report?", "ar": "كيف ستظهر غرايس في التقرير؟"},
+   {"en": "Why must Grace not ring the patient alone?", "ar": "لماذا لا يجوز لغرايس الاتصال بالمريضة وحدها؟"},
+   {"en": "What sentence does Rosa give her for tomorrow?", "ar": "ما الجملة التي تعطيها روزا لغدها؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A asks “am I going to lose my job?” Student B must answer no in one word before explaining, must name two things Student A did correctly, must say which step was somebody else's, and must give one sentence to use if a customer asks tomorrow.",
+  "ar": "يسأل الطالب (أ): «هل سأفقد عملي؟» وعلى (ب) أن يجيب بـ«لا» في كلمة واحدة قبل الشرح، وأن يسمّي أمرين فعلهما (أ) بشكل صحيح، وأن يبيّن أيّ خطوة كانت لغيره، وأن يعطيه جملة واحدة يستعملها إن سأله عميل غداً."},
+), "p10conv3")

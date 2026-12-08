@@ -1,0 +1,381 @@
+{
+  "id": "p9conv3",
+  "kind": "dialogue",
+  "mode": "meeting",
+  "visual": "set",
+  "arabicAudio": false,
+  "speechScale": 0.8,
+  "unit": "Unit 9 · Every Day, for Years",
+  "number": "Listening 3",
+  "title": "They authorised eleven, so we supply eleven",
+  "titleAr": "صرّحوا بأحد عشر، فنوفّر أحد عشر",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "setting": "face to face · the dispensary · a long prescription, ready to go out",
+  "settingAr": "وجهاً لوجه · غرفة التحضير · وصفة طويلة، جاهزة للخروج",
+  "accent": "teal",
+  "narrator": {
+    "voice": "en-US-BrianNeural",
+    "rate": "-6%"
+  },
+  "speakers": {
+    "samir": {
+      "name": "Samir",
+      "role": "Pharmacy technician",
+      "roleAr": "فنّي صيدلة",
+      "place": "the dispensary",
+      "placeAr": "غرفة التحضير",
+      "backdrop": "dispensary",
+      "side": "left",
+      "look": "rami",
+      "color": "#6aa9f5",
+      "voice": "en-US-GuyNeural",
+      "rate": "-6%"
+    },
+    "rosa": {
+      "name": "Rosa",
+      "role": "Pharmacist",
+      "roleAr": "صيدلانية",
+      "place": "the dispensary",
+      "placeAr": "غرفة التحضير",
+      "backdrop": "dispensary",
+      "side": "right",
+      "look": "maya",
+      "color": "#2fb9a8",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Eleven items, all correctly authorised.",
+        "ar": "أحد عشر صنفاً، كلها مصرّح بها بشكل صحيح.",
+        "icon": "three_docs"
+      },
+      {
+        "en": "Rosa asks one extra question.",
+        "ar": "وتسأل روزا سؤالاً إضافياً.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for the difference between holding and refusing.",
+        "ar": "انتبه للفرق بين الاحتفاظ والرفض.",
+        "icon": "block_rule"
+      }
+    ],
+    "teaser": {
+      "en": "Authorised tells you what you may supply. It does not tell you what he is using.",
+      "ar": "التصريح يخبرك بما يجوز أن توفّره. ولا يخبرك بما يستعمله."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "authorised",
+        "def": "allowed by the prescriber — not proof it is wanted",
+        "ar": "مصرّح به",
+        "arDef": "مسموح من واصف الدواء — لا دليل على الحاجة إليه",
+        "icon": "role_card"
+      },
+      {
+        "term": "Did he collect all eleven last time?",
+        "def": "the one question that checks reality",
+        "ar": "هل استلم الأحد عشر كلها آخر مرة؟",
+        "arDef": "السؤال الوحيد الذي يتحقق من الواقع",
+        "icon": "inspect"
+      },
+      {
+        "term": "to hold an item",
+        "def": "to keep it back, ready, not to refuse it",
+        "ar": "يحتفظ بصنف",
+        "arDef": "أن يبقيه جاهزاً، لا أن يرفضه",
+        "icon": "inspect"
+      },
+      {
+        "term": "Holding is not refusing.",
+        "def": "the line that keeps it safe and legal",
+        "ar": "الاحتفاظ ليس رفضاً.",
+        "arDef": "الجملة التي تُبقي الأمر آمناً وقانونياً",
+        "icon": "shield"
+      },
+      {
+        "term": "May these come off?",
+        "def": "the only question to put to the prescriber",
+        "ar": "هل يمكن حذف هذين؟",
+        "arDef": "السؤال الوحيد الذي يُطرح على واصف الدواء",
+        "icon": "scissors"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "samir",
+      "en": "Mr Oyelaran's is ready. Eleven items, all authorised.",
+      "ar": "وصفة السيد أويلاران جاهزة. أحد عشر صنفاً، كلها مصرّح بها.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Eleven",
+          "prop": "eleven_items",
+          "label": "eleven items, authorised",
+          "tone": "neutral",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "rosa",
+      "en": "Did he collect all eleven last time?",
+      "ar": "هل استلم الأحد عشر كلها في المرة الماضية؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "collect",
+          "prop": "on_the_shelf",
+          "label": "what did he actually collect?",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "samir",
+      "en": "I do not know. They authorised eleven, so we supply eleven.",
+      "ar": "لا أعرف. لقد صرّحوا بأحد عشر، فنحن نوفّر أحد عشر.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "authorised",
+          "prop": "rule_at_front",
+          "label": "“authorised, so supply”",
+          "tone": "warn",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "rosa",
+      "en": "That is true, and it is not the end of the sentence. Look back six months for me.",
+      "ar": "هذا صحيح، وليس آخر الجملة. ارجع لي ستة أشهر.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "end",
+          "prop": "two_readings",
+          "label": "true, but not the whole rule",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "samir",
+      "en": "Right. The eye drops — last collected in March.",
+      "ar": "حسناً. قطرة العين — آخر استلام في مارس.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "March",
+          "prop": "drawer_84",
+          "label": "eye drops: March",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "rosa",
+      "en": "And we have supplied them in April, May, June, July, August and September.",
+      "ar": "وقد وفّرناها في أبريل ومايو ويونيو ويوليو وأغسطس وسبتمبر.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "September",
+          "prop": "count_220",
+          "label": "six months of supply",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "samir",
+      "en": "He never took the bag out of the shop twice, now I think of it.",
+      "ar": "لم يأخذ الكيس خارج المتجر مرتين، الآن وأنا أتذكّر.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Then we have been dispensing into a drawer. That is not a supply, it is a waste bin with a delay.",
+      "ar": "إذن كنّا نصرف إلى درج. وهذا ليس توفيراً، بل سلة مهملات مؤجّلة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "waste",
+          "prop": "bin_waste",
+          "label": "a waste bin with a delay",
+          "tone": "bad",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "samir",
+      "en": "Am I meant to refuse a prescription?",
+      "ar": "هل يُفترض بي أن أرفض وصفة؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "No. You are meant to notice, and tell me. Refusing is not your decision or mine.",
+      "ar": "لا. يُفترض بك أن تلاحظ وتخبرني. فالرفض ليس قرارك ولا قراري.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "notice",
+          "icon": "delegate",
+          "label": "notice and tell — not refuse",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "samir",
+      "en": "So what do we actually do today?",
+      "ar": "فماذا نفعل اليوم فعلاً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Today we dispense nine and hold two. I put a note on the bag so he is not surprised.",
+      "ar": "اليوم نصرف تسعة ونحتفظ باثنين. وأضع ملاحظة على الكيس لئلّا يُفاجأ.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "nine",
+          "prop": "what_i_can_do",
+          "label": "nine today, two held",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "samir",
+      "en": "And if he wants the two?",
+      "ar": "وإن أرادهما؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Then he has them, that minute, no argument. Holding is not refusing.",
+      "ar": "فيحصل عليهما، في تلك اللحظة، بلا جدال. فالاحتفاظ ليس رفضاً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Holding",
+          "prop": "safety_net",
+          "label": "holding is not refusing",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "samir",
+      "en": "And the surgery?",
+      "ar": "والعيادة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "Four lines. The two items, the last collection date for each, and one question: may these come off?",
+      "ar": "أربعة أسطر. الصنفان، وتاريخ آخر استلام لكل منهما، وسؤال واحد: هل يمكن حذفهما؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "question",
+          "prop": "name_number_action",
+          "label": "two items, two dates, one question",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "samir",
+      "en": "I will look back six months on the long lists from now on.",
+      "ar": "سأرجع ستة أشهر في القوائم الطويلة من الآن.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "rosa",
+      "en": "That is the job. Authorised tells you what you may supply. It does not tell you what he is using.",
+      "ar": "هذه هي المهمة. فالتصريح يخبرك بما يجوز أن توفّره. ولا يخبرك بما يستعمله هو.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "using",
+          "prop": "deprescribe",
+          "label": "authorised ≠ being used",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "“Authorised” is true and it is not the end of the sentence. Look back six months at what was actually collected, hold rather than refuse, put a note on the bag, and send the prescriber two items, two dates and one question.",
+    "ar": "«مصرّح به» صحيح وليس آخر الجملة. ارجع ستة أشهر إلى ما استُلم فعلاً، واحتفظ بدل أن ترفض، وضع ملاحظة على الكيس، وأرسل لواصف الدواء صنفين وتاريخين وسؤالاً واحداً.",
+    "icon": "three_docs"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What is Samir's rule, and what does Rosa say about it?",
+        "ar": "ما قاعدة سمير، وماذا تقول روزا عنها؟"
+      },
+      {
+        "en": "What did the six-month look-back show?",
+        "ar": "ماذا أظهر الرجوع ستة أشهر؟"
+      },
+      {
+        "en": "What does Rosa call dispensing into a drawer?",
+        "ar": "بماذا تسمّي روزا الصرف إلى درج؟"
+      },
+      {
+        "en": "Is Samir meant to refuse a prescription? What is he meant to do?",
+        "ar": "هل يُفترض بسمير أن يرفض وصفة؟ وما المفترض أن يفعله؟"
+      },
+      {
+        "en": "What happens today, and what if the patient wants the two?",
+        "ar": "ما يحدث اليوم، وماذا إن أراد المريض الصنفين؟"
+      },
+      {
+        "en": "What are the four lines sent to the surgery?",
+        "ar": "ما الأسطر الأربعة المرسلة إلى العيادة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "Student A has a ten-item prescription ready and says everything is authorised. Student B must find one item worth holding, must not use the word refuse, and must say exactly what happens if the patient asks for it anyway.",
+    "ar": "لدى الطالب (أ) وصفة بعشرة أصناف جاهزة ويقول إن كل شيء مصرّح به. وعلى (ب) أن يجد صنفاً واحداً يستحق الاحتفاظ، وألّا يستعمل كلمة «رفض»، وأن يبيّن بالضبط ما يحدث إن طلبه المريض رغم ذلك."
+  }
+}

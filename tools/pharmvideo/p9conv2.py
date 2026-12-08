@@ -1,0 +1,107 @@
+# -*- coding: utf-8 -*-
+"""Unit 9 · Listening 2 — Who fills your box?"""
+import pcommon as P
+
+PE = {"name": "Petra", "role": "Counter assistant", "roleAr": "مساعدة الكاونتر",
+      "place": "the counter", "placeAr": "الكاونتر", "backdrop": "counter",
+      "side": "left", "look": "lina", "color": "#d9a03a",
+      "voice": "en-US-EmmaNeural", "rate": "-6%"}
+DT = {"name": "Mrs Addai", "role": "The patient's daughter", "roleAr": "ابنة المريض",
+      "place": "the counter", "placeAr": "الكاونتر", "backdrop": "shopfloor",
+      "side": "right", "look": "nadia", "color": "#6aa9f5",
+      "voice": "en-US-MichelleNeural", "rate": "-6%"}
+
+D = [
+ ("petra", "Mrs Addai — everything is here. Before you go, may I ask you two things about your father?",
+  "سيدة أدّاي — كل شيء هنا. قبل أن تذهبي، هل أسألك أمرين عن والدك؟", "warm", []),
+ ("daughter", "Of course.", "بالطبع.", "warm", []),
+ ("petra", "Who fills his box? You, or does he do it himself?",
+  "من يملأ علبته؟ أنتِ، أم يفعل هو بنفسه؟", "warm",
+  [{"at": "Who", "prop": "blister_box", "label": "who fills the box?", "tone": "key", "big": True, "term": True}]),
+ ("daughter", "I do it on a Sunday. Seven days at a time.",
+  "أنا أفعلها يوم الأحد. سبعة أيام في المرة.", "neutral", []),
+ ("petra", "And when you come back on a Saturday, are all the little compartments empty?",
+  "وحين تعودين يوم السبت، هل تكون كل الحجيرات الصغيرة فارغة؟", "warm",
+  [{"at": "empty", "prop": "blister_box", "label": "are they all empty?", "tone": "key", "big": True}]),
+ ("daughter", "Mostly. The evening ones, sometimes not.",
+  "في الغالب. أما حجيرات المساء فأحياناً لا.", "neutral",
+  [{"at": "evening", "prop": "the_gap", "label": "the evenings are not empty", "tone": "bad", "big": True}]),
+ ("petra", "How many evenings in a week, roughly?", "كم مساءً في الأسبوع، تقريباً؟", "warm",
+  [{"at": "many", "prop": "count_220", "label": "turn it into a number", "tone": "good", "big": True}]),
+ ("daughter", "Three. Maybe four.", "ثلاثة. ربما أربعة.", "neutral", []),
+ ("petra", "Thank you. That is worth knowing — nobody could have told me that but you.",
+  "شكراً لك. هذا جديرٌ بالمعرفة — ولا أحد كان يمكن أن يخبرني به سواك.", "warm",
+  [{"at": "nobody", "prop": "not_in_room", "label": "only she could know this", "tone": "good", "big": True}]),
+ ("daughter", "Is he doing something wrong?", "هل يفعل شيئاً خطأً؟", "worried", []),
+ ("petra", "No. It may be that four tablets at night is simply too many to get through.",
+  "لا. قد يكون أن أربعة أقراص ليلاً كثيرة جداً على أن تُتناول.", "warm",
+  [{"at": "many", "prop": "eleven_items", "label": "four at night may be too many", "tone": "warn", "big": True}]),
+ ("daughter", "Then take one off. He hates the big white one.",
+  "إذن احذفوا واحداً. فهو يكره القرص الأبيض الكبير.", "neutral", []),
+ ("petra", "I cannot do that, and nor can you on his behalf. But I can ask the right person.",
+  "لا أستطيع ذلك، ولا أنتِ نيابةً عنه. لكن أستطيع أن أسأل الشخص المناسب.", "firm",
+  [{"at": "behalf", "icon": "block_rule", "label": "not hers to decide either", "tone": "key", "big": True, "term": True}]),
+ ("daughter", "Will you tell them he is skipping them?",
+  "هل ستخبرينهم أنه يتخطّاها؟", "worried", []),
+ ("daughter", "I do not want him in trouble.", "لا أريده في مشكلة.", "worried", []),
+ ("petra", "Nobody gets in trouble for not managing four tablets at ten at night. That is a design problem, not a behaviour problem.",
+  "لا أحد يُؤاخَذ على عدم قدرته على أربعة أقراص في العاشرة مساءً. هذه مشكلة تصميم لا مشكلة سلوك.", "firm",
+  [{"at": "design", "prop": "deprescribe", "label": "a design problem, not a behaviour one", "tone": "key", "big": True}]),
+ ("daughter", "What will you say exactly?", "ماذا ستقولين بالضبط؟", "neutral", []),
+ ("petra", "Four tablets at night, three or four evenings a week not taken, reported by his daughter. Could the night dose be reviewed?",
+  "أربعة أقراص ليلاً، وثلاثة أو أربعة أمسية في الأسبوع لا تُتناول، بإبلاغ ابنته. هل يمكن مراجعة جرعة الليل؟", "firm",
+  [{"at": "reviewed", "prop": "name_number_action", "label": "numbers, source, one question", "tone": "good", "big": True}]),
+ ("daughter", "That sounds fair.", "يبدو هذا منصفاً.", "warm", []),
+]
+
+P.write(P.dialogue(
+ id="p9conv2", unit=P.UNIT9, number="Listening 2",
+ title="Who fills your box?", titleAr="من يملأ علبتك؟",
+ setting="face to face · Millbrook Pharmacy · the patient is at home, as always",
+ settingAr="وجهاً لوجه · صيدلية ميلبروك · والمريض في البيت، كما دائماً",
+ speakers={"petra": PE, "daughter": DT},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "The daughter collects for her father.", "ar": "الابنة تستلم لوالدها.", "icon": "users_group"},
+   {"en": "Petra asks two questions before she goes.", "ar": "تسأل بيترا سؤالين قبل أن تذهب.", "icon": "question"},
+   {"en": "Listen for what she may not agree to.", "ar": "انتبه لما لا يجوز لها الموافقة عليه.", "icon": "block_rule"}],
+  "teaser": {"en": "That is a design problem, not a behaviour problem.",
+             "ar": "هذه مشكلة تصميم لا مشكلة سلوك."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "Who fills his box?",
+    "def": "finds out who is actually doing it",
+    "ar": "من يملأ علبته؟", "arDef": "يكشف من يفعلها فعلاً", "icon": "crate"},
+   {"term": "Are all the compartments empty?",
+    "def": "asks about a thing she can look at",
+    "ar": "هل كل الحجيرات فارغة؟", "arDef": "يسأل عن شيء يمكنها رؤيته", "icon": "question"},
+   {"term": "Nobody could have told me that but you.",
+    "def": "thanks the carer for what only she sees",
+    "ar": "لا أحد كان ليخبرني بذلك سواك.", "arDef": "شكر المرافق على ما تراه هي وحدها", "icon": "thanks"},
+   {"term": "Nor can you on his behalf.",
+    "def": "the limit, said kindly and once",
+    "ar": "ولا أنتِ نيابةً عنه.", "arDef": "الحدّ، يُقال بلطف ومرة واحدة", "icon": "delegate"},
+   {"term": "Could the night dose be reviewed?",
+    "def": "one question a prescriber can answer",
+    "ar": "هل يمكن مراجعة جرعة الليل؟", "arDef": "سؤال واحد يستطيع واصف الدواء إجابته", "icon": "log_list"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "The carer is the only person who can see inside the box. Ask who fills it and whether it empties, turn “sometimes” into a number, refuse to take a decision that is not yours or hers, and hand the prescriber numbers with one question at the end.",
+  "ar": "المرافق هو الوحيد الذي يرى داخل العلبة. اسأل من يملأها وهل تفرغ، وحوّل «أحياناً» إلى رقم، وارفض قراراً ليس لك ولا لها، وسلّم واصف الدواء أرقاماً وسؤالاً واحداً في النهاية.",
+  "icon": "crate"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What are Petra's two questions?", "ar": "ما سؤالا بيترا؟"},
+   {"en": "Which compartments are not empty, and how often?", "ar": "أيّ الحجيرات ليست فارغة، وكم مرة؟"},
+   {"en": "What does Petra say only the daughter could have told her?", "ar": "ماذا تقول بيترا إن الابنة وحدها كان يمكن أن تخبرها به؟"},
+   {"en": "Why can neither of them take a tablet off the list?", "ar": "لماذا لا يستطيع أيّ منهما حذف قرص من القائمة؟"},
+   {"en": "What does Petra mean by a design problem?", "ar": "ماذا تعني بيترا بمشكلة التصميم؟"},
+   {"en": "What exactly will Petra say to the prescriber?", "ar": "ماذا ستقول بيترا بالضبط لواصف الدواء؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A collects for a relative and asks you to take one tablet off because the relative hates it. Student B must refuse that, must get one number out of Student A, and must read back out loud the sentence they will send to the prescriber.",
+  "ar": "يستلم الطالب (أ) لأحد أقاربه ويطلب حذف قرص لأن قريبه يكرهه. وعلى (ب) أن يرفض ذلك، وأن يحصّل رقماً واحداً من (أ)، وأن يقرأ بصوت مسموع الجملة التي سيرسلها إلى واصف الدواء."},
+), "p9conv2")

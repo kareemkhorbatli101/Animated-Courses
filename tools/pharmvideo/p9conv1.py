@@ -1,0 +1,108 @@
+# -*- coding: utf-8 -*-
+"""Unit 9 · Listening 1 — How many have you got left at home?"""
+import pcommon as P
+
+G = {"name": "Grace", "role": "Counter assistant", "roleAr": "مساعدة الكاونتر",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "counter",
+     "side": "left", "look": "rana", "color": "#2fb9a8",
+     "voice": "en-US-JennyNeural", "rate": "-6%"}
+W = {"name": "Mrs Ferris", "role": "Patient", "roleAr": "مريضة",
+     "place": "the counter", "placeAr": "الكاونتر", "backdrop": "shopfloor",
+     "side": "right", "look": "nadia", "color": "#d9a03a",
+     "voice": "en-US-MichelleNeural", "rate": "-8%"}
+
+D = [
+ ("grace", "Mrs Ferris, before I hand this over — four things in here as usual.",
+  "سيدة فيريس، قبل أن أسلّمك هذا — أربعة أصناف فيه كالعادة.", "warm",
+  [{"at": "before", "prop": "on_the_shelf", "label": "ask before you hand it over", "tone": "key", "big": True}]),
+ ("mrs", "That is right. Same as every month.", "صحيح. كما في كل شهر.", "warm", []),
+ ("grace", "How many blue inhalers have you got left at home?",
+  "كم بخّاخاً أزرق بقي لديك في البيت؟", "warm",
+  [{"at": "many", "prop": "how_many_left", "label": "how many have you got left?", "tone": "key", "big": True, "term": True}]),
+ ("mrs", "Oh, I do not know. A few.", "أوه، لا أعرف. بضعة.", "neutral",
+  [{"at": "few", "prop": "a_while", "label": "“a few” is not a number", "tone": "warn"}]),
+ ("grace", "Could you have a guess? More than three, or fewer?",
+  "هل يمكنك التخمين؟ أكثر من ثلاثة أم أقل؟", "warm",
+  [{"at": "three", "prop": "count_220", "label": "give her a number to argue with", "tone": "good", "big": True}]),
+ ("mrs", "More. There are about seven in the kitchen drawer.",
+  "أكثر. هناك نحو سبعة في درج المطبخ.", "neutral",
+  [{"at": "seven", "prop": "drawer_84", "label": "seven in the drawer", "tone": "bad", "big": True}]),
+ ("grace", "Then let us leave this one out this month. You keep the other three.",
+  "إذن لندع هذا الصنف هذا الشهر. واحتفظي بالثلاثة الأخرى.", "firm",
+  [{"at": "leave", "prop": "what_i_can_do", "label": "leave one out, keep the rest", "tone": "good", "big": True}]),
+ ("mrs", "Will they stop sending it?", "هل سيتوقفون عن إرساله؟", "worried", []),
+ ("grace", "No. It stays on your prescription. We just do not order it in October.",
+  "لا. يبقى على وصفتك. نحن فقط لا نطلبه في أكتوبر.", "warm",
+  [{"at": "stays", "icon": "history_good", "label": "it stays on the prescription", "tone": "good", "big": True}]),
+ ("mrs", "And if I run out?", "وإن نفد منّي؟", "worried", []),
+ ("grace", "You ring us and we have it the same day. You are not giving anything up.",
+  "تتصلين بنا ونحضره في اليوم نفسه. أنت لا تتخلّين عن شيء.", "warm",
+  [{"at": "same", "prop": "safety_net", "label": "the way back, if she needs it", "tone": "good", "big": True}]),
+ ("mrs", "I did not want to seem ungrateful.", "لم أرد أن أبدو غير ممتنّة.", "neutral", []),
+ ("grace", "You have saved us ordering something you cannot use. That is the opposite.",
+  "لقد وفّرتِ علينا طلب شيء لا تستطيعين استعماله. هذا العكس تماماً.", "warm",
+  [{"at": "saved", "icon": "thanks", "label": "name what she has done for you", "tone": "good", "big": True}]),
+ ("mrs", "What about the water tablets? I have a lot of those as well.",
+  "وماذا عن أقراص الماء؟ لديّ كثير منها أيضاً.", "neutral",
+  [{"at": "lot", "prop": "drawer_84", "label": "she volunteers a second one", "tone": "key", "big": True}]),
+ ("grace", "How many is a lot?", "كم يعني «كثير»؟", "warm",
+  [{"at": "many", "prop": "how_many_left", "label": "ask the same question again", "tone": "good", "big": True}]),
+ ("mrs", "Two boxes, unopened.", "علبتان، غير مفتوحتين.", "neutral", []),
+ ("grace", "Then I will leave those too, and I will write both on your record so nobody re-orders them.",
+  "إذن سأدع هاتين أيضاً، وسأكتب الاثنين في سجلّك لئلّا يعيد أحد طلبهما.", "firm",
+  [{"at": "record", "prop": "wall_page", "label": "write it down, or it comes back", "tone": "good", "big": True}]),
+ ("mrs", "Nobody has ever asked me that before.",
+  "لم يسألني أحد ذلك من قبل.", "warm", []),
+]
+
+P.write(P.dialogue(
+ id="p9conv1", unit=P.UNIT9, number="Listening 1",
+ title="How many have you got left at home?", titleAr="كم بقي لديك في البيت؟",
+ setting="face to face · Millbrook Pharmacy · the bag is still on Grace's side of the counter",
+ settingAr="وجهاً لوجه · صيدلية ميلبروك · الكيس لا يزال في جهة غرايس من الكاونتر",
+ speakers={"grace": G, "mrs": W},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "Four items, the same every month.", "ar": "أربعة أصناف، نفسها كل شهر.", "icon": "history_good"},
+   {"en": "Grace asks before she hands it over.", "ar": "تسأل غرايس قبل أن تسلّم.", "icon": "question"},
+   {"en": "Listen for what she does with “a few.”", "ar": "انتبه لما تفعله بكلمة «بضعة».", "icon": "log_list"}],
+  "teaser": {"en": "Could you have a guess? More than three, or fewer?",
+             "ar": "هل يمكنك التخمين؟ أكثر من ثلاثة أم أقل؟"}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "How many have you got left at home?",
+    "def": "asks for a number, so yes is not an answer",
+    "ar": "كم بقي لديك في البيت؟", "arDef": "يطلب رقماً، فلا تصلح «نعم» جواباً", "icon": "net_balance"},
+   {"term": "More than three, or fewer?",
+    "def": "what to say when the answer is “a few”",
+    "ar": "أكثر من ثلاثة أم أقل؟", "arDef": "ما تقوله حين يكون الجواب «بضعة»", "icon": "log_list"},
+   {"term": "Let us leave this one out this month.",
+    "def": "skipping an item without removing it",
+    "ar": "لندع هذا الصنف هذا الشهر.", "arDef": "تخطّي صنف دون حذفه", "icon": "stamp_ok"},
+   {"term": "It stays on your prescription.",
+    "def": "the reassurance that makes it safe to say yes",
+    "ar": "يبقى على وصفتك.", "arDef": "الطمأنينة التي تجعل الموافقة آمنة", "icon": "history_good"},
+   {"term": "You are not giving anything up.",
+    "def": "removing the fear of losing access",
+    "ar": "أنت لا تتخلّين عن شيء.", "arDef": "إزالة الخوف من فقدان الدواء", "icon": "shield"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Grace asks before the bag crosses the counter, turns “a few” into a number with “more than three, or fewer?”, promises it stays on the prescription, and writes it down so nobody re-orders it next month.",
+  "ar": "تسأل غرايس قبل أن يعبر الكيس الكاونتر، وتحوّل «بضعة» إلى رقم بـ«أكثر من ثلاثة أم أقل؟»، وتؤكد أنه يبقى على الوصفة، وتكتبه لئلّا يعيد أحد طلبه الشهر القادم.",
+  "icon": "net_balance"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "When does Grace ask — before or after handing the bag over?", "ar": "متى تسأل غرايس — قبل تسليم الكيس أم بعده؟"},
+   {"en": "What does she say when Mrs Ferris answers “a few”?", "ar": "ماذا تقول حين تجيب السيدة فيريس «بضعة»؟"},
+   {"en": "What is Mrs Ferris afraid of, and how is she answered?", "ar": "ما الذي تخشاه السيدة فيريس، وكيف يُجاب عنه؟"},
+   {"en": "What does Grace say Mrs Ferris has done for the pharmacy?", "ar": "ماذا تقول غرايس إن السيدة فيريس فعلته للصيدلية؟"},
+   {"en": "What does Mrs Ferris then volunteer?", "ar": "ما الذي تذكره السيدة فيريس بعد ذلك من نفسها؟"},
+   {"en": "Why does Grace write it on the record?", "ar": "لماذا تكتب غرايس ذلك في السجل؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A collects five items and answers every question with “a few” or “I am not sure.” Student B must get a number for at least two items, must not say “do you need everything?”, and must say what happens if Student A runs out.",
+  "ar": "يستلم الطالب (أ) خمسة أصناف ويجيب كل سؤال بـ«بضعة» أو «لست متأكداً». وعلى (ب) أن يحصّل رقماً لصنفين على الأقل، وألّا يقول «هل تحتاج كل شيء؟»، وأن يبيّن ما يحدث إن نفد من (أ)."},
+), "p9conv1")

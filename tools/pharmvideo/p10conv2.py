@@ -1,0 +1,108 @@
+# -*- coding: utf-8 -*-
+"""Unit 10 · Listening 2 — I nearly gave out the wrong strength."""
+import pcommon as P
+
+SA = {"name": "Samir", "role": "Pharmacy technician", "roleAr": "فنّي صيدلة",
+      "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "dispensary",
+      "side": "left", "look": "rami", "color": "#6aa9f5",
+      "voice": "en-US-GuyNeural", "rate": "-6%"}
+R = {"name": "Rosa", "role": "Pharmacist", "roleAr": "صيدلانية",
+     "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "dispensary",
+     "side": "right", "look": "maya", "color": "#2fb9a8",
+     "voice": "en-US-AvaNeural", "rate": "-6%"}
+
+D = [
+ ("samir", "Rosa. I nearly gave out the wrong strength just now. The five, not the ten.",
+  "روزا. كدت أعطي العيار الخطأ قبل قليل. الخمسة، لا العشرة.", "worried",
+  [{"at": "nearly", "prop": "near_miss", "label": "“I nearly…” — said out loud", "tone": "key", "big": True, "term": True}]),
+ ("rosa", "You caught it yourself?", "واكتشفته بنفسك؟", "warm", []),
+ ("samir", "At the label. The box said five and the label said ten.",
+  "عند اللصاقة. العلبة تقول خمسة واللصاقة تقول عشرة.", "neutral",
+  [{"at": "label", "prop": "double_check", "label": "caught at the label", "tone": "good", "big": True}]),
+ ("rosa", "Good. Thank you for telling me within a minute of it rather than at six o'clock.",
+  "جيد. وشكراً لأنك أخبرتني بعدها بدقيقة لا في السادسة.", "warm",
+  [{"at": "Thank", "icon": "thanks", "label": "thank them, immediately", "tone": "good", "big": True}]),
+ ("samir", "I feel stupid.", "أشعر بالغباء.", "worried", []),
+ ("rosa", "You are not. Where were your hands when it happened?",
+  "لست كذلك. أين كانت يداك حين حدث الأمر؟", "firm",
+  [{"at": "Where", "prop": "no_blame", "label": "ask about the place, not the person", "tone": "key", "big": True}]),
+ ("samir", "Second shelf. I reached without looking up, because I have picked that one three hundred times.",
+  "الرفّ الثاني. مددت يدي دون أن أرفع نظري، لأنني أخذت ذاك ثلاثمئة مرة.", "neutral",
+  [{"at": "looking", "prop": "on_the_shelf", "label": "reached without looking", "tone": "warn", "big": True}]),
+ ("rosa", "Three hundred times is the problem, not the carelessness. Your hand was right and the shelf was wrong.",
+  "ثلاثمئة مرة هي المشكلة، لا الإهمال. فيدك كانت صحيحة والرفّ كان خطأً.", "firm",
+  [{"at": "shelf", "prop": "no_blame", "label": "the hand was right, the shelf was wrong", "tone": "key", "big": True}]),
+ ("samir", "Do I have to write something?", "هل عليّ أن أكتب شيئاً؟", "neutral", []),
+ ("rosa", "One line in the book. Today's date, the two strengths, and the shelf. Not your name.",
+  "سطر واحد في الدفتر. تاريخ اليوم، والعيارَان، والرفّ. ولا اسمك.", "warm",
+  [{"at": "Not", "prop": "wall_page", "label": "date · the two things · the place", "tone": "good", "big": True}]),
+ ("samir", "Why not my name?", "لماذا لا اسمي؟", "neutral", []),
+ ("rosa", "Because if names went in that book, the book would be empty, and I would learn nothing.",
+  "لأنه لو دخلت الأسماء ذلك الدفتر، لبقي فارغاً، ولما تعلّمت شيئاً.", "firm",
+  [{"at": "empty", "prop": "no_blame", "label": "names in, entries out", "tone": "key", "big": True}]),
+ ("samir", "Is that the second time this month?", "هل هذه المرة الثانية هذا الشهر؟", "neutral", []),
+ ("rosa", "Third. Which means I am moving one of those two off that shelf before I go home.",
+  "الثالثة. وهذا يعني أنني سأنقل أحد ذينك العيارين عن ذلك الرفّ قبل أن أذهب إلى البيت.", "firm",
+  [{"at": "moving", "prop": "what_i_can_do", "label": "three entries, one change", "tone": "good", "big": True}]),
+ ("samir", "I will put a label on the gap so nobody puts it back.",
+  "سأضع لصاقة على الفراغ لئلّا يعيده أحد.", "warm", []),
+ ("rosa", "Do that. And Samir — next time, say it exactly the way you said it just now.",
+  "افعل. وسمير — في المرة القادمة، قلها بالطريقة نفسها التي قلتها بها الآن.", "warm",
+  [{"at": "exactly", "prop": "three_sentences", "label": "the words he used were right", "tone": "good", "big": True}]),
+ ("samir", "“I nearly gave out the wrong strength.”", "«كدت أعطي العيار الخطأ».", "neutral", []),
+ ("rosa", "Five words and a strength. No story, no excuse, no who else was there.",
+  "خمس كلمات وعيار. بلا حكاية، ولا عذر، ولا من كان هناك أيضاً.", "firm",
+  [{"at": "excuse", "prop": "apology_excuse", "label": "no story, no excuse", "tone": "key", "big": True}]),
+]
+
+P.write(P.dialogue(
+ id="p10conv2", unit=P.UNIT10, number="Listening 2",
+ title="I nearly gave out the wrong strength", titleAr="كدت أعطي العيار الخطأ",
+ setting="face to face · the dispensary · one minute after it happened",
+ settingAr="وجهاً لوجه · غرفة التحضير · بعد دقيقة من حدوثه",
+ speakers={"samir": SA, "rosa": R},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "Nothing reached the patient.", "ar": "لم يصل شيء إلى المريض.", "icon": "approve"},
+   {"en": "Samir reports it anyway.", "ar": "ويبلّغ سمير رغم ذلك.", "icon": "flag_alert"},
+   {"en": "Listen for what goes in the book.", "ar": "انتبه لما يُكتب في الدفتر.", "icon": "question"}],
+  "teaser": {"en": "If names went in that book, the book would be empty.",
+             "ar": "لو دخلت الأسماء ذلك الدفتر، لبقي فارغاً."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "I nearly gave out the wrong strength.",
+    "def": "five words and a fact — the whole report",
+    "ar": "كدت أعطي العيار الخطأ.", "arDef": "خمس كلمات وحقيقة — التبليغ كله", "icon": "flag_alert"},
+   {"term": "Thank you for telling me within a minute.",
+    "def": "what makes somebody tell you next time",
+    "ar": "شكراً لأنك أخبرتني بعدها بدقيقة.", "arDef": "ما يجعله يخبرك في المرة القادمة", "icon": "thanks"},
+   {"term": "Where were your hands when it happened?",
+    "def": "asking about the place, not the person",
+    "ar": "أين كانت يداك حين حدث؟", "arDef": "السؤال عن المكان لا الشخص", "icon": "no_name"},
+   {"term": "Your hand was right and the shelf was wrong.",
+    "def": "where the fault actually sits",
+    "ar": "يدك كانت صحيحة والرفّ كان خطأً.", "arDef": "حيث يقع الخلل فعلاً", "icon": "inspect"},
+   {"term": "No story, no excuse, no who else was there.",
+    "def": "what to leave out of a report",
+    "ar": "بلا حكاية، ولا عذر، ولا من كان هناك.", "arDef": "ما يُستبعد من التبليغ", "icon": "variance"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "Reporting a near miss is five words and a fact. Rosa thanks him first, asks where his hands were instead of what he was thinking, keeps his name out of the book on purpose, and moves a box off a shelf the same evening.",
+  "ar": "التبليغ عن خطأ كاد يقع خمس كلمات وحقيقة. تشكره روزا أولاً، وتسأل أين كانت يداه بدل ما كان يفكر فيه، وتُبقي اسمه خارج الدفتر عن قصد، وتنقل علبة عن رفّ في المساء نفسه.",
+  "icon": "no_name"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "What are Samir's first words, and when does he say them?", "ar": "ما أول كلمات سمير، ومتى يقولها؟"},
+   {"en": "What does Rosa say before anything else?", "ar": "ماذا تقول روزا قبل أيّ شيء آخر؟"},
+   {"en": "What question does she ask instead of “why?”", "ar": "ما السؤال الذي تسأله بدل «لماذا؟»"},
+   {"en": "What goes in the one line, and what stays out?", "ar": "ما يوضع في السطر الواحد، وما يُستبعد؟"},
+   {"en": "Why are names kept out of the book?", "ar": "لماذا تُبقى الأسماء خارج الدفتر؟"},
+   {"en": "What is Rosa going to do before she goes home?", "ar": "ماذا ستفعل روزا قبل أن تذهب إلى البيت؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A reports a near miss in one sentence of five or six words, with no story and no excuse. Student B must thank them first, ask one question about the place rather than the person, and name one thing that will physically change today.",
+  "ar": "يبلّغ الطالب (أ) عن خطأ كاد يقع في جملة من خمس أو ست كلمات، بلا حكاية ولا عذر. وعلى (ب) أن يشكره أولاً، وأن يسأل سؤالاً واحداً عن المكان لا عن الشخص، وأن يسمّي شيئاً واحداً سيتغيّر مادياً اليوم."},
+), "p10conv2")

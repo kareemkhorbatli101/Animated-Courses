@@ -1,0 +1,108 @@
+# -*- coding: utf-8 -*-
+"""Unit 8 · Listening 3 — It is probably nothing."""
+import pcommon as P
+
+G = {"name": "Grace", "role": "Counter assistant", "roleAr": "مساعدة الكاونتر",
+     "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "dispensary",
+     "side": "left", "look": "rana", "color": "#2fb9a8",
+     "voice": "en-US-JennyNeural", "rate": "-6%"}
+R = {"name": "Rosa", "role": "Pharmacist", "roleAr": "صيدلانية",
+     "place": "the dispensary", "placeAr": "غرفة التحضير", "backdrop": "dispensary",
+     "side": "right", "look": "maya", "color": "#2fb9a8",
+     "voice": "en-US-AvaNeural", "rate": "-6%"}
+
+D = [
+ ("grace", "Rosa, have you got a second? It is probably nothing.",
+  "روزا، هل لديك لحظة؟ الأمر ربما لا شيء.", "neutral",
+  [{"at": "nothing", "prop": "a_while", "label": "“probably nothing”", "tone": "warn", "term": True}]),
+ ("rosa", "Then tell me the nothing.", "إذن أخبريني بـ«اللاشيء».", "warm",
+  [{"at": "tell", "icon": "approve", "label": "never wave it away", "tone": "good", "big": True}]),
+ ("grace", "Mrs Pike's arms. A rash. She says washing powder, and she may be right.",
+  "ذراعا السيدة بايك. طفح جلدي. تقول إنه مسحوق الغسيل، وقد تكون محقّة.", "neutral", []),
+ ("rosa", "When did it start, and when did she start the tablets?",
+  "متى بدأ، ومتى بدأت هي بالأقراص؟", "firm",
+  [{"at": "When", "prop": "since_tuesday", "label": "two dates, every time", "tone": "key", "big": True}]),
+ ("grace", "Rash Tuesday. Tablets Monday. And she has been light-headed, which she blamed on the heat.",
+  "الطفح الثلاثاء. والأقراص الاثنين. وكانت تشعر بدوار، ولامت الحرّ.", "neutral", []),
+ ("rosa", "Right. That is two things and one day between them. That is not nothing.",
+  "حسناً. هذان شيئان ويوم واحد بينهما. هذا ليس لا شيء.", "firm",
+  [{"at": "two", "prop": "suspected_card", "label": "two things, one day apart", "tone": "bad", "big": True}]),
+ ("grace", "I did not want to be the one who made a drama out of a rash.",
+  "لم أرد أن أكون من يصنع دراما من طفح جلدي.", "neutral", []),
+ ("rosa", "You brought me a date and a second symptom. That is not drama, that is a handover.",
+  "لقد أحضرتِ لي تاريخاً وعرَضاً ثانياً. هذه ليست دراما، بل تسليم.", "warm",
+  [{"at": "handover", "prop": "name_number_action", "label": "a date and a second symptom", "tone": "good", "big": True}]),
+ ("grace", "Is she stopping them?", "هل ستتوقف عنها؟", "neutral", []),
+ ("rosa", "I will speak to her, and then to the prescriber. You do not need to know the answer to tell me the question.",
+  "سأتحدث إليها، ثم إلى من وصف الدواء. لا تحتاجين لمعرفة الجواب لتخبريني بالسؤال.", "firm",
+  [{"at": "question", "prop": "prescriber_only", "label": "the question is enough", "tone": "key", "big": True}]),
+ ("grace", "And do I put it on the board?", "وهل أضعها على اللوح؟", "neutral", []),
+ ("rosa", "Initials and the date. If anybody else writes the same drug up there, we have got something.",
+  "الأحرف الأولى والتاريخ. فإن كتب أحد آخر الدواء نفسه هناك، فلدينا شيء.", "warm",
+  [{"at": "Initials", "prop": "wall_page", "label": "initials and the date", "tone": "good", "big": True}]),
+ ("grace", "And the report? I would not know what to put.",
+  "والتبليغ؟ لن أعرف ماذا أكتب.", "neutral", []),
+ ("rosa", "You put what you know and you leave the rest blank. The form expects blanks.",
+  "تكتبين ما تعرفينه وتتركين الباقي فارغاً. فالاستمارة تتوقع الفراغات.", "warm",
+  [{"at": "blank", "prop": "tick_form", "label": "the form expects blanks", "tone": "key", "big": True}]),
+ ("grace", "It feels like accusing somebody.", "يبدو الأمر كاتهام لأحد.", "neutral", []),
+ ("rosa", "It is the word suspected on the front of it. Nobody is in trouble. Something is being counted.",
+  "فالكلمة على واجهتها «مشتبه به». لا أحد في مشكلة. بل هناك شيء يُحتسب.", "firm",
+  [{"at": "counted", "prop": "count_220", "label": "counted, not accused", "tone": "key", "big": True}]),
+ ("grace", "Then I will do it after we shut.", "إذن سأفعلها بعد أن نُغلق.", "warm", []),
+ ("rosa", "Good. And next time, do not start with “it is probably nothing.” Start with Tuesday.",
+  "جيد. وفي المرة القادمة، لا تبدئي بـ«ربما لا شيء». ابدئي بالثلاثاء.", "warm",
+  [{"at": "Tuesday", "prop": "since_tuesday", "label": "start with the date", "tone": "good", "big": True}]),
+]
+
+P.write(P.dialogue(
+ id="p8conv3", unit=P.UNIT8, number="Listening 3",
+ title="It is probably nothing", titleAr="ربما لا شيء",
+ setting="face to face · the dispensary · two minutes before the afternoon rush",
+ settingAr="وجهاً لوجه · غرفة التحضير · دقيقتان قبل زحمة بعد الظهر",
+ speakers={"grace": G, "rosa": R},
+ preview={
+  "headline": "Before you listen", "headlineAr": "قبل الاستماع",
+  "lines": [
+   {"en": "Grace opens by calling it nothing.", "ar": "تبدأ غرايس بوصفه بـ«لا شيء».", "icon": "variance"},
+   {"en": "Rosa asks for two dates.", "ar": "وتطلب روزا تاريخين.", "icon": "calendar2"},
+   {"en": "Listen for what makes it a handover.", "ar": "انتبه لما يجعله تسليماً.", "icon": "question"}],
+  "teaser": {"en": "Nobody is in trouble. Something is being counted.",
+             "ar": "لا أحد في مشكلة. بل هناك شيء يُحتسب."}},
+ vocab={
+  "headline": "Useful phrases", "headlineAr": "عبارات مفيدة",
+  "items": [
+   {"term": "Then tell me the nothing.",
+    "def": "how to receive “it is probably nothing”",
+    "ar": "إذن أخبريني بـ«اللاشيء».", "arDef": "كيف تستقبل «ربما لا شيء»", "icon": "meeting_table"},
+   {"term": "That is two things and one day between them.",
+    "def": "saying why it is no longer nothing",
+    "ar": "هذان شيئان ويوم واحد بينهما.", "arDef": "بيان لماذا لم يبقَ «لا شيء»", "icon": "two_docs"},
+   {"term": "That is not drama, that is a handover.",
+    "def": "naming what the junior actually did",
+    "ar": "هذه ليست دراما، بل تسليم.", "arDef": "تسمية ما فعلته المساعدة فعلاً", "icon": "delegate"},
+   {"term": "You put what you know and leave the rest blank.",
+    "def": "the whole answer to “I would not know what to put”",
+    "ar": "اكتبي ما تعرفينه واتركي الباقي فارغاً.", "arDef": "الجواب الكامل لـ«لن أعرف ماذا أكتب»", "icon": "contract"},
+   {"term": "Nobody is in trouble. Something is being counted.",
+    "def": "what reporting is for",
+    "ar": "لا أحد في مشكلة. بل هناك شيء يُحتسب.", "arDef": "الغرض من التبليغ", "icon": "log_list"}]},
+ dialogue=P.turns(D),
+ takeaway={
+  "en": "“It is probably nothing” is the most dangerous opening in a pharmacy. Rosa answers it by asking for two dates, names the second symptom as the thing that changed it, and turns the report from an accusation into a count.",
+  "ar": "«ربما لا شيء» هي أخطر بداية في صيدلية. تردّ روزا بطلب تاريخين، وتسمّي العرَض الثاني بأنه ما غيّر الأمر، وتحوّل التبليغ من اتهام إلى إحصاء.",
+  "icon": "bottle_bad"},
+ questions={
+  "headline": "Comprehension", "headlineAr": "أسئلة الفهم",
+  "items": [
+   {"en": "How does Grace open, and how does Rosa answer that opening?", "ar": "كيف تبدأ غرايس، وكيف تردّ روزا على تلك البداية؟"},
+   {"en": "Which two dates does Rosa want?", "ar": "أيّ تاريخين تريد روزا؟"},
+   {"en": "What makes Rosa say “that is not nothing”?", "ar": "ما الذي يجعل روزا تقول «هذا ليس لا شيء»؟"},
+   {"en": "What does Rosa call what Grace did?", "ar": "بماذا تسمّي روزا ما فعلته غرايس؟"},
+   {"en": "What does Grace write on the board?", "ar": "ماذا تكتب غرايس على اللوح؟"},
+   {"en": "What does Rosa say the form expects?", "ar": "ماذا تقول روزا إن الاستمارة تتوقعه؟"}]},
+ discussion={
+  "headline": "Role-play", "headlineAr": "تمثيل الأدوار",
+  "en": "Student A hands something over starting with “it is probably nothing.” Student B must not accept that opening, must get two dates out of Student A, and must decide out loud whether it goes on the board, to the prescriber, or both.",
+  "ar": "يسلّم الطالب (أ) أمراً مبتدئاً بـ«ربما لا شيء». ولا يجوز لـ(ب) قبول تلك البداية، وعليه أن يستخرج تاريخين من (أ)، وأن يقرر بصوت مسموع هل يذهب الأمر إلى اللوح أم إلى واصف الدواء أم إلى كليهما."},
+), "p8conv3")

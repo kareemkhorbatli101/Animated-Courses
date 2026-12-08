@@ -1,0 +1,367 @@
+{
+  "id": "p9text1",
+  "kind": "reading",
+  "visual": "set",
+  "unit": "Unit 9 · Every Day, for Years",
+  "number": "Text 1",
+  "title": "Eighty-four in the drawer",
+  "titleAr": "أربعة وثمانون في الدرج",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "rana"
+  },
+  "accent": "teal",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "The same bag, every month, for years.",
+        "ar": "الكيس نفسه، كل شهر، لسنوات.",
+        "icon": "history_good"
+      },
+      {
+        "en": "Nobody asks what is already at home.",
+        "ar": "ولا يسأل أحد عمّا في البيت أصلاً.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for the question that gets a number.",
+        "ar": "انتبه للسؤال الذي يُحصّل رقماً.",
+        "icon": "log_list"
+      }
+    ],
+    "teaser": {
+      "en": "“Do you need everything?” gets a yes. “How many have you got left?” gets a number.",
+      "ar": "«هل تحتاج كل شيء؟» يحصّل نعم. و«كم بقي لديك؟» يحصّل رقماً."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "a repeat prescription",
+        "ipa": "",
+        "def": "an order the surgery fills again without a visit",
+        "ar": "وصفة متكررة",
+        "arDef": "طلب تعيد العيادة تلبيته دون زيارة",
+        "icon": "history_good"
+      },
+      {
+        "term": "to run out of something",
+        "ipa": "",
+        "def": "to have none left",
+        "ar": "ينفد منه شيء",
+        "arDef": "أن لا يبقى منه شيء",
+        "icon": "empty_account"
+      },
+      {
+        "term": "disposal",
+        "ipa": "/dɪˈspəʊ.zəl/",
+        "def": "getting rid of medicine safely",
+        "ar": "التخلّص",
+        "arDef": "التخلّص من الدواء بأمان",
+        "icon": "write_off"
+      },
+      {
+        "term": "unopened",
+        "ipa": "/ʌnˈəʊ.pənd/",
+        "def": "never used, still sealed",
+        "ar": "غير مفتوح",
+        "arDef": "لم يُستعمل، ولا يزال مغلقاً",
+        "icon": "padlock"
+      },
+      {
+        "term": "How many have you got left at home?",
+        "ipa": "",
+        "def": "the question that cannot be answered with yes",
+        "ar": "كم بقي لديك في البيت؟",
+        "arDef": "السؤال الذي لا يُجاب بنعم",
+        "icon": "net_balance"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "counter",
+      "chapter": "A bag she did not want",
+      "chapterAr": "كيس لم تكن تريده",
+      "lines": [
+        {
+          "en": "Mrs Ferris collects the same four items on the same Thursday every month.",
+          "ar": "تستلم السيدة فيريس الأصناف الأربعة نفسها في الخميس نفسه كل شهر.",
+          "cues": [
+            {
+              "at": "same",
+              "icon": "history_good",
+              "label": "the same four, every month",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "In March she looked at the bag and said, I do not need the blue inhaler.",
+          "ar": "في مارس نظرت إلى الكيس وقالت: لا أحتاج البخّاخ الأزرق.",
+          "cues": [
+            {
+              "at": "need",
+              "prop": "drawer_84",
+              "label": "“I do not need this one”",
+              "tone": "warn",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Grace asked how many she had at home. Mrs Ferris said, about seven.",
+          "ar": "سألتها غرايس كم لديها في البيت. قالت السيدة فيريس: نحو سبعة.",
+          "cues": [
+            {
+              "at": "seven",
+              "prop": "count_220",
+              "label": "about seven at home",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Seven inhalers is seven months of ordering something nobody was using.",
+          "ar": "سبعة بخّاخات تعني سبعة أشهر من طلب شيء لا يستعمله أحد.",
+          "cues": [
+            {
+              "at": "months",
+              "prop": "drawer_84",
+              "label": "seven months of ordering",
+              "tone": "bad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dispensary",
+      "chapter": "Why the bag keeps coming",
+      "chapterAr": "لماذا يستمر الكيس في القدوم",
+      "lines": [
+        {
+          "en": "A repeat prescription is an order the surgery will fill again without a visit.",
+          "ar": "الوصفة المتكررة طلب تعيد العيادة تلبيته دون زيارة.",
+          "cues": [
+            {
+              "at": "repeat",
+              "icon": "history_good",
+              "label": "a repeat prescription",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "Many pharmacies order the whole list for the patient, which is a kindness.",
+          "ar": "وصيدليات كثيرة تطلب القائمة كلها للمريض، وهذا لطف.",
+          "cues": [
+            {
+              "at": "kindness",
+              "prop": "as_practicable",
+              "label": "ordering the whole list",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "The kindness has a cost. Nobody is asked what is left in the drawer.",
+          "ar": "ولهذا اللطف ثمن. فلا يُسأل أحد عمّا بقي في الدرج.",
+          "cues": [
+            {
+              "at": "drawer",
+              "prop": "drawer_84",
+              "label": "nobody asks about the drawer",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "So the drawer fills up, and the medicine that is actually needed runs out.",
+          "ar": "فيمتلئ الدرج، وينفد الدواء المحتاج إليه فعلاً.",
+          "cues": [
+            {
+              "at": "runs",
+              "prop": "zero_box",
+              "label": "the needed one runs out",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "One question, every month",
+      "chapterAr": "سؤال واحد، كل شهر",
+      "lines": [
+        {
+          "en": "The question is not do you need everything. People say yes to that.",
+          "ar": "والسؤال ليس: هل تحتاج كل شيء؟ فالناس يجيبون بنعم على ذلك.",
+          "cues": [
+            {
+              "at": "yes",
+              "prop": "yes_no_trap",
+              "label": "“do you need everything?” → yes",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "The question is: how many have you got left at home?",
+          "ar": "السؤال هو: كم بقي لديك في البيت؟",
+          "cues": [
+            {
+              "at": "many",
+              "prop": "how_many_left",
+              "label": "how many have you got left?",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "It asks for a number, so a wrong answer sounds wrong to the person saying it.",
+          "ar": "فهو يطلب رقماً، ولذلك يبدو الجواب الخطأ خطأً لقائله نفسه.",
+          "cues": [
+            {
+              "at": "number",
+              "prop": "count_220",
+              "label": "a number, not a yes",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Grace now asks it while the bag is still on her side of the counter.",
+          "ar": "وغرايس تسأله الآن والكيس لا يزال في جهتها من الكاونتر.",
+          "cues": [
+            {
+              "at": "still",
+              "prop": "on_the_shelf",
+              "label": "ask before you hand it over",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "dispensary",
+      "chapter": "What eighty-four cost",
+      "chapterAr": "ما ثمن أربعة وثمانين",
+      "lines": [
+        {
+          "en": "In April a man brought back a bag for disposal. Eighty-four tablets, unopened.",
+          "ar": "في أبريل أعاد رجل كيساً للتخلّص منه. أربعة وثمانون قرصاً، لم تُفتح.",
+          "cues": [
+            {
+              "at": "Eighty-four",
+              "prop": "drawer_84",
+              "label": "eighty-four, unopened",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Returned medicine cannot be reused. It is destroyed, by law, all of it.",
+          "ar": "والدواء المُعاد لا يمكن إعادة استعماله. بل يُدمَّر، بحكم القانون، كلّه.",
+          "cues": [
+            {
+              "at": "destroyed",
+              "icon": "block_rule",
+              "label": "destroyed, by law",
+              "tone": "bad",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "He had stopped them in January. His prescription had not stopped in January.",
+          "ar": "كان قد توقف عنها في يناير. أما وصفته فلم تتوقف في يناير.",
+          "cues": [
+            {
+              "at": "January",
+              "prop": "since_tuesday",
+              "label": "he stopped, the order did not",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Nobody had asked him anything for three months, because the bag always fitted.",
+          "ar": "ولم يسأله أحد شيئاً لثلاثة أشهر، لأن الكيس كان يناسب دائماً.",
+          "cues": [
+            {
+              "at": "asked",
+              "prop": "blank_name",
+              "label": "three months, no question",
+              "tone": "bad"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Ordering the whole list every month is a kindness with a cost: the drawer fills with what nobody uses while the needed medicine runs out. Ask for a number, before the bag crosses the counter.",
+    "ar": "طلب القائمة كلها كل شهر لطف له ثمن: يمتلئ الدرج بما لا يستعمله أحد وينفد الدواء المحتاج إليه. اطلب رقماً، قبل أن يعبر الكيس الكاونتر.",
+    "icon": "hold_back"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What did Mrs Ferris say in March, and what did Grace ask?",
+        "ar": "ماذا قالت السيدة فيريس في مارس، وماذا سألت غرايس؟"
+      },
+      {
+        "en": "What is a repeat prescription?",
+        "ar": "ما الوصفة المتكررة؟"
+      },
+      {
+        "en": "What is the cost of ordering the whole list?",
+        "ar": "ما ثمن طلب القائمة كلها؟"
+      },
+      {
+        "en": "Why is “do you need everything?” a bad question?",
+        "ar": "لماذا «هل تحتاج كل شيء؟» سؤال سيئ؟"
+      },
+      {
+        "en": "What happens to returned medicine?",
+        "ar": "ماذا يحدث للدواء المُعاد؟"
+      },
+      {
+        "en": "Why did nobody notice the man had stopped in January?",
+        "ar": "لماذا لم يلاحظ أحد أن الرجل توقف في يناير؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Write the exact sentence you would say to a patient who collects six items a month, every month. It must ask for a number and it must not sound like an accusation. Say it out loud twice.",
+    "ar": "اكتب الجملة التي ستقولها بالضبط لمريض يستلم ستة أصناف شهرياً، كل شهر. يجب أن تطلب رقماً، وألّا تبدو اتهاماً. وقلها بصوت مسموع مرتين."
+  }
+}

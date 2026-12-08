@@ -1,0 +1,368 @@
+{
+  "id": "p8text2",
+  "kind": "reading",
+  "visual": "set",
+  "unit": "Unit 8 · The Thing That Should Not Happen",
+  "number": "Text 2",
+  "title": "Today, and I am not frightening you",
+  "titleAr": "اليوم، ولستُ أخيفك",
+  "level": "CEFR A2.1",
+  "course": "English for Pharmacists — At the Counter",
+  "narrator": {
+    "voice": "en-US-AvaNeural",
+    "rate": "-6%",
+    "look": "rana"
+  },
+  "accent": "teal",
+  "speechScale": 0.8,
+  "preview": {
+    "headline": "Before you read",
+    "headlineAr": "قبل القراءة",
+    "lines": [
+      {
+        "en": "Somebody has to be seen today.",
+        "ar": "على أحدهم أن يُفحص اليوم.",
+        "icon": "clock_fast"
+      },
+      {
+        "en": "Say it too softly and they will not go.",
+        "ar": "قلها بليونة زائدة فلن يذهب.",
+        "icon": "hold_back"
+      },
+      {
+        "en": "Say it too hard and they will be too frightened to.",
+        "ar": "وقلها بقسوة زائدة فسيخاف من الذهاب.",
+        "icon": "flag_alert"
+      }
+    ],
+    "teaser": {
+      "en": "I am asking for one appointment, not for you to worry about it.",
+      "ar": "أطلب موعداً واحداً، لا أن تقلق بشأنه."
+    }
+  },
+  "vocab": {
+    "headline": "Words in the text",
+    "headlineAr": "كلمات في النص",
+    "items": [
+      {
+        "term": "to refer",
+        "ipa": "/rɪˈfɜː/",
+        "def": "to send somebody to another professional",
+        "ar": "يحيل",
+        "arDef": "أن ترسل أحداً إلى مختصّ آخر",
+        "icon": "delegate"
+      },
+      {
+        "term": "a hedge",
+        "ipa": "/hedʒ/",
+        "def": "a word that makes a sentence weaker",
+        "ar": "تحوّط لفظي",
+        "arDef": "كلمة تُضعف الجملة",
+        "icon": "variance"
+      },
+      {
+        "term": "a safety net",
+        "ipa": "",
+        "def": "a plan for what to do if things get worse",
+        "ar": "شبكة أمان",
+        "arDef": "خطة لما يُفعل إن ساءت الأمور",
+        "icon": "shield"
+      },
+      {
+        "term": "a diagnosis",
+        "ipa": "/ˌdaɪ.əɡˈnəʊ.sɪs/",
+        "def": "naming the illness somebody has",
+        "ar": "تشخيص",
+        "arDef": "تسمية المرض الذي يعانيه الشخص",
+        "icon": "inspect"
+      },
+      {
+        "term": "I would like somebody to see you today.",
+        "ipa": "",
+        "def": "the action, with a time in it",
+        "ar": "أودّ أن يراك أحد اليوم.",
+        "arDef": "الإجراء وفيه وقت",
+        "icon": "calendar2"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "scene": "counter",
+      "chapter": "Two ways to get it wrong",
+      "chapterAr": "طريقتان للوقوع في الخطأ",
+      "lines": [
+        {
+          "en": "There is a narrow path between two ways of getting this wrong.",
+          "ar": "هناك طريق ضيّق بين طريقتين للوقوع في الخطأ هنا.",
+          "cues": [
+            {
+              "at": "narrow",
+              "prop": "two_readings",
+              "label": "too soft, or too hard",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Too soft: “It might be worth popping in some time, if it carries on.” Nobody goes.",
+          "ar": "أليَن مما ينبغي: «ربما يستحق المرور في وقت ما، إن استمرّ». لا أحد يذهب.",
+          "cues": [
+            {
+              "at": "soft",
+              "prop": "a_while",
+              "label": "four hedges in one sentence",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Too hard: a serious face, a dropped voice, the word urgent, and no explanation.",
+          "ar": "وأقسى مما ينبغي: وجه جادّ، وصوت منخفض، وكلمة «عاجل»، وبلا شرح.",
+          "cues": [
+            {
+              "at": "urgent",
+              "icon": "flag_alert",
+              "label": "fright with no explanation",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Fright does not move people. It freezes them, and then they look it up on a telephone.",
+          "ar": "والخوف لا يحرّك الناس. بل يجمّدهم، ثم يبحثون عن الأمر في هواتفهم.",
+          "cues": [
+            {
+              "at": "freezes",
+              "prop": "feel_cold",
+              "label": "fright freezes people",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "The same shape every time",
+      "chapterAr": "الشكل نفسه في كل مرة",
+      "lines": [
+        {
+          "en": "To refer is to send somebody to another professional.",
+          "ar": "الإحالة هي أن ترسل أحداً إلى مختصّ آخر.",
+          "cues": [
+            {
+              "at": "refer",
+              "prop": "as_practicable",
+              "label": "to refer",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "What a counter may refer, and how fast, is set by guidance and by the written procedure.",
+          "ar": "وما يجوز للكاونتر إحالته، وبأيّ سرعة، تحدده الإرشادات والإجراء المكتوب.",
+          "cues": [
+            {
+              "at": "procedure",
+              "prop": "procedure_doc",
+              "label": "the procedure decides",
+              "tone": "neutral"
+            }
+          ]
+        },
+        {
+          "en": "But the sentence is the same shape every time, and it has four parts.",
+          "ar": "لكن الجملة لها الشكل نفسه في كل مرة، ولها أربعة أجزاء.",
+          "cues": [
+            {
+              "at": "four",
+              "prop": "the_route",
+              "label": "four parts, twenty-five seconds",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "First the action, with a time in it: “I would like somebody to see you today.” Not soon. Today.",
+          "ar": "أولاً الإجراء، وفيه وقت: «أودّ أن يراك أحد اليوم». ليس قريباً. اليوم.",
+          "cues": [
+            {
+              "at": "today",
+              "prop": "honest_time",
+              "label": "today, not soon",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "The part people leave out",
+      "chapterAr": "الجزء الذي يُهمله الناس",
+      "lines": [
+        {
+          "en": "Then the reason, short and honest, and without a diagnosis in it.",
+          "ar": "ثم السبب، قصيراً وصادقاً، وبلا تشخيص فيه.",
+          "cues": [
+            {
+              "at": "diagnosis",
+              "prop": "prescriber_only",
+              "label": "no diagnosis in it",
+              "tone": "key",
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "“It is probably nothing, and it is worth checking quickly rather than slowly.”",
+          "ar": "«على الأرجح ليس شيئاً، ويستحق فحصاً سريعاً لا بطيئاً».",
+          "cues": [
+            {
+              "at": "quickly",
+              "prop": "plain_words",
+              "label": "quickly rather than slowly",
+              "tone": "good"
+            }
+          ]
+        },
+        {
+          "en": "Then the route — and this is the part people leave out.",
+          "ar": "ثم الطريق — وهذا هو الجزء الذي يُهمله الناس.",
+          "cues": [
+            {
+              "at": "route",
+              "prop": "the_route",
+              "label": "the route",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Somebody who does not know how to get an appointment simply does not go.",
+          "ar": "فمن لا يعرف كيف يحصل على موعد لا يذهب ببساطة.",
+          "cues": [
+            {
+              "at": "appointment",
+              "prop": "day_list",
+              "label": "no route, no appointment",
+              "tone": "bad",
+              "big": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": "counter",
+      "chapter": "The safety net",
+      "chapterAr": "شبكة الأمان",
+      "lines": [
+        {
+          "en": "“The surgery keeps appointments for the same day; if you ring at two they will give you one.”",
+          "ar": "«تحتفظ العيادة بمواعيد لليوم نفسه؛ إن اتصلت في الثانية أعطوك واحداً».",
+          "cues": [
+            {
+              "at": "two",
+              "prop": "honest_time",
+              "label": "a time to ring at",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Then the safety net: what would change the plan.",
+          "ar": "ثم شبكة الأمان: ما الذي يغيّر الخطة.",
+          "cues": [
+            {
+              "at": "safety",
+              "prop": "safety_net",
+              "label": "the safety net",
+              "tone": "key",
+              "big": true,
+              "term": true
+            }
+          ]
+        },
+        {
+          "en": "“If it spreads, or you feel short of breath, do not wait — go straight to the hospital.”",
+          "ar": "«إن انتشر، أو شعرت بضيق في التنفس، فلا تنتظر — اذهب مباشرة إلى المستشفى».",
+          "cues": [
+            {
+              "at": "straight",
+              "prop": "safety_net",
+              "label": "do not wait — go straight",
+              "tone": "good",
+              "big": true
+            }
+          ]
+        },
+        {
+          "en": "Urgency belongs in the words — today, straight, do not wait — and never in the eyebrows.",
+          "ar": "والإلحاح مكانه الكلمات — اليوم، مباشرة، لا تنتظر — لا الحاجبين أبداً.",
+          "cues": [
+            {
+              "at": "eyebrows",
+              "prop": "ceiling_talk",
+              "label": "never in the face",
+              "tone": "key",
+              "big": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Four parts, twenty-five seconds: the action with a time in it, the reason with no diagnosis, the route to an appointment, and the safety net. Urgency lives in the words, never in the face.",
+    "ar": "أربعة أجزاء في خمس وعشرين ثانية: الإجراء وفيه وقت، والسبب بلا تشخيص، والطريق إلى موعد، وشبكة الأمان. والإلحاح يسكن الكلمات لا الوجه.",
+    "icon": "shield"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What are the two ways of getting this wrong?",
+        "ar": "ما طريقتا الوقوع في الخطأ؟"
+      },
+      {
+        "en": "Why does fright not work?",
+        "ar": "لماذا لا ينفع الخوف؟"
+      },
+      {
+        "en": "What does “to refer” mean, and who decides?",
+        "ar": "ما معنى «يحيل»، ومن يقرّر؟"
+      },
+      {
+        "en": "Name the four parts in order.",
+        "ar": "اذكر الأجزاء الأربعة بالترتيب."
+      },
+      {
+        "en": "Why does leaving out the route stop people going?",
+        "ar": "لماذا يمنع إهمال الطريق الناس من الذهاب؟"
+      },
+      {
+        "en": "Where does urgency belong, and where does it not?",
+        "ar": "أين مكان الإلحاح، وأين ليس مكانه؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Over to you",
+    "headlineAr": "دورك الآن",
+    "en": "Write out the softest referral sentence you have heard yourself say. Count the hedges. Rewrite it with the four parts and read both aloud — a partner says which they would act on.",
+    "ar": "اكتب أليَن جملة إحالة سمعت نفسك تقولها. عُدّ التحوّطات فيها. ثم أعد كتابتها بالأجزاء الأربعة واقرأ الاثنتين بصوت عالٍ — ويقول زميل أيّهما سيتصرف بناءً عليها."
+  }
+}
