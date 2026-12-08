@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask for an animation - learnactively.com</title>
+<meta name="description" content="Type a question; an AI writes an animation in our format, a program checks it, and it plays only if every check passes.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://kareemkhorbatli101.github.io; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://kareemkhorbatli101.github.io; media-src 'self' blob: data: https://kareemkhorbatli101.github.io; connect-src 'self' https://openrouter.ai https://generativelanguage.googleapis.com https://kareemkhorbatli101.github.io; object-src 'none'; base-uri 'none'; frame-src 'none'">
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --ink:#e6edf3; --muted:#9aa7b4; --accent:#58a6ff; --warn:#f0b72f; --bad:#f85149; --good:#3fb950; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 20px 16px 60px; }
+  a { color: var(--accent); }
+  h1 { font-size: 1.7rem; margin: .2em 0 .1em; }
+  .ar { direction: rtl; font-family: Tahoma, "Noto Naskh Arabic", Arial, sans-serif; color: var(--muted); margin: 0 0 .6em; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 14px 0; }
+  .muted { color: var(--muted); font-size: .92rem; }
+  textarea { width: 100%; min-height: 84px; background: #0b0f14; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 10px; font: inherit; resize: vertical; }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+  button, select { font: inherit; border-radius: 8px; border: 1px solid var(--line); background: #21262d; color: var(--ink); padding: 8px 14px; cursor: pointer; }
+  button.go { background: #238636; border-color: #2ea043; font-weight: 600; }
+  button:disabled { opacity: .5; cursor: default; }
+  .keybar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .chip { display:inline-block; padding: 2px 10px; border-radius: 999px; background:#1f2937; border:1px solid var(--line); font-size:.9rem; }
+  ol.stages { margin: 6px 0 0; padding-left: 20px; color: var(--muted); }
+  ol.stages li.now { color: var(--ink); font-weight: 600; }
+  ol.stages li.done { color: var(--good); }
+  .msg { border-left: 4px solid var(--warn); padding: 8px 12px; background: #1c1d10; border-radius: 6px; }
+  .msg.bad { border-color: var(--bad); background: #1d1111; }
+  .msg.good { border-color: var(--good); background: #0f1d12; }
+  svgseq-player { display:block; width:100%; margin: 8px 0; }
+  .speaking { min-height: 1.6em; font-weight: 600; color: var(--warn); }
+  pre { white-space: pre-wrap; word-break: break-word; max-height: 360px; overflow: auto; background:#0b0f14; border:1px solid var(--line); border-radius:8px; padding:10px; font-size:.82rem; }
+  dialog { background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; max-width: 560px; width: calc(100% - 24px); }
+  dialog::backdrop { background: rgba(0,0,0,.6); }
+  dialog input[type=password], dialog input[type=text] { width:100%; padding: 9px; border-radius: 8px; border:1px solid var(--line); background:#0b0f14; color:var(--ink); font: inherit; }
+  label { display:block; margin: 8px 0 4px; }
+  .keys li { margin: 4px 0; }
+  .gallery { display:grid; grid-template-columns: repeat(auto-fill, minmax(220px,1fr)); gap: 10px; }
+  @media (max-width: 480px) { main { padding: 10px 8px 40px; } .card { padding: 10px; } h1 { font-size: 1.35rem; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="muted"><a href="../">&larr; Animations</a></p>
+  <h1>Ask for an animation</h1>
+  <p class="ar">اطلب رسماً متحركاً يجيب عن سؤالك</p>
+  <p>Type a question. An AI writes a short animation in our own text format; a program checks it exactly - layout, text, timing, speakers, music, safety - and sends any mistakes back for a few rounds. <b>It plays only if every check passes.</b> Otherwise you get one short question back, a polite refusal with its reason, or an honest "sorry".</p>
+  <p class="ar">يكتب الذكاء الاصطناعي الرسم المتحرك بصيغتنا النصيّة، ويفحصه برنامج فحصاً دقيقاً، ولا يُعرض إلا إذا نجح في كل الفحوص.</p>
+
+  <section class="card" id="keycard">
+    <div class="keybar"><span>AI key:</span> <span class="chip" id="keychip">none yet</span> <button id="keybtn" type="button">Add a key</button></div>
+    <p class="muted" id="keynote">This page uses your own AI key (Google Gemini or OpenRouter), kept in your browser only. OpenRouter's free models cost nothing.</p>
+  </section>
+
+  <section class="card">
+    <label for="q">Your question</label>
+    <textarea id="q" maxlength="600" placeholder="e.g. Why is the sky blue?   /   Show a pharmacist explaining antibiotics to a patient"></textarea>
+    <div class="row">
+      <span class="muted" id="count">0 / 600</span>
+      <label for="shape" style="margin:0">Screen</label>
+      <select id="shape"><option value="auto">Automatic</option><option value="wide">Wide</option><option value="vertical">Phone</option><option value="square">Square</option></select>
+      <button class="go" id="ask" type="button">Ask</button>
+    </div>
+    <ol class="stages" id="stages" hidden>
+      <li data-s="understanding">Understanding your question</li><li data-s="choosing pictures">Choosing pictures</li>
+      <li data-s="drawing">Drawing</li><li data-s="checking">Checking</li><li data-s="reviewing">Reviewing</li><li data-s="voices">Voices</li>
+    </ol>
+  </section>
+
+  <section class="card" id="result" hidden>
+    <div id="ending"></div>
+    <div id="playwrap" hidden>
+      <div class="speaking" id="speaking"></div>
+      <svgseq-player id="player" controls captions="speech translation"></svgseq-player>
+      <p class="muted"><b>Made by AI from your question. It may contain mistakes.</b> <span id="voicenote"></span></p>
+      <div class="row"><button id="dl" type="button">Download the text file</button><button id="show" type="button">Show the text file</button><button id="again" type="button">Make it again</button></div>
+      <pre id="xmlview" hidden></pre>
+      <details><summary>How it was made</summary><pre id="prov"></pre></details>
+    </div>
+  </section>
+
+  <section class="card" id="gallerycard" hidden>
+    <h2 style="margin-top:0">Answers made by this page</h2>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <p class="muted">Your question is sent from your browser to the AI company of the key you chose, and to no one else; this site has no server. Nothing is stored except in your own browser. <a href="https://kareemkhorbatli101.github.io/Animated-Courses-Animations/">How the player works</a>.</p>
+</main>
+
+<dialog id="keydlg">
+  <form method="dialog" id="keyform">
+    <h2 style="margin-top:0">Your AI key</h2>
+    <p class="muted">Keys are kept only in this browser, under this page's own names. The rest of learnactively.com does not read them.</p>
+    <label for="kval">Paste a key</label>
+    <input id="kval" type="password" autocomplete="off" spellcheck="false" placeholder="sk-or-v1-...   or   AIza... / AQ....">
+    <label>Platform <span class="muted" id="kdetect"></span></label>
+    <select id="kplat"><option value="openrouter">OpenRouter</option><option value="gemini">Google Gemini</option></select>
+    <label for="ktier">Tier</label>
+    <select id="ktier"><option value="free">Free (default)</option><option value="paid">Paid</option></select>
+    <p class="muted" id="ktiernote"></p>
+    <label><input type="checkbox" id="kremember"> Remember on this device (leave unticked on a shared computer)</label>
+    <p class="msg bad" id="kerr" hidden></p>
+    <h3>Stored keys</h3><ul class="keys" id="klist"></ul>
+    <div class="row"><button class="go" id="ksave" type="button">Save</button><button value="cancel" type="submit">Close</button></div>
+  </form>
+</dialog>
+
+<script src="https://kareemkhorbatli101.github.io/Animated-Courses-Animations/ask/svgseq-player-6ba6af0fb5ee.js"></script>
+<script src="https://kareemkhorbatli101.github.io/Animated-Courses-Animations/ask/svq-ask-92100890b0ab.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.SVQAsk, K = A.keys, $ = function (id) { return document.getElementById(id); };
+  var BADGE = { href: 'https://kareemkhorbatli101.github.io/Animated-Courses-Animations/ask/badge-cf7cfc5cbc8b.png', w: 560, h: 150 };
+  var GALLERY = [];
+  var last = null, detach = null, busy = false;
+
+  function text(el, s) { el.textContent = s == null ? '' : String(s); }
+  function keyUi() {
+    var p = K.active();
+    if (!p) { text($('keychip'), 'none yet'); text($('keybtn'), 'Add a key'); return; }
+    text($('keychip'), K.label(p) + ' (' + (K.tier(p) === 'paid' ? 'paid' : 'free') + ') ' + K.hint(p));
+    text($('keybtn'), 'Change key');
+  }
+  function tierNote() {
+    text($('ktiernote'), $('kplat').value === 'openrouter'
+      ? ($('ktier').value === 'free' ? 'Free: every request uses only OpenRouter models whose names end in :free. It cannot spend credit.' : 'Paid: models that cost money are allowed, up to $1 per million input tokens. Set a credit limit on your key at OpenRouter.')
+      : 'Google has no free/paid switch per request: the tier belongs to your key\'s Google project. Free prefers the Flash models; Paid allows Pro.');
+  }
+  function keyList() {
+    var ul = $('klist'); ul.innerHTML = '';
+    K.platforms().forEach(function (p) {
+      if (!K.get(p)) return;
+      var li = document.createElement('li');
+      li.appendChild(document.createTextNode(K.label(p) + ' ' + K.hint(p) + ' (' + K.tier(p) + ')' + (K.active() === p ? ' - in use ' : ' ')));
+      var use = document.createElement('button'); use.type = 'button'; use.textContent = 'Use this one';
+      use.onclick = function () { K.setActive(p); keyList(); keyUi(); };
+      var fg = document.createElement('button'); fg.type = 'button'; fg.textContent = 'Forget';
+      fg.onclick = function () { K.forget(p); keyList(); keyUi(); };
+      if (K.active() !== p) li.appendChild(use);
+      li.appendChild(fg); ul.appendChild(li);
+    });
+    if (!ul.children.length) ul.innerHTML = '<li class="muted">none</li>';
+  }
+  function openKeys() {
+    $('kval').value = ''; $('kerr').hidden = true; text($('kdetect'), '');
+    var p = K.active() || 'openrouter'; $('kplat').value = p; $('ktier').value = K.tier(p); tierNote(); keyList();
+    $('keydlg').showModal(); $('kval').focus();
+  }
+  $('keybtn').onclick = openKeys;
+  $('kval').oninput = function () { var d = K.detect($('kval').value); if (d) { $('kplat').value = d; $('ktier').value = K.tier(d); tierNote(); } text($('kdetect'), d ? '(recognised: ' + K.label(d) + ')' : ''); };
+  $('kplat').onchange = function () { $('ktier').value = K.tier($('kplat').value); tierNote(); };
+  $('ktier').onchange = tierNote;
+  $('ksave').onclick = function () {
+    var p = $('kplat').value, v = $('kval').value.trim();
+    if (v) {
+      if (!K.set(p, v, $('kremember').checked)) {
+        $('kerr').hidden = false;
+        text($('kerr'), K.detect(v) && K.detect(v) !== p ? 'This looks like a ' + K.label(K.detect(v)) + ' key, not ' + K.label(p) + '.' : 'That does not look like a key: one long line with no spaces.');
+        return;
+      }
+    } else if (!K.get(p)) { $('kerr').hidden = false; text($('kerr'), 'Paste a key first.'); return; }
+    K.setTier(p, $('ktier').value); K.setActive(p);
+    $('keydlg').close(); keyUi();
+  };
+
+  $('q').oninput = function () { text($('count'), $('q').value.length + ' / 600'); };
+  var STAGES = ['understanding', 'choosing pictures', 'drawing', 'checking', 'repairing', 'reviewing', 'voices'];
+  function stageUi(name, detail) {
+    var ol = $('stages'); ol.hidden = false;
+    var idx = name === 'done' ? STAGES.length : STAGES.indexOf(name === 'repairing' ? 'checking' : name);
+    Array.prototype.forEach.call(ol.children, function (li) {
+      var j = STAGES.indexOf(li.getAttribute('data-s'));
+      li.className = j < idx ? 'done' : j === idx ? 'now' : '';
+      if (li.getAttribute('data-s') === 'checking') li.textContent = 'Checking' + (name === 'checking' || name === 'repairing' ? ' (' + (name === 'repairing' ? 'fixing, ' : '') + detail + ')' : '');
+    });
+  }
+  function ending(kind, msg, cls) {
+    var d = $('ending'); d.innerHTML = '';
+    var p = document.createElement('div'); p.className = 'msg ' + (cls || ''); text(p, msg); d.appendChild(p);
+    if (kind === 'CLARIFY') {
+      var row = document.createElement('div'); row.className = 'row';
+      var inp = document.createElement('input'); inp.type = 'text'; inp.style.cssText = 'flex:1;padding:8px;border-radius:8px;border:1px solid #30363d;background:#0b0f14;color:#e6edf3';
+      inp.placeholder = 'Your answer';
+      var b = document.createElement('button'); b.textContent = 'Answer and ask again'; b.className = 'go';
+      b.onclick = function () { if (inp.value.trim()) { $('q').value = ($('q').value + ' (' + inp.value.trim() + ')').slice(0, 600); go(); } };
+      row.appendChild(inp); row.appendChild(b); d.appendChild(row);
+    }
+  }
+
+  function present(res) {
+    last = res;
+    $('result').hidden = false;
+    $('playwrap').hidden = true;
+    var msgs = { CLARIFY: res.clarify, DECLINE_SCOPE: res.reason, DECLINE_SAFETY: res.reason,
+                 APOLOGY: 'Sorry - I could not make a correct animation for this question. ' + (res.reason || '') + ' Try asking it more simply.' };
+    if (res.outcome !== 'PLAY' && res.outcome !== 'PLAY_WITH_NOTE') { ending(res.outcome, msgs[res.outcome] || res.reason, res.outcome === 'APOLOGY' ? 'bad' : ''); return Promise.resolve(); }
+    ending(res.outcome, res.outcome === 'PLAY_WITH_NOTE' ? 'Note: ' + res.note : 'Here is your animation. Press play.', 'good');
+    stageUi('voices');
+    return playAnswer(res).then(function () { $('playwrap').hidden = false; stageUi('done'); });
+  }
+
+  function playAnswer(res) {
+    var S = window.SVGSEQ, seq = S.parse(res.xml), tl = S.timeline(seq, A.estSpeech(seq));
+    return A.musicTrack(seq, tl).catch(function () { return null; }).then(function (audio) {
+      var player = $('player');
+      if (detach) detach();
+      // a phone-shaped answer must not become 1,500 px tall on a desktop: cap its width by the screen's height
+      var W = seq.output.width, H = seq.output.height;
+      player.style.maxWidth = H > W ? 'min(100%, calc(70vh * ' + (W / H).toFixed(4) + '))' : (H === W ? 'min(100%, 75vh)' : '');
+      player.style.margin = '8px auto';
+      player.loadComposed({ xml: res.xml, timeline: tl, audioUrl: audio, badge: BADGE, note: A.AI_NOTE });
+      var voices = window.speechSynthesis ? speechSynthesis.getVoices() : [];
+      var cast = A.cast(res.meta.speakers, voices), sum = A.castSummary(cast);
+      res.cast = sum;
+      detach = A.attachVoice(player, cast, function (name) { text($('speaking'), name ? name + ':' : ''); });
+      text($('voicenote'), !window.speechSynthesis ? 'This browser has no voices: read the subtitles.'
+        : sum.missing.length ? 'This device has no voice for some speakers (' + sum.missing.join(', ') + '): their lines are shown as subtitles.'
+        : 'Voices: this device\'s own' + (sum.voices < sum.speakers ? ' (fewer voices than speakers, so some share a voice at a different pitch).' : '.'));
+      text($('prov'), JSON.stringify({ outcome: res.outcome, models: res.log.models, calls: res.calls, seconds: Math.round(res.ms / 1000),
+        rounds: res.log.rounds, judge: res.log.judge, library: res.library, guide: res.guide, voices: sum }, null, 1));
+      text($('xmlview'), res.xml);
+    });
+  }
+
+  function go() {
+    if (busy) return;
+    var q = $('q').value.trim();
+    if (!q) { $('q').focus(); return; }
+    if (!K.active()) { openKeys(); return; }
+    busy = true; $('ask').disabled = true; $('result').hidden = true; stageUi('understanding');
+    A.run(q, { shape: $('shape').value, onStage: stageUi }).then(present).catch(function (e) { present({ outcome: 'APOLOGY', reason: String(e && e.message || e) }); })
+      .then(function () { busy = false; $('ask').disabled = false; });
+  }
+  $('ask').onclick = go;
+  $('again').onclick = go;
+  $('show').onclick = function () { $('xmlview').hidden = !$('xmlview').hidden; };
+  $('dl').onclick = function () {
+    if (!last || !last.xml) return;
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([last.xml], { type: 'application/xml' }));
+    a.download = 'animation.xml'; a.click();
+  };
+  if (window.speechSynthesis) speechSynthesis.onvoiceschanged = function () {};
+  keyUi();
+  if (GALLERY && GALLERY.length) { $('gallerycard').hidden = false; /* filled by the publisher from owner-approved answers */ }
+  A.page = { present: present, playAnswer: playAnswer };
+})();
+</script>
+</body>
+</html>
