@@ -188,7 +188,7 @@
       "cues": [
         {
           "at": "six",
-          "prop": "ten_years",
+          "icon": "countdown",
           "label": "six years · the number that matters",
           "tone": "key",
           "big": true
@@ -226,7 +226,7 @@
       "cues": [
         {
           "at": "First",
-          "prop": "three_questions",
+          "icon": "log_list",
           "label": "two asks · numbered out loud",
           "tone": "key",
           "big": true,
@@ -331,7 +331,7 @@
       "cues": [
         {
           "at": "Friday",
-          "prop": "since_tuesday",
+          "icon": "calendar2",
           "label": "a named day · not «soon»",
           "tone": "key",
           "big": true,

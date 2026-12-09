@@ -181,7 +181,7 @@
       "cues": [
         {
           "at": "seconds",
-          "prop": "four_seconds",
+          "icon": "two_clocks",
           "label": "seconds · or hours",
           "tone": "good",
           "big": true
@@ -248,7 +248,7 @@
       "cues": [
         {
           "at": "many",
-          "prop": "since_tuesday",
+          "icon": "calendar2",
           "label": "six nights · a number, not «a while»",
           "tone": "good",
           "big": true
@@ -270,7 +270,7 @@
       "cues": [
         {
           "at": "Hot",
-          "prop": "feel_cold",
+          "icon": "flag_alert",
           "label": "hot · cold · biting · name the triggers",
           "tone": "key",
           "big": true,

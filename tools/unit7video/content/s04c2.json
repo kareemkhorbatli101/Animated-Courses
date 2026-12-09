@@ -1,0 +1,456 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s04c2",
+  "unit": "Level 1 · Scenario 4",
+  "number": "Case 2",
+  "title": "Say it so she can hear it",
+  "titleAr": "قُلها بحيث تسمعها",
+  "setting": "surgery two · mid-procedure · the margin of the cavity is deeper than the radiograph suggested, and the patient is awake between the two of them",
+  "settingAr": "غرفة العلاج الثانية · في منتصف الإجراء · حدّ التجويف أعمق مما أظهرت الصورة الشعاعية، والمريضة مستيقظة بينهما",
+  "speakers": {
+    "novak": {
+      "name": "Dr Novak",
+      "role": "Dentist",
+      "roleAr": "طبيب الأسنان",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "pedro",
+      "color": "#2f8f84",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    },
+    "lowry": {
+      "name": "Mrs Lowry",
+      "role": "Awake in the chair",
+      "roleAr": "مستلقية في الكرسي ومستيقظة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "maya",
+      "color": "#8c3350",
+      "voice": "en-US-MichelleNeural",
+      "rate": "-6%"
+    },
+    "grace": {
+      "name": "Grace",
+      "role": "Lead dental nurse",
+      "roleAr": "الممرضة المسؤولة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "amina",
+      "color": "#4e86b0",
+      "voice": "en-GB-LibbyNeural",
+      "rate": "-4%"
+    }
+  },
+  "extras": [
+    {
+      "name": "Grace · dental nurse",
+      "look": "amina",
+      "sp": "grace"
+    }
+  ],
+  "extrasCap": "also in the room",
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Nothing is said over the patient that is not said to her.",
+        "ar": "لا يُقال فوق المريضة ما لا يُقال لها.",
+        "icon": "broadcast"
+      },
+      {
+        "en": "Every instruction to the nurse is translated in the same breath.",
+        "ar": "كل تعليمة للممرضة تُترجم في النفس نفسه.",
+        "icon": "handwritten"
+      },
+      {
+        "en": "One word of his frightened her, and he changes it in front of her.",
+        "ar": "كلمة واحدة منه أخافتها، فيغيّرها أمامها.",
+        "icon": "swap"
+      }
+    ],
+    "teaser": {
+      "en": "It costs me four words a sentence and it saves you ten minutes of worrying.",
+      "ar": "يكلّفني أربع كلمات في الجملة، ويوفّر عليك عشر دقائق من القلق."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I am going to talk to Grace, and I want you to hear all of it.",
+        "def": "said before any clinical exchange over a conscious patient",
+        "ar": "سأتحدّث إلى غرايس، وأريدك أن تسمعي كل شيء.",
+        "arDef": "تُقال قبل أي حوار سريري فوق مريض واعٍ",
+        "icon": "broadcast"
+      },
+      {
+        "term": "It is common.",
+        "def": "two words that close the gap a finding opens, said immediately",
+        "ar": "إنه شائع.",
+        "arDef": "كلمتان تسدّان الفراغ الذي يفتحه أي اكتشاف، تُقالان فوراً",
+        "icon": "approve"
+      },
+      {
+        "term": "That is a different lining material, kinder to the nerve underneath.",
+        "def": "the plain-English translation that follows each instruction",
+        "ar": "هذه مادة تبطين مختلفة، ألطف على العصب الذي تحتها.",
+        "arDef": "الترجمة بلغة بسيطة التي تتبع كل تعليمة",
+        "icon": "handwritten"
+      },
+      {
+        "term": "That is my fault for the word. From now on say pause rather than stop.",
+        "def": "repairing a frightening word out loud, in front of the patient",
+        "ar": "الخطأ خطئي في الكلمة. من الآن قولي «توقّف مؤقّت» بدل «أوقفي».",
+        "arDef": "إصلاح كلمة مخيفة بصوت مسموع، أمام المريضة",
+        "icon": "swap"
+      },
+      {
+        "term": "Here is where we are.",
+        "def": "introducing a short numbered summary mid-procedure",
+        "ar": "هذا موقفنا.",
+        "arDef": "تقديم ملخّص مرقّم قصير في منتصف الإجراء",
+        "icon": "log_list"
+      },
+      {
+        "term": "You will hear the number before I do it, not afterwards.",
+        "def": "the rule about cost, stated before the patient has to ask twice",
+        "ar": "ستسمعين الرقم قبل أن أفعله، لا بعده.",
+        "arDef": "قاعدة التكلفة، تُقال قبل أن تسأل المريضة مرتين",
+        "icon": "price_tag"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "novak",
+      "en": "Grace, stop the suction a moment. Mrs Lowry, I am going to talk to Grace, and I want you to hear all of it.",
+      "ar": "غرايس، أوقفي الشفط لحظة. سيدة لوري، سأتحدّث إلى غرايس، وأريدك أن تسمعي كل شيء.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "suction",
+          "prop": "suction",
+          "label": "the suction · stopped so she can hear",
+          "tone": "key",
+          "big": true,
+          "term": true
+        },
+        {
+          "at": "hear",
+          "prop": "ceiling_talk",
+          "label": "nothing said over her · everything said to her",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "lowry",
+      "en": "That sounds ominous.",
+      "ar": "هذا يبدو منذراً بالسوء.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "It is not, and that is exactly why I am saying it out loud.",
+      "ar": "ليس كذلك، ولهذا بالتحديد أقوله بصوت مسموع.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "The hole is deeper at the back than the picture showed.",
+      "ar": "التجويف أعمق في الخلف مما أظهرته الصورة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "deeper",
+          "prop": "may_find_more",
+          "label": "deeper than the picture showed",
+          "tone": "warn",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "lowry",
+      "en": "Is that bad?",
+      "ar": "هل هذا سيّئ؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "It is common. Grace, I want the glass ionomer rather than the composite for the base.",
+      "ar": "إنه شائع. غرايس، أريد الأيونومر الزجاجي بدل الكومبوزيت للطبقة القاعدية.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "common",
+          "icon": "approve",
+          "label": "«it is common» · before she can fill the gap",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "The glass ionomer. Shall I open a new capsule?",
+      "ar": "الأيونومر الزجاجي. هل أفتح كبسولة جديدة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "A new one, please. Mrs Lowry, that is a different lining material, kinder to the nerve underneath.",
+      "ar": "جديدة، من فضلك. سيدة لوري، هذه مادة تبطين مختلفة، ألطف على العصب الذي تحتها.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "lining",
+          "prop": "plain_words",
+          "label": "the instruction · then the plain words",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "lowry",
+      "en": "And the filling still happens today?",
+      "ar": "وهل ستُجرى الحشوة اليوم كما هي؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "It does. One extra step, about three minutes.",
+      "ar": "نعم. خطوة إضافية واحدة، نحو ثلاث دقائق.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "three",
+          "prop": "honest_time",
+          "label": "a number of minutes · not «a moment»",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Capsule is ready. Do you want the matrix band changed as well?",
+      "ar": "الكبسولة جاهزة. هل تريد تغيير الشريط المصفوفي أيضاً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Yes, the wider one. Mrs Lowry, that is a little metal band that holds the shape while it sets.",
+      "ar": "نعم، الأعرض. سيدة لوري، هذا شريط معدني صغير يحفظ الشكل حتى يتصلّب.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "band",
+          "icon": "handwritten",
+          "label": "every instrument named in plain English",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "lowry",
+      "en": "You are explaining everything to her and to me at once.",
+      "ar": "أنت تشرح كل شيء لها ولي في الوقت نفسه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "I am. It costs me four words a sentence and it saves you ten minutes of worrying.",
+      "ar": "نعم. يكلّفني أربع كلمات في الجملة، ويوفّر عليك عشر دقائق من القلق.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "costs",
+          "prop": "four_seconds",
+          "label": "four words a sentence · the whole price",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "lowry",
+      "en": "I was already worrying when you said stop.",
+      "ar": "كنت قد بدأت أقلق حين قلت «أوقفي».",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "I know. That is my fault for the word. Grace, from now on say pause rather than stop.",
+      "ar": "أعرف. الخطأ خطئي في اختيار الكلمة. غرايس، من الآن قولي «توقّف مؤقّت» بدل «أوقفي».",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "pause",
+          "prop": "stop_one_word",
+          "label": "one word changed · because she heard it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Noted.",
+      "ar": "سُجّل ذلك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Mrs Lowry, here is where we are. Deeper than expected, one extra lining, three more minutes, same outcome, same cost.",
+      "ar": "سيدة لوري، هذا موقفنا. أعمق من المتوقع، تبطين إضافي واحد، ثلاث دقائق أخرى، النتيجة نفسها والتكلفة نفسها.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "here",
+          "icon": "log_list",
+          "label": "four parts · deeper · one step · three minutes · same cost",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "lowry",
+      "en": "Same cost? You have not slipped something in?",
+      "ar": "التكلفة نفسها؟ ألم تُضف شيئاً خفية؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Nothing is added to the bill. If anything ever is, you will hear the number before I do it, not afterwards.",
+      "ar": "لا شيء يُضاف إلى الفاتورة. وإن أُضيف شيء يوماً، ستسمعين الرقم قبل أن أفعله، لا بعده.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Nothing",
+          "prop": "no_charge",
+          "label": "nothing added · said before she asks twice",
+          "tone": "key",
+          "big": true,
+          "term": true
+        },
+        {
+          "at": "number",
+          "icon": "price_tag",
+          "label": "the number before the act",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "lowry",
+      "en": "Then carry on.",
+      "ar": "إذن تابع.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Thank you. Grace, wider band, then the ionomer. Mrs Lowry, pressure for a few seconds.",
+      "ar": "شكراً. غرايس، الشريط الأعرض، ثم الأيونومر. سيدة لوري، ضغط لبضع ثوانٍ.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "pressure",
+          "prop": "noise_warn",
+          "label": "and the sensation named again, last",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "A patient decodes tone perfectly and vocabulary not at all. Dr Novak gives Grace six real instructions and translates every one in the same breath, announces the deeper cavity himself rather than letting silence announce it, and when Mrs Lowry says the word stop frightened her, he changes the team's vocabulary in front of her. Then four numbered facts, and the cost before she asks twice.",
+    "ar": "المريض يفكّ شيفرة النبرة تماماً، ولا يفكّ شيفرة المصطلحات أبداً. يعطي الدكتور نوفاك غرايس ست تعليمات حقيقية ويترجم كل واحدة في النفس نفسه، ويعلن هو عمق التجويف بدل أن يعلنه الصمت، وحين تقول السيدة لوري إن كلمة «أوقفي» أخافتها، يغيّر مفردات الفريق أمامها. ثم أربع حقائق مرقّمة، والتكلفة قبل أن تسأل مرتين.",
+    "icon": "broadcast"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Dr Novak say to the patient before he speaks to the nurse?",
+        "ar": "ماذا يقول الدكتور نوفاك للمريضة قبل أن يتحدّث إلى الممرضة؟"
+      },
+      {
+        "en": "What has he found, and which two words follow it immediately?",
+        "ar": "ما الذي اكتشفه، وأي كلمتين تتبعانه فوراً؟"
+      },
+      {
+        "en": "How does he handle each instruction he gives Grace?",
+        "ar": "كيف يتعامل مع كل تعليمة يعطيها لغرايس؟"
+      },
+      {
+        "en": "Which word frightened the patient, and what does he do about it?",
+        "ar": "أي كلمة أخافت المريضة، وماذا يفعل حيالها؟"
+      },
+      {
+        "en": "What four things does he summarise near the end?",
+        "ar": "ما الأمور الأربعة التي يلخّصها قرب النهاية؟"
+      },
+      {
+        "en": "What is his rule about anything added to the bill?",
+        "ar": "ما قاعدته بشأن أي شيء يُضاف إلى الفاتورة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In threes: a dentist, a nurse and a patient who is awake and listening. The dentist gives the nurse at least four real instructions and must translate every one for the patient in the same breath. The patient reacts to tone and interrupts whenever anything sounds alarming. Announce one unexpected finding, and say that it is common before the patient can ask. Finish with a four-part summary and a sentence about cost.",
+    "ar": "في ثلاثات: طبيب، وممرضة، ومريض مستيقظ يسمع. يعطي الطبيب الممرضة أربع تعليمات حقيقية على الأقل، وعليه أن يترجم كل واحدة للمريض في النفس نفسه. ويتفاعل المريض مع النبرة ويقاطع كلما بدا شيء منذراً. وأعلِن اكتشافاً غير متوقّع واحداً، وقل إنه شائع قبل أن يسأل المريض. واختم بملخّص من أربعة أجزاء وجملة عن التكلفة."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

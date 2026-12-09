@@ -164,7 +164,7 @@
       "cues": [
         {
           "at": "annoying",
-          "prop": "plain_words",
+          "icon": "handwritten",
           "label": "a word a nine-year-old owns",
           "tone": "good",
           "big": true
@@ -186,7 +186,7 @@
       "cues": [
         {
           "at": "wasp",
-          "prop": "sharp_or_ache",
+          "icon": "split",
           "label": "two pictures · instead of two adjectives",
           "tone": "key",
           "big": true,
@@ -209,7 +209,7 @@
       "cues": [
         {
           "at": "wasp",
-          "prop": "a_while",
+          "icon": "loyalty",
           "label": "his word · kept and reused",
           "tone": "good",
           "big": true
@@ -231,7 +231,7 @@
       "cues": [
         {
           "at": "three",
-          "prop": "since_tuesday",
+          "icon": "calendar2",
           "label": "the father converts it to weeks",
           "tone": "good",
           "big": true
@@ -297,7 +297,7 @@
       "cues": [
         {
           "at": "Bread",
-          "prop": "two_readings",
+          "icon": "scale_fair",
           "label": "bread hurts · sweets do not",
           "tone": "key",
           "big": true
@@ -319,7 +319,7 @@
       "cues": [
         {
           "at": "Point",
-          "prop": "hand_first",
+          "icon": "approve",
           "label": "one finger · instead of a word",
           "tone": "key",
           "big": true,
@@ -342,7 +342,7 @@
       "cues": [
         {
           "at": "told",
-          "prop": "not_a_test",
+          "icon": "thanks",
           "label": "thanked for telling · not for being brave",
           "tone": "good",
           "big": true

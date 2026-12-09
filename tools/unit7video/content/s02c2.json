@@ -247,7 +247,7 @@
       "cues": [
         {
           "at": "halves",
-          "prop": "first_then",
+          "icon": "split",
           "label": "two halves today · not four quarters",
           "tone": "key",
           "big": true,
@@ -270,7 +270,7 @@
       "cues": [
         {
           "at": "stopped",
-          "prop": "safe_meanwhile",
+          "icon": "shield",
           "label": "home with it stopped",
           "tone": "good",
           "big": true
@@ -328,7 +328,7 @@
       "cues": [
         {
           "at": "write",
-          "prop": "notes_line",
+          "icon": "ledger",
           "label": "full name and dose · written now",
           "tone": "key",
           "big": true,
@@ -358,7 +358,7 @@
       "cues": [
         {
           "at": "Tell",
-          "prop": "say_it_back",
+          "icon": "loyalty",
           "label": "say it before you are asked",
           "tone": "key",
           "big": true,

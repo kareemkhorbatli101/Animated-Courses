@@ -1,0 +1,435 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s04c3",
+  "unit": "Level 1 · Scenario 4",
+  "number": "Case 3",
+  "title": "There will be a third person in the room",
+  "titleAr": "سيكون في الغرفة شخص ثالث",
+  "setting": "the corridor outside surgery one · Noor, a final-year student, is waiting out of earshot and the chair is still empty",
+  "settingAr": "الممر أمام غرفة العلاج الأولى · نور، طالبة في سنتها الأخيرة، تنتظر بعيداً عن السمع والكرسي ما زال فارغاً",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "the corridor outside surgery one",
+      "placeAr": "الممر أمام غرفة العلاج الأولى",
+      "backdrop": "practice_office",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "pryce": {
+      "name": "Mr Pryce",
+      "role": "Patient, not yet seated",
+      "roleAr": "مريض لم يجلس بعد",
+      "place": "the corridor outside surgery one",
+      "placeAr": "الممر أمام غرفة العلاج الأولى",
+      "backdrop": "practice_office",
+      "side": "right",
+      "look": "fadi",
+      "color": "#8c3350",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The ask happens before he is seated, so agreeing is not a social obligation.",
+        "ar": "يُطرح السؤال قبل أن يجلس، فلا تكون الموافقة التزاماً اجتماعياً.",
+        "icon": "door_open"
+      },
+      {
+        "en": "Refusing is made free of charge and free of embarrassment.",
+        "ar": "الرفض يُجعل بلا تكلفة وبلا إحراج.",
+        "icon": "no_name"
+      },
+      {
+        "en": "He is given a one-word way to change his mind halfway through.",
+        "ar": "يُمنح كلمة واحدة تتيح له تغيير رأيه في منتصف الطريق.",
+        "icon": "shield"
+      }
+    ],
+    "teaser": {
+      "en": "She will not know which patient said no. I do not tell her.",
+      "ar": "لن تعرف أي مريض قال لا. أنا لا أخبرها."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "No is a perfectly good answer.",
+        "def": "offered at the start of the ask, not grudgingly at the end",
+        "ar": "«لا» جواب مقبول تماماً.",
+        "arDef": "تُعرض في بداية السؤال، لا على مضض في نهايته",
+        "icon": "approve"
+      },
+      {
+        "term": "She will watch. She will not touch you and she will not hold anything.",
+        "def": "the exact limits of what an observer does, stated unasked",
+        "ar": "ستشاهد. لن تلمسك ولن تحمل أي شيء.",
+        "arDef": "الحدود الدقيقة لما يفعله المراقب، تُذكر دون سؤال",
+        "icon": "shield"
+      },
+      {
+        "term": "Nothing else changes. Not the appointment, not the time, not the cost.",
+        "def": "removing every practical penalty for refusing",
+        "ar": "لا يتغيّر شيء آخر. لا الموعد، ولا الوقت، ولا التكلفة.",
+        "arDef": "إزالة كل عقوبة عملية للرفض",
+        "icon": "price_tag"
+      },
+      {
+        "term": "She will not know which patient said no.",
+        "def": "removing the social penalty as well as the practical one",
+        "ar": "لن تعرف أي مريض قال لا.",
+        "arDef": "إزالة العقوبة الاجتماعية كما العملية",
+        "icon": "no_name"
+      },
+      {
+        "term": "Say the word alone and she leaves without discussion.",
+        "def": "a one-word withdrawal of consent, with no explanation owed",
+        "ar": "قل كلمة «وحدي» فتخرج دون مناقشة.",
+        "arDef": "سحب الموافقة بكلمة واحدة، دون أي شرح مستحق",
+        "icon": "shield"
+      },
+      {
+        "term": "Interrupt if you want to.",
+        "def": "inviting the patient into a conversation held above them",
+        "ar": "قاطِع إن أردت.",
+        "arDef": "دعوة المريض إلى حوار يُجرى فوقه",
+        "icon": "question"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "demir",
+      "en": "Before you come in, there is something to ask you, and no is a perfectly good answer.",
+      "ar": "قبل أن تدخل، هناك ما أريد أن أسألك عنه، و«لا» جواب مقبول تماماً.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Before",
+          "prop": "may_i",
+          "label": "asked outside · chair still empty",
+          "tone": "key",
+          "big": true,
+          "term": true
+        },
+        {
+          "at": "no",
+          "icon": "approve",
+          "label": "«no» offered first, not last",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pryce",
+      "en": "Go on.",
+      "ar": "تابعي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "We teach here. A final-year student, Noor, would like to watch your appointment.",
+      "ar": "نحن ندرّس هنا. طالبة في سنتها الأخيرة، نور، تود أن تشاهد موعدك.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "student",
+          "prop": "trainee_badge",
+          "label": "who she is · named, not «a colleague»",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "pryce",
+      "en": "Watch, or do?",
+      "ar": "تشاهد، أم تعمل؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Watch. She will not touch you and she will not hold anything. She stands behind my right shoulder.",
+      "ar": "تشاهد. لن تلمسك ولن تحمل أي شيء. تقف خلف كتفي الأيمن.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "touch",
+          "prop": "hands_off",
+          "label": "will not touch · will not hold",
+          "tone": "key",
+          "big": true,
+          "term": true
+        },
+        {
+          "at": "stands",
+          "icon": "users_group",
+          "label": "and exactly where she will be",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "pryce",
+      "en": "And if I say no?",
+      "ar": "وإن قلت لا؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Then she waits in the staff room and nothing else changes. Not the appointment, not the time, not the cost.",
+      "ar": "عندها تنتظر في غرفة الموظفين ولا يتغيّر شيء آخر. لا الموعد، ولا الوقت، ولا التكلفة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "nothing",
+          "prop": "no_charge",
+          "label": "refusing costs nothing · listed item by item",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pryce",
+      "en": "You are sure? She will not be annoyed?",
+      "ar": "هل أنت متأكدة؟ ألن تتضايق؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "She will not know which patient said no. I do not tell her.",
+      "ar": "لن تعرف أي مريض قال لا. أنا لا أخبرها.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "know",
+          "icon": "no_name",
+          "label": "refusal is anonymous · the social cost removed",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pryce",
+      "en": "That is fair. What does she actually get out of watching?",
+      "ar": "هذا منصف. وماذا تستفيد فعلاً من المشاهدة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "She has done forty of these on a plastic model and none on a person who can talk back.",
+      "ar": "أجرت أربعين من هذه على مجسّم بلاستيكي، ولا واحدة على شخص يستطيع أن يردّ.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "forty",
+          "icon": "countdown",
+          "label": "forty on a model · none on a person",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "pryce",
+      "en": "That is the part they cannot practise.",
+      "ar": "ذلك هو الجزء الذي لا يمكن التدرّب عليه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "It is the only part that cannot be practised.",
+      "ar": "إنه الجزء الوحيد الذي لا يمكن التدرّب عليه.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "pryce",
+      "en": "All right. She can watch.",
+      "ar": "حسناً. يمكنها أن تشاهد.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Thank you. Two things, then. If at any point you want her out, say the word alone and she leaves without discussion.",
+      "ar": "شكراً. أمران إذن. إن أردت في أي لحظة أن تخرج، قل كلمة «وحدي» فتخرج دون مناقشة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "word",
+          "prop": "stop_one_word",
+          "label": "one word · «alone» · no discussion",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pryce",
+      "en": "Just the word?",
+      "ar": "الكلمة فقط؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Just the word. You will not have to explain it, to her or to me.",
+      "ar": "الكلمة فقط. ولن يكون عليك أن تشرحها، لا لها ولا لي.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "explain",
+          "prop": "never_nuisance",
+          "label": "no explanation owed to anyone",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pryce",
+      "en": "And the second thing?",
+      "ar": "وما الأمر الثاني؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "She may ask me a question about your mouth while you are lying there. You will hear the answer.",
+      "ar": "قد تسألني سؤالاً عن فمك وأنت مستلقٍ هناك. وستسمع الجواب.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "hear",
+          "prop": "ceiling_talk",
+          "label": "said over you · so said to you",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Interrupt if you want to.",
+      "ar": "قاطِع إن أردت.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Interrupt",
+          "icon": "question",
+          "label": "interrupting is invited, in advance",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "pryce",
+      "en": "I probably will.",
+      "ar": "سأفعل على الأرجح.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Good. Patients who interrupt teach her more than I do. I will bring her in.",
+      "ar": "جيد. المرضى الذين يقاطعون يعلّمونها أكثر مني. سأدخلها.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "teach",
+          "prop": "second_person",
+          "label": "the patient as the real teacher",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Permission asked properly has four parts: it happens before the patient is seated, it states exactly what the observer will and will not do, it makes refusal cost nothing and stay anonymous, and it leaves a one-word way out that needs no explanation. Dr Demir does all four, then invites him to interrupt a conversation that will be held above his head.",
+    "ar": "الاستئذان الصحيح له أربعة أجزاء: يحدث قبل أن يجلس المريض، ويبيّن بدقّة ما سيفعله المراقب وما لن يفعله، ويجعل الرفض بلا تكلفة ومجهول الهوية، ويترك مخرجاً بكلمة واحدة لا يحتاج إلى شرح. تفعل الدكتورة دمير الأربعة، ثم تدعوه إلى مقاطعة حوار سيُجرى فوق رأسه.",
+    "icon": "shield"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "When does Dr Demir ask, and where is the patient at that moment?",
+        "ar": "متى تسأل الدكتورة دمير، وأين يكون المريض في تلك اللحظة؟"
+      },
+      {
+        "en": "What exactly will the student do, and what will she not do?",
+        "ar": "ما الذي ستفعله الطالبة بالضبط، وما الذي لن تفعله؟"
+      },
+      {
+        "en": "What happens if the patient refuses, and what does not change?",
+        "ar": "ماذا يحدث إن رفض المريض، وما الذي لا يتغيّر؟"
+      },
+      {
+        "en": "Why does the patient not need to worry about offending the student?",
+        "ar": "لماذا لا يحتاج المريض إلى القلق من إحراج الطالبة؟"
+      },
+      {
+        "en": "What is the stop word, and what does the patient not have to do?",
+        "ar": "ما كلمة التوقّف، وما الذي لا يلزم المريض فعله؟"
+      },
+      {
+        "en": "What does Dr Demir say about patients who interrupt?",
+        "ar": "ماذا تقول الدكتورة دمير عن المرضى الذين يقاطعون؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs. One asks permission for an observer; the other is inclined to agree only out of politeness and must be given a real way out. Ask before the patient is seated, name the observer, state precisely what they will and will not do, make refusal cost nothing and stay anonymous, and give a one-word stop signal that needs no explanation. Then run it again with the patient refusing, and keep it comfortable.",
+    "ar": "في أزواج. أحدكما يستأذن لحضور مراقب؛ والآخر يميل إلى الموافقة من باب اللياقة فقط وعليه أن يُمنح مخرجاً حقيقياً. استأذِن قبل أن يجلس المريض، وسمِّ المراقب، وبيّن بدقّة ما سيفعله وما لن يفعله، واجعل الرفض بلا تكلفة ومجهول الهوية، وامنح إشارة توقّف بكلمة واحدة لا تحتاج إلى شرح. ثم أعِد التمثيل مع رفض المريض، وحافظ على الارتياح."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

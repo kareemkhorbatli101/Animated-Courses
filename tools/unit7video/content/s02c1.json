@@ -120,7 +120,7 @@
       "cues": [
         {
           "at": "narrow",
-          "prop": "zero_box",
+          "icon": "no_stamp",
           "label": "every box says no · check anyway",
           "tone": "warn",
           "big": true
@@ -142,7 +142,7 @@
       "cues": [
         {
           "at": "overnight",
-          "prop": "three_questions",
+          "icon": "history_good",
           "label": "ask the event · not the diagnosis",
           "tone": "key",
           "big": true,
@@ -248,7 +248,7 @@
       "cues": [
         {
           "at": "card",
-          "prop": "three_on_card",
+          "icon": "role_card",
           "label": "a card in the wallet · photograph it",
           "tone": "good",
           "big": true
@@ -284,7 +284,7 @@
       "cues": [
         {
           "at": "white",
-          "prop": "blister_box",
+          "icon": "no_name",
           "label": "a colour is not a name",
           "tone": "warn",
           "big": true
