@@ -90,6 +90,41 @@ body{font-family:Inter,sans-serif;color:var(--ink);-webkit-font-smoothing:antial
   font-weight:600;color:var(--muted)}
 #levelChip{padding:8px 16px;border-radius:999px;border:1px solid var(--cardLine);
   background:rgba(255,255,255,.05)}
+/* ---- creator badge (only when the lesson declares one) ----
+   #topLeft is display:contents by default, so a lesson WITHOUT a badge lays
+   out exactly as it always did. With a badge the topbar becomes a three-column
+   grid: columns cannot overlap, so the badge can never collide with the unit
+   chip, the title or the level chip however long they are. */
+#topLeft{display:contents}
+#badge{display:none}
+#topbar.hasBadge{display:grid;grid-template-columns:1fr 332px 1fr;gap:22px}
+#topbar.hasBadge #topLeft{display:flex;align-items:center;gap:22px;min-width:0}
+#topbar.hasBadge #unitChip{white-space:nowrap;flex:0 0 auto}
+#topbar.hasBadge #topTitle{min-width:0;overflow:hidden;text-overflow:ellipsis;
+  white-space:nowrap;font-size:21px}
+#topbar.hasBadge #topRight{margin-left:0;justify-self:end}
+#topbar.hasBadge #badge{display:flex;align-items:center;gap:13px;justify-self:center;
+  padding:7px 20px 7px 7px;border-radius:17px;background:rgba(10,22,38,.90);
+  border:1.5px solid rgba(245,185,66,.85);box-shadow:0 8px 26px rgba(0,0,0,.40)}
+#badge .av{width:58px;height:58px;border-radius:50%;flex:0 0 58px;overflow:hidden;
+  border:2px solid rgba(245,185,66,.95);background:#17405e}
+#badge .av img{width:100%;height:100%;object-fit:cover;display:block}
+#badge .bt{display:flex;flex-direction:column;justify-content:center;min-width:0}
+#badge .k{font-size:13px;font-weight:600;letter-spacing:.4px;color:#8fa9c4;
+  white-space:nowrap;line-height:1.25}
+#badge .nm{font-size:21px;font-weight:800;color:#f2f7fd;white-space:nowrap;
+  line-height:1.25}
+#badge .ph{font-size:14px;font-weight:600;color:#a9c0d6;white-space:nowrap;
+  line-height:1.3;letter-spacing:.2px}
+/* The takeaway card is vertically centred, so its height decides how high it
+   reaches. Capped at 880px it is centred at 540 and can never start above
+   y=100, which clears the badge whatever the text length - and it cannot run
+   off the bottom either. The type is stepped down to fit that cap. */
+#stage.hasBadge #tkCard{padding:46px 70px;max-height:880px}
+#stage.hasBadge #tkIco{font-size:74px}
+#stage.hasBadge #tkLabel{margin-top:18px}
+#stage.hasBadge #tkEn{font-size:46px;margin-top:20px}
+#stage.hasBadge #tkAr{font-size:34px;margin-top:22px}
 #prog{position:absolute;left:0;top:0;height:5px;background:var(--accent);z-index:50;
   box-shadow:0 0 18px var(--accent)}
 
@@ -384,8 +419,14 @@ body{font-family:Inter,sans-serif;color:var(--ink);-webkit-font-smoothing:antial
   <div id="skyline"></div>
 
   <div id="topbar">
-    <div id="unitChip"><span class="dot"></span><span id="unitTxt">Unit 7</span></div>
-    <div id="topTitle"></div>
+    <div id="topLeft">
+      <div id="unitChip"><span class="dot"></span><span id="unitTxt">Unit 7</span></div>
+      <div id="topTitle"></div>
+    </div>
+    <div id="badge">
+      <div class="av"><img id="bgAv" alt=""></div>
+      <div class="bt"><div class="k" id="bgK"></div><div class="nm" id="bgNm"></div><div class="ph" id="bgPh"></div></div>
+    </div>
     <div id="topRight"><span id="levelChip">CEFR B1</span></div>
   </div>
   <div id="prog"></div>

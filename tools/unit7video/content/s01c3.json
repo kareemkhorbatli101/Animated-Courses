@@ -11,7 +11,7 @@
     "rate": "-6%"
   },
   "id": "s01c3",
-  "unit": "Level 1 · Scenario 1 — Reception and the First Two Minutes",
+  "unit": "Level 1 · Scenario 1",
   "number": "Case 3",
   "title": "I am going to ask your mother, and you tell me what she says",
   "titleAr": "سأسأل والدتك، وأنت تخبرينني بما تقول",
@@ -454,5 +454,12 @@
     "headlineAr": "تمثيل الأدوار",
     "en": "In threes: a dentist, a patient who may answer only in gestures and single words, and a relative interpreting. The relative must slip in one opinion of their own. The dentist's job is to address the patient, notice the added opinion, and ask which part came from whom, without accusing the relative of anything. Finish with two sentences for the relative to pass on.",
     "ar": "في مجموعات من ثلاثة: طبيب أسنان، ومريض لا يجيب إلا بالإشارات وكلمات مفردة، وقريب يترجم. على القريب أن يُدخل رأياً واحداً من عنده. ومهمة الطبيب أن يخاطب المريض، وأن يلاحظ الرأي المضاف، وأن يسأل ما هو لمن، دون أن يتّهم القريب بشيء. وأنهِ بجملتين ينقلهما القريب."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
   }
 }

@@ -306,6 +306,18 @@ function init(tl) {
   E.unit.textContent = tl.meta.unit;
   E.topTitle.textContent = tl.meta.number + ' — ' + tl.meta.title;
   E.level.textContent = tl.meta.level;
+
+  /* creator badge. Purely additive: with no badge in the content the topbar
+     keeps its original flex layout and nothing is drawn. */
+  if (tl.meta.badge) {
+    var bd = tl.meta.badge;
+    $('#bgAv').src = bd.avatar || 'badge/avatar.png';
+    $('#bgK').textContent = bd.label || 'Created By:';
+    $('#bgNm').textContent = bd.name || '';
+    $('#bgPh').textContent = bd.phone || '';
+    $('#topbar').classList.add('hasBadge');
+    $('#stage').classList.add('hasBadge');
+  }
   SETMODE = tl.meta.visual === 'set';
   if (SETMODE) $('#stage').classList.add('setmode');
   E.setbg = $('#setbg');

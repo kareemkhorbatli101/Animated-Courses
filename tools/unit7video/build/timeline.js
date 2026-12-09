@@ -175,6 +175,7 @@ function main() {
       level: c.level, course: c.course, speakers: c.speakers || null,
       mode: c.mode || 'phone', extras: c.extras || null, arabicAudio: c.arabicAudio !== false,
       visual: c.visual || null,
+      badge: c.badge || null,
       narratorLook: (c.narrator && c.narrator.look) || 'narrator_m'
     },
     segments: segs,

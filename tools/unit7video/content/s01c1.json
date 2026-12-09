@@ -11,7 +11,7 @@
     "rate": "-6%"
   },
   "id": "s01c1",
-  "unit": "Level 1 · Scenario 1 — Reception and the First Two Minutes",
+  "unit": "Level 1 · Scenario 1",
   "number": "Case 1",
   "title": "I have never actually been to a dentist",
   "titleAr": "لم أزر طبيب أسنان قطّ في الحقيقة",
@@ -456,5 +456,12 @@
     "headlineAr": "تمثيل الأدوار",
     "en": "In threes. One is a receptionist, one is a new patient whose name the receptionist will not manage first time, one observes. The patient has an incomplete form and one question he is embarrassed to ask. Take a name and a date of birth, ask for the name again exactly once, and finish by saying what happens next and roughly when. The observer counts apologies: more than two is a fail.",
     "ar": "في مجموعات من ثلاثة. أحدكم موظف استقبال، وآخر مريض جديد لن يُحسن الموظف نطق اسمه في المرة الأولى، والثالث مراقب. المريض يحمل استمارة ناقصة وسؤالاً واحداً يخجل من طرحه. خُذ الاسم وتاريخ الميلاد، واطلب الاسم مرة ثانية واحدة فقط، وأنهِ بما سيحدث تالياً ومتى تقريباً. يحصي المراقب الاعتذارات: أكثر من اثنين يعني الرسوب."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
   }
 }

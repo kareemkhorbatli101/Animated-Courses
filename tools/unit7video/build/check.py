@@ -98,6 +98,29 @@ def check_content(cid, icons, problems):
     if c["kind"] == "dialogue":
         if c.get("arabicAudio") is not False:
             say("arabicAudio is not false — the Arabic would be spoken")
+
+        # The renderer defaults an absent mode to 'phone' and draws a handset on
+        # both speakers. A face-to-face scene that forgets to say so therefore
+        # ships as a telephone call. Make the declaration compulsory.
+        MODES = {"phone", "inPerson", "meeting", "video"}
+        mode = c.get("mode")
+        if mode is None:
+            say("no 'mode' — the renderer would default to 'phone' and draw "
+                "handsets on both speakers. Declare one of " + ", ".join(sorted(MODES)))
+        elif mode not in MODES:
+            say(f"mode {mode!r} is not one of " + ", ".join(sorted(MODES)))
+
+        # Two people in the same room must be shown in the same room.
+        if mode in ("inPerson", "meeting"):
+            backs = {k: (sp.get("backdrop") or sp.get("place"))
+                     for k, sp in (c.get("speakers") or {}).items()}
+            if len(set(backs.values())) > 1:
+                say(f"mode is {mode!r} but the speakers have different backdrops: "
+                    + ", ".join(f"{k}={v!r}" for k, v in sorted(backs.items())))
+            places = {sp.get("place") for sp in (c.get("speakers") or {}).values()}
+            if len(places) > 1:
+                say(f"mode is {mode!r} but the speakers name different places: "
+                    + ", ".join(repr(x) for x in sorted(places)))
         for i, ln in enumerate(c["dialogue"]):
             if not ln.get("ar", "").strip():
                 say(f"dialogue line {i} has no Arabic subtitle")
@@ -136,6 +159,15 @@ def check_content(cid, icons, problems):
         for k, sp in (c.get("speakers") or {}).items():
             if sp.get("backdrop") not in rooms:
                 say(f"speaker {k}: set '{sp.get('backdrop')}' is not defined")
+
+    b = c.get("badge")
+    if b:
+        av = os.path.join(ROOT, "lib", b.get("avatar") or "badge/avatar.png")
+        if not os.path.exists(av):
+            say(f"badge avatar {b.get('avatar')!r} is not in lib/")
+        for f in ("name", "phone"):
+            if not str(b.get(f, "")).strip():
+                say(f"badge has no {f}")
 
     walk_icons(c.get("preview"), "preview")
     walk_icons(c.get("vocab"), "vocab")

@@ -14,19 +14,26 @@ LEVELS = {
 }
 
 # Scenario 1-12. The label the video prints top-left.
+BADGE = {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033",
+}
+
 SC = {
-    1:  "Level 1 · Scenario 1 — Reception and the First Two Minutes",
-    2:  "Level 1 · Scenario 2 — Taking the Medical History",
-    3:  "Level 1 · Scenario 3 — Pain, and the Word for It",
-    4:  "Level 1 · Scenario 4 — Before You Do It, Say It",
-    5:  "Level 2 · Scenario 5 — The Treatment Plan",
-    6:  "Level 2 · Scenario 6 — Costs, and What Is Covered",
-    7:  "Level 2 · Scenario 7 — Consent",
-    8:  "Level 2 · Scenario 8 — Writing It Down",
-    9:  "Level 3 · Scenario 9 — Fear in the Chair",
-    10: "Level 3 · Scenario 10 — Talking to Other Professionals",
-    11: "Level 3 · Scenario 11 — Afterwards",
-    12: "Level 3 · Scenario 12 — When Something Goes Wrong",
+    1:  "Level 1 · Scenario 1",
+    2:  "Level 1 · Scenario 2",
+    3:  "Level 1 · Scenario 3",
+    4:  "Level 1 · Scenario 4",
+    5:  "Level 2 · Scenario 5",
+    6:  "Level 2 · Scenario 6",
+    7:  "Level 2 · Scenario 7",
+    8:  "Level 2 · Scenario 8",
+    9:  "Level 3 · Scenario 9",
+    10: "Level 3 · Scenario 10",
+    11: "Level 3 · Scenario 11",
+    12: "Level 3 · Scenario 12",
 }
 
 LEVEL = "CEFR A2+"
@@ -45,7 +52,15 @@ def lesson(**kw):
 
 
 def case(**kw):
-    """A study case. Conversation only - this course has no readings."""
+    """A study case. Conversation only - this course has no readings.
+
+    mode is declared here rather than left to the renderer, which defaults an
+    absent mode to 'phone' and draws a handset on both speakers. Every case in
+    this course is face to face; a telephone case must pass mode="phone"
+    explicitly. build/check.py refuses a dialogue with no mode at all.
+    """
+    kw.setdefault("mode", "inPerson")
+    kw.setdefault("badge", BADGE)
     return lesson(kind="dialogue", arabicAudio=False,
                   narrator={"voice": "en-GB-RyanNeural", "rate": "-6%"},
                   **kw)

@@ -11,7 +11,7 @@
     "rate": "-6%"
   },
   "id": "s01c2",
-  "unit": "Level 1 · Scenario 1 — Reception and the First Two Minutes",
+  "unit": "Level 1 · Scenario 1",
   "number": "Case 2",
   "title": "I can give you twenty minutes, or I can give you Thursday",
   "titleAr": "أستطيع أن أمنحك عشرين دقيقة، أو أمنحك الخميس",
@@ -439,5 +439,12 @@
     "headlineAr": "تمثيل الأدوار",
     "en": "In pairs. One is a practice manager, one is a patient who is fifteen minutes late and has taken time off work. Offer exactly two options, one of which is a named day and time. Say plainly what cannot be done today and why, give the patient one thing that still happens today, and end with a single request for next time. Do not apologise for the clock.",
     "ar": "في أزواج. أحدكما مدير عيادة، والآخر مريض متأخر خمس عشرة دقيقة وقد أخذ عطلة من عمله. اعرض خيارين بالضبط، أحدهما يوم وساعة محدّدان. قل بوضوح ما لا يمكن عمله اليوم ولماذا، وامنح المريض شيئاً واحداً يحدث اليوم، وأنهِ بطلب واحد للمرة القادمة. ولا تعتذر عن الساعة."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
   }
 }
