@@ -1,0 +1,430 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s11c1",
+  "unit": "Level 3 · Scenario 11",
+  "number": "Case 1",
+  "title": "Three things, and one of them is a time",
+  "titleAr": "ثلاثة أمور، وأحدها وقت",
+  "setting": "surgery one · a lower molar has just come out · he is still lying back and numb, and the instructions are given before the chair moves",
+  "settingAr": "غرفة العلاج الأولى · خُلعت رحى سفلية للتوّ · ما زال مستلقياً ومخدّراً، والتعليمات تُعطى قبل أن يتحرّك الكرسي",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "pinkney": {
+      "name": "Mr Pinkney",
+      "role": "Lower molar just out",
+      "roleAr": "خُلعت له رحى سفلية للتوّ",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "tarek",
+      "color": "#8c3350",
+      "voice": "en-US-EricNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Three instructions are given, out of nine, and the choice is explained.",
+        "ar": "تُعطى ثلاث تعليمات من تسع، ويُشرح سبب الاختيار.",
+        "icon": "three_docs"
+      },
+      {
+        "en": "Each one carries its reason, so it survives the walk to the car.",
+        "ar": "كل واحدة تحمل سببها، فتنجو حتى السيارة.",
+        "icon": "handwritten"
+      },
+      {
+        "en": "One of the three is a clock time, not a symptom.",
+        "ar": "واحدة من الثلاث وقت على الساعة، لا عَرَض.",
+        "icon": "clock_fast"
+      }
+    ],
+    "teaser": {
+      "en": "Then you would remember one of nine. I would rather you remembered three of three.",
+      "ar": "عندها ستتذكّر واحداً من تسعة. وأفضّل أن تتذكّر ثلاثة من ثلاثة."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Before I sit you up, three things. Not nine, three.",
+        "def": "setting the number of instructions before giving any",
+        "ar": "قبل أن أجلسك، ثلاثة أمور. لا تسعة، ثلاثة.",
+        "arDef": "تحديد عدد التعليمات قبل إعطاء أي منها",
+        "icon": "three_docs"
+      },
+      {
+        "term": "Bite, not chew, and do not keep looking at it.",
+        "def": "an instruction with its two usual failures named",
+        "ar": "عضّ، لا مضغ، ولا تنظر إليها كل حين.",
+        "arDef": "تعليمة مع تسمية خطأيها المعتادين",
+        "icon": "approve"
+      },
+      {
+        "term": "Every look lifts the clot and restarts the clock.",
+        "def": "the reason, which is what makes an instruction survive",
+        "ar": "كل نظرة ترفع الخثرة وتُعيد تشغيل الساعة.",
+        "arDef": "السبب، وهو ما يجعل التعليمة تنجو",
+        "icon": "handwritten"
+      },
+      {
+        "term": "Take two paracetamol at four o'clock, whether it hurts or not.",
+        "def": "tying a dose to a clock rather than to a symptom",
+        "ar": "خُذ قرصَي باراسيتامول في الرابعة، سواء أَلِمَ أم لا.",
+        "arDef": "ربط الجرعة بالساعة لا بالعَرَض",
+        "icon": "clock_fast"
+      },
+      {
+        "term": "From tomorrow it is. Today it washes out the clot.",
+        "def": "answering good advice given on the wrong day",
+        "ar": "من الغد هو المطلوب. أما اليوم فهو يجرف الخثرة.",
+        "arDef": "الإجابة عن نصيحة صحيحة في يوم خطأ",
+        "icon": "calendar2"
+      },
+      {
+        "term": "You ring that number, and you will not be bothering anybody.",
+        "def": "the sentence without which nobody telephones at eleven",
+        "ar": "تتّصل بذلك الرقم، ولن تكون مُزعجاً لأحد.",
+        "arDef": "الجملة التي بدونها لا يتّصل أحد في الحادية عشرة",
+        "icon": "phone_call"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "demir",
+      "en": "Before I sit you up, three things. Not nine, three.",
+      "ar": "قبل أن أجلسك، ثلاثة أمور. لا تسعة، ثلاثة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "three",
+          "icon": "three_docs",
+          "label": "three · chosen out of nine",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Go on.",
+      "ar": "تابعي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "One. Bite on this gauze for one hour. Bite, not chew, and do not keep looking at it.",
+      "ar": "الأول. اعضض على هذه الشاشة ساعة واحدة. عضّ، لا مضغ، ولا تنظر إليها كل حين.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Bite",
+          "prop": "stop_hand",
+          "label": "bite · not chew · and do not look",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Why not look?",
+      "ar": "ولماذا لا أنظر؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Because every look lifts the clot and restarts the clock. That is the reason, and it is why the instruction is worth following.",
+      "ar": "لأن كل نظرة ترفع الخثرة وتُعيد تشغيل الساعة. هذا هو السبب، ولهذا تستحقّ التعليمة أن تُتّبع.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "clot",
+          "prop": "the_clot",
+          "label": "the clot · and the clock it restarts",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "One hour, biting, no peeking.",
+      "ar": "ساعة واحدة، عضّ، ولا نظر.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Two. Take two paracetamol at four o'clock, whether it hurts or not.",
+      "ar": "الثاني. خُذ قرصَي باراسيتامول في الرابعة، سواء أَلِمَ أم لا.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "four",
+          "prop": "clock_530",
+          "label": "a clock time · not «when it hurts»",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Even if it does not hurt?",
+      "ar": "حتى إن لم يؤلم؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Especially then. You are numb until about four. Catching up with pain is much harder than staying ahead of it.",
+      "ar": "خصوصاً عندها. أنت مخدّر حتى الرابعة تقريباً. واللحاق بالألم أصعب كثيراً من البقاء أمامه.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Catching",
+          "icon": "two_clocks",
+          "label": "ahead of the pain · not behind it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Four o'clock, whatever happens.",
+      "ar": "الرابعة، مهما حدث.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Three. No rinsing at all today. Not water, not salt water, not mouthwash.",
+      "ar": "الثالث. لا مضمضة اليوم على الإطلاق. لا ماء، ولا ماء مالح، ولا غسول فم.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "rinsing",
+          "prop": "hands_off",
+          "label": "nothing in the mouth · none of the three",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "I thought salt water was the thing.",
+      "ar": "ظننت أن الماء المالح هو المطلوب.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "From tomorrow it is. Today it washes out the clot, and the clot is the dressing your body made.",
+      "ar": "من الغد هو المطلوب. أما اليوم فهو يجرف الخثرة، والخثرة هي الضماد الذي صنعه جسمك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "tomorrow",
+          "prop": "safe_meanwhile",
+          "label": "right advice · wrong day",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Tomorrow, not today.",
+      "ar": "الغد، لا اليوم.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Now say the three back to me.",
+      "ar": "والآن أعِد الثلاثة عليّ.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "say",
+          "prop": "read_back",
+          "label": "said back · before the chair comes up",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Bite one hour, no peeking. Paracetamol at four whatever. No rinsing until tomorrow.",
+      "ar": "عضّ ساعة، ولا نظر. باراسيتامول في الرابعة مهما كان. ولا مضمضة حتى الغد.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Exactly right. There are six other things, and they are on this card.",
+      "ar": "صحيح تماماً. وهناك ستة أمور أخرى، وهي على هذه البطاقة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "card",
+          "prop": "safety_net",
+          "label": "the other six · on paper, not in his head",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Why not tell me those too?",
+      "ar": "ولماذا لا تخبرينني بها أيضاً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Because then you would remember one of nine. I would rather you remembered three of three.",
+      "ar": "لأنك عندها ستتذكّر واحداً من تسعة. وأفضّل أن تتذكّر ثلاثة من ثلاثة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "nine",
+          "prop": "first_ten",
+          "label": "one of nine · or three of three",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Fair enough.",
+      "ar": "منطقي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "The card has a number on it. If something on the card happens, you ring that number, and you will not be bothering anybody.",
+      "ar": "على البطاقة رقم. وإن حدث شيء مما عليها، تتّصل بذلك الرقم، ولن تكون مُزعجاً لأحد.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "bothering",
+          "prop": "never_nuisance",
+          "label": "and you will not be bothering anybody",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "At any hour?",
+      "ar": "في أي ساعة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "At any hour. Now I will sit you up slowly.",
+      "ar": "في أي ساعة. والآن سأجلسك ببطء.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Nine instructions produce one remembered instruction. Dr Demir gives three, says out loud that she is giving three, and puts the other six on a card. Each of the three carries its reason, one of them is a clock time rather than a symptom, and the patient says all three back before the chair comes up. Then the sentence that makes the out-of-hours number real: you will not be bothering anybody.",
+    "ar": "تسع تعليمات تُنتج تعليمة واحدة محفوظة. تعطي الدكتورة دمير ثلاثاً، وتقول بصوت مسموع إنها تعطي ثلاثاً، وتضع الستّ الأخرى على بطاقة. وكل واحدة من الثلاث تحمل سببها، وإحداها وقت على الساعة لا عَرَض، ويعيد المريض الثلاث قبل أن يُرفع الكرسي. ثم الجملة التي تجعل رقم الطوارئ حقيقياً: لن تكون مُزعجاً لأحد.",
+    "icon": "three_docs"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How many instructions does Dr Demir give, and how many exist?",
+        "ar": "كم تعليمة تعطي الدكتورة دمير، وكم عددها كلها؟"
+      },
+      {
+        "en": "State the three instructions, each with its reason.",
+        "ar": "اذكر التعليمات الثلاث، كل واحدة مع سببها."
+      },
+      {
+        "en": "Why take the painkiller at four o'clock even if nothing hurts?",
+        "ar": "لماذا يُؤخذ المسكّن في الرابعة حتى إن لم يؤلم شيء؟"
+      },
+      {
+        "en": "Why is salt water wrong today but right tomorrow?",
+        "ar": "لماذا الماء المالح خطأ اليوم وصحيح غداً؟"
+      },
+      {
+        "en": "What happens to the other six instructions?",
+        "ar": "ما الذي يحدث للتعليمات الستّ الأخرى؟"
+      },
+      {
+        "en": "What does she say about ringing the number?",
+        "ar": "ماذا تقول عن الاتّصال بالرقم؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs, with the patient still lying back. Say how many instructions are coming before you give any. Give exactly three, each with its reason and each with the usual mistake named. Make one of them a clock time rather than a symptom. Put everything else on a card and say why. Have the patient repeat all three, correct them once, and finish with the sentence that makes the emergency number usable.",
+    "ar": "في أزواج، والمريض ما زال مستلقياً. قل كم تعليمة ستأتي قبل أن تعطي أي واحدة. وأعطِ ثلاثاً بالضبط، لكلٍّ سببها ولكلٍّ تسمية خطئها المعتاد. واجعل إحداها وقتاً على الساعة لا عَرَضاً. وضع كل ما سواها على بطاقة وقل لماذا. واجعل المريض يكرّر الثلاث، وصحّح له مرة، واختم بالجملة التي تجعل رقم الطوارئ قابلاً للاستعمال."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

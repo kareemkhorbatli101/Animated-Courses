@@ -1,0 +1,436 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s10c3",
+  "unit": "Level 3 · Scenario 10",
+  "number": "Case 3",
+  "mode": "phone",
+  "title": "You are asking me whether to wait",
+  "titleAr": "أنت تسألني هل تنتظر",
+  "setting": "a telephone call to an orthodontist about a girl of eleven · a crowded upper arch, one badly broken premolar, and a dentist who is minded to extract it",
+  "settingAr": "مكالمة هاتفية إلى أخصائية تقويم بخصوص فتاة في الحادية عشرة · قوس علوي مزدحم، وضاحك واحد متآكل بشدّة، وطبيب ينوي خلعه",
+  "speakers": {
+    "novak": {
+      "name": "Dr Novak",
+      "role": "Dentist · Alder Street",
+      "roleAr": "طبيب أسنان · ألدر ستريت",
+      "place": "the practice office",
+      "placeAr": "مكتب العيادة",
+      "backdrop": "practice_office",
+      "side": "left",
+      "look": "pedro",
+      "color": "#2f8f84",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    },
+    "sun": {
+      "name": "Dr Sun",
+      "role": "Orthodontist",
+      "roleAr": "أخصائية تقويم الأسنان",
+      "place": "the orthodontic clinic",
+      "placeAr": "عيادة التقويم",
+      "backdrop": "phone_corner",
+      "side": "right",
+      "look": "meiling",
+      "color": "#8c3350",
+      "voice": "en-US-MichelleNeural",
+      "rate": "-4%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The specialist names the real question before it is asked.",
+        "ar": "تسمّي الأخصائية السؤال الحقيقي قبل أن يُطرح.",
+        "icon": "question"
+      },
+      {
+        "en": "She gives the answer first and the reasoning afterwards.",
+        "ar": "تعطي الجواب أولاً والتفسير بعده.",
+        "icon": "approve"
+      },
+      {
+        "en": "«Patch it» is turned into a specification with a number of months.",
+        "ar": "«رمّمه» تتحوّل إلى مواصفة بعدد من الأشهر.",
+        "icon": "countdown"
+      }
+    ],
+    "teaser": {
+      "en": "That is a good reason and it is still wrong, and I will tell you why.",
+      "ar": "هذا سبب جيد ومع ذلك فهو خطأ، وسأخبرك لماذا."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Can I borrow three minutes of opinion?",
+        "def": "asking a specialist for advice, not for a referral",
+        "ar": "هل أستعير ثلاث دقائق من رأيك؟",
+        "arDef": "طلب رأي من أخصائي، لا طلب إحالة",
+        "icon": "phone_call"
+      },
+      {
+        "term": "You are asking me whether to wait.",
+        "def": "naming the question the caller has not quite asked",
+        "ar": "أنت تسألني هل تنتظر.",
+        "arDef": "تسمية السؤال الذي لم يطرحه المتّصل تماماً",
+        "icon": "question"
+      },
+      {
+        "term": "Then wait. Do not take it.",
+        "def": "the answer before the reasoning, so it cannot be missed",
+        "ar": "إذن انتظر. لا تخلعه.",
+        "arDef": "الجواب قبل التفسير، كي لا يضيع",
+        "icon": "approve"
+      },
+      {
+        "term": "That is a good reason and it is still wrong.",
+        "def": "disagreeing with a colleague without dismissing them",
+        "ar": "هذا سبب جيد ومع ذلك فهو خطأ.",
+        "arDef": "الاختلاف مع زميل دون التقليل منه",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "I have lost a choice I cannot get back.",
+        "def": "the argument for waiting, in one sentence",
+        "ar": "خسرت خياراً لا يُستعاد.",
+        "arDef": "حجّة الانتظار، في جملة واحدة",
+        "icon": "block_rule"
+      },
+      {
+        "term": "How long do you need the patch to last?",
+        "def": "turning advice into something you can actually build",
+        "ar": "كم تحتاجين أن يدوم الترميم؟",
+        "arDef": "تحويل النصيحة إلى شيء يمكن بناؤه فعلاً",
+        "icon": "countdown"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "novak",
+      "en": "Dr Sun, Tomas Novak at Alder Street. Can I borrow three minutes of opinion?",
+      "ar": "دكتورة سن، توماس نوفاك من ألدر ستريت. هل أستعير ثلاث دقائق من رأيك؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "three",
+          "prop": "honest_time",
+          "label": "three minutes of opinion · asked for plainly",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "sun",
+      "en": "You can. Which patient?",
+      "ar": "نعم. أي مريضة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Ciara Donnelly, eleven. Severe upper crowding, and the upper right first premolar is already heavily broken down.",
+      "ar": "كيارا دونيلي، في الحادية عشرة. ازدحام علوي شديد، والضاحك الأول العلوي الأيمن متآكل بشدّة أصلاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "crowding",
+          "prop": "upper_lr",
+          "label": "the arch · and the one bad tooth in it",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "sun",
+      "en": "And you are minded to take it out.",
+      "ar": "وأنت تنوي خلعه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "I am. It is the worst tooth and it is in the most useful place.",
+      "ar": "نعم. إنه أسوأ سنّ وهو في أنفع موضع.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "sun",
+      "en": "You are asking me whether to wait.",
+      "ar": "أنت تسألني هل تنتظر.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "asking",
+          "prop": "open_question",
+          "label": "she names the real question",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "I am asking exactly that.",
+      "ar": "أسأل ذلك بالضبط.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "sun",
+      "en": "Then wait. Do not take it.",
+      "ar": "إذن انتظر. لا تخلعه.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "wait",
+          "prop": "not_today",
+          "label": "the answer first · the reasoning after",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Can I tell you why I hesitated before you answer further?",
+      "ar": "هل أخبرك لماذا تردّدت قبل أن تجيبي أكثر؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "sun",
+      "en": "Go on.",
+      "ar": "تابع.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "It will need a filling that may not last two years, and she is frightened of the chair. I did not want to spend her goodwill on a tooth you may remove anyway.",
+      "ar": "سيحتاج حشوة قد لا تدوم سنتين، وهي خائفة من الكرسي. ولم أرد أن أصرف رضاها على سنّ قد تخلعينه أنتِ أصلاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "goodwill",
+          "prop": "never_nuisance",
+          "label": "a child's goodwill · counted as a resource",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "sun",
+      "en": "That is a good reason and it is still wrong, and I will tell you why.",
+      "ar": "هذا سبب جيد ومع ذلك فهو خطأ، وسأخبرك لماذا.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "wrong",
+          "prop": "both_true",
+          "label": "a good reason · and still the wrong answer",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Please.",
+      "ar": "أرجوك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "sun",
+      "en": "At eleven I cannot tell you which premolar I will want. If you take that one and I need the other, I have lost a choice I cannot get back.",
+      "ar": "في الحادية عشرة لا أستطيع أن أخبرك أي ضاحك سأحتاج. وإن خلعت ذاك واحتجت الآخر، فقد خسرت خياراً لا يُستعاد.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "choice",
+          "icon": "block_rule",
+          "label": "a choice that cannot be got back",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "So the asymmetry is the problem, not the tooth.",
+      "ar": "إذن اللاتناظر هو المشكلة، لا السن.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "sun",
+      "en": "The asymmetry is the whole problem. Patch it, keep it, and send her to me.",
+      "ar": "اللاتناظر هو المشكلة كلها. رمّمه، وأبقِه، وأرسلها إليّ.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Patch",
+          "icon": "patch",
+          "label": "patch · keep · refer",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "How long do you need the patch to last?",
+      "ar": "كم تحتاجين أن يدوم الترميم؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "long",
+          "prop": "as_practicable",
+          "label": "the question that turns advice into a spec",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "sun",
+      "en": "Fourteen months. I will see her in nine and decide in twelve.",
+      "ar": "أربعة عشر شهراً. سأراها بعد تسعة وأقرّر في الثاني عشر.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Fourteen",
+          "icon": "countdown",
+          "label": "fourteen months · seen at nine · decided at twelve",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Fourteen months I can do, with a glass ionomer rather than anything ambitious.",
+      "ar": "أربعة عشر شهراً أستطيعها، بأيونومر زجاجي لا بشيء طموح.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "sun",
+      "en": "That is all I need. And tell her nothing is coming out this year.",
+      "ar": "هذا كل ما أحتاجه. وأخبرها أن لا شيء سيُخلع هذه السنة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "tell",
+          "prop": "promise_handover",
+          "label": "and what the child is told, agreed between them",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "She will be relieved. May I put in the referral that you advised retention?",
+      "ar": "ستشعر بالارتياح. وهل أذكر في الإحالة أنك نصحتِ بالإبقاء؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "sun",
+      "en": "Put it in, and copy me your filling note so I know what is in there.",
+      "ar": "اذكرها، وأرسل لي نسخة من ملاحظة الحشوة لأعرف ما فيها.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "copy",
+          "prop": "third_reader",
+          "label": "copied · so the next reader knows",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Thank you. That saved me a decision I would have regretted.",
+      "ar": "شكراً. هذا أنقذني من قرار كنت سأندم عليه.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Dr Sun names the question Dr Novak has not quite asked, answers it before explaining it, and tells him his reason is good and still wrong: at eleven she cannot know which premolar she will want, and an extraction takes away a choice that cannot be recovered. He turns «patch it» into fourteen months and a material. They agree what the child will be told, and who gets a copy of what.",
+    "ar": "تسمّي الدكتورة سن السؤال الذي لم يطرحه الدكتور نوفاك تماماً، وتجيبه قبل أن تفسّره، وتقول له إن سببه جيد ومع ذلك خطأ: في الحادية عشرة لا تعرف أي ضاحك ستحتاج، والخلع يسلب خياراً لا يُستعاد. فيحوّل هو «رمّمه» إلى أربعة عشر شهراً ومادة محدّدة. ويتّفقان على ما سيُقال للفتاة، وعلى من يحصل على نسخة من ماذا.",
+    "icon": "block_rule"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Dr Novak ask for at the start, and for how long?",
+        "ar": "ما الذي يطلبه الدكتور نوفاك في البداية، ولمدّة كم؟"
+      },
+      {
+        "en": "What question does Dr Sun name, and in what order does she answer it?",
+        "ar": "أي سؤال تسمّيه الدكتورة سن، وبأي ترتيب تجيبه؟"
+      },
+      {
+        "en": "What was his reason for wanting to extract, and what does she say about it?",
+        "ar": "ما سببه في الرغبة بالخلع، وماذا تقول عنه؟"
+      },
+      {
+        "en": "Why can she not say now which premolar she will want?",
+        "ar": "لماذا لا تستطيع الآن أن تقول أي ضاحك ستحتاج؟"
+      },
+      {
+        "en": "How long must the filling last, and when will she decide?",
+        "ar": "كم يجب أن تدوم الحشوة، ومتى ستقرّر؟"
+      },
+      {
+        "en": "What two things do they agree about records and about the child?",
+        "ar": "ما الأمران التي يتّفقان عليهما بشأن السجلّات وبشأن الفتاة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs on the telephone. One asks a specialist for an opinion, not a referral, and names a length. The specialist must state the real question being asked, give the answer before the reasoning, and when they disagree, say that the caller's reason is good and still wrong before explaining why. The caller then turns the advice into a specification: how long, which material, and what the patient will be told.",
+    "ar": "في أزواج على الهاتف. أحدكما يطلب رأي أخصائي، لا إحالة، ويحدّد مدّة. وعلى الأخصائي أن يذكر السؤال الحقيقي المطروح، وأن يعطي الجواب قبل التفسير، وعند الاختلاف أن يقول إن سبب المتّصل جيد ومع ذلك خطأ قبل بيان السبب. ثم يحوّل المتّصل النصيحة إلى مواصفة: كم المدّة، وأي مادة، وبماذا سيُخبر المريض."
+  },
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

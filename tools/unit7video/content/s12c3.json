@@ -1,0 +1,436 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s12c3",
+  "unit": "Level 3 · Scenario 12",
+  "number": "Case 3",
+  "title": "Am I getting my money back?",
+  "titleAr": "هل سأستعيد نقودي؟",
+  "setting": "the front desk · a crown fitted in July failed five months later · he has come in without an appointment and has not sat down",
+  "settingAr": "مكتب الاستقبال · تاج رُكّب في تموز فشل بعد خمسة أشهر · دخل بلا موعد ولم يجلس",
+  "speakers": {
+    "imelda": {
+      "name": "Imelda",
+      "role": "Practice manager",
+      "roleAr": "مديرة العيادة",
+      "place": "the front desk",
+      "placeAr": "مكتب الاستقبال",
+      "backdrop": "reception",
+      "side": "left",
+      "look": "rana",
+      "color": "#2f8f84",
+      "voice": "en-GB-LibbyNeural",
+      "rate": "-4%"
+    },
+    "oyelaran": {
+      "name": "Mr Oyelaran",
+      "role": "Crown failed after five months",
+      "roleAr": "فشل تاجه بعد خمسة أشهر",
+      "place": "the front desk",
+      "placeAr": "مكتب الاستقبال",
+      "backdrop": "reception",
+      "side": "right",
+      "look": "kamau",
+      "color": "#8c3350",
+      "voice": "en-US-RogerNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The money question is answered in the first reply.",
+        "ar": "سؤال المال يُجاب في الردّ الأول.",
+        "icon": "credit_note"
+      },
+      {
+        "en": "Two failures are counted separately: the crown, and four days of waiting.",
+        "ar": "خطآن يُعدّان منفصلين: التاج، وأربعة أيام من الانتظار.",
+        "icon": "split"
+      },
+      {
+        "en": "The fix for the second one is a card and a script, with a day on it.",
+        "ar": "إصلاح الثاني بطاقة ونصّ مكالمات، ولهما موعد.",
+        "icon": "contract"
+      }
+    ],
+    "teaser": {
+      "en": "You were not going to hear a single word about the dentistry until you knew.",
+      "ar": "لم تكن ستسمع كلمة واحدة عن طبّ الأسنان حتى تعرف."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "You are not paying anything again, and I will explain why.",
+        "def": "the answer first, the reasoning second",
+        "ar": "لن تدفع أي شيء مرة أخرى، وسأشرح لك لماذا.",
+        "arDef": "الجواب أولاً، والتفسير ثانياً",
+        "icon": "credit_note"
+      },
+      {
+        "term": "Our guarantee on a crown is twelve months. There was never a question.",
+        "def": "turning a dispute into a rule that already existed",
+        "ar": "ضماننا على التاج اثنا عشر شهراً. ولم يكن هناك سؤال أصلاً.",
+        "arDef": "تحويل خلاف إلى قاعدة كانت موجودة سلفاً",
+        "icon": "contract"
+      },
+      {
+        "term": "Those four days are our fault, separately from the crown.",
+        "def": "counting the waiting as its own failure",
+        "ar": "تلك الأيام الأربعة خطؤنا، منفصلةً عن التاج.",
+        "arDef": "عدّ الانتظار خطأً قائماً بذاته",
+        "icon": "split"
+      },
+      {
+        "term": "The guarantee goes on the card and into the telephone script, by Friday.",
+        "def": "a fix with a place and a date, not a promise to be careful",
+        "ar": "الضمان يُوضع على البطاقة وفي نصّ المكالمات، بحلول الجمعة.",
+        "arDef": "إصلاح له موضع وتاريخ، لا وعد بالحذر",
+        "icon": "due_date"
+      },
+      {
+        "term": "The twelve months runs from the new crown, not from July.",
+        "def": "answering the next worry before it is raised",
+        "ar": "الاثنا عشر شهراً تبدأ من التاج الجديد، لا من تموز.",
+        "arDef": "الإجابة عن القلق التالي قبل إثارته",
+        "icon": "calendar2"
+      },
+      {
+        "term": "Let me write that down for you now.",
+        "def": "the act that turns a complaint into no complaint",
+        "ar": "دعني أكتب ذلك لك الآن.",
+        "arDef": "الفعل الذي يحوّل الشكوى إلى لا شكوى",
+        "icon": "handwritten"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "oyelaran",
+      "en": "I will come straight to it. Am I getting my money back?",
+      "ar": "سأدخل في الموضوع مباشرة. هل سأستعيد نقودي؟",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "You are not paying anything again, and I will explain why.",
+      "ar": "لن تدفع أي شيء مرة أخرى، وسأشرح لك لماذا.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "paying",
+          "prop": "no_charge",
+          "label": "the money answered in the first reply",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oyelaran",
+      "en": "That is not what I came in expecting.",
+      "ar": "لم أكن أتوقّع هذا عندما دخلت.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "No. Most people expect an argument. Our guarantee on a crown is twelve months.",
+      "ar": "لا. معظم الناس يتوقّعون جدالاً. ضماننا على التاج اثنا عشر شهراً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "guarantee",
+          "prop": "procedure_doc",
+          "label": "the rule · said as a number",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oyelaran",
+      "en": "Mine was fitted in July.",
+      "ar": "تاجي رُكّب في تموز.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Five months ago, so you are well inside it. There was never a question.",
+      "ar": "قبل خمسة أشهر، إذن أنت داخل المدّة بأريحية. ولم يكن هناك سؤال أصلاً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Five",
+          "icon": "calendar2",
+          "label": "five of twelve · well inside",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "oyelaran",
+      "en": "Then why did nobody say that when I telephoned on Saturday?",
+      "ar": "فلماذا لم يقل أحد ذلك حين اتّصلت يوم السبت؟",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "They should have. The person on the telephone did not know the number and did not want to guess at it.",
+      "ar": "كان يجب أن يقولوه. فمن أجاب الهاتف لم يعرف الرقم ولم يرد أن يخمّنه.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "know",
+          "prop": "one_line_missing",
+          "label": "the number nobody at the desk had",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oyelaran",
+      "en": "So I have spent four days thinking it was six hundred pounds.",
+      "ar": "إذن أمضيت أربعة أيام أظنّها ست مئة جنيه.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "I am sorry. Those four days are our fault, separately from the crown.",
+      "ar": "أنا آسفة. تلك الأيام الأربعة خطؤنا، منفصلةً عن التاج.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "separately",
+          "prop": "both_true",
+          "label": "two faults · counted separately",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oyelaran",
+      "en": "You are counting them as two different things.",
+      "ar": "أنتِ تعدّينهما شيئين مختلفين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "They are two different things. One is a crown that failed. The other is four days you should never have had.",
+      "ar": "إنهما شيئان مختلفان. أحدهما تاج فشل. والآخر أربعة أيام ما كان يجب أن تمرّ بك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "One",
+          "icon": "split",
+          "label": "the clinical failure · and the waiting",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oyelaran",
+      "en": "And what happens about the second one?",
+      "ar": "وماذا يحدث بشأن الثاني؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "The guarantee period goes on the card at reception and into the telephone script, by Friday.",
+      "ar": "مدّة الضمان تُوضع على البطاقة في الاستقبال وفي نصّ المكالمات، بحلول الجمعة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "card",
+          "prop": "wall_page",
+          "label": "on the card · and in the script · by Friday",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oyelaran",
+      "en": "That helps the next person, not me.",
+      "ar": "هذا يساعد الشخص القادم، لا أنا.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "It does. For you, there is nothing to pay and Dr Demir will see you on Thursday at half past two.",
+      "ar": "صحيح. أما لك، فلا شيء يُدفع والدكتورة دمير ستراك الخميس في الثانية والنصف.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Thursday",
+          "prop": "clock_530",
+          "label": "a day and a time · not «we will ring you»",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oyelaran",
+      "en": "And if the new one fails in March?",
+      "ar": "وإن فشل الجديد في آذار؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Then the twelve months runs from the new crown, not from July. Let me write that down for you now.",
+      "ar": "عندها تبدأ الاثنا عشر شهراً من التاج الجديد، لا من تموز. دعني أكتب ذلك لك الآن.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "write",
+          "prop": "estimate_card",
+          "label": "written down · at the desk · now",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oyelaran",
+      "en": "Put it in writing and I have no complaint.",
+      "ar": "اكتبيها ولن يكون لي شكوى.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "That is exactly why I am writing it.",
+      "ar": "لهذا بالتحديد أكتبها.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "exactly",
+          "prop": "complaint",
+          "label": "written · so there is nothing to complain about",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "oyelaran",
+      "en": "Can I ask you something? Why did you answer the money first?",
+      "ar": "هل أسألك شيئاً؟ لماذا أجبت عن المال أولاً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Because you were not going to hear a single word about the dentistry until you knew.",
+      "ar": "لأنك لم تكن ستسمع كلمة واحدة عن طبّ الأسنان حتى تعرف.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "hear",
+          "prop": "nodding",
+          "label": "nothing else is heard until the money is answered",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oyelaran",
+      "en": "That is true. I was not listening to anything else.",
+      "ar": "هذا صحيح. لم أكن أسمع أي شيء آخر.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Nobody is. That is the whole lesson.",
+      "ar": "لا أحد يسمع. وهذا هو الدرس كله.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "He asks about money and gets the answer in the first reply, because nothing else would have been heard. Imelda then does the thing that closes complaints: she counts the four days of worry as a separate failure from the crown, fixes that one with a card, a script and a day, gives him a named appointment rather than a promise to ring, and writes down the answer to the question he has not asked yet.",
+    "ar": "يسأل عن المال فيحصل على الجواب في الردّ الأول، لأن لا شيء آخر كان سيُسمع. ثم تفعل إيميلدا ما يُغلق الشكاوى: تعدّ أيام القلق الأربعة خطأً منفصلاً عن التاج، وتُصلح ذلك ببطاقة ونصّ مكالمات ويوم محدّد، وتعطيه موعداً مسمّى لا وعداً بالاتّصال، وتكتب جواب السؤال الذي لم يسأله بعد.",
+    "icon": "credit_note"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What is Imelda's first reply, and why that order?",
+        "ar": "ما ردّ إيميلدا الأول، ولماذا هذا الترتيب؟"
+      },
+      {
+        "en": "What is the guarantee, and where does his crown fall inside it?",
+        "ar": "ما الضمان، وأين يقع تاجه داخله؟"
+      },
+      {
+        "en": "Why did nobody tell him on Saturday?",
+        "ar": "لماذا لم يخبره أحد يوم السبت؟"
+      },
+      {
+        "en": "What are the two separate failures she names?",
+        "ar": "ما الخطآن المنفصلان التي تسمّيهما؟"
+      },
+      {
+        "en": "What is done about the second failure, and by when?",
+        "ar": "ما الذي يُفعل بشأن الخطأ الثاني، ومتى؟"
+      },
+      {
+        "en": "When does the new twelve months begin, and why write it down?",
+        "ar": "متى تبدأ الاثنا عشر شهراً الجديدة، ولماذا تُكتب؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs at a desk, the patient standing. They open with a money question. Answer it in your first reply, then give the rule as a number. Count the waiting as a second, separate failure and apologise for it on its own. Fix it with something that has a place and a date. Give a named appointment rather than a promise to ring. Then answer the worry they have not voiced yet, and write it down in front of them.",
+    "ar": "في أزواج عند المكتب، والمريض واقف. يبدأ بسؤال عن المال. أجِب عنه في ردّك الأول، ثم أعطِ القاعدة رقماً. وعُدّ الانتظار خطأً ثانياً منفصلاً واعتذر عنه وحده. وأصلِحه بشيء له موضع وتاريخ. وأعطِ موعداً مسمّى لا وعداً بالاتّصال. ثم أجِب عن القلق الذي لم يُعلنه بعد، واكتبه أمامه."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

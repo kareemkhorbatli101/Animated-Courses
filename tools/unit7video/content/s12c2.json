@@ -1,0 +1,484 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s12c2",
+  "unit": "Level 3 · Scenario 12",
+  "number": "Case 2",
+  "title": "Stop. The chart says upper right",
+  "titleAr": "توقّف. المخطّط يقول الأعلى الأيمن",
+  "setting": "surgery two · the patient is numb and awake, the handpiece is already in his hand, and the nurse has just read the chart",
+  "settingAr": "غرفة العلاج الثانية · المريضة مخدّرة ومستيقظة، والمثقب في يده بالفعل، والممرضة قرأت المخطّط للتوّ",
+  "speakers": {
+    "grace": {
+      "name": "Grace",
+      "role": "Lead dental nurse",
+      "roleAr": "الممرضة المسؤولة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "amina",
+      "color": "#2f8f84",
+      "voice": "en-GB-LibbyNeural",
+      "rate": "-4%"
+    },
+    "novak": {
+      "name": "Dr Novak",
+      "role": "Dentist · handpiece in hand",
+      "roleAr": "طبيب الأسنان · المثقب في يده",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "pedro",
+      "color": "#8c3350",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    },
+    "quill": {
+      "name": "Mrs Quill",
+      "role": "Numb and awake",
+      "roleAr": "مخدّرة ومستيقظة",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "maya",
+      "color": "#4e86b0",
+      "voice": "en-US-MichelleNeural",
+      "rate": "-6%"
+    }
+  },
+  "extras": [
+    {
+      "name": "Mrs Quill · the patient",
+      "look": "maya",
+      "sp": "quill"
+    }
+  ],
+  "extrasCap": "awake in the chair",
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "One word stops the procedure, with no explanation first.",
+        "ar": "كلمة واحدة توقف الإجراء، دون شرح أولاً.",
+        "icon": "block_rule"
+      },
+      {
+        "en": "The patient is told although nothing was actually done to her.",
+        "ar": "تُخبَر المريضة مع أنه لم يُفعل بها شيء فعلاً.",
+        "icon": "broadcast"
+      },
+      {
+        "en": "Two letters in a typed appointment line caused all of it.",
+        "ar": "حرفان في سطر موعد مكتوب سبّبا كل ذلك.",
+        "icon": "no_stamp"
+      }
+    ],
+    "teaser": {
+      "en": "I know. That is why I said it now and not in three minutes.",
+      "ar": "أعرف. ولهذا قلتها الآن لا بعد ثلاث دقائق."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Stop. — Hands away. What is it?",
+        "def": "the only correct answer to a nurse saying stop",
+        "ar": "توقّف. — اليدان بعيداً. ما الأمر؟",
+        "arDef": "الجواب الصحيح الوحيد لممرضة تقول «توقّف»",
+        "icon": "block_rule"
+      },
+      {
+        "term": "Say it again, slowly.",
+        "def": "making someone repeat a warning rather than arguing with it",
+        "ar": "قوليها مرة أخرى، ببطء.",
+        "arDef": "جعل أحدهم يكرّر تحذيراً بدل مجادلته فيه",
+        "icon": "loyalty"
+      },
+      {
+        "term": "That is why I said it now and not in three minutes.",
+        "def": "why a warning is worth giving while it is still only awkward",
+        "ar": "لهذا قلتها الآن لا بعد ثلاث دقائق.",
+        "arDef": "لماذا يستحقّ التحذير أن يُقال وهو ما زال محرجاً فقط",
+        "icon": "clock_fast"
+      },
+      {
+        "term": "Grace has stopped me and she was right to.",
+        "def": "crediting the person who stopped you, in front of the patient",
+        "ar": "غرايس أوقفتني وكانت محقّة في ذلك.",
+        "arDef": "نسب الفضل لمن أوقفك، أمام المريضة",
+        "icon": "thanks"
+      },
+      {
+        "term": "I read the appointment rather than the note. That is mine to own.",
+        "def": "owning the part that is yours without being asked",
+        "ar": "قرأت الموعد لا الملاحظة. وهذا خطأ أتحمّله.",
+        "arDef": "تحمّل الجزء الذي يخصّك دون أن يُطلب منك",
+        "icon": "approve"
+      },
+      {
+        "term": "Both of us saying it, not me saying it and you nodding.",
+        "def": "the difference between a real check and a ritual",
+        "ar": "كلانا يقولها، لا أنا أقولها وأنتِ تُومئين.",
+        "arDef": "الفرق بين تحقّق حقيقي وطقس شكلي",
+        "icon": "users_group"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "grace",
+      "en": "Stop.",
+      "ar": "توقّف.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Stop",
+          "prop": "stop_one_word",
+          "label": "one word · no explanation first",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Hands away. What is it?",
+      "ar": "اليدان بعيداً. ما الأمر؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Hands",
+          "prop": "hands_off",
+          "label": "hands away · then the question",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "The chart says upper right. You are at the upper left.",
+      "ar": "المخطّط يقول الأعلى الأيمن. وأنت على الأعلى الأيسر.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "chart",
+          "prop": "upper_lr",
+          "label": "upper right · upper left",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Say it again, slowly.",
+      "ar": "قوليها مرة أخرى، ببطء.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "grace",
+      "en": "Chart, upper right, first molar. Your bur is on her left side.",
+      "ar": "المخطّط، الأعلى الأيمن، الرحى الأولى. ومثقبك على جهتها اليسرى.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "bur",
+          "prop": "read_together",
+          "label": "said again · slowly · and heard",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "She is numb on the left. I anaesthetised the left.",
+      "ar": "هي مخدّرة في اليسار. أنا خدّرت اليسار.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "grace",
+      "en": "I know. That is why I said it now and not in three minutes.",
+      "ar": "أعرف. ولهذا قلتها الآن لا بعد ثلاث دقائق.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "now",
+          "prop": "mirror_too_late",
+          "label": "now · not in three minutes",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Mrs Quill, nothing has been cut. Grace has stopped me and she was right to.",
+      "ar": "سيدة كويل، لم يُقطع شيء. غرايس أوقفتني وكانت محقّة في ذلك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Grace",
+          "prop": "nurse_named",
+          "label": "named out loud · and credited",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "quill",
+      "en": "Something is wrong?",
+      "ar": "هل هناك خطأ؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Something was about to be. Give me the chart, Grace.",
+      "ar": "كان على وشك أن يكون. أعطيني المخطّط، غرايس.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "grace",
+      "en": "Here. And here is Dr Demir's note from six weeks ago.",
+      "ar": "تفضّل. وهذه ملاحظة الدكتورة دمير من قبل ستة أسابيع.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Upper right first molar, written in words. So the diagnosis was never wrong.",
+      "ar": "الرحى الأولى العلوية اليمنى، مكتوبة بالكلمات. إذن التشخيص لم يكن خطأً قطّ.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "words",
+          "prop": "plain_words",
+          "label": "written in words · in the original note",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "No. The appointment was typed as U L instead of U R. Two letters.",
+      "ar": "لا. الموعد كُتب «يو إل» بدل «يو آر». حرفان.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "typed",
+          "prop": "one_line_missing",
+          "label": "two letters · in the appointment line",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "And I read the appointment rather than the note. That is mine to own.",
+      "ar": "وأنا قرأت الموعد لا الملاحظة. وهذا خطأ أتحمّله.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "mine",
+          "prop": "no_blame",
+          "label": "owned · without being asked to",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "It is partly mine. I laid the tray out from the same line.",
+      "ar": "وهو خطئي جزئياً. فقد رتّبت الصينية من السطر نفسه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Then we both write it up. Mrs Quill, I am going to explain all of this to you properly, and then I am going to ask your permission to carry on.",
+      "ar": "إذن نكتبه كلانا. سيدة كويل، سأشرح لك كل هذا كما يجب، ثم سأطلب إذنك للمتابعة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "permission",
+          "prop": "may_i",
+          "label": "explained · then permission asked again",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "quill",
+      "en": "You are telling me, even though nothing happened?",
+      "ar": "أنت تخبرني، مع أنه لم يحدث شيء؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Even though nothing happened. You are numb on a side that did not need it, and you would have worked that out by lunchtime anyway.",
+      "ar": "مع أنه لم يحدث شيء. فأنتِ مخدّرة في جهة لم تكن تحتاج ذلك، وكنتِ ستكتشفين الأمر عند الغداء على أي حال.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "numb",
+          "prop": "feel_cold",
+          "label": "she would have noticed by lunchtime",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "quill",
+      "en": "And the right one? Can you still do it today?",
+      "ar": "والأيمن؟ هل تستطيع إجراءه اليوم؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "I can, and there will be no charge for the second injection.",
+      "ar": "أستطيع، ولن تكون هناك أجرة على الحقنة الثانية.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "charge",
+          "prop": "no_charge",
+          "label": "no charge for the second injection",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Shall I put the near miss in the book?",
+      "ar": "هل أُدوّن الحادثة التي كادت تقع في السجلّ؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Please. Date, the two teeth, the room, and no name, not yours and not mine.",
+      "ar": "أرجوك. التاريخ، والسنّان، والغرفة، وبلا اسم، لا اسمك ولا اسمي.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Date",
+          "prop": "wont_again",
+          "label": "date · teeth · room · and no names",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "No names.",
+      "ar": "بلا أسماء.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "And from today we both read the tooth out loud before the chair goes back. Both of us saying it, not me saying it and you nodding.",
+      "ar": "ومن اليوم نقرأ كلانا السن بصوت مسموع قبل أن يُرجَع الكرسي. كلانا يقولها، لا أنا أقولها وأنتِ تُومئين.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "nodding",
+          "prop": "nodding",
+          "label": "both saying it · not one nodding",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "A nurse says one word and a dentist takes his hands away before asking why. The error is two letters in a typed appointment line; the original note was correct and written in words. Both of them own their half, the patient is told although nothing was done to her, the second injection is free, the near miss goes in the book without names, and from today the tooth is said out loud by both of them.",
+    "ar": "تقول ممرضة كلمة واحدة فيرفع طبيب يديه قبل أن يسأل لماذا. والخطأ حرفان في سطر موعد مكتوب؛ أما الملاحظة الأصلية فكانت صحيحة ومكتوبة بالكلمات. ويتحمّل كلٌّ منهما نصفه، وتُخبَر المريضة مع أنه لم يُفعل بها شيء، والحقنة الثانية بلا أجرة، وتُدوَّن الحادثة التي كادت تقع في السجلّ بلا أسماء، ومن اليوم يُقال السن بصوت مسموع منهما كليهما.",
+    "icon": "block_rule"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Grace say, and what does Dr Novak do before asking anything?",
+        "ar": "ماذا تقول غرايس، وماذا يفعل الدكتور نوفاك قبل أن يسأل أي شيء؟"
+      },
+      {
+        "en": "Why did she speak now rather than in three minutes?",
+        "ar": "لماذا تكلّمت الآن لا بعد ثلاث دقائق؟"
+      },
+      {
+        "en": "Where did the error come from, and where was the correct information?",
+        "ar": "من أين جاء الخطأ، وأين كانت المعلومة الصحيحة؟"
+      },
+      {
+        "en": "What does each of them own?",
+        "ar": "ما الذي يتحمّله كلٌّ منهما؟"
+      },
+      {
+        "en": "Why is the patient told although nothing was done to her?",
+        "ar": "لماذا تُخبَر المريضة مع أنه لم يُفعل بها شيء؟"
+      },
+      {
+        "en": "What goes in the near-miss book, and what changes from today?",
+        "ar": "ما الذي يُدوَّن في سجلّ الحوادث التي كادت تقع، وما الذي يتغيّر من اليوم؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In threes: a clinician about to start, a nurse who has spotted a discrepancy, and a patient who is awake. The nurse says one word only. The clinician must take their hands away and ask, then make the nurse repeat it slowly. Find where the two records disagree. Each person owns their own half out loud. Tell the patient even though nothing happened, waive what should be waived, record it without names, and agree one change to how the next patient is checked.",
+    "ar": "في ثلاثات: طبيب على وشك البدء، وممرضة لاحظت تناقضاً، ومريض مستيقظ. تقول الممرضة كلمة واحدة فقط. وعلى الطبيب أن يرفع يديه ويسأل، ثم يجعلها تكرّرها ببطء. وابحثا عن موضع اختلاف السجلّين. وليتحمّل كل شخص نصفه بصوت مسموع. وأخبرا المريض مع أنه لم يحدث شيء، واعفِ ما يجب إعفاؤه، ودوِّنا الأمر بلا أسماء، واتّفقا على تغيير واحد في طريقة التحقّق للمريض القادم."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

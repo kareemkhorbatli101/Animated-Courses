@@ -1,0 +1,438 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s10c2",
+  "unit": "Level 3 · Scenario 10",
+  "number": "Case 2",
+  "title": "Ninety seconds, and then she is yours",
+  "titleAr": "تسعون ثانية، ثم تصبح لك",
+  "setting": "the corridor between surgeries · the patient is already in the hygienist's chair and the handover has to happen standing up, in under two minutes",
+  "settingAr": "الممر بين غرف العلاج · المريضة في كرسي أخصائية الصحة بالفعل، وعلى التسليم أن يحدث وقوفاً، في أقلّ من دقيقتين",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "the corridor between surgeries",
+      "placeAr": "الممر بين غرف العلاج",
+      "backdrop": "staff_room",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "petra": {
+      "name": "Petra",
+      "role": "Dental hygienist",
+      "roleAr": "أخصائية صحة الفم",
+      "place": "the corridor between surgeries",
+      "placeAr": "الممر بين غرف العلاج",
+      "backdrop": "staff_room",
+      "side": "right",
+      "look": "rana",
+      "color": "#8c3350",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-4%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A length is set at the start, and kept.",
+        "ar": "تُحدّد مدّة في البداية، ويُلتزم بها.",
+        "icon": "clock_fast"
+      },
+      {
+        "en": "How the patient reacted is handed over as well as what she does.",
+        "ar": "يُسلَّم كيف تفاعلت المريضة كما يُسلَّم ما تفعله.",
+        "icon": "handwritten"
+      },
+      {
+        "en": "The hygienist asks what the patient has already been told.",
+        "ar": "تسأل أخصائية الصحة بماذا أُخبرت المريضة أصلاً.",
+        "icon": "handshake"
+      }
+    ],
+    "teaser": {
+      "en": "She has not been asked about it kindly before. She bristled when I raised it.",
+      "ar": "لم يسألها أحد عنها بلطف من قبل. وقد تحفّزت حين أثرت الأمر."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Ninety seconds, and then she is yours.",
+        "def": "setting the length of a handover before starting it",
+        "ar": "تسعون ثانية، ثم تصبح لك.",
+        "arDef": "تحديد طول التسليم قبل البدء به",
+        "icon": "clock_fast"
+      },
+      {
+        "term": "She has not been asked about it kindly before. She bristled.",
+        "def": "handing over a reaction, not only a fact",
+        "ar": "لم يسألها أحد عنها بلطف من قبل. وقد تحفّزت.",
+        "arDef": "تسليم تفاعل، لا واقعة فقط",
+        "icon": "handwritten"
+      },
+      {
+        "term": "It is in the record with the date.",
+        "def": "saying where a fact lives, not only what it is",
+        "ar": "وهو في السجلّ مع التاريخ.",
+        "arDef": "قول أين تسكن الواقعة، لا ما هي فقط",
+        "icon": "audit_trail"
+      },
+      {
+        "term": "This is what I actually need from you.",
+        "def": "marking the one request inside a long briefing",
+        "ar": "وهذا ما أحتاجه منك فعلاً.",
+        "arDef": "تمييز الطلب الواحد داخل إحاطة طويلة",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "Tell me today rather than in the notes.",
+        "def": "naming the channel as well as the task",
+        "ar": "أخبريني اليوم لا في الملف.",
+        "arDef": "تسمية القناة كما تُسمّى المهمة",
+        "icon": "phone_call"
+      },
+      {
+        "term": "And what have you already told her?",
+        "def": "the question that stops two clinicians contradicting each other",
+        "ar": "وبماذا أخبرتِها أصلاً؟",
+        "arDef": "السؤال الذي يمنع تناقض طبيبين",
+        "icon": "handshake"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "demir",
+      "en": "Ninety seconds, and then she is yours. Katarzyna Nowak, fifty-two, first time with you.",
+      "ar": "تسعون ثانية، ثم تصبح لك. كاتارجينا نواك، في الثانية والخمسين، أول مرة معك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Ninety",
+          "prop": "ninety_seconds",
+          "label": "ninety seconds · and then the handover is done",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "Go on.",
+      "ar": "تابعي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Generalised pocketing, four to five millimetres, worst upper right. No mobility anywhere.",
+      "ar": "جيوب معمّمة، أربعة إلى خمسة مليمترات، أسوأها في الأعلى الأيمن. ولا تحرّك في أي مكان.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Generalised",
+          "prop": "ten_scale",
+          "label": "numbers · and the worst site named",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "Smoker?",
+      "ar": "مدخّنة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Twelve a day, and she has not been asked about it kindly before. She bristled when I raised it.",
+      "ar": "اثنتا عشرة في اليوم، ولم يسألها أحد عنها بلطف من قبل. وقد تحفّزت حين أثرت الأمر.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "bristled",
+          "prop": "their_word",
+          "label": "how she reacted · not only what she does",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "Noted. So I do not open with the cigarettes.",
+      "ar": "سُجّل. إذن لا أفتح بالسجائر.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Please do not. Second thing, she is on apixaban, five milligrams twice daily. It is in the record with the date.",
+      "ar": "أرجوك لا تفعلي. الأمر الثاني، تتناول أبيكسابان، خمسة ملّيغرامات مرتين يومياً. وهو في السجلّ مع التاريخ.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "apixaban",
+          "prop": "medicine_box",
+          "label": "the drug · the dose · and where it is recorded",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "Then I split it. Two quadrants today, two in three weeks.",
+      "ar": "إذن أقسّمها. ربعان اليوم، وربعان بعد ثلاثة أسابيع.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "split",
+          "icon": "split",
+          "label": "her decision · made out of the drug",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "That is what I would do. Third thing, and this is what I actually need from you.",
+      "ar": "هذا ما كنت سأفعله. الأمر الثالث، وهو ما أحتاجه منك فعلاً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Go ahead.",
+      "ar": "تفضّلي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "The upper right second molar bled on probing from a single deep spot, not generally. I want your opinion on whether that is periodontal or a cracked root.",
+      "ar": "الرحى الثانية العلوية اليمنى نزفت عند السَّبر من نقطة عميقة واحدة، لا بشكل عام. أريد رأيك: هل هذا لثوي أم جذر متشقّق.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "single",
+          "prop": "tooth_crack",
+          "label": "one deep spot · not a general pattern",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "You want me to probe it specifically and tell you.",
+      "ar": "تريدين منّي سَبره تحديداً وإخبارك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Specifically, and tell me today rather than in the notes.",
+      "ar": "تحديداً، وأخبريني اليوم لا في الملف.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "today",
+          "prop": "as_practicable",
+          "label": "today · not «in the notes»",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "And what have you already told her?",
+      "ar": "وبماذا أخبرتِها أصلاً؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "already",
+          "prop": "promise_handover",
+          "label": "the question that stops a contradiction",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "That she has gum disease, that it is treatable, that today is cleaning and not surgery, and that I will see her again in six weeks.",
+      "ar": "أن لديها داء لثة، وأنه قابل للعلاج، وأن اليوم تنظيف لا جراحة، وأنني سأراها بعد ستة أسابيع.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "treatable",
+          "prop": "four_part_no",
+          "label": "four things said · all four to be kept",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "Nothing about losing teeth?",
+      "ar": "ولا شيء عن فقدان الأسنان؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Nothing, and I would rather that came from me once we know about that molar.",
+      "ar": "لا شيء، وأفضّل أن يأتي ذلك منّي حين نعرف أمر تلك الرحى.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "rather",
+          "prop": "who_you_ask",
+          "label": "who says the hard sentence, and when",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "Understood. Let me say it back. Pocketing four to five, worst upper right, no mobility. Apixaban, so two quadrants today. Do not lead with smoking.",
+      "ar": "مفهوم. دعيني أعيد. جيوب أربعة إلى خمسة، أسوأها الأعلى الأيمن، لا تحرّك. أبيكسابان، فربعان اليوم. ولا أبدأ بالتدخين.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "say",
+          "prop": "read_back",
+          "label": "the whole handover · read back",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "Probe the upper right second molar specifically and report to you today. She has been told treatable, not surgery, six weeks, nothing about loss.",
+      "ar": "أسبر الرحى الثانية العلوية اليمنى تحديداً وأبلّغك اليوم. وقد أُخبرت: قابل للعلاج، لا جراحة، ستة أسابيع، ولا شيء عن الفقدان.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "All correct. One addition, if she raises smoking herself, take it.",
+      "ar": "كله صحيح. وإضافة واحدة: إن أثارت هي التدخين، فخُذيه.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "addition",
+          "prop": "open_question",
+          "label": "if she raises it · take it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "If she raises it, I take it. Thank you.",
+      "ar": "إن أثارته، آخذه. شكراً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Eighty seconds. She is yours.",
+      "ar": "ثمانون ثانية. إنها لك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Eighty",
+          "prop": "four_seconds",
+          "label": "eighty seconds · under budget",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "A good handover carries three things a note cannot: the one request that matters, how the patient reacted to a difficult subject, and exactly what she has already been told so that nobody contradicts anybody. Petra asks for the last of these herself, reads the whole briefing back standing in a corridor, and gets one addition. Eighty seconds, under budget.",
+    "ar": "التسليم الجيد يحمل ثلاثة أشياء لا يحملها ملف: الطلب الواحد المهمّ، وكيف تفاعلت المريضة مع موضوع صعب، وبماذا أُخبرت بالضبط كي لا يناقض أحد أحداً. وتسأل بيترا عن الأخير بنفسها، وتعيد الإحاطة كاملة واقفةً في ممر، وتحصل على إضافة واحدة. ثمانون ثانية، تحت الميزانية.",
+    "icon": "handshake"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How long does Dr Demir ask for, and how long does she take?",
+        "ar": "كم مدّة تطلبها الدكتورة دمير، وكم تستغرق؟"
+      },
+      {
+        "en": "What are the pocket depths, the worst site, and the mobility?",
+        "ar": "ما أعماق الجيوب، وأسوأ موضع، وحالة التحرّك؟"
+      },
+      {
+        "en": "What does she say about the smoking, and what does Petra decide?",
+        "ar": "ماذا تقول عن التدخين، وما تقرّره بيترا؟"
+      },
+      {
+        "en": "How does the apixaban change today's appointment?",
+        "ar": "كيف يغيّر الأبيكسابان موعد اليوم؟"
+      },
+      {
+        "en": "What is the one thing Dr Demir actually needs, and by when?",
+        "ar": "ما الشيء الوحيد الذي تحتاجه الدكتورة دمير فعلاً، ومتى؟"
+      },
+      {
+        "en": "What has the patient been told, and what has she deliberately not been told?",
+        "ar": "بماذا أُخبرت المريضة، وما الذي لم تُخبَر به عن قصد؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs, standing. Hand a patient over in ninety seconds. Open by stating the length. Give the clinical findings as numbers with the worst site named, then one medicine with its dose and where it is recorded. Mark your single real request and say by when and by which channel you want the answer. Say how the patient reacted to one difficult subject. Then let the receiver ask what the patient has already been told, and read the whole briefing back.",
+    "ar": "في أزواج، وقوفاً. سلِّم مريضاً في تسعين ثانية. وافتتح بتحديد المدّة. وأعطِ الموجودات السريرية أرقاماً مع تسمية أسوأ موضع، ثم دواءً واحداً بجرعته وبموضع تدوينه. ومَيِّز طلبك الحقيقي الواحد وقل متى وبأي قناة تريد الجواب. وقل كيف تفاعل المريض مع موضوع صعب واحد. ثم دع المستلم يسأل بماذا أُخبر المريض أصلاً، وأعِد الإحاطة كاملة."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

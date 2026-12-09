@@ -1,0 +1,415 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s12c1",
+  "unit": "Level 3 · Scenario 12",
+  "number": "Case 1",
+  "title": "I am going to tell you before you ask",
+  "titleAr": "سأخبرك قبل أن تسألي",
+  "setting": "surgery one · a crown fitted in June came away on Saturday, into her hand, in a restaurant · she is sitting upright with her coat still on",
+  "settingAr": "غرفة العلاج الأولى · تاج رُكّب في حزيران سقط يوم السبت، في يدها، في مطعم · تجلس منتصبة ومعطفها ما زال عليها",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "enwright": {
+      "name": "Mrs Enwright",
+      "role": "June crown came away",
+      "roleAr": "تاج حزيران سقط",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "beatriz",
+      "color": "#8c3350",
+      "voice": "en-US-EmmaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The apology comes first and has no «but» after it.",
+        "ar": "الاعتذار يأتي أولاً ولا يتبعه «لكن».",
+        "icon": "thanks"
+      },
+      {
+        "en": "The money is answered second, before she can ask.",
+        "ar": "المال يُجاب ثانياً، قبل أن تسأل.",
+        "icon": "credit_note"
+      },
+      {
+        "en": "What is known is separated from what is not, and a colleague is asked to judge.",
+        "ar": "يُفصل ما يُعرف عمّا لا يُعرف، ويُطلب من زميل أن يحكم.",
+        "icon": "scale_fair"
+      }
+    ],
+    "teaser": {
+      "en": "I cannot be the person who judges that about myself.",
+      "ar": "لا يمكن أن أكون أنا من يحكم في ذلك على نفسي."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I want to tell you something before you ask me.",
+        "def": "taking the first word when the news is bad",
+        "ar": "أريد أن أخبرك بشيء قبل أن تسأليني.",
+        "arDef": "أخذ الكلمة الأولى حين يكون الخبر سيّئاً",
+        "icon": "broadcast"
+      },
+      {
+        "term": "I am sorry. It has come away far too early.",
+        "def": "an apology with no explanation hung on the end of it",
+        "ar": "أنا آسفة. سقط قبل وقته بكثير.",
+        "arDef": "اعتذار لا يُعلَّق في آخره أي تفسير",
+        "icon": "thanks"
+      },
+      {
+        "term": "That is precisely why I said it second and not last.",
+        "def": "why the money cannot wait until the end",
+        "ar": "لهذا بالتحديد قلتها ثانياً لا أخيراً.",
+        "arDef": "لماذا لا يستطيع المال أن ينتظر النهاية",
+        "icon": "credit_note"
+      },
+      {
+        "term": "I will tell you what I know, and then what I do not.",
+        "def": "the honest structure for a question you cannot fully answer",
+        "ar": "سأخبرك بما أعرف، ثم بما لا أعرف.",
+        "arDef": "البنية الصادقة لسؤال لا تستطيع إجابته كاملاً",
+        "icon": "two_docs"
+      },
+      {
+        "term": "I cannot be the person who judges that about myself.",
+        "def": "why a second opinion is a duty and not a weakness",
+        "ar": "لا يمكن أن أكون أنا من يحكم في ذلك على نفسي.",
+        "arDef": "لماذا الرأي الثاني واجب لا ضعف",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "It stays no whatever he finds.",
+        "def": "keeping the money answer independent of the verdict",
+        "ar": "يبقى «لا» مهما وجد.",
+        "arDef": "إبقاء جواب المال مستقلاً عن الحكم",
+        "icon": "approve"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "demir",
+      "en": "Keep your coat on a moment. I want to tell you something before you ask me.",
+      "ar": "أبقي معطفك عليك لحظة. أريد أن أخبرك بشيء قبل أن تسأليني.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "coat",
+          "prop": "chair_up_money",
+          "label": "coat on · chair still up",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "enwright",
+      "en": "That is not a sentence anybody enjoys hearing.",
+      "ar": "هذه ليست جملة يسرّ أحد بسماعها.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "No. I am sorry. The crown I fitted in June has come away, and it has come away far too early.",
+      "ar": "لا. أنا آسفة. التاج الذي ركّبته في حزيران سقط، وسقط قبل وقته بكثير.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "sorry",
+          "prop": "apology_excuse",
+          "label": "sorry · with nothing after it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "enwright",
+      "en": "It came off on Saturday. Into my hand, in a restaurant.",
+      "ar": "سقط يوم السبت. في يدي، في مطعم.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "There is nothing to pay today, and nothing to pay for the new one.",
+      "ar": "لا شيء يُدفع اليوم، ولا شيء يُدفع للتاج الجديد.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "nothing",
+          "prop": "no_charge",
+          "label": "the money answered second · not last",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "enwright",
+      "en": "I have spent four days working out what it would cost me.",
+      "ar": "أمضيت أربعة أيام أحسب ما سيكلّفني.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I know. That is precisely why I said it second and not last.",
+      "ar": "أعرف. ولهذا بالتحديد قلتها ثانياً لا أخيراً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "enwright",
+      "en": "So why did it come off? Did you do something wrong?",
+      "ar": "فلماذا سقط؟ هل فعلتِ شيئاً خطأ؟",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I am not going to guess at you. I will tell you what I know, and then what I do not.",
+      "ar": "لن أخمّن في وجهك. سأخبرك بما أعرف، ثم بما لا أعرف.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "know",
+          "prop": "two_readings",
+          "label": "what I know · and then what I do not",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "enwright",
+      "en": "Go on.",
+      "ar": "تابعي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "What I know is that there was less tooth under it than the June picture suggested, and I prepared it slightly short at the back.",
+      "ar": "ما أعرفه أن السن تحته كان أقلّ مما أوحت به صورة حزيران، وأنني أعددته قصيراً قليلاً في الخلف.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "picture",
+          "prop": "xray_film",
+          "label": "the finding · stated against herself",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "enwright",
+      "en": "And what you do not know.",
+      "ar": "وما لا تعرفينه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Whether I should have seen that in June. I cannot be the person who judges that about myself.",
+      "ar": "هل كان عليّ أن أرى ذلك في حزيران. ولا يمكن أن أكون أنا من يحكم في ذلك على نفسي.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "judges",
+          "prop": "third_reader",
+          "label": "she cannot be her own judge",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "enwright",
+      "en": "So who does?",
+      "ar": "فمن يحكم؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I have asked Dr Novak to look at the June radiographs this week and tell me straight.",
+      "ar": "طلبت من الدكتور نوفاك أن ينظر في صور حزيران هذا الأسبوع ويخبرني بصراحة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "asked",
+          "prop": "second_person",
+          "label": "a named colleague · a named week",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "enwright",
+      "en": "You are allowed to do that? Ask a colleague to check you?",
+      "ar": "هل يُسمح لك بذلك؟ أن تطلبي من زميل أن يتحقّق منك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I am expected to. And if he tells me I missed it, I will telephone you on Friday and say so.",
+      "ar": "بل هذا متوقّع منّي. وإن أخبرني أنني أخطأت، سأتّصل بك الجمعة وأقول ذلك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Friday",
+          "prop": "clock_530",
+          "label": "a day named · for the harder answer",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "enwright",
+      "en": "And if you did miss it, does the money change?",
+      "ar": "وإن كنتِ أخطأتِ، هل يتغيّر المال؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "No. The answer about money was already no, and it stays no whatever he finds.",
+      "ar": "لا. الجواب عن المال كان «لا» أصلاً، ويبقى «لا» مهما وجد.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "stays",
+          "prop": "both_true",
+          "label": "the money answer does not depend on the verdict",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "enwright",
+      "en": "I had assumed I would have to fight you.",
+      "ar": "كنت أظنّ أنني سأضطرّ إلى مصارعتك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Most people do. That is why most complaints go somewhere else instead of to me.",
+      "ar": "معظم الناس يظنّون ذلك. ولهذا تذهب معظم الشكاوى إلى مكان آخر بدلاً من أن تأتي إليّ.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "complaints",
+          "prop": "complaint",
+          "label": "why complaints go elsewhere",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "enwright",
+      "en": "Then take the coat.",
+      "ar": "إذن خذي المعطف.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Dr Demir takes the first word, apologises with nothing attached, and answers the money second because four days of arithmetic are already in the room. Then she separates what she knows from what she cannot judge about herself, names the colleague who will judge it and the day she will telephone with his answer, and makes the money answer independent of that verdict.",
+    "ar": "تأخذ الدكتورة دمير الكلمة الأولى، وتعتذر دون أن تُعلّق شيئاً، وتجيب عن المال ثانياً لأن أربعة أيام من الحساب موجودة في الغرفة بالفعل. ثم تفصل ما تعرفه عمّا لا تستطيع الحكم فيه على نفسها، وتسمّي الزميل الذي سيحكم واليوم الذي ستتّصل فيه بجوابه، وتجعل جواب المال مستقلاً عن ذلك الحكم.",
+    "icon": "thanks"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Dr Demir do before the patient can ask anything?",
+        "ar": "ماذا تفعل الدكتورة دمير قبل أن تسأل المريضة أي شيء؟"
+      },
+      {
+        "en": "Why does she answer the money second rather than last?",
+        "ar": "لماذا تجيب عن المال ثانياً لا أخيراً؟"
+      },
+      {
+        "en": "What does she say she knows, and what does she say she does not?",
+        "ar": "ما الذي تقول إنها تعرفه، وما الذي تقول إنها لا تعرفه؟"
+      },
+      {
+        "en": "Who will judge whether she missed something, and by when?",
+        "ar": "من سيحكم هل أخطأت، وفي أي موعد؟"
+      },
+      {
+        "en": "Does the verdict change the money? Why does that matter?",
+        "ar": "هل يغيّر الحكم المال؟ ولماذا يهمّ ذلك؟"
+      },
+      {
+        "en": "Why does she say most complaints go somewhere else?",
+        "ar": "لماذا تقول إن معظم الشكاوى تذهب إلى مكان آخر؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs, patient standing with their coat on. Something you did has failed early. Take the first word. Apologise with nothing attached to it. Answer the money second, before they ask. Then split your answer into what you know and what you cannot judge about yourself, name a colleague who will judge it and a day you will telephone, and state that the money answer does not depend on what they find.",
+    "ar": "في أزواج، والمريض واقف بمعطفه. شيء فعلته فشل قبل وقته. خُذ الكلمة الأولى. واعتذر دون أن تُعلّق شيئاً بالاعتذار. وأجِب عن المال ثانياً، قبل أن يسأل. ثم اقسم جوابك إلى ما تعرفه وما لا تستطيع الحكم فيه على نفسك، وسمِّ زميلاً سيحكم ويوماً ستتّصل فيه، واذكر أن جواب المال لا يعتمد على ما سيجده."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

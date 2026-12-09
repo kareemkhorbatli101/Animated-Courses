@@ -1,0 +1,430 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s11c2",
+  "unit": "Level 3 · Scenario 11",
+  "number": "Case 2",
+  "mode": "phone",
+  "title": "You were right to ring",
+  "titleAr": "كنت محقاً في الاتّصال",
+  "setting": "the out-of-hours line at eleven at night · the socket has started bleeding again and the patient has spent an hour deciding whether he is allowed to telephone",
+  "settingAr": "خطّ ما بعد الدوام في الحادية عشرة ليلاً · عاد النزف من حفرة السن، وقد أمضى المريض ساعة يحسم هل يُسمح له بالاتّصال",
+  "speakers": {
+    "novak": {
+      "name": "Dr Novak",
+      "role": "On the out-of-hours line",
+      "roleAr": "على خطّ ما بعد الدوام",
+      "place": "the practice office",
+      "placeAr": "مكتب العيادة",
+      "backdrop": "practice_office",
+      "side": "left",
+      "look": "pedro",
+      "color": "#2f8f84",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    },
+    "pinkney": {
+      "name": "Mr Pinkney",
+      "role": "At home · bleeding restarted",
+      "roleAr": "في البيت · عاد النزف",
+      "place": "at home, eleven at night",
+      "placeAr": "في البيت، الحادية عشرة ليلاً",
+      "backdrop": "phone_corner",
+      "side": "right",
+      "look": "tarek",
+      "color": "#8c3350",
+      "voice": "en-US-EricNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "«You were right to ring» comes before any clinical question.",
+        "ar": "«كنت محقاً في الاتّصال» تأتي قبل أي سؤال سريري.",
+        "icon": "approve"
+      },
+      {
+        "en": "Blood is measured in a teaspoon, an eggcup and a mug.",
+        "ar": "الدم يُقاس بملعقة شاي وكأس بيضة وكوب.",
+        "icon": "scale_fair"
+      },
+      {
+        "en": "He admits he disobeyed, and is told the clinician is relieved, not cross.",
+        "ar": "يعترف بأنه خالف التعليمات، فيُقال له إن الطبيب مرتاح لا غاضب.",
+        "icon": "thanks"
+      }
+    ],
+    "teaser": {
+      "en": "Blood mixed with spit looks like ten times what it is.",
+      "ar": "الدم المخلوط باللعاب يبدو عشرة أضعاف ما هو عليه."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "You were right to ring.",
+        "def": "the first four words, before any question at all",
+        "ar": "كنت محقاً في الاتّصال.",
+        "arDef": "الكلمات الأربع الأولى، قبل أي سؤال",
+        "icon": "approve"
+      },
+      {
+        "term": "Are you spitting, or filling up and swallowing it?",
+        "def": "the single question that separates urgent from not",
+        "ar": "هل تبصق، أم أن فمك يمتلئ وأنت تبلعه؟",
+        "arDef": "السؤال الواحد الذي يفصل العاجل عن غيره",
+        "icon": "split"
+      },
+      {
+        "term": "How much, in something I can picture? A teaspoon, an eggcup, a mug?",
+        "def": "giving a frightened patient a scale he can answer",
+        "ar": "كم المقدار، بشيء أستطيع تخيّله؟ ملعقة شاي، أم كأس بيضة، أم كوب؟",
+        "arDef": "إعطاء مريض خائف مقياساً يستطيع الإجابة عنه",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "I am not cross, I am relieved, because it means we know the cause.",
+        "def": "what to say when a patient admits ignoring your instruction",
+        "ar": "لست غاضباً، بل مرتاح، لأن هذا يعني أننا نعرف السبب.",
+        "arDef": "ما يُقال حين يعترف المريض بتجاهل تعليمتك",
+        "icon": "thanks"
+      },
+      {
+        "term": "Bite hard for fifteen minutes by the clock. Not once.",
+        "def": "an instruction with the temptation to check it forbidden",
+        "ar": "اعضض بقوة خمس عشرة دقيقة بالساعة. ولا مرة.",
+        "arDef": "تعليمة مع منع إغراء التفقّد",
+        "icon": "clock_fast"
+      },
+      {
+        "term": "Telephone me either way before midnight so I know.",
+        "def": "closing the loop so silence is not mistaken for improvement",
+        "ar": "اتّصل بي في الحالتين قبل منتصف الليل لأعرف.",
+        "arDef": "إغلاق الحلقة كي لا يُفهم الصمت تحسّناً",
+        "icon": "phone_call"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "pinkney",
+      "en": "I am very sorry to telephone at this hour.",
+      "ar": "أعتذر بشدّة للاتّصال في هذه الساعة.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "You were right to ring. Say that back to yourself and then tell me what is happening.",
+      "ar": "كنت محقاً في الاتّصال. قل ذلك لنفسك ثم أخبرني بما يحدث.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "right",
+          "prop": "never_nuisance",
+          "label": "the first sentence · before any question",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "It has started bleeding again. About an hour ago.",
+      "ar": "عاد النزف. قبل نحو ساعة.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Thank you. First question, are you spitting blood, or is your mouth filling up and you are swallowing it?",
+      "ar": "شكراً. السؤال الأول: هل تبصق الدم، أم أن فمك يمتلئ وأنت تبلعه؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "spitting",
+          "prop": "yes_no_trap",
+          "label": "spitting · or swallowing · the question that sorts it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Spitting. Into a bowl.",
+      "ar": "أبصق. في وعاء.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Good, that is the better answer. How much, in something I can picture? A teaspoon, an eggcup, a mug?",
+      "ar": "جيد، هذا الجواب الأفضل. وكم المقدار، بشيء أستطيع تخيّله؟ ملعقة شاي، أم كأس بيضة، أم كوب؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "much",
+          "prop": "ten_scale",
+          "label": "a teaspoon · an eggcup · a mug",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Less than an eggcup, over the hour. But it looks like gallons in the sink.",
+      "ar": "أقلّ من كأس بيضة، خلال الساعة. لكنه يبدو غالونات في المغسلة.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "It always does. Blood mixed with spit looks like ten times what it is.",
+      "ar": "دائماً يبدو كذلك. فالدم المخلوط باللعاب يبدو عشرة أضعاف ما هو عليه.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "always",
+          "prop": "mirror_too_late",
+          "label": "it always looks like ten times",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "So it is not an emergency.",
+      "ar": "إذن ليست حالة طارئة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "It is not, on what you have told me. Did you rinse at all?",
+      "ar": "ليست كذلك، بناءً على ما أخبرتني. وهل تمضمضت أبداً؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "rinse",
+          "prop": "the_clot",
+          "label": "the one question that finds the cause",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "I did. I know you said not to. It felt horrible and I rinsed twice.",
+      "ar": "نعم. أعرف أنكم قلتم لا. كان الإحساس فظيعاً فتمضمضت مرتين.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "That is almost certainly why. I am not cross, I am relieved, because it means we know the cause.",
+      "ar": "هذا هو السبب على الأرجح. وأنا لست غاضباً، بل مرتاح، لأن هذا يعني أننا نعرف السبب.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "cross",
+          "prop": "no_blame",
+          "label": "not cross · relieved · and why",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "What do I do?",
+      "ar": "ما الذي أفعله؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Roll a clean handkerchief into a sausage, put it straight onto the socket, and bite hard for fifteen minutes by the clock.",
+      "ar": "لُفّ منديلاً نظيفاً كأسطوانة، وضعه مباشرة على حفرة السن، واعضض بقوة خمس عشرة دقيقة بالساعة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Roll",
+          "prop": "stop_hand",
+          "label": "a thing from his own house · and a clock",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Fifteen. Not checking.",
+      "ar": "خمس عشرة. دون تفقّد.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Not once. Sit upright, not lying down, and do not talk to anybody while you do it.",
+      "ar": "ولا مرة. واجلس منتصباً لا مستلقياً، ولا تتكلّم مع أحد وأنت تفعل ذلك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "upright",
+          "prop": "chair_up",
+          "label": "upright · and silent",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "And if it is still going?",
+      "ar": "وإن استمرّ؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Repeat it once. If it is still going after the second fifteen minutes, telephone me again and I will meet you at the practice.",
+      "ar": "أعِدها مرة واحدة. وإن استمرّ بعد الخمس عشرة الثانية، فاتّصل بي مرة أخرى وسألقاك في العيادة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Repeat",
+          "prop": "safety_net",
+          "label": "once more · and then a person, not advice",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "You would come out?",
+      "ar": "هل ستخرج من أجلي؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "I would. That is what this number is for. Two other things, if you feel faint, or if you are swallowing rather than spitting, do not wait for the fifteen minutes.",
+      "ar": "نعم. لهذا وُجد هذا الرقم. وأمران آخران: إن أحسست بدوار، أو إن كنت تبلع بدل أن تبصق، فلا تنتظر الخمس عشرة دقيقة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "faint",
+          "icon": "flag_alert",
+          "label": "the two signs that cancel the plan",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "Then it is the hospital.",
+      "ar": "عندها المستشفى.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Then it is the hospital, and ring me from the car. Telephone me either way before midnight so I know.",
+      "ar": "عندها المستشفى، واتّصل بي من السيارة. واتّصل بي في الحالتين قبل منتصف الليل لأعرف.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "midnight",
+          "prop": "clock_530",
+          "label": "before midnight · either way",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pinkney",
+      "en": "I will. Thank you for not making me feel foolish.",
+      "ar": "سأفعل. وشكراً لأنك لم تجعلني أشعر بالحماقة.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "The hardest part of a night call has already happened: the patient decided to make it. Dr Novak answers that first, then sorts urgent from not with one question, measures blood in kitchen objects, and tells a patient who admits rinsing twice that he is relieved rather than cross. The treatment is a handkerchief and a clock, with the two signs that cancel it, and a call back either way before midnight.",
+    "ar": "أصعب جزء من مكالمة ليلية قد حدث بالفعل: المريض قرّر أن يتّصل. فيجيب الدكتور نوفاك عن ذلك أولاً، ثم يفصل العاجل عن غيره بسؤال واحد، ويقيس الدم بأدوات المطبخ، ويقول لمريض يعترف بأنه تمضمض مرتين إنه مرتاح لا غاضب. والعلاج منديل وساعة، مع العلامتين التي تُلغيان ذلك، ومكالمة في الحالتين قبل منتصف الليل.",
+    "icon": "phone_call"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Dr Novak say before any clinical question?",
+        "ar": "ماذا يقول الدكتور نوفاك قبل أي سؤال سريري؟"
+      },
+      {
+        "en": "What is his first question, and why does the answer matter?",
+        "ar": "ما سؤاله الأول، ولماذا يهمّ الجواب؟"
+      },
+      {
+        "en": "How does he get a measurement of the bleeding?",
+        "ar": "كيف يحصل على قياس للنزف؟"
+      },
+      {
+        "en": "What is the probable cause, and how does he respond to the admission?",
+        "ar": "ما السبب المحتمل، وكيف يردّ على الاعتراف؟"
+      },
+      {
+        "en": "Describe the treatment exactly, including the posture and the silence.",
+        "ar": "صِف العلاج بدقّة، بما في ذلك الجلسة والصمت."
+      },
+      {
+        "en": "What two things mean he should not wait, and what must he do either way?",
+        "ar": "ما الأمران التي تعنيان أنه لا ينتظر، وما عليه فعله في الحالتين؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs on the telephone, late at night. The caller apologises for ringing. Answer that before anything else. Ask the one question that separates urgent from not, then get a measurement using three household objects. When the caller admits ignoring an instruction, say you are relieved rather than cross, and why. Give a treatment using only what is in their house, with a clock and a ban on checking. Finish with the two signs that cancel the plan and a call back time.",
+    "ar": "في أزواج على الهاتف، في وقت متأخّر من الليل. يعتذر المتّصل عن الاتّصال. أجِب عن ذلك قبل أي شيء آخر. واسأل السؤال الواحد الذي يفصل العاجل عن غيره، ثم احصل على قياس بثلاثة أشياء منزلية. وحين يعترف المتّصل بتجاهل تعليمة، قل إنك مرتاح لا غاضب، وبيّن لماذا. وأعطِ علاجاً بما في بيته فقط، مع ساعة ومنع التفقّد. واختم بالعلامتين التي تُلغيان الخطة وبوقت للاتّصال."
+  },
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}
