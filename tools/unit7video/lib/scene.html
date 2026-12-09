@@ -361,6 +361,15 @@ body{font-family:Inter,sans-serif;color:var(--ink);-webkit-font-smoothing:antial
 #extras .ex .nm{font-size:17px;font-weight:700;color:#8fa9c4;white-space:nowrap}
 #extras .cap{position:absolute;top:-24px;left:0;right:0;text-align:center;font-size:15px;
   font-weight:800;letter-spacing:2px;color:#5f7e9d;text-transform:uppercase}
+/* A third person who actually speaks. Same slot, bigger, and lit when it is
+   their turn. The slot sits between the badge and the cue stage and touches
+   neither; build/check_layout.js proves it frame by frame. */
+#extras.speaking .ex .av{width:100px;height:100px;flex:0 0 100px;
+  transition:none;border-color:rgba(255,255,255,.22)}
+#extras.speaking .ex .nm{font-size:19px;color:#8fa9c4}
+#extras.speaking .ex.act .av{border-color:var(--accent);
+  box-shadow:0 0 0 4px color-mix(in srgb, var(--accent) 26%, transparent)}
+#extras.speaking .ex.act .nm{color:#f2f7fd}
 
 /* takeaway */
 #pTakeaway{display:flex;align-items:center;justify-content:center;padding:0 170px}

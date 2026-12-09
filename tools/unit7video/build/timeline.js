@@ -176,6 +176,7 @@ function main() {
       mode: c.mode || 'phone', extras: c.extras || null, arabicAudio: c.arabicAudio !== false,
       visual: c.visual || null,
       badge: c.badge || null,
+      extrasCap: c.extrasCap || null,
       narratorLook: (c.narrator && c.narrator.look) || 'narrator_m'
     },
     segments: segs,

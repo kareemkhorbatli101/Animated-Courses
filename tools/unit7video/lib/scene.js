@@ -366,15 +366,21 @@ function init(tl) {
       E.callLink.style.display = 'none';
     }
     /* meeting mode: the colleagues who are in the room but not speaking */
-    if (tl.meta.mode === 'meeting' && tl.meta.extras && tl.meta.extras.length) {
+    var ex = tl.meta.extras || [];
+    var speaks = ex.some(function (x) { return x.sp; });
+    if (ex.length && (tl.meta.mode === 'meeting' || speaks)) {
       E.extras = $('#extras');
       E.extras.style.display = 'flex';
-      E.extras.innerHTML = '<span class="cap">also in the room</span>' +
-        tl.meta.extras.map(function (x) {
-          return '<div class="ex"><div class="av"><svg viewBox="112 104 176 176">' +
+      if (speaks) E.extras.classList.add('speaking');
+      E.extras.innerHTML = '<span class="cap">' +
+        esc(tl.meta.extrasCap || 'also in the room') + '</span>' +
+        ex.map(function (x) {
+          return '<div class="ex"' + (x.sp ? ' data-sp="' + esc(x.sp) + '"' : '') +
+            '><div class="av"><svg viewBox="112 104 176 176">' +
             CHAR.build(x.look) + '</svg></div><span class="nm">' + esc(x.name) +
             '</span></div>';
         }).join('');
+      E.exEls = [].slice.call(E.extras.querySelectorAll('.ex[data-sp]'));
     }
   }
   E.railData = buildRail(tl);
@@ -562,6 +568,9 @@ function paint(s, lt, t, alpha) {
       var sp1 = speaking(s.words || [], b1, t);
       var sp2 = b2 === undefined ? 0 : speaking(s.words2 || [], b2, t);
       var talking = sp1 || sp2;
+      if (E.exEls) E.exEls.forEach(function (el) {
+        el.classList.toggle('act', el.getAttribute('data-sp') === d.sp);
+      });
       Object.keys(E.sides).forEach(function (k) {
         var S = E.sides[k], act = k === d.sp;
         CHAR.pose(S.ch, { t: t, speak: act ? talking : 0, lean: act ? (k === 'lina' ? 8 : -8) : 0 });

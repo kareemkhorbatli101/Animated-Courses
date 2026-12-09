@@ -110,6 +110,29 @@ def check_content(cid, icons, problems):
         elif mode not in MODES:
             say(f"mode {mode!r} is not one of " + ", ".join(sorted(MODES)))
 
+        # The stage has two speaker panels, filled from the first two speaker
+        # keys. A third speaker would have a subtitle and no face, so any
+        # speaker beyond the first two must be declared in 'extras' with a
+        # matching 'sp', which lights their avatar when it is their turn.
+        keys = list((c.get("speakers") or {}).keys())
+        spoken = {ln["sp"] for ln in c["dialogue"]}
+        for k in spoken:
+            if k not in keys:
+                say(f"dialogue uses speaker {k!r}, which is not declared")
+        beyond = [k for k in keys[2:] if k in spoken]
+        covered = {x.get("sp") for x in (c.get("extras") or []) if x.get("sp")}
+        for k in beyond:
+            if k not in covered:
+                say(f"speaker {k!r} is the {keys.index(k)+1}rd in the room and "
+                    "speaks, but has no 'extras' entry with sp=" + repr(k)
+                    + " — they would appear with no face")
+        for x in (c.get("extras") or []):
+            k = x.get("sp")
+            if k and k in keys[:2]:
+                say(f"extras entry sp={k!r} is already one of the two panels")
+            if k and k not in keys:
+                say(f"extras entry sp={k!r} is not a declared speaker")
+
         # Two people in the same room must be shown in the same room.
         if mode in ("inPerson", "meeting"):
             backs = {k: (sp.get("backdrop") or sp.get("place"))

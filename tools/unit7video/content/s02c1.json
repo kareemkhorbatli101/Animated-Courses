@@ -1,0 +1,425 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s02c1",
+  "unit": "Level 1 · Scenario 2",
+  "number": "Case 1",
+  "title": "No, nothing. Oh, except the valve",
+  "titleAr": "لا، لا شيء. آه، إلا الصِمام",
+  "setting": "surgery two · a new patient of sixty-one · a medical form with the word no written in every single box",
+  "settingAr": "غرفة العلاج الثانية · مريض جديد في الحادية والستين · استمارة طبية كُتب فيها «لا» في كل خانة",
+  "speakers": {
+    "novak": {
+      "name": "Dr Novak",
+      "role": "Associate dentist",
+      "roleAr": "طبيب أسنان مشارك",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "pedro",
+      "color": "#3f9ec4",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    },
+    "stanley": {
+      "name": "Stanley",
+      "role": "New patient, sixty-one",
+      "roleAr": "مريض جديد، في الحادية والستين",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "kamau",
+      "color": "#2f5d68",
+      "voice": "en-US-RogerNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The form in his hand says no to everything.",
+        "ar": "الاستمارة التي بيده تقول «لا» لكل شيء.",
+        "icon": "no_stamp"
+      },
+      {
+        "en": "One question gets an answer the form never did.",
+        "ar": "سؤال واحد يأتي بجواب لم تأتِ به الاستمارة قطّ.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for the two things he cannot name.",
+        "ar": "انتبه للشيئين اللذين لا يستطيع تسميتهما.",
+        "icon": "no_name"
+      }
+    ],
+    "teaser": {
+      "en": "I would rather be thorough for ten minutes than careful for an hour afterwards.",
+      "ar": "أفضّل أن أكون دقيقاً عشر دقائق على أن أكون حذراً ساعة بعد ذلك."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I always check, because the boxes are narrow.",
+        "def": "why you ask again, said without accusing the patient of lying",
+        "ar": "أتحقّق دائماً، لأن الخانات ضيّقة.",
+        "arDef": "لماذا تسأل مرة أخرى، دون أن تتّهم المريض بالكذب",
+        "icon": "inspect"
+      },
+      {
+        "term": "Have you ever stayed overnight in a hospital?",
+        "def": "an event the patient remembers, instead of a diagnosis he may not know",
+        "ar": "هل سبق أن بتّ ليلة في المستشفى؟",
+        "arDef": "حدث يتذكّره المريض، بدل تشخيص قد لا يعرفه",
+        "icon": "history_good"
+      },
+      {
+        "term": "A replaced valve changes what I do before I clean below the gum.",
+        "def": "why it matters here, in one sentence, with no lecture",
+        "ar": "الصِمام المستبدل يغيّر ما أفعله قبل التنظيف تحت اللثة.",
+        "arDef": "لماذا يهمّ هذا هنا، في جملة واحدة، دون محاضرة",
+        "icon": "shield"
+      },
+      {
+        "term": "A small white one for the blood pressure.",
+        "def": "what a patient gives you instead of a name - a colour and a size",
+        "ar": "حبّة بيضاء صغيرة لضغط الدم.",
+        "arDef": "ما يعطيك إياه المريض بدل الاسم: لون وحجم",
+        "icon": "no_name"
+      },
+      {
+        "term": "Telephone her now, while I set up.",
+        "def": "turning next time into now, before the appointment starts",
+        "ar": "اتصل بها الآن، بينما أجهّز.",
+        "arDef": "تحويل «المرة القادمة» إلى «الآن»، قبل أن يبدأ الموعد",
+        "icon": "phone_early"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "novak",
+      "en": "Your form says no to everything. I always check, because the boxes are narrow.",
+      "ar": "استمارتك تقول «لا» لكل شيء. أنا أتحقّق دائماً، لأن الخانات ضيّقة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "narrow",
+          "prop": "zero_box",
+          "label": "every box says no · check anyway",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "stanley",
+      "en": "No, nothing. I am very healthy.",
+      "ar": "لا، لا شيء. أنا بصحة ممتازة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Good. Have you ever stayed overnight in a hospital?",
+      "ar": "جيد. هل سبق أن بتّ ليلة في المستشفى؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "overnight",
+          "prop": "three_questions",
+          "label": "ask the event · not the diagnosis",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "stanley",
+      "en": "Only the once. Years ago now.",
+      "ar": "مرة واحدة فقط. منذ سنوات.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "What was that for?",
+      "ar": "ولماذا كان ذلك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "stanley",
+      "en": "They replaced a valve. In the heart.",
+      "ar": "استبدلوا صِماماً. في القلب.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "valve",
+          "prop": "history_line",
+          "label": "the line the form never caught",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Thank you. That is why I ask that question rather than the one on the form.",
+      "ar": "شكراً. لهذا أطرح ذلك السؤال بدل السؤال المكتوب في الاستمارة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "why",
+          "prop": "empty_history",
+          "label": "why the form is not enough",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "stanley",
+      "en": "It was fixed, though. Fourteen years and no trouble.",
+      "ar": "لكنه عولج. أربع عشرة سنة دون أي مشكلة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "I believe you. But a replaced valve changes what I do before I clean below the gum.",
+      "ar": "أصدّقك. لكن الصِمام المستبدل يغيّر ما أفعله قبل التنظيف تحت اللثة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "changes",
+          "prop": "what_i_can_do",
+          "label": "it changes what I do today",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "So I need to know about it every single time.",
+      "ar": "لذا أحتاج أن أعرف به في كل مرة دون استثناء.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "stanley",
+      "en": "Nobody has ever asked me that here.",
+      "ar": "لم يسألني أحد هنا عن ذلك قطّ.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Nobody",
+          "prop": "ask_twice",
+          "label": "nobody asked · so he never said",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Then I am glad I did. Do you carry a card about it?",
+      "ar": "إذن يسعدني أنني سألت. هل تحمل بطاقة بشأنه؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "card",
+          "prop": "three_on_card",
+          "label": "a card in the wallet · photograph it",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "stanley",
+      "en": "There is one in my wallet somewhere.",
+      "ar": "هناك واحدة في محفظتي في مكان ما.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Bring it next time and I will photograph it for the file.",
+      "ar": "أحضرها المرة القادمة وسأصوّرها للملف.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Now, what do you take in the morning?",
+      "ar": "والآن، ماذا تأخذ في الصباح؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "stanley",
+      "en": "A small white one for the blood pressure. That is all.",
+      "ar": "حبّة بيضاء صغيرة لضغط الدم. هذا كل شيء.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "white",
+          "prop": "blister_box",
+          "label": "a colour is not a name",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "And anything at night?",
+      "ar": "وهل من شيء في الليل؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "stanley",
+      "en": "Half a tablet. For the heart, I think.",
+      "ar": "نصف حبّة. للقلب، على ما أظن.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Do you know either name?",
+      "ar": "هل تعرف أيّاً من الاسمين؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "name",
+          "prop": "medicine_box",
+          "label": "the name · off the box",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "stanley",
+      "en": "No. My wife knows.",
+      "ar": "لا. زوجتي تعرف.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Then telephone her now, while I set up, and read me both names off the boxes.",
+      "ar": "إذن اتصل بها الآن، بينما أجهّز، واقرأ لي الاسمين من العلبتين.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "telephone",
+          "prop": "ring_first",
+          "label": "ring now · not next time",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "stanley",
+      "en": "You are thorough, I will say that.",
+      "ar": "أنت دقيق، لا بدّ أن أقول ذلك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "I would rather be thorough for ten minutes than careful for an hour afterwards.",
+      "ar": "أفضّل أن أكون دقيقاً عشر دقائق على أن أكون حذراً ساعة بعد ذلك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "ten",
+          "prop": "honest_time",
+          "label": "ten minutes now · or an hour later",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "stanley",
+      "en": "Fair enough. I will ring her.",
+      "ar": "لا اعتراض. سأتصل بها.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "The form said no to everything, so Dr Novak asked about an event instead of a diagnosis, and a replaced heart valve came out. He says in one sentence why it changes today's treatment, asks for the card, and sends the patient to telephone his wife now rather than promise the names next time.",
+    "ar": "قالت الاستمارة «لا» لكل شيء، فسأل الدكتور نوفاك عن حدث بدل تشخيص، فظهر صِمام قلب مستبدل. ويبيّن في جملة واحدة لماذا يغيّر ذلك علاج اليوم، ويطلب البطاقة، ويرسل المريض ليتصل بزوجته الآن بدل أن يَعِد بالأسماء في المرة القادمة.",
+    "icon": "shield"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What reason does Dr Novak give for checking a form that says no?",
+        "ar": "ما السبب الذي يقدّمه الدكتور نوفاك للتحقّق من استمارة تقول «لا»؟"
+      },
+      {
+        "en": "Which question finds the heart valve, and why does it work?",
+        "ar": "أي سؤال يكشف صِمام القلب، ولماذا ينجح؟"
+      },
+      {
+        "en": "Why does a replaced valve matter to a dentist?",
+        "ar": "لماذا يهمّ الصِمام المستبدل طبيب الأسنان؟"
+      },
+      {
+        "en": "What does Stanley give instead of a drug name?",
+        "ar": "ماذا يعطي ستانلي بدلاً من اسم الدواء؟"
+      },
+      {
+        "en": "What does Dr Novak ask him to do about the names, and when?",
+        "ar": "ماذا يطلب منه الدكتور نوفاك بشأن الأسماء، ومتى؟"
+      },
+      {
+        "en": "What does he say about ten minutes and an hour?",
+        "ar": "ماذا يقول عن عشر دقائق وساعة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs. One is a dentist, one is a patient whose form says no to every medical question but who has one significant history he does not think counts. The dentist may not say «are you sure?». Instead, ask three event questions: hospital overnight, regular tablets, anything from a specialist. Finish by saying in one sentence why the finding changes today, and give the patient one thing to do before the appointment starts.",
+    "ar": "في أزواج. أحدكما طبيب أسنان، والآخر مريض استمارته تقول «لا» عن كل سؤال طبي، لكن لديه سابقة مهمة واحدة لا يظنّ أنها تُحتسب. لا يجوز للطبيب أن يقول «هل أنت متأكد؟». بل اطرح ثلاثة أسئلة عن أحداث: مبيت في المستشفى، أدوية منتظمة، أي شيء من طبيب اختصاصي. وأنهِ بجملة واحدة تبيّن لماذا يغيّر ما وجدته علاج اليوم، وامنح المريض شيئاً واحداً يفعله قبل أن يبدأ الموعد."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

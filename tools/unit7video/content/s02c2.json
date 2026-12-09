@@ -1,0 +1,425 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s02c2",
+  "unit": "Level 1 · Scenario 2",
+  "number": "Case 2",
+  "title": "It is not a tablet, it is a thinner",
+  "titleAr": "ليس حبّة، إنه مميّع",
+  "setting": "surgery three · a scaling appointment · a patient already seen by a dentist this morning and declared fit",
+  "settingAr": "غرفة العلاج الثالثة · موعد تنظيف جير · مريض رآه طبيب أسنان هذا الصباح وأُعلن أنه سليم",
+  "speakers": {
+    "petra": {
+      "name": "Petra",
+      "role": "Dental hygienist",
+      "roleAr": "أخصائية صحة الفم",
+      "place": "surgery three",
+      "placeAr": "غرفة العلاج الثالثة",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "rana",
+      "color": "#2b5f94",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-6%"
+    },
+    "declan": {
+      "name": "Declan",
+      "role": "Patient, here for a scaling",
+      "roleAr": "مريض جاء لتنظيف الجير",
+      "place": "surgery three",
+      "placeAr": "غرفة العلاج الثالثة",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "hugo",
+      "color": "#4e86b0",
+      "voice": "en-GB-RyanNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A dentist has already checked him this morning and found nothing.",
+        "ar": "فحصه طبيب أسنان هذا الصباح ولم يجد شيئاً.",
+        "icon": "stamp_ok"
+      },
+      {
+        "en": "The hygienist asks one more question, in a different shape.",
+        "ar": "تطرح أخصائية الصحة سؤالاً إضافياً، بصيغة مختلفة.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for the word the patient does not count as a tablet.",
+        "ar": "انتبه للكلمة التي لا يعدّها المريض حبّة.",
+        "icon": "flag_alert"
+      }
+    ],
+    "teaser": {
+      "en": "It is a tablet, and it is the single most important thing you have told me today.",
+      "ar": "إنه حبّة، وهو أهمّ شيء قلته لي اليوم على الإطلاق."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Injections, patches, anything from the hospital?",
+        "def": "naming the kinds, because «anything else?» collects nothing",
+        "ar": "إبر، لصقات، أي شيء من المستشفى؟",
+        "arDef": "تسمية الأنواع، لأن «أي شيء آخر؟» لا تجمع شيئاً",
+        "icon": "log_list"
+      },
+      {
+        "term": "I am not making a fuss. I am changing what I do.",
+        "def": "answering the accusation and stating the consequence in one breath",
+        "ar": "أنا لا أثير ضجّة. أنا أغيّر ما سأفعله.",
+        "arDef": "الردّ على الاتهام وبيان النتيجة في نَفَس واحد",
+        "icon": "swap"
+      },
+      {
+        "term": "Two halves today instead of all four quarters.",
+        "def": "the change, in numbers the patient can picture",
+        "ar": "نصفان اليوم بدل الأرباع الأربعة كلها.",
+        "arDef": "التغيير، بأرقام يستطيع المريض تخيّلها",
+        "icon": "split"
+      },
+      {
+        "term": "It begins with an A.",
+        "def": "what a patient offers instead of a drug name",
+        "ar": "يبدأ بحرف الألف.",
+        "arDef": "ما يقدّمه المريض بدل اسم الدواء",
+        "icon": "no_name"
+      },
+      {
+        "term": "Tell the dentist next time without waiting to be asked.",
+        "def": "the one sentence that outlasts this appointment",
+        "ar": "أخبر طبيب الأسنان في المرة القادمة دون أن تنتظر أن يسألك.",
+        "arDef": "الجملة الوحيدة التي تدوم بعد هذا الموعد",
+        "icon": "loyalty"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "petra",
+      "en": "Before I start, has anything changed since you saw Dr Demir in March?",
+      "ar": "قبل أن أبدأ، هل تغيّر أي شيء منذ أن رأيت الدكتورة دمير في آذار؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "March",
+          "prop": "since_easter",
+          "label": "since a named month · not «recently»",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "declan",
+      "en": "No. Same as ever.",
+      "ar": "لا. كما هو الحال دائماً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "No new tablets?",
+      "ar": "لا حبوب جديدة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "declan",
+      "en": "No tablets, no.",
+      "ar": "لا حبوب، لا.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "tablets",
+          "prop": "yes_no_trap",
+          "label": "the word that closed the door",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "Good. Anything else new at all? Injections, patches, anything from the hospital?",
+      "ar": "جيد. وهل من شيء جديد آخر إطلاقاً؟ إبر، لصقات، أي شيء من المستشفى؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Injections",
+          "prop": "full_list",
+          "label": "name the kinds · do not say «anything else»",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "declan",
+      "en": "Well, they put me on a thinner in June. But that is not a tablet, that is a thinner.",
+      "ar": "حسناً، وضعوني على مميّع في حزيران. لكن ذلك ليس حبّة، ذلك مميّع.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "thinner",
+          "prop": "their_word",
+          "label": "his category · not yours",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "It is a tablet, and it is the single most important thing you have told me today.",
+      "ar": "إنه حبّة، وهو أهمّ شيء قلته لي اليوم على الإطلاق.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "important",
+          "prop": "history_line",
+          "label": "the single most important line",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "declan",
+      "en": "Is it? Nobody made a fuss.",
+      "ar": "حقاً؟ لم يُثر أحد ضجّة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "I am not making a fuss. I am changing what I do in the next half hour.",
+      "ar": "أنا لا أثير ضجّة. أنا أغيّر ما سأفعله في النصف ساعة القادم.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "changing",
+          "prop": "what_i_can_do",
+          "label": "not a fuss · a change of plan",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "declan",
+      "en": "Changing it how?",
+      "ar": "تغيّرينه كيف؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "You will bleed more than you used to, and it will take longer to stop.",
+      "ar": "ستنزف أكثر مما اعتدت، وسيستغرق توقّف النزف وقتاً أطول.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "So I work in two halves today instead of all four quarters.",
+      "ar": "لذا سأعمل على نصفين اليوم بدل الأرباع الأربعة كلها.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "halves",
+          "prop": "first_then",
+          "label": "two halves today · not four quarters",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "declan",
+      "en": "I would rather get it done.",
+      "ar": "أفضّل أن ننتهي منه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "I know. But I would rather you went home with it stopped than still bleeding at six.",
+      "ar": "أعرف. لكنني أفضّل أن تعود إلى بيتك وقد توقّف النزف على أن تظلّ تنزف حتى السادسة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "stopped",
+          "prop": "safe_meanwhile",
+          "label": "home with it stopped",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "declan",
+      "en": "When you put it like that.",
+      "ar": "حين تضعينها هكذا.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Do you know what it is called?",
+      "ar": "هل تعرف اسمه؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "declan",
+      "en": "It begins with an A. It is on the repeat list.",
+      "ar": "يبدأ بحرف الألف. وهو على قائمة الوصفات المتكرّرة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "begins",
+          "prop": "spelling",
+          "label": "a letter is not a name",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "petra",
+      "en": "Have you got the list on you?",
+      "ar": "هل القائمة معك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "declan",
+      "en": "On the telephone, yes.",
+      "ar": "في الهاتف، نعم.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Read it to me and I will write the full name and the dose in your record now.",
+      "ar": "اقرأها لي وسأكتب الاسم الكامل والجرعة في سجلك الآن.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "write",
+          "prop": "notes_line",
+          "label": "full name and dose · written now",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "declan",
+      "en": "Apixaban. Five milligrams, twice a day.",
+      "ar": "أبيكسابان. خمسة ملّيغرامات، مرّتين يومياً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "Thank you. So nobody here has to ask you that again.",
+      "ar": "شكراً. حتى لا يضطر أحد هنا لسؤالك عنه مرة أخرى.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "petra",
+      "en": "And one more thing. Tell the dentist next time without waiting to be asked.",
+      "ar": "وأمر أخير. أخبر طبيب الأسنان في المرة القادمة دون أن تنتظر أن يسألك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Tell",
+          "prop": "say_it_back",
+          "label": "say it before you are asked",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "declan",
+      "en": "That sentence is worth more than the form, you mean.",
+      "ar": "تقصدين أن تلك الجملة تساوي أكثر من الاستمارة.",
+      "mood": "neutral",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "«No new tablets» was true to the patient and false in fact, because a blood thinner was not a tablet in his head. Petra names the kinds instead of asking «anything else», changes the treatment in front of him, writes the full name and the dose into the record, and gives him the sentence to say first next time.",
+    "ar": "كانت «لا حبوب جديدة» صادقة في ذهن المريض وخاطئة في الواقع، لأن المميّع لم يكن حبّة عنده. فسمّت بيترا الأنواع بدل أن تسأل «أي شيء آخر»، وغيّرت العلاج أمامه، وكتبت الاسم الكامل والجرعة في السجل، ومنحته الجملة التي يبدأ بها في المرة القادمة.",
+    "icon": "flag_alert"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Why does «no new tablets» get the wrong answer?",
+        "ar": "لماذا يأتي سؤال «لا حبوب جديدة» بالجواب الخاطئ؟"
+      },
+      {
+        "en": "What does Petra ask instead, and why does that work?",
+        "ar": "ماذا تسأل بيترا بدلاً من ذلك، ولماذا ينجح؟"
+      },
+      {
+        "en": "What two things change in the next half hour because of the answer?",
+        "ar": "ما الشيئان اللذان يتغيّران في النصف ساعة القادم بسبب الجواب؟"
+      },
+      {
+        "en": "What does Declan offer instead of the drug name, and what does Petra do?",
+        "ar": "ماذا يقدّم ديكلان بدل اسم الدواء، وماذا تفعل بيترا؟"
+      },
+      {
+        "en": "Why does she write the name and dose into the record herself?",
+        "ar": "لماذا تكتب الاسم والجرعة في السجل بنفسها؟"
+      },
+      {
+        "en": "What is the last instruction she gives him, and who is it for?",
+        "ar": "ما آخر تعليمة تعطيه إياها، ولمن هي؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs. One is a hygienist or dentist, one is a patient taking something he does not classify as a tablet - a patch, an injection, an inhaler, a weekly tablet. The patient must answer «no» truthfully to the first question. The clinician may not ask «are you sure?» or «anything else?»; they must name at least three kinds. When it comes out, change the treatment out loud, write it down, and give the patient one sentence for next time.",
+    "ar": "في أزواج. أحدكما أخصائي صحة فم أو طبيب أسنان، والآخر مريض يأخذ شيئاً لا يصنّفه حبّة: لصقة، إبرة، بخّاخ، حبّة أسبوعية. وعلى المريض أن يجيب «لا» بصدق عن السؤال الأول. ولا يجوز للطبيب أن يسأل «هل أنت متأكد؟» أو «أي شيء آخر؟»؛ بل عليه أن يسمّي ثلاثة أنواع على الأقل. وحين يظهر الأمر، غيّر العلاج بصوت مسموع، ودوّنه، وامنح المريض جملة واحدة للمرة القادمة."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s03c1",
+  "unit": "Level 1 · Scenario 3",
+  "number": "Case 1",
+  "title": "Is it sharp, or is it an ache?",
+  "titleAr": "هل هو حادّ، أم وجع ممتدّ؟",
+  "setting": "surgery two · an emergency appointment · a man who has already said «it just hurts» three times",
+  "settingAr": "غرفة العلاج الثانية · موعد طارئ · رجل قال «إنه يؤلم فقط» ثلاث مرّات",
+  "speakers": {
+    "novak": {
+      "name": "Dr Novak",
+      "role": "Associate dentist",
+      "roleAr": "طبيب أسنان مشارك",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "pedro",
+      "color": "#3f9ec4",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    },
+    "vikram": {
+      "name": "Vikram",
+      "role": "Emergency appointment",
+      "roleAr": "موعد طارئ",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "bilal",
+      "color": "#7a6134",
+      "voice": "en-GB-RyanNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The patient has no words for his pain, and says so.",
+        "ar": "ليس لدى المريض كلمات لألمه، وهو يقول ذلك.",
+        "icon": "no_name"
+      },
+      {
+        "en": "Every question offers two answers instead of asking for a description.",
+        "ar": "كل سؤال يعرض جوابين بدل أن يطلب وصفاً.",
+        "icon": "split"
+      },
+      {
+        "en": "One answer is asked for twice. Listen for which.",
+        "ar": "جواب واحد يُطلب مرّتين. انتبه لأيّها.",
+        "icon": "duplicate"
+      }
+    ],
+    "teaser": {
+      "en": "That tells me more than the picture will.",
+      "ar": "هذا يخبرني أكثر مما ستخبرني به الصورة."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I am going to give you choices rather than ask you to describe it.",
+        "def": "said out loud, so the patient stops hunting for adjectives",
+        "ar": "سأعطيك خيارات بدل أن أطلب منك وصفه.",
+        "arDef": "تُقال بصوت مسموع، فيتوقّف المريض عن البحث عن الصفات",
+        "icon": "split"
+      },
+      {
+        "term": "Is it sharp, or is it an ache?",
+        "def": "two words, and the answer separates two different problems",
+        "ar": "هل هو حادّ، أم وجع ممتدّ؟",
+        "arDef": "كلمتان، والجواب يفصل بين مشكلتين مختلفتين",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "If nought is nothing and ten is the worst pain you have had…",
+        "def": "defining both ends of the scale before asking for a number",
+        "ar": "إن كان الصفر لا شيء والعشرة أسوأ ألم مررت به…",
+        "arDef": "تحديد طرفَي المقياس قبل طلب الرقم",
+        "icon": "countdown"
+      },
+      {
+        "term": "Say that last part again.",
+        "def": "asking a second time for the answer that changes the diagnosis",
+        "ar": "أعد الجزء الأخير.",
+        "arDef": "طلب تكرار الجواب الذي يغيّر التشخيص",
+        "icon": "duplicate"
+      },
+      {
+        "term": "Hot, cold, biting?",
+        "def": "naming the triggers, because «anything make it worse?» gets a no",
+        "ar": "الساخن، البارد، العضّ؟",
+        "arDef": "تسمية المحفّزات، لأن «هل من شيء يزيده سوءاً؟» تأتي بـ«لا»",
+        "icon": "log_list"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "vikram",
+      "en": "It just hurts. That is all I can tell you.",
+      "ar": "إنه يؤلم فقط. هذا كل ما أستطيع إخبارك به.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "just",
+          "prop": "fine_word",
+          "label": "a word that carries no information",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "That is enough to start with. I am going to give you choices rather than ask you to describe it.",
+      "ar": "هذا يكفي للبدء. سأعطيك خيارات بدل أن أطلب منك وصفه.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "choices",
+          "prop": "closed_question",
+          "label": "offer choices · do not ask for a description",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "vikram",
+      "en": "All right.",
+      "ar": "حسناً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Is it sharp, or is it an ache?",
+      "ar": "هل هو حادّ، أم هو وجع ممتدّ؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "sharp",
+          "prop": "sharp_or_ache",
+          "label": "sharp · or an ache",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "vikram",
+      "en": "An ache. Definitely an ache.",
+      "ar": "وجع ممتدّ. بالتأكيد وجع ممتدّ.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Does it last seconds, or does it go on for hours?",
+      "ar": "هل يدوم ثوانيَ، أم يستمرّ ساعات؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "seconds",
+          "prop": "four_seconds",
+          "label": "seconds · or hours",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "vikram",
+      "en": "Hours. It does not really stop.",
+      "ar": "ساعات. لا يتوقّف فعلاً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "If nought is nothing and ten is the worst pain you have had, where is it now?",
+      "ar": "إن كان الصفر لا شيء والعشرة أسوأ ألم مررت به، فأين هو الآن؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "ten",
+          "prop": "ten_scale",
+          "label": "nought to ten · with both ends defined",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "vikram",
+      "en": "Now? Maybe four. At night, eight.",
+      "ar": "الآن؟ ربما أربعة. في الليل، ثمانية.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Does it wake you up?",
+      "ar": "هل يوقظك؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "wake",
+          "prop": "woke_at_three",
+          "label": "every night · about two o'clock",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "vikram",
+      "en": "Every night this week. About two o'clock.",
+      "ar": "كل ليلة هذا الأسبوع. نحو الثانية.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "That is the most useful thing you have said. How many nights?",
+      "ar": "هذا أنفع ما قلته. كم ليلة؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "many",
+          "prop": "since_tuesday",
+          "label": "six nights · a number, not «a while»",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "vikram",
+      "en": "Six. Maybe seven.",
+      "ar": "ستّ. ربما سبع.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "And does anything make it worse? Hot, cold, biting?",
+      "ar": "وهل من شيء يزيده سوءاً؟ الساخن، البارد، العضّ؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Hot",
+          "prop": "feel_cold",
+          "label": "hot · cold · biting · name the triggers",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "vikram",
+      "en": "Hot tea is terrible. Cold is actually better.",
+      "ar": "الشاي الساخن فظيع. البارد في الحقيقة أفضل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Thank you. Say that last part again. Cold makes it better?",
+      "ar": "شكراً. أعد الجزء الأخير. البارد يجعله أفضل؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "again",
+          "prop": "ask_twice",
+          "label": "ask twice · the second answer is the one",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "vikram",
+      "en": "Cold water helps. I have been holding it in my mouth.",
+      "ar": "الماء البارد يساعد. كنت أحتفظ به في فمي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "I am glad I asked twice. That tells me more than the picture will.",
+      "ar": "يسعدني أنني سألت مرّتين. هذا يخبرني أكثر مما ستخبرني به الصورة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "picture",
+          "prop": "xray_film",
+          "label": "the history beats the x-ray",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "vikram",
+      "en": "Is that bad?",
+      "ar": "هل هذا سيّئ؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "It is specific, which is good.",
+      "ar": "إنه محدّد، وهذا جيد.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "An ache for seven nights that wakes you and is eased by cold is not a vague problem.",
+      "ar": "وجع ممتدّ منذ سبع ليالٍ يوقظك ويخفّفه البارد ليس مشكلة غامضة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "vague",
+          "prop": "history_line",
+          "label": "five facts · and a short list",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "vikram",
+      "en": "Nobody has ever asked me those questions.",
+      "ar": "لم يسألني أحد تلك الأسئلة قطّ.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "They are the whole appointment. Now let me look.",
+      "ar": "هي الموعد كلّه. والآن دعني أنظر.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "«It just hurts» became an ache, for six or seven nights, waking him at two, four out of ten by day and eight at night, worse with hot and better with cold. Dr Novak never asked him to describe anything. He offered pairs, defined both ends of the scale, and asked twice for the one answer that mattered.",
+    "ar": "تحوّلت «إنه يؤلم فقط» إلى وجع ممتدّ، منذ ستّ أو سبع ليالٍ، يوقظه في الثانية، أربعة من عشرة نهاراً وثمانية ليلاً، يزداد بالساخن ويخفّ بالبارد. لم يطلب الدكتور نوفاك منه أن يصف شيئاً قطّ. بل عرض أزواجاً، وحدّد طرفَي المقياس، وسأل مرّتين عن الجواب الوحيد المهمّ.",
+    "icon": "inspect"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Dr Novak say he is going to do instead of asking for a description?",
+        "ar": "ماذا يقول الدكتور نوفاك إنه سيفعله بدل طلب الوصف؟"
+      },
+      {
+        "en": "List the pairs he offers. How many are there?",
+        "ar": "اذكر الأزواج التي يعرضها. كم عددها؟"
+      },
+      {
+        "en": "How does he set up the nought-to-ten question?",
+        "ar": "كيف يهيّئ سؤال الصفر إلى العشرة؟"
+      },
+      {
+        "en": "Which answer does he ask for a second time, and why?",
+        "ar": "أي جواب يطلبه مرة ثانية، ولماذا؟"
+      },
+      {
+        "en": "What five facts does he have by the end?",
+        "ar": "ما الحقائق الخمس التي صارت لديه في النهاية؟"
+      },
+      {
+        "en": "What does he say the questions are?",
+        "ar": "ماذا يقول عن هذه الأسئلة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs. One is a clinician, one is a patient who may only answer the exact question asked and must say «it just hurts» to anything open. The clinician has six questions and every one must offer two alternatives or a defined scale. Get to five facts: character, duration, how long it has gone on, what makes it worse, what makes it better. Ask one of them twice. The patient counts any open question as a wasted turn.",
+    "ar": "في أزواج. أحدكما طبيب، والآخر مريض لا يجيب إلا عن السؤال المطروح بالضبط وعليه أن يقول «إنه يؤلم فقط» عن أي سؤال مفتوح. وللطبيب ستة أسئلة، وكل واحد منها يجب أن يعرض بديلين أو مقياساً محدّداً. اوصل إلى خمس حقائق: الطبيعة، والمدة، ومنذ متى، وما يزيده، وما يخفّفه. واسأل عن واحدة منها مرّتين. ويعدّ المريض كل سؤال مفتوح دوراً ضائعاً."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

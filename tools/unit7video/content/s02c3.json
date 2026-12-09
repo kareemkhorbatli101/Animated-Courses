@@ -1,0 +1,427 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s02c3",
+  "unit": "Level 1 · Scenario 2",
+  "number": "Case 3",
+  "mode": "phone",
+  "title": "I need a date, not a maybe",
+  "titleAr": "أحتاج تاريخاً، لا «ربما»",
+  "setting": "a telephone call between two surgeries · four minutes between patients · a seventy-four-year-old who needs two teeth out",
+  "settingAr": "مكالمة هاتفية بين عيادتين · أربع دقائق بين مريضين · سيدة في الرابعة والسبعين تحتاج خلع سنّين",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "fry": {
+      "name": "Dr Fry",
+      "role": "The patient's physician",
+      "roleAr": "طبيبة المريضة",
+      "place": "her consulting room",
+      "placeAr": "عيادتها",
+      "backdrop": "phone_corner",
+      "side": "right",
+      "look": "lena",
+      "color": "#2b4668",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A dentist telephones a doctor who has four minutes.",
+        "ar": "طبيبة أسنان تتصل بطبيبة لديها أربع دقائق.",
+        "icon": "phone_call"
+      },
+      {
+        "en": "She asks for exactly two things, and numbers them.",
+        "ar": "تطلب أمرين بالضبط، وترقّمهما.",
+        "icon": "log_list"
+      },
+      {
+        "en": "Listen for the sentence that stops this becoming a request to deprescribe.",
+        "ar": "انتبه للجملة التي تمنع تحوّل هذا إلى طلب بإيقاف الدواء.",
+        "icon": "hold_back"
+      }
+    ],
+    "teaser": {
+      "en": "I am not asking you to stop it. I am asking whether it has ever been considered.",
+      "ar": "أنا لا أطلب منك إيقافه. أنا أسأل إن كان قد جرى النظر في ذلك يوماً."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Is this a bad two minutes?",
+        "def": "asking for the time before you spend it, and being told you have four",
+        "ar": "هل هاتان دقيقتان غير مناسبتين؟",
+        "arDef": "طلب الوقت قبل إنفاقه، فيُقال لك إن لديك أربعاً",
+        "icon": "two_clocks"
+      },
+      {
+        "term": "I want two things. First… Second…",
+        "def": "numbering the asks so a busy colleague can answer both",
+        "ar": "أريد أمرين. أولاً… ثانياً…",
+        "arDef": "ترقيم الطلبات ليستطيع زميل مشغول الإجابة عنهما معاً",
+        "icon": "log_list"
+      },
+      {
+        "term": "From your record rather than her memory.",
+        "def": "saying where the answer must come from, not just what it is",
+        "ar": "من سجلك لا من ذاكرتها.",
+        "arDef": "بيان مصدر الجواب المطلوب، لا مضمونه فقط",
+        "icon": "audit_trail"
+      },
+      {
+        "term": "I am not asking you to stop it.",
+        "def": "removing the challenge a prescriber hears in the question",
+        "ar": "أنا لا أطلب منك إيقافه.",
+        "arDef": "إزالة التحدّي الذي يسمعه الطبيب الواصف في السؤال",
+        "icon": "handshake"
+      },
+      {
+        "term": "To confirm: start date by Friday, no plan to stop, copy to you.",
+        "def": "closing a call by reading back everything agreed, in order",
+        "ar": "للتأكيد: تاريخ البدء بحلول الجمعة، لا خطة للإيقاف، نسخة إليك.",
+        "arDef": "إنهاء المكالمة بإعادة كل ما اتُّفق عليه، بالترتيب",
+        "icon": "match_docs"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "fry",
+      "en": "Dr Fry speaking.",
+      "ar": "الدكتورة فراي تتكلم.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Dr Fry, this is Yusra Demir, dentist at Alder Street. Is this a bad two minutes?",
+      "ar": "دكتورة فراي، أنا يسرى دمير، طبيبة أسنان في آلدر ستريت. هل هاتان دقيقتان غير مناسبتين؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "bad",
+          "prop": "four_minutes",
+          "label": "ask for the time before you take it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "fry",
+      "en": "I have four. Go ahead.",
+      "ar": "لديّ أربع. تفضّلي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Thank you. Hilda Prosser, born the ninth of January nineteen fifty-two.",
+      "ar": "شكراً. هيلدا بروسر، مواليد التاسع من كانون الثاني عام ألف وتسعمئة واثنين وخمسين.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "born",
+          "prop": "dob_card",
+          "label": "name and date of birth · identify first",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "fry",
+      "en": "She is my patient. What has she done?",
+      "ar": "هي مريضتي. ماذا فعلت؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Nothing. She needs two lower molars out, and her list shows alendronic acid.",
+      "ar": "لا شيء. تحتاج إلى خلع رحيين سفليين، وقائمتها تُظهر حمض الألندرونيك.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "shows",
+          "prop": "full_list",
+          "label": "what you have, said plainly",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "fry",
+      "en": "It does. Weekly, for about six years.",
+      "ar": "صحيح. أسبوعياً، منذ نحو ست سنوات.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "six",
+          "prop": "ten_years",
+          "label": "six years · the number that matters",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Six years is what I needed to know. That changes how I consent her, and who does it.",
+      "ar": "ست سنوات هو ما احتجت معرفته. هذا يغيّر كيف آخذ موافقتها، ومن يُجري العمل.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "changes",
+          "prop": "what_i_can_do",
+          "label": "it changes consent · and who does it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "fry",
+      "en": "You want her referred?",
+      "ar": "تريدين إحالتها؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I want two things. First, the date she started it, from your record rather than her memory.",
+      "ar": "أريد أمرين. أولاً، تاريخ بدئها به، من سجلك لا من ذاكرتها.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "First",
+          "prop": "three_questions",
+          "label": "two asks · numbered out loud",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "fry",
+      "en": "I can give you that today.",
+      "ar": "أستطيع أن أعطيك ذلك اليوم.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Second, whether anybody has ever discussed stopping it.",
+      "ar": "ثانياً، هل ناقش أحد يوماً إيقافه.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Second",
+          "prop": "deprescribe",
+          "label": "has stopping ever been considered?",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "fry",
+      "en": "Not to my knowledge. She is high risk for fracture, so I would be reluctant.",
+      "ar": "ليس على حدّ علمي. خطر الكسور عندها مرتفع، لذا سأتردّد.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "That is a clear answer and it helps. I am not asking you to stop it.",
+      "ar": "هذا جواب واضح ويساعدني. أنا لا أطلب منك إيقافه.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "asking",
+          "prop": "prescriber_only",
+          "label": "not asking you to change it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "I am asking whether it has ever been considered.",
+      "ar": "أنا أسأل إن كان قد جرى النظر في ذلك يوماً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "fry",
+      "en": "Understood. The answer is no.",
+      "ar": "مفهوم. الجواب لا.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Then I will refer her to oral surgery rather than do it here.",
+      "ar": "إذن سأحيلها إلى جراحة الفم بدل أن أُجريه هنا.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "refer",
+          "prop": "promise_handover",
+          "label": "referred · not done here",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "And I will say in the letter that you have reviewed it.",
+      "ar": "وسأذكر في الرسالة أنك راجعتِه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "fry",
+      "en": "That is sensible. Send me a copy.",
+      "ar": "هذا معقول. أرسلي لي نسخة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I will. Can I have the start date by Friday?",
+      "ar": "سأفعل. هل يمكنني الحصول على تاريخ البدء بحلول الجمعة؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Friday",
+          "prop": "since_tuesday",
+          "label": "a named day · not «soon»",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "She is booked for the eighteenth and I will not consent her without it.",
+      "ar": "موعدها الثامن عشر ولن آخذ موافقتها دونه.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "fry",
+      "en": "I will put it in writing this afternoon.",
+      "ar": "سأضعه كتابةً بعد ظهر اليوم.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Thank you. To confirm: start date by Friday, no plan to stop, copy of my referral to you.",
+      "ar": "شكراً. للتأكيد: تاريخ البدء بحلول الجمعة، لا خطة للإيقاف، نسخة من إحالتي إليك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "confirm",
+          "prop": "read_back",
+          "label": "read it back · three items",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "fry",
+      "en": "That is right. Good of you to ring.",
+      "ar": "هذا صحيح. حسناً أنك اتصلت.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Four minutes, and Dr Demir uses them in order: who she is, how long she needs, which patient, what she has, then two numbered asks. She says out loud that she is not asking the physician to change her prescribing, which is what the question would otherwise sound like, and she closes by reading back all three agreements.",
+    "ar": "أربع دقائق، وتستعملها الدكتورة دمير بالترتيب: من هي، وكم تحتاج من الوقت، وأي مريضة، وما لديها، ثم طلبان مرقّمان. وتقول بصوت مسموع إنها لا تطلب من الطبيبة تغيير وصفتها، وهو ما كان السؤال سيبدو عليه لولا ذلك، وتُنهي بإعادة الاتفاقات الثلاثة كلها.",
+    "icon": "phone_call"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What are the first four things Dr Demir says, in order?",
+        "ar": "ما الأشياء الأربعة الأولى التي تقولها الدكتورة دمير، بالترتيب؟"
+      },
+      {
+        "en": "What are the two things she asks for?",
+        "ar": "ما الأمران اللذان تطلبهما؟"
+      },
+      {
+        "en": "Why does she want the date from the record rather than from the patient?",
+        "ar": "لماذا تريد التاريخ من السجل لا من المريضة؟"
+      },
+      {
+        "en": "What does she say she is not asking for, and why does she say it?",
+        "ar": "ما الذي تقول إنها لا تطلبه، ولماذا تقوله؟"
+      },
+      {
+        "en": "What does she decide to do, and what will the letter say?",
+        "ar": "ماذا تقرّر أن تفعل، وماذا ستقول الرسالة؟"
+      },
+      {
+        "en": "What three things does she read back at the end?",
+        "ar": "ما الأشياء الثلاثة التي تعيدها في النهاية؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs, back to back so neither can see the other. One is a dentist, one is a physician with four minutes. The dentist must, in order: give name and practice, ask whether this is a bad moment, identify the patient by name and date of birth, say what they already have, then make exactly two numbered asks, one of which must be a date. Say once that you are not asking the physician to change anything. Close by reading back. The physician times it and stops the call at four minutes, finished or not.",
+    "ar": "في أزواج، ظهراً لظهر بحيث لا يرى أحدكما الآخر. أحدكما طبيب أسنان، والآخر طبيب لديه أربع دقائق. على طبيب الأسنان، بالترتيب: أن يذكر اسمه وعيادته، وأن يسأل إن كان الوقت غير مناسب، وأن يحدّد المريض بالاسم وتاريخ الميلاد، وأن يقول ما لديه أصلاً، ثم يطرح طلبين مرقّمين بالضبط، أحدهما تاريخ. وقل مرة واحدة إنك لا تطلب منه تغيير أي شيء. وأنهِ بإعادة ما اتُّفق عليه. ويحسب الطبيب الوقت ويُنهي المكالمة عند الدقيقة الرابعة، انتهيت أو لم تنتهِ."
+  },
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

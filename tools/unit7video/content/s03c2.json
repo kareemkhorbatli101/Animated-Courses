@@ -1,0 +1,447 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s03c2",
+  "unit": "Level 1 · Scenario 3",
+  "number": "Case 2",
+  "title": "It feels like a wasp is in there",
+  "titleAr": "أشعر أن زنبوراً هناك في الداخل",
+  "setting": "surgery one · a boy of nine upright in the chair · his father sitting where the boy can see him",
+  "settingAr": "غرفة العلاج الأولى · صبي في التاسعة جالس منتصباً في الكرسي · ووالده يجلس حيث يراه الصبي",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "keiran": {
+      "name": "Keiran",
+      "role": "Patient, nine years old",
+      "roleAr": "مريض، في التاسعة",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "rami",
+      "color": "#37506b",
+      "voice": "en-US-AnaNeural",
+      "rate": "-4%"
+    },
+    "walsh": {
+      "name": "Mr Walsh",
+      "role": "His father",
+      "roleAr": "والده",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "fadi",
+      "color": "#466a52",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    }
+  },
+  "extras": [
+    {
+      "name": "Mr Walsh",
+      "look": "fadi",
+      "sp": "walsh"
+    }
+  ],
+  "extrasCap": "also in the room",
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Three people are in the room, and the youngest is the patient.",
+        "ar": "ثلاثة في الغرفة، وأصغرهم هو المريض.",
+        "icon": "users_group"
+      },
+      {
+        "en": "The father speaks twice, and both times he adds a number.",
+        "ar": "يتكلم الأب مرّتين، وفي كلتيهما يضيف رقماً.",
+        "icon": "countdown"
+      },
+      {
+        "en": "Listen for the boy's own word, and who keeps using it.",
+        "ar": "انتبه لكلمة الصبي نفسه، ومن يواصل استعمالها.",
+        "icon": "loyalty"
+      }
+    ],
+    "teaser": {
+      "en": "Point to where the wasp is, with one finger.",
+      "ar": "أشِر إلى مكان الزنبور، بإصبع واحدة."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I am going to ask you, not your dad.",
+        "def": "said to the child, with the father listening, before anything else",
+        "ar": "سأسألك أنت، لا والدك.",
+        "arDef": "تُقال للطفل، والأب يسمع، قبل أي شيء آخر",
+        "icon": "role_card"
+      },
+      {
+        "term": "Does it feel like a wasp, or does it feel like a bruise?",
+        "def": "two pictures a nine-year-old can choose between",
+        "ar": "هل يبدو كزنبور، أم يبدو ككدمة؟",
+        "arDef": "صورتان يستطيع ابن التاسعة الاختيار بينهما",
+        "icon": "split"
+      },
+      {
+        "term": "How long has the wasp been there?",
+        "def": "keeping the child's own word so the next question is easy to answer",
+        "ar": "منذ متى والزنبور هناك؟",
+        "arDef": "الاحتفاظ بكلمة الطفل ليسهل عليه جواب السؤال التالي",
+        "icon": "loyalty"
+      },
+      {
+        "term": "Point to where it is, with one finger.",
+        "def": "an answer a child can give that needs no vocabulary at all",
+        "ar": "أشِر إلى مكانه، بإصبع واحدة.",
+        "arDef": "جواب يستطيع الطفل تقديمه دون أي مفردات",
+        "icon": "approve"
+      },
+      {
+        "term": "Nothing else happens today.",
+        "def": "the fear answered before it is asked, in four words",
+        "ar": "لا شيء آخر يحدث اليوم.",
+        "arDef": "الخوف يُجاب قبل أن يُسأل، بأربع كلمات",
+        "icon": "shield"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "demir",
+      "en": "Keiran, I am going to ask you, not your dad. Is that all right?",
+      "ar": "كيران، سأسألك أنت، لا والدك. هل هذا مقبول؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "you",
+          "prop": "who_you_ask",
+          "label": "ask the child · not the father",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "keiran",
+      "en": "All right.",
+      "ar": "مقبول.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Which tooth is being annoying?",
+      "ar": "أي سنّ يزعجك؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "annoying",
+          "prop": "plain_words",
+          "label": "a word a nine-year-old owns",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "keiran",
+      "en": "This one. The big one at the back.",
+      "ar": "هذا. الكبير في الخلف.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Good. Now, does it feel like a wasp, or does it feel like a bruise?",
+      "ar": "جيد. والآن، هل يبدو كزنبور، أم يبدو ككدمة؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "wasp",
+          "prop": "sharp_or_ache",
+          "label": "two pictures · instead of two adjectives",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "keiran",
+      "en": "A wasp. It feels like a wasp is in there.",
+      "ar": "زنبور. أشعر أن زنبوراً هناك في الداخل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "That is a brilliant description. How long has the wasp been there?",
+      "ar": "هذا وصف رائع. منذ متى والزنبور هناك؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "wasp",
+          "prop": "a_while",
+          "label": "his word · kept and reused",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "keiran",
+      "en": "Since the holidays.",
+      "ar": "منذ العطلة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "walsh",
+      "en": "That is about three weeks.",
+      "ar": "هذا يعني نحو ثلاثة أسابيع.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "three",
+          "prop": "since_tuesday",
+          "label": "the father converts it to weeks",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Thank you. Keiran, does the wasp wake you up?",
+      "ar": "شكراً. كيران، هل يوقظك الزنبور؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "wake",
+          "prop": "woke_at_three",
+          "label": "twice into his father's room",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "keiran",
+      "en": "Sometimes. I came into Dad's room twice.",
+      "ar": "أحياناً. ذهبت إلى غرفة أبي مرّتين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "walsh",
+      "en": "Twice last week. I did not know it was his tooth.",
+      "ar": "مرّتين الأسبوع الماضي. لم أكن أعرف أنها سنّه.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Now, Keiran: does it hurt when you eat, or when you do nothing?",
+      "ar": "والآن يا كيران: هل يؤلم حين تأكل، أم حين لا تفعل شيئاً؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "eat",
+          "prop": "closed_question",
+          "label": "two options · not «when does it hurt?»",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "keiran",
+      "en": "When I eat. Especially bread.",
+      "ar": "حين آكل. خصوصاً الخبز.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Bread. Not sweets?",
+      "ar": "الخبز. وليس الحلوى؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Bread",
+          "prop": "two_readings",
+          "label": "bread hurts · sweets do not",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "keiran",
+      "en": "Sweets are fine.",
+      "ar": "الحلوى لا بأس بها.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "That is useful. One more. Point to where the wasp is, with one finger.",
+      "ar": "هذا مفيد. سؤال أخير. أشِر إلى مكان الزنبور، بإصبع واحدة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Point",
+          "prop": "hand_first",
+          "label": "one finger · instead of a word",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "keiran",
+      "en": "There.",
+      "ar": "هناك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Thank you. You have told me more in two minutes than most grown-ups manage.",
+      "ar": "شكراً. أخبرتني في دقيقتين أكثر مما يستطيع معظم الكبار.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "told",
+          "prop": "not_a_test",
+          "label": "thanked for telling · not for being brave",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "keiran",
+      "en": "Will you take it out?",
+      "ar": "هل ستخلعينه؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Not today. Today I look, and I count your teeth.",
+      "ar": "ليس اليوم. اليوم أنظر، وأعدّ أسنانك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "today",
+          "prop": "not_today",
+          "label": "nothing comes out today",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Nothing else happens today, and you can put your hand up and I stop.",
+      "ar": "لا شيء آخر يحدث اليوم، وتستطيع أن ترفع يدك فأتوقّف.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "hand",
+          "prop": "raised_hand",
+          "label": "hand up and I stop",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "keiran",
+      "en": "All right.",
+      "ar": "حسناً.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Dr Demir asks the boy, says so in front of his father, and keeps his word for the pain so every later question is easy. The father is not shut out: he speaks twice, and both times he turns the child's answer into a number. The last question needs no vocabulary at all, and the appointment ends with what will not happen.",
+    "ar": "تسأل الدكتورة دمير الصبيّ، وتقول ذلك أمام والده، وتحتفظ بكلمته عن الألم ليسهل كل سؤال بعدها. ولم يُقصَ الأب: فقد تكلم مرّتين، وفي كلتيهما حوّل جواب الطفل إلى رقم. والسؤال الأخير لا يحتاج أي مفردات، وينتهي الموعد بما لن يحدث.",
+    "icon": "users_group"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Dr Demir say first, and who is it for?",
+        "ar": "ماذا تقول الدكتورة دمير أولاً، ولمن هي؟"
+      },
+      {
+        "en": "What two pictures does she offer instead of adjectives?",
+        "ar": "ما الصورتان اللتان تعرضهما بدل الصفات؟"
+      },
+      {
+        "en": "What does the father add, and twice over what?",
+        "ar": "ماذا يضيف الأب، ومرّتين بشأن ماذا؟"
+      },
+      {
+        "en": "Why does bread hurting and sweets not hurting matter?",
+        "ar": "لماذا يهمّ أن الخبز يؤلم والحلوى لا تؤلم؟"
+      },
+      {
+        "en": "What is the last question, and why can he answer it?",
+        "ar": "ما السؤال الأخير، ولماذا يستطيع الإجابة عنه؟"
+      },
+      {
+        "en": "What two things does she promise at the end?",
+        "ar": "ما الشيئان اللذان تَعِد بهما في النهاية؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In threes: a dentist, a child of about nine, and a parent who will answer every question unless stopped. The dentist must say out loud at the start who they are asking, then take a history using only pictures, pairs and pointing - no adjectives, no scales. The parent may speak only to convert an answer into a number or a date. Finish by saying what will not happen today and giving the child a stop signal.",
+    "ar": "في مجموعات من ثلاثة: طبيب أسنان، وطفل في نحو التاسعة، ووالد سيجيب عن كل سؤال ما لم يُوقَف. على الطبيب أن يقول بصوت مسموع في البداية من يسأل، ثم يأخذ القصة مستعملاً الصور والأزواج والإشارة فقط، دون صفات ولا مقاييس. ولا يجوز للوالد أن يتكلم إلا ليحوّل جواباً إلى رقم أو تاريخ. وأنهِ ببيان ما لن يحدث اليوم ومنح الطفل إشارة توقّف."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}
