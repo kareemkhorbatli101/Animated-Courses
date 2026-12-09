@@ -1,0 +1,421 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s09c1",
+  "unit": "Level 3 · Scenario 9",
+  "number": "Case 1",
+  "title": "Eleven years, and you are here",
+  "titleAr": "إحدى عشرة سنة، وأنت هنا",
+  "setting": "surgery one · forty-eight years old, no dentist since two thousand and fourteen · he is standing just inside the door and has not sat down",
+  "settingAr": "غرفة العلاج الأولى · في الثامنة والأربعين، ولم يرَ طبيب أسنان منذ عام ألفين وأربعة عشر · يقف عند الباب من الداخل ولم يجلس",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "ferrier": {
+      "name": "Mr Ferrier",
+      "role": "Last visit: 2014",
+      "roleAr": "آخر زيارة: ٢٠١٤",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "mansour",
+      "color": "#8c3350",
+      "voice": "en-US-GuyNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Eleven years are answered with one sentence, and then dropped.",
+        "ar": "إحدى عشرة سنة تُجاب بجملة واحدة، ثم تُترك.",
+        "icon": "thanks"
+      },
+      {
+        "en": "He is allowed to stay standing, which is the only thing he controls.",
+        "ar": "يُسمح له بالبقاء واقفاً، وهو الشيء الوحيد الذي يسيطر عليه.",
+        "icon": "door_open"
+      },
+      {
+        "en": "Today is named exactly, and nothing in it involves an instrument.",
+        "ar": "يُسمّى اليوم بدقّة، ولا شيء فيه يتضمّن أداة.",
+        "icon": "approve"
+      }
+    ],
+    "teaser": {
+      "en": "Then you did not avoid dentists. You avoided that.",
+      "ar": "إذن أنت لم تتجنّب أطباء الأسنان. بل تجنّبت ذلك."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Eleven years, and you are here. That is the hard part done.",
+        "def": "the whole answer to a long absence, in one line",
+        "ar": "إحدى عشرة سنة، وأنت هنا. الجزء الصعب قد انتهى.",
+        "arDef": "الجواب الكامل لغياب طويل، في سطر واحد",
+        "icon": "thanks"
+      },
+      {
+        "term": "I have nothing to add to what you have already told yourself.",
+        "def": "why a lecture is not only unkind but useless",
+        "ar": "ليس لديّ ما أضيفه إلى ما قلته لنفسك.",
+        "arDef": "لماذا المحاضرة ليست قاسية فقط بل عديمة الجدوى",
+        "icon": "no_edit"
+      },
+      {
+        "term": "Sit down whenever you like, or stay standing.",
+        "def": "leaving the patient the one decision he still holds",
+        "ar": "اجلس متى شئت، أو ابقَ واقفاً.",
+        "arDef": "ترك القرار الوحيد الذي ما زال يملكه للمريض",
+        "icon": "door_open"
+      },
+      {
+        "term": "What happened in two thousand and fourteen?",
+        "def": "asking about the event, not about the eleven years",
+        "ar": "ماذا حدث عام ألفين وأربعة عشر؟",
+        "arDef": "السؤال عن الحادثة، لا عن إحدى عشرة سنة",
+        "icon": "question"
+      },
+      {
+        "term": "Even if it is urgent, it is booked, not sprung on you.",
+        "def": "the promise that makes an examination safe to accept",
+        "ar": "وحتى لو كان عاجلاً، فإنه يُحجَز لا يُفاجأ بك.",
+        "arDef": "الوعد الذي يجعل الفحص آمناً للقبول",
+        "icon": "calendar2"
+      },
+      {
+        "term": "If you say you can feel it, I wait. I do not discuss it, I wait.",
+        "def": "repairing the exact failure that caused eleven years of absence",
+        "ar": "إن قلت إنك تشعر، أنتظر. لا أناقش، بل أنتظر.",
+        "arDef": "إصلاح الخلل نفسه الذي سبّب إحدى عشرة سنة من الغياب",
+        "icon": "shield"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "ferrier",
+      "en": "I should tell you now, it has been about eleven years.",
+      "ar": "يجب أن أخبرك الآن، لقد مضت نحو إحدى عشرة سنة.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Eleven years, and you are here. That is the hard part done.",
+      "ar": "إحدى عشرة سنة، وأنت هنا. الجزء الصعب قد انتهى.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "hard",
+          "icon": "thanks",
+          "label": "the hard part is already done",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "ferrier",
+      "en": "You are not going to lecture me?",
+      "ar": "ألن تحاضريني؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "No. I have nothing to add to what you have already told yourself for eleven years.",
+      "ar": "لا. ليس لديّ ما أضيفه إلى ما قلته لنفسك إحدى عشرة سنة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "nothing",
+          "prop": "no_blame",
+          "label": "nothing to add to what he already knows",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "ferrier",
+      "en": "That is more or less accurate.",
+      "ar": "هذا دقيق تقريباً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Sit down whenever you like, or stay standing. I can take a history either way.",
+      "ar": "اجلس متى شئت، أو ابقَ واقفاً. أستطيع أخذ السيرة في الحالتين.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "standing",
+          "prop": "where_you_sit",
+          "label": "he keeps the one thing he controls",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "ferrier",
+      "en": "I will stand for a minute, if that is all right.",
+      "ar": "سأقف دقيقة، إن كان ذلك مقبولاً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "It is. What happened in two thousand and fourteen?",
+      "ar": "مقبول. وماذا حدث عام ألفين وأربعة عشر؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "happened",
+          "prop": "open_question",
+          "label": "«what happened» · not «why did you stop»",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "ferrier",
+      "en": "A man drilled without waiting for the injection to work. I told him and he carried on.",
+      "ar": "ثقب رجل دون أن ينتظر مفعول الحقنة. أخبرته واستمرّ.",
+      "mood": "worried",
+      "cues": [
+        {
+          "at": "carried",
+          "prop": "tried_to_speak",
+          "label": "he said it · and was carried over",
+          "tone": "warn",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Then you did not avoid dentists. You avoided that.",
+      "ar": "إذن أنت لم تتجنّب أطباء الأسنان. بل تجنّبت ذلك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "avoid",
+          "icon": "swap",
+          "label": "not dentists · that",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "ferrier",
+      "en": "I had not thought of it that way.",
+      "ar": "لم أفكّر فيها بهذه الطريقة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "It is the right way round. Can I tell you what today is?",
+      "ar": "إنها الطريقة الصحيحة. هل أخبرك بما هو اليوم؟",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "ferrier",
+      "en": "Please.",
+      "ar": "أرجوك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Today I look, I count, and I write down what I find. No injection, no drill, nothing comes out. Twenty minutes.",
+      "ar": "اليوم أنظر، وأعدّ، وأكتب ما أجده. لا حقنة، ولا مثقب، ولا يُخلع شيء. عشرون دقيقة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Today",
+          "prop": "not_today",
+          "label": "look · count · write · and nothing else",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "ferrier",
+      "en": "And you will find a lot.",
+      "ar": "وستجدين الكثير.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Probably. I will tell you all of it and then tell you what is urgent, which is usually much less than people expect.",
+      "ar": "على الأرجح. وسأخبرك بكل شيء، ثم أخبرك بما هو عاجل، وهو عادةً أقلّ كثيراً مما يتوقّع الناس.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "urgent",
+          "prop": "upper_lr",
+          "label": "all of it · then the urgent part",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "ferrier",
+      "en": "What if something needs doing today?",
+      "ar": "وماذا لو احتاج شيء إلى عمل اليوم؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "It will not be done today. Even if it is urgent, it is booked, not sprung on you.",
+      "ar": "لن يُعمل اليوم. وحتى لو كان عاجلاً، فإنه يُحجَز لا يُفاجأ بك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "booked",
+          "prop": "chair_up_money",
+          "label": "booked · never sprung on him",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "ferrier",
+      "en": "That is the bit I needed.",
+      "ar": "هذا ما كنت أحتاجه.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "One more thing. When we do treat, the rule from two thousand and fourteen gets fixed.",
+      "ar": "أمر واحد آخر. حين نعالج فعلاً، تُصلَح قاعدة عام ألفين وأربعة عشر.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "ferrier",
+      "en": "Meaning?",
+      "ar": "أي أنّ؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I test the numbness with a probe and I ask you twice. If you say you can feel it, I wait. I do not discuss it, I wait.",
+      "ar": "أختبر التخدير بمسبر وأسألك مرتين. وإن قلت إنك تشعر، أنتظر. لا أناقش، بل أنتظر.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "twice",
+          "prop": "ask_twice",
+          "label": "tested · asked twice · and then waiting",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "ferrier",
+      "en": "Then I will sit down.",
+      "ar": "إذن سأجلس.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Eleven years get one sentence and no lecture. Dr Demir leaves him standing, asks what happened rather than why he stopped, and when he describes a dentist who drilled through his protest she gives him the sentence that reframes it: he did not avoid dentists, he avoided that. Today is look, count, write, twenty minutes. And the failure of 2014 is repaired by name before he agrees to anything.",
+    "ar": "إحدى عشرة سنة تحصل على جملة واحدة ولا محاضرة. تدعه الدكتورة دمير واقفاً، وتسأل ماذا حدث لا لماذا توقّف، وحين يصف طبيباً ثقب رغم اعتراضه تمنحه الجملة التي تعيد تأطير الأمر: هو لم يتجنّب أطباء الأسنان، بل تجنّب ذلك. واليوم هو نظر وعدّ وكتابة، عشرون دقيقة. ويُصلَح خلل عام ٢٠١٤ بالاسم قبل أن يوافق على أي شيء.",
+    "icon": "thanks"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How does Dr Demir answer the eleven years?",
+        "ar": "كيف تجيب الدكتورة دمير عن إحدى عشرة سنة؟"
+      },
+      {
+        "en": "Why does she say a lecture would be useless, not just unkind?",
+        "ar": "لماذا تقول إن المحاضرة ستكون عديمة الجدوى، لا قاسية فقط؟"
+      },
+      {
+        "en": "What does she offer him about sitting down, and why does it matter?",
+        "ar": "ماذا تعرض عليه بشأن الجلوس، ولماذا يهمّ ذلك؟"
+      },
+      {
+        "en": "What happened in 2014, and how does she reframe it?",
+        "ar": "ماذا حدث عام ٢٠١٤، وكيف تعيد تأطيره؟"
+      },
+      {
+        "en": "What exactly will and will not happen today?",
+        "ar": "ما الذي سيحدث وما الذي لن يحدث اليوم بالضبط؟"
+      },
+      {
+        "en": "What is the rule she promises for when treatment does start?",
+        "ar": "ما القاعدة التي تَعِد بها حين يبدأ العلاج فعلاً؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs. The patient opens by confessing a gap of many years and expects to be told off. Answer it in one sentence and never return to it. Let them choose whether to sit. Ask what happened, not why they stopped, and wait. Reframe whatever they describe as avoiding an event rather than a profession. Then name today exactly, promise that nothing will be done today whatever you find, and repair their specific bad experience by name.",
+    "ar": "في أزواج. يبدأ المريض بالاعتراف بفجوة سنوات طويلة ويتوقّع أن يُلام. أجِب عنها بجملة واحدة ولا تعد إليها أبداً. ودعه يختار إن كان يجلس. واسأل ماذا حدث، لا لماذا توقّف، وانتظر. وأعِد تأطير ما يصفه بأنه تجنّب حادثة لا مهنة. ثم سمِّ اليوم بدقّة، وعِد بأن لا شيء سيُعمل اليوم مهما وجدت، وأصلِح تجربته السيئة بعينها بالاسم."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s09c2",
+  "unit": "Level 3 · Scenario 9",
+  "number": "Case 2",
+  "title": "Tell, show, do",
+  "titleAr": "أخبِر، وأرِ، وافعل",
+  "setting": "surgery two · a small filling for a child of seven · her mother has been asked to sit where the child can see her, and the chair is upright",
+  "settingAr": "غرفة العلاج الثانية · حشوة صغيرة لطفلة في السابعة · طُلب من والدتها أن تجلس في موضع تراها فيه الطفلة، والكرسي في وضع الجلوس",
+  "speakers": {
+    "novak": {
+      "name": "Dr Novak",
+      "role": "Dentist",
+      "roleAr": "طبيب الأسنان",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "pedro",
+      "color": "#2f8f84",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    },
+    "saoirse": {
+      "name": "Saoirse",
+      "role": "Seven years old",
+      "roleAr": "في السابعة من عمرها",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "lina",
+      "color": "#8c3350",
+      "voice": "en-US-AnaNeural",
+      "rate": "-4%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Every instrument is named, held and felt on a finger before it goes near a tooth.",
+        "ar": "كل أداة تُسمّى وتُمسَك وتُجرّب على إصبع قبل أن تقترب من سنّ.",
+        "icon": "approve"
+      },
+      {
+        "en": "The drill is heard in the air and felt on a fingernail first.",
+        "ar": "المثقب يُسمع في الهواء ويُحسّ على الظفر أولاً.",
+        "icon": "broadcast"
+      },
+      {
+        "en": "She spots one he had not shown her, and he admits it.",
+        "ar": "تلاحظ أداة لم يُرِها إيّاها، فيعترف.",
+        "icon": "thanks"
+      }
+    ],
+    "teaser": {
+      "en": "You have now met everything I am going to use.",
+      "ar": "لقد تعرّفتِ الآن على كل ما سأستخدمه."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I am going to show you everything before I use it. Deal?",
+        "def": "the contract that the whole appointment rests on",
+        "ar": "سأُريك كل شيء قبل أن أستخدمه. اتّفقنا؟",
+        "arDef": "العقد الذي يقوم عليه الموعد كله",
+        "icon": "handshake"
+      },
+      {
+        "term": "Put your finger out.",
+        "def": "tell, show, do: the trying happens away from the mouth",
+        "ar": "مدّي إصبعك.",
+        "arDef": "أخبِر وأرِ وافعل: التجربة تحدث بعيداً عن الفم",
+        "icon": "approve"
+      },
+      {
+        "term": "Cold and noisy, and that is all he does.",
+        "def": "naming the unpleasant part and then closing the list",
+        "ar": "بارد ومزعج الصوت، وهذا كل ما يفعله.",
+        "arDef": "تسمية الجزء غير المحبّب ثم إغلاق القائمة",
+        "icon": "approve"
+      },
+      {
+        "term": "Now on your fingernail, so you feel the buzz where it cannot hurt.",
+        "def": "letting a child meet a sensation in a safe place",
+        "ar": "والآن على ظفرك، لتشعري بالطنين في موضع لا يمكن أن يؤلم.",
+        "arDef": "تمكين الطفل من لقاء الإحساس في موضع آمن",
+        "icon": "shield"
+      },
+      {
+        "term": "For as long as a song chorus. Nothing new after this.",
+        "def": "a length a child can measure, and a promise about surprises",
+        "ar": "بطول لازمة أغنية. ولا شيء جديد بعد هذا.",
+        "arDef": "مدّة يستطيع الطفل قياسها، ووعد بشأن المفاجآت",
+        "icon": "countdown"
+      },
+      {
+        "term": "Well spotted, I nearly cheated.",
+        "def": "admitting a gap to a child rather than talking past it",
+        "ar": "لاحظتِ جيداً، كدت أغشّ.",
+        "arDef": "الاعتراف بنقص أمام طفل بدل تجاوزه بالكلام",
+        "icon": "thanks"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "novak",
+      "en": "Saoirse, I am going to show you everything before I use it. Deal?",
+      "ar": "سيرشا، سأُريك كل شيء قبل أن أستخدمه. اتّفقنا؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "everything",
+          "prop": "first_ten",
+          "label": "show it · then use it · nothing skipped",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "saoirse",
+      "en": "Deal.",
+      "ar": "اتّفقنا.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "First one. This is Mr Whistle. He blows air, like this. Put your finger out.",
+      "ar": "الأول. هذا سيد الصفير. ينفخ هواءً، هكذا. مدّي إصبعك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "finger",
+          "prop": "hand_first",
+          "label": "on the finger first · never the tooth",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "saoirse",
+      "en": "That is cold.",
+      "ar": "هذا بارد.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Cold and noisy, and that is all he does. Shall I do it on your tooth?",
+      "ar": "بارد ومزعج الصوت، وهذا كل ما يفعله. هل أجرّبه على سنّك؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "all",
+          "prop": "feel_cold",
+          "label": "and that is all it does",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "saoirse",
+      "en": "All right.",
+      "ar": "حسناً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Good. Second one. This is the tickler. It spins and it buzzes. Hold it while it is off.",
+      "ar": "جيد. الثاني. هذه المُدغدِغة. تدور وتطنّ. أمسكيها وهي مطفأة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Hold",
+          "icon": "approve",
+          "label": "held in her hand · switched off",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "saoirse",
+      "en": "It is heavy.",
+      "ar": "إنها ثقيلة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Heavier than it looks. Now listen to it in the air, not in your mouth.",
+      "ar": "أثقل مما تبدو. والآن اسمعيها في الهواء، لا في فمك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "listen",
+          "prop": "noise_warn",
+          "label": "heard in the air first",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "saoirse",
+      "en": "It is loud.",
+      "ar": "إنها عالية.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "It is. Now on your fingernail, so you feel the buzz where it cannot hurt.",
+      "ar": "نعم. والآن على ظفرك، لتشعري بالطنين في موضع لا يمكن أن يؤلم.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "fingernail",
+          "prop": "hands_off",
+          "label": "felt where it cannot hurt",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "saoirse",
+      "en": "That is funny.",
+      "ar": "هذا مضحك.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "That exact feeling, on your tooth, for as long as a song chorus. Nothing new after this.",
+      "ar": "ذلك الإحساس بالضبط، على سنّك، بطول لازمة أغنية. ولا شيء جديد بعد هذا.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Nothing",
+          "icon": "no_edit",
+          "label": "nothing new · the whole promise",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "saoirse",
+      "en": "Nothing new?",
+      "ar": "لا شيء جديد؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Nothing new. You have now met everything I am going to use.",
+      "ar": "لا شيء جديد. لقد تعرّفتِ الآن على كل ما سأستخدمه.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "saoirse",
+      "en": "What about the sucky thing?",
+      "ar": "وماذا عن الشيء الشافط؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Well spotted, I nearly cheated. This is the slurper. Put your finger in it.",
+      "ar": "لاحظتِ جيداً، كدت أغشّ. هذه الرشّافة. ضعي إصبعك فيها.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "cheated",
+          "prop": "suction",
+          "label": "the one he nearly skipped",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "saoirse",
+      "en": "It pulls.",
+      "ar": "إنها تسحب.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "It pulls and it never stops being funny. Now, hand up means stop. Show me.",
+      "ar": "إنها تسحب ولا تكفّ عن كونها مضحكة. والآن، اليد المرفوعة تعني «توقّف». أريني.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "hand",
+          "prop": "raised_hand",
+          "label": "the stop signal · demonstrated by her",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "saoirse",
+      "en": "Like this.",
+      "ar": "هكذا.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "And I stopped, did I not? Even though I had not started.",
+      "ar": "وقد توقّفت، أليس كذلك؟ مع أنني لم أكن قد بدأت.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "stopped",
+          "prop": "stop_hand",
+          "label": "he stopped · although nothing had begun",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "saoirse",
+      "en": "You did.",
+      "ar": "نعم توقّفت.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Then we are ready. Mr Whistle first, and I say his name before each one.",
+      "ar": "إذن نحن مستعدّان. سيد الصفير أولاً، وأقول اسمه قبل كل واحد.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "name",
+          "prop": "nurse_named",
+          "label": "each one named aloud, every time",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Tell, show, do, in that order, four times. Each instrument gets a name a seven-year-old will keep, a turn in her own hand, and a trial on a finger or a fingernail where it cannot hurt. The drill is heard in the air before it is heard in her mouth. She catches the one he had not shown her and he says so. Then the stop signal is tested and honoured before anything has even begun.",
+    "ar": "أخبِر، وأرِ، وافعل، بهذا الترتيب، أربع مرات. كل أداة تحصل على اسم تحفظه طفلة في السابعة، ودور في يدها هي، وتجربة على إصبع أو ظفر لا يمكن أن يؤلم. والمثقب يُسمع في الهواء قبل أن يُسمع في فمها. وتضبط الأداة التي لم يُرِها إيّاها فيعترف. ثم تُجرَّب إشارة التوقّف وتُحترم قبل أن يبدأ أي شيء.",
+    "icon": "handshake"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What is the deal Dr Novak makes at the start?",
+        "ar": "ما الاتّفاق الذي يعقده الدكتور نوفاك في البداية؟"
+      },
+      {
+        "en": "List the four instruments and the name he gives each.",
+        "ar": "اذكر الأدوات الأربع والاسم الذي يعطيه لكل منها."
+      },
+      {
+        "en": "What three stages does the drill go through before it reaches her tooth?",
+        "ar": "ما المراحل الثلاث التي يمرّ بها المثقب قبل أن يصل إلى سنّها؟"
+      },
+      {
+        "en": "How does he describe how long the drilling will last?",
+        "ar": "كيف يصف المدّة التي سيستمرّها الثقب؟"
+      },
+      {
+        "en": "Which instrument had he not shown her, and what does he say about it?",
+        "ar": "أي أداة لم يُرِها إيّاها، وماذا يقول عنها؟"
+      },
+      {
+        "en": "What does he prove by stopping before he has started?",
+        "ar": "ماذا يُثبت بتوقّفه قبل أن يبدأ؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs, one playing a child of about seven. Introduce four imaginary instruments. For each: give it a name the child will keep, say what it does and name the one unpleasant part, let the child hold it switched off, and try it on a finger before the mouth. Say how long it will last in something the child can measure. Then test the stop signal and actually stop, before anything has begun.",
+    "ar": "في أزواج، أحدكما يلعب دور طفل في نحو السابعة. اعرض أربع أدوات متخيّلة. ولكلٍّ منها: أعطِها اسماً يحفظه الطفل، وقل ما تفعله وسمِّ الجزء غير المحبّب الوحيد، ودع الطفل يمسكها مطفأة، وجرّبها على إصبع قبل الفم. وقل كم ستدوم بمقياس يستطيع الطفل قياسه. ثم اختبر إشارة التوقّف وتوقّف فعلاً، قبل أن يبدأ أي شيء."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

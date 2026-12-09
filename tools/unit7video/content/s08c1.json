@@ -1,0 +1,445 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s08c1",
+  "unit": "Level 2 · Scenario 8",
+  "number": "Case 1",
+  "title": "Say it in words, and I will read it back",
+  "titleAr": "قُلها بالكلمات، وسأعيدها عليك",
+  "setting": "surgery two · the impression has been taken and the patient has left · the laboratory instruction is being typed while the dentist dictates it",
+  "settingAr": "غرفة العلاج الثانية · أُخذت الطبعة وغادرت المريضة · تُكتب تعليمة المعمل بينما يُلقيها الطبيب",
+  "speakers": {
+    "novak": {
+      "name": "Dr Novak",
+      "role": "Dentist",
+      "roleAr": "طبيب الأسنان",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "pedro",
+      "color": "#2f8f84",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    },
+    "grace": {
+      "name": "Grace",
+      "role": "Lead dental nurse · typing",
+      "roleAr": "الممرضة المسؤولة · تكتب",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "amina",
+      "color": "#8c3350",
+      "voice": "en-GB-LibbyNeural",
+      "rate": "-4%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The tooth is named in full words, never in shorthand.",
+        "ar": "السن يُسمّى بكلمات كاملة، لا باختصار أبداً.",
+        "icon": "handwritten"
+      },
+      {
+        "en": "A field that does not apply is filled in, not left blank.",
+        "ar": "الخانة التي لا تنطبق تُملأ، لا تُترك فارغة.",
+        "icon": "no_stamp"
+      },
+      {
+        "en": "Two instructions that look like a mistake are marked as deliberate.",
+        "ar": "تعليمتان تبدوان خطأً تُوسَمان بأنهما مقصودتان.",
+        "icon": "flag_alert"
+      }
+    ],
+    "teaser": {
+      "en": "A blank looks like somebody forgot. Not applicable looks like somebody decided.",
+      "ar": "الفراغ يبدو كأن أحداً نسي. و«لا ينطبق» تبدو كأن أحداً قرّر."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Words in full, not U R six.",
+        "def": "the rule for naming a tooth to anyone outside the room",
+        "ar": "بالكلمات كاملة، لا «يو آر ستة».",
+        "arDef": "قاعدة تسمية السن لأي شخص خارج الغرفة",
+        "icon": "handwritten"
+      },
+      {
+        "term": "If the laboratory proposes porcelain they telephone me first.",
+        "def": "closing the door on a silent substitution",
+        "ar": "إن اقترح المعمل الخزف فليتّصل بي أولاً.",
+        "arDef": "إغلاق الباب على استبدال صامت",
+        "icon": "phone_call"
+      },
+      {
+        "term": "Write not applicable rather than leaving it blank.",
+        "def": "why an empty field is more dangerous than a wrong one",
+        "ar": "اكتبي «لا ينطبق» بدل أن تتركيه فارغاً.",
+        "arDef": "لماذا الخانة الفارغة أخطر من الخاطئة",
+        "icon": "no_stamp"
+      },
+      {
+        "term": "Add intentional, do not correct.",
+        "def": "protecting a deliberate oddity from a helpful reader",
+        "ar": "أضيفي «مقصود، لا تصحّحه».",
+        "arDef": "حماية غرابة مقصودة من قارئ حسن النية",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "The opposing model is the one with the blue base, not the white.",
+        "def": "identifying an object by a feature, not by assumption",
+        "ar": "المجسّم المقابل هو ذو القاعدة الزرقاء، لا البيضاء.",
+        "arDef": "تعريف شيء بصفة، لا بافتراض",
+        "icon": "match_docs"
+      },
+      {
+        "term": "Required in the practice by Thursday the twenty-second. Not as soon as possible.",
+        "def": "a date with the reason for it, instead of a wish",
+        "ar": "مطلوب في العيادة بحلول الخميس الثاني والعشرين. لا «في أسرع وقت ممكن».",
+        "arDef": "تاريخ مع سببه، بدل رغبة",
+        "icon": "due_date"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "novak",
+      "en": "Crown instruction for Mrs Delaney. I will say it in words and you read it back to me before it goes.",
+      "ar": "تعليمة تاج للسيدة ديليني. سأقولها بالكلمات وتعيدينها عليّ قبل أن تُرسَل.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "read",
+          "prop": "read_back",
+          "label": "dictated · then read back · before it goes",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Ready.",
+      "ar": "جاهزة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Tooth: upper right first molar. Words in full, not U R six.",
+      "ar": "السن: الرحى الأولى العلوية اليمنى. بالكلمات كاملة، لا «يو آر ستة».",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Words",
+          "prop": "upper_lr",
+          "label": "words in full · never the shorthand",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Upper right first molar.",
+      "ar": "الرحى الأولى العلوية اليمنى.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Material: full gold crown. Not porcelain, and if the laboratory proposes porcelain they telephone me first.",
+      "ar": "المادة: تاج ذهبي كامل. ليس خزفاً، وإن اقترح المعمل الخزف فليتّصل بي أولاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Material",
+          "icon": "stamp_ok",
+          "label": "what it is · and what it is not",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Full gold crown. Laboratory to telephone before any change.",
+      "ar": "تاج ذهبي كامل. على المعمل الاتّصال قبل أي تغيير.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Shade: not applicable, because it is gold. Write not applicable rather than leaving it blank.",
+      "ar": "اللون: لا ينطبق، لأنه ذهب. اكتبي «لا ينطبق» بدل أن تتركيه فارغاً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "blank",
+          "prop": "one_line_missing",
+          "label": "a blank line is the dangerous one",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Why does a blank matter?",
+      "ar": "ولماذا يهمّ الفراغ؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "A blank looks like somebody forgot. Not applicable looks like somebody decided.",
+      "ar": "الفراغ يبدو كأن أحداً نسي. و«لا ينطبق» تبدو كأن أحداً قرّر.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "decided",
+          "prop": "no_date",
+          "label": "forgot · or decided · the reader cannot tell",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Noted. Not applicable.",
+      "ar": "سُجّل. لا ينطبق.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Margin: supragingival on the cheek side, subgingival between the teeth. Those are opposite instructions and they are deliberate.",
+      "ar": "الحدّ: فوق اللثة في جهة الخدّ، وتحت اللثة بين الأسنان. وهما تعليمتان متعاكستان وهما مقصودتان.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "opposite",
+          "prop": "plain_words",
+          "label": "two opposite instructions · on purpose",
+          "tone": "warn",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Shall I add the word deliberate?",
+      "ar": "هل أضيف كلمة «مقصود»؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Add intentional, do not correct. That stops a helpful technician tidying it up.",
+      "ar": "أضيفي «مقصود، لا تصحّحه». هذا يمنع فنّياً حسن النية من ترتيبها.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "intentional",
+          "prop": "wont_again",
+          "label": "the line that stops a helpful correction",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Done. Contacts?",
+      "ar": "تمّ. والتلامسات؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Light contact on the tooth in front, firm behind. And the opposing model is the one with the blue base, not the white.",
+      "ar": "تلامس خفيف مع السن الأمامي، ومتين خلفه. والمجسّم المقابل هو ذو القاعدة الزرقاء، لا البيضاء.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "blue",
+          "prop": "two_people_same_name",
+          "label": "which model · when two look alike",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Blue base. Return date?",
+      "ar": "قاعدة زرقاء. وتاريخ الإعادة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Required in the practice by Thursday the twenty-second, because she is fitted on the twenty-fourth. Not as soon as possible.",
+      "ar": "مطلوب في العيادة بحلول الخميس الثاني والعشرين، لأن التركيب لها في الرابع والعشرين. لا «في أسرع وقت ممكن».",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Required",
+          "prop": "as_practicable",
+          "label": "a date and the reason for it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Twenty-second for the twenty-fourth.",
+      "ar": "الثاني والعشرون من أجل الرابع والعشرين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Now read the whole thing back.",
+      "ar": "والآن أعيدي كل شيء.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "grace",
+      "en": "Upper right first molar. Full gold crown, laboratory to telephone before any change. Shade not applicable. Margin supragingival on the cheek side, subgingival between the teeth, intentional, do not correct.",
+      "ar": "الرحى الأولى العلوية اليمنى. تاج ذهبي كامل، على المعمل الاتّصال قبل أي تغيير. اللون لا ينطبق. الحدّ فوق اللثة في جهة الخدّ، وتحت اللثة بين الأسنان، مقصود، لا تصحّحه.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Upper",
+          "prop": "read_together",
+          "label": "the whole instruction · out loud",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Light contact in front, firm behind. Opposing model with the blue base. Required in the practice by Thursday the twenty-second.",
+      "ar": "تلامس خفيف في الأمام، ومتين في الخلف. المجسّم المقابل ذو القاعدة الزرقاء. مطلوب في العيادة بحلول الخميس الثاني والعشرين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "One correction. Put the return date at the top, not the bottom.",
+      "ar": "تصحيح واحد. ضعي تاريخ الإعادة في الأعلى، لا في الأسفل.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "correction",
+          "prop": "rule_at_front",
+          "label": "the date moves to the top",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "grace",
+      "en": "Moving it up.",
+      "ar": "أنقله إلى الأعلى.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Then it goes. That is four minutes that saves a remake.",
+      "ar": "إذن تُرسَل. هذه أربع دقائق توفّر إعادة صناعة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "four",
+          "prop": "four_minutes",
+          "label": "four minutes · one remake avoided",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "A laboratory instruction is read by somebody who cannot see the patient and cannot ask. Dr Novak names the tooth in full words, says what the material is not as well as what it is, fills the field that does not apply, marks his deliberate oddity so a helpful technician cannot tidy it away, identifies the model by its colour, and gives a date with a reason. Four minutes, and no remake.",
+    "ar": "تعليمة المعمل يقرأها شخص لا يرى المريض ولا يستطيع السؤال. يسمّي الدكتور نوفاك السن بكلمات كاملة، ويقول ما ليست عليه المادة كما يقول ما هي، ويملأ الخانة التي لا تنطبق، ويوسم غرابته المقصودة كي لا يرتّبها فنّي حسن النية، ويعرّف المجسّم بلونه، ويعطي تاريخاً مع سببه. أربع دقائق، ولا إعادة صناعة.",
+    "icon": "handwritten"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How must the tooth be named, and why not in shorthand?",
+        "ar": "كيف يجب أن يُسمّى السن، ولماذا لا بالاختصار؟"
+      },
+      {
+        "en": "What must the laboratory do if it wants to change the material?",
+        "ar": "ما على المعمل فعله إن أراد تغيير المادة؟"
+      },
+      {
+        "en": "Why write «not applicable» instead of leaving the shade blank?",
+        "ar": "لماذا تُكتب «لا ينطبق» بدل ترك خانة اللون فارغة؟"
+      },
+      {
+        "en": "Which two instructions look contradictory, and how are they protected?",
+        "ar": "أي تعليمتين تبدوان متناقضتين، وكيف تُحميان؟"
+      },
+      {
+        "en": "How is the opposing model identified?",
+        "ar": "كيف يُعرَّف المجسّم المقابل؟"
+      },
+      {
+        "en": "What is wrong with «as soon as possible», and what replaces it?",
+        "ar": "ما الخطأ في «في أسرع وقت ممكن»، وما الذي يحلّ محلّها؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs. One dictates a laboratory instruction for a crown; the other writes it down and may not guess at anything. Name the tooth in full words, state the material and what it is not, fill every field including those that do not apply, mark any deliberate oddity so nobody corrects it, identify the models by a visible feature, and give a return date with the reason. Then read the whole thing back and accept one correction.",
+    "ar": "في أزواج. أحدكما يُلقي تعليمة معمل لتاج؛ والآخر يكتبها ولا يجوز له تخمين أي شيء. سمِّ السن بكلمات كاملة، واذكر المادة وما ليست عليه، واملأ كل خانة بما فيها ما لا ينطبق، ووسِّم أي غرابة مقصودة كي لا يصحّحها أحد، وعرِّف المجسّمات بصفة مرئية، وأعطِ تاريخ إعادة مع سببه. ثم أعِد كل شيء واقبل تصحيحاً واحداً."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

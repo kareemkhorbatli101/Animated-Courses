@@ -1,0 +1,481 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s09c3",
+  "unit": "Level 3 · Scenario 9",
+  "number": "Case 3",
+  "title": "I am going to ask him, and you can correct me afterwards",
+  "titleAr": "سأسأله، ويمكنك تصحيحي بعد ذلك",
+  "setting": "surgery one · a boy of ten whose mother has answered the first four questions meant for him · he has stopped trying to speak",
+  "settingAr": "غرفة العلاج الأولى · صبي في العاشرة أجابت والدته عن أول أربعة أسئلة كانت موجّهة إليه · وقد كفّ عن محاولة الكلام",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "zain": {
+      "name": "Zain",
+      "role": "Ten years old",
+      "roleAr": "في العاشرة من عمره",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "rami",
+      "color": "#8c3350",
+      "voice": "en-US-AnaNeural",
+      "rate": "-4%"
+    },
+    "mahfouz": {
+      "name": "Mrs Mahfouz",
+      "role": "His mother",
+      "roleAr": "والدته",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "lena",
+      "color": "#4e86b0",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-6%"
+    }
+  },
+  "extras": [
+    {
+      "name": "Mrs Mahfouz · his mother",
+      "look": "lena",
+      "sp": "mahfouz"
+    }
+  ],
+  "extrasCap": "also in the room",
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The mother is asked to hold her answers until the end, and told why.",
+        "ar": "يُطلب من الأم أن تحتفظ بأجوبتها إلى النهاية، ويُقال لها لماذا.",
+        "icon": "queue"
+      },
+      {
+        "en": "The child names a second tooth nobody at home knew about.",
+        "ar": "يسمّي الطفل سنّاً ثانياً لم يعرف به أحد في البيت.",
+        "icon": "audit_trail"
+      },
+      {
+        "en": "Her one correction turns out to matter, and she is told so.",
+        "ar": "يتبيّن أن تصحيحها الواحد مهمّ، ويُقال لها ذلك.",
+        "icon": "approve"
+      }
+    ],
+    "teaser": {
+      "en": "He was not asked by somebody who was going to wait.",
+      "ar": "لم يسأله أحد كان ينتظر الجواب."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Can I ask you for something slightly awkward?",
+        "def": "opening a request a parent might take badly",
+        "ar": "هل يمكنني أن أطلب منك شيئاً محرجاً قليلاً؟",
+        "arDef": "افتتاح طلب قد يتلقّاه الوالد بامتعاض",
+        "icon": "question"
+      },
+      {
+        "term": "If they come together I only get yours.",
+        "def": "the reason the two versions must be taken separately",
+        "ar": "إن جاءتا معاً فلن أحصل إلا على روايتك.",
+        "arDef": "سبب وجوب أخذ الروايتين منفصلتين",
+        "icon": "two_docs"
+      },
+      {
+        "term": "Nobody does. It is what parents are for.",
+        "def": "taking the blame out of the correction",
+        "ar": "لا أحد يدرك. فهذا ما وُجد الآباء من أجله.",
+        "arDef": "إخراج اللوم من التصحيح",
+        "icon": "thanks"
+      },
+      {
+        "term": "Take your time. Point if that is easier.",
+        "def": "leaving a child's silence alone long enough to be filled",
+        "ar": "خذ وقتك. وأشِر إن كان ذلك أسهل.",
+        "arDef": "ترك صمت الطفل وحده مدّة تكفي ليُملأ",
+        "icon": "clock_fast"
+      },
+      {
+        "term": "That came from him, not from the picture.",
+        "def": "naming out loud the value of what the child just said",
+        "ar": "جاءت منه لا من الصورة.",
+        "arDef": "التسمية بصوت مسموع لقيمة ما قاله الطفل",
+        "icon": "audit_trail"
+      },
+      {
+        "term": "Just wait for your turn. You are half the history.",
+        "def": "keeping the parent in the room as a source, not a problem",
+        "ar": "انتظري دورك فقط. أنتِ نصف السيرة.",
+        "arDef": "إبقاء الوالد في الغرفة كمصدر، لا كمشكلة",
+        "icon": "users_group"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "demir",
+      "en": "Mrs Mahfouz, can I ask you for something slightly awkward?",
+      "ar": "سيدة محفوظ، هل يمكنني أن أطلب منك شيئاً محرجاً قليلاً؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "awkward",
+          "prop": "may_i",
+          "label": "the awkward thing · asked, not imposed",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "mahfouz",
+      "en": "Of course.",
+      "ar": "بالطبع.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I am going to ask Zain, and you can correct me afterwards. All of it, at the end.",
+      "ar": "سأسأل زين، ويمكنك تصحيحي بعد ذلك. كل شيء، في النهاية.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "afterwards",
+          "prop": "out_first",
+          "label": "his version first · hers at the end",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "mahfouz",
+      "en": "He does not always remember properly.",
+      "ar": "إنه لا يتذكّر دائماً بدقّة.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Probably not. But I need his version and your version, and if they come together I only get yours.",
+      "ar": "على الأرجح لا. لكنني أحتاج روايته وروايتك، وإن جاءتا معاً فلن أحصل إلا على روايتك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "together",
+          "prop": "two_readings",
+          "label": "two versions · or only one",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "mahfouz",
+      "en": "I had not realised I was doing it.",
+      "ar": "لم أدرك أنني كنت أفعل ذلك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Nobody does. It is what parents are for. Zain, which tooth?",
+      "ar": "لا أحد يدرك. فهذا ما وُجد الآباء من أجله. زين، أي سنّ؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Nobody",
+          "prop": "no_blame",
+          "label": "no blame · it is what parents are for",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "zain",
+      "en": "Hmm.",
+      "ar": "همم.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Take your time. Point if that is easier.",
+      "ar": "خذ وقتك. وأشِر إن كان ذلك أسهل.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "time",
+          "icon": "clock_fast",
+          "label": "the silence left alone",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "zain",
+      "en": "This one. And sometimes this one as well.",
+      "ar": "هذا. وأحياناً هذا أيضاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "sometimes",
+          "prop": "upper_lr",
+          "label": "two teeth · not one",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Two of them. Did you know that, Mrs Mahfouz?",
+      "ar": "سنّان. هل كنتِ تعرفين ذلك، سيدة محفوظ؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "mahfouz",
+      "en": "I did not. He only ever mentioned one.",
+      "ar": "لا، لم أعرف. لم يذكر قطّ إلا واحداً.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Zain, how long has the second one been joining in?",
+      "ar": "زين، منذ متى بدأ الثاني يشارك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "zain",
+      "en": "Since the school trip. We had ice cream and it was horrible.",
+      "ar": "منذ رحلة المدرسة. أكلنا بوظة وكان الأمر فظيعاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "cream",
+          "icon": "calendar2",
+          "label": "an event he remembers · not a date",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Cold set it off. Does hot do it too?",
+      "ar": "البرد أثاره. وهل الساخن يفعل ذلك أيضاً؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Cold",
+          "prop": "feel_cold",
+          "label": "cold · and then the other half of the question",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "zain",
+      "en": "Soup is fine.",
+      "ar": "الحساء لا بأس به.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Cold but not hot. That is a real piece of information and it came from him, not from the picture.",
+      "ar": "بارد لا ساخن. هذه معلومة حقيقية، وقد جاءت منه لا من الصورة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "real",
+          "prop": "xray_film",
+          "label": "from him · not from the radiograph",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "mahfouz",
+      "en": "He never said any of that at home.",
+      "ar": "لم يقل شيئاً من ذلك في البيت.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "He was not asked by somebody who was going to wait. Zain, one more. Does it wake you up?",
+      "ar": "لم يسأله أحد كان ينتظر الجواب. زين، سؤال آخر. هل يوقظك؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "wait",
+          "prop": "nodding",
+          "label": "asked by somebody who would wait",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "zain",
+      "en": "No. Only when I eat.",
+      "ar": "لا. فقط عندما آكل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Thank you. Now, Mrs Mahfouz, your turn, and correct anything.",
+      "ar": "شكراً. والآن، سيدة محفوظ، دورك، وصحّحي أي شيء.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "turn",
+          "prop": "second_person",
+          "label": "her turn · promised and kept",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "mahfouz",
+      "en": "Only the trip. That was six weeks ago, not three.",
+      "ar": "الرحلة فقط. كانت قبل ستة أسابيع، لا ثلاثة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Six weeks. That is exactly the kind of thing I needed you for.",
+      "ar": "ستة أسابيع. هذا بالضبط ما احتجتك من أجله.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Six",
+          "icon": "two_clocks",
+          "label": "the correction · and what she was for",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "mahfouz",
+      "en": "I will sit on my hands next time.",
+      "ar": "سأكتم نفسي في المرة القادمة.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Do not. Just wait for your turn. You are half the history.",
+      "ar": "لا تفعلي. انتظري دورك فقط. أنتِ نصف السيرة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "half",
+          "prop": "both_true",
+          "label": "she is half the history · not an obstacle",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Four questions meant for a ten-year-old had been answered by his mother. Dr Demir asks her to hold everything to the end and says exactly why: taken together, only one version survives. The boy then produces a second painful tooth, an event he can date, and a cold-but-not-hot pattern no radiograph would show. The mother's single correction moves six weeks, and she is told that is what she was for.",
+    "ar": "أربعة أسئلة كانت موجّهة لصبي في العاشرة أجابت عنها والدته. تطلب الدكتورة دمير منها أن تحتفظ بكل شيء إلى النهاية وتبيّن السبب بالضبط: إن أُخذتا معاً فلن تبقى إلا رواية واحدة. ثم يُخرج الصبي سنّاً مؤلماً ثانياً، وحادثة يستطيع تأريخها، ونمطاً بارداً لا ساخناً لا تُظهره أي صورة شعاعية. وتصحيح الأم الواحد ينقل ستة أسابيع، ويُقال لها إن هذا ما وُجدت من أجله.",
+    "icon": "users_group"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Dr Demir ask the mother to do, and what reason does she give?",
+        "ar": "ما الذي تطلبه الدكتورة دمير من الأم، وما السبب الذي تذكره؟"
+      },
+      {
+        "en": "How does she stop the mother feeling accused?",
+        "ar": "كيف تمنع الأم من الشعور بأنها متّهمة؟"
+      },
+      {
+        "en": "What does Zain say that nobody at home knew?",
+        "ar": "ما الذي يقوله زين ولم يعرفه أحد في البيت؟"
+      },
+      {
+        "en": "How does he date the second tooth, and why is that useful?",
+        "ar": "كيف يؤرّخ السن الثاني، ولماذا هذا مفيد؟"
+      },
+      {
+        "en": "What pattern of pain emerges, and why could no picture show it?",
+        "ar": "أي نمط ألم يظهر، ولماذا لا تستطيع أي صورة إظهاره؟"
+      },
+      {
+        "en": "What does the mother correct, and what is she told about it?",
+        "ar": "ما الذي تصحّحه الأم، وبماذا تُخبَر عنه؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In threes: a clinician, a child of about ten, and a parent who answers for them. Ask the parent, politely, to hold everything until the end, and say why in one sentence. Then ask the child four questions and wait through every silence, offering pointing instead of words. Say out loud what each answer gives you. Then give the parent their turn in full and name one thing their correction changed.",
+    "ar": "في ثلاثات: طبيب، وطفل في نحو العاشرة، ووالد يجيب عنه. اطلب من الوالد بلطف أن يحتفظ بكل شيء إلى النهاية، وقل السبب في جملة واحدة. ثم اسأل الطفل أربعة أسئلة وانتظر خلال كل صمت، واعرض الإشارة بدل الكلام. وقل بصوت مسموع ما يمنحك كل جواب. ثم أعطِ الوالد دوره كاملاً وسمِّ شيئاً واحداً غيّره تصحيحه."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

@@ -1,0 +1,430 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s08c3",
+  "unit": "Level 2 · Scenario 8",
+  "number": "Case 3",
+  "mode": "phone",
+  "title": "I am not sending it back, I am asking for two lines",
+  "titleAr": "لن أُعيدها، إنما أطلب سطرين",
+  "setting": "a telephone call from the hospital to the practice · the referral is sound but two facts are in the dentist's own notes rather than in the letter",
+  "settingAr": "مكالمة هاتفية من المستشفى إلى العيادة · الإحالة سليمة لكن واقعتين موجودتان في ملفّ الطبيب لا في الرسالة",
+  "speakers": {
+    "pillai": {
+      "name": "Mr Pillai",
+      "role": "Oral surgeon · hospital",
+      "roleAr": "جرّاح فم · المستشفى",
+      "place": "the hospital office",
+      "placeAr": "مكتب المستشفى",
+      "backdrop": "surgery",
+      "side": "left",
+      "look": "bilal",
+      "color": "#4e86b0",
+      "voice": "en-GB-RyanNeural",
+      "rate": "-4%"
+    },
+    "novak": {
+      "name": "Dr Novak",
+      "role": "Dentist · Alder Street",
+      "roleAr": "طبيب أسنان · ألدر ستريت",
+      "place": "the practice office",
+      "placeAr": "مكتب العيادة",
+      "backdrop": "practice_office",
+      "side": "right",
+      "look": "pedro",
+      "color": "#2f8f84",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A referral is telephoned about rather than posted back.",
+        "ar": "يُتّصل بشأن الإحالة بدل إعادتها بالبريد.",
+        "icon": "phone_call"
+      },
+      {
+        "en": "«On an anticoagulant» is not enough: which one, and since when.",
+        "ar": "«يتناول مضاداً للتخثّر» لا تكفي: أيّهما، ومنذ متى.",
+        "icon": "no_stamp"
+      },
+      {
+        "en": "The surgeon asks what the patient has already been promised.",
+        "ar": "يسأل الجرّاح عمّا وُعد به المريض أصلاً.",
+        "icon": "handshake"
+      }
+    ],
+    "teaser": {
+      "en": "Half of what gets posted back could have been two minutes on the telephone.",
+      "ar": "نصف ما يُعاد بالبريد كان يمكن أن يكون دقيقتين على الهاتف."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Nothing wrong with your reasoning. I am missing two lines.",
+        "def": "separating a gap in a letter from a fault in the thinking",
+        "ar": "لا خطأ في استدلالك. ينقصني سطران.",
+        "arDef": "الفصل بين نقص في الرسالة وخطأ في التفكير",
+        "icon": "approve"
+      },
+      {
+        "term": "You have not written which one or since when.",
+        "def": "the two facts a drug name on its own never carries",
+        "ar": "لم تكتب أيّهما ولا منذ متى.",
+        "arDef": "الواقعتان التي لا يحملهما اسم الدواء وحده",
+        "icon": "no_stamp"
+      },
+      {
+        "term": "I should have put it in the letter rather than in my own notes.",
+        "def": "the difference between knowing something and having written it",
+        "ar": "كان يجب أن أضعه في الرسالة لا في ملفّي الخاص.",
+        "arDef": "الفرق بين أن تعرف شيئاً وأن تكون قد كتبته",
+        "icon": "audit_trail"
+      },
+      {
+        "term": "Write it in words in the first line, not in the third paragraph.",
+        "def": "where the one essential fact belongs in a letter",
+        "ar": "اكتبها بالكلمات في السطر الأول، لا في الفقرة الثالثة.",
+        "arDef": "موضع الواقعة الجوهرية الوحيدة في الرسالة",
+        "icon": "ref_line"
+      },
+      {
+        "term": "Tell me what you have already told him, so I do not contradict you.",
+        "def": "the courtesy that keeps two clinicians telling one story",
+        "ar": "أخبرني بما قلته له أصلاً، كي لا أناقضك.",
+        "arDef": "المجاملة التي تُبقي طبيبين على رواية واحدة",
+        "icon": "handshake"
+      },
+      {
+        "term": "Had you told him sedation, I would have had to unpick it.",
+        "def": "why you never promise what the next clinician must deliver",
+        "ar": "لو قلت له «تركين» لكان عليّ أن أفكّ ذلك.",
+        "arDef": "لماذا لا تَعِد أبداً بما يجب أن يقدّمه الطبيب التالي",
+        "icon": "shield"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "pillai",
+      "en": "Dr Novak? Raj Pillai, oral surgery. Your referral for Hamid Rafiq.",
+      "ar": "دكتور نوفاك؟ راج بيلّاي، جراحة الفم. بخصوص إحالتك للسيد حامد رفيق.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Raj",
+          "prop": "say_own_name",
+          "label": "name · department · the case",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Is there a problem with it?",
+      "ar": "هل فيها مشكلة؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "pillai",
+      "en": "Nothing wrong with your reasoning. I am missing two lines and I would rather telephone than post it back.",
+      "ar": "لا خطأ في استدلالك. ينقصني سطران، وأفضّل الاتّصال على إعادتها بالبريد.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "telephone",
+          "icon": "phone_call",
+          "label": "telephoned · not returned",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Go ahead.",
+      "ar": "تفضّل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "pillai",
+      "en": "You have written that he is on an anticoagulant. You have not written which one or since when.",
+      "ar": "كتبت أنه يتناول مضاداً للتخثّر. ولم تكتب أيّهما ولا منذ متى.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "written",
+          "prop": "one_line_missing",
+          "label": "which one · and since when",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Apixaban. I rang his physician, I have the date in the notes.",
+      "ar": "أبيكسابان. اتّصلت بطبيبه، والتاريخ في ملفّي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "pillai",
+      "en": "That is exactly what I need, and it decides which list he goes on.",
+      "ar": "هذا بالضبط ما أحتاجه، وهو يحدّد على أي قائمة يُوضع.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "decides",
+          "prop": "queue",
+          "label": "the missing line decides the list",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "I should have put it in the letter rather than in my own notes.",
+      "ar": "كان يجب أن أضعه في الرسالة لا في ملفّي الخاص.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "letter",
+          "prop": "third_reader",
+          "label": "known is not the same as written",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "pillai",
+      "en": "Most people do the same. The second thing is the tooth.",
+      "ar": "معظم الناس يفعلون المثل. والأمر الثاني هو السن.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Lower right second molar.",
+      "ar": "الرحى الثانية السفلية اليمنى.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "pillai",
+      "en": "Your letter says lower right. The radiograph you attached shows two candidates and one of them has a post in it.",
+      "ar": "رسالتك تقول «السفلي الأيمن». والصورة التي أرفقتها تُظهر مرشّحين، وفي أحدهما وتد.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "two",
+          "prop": "two_people_same_name",
+          "label": "two candidates · one letter",
+          "tone": "warn",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "The second molar. Not the first.",
+      "ar": "الرحى الثانية. لا الأولى.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "pillai",
+      "en": "Then write it in words in the first line, not in the third paragraph.",
+      "ar": "إذن اكتبها بالكلمات في السطر الأول، لا في الفقرة الثالثة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "first",
+          "prop": "rule_at_front",
+          "label": "first line · not third paragraph",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Understood. Anything else?",
+      "ar": "مفهوم. وهل هناك شيء آخر؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "pillai",
+      "en": "One courtesy. Tell me what you have already told him, so I do not contradict you.",
+      "ar": "مجاملة واحدة. أخبرني بما قلته له أصلاً، كي لا أناقضك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "contradict",
+          "prop": "promise_handover",
+          "label": "what he has been told already",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "I told him it is probably a surgical extraction, that it will be done awake with an injection, and that it is not urgent.",
+      "ar": "قلت له إنه على الأرجح خلع جراحي، وإنه سيُجرى وهو مستيقظ بحقنة، وإنه ليس عاجلاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "told",
+          "prop": "three_sentences",
+          "label": "three things said · all three true",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "pillai",
+      "en": "Good, all three are true. Had you told him sedation, I would have had to unpick it.",
+      "ar": "جيد، الثلاثة صحيحة. ولو قلت له «تركين» لكان عليّ أن أفكّ ذلك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "sedation",
+          "prop": "wont_again",
+          "label": "the promise that would have had to be undone",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "I deliberately did not promise sedation.",
+      "ar": "تجنّبت عن قصد أن أعد بالتركين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "pillai",
+      "en": "That is the right instinct. Send me the two lines by email today and he goes on next month's list.",
+      "ar": "هذا الحسّ الصحيح. أرسل لي السطرين بالبريد اليوم ويُوضع على قائمة الشهر القادم.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "today",
+          "prop": "as_practicable",
+          "label": "today · and a named list",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Today. And may I have your direct line for the next one?",
+      "ar": "اليوم. وهل لي برقمك المباشر للحالة القادمة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "pillai",
+      "en": "You may. Half of what gets posted back could have been two minutes on the telephone.",
+      "ar": "نعم. نصف ما يُعاد بالبريد كان يمكن أن يكون دقيقتين على الهاتف.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Half",
+          "prop": "four_minutes",
+          "label": "two minutes · instead of a returned letter",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Thank you for not simply returning it.",
+      "ar": "شكراً لأنك لم تُعِدها فقط.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "A returned referral costs a patient a month. Mr Pillai telephones instead, separates the gap in the letter from the quality of the thinking, and asks for the two facts that decide which list the patient goes on: which anticoagulant and since when, and which of two candidate teeth. Then the courtesy that matters most, what has the patient already been promised, so that two clinicians tell him one story.",
+    "ar": "الإحالة المعادة تُكلّف المريض شهراً. فيتّصل السيد بيلّاي بدلاً من ذلك، ويفصل النقص في الرسالة عن جودة التفكير، ويطلب الواقعتين التي تحدّدان على أي قائمة يُوضع المريض: أي مضاد تخثّر ومنذ متى، وأي السنّين المرشّحين. ثم المجاملة الأهمّ: بماذا وُعد المريض أصلاً، كي يروي له طبيبان رواية واحدة.",
+    "icon": "handshake"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Why does Mr Pillai telephone instead of returning the referral?",
+        "ar": "لماذا يتّصل السيد بيلّاي بدل إعادة الإحالة؟"
+      },
+      {
+        "en": "What two facts about the anticoagulant are missing, and what do they decide?",
+        "ar": "ما الواقعتان الناقصتان عن مضاد التخثّر، وما الذي تحدّدانه؟"
+      },
+      {
+        "en": "Where were those facts, and why is that not enough?",
+        "ar": "أين كانت تلك الواقعتان، ولماذا لا يكفي ذلك؟"
+      },
+      {
+        "en": "What is ambiguous about the tooth, and where should it be stated?",
+        "ar": "ما الملتبس بشأن السن، وأين يجب ذكره؟"
+      },
+      {
+        "en": "What courtesy does he ask for, and why?",
+        "ar": "ما المجاملة التي يطلبها، ولماذا؟"
+      },
+      {
+        "en": "What had Dr Novak deliberately not promised, and what would it have cost?",
+        "ar": "بماذا تجنّب الدكتور نوفاك أن يَعِد عن قصد، وماذا كان سيكلّف ذلك؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs on the telephone. One holds a referral letter with two gaps: a medicine named without a dose or a start date, and a site described in a way that fits two teeth. Telephone rather than return it. Say first that the reasoning is sound. Ask for each missing fact and say what it decides. Say where in the letter it belongs. Then ask what the patient has already been told, and say what you would have had to undo if the answer had been different.",
+    "ar": "في أزواج على الهاتف. أحدكما يحمل رسالة إحالة فيها نقصان: دواء مذكور بلا جرعة أو تاريخ بدء، وموضع موصوف بما ينطبق على سنّين. اتّصل بدل أن تُعيدها. وقل أولاً إن الاستدلال سليم. واطلب كل واقعة ناقصة وقل ما تحدّده. وقل أين موضعها في الرسالة. ثم اسأل بماذا أُخبر المريض أصلاً، وقل ما كان سيلزمك فكّه لو كان الجواب مختلفاً."
+  },
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}
