@@ -1,0 +1,443 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s01c2",
+  "unit": "Level 1 · Scenario 1 — Reception and the First Two Minutes",
+  "number": "Case 2",
+  "title": "I can give you twenty minutes, or I can give you Thursday",
+  "titleAr": "أستطيع أن أمنحك عشرين دقيقة، أو أمنحك الخميس",
+  "setting": "the practice office · ten past eleven · a thirty-minute appointment with twenty minutes left in it and the next patient already waiting",
+  "settingAr": "مكتب إدارة العيادة · الحادية عشرة وعشر دقائق · موعد من ثلاثين دقيقة بقي منه عشرون، والمريض التالي ينتظر",
+  "speakers": {
+    "imelda": {
+      "name": "Imelda",
+      "role": "Practice manager",
+      "roleAr": "مديرة العيادة",
+      "place": "the practice office",
+      "placeAr": "مكتب إدارة العيادة",
+      "backdrop": "practice_office",
+      "side": "left",
+      "look": "lena",
+      "color": "#2b4668",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-6%"
+    },
+    "carole": {
+      "name": "Carole",
+      "role": "Patient, ten minutes late",
+      "roleAr": "مريضة متأخرة عشر دقائق",
+      "place": "the practice office",
+      "placeAr": "مكتب إدارة العيادة",
+      "backdrop": "practice_office",
+      "side": "right",
+      "look": "maya",
+      "color": "#a33d5e",
+      "voice": "en-GB-LibbyNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The patient is ten minutes late and has taken the morning off work.",
+        "ar": "المريضة متأخرة عشر دقائق وقد أخذت عطلة صباحية من عملها.",
+        "icon": "clock_late"
+      },
+      {
+        "en": "The manager offers exactly two options. Count them.",
+        "ar": "تعرض المديرة خيارين بالضبط. أحصِهما.",
+        "icon": "split"
+      },
+      {
+        "en": "Nobody apologises for the clock.",
+        "ar": "لا أحد يعتذر عن الساعة.",
+        "icon": "two_clocks"
+      }
+    ],
+    "teaser": {
+      "en": "I will not start a filling with one eye on the clock.",
+      "ar": "لن أبدأ حشوة وعيني على الساعة."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Let me tell you where we are, and then you choose.",
+        "def": "the sentence that turns a complaint into a decision",
+        "ar": "دعيني أخبرك بوضعنا الآن، ثم تختارين أنت.",
+        "arDef": "الجملة التي تحوّل الشكوى إلى قرار",
+        "icon": "split"
+      },
+      {
+        "term": "I am not cancelling you. I am giving you a choice.",
+        "def": "correcting what the patient heard, before answering it",
+        "ar": "أنا لا ألغي موعدك. أنا أمنحك خياراً.",
+        "arDef": "تصحيح ما سمعته المريضة، قبل الإجابة عليه",
+        "icon": "approve"
+      },
+      {
+        "term": "Shall I put you down for that?",
+        "def": "a closed question, used on purpose, to finish the booking",
+        "ar": "هل أسجّلك على ذلك؟",
+        "arDef": "سؤال مغلق يُستعمل بقصد، لإتمام الحجز",
+        "icon": "calendar2"
+      },
+      {
+        "term": "Whether it can safely wait.",
+        "def": "what the practice still does today, in five minutes rather than twenty",
+        "ar": "إن كان بالإمكان تأجيلها بأمان.",
+        "arDef": "ما تفعله العيادة اليوم مع ذلك، في خمس دقائق لا عشرين",
+        "icon": "shield"
+      },
+      {
+        "term": "Telephone us from the car.",
+        "def": "one request for next time - the only one that changes anything",
+        "ar": "اتصلي بنا من السيارة.",
+        "arDef": "طلب واحد للمرة القادمة، وهو الوحيد الذي يغيّر شيئاً",
+        "icon": "phone_early"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "carole",
+      "en": "I know, I know. The traffic on Mill Road was impossible.",
+      "ar": "أعرف، أعرف. الزحام في شارع ميل كان لا يُحتمل.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "traffic",
+          "prop": "thirty_late",
+          "label": "ten past eleven · for an eleven o'clock appointment",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "imelda",
+      "en": "I believe you. Let me tell you where we are, and then you choose.",
+      "ar": "أصدّقك. دعيني أخبرك بوضعنا الآن، ثم تختارين أنت.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "choose",
+          "prop": "what_i_can_do",
+          "label": "here is where we are · then you choose",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "carole",
+      "en": "Go on.",
+      "ar": "تابعي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Your appointment was thirty minutes. There are twenty left.",
+      "ar": "موعدك كان ثلاثين دقيقة. بقي منها عشرون.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "twenty",
+          "prop": "honest_time",
+          "label": "twenty minutes left · said out loud",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "imelda",
+      "en": "And Mr Dunne is already here for half past.",
+      "ar": "والسيد دَن موجود بالفعل لموعد النصف.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Dunne",
+          "prop": "queue",
+          "label": "the next patient is already in the waiting room",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "carole",
+      "en": "So you are cancelling me.",
+      "ar": "إذن أنت تلغين موعدي.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "cancelling",
+          "prop": "not_today",
+          "label": "what she hears · cancelled",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "imelda",
+      "en": "No. I am giving you a choice.",
+      "ar": "لا. أنا أمنحك خياراً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "choice",
+          "prop": "plan_or_private",
+          "label": "not cancelled · two options",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "imelda",
+      "en": "Dr Demir can start today and do the filling on the lower left, the one that hurts.",
+      "ar": "يمكن للدكتورة دمير أن تبدأ اليوم وتضع الحشوة في الأسفل يساراً، تلك التي تؤلمك.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "today",
+          "prop": "first_then",
+          "label": "option one · the painful tooth, today",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "carole",
+      "en": "And the other one?",
+      "ar": "وماذا عن الأخرى؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "The other one would wait. Or you come back on Thursday at two and she does both.",
+      "ar": "الأخرى ستنتظر. أو تعودين الخميس الساعة الثانية وتعالجهما معاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Thursday",
+          "prop": "day_list",
+          "label": "option two · a named day and a named time",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "carole",
+      "en": "I would rather not come twice.",
+      "ar": "أفضّل ألّا آتي مرّتين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Then Thursday at two. Shall I put you down for that?",
+      "ar": "إذن الخميس الساعة الثانية. هل أسجّلك عليه؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Shall",
+          "prop": "closed_question",
+          "label": "one closed question · to close it",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "carole",
+      "en": "And nothing today? I have taken the morning off.",
+      "ar": "ولا شيء اليوم؟ لقد أخذت عطلة هذا الصباح.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "She will look at the painful one today and tell you whether it can safely wait.",
+      "ar": "ستفحص المؤلمة اليوم وتخبرك إن كان بالإمكان تأجيلها بأمان.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "safely",
+          "prop": "safe_meanwhile",
+          "label": "something still happens today",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "imelda",
+      "en": "That takes five minutes, not twenty.",
+      "ar": "هذا يستغرق خمس دقائق، لا عشرين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "carole",
+      "en": "That is something, at least.",
+      "ar": "هذا شيء، على الأقل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "It is the part that matters. I will not start a filling with one eye on the clock.",
+      "ar": "هو الجزء المهم. ولن أبدأ حشوة وعيني على الساعة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "clock",
+          "prop": "clock",
+          "label": "rushed work is worse than delayed work",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "carole",
+      "en": "No. I would not want that either.",
+      "ar": "لا. ولا أنا أريد ذلك أيضاً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "One more thing, and I say this to everybody. If you are running late, telephone us from the car.",
+      "ar": "أمر أخير، وأقوله للجميع. إن كنت متأخرة، فاتصلي بنا من السيارة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "telephone",
+          "prop": "ring_first",
+          "label": "telephone us from the car",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "carole",
+      "en": "And what difference does that make?",
+      "ar": "وما الفرق الذي يصنعه ذلك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Ten minutes of warning lets me move Mr Dunne forward and keep your full slot.",
+      "ar": "عشر دقائق من التنبيه تتيح لي تقديم السيد دَن والحفاظ على موعدك كاملاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "warning",
+          "prop": "the_gap",
+          "label": "ten minutes of warning · and the morning still works",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "imelda",
+      "en": "It is the one thing that actually fixes this.",
+      "ar": "هو الشيء الوحيد الذي يحلّ هذه المشكلة فعلاً.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "carole",
+      "en": "I did not know you could do that.",
+      "ar": "لم أكن أعلم أنكم تستطيعون ذلك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Most people do not. Thursday at two, then, and I will send you a reminder on Wednesday evening.",
+      "ar": "معظم الناس لا يعلمون. الخميس الثانية، إذن، وسأرسل لك تذكيراً مساء الأربعاء.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "reminder",
+          "prop": "notes_line",
+          "label": "a reminder · sent the night before",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Imelda never argues about the traffic. She says how many minutes are left, puts two options in front of the patient, keeps one thing that still happens today, and asks for one change next time. The patient chooses, so the patient is not being refused.",
+    "ar": "لم تجادل إيميلدا في الزحام قطّ. بل قالت كم دقيقة بقيت، ووضعت خيارين أمام المريضة، وأبقت شيئاً واحداً يحدث اليوم، وطلبت تغييراً واحداً في المرة القادمة. المريضة هي التي تختار، فهي إذن لم تُرفض.",
+    "icon": "scale_fair"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "How late is Mrs Finch, and how long was her appointment?",
+        "ar": "كم تأخّرت السيدة فينش، وكم كانت مدة موعدها؟"
+      },
+      {
+        "en": "What two options does Imelda put in front of her?",
+        "ar": "ما الخياران الذان تضعهما إيميلدا أمامها؟"
+      },
+      {
+        "en": "Why will Dr Demir not simply start the filling anyway?",
+        "ar": "لماذا لن تبدأ الدكتورة دمير الحشوة على أي حال؟"
+      },
+      {
+        "en": "What does the practice still do for her today?",
+        "ar": "ما الذي تفعله العيادة لها اليوم مع ذلك؟"
+      },
+      {
+        "en": "What does Imelda ask her to do in future, and what difference does it make?",
+        "ar": "ماذا تطلب منها إيميلدا في المستقبل، وما الفرق الذي يصنعه؟"
+      },
+      {
+        "en": "Who is in the waiting room, and why does that matter to the decision?",
+        "ar": "من في غرفة الانتظار، ولماذا يهمّ ذلك في القرار؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs. One is a practice manager, one is a patient who is fifteen minutes late and has taken time off work. Offer exactly two options, one of which is a named day and time. Say plainly what cannot be done today and why, give the patient one thing that still happens today, and end with a single request for next time. Do not apologise for the clock.",
+    "ar": "في أزواج. أحدكما مدير عيادة، والآخر مريض متأخر خمس عشرة دقيقة وقد أخذ عطلة من عمله. اعرض خيارين بالضبط، أحدهما يوم وساعة محدّدان. قل بوضوح ما لا يمكن عمله اليوم ولماذا، وامنح المريض شيئاً واحداً يحدث اليوم، وأنهِ بطلب واحد للمرة القادمة. ولا تعتذر عن الساعة."
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s01c1",
+  "unit": "Level 1 · Scenario 1 — Reception and the First Two Minutes",
+  "number": "Case 1",
+  "title": "I have never actually been to a dentist",
+  "titleAr": "لم أزر طبيب أسنان قطّ في الحقيقة",
+  "setting": "the front desk · Tuesday morning · a man of fifty with half a form in his hand and no dental history at all",
+  "settingAr": "مكتب الاستقبال · صباح الثلاثاء · رجل في الخمسين يحمل نصف استمارة ولا سجل أسنان له على الإطلاق",
+  "speakers": {
+    "omar": {
+      "name": "Omar",
+      "role": "Receptionist",
+      "roleAr": "موظف الاستقبال",
+      "place": "the front desk",
+      "placeAr": "مكتب الاستقبال",
+      "backdrop": "reception",
+      "side": "left",
+      "look": "omar",
+      "color": "#2f4f63",
+      "voice": "en-GB-RyanNeural",
+      "rate": "-6%"
+    },
+    "nnamdi": {
+      "name": "Nnamdi",
+      "role": "New patient, never seen a dentist",
+      "roleAr": "مريض جديد لم يزر طبيب أسنان قطّ",
+      "place": "the front desk",
+      "placeAr": "مكتب الاستقبال",
+      "backdrop": "reception",
+      "side": "right",
+      "look": "kamau",
+      "color": "#2f5d68",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Nobody sits in a chair in this conversation.",
+        "ar": "لا أحد يجلس على كرسي العلاج في هذه المحادثة.",
+        "icon": "door_open"
+      },
+      {
+        "en": "The receptionist takes two pieces of information, not one.",
+        "ar": "موظف الاستقبال يأخذ معلومتين، لا معلومة واحدة.",
+        "icon": "role_card"
+      },
+      {
+        "en": "Count how many times he apologises for the name.",
+        "ar": "أحصِ كم مرة يعتذر بسبب الاسم.",
+        "icon": "question"
+      }
+    ],
+    "teaser": {
+      "en": "He will ask you when the pain started, not where you have been for thirty years.",
+      "ar": "سيسألك متى بدأ الألم، لا أين كنت طوال ثلاثين سنة."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Have you been to us before?",
+        "def": "the first question, because everything else depends on the answer",
+        "ar": "هل زرتنا من قبل؟",
+        "arDef": "السؤال الأول، لأن كل ما بعده يتوقف على جوابه",
+        "icon": "role_card"
+      },
+      {
+        "term": "That is a normal thing to say.",
+        "def": "said to a patient who has just admitted something he is ashamed of",
+        "ar": "هذا كلام طبيعي تماماً.",
+        "arDef": "تُقال لمريض اعترف للتوّ بشيء يخجل منه",
+        "icon": "approve"
+      },
+      {
+        "term": "Could you say that once more for me, slowly?",
+        "def": "asking for a name again - once, and without four apologies",
+        "ar": "هل يمكنك أن تقول ذلك مرة أخرى، ببطء؟",
+        "arDef": "طلب تكرار الاسم مرة واحدة، دون أربعة اعتذارات",
+        "icon": "duplicate"
+      },
+      {
+        "term": "Which part stopped you?",
+        "def": "a question that gets an answer, unlike «any problems with the form?»",
+        "ar": "أيّ جزء منها أوقفك؟",
+        "arDef": "سؤال يأتي بجواب، بخلاف «هل من مشكلة في الاستمارة؟»",
+        "icon": "question"
+      },
+      {
+        "term": "Leave it blank rather than guessing.",
+        "def": "what to tell a patient who is about to invent a drug name",
+        "ar": "اتركه فارغاً بدلاً من التخمين.",
+        "arDef": "ما يُقال لمريض على وشك اختراع اسم دواء",
+        "icon": "no_name"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "omar",
+      "en": "Good morning. Have you been to us before?",
+      "ar": "صباح الخير. هل زرتنا من قبل؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "before",
+          "prop": "registration_card",
+          "label": "first question · new or returning",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nnamdi",
+      "en": "No. I have never actually been to a dentist. Anywhere.",
+      "ar": "لا. في الحقيقة لم أزر طبيب أسنان قطّ. في أي مكان.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "never",
+          "prop": "empty_history",
+          "label": "no dental history at all",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "omar",
+      "en": "Then you are in the right place, and that is a normal thing to say.",
+      "ar": "إذن أنت في المكان الصحيح، وهذا كلام طبيعي تماماً.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "normal",
+          "prop": "no_blame",
+          "label": "that is a normal thing to say",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "omar",
+      "en": "Can I take your full name?",
+      "ar": "هل يمكنني أخذ اسمك الكامل؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nnamdi",
+      "en": "Achebe. Nnamdi Achebe.",
+      "ar": "أتشيبي. نامدي أتشيبي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "omar",
+      "en": "Could you say the first name once more for me, slowly?",
+      "ar": "هل يمكنك أن تقول الاسم الأول مرة أخرى، ببطء؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "once",
+          "prop": "ask_twice",
+          "label": "ask again · once · and do not apologise",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nnamdi",
+      "en": "Nnam-di.",
+      "ar": "نام-دي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "omar",
+      "en": "Nnamdi. Thank you. And your date of birth?",
+      "ar": "نامدي. شكراً لك. وتاريخ ميلادك؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Nnamdi",
+          "prop": "say_own_name",
+          "label": "he says it back · correctly",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nnamdi",
+      "en": "The fourth of March, nineteen eighty-eight.",
+      "ar": "الرابع من آذار، عام ألف وتسعمئة وثمانية وثمانين.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "fourth",
+          "prop": "dob_card",
+          "label": "a name and a date of birth · two pieces, not one",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "omar",
+      "en": "Thank you. I have you down with Dr Novak at half past nine.",
+      "ar": "شكراً. موعدك مسجّل مع الدكتور نوفاك في التاسعة والنصف.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "half",
+          "prop": "who_at_nine",
+          "label": "who you are seeing · and when",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nnamdi",
+      "en": "I did not finish the form. I did not understand some of it.",
+      "ar": "لم أُكمل الاستمارة. لم أفهم بعض ما فيها.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "form",
+          "prop": "one_line_missing",
+          "label": "one line stopped him",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "omar",
+      "en": "That is what I am here for. Which part stopped you?",
+      "ar": "لهذا أنا موجود هنا. أيّ جزء منها أوقفك؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Which",
+          "prop": "open_question",
+          "label": "which part stopped you? · not «any problems?»",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nnamdi",
+      "en": "This line. Medications.",
+      "ar": "هذا السطر. الأدوية.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "nnamdi",
+      "en": "I take something for my stomach, but I do not know the English name.",
+      "ar": "آخذ دواءً لمعدتي، لكنني لا أعرف اسمه بالإنجليزية.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "name",
+          "prop": "medicine_box",
+          "label": "he knows the drug · not the word for it",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "omar",
+      "en": "Do you have the box with you, or a photograph of it?",
+      "ar": "هل العلبة معك، أو صورة لها؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "photograph",
+          "prop": "phone_card",
+          "label": "a photograph of the box counts",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "nnamdi",
+      "en": "I have a photograph on my telephone.",
+      "ar": "لديّ صورة في هاتفي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "omar",
+      "en": "That is perfectly good. Show it to Dr Novak and he will write it in.",
+      "ar": "هذا كافٍ تماماً. أرِها للدكتور نوفاك وهو سيكتبها.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "write",
+          "prop": "notes_line",
+          "label": "the dentist writes it · not the patient",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "omar",
+      "en": "Leave the line blank rather than guessing.",
+      "ar": "واترك السطر فارغاً بدلاً من التخمين.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "blank",
+          "prop": "blank_name",
+          "label": "leave it blank rather than guessing",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nnamdi",
+      "en": "And will he be angry that I have never come?",
+      "ar": "وهل سيغضب لأنني لم آتِ قطّ؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "omar",
+      "en": "No. He will ask you when the pain started, not where you have been for thirty years.",
+      "ar": "لا. سيسألك متى بدأ الألم، لا أين كنت طوال ثلاثين سنة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "started",
+          "prop": "what_i_can_do",
+          "label": "what he will ask · and what he will not",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nnamdi",
+      "en": "There is no pain. That is why I was not sure I should come.",
+      "ar": "لا يوجد ألم. لهذا لم أكن متأكداً أنه ينبغي أن آتي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "omar",
+      "en": "Then this is the best appointment to have. Nothing has to be rushed.",
+      "ar": "إذن هذا أفضل موعد ممكن. لا شيء مضطر للاستعجال.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "best",
+          "prop": "plan_then_ask",
+          "label": "no pain means all of it can be planned",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "omar",
+      "en": "Take a seat and he will call you in about ten minutes.",
+      "ar": "تفضّل بالجلوس وسيناديك بعد نحو عشر دقائق.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "ten",
+          "prop": "honest_time",
+          "label": "what happens next · and roughly when",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "nnamdi",
+      "en": "Thank you. You have made that much easier.",
+      "ar": "شكراً لك. لقد جعلت الأمر أسهل بكثير.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Omar asks for the name a second time, once, and then says it correctly. He takes a date of birth as well as a name. He tells the patient to leave a line blank rather than guess, and he finishes by saying what happens next and roughly when. Nothing clinical happens, and the appointment is already easier.",
+    "ar": "يطلب عمر الاسم مرة ثانية، مرة واحدة فقط، ثم ينطقه صحيحاً. ويأخذ تاريخ الميلاد إلى جانب الاسم. ويطلب من المريض أن يترك السطر فارغاً بدلاً من التخمين، ثم يُنهي بما سيحدث تالياً ومتى تقريباً. لا شيء طبيّ حدث، وقد صار الموعد أسهل.",
+    "icon": "handshake"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What two pieces of information does Omar take, and why two?",
+        "ar": "ما المعلومتان التي يأخذهما عمر، ولماذا معلومتان؟"
+      },
+      {
+        "en": "What does Omar do when he cannot say the name, and what does he not do?",
+        "ar": "ماذا يفعل عمر عندما لا يستطيع نطق الاسم، وما الذي لا يفعله؟"
+      },
+      {
+        "en": "Why does he tell the patient that what he said is normal?",
+        "ar": "لماذا يخبر المريض أن ما قاله طبيعي؟"
+      },
+      {
+        "en": "What is the advice about the medication line on the form?",
+        "ar": "ما النصيحة بخصوص سطر الأدوية في الاستمارة؟"
+      },
+      {
+        "en": "What does Omar say the dentist will ask about, and what will he not ask about?",
+        "ar": "عمّ سيسأل الطبيب حسب قول عمر، وعمّ لن يسأل؟"
+      },
+      {
+        "en": "Why does Omar call this the best appointment to have?",
+        "ar": "لماذا يسمّي عمر هذا أفضل موعد ممكن؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In threes. One is a receptionist, one is a new patient whose name the receptionist will not manage first time, one observes. The patient has an incomplete form and one question he is embarrassed to ask. Take a name and a date of birth, ask for the name again exactly once, and finish by saying what happens next and roughly when. The observer counts apologies: more than two is a fail.",
+    "ar": "في مجموعات من ثلاثة. أحدكم موظف استقبال، وآخر مريض جديد لن يُحسن الموظف نطق اسمه في المرة الأولى، والثالث مراقب. المريض يحمل استمارة ناقصة وسؤالاً واحداً يخجل من طرحه. خُذ الاسم وتاريخ الميلاد، واطلب الاسم مرة ثانية واحدة فقط، وأنهِ بما سيحدث تالياً ومتى تقريباً. يحصي المراقب الاعتذارات: أكثر من اثنين يعني الرسوب."
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s01c3",
+  "unit": "Level 1 · Scenario 1 — Reception and the First Two Minutes",
+  "number": "Case 3",
+  "title": "I am going to ask your mother, and you tell me what she says",
+  "titleAr": "سأسأل والدتك، وأنت تخبرينني بما تقول",
+  "setting": "surgery one · all three standing · the chair has not been used yet, and the daughter has already offered to answer everything",
+  "settingAr": "غرفة العلاج الأولى · الثلاثة واقفون · لم يُستعمل الكرسي بعد، والابنة عرضت أصلاً أن تجيب عن كل شيء",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "amina": {
+      "name": "Amina",
+      "role": "Daughter, interpreting for her mother",
+      "roleAr": "الابنة، تترجم لوالدتها",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "amina",
+      "color": "#7fc4bd",
+      "voice": "en-GB-LibbyNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Three people are in the room. Only two of them speak English.",
+        "ar": "ثلاثة أشخاص في الغرفة. اثنان منهم فقط يتحدثان الإنجليزية.",
+        "icon": "users_group"
+      },
+      {
+        "en": "One answer in this conversation does not come from the patient.",
+        "ar": "جواب واحد في هذه المحادثة ليس من المريضة.",
+        "icon": "question"
+      },
+      {
+        "en": "Listen for the two sentences the dentist wants passed on.",
+        "ar": "انتبه للجملتين التي تريد الطبيبة إيصالهما.",
+        "icon": "split"
+      }
+    ],
+    "teaser": {
+      "en": "Did she say both of those, or is the second one yours?",
+      "ar": "هل قالت كلتيهما، أم أن الثانية منك؟"
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I am going to ask your mother, and you tell me what she says.",
+        "def": "turning a relative who answers into a relative who interprets",
+        "ar": "سأسأل والدتك، وأنت تخبرينني بما تقول.",
+        "arDef": "تحويل قريب يجيب إلى قريب يترجم",
+        "icon": "role_card"
+      },
+      {
+        "term": "I would rather have her words than yours.",
+        "def": "the reason, given once, without criticising anybody",
+        "ar": "أفضّل أن أسمع كلماتها هي، لا كلماتك.",
+        "arDef": "السبب، يُقال مرّة، دون انتقاد أحد",
+        "icon": "handwritten"
+      },
+      {
+        "term": "Did she say both of those, or is the second one yours?",
+        "def": "separating the patient's words from the relative's, without an accusation",
+        "ar": "هل قالت كلتيهما، أم أن الثانية منك؟",
+        "arDef": "فصل كلام المريضة عن كلام القريبة، دون اتهام",
+        "icon": "split"
+      },
+      {
+        "term": "Nothing comes out today.",
+        "def": "the fear answered first, in five words, before anything else",
+        "ar": "لن يُخلع شيء اليوم.",
+        "arDef": "الخوف يُجاب أولاً، بخمس كلمات، قبل أي شيء آخر",
+        "icon": "shield"
+      },
+      {
+        "term": "She can put her hand up and I will stop.",
+        "def": "the stop signal, given to a patient who cannot say it in English",
+        "ar": "تستطيع أن ترفع يدها وسأتوقّف.",
+        "arDef": "إشارة التوقّف، تُمنح لمريضة لا تستطيع قولها بالإنجليزية",
+        "icon": "approve"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "amina",
+      "en": "I am her daughter. She does not speak much English, so I will answer for her.",
+      "ar": "أنا ابنتها. هي لا تتحدث الإنجليزية كثيراً، لذا سأجيب أنا عنها.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "answer",
+          "prop": "second_person",
+          "label": "answering for her · the habit to change",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Thank you for coming. That is a real help.",
+      "ar": "شكراً لحضورك. هذه مساعدة حقيقية.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Can I ask you to do it slightly differently?",
+      "ar": "هل يمكنني أن أطلب منك أن تفعليها بطريقة مختلفة قليلاً؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "ask",
+          "prop": "may_i",
+          "label": "permission first · before changing how it works",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "amina",
+      "en": "Differently how?",
+      "ar": "مختلفة كيف؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I am going to ask your mother, and you tell me what she says.",
+      "ar": "سأسأل والدتك، وأنت تخبرينني بما تقول.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "mother",
+          "prop": "who_you_ask",
+          "label": "ask the patient · the relative relays",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "I would rather have her words than yours.",
+      "ar": "أفضّل أن أسمع كلماتها هي، لا كلماتك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "words",
+          "prop": "their_word",
+          "label": "her words · not yours",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "amina",
+      "en": "She will take a long time.",
+      "ar": "ستستغرق وقتاً طويلاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "long",
+          "prop": "a_while",
+          "label": "it will take longer · say yes anyway",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "That is all right. I have the time, and I will get it wrong if I do not hear her.",
+      "ar": "لا بأس. لديّ الوقت، وسأخطئ إن لم أسمعها هي.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "wrong",
+          "prop": "third_reader",
+          "label": "a third voice in every answer",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "amina",
+      "en": "Fair enough.",
+      "ar": "لا اعتراض.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Mrs Hadzic, where is the pain?",
+      "ar": "سيدة هاجيتش، أين الألم؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "Hadzic",
+          "prop": "say_own_name",
+          "label": "she asks the patient · by name",
+          "tone": "good",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "amina",
+      "en": "She says the bottom, on the left, and it has been eight days.",
+      "ar": "تقول في الأسفل، على اليسار، ومنذ ثمانية أيام.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "eight",
+          "prop": "since_tuesday",
+          "label": "eight days · a number, not «a while»",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Eight days. And does it wake her at night?",
+      "ar": "ثمانية أيام. وهل يوقظها في الليل؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "wake",
+          "prop": "woke_at_three",
+          "label": "twice this week · about three in the morning",
+          "tone": "key",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "amina",
+      "en": "She says, yes. Twice this week, about three in the morning.",
+      "ar": "تقول نعم. مرّتين هذا الأسبوع، نحو الثالثة فجراً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Thank you. That is exactly the kind of thing I need.",
+      "ar": "شكراً. هذا بالضبط ما أحتاجه.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "amina",
+      "en": "She also says it is nothing and she does not want anything taken out.",
+      "ar": "وتقول أيضاً إنه ليس بشيء وإنها لا تريد أن يُخلع لها شيء.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "nothing",
+          "prop": "which_nothing",
+          "label": "two statements arrive in one turn",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Did she say both of those, or is the second one yours?",
+      "ar": "هل قالت كلتيهما، أم أن الثانية منك؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "second",
+          "prop": "two_readings",
+          "label": "which part came from whom",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "amina",
+      "en": "The second one is mine. She is frightened of extractions.",
+      "ar": "الثانية منّي. هي تخاف من الخلع.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I am glad you told me which was which.",
+      "ar": "يسعدني أنك بيّنت لي ما هو لمن.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "glad",
+          "prop": "no_blame",
+          "label": "no accusation · the distinction is thanked",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Say this to her: nothing comes out today.",
+      "ar": "قولي لها هذا: لن يُخلع شيء اليوم.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "nothing",
+          "prop": "not_today",
+          "label": "nothing comes out today · sentence one to relay",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "amina",
+      "en": "She looks relieved.",
+      "ar": "تبدو مرتاحة.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Today I look, and I take one picture.",
+      "ar": "اليوم أنظر فقط، وآخذ صورة واحدة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "picture",
+          "prop": "xray_film",
+          "label": "a look, and one picture · that is all",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Then I tell both of you what I have found, and we decide after that.",
+      "ar": "ثم أخبركما كلتيكما بما وجدت، ونقرّر بعد ذلك.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "amina",
+      "en": "Shall I tell her the picture is not painful?",
+      "ar": "هل أخبرها أن الصورة غير مؤلمة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Yes, and tell her she can put her hand up at any point and I will stop.",
+      "ar": "نعم، وأخبريها أنها تستطيع أن ترفع يدها في أي لحظة وسأتوقّف.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "hand",
+          "prop": "raised_hand",
+          "label": "hand up and I stop · sentence two to relay",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "Those two sentences are the ones that matter.",
+      "ar": "هاتان الجملتان هما المهمّتان.",
+      "mood": "firm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Dr Demir thanks the daughter, asks permission to change how it works, and then asks the patient herself. When one answer turns out to be the daughter's opinion, she asks which part came from whom and thanks her for saying so. She ends with two sentences to relay, not a summary.",
+    "ar": "تشكر الدكتورة دمير الابنة، وتستأذنها في تغيير طريقة العمل، ثم تسأل المريضة نفسها. وحين يتبيّن أن جواباً واحداً هو رأي الابنة، تسأل ما هو لمن وتشكرها على توضيحه. وتُنهي بجملتين تُنقلان، لا بملخّص.",
+    "icon": "users_group"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Amina offer to do, and what does Dr Demir ask for instead?",
+        "ar": "ماذا تعرض أمينة أن تفعل، وماذا تطلب الدكتورة دمير بدلاً من ذلك؟"
+      },
+      {
+        "en": "What reason does Dr Demir give for wanting the mother's own words?",
+        "ar": "ما السبب الذي تقدّمه الدكتورة دمير لرغبتها في كلمات الأم نفسها؟"
+      },
+      {
+        "en": "What two pieces of information come out about the pain?",
+        "ar": "ما المعلومتان التي تظهران عن الألم؟"
+      },
+      {
+        "en": "Which statement turns out to be the daughter's rather than the mother's?",
+        "ar": "أيّ عبارة يتبيّن أنها من الابنة لا من الأم؟"
+      },
+      {
+        "en": "How does Dr Demir respond when Amina admits that?",
+        "ar": "كيف تردّ الدكتورة دمير عندما تعترف أمينة بذلك؟"
+      },
+      {
+        "en": "What are the two sentences Dr Demir wants passed on at the end?",
+        "ar": "ما الجملتان التي تريد الدكتورة دمير إيصالهما في النهاية؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In threes: a dentist, a patient who may answer only in gestures and single words, and a relative interpreting. The relative must slip in one opinion of their own. The dentist's job is to address the patient, notice the added opinion, and ask which part came from whom, without accusing the relative of anything. Finish with two sentences for the relative to pass on.",
+    "ar": "في مجموعات من ثلاثة: طبيب أسنان، ومريض لا يجيب إلا بالإشارات وكلمات مفردة، وقريب يترجم. على القريب أن يُدخل رأياً واحداً من عنده. ومهمة الطبيب أن يخاطب المريض، وأن يلاحظ الرأي المضاف، وأن يسأل ما هو لمن، دون أن يتّهم القريب بشيء. وأنهِ بجملتين ينقلهما القريب."
+  }
+}
