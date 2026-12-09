@@ -249,7 +249,7 @@
       "cues": [
         {
           "at": "eight",
-          "prop": "since_tuesday",
+          "icon": "calendar2",
           "label": "eight days · a number, not «a while»",
           "tone": "good",
           "big": true
@@ -293,7 +293,7 @@
       "cues": [
         {
           "at": "nothing",
-          "prop": "which_nothing",
+          "icon": "split",
           "label": "two statements arrive in one turn",
           "tone": "warn",
           "big": true
@@ -308,7 +308,7 @@
       "cues": [
         {
           "at": "second",
-          "prop": "two_readings",
+          "icon": "users_group",
           "label": "which part came from whom",
           "tone": "key",
           "big": true,

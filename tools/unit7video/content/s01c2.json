@@ -286,7 +286,7 @@
       "cues": [
         {
           "at": "safely",
-          "prop": "safe_meanwhile",
+          "icon": "shield",
           "label": "something still happens today",
           "tone": "key",
           "big": true,
@@ -362,7 +362,7 @@
       "cues": [
         {
           "at": "warning",
-          "prop": "the_gap",
+          "icon": "two_clocks",
           "label": "ten minutes of warning · and the morning still works",
           "tone": "good",
           "big": true

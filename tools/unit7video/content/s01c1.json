@@ -302,7 +302,7 @@
       "cues": [
         {
           "at": "photograph",
-          "prop": "phone_card",
+          "icon": "inspect",
           "label": "a photograph of the box counts",
           "tone": "good",
           "big": true

@@ -60,7 +60,7 @@ D = [
     "tone": "warn", "big": True}]),
  ("omar", "Do you have the box with you, or a photograph of it?",
   "هل العلبة معك، أو صورة لها؟", "neutral",
-  [{"at": "photograph", "prop": "phone_card", "label": "a photograph of the box counts",
+  [{"at": "photograph", "icon": "inspect", "label": "a photograph of the box counts",
     "tone": "good", "big": True}]),
  ("nnamdi", "I have a photograph on my telephone.",
   "لديّ صورة في هاتفي.", "neutral", []),
