@@ -1,0 +1,421 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s07c1",
+  "unit": "Level 2 · Scenario 7",
+  "number": "Case 1",
+  "title": "Tell me what you think is going to happen",
+  "titleAr": "أخبرني بما تظنّ أنه سيحدث",
+  "setting": "surgery one · a lower wisdom tooth, already agreed to · the consent form is on the side, unsigned, and the chair has not gone back",
+  "settingAr": "غرفة العلاج الأولى · ضرس عقل سفلي، سبقت الموافقة عليه · استمارة الموافقة إلى الجانب، غير موقّعة، والكرسي لم يُرجَع",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "sweeney": {
+      "name": "Mr Sweeney",
+      "role": "Agreed to a wisdom tooth out",
+      "roleAr": "وافق على خلع ضرس عقل",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "kamau",
+      "color": "#8c3350",
+      "voice": "en-US-RogerNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A yes is not taken as a yes until the patient can describe the operation.",
+        "ar": "لا تُعدّ «نعم» موافقةً حتى يستطيع المريض وصف العملية.",
+        "icon": "loyalty"
+      },
+      {
+        "en": "Two risks are given as numbers, then adjusted to his own radiograph.",
+        "ar": "خطران يُعطَيان أرقاماً، ثم يُعدّلان حسب صورته هو.",
+        "icon": "scale_fair"
+      },
+      {
+        "en": "He changes his mind, and nothing bad happens to him for it.",
+        "ar": "يغيّر رأيه، ولا يصيبه شيء سيّئ بسبب ذلك.",
+        "icon": "approve"
+      }
+    ],
+    "teaser": {
+      "en": "You can say no today and the appointment still ends normally.",
+      "ar": "يمكنك أن تقول لا اليوم وينتهي الموعد بشكل طبيعي."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Before I take that as a yes, tell me what you think is going to happen.",
+        "def": "testing consent instead of collecting it",
+        "ar": "قبل أن أعدّها موافقة، أخبرني بما تظنّ أنه سيحدث.",
+        "arDef": "اختبار الموافقة بدل جمعها",
+        "icon": "loyalty"
+      },
+      {
+        "term": "Now the part people do not hear.",
+        "def": "flagging the risk sentence so it is not skimmed",
+        "ar": "والآن الجزء الذي لا يسمعه الناس.",
+        "arDef": "الإشارة إلى جملة الخطر كي لا تُمرّ سريعاً",
+        "icon": "flag_alert"
+      },
+      {
+        "term": "About one in a hundred for weeks. About one in a thousand for good.",
+        "def": "two risks of the same thing, given as separate numbers",
+        "ar": "نحو واحد من مئة لأسابيع. ونحو واحد من ألف نهائياً.",
+        "arDef": "خطران للشيء نفسه، يُعطَيان رقمين منفصلين",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "On your picture, nearer two in a hundred.",
+        "def": "moving from the textbook figure to this patient's figure",
+        "ar": "على صورتك، أقرب إلى اثنين من مئة.",
+        "arDef": "الانتقال من رقم الكتاب إلى رقم هذا المريض",
+        "icon": "audit_trail"
+      },
+      {
+        "term": "It is not painful. It is just not there.",
+        "def": "describing numbness as the patient would experience it",
+        "ar": "إنه ليس مؤلماً. إنه فقط غير موجود.",
+        "arDef": "وصف التخدير كما سيعيشه المريض",
+        "icon": "handwritten"
+      },
+      {
+        "term": "That is a completely reasonable decision, and I am not disappointed.",
+        "def": "removing the clinician's feelings from the patient's choice",
+        "ar": "هذا قرار معقول تماماً، ولست خائبة الأمل.",
+        "arDef": "إخراج مشاعر الطبيب من قرار المريض",
+        "icon": "approve"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "demir",
+      "en": "You have said yes. Before I take that as a yes, tell me what you think is going to happen.",
+      "ar": "قلت نعم. وقبل أن أعدّها موافقة، أخبرني بما تظنّ أنه سيحدث.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Before",
+          "prop": "read_back",
+          "label": "a yes is not consent until he can say it back",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "sweeney",
+      "en": "You are taking out the back bottom tooth on the right.",
+      "ar": "ستخلعين السن الخلفي السفلي في الجهة اليمنى.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Correct. How long do you think you will be numb?",
+      "ar": "صحيح. وكم تظنّ أن التخدير سيدوم؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "numb",
+          "prop": "ten_scale",
+          "label": "check the second fact, not only the first",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "sweeney",
+      "en": "An hour or two?",
+      "ar": "ساعة أو ساعتين؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Three to four. So no hot drinks and nothing chewy until teatime.",
+      "ar": "ثلاث إلى أربع. فلا مشروبات ساخنة ولا شيء يُمضغ حتى المساء.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Three",
+          "prop": "four_minutes",
+          "label": "corrected · with the consequence attached",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "sweeney",
+      "en": "Right.",
+      "ar": "حسناً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Now the part people do not hear. There is a nerve that runs under that tooth and gives feeling to your lower lip.",
+      "ar": "والآن الجزء الذي لا يسمعه الناس. هناك عصب يمرّ تحت ذلك السن ويمنح الإحساس لشفتك السفلى.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "nerve",
+          "prop": "plain_words",
+          "label": "the nerve · named in plain words",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "sweeney",
+      "en": "And you might hit it.",
+      "ar": "وقد تصيبينه.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "In about one person in a hundred the lip stays numb for weeks. In about one in a thousand it never fully comes back.",
+      "ar": "عند نحو شخص من كل مئة تبقى الشفة مخدّرة أسابيع. وعند نحو واحد من ألف لا تعود كاملاً أبداً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "hundred",
+          "icon": "scale_fair",
+          "label": "1 in 100 · and 1 in 1,000",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "sweeney",
+      "en": "One in a thousand.",
+      "ar": "واحد من ألف.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "On your picture the root sits close to it, so I would say nearer two in a hundred for the temporary kind.",
+      "ar": "على صورتك الجذر قريب منه، فأقول إن النسبة أقرب إلى اثنين من مئة للنوع المؤقّت.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "picture",
+          "prop": "xray_film",
+          "label": "the general figure · adjusted to his film",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "sweeney",
+      "en": "What would numb actually mean? Would I dribble?",
+      "ar": "وماذا يعني التخدير فعلاً؟ هل سيسيل لعابي؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "You might, and you would not feel a hot drink on that side. It is not painful. It is just not there.",
+      "ar": "قد يسيل، ولن تشعر بمشروب ساخن في ذلك الجانب. إنه ليس مؤلماً. إنه فقط غير موجود.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "painful",
+          "prop": "feel_cold",
+          "label": "what numb actually means, day to day",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "sweeney",
+      "en": "That is worse than I thought.",
+      "ar": "هذا أسوأ مما تصوّرت.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Then it is a good thing we are talking now and not next week. You can say no today and the appointment still ends normally.",
+      "ar": "إذن من الجيد أننا نتحدّث الآن لا الأسبوع القادم. يمكنك أن تقول لا اليوم وينتهي الموعد بشكل طبيعي.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "no",
+          "prop": "never_nuisance",
+          "label": "no is available today · at no cost",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "sweeney",
+      "en": "What is the alternative?",
+      "ar": "وما البديل؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Leave it and treat the infections when they come, which is roughly twice a year on your history. Or refer you to a surgeon who does only these.",
+      "ar": "اتركه وعالِج الالتهابات حين تأتي، وهي نحو مرتين في السنة بحسب سجلّك. أو أحوّلك إلى جرّاح لا يفعل غير هذه العمليات.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Leave",
+          "icon": "split",
+          "label": "two alternatives · both real",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "sweeney",
+      "en": "Would the surgeon be safer?",
+      "ar": "هل سيكون الجرّاح أكثر أماناً؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "For a root this close, slightly. That is an honest answer and it is not false modesty.",
+      "ar": "لجذر بهذا القرب، قليلاً. هذا جواب صادق وليس تواضعاً مصطنعاً.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "honest",
+          "icon": "scale_fair",
+          "label": "«slightly» · and not false modesty",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "sweeney",
+      "en": "Then refer me. I would rather wait than gamble.",
+      "ar": "إذن حوّليني. أفضّل الانتظار على المجازفة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "That is a completely reasonable decision, and I am not disappointed. I will write today and you should hear in three weeks.",
+      "ar": "هذا قرار معقول تماماً، ولست خائبة الأمل. سأكتب اليوم ويجب أن تسمع خلال ثلاثة أسابيع.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "disappointed",
+          "prop": "no_blame",
+          "label": "and the clinician is not disappointed",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "sweeney",
+      "en": "Thank you for telling me the thousand.",
+      "ar": "شكراً لأنك ذكرتِ لي رقم الألف.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "Dr Demir already has a yes and refuses to use it. She makes him describe the operation, corrects the one fact he has wrong, flags the risk sentence before she says it, gives two separate numbers and then adjusts them to his own radiograph, and describes numbness as he would live it. When he chooses to wait, she tells him it is reasonable and that she is not disappointed.",
+    "ar": "لدى الدكتورة دمير موافقة بالفعل وترفض استخدامها. تجعله يصف العملية، وتصحّح الواقعة الوحيدة التي أخطأ فيها، وتنبّه إلى جملة الخطر قبل أن تقولها، وتعطي رقمين منفصلين ثم تعدّلهما حسب صورته هو، وتصف التخدير كما سيعيشه. وحين يختار الانتظار، تقول له إنه قرار معقول وإنها ليست خائبة الأمل.",
+    "icon": "loyalty"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Why will Dr Demir not accept the yes she already has?",
+        "ar": "لماذا لا تقبل الدكتورة دمير الموافقة التي لديها أصلاً؟"
+      },
+      {
+        "en": "Which fact does he get wrong, and what is the consequence of it?",
+        "ar": "في أي واقعة يخطئ، وما نتيجتها؟"
+      },
+      {
+        "en": "What are the two risk figures, and how does his radiograph change one?",
+        "ar": "ما رقما الخطر، وكيف تغيّر صورته أحدهما؟"
+      },
+      {
+        "en": "How does she describe what being numb would actually be like?",
+        "ar": "كيف تصف ما سيكون عليه التخدير فعلاً؟"
+      },
+      {
+        "en": "What are the two alternatives to doing it today?",
+        "ar": "ما البديلان لإجرائها اليوم؟"
+      },
+      {
+        "en": "What does she say when he chooses to be referred?",
+        "ar": "ماذا تقول حين يختار أن يُحوَّل؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs. The patient has already agreed. Do not accept it: ask them to describe the operation, and correct whatever they have wrong. Flag your risk sentence before you say it, give two risks as numbers, then adjust one of them to this patient. Describe the bad outcome in terms of their day, not in clinical words. Then make refusing free, and if they refuse, say so is reasonable and that you are not disappointed.",
+    "ar": "في أزواج. المريض وافق بالفعل. لا تقبل موافقته: اطلب منه وصف العملية، وصحّح ما أخطأ فيه. ونبّه إلى جملة الخطر قبل أن تقولها، وأعطِ خطرين كرقمين، ثم عدِّل أحدهما لهذا المريض. وصِف النتيجة السيئة بمقاييس يومه، لا بكلمات سريرية. ثم اجعل الرفض بلا تكلفة، وإن رفض فقل إن ذلك معقول وإنك غير خائب الأمل."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

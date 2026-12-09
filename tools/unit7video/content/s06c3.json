@@ -1,0 +1,433 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s06c3",
+  "unit": "Level 2 · Scenario 6",
+  "number": "Case 3",
+  "mode": "phone",
+  "title": "I want the code, the percentage and a reference number",
+  "titleAr": "أريد الرمز والنسبة ورقماً مرجعياً",
+  "setting": "a telephone call from the practice office to the insurer, before the patient is booked · the patient has consented to the claim being discussed",
+  "settingAr": "مكالمة هاتفية من مكتب العيادة إلى جهة التأمين، قبل حجز موعد المريضة · وقد وافقت المريضة على مناقشة مطالبتها",
+  "speakers": {
+    "imelda": {
+      "name": "Imelda",
+      "role": "Practice manager",
+      "roleAr": "مديرة العيادة",
+      "place": "the practice office",
+      "placeAr": "مكتب العيادة",
+      "backdrop": "practice_office",
+      "side": "left",
+      "look": "rana",
+      "color": "#2f8f84",
+      "voice": "en-GB-LibbyNeural",
+      "rate": "-4%"
+    },
+    "dermot": {
+      "name": "Dermot",
+      "role": "Caledon Dental Plan",
+      "roleAr": "خطة كاليدون لطبّ الأسنان",
+      "place": "the insurer's call centre",
+      "placeAr": "مركز اتّصالات جهة التأمين",
+      "backdrop": "phone_corner",
+      "side": "right",
+      "look": "delgado",
+      "color": "#8c3350",
+      "voice": "en-GB-RyanNeural",
+      "rate": "-4%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The treatment is given as a code, never as a description.",
+        "ar": "العلاج يُعطى كرمز، لا كوصف أبداً.",
+        "icon": "ref_line"
+      },
+      {
+        "en": "«Sixty per cent» is challenged: per cent of whose figure?",
+        "ar": "«ستون في المئة» يُستوضح: من أي رقم؟",
+        "icon": "scale_fair"
+      },
+      {
+        "en": "The call ends with a reference number and everything read back.",
+        "ar": "تنتهي المكالمة برقم مرجعي وبإعادة كل شيء.",
+        "icon": "audit_trail"
+      }
+    ],
+    "teaser": {
+      "en": "Sixty per cent of our fee, or sixty per cent of your schedule?",
+      "ar": "ستون في المئة من أجرنا، أم ستون في المئة من جدولكم؟"
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "I need to confirm cover before I book a patient.",
+        "def": "the purpose of the call, in the opening sentence",
+        "ar": "أحتاج تأكيد التغطية قبل أن أحجز لمريضة.",
+        "arDef": "غرض المكالمة، في الجملة الافتتاحية",
+        "icon": "phone_call"
+      },
+      {
+        "term": "I want to read you the code and have you confirm it rather than describe it in words.",
+        "def": "removing ambiguity by using the schedule's own language",
+        "ar": "أريد أن أقرأ عليك الرمز وأن تؤكّده، بدل أن أصفه بالكلمات.",
+        "arDef": "إزالة الغموض باستخدام لغة الجدول نفسه",
+        "icon": "ref_line"
+      },
+      {
+        "term": "Sixty per cent of our fee, or sixty per cent of your schedule?",
+        "def": "the one question that decides what the patient actually pays",
+        "ar": "ستون في المئة من أجرنا، أم ستون في المئة من جدولكم؟",
+        "arDef": "السؤال الوحيد الذي يحدّد ما يدفعه المريض فعلاً",
+        "icon": "scale_fair"
+      },
+      {
+        "term": "Is there an annual limit, and how much has she used?",
+        "def": "the second figure a quoted percentage hides",
+        "ar": "هل هناك سقف سنوي، وكم استُهلك منه؟",
+        "arDef": "الرقم الثاني الذي تخفيه نسبة مذكورة",
+        "icon": "credit_line"
+      },
+      {
+        "term": "Can I have a reference number for this call?",
+        "def": "making a verbal confirmation provable later",
+        "ar": "هل يمكنني الحصول على رقم مرجعي لهذه المكالمة؟",
+        "arDef": "جعل تأكيد شفهي قابلاً للإثبات لاحقاً",
+        "icon": "audit_trail"
+      },
+      {
+        "term": "It is a balance and not a surprise.",
+        "def": "what the whole call was for, said in six words",
+        "ar": "إنه فرق لا مفاجأة.",
+        "arDef": "ما كانت المكالمة كلها من أجله، في ست كلمات",
+        "icon": "approve"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "dermot",
+      "en": "Caledon Dental, Dermot speaking.",
+      "ar": "كاليدون للأسنان، ديرموت يتحدّث.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Good morning. Imelda Byrne, practice manager at Alder Street Dental. I need to confirm cover before I book a patient.",
+      "ar": "صباح الخير. إيميلدا بيرن، مديرة عيادة ألدر ستريت للأسنان. أحتاج تأكيد التغطية قبل أن أحجز لمريضة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "confirm",
+          "prop": "say_own_name",
+          "label": "name · role · practice · then the purpose",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "dermot",
+      "en": "Membership number?",
+      "ar": "رقم العضوية؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Four, four, seven, two, nine, one. Patient is Leonora Fitch, born the second of June nineteen sixty-eight.",
+      "ar": "أربعة، أربعة، سبعة، اثنان، تسعة، واحد. المريضة ليونورا فيتش، مولودة في الثاني من حزيران عام ألف وتسع مئة وثمانية وستين.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Patient",
+          "prop": "dob_card",
+          "label": "number · name · date of birth",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "dermot",
+      "en": "I have her. What is the treatment?",
+      "ar": "وجدتها. ما العلاج؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "A posterior crown. I want to read you the code and have you confirm it rather than describe it in words.",
+      "ar": "تاج خلفي. أريد أن أقرأ عليك الرمز وأن تؤكّده، بدل أن أصفه بالكلمات.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "code",
+          "prop": "read_back",
+          "label": "the code · not a description",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "dermot",
+      "en": "Go ahead.",
+      "ar": "تفضّلي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "D two seven five zero.",
+      "ar": "دي، اثنان، سبعة، خمسة، صفر.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "dermot",
+      "en": "That is covered at sixty per cent.",
+      "ar": "ذلك مشمول بنسبة ستين في المئة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Sixty per cent of our fee, or sixty per cent of your schedule?",
+      "ar": "ستون في المئة من أجرنا، أم ستون في المئة من جدولكم؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Sixty",
+          "prop": "two_readings",
+          "label": "the question that changes the figure",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "dermot",
+      "en": "Of our schedule. Our schedule for that code is three hundred and ten.",
+      "ar": "من جدولنا. وجدولنا لذلك الرمز ثلاث مئة وعشرة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "So you pay one hundred and eighty-six, whatever we charge.",
+      "ar": "إذن تدفعون مئة وستة وثمانين، مهما كان ما نتقاضاه.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "pay",
+          "icon": "money_part",
+          "label": "the arithmetic done out loud",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "dermot",
+      "en": "Correct.",
+      "ar": "صحيح.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Is there an annual limit, and how much has she used?",
+      "ar": "هل هناك سقف سنوي، وكم استُهلك منه؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "limit",
+          "icon": "credit_line",
+          "label": "the limit · and what is left of it",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "dermot",
+      "en": "Eight hundred a year. She has used two hundred and twenty.",
+      "ar": "ثمان مئة في السنة. استهلكت مئتين وعشرين.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Thank you. Any waiting period on crowns for her?",
+      "ar": "شكراً. هل هناك فترة انتظار على التيجان بالنسبة لها؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "dermot",
+      "en": "Twelve months from joining. She joined in two thousand and nineteen, so no.",
+      "ar": "اثنا عشر شهراً من الانتساب. انتسبت عام ألفين وتسعة عشر، فلا.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "And does she need pre-authorisation before we start?",
+      "ar": "وهل تحتاج إلى موافقة مسبقة قبل أن نبدأ؟",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "pre",
+          "prop": "procedure_doc",
+          "label": "pre-authorisation · asked, not assumed",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "dermot",
+      "en": "Not under five hundred.",
+      "ar": "ليس تحت خمس مئة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Can I have a reference number for this call?",
+      "ar": "هل يمكنني الحصول على رقم مرجعي لهذه المكالمة؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "reference",
+          "icon": "ref_line",
+          "label": "a reference number · the call made provable",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "dermot",
+      "en": "C D P eight eight one four six.",
+      "ar": "سي، دي، بي، ثمانية، ثمانية، واحد، أربعة، ستة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Let me read it all back. Code D two seven five zero, sixty per cent of a schedule of three hundred and ten, so one hundred and eighty-six paid.",
+      "ar": "دعني أعيد كل شيء. الرمز دي اثنان سبعة خمسة صفر، ستون في المئة من جدول ثلاث مئة وعشرة، أي مئة وستة وثمانون مدفوعة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "read",
+          "prop": "read_together",
+          "label": "everything read back · in one block",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "imelda",
+      "en": "Eight hundred annual limit, two hundred and twenty used. No waiting period, no pre-authorisation. Reference C D P eight eight one four six.",
+      "ar": "سقف سنوي ثمان مئة، مستهلك منه مئتان وعشرون. لا فترة انتظار ولا موافقة مسبقة. المرجع سي دي بي ثمانية ثمانية واحد أربعة ستة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "dermot",
+      "en": "All correct.",
+      "ar": "كل ذلك صحيح.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Thank you. The patient will be told she owes the balance, and that it is a balance and not a surprise.",
+      "ar": "شكراً. ستُخبَر المريضة بأن عليها الفرق، وبأنه فرق لا مفاجأة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "balance",
+          "prop": "no_charge",
+          "label": "a balance · told before the chair goes back",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "A percentage on its own tells a patient nothing. Imelda identifies herself and her purpose, gives the treatment as a code rather than a description, and asks the question that decides everything: sixty per cent of whose figure? Then the annual limit, what is left of it, the waiting period, pre-authorisation, a reference number, and the whole thing read back. The patient will owe a balance, not meet a surprise.",
+    "ar": "النسبة وحدها لا تقول للمريض شيئاً. تعرّف إيميلدا بنفسها وبغرضها، وتعطي العلاج رمزاً لا وصفاً، وتسأل السؤال الذي يحسم كل شيء: ستون في المئة من رقم مَن؟ ثم السقف السنوي، وما بقي منه، وفترة الانتظار، والموافقة المسبقة، ورقم مرجعي، ثم إعادة كل ذلك. سيكون على المريضة فرق، لا مفاجأة.",
+    "icon": "audit_trail"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What three things does Imelda say in her opening sentence?",
+        "ar": "ما الأمور الثلاثة التي تقولها إيميلدا في جملتها الافتتاحية؟"
+      },
+      {
+        "en": "Why does she give a code instead of describing the treatment?",
+        "ar": "لماذا تعطي رمزاً بدل أن تصف العلاج؟"
+      },
+      {
+        "en": "What does she ask after he says «sixty per cent», and why?",
+        "ar": "ماذا تسأل بعد أن يقول «ستون في المئة»، ولماذا؟"
+      },
+      {
+        "en": "How much will the insurer pay, and does it depend on the practice's fee?",
+        "ar": "كم ستدفع جهة التأمين، وهل يعتمد ذلك على أجر العيادة؟"
+      },
+      {
+        "en": "What are the annual limit, the amount used, and the waiting position?",
+        "ar": "ما السقف السنوي، والمبلغ المستهلك، وموقف فترة الانتظار؟"
+      },
+      {
+        "en": "What does she do at the very end of the call, and why?",
+        "ar": "ماذا تفعل في نهاية المكالمة تماماً، ولماذا؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs on the telephone, with the other person holding a schedule you cannot see. Identify yourself, your role and your purpose in one sentence. Give a treatment code and make them confirm it. When a percentage is quoted, ask whose figure it is a percentage of. Then ask for the annual limit, the amount used, any waiting period, whether pre-authorisation is needed, and a reference number. Read all of it back before you hang up.",
+    "ar": "في أزواج على الهاتف، والطرف الآخر يحمل جدولاً لا تراه. عرِّف بنفسك وبدورك وبغرضك في جملة واحدة. وأعطِ رمز علاج واجعله يؤكّده. وحين تُذكر نسبة، اسأل عن أي رقم هي نسبة. ثم اسأل عن السقف السنوي، والمبلغ المستهلك، وأي فترة انتظار، وهل تلزم موافقة مسبقة، ورقم مرجعي. وأعِد كل ذلك قبل أن تُغلق."
+  },
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

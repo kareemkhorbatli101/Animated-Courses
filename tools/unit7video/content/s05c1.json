@@ -1,0 +1,420 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s05c1",
+  "unit": "Level 2 · Scenario 5",
+  "number": "Case 1",
+  "title": "You have three choices, and I will tell you mine",
+  "titleAr": "لديك ثلاثة خيارات، وسأخبرك بخياري",
+  "setting": "surgery one · an upper right molar, heavily broken but not painful · the radiographs are on the screen and the chair has been brought upright",
+  "settingAr": "غرفة العلاج الأولى · رحى عليا يمنى مكسورة بشدّة لكن دون ألم · الصور الشعاعية على الشاشة والكرسي أُعيد إلى وضع الجلوس",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "kowalski": {
+      "name": "Mr Kowalski",
+      "role": "Broken upper molar, no pain",
+      "roleAr": "رحى عليا مكسورة دون ألم",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "hugo",
+      "color": "#8c3350",
+      "voice": "en-GB-RyanNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "No plan is discussed with anybody lying down.",
+        "ar": "لا تُناقش أي خطة مع أحد مستلقٍ.",
+        "icon": "approve"
+      },
+      {
+        "en": "All three options are heard before any recommendation is given.",
+        "ar": "تُسمع الخيارات الثلاثة كلها قبل إعطاء أي توصية.",
+        "icon": "split"
+      },
+      {
+        "en": "Doing nothing is priced and named as a decision, not as neglect.",
+        "ar": "عدم فعل شيء يُسعَّر ويُسمّى قراراً، لا إهمالاً.",
+        "icon": "scale_fair"
+      }
+    ],
+    "teaser": {
+      "en": "Probably not three months. Probably yes by three years. I will not pretend to know which.",
+      "ar": "على الأرجح لا بثلاثة أشهر. وعلى الأرجح نعم بثلاث سنوات. ولن أتظاهر بمعرفة أيّهما."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Chair up first. I do not discuss plans with anybody lying down.",
+        "def": "the posture rule that comes before any option or price",
+        "ar": "الكرسي إلى الأعلى أولاً. لا أناقش الخطط مع أحد مستلقٍ.",
+        "arDef": "قاعدة الجلسة التي تسبق أي خيار أو سعر",
+        "icon": "approve"
+      },
+      {
+        "term": "You have three choices, and none of them is wrong.",
+        "def": "opening a plan without steering the patient yet",
+        "ar": "لديك ثلاثة خيارات، ولا واحد منها خطأ.",
+        "arDef": "افتتاح الخطة دون توجيه المريض بعد",
+        "icon": "split"
+      },
+      {
+        "term": "You hear all three first, or my recommendation means nothing.",
+        "def": "why the order matters: consent needs the alternatives",
+        "ar": "تسمع الثلاثة أولاً، وإلا فلا معنى لتوصيتي.",
+        "arDef": "لماذا يهمّ الترتيب: الموافقة تحتاج إلى البدائل",
+        "icon": "log_list"
+      },
+      {
+        "term": "So what would you do? — The crown. Option two.",
+        "def": "giving a straight recommendation when it is asked for",
+        "ar": "فماذا كنتِ ستفعلين؟ — التاج. الخيار الثاني.",
+        "arDef": "إعطاء توصية مباشرة عند طلبها",
+        "icon": "approve"
+      },
+      {
+        "term": "Then option one is not neglect, it is a decision.",
+        "def": "protecting a patient who cannot pay today from shame",
+        "ar": "عندها الخيار الأول ليس إهمالاً، بل قرار.",
+        "arDef": "حماية مريض لا يستطيع الدفع اليوم من الشعور بالعار",
+        "icon": "shield"
+      },
+      {
+        "term": "I will not pretend to know which.",
+        "def": "naming the edge of your own prediction",
+        "ar": "لن أتظاهر بمعرفة أيّهما.",
+        "arDef": "تسمية حدود توقّعك الخاص",
+        "icon": "scale_fair"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "demir",
+      "en": "Chair up first. I do not discuss plans with anybody lying down.",
+      "ar": "الكرسي إلى الأعلى أولاً. أنا لا أناقش الخطط مع أحد مستلقٍ.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Chair",
+          "prop": "chair_up_money",
+          "label": "chair up · before a single number",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "kowalski",
+      "en": "That is a relief, actually.",
+      "ar": "هذا مريح في الحقيقة.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "You have three choices for this tooth, and none of them is wrong.",
+      "ar": "لديك ثلاثة خيارات لهذا السن، ولا واحد منها خطأ.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "three",
+          "icon": "split",
+          "label": "three roads · none of them wrong",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "kowalski",
+      "en": "Tell me the best one.",
+      "ar": "أخبريني بالأفضل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I will, but you hear all three first, or my recommendation means nothing.",
+      "ar": "سأفعل، لكنك تسمع الثلاثة أولاً، وإلا فلا معنى لتوصيتي.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "recommendation",
+          "prop": "out_first",
+          "label": "all three first · then the recommendation",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "kowalski",
+      "en": "Fair.",
+      "ar": "عدل.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "One: leave it, watch it, see me every six months. It costs nothing today and it may break further.",
+      "ar": "الأول: اتركه، وراقبه، وقابلني كل ستة أشهر. لا يكلّف شيئاً اليوم، وقد يتكسّر أكثر.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "One",
+          "icon": "two_clocks",
+          "label": "option one · free today · may break",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "kowalski",
+      "en": "And if it breaks?",
+      "ar": "وإن تكسّر؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Then it probably comes out, and we are into a gap. Two: a crown. Two appointments, keeps the tooth, four hundred and twenty pounds.",
+      "ar": "عندها يُخلع على الأرجح، وندخل في فراغ. الثاني: تاج. موعدان، يحفظ السن، أربع مئة وعشرون جنيهاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "crown",
+          "icon": "price_tag",
+          "label": "option two · two visits · £420",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "kowalski",
+      "en": "And three?",
+      "ar": "والثالث؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Take it out now, while it is comfortable and I can plan it. Ninety pounds, and a gap you may or may not want filling later.",
+      "ar": "اخلعه الآن، وهو مرتاح وأستطيع التخطيط له. تسعون جنيهاً، وفراغ قد تريد سدّه لاحقاً وقد لا تريد.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Ninety",
+          "icon": "money_part",
+          "label": "option three · £90 · and a gap",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "kowalski",
+      "en": "So what would you do?",
+      "ar": "فماذا كنتِ ستفعلين؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "The crown. Option two.",
+      "ar": "التاج. الخيار الثاني.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Option",
+          "icon": "approve",
+          "label": "the recommendation · said plainly",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "kowalski",
+      "en": "Why that one?",
+      "ar": "لماذا هذا بالذات؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Because the root is sound, you are forty-one, and that tooth is doing real work at the back. A gap there changes how you chew.",
+      "ar": "لأن الجذر سليم، وعمرك واحد وأربعون، وهذا السن يقوم بعمل حقيقي في الخلف. والفراغ هناك يغيّر طريقة مضغك.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "Because",
+          "icon": "scale_fair",
+          "label": "the reasons · root, age, the work it does",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "kowalski",
+      "en": "And if I cannot afford four hundred this month?",
+      "ar": "وإن لم أقدر على أربع مئة هذا الشهر؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Then option one is not neglect, it is a decision. We watch it, and you tell me when you are ready.",
+      "ar": "عندها الخيار الأول ليس إهمالاً، بل قرار. نراقبه، وتخبرني أنت حين تكون مستعداً.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "neglect",
+          "prop": "never_nuisance",
+          "label": "waiting is a decision · not neglect",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "kowalski",
+      "en": "It does not get worse by waiting three months?",
+      "ar": "ألا يسوء بانتظار ثلاثة أشهر؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Probably not three months. Probably yes by three years. I will not pretend to know which.",
+      "ar": "على الأرجح لا بثلاثة أشهر. وعلى الأرجح نعم بثلاث سنوات. ولن أتظاهر بمعرفة أيّهما.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "pretend",
+          "prop": "honest_time",
+          "label": "a time frame · and the limit of knowing",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "kowalski",
+      "en": "That is honest.",
+      "ar": "هذا صدق.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "It is your mouth and your money. My job is to make sure you know what each road looks like.",
+      "ar": "إنه فمك ومالك. ومهمّتي أن أضمن أنك تعرف شكل كل طريق.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "job",
+          "prop": "estimate_card",
+          "label": "the three roads · in writing",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "kowalski",
+      "en": "Then the crown. Let us book it.",
+      "ar": "إذن التاج. لنحجزه.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "A plan is not a list of teeth. Dr Demir brings the chair up, lays out three roads with a price and a consequence against each, and only then says which she would take and exactly why. When money turns out to be the obstacle, she renames waiting as a decision rather than a failure, and refuses to pretend she knows how long the tooth has.",
+    "ar": "الخطة ليست قائمة أسنان. تُعيد الدكتورة دمير الكرسي إلى وضع الجلوس، وتعرض ثلاثة طرق لكل منها سعر ونتيجة، وبعد ذلك فقط تقول أيّها كانت ستختار ولماذا بالضبط. وحين يتبيّن أن المال هو العقبة، تعيد تسمية الانتظار قراراً لا فشلاً، وترفض التظاهر بأنها تعرف كم بقي لهذا السن.",
+    "icon": "split"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does Dr Demir do before she discusses anything?",
+        "ar": "ماذا تفعل الدكتورة دمير قبل أن تناقش أي شيء؟"
+      },
+      {
+        "en": "Why will she not give her recommendation first?",
+        "ar": "لماذا لا تعطي توصيتها أولاً؟"
+      },
+      {
+        "en": "State the three options with the price and the consequence of each.",
+        "ar": "اذكر الخيارات الثلاثة مع سعر ونتيجة كل منها."
+      },
+      {
+        "en": "Which does she recommend, and what three reasons does she give?",
+        "ar": "أيّها توصي به، وما الأسباب الثلاثة التي تذكرها؟"
+      },
+      {
+        "en": "What does she say when he cannot afford it this month?",
+        "ar": "ماذا تقول حين لا يستطيع تحمّل التكلفة هذا الشهر؟"
+      },
+      {
+        "en": "What does she refuse to pretend about?",
+        "ar": "ما الشيء الذي ترفض التظاهر بمعرفته؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs. Present a plan for one broken tooth. Bring the chair up first. Give three options including doing nothing, each with a price and a consequence, and refuse to recommend until all three have been heard. Then recommend one and give three reasons. Finally the patient says the money is not there this month: rename waiting as a decision without letting them feel judged, and say honestly what you do and do not know about the timing.",
+    "ar": "في أزواج. اعرض خطة لسنٍّ واحد مكسور. أعِد الكرسي إلى وضع الجلوس أولاً. وقدّم ثلاثة خيارات بينها عدم فعل شيء، لكلٍّ منها سعر ونتيجة، وارفض التوصية حتى تُسمع الثلاثة. ثم أوصِ بواحد واذكر ثلاثة أسباب. وأخيراً يقول المريض إن المال غير متوفّر هذا الشهر: أعِد تسمية الانتظار قراراً دون أن تجعله يشعر بالحكم عليه، وقل بصدق ما تعرفه وما لا تعرفه عن التوقيت."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s05c2",
+  "unit": "Level 2 · Scenario 5",
+  "number": "Case 2",
+  "title": "Treat the one that hurts, and write the rest down",
+  "titleAr": "عالِج الذي يؤلم، واكتب الباقي",
+  "setting": "surgery two · four teeth need work · at reception she said she can pay about sixty pounds today, and she repeats it before he can start",
+  "settingAr": "غرفة العلاج الثانية · أربعة أسنان تحتاج عملاً · قالت في الاستقبال إنها تستطيع دفع نحو ستين جنيهاً اليوم، وتكرّر ذلك قبل أن يبدأ",
+  "speakers": {
+    "novak": {
+      "name": "Dr Novak",
+      "role": "Dentist",
+      "roleAr": "طبيب الأسنان",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "pedro",
+      "color": "#2f8f84",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    },
+    "qureshi": {
+      "name": "Mrs Qureshi",
+      "role": "Four teeth, sixty pounds",
+      "roleAr": "أربعة أسنان وستون جنيهاً",
+      "place": "surgery two",
+      "placeAr": "غرفة العلاج الثانية",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "huda",
+      "color": "#8c3350",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "A budget changes the order of treatment, never the standard of it.",
+        "ar": "الميزانية تغيّر ترتيب العلاج، لا معياره أبداً.",
+        "icon": "swap"
+      },
+      {
+        "en": "One tooth is treated completely rather than four treated halfway.",
+        "ar": "سنّ واحد يُعالج كاملاً بدل أربعة تُعالج إلى النصف.",
+        "icon": "approve"
+      },
+      {
+        "en": "The rest go on paper, in order, with a price and a review date.",
+        "ar": "الباقي يُدوّن على ورق، بالترتيب، مع سعر وموعد مراجعة.",
+        "icon": "contract"
+      }
+    ],
+    "teaser": {
+      "en": "I am going to tell you what is safe to wait for, which is the useful half of the answer.",
+      "ar": "سأقول لك ما يمكن الانتظار من أجله بأمان، وهو النصف المفيد من الجواب."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "That changes the order, not the standard.",
+        "def": "the answer to a patient who names a small budget",
+        "ar": "هذا يغيّر الترتيب، لا المعيار.",
+        "arDef": "الجواب لمريض يذكر ميزانية صغيرة",
+        "icon": "swap"
+      },
+      {
+        "term": "You have come in. That is the opposite of letting things go.",
+        "def": "refusing the shame a patient has brought with them",
+        "ar": "لقد حضرتِ. وهذا نقيض الإهمال.",
+        "arDef": "رفض الشعور بالعار الذي أحضره المريض معه",
+        "icon": "thanks"
+      },
+      {
+        "term": "Sixty pounds covers it today, completely, not half of it.",
+        "def": "one thing finished, rather than four things started",
+        "ar": "ستون جنيهاً تغطّيه اليوم كاملاً، لا نصفه.",
+        "arDef": "شيء واحد يُنجَز، بدل أربعة تُبدأ",
+        "icon": "approve"
+      },
+      {
+        "term": "The paper protects you as much as it reminds you.",
+        "def": "why a written plan is in the patient's interest",
+        "ar": "الورقة تحميك بقدر ما تذكّرك.",
+        "arDef": "لماذا الخطة المكتوبة في مصلحة المريض",
+        "icon": "no_stamp"
+      },
+      {
+        "term": "They can wait a year without harm, and I will say so again in a year.",
+        "def": "giving permission to wait, with a date attached",
+        "ar": "يمكنهما الانتظار سنة بلا ضرر، وسأقول ذلك مرة أخرى بعد سنة.",
+        "arDef": "إعطاء الإذن بالانتظار، مع تاريخ مرفق",
+        "icon": "calendar2"
+      },
+      {
+        "term": "If it starts waking you, that is not wait three months.",
+        "def": "the condition that cancels the plan, said in advance",
+        "ar": "إن بدأ يوقظك، فهذا ليس «انتظري ثلاثة أشهر».",
+        "arDef": "الشرط الذي يُلغي الخطة، يُقال مسبقاً",
+        "icon": "flag_alert"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "qureshi",
+      "en": "I will be honest with you. I have sixty pounds, and that is it until the end of the month.",
+      "ar": "سأكون صريحة معك. لديّ ستون جنيهاً، وهذا كل شيء حتى آخر الشهر.",
+      "mood": "worried",
+      "cues": [
+        {
+          "at": "sixty",
+          "icon": "cash_tight",
+          "label": "the real figure · said at the start",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "novak",
+      "en": "Thank you for telling me straight away. That changes the order, not the standard.",
+      "ar": "شكراً لأنك قلتِ ذلك فوراً. هذا يغيّر الترتيب، لا المعيار.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "order",
+          "icon": "swap",
+          "label": "the order changes · the standard does not",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "qureshi",
+      "en": "I know I have let things go.",
+      "ar": "أعرف أنني أهملت الأمور.",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "You have come in. That is the opposite of letting things go.",
+      "ar": "لقد حضرتِ. وهذا نقيض الإهمال.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "opposite",
+          "icon": "thanks",
+          "label": "coming in is the opposite of neglect",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "qureshi",
+      "en": "There are four, are there not?",
+      "ar": "هناك أربعة، أليس كذلك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Four need something. Only one of them is urgent, and it happens to be the one that woke you.",
+      "ar": "أربعة تحتاج شيئاً. واحد فقط منها عاجل، وهو تحديداً الذي أيقظك.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "urgent",
+          "prop": "upper_lr",
+          "label": "four need work · one is urgent",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "qureshi",
+      "en": "The bottom left.",
+      "ar": "السفلي الأيسر.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "That one. Sixty pounds covers it today, completely, not half of it.",
+      "ar": "هذا بالضبط. ستون جنيهاً تغطّيه اليوم كاملاً، لا نصفه.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "completely",
+          "icon": "approve",
+          "label": "completely · not half a treatment",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "qureshi",
+      "en": "And the other three?",
+      "ar": "والثلاثة الأخرى؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Go on a written plan, in order, with a price against each. You take the paper home.",
+      "ar": "تُدرَج في خطة مكتوبة، بالترتيب، أمام كل واحد سعره. وتأخذين الورقة إلى البيت.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "written",
+          "prop": "estimate_card",
+          "label": "in writing · in order · priced",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "qureshi",
+      "en": "So I know what is coming.",
+      "ar": "لأعرف ما هو قادم.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "And so nobody can add to it later. The paper protects you as much as it reminds you.",
+      "ar": "وكي لا يستطيع أحد أن يضيف إليها لاحقاً. الورقة تحميك بقدر ما تذكّرك.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "protects",
+          "prop": "no_signal",
+          "label": "the paper protects as well as reminds",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "qureshi",
+      "en": "Which is next after today?",
+      "ar": "وما التالي بعد اليوم؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "The upper right, about three months. Not urgent, but it is the one most likely to become urgent.",
+      "ar": "العلوي الأيمن، بعد نحو ثلاثة أشهر. ليس عاجلاً، لكنه الأقرب إلى أن يصبح عاجلاً.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "three",
+          "prop": "honest_time",
+          "label": "a month named · not «soon»",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "qureshi",
+      "en": "And the last two?",
+      "ar": "والأخيران؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Small. They can wait a year without harm, and I will say so again in a year.",
+      "ar": "صغيران. يمكنهما الانتظار سنة بلا ضرر، وسأقول ذلك مرة أخرى بعد سنة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "year",
+          "icon": "calendar2",
+          "label": "safe to wait · and reviewed again",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "qureshi",
+      "en": "You are not going to tell me to find the money?",
+      "ar": "ألن تقول لي أن أجد المال؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "No. I am going to tell you what is safe to wait for, which is the useful half of the answer.",
+      "ar": "لا. سأقول لك ما يمكن الانتظار من أجله بأمان، وهو النصف المفيد من الجواب.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "safe",
+          "prop": "safety_net",
+          "label": "what is safe to wait for",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "qureshi",
+      "en": "Nobody has ever sorted it into urgent and not urgent.",
+      "ar": "لم يفرزها أحد من قبل إلى عاجل وغير عاجل.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "It is the most useful thing I can do today. One more point: if the upper right starts waking you, that is not wait three months.",
+      "ar": "إنه أنفع ما أستطيع فعله اليوم. ونقطة أخرى: إن بدأ العلوي الأيمن يوقظك، فهذا ليس «انتظري ثلاثة أشهر».",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "waking",
+          "icon": "flag_alert",
+          "label": "the condition that cancels the plan",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "qureshi",
+      "en": "Then I ring you.",
+      "ar": "عندها أتّصل بك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "novak",
+      "en": "Then you ring me, and we move it to the front.",
+      "ar": "عندها تتّصلين بي، وننقله إلى المقدّمة.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "front",
+          "icon": "queue",
+          "label": "and it moves to the front",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Sixty pounds does not buy four half-treatments. Dr Novak sorts four teeth into one urgent and three that can wait, finishes the urgent one completely, and sends the rest home on paper in order with prices, review dates and the one symptom that would override the whole plan. He never tells her to find the money, and he takes the shame off her before anything else.",
+    "ar": "ستون جنيهاً لا تشتري أربع معالجات ناقصة. يفرز الدكتور نوفاك أربعة أسنان إلى واحد عاجل وثلاثة يمكنها الانتظار، ويُنجز العاجل كاملاً، ويرسل الباقي إلى البيت على ورق بالترتيب مع الأسعار ومواعيد المراجعة والعَرَض الوحيد الذي يُلغي الخطة كلها. ولا يقول لها أبداً أن تجد المال، ويرفع عنها الشعور بالعار قبل أي شيء آخر.",
+    "icon": "contract"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What does the patient say first, and how does Dr Novak answer it?",
+        "ar": "ما أول ما تقوله المريضة، وكيف يجيب الدكتور نوفاك؟"
+      },
+      {
+        "en": "What does he say to the idea that she has let things go?",
+        "ar": "بماذا يردّ على فكرة أنها أهملت الأمور؟"
+      },
+      {
+        "en": "How many teeth need work, and how many are urgent?",
+        "ar": "كم سنّاً يحتاج عملاً، وكم منها عاجل؟"
+      },
+      {
+        "en": "Why treat one tooth completely rather than four partly?",
+        "ar": "لماذا يُعالج سنّ واحد كاملاً بدل أربعة جزئياً؟"
+      },
+      {
+        "en": "What two things does the written plan do for her?",
+        "ar": "ما الأمران الذان تفعلهما الخطة المكتوبة من أجلها؟"
+      },
+      {
+        "en": "What single symptom would move the next tooth to the front?",
+        "ar": "أي عَرَض واحد ينقل السن التالي إلى المقدّمة؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs. The patient opens by naming a small, fixed budget. The clinician must take the shame off them in one sentence, sort four problems into urgent and not urgent, finish one completely today, and read out a written plan for the rest with an order, a price and a review date for each. End by naming the one symptom that cancels the waiting, and what the patient should do if it appears.",
+    "ar": "في أزواج. يبدأ المريض بذكر ميزانية صغيرة ثابتة. وعلى الطبيب أن يرفع عنه الشعور بالعار في جملة واحدة، ويفرز أربع مشكلات إلى عاجلة وغير عاجلة، ويُنجز واحدة كاملة اليوم، ويقرأ خطة مكتوبة للباقي فيها ترتيب وسعر وموعد مراجعة لكل بند. واختم بتسمية العَرَض الوحيد الذي يُلغي الانتظار، وما على المريض فعله إن ظهر."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

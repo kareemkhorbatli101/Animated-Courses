@@ -1,0 +1,420 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s07c3",
+  "unit": "Level 2 · Scenario 7",
+  "number": "Case 3",
+  "title": "You cannot sign for her, and I still need you",
+  "titleAr": "لا يمكنك التوقيع عنها، وما زلت أحتاجك",
+  "setting": "surgery one · Mrs Trelawney is eighty-six, has advanced dementia and cannot follow the conversation · she is sitting calmly in the chair while her paid carer speaks",
+  "settingAr": "غرفة العلاج الأولى · السيدة تريلوني في السادسة والثمانين، لديها خَرَف متقدّم ولا تستطيع متابعة الحوار · تجلس هادئة في الكرسي بينما يتحدّث مرافقها",
+  "speakers": {
+    "demir": {
+      "name": "Dr Demir",
+      "role": "Principal dentist",
+      "roleAr": "طبيبة الأسنان المسؤولة",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "left",
+      "look": "nadia",
+      "color": "#2f8f84",
+      "voice": "en-US-AvaNeural",
+      "rate": "-6%"
+    },
+    "oduya": {
+      "name": "Mr Oduya",
+      "role": "Her paid carer",
+      "roleAr": "مرافقها بأجر",
+      "place": "surgery one",
+      "placeAr": "غرفة العلاج الأولى",
+      "backdrop": "dental_surgery",
+      "side": "right",
+      "look": "kamau",
+      "color": "#8c3350",
+      "voice": "en-US-RogerNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "Nobody signs for an adult who cannot consent, and that is explained, not just refused.",
+        "ar": "لا أحد يوقّع عن راشدة لا تستطيع الموافقة، وهذا يُشرَح لا يُرفض فقط.",
+        "icon": "no_stamp"
+      },
+      {
+        "en": "The carer is asked for something no form can hold: her day.",
+        "ar": "يُسأل المرافق عمّا لا تحمله أي استمارة: يومها.",
+        "icon": "calendar2"
+      },
+      {
+        "en": "Two kitchen observations turn out to be dental evidence.",
+        "ar": "ملاحظتان من المطبخ تتبيّنان دليلاً سنّياً.",
+        "icon": "audit_trail"
+      }
+    ],
+    "teaser": {
+      "en": "Leaving toast is a dental sentence, not a kitchen one.",
+      "ar": "ترك الخبز المحمّص جملة سنّية لا جملة مطبخ."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "You cannot, and I want to explain why rather than just refuse.",
+        "def": "refusing in a way that keeps the other person working with you",
+        "ar": "لا يمكنك، وأريد أن أشرح السبب بدل أن أرفض فقط.",
+        "arDef": "رفض يُبقي الطرف الآخر متعاوناً معك",
+        "icon": "handwritten"
+      },
+      {
+        "term": "Not a carer, not a son, not me. It protects her from all three of us.",
+        "def": "showing that the rule binds the clinician too",
+        "ar": "لا مرافق، ولا ابن، ولا أنا. وهو يحميها منّا ثلاثتنا.",
+        "arDef": "بيان أن القاعدة تُلزم الطبيب أيضاً",
+        "icon": "shield"
+      },
+      {
+        "term": "I can treat her in her best interests, but I have to decide it, record it and defend it.",
+        "def": "what replaces consent when consent is impossible",
+        "ar": "أستطيع معالجتها بما فيه مصلحتها الفضلى، لكن عليّ أن أقرّره وأُدوّنه وأدافع عنه.",
+        "arDef": "ما يحلّ محلّ الموافقة حين تكون الموافقة مستحيلة",
+        "icon": "contract"
+      },
+      {
+        "term": "You are the only person in this room who knows her day.",
+        "def": "telling a carer what they are actually for",
+        "ar": "أنت الشخص الوحيد في هذه الغرفة الذي يعرف يومها.",
+        "arDef": "إخبار المرافق بما هو موجود من أجله فعلاً",
+        "icon": "users_group"
+      },
+      {
+        "term": "She lets me do the bottom. She clamps on the top.",
+        "def": "the kind of answer that locates pain in a silent patient",
+        "ar": "تسمح لي بالأسفل. وتُطبق في الأعلى.",
+        "arDef": "نوع الجواب الذي يحدّد موضع الألم عند مريضة صامتة",
+        "icon": "audit_trail"
+      },
+      {
+        "term": "It is the one thing you can bring me that I cannot get myself.",
+        "def": "giving the carer a single, clear, achievable task",
+        "ar": "إنه الشيء الوحيد الذي تستطيع إحضاره ولا أستطيع الحصول عليه بنفسي.",
+        "arDef": "إعطاء المرافق مهمة واحدة واضحة قابلة للتنفيذ",
+        "icon": "role_card"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "oduya",
+      "en": "I look after her. I can sign the form if you like.",
+      "ar": "أنا أعتني بها. يمكنني أن أوقّع الاستمارة إن أردتِ.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "You cannot, and I want to explain why rather than just refuse.",
+      "ar": "لا يمكنك، وأريد أن أشرح السبب بدل أن أرفض فقط.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "explain",
+          "prop": "words_my_job",
+          "label": "explain the refusal · do not only refuse",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oduya",
+      "en": "Go on.",
+      "ar": "تابعي.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Nobody signs for an adult who cannot consent. Not a carer, not a son, not me. That is the law and it protects her from all three of us.",
+      "ar": "لا أحد يوقّع عن راشدة لا تستطيع الموافقة. لا مرافق، ولا ابن، ولا أنا. هذا هو القانون، وهو يحميها منّا ثلاثتنا.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Nobody",
+          "prop": "no_signal",
+          "label": "nobody signs · and it protects her from all of us",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oduya",
+      "en": "So nothing can be done?",
+      "ar": "إذن لا يمكن عمل شيء؟",
+      "mood": "worried",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "The opposite. I can treat her in her best interests, but I have to decide that, record it, and be able to defend it.",
+      "ar": "بل العكس. أستطيع معالجتها بما فيه مصلحتها الفضلى، لكن عليّ أن أقرّر ذلك، وأُدوّنه، وأكون قادرة على الدفاع عنه.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "record",
+          "prop": "procedure_doc",
+          "label": "decide · record · be able to defend it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oduya",
+      "en": "What do you need from me?",
+      "ar": "وما الذي تحتاجينه منّي؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "More than a signature. You are the only person in this room who knows her day.",
+      "ar": "أكثر من توقيع. أنت الشخص الوحيد في هذه الغرفة الذي يعرف يومها.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "day",
+          "prop": "who_at_home",
+          "label": "the one thing only he has · her day",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oduya",
+      "en": "Ask me anything.",
+      "ar": "اسأليني ما شئتِ.",
+      "mood": "warm",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Is she eating?",
+      "ar": "هل تأكل؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "oduya",
+      "en": "Less since Christmas. She leaves the toast and takes the soup.",
+      "ar": "أقلّ منذ عيد الميلاد. تترك الخبز المحمّص وتأخذ الحساء.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Leaving toast is a dental sentence, not a kitchen one. Does she hold her face?",
+      "ar": "ترك الخبز المحمّص جملة سنّية لا جملة مطبخ. وهل تمسك وجهها؟",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Leaving",
+          "prop": "tooth_crack",
+          "label": "a kitchen observation · read as a dental sign",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oduya",
+      "en": "Her left cheek, in the evenings. I thought it was a habit.",
+      "ar": "خدّها الأيسر، في المساء. ظننتها عادة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "It may be. Does she let you brush her teeth?",
+      "ar": "قد تكون كذلك. وهل تسمح لك بتفريش أسنانها؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "oduya",
+      "en": "She lets me do the bottom. She clamps on the top.",
+      "ar": "تسمح لي بالأسفل. وتُطبق في الأعلى.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "clamps",
+          "prop": "upper_lr",
+          "label": "she clamps on one side only",
+          "tone": "warn",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "demir",
+      "en": "That is the most useful thing you have told me, and it probably tells me which side hurts.",
+      "ar": "هذا أنفع ما قلته لي، وهو على الأرجح يخبرني أي جهة تؤلم.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "useful",
+          "icon": "approve",
+          "label": "the most useful sentence in the appointment",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oduya",
+      "en": "I did not think any of that counted.",
+      "ar": "لم أظنّ أن أي شيء من ذلك يُحسب.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "It is better evidence than she can give me. Here is what I propose. I look today, take no pictures, and nothing is done.",
+      "ar": "إنه دليل أفضل مما تستطيع هي أن تعطيني. وهذا ما أقترحه. أنظر اليوم، ولا آخذ صوراً، ولا يُعمل شيء.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "propose",
+          "prop": "not_today",
+          "label": "look today · no pictures · nothing done",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oduya",
+      "en": "And then?",
+      "ar": "وبعد ذلك؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "I write to her son and to her doctor, with my opinion and two options, and we meet with whoever holds her welfare authority.",
+      "ar": "أكتب إلى ابنها وإلى طبيبها، برأيي وخيارين، ونلتقي بمن يحمل صلاحية رعايتها.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "write",
+          "prop": "agency_letter",
+          "label": "in writing · to the son and the doctor",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "oduya",
+      "en": "Her son has papers. I have seen a folder.",
+      "ar": "ابنها لديه أوراق. رأيت ملفاً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "demir",
+      "en": "Then that folder is what I need, and it is the one thing you can bring me that I cannot get myself.",
+      "ar": "إذن ذلك الملف هو ما أحتاجه، وهو الشيء الوحيد الذي تستطيع إحضاره ولا أستطيع الحصول عليه بنفسي.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "folder",
+          "prop": "registration_card",
+          "label": "the welfare papers · his one task",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "oduya",
+      "en": "I will have it on Monday.",
+      "ar": "سيكون معي الاثنين.",
+      "mood": "warm",
+      "cues": []
+    }
+  ],
+  "takeaway": {
+    "en": "A carer who cannot consent is not a dead end. Dr Demir explains why nobody may sign, including herself, then asks him for the only thing he has that no form holds: what the patient's day looks like. Toast left, a cheek held, a mouth clamped on one side only. She does nothing today, writes to the son and the doctor, and sends the carer away with one task he can actually complete.",
+    "ar": "المرافق الذي لا يستطيع الموافقة ليس طريقاً مسدوداً. تشرح الدكتورة دمير لماذا لا يحقّ لأحد التوقيع، وهي في ذلك مثله، ثم تسأله عن الشيء الوحيد الذي يملكه ولا تحمله أي استمارة: كيف يبدو يوم المريضة. خبز متروك، وخدّ ممسوك، وفم يُطبق في جهة واحدة. ولا تفعل شيئاً اليوم، وتكتب إلى الابن والطبيب، وتصرف المرافق بمهمة واحدة يستطيع إتمامها فعلاً.",
+    "icon": "users_group"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "Why can the carer not sign, and who else cannot?",
+        "ar": "لماذا لا يستطيع المرافق التوقيع، ومن أيضاً لا يستطيع؟"
+      },
+      {
+        "en": "What can Dr Demir do instead, and what three things must she do about it?",
+        "ar": "ما الذي تستطيع الدكتورة دمير فعله بدلاً من ذلك، وما الأمور الثلاثة التي عليها فعلها؟"
+      },
+      {
+        "en": "What does she say the carer is for?",
+        "ar": "بماذا تقول إن المرافق موجود من أجله؟"
+      },
+      {
+        "en": "Which three observations does she collect, and what does each suggest?",
+        "ar": "ما الملاحظات الثلاث التي تجمعها، وعلى ما تدلّ كل منها؟"
+      },
+      {
+        "en": "What does she do today, and what does she deliberately not do?",
+        "ar": "ما الذي تفعله اليوم، وما الذي تتجنّب فعله عن قصد؟"
+      },
+      {
+        "en": "What single task does she give the carer, and why only that one?",
+        "ar": "ما المهمة الوحيدة التي تعطيها للمرافق، ولماذا هي وحدها؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs. The carer of an adult who cannot consent offers to sign. Explain why nobody may, including yourself, then say what you need instead. Ask three questions about the patient's ordinary day: eating, touching the face, letting the mouth be brushed. Say out loud what each answer suggests. Do nothing clinical today, say who you will write to, and give the carer exactly one task with a day attached.",
+    "ar": "في أزواج. يعرض مرافق راشدة لا تستطيع الموافقة أن يوقّع. اشرح لماذا لا يحقّ لأحد ذلك، وأنت منهم، ثم قل ما تحتاجه بدلاً من ذلك. واسأل ثلاثة أسئلة عن يومها العادي: الأكل، ولمس الوجه، والسماح بتفريش الفم. وقل بصوت مسموع على ما يدلّ كل جواب. ولا تفعل شيئاً سريرياً اليوم، وقل إلى من ستكتب، وأعطِ المرافق مهمة واحدة بالضبط مع يوم محدّد."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}

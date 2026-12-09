@@ -1,0 +1,430 @@
+{
+  "visual": "set",
+  "level": "CEFR A2+",
+  "course": "English for Dentists",
+  "accent": "cyber",
+  "speechScale": 0.8,
+  "kind": "dialogue",
+  "arabicAudio": false,
+  "narrator": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "-6%"
+  },
+  "id": "s06c2",
+  "unit": "Level 2 · Scenario 6",
+  "number": "Case 2",
+  "title": "Nobody told me that one was private",
+  "titleAr": "لم يخبرني أحد أن ذلك كان خاصاً",
+  "setting": "the front desk · two fillings, one covered by the plan and one not · he is holding a bill for a hundred and ten pounds and has not sat down",
+  "settingAr": "مكتب الاستقبال · حشوتان، واحدة مشمولة بالخطة وواحدة غير مشمولة · يحمل فاتورة بمئة وعشرة جنيهات ولم يجلس",
+  "speakers": {
+    "imelda": {
+      "name": "Imelda",
+      "role": "Practice manager",
+      "roleAr": "مديرة العيادة",
+      "place": "the front desk",
+      "placeAr": "مكتب الاستقبال",
+      "backdrop": "reception",
+      "side": "left",
+      "look": "rana",
+      "color": "#2f8f84",
+      "voice": "en-GB-LibbyNeural",
+      "rate": "-4%"
+    },
+    "beattie": {
+      "name": "Mr Beattie",
+      "role": "Holding a bill for £110",
+      "roleAr": "يحمل فاتورة بمئة وعشرة جنيهات",
+      "place": "the front desk",
+      "placeAr": "مكتب الاستقبال",
+      "backdrop": "reception",
+      "side": "right",
+      "look": "tarek",
+      "color": "#8c3350",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "-6%"
+    }
+  },
+  "preview": {
+    "headline": "Before you listen",
+    "headlineAr": "قبل الاستماع",
+    "lines": [
+      {
+        "en": "The fault is placed at the practice's end in the second sentence.",
+        "ar": "الخطأ يُنسب إلى العيادة في الجملة الثانية.",
+        "icon": "approve"
+      },
+      {
+        "en": "A missing signature settles the argument faster than any opinion.",
+        "ar": "توقيع ناقص يحلّ الخلاف أسرع من أي رأي.",
+        "icon": "no_stamp"
+      },
+      {
+        "en": "The treatment and the bill are answered as two separate questions.",
+        "ar": "العلاج والفاتورة يُجابان كسؤالين منفصلين.",
+        "icon": "split"
+      }
+    ],
+    "teaser": {
+      "en": "I am not going to spend six weeks proving I was right about a hundred and ten pounds.",
+      "ar": "لن أصرف ستة أسابيع لأثبت أنني كنت على حق في مئة وعشرة جنيهات."
+    }
+  },
+  "vocab": {
+    "headline": "Useful phrases",
+    "headlineAr": "عبارات مفيدة",
+    "items": [
+      {
+        "term": "Then something has gone wrong at our end, not yours.",
+        "def": "taking the fault before the facts are even checked",
+        "ar": "إذن حدث خطأ من جهتنا، لا من جهتك.",
+        "arDef": "تحمّل الخطأ قبل التحقّق من الوقائع أصلاً",
+        "icon": "approve"
+      },
+      {
+        "term": "I have not asked you to. Give me two minutes with the notes.",
+        "def": "defusing a demand by answering the fear inside it",
+        "ar": "لم أطلب منك ذلك. أعطني دقيقتين مع الملف.",
+        "arDef": "تهدئة مطلب بالإجابة عن الخوف الذي يحمله",
+        "icon": "clock_fast"
+      },
+      {
+        "term": "There is no signature on it, and there should be. That is our failure.",
+        "def": "naming the one missing thing that decides the whole case",
+        "ar": "لا يوجد عليها توقيع، وكان يجب أن يوجد. هذا تقصيرنا.",
+        "arDef": "تسمية الشيء الناقص الوحيد الذي يحسم الحالة كلها",
+        "icon": "no_stamp"
+      },
+      {
+        "term": "You are not paying for a conversation we did not have.",
+        "def": "the principle behind removing the charge, in one line",
+        "ar": "لن تدفع مقابل حوار لم نُجرِه.",
+        "arDef": "المبدأ وراء حذف المبلغ، في سطر واحد",
+        "icon": "credit_note"
+      },
+      {
+        "term": "The filling is fine, and that is a separate question from the bill.",
+        "def": "keeping clinical quality out of a money argument",
+        "ar": "الحشوة سليمة، وهذا سؤال منفصل عن الفاتورة.",
+        "arDef": "إبقاء جودة العلاج خارج جدال المال",
+        "icon": "split"
+      },
+      {
+        "term": "I am sorry you had to come in to find that out.",
+        "def": "an apology with nothing attached after it",
+        "ar": "أعتذر أنك اضطررت للحضور لتعرف ذلك.",
+        "arDef": "اعتذار لا يتبعه شيء",
+        "icon": "thanks"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "sp": "beattie",
+      "en": "Nobody told me that one was private. I would not have had it done.",
+      "ar": "لم يخبرني أحد أن ذلك كان خاصاً. لم أكن سأجريه.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "private",
+          "prop": "plan_or_private",
+          "label": "two columns · one of them never said aloud",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "imelda",
+      "en": "Then something has gone wrong at our end, not yours. Let me find out what.",
+      "ar": "إذن حدث خطأ من جهتنا، لا من جهتك. دعني أعرف ما هو.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "our",
+          "icon": "approve",
+          "label": "our end, not yours · said in sentence two",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "beattie",
+      "en": "I am not paying a hundred and ten pounds for a surprise.",
+      "ar": "لن أدفع مئة وعشرة جنيهات مقابل مفاجأة.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "I have not asked you to. Give me two minutes with the notes.",
+      "ar": "لم أطلب منك ذلك. أعطني دقيقتين مع الملف.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "minutes",
+          "prop": "honest_time",
+          "label": "two minutes · a number, not «a moment»",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "beattie",
+      "en": "Go on then.",
+      "ar": "تفضّلي إذن.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Here is the plan sheet from March. The lower left is listed as covered. The upper right is listed as private, at a hundred and ten.",
+      "ar": "هذه ورقة الخطة من آذار. السفلي الأيسر مُدرَج كمشمول. والعلوي الأيمن مُدرَج كخاص، بمئة وعشرة.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "sheet",
+          "prop": "estimate_card",
+          "label": "the sheet · read out to him, not about him",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "beattie",
+      "en": "I have never seen that sheet.",
+      "ar": "لم أرَ تلك الورقة قطّ.",
+      "mood": "firm",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "There is no signature on it, and there should be. That is our failure, and it is the whole argument.",
+      "ar": "لا يوجد عليها توقيع، وكان يجب أن يوجد. هذا تقصيرنا، وهو كامل الحجّة.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "signature",
+          "prop": "no_signal",
+          "label": "no signature · and the argument is over",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "beattie",
+      "en": "So what happens?",
+      "ar": "فماذا يحدث الآن؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "The hundred and ten comes off. You are not paying for a conversation we did not have.",
+      "ar": "المئة والعشرة تُحذف. لن تدفع مقابل حوار لم نُجرِه.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "comes",
+          "prop": "no_charge",
+          "label": "removed · not reduced, not disputed",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "beattie",
+      "en": "Just like that?",
+      "ar": "هكذا فقط؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Just like that. I am not going to spend six weeks proving I was right about a hundred and ten pounds.",
+      "ar": "هكذا فقط. لن أصرف ستة أسابيع لأثبت أنني كنت على حق في مئة وعشرة جنيهات.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "proving",
+          "icon": "scale_fair",
+          "label": "the cost of being right · six weeks",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "beattie",
+      "en": "I expected a fight.",
+      "ar": "كنت أتوقّع معركة.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Most people do. That is why they complain to somebody else instead of to me.",
+      "ar": "معظم الناس يتوقّعون ذلك. ولهذا يشكون إلى غيري بدلاً من أن يشكوا إليّ.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "complain",
+          "prop": "third_reader",
+          "label": "why complaints go elsewhere",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "beattie",
+      "en": "And the filling itself? Is it all right?",
+      "ar": "والحشوة نفسها؟ هل هي سليمة؟",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "The filling is fine, and that is a separate question from the bill. Dr Novak will see you in six months as normal.",
+      "ar": "الحشوة سليمة، وهذا سؤال منفصل عن الفاتورة. وسيراك الدكتور نوفاك بعد ستة أشهر كالمعتاد.",
+      "mood": "neutral",
+      "cues": [
+        {
+          "at": "separate",
+          "icon": "split",
+          "label": "the treatment and the bill · two questions",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "beattie",
+      "en": "So I have not lost the tooth, only the trust.",
+      "ar": "إذن لم أفقد السن، بل الثقة فقط.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Fairly put. Can I tell you the two things that change from today?",
+      "ar": "قول منصف. هل أخبرك بالأمرين اللذين يتغيّران من اليوم؟",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "change",
+          "prop": "four_part_no",
+          "label": "and what changes because of him",
+          "tone": "good",
+          "big": true
+        }
+      ]
+    },
+    {
+      "sp": "beattie",
+      "en": "Please.",
+      "ar": "أرجوك.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "Nothing private gets started here without a signature on the sheet. And the word private is said out loud, not only printed.",
+      "ar": "لا يبدأ أي عمل خاص هنا دون توقيع على الورقة. وكلمة «خاص» تُقال بصوت مسموع، لا تُطبع فقط.",
+      "mood": "firm",
+      "cues": [
+        {
+          "at": "Nothing",
+          "prop": "read_together",
+          "label": "signed · and said out loud",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    },
+    {
+      "sp": "beattie",
+      "en": "Said out loud would have done it.",
+      "ar": "لو قيلت بصوت مسموع لكان ذلك كافياً.",
+      "mood": "neutral",
+      "cues": []
+    },
+    {
+      "sp": "imelda",
+      "en": "It usually would. I am sorry you had to come in to find that out.",
+      "ar": "عادةً ما يكون كافياً. وأعتذر أنك اضطررت للحضور لتعرف ذلك.",
+      "mood": "warm",
+      "cues": [
+        {
+          "at": "sorry",
+          "prop": "apology_excuse",
+          "label": "an apology with no «but» after it",
+          "tone": "key",
+          "big": true,
+          "term": true
+        }
+      ]
+    }
+  ],
+  "takeaway": {
+    "en": "Imelda puts the fault at the practice's end in her second sentence, then finds the fact that ends the argument: the plan sheet has no signature. She removes the charge rather than win it, separates the quality of the filling from the bill, and closes with the two rules that change because of him, nothing private started without a signature, and the word private said out loud and not merely printed.",
+    "ar": "تنسب إيميلدا الخطأ إلى العيادة في جملتها الثانية، ثم تجد الواقعة التي تنهي الخلاف: ورقة الخطة بلا توقيع. فتحذف المبلغ بدل أن تكسبه، وتفصل جودة الحشوة عن الفاتورة، وتختم بالقاعدتين اللتين تتغيّران بسببه: لا يبدأ عمل خاص دون توقيع، وكلمة «خاص» تُقال بصوت مسموع لا تُطبع فقط.",
+    "icon": "no_stamp"
+  },
+  "questions": {
+    "headline": "Comprehension",
+    "headlineAr": "أسئلة الفهم",
+    "items": [
+      {
+        "en": "What is Imelda's second sentence, and why does it matter?",
+        "ar": "ما جملة إيميلدا الثانية، ولماذا تهمّ؟"
+      },
+      {
+        "en": "What does she find on the plan sheet from March?",
+        "ar": "ما الذي تجده على ورقة الخطة من آذار؟"
+      },
+      {
+        "en": "What is missing from the sheet, and what does she call that?",
+        "ar": "ما الناقص من الورقة، وبماذا تسمّيه؟"
+      },
+      {
+        "en": "Why does she not argue about the hundred and ten pounds?",
+        "ar": "لماذا لا تجادل في المئة والعشرة جنيهات؟"
+      },
+      {
+        "en": "How does she separate the filling from the bill?",
+        "ar": "كيف تفصل الحشوة عن الفاتورة؟"
+      },
+      {
+        "en": "What two things change from today?",
+        "ar": "ما الأمران اللذان يتغيّران من اليوم؟"
+      }
+    ]
+  },
+  "discussion": {
+    "headline": "Role-play",
+    "headlineAr": "تمثيل الأدوار",
+    "en": "In pairs at a desk. The patient opens angrily about a charge nobody mentioned. Place the fault at your end in your second sentence, ask for a stated number of minutes with the notes, read the record out to them rather than about them, name the one missing thing, and remove the charge rather than defend it. Separate the clinical question from the money, and finish with an apology that has no «but» after it and two rules that change.",
+    "ar": "في أزواج عند المكتب. يبدأ المريض غاضباً من مبلغ لم يذكره أحد. انسب الخطأ إلى جهتك في جملتك الثانية، واطلب عدداً محدّداً من الدقائق مع الملف، واقرأ السجلّ له لا عنه، وسمِّ الشيء الناقص الوحيد، واحذف المبلغ بدل أن تدافع عنه. وافصل السؤال السريري عن المال، واختم باعتذار لا يتبعه «لكن»، وبقاعدتين تتغيّران."
+  },
+  "mode": "inPerson",
+  "badge": {
+    "avatar": "badge/avatar.png",
+    "label": "Created By:",
+    "name": "Mohamad Khorbatli",
+    "phone": "+963-955785033"
+  }
+}
