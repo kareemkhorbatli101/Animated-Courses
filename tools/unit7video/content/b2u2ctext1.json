@@ -1,0 +1,386 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 2",
+ "number": "Case Text 1",
+ "title": "The certificate nobody could read",
+ "titleAr": "الشهادة التي لم يستطع أحد قراءتها",
+ "setting": "December · the rejected supplier comes back with the one paper it was missing",
+ "settingAr": "كانون الأول · يعود المورّد المرفوض بالورقة الوحيدة التي كانت تنقصه",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Why Rami rejected this supplier in October",
+    "ar": "لماذا رفض رامي هذا المورّد في تشرين الأول",
+    "icon": "price_gap"
+   },
+   {
+    "en": "What the December document looked like",
+    "ar": "كيف كان شكل مستند كانون الأول",
+    "icon": "stamped_invoice"
+   },
+   {
+    "en": "The one question Rami asked about it",
+    "ar": "السؤال الوحيد الذي سأله رامي عنه",
+    "icon": "question"
+   },
+   {
+    "en": "Three checks that cost nothing",
+    "ar": "ثلاث تحقّقات بلا كلفة",
+    "icon": "three_docs"
+   }
+  ],
+  "teaser": {
+   "en": "The rule asked for a certificate and got one. It never said the certificate had to mean anything.",
+   "ar": "طلبت القاعدة شهادة فحصلت عليها. ولم تقل يوماً إن على الشهادة أن تعني شيئاً."
+  }
+ },
+ "vocab": {
+  "headline": "Six words before you listen",
+  "headlineAr": "ست كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a certificate",
+    "def": "a paper that proves goods meet a standard",
+    "ar": "شهادة",
+    "arDef": "ورقة تثبت أن البضائع تطابق معياراً",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "a stamp",
+    "def": "a mark pressed onto a document",
+    "ar": "خاتم",
+    "arDef": "علامة تُطبع على مستند",
+    "icon": "stamped_invoice"
+   },
+   {
+    "term": "to issue",
+    "def": "to give out an official document",
+    "ar": "يصدر",
+    "arDef": "يمنح مستنداً رسمياً",
+    "icon": "contract"
+   },
+   {
+    "term": "a public register",
+    "def": "an official list anyone can look at",
+    "ar": "سجل علني",
+    "arDef": "قائمة رسمية يمكن لأي شخص الاطلاع عليها",
+    "icon": "log_list"
+   },
+   {
+    "term": "a standard",
+    "def": "an agreed level of quality",
+    "ar": "معيار",
+    "arDef": "مستوى جودة متفق عليه",
+    "icon": "ref_line"
+   },
+   {
+    "term": "to clear goods",
+    "def": "to take goods through the customs office",
+    "ar": "يخلّص البضائع",
+    "arDef": "يمرّر البضائع عبر دائرة الجمارك",
+    "icon": "bill_lading"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Rejected in October",
+   "chapterAr": "مرفوض في تشرين الأول",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "Rami rejected the third supplier in October.",
+     "ar": "رفض رامي المورّد الثالث في تشرين الأول.",
+     "cues": [
+      {
+       "at": "rejected",
+       "icon": "block_rule",
+       "label": "rejected in October"
+      }
+     ]
+    },
+    {
+     "en": "Its price was the best by eleven per cent, and it had no certificate.",
+     "ar": "كان سعره الأفضل بأحد عشر بالمئة، ولم تكن لديه شهادة.",
+     "cues": [
+      {
+       "at": "eleven",
+       "icon": "price_gap",
+       "label": "cheapest by 11%"
+      }
+     ]
+    },
+    {
+     "en": "He said at the time that eleven per cent is nothing if customs stops the machine at the port.",
+     "ar": "وقال حينها إن أحد عشر بالمئة لا تعني شيئاً إذا أوقفت الجمارك الآلة في الميناء.",
+     "cues": [
+      {
+       "at": "customs",
+       "icon": "no_stamp",
+       "label": "stopped at customs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Then it sent one",
+   "chapterAr": "ثم أرسل واحدة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "In December the same company wrote again. “You asked for a certificate,” it said. “Here it is.”",
+     "ar": "في كانون الأول كتبت الشركة نفسها مرة أخرى: «طلبتم شهادة. وهذه هي».",
+     "cues": [
+      {
+       "at": "December",
+       "icon": "email_doc",
+       "label": "December · here it is"
+      }
+     ]
+    },
+    {
+     "en": "The document was two pages, in English and in another language, with a stamp, a number, two signatures and a date eleven days old.",
+     "ar": "كان المستند صفحتين، بالإنكليزية وبلغة أخرى، مع خاتم ورقم وتوقيعين وتاريخ عمره أحد عشر يوماً.",
+     "cues": [
+      {
+       "at": "stamp",
+       "icon": "stamped_invoice",
+       "label": "stamp · number · signatures"
+      }
+     ]
+    },
+    {
+     "en": "Fadi printed it and put it in front of Rami, and the two of them looked at it for a long time.",
+     "ar": "طبعه فادي ووضعه أمام رامي، ونظر إليه الاثنان وقتاً طويلاً.",
+     "cues": [
+      {
+       "at": "looked",
+       "icon": "inspect",
+       "label": "they looked a long time"
+      }
+     ]
+    },
+    {
+     "en": "It certainly looked like a certificate.",
+     "ar": "وكان يشبه الشهادة بلا شك.",
+     "cues": [
+      {
+       "at": "looked",
+       "icon": "duplicate",
+       "label": "it looked right"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Who issued it?",
+   "chapterAr": "من أصدرها؟",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Then Rami asked the question that mattered: who issued it?",
+     "ar": "ثم سأل رامي السؤال المهم: من أصدرها؟",
+     "cues": [
+      {
+       "at": "issued",
+       "icon": "question",
+       "label": "who issued it?"
+      }
+     ]
+    },
+    {
+     "en": "The name at the top was an institute none of them had heard of, in a city none of them had visited.",
+     "ar": "كان الاسم في الأعلى لمعهد لم يسمع به أحد منهم، في مدينة لم يزرها أحد منهم.",
+     "cues": [
+      {
+       "at": "institute",
+       "icon": "no_name",
+       "label": "an institute nobody knew"
+      }
+     ]
+    },
+    {
+     "en": "This is the part the rule does not cover.",
+     "ar": "وهذا هو الجزء الذي لا تغطّيه القاعدة.",
+     "cues": [
+      {
+       "at": "cover",
+       "icon": "block_rule",
+       "label": "the rule stops here"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What the rule does not say",
+   "chapterAr": "ما لا تقوله القاعدة",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "The rule says a new supplier must send a certificate.",
+     "ar": "تقول القاعدة إن على المورّد الجديد أن يرسل شهادة.",
+     "cues": [
+      {
+       "at": "must",
+       "icon": "contract",
+       "label": "must send a certificate"
+      }
+     ]
+    },
+    {
+     "en": "It does not say the certificate must be real.",
+     "ar": "لكنها لا تقول إن الشهادة يجب أن تكون حقيقية.",
+     "cues": [
+      {
+       "at": "real",
+       "icon": "no_edit",
+       "label": "it does not say: real"
+      }
+     ]
+    },
+    {
+     "en": "Because nobody writing the rule imagined a document that was neither honest nor forged.",
+     "ar": "لأن أحداً من كاتبي القاعدة لم يتخيّل مستنداً ليس صادقاً ولا مزوّراً.",
+     "cues": [
+      {
+       "at": "neither",
+       "icon": "split",
+       "label": "neither honest nor forged"
+      }
+     ]
+    },
+    {
+     "en": "Simply issued by a body whose approval means nothing to Syrian customs.",
+     "ar": "بل صادراً عن جهة لا تعني موافقتها شيئاً للجمارك السورية.",
+     "cues": [
+      {
+       "at": "nothing",
+       "icon": "no_stamp",
+       "label": "approval that means nothing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Half an hour, three checks",
+   "chapterAr": "نصف ساعة وثلاث تحقّقات",
+   "scene": "datacenter",
+   "lines": [
+    {
+     "en": "Rami did three things, in half an hour and at no cost.",
+     "ar": "فعل رامي ثلاثة أمور، في نصف ساعة وبلا كلفة.",
+     "cues": [
+      {
+       "at": "three",
+       "icon": "three_docs",
+       "label": "three checks, free"
+      }
+     ]
+    },
+    {
+     "en": "He looked for the institute's own public register of the certificates it had issued.",
+     "ar": "بحث عن السجل العلني للمعهد نفسه بالشهادات التي أصدرها.",
+     "cues": [
+      {
+       "at": "register",
+       "icon": "log_list",
+       "label": "1 · a public register"
+      }
+     ]
+    },
+    {
+     "en": "He asked Komosh whether customs had ever cleared goods against that institute's paper.",
+     "ar": "وسأل كوموش إن كانت الجمارك قد خلّصت يوماً بضائع بناءً على ورق ذلك المعهد.",
+     "cues": [
+      {
+       "at": "Komosh",
+       "icon": "bill_lading",
+       "label": "2 · ask customs"
+      }
+     ]
+    },
+    {
+     "en": "And he asked the supplier which standard it was issued against, by number.",
+     "ar": "وسأل المورّد عن المعيار الذي صدرت وفقه، بالرقم.",
+     "cues": [
+      {
+       "at": "number",
+       "icon": "ref_line",
+       "label": "3 · which standard, by number"
+      }
+     ]
+    },
+    {
+     "en": "The first two told him nothing. The third was answered in one line, and the line did not contain a number.",
+     "ar": "لم يخبره الأولان بشيء. وأُجيب الثالث بسطر واحد، ولم يحتوِ السطر على رقم.",
+     "cues": [
+      {
+       "at": "line",
+       "icon": "flag_alert",
+       "label": "no number in the answer"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A rule that asks for a document gets a document. Ask instead what the document has to prove, and name who you will accept it from.",
+  "ar": "القاعدة التي تطلب مستنداً تحصل على مستند. فاسأل بدلاً من ذلك عمّا يجب أن يثبته المستند، وسمِّ من تقبله منه.",
+  "icon": "inspect"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Why did Rami reject the third supplier in October?",
+    "ar": "لماذا رفض رامي المورّد الثالث في تشرين الأول؟"
+   },
+   {
+    "en": "What arrived in December, and what did it look like?",
+    "ar": "ما الذي وصل في كانون الأول، وكيف كان شكله؟"
+   },
+   {
+    "en": "What question mattered more than how it looked?",
+    "ar": "أي سؤال كان أهم من شكله؟"
+   },
+   {
+    "en": "What does the rule say, and what does it not say?",
+    "ar": "ما تقوله القاعدة، وما لا تقوله؟"
+   },
+   {
+    "en": "What three things did Rami do to check it?",
+    "ar": "ما الأمور الثلاثة التي فعلها رامي للتحقق منها؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Should a rule say what a document must prove, or is that impossible to write down? Try writing the sentence yourself.",
+  "ar": "هل ينبغي أن تقول القاعدة ما يجب أن يثبته المستند، أم إن كتابة ذلك مستحيلة؟ جرّب أن تكتب الجملة بنفسك."
+ },
+ "id": "b2u2ctext1"
+}

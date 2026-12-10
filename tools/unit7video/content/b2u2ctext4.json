@@ -1,0 +1,375 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 2",
+ "number": "Case Text 4",
+ "title": "The reference that shared an address",
+ "titleAr": "المرجع الذي شارك العنوان",
+ "setting": "November and January · two references that both answered, and one that was not independent",
+ "settingAr": "تشرين الثاني وكانون الثاني · مرجعان ردّا كلاهما، وواحد لم يكن مستقلاً",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What Westgate had that NorthBridge did not",
+    "ar": "ما امتلكته ويستغيت ولم تمتلكه نورثبريدج",
+    "icon": "three_docs"
+   },
+   {
+    "en": "Why nobody checked the register in November",
+    "ar": "لماذا لم يتحقق أحد من السجل في تشرين الثاني",
+    "icon": "phone_call"
+   },
+   {
+    "en": "What Fadi found about the second reference",
+    "ar": "ما وجده فادي بشأن المرجع الثاني",
+    "icon": "flag_alert"
+   },
+   {
+    "en": "The third question that costs nothing to ask",
+    "ar": "السؤال الثالث الذي لا يكلّف شيئاً",
+    "icon": "bank_chain"
+   }
+  ],
+  "teaser": {
+   "en": "Both references answered the telephone and both said good things. One of them was registered at the supplier’s own street address.",
+   "ar": "ردّ المرجعان على الهاتف وقال كلاهما كلاماً طيباً. وكان أحدهما مسجّلاً في عنوان شارع المورّد نفسه."
+  }
+ },
+ "vocab": {
+  "headline": "Six words before you listen",
+  "headlineAr": "ست كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a trade reference",
+    "def": "a company that says whether a supplier is good",
+    "ar": "مرجع تجاري",
+    "arDef": "شركة تشهد إن كان المورّد جيداً",
+    "icon": "handshake"
+   },
+   {
+    "term": "independent",
+    "def": "not connected to either side",
+    "ar": "مستقل",
+    "arDef": "غير مرتبط بأي من الطرفين",
+    "icon": "net_balance"
+   },
+   {
+    "term": "the public register",
+    "def": "the official list of companies",
+    "ar": "السجل العلني",
+    "arDef": "القائمة الرسمية للشركات",
+    "icon": "log_list"
+   },
+   {
+    "term": "a registered address",
+    "def": "where a company is officially based",
+    "ar": "العنوان المسجّل",
+    "arDef": "حيث تتخذ الشركة مقرها رسمياً",
+    "icon": "city"
+   },
+   {
+    "term": "to reverse an order",
+    "def": "to cancel it after it is placed",
+    "ar": "يلغي طلباً",
+    "arDef": "يبطله بعد تقديمه",
+    "icon": "hold_back"
+   },
+   {
+    "term": "a line of business",
+    "def": "the kind of work a company does",
+    "ar": "مجال العمل",
+    "arDef": "نوع العمل الذي تقوم به الشركة",
+    "icon": "factory"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Why Westgate won",
+   "chapterAr": "لماذا فازت ويستغيت",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "Westgate won the trial order because it had what NorthBridge did not: a certificate, sixty days, and two trade references.",
+     "ar": "فازت ويستغيت بالطلب التجريبي لأنها امتلكت ما لم تمتلكه نورثبريدج: شهادة، وستين يوماً، ومرجعين تجاريين.",
+     "cues": [
+      {
+       "at": "two",
+       "icon": "three_docs",
+       "label": "certificate · 60 days · 2 refs"
+      }
+     ]
+    },
+    {
+     "en": "Rami telephoned both references himself in November.",
+     "ar": "اتصل رامي بالمرجعين بنفسه في تشرين الثاني.",
+     "cues": [
+      {
+       "at": "telephoned",
+       "icon": "phone_call",
+       "label": "he called both himself"
+      }
+     ]
+    },
+    {
+     "en": "And both said the same encouraging thing. Westgate delivers on time, and the machines work.",
+     "ar": "وقال كلاهما الشيء المشجّع نفسه: ويستغيت تسلّم في الموعد، والآلات تعمل.",
+     "cues": [
+      {
+       "at": "encouraging",
+       "icon": "approve",
+       "label": "on time · they work"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "January, and a public register",
+   "chapterAr": "كانون الثاني، وسجل علني",
+   "scene": "datacenter",
+   "lines": [
+    {
+     "en": "In January, Fadi was building the Group's first approved-supplier file.",
+     "ar": "في كانون الثاني كان فادي يبني أول ملف للمورّدين المعتمدين في المجموعة.",
+     "cues": [
+      {
+       "at": "building",
+       "icon": "log_list",
+       "label": "the first approved file"
+      }
+     ]
+    },
+    {
+     "en": "And he typed the two reference companies into the public register.",
+     "ar": "وأدخل اسمي الشركتين المرجعيتين في السجل العلني.",
+     "cues": [
+      {
+       "at": "register",
+       "icon": "globe_scan",
+       "label": "into the public register"
+      }
+     ]
+    },
+    {
+     "en": "Which is a thing nobody had thought to do in November, because both of them had answered the telephone.",
+     "ar": "وهو أمر لم يفكر أحد في فعله في تشرين الثاني، لأن كلتيهما ردّت على الهاتف.",
+     "cues": [
+      {
+       "at": "answered",
+       "icon": "phone_call",
+       "label": "they answered, so nobody checked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What he found",
+   "chapterAr": "ما وجده",
+   "scene": "datacenter",
+   "lines": [
+    {
+     "en": "The first was a real company, nine years old, in a different city, in a different line of business.",
+     "ar": "كانت الأولى شركة حقيقية، عمرها تسع سنوات، في مدينة أخرى، وفي مجال عمل آخر.",
+     "cues": [
+      {
+       "at": "real",
+       "icon": "stamp_ok",
+       "label": "real · 9 years · elsewhere"
+      }
+     ]
+    },
+    {
+     "en": "The second had been registered fourteen months earlier.",
+     "ar": "أما الثانية فكانت مسجّلة قبل أربعة عشر شهراً.",
+     "cues": [
+      {
+       "at": "fourteen",
+       "icon": "calendar2",
+       "label": "registered 14 months ago"
+      }
+     ]
+    },
+    {
+     "en": "At the same street address as Westgate Metals.",
+     "ar": "في عنوان الشارع نفسه الذي لويستغيت ميتالز.",
+     "cues": [
+      {
+       "at": "address",
+       "icon": "flag_alert",
+       "label": "the same street address"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Not proof of anything",
+   "chapterAr": "ليس دليلاً على شيء",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "That is not proof of anything dishonest.",
+     "ar": "هذا ليس دليلاً على أي خداع.",
+     "cues": [
+      {
+       "at": "dishonest",
+       "icon": "scale_fair",
+       "label": "not proof of dishonesty"
+      }
+     ]
+    },
+    {
+     "en": "A group of companies can share an address for perfectly ordinary reasons.",
+     "ar": "فمجموعة شركات قد تتشارك عنواناً لأسباب عادية تماماً.",
+     "cues": [
+      {
+       "at": "ordinary",
+       "icon": "users_group",
+       "label": "ordinary reasons exist"
+      }
+     ]
+    },
+    {
+     "en": "Al-Hasan itself has twelve companies at one door in Damascus.",
+     "ar": "والحسن نفسها لديها اثنتا عشرة شركة على باب واحد في دمشق.",
+     "cues": [
+      {
+       "at": "twelve",
+       "icon": "city",
+       "label": "twelve at one door"
+      }
+     ]
+    },
+    {
+     "en": "But a reference from a company at your own address is not independent, and the whole value of a reference is that it is independent.",
+     "ar": "لكن مرجعاً من شركة في عنوانك ليس مستقلاً، وقيمة المرجع كلها في أنه مستقل.",
+     "cues": [
+      {
+       "at": "independent",
+       "icon": "net_balance",
+       "label": "value = independence"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "One more question",
+   "chapterAr": "سؤال إضافي واحد",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "So Al-Hasan has one real reference for Westgate, not two, and the machines are already on a ship.",
+     "ar": "فلدى الحسن مرجع حقيقي واحد لويستغيت، لا اثنان، والآلات على سفينة بالفعل.",
+     "cues": [
+      {
+       "at": "ship",
+       "icon": "cargo_ship",
+       "label": "already on a ship"
+      }
+     ]
+    },
+    {
+     "en": "Mr. Tarek did not reverse the order, which would have cost the winter.",
+     "ar": "لم يلغِ السيد طارق الطلب، فذلك كان سيكلّف الشتاء.",
+     "cues": [
+      {
+       "at": "reverse",
+       "icon": "hold_back",
+       "label": "he did not reverse it"
+      }
+     ]
+    },
+    {
+     "en": "He changed the form instead. The reference question is now three questions.",
+     "ar": "بل غيّر النموذج. فسؤال المرجع صار الآن ثلاثة أسئلة.",
+     "cues": [
+      {
+       "at": "three",
+       "icon": "three_docs",
+       "label": "one question → three"
+      }
+     ]
+    },
+    {
+     "en": "Who are they, what did they buy, and are they connected to you in any way?",
+     "ar": "من هم، وماذا اشتروا، وهل لهم صلة بكم بأي شكل؟",
+     "cues": [
+      {
+       "at": "connected",
+       "icon": "bank_chain",
+       "label": "are you connected?"
+      }
+     ]
+    },
+    {
+     "en": "The third one costs nothing to ask, and would have saved two months of believing something untrue.",
+     "ar": "والثالث لا يكلّف شيئاً، وكان سيوفّر شهرين من تصديق أمر غير صحيح.",
+     "cues": [
+      {
+       "at": "nothing",
+       "icon": "clock_fast",
+       "label": "free · saves two months"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A reference you have not checked is a decoration. Ask the one question nobody thinks to ask: are you connected to each other?",
+  "ar": "المرجع الذي لم تتحقق منه زينة. فاسأل السؤال الذي لا يفكر أحد في سؤاله: هل بينكما صلة؟",
+  "icon": "bank_chain"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Why did Westgate win the trial order?",
+    "ar": "لماذا فازت ويستغيت بالطلب التجريبي؟"
+   },
+   {
+    "en": "What did Rami do in November, and what did both references say?",
+    "ar": "ما فعله رامي في تشرين الثاني، وما قاله المرجعان؟"
+   },
+   {
+    "en": "What did Fadi do in January that nobody had done before?",
+    "ar": "ما فعله فادي في كانون الثاني ولم يفعله أحد قبله؟"
+   },
+   {
+    "en": "Why is this not proof of dishonesty?",
+    "ar": "لماذا ليس هذا دليلاً على الخداع؟"
+   },
+   {
+    "en": "What did Mr. Tarek change, and why did he not reverse the order?",
+    "ar": "ما الذي غيّره السيد طارق، ولماذا لم يلغِ الطلب؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The third question costs nothing and nobody had asked it. What question is missing from a form you use? Write it, in one line.",
+  "ar": "السؤال الثالث لا يكلّف شيئاً ولم يسأله أحد. أي سؤال ينقص نموذجاً تستخدمه؟ اكتبه في سطر واحد."
+ },
+ "id": "b2u2ctext4"
+}

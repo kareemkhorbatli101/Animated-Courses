@@ -1,0 +1,397 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 2",
+ "number": "Case Text 3",
+ "title": "Two rules that forbid each other",
+ "titleAr": "قاعدتان تمنع كلّ منهما الأخرى",
+ "setting": "the last line of an offer · must order this month, mustn’t pay in advance, and four hundred dollars",
+ "settingAr": "السطر الأخير من عرض · يجب الطلب هذا الشهر، ولا يجوز الدفع مقدّماً، وأربعمئة دولار",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "The three conditions in Westgate’s offer",
+    "ar": "الشروط الثلاثة في عرض ويستغيت",
+    "icon": "clock_fast"
+   },
+   {
+    "en": "Why the deposit rule has no exceptions",
+    "ar": "لماذا لا استثناءات في قاعدة العربون",
+    "icon": "write_off"
+   },
+   {
+    "en": "Why Rami did not ask for an exception",
+    "ar": "لماذا لم يطلب رامي استثناءً",
+    "icon": "delegate"
+   },
+   {
+    "en": "How a bank guarantee keeps both rules",
+    "ar": "كيف يحفظ الضمان المصرفي القاعدتين",
+    "icon": "bank_chain"
+   }
+  ],
+  "teaser": {
+   "en": "Two sentences Al-Hasan believes in, pointing in opposite directions. Both are right, and obeying either one breaks the other.",
+   "ar": "جملتان تؤمن بهما الحسن تشيران إلى اتجاهين متعاكسين. كلتاهما صحيحة، وطاعة إحداهما تخرق الأخرى."
+  }
+ },
+ "vocab": {
+  "headline": "Six words before you listen",
+  "headlineAr": "ست كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a deposit",
+    "def": "money paid before the work starts",
+    "ar": "عربون",
+    "arDef": "مال يُدفع قبل بدء العمل",
+    "icon": "money_part"
+   },
+   {
+    "term": "a bank guarantee",
+    "def": "a bank’s promise to pay if one side fails",
+    "ar": "ضمان مصرفي",
+    "arDef": "وعد من المصرف بالدفع إن أخفق طرف",
+    "icon": "bank_chain"
+   },
+   {
+    "term": "a letter of credit",
+    "def": "a bank document that pays the seller on proof of shipment",
+    "ar": "اعتماد مستندي",
+    "arDef": "مستند مصرفي يدفع للبائع عند إثبات الشحن",
+    "icon": "lc"
+   },
+   {
+    "term": "forbidden",
+    "def": "not allowed, with no exceptions",
+    "ar": "محرَّم",
+    "arDef": "غير مسموح، بلا استثناءات",
+    "icon": "block_rule"
+   },
+   {
+    "term": "an exception",
+    "def": "a permission to break a rule once",
+    "ar": "استثناء",
+    "arDef": "إذن بخرق قاعدة مرة واحدة",
+    "icon": "delegate"
+   },
+   {
+    "term": "to release money",
+    "def": "to let a payment go to the other side",
+    "ar": "يفرج عن المال",
+    "arDef": "يسمح بوصول الدفعة إلى الطرف الآخر",
+    "icon": "money_ready"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "The condition in the last line",
+   "chapterAr": "الشرط في السطر الأخير",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "Westgate's offer had a condition in the last line, and Rami did not notice it until the second reading.",
+     "ar": "كان في السطر الأخير من عرض ويستغيت شرط، ولم يلاحظه رامي إلا في القراءة الثانية.",
+     "cues": [
+      {
+       "at": "condition",
+       "icon": "inspect",
+       "label": "the last line"
+      }
+     ]
+    },
+    {
+     "en": "Sixty days instead of ninety, for an order of two machines, placed before the end of the month.",
+     "ar": "ستون يوماً بدل تسعين، لطلب آلتين، يُقدَّم قبل نهاية الشهر.",
+     "cues": [
+      {
+       "at": "Sixty",
+       "icon": "clock_fast",
+       "label": "60 days · 2 machines · this month"
+      }
+     ]
+    },
+    {
+     "en": "And a deposit of twenty per cent before the factory starts work.",
+     "ar": "وعربون بعشرين بالمئة قبل أن يبدأ المصنع العمل.",
+     "cues": [
+      {
+       "at": "deposit",
+       "icon": "money_part",
+       "label": "20% deposit first"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A rule, not a preference",
+   "chapterAr": "قاعدة لا تفضيل",
+   "scene": "bank",
+   "lines": [
+    {
+     "en": "Al-Hasan has a rule about deposits, and the rule is not a preference.",
+     "ar": "لدى الحسن قاعدة بشأن العرابين، وهي ليست تفضيلاً.",
+     "cues": [
+      {
+       "at": "rule",
+       "icon": "block_rule",
+       "label": "a rule, not a preference"
+      }
+     ]
+    },
+    {
+     "en": "You mustn't pay a new supplier before the goods arrive.",
+     "ar": "لا يجوز أن تدفع لمورّد جديد قبل وصول البضائع.",
+     "cues": [
+      {
+       "at": "mustn",
+       "icon": "no_stamp",
+       "label": "mustn’t pay in advance"
+      }
+     ]
+    },
+    {
+     "en": "It was written after a year in which the Group lost money twice to companies that took a payment and then stopped answering.",
+     "ar": "كُتبت بعد عام خسرت فيه المجموعة مالاً مرتين لشركات أخذت الدفعة ثم توقفت عن الرد.",
+     "cues": [
+      {
+       "at": "twice",
+       "icon": "write_off",
+       "label": "lost money twice"
+      }
+     ]
+    },
+    {
+     "en": "And it has no exceptions in it.",
+     "ar": "وليس فيها استثناءات.",
+     "cues": [
+      {
+       "at": "exceptions",
+       "icon": "padlock",
+       "label": "no exceptions"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Both right, both impossible",
+   "chapterAr": "كلتاهما صحيحة، وكلتاهما مستحيلة",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "So two sentences the Group believes in now point in opposite directions.",
+     "ar": "وهكذا صارت جملتان تؤمن بهما المجموعة تشيران إلى اتجاهين متعاكسين.",
+     "cues": [
+      {
+       "at": "opposite",
+       "icon": "split",
+       "label": "opposite directions"
+      }
+     ]
+    },
+    {
+     "en": "Chemac must have the machines before the winter, which means ordering this month, which means a deposit.",
+     "ar": "على شيماك أن تحصل على الآلات قبل الشتاء، ما يعني الطلب هذا الشهر، ما يعني عرباناً.",
+     "cues": [
+      {
+       "at": "must",
+       "icon": "due_date",
+       "label": "must order this month"
+      }
+     ]
+    },
+    {
+     "en": "And Bashak mustn't send a deposit to a company it has never used.",
+     "ar": "ولا يجوز لباشاك أن ترسل عرباناً لشركة لم تتعامل معها قطّ.",
+     "cues": [
+      {
+       "at": "mustn",
+       "icon": "block_rule",
+       "label": "mustn’t pay a stranger"
+      }
+     ]
+    },
+    {
+     "en": "Both sentences are right. Both cannot be obeyed.",
+     "ar": "كلتا الجملتين صحيحة. ولا يمكن طاعتهما معاً.",
+     "cues": [
+      {
+       "at": "obeyed",
+       "icon": "scale_fair",
+       "label": "both right · both impossible"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Not an exception",
+   "chapterAr": "ليس استثناءً",
+   "scene": "bank",
+   "lines": [
+    {
+     "en": "Rami did not ask for an exception, which would have moved the problem to somebody else's desk without changing it.",
+     "ar": "لم يطلب رامي استثناءً، فذلك كان سينقل المشكلة إلى مكتب شخص آخر دون أن يغيّرها.",
+     "cues": [
+      {
+       "at": "exception",
+       "icon": "delegate",
+       "label": "an exception moves it"
+      }
+     ]
+    },
+    {
+     "en": "He looked for a third option, and he found two.",
+     "ar": "بحث عن خيار ثالث، فوجد خيارين.",
+     "cues": [
+      {
+       "at": "third",
+       "icon": "split",
+       "label": "he found two"
+      }
+     ]
+    },
+    {
+     "en": "A bank guarantee: Bashak's bank holds the twenty per cent and releases it when the machines ship.",
+     "ar": "ضمان مصرفي: يحتفظ مصرف باشاك بالعشرين بالمئة ويفرج عنها عند شحن الآلات.",
+     "cues": [
+      {
+       "at": "guarantee",
+       "icon": "bank_chain",
+       "label": "the bank holds it"
+      }
+     ]
+    },
+    {
+     "en": "So Westgate is protected and no money leaves the Group early.",
+     "ar": "فتكون ويستغيت محمية ولا يخرج مال من المجموعة مبكراً.",
+     "cues": [
+      {
+       "at": "protected",
+       "icon": "shield",
+       "label": "both sides protected"
+      }
+     ]
+    },
+    {
+     "en": "Or a letter of credit, which does the same thing in a more formal and slower way.",
+     "ar": "أو اعتماد مستندي، وهو يفعل الشيء نفسه بطريقة أكثر رسمية وأبطأ.",
+     "cues": [
+      {
+       "at": "credit",
+       "icon": "lc",
+       "label": "or a letter of credit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Four hundred dollars",
+   "chapterAr": "أربعمئة دولار",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "Lina approved the guarantee in an afternoon.",
+     "ar": "وافقت لينا على الضمان في عصر واحد.",
+     "cues": [
+      {
+       "at": "approved",
+       "icon": "approve",
+       "label": "approved in an afternoon"
+      }
+     ]
+    },
+    {
+     "en": "The cost was four hundred dollars, which is what the Group paid to keep both of its rules.",
+     "ar": "كانت الكلفة أربعمئة دولار، وهي ما دفعته المجموعة لتحتفظ بقاعدتيها كلتيهما.",
+     "cues": [
+      {
+       "at": "hundred",
+       "icon": "money_ready",
+       "label": "$400 to keep both rules"
+      }
+     ]
+    },
+    {
+     "en": "Mr. Tarek put the case in the procedure afterwards, in one line.",
+     "ar": "وأدرج السيد طارق الحالة في الإجراء بعد ذلك، في سطر واحد.",
+     "cues": [
+      {
+       "at": "procedure",
+       "icon": "contract",
+       "label": "into the procedure"
+      }
+     ]
+    },
+    {
+     "en": "Where two rules collide, the answer is usually an instrument, not an exception.",
+     "ar": "حيث تتعارض قاعدتان، يكون الجواب عادةً أداةً مالية، لا استثناءً.",
+     "cues": [
+      {
+       "at": "instrument",
+       "icon": "lc",
+       "label": "an instrument, not an exception"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "When two of your own rules collide, do not ask which to break. Ask what instrument satisfies both — it usually exists, and it usually costs less than the argument.",
+  "ar": "حين تتعارض قاعدتان من قواعدك، لا تسأل أيّهما تخرق. اسأل أي أداة تُرضي كلتيهما — فهي موجودة عادةً، وكلفتها أقل من الجدال عادةً.",
+  "icon": "lc"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What were the three conditions in Westgate’s offer?",
+    "ar": "ما الشروط الثلاثة في عرض ويستغيت؟"
+   },
+   {
+    "en": "What is the deposit rule, and why was it written?",
+    "ar": "ما قاعدة العربون، ولماذا كُتبت؟"
+   },
+   {
+    "en": "Explain how the two rules forbid each other.",
+    "ar": "اشرح كيف تمنع كل من القاعدتين الأخرى."
+   },
+   {
+    "en": "Why did Rami not simply ask for an exception?",
+    "ar": "لماذا لم يطلب رامي استثناءً ببساطة؟"
+   },
+   {
+    "en": "What did the whole thing cost, and what did it buy?",
+    "ar": "ما كلفة الأمر كله، وما الذي اشتراه؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Mr. Tarek says the answer to two colliding rules is usually an instrument, not an exception. Name a collision in your own work and look for the instrument.",
+  "ar": "يقول السيد طارق إن جواب تعارض قاعدتين هو أداة عادةً لا استثناء. اذكر تعارضاً في عملك وابحث عن الأداة."
+ },
+ "id": "b2u2ctext3"
+}
