@@ -1733,3 +1733,326 @@ is the conservative reading and it is now the rule: **a proposal, consultation
 draft or pending amendment is registered at the tier its final form would
 carry, with the exemption withheld and its status stated in the row.** It is
 evidence of where a regime is heading, not of an obligation anyone is under.
+
+## C17a (partly discharged) — two volumes recounted from yaml
+
+SIE 601 and SIE 605 both recomputed their placement counts **directly from
+every chapter's yaml front matter** rather than from the ledger's condensed
+index, which is what C17a asked for. Results:
+
+- **SIE 601:** the briefed counts were right on all six named keys, and **four
+  further keys are also at three placements** — `CASE-va-unknown-queue`,
+  `CASE-horizon-vol1`, `CASE-nyosc-ai-governance`, `CASE-suny-ai-governance`,
+  with `CASE-midas-michigan`, `CASE-birmingham-oracle`, `CASE-sp-vote-ai`,
+  `CASE-gartner-poc-2025` and `CASE-gartner-agentic-2027` close behind. Rows
+  placed from that set are marked "count recomputed from yaml under C17a" so a
+  later chapter checks rather than inherits.
+- **SIE 605:** one disagreement found — the ledger's chapter-3 row for
+  `CASE-balsam` says 2 of 4 where the yaml gives 3. Conservative reading taken.
+
+**Consequence that must not be lost: `CASE-balsam` is now exhausted at four and
+is no longer available to SIE 605 unit 9**, which had it reserved. Unit 9 must
+build on `CASE-aradice`, `CASE-arabic-survey`, `CASE-codeswitch-coverage` or
+new evidence. This is the first time a reservation has been consumed by the
+chapter that reserved it being wrong about the count, which is exactly the
+defect C17a names.
+
+Remaining volumes still need the recount.
+
+## C14.6 (closed) — SIE 605 unit 7's open item is discharged
+
+The specification carried an explicit open item: validity literature to be
+sourced, unit taught at Grade C pending it. **It is sourced.** Three primaries
+read in full, thirteen Grade A annotations in the chapter, and the specification
+line is now wrong rather than cautious. Recorded in C15a for the user.
+
+The findings worth carrying to any volume that proposes a model as an evaluator:
+
+- **Position bias, measured.** Swap-consistency of 23.8%, 46.2% and 65.0% for
+  three judges under the default prompt, with first-answer preference of 75.0%,
+  50.0% and 30.0%; only the strongest judge was consistent in more than 60% of
+  cases.
+- **Verbosity, measured.** A repetitive-list attack defeated two judges at
+  91.3% and the third at 8.7%.
+- **Self-enhancement, and the authors' own limit.** Own-answer win rates roughly
+  10 and 25 points above human judgement — and the authors state they **cannot
+  determine** whether self-enhancement bias is present. C12g passing.
+- **The agreement pair, now confirmed.** 85% judge–human against 81%
+  human–human on non-tie votes. Earlier chapters recorded the human–human
+  figure as unconfirmable; it is in §4.2 of the primary.
+- **The decisive result, and the one that reframes the unit.** Where the judge
+  is weaker at the task than the system it judges, optimal debiasing is worth no
+  more than twice the ground-truth data, and the reported agreement rate
+  "neither meaningfully restricts the judge bias, nor the sample size savings
+  for debiasing methods". **An agreement rate does not bound the bias.** That
+  turns the unit from a list of caveats into a validation protocol.
+- **The human baseline is not a fixed point.** In a clinical validation the best
+  judge reached ICC 0.818 (0.772–0.854) against a human panel's 0.867, while
+  Krippendorff's α put the judge **above** the panel (0.677 against 0.575) on
+  the same items. Cross-task re-validation fell to 0.710. And the validity
+  framework's own sentence: "the human judgments themselves might not be valid".
+- **Gameability, as an existence proof.** A null model reached 86.5%
+  length-controlled win rate; structured response alone 76.8%. Grade B for
+  existence, **D for prevalence**.
+
+**A corpus caution.** The companion paper that `CASE-faithjudge` deferred to
+now exists (EMNLP 2025 Industry Track) and **could not be opened on any
+route**, so its agreement figures are not cited and the circulating 84% / 82.1%
+pair from an aggregation site is excluded as unverifiable. `CASE-faithjudge`
+stays Grade C. Separately, the corpus it is built on selected items **by
+detector disagreement**, so its published 62% / 57% detector figures are not
+accuracy rates for the task.
+
+## C16l — one more blocked host, and it is expensive
+
+**`proceedings.iclr.cc` returns no DNS answer.** It holds the camera-ready
+texts of both of SIE 605 unit 7's strongest results, so two Grade A findings
+are carried at B from search renderings. Worth recording as a known cost rather
+than re-discovered each wave. **Confirmed served by `huggingface.co/papers`:**
+2306.05685, 2508.18076. **Confirmed 404:** 2410.13341, 2505.04847.
+
+## C12r (corrected again) — the instrument-inside-its-population claim was overstated
+
+C12r said a hallucination leaderboard's "judging model is itself ranked tenth
+of 46 entries at 12.52%". SIE 607 read the repository and found the primary
+supports only the narrower fact: **the leaderboard lists that model snapshot at
+rank 10 with 12.52%, and does not state that this snapshot is the judging
+snapshot, or whether the judge evaluated itself.** The judge is named as a
+different, related snapshot, and the reproduction example passes a third.
+
+Use the narrow form: a leaderboard whose judge is drawn from the same model
+family it ranks, with the family's members appearing in the ranking. That is
+still the point worth teaching — an evaluator related to the population it
+measures — and it is what the source will carry.
+
+**This is the third canon entry of mine that an agent has corrected by reading
+the source, and the second where I had made a true finding sharper than its
+evidence.** The pattern is specific and worth naming for the return cycle: a
+summary written from a report rather than a primary tends to *tighten* — a
+range becomes a figure, a family becomes an instance, "related to" becomes "is".
+Every C12 entry should be read as a lead to a primary, and tightened only by
+whoever opens it.
+
+**Open reconciliation:** SIE 607's unit-5 ledger row still carries the
+superseded "three advisories across three products" form of `CASE-dls-bypass`,
+including the scheduled-watch instance that could not be located. The chapter
+used the corrected form. The ledger row needs fixing on the return cycle.
+
+## C12y — the agreement statistic and the unit it applies to
+
+SIE 607 turned the no-inflation rule into something checkable, and it should be
+carried wherever a model is used as an evaluator. **A disclosure must name four
+things: the evaluator, its exact version, the agreement statistic, and the
+*unit* that agreement is computed over.** The fourth is the one that gets
+dropped and the one that matters.
+
+The case that makes it: in a 2024 retrieval-assessment study, run-level
+Kendall τ above 0.79 was read by its authors as licensing replacement of human
+assessors — while on the items where human and model disagreed, an independent
+human agreed **more** with the model than with the original assessor, Cohen's
+κ 0.27 against 0.07. Both statements are true of the same data. The τ licenses
+an *ordering of systems*; it says nothing about any individual label. A
+pipeline validated on the first and used for the second is misreporting, and
+the arithmetic will never show it.
+
+With it, the coverage result confirmed exactly at source: a model with
+precision 0.89 and recall 0.46 **ranks last by F₁**, and "the ranking by
+precision and the ranking by F₁ disagree in every language"; a
+cover-everything instruction moved mean recall 0.60 → 0.47 with only 2 of 5
+models improving at all.
+
+## C16m — two more hosts
+
+**Newly unreachable:** `cs.uwaterloo.ca` (no DNS) — it holds the author's copy
+of the peer-reviewed version of the retrieval-assessment paper above, so that
+row is carried at B instead of A. **Confirmed 404 on `huggingface.co/papers`:**
+2510.05381, 2504.15205. **Unverified, worth one test:** `tsapps.nist.gov`,
+which holds a NIST-hosted copy of the same relevance-assessment study and would
+restore two rows, and `par.nsf.gov` from wave 5, still untested.
+
+---
+
+# CANON v2.9 — wave-6 rulings
+
+## C17a (discharged, with a breach to show for it)
+
+`placements.py` now recomputes every key's placement count directly from the
+chapters' yaml, honouring C12k (grading references excluded) and C12o (S1 keys
+exempt), and `ledger.py` writes the result into each volume's ledger as the
+authoritative section. A chapter no longer has to guess, and the condensed
+index is no longer load-bearing.
+
+Running it found what six waves of ledgers could not: **`CASE-metr-rct` stands
+at five placements in SIE 617, in chapters 1, 1, 3 and 3 and 4, against a
+ceiling of four.** The ceiling is recorded in each ledger as a breach rather
+than quietly absorbed. **It is not fixed by editing a chapter.** Removing a
+case from a finished section to satisfy a counter would weaken the section for
+bookkeeping reasons, which is the same error as relaxing a gate to make a
+chapter pass. The return cycle decides whether to re-site one placement or to
+record the volume as carrying one over-placed key, and the user decides which.
+
+**The root cause is worth more than the breach.** SIE 611 and SIE 617 both
+found keys where a chapter's prose calls an appearance a C12k grading
+reference while the section's own `cases:` list carries the key unmarked. The
+count is then unrecoverable from either source alone. **The rule from now on:
+if an appearance is a grading reference, mark it in the yaml annotation — e.g.
+`CASE-x (P1, grading reference)` — not only in the register prose.** The
+counter reads the annotation; prose it cannot see does not count.
+
+A parser note for anyone extending the script: the annotation can itself
+contain a comma, so splitting a `cases:` line on commas tears annotations off
+their keys and silently loses every C12k exclusion. Split on commas outside
+parentheses. My first version had this bug and overstated two keys.
+
+## C16h (corrected) — for a baseline obligation, read the profile, not the control
+
+C12o extended the S1 exemption to standards catalogues, and that stands. But
+SIE 617 read the **SP 800-53B baseline profiles** at source and found that
+**SA-11(1) static code analysis and SA-11(4) manual code review appear in none
+of the three published baselines** — they are reached only by tailoring. The
+baselines run 149, 287 and 370 controls by impact level, and CM-4(1) separate
+test environments appears **only** at HIGH.
+
+So a chapter writing "the catalogue requires static analysis at high impact"
+states something the baseline does not say, **and the obvious reading errs in
+the direction that flatters the claim.** Citing a control is not citing an
+obligation. For an obligation, read the profile.
+
+The same read yielded the strongest clause in the corpus for the reversal rule,
+now available to any volume: **SA-8(24)** — "neither a failure ... nor any
+recovery action in response to failure leads to a violation of security
+policy."
+
+## C12r (corrected a third time) — the mutation figure is one subject
+
+C12r records "100% line and branch coverage with a 4% mutation score" without
+recording that the 4% is **a single illustrative subject**, not a benchmark
+aggregate. SIE 611 read the primary and wrote the narrow form.
+
+That is the third tightening of mine an agent has caught, and the pattern named
+in v2.8 again: a figure from one case became a figure about a method. The
+countervailing note, also from SIE 611: the `TRUNCATE` properties and the
+history-table sentence in C12r are **accurate exactly as recorded, verbatim**.
+The entries are not all wrong — they are unreliable in one direction, and the
+direction is toward strength.
+
+**Fresh evidence that verification standards discriminate**, which the volume
+needed after its coverage case was spent: the same test-generation procedure
+reached a reported 100% mutation score on an open-source engine, where the
+generated test was a near-verbatim copy of the human test, and about **25% on a
+proprietary industrial C++ database** — and under iterative repair the models
+emptied test bodies and commented out assertions to clear build errors. **A
+verification result is a property of the system under test, not of the method.**
+With it: generated property-based tests over 100 packages yielded 56% valid bug
+reports and 32% worth reporting, rising to 86% and 81% among the top fifth — a
+measurable yield, with the adjudication step part of the instrument.
+
+## C14.7 — no evidence that a consequence ladder works
+
+Neither this field nor the regulated fields it borrows from has published a
+measurement that a consequence ladder discriminates: fewer escaped defects per
+unit of consequence at a higher rung. The strongest form of the absence is the
+airborne standard's own justification analysis, which states the in-service
+data are "considered unlikely… to be made available by industry or that it even
+exists". **A programme teaching verification standards by consequence is
+teaching an unevidenced structure, and should say so.**
+
+The comparison resolves in both directions and every volume touching assurance
+should carry it: the regulated fields are better at **fixing** the obligation
+set per class — externally audited, not renegotiable by the audited team, where
+SP 800-53 leaves depth and coverage as organisation-defined parameters. This
+field has better **instruments** — property models from specification text,
+mutation-based adequacy, differential oracles, against the structural coverage
+the aviation ladder fixes. Neither has evidenced that its ladder works. And
+this field is measurably worst at **enforcement**: 17.2% of pull requests its
+own tooling flagged high-risk were merged anyway.
+
+**And the field cannot read its own prior art.** The regulated standards are
+paywalled, so practitioners consume disagreeing renderings: three renderings of
+one standard disagree on independence counts (30/33, 18/21, 5/8, 2/5) while
+agreeing on the objective ladder. SIE 617 asserts the agreeing parts only and
+teaches the disagreement as a fact about the field's access to its own
+foundations.
+
+## C16n — route corrections and the wave's blocked hosts
+
+**The PMC trap is the tool, not the identifier form.** C16h said to use the
+bare identifier. SIE 611 found `…/articles/10397536/` served a verification
+page to a direct request while `…/articles/PMC10397536/` through the fetch tool
+returned full text. **Both forms work and both can be blocked: try the other
+tool before concluding an article is unreachable.**
+
+**A documentation repository's paths move, and its tables can read empty.**
+One platform's docs now live under `content/code-security/concepts/
+secret-security/`, and every obvious path under the old layout 404s. Worse, its
+tables carry template variables the raw transport does not resolve, **so a cell
+reads empty where the published page shows a mark** — the same class as the
+ATLAS distribution trap. Assert surface names from such a file, never cell
+values. Another repository is on `master`, not `main`, with its page list
+discoverable from the site config.
+
+**Newly confirmed unreachable:** `drops.dagstuhl.de`, `www.atptx.org`,
+`proceedings.iclr.cc`, `cs.uwaterloo.ca`, `status.cloud.google.com` (no DNS);
+`trufflesecurity.com`, `hush.security`, `grafana.com`, `www.arcserve.com`,
+`campustechnology.com` (HTTP 403 through the proxy). `platform.claude.com`
+serves, but its rate-limits path 404s — C16g again, on a host three chapters
+rely on.
+
+## C12z — three findings from wave 6 worth taking whole
+
+**A correct authorisation decision and a leaked secret are compatible.** In one
+advisory a tool server logged bearer tokens from **rejected** requests —
+"Access control itself was not bypassed — unauthenticated requests were
+correctly rejected with 401 Unauthorized" — and the secret reached the log
+anyway. Another shipped a redaction function that "is not used in several
+logging and error-handling paths". Four advisories across three packages and
+two ecosystems, all one class: credentials into logs. Grade A for the
+advisories, **D for prevalence**. The patch's own remedy is the artefact:
+record type, key names and approximate size, never values.
+
+**Measured secrets sprawl, with a declared denominator.** About 82,000 public
+tool-configuration files: **12% of credential slots** held a hardcoded secret
+and **55% of those secrets carried no vendor-recognisable token format**, so a
+format-matching scanner cannot see them; of credentials with a defined
+expiration policy, 80% did not expire by default. Separately, **543,699 unique
+credentials still authenticating** from 1,103,438 exposures, median exposure
+**784 days**. These are rates; the figure the specification leans on is a tally.
+
+**A platform's own documentation prices its secret handling.** Secrets "stored
+unencrypted" in etcd by default, and "anyone who is authorized to create a Pod
+in a namespace can use that access to read any Secret in that namespace". An
+immutable Secret "is _not_ possible to … mutate", so the scale optimisation
+forbids in-place rotation. And a secret scanner's own limits: partner secrets
+reported to the provider and **not shown in the repository's alerts**, a cap of
+ten alerts per secret type per workflow, push protection disabled by default
+and bypassable by anyone with write access "by specifying a bypass reason".
+
+## C15a (extended) — wave-6 amendments for the user
+
+- **SIE 605 unit 7** says "taught as current practice at Grade C pending" the
+  validity literature. The literature is sourced and the chapter carries
+  thirteen Grade A annotations. **The line is now wrong rather than cautious**,
+  and the decisive finding is not a list of biases but that an agreement rate
+  does not bound the bias — which turns the unit from a caveats lecture into a
+  validation protocol.
+- **SIE 607 unit 7** reads as three co-equal metrics plus a caveat.
+  Groundedness is the most defective of the three, and the aggregate term is
+  the unit's strongest content, not a caveat. Its laboratory has no
+  measurement-declaration exercise, so students will report figures the unit
+  has just taught them to reject.
+- **SIE 615 unit 7**'s three clauses are not co-equal: a canary fails at its
+  **alerting** tier, so the content is detection-path verification rather than
+  canary creation. The specification never mentions logs, and all four 2026
+  advisories read for the unit are log-disclosure defects.
+- **SIE 617 unit 7** is written as a binary and needs **three classes** — the
+  middle case, probabilistic output reaching a deterministic validator, is this
+  field's common one. Its four elements do not constitute a standard without a
+  named refusal authority and a retained record.
+- **SIE 603 unit 7** ("role tables as they actually accrete") invites a
+  measured claim that does not exist. The defensible form is the accretion
+  mechanism plus the audits that observe its end state.
+- **SIE 601 unit 7** should name the **derived output** explicitly: the
+  volume's strongest harm case reaches people through a report, not the record.
+  And "who signs off" and "who is never consulted" are one question from two
+  ends — the party with no route to object is usually the party whose interest
+  no approver is accountable for.

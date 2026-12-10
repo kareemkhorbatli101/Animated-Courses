@@ -64,6 +64,36 @@ for vol, chs in sorted(vols.items()):
             k = c.split('`')[1]
             if k not in seen: seen.add(k); uniq.append(c)
         out += ["## Case index — earlier chapters (condensed)", ""] + uniq + [""]
+    # CANON C17a: placement counts are computed from the chapters' own yaml,
+    # never from the condensed index above, whose one-line-per-appearance form
+    # made counts read off it disagree with the chapters. Three waves of agents
+    # hit that divergence and each had to take a conservative reading; this
+    # section is the authority instead.
+    # python3 -I isolates, which drops the script's own directory from
+    # sys.path, so the import needs the path put back explicitly.
+    import sys as _sys, os as _os
+    _here = _os.path.dirname(_os.path.abspath(__file__))
+    if _here not in _sys.path:
+        _sys.path.insert(0, _here)
+    import placements as _pl
+    pr = _pl.placements_by_volume().get(vol, [])
+    spent = [r for r in pr if r['n'] >= 4 and not r['exempt']]
+    near = [r for r in pr if r['n'] == 3 and not r['exempt']]
+    if pr:
+        out += ["## Placement counts — computed from chapter yaml (authoritative)", ""]
+        out += ["Counts exclude grading references and back-references (C12k) and",
+                "statutory/standards keys, which carry no ceiling (C12o).", ""]
+        out += [f"**Exhausted at four — do not place again ({len(spent)}):** " +
+                ", ".join(f"`{r['key']}`" for r in spent) if spent else
+                "**Exhausted at four:** none", ""]
+        out += [f"**One placement left ({len(near)}):** " +
+                ", ".join(f"`{r['key']}`" for r in near) if near else
+                "**One placement left:** none", ""]
+        over = [r for r in pr if r['n'] > 4 and not r['exempt']]
+        if over:
+            out += ["**CEILING BREACH, recorded not hidden:** " + ", ".join(
+                f"`{r['key']}` at {r['n']} placements in chapters "
+                f"{', '.join(str(c) for c in r['chapters'])}" for r in over), ""]
     open(f'ledger/SIE_{vol}.md', 'w').write("\n".join(out))
 
 for f in sorted(glob.glob('ledger/*.md')):
