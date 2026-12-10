@@ -1,0 +1,361 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 5",
+ "number": "Case Text 3",
+ "title": "The date nobody should promise",
+ "titleAr": "التاريخ الذي لا ينبغي أن يعده أحد",
+ "setting": "Case pack · a customer who wants Thursday, four conditions nobody controls, and eleven seconds of better English",
+ "settingAr": "حزمة الحالات · زبون يريد الخميس، وأربعة شروط لا يسيطر عليها أحد، وإحدى عشرة ثانية من إنجليزية أفضل",
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "What had happened, and what had not",
+    "ar": "ما حدث، وما لم يحدث",
+    "icon": "cargo_ship"
+   },
+   {
+    "en": "The four conditions behind “Thursday”",
+    "ar": "الشروط الأربعة خلف «الخميس»",
+    "icon": "scale_fair"
+   },
+   {
+    "en": "What Ms. Maya promised instead",
+    "ar": "بماذا وعدت السيدة مايا بدلاً من ذلك",
+    "icon": "phone_call"
+   },
+   {
+    "en": "What the customer remembers now",
+    "ar": "ما يتذكّره الزبون الآن",
+    "icon": "loyalty"
+   }
+  ],
+  "teaser": {
+   "en": "Four things that are each ninety per cent likely are together only sixty-five. That is the arithmetic behind every date a salesman should not give.",
+   "ar": "أربعة أمور احتمال كلٍّ منها تسعون بالمئة هي معاً خمسة وستون فقط. ذلك حساب كل تاريخ لا ينبغي أن يعطيه بائع."
+  }
+ },
+ "vocab": {
+  "headline": "Four words before you listen",
+  "headlineAr": "أربع كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "to be released",
+    "def": "to be allowed by customs to leave the port",
+    "ar": "يُفرج عنه",
+    "arDef": "تسمح الجمارك له بمغادرة الميناء",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "in progress",
+    "def": "started and not yet finished",
+    "ar": "جارٍ",
+    "arDef": "بدأ ولم ينتهِ بعد",
+    "icon": "inspect"
+   },
+   {
+    "term": "a condition",
+    "def": "something that must be true first",
+    "ar": "شرط",
+    "arDef": "شيء يجب أن يصحّ أولاً",
+    "icon": "block_rule"
+   },
+   {
+    "term": "to plan against",
+    "def": "to make your own arrangements using it",
+    "ar": "يخطّط عليه",
+    "arDef": "يرتّب أموره باستخدامه",
+    "icon": "agenda"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Arrived, and not released",
+   "chapterAr": "وصلت، ولم يُفرج عنها",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "The vessel had arrived. The consignment had not been released.",
+     "ar": "كانت السفينة قد وصلت. ولم يكن قد أُفرج عن الشحنة.",
+     "cues": [
+      {
+       "at": "arrived",
+       "icon": "cargo_ship",
+       "label": "arrived · not released"
+      }
+     ]
+    },
+    {
+     "en": "Release usually takes one day — usually.",
+     "ar": "والإفراج يستغرق يوماً عادةً — عادةً.",
+     "cues": [
+      {
+       "at": "usually",
+       "icon": "two_clocks",
+       "label": "“usually”"
+      }
+     ]
+    },
+    {
+     "en": "Ms. Maya had a customer on the telephone who wanted a date, and a colleague beside her who wanted to say Thursday.",
+     "ar": "كان لدى السيدة مايا زبون على الهاتف يريد تاريخاً، وزميل بجانبها يريد أن يقول الخميس.",
+     "cues": [
+      {
+       "at": "Thursday",
+       "icon": "calendar_fri",
+       "label": "“say Thursday”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Four conditions",
+   "chapterAr": "أربعة شروط",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "If the declaration was accepted on Tuesday, if no containers were selected for inspection,",
+     "ar": "إن قُبل البيان الثلاثاء، وإن لم تُختَر حاويات للفحص،",
+     "cues": [
+      {
+       "at": "accepted",
+       "icon": "log_list",
+       "label": "1 · declaration accepted"
+      }
+     ]
+    },
+    {
+     "en": "if the duty was paid the same afternoon, and if the release order was issued on Wednesday morning,",
+     "ar": "وإن دُفعت الرسوم بعد الظهر نفسه، وإن صُدر أمر الإفراج صباح الأربعاء،",
+     "cues": [
+      {
+       "at": "duty",
+       "icon": "statement",
+       "label": "2 and 3 · duty, release"
+      }
+     ]
+    },
+    {
+     "en": "then Thursday was comfortable. Four conditions, each of them normal, each of them outside Al-Hasan's control.",
+     "ar": "فالخميس مريح. أربعة شروط، كلٌّ منها عادي، وكلٌّ منها خارج سيطرة الحسن.",
+     "cues": [
+      {
+       "at": "control",
+       "icon": "scale_fair",
+       "label": "all four, outside our control"
+      }
+     ]
+    },
+    {
+     "en": "Multiply four nineties and you have not got ninety. You have got sixty-five.",
+     "ar": "اضرب أربعة تسعينات فلا تحصل على تسعين. بل تحصل على خمسة وستين.",
+     "cues": [
+      {
+       "at": "sixty",
+       "icon": "profit_loss",
+       "label": "0.9⁴ ≈ 65%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Eleven seconds",
+   "chapterAr": "إحدى عشرة ثانية",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "What Ms. Maya said instead took eleven seconds. The ship had arrived; the goods were in the port; clearance was in progress.",
+     "ar": "وما قالته السيدة مايا بدلاً من ذلك استغرق إحدى عشرة ثانية. السفينة وصلت؛ والبضاعة في الميناء؛ والتخليص جارٍ.",
+     "cues": [
+      {
+       "at": "progress",
+       "icon": "inspect",
+       "label": "clearance is in progress"
+      }
+     ]
+    },
+    {
+     "en": "She would telephone the customer herself within one hour of the release order being issued.",
+     "ar": "وستتّصل بالزبون بنفسها خلال ساعة من إصدار أمر الإفراج.",
+     "cues": [
+      {
+       "at": "telephone",
+       "icon": "phone_call",
+       "label": "a call within one hour"
+      }
+     ]
+    },
+    {
+     "en": "And the steel would be on his site within two days of that call.",
+     "ar": "وسيكون الحديد في موقعه خلال يومين من تلك المكالمة.",
+     "cues": [
+      {
+       "at": "site",
+       "icon": "lorry",
+       "label": "on site, two days after"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "More than a date",
+   "chapterAr": "أكثر من تاريخ",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "She gave him no date and she gave him more than a date.",
+     "ar": "لم تعطه تاريخاً وأعطته أكثر من تاريخ.",
+     "cues": [
+      {
+       "at": "more",
+       "icon": "handshake",
+       "label": "more than a date"
+      }
+     ]
+    },
+    {
+     "en": "She gave him the next event, the person responsible for telling him, and a period he could plan against.",
+     "ar": "أعطته الحادثة التالية، والشخص المسؤول عن إخباره، ومدة يستطيع التخطيط عليها.",
+     "cues": [
+      {
+       "at": "next",
+       "icon": "agenda",
+       "label": "the next event · a person · a period"
+      }
+     ]
+    },
+    {
+     "en": "The release order was issued on Thursday morning, because two containers were opened.",
+     "ar": "صُدر أمر الإفراج صباح الخميس، لأنّ حاويتين فُتحتا.",
+     "cues": [
+      {
+       "at": "Thursday",
+       "icon": "stamp_ok",
+       "label": "issued Thursday, not Wednesday"
+      }
+     ]
+    },
+    {
+     "en": "She rang him at nine twenty. The steel was on his site on the Saturday.",
+     "ar": "اتّصلت به في التاسعة وعشرين دقيقة. وكان الحديد في موقعه السبت.",
+     "cues": [
+      {
+       "at": "nine",
+       "icon": "phone_call",
+       "label": "she rang at 9:20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Promise the call, not the date",
+   "chapterAr": "عِد بالمكالمة، لا بالتاريخ",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Her colleague's Thursday would have been a lie by one day.",
+     "ar": "كان خميس زميلها سيكون كذبة بيوم واحد.",
+     "cues": [
+      {
+       "at": "lie",
+       "icon": "alert_mail",
+       "label": "wrong by one day"
+      }
+     ]
+    },
+    {
+     "en": "And the customer would have remembered it for a year.",
+     "ar": "ولتذكّرها الزبون سنة.",
+     "cues": [
+      {
+       "at": "year",
+       "icon": "history_good",
+       "label": "remembered for a year"
+      }
+     ]
+    },
+    {
+     "en": "Instead the customer remembers a sales manager who telephoned him at twenty past nine on the morning something happened.",
+     "ar": "وبدلاً من ذلك يتذكّر الزبون مديرة بيع اتّصلت به في التاسعة وعشرين دقيقة من صباح حدث فيه شيء.",
+     "cues": [
+      {
+       "at": "remembers",
+       "icon": "loyalty",
+       "label": "what he remembers instead"
+      }
+     ]
+    },
+    {
+     "en": "The rule Mr. Tarek wrote down afterwards is shorter than the story. Promise the call, not the date.",
+     "ar": "والقاعدة التي كتبها السيد طارق بعدها أقصر من الحكاية. عِد بالمكالمة، لا بالتاريخ.",
+     "cues": [
+      {
+       "at": "Promise",
+       "icon": "handwritten",
+       "label": "“promise the call”"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Never promise a date that depends on four things you do not control. Promise the next event, name the person who will make the call, and give a period from that call. It is more useful than a date and it is always true.",
+  "ar": "لا تعِد قطّ بتاريخ يعتمد على أربعة أمور لا تسيطر عليها. عِد بالحادثة التالية، وسمِّ من سيجري المكالمة، وأعطِ مدة من تلك المكالمة. فذلك أنفع من تاريخ وهو صحيح دائماً.",
+  "icon": "phone_call"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What had happened, and what had not?",
+    "ar": "ما حدث، وما لم يحدث؟"
+   },
+   {
+    "en": "What four conditions sat behind the colleague's Thursday?",
+    "ar": "أيّ أربعة شروط كانت خلف خميس الزميل؟"
+   },
+   {
+    "en": "What does multiplying four nineties give you?",
+    "ar": "ما يعطيك ضرب أربعة تسعينات؟"
+   },
+   {
+    "en": "What exactly did Ms. Maya promise?",
+    "ar": "بماذا وعدت السيدة مايا بالضبط؟"
+   },
+   {
+    "en": "When was the release order actually issued, and why?",
+    "ar": "متى صُدر أمر الإفراج فعلاً، ولماذا؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Is “promise the call, not the date” always possible? Name one customer or situation where it would not be enough, and say what you would do instead.",
+  "ar": "هل «عِد بالمكالمة لا بالتاريخ» ممكنة دائماً؟ اذكر زبوناً أو حالة لا تكفي فيها، وقل ماذا تفعل بدلاً منها."
+ },
+ "id": "b2u5ctext3"
+}

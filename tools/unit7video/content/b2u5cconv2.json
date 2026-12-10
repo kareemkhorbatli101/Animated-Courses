@@ -1,0 +1,332 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 5",
+ "number": "Case Conversation 2",
+ "title": "Unblock the yard",
+ "titleAr": "افتح الساحة",
+ "mode": "phone",
+ "setting": "Case pack · twenty past seven in the morning, four trucks waiting, and one document on a telephone",
+ "settingAr": "حزمة الحالات · السابعة وعشرون دقيقة صباحاً، وأربع شاحنات تنتظر، ووثيقة واحدة على هاتف",
+ "speakers": {
+  "dana": {
+   "name": "Ms. Dana",
+   "role": "depot supervisor",
+   "roleAr": "مشرفة المستودع",
+   "place": "the depot, Damascus",
+   "placeAr": "المستودع، دمشق",
+   "backdrop": "damascus",
+   "look": "huda",
+   "color": "#f28fb1",
+   "voice": "en-US-JennyNeural",
+   "rate": "-4%",
+   "arVoice": "ar-SY-AmanyNeural",
+   "arRate": "-4%",
+   "side": "left"
+  },
+  "samir": {
+   "name": "Mr. Samir",
+   "role": "Komosh freight",
+   "roleAr": "شحن كوموش",
+   "place": "the port, Lattakia",
+   "placeAr": "الميناء، اللاذقية",
+   "backdrop": "port",
+   "look": "kamau",
+   "color": "#4fd1a5",
+   "voice": "en-GB-ThomasNeural",
+   "rate": "-6%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%",
+   "side": "right"
+  }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "What is blocking the yard",
+    "ar": "ما يسدّ الساحة",
+    "icon": "crate"
+   },
+   {
+    "en": "Why the numbers are different",
+    "ar": "لماذا الأرقام مختلفة",
+    "icon": "inspect"
+   },
+   {
+    "en": "Who the photograph should go to",
+    "ar": "إلى من ينبغي أن تذهب الصورة",
+    "icon": "email_doc"
+   },
+   {
+    "en": "The standing change they agree",
+    "ar": "التغيير الدائم الذي يتّفقان عليه",
+    "icon": "reminder"
+   }
+  ],
+  "teaser": {
+   "en": "Ninety seconds, one photograph, and one sentence a gate supervisor can write in a book. Listen for how little it takes when both people know which document decides.",
+   "ar": "تسعون ثانية، وصورة واحدة، وجملة يستطيع مشرف بوّابة كتابتها في دفتر. استمع كم يكفي القليل حين يعرف الطرفان أيّ وثيقة تحسم."
+  }
+ },
+ "vocab": {
+  "headline": "Six phrases to borrow",
+  "headlineAr": "ست عبارات لتستعيرها",
+  "items": [
+   {
+    "term": "He is right to ask.",
+    "def": "defend the person who stopped you",
+    "ar": "محقّ في السؤال",
+    "arDef": "دافع عن الشخص الذي أوقفك",
+    "icon": "shield"
+   },
+   {
+    "term": "That is my fault.",
+    "def": "take it, and move on in the same breath",
+    "ar": "ذلك خطئي",
+    "arDef": "اقبله، وامضِ في النفس نفسه",
+    "icon": "approve"
+   },
+   {
+    "term": "Send it to the gate directly, not to me.",
+    "def": "route information to where the decision is",
+    "ar": "أرسله إلى البوّابة مباشرة، لا إليّ",
+    "arDef": "وجّه المعلومة حيث القرار",
+    "icon": "email_doc"
+   },
+   {
+    "term": "So that he hears them from a person.",
+    "def": "a voice as well as a document",
+    "ar": "ليسمعها من شخص",
+    "arDef": "صوت إلى جانب وثيقة",
+    "icon": "phone_call"
+   },
+   {
+    "term": "That is a sentence, not an argument.",
+    "def": "praise a form of words that ends a problem",
+    "ar": "ذلك جملة، لا جدال",
+    "arDef": "امدح صياغة تُنهي مشكلة",
+    "icon": "log_list"
+   },
+   {
+    "term": "Write that down somewhere I can point at.",
+    "def": "ask for the rule, not the favour",
+    "ar": "اكتب ذلك في مكان أستطيع الإشارة إليه",
+    "arDef": "اطلب القاعدة لا المعروف",
+    "icon": "role_card"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "dana",
+   "en": "Samir, my gate has four trucks and four seal numbers that are not on my list. The supervisor wants to turn them away.",
+   "ar": "سمير، عند بوّابتي أربع شاحنات وأربعة أرقام أختام ليست على قائمتي. والمشرف يريد ردّها.",
+   "mood": "urgent",
+   "cues": [
+    {
+     "at": "four",
+     "icon": "crate",
+     "label": "4 trucks, 4 wrong numbers"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "He is right to ask. Those four were opened by customs and resealed. The new numbers are on the release order.",
+   "ar": "محقّ في السؤال. فتلك الأربع فُتحت من الجمارك وأُعيد ختمها. والأرقام الجديدة على أمر الإفراج.",
+   "mood": "calm",
+   "cues": [
+    {
+     "at": "opened",
+     "icon": "inspect",
+     "label": "opened and resealed"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Which I do not have.",
+   "ar": "والذي ليس عندي.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "not",
+     "icon": "no_stamp",
+     "label": "she does not have it"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "Which you do not have, and that is my fault. I am photographing it now.",
+   "ar": "والذي ليس عندك، وذلك خطئي. أصوّره الآن.",
+   "mood": "candid",
+   "cues": [
+    {
+     "at": "fault",
+     "icon": "shield",
+     "label": "“that is my fault”"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Send it to the gate directly, not to me. I am not standing there.",
+   "ar": "أرسله إلى البوّابة مباشرة، لا إليّ. فأنا لست واقفة هناك.",
+   "mood": "decisive",
+   "cues": [
+    {
+     "at": "directly",
+     "icon": "email_doc",
+     "label": "to the gate, directly"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "Sent. Read him the four numbers as well, so that he hears them from a person.",
+   "ar": "أُرسل. واقرئي له الأرقام الأربعة أيضاً، ليسمعها من شخص.",
+   "mood": "helpful",
+   "cues": [
+    {
+     "at": "person",
+     "icon": "phone_call",
+     "label": "from a person"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "He will want a line he can write in the book. What do I tell him?",
+   "ar": "سيريد سطراً يكتبه في الدفتر. فبماذا أخبره؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "book",
+     "icon": "ledger",
+     "label": "a line for the book"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "Four containers were opened and resealed at the port; these are the new numbers; the release order is attached.",
+   "ar": "فُتحت أربع حاويات وأُعيد ختمها في الميناء؛ وهذه هي الأرقام الجديدة؛ وأمر الإفراج مرفق.",
+   "mood": "clear",
+   "cues": [
+    {
+     "at": "attached",
+     "icon": "stamp_ok",
+     "label": "one sentence, three facts"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Good. That is a sentence, not an argument.",
+   "ar": "جيد. ذلك جملة، لا جدال.",
+   "mood": "approving",
+   "cues": [
+    {
+     "at": "sentence",
+     "icon": "approve",
+     "label": "a sentence, not an argument"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "And from now on the release order is sent to your gate before the first truck leaves me. Not to you, not to Rami. To the gate.",
+   "ar": "ومن الآن يُرسل أمر الإفراج إلى بوّابتك قبل أن تغادرني أول شاحنة. لا إليك، ولا إلى رامي. إلى البوّابة.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "gate",
+     "icon": "reminder",
+     "label": "to the gate, first"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Write that down somewhere I can point at.",
+   "ar": "اكتب ذلك في مكان أستطيع الإشارة إليه.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "point",
+     "icon": "role_card",
+     "label": "somewhere she can point at"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "It is going on the instruction sheet this week. Two lines where there was one.",
+   "ar": "سيوضع على ورقة التعليمات هذا الأسبوع. سطران حيث كان سطر.",
+   "mood": "decisive",
+   "cues": [
+    {
+     "at": "Two",
+     "icon": "two_docs",
+     "label": "two lines, not one"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A blocked gate needs a document and a sentence, in that order, sent to the person standing at the gate. Then change the instruction sheet, so the next morning needs no telephone call at all.",
+  "ar": "البوّابة المسدودة تحتاج وثيقة وجملة، بهذا الترتيب، مرسلتين إلى الواقف عند البوّابة. ثم غيّر ورقة التعليمات، فلا يحتاج صباح الغد مكالمة أصلاً.",
+  "icon": "reminder"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What is blocking the yard?",
+    "ar": "ما الذي يسدّ الساحة؟"
+   },
+   {
+    "en": "Why were four seal numbers different?",
+    "ar": "لماذا كانت أربعة أرقام أختام مختلفة؟"
+   },
+   {
+    "en": "Why does Ms. Dana want the photograph sent to the gate and not to her?",
+    "ar": "لماذا تريد السيدة دانا إرسال الصورة إلى البوّابة لا إليها؟"
+   },
+   {
+    "en": "What exact sentence does Mr. Samir give her for the book?",
+    "ar": "أيّ جملة بالضبط يعطيها السيد سمير للدفتر؟"
+   },
+   {
+    "en": "What will change from now on?",
+    "ar": "ما الذي سيتغيّر من الآن؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "لعب الأدوار",
+  "en": "A has a blocked yard and two minutes. B can unblock it with one document and one sentence. A must get the sentence, not the explanation, and both must agree the standing change before they hang up.",
+  "ar": "أ لديه ساحة مسدودة ودقيقتان. وب يستطيع فتحها بوثيقة واحدة وجملة واحدة. على أ أن يحصل على الجملة لا على التفسير، وعلى كليهما أن يتّفق على التغيير الدائم قبل إغلاق الخط."
+ },
+ "id": "b2u5cconv2"
+}

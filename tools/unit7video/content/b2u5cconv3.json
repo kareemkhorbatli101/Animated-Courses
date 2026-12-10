@@ -1,0 +1,332 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 5",
+ "number": "Case Conversation 3",
+ "title": "Do not promise Thursday",
+ "titleAr": "لا تعِد بالخميس",
+ "setting": "Case pack · a customer on another line, a colleague with a guess, and four conditions nobody at Al-Hasan controls",
+ "settingAr": "حزمة الحالات · زبون على خطّ آخر، وزميل بتخمين، وأربعة شروط لا يسيطر عليها أحد في الحسن",
+ "speakers": {
+  "maya": {
+   "name": "Ms. Maya",
+   "role": "Alten IL",
+   "roleAr": "ألتن آي إل",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "damascus",
+   "look": "maya",
+   "color": "#f28fb1",
+   "voice": "en-US-AriaNeural",
+   "rate": "-4%",
+   "arVoice": "ar-SY-AmanyNeural",
+   "arRate": "-4%",
+   "side": "left"
+  },
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager, Bashak",
+   "roleAr": "مدير الاستيراد، باشاك",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "damascus",
+   "look": "rami",
+   "color": "#6c8cff",
+   "voice": "en-US-EricNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%",
+   "side": "right"
+  }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "Why Thursday is four guesses",
+    "ar": "لماذا الخميس أربع تخمينات",
+    "icon": "scale_fair"
+   },
+   {
+    "en": "Why sixty-five is the real number",
+    "ar": "لماذا خمسة وستون هو الرقم الحقيقي",
+    "icon": "profit_loss"
+   },
+   {
+    "en": "What to give instead of a date",
+    "ar": "ما تعطيه بدلاً من تاريخ",
+    "icon": "agenda"
+   },
+   {
+    "en": "The six words at the end",
+    "ar": "الكلمات الست في النهاية",
+    "icon": "handwritten"
+   }
+  ],
+  "teaser": {
+   "en": "She cannot say Thursday and she cannot say she does not know. Listen for the third answer — the one that is true and more useful than either.",
+   "ar": "لا تستطيع أن تقول الخميس ولا أن تقول لا تعرف. استمع للجواب الثالث — الصحيح والأنفع من كليهما."
+  }
+ },
+ "vocab": {
+  "headline": "Six phrases to borrow",
+  "headlineAr": "ست عبارات لتستعيرها",
+  "items": [
+   {
+    "term": "If I say Thursday I am guessing four times in a row.",
+    "def": "count your guesses out loud",
+    "ar": "إن قلت الخميس فأنا أخمّن أربع مرات على التوالي",
+    "arDef": "عُدّ تخميناتك بصوت عالٍ",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "Each one is normal and together they are sixty-five per cent.",
+    "def": "normal is not the same as certain",
+    "ar": "كلٌّ منها عادي ومعاً هي خمسة وستون بالمئة",
+    "arDef": "العادي ليس كاليقيني",
+    "icon": "profit_loss"
+   },
+   {
+    "term": "I cannot tell him I do not know. He has men booked.",
+    "def": "name what the customer actually needs",
+    "ar": "لا أستطيع أن أقول له لا أعرف. فعنده رجال محجوزون",
+    "arDef": "سمِّ ما يحتاجه الزبون فعلاً",
+    "icon": "users_group"
+   },
+   {
+    "term": "Give him the next event and give him yourself.",
+    "def": "an event and a person beat a date",
+    "ar": "أعطيه الحادثة التالية وأعطيه نفسك",
+    "arDef": "حادثة وشخص أفضل من تاريخ",
+    "icon": "agenda"
+   },
+   {
+    "term": "He can book his men off my call.",
+    "def": "check that your answer is usable",
+    "ar": "يستطيع أن يحجز رجاله على مكالمتي",
+    "arDef": "تحقّق أنّ جوابك قابل للاستخدام",
+    "icon": "phone_call"
+   },
+   {
+    "term": "Promise the call. Never promise the gate.",
+    "def": "promise only what you control",
+    "ar": "عِد بالمكالمة. ولا تعِد بالبوّابة أبداً",
+    "arDef": "عِد بما تسيطر عليه فقط",
+    "icon": "handwritten"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "maya",
+   "en": "Rami, he wants a date. My colleague says Thursday. Can I say Thursday?",
+   "ar": "رامي، يريد تاريخاً. وزميلي يقول الخميس. فهل أقول الخميس؟",
+   "mood": "urgent",
+   "cues": [
+    {
+     "at": "Thursday",
+     "icon": "calendar_fri",
+     "label": "“can I say Thursday?”"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "The goods have not been released. If I say Thursday I am guessing four times in a row.",
+   "ar": "لم يُفرج عن البضاعة. وإن قلت الخميس فأنا أخمّن أربع مرات على التوالي.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "four",
+     "icon": "scale_fair",
+     "label": "four guesses in a row"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Four?",
+   "ar": "أربع؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Four",
+     "icon": "question",
+     "label": "“four?”"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "The declaration is accepted. No container is selected for inspection. The duty is paid the same afternoon. The release order is issued on Wednesday. Four.",
+   "ar": "يُقبل البيان. ولا تُختار حاوية للفحص. وتُدفع الرسوم بعد الظهر نفسه. ويُصدَر أمر الإفراج الأربعاء. أربع.",
+   "mood": "clear",
+   "cues": [
+    {
+     "at": "declaration",
+     "icon": "log_list",
+     "label": "four conditions"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Each one is normal.",
+   "ar": "كلٌّ منها عادي.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "normal",
+     "icon": "history_good",
+     "label": "each one is normal"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Each one is normal and together they are sixty-five per cent. Would you promise a customer something you are sixty-five per cent sure of?",
+   "ar": "كلٌّ منها عادي ومعاً هي خمسة وستون بالمئة. فهل تعدين زبوناً بشيء أنت واثقة منه خمسة وستين بالمئة؟",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "sixty",
+     "icon": "profit_loss",
+     "label": "together: 65%"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "No. But I cannot tell him I do not know. He has men booked.",
+   "ar": "لا. لكني لا أستطيع أن أقول له لا أعرف. فعنده رجال محجوزون.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "booked",
+     "icon": "users_group",
+     "label": "he has men booked"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Then do not give him a date. Give him the next event and give him yourself.",
+   "ar": "فلا تعطيه تاريخاً. أعطيه الحادثة التالية وأعطيه نفسك.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "next",
+     "icon": "agenda",
+     "label": "the next event · yourself"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Meaning?",
+   "ar": "بمعنى؟",
+   "mood": "curious",
+   "cues": [
+    {
+     "at": "Meaning",
+     "icon": "question",
+     "label": "“meaning?”"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "The ship has arrived, clearance is in progress, you will telephone him within one hour of release, and the steel is on his site two days after that call.",
+   "ar": "السفينة وصلت، والتخليص جارٍ، وستتّصلين به خلال ساعة من الإفراج، والحديد في موقعه بعد يومين من تلك المكالمة.",
+   "mood": "clear",
+   "cues": [
+    {
+     "at": "telephone",
+     "icon": "phone_call",
+     "label": "a call, then two days"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "That is more useful than Thursday, actually. He can book his men off my call.",
+   "ar": "ذلك أنفع من الخميس، فعلاً. يستطيع أن يحجز رجاله على مكالمتي.",
+   "mood": "approving",
+   "cues": [
+    {
+     "at": "useful",
+     "icon": "approve",
+     "label": "more useful than a date"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Promise the call. Never promise the gate.",
+   "ar": "عِدي بالمكالمة. ولا تعِدي بالبوّابة أبداً.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "Promise",
+     "icon": "handwritten",
+     "label": "“promise the call”"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Promise only the part you control. A call you will certainly make, at a moment that will certainly come, plus a period after it — that is something a customer can book men against.",
+  "ar": "عِد بالجزء الذي تسيطر عليه فقط. مكالمة ستجريها يقيناً، في لحظة ستأتي يقيناً، ومدة بعدها — فذلك ما يستطيع زبون أن يحجز رجالاً عليه.",
+  "icon": "phone_call"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What has happened, and what has not?",
+    "ar": "ما حدث، وما لم يحدث؟"
+   },
+   {
+    "en": "What are the four things Rami is unwilling to guess?",
+    "ar": "ما الأمور الأربعة التي يأبى رامي تخمينها؟"
+   },
+   {
+    "en": "Why is sixty-five per cent the real figure?",
+    "ar": "لماذا خمسة وستون بالمئة هو الرقم الحقيقي؟"
+   },
+   {
+    "en": "Why can Ms. Maya not simply say she does not know?",
+    "ar": "لماذا لا تستطيع السيدة مايا أن تقول ببساطة إنها لا تعرف؟"
+   },
+   {
+    "en": "What does she promise instead of a date?",
+    "ar": "بماذا تعد بدلاً من تاريخ؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "لعب الأدوار",
+  "en": "A must give a customer something today. B will not guess and must offer something better than a guess. End with a form of words A can say on the telephone immediately, with no date in it.",
+  "ar": "أ يجب أن يعطي زبوناً شيئاً اليوم. وب لن يخمّن وعليه أن يعرض شيئاً أفضل من تخمين. اختموا بصياغة يستطيع أ أن يقولها على الهاتف فوراً، بلا تاريخ فيها."
+ },
+ "mode": "inPerson",
+ "id": "b2u5cconv3"
+}

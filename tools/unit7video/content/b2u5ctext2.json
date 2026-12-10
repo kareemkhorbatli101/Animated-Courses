@@ -1,0 +1,350 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 5",
+ "number": "Case Text 2",
+ "title": "Four wrong seals",
+ "titleAr": "أربعة أختام خاطئة",
+ "setting": "Case pack · a gate, four drivers, and a rule that was correct and incomplete",
+ "settingAr": "حزمة الحالات · بوّابة، وأربعة سائقين، وقاعدة كانت صحيحة وناقصة",
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "What the gate found",
+    "ar": "ما وجدته البوّابة",
+    "icon": "crate"
+   },
+   {
+    "en": "Why the supervisor was right to worry",
+    "ar": "لماذا كان المشرف محقّاً في قلقه",
+    "icon": "padlock_open"
+   },
+   {
+    "en": "Why the new numbers are not on the packing list",
+    "ar": "لماذا الأرقام الجديدة ليست على قائمة التعبئة",
+    "icon": "factory"
+   },
+   {
+    "en": "The two lines the depot has now",
+    "ar": "السطران اللذان صارا للمستودع",
+    "icon": "two_docs"
+   }
+  ],
+  "teaser": {
+   "en": "Everybody was right. The gate applied its rule, customs did its job, and the mill printed what it knew. And four trucks nearly lost an afternoon.",
+   "ar": "كان الجميع على حق. البوّابة طبّقت قاعدتها، والجمارك فعلت عملها، والمصنع طبع ما يعرفه. وكادت أربع شاحنات تخسر بعد ظهر."
+  }
+ },
+ "vocab": {
+  "headline": "Four words before you listen",
+  "headlineAr": "أربع كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a seal",
+    "def": "a numbered lock showing a container has not been opened",
+    "ar": "ختم",
+    "arDef": "قفل مرقّم يُظهر أنّ الحاوية لم تُفتح",
+    "icon": "padlock"
+   },
+   {
+    "term": "to reseal",
+    "def": "to close it again with a new numbered seal",
+    "ar": "يعيد الختم",
+    "arDef": "يغلقها بختم مرقّم جديد",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "to turn away",
+    "def": "to refuse to let in",
+    "ar": "يردّ",
+    "arDef": "يرفض الإدخال",
+    "icon": "block_rule"
+   },
+   {
+    "term": "to account for",
+    "def": "to say exactly where something is and why",
+    "ar": "يبرّر",
+    "arDef": "يقول بالضبط أين شيء ولماذا",
+    "icon": "ledger"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Twenty past seven",
+   "chapterAr": "السابعة والعشرون دقيقة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "The yard telephone rang at twenty past seven. Four containers were at the gate with seal numbers that were not on the packing list.",
+     "ar": "رنّ هاتف الساحة في السابعة وعشرين دقيقة. أربع حاويات عند البوّابة بأرقام أختام ليست على قائمة التعبئة.",
+     "cues": [
+      {
+       "at": "Four",
+       "icon": "crate",
+       "label": "4 containers, wrong seals"
+      }
+     ]
+    },
+    {
+     "en": "The drivers were waiting, and the gate supervisor wanted to turn them away.",
+     "ar": "كان السائقون ينتظرون، وأراد مشرف البوّابة ردّهم.",
+     "cues": [
+      {
+       "at": "away",
+       "icon": "block_rule",
+       "label": "he wanted to refuse them"
+      }
+     ]
+    },
+    {
+     "en": "He was not being obstructive. He was following the rule he had been given.",
+     "ar": "ولم يكن متعنّتاً. بل كان يتبع القاعدة التي أُعطيت له.",
+     "cues": [
+      {
+       "at": "rule",
+       "icon": "role_card",
+       "label": "he followed his rule"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What a stolen container looks like",
+   "chapterAr": "كيف تبدو حاوية مسروقة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "A seal number that does not match is exactly what a stolen or opened container looks like.",
+     "ar": "رقم ختم غير مطابق هو تماماً كيف تبدو حاوية مسروقة أو مفتوحة.",
+     "cues": [
+      {
+       "at": "stolen",
+       "icon": "padlock_open",
+       "label": "what theft looks like"
+      }
+     ]
+    },
+    {
+     "en": "And the one thing a depot must never do is accept goods it cannot account for.",
+     "ar": "والشيء الوحيد الذي يجب ألّا يفعله مستودع أبداً هو قبول بضاعة لا يستطيع تبريرها.",
+     "cues": [
+      {
+       "at": "never",
+       "icon": "shield",
+       "label": "never accept what you cannot account for"
+      }
+     ]
+    },
+    {
+     "en": "The rule was not wrong. The rule was incomplete.",
+     "ar": "لم تكن القاعدة خاطئة. بل كانت ناقصة.",
+     "cues": [
+      {
+       "at": "incomplete",
+       "icon": "patch",
+       "label": "correct, and incomplete"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Printed at the mill",
+   "chapterAr": "مطبوعة في المصنع",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "When a container is opened at customs, the original seal is cut off and destroyed, and a new seal with a new number is fitted.",
+     "ar": "حين تُفتح حاوية في الجمارك، يُقطع الختم الأصلي ويُتلف، ويُثبَّت ختم جديد برقم جديد.",
+     "cues": [
+      {
+       "at": "destroyed",
+       "icon": "scissors",
+       "label": "cut off and destroyed"
+      }
+     ]
+    },
+    {
+     "en": "The new numbers are not on the packing list, because the packing list was printed at the mill.",
+     "ar": "والأرقام الجديدة ليست على قائمة التعبئة، لأنّ قائمة التعبئة طُبعت في المصنع.",
+     "cues": [
+      {
+       "at": "printed",
+       "icon": "factory",
+       "label": "printed at the mill"
+      }
+     ]
+    },
+    {
+     "en": "Before anybody knew which containers an officer would choose.",
+     "ar": "قبل أن يعرف أحد أيّ حاويات سيختار ضابط.",
+     "cues": [
+      {
+       "at": "choose",
+       "icon": "question",
+       "label": "before anybody knew"
+      }
+     ]
+    },
+    {
+     "en": "The new numbers are on the release order.",
+     "ar": "والأرقام الجديدة على أمر الإفراج.",
+     "cues": [
+      {
+       "at": "release",
+       "icon": "stamp_ok",
+       "label": "on the release order"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Three minutes",
+   "chapterAr": "ثلاث دقائق",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Ms. Dana had the release order on her telephone. She sent a photograph of it to the gate.",
+     "ar": "كان أمر الإفراج على هاتف السيدة دانا. فأرسلت صورته إلى البوّابة.",
+     "cues": [
+      {
+       "at": "photograph",
+       "icon": "email_doc",
+       "label": "a photograph to the gate"
+      }
+     ]
+    },
+    {
+     "en": "With one line underneath: four containers were opened and resealed at the port; these are the numbers.",
+     "ar": "وتحتها سطر واحد: فُتحت أربع حاويات وأُعيد ختمها في الميناء؛ وهذه هي الأرقام.",
+     "cues": [
+      {
+       "at": "resealed",
+       "icon": "stamp_ok",
+       "label": "opened and resealed"
+      }
+     ]
+    },
+    {
+     "en": "Three minutes later the first truck was inside. What it cost was nothing.",
+     "ar": "وبعد ثلاث دقائق كانت الشاحنة الأولى في الداخل. وما كلّفه كان لا شيء.",
+     "cues": [
+      {
+       "at": "nothing",
+       "icon": "lorry",
+       "label": "three minutes, no cost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Two lines where there was one",
+   "chapterAr": "سطران حيث كان سطر",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "What it nearly cost was an afternoon: four trucks turned away at twenty past seven would have returned behind thirty others.",
+     "ar": "وما كاد يكلّفه بعد ظهر: أربع شاحنات مردودة في السابعة وعشرين دقيقة كانت ستعود خلف ثلاثين أخرى.",
+     "cues": [
+      {
+       "at": "thirty",
+       "icon": "queue",
+       "label": "behind thirty others"
+      }
+     ]
+    },
+    {
+     "en": "And the yard works in one direction only.",
+     "ar": "والساحة تعمل في اتجاه واحد فقط.",
+     "cues": [
+      {
+       "at": "direction",
+       "icon": "no_edit",
+       "label": "one direction only"
+      }
+     ]
+    },
+    {
+     "en": "The instruction sheet now has two lines where it had one: containers are accepted against the packing list.",
+     "ar": "وصارت ورقة التعليمات تحمل سطرين حيث حملت سطراً: تُقبل الحاويات مقابل قائمة التعبئة.",
+     "cues": [
+      {
+       "at": "two",
+       "icon": "two_docs",
+       "label": "two lines, not one"
+      }
+     ]
+    },
+    {
+     "en": "Containers opened by customs are accepted against the release order, and the release order is sent to the gate before the first truck leaves the port.",
+     "ar": "والحاويات المفتوحة من الجمارك تُقبل مقابل أمر الإفراج، ويُرسل أمر الإفراج إلى البوّابة قبل أن تغادر أول شاحنة الميناء.",
+     "cues": [
+      {
+       "at": "before",
+       "icon": "reminder",
+       "label": "to the gate, first"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Containers opened by customs carry new seal numbers, and those numbers live on the release order, not the packing list. Send the release order to the gate before the first truck leaves the port.",
+  "ar": "الحاويات المفتوحة من الجمارك تحمل أرقام أختام جديدة، وتلك الأرقام على أمر الإفراج لا على قائمة التعبئة. فأرسل أمر الإفراج إلى البوّابة قبل أن تغادر أول شاحنة الميناء.",
+  "icon": "stamp_ok"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What did the gate find wrong with four containers?",
+    "ar": "ما وجدته البوّابة خطأً في أربع حاويات؟"
+   },
+   {
+    "en": "Why was the gate supervisor right to be worried?",
+    "ar": "لماذا كان مشرف البوّابة محقّاً في قلقه؟"
+   },
+   {
+    "en": "Why are the new seal numbers not on the packing list?",
+    "ar": "لماذا أرقام الأختام الجديدة ليست على قائمة التعبئة؟"
+   },
+   {
+    "en": "What would turning the trucks away have cost?",
+    "ar": "كم كان ردّ الشاحنات سيكلّف؟"
+   },
+   {
+    "en": "What are the two lines on the new instruction sheet?",
+    "ar": "ما السطران على ورقة التعليمات الجديدة؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The gate supervisor applied his rule correctly and was wrong. Whose fault is that? What should be done about rules that are correct and incomplete?",
+  "ar": "طبّق مشرف البوّابة قاعدته بصحّة وكان مخطئاً. فخطأ مَن ذلك؟ وما ينبغي فعله بالقواعد الصحيحة الناقصة؟"
+ },
+ "id": "b2u5ctext2"
+}
