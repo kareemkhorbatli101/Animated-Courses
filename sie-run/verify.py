@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Automated gate for pilot chapters. Checks the machine-checkable
+convergence conditions. Judgement conditions are checked by hand."""
+import re, sys, glob, os
+
+BANNED = ["four quadrants", "A2I2", "Applied AI Integration", "AI-directed engineer",
+          "paradigm shift", "revolutionise", "revolutionize", "it is important to note",
+          "AI transformation", "game-chang", "cutting-edge", "seamless"]
+US = ["organization", "organizational", "behavior", "behaviour"[0:0] or "ZZZ", "center ",
+      "modeled", "analyze", "defense", "license to", "fulfill", "utilize"]
+US = [u for u in US if u != "ZZZ"]
+SANDBOX = ["MERIDIAN", "LEDGERWORKS", "CARELINE"]
+QTYPES = ["applied", "judgement drill", "discussion", "case extension", "diagnostic", "evidence drill"]
+
+def body_words(t):
+    # strip yaml blocks, code fences, artefacts/registers/notes sections
+    t = re.split(r"\n## (?:Artefacts|Assessment notes|Case register|Handback note)", t)[0]
+    t = re.sub(r"```.*?```", "", t, flags=re.S)
+    t = re.sub(r"\n### Questions.*?(?=\n## |\Z)", "", t, flags=re.S)
+    return len(t.split())
+
+def check(path):
+    t = open(path).read()
+    n = os.path.basename(path)
+    f, w = [], []
+    bw = body_words(t)
+    secs = re.findall(r"^## 1\.\d+ ", t, re.M)
+    yamls = re.findall(r"```yaml", t)
+    qblocks = re.findall(r"^### Questions", t, re.M)
+    arts = set(re.findall(r"ART-[\w-]+", t))
+    grades = re.findall(r"\[([ABCD])[,\]]", t)
+    # case register rows
+    reg = re.split(r"^## Case register", t, flags=re.M)
+    rows = 0
+    if len(reg) > 1:
+        rows = len([l for l in reg[1].split("\n")
+                    if l.strip().startswith("|") and not re.match(r"^\|[\s:|-]+\|$", l.strip())]) - 1
+    recent = len(re.findall(r"\b202[56]\b", reg[1] if len(reg) > 1 else ""))
+    absence = len(re.findall(r"[Nn]o documented|was located|[Nn]o published|could not be located|no peer-reviewed", t))
+
+    ns = max(len(secs), 1)
+    lo, hi = ns * 520, ns * 880
+    if not (lo <= bw <= hi): f.append(f"C-length: body {bw} words across {ns} sections, want {lo}-{hi} (520-880/section)")
+    if not (4 <= len(secs) <= 6): f.append(f"C-sections: {len(secs)}, want 4-6")
+    if len(yamls) < len(secs): f.append(f"C-frontmatter: {len(yamls)} yaml blocks for {len(secs)} sections")
+    if len(qblocks) < len(secs): f.append(f"C-questions: {len(qblocks)} blocks for {len(secs)} sections")
+    if len(arts) < 2: f.append(f"C-artefacts: {len(arts)} keyed artefacts, want >=2")
+    if rows < 8: f.append(f"B-density: case register {rows} rows, want >=8")
+    if rows and recent < rows / 2: w.append(f"B-currency: {recent} rows mention 2025/2026 of {rows}, want >=half")
+    if not grades: f.append("A-grading: no [A/B/C/D] annotations found")
+    if "## Case register" not in t: f.append("B-register: no case register")
+    if "## Handback note" not in t: f.append("F-handback: no handback note")
+    if "## Artefacts" not in t: f.append("C-artefacts: no artefacts section")
+    # banned-phrase and spelling checks exclude the handback note, where an
+    # agent is required to quote the conflict it found
+    tb = re.split(r"^## Handback note", t, flags=re.M)[0]
+    for b in BANNED:
+        if b.lower() in tb.lower(): f.append(f"D-canon: banned phrase '{b}'")
+    for u in US:
+        if re.search(r"\b" + u, tb, re.I): w.append(f"D-style: US spelling '{u.strip()}'")
+    if not any(s in t for s in SANDBOX): f.append("C-sandbox: no sandbox system used")
+    # question type discipline
+    for blk in re.findall(r"### Questions\n(.*?)(?=\n## |\n### |\Z)", t, re.S):
+        found = re.findall(r"\*\*\((.*?)\)\*\*", blk)
+        if len(found) < 2: w.append(f"C-questions: a block has {len(found)} tagged questions")
+        if len(found) != len(set(found)): f.append(f"C-questions: repeated type in one block {found}")
+        for q in found:
+            if q not in QTYPES: w.append(f"C-questions: unknown type '{q}'")
+    gc = {g: grades.count(g) for g in "ABCD"}
+    print(f"\n{'='*66}\n{n}")
+    print(f"  body {bw}w | {len(secs)} sections | {len(qblocks)} q-blocks | "
+          f"{len(arts)} artefacts | {rows} cases ({recent} recent)")
+    print(f"  grades A:{gc['A']} B:{gc['B']} C:{gc['C']} D:{gc['D']} | absence statements: {absence}")
+    if f:
+        print("  FAIL")
+        for x in f: print("    x " + x)
+    else:
+        print("  PASS (machine-checkable conditions)")
+    if w:
+        for x in sorted(set(w)): print("    ? " + x)
+    return len(f) == 0
+
+if __name__ == "__main__":
+    files = sorted(glob.glob(sys.argv[1] if len(sys.argv) > 1 else "pilot/*.md"))
+    if not files: print("no files yet"); sys.exit(0)
+    ok = sum(check(p) for p in files)
+    print(f"\n{'='*66}\n{ok}/{len(files)} pass machine-checkable conditions")
