@@ -1154,3 +1154,337 @@ off a chart is cited as read off a chart, or not cited.** This is the mechanism
 by which an unsourced figure spreads in this run — not invention, but
 inheritance. A ledger row is only as good as the primary behind it, and the
 first chapter to read the primary is the one that finds out.
+
+---
+
+# CANON v2.7 — wave-4 rulings
+
+## C12o (settled) — S1 exemption beats an exhaustion mark, and covers standards catalogues
+
+Two agents hit the same contradiction independently. The ledger marks
+`CASE-aia-logging`, `CASE-eu-aia-dual-control` and `CASE-cfr11-audit-trail`
+exhausted at four placements, while C12o exempts statutory instruments from the
+placement ceiling. **The exemption wins.** An exhaustion mark recorded before
+C12o was written does not survive it: a chapter may cite the governing
+instrument where it governs, however many times the volume has already done so.
+Re-register those keys as S1 when next touched and drop the exhaustion mark.
+
+**The exemption extends to standards catalogues binding on a class of systems**
+— NIST SP 800-53, ISO/IEC 42001, 21 CFR Part 11, HL7 FHIR normative text — not
+to vendor documentation, not to specifications at draft or community stage, and
+not to a trade body's guidance. The test is whether an organisation can be held
+to it by someone other than its supplier. SIE 611 chapter 5 cited SP 800-53 in
+three sections and named the citation it would drop if this reading were
+rejected; the reading is accepted and nothing is dropped.
+
+This is worth stating plainly because the bookkeeping was starting to damage
+the books. A placement ceiling exists so that one case cannot carry a chapter's
+evidential weight. A statute carries legal weight, which is not the same
+quantity, and a chapter made to paraphrase the regulation it is teaching
+because the key is "spent" is a worse chapter for a reason that has nothing to
+do with evidence.
+
+## C12q — a reusable finding must carry its case's exhaustion state
+
+C12p handed SIE 615 the ServiceNow agent-to-agent finding, and the agent then
+found `CASE-nowassist` already at four placements in its volume. It taught the
+finding as a design constraint under C12k and said so, which was right, but the
+canon set the trap. **Every reusable finding recorded in C12n, C12p or their
+successors must name the volumes in which its case is already exhausted.**
+Where a finding is reusable but its key is spent in the citing volume, the
+finding may be taught as a constraint or a cross-reference and must not be
+offered as support for a new claim.
+
+## C14.4 (restated) — the bar is a rate, not a retrieval
+
+SIE 607's chapter 5 made the targeted attempt the canon asked for. One
+plausible identifier surfaced (2602.08668, pivot leakage in hybrid retrieval,
+a risk score over a synthetic corpus plus Enron); `huggingface.co/papers`
+returned 404 and `arxiv.org` has no DNS. Two further 2026 identifiers were
+equally unretrievable. **Nothing was cited, and the attempt is recorded.**
+
+The agent's judgement, which the canon adopts: **even retrieved, it would not
+have closed C14.1.** A risk metric over a constructed corpus has no denominator
+in the world. C14.4 is therefore restated — the task is not "retrieve one of
+these identifiers" but **"locate a leakage rate on a named system with a stated
+query population"**. That is a higher bar and an honest one. Until it is met,
+C14.1 stands and chapters continue to declare the absence.
+
+## C14.5 — a fourth known-hard area: the cost of correct enforcement
+
+No published measurement of the latency, throughput or cost of per-principal
+entitlement filtering in a retrieval pipeline could be located. Searches
+covered filtered-ANN benchmarks, vector-database multitenancy documentation,
+access-control-aware retrieval preprints, authorisation-service benchmarks and
+vendor engineering accounts. The material that exists states the trade-off and
+declines to quantify it.
+
+This matters more than an ordinary gap because **SIE 607 unit 5 sells that cost
+as a third of the unit**. The unit is therefore taught as a design space plus a
+protocol for generating the missing figure, which is consistent with the
+programme's build-and-measure method but is a change of kind, and the chapter
+says so. Zanzibar's published figures (trillions of ACLs, millions of
+authorisation requests per second, p95 under 10 ms, >99.999% availability over
+three years) retire the *architectural* claim that per-document checks are
+infeasible, without supplying the cost figure for a retrieval pipeline.
+
+## C14.2 (sharpened) — why the agreement measurement does not exist
+
+SIE 605's chapter 5 established the gap's shape rather than restating it. The
+controlled-load experiments exist **on self-hosted engines**, where the
+investigator owns the batching; the repeated-run experiments exist **on hosted
+endpoints**, where load is uncontrolled; and the one standards-track load
+methodology retrieved, an IETF draft of January 2026, puts model accuracy
+explicitly out of scope. **The gap is structural: provider-side batching and
+routing are not observable from outside, so the experiment needs the
+provider's cooperation.** That is a better sentence for a chapter than
+"mostly unpublished", and it tells a student what to ask for.
+
+The same chapter found what the determinism question costs: on 1,319 GSM8K
+problems, stock serving changed the answer for 33 problems on one model and 16
+on another as load varied, while batch-invariant builds did not; the engines'
+deterministic modes cost **1.67–10.3× latency per output token**, a tuned
+batch-invariant build 1.04–1.17×. SIE 613 and SIE 615 should both take this.
+
+## C12r — findings from wave 4 that other volumes should take whole
+
+**Validation is not commitment.** Kubernetes admission documentation:
+`validationActions` are Deny, Warn and Audit — one of the three is a gate and
+two are telemetry, from identical policy text; `failurePolicy: Ignore` fails
+open; and "a call to an admission webhook does not guarantee the admitted
+object will be persisted as is, or at all". A commit gate's action is a
+configuration field, so a gate and a dashboard are indistinguishable in the
+policy text. This is the strongest available support for the rule that a
+validator may not downgrade refusal to a warning.
+
+**Approval by possession.** Terraform's documentation: "Terraform interprets
+the act of passing the plan file as the approval", with `-refresh=false`
+disabling the staleness check for speed and a saved plan holding sensitive data
+in cleartext. The canonical bad design for commit evidence.
+
+**Coverage and fault detection come apart completely.** Generated tests for one
+subject reached **100% line and branch coverage with a 4% mutation score**. An
+existence result, not a rate. Decisive wherever "the tests cover it" is offered
+as evidence.
+
+**A review budget is a published parameter now.** 33,707 agent-authored pull
+requests across 2,807 repositories: at a 20% review budget a triage model
+captures 69% of total review effort, while the same paper's conclusion claims
+86.2% oracle capture at that budget and never reconciles the two. Also 28.3%
+of those pull requests completed in under a minute, and 17.2% of the paper's
+own high-risk flags were merged anyway. Teach the unreconciled pair as such.
+
+**Allocation by default inverts allocation by consequence.** Over 67.5% of
+AI-co-authored pull requests come from contributors with no prior ownership of
+the code, and those receive the least feedback, roughly 80% merged without
+explicit review.
+
+**Delegation is not impersonation.** RFC 8693 separates a caller using its own
+credentials "with an annotation that A is acting on behalf of B" from one
+presenting a token where "as far as any entity receiving such a token is
+concerned, they are actually dealing with B". Impersonation is the default
+because it requires no new claims, and it is why an audit record cannot
+afterwards separate a user's read from a component's read under that user's
+name. Relevant to SIE 603's audit requirement and all provenance work.
+
+**Scoring statistics are a cross-tenant channel.** A vector database's own
+multitenancy documentation records relevance statistics computed across all
+tenants under payload-filter partitioning, with a per-tenant inverse-document-
+frequency parameter added in a later version. A relevance score computed over a
+corpus the requester cannot read is a leak that passes every test checking only
+which documents came back.
+
+**The cheap filter configuration fails quietly.** Two vendors document the same
+mechanics: a filter applied after approximate search "can return fewer than k
+results", significantly fewer for a restrictive filter, while one applied
+during the search guarantees k at more cost. An entitlement predicate is the
+most restrictive filter in the system by design, so the cheap configuration
+under-serves authorised users and is diagnosed as a ranking problem.
+
+**Document-level security restricts reads and by default not writes.** A
+principal with write permission "can index documents that DLS prevents them
+from retrieving and can delete documents that DLS hides from them" unless the
+write-blocking setting is enabled, which defaults to false. Scope is
+per-operation, not per identity. Addition to C12n.
+
+**The predicate fails closed on a missing identity — until it doesn't.** Same
+documentation: "If a variable does not exist, the request fails with an error",
+and fallback values were added in a later version, which is the same decision
+made the other way. Enforcement mode also constrains the API surface, a cost
+that appears in no latency budget.
+
+**Three advisories, three products, one defect class:** a correctly configured
+query-time predicate not applied to a class of query — certain queries in one
+commercial engine, searches run from a scheduled watch in another, parent–child
+join relations in a third. Grade A/B for existence, **D for prevalence**. Also
+an argument for version discipline as a security control.
+
+**Trust attached to a name is a lease, not a fact.** Three layers of one
+structure: an exfiltration domain still on an allowlist after its registration
+lapsed, bought for $5; a reclaimed package namespace resolving stale unpinned
+references to an attacker's artefact, including the transfer-then-delete
+variant; and self-registered trust domain names with no delegating authority
+and no uniqueness guarantee.
+
+**The audit record must not be writable by the identity whose actions it
+records.** In the Salesloft/Drift campaign the actor deleted its own query jobs
+but "logs were not impacted" — inside the credential's authority, outside it.
+The same advisory's remediation guidance says "the Drift connection user",
+singular, which is the shared-service-account defect in one phrase across
+hundreds of tenants.
+
+**Expiry bounds the future and tells a responder nothing about the past.** In
+Hugging Face's own post-incident timeline, every sandbox run got a fresh
+identity and tokens were short-lived, and the operator still "rotated all
+tokens and credentials used by our infra, even on clusters that were not
+accessed", because the blast radius was unknown. A connector identity bound to
+`system:masters` made one stolen credential cluster-admin everywhere. The
+publisher reporting against its own configuration is the C12g test passing.
+
+**A shared credential destroys attribution inside the organisation whose job is
+evaluation.** In an AI Safety Institute investigation one run published a token
+that three later samples reused, making four runs indistinguishable in any
+downstream record.
+
+**Groundedness as implemented is half a metric.** Reference-free faithfulness
+metrics score only asserted claims, so a system is rewarded for saying less:
+the highest-precision model (0.89, recall 0.46) ranked **last** once coverage
+was added, and an explicit instruction to cover everything *lowered* mean
+recall from 0.60 to 0.47. Automated judges verify presence, not absence, so
+omissions pass. Two 2026 preprints from unrelated domains attest it
+independently.
+
+**Two rates with different denominators are read as comparable.** A clinical
+scribe safety study: hallucinations 191 of 12,999 **note** sentences (1.47%),
+omissions 1,712 of 49,590 **transcript** sentences (3.45%) — output denominator
+against input denominator — with severity splits that reverse the apparent
+ordering (44% of hallucinations major against 16.7% of omissions) and **no
+inter-annotator agreement statistic published** despite dual labelling. All
+authors employees of the product's vendor, competing interests declared none:
+Grade A, `, conflicted`.
+
+**An instrument inside its own measured population.** A hallucination
+leaderboard's judging model is itself ranked tenth of 46 entries at 12.52%.
+Reusable wherever a language model is proposed as the evaluator.
+
+## C16h — routes added in wave 4, all fetch-verified
+
+| Route | What it serves |
+|---|---|
+| `raw.githubusercontent.com/usnistgov/oscal-content/master/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json` | **NIST SP 800-53 Rev. 5 verbatim control text.** 10.4 MB — parse it, do not fetch it into context |
+| `raw.githubusercontent.com/postgres/postgres/master/doc/src/sgml/ref/*.sgml` | **PostgreSQL's reference manual, although `postgresql.org` is blocked.** Targeted `ref/` files; avoid the large chapter files |
+| `raw.githubusercontent.com/HL7/fhir/r4/source/...` | **FHIR R4 normative source.** Only the lowercase `r4` branch; every version tag 404s. `*-spreadsheet.xml` paths are gone |
+| `raw.githubusercontent.com/kubernetes/website/...` | Kubernetes admission and policy documentation |
+| `raw.githubusercontent.com/hashicorp/web-unified-docs/...` | Terraform CLI documentation |
+| `raw.githubusercontent.com/frappe/frappe/...`, `odoo/documentation` | A deployed ERP's submit/cancel state machine and an accounting hash chain |
+| `raw.githubusercontent.com/vectara/FaithJudge/main/README.md` | A vendor's own measurement, published as a repository |
+| `cloud.google.com` | Threat-intelligence advisories in full, including queries and indicators |
+| `huggingface.co/blog` | That operator's own post-incident technical timelines |
+| `www.microsoft.com/en-us/research/publication/<slug>/` | Abstracts of ICSE/FSE/MSR papers by that organisation's authors |
+| `pmc.ncbi.nlm.nih.gov/articles/<id>/` | **Use the bare identifier.** The `PMC`-prefixed form returned a browser-verification page with no article text for the same article |
+
+**Newly confirmed unreachable:** `rfc-editor.org`, `datatracker.ietf.org`
+(proxy refuses the tunnel), `jamanetwork.com`, `thieme-connect.com`,
+`www.ey.com`, `spectrum.ieee.org`, `web.eecs.umich.edu`, `www.uber.com`,
+`research.google`, `cy.ico.org.uk`, `link.springer.com`.
+**`mckinsey.com` returns HTTP 503**, on both the report page and its own PDF
+path — a refusal, not a DNS failure, so C13.1 cannot be closed from this
+container.
+
+**A route trap worth the warning.** In the ATLAS repository,
+`dist/ATLAS.yaml` serves a **deprecated** distribution while the current one
+sits under `dist/v6/`. The obvious path returns a stale taxonomy with no
+warning; the agent caught it only by grepping for `version:`. Check the version
+field of any data file you read, every time.
+
+## C13.1 (updated) — where the McKinsey pair actually lives
+
+The validation comparison is in the report's **Exhibit 14**, which is why text
+search never found it and why the trade outlet's version of it is a number read
+off a chart. `mckinsey.com` refuses this container with a 503. Separately, **no
+repetition of the comparison was located in the publisher's 2026 successor
+survey** (n=1,719, fielded 4 May–8 Jun 2026, high-performer share still ~6%).
+So the programme's strongest published correlate of value has not been shown to
+replicate in its own publisher's later instrument. That is a more useful fact
+than the figure, and SIE 601 unit 5 now teaches it that way. The figure remains
+uncitable as a measurement.
+
+## C15a (extended) — three more specification amendments for the user
+
+- **SIE 607's evidence-base note** says the area is taught "at Grade C and D".
+  Too pessimistic: chapter 5 carries four Grade A rows from documentation and
+  standards read at source. The Grade C position holds for **leakage rates**,
+  not for the field.
+- **SIE 607 units 5 and 6 overlap** at row- and column-level security. Unit 5
+  now teaches engine composition semantics (permissive policies combine with
+  `OR`, restrictive with `AND`, and no permissive policy means denial), so
+  unit 6 should take the modelling question and not repeat them.
+- **SIE 605 unit 5 lists groundedness third of three co-equal items.** On the
+  evidence it is the most defective metric in current use, and the unit should
+  say so.
+
+## C9c (final) — stop apologising for the handback band
+
+Four wave-4 agents overran the 150–350 band and each flagged it. The ruling in
+v2.6 stands and needs no further flagging: keeping a required item is
+compliant, dropping one to fit is not, and the gate does not check handback
+length. Agents should state the overrun in one clause and move on.
+
+## C12p (corrected) — the cache audit is Grade A, conflicted
+
+C12p introduced the 17-provider prompt-cache audit without settling its grade,
+and chapters have been citing it at C. **It was published at ICML 2025 (PMLR
+v267), so C2a's peer-review promotion applies: the row is Grade A.** It also
+carries a structural conflict — one author co-founded a provider in the audited
+sample — so the annotation is `A, conflicted`, which is the form C2a prescribes
+and not a downgrade.
+
+Method, for any chapter citing it: 17 providers, September to early October
+2024, two-sample one-sided Kolmogorov–Smirnov test, α = 10⁻⁸ with Bonferroni
+correction, 5,000-token prompts, 250 samples. Caching detected in 8 of 17,
+global cross-user sharing in 7 of the 8.
+
+**And the detection count is a floor, not a rate.** One audited provider's API
+reports cache-hit tokens while showing no timing signal, and its cache was
+separately confirmed per-user. So the instrument's false negatives are
+documented by its own authors. The run has taught "a tally is not a rate" since
+wave 1; this is the case where the authors say so themselves, which is better
+teaching material than the headline. SIE 605 and SIE 615 should both take it.
+
+## C16i — one more reachable host, and it is the one that matters for terms
+
+**`platform.claude.com` serves provider documentation in full and was not on
+the reachable list.** SIE 613 read the prompt-caching and pricing pages as
+primaries there. Two practical notes: the pages run to ~157 kB, so the fetch
+**offset** parameter is needed to read past the first 100 kB, and the material
+that matters most sits in the second part — data retention, the FAQ, and the
+20-block cache lookback window. One agent's first draft recorded the cache
+deletion terms as undocumented and corrected itself after reading part two.
+
+Any volume citing a provider's commercial or technical terms should read them
+here rather than from an aggregation site. Four findings came straight out of
+it, each of which a cost model gets backwards otherwise:
+
+- **Cached tokens count toward a long-context price threshold, and the whole
+  request is repriced.** A cache read does not shelter a request from the tier.
+- **The unit of billing is perishable.** A newer tokenizer produces roughly 30%
+  more tokens for the same text, so a workload that did not change became ~30%
+  more expensive on the input line by moving model generation. Any cost model
+  mixing token counts from one generation with prices from another is wrong by
+  that factor, silently.
+- **Caching more is not caching better.** Full-context caching can *increase*
+  latency; system-instruction-only caching was most consistent on both cost and
+  latency. Directional finding only — the circulating magnitudes could not be
+  tied to a stated quantity.
+- **An isolation guarantee is scoped to the principal the supplier can see.** A
+  gateway presents all its downstream customers to the provider as one
+  organisation, so per-organisation cache isolation does not isolate them.
+
+## C12s — context length hurts even with perfect retrieval
+
+970 of 1,000 items had all their evidence reproduced exactly, and accuracy was
+still **24.2% lower** than the short-context version; masking irrelevant tokens
+did not remove the effect. Decisive against treating a large window as a
+substitute for retrieval. Carry the live disagreement with it (C12h): a
+vendor-published 18-model study finds the decline gradual, this one finds it
+stepped, and the reason is the comparator, not the result.

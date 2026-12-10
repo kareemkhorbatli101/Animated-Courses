@@ -135,8 +135,16 @@ a byte count, not a name lookup.
 
 `raw.githubusercontent.com` · `huggingface.co` · `pmc.ncbi.nlm.nih.gov`
 `www.gov.uk` · `artificialintelligenceact.eu` · `attack.mitre.org`
-`anthropic.com` · `www.microsoft.com` · `csrc.nist.gov` · `ico.org.uk`
-`www.oecd.org` · `en.wikipedia.org`
+`anthropic.com` · `platform.claude.com` · `www.microsoft.com` · `csrc.nist.gov`
+`ico.org.uk` · `cloud.google.com` · `www.oecd.org` · `en.wikipedia.org`
+
+Read CANON C16h and C16i before spending a fetch: they carry the specific
+paths that serve NIST SP 800-53, the PostgreSQL manual, FHIR R4 normative
+text, Kubernetes and Terraform documentation, provider pricing and caching
+terms, and threat-intelligence advisories — all of them primaries, on hosts
+whose obvious paths do not work. Two traps live there: use the **bare**
+identifier on `pmc.ncbi.nlm.nih.gov/articles/<id>/`, and check the `version:`
+field of any data file you read.
 
 **RESOLVES BUT SERVES NOTHING — do not spend a fetch:**
 
