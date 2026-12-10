@@ -1,230 +1,339 @@
 {
-  "id": "u10text2",
-  "kind": "reading",
-  "unit": "Unit 10 · Partnership",
-  "number": "Text 2",
-  "title": "The partner we only called to sell",
-  "titleAr": "الشريك الذي لم نتصل به إلا للبيع",
-  "level": "CEFR B1",
-  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
-  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
-  "accent": "amber",
-  "speechScale": 0.8,
-
-  "preview": {
-    "headline": "Before you read",
-    "headlineAr": "قبل القراءة",
-    "lines": [
-      {
-        "en": "You have a good partner. This year you were busy.",
-        "ar": "لديك شريك جيد. وهذا العام كنت مشغولاً.",
-        "icon": "partnership"
-      },
-      {
-        "en": "You only contacted them when you had something to sell.",
-        "ar": "ولم تتصل به إلا حين كان لديك ما تبيعه.",
-        "icon": "email_doc"
-      },
-      {
-        "en": "What does that feel like from their side?",
-        "ar": "فما شعوره هو بذلك؟",
-        "icon": "question"
-      }
-    ],
-    "teaser": {
-      "en": "A partner is someone you would still call if you had nothing to sell. Especially then.",
-      "ar": "الشريك هو من تتصل به حتى لو لم يكن لديك ما تبيعه. خاصةً حينئذٍ."
-    }
-  },
-
-  "vocab": {
-    "headline": "Words to listen for",
-    "headlineAr": "كلمات انتبه لها",
-    "items": [
-      {
-        "term": "a partner",
-        "ipa": "/ˈpɑːt.nər/",
-        "def": "a company you do business with over a long time",
-        "ar": "شريك",
-        "arDef": "شركة تتعامل معها على مدى طويل",
-        "icon": "partnership"
-      },
-      {
-        "term": "steady",
-        "ipa": "/ˈsted.i/",
-        "def": "happening regularly and dependably",
-        "ar": "مستقر / منتظم",
-        "arDef": "يحدث بانتظام ويمكن الاعتماد عليه",
-        "icon": "calendar_q"
-      },
-      {
-        "term": "a tip",
-        "ipa": "/tɪp/",
-        "def": "a useful piece of information given quietly",
-        "ar": "معلومة / تلميح مفيد",
-        "arDef": "معلومة نافعة تُعطى بهدوء",
-        "icon": "loyalty"
-      },
-      {
-        "term": "a product line",
-        "ipa": "/ˈprɒd.ʌkt laɪn/",
-        "def": "a product or group of products a company sells",
-        "ar": "خط إنتاج",
-        "arDef": "منتج أو مجموعة منتجات تبيعها الشركة",
-        "icon": "crate"
-      },
-      {
-        "term": "a pattern",
-        "ipa": "/ˈpæt.ən/",
-        "def": "a thing that keeps happening in the same way",
-        "ar": "نمط",
-        "arDef": "أمر يتكرر على النحو نفسه",
-        "icon": "duplicate"
-      }
-    ]
-  },
-
-  "paragraphs": [
-    {
-      "scene": "shanghai",
-      "chapter": "A steady partner",
-      "chapterAr": "شريكٌ مستقر",
-      "lines": [
-        {
-          "en": "Gulf Star Trading had been a steady partner for two years. The trial order had grown into regular business, and Mr. Mansour paid on time and rarely complained.",
-          "ar": "كانت غلف ستار للتجارة شريكاً مستقراً لعامين. فقد نمت الطلبية التجريبية إلى تعامل منتظم، وكان السيد منصور يدفع في موعده ونادراً ما يشتكي.",
-          "cues": [
-            { "at": "steady", "icon": "partnership", "label": "a steady partner, 2 years", "tone": "good", "term": true },
-            { "at": "time", "icon": "approve", "label": "paid on time, rarely complained", "tone": "good" }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "office_damascus",
-      "chapter": "Eleven selling emails",
-      "chapterAr": "أحد عشر بريد بيع",
-      "lines": [
-        {
-          "en": "In the third year, Al-Hasan was busy, and the relationship quietly changed shape. Every email Gulf Star received from Damascus was now about a sale.",
-          "ar": "في العام الثالث، كان الحسن مشغولاً، وتغيّرت العلاقة بهدوء. فصار كل بريد تتلقّاه غلف ستار من دمشق عن عملية بيع.",
-          "cues": [
-            { "at": "sale", "icon": "email_doc", "label": "every email = a sale", "tone": "warn", "big": true }
-          ]
-        },
-        {
-          "en": "A new product to push. A price increase to announce. An end-of-quarter order to chase. Useful emails, all of them — and all asking for something.",
-          "ar": "منتج جديد للترويج. وزيادة سعر للإعلان عنها. وطلبية نهاية ربع للملاحقة. كلها رسائل مفيدة — وكلها تطلب شيئاً.",
-          "cues": [
-            {
-              "at": "Useful", "kind": "doc", "tone": "warn", "docType": "eight months",
-              "title": "every message",
-              "rows": [
-                ["A new product to push", "wants money"],
-                ["A price increase to announce", "wants money"],
-                ["An order to chase", "wants money"]
-              ],
-              "totalLabel": "Asked how his business was", "total": "0"
-            }
-          ]
-        },
-        {
-          "en": "Rami did not notice the pattern until Mr. Mansour named it, gently, at the end of an unrelated call. \"Rami,\" he said, \"in eight months you have written to me eleven times. Every single message wanted my money. Not one asked how my business was.\"",
-          "ar": "لم يلاحظ رامي النمط حتى سمّاه السيد منصور، بلطف، في نهاية مكالمة أخرى. قال: «يا رامي، في ثمانية أشهر كتبت لي إحدى عشرة مرة. وكل رسالة أرادت مالي. ولم تسأل واحدة كيف حال عملي.»",
-          "cues": [
-            { "at": "eleven", "icon": "duplicate", "label": "11 emails, all wanting money", "tone": "bad", "big": true, "term": true }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "office_damascus",
-      "chapter": "A call with nothing to sell",
-      "chapterAr": "مكالمة بلا شيء للبيع",
-      "lines": [
-        {
-          "en": "Rami looked back through the folder that evening. Mr. Mansour was right, and the count was worse than he had guessed.",
-          "ar": "راجع رامي المجلّد في ذلك المساء. كان السيد منصور محقاً، والعدد أسوأ مما خمّن.",
-          "cues": [
-            { "at": "worse", "icon": "accountant_f", "label": "the count was worse", "tone": "bad" }
-          ]
-        },
-        {
-          "en": "The repair was not a discount or a gift. It was a diary entry. Once a month, with no sale attached, Rami would telephone Mr. Mansour and ask one real question: how is business, and is there anything coming that we should prepare for?",
-          "ar": "لم يكن الإصلاح خصماً ولا هدية. بل كان موعداً في المفكرة. مرة في الشهر، دون أي بيع، يتصل رامي بالسيد منصور ويسأل سؤالاً حقيقياً: كيف حال العمل، وهل هناك ما ينبغي أن نستعد له؟",
-          "cues": [
-            { "at": "diary", "icon": "calendar_q", "label": "a monthly call, no sale", "tone": "good", "big": true, "term": true },
-            { "at": "question", "icon": "phone_call", "label": "\"how is business?\"", "tone": "good" }
-          ]
-        },
-        {
-          "en": "The first such call was slightly awkward, because a call with nothing to sell felt strange to both men. The third was the most valuable conversation of the quarter.",
-          "ar": "كانت المكالمة الأولى محرجة قليلاً، لأن مكالمة بلا شيء للبيع بدت غريبة للرجلين. أما الثالثة فكانت أثمن حديث في الربع.",
-          "cues": [
-            { "at": "third", "icon": "loyalty", "label": "the 3rd call: the most valuable", "tone": "good", "big": true }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "plant",
-      "chapter": "The tip inside the relationship",
-      "chapterAr": "المعلومة داخل العلاقة",
-      "lines": [
-        {
-          "en": "Mr. Mansour mentioned, in passing, that a large Gulf retailer was about to ask for a product Al-Hasan did not yet make but easily could.",
-          "ar": "ذكر السيد منصور عرضاً أن تاجر تجزئة خليجياً كبيراً على وشك طلب منتج لا يصنعه الحسن بعد لكنه يستطيع ذلك بسهولة.",
-          "cues": [
-            { "at": "retailer", "icon": "loyalty", "label": "a tip, given in passing", "tone": "good", "term": true },
-            { "at": "product", "icon": "crate", "label": "a product they could make", "tone": "key" }
-          ]
-        },
-        {
-          "en": "That tip became a new product line the following year. It had been sitting inside a relationship that eleven selling emails had never opened.",
-          "ar": "تحوّلت تلك المعلومة إلى خط إنتاج جديد في العام التالي. وكانت كامنة داخل علاقة لم تفتحها أحد عشر بريد بيع قط.",
-          "cues": [
-            {
-              "at": "sitting", "kind": "compare", "term": true,
-              "a": { "label": "11 selling emails found", "value": "nothing", "tone": "bad" },
-              "b": { "label": "1 real question found", "value": "a product line", "tone": "good" },
-              "note": "the value was in the relationship, not the pitch"
-            }
-          ]
-        },
-        {
-          "en": "\"A partner is not a customer you bill,\" Rami wrote in his notebook. \"A partner is someone you would still call if you had nothing to sell. Especially then.\"",
-          "ar": "«الشريك ليس عميلاً تُرسل له فاتورة،» كتب رامي في دفتره. «الشريك من تتصل به حتى لو لم يكن لديك ما تبيعه. خاصةً حينئذٍ.»",
-          "cues": [
-            { "at": "Especially", "icon": "partnership", "label": "especially when you have nothing to sell", "tone": "good", "big": true }
-          ]
-        }
-      ]
-    }
-  ],
-
-  "takeaway": {
-    "en": "If every message to a partner asks for money, you have a customer, not a partnership. Call once a month with nothing to sell — that is where the real news lives.",
-    "ar": "إذا كانت كل رسالة إلى شريك تطلب مالاً، فلديك عميل لا شراكة. اتصل مرة في الشهر دون شيء للبيع — فهناك تكمن الأخبار الحقيقية.",
+ "id": "u10text2",
+ "kind": "reading",
+ "unit": "Unit 10 · Partnership",
+ "number": "Text 2",
+ "title": "The partner we only called to sell",
+ "titleAr": "الشريك الذي لم نتصل به إلا للبيع",
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "narrator": {
+  "voice": "en-US-AndrewNeural",
+  "rate": "-8%",
+  "look": "narrator_m"
+ },
+ "accent": "amber",
+ "speechScale": 0.8,
+ "preview": {
+  "headline": "Before you read",
+  "headlineAr": "قبل القراءة",
+  "lines": [
+   {
+    "en": "You have a good partner. This year you were busy.",
+    "ar": "لديك شريك جيد. وهذا العام كنت مشغولاً.",
     "icon": "partnership"
-  },
-
-  "questions": {
-    "headline": "Comprehension",
-    "headlineAr": "أسئلة الفهم",
-    "items": [
-      { "en": "How long had Gulf Star been a partner, and what kind of partner were they?", "ar": "منذ متى وغلف ستار شريك، وأي نوع من الشركاء كانوا؟" },
-      { "en": "How did the relationship change in the third year?", "ar": "كيف تغيّرت العلاقة في العام الثالث؟" },
-      { "en": "What did Mr. Mansour point out, and how did he say it?", "ar": "ما الذي أشار إليه السيد منصور، وكيف قاله؟" },
-      { "en": "What was Rami's repair — and what was it not?", "ar": "ما الإصلاح الذي قام به رامي — وما الذي لم يكنه؟" },
-      { "en": "What did Rami learn on the third monthly call?", "ar": "ماذا تعلّم رامي في المكالمة الشهرية الثالثة؟" },
-      { "en": "In your own words, what is the difference between a customer and a partner, according to Rami?", "ar": "بكلماتك، ما الفرق بين العميل والشريك حسب رامي؟" }
-    ]
-  },
-
-  "discussion": {
-    "headline": "Talk about it",
-    "headlineAr": "للنقاش",
-    "en": "Rami's fix was a monthly call with nothing to sell. Some managers would call that a waste of a busy hour. Is time spent on a partner with no immediate sale an expense or an investment? How would you measure it?",
-    "ar": "كان حلّ رامي مكالمة شهرية دون شيء للبيع. بعض المديرين يرون ذلك إهداراً لساعة مشغولة. فهل الوقت المصروف على شريك دون بيع فوري نفقة أم استثمار؟ وكيف تقيسه؟"
+   },
+   {
+    "en": "You only contacted them when you had something to sell.",
+    "ar": "ولم تتصل به إلا حين كان لديك ما تبيعه.",
+    "icon": "email_doc"
+   },
+   {
+    "en": "What does that feel like from their side?",
+    "ar": "فما شعوره هو بذلك؟",
+    "icon": "question"
+   }
+  ],
+  "teaser": {
+   "en": "A partner is someone you would still call if you had nothing to sell. Especially then.",
+   "ar": "الشريك هو من تتصل به حتى لو لم يكن لديك ما تبيعه. خاصةً حينئذٍ."
   }
+ },
+ "vocab": {
+  "headline": "Words to listen for",
+  "headlineAr": "كلمات انتبه لها",
+  "items": [
+   {
+    "term": "a partner",
+    "ipa": "/ˈpɑːt.nər/",
+    "def": "a company you do business with over a long time",
+    "ar": "شريك",
+    "arDef": "شركة تتعامل معها على مدى طويل",
+    "icon": "partnership"
+   },
+   {
+    "term": "steady",
+    "ipa": "/ˈsted.i/",
+    "def": "happening regularly and dependably",
+    "ar": "مستقر / منتظم",
+    "arDef": "يحدث بانتظام ويمكن الاعتماد عليه",
+    "icon": "calendar_q"
+   },
+   {
+    "term": "a tip",
+    "ipa": "/tɪp/",
+    "def": "a useful piece of information given quietly",
+    "ar": "معلومة / تلميح مفيد",
+    "arDef": "معلومة نافعة تُعطى بهدوء",
+    "icon": "loyalty"
+   },
+   {
+    "term": "a product line",
+    "ipa": "/ˈprɒd.ʌkt laɪn/",
+    "def": "a product or group of products a company sells",
+    "ar": "خط إنتاج",
+    "arDef": "منتج أو مجموعة منتجات تبيعها الشركة",
+    "icon": "crate"
+   },
+   {
+    "term": "a pattern",
+    "ipa": "/ˈpæt.ən/",
+    "def": "a thing that keeps happening in the same way",
+    "ar": "نمط",
+    "arDef": "أمر يتكرر على النحو نفسه",
+    "icon": "duplicate"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "scene": "shanghai",
+   "chapter": "A steady partner",
+   "chapterAr": "شريكٌ مستقر",
+   "lines": [
+    {
+     "en": "Gulf Star Trading had been a steady partner for two years. The trial order had grown into regular business, and Mr. Mansour paid on time and rarely complained.",
+     "ar": "كانت غلف ستار للتجارة شريكاً مستقراً لعامين. فقد نمت الطلبية التجريبية إلى تعامل منتظم، وكان السيد منصور يدفع في موعده ونادراً ما يشتكي.",
+     "cues": [
+      {
+       "at": "steady",
+       "icon": "partnership",
+       "label": "a steady partner, 2 years",
+       "tone": "good",
+       "term": true
+      },
+      {
+       "at": "time",
+       "icon": "approve",
+       "label": "paid on time, rarely complained",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "office_damascus",
+   "chapter": "Eleven selling emails",
+   "chapterAr": "أحد عشر بريد بيع",
+   "lines": [
+    {
+     "en": "In the third year, Al-Hasan was busy, and the relationship quietly changed shape. Every email Gulf Star received from Damascus was now about a sale.",
+     "ar": "في العام الثالث، كان الحسن مشغولاً، وتغيّرت العلاقة بهدوء. فصار كل بريد تتلقّاه غلف ستار من دمشق عن عملية بيع.",
+     "cues": [
+      {
+       "at": "sale",
+       "icon": "email_doc",
+       "label": "every email = a sale",
+       "tone": "warn",
+       "big": true
+      }
+     ]
+    },
+    {
+     "en": "A new product to push. A price increase to announce. An end-of-quarter order to chase. Useful emails, all of them — and all asking for something.",
+     "ar": "منتج جديد للترويج. وزيادة سعر للإعلان عنها. وطلبية نهاية ربع للملاحقة. كلها رسائل مفيدة — وكلها تطلب شيئاً.",
+     "cues": [
+      {
+       "at": "Useful",
+       "kind": "doc",
+       "tone": "warn",
+       "docType": "eight months",
+       "title": "every message",
+       "rows": [
+        [
+         "A new product to push",
+         "wants money"
+        ],
+        [
+         "A price increase to announce",
+         "wants money"
+        ],
+        [
+         "An order to chase",
+         "wants money"
+        ]
+       ],
+       "totalLabel": "Asked how his business was",
+       "total": "0"
+      }
+     ]
+    },
+    {
+     "en": "Rami did not notice the pattern until Mr. Mansour named it, gently, at the end of an unrelated call. \"Rami,\" he said, \"in eight months you have written to me eleven times. Every single message wanted my money. Not one asked how my business was.\"",
+     "ar": "لم يلاحظ رامي النمط حتى سمّاه السيد منصور، بلطف، في نهاية مكالمة أخرى. قال: «يا رامي، في ثمانية أشهر كتبت لي إحدى عشرة مرة. وكل رسالة أرادت مالي. ولم تسأل واحدة كيف حال عملي.»",
+     "cues": [
+      {
+       "at": "eleven",
+       "icon": "duplicate",
+       "label": "11 emails, all wanting money",
+       "tone": "bad",
+       "big": true,
+       "term": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "office_damascus",
+   "chapter": "A call with nothing to sell",
+   "chapterAr": "مكالمة بلا شيء للبيع",
+   "lines": [
+    {
+     "en": "Rami looked back through the folder that evening. Mr. Mansour was right, and the count was worse than he had guessed.",
+     "ar": "راجع رامي المجلّد في ذلك المساء. كان السيد منصور محقاً، والعدد أسوأ مما خمّن.",
+     "cues": [
+      {
+       "at": "worse",
+       "icon": "accountant_f",
+       "label": "the count was worse",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "en": "The repair was not a discount or a gift. It was a diary entry. Once a month, with no sale attached, Rami would telephone Mr. Mansour and ask one real question: how is business, and is there anything coming that we should prepare for?",
+     "ar": "لم يكن الإصلاح خصماً ولا هدية. بل كان موعداً في المفكرة. مرة في الشهر، دون أي بيع، يتصل رامي بالسيد منصور ويسأل سؤالاً حقيقياً: كيف حال العمل، وهل هناك ما ينبغي أن نستعد له؟",
+     "cues": [
+      {
+       "at": "diary",
+       "icon": "calendar_q",
+       "label": "a monthly call, no sale",
+       "tone": "good",
+       "big": true,
+       "term": true
+      },
+      {
+       "at": "question",
+       "icon": "phone_call",
+       "label": "\"how is business?\"",
+       "tone": "good"
+      }
+     ]
+    },
+    {
+     "en": "The first such call was slightly awkward, because a call with nothing to sell felt strange to both men. The third was the most valuable conversation of the quarter.",
+     "ar": "كانت المكالمة الأولى محرجة قليلاً، لأن مكالمة بلا شيء للبيع بدت غريبة للرجلين. أما الثالثة فكانت أثمن حديث في الربع.",
+     "cues": [
+      {
+       "at": "third",
+       "icon": "loyalty",
+       "label": "the 3rd call: the most valuable",
+       "tone": "good",
+       "big": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "plant",
+   "chapter": "The tip inside the relationship",
+   "chapterAr": "المعلومة داخل العلاقة",
+   "lines": [
+    {
+     "en": "Mr. Mansour mentioned, in passing, that a large Gulf retailer was about to ask for a product Al-Hasan did not yet make but easily could.",
+     "ar": "ذكر السيد منصور عرضاً أن تاجر تجزئة خليجياً كبيراً على وشك طلب منتج لا يصنعه الحسن بعد لكنه يستطيع ذلك بسهولة.",
+     "cues": [
+      {
+       "at": "retailer",
+       "icon": "loyalty",
+       "label": "a tip, given in passing",
+       "tone": "good",
+       "term": true
+      },
+      {
+       "at": "product",
+       "icon": "crate",
+       "label": "a product they could make",
+       "tone": "key"
+      }
+     ]
+    },
+    {
+     "en": "That tip became a new product line the following year. It had been sitting inside a relationship that eleven selling emails had never opened.",
+     "ar": "تحوّلت تلك المعلومة إلى خط إنتاج جديد في العام التالي. وكانت كامنة داخل علاقة لم تفتحها أحد عشر بريد بيع قط.",
+     "cues": [
+      {
+       "at": "sitting",
+       "kind": "compare",
+       "term": true,
+       "a": {
+        "label": "11 selling emails found",
+        "value": "nothing",
+        "tone": "bad"
+       },
+       "b": {
+        "label": "1 real question found",
+        "value": "a product line",
+        "tone": "good"
+       },
+       "note": "the value was in the relationship, not the pitch"
+      }
+     ]
+    },
+    {
+     "en": "\"A partner is not a customer you bill,\" Rami wrote in his notebook. \"A partner is someone you would still call if you had nothing to sell. Especially then.\"",
+     "ar": "«الشريك ليس عميلاً تُرسل له فاتورة،» كتب رامي في دفتره. «الشريك من تتصل به حتى لو لم يكن لديك ما تبيعه. خاصةً حينئذٍ.»",
+     "cues": [
+      {
+       "at": "Especially",
+       "icon": "partnership",
+       "label": "especially when you have nothing to sell",
+       "tone": "good",
+       "big": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "If every message to a partner asks for money, you have a customer, not a partnership. Call once a month with nothing to sell — that is where the real news lives.",
+  "ar": "إذا كانت كل رسالة إلى شريك تطلب مالاً، فلديك عميل لا شراكة. اتصل مرة في الشهر دون شيء للبيع — فهناك تكمن الأخبار الحقيقية.",
+  "icon": "partnership"
+ },
+ "questions": {
+  "headline": "Comprehension",
+  "headlineAr": "أسئلة الفهم",
+  "items": [
+   {
+    "en": "How long had Gulf Star been a partner, and what kind of partner were they?",
+    "ar": "منذ متى وغلف ستار شريك، وأي نوع من الشركاء كانوا؟"
+   },
+   {
+    "en": "How did the relationship change in the third year?",
+    "ar": "كيف تغيّرت العلاقة في العام الثالث؟"
+   },
+   {
+    "en": "What did Mr. Mansour point out, and how did he say it?",
+    "ar": "ما الذي أشار إليه السيد منصور، وكيف قاله؟"
+   },
+   {
+    "en": "What was Rami's repair — and what was it not?",
+    "ar": "ما الإصلاح الذي قام به رامي — وما الذي لم يكنه؟"
+   },
+   {
+    "en": "What did Rami learn on the third monthly call?",
+    "ar": "ماذا تعلّم رامي في المكالمة الشهرية الثالثة؟"
+   },
+   {
+    "en": "In your own words, what is the difference between a customer and a partner, according to Rami?",
+    "ar": "بكلماتك، ما الفرق بين العميل والشريك حسب رامي؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "للنقاش",
+  "en": "Rami's fix was a monthly call with nothing to sell. Some managers would call that a waste of a busy hour. Is time spent on a partner with no immediate sale an expense or an investment? How would you measure it?",
+  "ar": "كان حلّ رامي مكالمة شهرية دون شيء للبيع. بعض المديرين يرون ذلك إهداراً لساعة مشغولة. فهل الوقت المصروف على شريك دون بيع فوري نفقة أم استثمار؟ وكيف تقيسه؟"
+ },
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ }
 }

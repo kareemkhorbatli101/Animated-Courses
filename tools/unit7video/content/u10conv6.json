@@ -1,257 +1,342 @@
 {
-  "id": "u10conv6",
-  "kind": "dialogue",
-  "mode": "video",
-  "arabicAudio": false,
-  "speechScale": 0.8,
-  "unit": "Unit 10 · Partnership",
-  "number": "Conversation 6",
-  "title": "Write the partnership down",
-  "titleAr": "اكتبوا الشراكة",
-  "level": "CEFR B1",
-  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
-  "setting": "by video call · Damascus ↔ Shanghai · after the fortnight both were away",
-  "settingAr": "عبر مكالمة مرئية · دمشق ↔ شنغهاي · بعد الأسبوعين اللذين غاب فيهما كلاهما",
-  "accent": "teal",
-  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
-
-  "speakers": {
-    "lina": {
-      "name": "Lina",
-      "role": "Finance Manager, Al-Hasan",
-      "roleAr": "مديرة الشؤون المالية، الحسن",
-      "place": "Damascus",
-      "placeAr": "دمشق",
-      "backdrop": "damascus",
-      "side": "left",
-      "look": "lina",
-      "color": "#2bb3a3",
-      "voice": "en-US-AvaNeural",
-      "rate": "-6%",
-      "arVoice": "ar-SY-AmanyNeural",
-      "arRate": "-4%"
-    },
-    "chen": {
-      "name": "Ms. Chen",
-      "role": "NorthBridge Industrial Trading",
-      "roleAr": "نورثبريدج للتجارة الصناعية",
-      "place": "Shanghai",
-      "placeAr": "شنغهاي",
-      "backdrop": "shanghai",
-      "side": "right",
-      "look": "chen",
-      "color": "#e0943a",
-      "voice": "en-US-EmmaNeural",
-      "rate": "-6%",
-      "arVoice": "ar-LB-LaylaNeural",
-      "arRate": "-4%"
-    }
+ "id": "u10conv6",
+ "kind": "dialogue",
+ "mode": "video",
+ "arabicAudio": false,
+ "speechScale": 0.8,
+ "unit": "Unit 10 · Partnership",
+ "number": "Conversation 6",
+ "title": "Write the partnership down",
+ "titleAr": "اكتبوا الشراكة",
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "setting": "by video call · Damascus ↔ Shanghai · after the fortnight both were away",
+ "settingAr": "عبر مكالمة مرئية · دمشق ↔ شنغهاي · بعد الأسبوعين اللذين غاب فيهما كلاهما",
+ "accent": "teal",
+ "narrator": {
+  "voice": "en-US-BrianNeural",
+  "rate": "-6%"
+ },
+ "speakers": {
+  "lina": {
+   "name": "Lina",
+   "role": "Finance Manager, Al-Hasan",
+   "roleAr": "مديرة الشؤون المالية، الحسن",
+   "place": "Damascus",
+   "placeAr": "دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "lina",
+   "color": "#2bb3a3",
+   "voice": "en-US-AvaNeural",
+   "rate": "-6%",
+   "arVoice": "ar-SY-AmanyNeural",
+   "arRate": "-4%"
   },
-
-  "preview": {
-    "headline": "Before you listen",
-    "headlineAr": "قبل الاستماع",
-    "lines": [
-      {
-        "en": "For three years the partnership ran on two people's memories.",
-        "ar": "لثلاث سنوات سارت الشراكة على ذاكرتَي شخصين.",
-        "icon": "partnership"
-      },
-      {
-        "en": "Then both of them were away for the same fortnight, and a routine order became difficult.",
-        "ar": "ثم غاب كلاهما الأسبوعين نفسيهما، فصارت طلبية اعتيادية صعبة.",
-        "icon": "calendar2"
-      },
-      {
-        "en": "Listen for turning a friendship into a foundation.",
-        "ar": "استمع إلى تحويل الصداقة إلى أساس.",
-        "icon": "living_doc"
-      }
-    ],
-    "teaser": {
-      "en": "A friendship should be the foundation of the partnership, not its filing system.",
-      "ar": "الصداقة ينبغي أن تكون أساس الشراكة، لا نظام حفظ ملفاتها."
-    }
-  },
-
-  "vocab": {
-    "headline": "Useful phrases",
-    "headlineAr": "عبارات مفيدة",
-    "items": [
-      {
-        "term": "it lives only in your head and mine",
-        "def": "naming knowledge that exists nowhere written",
-        "ar": "تعيش فقط في رأسك ورأسي",
-        "arDef": "تسمية معرفة لا وجود لها مكتوباً",
-        "icon": "partnership"
-      },
-      {
-        "term": "a fragile one that looks strong",
-        "def": "a weakness hidden by how well things run",
-        "ar": "هشّة تبدو قوية",
-        "arDef": "ضعف يخفيه حُسن سير الأمور",
-        "icon": "bottle_bad"
-      },
-      {
-        "term": "All true, all invisible.",
-        "def": "agreed facts that are written nowhere",
-        "ar": "كله صحيح، كله غير مرئي.",
-        "arDef": "وقائع متفق عليها غير مكتوبة في أي مكان",
-        "icon": "no_name"
-      },
-      {
-        "term": "a living document",
-        "def": "one record kept current as things change",
-        "ar": "وثيقة حيّة",
-        "arDef": "سجل واحد يبقى محدَّثاً مع التغيّر",
-        "icon": "living_doc"
-      },
-      {
-        "term": "inherit a document, not a mystery",
-        "def": "leaving successors a record, not guesswork",
-        "ar": "يرثون وثيقة، لا لغزاً",
-        "arDef": "ترك سجل للخلفاء بدل التخمين",
-        "icon": "role_card"
-      }
-    ]
-  },
-
-  "dialogue": [
-    {
-      "sp": "lina",
-      "en": "Ms. Chen, while we were both on holiday, Damascus handled one of your orders and discovered how much of our partnership lives only in your head and mine.",
-      "ar": "سيدة تشين، بينما كنا كلانا في إجازة، عالجت دمشق إحدى طلبياتك واكتشفت كم من شراكتنا يعيش فقط في رأسك ورأسي.",
-      "mood": "warm",
-      "phrase": "it lives only in your head and mine",
-      "cues": [
-        { "at": "head", "icon": "partnership", "label": "it lives in two heads", "tone": "warn", "big": true, "term": true }
-      ]
-    },
-    {
-      "sp": "chen",
-      "en": "I heard. Your colleague emailed mine three times, and neither of them knew the answers. It was a little embarrassing for both companies.",
-      "ar": "سمعت. راسل زميلك زميلتي ثلاث مرات، ولم يعرف أيٌّ منهما الأجوبة. كان الأمر محرجاً قليلاً للشركتين.",
-      "mood": "neutral",
-      "cues": [
-        { "at": "three", "icon": "email_doc", "label": "3 emails, no answers", "tone": "bad" }
-      ]
-    },
-    {
-      "sp": "lina",
-      "en": "It was. Three years of good work, and a routine order became difficult the moment the two of us were unavailable. That is not a strong partnership. That is a fragile one that looks strong.",
-      "ar": "صحيح. ثلاث سنوات من العمل الجيد، وطلبية اعتيادية صارت صعبة لحظة أن غبنا نحن الاثنتان. هذه ليست شراكة قوية. بل هشّة تبدو قوية.",
-      "mood": "firm",
-      "phrase": "a fragile one that looks strong",
-      "cues": [
-        { "at": "fragile", "icon": "bottle_bad", "label": "fragile, dressed as strong", "tone": "bad", "big": true, "term": true }
-      ]
-    },
-    {
-      "sp": "chen",
-      "en": "What did they not know?",
-      "ar": "ماذا لم يعرفا؟",
-      "mood": "neutral",
-      "cues": []
-    },
-    {
-      "sp": "lina",
-      "en": "Whether the quarter is two thousand tonnes or two thousand two hundred. Whether the discount covers the special-bag surcharge. Whether payment is thirty days or forty-five. All agreed between us, all written nowhere.",
-      "ar": "هل الربع ألفا طن أم ألفان ومئتان. هل يغطي الخصم الرسم الإضافي للأكياس الخاصة. هل الدفع ثلاثون يوماً أم خمسة وأربعون. كله متفق عليه بيننا، كله غير مكتوب في أي مكان.",
-      "mood": "firm",
-      "cues": [
-        {
-          "at": "agreed", "kind": "doc", "tone": "bad", "docType": "all agreed, all unwritten",
-          "title": "what Damascus could not answer",
-          "rows": [
-            ["Quarter: 2,000 or 2,200 tonnes?", "verbal"],
-            ["Discount on the bag surcharge?", "unknown"],
-            ["Payment: 30 or 45 days?", "an exception"]
-          ],
-          "totalLabel": "Written down", "total": "nowhere"
-        }
-      ]
-    },
-    {
-      "sp": "chen",
-      "en": "All true, all invisible. I take half the blame — I never wrote my side down either.",
-      "ar": "كله صحيح، كله غير مرئي. أتحمّل نصف اللوم — فأنا أيضاً لم أكتب جانبي قط.",
-      "mood": "warm",
-      "phrase": "All true, all invisible.",
-      "cues": [
-        { "at": "invisible", "icon": "no_name", "label": "all true, all invisible", "tone": "bad", "term": true }
-      ]
-    },
-    {
-      "sp": "lina",
-      "en": "There is no blame. It worked precisely because we get on well. But I want to turn that into something that survives us both being away. One living document, every figure and exception, with the reason beside each.",
-      "ar": "لا لوم. نجح الأمر تحديداً لأننا منسجمتان. لكني أريد تحويل ذلك إلى شيء يصمد حين نغيب كلتانا. وثيقة حيّة واحدة، كل رقم واستثناء، مع السبب بجانب كلٍّ.",
-      "mood": "firm",
-      "phrase": "a living document",
-      "cues": [
-        { "at": "living", "icon": "living_doc", "label": "one living document", "tone": "good", "big": true, "term": true }
-      ]
-    },
-    {
-      "sp": "chen",
-      "en": "Send it to me and I will correct it. I can already think of two numbers you will have remembered slightly wrong.",
-      "ar": "أرسليها لي وسأصحّحها. أستطيع الآن التفكير في رقمين ستكونين قد تذكّرتهما خطأً قليلاً.",
-      "mood": "warm",
-      "cues": [
-        { "at": "correct", "icon": "approve", "label": "she will correct it", "tone": "good" }
-      ]
-    },
-    {
-      "sp": "lina",
-      "en": "I am sure I have. That is exactly why it has to leave our heads. A friendship should be the foundation of the partnership, not its filing system.",
-      "ar": "متأكدة أنني فعلت. ولهذا بالضبط يجب أن يخرج من رأسينا. الصداقة ينبغي أن تكون أساس الشراكة، لا نظام حفظ ملفاتها.",
-      "mood": "warm",
-      "cues": [
-        { "at": "foundation", "icon": "partnership", "label": "a foundation, not a filing system", "tone": "good", "big": true }
-      ]
-    },
-    {
-      "sp": "chen",
-      "en": "Well said. When our successors run this in ten years, they should inherit a document, not a mystery.",
-      "ar": "أحسنتِ القول. حين يدير خلفاؤنا هذا بعد عشر سنوات، ينبغي أن يرثوا وثيقة، لا لغزاً.",
-      "mood": "warm",
-      "phrase": "inherit a document, not a mystery",
-      "cues": [
-        { "at": "inherit", "icon": "role_card", "label": "inherit a document, not a mystery", "tone": "good", "big": true, "term": true }
-      ]
-    },
-    {
-      "sp": "lina",
-      "en": "That is the whole idea. We write it down now, while we are both still here to remember what it means.",
-      "ar": "تلك هي الفكرة كلها. نكتبها الآن، بينما لا نزال كلتانا هنا لنتذكّر ما تعنيه.",
-      "mood": "warm",
-      "cues": [
-        { "at": "now", "icon": "living_doc", "label": "write it while we still remember", "tone": "good" }
-      ]
-    }
-  ],
-
-  "takeaway": {
-    "en": "A partnership that only two people understand is fragile, however smoothly it runs. Write it into one living document now, while both of you still remember what it means.",
-    "ar": "الشراكة التي لا يفهمها إلا شخصان هشّة مهما سارت بسلاسة. اكتبها في وثيقة حيّة واحدة الآن، بينما لا يزال كلاكما يتذكّر ما تعنيه.",
-    "icon": "living_doc"
-  },
-
-  "questions": {
-    "headline": "Comprehension",
-    "headlineAr": "أسئلة الفهم",
-    "items": [
-      { "en": "What did the two weeks of absence reveal about the partnership?", "ar": "ماذا كشف أسبوعا الغياب عن الشراكة؟" },
-      { "en": "Why does Lina call the partnership 'fragile that looks strong'?", "ar": "لماذا تصف لينا الشراكة بأنها «هشّة تبدو قوية»؟" },
-      { "en": "Give two specific things the Damascus office did not know.", "ar": "اذكر أمرين محددين لم يعرفهما مكتب دمشق." },
-      { "en": "What does Lina propose, and what is to be written beside each figure?", "ar": "ماذا تقترح لينا، وما الذي يُكتب بجانب كل رقم؟" },
-      { "en": "What does Ms. Chen mean about their 'successors'?", "ar": "ماذا تقصد السيدة تشين بشأن «خلفائهم»؟" }
-    ]
-  },
-
-  "discussion": {
-    "headline": "Role-play",
-    "headlineAr": "تمثيل الأدوار",
-    "en": "Student A wants to write down a partnership that has always run on personal memory. Student B is the partner, slightly reluctant to formalise a friendly arrangement. Agree what goes in the document and why.",
-    "ar": "الطالب (أ) يريد كتابة شراكة ظلّت تعمل دائماً على الذاكرة الشخصية. والطالب (ب) هو الشريك، متردّد قليلاً في إضفاء الطابع الرسمي على ترتيب ودّي. اتفقا على ما يدخل الوثيقة ولماذا."
+  "chen": {
+   "name": "Ms. Chen",
+   "role": "NorthBridge Industrial Trading",
+   "roleAr": "نورثبريدج للتجارة الصناعية",
+   "place": "Shanghai",
+   "placeAr": "شنغهاي",
+   "backdrop": "shanghai",
+   "side": "right",
+   "look": "chen",
+   "color": "#e0943a",
+   "voice": "en-US-EmmaNeural",
+   "rate": "-6%",
+   "arVoice": "ar-LB-LaylaNeural",
+   "arRate": "-4%"
   }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل الاستماع",
+  "lines": [
+   {
+    "en": "For three years the partnership ran on two people's memories.",
+    "ar": "لثلاث سنوات سارت الشراكة على ذاكرتَي شخصين.",
+    "icon": "partnership"
+   },
+   {
+    "en": "Then both of them were away for the same fortnight, and a routine order became difficult.",
+    "ar": "ثم غاب كلاهما الأسبوعين نفسيهما، فصارت طلبية اعتيادية صعبة.",
+    "icon": "calendar2"
+   },
+   {
+    "en": "Listen for turning a friendship into a foundation.",
+    "ar": "استمع إلى تحويل الصداقة إلى أساس.",
+    "icon": "living_doc"
+   }
+  ],
+  "teaser": {
+   "en": "A friendship should be the foundation of the partnership, not its filing system.",
+   "ar": "الصداقة ينبغي أن تكون أساس الشراكة، لا نظام حفظ ملفاتها."
+  }
+ },
+ "vocab": {
+  "headline": "Useful phrases",
+  "headlineAr": "عبارات مفيدة",
+  "items": [
+   {
+    "term": "it lives only in your head and mine",
+    "def": "naming knowledge that exists nowhere written",
+    "ar": "تعيش فقط في رأسك ورأسي",
+    "arDef": "تسمية معرفة لا وجود لها مكتوباً",
+    "icon": "partnership"
+   },
+   {
+    "term": "a fragile one that looks strong",
+    "def": "a weakness hidden by how well things run",
+    "ar": "هشّة تبدو قوية",
+    "arDef": "ضعف يخفيه حُسن سير الأمور",
+    "icon": "bottle_bad"
+   },
+   {
+    "term": "All true, all invisible.",
+    "def": "agreed facts that are written nowhere",
+    "ar": "كله صحيح، كله غير مرئي.",
+    "arDef": "وقائع متفق عليها غير مكتوبة في أي مكان",
+    "icon": "no_name"
+   },
+   {
+    "term": "a living document",
+    "def": "one record kept current as things change",
+    "ar": "وثيقة حيّة",
+    "arDef": "سجل واحد يبقى محدَّثاً مع التغيّر",
+    "icon": "living_doc"
+   },
+   {
+    "term": "inherit a document, not a mystery",
+    "def": "leaving successors a record, not guesswork",
+    "ar": "يرثون وثيقة، لا لغزاً",
+    "arDef": "ترك سجل للخلفاء بدل التخمين",
+    "icon": "role_card"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "lina",
+   "en": "Ms. Chen, while we were both on holiday, Damascus handled one of your orders and discovered how much of our partnership lives only in your head and mine.",
+   "ar": "سيدة تشين، بينما كنا كلانا في إجازة، عالجت دمشق إحدى طلبياتك واكتشفت كم من شراكتنا يعيش فقط في رأسك ورأسي.",
+   "mood": "warm",
+   "phrase": "it lives only in your head and mine",
+   "cues": [
+    {
+     "at": "head",
+     "icon": "partnership",
+     "label": "it lives in two heads",
+     "tone": "warn",
+     "big": true,
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "chen",
+   "en": "I heard. Your colleague emailed mine three times, and neither of them knew the answers. It was a little embarrassing for both companies.",
+   "ar": "سمعت. راسل زميلك زميلتي ثلاث مرات، ولم يعرف أيٌّ منهما الأجوبة. كان الأمر محرجاً قليلاً للشركتين.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "three",
+     "icon": "email_doc",
+     "label": "3 emails, no answers",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "It was. Three years of good work, and a routine order became difficult the moment the two of us were unavailable. That is not a strong partnership. That is a fragile one that looks strong.",
+   "ar": "صحيح. ثلاث سنوات من العمل الجيد، وطلبية اعتيادية صارت صعبة لحظة أن غبنا نحن الاثنتان. هذه ليست شراكة قوية. بل هشّة تبدو قوية.",
+   "mood": "firm",
+   "phrase": "a fragile one that looks strong",
+   "cues": [
+    {
+     "at": "fragile",
+     "icon": "bottle_bad",
+     "label": "fragile, dressed as strong",
+     "tone": "bad",
+     "big": true,
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "chen",
+   "en": "What did they not know?",
+   "ar": "ماذا لم يعرفا؟",
+   "mood": "neutral",
+   "cues": []
+  },
+  {
+   "sp": "lina",
+   "en": "Whether the quarter is two thousand tonnes or two thousand two hundred. Whether the discount covers the special-bag surcharge. Whether payment is thirty days or forty-five. All agreed between us, all written nowhere.",
+   "ar": "هل الربع ألفا طن أم ألفان ومئتان. هل يغطي الخصم الرسم الإضافي للأكياس الخاصة. هل الدفع ثلاثون يوماً أم خمسة وأربعون. كله متفق عليه بيننا، كله غير مكتوب في أي مكان.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "agreed",
+     "kind": "doc",
+     "tone": "bad",
+     "docType": "all agreed, all unwritten",
+     "title": "what Damascus could not answer",
+     "rows": [
+      [
+       "Quarter: 2,000 or 2,200 tonnes?",
+       "verbal"
+      ],
+      [
+       "Discount on the bag surcharge?",
+       "unknown"
+      ],
+      [
+       "Payment: 30 or 45 days?",
+       "an exception"
+      ]
+     ],
+     "totalLabel": "Written down",
+     "total": "nowhere"
+    }
+   ]
+  },
+  {
+   "sp": "chen",
+   "en": "All true, all invisible. I take half the blame — I never wrote my side down either.",
+   "ar": "كله صحيح، كله غير مرئي. أتحمّل نصف اللوم — فأنا أيضاً لم أكتب جانبي قط.",
+   "mood": "warm",
+   "phrase": "All true, all invisible.",
+   "cues": [
+    {
+     "at": "invisible",
+     "icon": "no_name",
+     "label": "all true, all invisible",
+     "tone": "bad",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "There is no blame. It worked precisely because we get on well. But I want to turn that into something that survives us both being away. One living document, every figure and exception, with the reason beside each.",
+   "ar": "لا لوم. نجح الأمر تحديداً لأننا منسجمتان. لكني أريد تحويل ذلك إلى شيء يصمد حين نغيب كلتانا. وثيقة حيّة واحدة، كل رقم واستثناء، مع السبب بجانب كلٍّ.",
+   "mood": "firm",
+   "phrase": "a living document",
+   "cues": [
+    {
+     "at": "living",
+     "icon": "living_doc",
+     "label": "one living document",
+     "tone": "good",
+     "big": true,
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "chen",
+   "en": "Send it to me and I will correct it. I can already think of two numbers you will have remembered slightly wrong.",
+   "ar": "أرسليها لي وسأصحّحها. أستطيع الآن التفكير في رقمين ستكونين قد تذكّرتهما خطأً قليلاً.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "correct",
+     "icon": "approve",
+     "label": "she will correct it",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "I am sure I have. That is exactly why it has to leave our heads. A friendship should be the foundation of the partnership, not its filing system.",
+   "ar": "متأكدة أنني فعلت. ولهذا بالضبط يجب أن يخرج من رأسينا. الصداقة ينبغي أن تكون أساس الشراكة، لا نظام حفظ ملفاتها.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "foundation",
+     "icon": "partnership",
+     "label": "a foundation, not a filing system",
+     "tone": "good",
+     "big": true
+    }
+   ]
+  },
+  {
+   "sp": "chen",
+   "en": "Well said. When our successors run this in ten years, they should inherit a document, not a mystery.",
+   "ar": "أحسنتِ القول. حين يدير خلفاؤنا هذا بعد عشر سنوات، ينبغي أن يرثوا وثيقة، لا لغزاً.",
+   "mood": "warm",
+   "phrase": "inherit a document, not a mystery",
+   "cues": [
+    {
+     "at": "inherit",
+     "icon": "role_card",
+     "label": "inherit a document, not a mystery",
+     "tone": "good",
+     "big": true,
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "That is the whole idea. We write it down now, while we are both still here to remember what it means.",
+   "ar": "تلك هي الفكرة كلها. نكتبها الآن، بينما لا نزال كلتانا هنا لنتذكّر ما تعنيه.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "now",
+     "icon": "living_doc",
+     "label": "write it while we still remember",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A partnership that only two people understand is fragile, however smoothly it runs. Write it into one living document now, while both of you still remember what it means.",
+  "ar": "الشراكة التي لا يفهمها إلا شخصان هشّة مهما سارت بسلاسة. اكتبها في وثيقة حيّة واحدة الآن، بينما لا يزال كلاكما يتذكّر ما تعنيه.",
+  "icon": "living_doc"
+ },
+ "questions": {
+  "headline": "Comprehension",
+  "headlineAr": "أسئلة الفهم",
+  "items": [
+   {
+    "en": "What did the two weeks of absence reveal about the partnership?",
+    "ar": "ماذا كشف أسبوعا الغياب عن الشراكة؟"
+   },
+   {
+    "en": "Why does Lina call the partnership 'fragile that looks strong'?",
+    "ar": "لماذا تصف لينا الشراكة بأنها «هشّة تبدو قوية»؟"
+   },
+   {
+    "en": "Give two specific things the Damascus office did not know.",
+    "ar": "اذكر أمرين محددين لم يعرفهما مكتب دمشق."
+   },
+   {
+    "en": "What does Lina propose, and what is to be written beside each figure?",
+    "ar": "ماذا تقترح لينا، وما الذي يُكتب بجانب كل رقم؟"
+   },
+   {
+    "en": "What does Ms. Chen mean about their 'successors'?",
+    "ar": "ماذا تقصد السيدة تشين بشأن «خلفائهم»؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "تمثيل الأدوار",
+  "en": "Student A wants to write down a partnership that has always run on personal memory. Student B is the partner, slightly reluctant to formalise a friendly arrangement. Agree what goes in the document and why.",
+  "ar": "الطالب (أ) يريد كتابة شراكة ظلّت تعمل دائماً على الذاكرة الشخصية. والطالب (ب) هو الشريك، متردّد قليلاً في إضفاء الطابع الرسمي على ترتيب ودّي. اتفقا على ما يدخل الوثيقة ولماذا."
+ },
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ }
 }

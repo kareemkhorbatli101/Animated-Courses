@@ -1,228 +1,326 @@
 {
-  "id": "u10text4",
-  "kind": "reading",
-  "unit": "Unit 10 · Partnership",
-  "number": "Text 4",
-  "title": "The discount that forgot why",
-  "titleAr": "الخصم الذي نسي سببه",
-  "level": "CEFR B1",
-  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
-  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
-  "accent": "amber",
-  "speechScale": 0.8,
-
-  "preview": {
-    "headline": "Before you read",
-    "headlineAr": "قبل القراءة",
-    "lines": [
-      {
-        "en": "Three years ago you gave a partner fifteen per cent off, for a reason.",
-        "ar": "قبل ثلاث سنوات منحت شريكاً خصماً خمسة عشر بالمئة، لسبب.",
-        "icon": "price_tag"
-      },
-      {
-        "en": "The reason ended two years ago. The discount did not.",
-        "ar": "انتهى السبب قبل عامين. أما الخصم فلا.",
-        "icon": "calendar_q"
-      },
-      {
-        "en": "Who should notice?",
-        "ar": "من الذي ينبغي أن يلاحظ؟",
-        "icon": "question"
-      }
-    ],
-    "teaser": {
-      "en": "A good price is a price both sides can still explain out loud three years later.",
-      "ar": "السعر الجيد هو سعرٌ يستطيع الطرفان شرحه بصوت عالٍ بعد ثلاث سنوات."
-    }
-  },
-
-  "vocab": {
-    "headline": "Words to listen for",
-    "headlineAr": "كلمات انتبه لها",
-    "items": [
-      {
-        "term": "efficient",
-        "ipa": "/ɪˈfɪʃ.ənt/",
-        "def": "working well with little waste",
-        "ar": "كفؤ / عالي الكفاءة",
-        "arDef": "يعمل جيداً بأقل هدر",
-        "icon": "growth_arrow"
-      },
-      {
-        "term": "out of date",
-        "ipa": "/aʊt əv deɪt/",
-        "def": "no longer matching the current situation",
-        "ar": "قديم / لم يعد صالحاً",
-        "arDef": "لم يعد يطابق الوضع الحالي",
-        "icon": "calendar_q"
-      },
-      {
-        "term": "a formula",
-        "ipa": "/ˈfɔː.mjə.lə/",
-        "def": "a rule for calculating a number",
-        "ar": "صيغة / معادلة",
-        "arDef": "قاعدة لحساب رقم",
-        "icon": "ledger"
-      },
-      {
-        "term": "arbitrary",
-        "ipa": "/ˈɑː.bɪ.trər.i/",
-        "def": "decided for no clear reason",
-        "ar": "اعتباطي",
-        "arDef": "مقرَّر دون سبب واضح",
-        "icon": "question"
-      },
-      {
-        "term": "to justify",
-        "ipa": "/ˈdʒʌs.tɪ.faɪ/",
-        "def": "to give a good reason for something",
-        "ar": "يبرّر",
-        "arDef": "يقدّم سبباً وجيهاً لشيء",
-        "icon": "scale_fair"
-      }
-    ]
-  },
-
-  "paragraphs": [
-    {
-      "scene": "bank",
-      "chapter": "A discount with a reason",
-      "chapterAr": "خصمٌ له سبب",
-      "lines": [
-        {
-          "en": "When NorthBridge became a partner, Al-Hasan gave a fifteen per cent discount. The reason was clear and good: NorthBridge had committed to large, regular orders, and regular volume let the Aleppo plant run more efficiently.",
-          "ar": "حين صارت نورثبريدج شريكاً، منحها الحسن خصماً خمسة عشر بالمئة. وكان السبب واضحاً وجيداً: فقد التزمت نورثبريدج بطلبيات كبيرة منتظمة، والحجم المنتظم أتاح لمصنع حلب العمل بكفاءة أعلى.",
-          "cues": [
-            { "at": "fifteen", "icon": "price_tag", "label": "15% discount", "tone": "good" },
-            { "at": "efficiently", "icon": "growth_arrow", "label": "volume → plant efficiency", "tone": "good", "term": true }
-          ]
-        },
-        {
-          "en": "The discount shared the saving that the volume created.",
-          "ar": "وشارك الخصمُ الوفرَ الذي خلقه الحجم.",
-          "cues": [
-            { "at": "saving", "icon": "scale_fair", "label": "the discount shared the saving", "tone": "good" }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "office_damascus",
-      "chapter": "A small sum nobody asked for",
-      "chapterAr": "حسابٌ صغير لم يطلبه أحد",
-      "lines": [
-        {
-          "en": "Three years later, Huda was reviewing the partner accounts and did a small sum that nobody had asked her to do. NorthBridge's orders had grown, but so had the plant's costs — fuel, bags, haulage.",
-          "ar": "بعد ثلاث سنوات، كانت هدى تراجع حسابات الشركاء، فأجرت حساباً صغيراً لم يطلبه منها أحد. فقد نمت طلبيات نورثبريدج، لكن تكاليف المصنع نمت أيضاً — الوقود والأكياس والنقل.",
-          "cues": [
-            { "at": "costs", "icon": "profit_loss", "label": "plant costs rose too", "tone": "warn" }
-          ]
-        },
-        {
-          "en": "The efficiency saving that had justified the fifteen per cent had quietly shrunk to about six.",
-          "ar": "وفر الكفاءة الذي برّر الخمسة عشر بالمئة تقلّص بهدوء إلى نحو ستة.",
-          "cues": [
-            {
-              "at": "shrunk", "kind": "compare", "term": true,
-              "a": { "label": "Three years ago, the saving", "value": "≈ 15%", "tone": "good" },
-              "b": { "label": "Today, the saving", "value": "≈ 6%", "tone": "warn" },
-              "note": "the discount stayed at 15%"
-            }
-          ]
-        },
-        {
-          "en": "In other words, Al-Hasan was giving away nine per cent for a reason that no longer existed. On the current volume, that was a real sum every quarter.",
-          "ar": "بعبارة أخرى، كان الحسن يتنازل عن تسعة بالمئة لسبب لم يعد موجوداً. وعلى الحجم الحالي، كان ذلك مبلغاً حقيقياً كل ربع.",
-          "cues": [
-            { "at": "nine", "icon": "deduct", "label": "9% given away for nothing", "tone": "bad", "big": true }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "bank",
-      "chapter": "Out of date, not wrong",
-      "chapterAr": "قديم، لا خاطئ",
-      "lines": [
-        {
-          "en": "The easy response was to raise the price, and the lazy one was to leave it. Lina did neither. She saw that the discount was not wrong — it was simply out of date, and a number that is out of date is nobody's fault and everybody's problem.",
-          "ar": "كان الردّ السهل رفع السعر، والكسول تركه. لم تفعل لينا أياً منهما. رأت أن الخصم ليس خاطئاً — بل قديماً فحسب، والرقم القديم ليس ذنب أحد لكنه مشكلة الجميع.",
-          "cues": [
-            { "at": "date", "icon": "calendar_q", "label": "out of date, not wrong", "tone": "key", "big": true, "term": true }
-          ]
-        },
-        {
-          "en": "Mr. Tarek telephoned Ms. Chen. He did not announce a price rise. He explained the original logic, showed her the two numbers, and proposed something unusual: a discount that moved with the volume, reviewed every year.",
-          "ar": "اتصل السيد طارق بالسيدة تشين. لم يُعلن عن زيادة سعر. بل شرح المنطق الأصلي، وأراها الرقمين، واقترح أمراً غير معتاد: خصماً يتحرك مع الحجم، يُراجَع كل عام.",
-          "cues": [
-            {
-              "at": "proposed", "kind": "doc", "tone": "good", "docType": "the proposal",
-              "title": "a discount that stays current",
-              "rows": [
-                ["Moves with the volume", "each year"],
-                ["Reviewed against the real saving", "annually"],
-                ["Always explainable", "both sides"]
-              ],
-              "totalLabel": "Goes out of date", "total": "never"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "shanghai",
-      "chapter": "A price you can explain",
-      "chapterAr": "سعرٌ يمكنك شرحه",
-      "lines": [
-        {
-          "en": "Ms. Chen, who ran her own numbers for a living, agreed within a day. A fixed discount had always felt slightly arbitrary to her too.",
-          "ar": "وافقت السيدة تشين، التي تعيش من حساب أرقامها، خلال يوم. فالخصم الثابت كان دائماً يبدو لها هو الأخرى اعتباطياً بعض الشيء.",
-          "cues": [
-            { "at": "arbitrary", "icon": "question", "label": "a fixed discount felt arbitrary", "tone": "warn", "term": true }
-          ]
-        },
-        {
-          "en": "A discount tied to a formula both sides could see was easier to trust, even when it moved against her.",
-          "ar": "والخصم المرتبط بصيغة يراها الطرفان أسهل في الثقة، حتى حين يتحرك ضدّها.",
-          "cues": [
-            { "at": "formula", "icon": "ledger", "label": "a formula you can see", "tone": "good", "big": true, "term": true }
-          ]
-        },
-        {
-          "en": "\"A good price is not a low price,\" Lina told the team. \"It is a price both sides can still explain out loud three years later.\"",
-          "ar": "«السعر الجيد ليس سعراً منخفضاً،» قالت لينا للفريق. «بل سعرٌ يستطيع الطرفان شرحه بصوت عالٍ بعد ثلاث سنوات.»",
-          "cues": [
-            { "at": "explain", "icon": "scale_fair", "label": "a price you can still explain", "tone": "key", "big": true }
-          ]
-        }
-      ]
-    }
+ "id": "u10text4",
+ "kind": "reading",
+ "unit": "Unit 10 · Partnership",
+ "number": "Text 4",
+ "title": "The discount that forgot why",
+ "titleAr": "الخصم الذي نسي سببه",
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "narrator": {
+  "voice": "en-US-AndrewNeural",
+  "rate": "-8%",
+  "look": "narrator_m"
+ },
+ "accent": "amber",
+ "speechScale": 0.8,
+ "preview": {
+  "headline": "Before you read",
+  "headlineAr": "قبل القراءة",
+  "lines": [
+   {
+    "en": "Three years ago you gave a partner fifteen per cent off, for a reason.",
+    "ar": "قبل ثلاث سنوات منحت شريكاً خصماً خمسة عشر بالمئة، لسبب.",
+    "icon": "price_tag"
+   },
+   {
+    "en": "The reason ended two years ago. The discount did not.",
+    "ar": "انتهى السبب قبل عامين. أما الخصم فلا.",
+    "icon": "calendar_q"
+   },
+   {
+    "en": "Who should notice?",
+    "ar": "من الذي ينبغي أن يلاحظ؟",
+    "icon": "question"
+   }
   ],
-
-  "takeaway": {
-    "en": "A discount set for a reason should end when the reason does. Tie the price to a formula both sides can see, and it never quietly goes out of date.",
-    "ar": "الخصم الموضوع لسبب ينبغي أن ينتهي بانتهائه. اربط السعر بصيغة يراها الطرفان، فلا يصبح قديماً بهدوء أبداً.",
-    "icon": "scale_fair"
-  },
-
-  "questions": {
-    "headline": "Comprehension",
-    "headlineAr": "أسئلة الفهم",
-    "items": [
-      { "en": "Why did Al-Hasan give NorthBridge a fifteen per cent discount at first?", "ar": "لماذا منح الحسن نورثبريدج خصماً خمسة عشر بالمئة في البداية؟" },
-      { "en": "What did Huda's small calculation reveal three years later?", "ar": "ماذا كشف حساب هدى الصغير بعد ثلاث سنوات؟" },
-      { "en": "How much was Al-Hasan effectively giving away for no current reason?", "ar": "كم كان الحسن يتنازل عنه فعلياً دون سبب حالي؟" },
-      { "en": "Why does Lina say the discount was 'out of date' rather than 'wrong'?", "ar": "لماذا تقول لينا إن الخصم كان «قديماً» لا «خاطئاً»؟" },
-      { "en": "What did Mr. Tarek propose instead of a simple price rise?", "ar": "ماذا اقترح السيد طارق بدلاً من زيادة سعر بسيطة؟" },
-      { "en": "Why did Ms. Chen agree so quickly, even though the change could cost her?", "ar": "لماذا وافقت السيدة تشين بهذه السرعة، رغم أن التغيير قد يكلّفها؟" }
-    ]
-  },
-
-  "discussion": {
-    "headline": "Talk about it",
-    "headlineAr": "للنقاش",
-    "en": "Huda did a calculation nobody asked for, and it cost a partner some of their discount. Should an employee go looking for numbers that help the company at a partner's expense? Where does fair review become quiet greed?",
-    "ar": "أجرت هدى حساباً لم يطلبه أحد، وكلّف شريكاً بعض خصمه. فهل ينبغي للموظف أن يبحث عن أرقام تفيد الشركة على حساب شريك؟ وأين تتحوّل المراجعة العادلة إلى جشعٍ صامت؟"
+  "teaser": {
+   "en": "A good price is a price both sides can still explain out loud three years later.",
+   "ar": "السعر الجيد هو سعرٌ يستطيع الطرفان شرحه بصوت عالٍ بعد ثلاث سنوات."
   }
+ },
+ "vocab": {
+  "headline": "Words to listen for",
+  "headlineAr": "كلمات انتبه لها",
+  "items": [
+   {
+    "term": "efficient",
+    "ipa": "/ɪˈfɪʃ.ənt/",
+    "def": "working well with little waste",
+    "ar": "كفؤ / عالي الكفاءة",
+    "arDef": "يعمل جيداً بأقل هدر",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "out of date",
+    "ipa": "/aʊt əv deɪt/",
+    "def": "no longer matching the current situation",
+    "ar": "قديم / لم يعد صالحاً",
+    "arDef": "لم يعد يطابق الوضع الحالي",
+    "icon": "calendar_q"
+   },
+   {
+    "term": "a formula",
+    "ipa": "/ˈfɔː.mjə.lə/",
+    "def": "a rule for calculating a number",
+    "ar": "صيغة / معادلة",
+    "arDef": "قاعدة لحساب رقم",
+    "icon": "ledger"
+   },
+   {
+    "term": "arbitrary",
+    "ipa": "/ˈɑː.bɪ.trər.i/",
+    "def": "decided for no clear reason",
+    "ar": "اعتباطي",
+    "arDef": "مقرَّر دون سبب واضح",
+    "icon": "question"
+   },
+   {
+    "term": "to justify",
+    "ipa": "/ˈdʒʌs.tɪ.faɪ/",
+    "def": "to give a good reason for something",
+    "ar": "يبرّر",
+    "arDef": "يقدّم سبباً وجيهاً لشيء",
+    "icon": "scale_fair"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "scene": "bank",
+   "chapter": "A discount with a reason",
+   "chapterAr": "خصمٌ له سبب",
+   "lines": [
+    {
+     "en": "When NorthBridge became a partner, Al-Hasan gave a fifteen per cent discount. The reason was clear and good: NorthBridge had committed to large, regular orders, and regular volume let the Aleppo plant run more efficiently.",
+     "ar": "حين صارت نورثبريدج شريكاً، منحها الحسن خصماً خمسة عشر بالمئة. وكان السبب واضحاً وجيداً: فقد التزمت نورثبريدج بطلبيات كبيرة منتظمة، والحجم المنتظم أتاح لمصنع حلب العمل بكفاءة أعلى.",
+     "cues": [
+      {
+       "at": "fifteen",
+       "icon": "price_tag",
+       "label": "15% discount",
+       "tone": "good"
+      },
+      {
+       "at": "efficiently",
+       "icon": "growth_arrow",
+       "label": "volume → plant efficiency",
+       "tone": "good",
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "The discount shared the saving that the volume created.",
+     "ar": "وشارك الخصمُ الوفرَ الذي خلقه الحجم.",
+     "cues": [
+      {
+       "at": "saving",
+       "icon": "scale_fair",
+       "label": "the discount shared the saving",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "office_damascus",
+   "chapter": "A small sum nobody asked for",
+   "chapterAr": "حسابٌ صغير لم يطلبه أحد",
+   "lines": [
+    {
+     "en": "Three years later, Huda was reviewing the partner accounts and did a small sum that nobody had asked her to do. NorthBridge's orders had grown, but so had the plant's costs — fuel, bags, haulage.",
+     "ar": "بعد ثلاث سنوات، كانت هدى تراجع حسابات الشركاء، فأجرت حساباً صغيراً لم يطلبه منها أحد. فقد نمت طلبيات نورثبريدج، لكن تكاليف المصنع نمت أيضاً — الوقود والأكياس والنقل.",
+     "cues": [
+      {
+       "at": "costs",
+       "icon": "profit_loss",
+       "label": "plant costs rose too",
+       "tone": "warn"
+      }
+     ]
+    },
+    {
+     "en": "The efficiency saving that had justified the fifteen per cent had quietly shrunk to about six.",
+     "ar": "وفر الكفاءة الذي برّر الخمسة عشر بالمئة تقلّص بهدوء إلى نحو ستة.",
+     "cues": [
+      {
+       "at": "shrunk",
+       "kind": "compare",
+       "term": true,
+       "a": {
+        "label": "Three years ago, the saving",
+        "value": "≈ 15%",
+        "tone": "good"
+       },
+       "b": {
+        "label": "Today, the saving",
+        "value": "≈ 6%",
+        "tone": "warn"
+       },
+       "note": "the discount stayed at 15%"
+      }
+     ]
+    },
+    {
+     "en": "In other words, Al-Hasan was giving away nine per cent for a reason that no longer existed. On the current volume, that was a real sum every quarter.",
+     "ar": "بعبارة أخرى، كان الحسن يتنازل عن تسعة بالمئة لسبب لم يعد موجوداً. وعلى الحجم الحالي، كان ذلك مبلغاً حقيقياً كل ربع.",
+     "cues": [
+      {
+       "at": "nine",
+       "icon": "deduct",
+       "label": "9% given away for nothing",
+       "tone": "bad",
+       "big": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "bank",
+   "chapter": "Out of date, not wrong",
+   "chapterAr": "قديم، لا خاطئ",
+   "lines": [
+    {
+     "en": "The easy response was to raise the price, and the lazy one was to leave it. Lina did neither. She saw that the discount was not wrong — it was simply out of date, and a number that is out of date is nobody's fault and everybody's problem.",
+     "ar": "كان الردّ السهل رفع السعر، والكسول تركه. لم تفعل لينا أياً منهما. رأت أن الخصم ليس خاطئاً — بل قديماً فحسب، والرقم القديم ليس ذنب أحد لكنه مشكلة الجميع.",
+     "cues": [
+      {
+       "at": "date",
+       "icon": "calendar_q",
+       "label": "out of date, not wrong",
+       "tone": "key",
+       "big": true,
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "Mr. Tarek telephoned Ms. Chen. He did not announce a price rise. He explained the original logic, showed her the two numbers, and proposed something unusual: a discount that moved with the volume, reviewed every year.",
+     "ar": "اتصل السيد طارق بالسيدة تشين. لم يُعلن عن زيادة سعر. بل شرح المنطق الأصلي، وأراها الرقمين، واقترح أمراً غير معتاد: خصماً يتحرك مع الحجم، يُراجَع كل عام.",
+     "cues": [
+      {
+       "at": "proposed",
+       "kind": "doc",
+       "tone": "good",
+       "docType": "the proposal",
+       "title": "a discount that stays current",
+       "rows": [
+        [
+         "Moves with the volume",
+         "each year"
+        ],
+        [
+         "Reviewed against the real saving",
+         "annually"
+        ],
+        [
+         "Always explainable",
+         "both sides"
+        ]
+       ],
+       "totalLabel": "Goes out of date",
+       "total": "never"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "shanghai",
+   "chapter": "A price you can explain",
+   "chapterAr": "سعرٌ يمكنك شرحه",
+   "lines": [
+    {
+     "en": "Ms. Chen, who ran her own numbers for a living, agreed within a day. A fixed discount had always felt slightly arbitrary to her too.",
+     "ar": "وافقت السيدة تشين، التي تعيش من حساب أرقامها، خلال يوم. فالخصم الثابت كان دائماً يبدو لها هو الأخرى اعتباطياً بعض الشيء.",
+     "cues": [
+      {
+       "at": "arbitrary",
+       "icon": "question",
+       "label": "a fixed discount felt arbitrary",
+       "tone": "warn",
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "A discount tied to a formula both sides could see was easier to trust, even when it moved against her.",
+     "ar": "والخصم المرتبط بصيغة يراها الطرفان أسهل في الثقة، حتى حين يتحرك ضدّها.",
+     "cues": [
+      {
+       "at": "formula",
+       "icon": "ledger",
+       "label": "a formula you can see",
+       "tone": "good",
+       "big": true,
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "\"A good price is not a low price,\" Lina told the team. \"It is a price both sides can still explain out loud three years later.\"",
+     "ar": "«السعر الجيد ليس سعراً منخفضاً،» قالت لينا للفريق. «بل سعرٌ يستطيع الطرفان شرحه بصوت عالٍ بعد ثلاث سنوات.»",
+     "cues": [
+      {
+       "at": "explain",
+       "icon": "scale_fair",
+       "label": "a price you can still explain",
+       "tone": "key",
+       "big": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A discount set for a reason should end when the reason does. Tie the price to a formula both sides can see, and it never quietly goes out of date.",
+  "ar": "الخصم الموضوع لسبب ينبغي أن ينتهي بانتهائه. اربط السعر بصيغة يراها الطرفان، فلا يصبح قديماً بهدوء أبداً.",
+  "icon": "scale_fair"
+ },
+ "questions": {
+  "headline": "Comprehension",
+  "headlineAr": "أسئلة الفهم",
+  "items": [
+   {
+    "en": "Why did Al-Hasan give NorthBridge a fifteen per cent discount at first?",
+    "ar": "لماذا منح الحسن نورثبريدج خصماً خمسة عشر بالمئة في البداية؟"
+   },
+   {
+    "en": "What did Huda's small calculation reveal three years later?",
+    "ar": "ماذا كشف حساب هدى الصغير بعد ثلاث سنوات؟"
+   },
+   {
+    "en": "How much was Al-Hasan effectively giving away for no current reason?",
+    "ar": "كم كان الحسن يتنازل عنه فعلياً دون سبب حالي؟"
+   },
+   {
+    "en": "Why does Lina say the discount was 'out of date' rather than 'wrong'?",
+    "ar": "لماذا تقول لينا إن الخصم كان «قديماً» لا «خاطئاً»؟"
+   },
+   {
+    "en": "What did Mr. Tarek propose instead of a simple price rise?",
+    "ar": "ماذا اقترح السيد طارق بدلاً من زيادة سعر بسيطة؟"
+   },
+   {
+    "en": "Why did Ms. Chen agree so quickly, even though the change could cost her?",
+    "ar": "لماذا وافقت السيدة تشين بهذه السرعة، رغم أن التغيير قد يكلّفها؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "للنقاش",
+  "en": "Huda did a calculation nobody asked for, and it cost a partner some of their discount. Should an employee go looking for numbers that help the company at a partner's expense? Where does fair review become quiet greed?",
+  "ar": "أجرت هدى حساباً لم يطلبه أحد، وكلّف شريكاً بعض خصمه. فهل ينبغي للموظف أن يبحث عن أرقام تفيد الشركة على حساب شريك؟ وأين تتحوّل المراجعة العادلة إلى جشعٍ صامت؟"
+ },
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ }
 }
