@@ -1,0 +1,386 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 5",
+ "number": "Vocabulary",
+ "title": "The documents that travel",
+ "titleAr": "الوثائق التي تسافر",
+ "setting": "Part 1 · four papers, two clocks, and the six words that decide whether today is a good day",
+ "settingAr": "الجزء الأول · أربع أوراق، وساعتان، والكلمات الست التي تقرّر هل اليوم يوم جيد",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "A word, a picture, and what it really means",
+    "ar": "كلمة وصورة ومعناها الحقيقي",
+    "icon": "training"
+   },
+   {
+    "en": "Then a question — and the video waits",
+    "ar": "ثم سؤال — والفيديو ينتظر",
+    "icon": "question"
+   },
+   {
+    "en": "Answer out loud before the ring closes",
+    "ar": "أجب بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, with the reason",
+    "ar": "ثم الجواب، مع السبب",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "Four documents answer four questions: were the goods put on board, what is inside, what is it worth, and where was it made. Learn them that way and the set reads itself.",
+   "ar": "أربع وثائق تجيب أربعة أسئلة: هل وُضعت البضاعة على المتن، وما في الداخل، وكم تساوي، وحيث صُنعت. تعلّمها هكذا فتقرأ المجموعة نفسها."
+  }
+ },
+ "vocab": {
+  "headline": "The six that matter most",
+  "headlineAr": "الست الأهم",
+  "items": [
+   {
+    "term": "the bill of lading",
+    "def": "proves the goods were put on board",
+    "ar": "سند الشحن",
+    "arDef": "يثبت أنّ البضاعة وُضعت على المتن",
+    "icon": "bill_lading"
+   },
+   {
+    "term": "the consignee",
+    "def": "the company the goods are sent to",
+    "ar": "المرسل إليه",
+    "arDef": "الشركة التي تُرسل إليها البضاعة",
+    "icon": "buyer"
+   },
+   {
+    "term": "the ETA",
+    "def": "the expected day of arrival",
+    "ar": "الوصول المتوقّع",
+    "arDef": "يوم الوصول المرتقب",
+    "icon": "due_date"
+   },
+   {
+    "term": "the packing list",
+    "def": "says what is in each container",
+    "ar": "قائمة التعبئة",
+    "arDef": "تقول ما في كل حاوية",
+    "icon": "log_list"
+   },
+   {
+    "term": "the certificate of origin",
+    "def": "says where the goods were made",
+    "ar": "شهادة المنشأ",
+    "arDef": "تقول حيث صُنعت البضاعة",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "demurrage",
+    "def": "money charged when containers stay too long",
+    "ar": "الأرضيات",
+    "arDef": "مال يُفرض حين تبقى الحاويات طويلاً",
+    "icon": "two_clocks"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "The two ends of a shipment, and the company told when it arrives.",
+    "ar": "طرفا الشحنة، والشركة التي تُخبَر حين تصل.",
+    "icon": "cargo_ship",
+    "note": "the SHIPPER sends · the CONSIGNEE receives · the NOTIFY PARTY is told",
+    "noteAr": "الشاحن يرسل · والمرسل إليه يتلقّى · ويُخبَر طرف الإخبار"
+   },
+   "q": "The company the goods are sent to is the ____.",
+   "qAr": "الشركة التي تُرسل إليها البضاعة هي ____.",
+   "options": [
+    "shipper",
+    "consignee"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The consignee receives. The shipper sends.",
+   "whyAr": "المرسل إليه يتلقّى. والشاحن يرسل.",
+   "icon": "buyer",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The company told when the ship arrives is the ____.",
+   "qAr": "الشركة التي تُخبَر حين تصل السفينة هي ____.",
+   "options": [
+    "consignee",
+    "notify party"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The notify party is told. It is not always the owner.",
+   "whyAr": "طرف الإخبار يُخبَر. وليس المالك دائماً.",
+   "icon": "broadcast",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The paper that proves the goods were put on board.",
+    "ar": "الورقة التي تثبت أنّ البضاعة وُضعت على المتن.",
+    "icon": "bill_lading",
+    "note": "the BILL OF LADING — and it names the owner",
+    "noteAr": "سند الشحن — وهو يسمّي المالك"
+   },
+   "q": "The ____ proves that the goods were put on board.",
+   "qAr": "____ يثبت أنّ البضاعة وُضعت على المتن.",
+   "options": [
+    "packing list",
+    "bill of lading"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Only the bill of lading proves loading, and it names the owner.",
+   "whyAr": "سند الشحن وحده يثبت التحميل، وهو يسمّي المالك.",
+   "icon": "bill_lading",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two more papers: what is inside, and what it is worth.",
+    "ar": "ورقتان أخريان: ما في الداخل، وكم يساوي.",
+    "icon": "two_docs",
+    "note": "the PACKING LIST says what is in each container · the COMMERCIAL INVOICE says what the goods are worth",
+    "noteAr": "قائمة التعبئة تقول ما في كل حاوية · والفاتورة التجارية تقول كم تساوي البضاعة"
+   },
+   "q": "Open the ____ to see what is in container number twelve.",
+   "qAr": "افتح ____ لترى ما في الحاوية رقم اثني عشر.",
+   "options": [
+    "commercial invoice",
+    "packing list"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The packing list answers “what is in each container?”",
+   "whyAr": "قائمة التعبئة تجيب «ما في كل حاوية؟»",
+   "icon": "log_list",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which document answers “what are the goods worth?”",
+   "qAr": "أيّ وثيقة تجيب «كم تساوي البضاعة؟»",
+   "options": [
+    "the packing list",
+    "the commercial invoice"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The commercial invoice carries the value, and the duty is calculated from it.",
+   "whyAr": "الفاتورة التجارية تحمل القيمة، وتُحسب الرسوم منها.",
+   "icon": "invoice_due",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The paper that says where the goods were made.",
+    "ar": "الورقة التي تقول حيث صُنعت البضاعة.",
+    "icon": "stamp_ok",
+    "note": "the CERTIFICATE OF ORIGIN — and different origins pay different rates",
+    "noteAr": "شهادة المنشأ — والمناشئ المختلفة تدفع نسباً مختلفة"
+   },
+   "q": "Customs asked for the ____, because the duty depends on it.",
+   "qAr": "طلبت الجمارك ____، لأنّ الرسوم تتوقّف عليها.",
+   "options": [
+    "packing list",
+    "certificate of origin"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Origin changes the rate of duty, so customs always asks for it.",
+   "whyAr": "المنشأ يغيّر نسبة الرسوم، فتطلبه الجمارك دائماً.",
+   "icon": "stamp_ok",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two kinds of money charged for waiting.",
+    "ar": "نوعان من المال يُفرضان على الانتظار.",
+    "icon": "two_clocks",
+    "note": "STORAGE is charged by the port · DEMURRAGE is charged by the line for its own container",
+    "noteAr": "التخزين يفرضه الميناء · والأرضيات يفرضها الخط على حاويته"
+   },
+   "q": "After five days at the port, we start paying ____.",
+   "qAr": "بعد خمسة أيام في الميناء، نبدأ بدفع ____.",
+   "options": [
+    "duty",
+    "demurrage"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Demurrage is for the container itself. Duty is the tax on the goods.",
+   "whyAr": "الأرضيات على الحاوية نفسها. والرسوم ضريبة على البضاعة.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two words about dates and places.",
+    "ar": "كلمتان عن التواريخ والأماكن.",
+    "icon": "globe_scan",
+    "note": "the ETA is the expected day of arrival · the PORT OF DISCHARGE is where the goods are unloaded",
+    "noteAr": "الوصول المتوقّع هو يوم الوصول المرتقب · وميناء التفريغ حيث تُنزَّل البضاعة"
+   },
+   "q": "“The ____ is the twenty-fifth, but ships are often a day late.”",
+   "qAr": "«إنّ ____ هو الخامس والعشرون، لكن السفن تتأخّر يوماً كثيراً».",
+   "options": [
+    "port of discharge",
+    "ETA"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "ETA = estimated time of arrival. It is expected, not promised.",
+   "whyAr": "ETA = وقت الوصول المتوقّع. متوقّع، لا موعود.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Odd one out. Three belong to shipping. One belongs to pricing.",
+    "ar": "الكلمة الشاذة. ثلاث تنتمي إلى الشحن. وواحدة إلى التسعير.",
+    "icon": "question",
+    "note": "vessel · voyage · container · margin",
+    "noteAr": "السفينة · الرحلة البحرية · الحاوية · الهامش"
+   },
+   "q": "Which word is different: vessel · voyage · container · margin?",
+   "qAr": "أي كلمة مختلفة: السفينة · الرحلة البحرية · الحاوية · الهامش؟",
+   "options": [
+    "container",
+    "margin"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The first three are shipping. A margin is money.",
+   "whyAr": "الثلاث الأولى شحن. والهامش مال.",
+   "icon": "growth_arrow",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which word is different: shipper · consignee · notify party · demurrage?",
+   "qAr": "أي كلمة مختلفة: الشاحن · المرسل إليه · طرف الإخبار · الأرضيات؟",
+   "options": [
+    "notify party",
+    "demurrage"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Three are parties to a shipment. Demurrage is a charge.",
+   "whyAr": "ثلاث أطراف في شحنة. والأرضيات أجر.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which word is different: discharge · unload · release · invoice?",
+   "qAr": "أي كلمة مختلفة: التفريغ · الإنزال · الإفراج · الفاتورة؟",
+   "options": [
+    "release",
+    "invoice"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Three are things done at a port. An invoice is a document.",
+   "whyAr": "ثلاث أفعال تُفعل في ميناء. والفاتورة وثيقة.",
+   "icon": "invoice_new",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Classify: at sea, at customs, or on the road.",
+    "ar": "صنّف: في البحر، أو في الجمارك، أو على الطريق.",
+    "icon": "three_docs",
+    "note": "at sea: vessel, container · at customs: declaration, inspection, release order · on the road: haulage",
+    "noteAr": "في البحر: السفينة، الحاوية · في الجمارك: البيان، الفحص، أمر الإفراج · على الطريق: النقل البري"
+   },
+   "q": "Where does the word HAULAGE belong?",
+   "qAr": "إلى أين تنتمي كلمة «النقل البري»؟",
+   "options": [
+    "at customs",
+    "on the road"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Haulage is road transport, after release.",
+   "whyAr": "النقل البري نقل على الطريق، بعد الإفراج.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Fixed pairs. These shipping words always travel together.",
+    "ar": "أزواج ثابتة. كلمات الشحن هذه تسافر معاً دائماً.",
+    "icon": "match_docs",
+    "note": "bill of lading · port of discharge · certificate of origin · packing list · notify party · customs declaration",
+    "noteAr": "سند الشحن · ميناء التفريغ · شهادة المنشأ · قائمة التعبئة · طرف الإخبار · البيان الجمركي"
+   },
+   "q": "Complete the pair: “port of ____”.",
+   "qAr": "أكمل الزوج: «ميناء ____».",
+   "options": [
+    "lading",
+    "discharge"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Port of discharge — where the goods are unloaded.",
+   "whyAr": "ميناء التفريغ — حيث تُنزَّل البضاعة.",
+   "icon": "crane",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One paragraph holds the whole clearance in order.",
+    "ar": "فقرة واحدة تحمل التخليص كله بالترتيب.",
+    "icon": "log_list",
+    "note": "discharged → declaration submitted → inspected → consignee matched → cleared → released",
+    "noteAr": "مُفرَّغة → البيان مُقدَّم → مفحوصة → المرسل إليه مطابق → مخلَّصة → مُفرَج عنها"
+   },
+   "q": "“The containers are ____ on the twenty-sixth.” (taken off the ship)",
+   "qAr": "«تُ____ الحاويات في السادس والعشرين». (تُنزَّل من السفينة)",
+   "options": [
+    "released",
+    "discharged"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Discharged means taken off the ship. Released comes later, from customs.",
+   "whyAr": "مُفرَّغة تعني مُنزَّلة من السفينة. والإفراج يأتي لاحقاً، من الجمارك.",
+   "icon": "crane",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Learn each document by the question it answers, and each charge by who collects it. Then a document set is not six pages of English — it is four facts you can check in five minutes.",
+  "ar": "تعلّم كل وثيقة بالسؤال الذي تجيبه، وكل أجر بمن يحصّله. فلا تكون مجموعة الوثائق ست صفحات إنجليزية — بل أربع حقائق تراجعها في خمس دقائق.",
+  "icon": "match_docs"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Name the consignee, the notify party and the port of discharge on your company's last shipment — and say who read the set first.",
+  "ar": "اذكر المرسل إليه وطرف الإخبار وميناء التفريغ في آخر شحنة لشركتك — وقل من قرأ المجموعة أولاً."
+ },
+ "id": "b2u5vocab"
+}

@@ -1,0 +1,392 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 5",
+ "number": "Grammar",
+ "title": "The passive: the voice of a process",
+ "titleAr": "المجهول: صيغة العملية",
+ "setting": "Part 2 · present and past simple passive, by + agent, and the three mistakes that give it away",
+ "settingAr": "الجزء الثاني · المجهول في المضارع والماضي، وby + الفاعل، والأخطاء الثلاثة التي تفضحه",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "One rule at a time, with a picture",
+    "ar": "قاعدة واحدة في المرة، مع صورة",
+    "icon": "training"
+   },
+   {
+    "en": "Then a sentence to finish",
+    "ar": "ثم جملة لإكمالها",
+    "icon": "question"
+   },
+   {
+    "en": "Say it out loud before the ring closes",
+    "ar": "قلها بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, and why",
+    "ar": "ثم الجواب، ولماذا",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "Almost every procedure in the world is written in the passive — a shipping update, a safety instruction, a bank's terms. Learn it and you can read all of them.",
+   "ar": "تكاد كل عملية في العالم تُكتب بالمجهول — تحديث شحنة، وتعليمة سلامة، وشروط بنك. تعلّمه فتستطيع قراءتها كلها."
+  }
+ },
+ "vocab": {
+  "headline": "The form, in six lines",
+  "headlineAr": "الصيغة، في ستة أسطر",
+  "items": [
+   {
+    "term": "present passive",
+    "def": "am / is / are + past participle",
+    "ar": "المجهول في المضارع",
+    "arDef": "am / is / are + التصريف الثالث",
+    "icon": "log_list"
+   },
+   {
+    "term": "past passive",
+    "def": "was / were + past participle",
+    "ar": "المجهول في الماضي",
+    "arDef": "was / were + التصريف الثالث",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "the doer, if needed",
+    "def": "by + person or company",
+    "ar": "الفاعل، إن احتيج إليه",
+    "arDef": "by + شخص أو شركة",
+    "icon": "handshake"
+   },
+   {
+    "term": "the participle, not the past",
+    "def": "it was sent, not it was send",
+    "ar": "التصريف الثالث لا الماضي",
+    "arDef": "it was sent لا it was send",
+    "icon": "alert_mail"
+   },
+   {
+    "term": "no object, no passive",
+    "def": "the ship arrived — never was arrived",
+    "ar": "لا مفعول، فلا مجهول",
+    "arDef": "the ship arrived — وليس was arrived",
+    "icon": "block_rule"
+   },
+   {
+    "term": "by, never from",
+    "def": "cleared by Komosh",
+    "ar": "by لا from",
+    "arDef": "cleared by Komosh",
+    "icon": "partnership"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "We use the PASSIVE when the action matters more than the person who does it.",
+    "ar": "نستخدم المجهول حين يكون الفعل أهمّ من الشخص الذي يفعله.",
+    "icon": "inspect",
+    "note": "“The containers are inspected at the port.” Nobody needs to say who.",
+    "noteAr": "«تُفحص الحاويات في الميناء». ولا يحتاج أحد أن يقول من."
+   },
+   "q": "Why does English say “the containers are inspected”?",
+   "qAr": "لماذا تقول الإنجليزية «تُفحص الحاويات»؟",
+   "options": [
+    "because nobody knows who did it",
+    "because everybody already knows who does it"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Customs officers inspect containers — it is obvious, so it is left out.",
+   "whyAr": "ضبّاط الجمارك يفحصون الحاويات — وهذا واضح، فيُحذف.",
+   "icon": "inspect",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Present passive: AM / IS / ARE + the past participle.",
+    "ar": "المجهول في المضارع: am / is / are + التصريف الثالث.",
+    "icon": "log_list",
+    "note": "“The declaration IS SUBMITTED on the morning of arrival.”",
+    "noteAr": "«يُقدَّم البيان في صباح الوصول»."
+   },
+   "q": "“The containers ____ inspected at the port.”",
+   "qAr": "«____ الحاويات في الميناء».",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Containers is plural, so ARE inspected.",
+   "whyAr": "«الحاويات» جمع، فـ are inspected.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“The duty ____ calculated from the invoice value.”",
+   "qAr": "«____ الرسوم من قيمة الفاتورة».",
+   "options": [
+    "are",
+    "is"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Duty is singular, so IS calculated.",
+   "whyAr": "«الرسوم» مفرد هنا، فـ is calculated.",
+   "icon": "statement",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Past passive: WAS / WERE + the past participle.",
+    "ar": "المجهول في الماضي: was / were + التصريف الثالث.",
+    "icon": "two_clocks",
+    "note": "“The vessel WAS LOADED on the tenth. The containers WERE DISCHARGED on the twenty-sixth.”",
+    "noteAr": "«حُمّلت السفينة في العاشر. وفُرّغت الحاويات في السادس والعشرين»."
+   },
+   "q": "“The vessel ____ loaded on the tenth.”",
+   "qAr": "«____ السفينة في العاشر».",
+   "options": [
+    "were",
+    "was"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "One vessel, so WAS loaded.",
+   "whyAr": "سفينة واحدة، فـ was loaded.",
+   "icon": "cargo_ship",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“Four containers ____ opened at the port.”",
+   "qAr": "«____ أربع حاويات في الميناء».",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Four containers is plural, so WERE opened.",
+   "whyAr": "أربع حاويات جمع، فـ were opened.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Build the passive from the PAST PARTICIPLE, not the past simple.",
+    "ar": "ابنِ المجهول من التصريف الثالث، لا من الماضي البسيط.",
+    "icon": "alert_mail",
+    "note": "send → SENT · hold → HELD · take → TAKEN · pay → PAID · give → GIVEN",
+    "noteAr": "send → sent · hold → held · take → taken · pay → paid · give → given"
+   },
+   "q": "Which is correct?",
+   "qAr": "ما الصحيح؟",
+   "options": [
+    "The papers were send by courier.",
+    "The papers were sent by courier."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "WERE SENT — the past participle of send is sent, not send.",
+   "whyAr": "were sent — فالتصريف الثالث لـ send هو sent لا send.",
+   "icon": "email_doc",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“The consignment ____ for two days last week.” (hold)",
+   "qAr": "«____ الشحنة يومين الأسبوع الماضي». (hold)",
+   "options": [
+    "was hold",
+    "was held"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The past participle of hold is held.",
+   "whyAr": "التصريف الثالث لـ hold هو held.",
+   "icon": "hold_back",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Do NOT use the passive with a verb that takes no object.",
+    "ar": "لا تستخدم المجهول مع فعل لا يأخذ مفعولاً.",
+    "icon": "block_rule",
+    "note": "✗ The ship was arrived.  ✓ The ship arrived.",
+    "noteAr": "✗ The ship was arrived.  ✓ The ship arrived."
+   },
+   "q": "Which is correct?",
+   "qAr": "ما الصحيح؟",
+   "options": [
+    "The ship was arrived on the twenty-fifth.",
+    "The ship arrived on the twenty-fifth."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Arrive takes no object, so it has no passive at all.",
+   "whyAr": "arrive لا يأخذ مفعولاً، فلا مجهول له أصلاً.",
+   "icon": "cargo_ship",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Leave out the doer when it is obvious.",
+    "ar": "احذف الفاعل حين يكون واضحاً.",
+    "icon": "no_name",
+    "note": "“Customs inspect the containers.” → “The containers are inspected.”",
+    "noteAr": "«تفحص الجمارك الحاويات». → «تُفحص الحاويات»."
+   },
+   "q": "Make it passive: “Someone opened four containers.”",
+   "qAr": "اجعلها مجهولة: «فتح أحدهم أربع حاويات».",
+   "options": [
+    "Four containers were opened by someone.",
+    "Four containers were opened."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "“Someone” adds nothing, so it goes.",
+   "whyAr": "«أحدهم» لا تضيف شيئاً، فتذهب.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Keep the doer when naming them adds information.",
+    "ar": "احفظ الفاعل حين تضيف تسميته معلومة.",
+    "icon": "handshake",
+    "note": "“The chamber issued the certificate.” → “The certificate was issued BY THE CHAMBER.”",
+    "noteAr": "«أصدرت الغرفة الشهادة». → «أُصدرت الشهادة من الغرفة»."
+   },
+   "q": "Make it passive: “Komosh cleared the goods.”",
+   "qAr": "اجعلها مجهولة: «خلّصت كوموش البضاعة».",
+   "options": [
+    "The goods were cleared.",
+    "The goods were cleared by Komosh."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Which company cleared them matters, so keep BY KOMOSH.",
+   "whyAr": "أيّ شركة خلّصتها أمر يهمّ، فاحفظ by Komosh.",
+   "icon": "partnership",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Turning a passive back into an active sentence.",
+    "ar": "تحويل المجهول إلى معلوم مرة أخرى.",
+    "icon": "swap",
+    "note": "“The goods are cleared by Komosh.” → “Komosh clears the goods.”",
+    "noteAr": "«تُخلَّص البضاعة من كوموش». → «تخلّص كوموش البضاعة»."
+   },
+   "q": "Make it active: “The steel was loaded by the mill on the tenth.”",
+   "qAr": "اجعلها معلومة: «حُمّل الحديد من المصنع في العاشر».",
+   "options": [
+    "The steel loaded the mill on the tenth.",
+    "The mill loaded the steel on the tenth."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The doer becomes the subject: the mill loaded the steel.",
+   "whyAr": "الفاعل يصبح الفاعل النحوي: المصنع حمّل الحديد.",
+   "icon": "factory",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Questions in the passive keep the same shape.",
+    "ar": "الأسئلة بالمجهول تحفظ الشكل نفسه.",
+    "icon": "question",
+    "note": "“WHEN WAS the vessel LOADED?” · “HOW MANY containers WERE INSPECTED?”",
+    "noteAr": "«متى حُمّلت السفينة؟» · «كم حاوية فُحصت؟»"
+   },
+   "q": "Which question is right?",
+   "qAr": "أيّ سؤال صحيح؟",
+   "options": [
+    "When did the vessel loaded?",
+    "When was the vessel loaded?"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "WAS + the past participle. The question word goes first.",
+   "whyAr": "was + التصريف الثالث. وأداة السؤال تتقدّم.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Describing a whole process: the passive is its normal voice.",
+    "ar": "وصف عملية كاملة: المجهول صيغتها المعتادة.",
+    "icon": "three_docs",
+    "note": "The steel IS LOADED · the containers ARE DISCHARGED · four ARE INSPECTED · the steel IS HAULED to Damascus",
+    "noteAr": "يُحمّل الحديد · تُفرَّغ الحاويات · تُفحص أربع · ويُنقل الحديد إلى دمشق"
+   },
+   "q": "“The seal numbers ____ when the container is opened.” (record)",
+   "qAr": "«____ أرقام الأختام حين تُفتح الحاوية». (record)",
+   "options": [
+    "record",
+    "are recorded"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The numbers do not record anything — they ARE RECORDED.",
+   "whyAr": "الأرقام لا تسجّل شيئاً — بل تُسجَّل.",
+   "icon": "ledger",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The last trap: a verb that is NOT a past participle.",
+    "ar": "الفخّ الأخير: فعل ليس تصريفاً ثالثاً.",
+    "icon": "patch",
+    "note": "✗ The duty is calculate.  ✓ The duty is calculated.  ✗ cleared FROM Komosh  ✓ cleared BY Komosh",
+    "noteAr": "✗ The duty is calculate.  ✓ The duty is calculated.  ✗ cleared from Komosh  ✓ cleared by Komosh"
+   },
+   "q": "Which is correct?",
+   "qAr": "ما الصحيح؟",
+   "options": [
+    "The goods are cleared from Komosh.",
+    "The goods are cleared by Komosh."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The doer follows BY, never FROM.",
+   "whyAr": "الفاعل يتبع by، لا from أبداً.",
+   "icon": "partnership",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Use the passive for the procedure and the active for the people. Name the doer only when naming them adds something — and never use the grammar to avoid a sentence you ought to write.",
+  "ar": "استخدم المجهول للعملية والمعلوم للأشخاص. وسمِّ الفاعل فقط حين تضيف تسميته شيئاً — ولا تستخدم القواعد قطّ لتفادي جملة ينبغي أن تكتبها.",
+  "icon": "scale_fair"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Describe one process at your work in five passive sentences with no names. Then find the one step where naming the person really would add information, and rewrite it.",
+  "ar": "صِف عملية واحدة في عملك بخمس جمل مجهولة بلا أسماء. ثم جد الخطوة الواحدة التي تضيف فيها تسمية الشخص معلومة حقاً، وأعد كتابتها."
+ },
+ "id": "b2u5gram"
+}

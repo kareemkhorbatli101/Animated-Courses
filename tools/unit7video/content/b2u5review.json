@@ -1,0 +1,368 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 5",
+ "number": "Review",
+ "title": "The whole unit in one clearance",
+ "titleAr": "الوحدة كلها في تخليص واحد",
+ "setting": "Part 10 · the words, the passive, and the five steps from a document check to a release order",
+ "settingAr": "الجزء العاشر · الكلمات، والمجهول، والخطوات الخمس من تدقيق وثيقة إلى أمر إفراج",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "A reminder, then a question",
+    "ar": "تذكير، ثم سؤال",
+    "icon": "training"
+   },
+   {
+    "en": "The video waits while you answer",
+    "ar": "ينتظر الفيديو بينما تجيب",
+    "icon": "question"
+   },
+   {
+    "en": "Before the ring closes",
+    "ar": "قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, and why",
+    "ar": "ثم الجواب، ولماذا",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "Fourteen questions across the documents, the passive and both readings. If you can put the five clearance steps in order at the end, the unit is yours.",
+   "ar": "أربعة عشر سؤالاً في الوثائق والمجهول والنصّين. فإن رتّبت خطوات التخليص الخمس في النهاية، فالوحدة لك."
+  }
+ },
+ "vocab": {
+  "headline": "Everything this review tests",
+  "headlineAr": "كل ما يختبره هذا المراجعة",
+  "items": [
+   {
+    "term": "the four documents",
+    "def": "bill of lading · packing list · invoice · certificate of origin",
+    "ar": "الوثائق الأربع",
+    "arDef": "سند الشحن · قائمة التعبئة · الفاتورة · شهادة المنشأ",
+    "icon": "three_docs"
+   },
+   {
+    "term": "the parties",
+    "def": "shipper · consignee · notify party",
+    "ar": "الأطراف",
+    "arDef": "الشاحن · المرسل إليه · طرف الإخبار",
+    "icon": "users_group"
+   },
+   {
+    "term": "the two clocks",
+    "def": "storage at the port · demurrage from the line",
+    "ar": "الساعتان",
+    "arDef": "التخزين في الميناء · والأرضيات من الخط",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "present passive",
+    "def": "am / is / are + past participle",
+    "ar": "المجهول في المضارع",
+    "arDef": "am / is / are + التصريف الثالث",
+    "icon": "log_list"
+   },
+   {
+    "term": "past passive",
+    "def": "was / were + past participle",
+    "ar": "المجهول في الماضي",
+    "arDef": "was / were + التصريف الثالث",
+    "icon": "ledger"
+   },
+   {
+    "term": "the five steps",
+    "def": "checked, submitted, inspected, calculated, released",
+    "ar": "الخطوات الخمس",
+    "arDef": "تُدقَّق، يُقدَّم، تُفحص، تُحسب، يُفرج",
+    "icon": "batch_pay"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "Five words to put back into five sentences.",
+    "ar": "خمس كلمات لإعادتها إلى خمس جمل.",
+    "icon": "log_list",
+    "note": "consignee · bill of lading · discharge · demurrage · certificate of origin",
+    "noteAr": "المرسل إليه · سند الشحن · التفريغ · الأرضيات · شهادة المنشأ"
+   },
+   "q": "The company the goods are sent to is the ____.",
+   "qAr": "الشركة التي تُرسل إليها البضاعة هي ____.",
+   "options": [
+    "shipper",
+    "consignee"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The consignee receives; the shipper sends.",
+   "whyAr": "المرسل إليه يتلقّى؛ والشاحن يرسل.",
+   "icon": "buyer",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The paper that proves the goods were put on board is the ____.",
+   "qAr": "الورقة التي تثبت أنّ البضاعة وُضعت على المتن هي ____.",
+   "options": [
+    "packing list",
+    "bill of lading"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Only the bill of lading proves loading.",
+   "whyAr": "سند الشحن وحده يثبت التحميل.",
+   "icon": "bill_lading",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "To take goods off a ship is to ____ them.",
+   "qAr": "أن تُنزل البضاعة من سفينة هو أن تُ____ها.",
+   "options": [
+    "release",
+    "discharge"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Discharge is taking goods off the ship. Release comes later, from customs.",
+   "whyAr": "التفريغ إنزال البضاعة من السفينة. والإفراج يأتي لاحقاً، من الجمارك.",
+   "icon": "crane",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Money charged when containers stay too long at the port is ____.",
+   "qAr": "المال المفروض حين تبقى الحاويات طويلاً في الميناء هو ____.",
+   "options": [
+    "duty",
+    "demurrage"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Demurrage is for the container. Duty is the tax on the goods.",
+   "whyAr": "الأرضيات على الحاوية. والرسوم ضريبة على البضاعة.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six verbs, two tenses, one paragraph.",
+    "ar": "ستة أفعال، زمنان، فقرة واحدة.",
+    "icon": "three_docs",
+    "note": "are inspected · was loaded · were opened · are not released · were sent · is calculated",
+    "noteAr": "are inspected · was loaded · were opened · are not released · were sent · is calculated"
+   },
+   "q": "“The containers ____ at the port every time.” (inspect)",
+   "qAr": "«____ الحاويات في الميناء كل مرة». (inspect)",
+   "options": [
+    "are inspecting",
+    "are inspected"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Every time = present passive, plural: ARE INSPECTED.",
+   "whyAr": "كل مرة = مجهول المضارع، جمع: are inspected.",
+   "icon": "inspect",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“The vessel ____ on the tenth.” (load)",
+   "qAr": "«____ السفينة في العاشر». (load)",
+   "options": [
+    "were loaded",
+    "was loaded"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "One vessel, finished action: WAS LOADED.",
+   "whyAr": "سفينة واحدة، فعل منتهٍ: was loaded.",
+   "icon": "cargo_ship",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“The goods ____ until the duty is paid.” (not / release)",
+   "qAr": "«لا ____ البضاعة حتى تُدفع الرسوم». (not / release)",
+   "options": [
+    "are not releasing",
+    "are not released"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The goods do not release anything — they ARE NOT RELEASED.",
+   "whyAr": "البضاعة لا تُفرج عن شيء — بل لا يُفرج عنها.",
+   "icon": "block_rule",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Three questions about one short clearance.",
+    "ar": "ثلاثة أسئلة عن تخليص قصير واحد.",
+    "icon": "statement",
+    "note": "loaded 10th · sailed 14th · corrected certificate 24th · discharged 26th · released 27th",
+    "noteAr": "حُمّل في العاشر · أقلع في الرابع عشر · الشهادة المصحّحة في الرابع والعشرين · فُرّغ في السادس والعشرين · أُفرج في السابع والعشرين"
+   },
+   "q": "Why was a corrected certificate needed?",
+   "qAr": "لماذا احتُجت شهادة مصحّحة؟",
+   "options": [
+    "because the invoice value was wrong",
+    "because it named Bashak Co. and the bill of lading named Al-Hasan Holding Group"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Two documents named two different owners for the same steel.",
+   "whyAr": "وثيقتان سمّتا مالكين مختلفين للحديد نفسه.",
+   "icon": "no_name",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "When were the containers discharged, and how many were inspected?",
+   "qAr": "متى فُرّغت الحاويات، وكم فُحصت؟",
+   "options": [
+    "the 24th, and eighteen",
+    "the 26th, and four"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Discharged on the twenty-sixth; four were opened and inspected.",
+   "whyAr": "فُرّغت في السادس والعشرين؛ وفُتحت أربع وفُحصت.",
+   "icon": "crane",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The clearance update, in the past passive.",
+    "ar": "تحديث التخليص، بمجهول الماضي.",
+    "icon": "email_doc",
+    "note": "released yesterday afternoon · eighteen received · thirty still being hauled · one photographed before unloading",
+    "noteAr": "أُفرج عنها بعد ظهر أمس · ثماني عشرة استُلمت · ثلاثون ما زالت تُنقل · وواحدة صُوّرت قبل التفريغ"
+   },
+   "q": "How many containers are still on the road?",
+   "qAr": "كم حاوية ما زالت على الطريق؟",
+   "options": [
+    "eighteen",
+    "thirty"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Eighteen arrived; thirty of the forty-eight are still being hauled.",
+   "whyAr": "ثماني عشرة وصلت؛ وثلاثون من الثمانٍ والأربعين ما زالت تُنقل.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "What was done before the damaged container was unloaded?",
+   "qAr": "ما الذي فُعل قبل تفريغ الحاوية المتضرّرة؟",
+   "options": [
+    "it was repaired",
+    "it was photographed"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Photographed first — after unloading nobody can prove anything.",
+   "whyAr": "صُوّرت أولاً — فبعد التفريغ لا يستطيع أحد إثبات شيء.",
+   "icon": "shield",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Five sentences, one mistake each.",
+    "ar": "خمس جمل، في كلٍّ خطأ واحد.",
+    "icon": "alert_mail",
+    "note": "✗ was send → were sent · ✗ was arrived → arrived · ✗ is calculate → is calculated · ✗ cleared from → cleared by",
+    "noteAr": "✗ was send → were sent · ✗ was arrived → arrived · ✗ is calculate → is calculated · ✗ cleared from → cleared by"
+   },
+   "q": "Correct it: “The duty is calculate from the invoice.”",
+   "qAr": "صحّحها: «The duty is calculate from the invoice».",
+   "options": [
+    "The duty is calculating from the invoice.",
+    "The duty is calculated from the invoice."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The passive needs the past participle: calculated.",
+   "whyAr": "المجهول يحتاج التصريف الثالث: calculated.",
+   "icon": "statement",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Five documents, five things they prove.",
+    "ar": "خمس وثائق، وخمسة أشياء تثبتها.",
+    "icon": "match_docs",
+    "note": "bill of lading → on board · packing list → what each holds · invoice → what it is worth · certificate → where made · release order → the goods may go",
+    "noteAr": "سند الشحن → على المتن · قائمة التعبئة → ما تحمله كلٌّ · الفاتورة → كم تساوي · الشهادة → حيث صُنعت · أمر الإفراج → البضاعة قد تذهب"
+   },
+   "q": "Which document says that customs allows the goods to go?",
+   "qAr": "أيّ وثيقة تقول إنّ الجمارك تسمح للبضاعة بالذهاب؟",
+   "options": [
+    "the bill of lading",
+    "the release order"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The release order is customs saying the goods may leave.",
+   "whyAr": "أمر الإفراج هو قول الجمارك إنّ البضاعة قد تغادر.",
+   "icon": "stamp_ok",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The five clearance steps, in order.",
+    "ar": "خطوات التخليص الخمس، بالترتيب.",
+    "icon": "batch_pay",
+    "note": "documents checked → declaration submitted → goods inspected → duty calculated → release order issued",
+    "noteAr": "تُدقَّق الوثائق → يُقدَّم البيان → تُفحص البضاعة → تُحسب الرسوم → يُصدَر أمر الإفراج"
+   },
+   "q": "What comes first in the clearance?",
+   "qAr": "ما الذي يأتي أولاً في التخليص؟",
+   "options": [
+    "the declaration is submitted",
+    "the documents are checked"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The documents are checked first — and best of all, before the ship arrives.",
+   "whyAr": "تُدقَّق الوثائق أولاً — والأفضل من ذلك، قبل وصول السفينة.",
+   "icon": "inspect",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Clearance is five steps and four papers, and the first step costs nothing. Read the set as the officer will, before the ship arrives, and the rest is just a calendar.",
+  "ar": "التخليص خمس خطوات وأربع أوراق، والخطوة الأولى لا تكلّف شيئاً. اقرأ المجموعة كما سيقرأها الضابط، قبل وصول السفينة، فلا يبقى إلا تقويم.",
+  "icon": "batch_pay"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Describe how goods are cleared where you work, in five passive sentences, and say which of the five steps takes the longest.",
+  "ar": "صِف كيف تُخلَّص البضائع حيث تعمل، بخمس جمل مجهولة، وقل أيّ الخطوات الخمس يستغرق أطول وقت."
+ },
+ "id": "b2u5review"
+}
