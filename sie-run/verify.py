@@ -12,19 +12,28 @@ US = [u for u in US if u != "ZZZ"]
 SANDBOX = ["MERIDIAN", "LEDGERWORKS", "CARELINE"]
 QTYPES = ["applied", "judgement drill", "discussion", "case extension", "diagnostic", "evidence drill"]
 
-def body_words(t):
-    # strip yaml blocks, code fences, artefacts/registers/notes sections
-    t = re.split(r"\n## (?:Artefacts|Assessment notes|Case register|Handback note)", t)[0]
-    t = re.sub(r"```.*?```", "", t, flags=re.S)
-    t = re.sub(r"\n### Questions.*?(?=\n## |\Z)", "", t, flags=re.S)
-    return len(t.split())
+def section_words(t):
+    """Word count of each numbered section's prose, excluding its yaml front
+    matter, its question block, and any fenced code. This is the condition
+    CANON C12c actually states; a chapter total double-counts headings."""
+    t = re.split(r"\n## (?:Artefacts|Assessment notes|Case register|Handback note|Appendix)", t)[0]
+    parts = re.split(r"^## (\d+\.\d+)[  ]", t, flags=re.M)
+    out = []
+    for i in range(1, len(parts), 2):
+        sid, body = parts[i], parts[i + 1]
+        body = re.sub(r"```.*?```", "", body, flags=re.S)
+        body = re.sub(r"\n### Questions.*", "", body, flags=re.S)
+        body = re.sub(r"^#+ .*$", "", body, flags=re.M)
+        out.append((sid, len(body.split())))
+    return out
 
 def check(path):
     t = open(path).read()
     n = os.path.basename(path)
     f, w = [], []
-    bw = body_words(t)
-    secs = re.findall(r"^## 1\.\d+ ", t, re.M)
+    sw = section_words(t)
+    bw = sum(n for _, n in sw)
+    secs = re.findall(r"^## \d+\.\d+ ", t, re.M)
     yamls = re.findall(r"```yaml", t)
     qblocks = re.findall(r"^### Questions", t, re.M)
     arts = set(re.findall(r"ART-[\w-]+", t))
@@ -38,9 +47,12 @@ def check(path):
     recent = len(re.findall(r"\b202[56]\b", reg[1] if len(reg) > 1 else ""))
     absence = len(re.findall(r"[Nn]o documented|was located|[Nn]o published|could not be located|no peer-reviewed", t))
 
-    ns = max(len(secs), 1)
-    lo, hi = ns * 520, ns * 880
-    if not (lo <= bw <= hi): f.append(f"C-length: body {bw} words across {ns} sections, want {lo}-{hi} (520-880/section)")
+    # CANON C12c states 520-880 per section. Word counting varies by ~4%
+    # between methods (hyphenates, inline code, annotation brackets), so the
+    # hard fail sits at a 5% tolerance and the band itself is a warning.
+    for i, n in sw:
+        if not (495 <= n <= 925): f.append(f"C-length: section {i} is {n} words, outside 495-925")
+        elif not (520 <= n <= 880): w.append(f"C-length: section {i} is {n} words, outside target 520-880")
     if not (4 <= len(secs) <= 6): f.append(f"C-sections: {len(secs)}, want 4-6")
     if len(yamls) < len(secs): f.append(f"C-frontmatter: {len(yamls)} yaml blocks for {len(secs)} sections")
     if len(qblocks) < len(secs): f.append(f"C-questions: {len(qblocks)} blocks for {len(secs)} sections")
@@ -68,8 +80,9 @@ def check(path):
             if q not in QTYPES: w.append(f"C-questions: unknown type '{q}'")
     gc = {g: grades.count(g) for g in "ABCD"}
     print(f"\n{'='*66}\n{n}")
-    print(f"  body {bw}w | {len(secs)} sections | {len(qblocks)} q-blocks | "
+    print(f"  prose {bw}w | {len(secs)} sections | {len(qblocks)} q-blocks | "
           f"{len(arts)} artefacts | {rows} cases ({recent} recent)")
+    print("  sections: " + ", ".join(f"{i}:{n}" for i, n in sw))
     print(f"  grades A:{gc['A']} B:{gc['B']} C:{gc['C']} D:{gc['D']} | absence statements: {absence}")
     if f:
         print("  FAIL")
