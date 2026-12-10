@@ -1,0 +1,332 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 3",
+ "number": "Case Conversation 4",
+ "title": "The rate moved while we waited",
+ "titleAr": "تحرّك السعر وهم ينتظرون",
+ "mode": "inPerson",
+ "setting": "Case pack · two correct answers to one sale, and a line that was never on the sheet",
+ "settingAr": "حزمة الحالات · جوابان صحيحان لبيعة واحدة، وسطر لم يكن على الورقة قطّ",
+ "speakers": {
+  "karim": {
+   "name": "Karim",
+   "role": "Finance & Accounts, Al-Hasan",
+   "roleAr": "المالية والحسابات، الحسن",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "bank",
+   "side": "left",
+   "look": "mansour",
+   "color": "#c98b5e",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
+  },
+  "lina": {
+   "name": "Lina",
+   "role": "Financial Manager, Al-Hasan",
+   "roleAr": "المديرة المالية، الحسن",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "bank",
+   "side": "right",
+   "look": "lina",
+   "color": "#f5b942",
+   "voice": "en-GB-SoniaNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-AmanyNeural",
+   "arRate": "-4%"
+  }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "Karim's two figures, and which one is right",
+    "ar": "رقما كريم، وأيّهما صحيح",
+    "icon": "variance"
+   },
+   {
+    "en": "How Lina names the real cause",
+    "ar": "كيف تسمّي لينا السبب الحقيقي",
+    "icon": "credit_line"
+   },
+   {
+    "en": "The one line she adds to the sheet",
+    "ar": "السطر الوحيد الذي تضيفه للورقة",
+    "icon": "handwritten"
+   },
+   {
+    "en": "What happens to sales already agreed",
+    "ar": "ما يحدث للبيعات المتّفق عليها سلفاً",
+    "icon": "handshake"
+   }
+  ],
+  "teaser": {
+   "en": "Nine per cent and four per cent, same sale, no error. The customer paid early and on time — and that was the problem.",
+   "ar": "تسعة بالمئة وأربعة، البيعة نفسها، ولا خطأ. دفع الزبون في الوقت — وتلك كانت المشكلة."
+  }
+ },
+ "vocab": {
+  "headline": "Six phrases to borrow",
+  "headlineAr": "ست عبارات لتستعيرها",
+  "items": [
+   {
+    "term": "I have run it twice and I get the same answer.",
+    "def": "report a result you have already checked",
+    "ar": "حسبتها مرتين وأحصل على الجواب نفسه",
+    "arDef": "أبلغ نتيجة تحققت منها سلفاً",
+    "icon": "inspect"
+   },
+   {
+    "term": "They are the same sale at two exchange rates.",
+    "def": "both numbers true, one condition different",
+    "ar": "إنهما البيعة نفسها بسعري صرف",
+    "arDef": "الرقمان صحيحان، وشرط واحد مختلف",
+    "icon": "exchange"
+   },
+   {
+    "term": "Nobody knew to.",
+    "def": "take the blame off the person in front of you",
+    "ar": "لم يعرف أحد أن يفعل",
+    "arDef": "ارفع اللوم عن من أمامك",
+    "icon": "handshake"
+   },
+   {
+    "term": "Cost of credit: days times rate.",
+    "def": "a formula short enough to use",
+    "ar": "كلفة الأجل: الأيام في المعدّل",
+    "arDef": "صيغة قصيرة بما يكفي لاستخدامها",
+    "icon": "credit_line"
+   },
+   {
+    "term": "They are agreed and we will honour them.",
+    "def": "a new rule does not reach back",
+    "ar": "هي متّفق عليها وسنحترمها",
+    "arDef": "القاعدة الجديدة لا تمتدّ للماضي",
+    "icon": "contract"
+   },
+   {
+    "term": "She would rather argue about a number on a card.",
+    "def": "give people something concrete to fight",
+    "ar": "تفضّل الجدال في رقم على بطاقة",
+    "arDef": "أعطِ الناس شيئاً ملموساً ليقاوموه",
+    "icon": "role_card"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "karim",
+   "en": "Lina, I have run the Homs sale twice and I get four per cent both times. The sheet said nine.",
+   "ar": "لينا، حسبت بيعة حمص مرتين وأحصل على أربعة بالمئة في المرتين. والورقة قالت تسعة.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "four",
+     "icon": "variance",
+     "label": "4% twice · the sheet said 9%"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Show me the two dates.",
+   "ar": "أريني التاريخين.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "dates",
+     "icon": "calendar2",
+     "label": "show me the two dates"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Invoice 3 November. Payment arrived 31 December. Day fifty-eight — he was not even late.",
+   "ar": "الفاتورة في الثالث من تشرين الثاني. والدفع وصل في الحادي والثلاثين من كانون الأول. اليوم الثامن والخمسون — ولم يكن متأخراً حتى.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "late",
+     "icon": "paid",
+     "label": "day 58, not late"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Then your four per cent is right and so was the nine. They are the same sale at two exchange rates.",
+   "ar": "إذاً أربعتك بالمئة صحيحة والتسعة كانت صحيحة أيضاً. إنهما البيعة نفسها بسعري صرف.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "rates",
+     "icon": "exchange",
+     "label": "one sale, two rates"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "So we lost five per cent by being paid on time?",
+   "ar": "إذاً خسرنا خمسة بالمئة لأننا قُبضنا في الوقت؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "lost",
+     "icon": "profit_loss",
+     "label": "lost 5% by being paid on time?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "We lost five per cent by selling in pounds, buying in dollars, and lending him the difference for two months without charging for it.",
+   "ar": "خسرنا خمسة بالمئة ببيعنا بالليرة وشرائنا بالدولار، وإقراضه الفرق شهرين دون أن نتقاضى عليه.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "lending",
+     "icon": "credit_line",
+     "label": "we lent him the difference"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Nobody told me to put that on the sheet.",
+   "ar": "لم يخبرني أحد أن أضع ذلك على الورقة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Nobody",
+     "icon": "no_name",
+     "label": "nobody told me to"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Nobody knew to. Put it on from today. One line: cost of credit, days times rate.",
+   "ar": "لم يعرف أحد أن يفعل. ضعه من اليوم. سطر واحد: كلفة الأجل، الأيام في المعدّل.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "line",
+     "icon": "handwritten",
+     "label": "cost of credit = days × rate"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "And what do I do about the sales already out there at sixty days?",
+   "ar": "وما أفعله بالبيعات الموجودة سلفاً بستين يوماً؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "already",
+     "icon": "log_list",
+     "label": "the sales already out"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Nothing — they are agreed and we will honour them. But from the new card there are two prices, and if a customer wants sixty days he will see what sixty days costs.",
+   "ar": "لا شيء — فهي متّفق عليها وسنحترمها. لكن من البطاقة الجديدة هناك سعران، وإن أراد زبون ستين يوماً فسيرى كم تكلّف الستون يوماً.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "honour",
+     "icon": "handshake",
+     "label": "agreed — and honoured"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Maya will fight that.",
+   "ar": "مايا ستقاوم ذلك.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "fight",
+     "icon": "flag_alert",
+     "label": "Maya will fight it"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "She will. And when she has finished fighting she will use it, because she would rather argue about a number on a card than explain a margin that disappeared.",
+   "ar": "ستقاوم. وحين تنتهي من المقاومة ستستخدمه، لأنها تفضّل الجدال في رقم على بطاقة على تفسير هامش اختفى.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "disappeared",
+     "icon": "role_card",
+     "label": "a number beats a vanished margin"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "When two honest calculations disagree, look for the condition that changed between them. Here it was time — and time in two currencies has a price nobody had been charging.",
+  "ar": "حين يختلف حسابان صادقان، فابحث عن الشرط الذي تغيّر بينهما. وهنا كان الزمن — والزمن بعملتين له سعر لم يكن أحد يتقاضاه.",
+  "icon": "exchange"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What two figures does Karim have, and which is right?",
+    "ar": "أي رقمين لدى كريم، وأيّهما صحيح؟"
+   },
+   {
+    "en": "What are the two dates, and was the customer late?",
+    "ar": "ما التاريخان، وهل كان الزبون متأخراً؟"
+   },
+   {
+    "en": "How does Lina describe what actually caused the loss?",
+    "ar": "كيف تصف لينا ما سبّب الخسارة فعلاً؟"
+   },
+   {
+    "en": "What one line does she tell Karim to add from today?",
+    "ar": "أي سطر واحد تطلب من كريم إضافته من اليوم؟"
+   },
+   {
+    "en": "Why does Lina think Maya will use the new card in the end?",
+    "ar": "لماذا تظنّ لينا أن مايا ستستخدم البطاقة الجديدة في النهاية؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "لعب الأدوار",
+  "en": "A has found that a completed sale made far less than the sheet promised and suspects an error. B must explain that both numbers are correct, name the cause, and decide what changes and what is honoured as agreed.",
+  "ar": "أ وجد أن بيعة منجزة ربحت أقل بكثير مما وعدت الورقة ويشكّ في خطأ. وب عليه تفسير أن الرقمين صحيحان، وتسمية السبب، وتحديد ما يتغيّر وما يُحترم كما اتُّفق."
+ },
+ "id": "b2u3cconv4"
+}
