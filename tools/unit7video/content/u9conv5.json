@@ -1,270 +1,366 @@
 {
-  "id": "u9conv5",
-  "kind": "dialogue",
-  "mode": "phone",
-  "arabicAudio": false,
-  "speechScale": 0.8,
-  "unit": "Unit 9 · Problems",
-  "number": "Conversation 5",
-  "title": "I am the one who will call you",
-  "titleAr": "أنا من سيتصل بك",
-  "level": "CEFR B1",
-  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
-  "setting": "by telephone · Damascus ↔ Dubai · the ninth day",
-  "settingAr": "عبر الهاتف · دمشق ↔ دبي · اليوم التاسع",
-  "accent": "teal",
-  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
-
-  "speakers": {
-    "lina": {
-      "name": "Lina",
-      "role": "Finance Manager, Al-Hasan",
-      "roleAr": "مديرة الشؤون المالية، الحسن",
-      "place": "Damascus",
-      "placeAr": "دمشق",
-      "backdrop": "damascus",
-      "side": "left",
-      "look": "lina",
-      "color": "#2bb3a3",
-      "voice": "en-US-AvaNeural",
-      "rate": "-6%",
-      "arVoice": "ar-SY-AmanyNeural",
-      "arRate": "-4%"
-    },
-    "mansour": {
-      "name": "Mr. Mansour",
-      "role": "Gulf Star Trading",
-      "roleAr": "غلف ستار للتجارة",
-      "place": "Dubai",
-      "placeAr": "دبي",
-      "backdrop": "shanghai",
-      "side": "right",
-      "look": "mansour",
-      "color": "#d9a03a",
-      "voice": "en-US-RogerNeural",
-      "rate": "-6%",
-      "arVoice": "ar-SY-LaithNeural",
-      "arRate": "-4%"
-    }
+ "id": "u9conv5",
+ "kind": "dialogue",
+ "mode": "phone",
+ "arabicAudio": false,
+ "speechScale": 0.8,
+ "unit": "Unit 9 · Problems",
+ "number": "Conversation 5",
+ "title": "I am the one who will call you",
+ "titleAr": "أنا من سيتصل بك",
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "setting": "by telephone · Damascus ↔ Dubai · the ninth day",
+ "settingAr": "عبر الهاتف · دمشق ↔ دبي · اليوم التاسع",
+ "accent": "teal",
+ "narrator": {
+  "voice": "en-US-BrianNeural",
+  "rate": "-6%"
+ },
+ "speakers": {
+  "lina": {
+   "name": "Lina",
+   "role": "Finance Manager, Al-Hasan",
+   "roleAr": "مديرة الشؤون المالية، الحسن",
+   "place": "Damascus",
+   "placeAr": "دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "lina",
+   "color": "#2bb3a3",
+   "voice": "en-US-AvaNeural",
+   "rate": "-6%",
+   "arVoice": "ar-SY-AmanyNeural",
+   "arRate": "-4%"
   },
-
-  "preview": {
-    "headline": "Before you listen",
-    "headlineAr": "قبل الاستماع",
-    "lines": [
-      {
-        "en": "A complaint has been forwarded between four departments for nine days.",
-        "ar": "شكوى تُحال بين أربع دوائر منذ تسعة أيام.",
-        "icon": "split"
-      },
-      {
-        "en": "Every reply told the customer which department was looking at it.",
-        "ar": "وكل رد أخبر العميل أي دائرة تنظر فيها.",
-        "icon": "email_doc"
-      },
-      {
-        "en": "Listen for somebody finally putting one name on it.",
-        "ar": "استمع إلى من يضع أخيراً اسماً واحداً عليها.",
-        "icon": "clerk"
-      }
-    ],
-    "teaser": {
-      "en": "After nine days of silence, a call with no news is still news.",
-      "ar": "بعد تسعة أيام من الصمت، تبقى مكالمة بلا جديد خبراً."
-    }
-  },
-
-  "vocab": {
-    "headline": "Useful phrases",
-    "headlineAr": "عبارات مفيدة",
-    "items": [
-      {
-        "term": "I am not going to explain our departments to you.",
-        "def": "refusing to answer a complaint with an org chart",
-        "ar": "لن أشرح لك هيكل دوائرنا.",
-        "arDef": "رفض الرد على الشكوى بخريطة تنظيمية",
-        "icon": "block_rule"
-      },
-      {
-        "term": "That is a failure of ours.",
-        "def": "naming the real failure, not the surface one",
-        "ar": "هذا إخفاق منّا.",
-        "arDef": "تسمية الإخفاق الحقيقي لا الظاهري",
-        "icon": "thanks"
-      },
-      {
-        "term": "There is one name on this, and it is mine.",
-        "def": "taking ownership out loud",
-        "ar": "هناك اسم واحد على هذه، وهو اسمي.",
-        "arDef": "تحمّل المسؤولية بصوت مسموع",
-        "icon": "clerk"
-      },
-      {
-        "term": "Two things, separately.",
-        "def": "splitting the immediate fix from the root cause",
-        "ar": "أمران، كلٌّ على حدة.",
-        "arDef": "فصل الإصلاح الفوري عن السبب الجذري",
-        "icon": "split"
-      },
-      {
-        "term": "a call with no news is still news",
-        "def": "contact itself proves somebody is holding the problem",
-        "ar": "مكالمة بلا جديد تبقى خبراً",
-        "arDef": "التواصل نفسه دليل على أن أحداً يمسك بالمشكلة",
-        "icon": "phone_call"
-      }
-    ]
-  },
-
-  "dialogue": [
-    {
-      "sp": "lina",
-      "en": "Mr. Mansour, this is Lina. I have read your two emails, including the one you sent this morning. You are right, and I am not going to explain our departments to you.",
-      "ar": "سيد منصور، معك لينا. قرأت بريديك، بما فيهما الذي أرسلته هذا الصباح. أنت محق، ولن أشرح لك هيكل دوائرنا.",
-      "mood": "firm",
-      "phrase": "I am not going to explain our departments to you.",
-      "cues": [
-        { "at": "departments", "icon": "block_rule", "label": "no org chart as an answer", "tone": "key", "big": true, "term": true }
-      ]
-    },
-    {
-      "sp": "mansour",
-      "en": "That would be a relief.",
-      "ar": "سيكون ذلك مريحاً.",
-      "mood": "neutral",
-      "cues": []
-    },
-    {
-      "sp": "lina",
-      "en": "Your pallet is labelled in the wrong language, you cannot sell it, and you have been waiting nine days to hear from a human being. I am sorry. That is a failure of ours, not of the labels.",
-      "ar": "منصتك مُلصقة بلغة خاطئة، ولا تستطيع بيعها، وانتظرت تسعة أيام لتسمع صوت إنسان. أنا آسفة. هذا إخفاق منّا، لا إخفاق الملصقات.",
-      "mood": "warm",
-      "phrase": "That is a failure of ours.",
-      "cues": [
-        {
-          "at": "failure", "kind": "compare", "term": true,
-          "a": { "label": "The surface problem", "value": "wrong labels", "tone": "warn" },
-          "b": { "label": "The real failure", "value": "nine days of silence", "tone": "bad" },
-          "note": "she names the second one"
-        }
-      ]
-    },
-    {
-      "sp": "mansour",
-      "en": "Nine days, four replies, and every one of them told me which department was looking at it.",
-      "ar": "تسعة أيام، وأربعة ردود، وكل واحد منها أخبرني أي دائرة تنظر في الأمر.",
-      "mood": "firm",
-      "cues": [
-        { "at": "four", "icon": "split", "label": "9 days · 4 replies · 0 calls", "tone": "bad", "big": true }
-      ]
-    },
-    {
-      "sp": "lina",
-      "en": "I know. From now there is one name on this, and it is mine. Whatever happens inside this company, you telephone me.",
-      "ar": "أعلم. من الآن هناك اسم واحد على هذه، وهو اسمي. ومهما جرى داخل هذه الشركة، فاتصل بي أنا.",
-      "mood": "firm",
-      "phrase": "There is one name on this, and it is mine.",
-      "cues": [
-        { "at": "name", "icon": "clerk", "label": "one owner, named aloud", "tone": "good", "big": true, "term": true }
-      ]
-    },
-    {
-      "sp": "mansour",
-      "en": "Good. And the pallet?",
-      "ar": "جيد. وماذا عن المنصة؟",
-      "mood": "neutral",
-      "cues": []
-    },
-    {
-      "sp": "lina",
-      "en": "Two things, separately. Correct labels are being printed today and reach you on Tuesday — they are self-adhesive, so your staff can relabel the existing stock without returning it.",
-      "ar": "أمران، كلٌّ على حدة. الملصقات الصحيحة تُطبع اليوم وتصلك الثلاثاء — وهي ذاتية اللصق، فيستطيع موظفوك إعادة لصق البضاعة الموجودة دون إعادتها.",
-      "mood": "brisk",
-      "phrase": "Two things, separately.",
-      "cues": [
-        { "at": "Tuesday", "icon": "lorry", "label": "① labels arrive Tuesday", "tone": "good", "term": true },
-        { "at": "self-adhesive", "icon": "approve", "label": "relabel in place, no return", "tone": "good" }
-      ]
-    },
-    {
-      "sp": "mansour",
-      "en": "That solves this month. And the cause?",
-      "ar": "هذا يحل هذا الشهر. وماذا عن السبب؟",
-      "mood": "neutral",
-      "cues": [
-        { "at": "cause", "icon": "auditor", "label": "and the root cause?", "tone": "key" }
-      ]
-    },
-    {
-      "sp": "lina",
-      "en": "The label specification was updated last year and the Gulf variant was never added to it. That is being corrected this week, and I will send you the new specification so you can see it yourself.",
-      "ar": "مواصفة الملصق حُدّثت العام الماضي ولم تُضَف إليها نسخة الخليج قط. ويجري تصحيح ذلك هذا الأسبوع، وسأرسل لك المواصفة الجديدة لتراها بنفسك.",
-      "mood": "firm",
-      "cues": [
-        {
-          "at": "specification", "kind": "doc", "tone": "key", "docType": "two things, separately",
-          "title": "fix and cause",
-          "rows": [
-            ["Self-adhesive labels", "Tuesday"],
-            ["Gulf variant added to the spec", "this week"]
-          ],
-          "totalLabel": "Spec sent to you", "total": "so you can check"
-        }
-      ]
-    },
-    {
-      "sp": "mansour",
-      "en": "You are sending me your internal specification?",
-      "ar": "سترسلين لي مواصفتكم الداخلية؟",
-      "mood": "concerned",
-      "cues": [
-        { "at": "internal", "icon": "question", "label": "surprise: an internal document", "tone": "key" }
-      ]
-    },
-    {
-      "sp": "lina",
-      "en": "You are the person who discovered it was wrong. It seems fair that you see it is right. I will call you on Tuesday when the labels land, and again on Friday — even if Friday has nothing new in it.",
-      "ar": "أنت من اكتشف أنها خاطئة. فمن الإنصاف أن ترى أنها صارت صحيحة. سأتصل بك الثلاثاء حين تصل الملصقات، ومرة أخرى الجمعة — حتى لو لم يحمل الجمعة جديداً.",
-      "mood": "warm",
-      "cues": [
-        { "at": "fair", "icon": "handshake", "label": "he found it; he may check it", "tone": "good" },
-        { "at": "Friday", "icon": "broadcast", "label": "Tuesday and Friday, regardless", "tone": "good", "big": true }
-      ]
-    },
-    {
-      "sp": "mansour",
-      "en": "Call me on Friday anyway. After nine days of silence, a call with no news is still news.",
-      "ar": "اتصلي بي الجمعة على أي حال. فبعد تسعة أيام من الصمت، تبقى مكالمة بلا جديد خبراً.",
-      "mood": "warm",
-      "phrase": "a call with no news is still news",
-      "cues": [
-        { "at": "news", "icon": "phone_call", "label": "contact itself is the message", "tone": "good", "big": true, "term": true }
-      ]
-    }
-  ],
-
-  "takeaway": {
-    "en": "Put one name on a complaint and say it out loud. Separate the fix from the cause, and keep calling on agreed days — even when there is nothing new to say.",
-    "ar": "ضع اسماً واحداً على الشكوى وقله بصوت مسموع. وافصل الإصلاح عن السبب، وواصل الاتصال في الأيام المتفق عليها — حتى حين لا جديد.",
-    "icon": "clerk"
-  },
-
-  "questions": {
-    "headline": "Comprehension",
-    "headlineAr": "أسئلة الفهم",
-    "items": [
-      { "en": "What does Lina say she is not going to do, and why is Mr. Mansour relieved?", "ar": "ما الذي تقول لينا إنها لن تفعله، ولماذا يرتاح السيد منصور؟" },
-      { "en": "What does Lina call the real failure — the labels, or something else?", "ar": "ما الذي تسمّيه لينا الإخفاق الحقيقي — الملصقات أم شيء آخر؟" },
-      { "en": "What exactly does Lina take ownership of?", "ar": "ما الذي تتحمل لينا مسؤوليته بالضبط؟" },
-      { "en": "What are the two separate things she describes, and what does each one solve?", "ar": "ما الأمران المنفصلان اللذان تصفهما، وما الذي يحله كل منهما؟" },
-      { "en": "Why does Mr. Mansour want a call on Friday even if there is no news?", "ar": "لماذا يريد السيد منصور مكالمة يوم الجمعة حتى لو لم يكن هناك جديد؟" }
-    ]
-  },
-
-  "discussion": {
-    "headline": "Role-play",
-    "headlineAr": "تمثيل الأدوار",
-    "en": "Student A is a customer who has been passed between departments for a week. Student B must take ownership on the spot, separate the immediate fix from the root cause, and commit to specific call dates.",
-    "ar": "الطالب (أ) عميل ظل يُحال بين الدوائر أسبوعاً. وعلى الطالب (ب) أن يتحمل المسؤولية فوراً، ويفصل الإصلاح الفوري عن السبب الجذري، ويلتزم بمواعيد اتصال محددة."
+  "mansour": {
+   "name": "Mr. Mansour",
+   "role": "Gulf Star Trading",
+   "roleAr": "غلف ستار للتجارة",
+   "place": "Dubai",
+   "placeAr": "دبي",
+   "backdrop": "shanghai",
+   "side": "right",
+   "look": "mansour",
+   "color": "#d9a03a",
+   "voice": "en-US-RogerNeural",
+   "rate": "-6%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
   }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل الاستماع",
+  "lines": [
+   {
+    "en": "A complaint has been forwarded between four departments for nine days.",
+    "ar": "شكوى تُحال بين أربع دوائر منذ تسعة أيام.",
+    "icon": "split"
+   },
+   {
+    "en": "Every reply told the customer which department was looking at it.",
+    "ar": "وكل رد أخبر العميل أي دائرة تنظر فيها.",
+    "icon": "email_doc"
+   },
+   {
+    "en": "Listen for somebody finally putting one name on it.",
+    "ar": "استمع إلى من يضع أخيراً اسماً واحداً عليها.",
+    "icon": "clerk"
+   }
+  ],
+  "teaser": {
+   "en": "After nine days of silence, a call with no news is still news.",
+   "ar": "بعد تسعة أيام من الصمت، تبقى مكالمة بلا جديد خبراً."
+  }
+ },
+ "vocab": {
+  "headline": "Useful phrases",
+  "headlineAr": "عبارات مفيدة",
+  "items": [
+   {
+    "term": "I am not going to explain our departments to you.",
+    "def": "refusing to answer a complaint with an org chart",
+    "ar": "لن أشرح لك هيكل دوائرنا.",
+    "arDef": "رفض الرد على الشكوى بخريطة تنظيمية",
+    "icon": "block_rule"
+   },
+   {
+    "term": "That is a failure of ours.",
+    "def": "naming the real failure, not the surface one",
+    "ar": "هذا إخفاق منّا.",
+    "arDef": "تسمية الإخفاق الحقيقي لا الظاهري",
+    "icon": "thanks"
+   },
+   {
+    "term": "There is one name on this, and it is mine.",
+    "def": "taking ownership out loud",
+    "ar": "هناك اسم واحد على هذه، وهو اسمي.",
+    "arDef": "تحمّل المسؤولية بصوت مسموع",
+    "icon": "clerk"
+   },
+   {
+    "term": "Two things, separately.",
+    "def": "splitting the immediate fix from the root cause",
+    "ar": "أمران، كلٌّ على حدة.",
+    "arDef": "فصل الإصلاح الفوري عن السبب الجذري",
+    "icon": "split"
+   },
+   {
+    "term": "a call with no news is still news",
+    "def": "contact itself proves somebody is holding the problem",
+    "ar": "مكالمة بلا جديد تبقى خبراً",
+    "arDef": "التواصل نفسه دليل على أن أحداً يمسك بالمشكلة",
+    "icon": "phone_call"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "lina",
+   "en": "Mr. Mansour, this is Lina. I have read your two emails, including the one you sent this morning. You are right, and I am not going to explain our departments to you.",
+   "ar": "سيد منصور، معك لينا. قرأت بريديك، بما فيهما الذي أرسلته هذا الصباح. أنت محق، ولن أشرح لك هيكل دوائرنا.",
+   "mood": "firm",
+   "phrase": "I am not going to explain our departments to you.",
+   "cues": [
+    {
+     "at": "departments",
+     "icon": "block_rule",
+     "label": "no org chart as an answer",
+     "tone": "key",
+     "big": true,
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "mansour",
+   "en": "That would be a relief.",
+   "ar": "سيكون ذلك مريحاً.",
+   "mood": "neutral",
+   "cues": []
+  },
+  {
+   "sp": "lina",
+   "en": "Your pallet is labelled in the wrong language, you cannot sell it, and you have been waiting nine days to hear from a human being. I am sorry. That is a failure of ours, not of the labels.",
+   "ar": "منصتك مُلصقة بلغة خاطئة، ولا تستطيع بيعها، وانتظرت تسعة أيام لتسمع صوت إنسان. أنا آسفة. هذا إخفاق منّا، لا إخفاق الملصقات.",
+   "mood": "warm",
+   "phrase": "That is a failure of ours.",
+   "cues": [
+    {
+     "at": "failure",
+     "kind": "compare",
+     "term": true,
+     "a": {
+      "label": "The surface problem",
+      "value": "wrong labels",
+      "tone": "warn"
+     },
+     "b": {
+      "label": "The real failure",
+      "value": "nine days of silence",
+      "tone": "bad"
+     },
+     "note": "she names the second one"
+    }
+   ]
+  },
+  {
+   "sp": "mansour",
+   "en": "Nine days, four replies, and every one of them told me which department was looking at it.",
+   "ar": "تسعة أيام، وأربعة ردود، وكل واحد منها أخبرني أي دائرة تنظر في الأمر.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "four",
+     "icon": "split",
+     "label": "9 days · 4 replies · 0 calls",
+     "tone": "bad",
+     "big": true
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "I know. From now there is one name on this, and it is mine. Whatever happens inside this company, you telephone me.",
+   "ar": "أعلم. من الآن هناك اسم واحد على هذه، وهو اسمي. ومهما جرى داخل هذه الشركة، فاتصل بي أنا.",
+   "mood": "firm",
+   "phrase": "There is one name on this, and it is mine.",
+   "cues": [
+    {
+     "at": "name",
+     "icon": "clerk",
+     "label": "one owner, named aloud",
+     "tone": "good",
+     "big": true,
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "mansour",
+   "en": "Good. And the pallet?",
+   "ar": "جيد. وماذا عن المنصة؟",
+   "mood": "neutral",
+   "cues": []
+  },
+  {
+   "sp": "lina",
+   "en": "Two things, separately. Correct labels are being printed today and reach you on Tuesday — they are self-adhesive, so your staff can relabel the existing stock without returning it.",
+   "ar": "أمران، كلٌّ على حدة. الملصقات الصحيحة تُطبع اليوم وتصلك الثلاثاء — وهي ذاتية اللصق، فيستطيع موظفوك إعادة لصق البضاعة الموجودة دون إعادتها.",
+   "mood": "brisk",
+   "phrase": "Two things, separately.",
+   "cues": [
+    {
+     "at": "Tuesday",
+     "icon": "lorry",
+     "label": "① labels arrive Tuesday",
+     "tone": "good",
+     "term": true
+    },
+    {
+     "at": "self-adhesive",
+     "icon": "approve",
+     "label": "relabel in place, no return",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "mansour",
+   "en": "That solves this month. And the cause?",
+   "ar": "هذا يحل هذا الشهر. وماذا عن السبب؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "cause",
+     "icon": "auditor",
+     "label": "and the root cause?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "The label specification was updated last year and the Gulf variant was never added to it. That is being corrected this week, and I will send you the new specification so you can see it yourself.",
+   "ar": "مواصفة الملصق حُدّثت العام الماضي ولم تُضَف إليها نسخة الخليج قط. ويجري تصحيح ذلك هذا الأسبوع، وسأرسل لك المواصفة الجديدة لتراها بنفسك.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "specification",
+     "kind": "doc",
+     "tone": "key",
+     "docType": "two things, separately",
+     "title": "fix and cause",
+     "rows": [
+      [
+       "Self-adhesive labels",
+       "Tuesday"
+      ],
+      [
+       "Gulf variant added to the spec",
+       "this week"
+      ]
+     ],
+     "totalLabel": "Spec sent to you",
+     "total": "so you can check"
+    }
+   ]
+  },
+  {
+   "sp": "mansour",
+   "en": "You are sending me your internal specification?",
+   "ar": "سترسلين لي مواصفتكم الداخلية؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "internal",
+     "icon": "question",
+     "label": "surprise: an internal document",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "You are the person who discovered it was wrong. It seems fair that you see it is right. I will call you on Tuesday when the labels land, and again on Friday — even if Friday has nothing new in it.",
+   "ar": "أنت من اكتشف أنها خاطئة. فمن الإنصاف أن ترى أنها صارت صحيحة. سأتصل بك الثلاثاء حين تصل الملصقات، ومرة أخرى الجمعة — حتى لو لم يحمل الجمعة جديداً.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "fair",
+     "icon": "handshake",
+     "label": "he found it; he may check it",
+     "tone": "good"
+    },
+    {
+     "at": "Friday",
+     "icon": "broadcast",
+     "label": "Tuesday and Friday, regardless",
+     "tone": "good",
+     "big": true
+    }
+   ]
+  },
+  {
+   "sp": "mansour",
+   "en": "Call me on Friday anyway. After nine days of silence, a call with no news is still news.",
+   "ar": "اتصلي بي الجمعة على أي حال. فبعد تسعة أيام من الصمت، تبقى مكالمة بلا جديد خبراً.",
+   "mood": "warm",
+   "phrase": "a call with no news is still news",
+   "cues": [
+    {
+     "at": "news",
+     "icon": "phone_call",
+     "label": "contact itself is the message",
+     "tone": "good",
+     "big": true,
+     "term": true
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Put one name on a complaint and say it out loud. Separate the fix from the cause, and keep calling on agreed days — even when there is nothing new to say.",
+  "ar": "ضع اسماً واحداً على الشكوى وقله بصوت مسموع. وافصل الإصلاح عن السبب، وواصل الاتصال في الأيام المتفق عليها — حتى حين لا جديد.",
+  "icon": "clerk"
+ },
+ "questions": {
+  "headline": "Comprehension",
+  "headlineAr": "أسئلة الفهم",
+  "items": [
+   {
+    "en": "What does Lina say she is not going to do, and why is Mr. Mansour relieved?",
+    "ar": "ما الذي تقول لينا إنها لن تفعله، ولماذا يرتاح السيد منصور؟"
+   },
+   {
+    "en": "What does Lina call the real failure — the labels, or something else?",
+    "ar": "ما الذي تسمّيه لينا الإخفاق الحقيقي — الملصقات أم شيء آخر؟"
+   },
+   {
+    "en": "What exactly does Lina take ownership of?",
+    "ar": "ما الذي تتحمل لينا مسؤوليته بالضبط؟"
+   },
+   {
+    "en": "What are the two separate things she describes, and what does each one solve?",
+    "ar": "ما الأمران المنفصلان اللذان تصفهما، وما الذي يحله كل منهما؟"
+   },
+   {
+    "en": "Why does Mr. Mansour want a call on Friday even if there is no news?",
+    "ar": "لماذا يريد السيد منصور مكالمة يوم الجمعة حتى لو لم يكن هناك جديد؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "تمثيل الأدوار",
+  "en": "Student A is a customer who has been passed between departments for a week. Student B must take ownership on the spot, separate the immediate fix from the root cause, and commit to specific call dates.",
+  "ar": "الطالب (أ) عميل ظل يُحال بين الدوائر أسبوعاً. وعلى الطالب (ب) أن يتحمل المسؤولية فوراً، ويفصل الإصلاح الفوري عن السبب الجذري، ويلتزم بمواعيد اتصال محددة."
+ },
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ }
 }

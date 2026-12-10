@@ -1,271 +1,368 @@
 {
-  "id": "u9conv2",
-  "kind": "dialogue",
-  "mode": "phone",
-  "arabicAudio": false,
-  "speechScale": 0.8,
-  "unit": "Unit 9 · Problems",
-  "number": "Conversation 2",
-  "title": "Sorry for the situation",
-  "titleAr": "آسف على ما جرى",
-  "level": "CEFR B1",
-  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
-  "setting": "by telephone · head office ↔ Alten IL",
-  "settingAr": "عبر الهاتف · الإدارة العامة ↔ ألتِن",
-  "accent": "teal",
-  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
-
-  "speakers": {
-    "fadi": {
-      "name": "Fadi",
-      "role": "Admin, Al-Hasan",
-      "roleAr": "الإدارة، الحسن",
-      "place": "Damascus",
-      "placeAr": "دمشق",
-      "backdrop": "damascus",
-      "side": "left",
-      "look": "fadi",
-      "color": "#5ea9f0",
-      "voice": "en-US-AndrewNeural",
-      "rate": "-6%",
-      "arVoice": "ar-SY-LaithNeural",
-      "arRate": "-4%"
-    },
-    "maya": {
-      "name": "Ms. Maya",
-      "role": "Retail, Alten IL",
-      "roleAr": "التجزئة، ألتِن",
-      "place": "Damascus",
-      "placeAr": "ألتِن",
-      "backdrop": "plant",
-      "side": "right",
-      "look": "maya",
-      "color": "#c9577c",
-      "voice": "en-US-MichelleNeural",
-      "rate": "-6%",
-      "arVoice": "ar-SY-AmanyNeural",
-      "arRate": "-4%"
-    }
+ "id": "u9conv2",
+ "kind": "dialogue",
+ "mode": "phone",
+ "arabicAudio": false,
+ "speechScale": 0.8,
+ "unit": "Unit 9 · Problems",
+ "number": "Conversation 2",
+ "title": "Sorry for the situation",
+ "titleAr": "آسف على ما جرى",
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "setting": "by telephone · head office ↔ Alten IL",
+ "settingAr": "عبر الهاتف · الإدارة العامة ↔ ألتِن",
+ "accent": "teal",
+ "narrator": {
+  "voice": "en-US-BrianNeural",
+  "rate": "-6%"
+ },
+ "speakers": {
+  "fadi": {
+   "name": "Fadi",
+   "role": "Admin, Al-Hasan",
+   "roleAr": "الإدارة، الحسن",
+   "place": "Damascus",
+   "placeAr": "دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "fadi",
+   "color": "#5ea9f0",
+   "voice": "en-US-AndrewNeural",
+   "rate": "-6%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
   },
-
-  "preview": {
-    "headline": "Before you listen",
-    "headlineAr": "قبل الاستماع",
-    "lines": [
-      {
-        "en": "Six containers arrived crushed, and the shop shelves are leaking.",
-        "ar": "وصلت ست عبوات مسحوقة، ورفوف المتجر تسرّب.",
-        "icon": "bottle_bad"
-      },
-      {
-        "en": "Nobody yet knows whether the fault is the packing or the lorry.",
-        "ar": "ولا أحد يعرف بعد إن كان العيب في التغليف أم في الشاحنة.",
-        "icon": "question"
-      },
-      {
-        "en": "Listen for an apology that comforts without accepting the blame.",
-        "ar": "استمع إلى اعتذار يُطمئن دون أن يقبل اللوم.",
-        "icon": "thanks"
-      }
-    ],
-    "teaser": {
-      "en": "I would rather be slower in the first minute and keep what I say.",
-      "ar": "أفضّل أن أكون أبطأ في الدقيقة الأولى وأن ألتزم بما أقول."
-    }
-  },
-
-  "vocab": {
-    "headline": "Useful phrases",
-    "headlineAr": "عبارات مفيدة",
-    "items": [
-      {
-        "term": "I am sorry you are having it.",
-        "def": "sympathy for the situation, not an admission",
-        "ar": "يؤسفني ما تمرّين به.",
-        "arDef": "تعاطف مع الموقف، لا إقرار بالمسؤولية",
-        "icon": "thanks"
-      },
-      {
-        "term": "Thank you — that detail matters.",
-        "def": "rewarding the customer for useful information",
-        "ar": "شكراً — هذه التفصيلة مهمة.",
-        "arDef": "مكافأة العميل على معلومة مفيدة",
-        "icon": "inspect"
-      },
-      {
-        "term": "I genuinely do not know yet.",
-        "def": "refusing to guess at a cause",
-        "ar": "لا أعرف بعد، بصدق.",
-        "arDef": "رفض التخمين بشأن السبب",
-        "icon": "question"
-      },
-      {
-        "term": "That part is not conditional on anything.",
-        "def": "separating the certain promise from the unknown cause",
-        "ar": "هذا الجزء غير مشروط بشيء.",
-        "arDef": "فصل الوعد المؤكد عن السبب المجهول",
-        "icon": "approve"
-      },
-      {
-        "term": "whichever way it points",
-        "def": "promising the truth before you know what it is",
-        "ar": "مهما كانت النتيجة",
-        "arDef": "الوعد بالحقيقة قبل معرفتها",
-        "icon": "shield"
-      }
-    ]
-  },
-
-  "dialogue": [
-    {
-      "sp": "maya",
-      "en": "Fadi, six containers arrived crushed. My shelves are leaking and I have customers in the shop.",
-      "ar": "فادي، وصلت ست عبوات مسحوقة. رفوفي تسرّب ولديّ زبائن في المتجر.",
-      "mood": "concerned",
-      "cues": [
-        { "at": "crushed", "icon": "bottle_bad", "label": "6 containers crushed", "tone": "bad", "big": true },
-        { "at": "customers", "icon": "shop", "label": "customers in the shop now", "tone": "warn" }
-      ]
-    },
-    {
-      "sp": "fadi",
-      "en": "I am very sorry, Ms. Maya. That is a bad morning and I am sorry you are having it. Tell me what you are looking at.",
-      "ar": "أنا آسف جداً سيدة مايا. هذا صباح سيئ ويؤسفني ما تمرّين به. صفي لي ما تنظرين إليه.",
-      "mood": "warm",
-      "phrase": "I am sorry you are having it.",
-      "cues": [
-        { "at": "sorry", "icon": "thanks", "label": "sorry for the situation", "tone": "good", "big": true, "term": true }
-      ]
-    },
-    {
-      "sp": "maya",
-      "en": "Six five-litre containers, all on the same corner of the pallet, all split at the base.",
-      "ar": "ست عبوات سعة خمسة لترات، كلها في الزاوية نفسها من المنصة، وكلها مشقوقة من القاعدة.",
-      "mood": "brisk",
-      "cues": [
-        { "at": "corner", "icon": "crate", "label": "all on one corner", "tone": "key", "big": true }
-      ]
-    },
-    {
-      "sp": "fadi",
-      "en": "All on one corner. Thank you — that detail matters. Can you photograph the pallet before anything is moved, including the wrapping and the corner boards?",
-      "ar": "كلها في زاوية واحدة. شكراً — هذه التفصيلة مهمة. هل يمكنك تصوير المنصة قبل تحريك أي شيء، بما في ذلك الغلاف والألواح الزاوية؟",
-      "mood": "brisk",
-      "phrase": "Thank you — that detail matters.",
-      "cues": [
-        { "at": "photograph", "icon": "inspect", "label": "photograph before anything moves", "tone": "key", "term": true }
-      ]
-    },
-    {
-      "sp": "maya",
-      "en": "I can. So is this your packing or their driving?",
-      "ar": "أستطيع. إذن، هل العيب في تغليفكم أم في قيادتهم؟",
-      "mood": "firm",
-      "cues": [
-        { "at": "packing", "icon": "question", "label": "whose fault is it?", "tone": "warn" }
-      ]
-    },
-    {
-      "sp": "fadi",
-      "en": "I genuinely do not know yet, and I would rather tell you that than guess. What I can tell you now is what happens regardless of the answer.",
-      "ar": "لا أعرف بعد بصدق، وأفضّل أن أقول لك ذلك على أن أخمّن. لكن ما أستطيع قوله الآن هو ما سيحدث بصرف النظر عن الجواب.",
-      "mood": "firm",
-      "phrase": "I genuinely do not know yet.",
-      "cues": [
-        { "at": "guess", "icon": "shield", "label": "refuses to guess at a cause", "tone": "good", "big": true, "term": true }
-      ]
-    },
-    {
-      "sp": "maya",
-      "en": "Go on.",
-      "ar": "تفضّل.",
-      "mood": "neutral",
-      "cues": []
-    },
-    {
-      "sp": "fadi",
-      "en": "Six replacement containers leave Damascus this afternoon and reach you tomorrow morning. You are not paying for them while we find out what happened. That part is not conditional on anything.",
-      "ar": "ست عبوات بديلة تغادر دمشق بعد الظهر وتصلك صباح الغد. ولن تدفعي ثمنها بينما نعرف ما حدث. هذا الجزء غير مشروط بشيء.",
-      "mood": "firm",
-      "phrase": "That part is not conditional on anything.",
-      "cues": [
-        {
-          "at": "replacement", "kind": "doc", "tone": "good", "docType": "what happens now",
-          "title": "regardless of cause",
-          "rows": [
-            ["6 replacement containers leave", "this afternoon"],
-            ["They reach you", "tomorrow morning"],
-            ["You pay", "nothing"]
-          ],
-          "totalLabel": "Conditional on the cause", "total": "none of it"
-        }
-      ]
-    },
-    {
-      "sp": "maya",
-      "en": "And the cause?",
-      "ar": "وماذا عن السبب؟",
-      "mood": "neutral",
-      "cues": []
-    },
-    {
-      "sp": "fadi",
-      "en": "The photographs go to our warehouse and to the transport company today. I will telephone you on Thursday with what we find, whichever way it points — and if it points at us, I will say so plainly.",
-      "ar": "الصور ستذهب إلى مستودعنا وإلى شركة النقل اليوم. وسأتصل بك الخميس بما نتوصل إليه، مهما كانت النتيجة — وإن أشارت إلينا، فسأقولها بوضوح.",
-      "mood": "firm",
-      "phrase": "whichever way it points",
-      "cues": [
-        { "at": "Thursday", "icon": "calendar_fri", "label": "a call on Thursday, either way", "tone": "key", "term": true },
-        { "at": "plainly", "icon": "thanks", "label": "and plainly, if it is us", "tone": "good" }
-      ]
-    },
-    {
-      "sp": "maya",
-      "en": "That is fair. I have had suppliers promise me the moon in the first minute and argue for a month afterwards.",
-      "ar": "هذا منصف. فقد وعدني مورّدون بالقمر في الدقيقة الأولى ثم جادلوني شهراً بعد ذلك.",
-      "mood": "warm",
-      "cues": [
-        { "at": "argue", "icon": "clock_late", "label": "promise fast, argue for a month", "tone": "bad" }
-      ]
-    },
-    {
-      "sp": "fadi",
-      "en": "I would rather be slower in the first minute and keep what I say.",
-      "ar": "أفضّل أن أكون أبطأ في الدقيقة الأولى وأن ألتزم بما أقول.",
-      "mood": "warm",
-      "cues": [
-        {
-          "at": "slower", "kind": "compare",
-          "a": { "label": "Promise everything now", "value": "argue later", "tone": "bad" },
-          "b": { "label": "Promise what is certain", "value": "keep it", "tone": "good" },
-          "note": "sympathy today, liability when known"
-        }
-      ]
-    }
-  ],
-
-  "takeaway": {
-    "en": "Apologise for the situation immediately, promise only what does not depend on the cause, and name the day you will call with the truth.",
-    "ar": "اعتذر عن الموقف فوراً، ولا تَعِد إلا بما لا يتوقف على السبب، وحدّد اليوم الذي ستتصل فيه بالحقيقة.",
-    "icon": "thanks"
-  },
-
-  "questions": {
-    "headline": "Comprehension",
-    "headlineAr": "أسئلة الفهم",
-    "items": [
-      { "en": "What has happened in Ms. Maya's shop?", "ar": "ماذا حدث في متجر السيدة مايا؟" },
-      { "en": "What does Fadi apologise for in his first answer — and what does he not say?", "ar": "علامَ يعتذر فادي في جوابه الأول — وما الذي لا يقوله؟" },
-      { "en": "Why does Fadi ask for photographs before anything is moved?", "ar": "لماذا يطلب فادي صوراً قبل تحريك أي شيء؟" },
-      { "en": "When Ms. Maya asks whose fault it is, how does Fadi answer?", "ar": "حين تسأل السيدة مايا عن المسؤول، بماذا يجيب فادي؟" },
-      { "en": "What does Fadi promise that does not depend on finding the cause?", "ar": "بماذا يَعِد فادي مما لا يتوقف على معرفة السبب؟" }
-    ]
-  },
-
-  "discussion": {
-    "headline": "Role-play",
-    "headlineAr": "تمثيل الأدوار",
-    "en": "Student A is a customer whose goods arrived damaged and wants somebody to admit fault immediately. Student B must apologise warmly, promise the replacement, and refuse to name a cause before the evidence is in.",
-    "ar": "الطالب (أ) عميل وصلت بضاعته تالفة ويريد من يقرّ بالخطأ فوراً. وعلى الطالب (ب) أن يعتذر بدفء، ويعد بالاستبدال، ويرفض تحديد السبب قبل اكتمال الأدلة."
+  "maya": {
+   "name": "Ms. Maya",
+   "role": "Retail, Alten IL",
+   "roleAr": "التجزئة، ألتِن",
+   "place": "Damascus",
+   "placeAr": "ألتِن",
+   "backdrop": "plant",
+   "side": "right",
+   "look": "maya",
+   "color": "#c9577c",
+   "voice": "en-US-MichelleNeural",
+   "rate": "-6%",
+   "arVoice": "ar-SY-AmanyNeural",
+   "arRate": "-4%"
   }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل الاستماع",
+  "lines": [
+   {
+    "en": "Six containers arrived crushed, and the shop shelves are leaking.",
+    "ar": "وصلت ست عبوات مسحوقة، ورفوف المتجر تسرّب.",
+    "icon": "bottle_bad"
+   },
+   {
+    "en": "Nobody yet knows whether the fault is the packing or the lorry.",
+    "ar": "ولا أحد يعرف بعد إن كان العيب في التغليف أم في الشاحنة.",
+    "icon": "question"
+   },
+   {
+    "en": "Listen for an apology that comforts without accepting the blame.",
+    "ar": "استمع إلى اعتذار يُطمئن دون أن يقبل اللوم.",
+    "icon": "thanks"
+   }
+  ],
+  "teaser": {
+   "en": "I would rather be slower in the first minute and keep what I say.",
+   "ar": "أفضّل أن أكون أبطأ في الدقيقة الأولى وأن ألتزم بما أقول."
+  }
+ },
+ "vocab": {
+  "headline": "Useful phrases",
+  "headlineAr": "عبارات مفيدة",
+  "items": [
+   {
+    "term": "I am sorry you are having it.",
+    "def": "sympathy for the situation, not an admission",
+    "ar": "يؤسفني ما تمرّين به.",
+    "arDef": "تعاطف مع الموقف، لا إقرار بالمسؤولية",
+    "icon": "thanks"
+   },
+   {
+    "term": "Thank you — that detail matters.",
+    "def": "rewarding the customer for useful information",
+    "ar": "شكراً — هذه التفصيلة مهمة.",
+    "arDef": "مكافأة العميل على معلومة مفيدة",
+    "icon": "inspect"
+   },
+   {
+    "term": "I genuinely do not know yet.",
+    "def": "refusing to guess at a cause",
+    "ar": "لا أعرف بعد، بصدق.",
+    "arDef": "رفض التخمين بشأن السبب",
+    "icon": "question"
+   },
+   {
+    "term": "That part is not conditional on anything.",
+    "def": "separating the certain promise from the unknown cause",
+    "ar": "هذا الجزء غير مشروط بشيء.",
+    "arDef": "فصل الوعد المؤكد عن السبب المجهول",
+    "icon": "approve"
+   },
+   {
+    "term": "whichever way it points",
+    "def": "promising the truth before you know what it is",
+    "ar": "مهما كانت النتيجة",
+    "arDef": "الوعد بالحقيقة قبل معرفتها",
+    "icon": "shield"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "maya",
+   "en": "Fadi, six containers arrived crushed. My shelves are leaking and I have customers in the shop.",
+   "ar": "فادي، وصلت ست عبوات مسحوقة. رفوفي تسرّب ولديّ زبائن في المتجر.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "crushed",
+     "icon": "bottle_bad",
+     "label": "6 containers crushed",
+     "tone": "bad",
+     "big": true
+    },
+    {
+     "at": "customers",
+     "icon": "shop",
+     "label": "customers in the shop now",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "I am very sorry, Ms. Maya. That is a bad morning and I am sorry you are having it. Tell me what you are looking at.",
+   "ar": "أنا آسف جداً سيدة مايا. هذا صباح سيئ ويؤسفني ما تمرّين به. صفي لي ما تنظرين إليه.",
+   "mood": "warm",
+   "phrase": "I am sorry you are having it.",
+   "cues": [
+    {
+     "at": "sorry",
+     "icon": "thanks",
+     "label": "sorry for the situation",
+     "tone": "good",
+     "big": true,
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Six five-litre containers, all on the same corner of the pallet, all split at the base.",
+   "ar": "ست عبوات سعة خمسة لترات، كلها في الزاوية نفسها من المنصة، وكلها مشقوقة من القاعدة.",
+   "mood": "brisk",
+   "cues": [
+    {
+     "at": "corner",
+     "icon": "crate",
+     "label": "all on one corner",
+     "tone": "key",
+     "big": true
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "All on one corner. Thank you — that detail matters. Can you photograph the pallet before anything is moved, including the wrapping and the corner boards?",
+   "ar": "كلها في زاوية واحدة. شكراً — هذه التفصيلة مهمة. هل يمكنك تصوير المنصة قبل تحريك أي شيء، بما في ذلك الغلاف والألواح الزاوية؟",
+   "mood": "brisk",
+   "phrase": "Thank you — that detail matters.",
+   "cues": [
+    {
+     "at": "photograph",
+     "icon": "inspect",
+     "label": "photograph before anything moves",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "I can. So is this your packing or their driving?",
+   "ar": "أستطيع. إذن، هل العيب في تغليفكم أم في قيادتهم؟",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "packing",
+     "icon": "question",
+     "label": "whose fault is it?",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "I genuinely do not know yet, and I would rather tell you that than guess. What I can tell you now is what happens regardless of the answer.",
+   "ar": "لا أعرف بعد بصدق، وأفضّل أن أقول لك ذلك على أن أخمّن. لكن ما أستطيع قوله الآن هو ما سيحدث بصرف النظر عن الجواب.",
+   "mood": "firm",
+   "phrase": "I genuinely do not know yet.",
+   "cues": [
+    {
+     "at": "guess",
+     "icon": "shield",
+     "label": "refuses to guess at a cause",
+     "tone": "good",
+     "big": true,
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Go on.",
+   "ar": "تفضّل.",
+   "mood": "neutral",
+   "cues": []
+  },
+  {
+   "sp": "fadi",
+   "en": "Six replacement containers leave Damascus this afternoon and reach you tomorrow morning. You are not paying for them while we find out what happened. That part is not conditional on anything.",
+   "ar": "ست عبوات بديلة تغادر دمشق بعد الظهر وتصلك صباح الغد. ولن تدفعي ثمنها بينما نعرف ما حدث. هذا الجزء غير مشروط بشيء.",
+   "mood": "firm",
+   "phrase": "That part is not conditional on anything.",
+   "cues": [
+    {
+     "at": "replacement",
+     "kind": "doc",
+     "tone": "good",
+     "docType": "what happens now",
+     "title": "regardless of cause",
+     "rows": [
+      [
+       "6 replacement containers leave",
+       "this afternoon"
+      ],
+      [
+       "They reach you",
+       "tomorrow morning"
+      ],
+      [
+       "You pay",
+       "nothing"
+      ]
+     ],
+     "totalLabel": "Conditional on the cause",
+     "total": "none of it"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "And the cause?",
+   "ar": "وماذا عن السبب؟",
+   "mood": "neutral",
+   "cues": []
+  },
+  {
+   "sp": "fadi",
+   "en": "The photographs go to our warehouse and to the transport company today. I will telephone you on Thursday with what we find, whichever way it points — and if it points at us, I will say so plainly.",
+   "ar": "الصور ستذهب إلى مستودعنا وإلى شركة النقل اليوم. وسأتصل بك الخميس بما نتوصل إليه، مهما كانت النتيجة — وإن أشارت إلينا، فسأقولها بوضوح.",
+   "mood": "firm",
+   "phrase": "whichever way it points",
+   "cues": [
+    {
+     "at": "Thursday",
+     "icon": "calendar_fri",
+     "label": "a call on Thursday, either way",
+     "tone": "key",
+     "term": true
+    },
+    {
+     "at": "plainly",
+     "icon": "thanks",
+     "label": "and plainly, if it is us",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "That is fair. I have had suppliers promise me the moon in the first minute and argue for a month afterwards.",
+   "ar": "هذا منصف. فقد وعدني مورّدون بالقمر في الدقيقة الأولى ثم جادلوني شهراً بعد ذلك.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "argue",
+     "icon": "clock_late",
+     "label": "promise fast, argue for a month",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "I would rather be slower in the first minute and keep what I say.",
+   "ar": "أفضّل أن أكون أبطأ في الدقيقة الأولى وأن ألتزم بما أقول.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "slower",
+     "kind": "compare",
+     "a": {
+      "label": "Promise everything now",
+      "value": "argue later",
+      "tone": "bad"
+     },
+     "b": {
+      "label": "Promise what is certain",
+      "value": "keep it",
+      "tone": "good"
+     },
+     "note": "sympathy today, liability when known"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Apologise for the situation immediately, promise only what does not depend on the cause, and name the day you will call with the truth.",
+  "ar": "اعتذر عن الموقف فوراً، ولا تَعِد إلا بما لا يتوقف على السبب، وحدّد اليوم الذي ستتصل فيه بالحقيقة.",
+  "icon": "thanks"
+ },
+ "questions": {
+  "headline": "Comprehension",
+  "headlineAr": "أسئلة الفهم",
+  "items": [
+   {
+    "en": "What has happened in Ms. Maya's shop?",
+    "ar": "ماذا حدث في متجر السيدة مايا؟"
+   },
+   {
+    "en": "What does Fadi apologise for in his first answer — and what does he not say?",
+    "ar": "علامَ يعتذر فادي في جوابه الأول — وما الذي لا يقوله؟"
+   },
+   {
+    "en": "Why does Fadi ask for photographs before anything is moved?",
+    "ar": "لماذا يطلب فادي صوراً قبل تحريك أي شيء؟"
+   },
+   {
+    "en": "When Ms. Maya asks whose fault it is, how does Fadi answer?",
+    "ar": "حين تسأل السيدة مايا عن المسؤول، بماذا يجيب فادي؟"
+   },
+   {
+    "en": "What does Fadi promise that does not depend on finding the cause?",
+    "ar": "بماذا يَعِد فادي مما لا يتوقف على معرفة السبب؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "تمثيل الأدوار",
+  "en": "Student A is a customer whose goods arrived damaged and wants somebody to admit fault immediately. Student B must apologise warmly, promise the replacement, and refuse to name a cause before the evidence is in.",
+  "ar": "الطالب (أ) عميل وصلت بضاعته تالفة ويريد من يقرّ بالخطأ فوراً. وعلى الطالب (ب) أن يعتذر بدفء، ويعد بالاستبدال، ويرفض تحديد السبب قبل اكتمال الأدلة."
+ },
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ }
 }

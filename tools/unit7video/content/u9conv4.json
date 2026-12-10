@@ -1,272 +1,373 @@
 {
-  "id": "u9conv4",
-  "kind": "dialogue",
-  "mode": "inPerson",
-  "arabicAudio": false,
-  "speechScale": 0.8,
-  "unit": "Unit 9 · Problems",
-  "number": "Conversation 4",
-  "title": "Give me ten minutes",
-  "titleAr": "امنحني عشر دقائق",
-  "level": "CEFR B1",
-  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
-  "setting": "face to face · the Damascus office, with a lorry waiting",
-  "settingAr": "وجهاً لوجه · مكتب دمشق، وشاحنة تنتظر",
-  "accent": "teal",
-  "narrator": { "voice": "en-US-BrianNeural", "rate": "-6%" },
-
-  "speakers": {
-    "huda": {
-      "name": "Huda",
-      "role": "Accountant, head office",
-      "roleAr": "محاسبة، الإدارة العامة",
-      "place": "Damascus",
-      "placeAr": "دمشق",
-      "backdrop": "damascus",
-      "side": "left",
-      "look": "huda",
-      "color": "#8a6bbf",
-      "voice": "en-US-JennyNeural",
-      "rate": "-6%",
-      "arVoice": "ar-SY-AmanyNeural",
-      "arRate": "-4%"
-    },
-    "rami": {
-      "name": "Rami",
-      "role": "Import Manager, Bashak",
-      "roleAr": "مدير الاستيراد، بشاك",
-      "place": "Damascus",
-      "placeAr": "دمشق",
-      "backdrop": "plant",
-      "side": "right",
-      "look": "rami",
-      "color": "#2bb3a3",
-      "voice": "en-US-GuyNeural",
-      "rate": "-6%",
-      "arVoice": "ar-SY-LaithNeural",
-      "arRate": "-4%"
-    }
+ "id": "u9conv4",
+ "kind": "dialogue",
+ "mode": "inPerson",
+ "arabicAudio": false,
+ "speechScale": 0.8,
+ "unit": "Unit 9 · Problems",
+ "number": "Conversation 4",
+ "title": "Give me ten minutes",
+ "titleAr": "امنحني عشر دقائق",
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "setting": "face to face · the Damascus office, with a lorry waiting",
+ "settingAr": "وجهاً لوجه · مكتب دمشق، وشاحنة تنتظر",
+ "accent": "teal",
+ "narrator": {
+  "voice": "en-US-BrianNeural",
+  "rate": "-6%"
+ },
+ "speakers": {
+  "huda": {
+   "name": "Huda",
+   "role": "Accountant, head office",
+   "roleAr": "محاسبة، الإدارة العامة",
+   "place": "Damascus",
+   "placeAr": "دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "huda",
+   "color": "#8a6bbf",
+   "voice": "en-US-JennyNeural",
+   "rate": "-6%",
+   "arVoice": "ar-SY-AmanyNeural",
+   "arRate": "-4%"
   },
-
-  "preview": {
-    "headline": "Before you listen",
-    "headlineAr": "قبل الاستماع",
-    "lines": [
-      {
-        "en": "A customer is short of a hundred bags, and the replacement lorry is already loading.",
-        "ar": "ينقص العميل مئة كيس، والشاحنة البديلة تُحمَّل فعلاً.",
-        "icon": "lorry"
-      },
-      {
-        "en": "Everybody wants the problem gone by this evening.",
-        "ar": "والجميع يريد أن تزول المشكلة بحلول هذا المساء.",
-        "icon": "clock_fast"
-      },
-      {
-        "en": "Listen for someone asking to slow down a fix that everyone has already agreed to.",
-        "ar": "استمع إلى من يطلب إبطاء إصلاح وافق عليه الجميع سلفاً.",
-        "icon": "hold_back"
-      }
-    ],
-    "teaser": {
-      "en": "Your ten minutes were the cheapest ten minutes of the week.",
-      "ar": "دقائقك العشر كانت أرخص عشر دقائق في الأسبوع."
-    }
-  },
-
-  "vocab": {
-    "headline": "Useful phrases",
-    "headlineAr": "عبارات مفيدة",
-    "items": [
-      {
-        "term": "May I have ten minutes?",
-        "def": "asking for time before an agreed action starts",
-        "ar": "هل تمنحني عشر دقائق؟",
-        "arDef": "طلب وقت قبل بدء إجراء متفق عليه",
-        "icon": "countdown"
-      },
-      {
-        "term": "Does that change what we send?",
-        "def": "testing whether the question is worth the delay",
-        "ar": "هل يغيّر ذلك ما سنرسله؟",
-        "arDef": "اختبار ما إذا كان السؤال يستحق التأخير",
-        "icon": "question"
-      },
-      {
-        "term": "It might.",
-        "def": "an honest answer when you do not yet know",
-        "ar": "قد يفعل.",
-        "arDef": "جواب صادق حين لا تعرف بعد",
-        "icon": "thanks"
-      },
-      {
-        "term": "They are standing under another label.",
-        "def": "stock that is physically here but already promised",
-        "ar": "إنها موضوعة تحت ملصق آخر.",
-        "arDef": "بضاعة موجودة فعلياً لكنها موعودة لغير هذا العميل",
-        "icon": "crate"
-      },
-      {
-        "term": "the cheapest ten minutes of the week",
-        "def": "recognising that a small check prevented a bigger loss",
-        "ar": "أرخص عشر دقائق في الأسبوع",
-        "arDef": "الاعتراف بأن تحققاً صغيراً منع خسارة أكبر",
-        "icon": "paid"
-      }
-    ]
-  },
-
-  "dialogue": [
-    {
-      "sp": "huda",
-      "en": "Rami, before the lorry leaves — may I have ten minutes?",
-      "ar": "رامي، قبل أن تغادر الشاحنة — هل تمنحني عشر دقائق؟",
-      "mood": "brisk",
-      "phrase": "May I have ten minutes?",
-      "cues": [
-        { "at": "ten", "icon": "countdown", "label": "ten minutes, before it leaves", "tone": "key", "big": true, "term": true }
-      ]
-    },
-    {
-      "sp": "rami",
-      "en": "The loading has started. Alten IL is short of a hundred bags and we can fix it today. What is the ten minutes for?",
-      "ar": "التحميل بدأ. ألتِن ينقصها مئة كيس ونستطيع إصلاح الأمر اليوم. فلماذا العشر دقائق؟",
-      "mood": "firm",
-      "cues": [
-        { "at": "loading", "icon": "lorry", "label": "loading has started", "tone": "warn" },
-        { "at": "hundred", "icon": "deduct", "label": "Alten IL short 100 bags", "tone": "bad" }
-      ]
-    },
-    {
-      "sp": "huda",
-      "en": "To find out why there were nine hundred bags and not a thousand.",
-      "ar": "لأعرف لماذا كانت هناك تسعمئة كيس لا ألف.",
-      "mood": "neutral",
-      "cues": [
-        { "at": "why", "icon": "auditor", "label": "why 900, not 1,000?", "tone": "key" }
-      ]
-    },
-    {
-      "sp": "rami",
-      "en": "Does that change what we send?",
-      "ar": "هل يغيّر ذلك ما سنرسله؟",
-      "mood": "neutral",
-      "phrase": "Does that change what we send?",
-      "cues": [
-        { "at": "change", "icon": "question", "label": "is it worth the delay?", "tone": "warn", "term": true }
-      ]
-    },
-    {
-      "sp": "huda",
-      "en": "It might. If a hundred bags went missing between the packing list and the lorry, they are somewhere. I would like to know where before we move another hundred.",
-      "ar": "قد يفعل. فإن اختفت مئة كيس بين قائمة التعبئة والشاحنة، فهي في مكان ما. وأودّ معرفة أين قبل أن ننقل مئة أخرى.",
-      "mood": "firm",
-      "phrase": "It might.",
-      "cues": [
-        { "at": "somewhere", "icon": "crate", "label": "100 bags exist somewhere", "tone": "key", "big": true, "term": true }
-      ]
-    },
-    {
-      "sp": "rami",
-      "en": "Ten minutes, then. Not fifteen.",
-      "ar": "عشر دقائق إذن. لا خمس عشرة.",
-      "mood": "firm",
-      "cues": [
-        { "at": "fifteen", "icon": "clock_fast", "label": "ten, not fifteen", "tone": "warn" }
-      ]
-    },
-    {
-      "sp": "huda",
-      "en": "Thank you. … Rami, they are in Aleppo. They were never loaded. And they are standing under a Gulf Star label.",
-      "ar": "شكراً. … رامي، إنها في حلب. لم تُحمَّل قط. وهي موضوعة تحت ملصق غلف ستار.",
-      "mood": "concerned",
-      "phrase": "They are standing under another label.",
-      "cues": [
-        { "at": "Aleppo", "icon": "factory", "label": "still in Aleppo, never loaded", "tone": "bad" },
-        { "at": "label", "icon": "crate", "label": "under a Gulf Star label", "tone": "bad", "big": true, "term": true }
-      ]
-    },
-    {
-      "sp": "rami",
-      "en": "Under a Gulf Star label. Whose lorry comes on Saturday.",
-      "ar": "تحت ملصق غلف ستار. التي تأتي شاحنتها يوم السبت.",
-      "mood": "concerned",
-      "cues": [
-        { "at": "Saturday", "icon": "calendar_fri", "label": "their lorry: Saturday", "tone": "bad" }
-      ]
-    },
-    {
-      "sp": "huda",
-      "en": "Exactly. If we had taken those hundred bags this afternoon, Alten IL would have been happy this evening and Mr. Mansour would have been short on Saturday.",
-      "ar": "تماماً. فلو أخذنا تلك الأكياس المئة بعد الظهر، لسُرّت ألتِن هذا المساء ولنقصت السيد منصور يوم السبت.",
-      "mood": "firm",
-      "cues": [
-        {
-          "at": "short", "kind": "compare", "term": true,
-          "a": { "label": "This evening", "value": "Alten IL happy", "tone": "good" },
-          "b": { "label": "Saturday", "value": "Gulf Star short", "tone": "bad" },
-          "note": "the problem moved, not solved"
-        }
-      ]
-    },
-    {
-      "sp": "rami",
-      "en": "And nobody would have connected the two until Saturday afternoon. Right — leave the Gulf Star pallet alone. Ask the plant to release a hundred bags from today's production.",
-      "ar": "ولما ربط أحد بين الأمرين حتى بعد ظهر السبت. حسناً — اتركي منصة غلف ستار. واطلبي من المصنع الإفراج عن مئة كيس من إنتاج اليوم.",
-      "mood": "firm",
-      "cues": [
-        {
-          "at": "release", "kind": "doc", "tone": "good", "docType": "the decision",
-          "title": "both customers whole",
-          "rows": [
-            ["Gulf Star pallet", "untouched"],
-            ["Alten IL's 100 bags", "from today's production"]
-          ],
-          "totalLabel": "Customers short", "total": "none"
-        }
-      ]
-    },
-    {
-      "sp": "huda",
-      "en": "That is what I would do.",
-      "ar": "هذا ما كنت سأفعله.",
-      "mood": "warm",
-      "cues": []
-    },
-    {
-      "sp": "rami",
-      "en": "Your ten minutes were the cheapest ten minutes of the week. Keep taking them.",
-      "ar": "دقائقك العشر كانت أرخص عشر دقائق في الأسبوع. واصلي أخذها.",
-      "mood": "warm",
-      "phrase": "the cheapest ten minutes of the week",
-      "cues": [
-        { "at": "cheapest", "icon": "paid", "label": "the cheapest ten minutes", "tone": "good", "big": true, "term": true }
-      ]
-    }
-  ],
-
-  "takeaway": {
-    "en": "Before you move stock to rescue one customer, check whose stock it already is. Ten minutes of knowing beats a second problem you create yourself.",
-    "ar": "قبل أن تنقل بضاعة لإنقاذ عميل، تحقّق لمن هي أصلاً. فعشر دقائق من المعرفة خير من مشكلة ثانية تصنعها بنفسك.",
-    "icon": "crate"
-  },
-
-  "questions": {
-    "headline": "Comprehension",
-    "headlineAr": "أسئلة الفهم",
-    "items": [
-      { "en": "What does Huda ask for, and what is already happening?", "ar": "ماذا تطلب هدى، وما الذي يحدث بالفعل؟" },
-      { "en": "Why does Rami hesitate, and what does he ask her?", "ar": "لماذا يتردد رامي، وبماذا يسألها؟" },
-      { "en": "What does Huda find out in her ten minutes?", "ar": "ماذا تكتشف هدى في دقائقها العشر؟" },
-      { "en": "What would have happened if the lorry had taken those hundred bags?", "ar": "ماذا كان سيحدث لو أخذت الشاحنة تلك الأكياس المئة؟" },
-      { "en": "What does Rami decide instead, and what does he say about the ten minutes?", "ar": "بماذا يقرر رامي بدلاً من ذلك، وماذا يقول عن الدقائق العشر؟" }
-    ]
-  },
-
-  "discussion": {
-    "headline": "Role-play",
-    "headlineAr": "تمثيل الأدوار",
-    "en": "Student A wants to send an urgent replacement immediately to keep a customer happy. Student B wants to check where the shortage came from first. Both are right; they must agree how long the check gets.",
-    "ar": "الطالب (أ) يريد إرسال بديل عاجل فوراً لإرضاء العميل. والطالب (ب) يريد التحقق أولاً من مصدر النقص. وكلاهما محق؛ وعليهما الاتفاق على المدة المتاحة للتحقق."
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager, Bashak",
+   "roleAr": "مدير الاستيراد، بشاك",
+   "place": "Damascus",
+   "placeAr": "دمشق",
+   "backdrop": "damascus",
+   "side": "right",
+   "look": "rami",
+   "color": "#2bb3a3",
+   "voice": "en-US-GuyNeural",
+   "rate": "-6%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
   }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل الاستماع",
+  "lines": [
+   {
+    "en": "A customer is short of a hundred bags, and the replacement lorry is already loading.",
+    "ar": "ينقص العميل مئة كيس، والشاحنة البديلة تُحمَّل فعلاً.",
+    "icon": "lorry"
+   },
+   {
+    "en": "Everybody wants the problem gone by this evening.",
+    "ar": "والجميع يريد أن تزول المشكلة بحلول هذا المساء.",
+    "icon": "clock_fast"
+   },
+   {
+    "en": "Listen for someone asking to slow down a fix that everyone has already agreed to.",
+    "ar": "استمع إلى من يطلب إبطاء إصلاح وافق عليه الجميع سلفاً.",
+    "icon": "hold_back"
+   }
+  ],
+  "teaser": {
+   "en": "Your ten minutes were the cheapest ten minutes of the week.",
+   "ar": "دقائقك العشر كانت أرخص عشر دقائق في الأسبوع."
+  }
+ },
+ "vocab": {
+  "headline": "Useful phrases",
+  "headlineAr": "عبارات مفيدة",
+  "items": [
+   {
+    "term": "May I have ten minutes?",
+    "def": "asking for time before an agreed action starts",
+    "ar": "هل تمنحني عشر دقائق؟",
+    "arDef": "طلب وقت قبل بدء إجراء متفق عليه",
+    "icon": "countdown"
+   },
+   {
+    "term": "Does that change what we send?",
+    "def": "testing whether the question is worth the delay",
+    "ar": "هل يغيّر ذلك ما سنرسله؟",
+    "arDef": "اختبار ما إذا كان السؤال يستحق التأخير",
+    "icon": "question"
+   },
+   {
+    "term": "It might.",
+    "def": "an honest answer when you do not yet know",
+    "ar": "قد يفعل.",
+    "arDef": "جواب صادق حين لا تعرف بعد",
+    "icon": "thanks"
+   },
+   {
+    "term": "They are standing under another label.",
+    "def": "stock that is physically here but already promised",
+    "ar": "إنها موضوعة تحت ملصق آخر.",
+    "arDef": "بضاعة موجودة فعلياً لكنها موعودة لغير هذا العميل",
+    "icon": "crate"
+   },
+   {
+    "term": "the cheapest ten minutes of the week",
+    "def": "recognising that a small check prevented a bigger loss",
+    "ar": "أرخص عشر دقائق في الأسبوع",
+    "arDef": "الاعتراف بأن تحققاً صغيراً منع خسارة أكبر",
+    "icon": "paid"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "huda",
+   "en": "Rami, before the lorry leaves — may I have ten minutes?",
+   "ar": "رامي، قبل أن تغادر الشاحنة — هل تمنحني عشر دقائق؟",
+   "mood": "brisk",
+   "phrase": "May I have ten minutes?",
+   "cues": [
+    {
+     "at": "ten",
+     "icon": "countdown",
+     "label": "ten minutes, before it leaves",
+     "tone": "key",
+     "big": true,
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "The loading has started. Alten IL is short of a hundred bags and we can fix it today. What is the ten minutes for?",
+   "ar": "التحميل بدأ. ألتِن ينقصها مئة كيس ونستطيع إصلاح الأمر اليوم. فلماذا العشر دقائق؟",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "loading",
+     "icon": "lorry",
+     "label": "loading has started",
+     "tone": "warn"
+    },
+    {
+     "at": "hundred",
+     "icon": "deduct",
+     "label": "Alten IL short 100 bags",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "To find out why there were nine hundred bags and not a thousand.",
+   "ar": "لأعرف لماذا كانت هناك تسعمئة كيس لا ألف.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "why",
+     "icon": "auditor",
+     "label": "why 900, not 1,000?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Does that change what we send?",
+   "ar": "هل يغيّر ذلك ما سنرسله؟",
+   "mood": "neutral",
+   "phrase": "Does that change what we send?",
+   "cues": [
+    {
+     "at": "change",
+     "icon": "question",
+     "label": "is it worth the delay?",
+     "tone": "warn",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "It might. If a hundred bags went missing between the packing list and the lorry, they are somewhere. I would like to know where before we move another hundred.",
+   "ar": "قد يفعل. فإن اختفت مئة كيس بين قائمة التعبئة والشاحنة، فهي في مكان ما. وأودّ معرفة أين قبل أن ننقل مئة أخرى.",
+   "mood": "firm",
+   "phrase": "It might.",
+   "cues": [
+    {
+     "at": "somewhere",
+     "icon": "crate",
+     "label": "100 bags exist somewhere",
+     "tone": "key",
+     "big": true,
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Ten minutes, then. Not fifteen.",
+   "ar": "عشر دقائق إذن. لا خمس عشرة.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "fifteen",
+     "icon": "clock_fast",
+     "label": "ten, not fifteen",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "Thank you. … Rami, they are in Aleppo. They were never loaded. And they are standing under a Gulf Star label.",
+   "ar": "شكراً. … رامي، إنها في حلب. لم تُحمَّل قط. وهي موضوعة تحت ملصق غلف ستار.",
+   "mood": "concerned",
+   "phrase": "They are standing under another label.",
+   "cues": [
+    {
+     "at": "Aleppo",
+     "icon": "factory",
+     "label": "still in Aleppo, never loaded",
+     "tone": "bad"
+    },
+    {
+     "at": "label",
+     "icon": "crate",
+     "label": "under a Gulf Star label",
+     "tone": "bad",
+     "big": true,
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Under a Gulf Star label. Whose lorry comes on Saturday.",
+   "ar": "تحت ملصق غلف ستار. التي تأتي شاحنتها يوم السبت.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Saturday",
+     "icon": "calendar_fri",
+     "label": "their lorry: Saturday",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "Exactly. If we had taken those hundred bags this afternoon, Alten IL would have been happy this evening and Mr. Mansour would have been short on Saturday.",
+   "ar": "تماماً. فلو أخذنا تلك الأكياس المئة بعد الظهر، لسُرّت ألتِن هذا المساء ولنقصت السيد منصور يوم السبت.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "short",
+     "kind": "compare",
+     "term": true,
+     "a": {
+      "label": "This evening",
+      "value": "Alten IL happy",
+      "tone": "good"
+     },
+     "b": {
+      "label": "Saturday",
+      "value": "Gulf Star short",
+      "tone": "bad"
+     },
+     "note": "the problem moved, not solved"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "And nobody would have connected the two until Saturday afternoon. Right — leave the Gulf Star pallet alone. Ask the plant to release a hundred bags from today's production.",
+   "ar": "ولما ربط أحد بين الأمرين حتى بعد ظهر السبت. حسناً — اتركي منصة غلف ستار. واطلبي من المصنع الإفراج عن مئة كيس من إنتاج اليوم.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "release",
+     "kind": "doc",
+     "tone": "good",
+     "docType": "the decision",
+     "title": "both customers whole",
+     "rows": [
+      [
+       "Gulf Star pallet",
+       "untouched"
+      ],
+      [
+       "Alten IL's 100 bags",
+       "from today's production"
+      ]
+     ],
+     "totalLabel": "Customers short",
+     "total": "none"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "That is what I would do.",
+   "ar": "هذا ما كنت سأفعله.",
+   "mood": "warm",
+   "cues": []
+  },
+  {
+   "sp": "rami",
+   "en": "Your ten minutes were the cheapest ten minutes of the week. Keep taking them.",
+   "ar": "دقائقك العشر كانت أرخص عشر دقائق في الأسبوع. واصلي أخذها.",
+   "mood": "warm",
+   "phrase": "the cheapest ten minutes of the week",
+   "cues": [
+    {
+     "at": "cheapest",
+     "icon": "paid",
+     "label": "the cheapest ten minutes",
+     "tone": "good",
+     "big": true,
+     "term": true
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Before you move stock to rescue one customer, check whose stock it already is. Ten minutes of knowing beats a second problem you create yourself.",
+  "ar": "قبل أن تنقل بضاعة لإنقاذ عميل، تحقّق لمن هي أصلاً. فعشر دقائق من المعرفة خير من مشكلة ثانية تصنعها بنفسك.",
+  "icon": "crate"
+ },
+ "questions": {
+  "headline": "Comprehension",
+  "headlineAr": "أسئلة الفهم",
+  "items": [
+   {
+    "en": "What does Huda ask for, and what is already happening?",
+    "ar": "ماذا تطلب هدى، وما الذي يحدث بالفعل؟"
+   },
+   {
+    "en": "Why does Rami hesitate, and what does he ask her?",
+    "ar": "لماذا يتردد رامي، وبماذا يسألها؟"
+   },
+   {
+    "en": "What does Huda find out in her ten minutes?",
+    "ar": "ماذا تكتشف هدى في دقائقها العشر؟"
+   },
+   {
+    "en": "What would have happened if the lorry had taken those hundred bags?",
+    "ar": "ماذا كان سيحدث لو أخذت الشاحنة تلك الأكياس المئة؟"
+   },
+   {
+    "en": "What does Rami decide instead, and what does he say about the ten minutes?",
+    "ar": "بماذا يقرر رامي بدلاً من ذلك، وماذا يقول عن الدقائق العشر؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "تمثيل الأدوار",
+  "en": "Student A wants to send an urgent replacement immediately to keep a customer happy. Student B wants to check where the shortage came from first. Both are right; they must agree how long the check gets.",
+  "ar": "الطالب (أ) يريد إرسال بديل عاجل فوراً لإرضاء العميل. والطالب (ب) يريد التحقق أولاً من مصدر النقص. وكلاهما محق؛ وعليهما الاتفاق على المدة المتاحة للتحقق."
+ },
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ }
 }

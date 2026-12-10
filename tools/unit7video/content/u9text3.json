@@ -1,240 +1,348 @@
 {
-  "id": "u9text3",
-  "kind": "reading",
-  "unit": "Unit 9 · Problems",
-  "number": "Text 3",
-  "title": "The third time is not bad luck",
-  "titleAr": "المرة الثالثة ليست سوء حظ",
-  "level": "CEFR B1",
-  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
-  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
-  "accent": "amber",
-  "speechScale": 0.8,
-
-  "preview": {
-    "headline": "Before you read",
-    "headlineAr": "قبل القراءة",
-    "lines": [
-      {
-        "en": "The same document goes missing on three shipments in a row.",
-        "ar": "المستند نفسه يُفقد في ثلاث شحنات متتالية.",
-        "icon": "no_name"
-      },
-      {
-        "en": "Each time, somebody fixes it in an afternoon.",
-        "ar": "وفي كل مرة، يصلحه أحدهم في بعد ظهر واحد.",
-        "icon": "clock_fast"
-      },
-      {
-        "en": "Is that good service, or a warning?",
-        "ar": "فهل هذه خدمة جيدة، أم إنذار؟",
-        "icon": "question"
-      }
-    ],
-    "teaser": {
-      "en": "A problem fixed three times is not three problems. It is one problem, three times.",
-      "ar": "مشكلةٌ تُصلَح ثلاث مرات ليست ثلاث مشكلات. بل مشكلة واحدة ثلاث مرات."
-    }
-  },
-
-  "vocab": {
-    "headline": "Words to listen for",
-    "headlineAr": "كلمات انتبه لها",
-    "items": [
-      {
-        "term": "a certificate of origin",
-        "ipa": "/səˈtɪf.ɪ.kət əv ˈɒr.ɪ.dʒɪn/",
-        "def": "a document proving where goods were made",
-        "ar": "شهادة منشأ",
-        "arDef": "مستند يثبت مكان صنع البضاعة",
-        "icon": "stamped_invoice"
-      },
-      {
-        "term": "the root cause",
-        "ipa": "/ruːt kɔːz/",
-        "def": "the deep reason why a problem keeps returning",
-        "ar": "السبب الجذري",
-        "arDef": "السبب العميق وراء تكرار المشكلة",
-        "icon": "auditor"
-      },
-      {
-        "term": "to bypass",
-        "ipa": "/ˈbaɪ.pɑːs/",
-        "def": "to go around something instead of through it",
-        "ar": "يتجاوز",
-        "arDef": "أن تمر حول شيء بدلاً من المرور عبره",
-        "icon": "split"
-      },
-      {
-        "term": "customs",
-        "ipa": "/ˈkʌs.təmz/",
-        "def": "the government office that checks goods entering a country",
-        "ar": "الجمارك",
-        "arDef": "الدائرة الحكومية التي تفحص البضائع الداخلة إلى البلد",
-        "icon": "block_rule"
-      },
-      {
-        "term": "to be released",
-        "ipa": "/rɪˈliːst/",
-        "def": "to be allowed to leave the port or customs",
-        "ar": "يُفرَج عنه",
-        "arDef": "أن يُسمح له بمغادرة الميناء أو الجمارك",
-        "icon": "approve"
-      }
-    ]
-  },
-
-  "paragraphs": [
-    {
-      "scene": "port",
-      "chapter": "Three afternoons",
-      "chapterAr": "ثلاثة أيام من الإصلاح",
-      "lines": [
-        {
-          "en": "In February, a shipment to NorthBridge was held at Shanghai customs because the certificate of origin was missing.",
-          "ar": "في شباط، احتُجزت شحنة إلى نورثبريدج في جمارك شنغهاي لأن شهادة المنشأ كانت مفقودة.",
-          "cues": [
-            { "at": "customs", "icon": "block_rule", "label": "held at Shanghai customs", "tone": "bad", "term": true },
-            { "at": "certificate", "icon": "stamped_invoice", "label": "certificate of origin missing", "tone": "bad", "term": true }
-          ]
-        },
-        {
-          "en": "Huda found a copy, emailed it, and the container was released the same afternoon. Everyone was pleased with the quick work.",
-          "ar": "وجدت هدى نسخة وأرسلتها بالبريد، فأُفرج عن الحاوية في اليوم نفسه. وسُرّ الجميع بسرعة الإنجاز.",
-          "cues": [
-            { "at": "released", "icon": "approve", "label": "released same afternoon", "tone": "good", "term": true }
-          ]
-        },
-        {
-          "en": "In April, the same thing happened. Same certificate, same customs office, same quick rescue. In June it happened a third time.",
-          "ar": "وفي نيسان، تكرر الأمر نفسه. الشهادة نفسها، ومكتب الجمارك نفسه، والإنقاذ السريع نفسه. وفي حزيران حدث للمرة الثالثة.",
-          "cues": [
-            {
-              "at": "third", "kind": "doc", "tone": "bad", "docType": "the same problem",
-              "title": "February · April · June",
-              "rows": [
-                ["Certificate missing, container held", "fixed in 20 min"],
-                ["Certificate missing, container held", "fixed in 20 min"],
-                ["Certificate missing, container held", "fixed in 20 min"]
-              ],
-              "totalLabel": "Root causes found", "total": "0"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "office_damascus",
-      "chapter": "A different question",
-      "chapterAr": "سؤالٌ مختلف",
-      "lines": [
-        {
-          "en": "This time Karim did not congratulate anyone. He asked a different question. Not \"who can fix it today?\" but \"why does this keep happening?\"",
-          "ar": "هذه المرة لم يهنّئ كريم أحداً. بل طرح سؤالاً مختلفاً. لا «من يستطيع إصلاحها اليوم؟» بل «لماذا يتكرر هذا؟»",
-          "cues": [
-            {
-              "at": "different", "kind": "compare", "term": true,
-              "a": { "label": "The old question", "value": "who can fix it?", "tone": "warn" },
-              "b": { "label": "The new question", "value": "why does it happen?", "tone": "good" },
-              "note": "relief, or information"
-            }
-          ]
-        },
-        {
-          "en": "The answer took an afternoon to find, and it was not where anyone expected.",
-          "ar": "استغرق العثور على الجواب بعد ظهر يوم واحد، ولم يكن حيث توقّع أحد.",
-          "cues": [
-            { "at": "answer", "icon": "auditor", "label": "the root cause hunt", "tone": "key", "term": true }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "plant",
-      "chapter": "The papers went one way",
-      "chapterAr": "ذهبت الأوراق في طريق",
-      "lines": [
-        {
-          "en": "The certificate was produced by the Aleppo plant and sent to Damascus by internal mail with the other shipping papers.",
-          "ar": "كانت الشهادة تُصدَر في مصنع حلب وتُرسَل إلى دمشق بالبريد الداخلي مع بقية أوراق الشحن.",
-          "cues": [
-            { "at": "Damascus", "icon": "pouch", "label": "papers → Damascus", "tone": "key" }
-          ]
-        },
-        {
-          "en": "But NorthBridge's shipments were booked by a different route: Mr. Samir collected them directly from the plant and sent them to the port, bypassing the Damascus office altogether.",
-          "ar": "لكن شحنات نورثبريدج كانت تُحجز عبر مسار مختلف: إذ يستلمها السيد سمير مباشرة من المصنع ويرسلها إلى الميناء، متجاوزاً مكتب دمشق تماماً.",
-          "cues": [
-            { "at": "bypassing", "icon": "split", "label": "goods bypass Damascus", "tone": "bad", "big": true, "term": true }
-          ]
-        },
-        {
-          "en": "So the certificate went to Damascus while the goods went to Lattakia. Nobody had designed this.",
-          "ar": "فذهبت الشهادة إلى دمشق بينما ذهبت البضاعة إلى اللاذقية. ولم يصمّم أحد هذا.",
-          "cues": [
-            {
-              "at": "Lattakia", "kind": "compare",
-              "a": { "label": "The papers went to", "value": "Damascus", "tone": "warn" },
-              "b": { "label": "The goods went to", "value": "Lattakia", "tone": "bad" },
-              "note": "two routes, one certificate"
-            }
-          ]
-        },
-        {
-          "en": "The route had changed eighteen months earlier for a good reason, and the paperwork had simply never been told.",
-          "ar": "كان المسار قد تغيّر قبل ثمانية عشر شهراً لسبب وجيه، ولم يُبلَّغ نظام الأوراق بذلك قط.",
-          "cues": [
-            { "at": "eighteen", "icon": "calendar10", "label": "18 months unnoticed", "tone": "bad", "big": true }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "office_damascus",
-      "chapter": "Paid in relief",
-      "chapterAr": "أجرٌ من الارتياح",
-      "lines": [
-        {
-          "en": "The fix was small: the plant now scans the certificate and attaches it to the shipping file at the moment the lorry is loaded, whichever route the goods take.",
-          "ar": "كان الإصلاح بسيطاً: يمسح المصنع الآن الشهادة ضوئياً ويرفقها بملف الشحن لحظة تحميل الشاحنة، أياً كان مسار البضاعة.",
-          "cues": [
-            { "at": "scans", "icon": "stamp_ok", "label": "scanned at loading, every route", "tone": "good", "big": true }
-          ]
-        },
-        {
-          "en": "Karim wrote a note for the quality file. \"A problem fixed three times is not three problems. It is one problem, three times — and we were being paid in relief instead of in information.\"",
-          "ar": "وكتب كريم ملاحظة لملف الجودة: «مشكلةٌ تُصلَح ثلاث مرات ليست ثلاث مشكلات. بل مشكلة واحدة ثلاث مرات — وكنا نُكافأ بالارتياح بدل المعلومة.»",
-          "cues": [
-            { "at": "relief", "icon": "ledger", "label": "relief is not information", "tone": "key", "big": true }
-          ]
-        }
-      ]
-    }
+ "id": "u9text3",
+ "kind": "reading",
+ "unit": "Unit 9 · Problems",
+ "number": "Text 3",
+ "title": "The third time is not bad luck",
+ "titleAr": "المرة الثالثة ليست سوء حظ",
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "narrator": {
+  "voice": "en-US-AndrewNeural",
+  "rate": "-8%",
+  "look": "narrator_m"
+ },
+ "accent": "amber",
+ "speechScale": 0.8,
+ "preview": {
+  "headline": "Before you read",
+  "headlineAr": "قبل القراءة",
+  "lines": [
+   {
+    "en": "The same document goes missing on three shipments in a row.",
+    "ar": "المستند نفسه يُفقد في ثلاث شحنات متتالية.",
+    "icon": "no_name"
+   },
+   {
+    "en": "Each time, somebody fixes it in an afternoon.",
+    "ar": "وفي كل مرة، يصلحه أحدهم في بعد ظهر واحد.",
+    "icon": "clock_fast"
+   },
+   {
+    "en": "Is that good service, or a warning?",
+    "ar": "فهل هذه خدمة جيدة، أم إنذار؟",
+    "icon": "question"
+   }
   ],
-
-  "takeaway": {
-    "en": "A fix that is quick and cheap is the easiest kind of problem to keep forever. Count how often it returns, then ask why instead of who.",
-    "ar": "الإصلاح السريع الرخيص هو أسهل أنواع المشكلات بقاءً إلى الأبد. أحصِ كم مرة تعود، ثم اسأل «لماذا» بدل «من».",
-    "icon": "auditor"
-  },
-
-  "questions": {
-    "headline": "Comprehension",
-    "headlineAr": "أسئلة الفهم",
-    "items": [
-      { "en": "What happened to the February shipment, and how was it fixed?", "ar": "ماذا حدث لشحنة شباط، وكيف عولجت؟" },
-      { "en": "How many times did the same problem happen before anyone investigated?", "ar": "كم مرة تكررت المشكلة نفسها قبل أن يحقق فيها أحد؟" },
-      { "en": "What question did Karim ask that nobody had asked before?", "ar": "ما السؤال الذي طرحه كريم ولم يطرحه أحد من قبل؟" },
-      { "en": "What was the real cause of the missing certificate?", "ar": "ما السبب الحقيقي لفقدان الشهادة؟" },
-      { "en": "Why had nobody noticed this cause for eighteen months?", "ar": "لماذا لم يلاحظ أحد هذا السبب طوال ثمانية عشر شهراً؟" },
-      { "en": "What was the fix, and what did Karim write in the quality file?", "ar": "ما الإصلاح، وماذا كتب كريم في ملف الجودة؟" }
-    ]
-  },
-
-  "discussion": {
-    "headline": "Talk about it",
-    "headlineAr": "للنقاش",
-    "en": "Fixing a problem quickly feels like good service, and customers thank you for it. But Karim says quick fixes can hide a bigger fault. How can a team reward fast fixes and still find the real cause?",
-    "ar": "إصلاح المشكلة بسرعة يبدو خدمة جيدة، والعملاء يشكرونك عليه. لكن كريم يقول إن الإصلاحات السريعة قد تخفي عيباً أكبر. فكيف يكافئ الفريق السرعة ويعثر على السبب الحقيقي في الوقت نفسه؟"
+  "teaser": {
+   "en": "A problem fixed three times is not three problems. It is one problem, three times.",
+   "ar": "مشكلةٌ تُصلَح ثلاث مرات ليست ثلاث مشكلات. بل مشكلة واحدة ثلاث مرات."
   }
+ },
+ "vocab": {
+  "headline": "Words to listen for",
+  "headlineAr": "كلمات انتبه لها",
+  "items": [
+   {
+    "term": "a certificate of origin",
+    "ipa": "/səˈtɪf.ɪ.kət əv ˈɒr.ɪ.dʒɪn/",
+    "def": "a document proving where goods were made",
+    "ar": "شهادة منشأ",
+    "arDef": "مستند يثبت مكان صنع البضاعة",
+    "icon": "stamped_invoice"
+   },
+   {
+    "term": "the root cause",
+    "ipa": "/ruːt kɔːz/",
+    "def": "the deep reason why a problem keeps returning",
+    "ar": "السبب الجذري",
+    "arDef": "السبب العميق وراء تكرار المشكلة",
+    "icon": "auditor"
+   },
+   {
+    "term": "to bypass",
+    "ipa": "/ˈbaɪ.pɑːs/",
+    "def": "to go around something instead of through it",
+    "ar": "يتجاوز",
+    "arDef": "أن تمر حول شيء بدلاً من المرور عبره",
+    "icon": "split"
+   },
+   {
+    "term": "customs",
+    "ipa": "/ˈkʌs.təmz/",
+    "def": "the government office that checks goods entering a country",
+    "ar": "الجمارك",
+    "arDef": "الدائرة الحكومية التي تفحص البضائع الداخلة إلى البلد",
+    "icon": "block_rule"
+   },
+   {
+    "term": "to be released",
+    "ipa": "/rɪˈliːst/",
+    "def": "to be allowed to leave the port or customs",
+    "ar": "يُفرَج عنه",
+    "arDef": "أن يُسمح له بمغادرة الميناء أو الجمارك",
+    "icon": "approve"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "scene": "port",
+   "chapter": "Three afternoons",
+   "chapterAr": "ثلاثة أيام من الإصلاح",
+   "lines": [
+    {
+     "en": "In February, a shipment to NorthBridge was held at Shanghai customs because the certificate of origin was missing.",
+     "ar": "في شباط، احتُجزت شحنة إلى نورثبريدج في جمارك شنغهاي لأن شهادة المنشأ كانت مفقودة.",
+     "cues": [
+      {
+       "at": "customs",
+       "icon": "block_rule",
+       "label": "held at Shanghai customs",
+       "tone": "bad",
+       "term": true
+      },
+      {
+       "at": "certificate",
+       "icon": "stamped_invoice",
+       "label": "certificate of origin missing",
+       "tone": "bad",
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "Huda found a copy, emailed it, and the container was released the same afternoon. Everyone was pleased with the quick work.",
+     "ar": "وجدت هدى نسخة وأرسلتها بالبريد، فأُفرج عن الحاوية في اليوم نفسه. وسُرّ الجميع بسرعة الإنجاز.",
+     "cues": [
+      {
+       "at": "released",
+       "icon": "approve",
+       "label": "released same afternoon",
+       "tone": "good",
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "In April, the same thing happened. Same certificate, same customs office, same quick rescue. In June it happened a third time.",
+     "ar": "وفي نيسان، تكرر الأمر نفسه. الشهادة نفسها، ومكتب الجمارك نفسه، والإنقاذ السريع نفسه. وفي حزيران حدث للمرة الثالثة.",
+     "cues": [
+      {
+       "at": "third",
+       "kind": "doc",
+       "tone": "bad",
+       "docType": "the same problem",
+       "title": "February · April · June",
+       "rows": [
+        [
+         "Certificate missing, container held",
+         "fixed in 20 min"
+        ],
+        [
+         "Certificate missing, container held",
+         "fixed in 20 min"
+        ],
+        [
+         "Certificate missing, container held",
+         "fixed in 20 min"
+        ]
+       ],
+       "totalLabel": "Root causes found",
+       "total": "0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "office_damascus",
+   "chapter": "A different question",
+   "chapterAr": "سؤالٌ مختلف",
+   "lines": [
+    {
+     "en": "This time Karim did not congratulate anyone. He asked a different question. Not \"who can fix it today?\" but \"why does this keep happening?\"",
+     "ar": "هذه المرة لم يهنّئ كريم أحداً. بل طرح سؤالاً مختلفاً. لا «من يستطيع إصلاحها اليوم؟» بل «لماذا يتكرر هذا؟»",
+     "cues": [
+      {
+       "at": "different",
+       "kind": "compare",
+       "term": true,
+       "a": {
+        "label": "The old question",
+        "value": "who can fix it?",
+        "tone": "warn"
+       },
+       "b": {
+        "label": "The new question",
+        "value": "why does it happen?",
+        "tone": "good"
+       },
+       "note": "relief, or information"
+      }
+     ]
+    },
+    {
+     "en": "The answer took an afternoon to find, and it was not where anyone expected.",
+     "ar": "استغرق العثور على الجواب بعد ظهر يوم واحد، ولم يكن حيث توقّع أحد.",
+     "cues": [
+      {
+       "at": "answer",
+       "icon": "auditor",
+       "label": "the root cause hunt",
+       "tone": "key",
+       "term": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "plant",
+   "chapter": "The papers went one way",
+   "chapterAr": "ذهبت الأوراق في طريق",
+   "lines": [
+    {
+     "en": "The certificate was produced by the Aleppo plant and sent to Damascus by internal mail with the other shipping papers.",
+     "ar": "كانت الشهادة تُصدَر في مصنع حلب وتُرسَل إلى دمشق بالبريد الداخلي مع بقية أوراق الشحن.",
+     "cues": [
+      {
+       "at": "Damascus",
+       "icon": "pouch",
+       "label": "papers → Damascus",
+       "tone": "key"
+      }
+     ]
+    },
+    {
+     "en": "But NorthBridge's shipments were booked by a different route: Mr. Samir collected them directly from the plant and sent them to the port, bypassing the Damascus office altogether.",
+     "ar": "لكن شحنات نورثبريدج كانت تُحجز عبر مسار مختلف: إذ يستلمها السيد سمير مباشرة من المصنع ويرسلها إلى الميناء، متجاوزاً مكتب دمشق تماماً.",
+     "cues": [
+      {
+       "at": "bypassing",
+       "icon": "split",
+       "label": "goods bypass Damascus",
+       "tone": "bad",
+       "big": true,
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "So the certificate went to Damascus while the goods went to Lattakia. Nobody had designed this.",
+     "ar": "فذهبت الشهادة إلى دمشق بينما ذهبت البضاعة إلى اللاذقية. ولم يصمّم أحد هذا.",
+     "cues": [
+      {
+       "at": "Lattakia",
+       "kind": "compare",
+       "a": {
+        "label": "The papers went to",
+        "value": "Damascus",
+        "tone": "warn"
+       },
+       "b": {
+        "label": "The goods went to",
+        "value": "Lattakia",
+        "tone": "bad"
+       },
+       "note": "two routes, one certificate"
+      }
+     ]
+    },
+    {
+     "en": "The route had changed eighteen months earlier for a good reason, and the paperwork had simply never been told.",
+     "ar": "كان المسار قد تغيّر قبل ثمانية عشر شهراً لسبب وجيه، ولم يُبلَّغ نظام الأوراق بذلك قط.",
+     "cues": [
+      {
+       "at": "eighteen",
+       "icon": "calendar10",
+       "label": "18 months unnoticed",
+       "tone": "bad",
+       "big": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "office_damascus",
+   "chapter": "Paid in relief",
+   "chapterAr": "أجرٌ من الارتياح",
+   "lines": [
+    {
+     "en": "The fix was small: the plant now scans the certificate and attaches it to the shipping file at the moment the lorry is loaded, whichever route the goods take.",
+     "ar": "كان الإصلاح بسيطاً: يمسح المصنع الآن الشهادة ضوئياً ويرفقها بملف الشحن لحظة تحميل الشاحنة، أياً كان مسار البضاعة.",
+     "cues": [
+      {
+       "at": "scans",
+       "icon": "stamp_ok",
+       "label": "scanned at loading, every route",
+       "tone": "good",
+       "big": true
+      }
+     ]
+    },
+    {
+     "en": "Karim wrote a note for the quality file. \"A problem fixed three times is not three problems. It is one problem, three times — and we were being paid in relief instead of in information.\"",
+     "ar": "وكتب كريم ملاحظة لملف الجودة: «مشكلةٌ تُصلَح ثلاث مرات ليست ثلاث مشكلات. بل مشكلة واحدة ثلاث مرات — وكنا نُكافأ بالارتياح بدل المعلومة.»",
+     "cues": [
+      {
+       "at": "relief",
+       "icon": "ledger",
+       "label": "relief is not information",
+       "tone": "key",
+       "big": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A fix that is quick and cheap is the easiest kind of problem to keep forever. Count how often it returns, then ask why instead of who.",
+  "ar": "الإصلاح السريع الرخيص هو أسهل أنواع المشكلات بقاءً إلى الأبد. أحصِ كم مرة تعود، ثم اسأل «لماذا» بدل «من».",
+  "icon": "auditor"
+ },
+ "questions": {
+  "headline": "Comprehension",
+  "headlineAr": "أسئلة الفهم",
+  "items": [
+   {
+    "en": "What happened to the February shipment, and how was it fixed?",
+    "ar": "ماذا حدث لشحنة شباط، وكيف عولجت؟"
+   },
+   {
+    "en": "How many times did the same problem happen before anyone investigated?",
+    "ar": "كم مرة تكررت المشكلة نفسها قبل أن يحقق فيها أحد؟"
+   },
+   {
+    "en": "What question did Karim ask that nobody had asked before?",
+    "ar": "ما السؤال الذي طرحه كريم ولم يطرحه أحد من قبل؟"
+   },
+   {
+    "en": "What was the real cause of the missing certificate?",
+    "ar": "ما السبب الحقيقي لفقدان الشهادة؟"
+   },
+   {
+    "en": "Why had nobody noticed this cause for eighteen months?",
+    "ar": "لماذا لم يلاحظ أحد هذا السبب طوال ثمانية عشر شهراً؟"
+   },
+   {
+    "en": "What was the fix, and what did Karim write in the quality file?",
+    "ar": "ما الإصلاح، وماذا كتب كريم في ملف الجودة؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "للنقاش",
+  "en": "Fixing a problem quickly feels like good service, and customers thank you for it. But Karim says quick fixes can hide a bigger fault. How can a team reward fast fixes and still find the real cause?",
+  "ar": "إصلاح المشكلة بسرعة يبدو خدمة جيدة، والعملاء يشكرونك عليه. لكن كريم يقول إن الإصلاحات السريعة قد تخفي عيباً أكبر. فكيف يكافئ الفريق السرعة ويعثر على السبب الحقيقي في الوقت نفسه؟"
+ },
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ }
 }

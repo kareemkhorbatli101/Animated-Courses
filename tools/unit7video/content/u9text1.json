@@ -1,242 +1,360 @@
 {
-  "id": "u9text1",
-  "kind": "reading",
-  "unit": "Unit 9 · Problems",
-  "number": "Text 1",
-  "title": "The same storm, two suppliers",
-  "titleAr": "العاصفة ذاتها ومورّدان",
-  "level": "CEFR B1",
-  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
-  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
-  "accent": "amber",
-  "speechScale": 0.8,
-
-  "preview": {
-    "headline": "Before you read",
-    "headlineAr": "قبل القراءة",
-    "lines": [
-      {
-        "en": "A storm closes a port. Two suppliers are both four days late because of it.",
-        "ar": "عاصفة تُغلق ميناءً. ومورّدان يتأخران أربعة أيام بسببها.",
-        "icon": "freeze"
-      },
-      {
-        "en": "The weather treated them exactly the same.",
-        "ar": "الطقس عامل كليهما بالطريقة نفسها تماماً.",
-        "icon": "cargo_ship"
-      },
-      {
-        "en": "Why does the buyer forgive one and drop the other?",
-        "ar": "فلماذا يسامح المشتري أحدهما ويستغني عن الآخر؟",
-        "icon": "question"
-      }
-    ],
-    "teaser": {
-      "en": "A late ship is an accident. A late phone call is a decision.",
-      "ar": "تأخّر السفينة حادث. أما تأخّر المكالمة فقرار."
-    }
-  },
-
-  "vocab": {
-    "headline": "Words to listen for",
-    "headlineAr": "كلمات انتبه لها",
-    "items": [
-      {
-        "term": "a delay",
-        "ipa": "/dɪˈleɪ/",
-        "def": "when something arrives later than planned",
-        "ar": "تأخير",
-        "arDef": "وصول الشيء بعد الموعد المخطط له",
-        "icon": "clock_late"
-      },
-      {
-        "term": "a tracking link",
-        "ipa": "/ˈtræk.ɪŋ lɪŋk/",
-        "def": "a website address that shows where a shipment is",
-        "ar": "رابط تتبّع",
-        "arDef": "عنوان إلكتروني يُظهر موقع الشحنة",
-        "icon": "globe_scan"
-      },
-      {
-        "term": "to apologise",
-        "ipa": "/əˈpɒl.ə.dʒaɪz/",
-        "def": "to say you are sorry about a problem",
-        "ar": "يعتذر",
-        "arDef": "أن تقول إنك آسف بشأن مشكلة",
-        "icon": "thanks"
-      },
-      {
-        "term": "silence",
-        "ipa": "/ˈsaɪ.ləns/",
-        "def": "saying nothing when there is something to say",
-        "ar": "الصمت",
-        "arDef": "ألا تقول شيئاً مع وجود ما يُقال",
-        "icon": "phone_off"
-      },
-      {
-        "term": "a vessel",
-        "ipa": "/ˈves.əl/",
-        "def": "a ship that carries goods",
-        "ar": "سفينة",
-        "arDef": "سفينة تنقل البضائع",
-        "icon": "cargo_ship"
-      }
-    ]
-  },
-
-  "paragraphs": [
-    {
-      "scene": "port",
-      "chapter": "One storm, two ships",
-      "chapterAr": "عاصفةٌ واحدة وسفينتان",
-      "lines": [
-        {
-          "en": "In March, a heavy storm closed the port at Mombasa for three days. Two suppliers were shipping to Savanna Build that week.",
-          "ar": "في آذار، أغلقت عاصفة شديدة ميناء مومباسا ثلاثة أيام. وكان مورّدان يشحنان إلى سافانا بيلد ذلك الأسبوع.",
-          "cues": [
-            { "at": "storm", "icon": "freeze", "label": "Mombasa closed · 3 days", "tone": "bad", "big": true },
-            { "at": "suppliers", "icon": "cargo_ship", "label": "two suppliers, same week" }
-          ]
-        },
-        {
-          "en": "One was Al-Hasan. The other was a steel company from another country. Both shipments were caught behind the same closed port, and both arrived four days late.",
-          "ar": "أحدهما الحسن. والآخر شركة فولاذ من بلد آخر. علقت الشحنتان خلف الميناء المغلق نفسه، ووصلتا متأخرتين أربعة أيام.",
-          "cues": [
-            {
-              "at": "four", "kind": "compare", "term": true,
-              "a": { "label": "Al-Hasan", "value": "4 days late", "tone": "warn" },
-              "b": { "label": "Steel company", "value": "4 days late", "tone": "warn" },
-              "note": "the weather treated them identically"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "office_damascus",
-      "chapter": "One telephone call",
-      "chapterAr": "مكالمةٌ واحدة",
-      "lines": [
-        {
-          "en": "The two suppliers did not behave the same. On the morning the storm began, Rami telephoned Mr. Kamau. He did not wait to be asked.",
-          "ar": "لم يتصرف المورّدان بالطريقة نفسها. ففي صباح بدء العاصفة، اتصل رامي بالسيد كاماو. ولم ينتظر أن يُسأل.",
-          "cues": [
-            { "at": "telephoned", "icon": "phone_call", "label": "Rami calls first", "tone": "good", "big": true },
-            { "at": "wait", "icon": "clock_fast", "label": "before being asked", "tone": "good" }
-          ]
-        },
-        {
-          "en": "\"There is a storm at Mombasa,\" he said. \"Your cement will be about four days late. I am sorry. Here is the new date, and here is the tracking link so you can watch the ship yourself.\"",
-          "ar": "قال: «هناك عاصفة في مومباسا. سيتأخر إسمنتكم نحو أربعة أيام. أنا آسف. وهذا هو الموعد الجديد، وهذا رابط التتبّع لتراقبوا السفينة بأنفسكم.»",
-          "cues": [
-            { "at": "sorry", "icon": "thanks", "label": "sorry + new date", "tone": "good", "term": true },
-            { "at": "tracking", "icon": "globe_scan", "label": "watch the ship yourself", "tone": "good", "term": true }
-          ]
-        },
-        {
-          "en": "The steel company said nothing. Mr. Kamau found out about its delay himself, three days later, when he telephoned to ask where his steel was.",
-          "ar": "أما شركة الفولاذ فلم تقل شيئاً. واكتشف السيد كاماو تأخّرها بنفسه بعد ثلاثة أيام، حين اتصل ليسأل أين فولاذه.",
-          "cues": [
-            { "at": "nothing", "icon": "phone_off", "label": "the other supplier: silence", "tone": "bad", "big": true, "term": true },
-            { "at": "three", "icon": "clock_late", "label": "he found out himself, 3 days on", "tone": "bad" }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "plant",
-      "chapter": "Two places in his mind",
-      "chapterAr": "مكانان في ذهنه",
-      "lines": [
-        {
-          "en": "At the end of the month, both orders were on Mr. Kamau's desk, both four days late. But in his mind the two suppliers were not in the same place at all.",
-          "ar": "في نهاية الشهر، كانت الطلبيتان على مكتب السيد كاماو، وكلتاهما متأخرة أربعة أيام. لكن في ذهنه لم يكن المورّدان في المكانة نفسها إطلاقاً.",
-          "cues": [
-            {
-              "at": "place", "kind": "doc", "tone": "key", "docType": "same facts, different verdict",
-              "title": "both 4 days late",
-              "rows": [
-                ["Al-Hasan — told him first", "trusted"],
-                ["Steel company — said nothing", "doubted"]
-              ],
-              "totalLabel": "Difference", "total": "one phone call"
-            }
-          ]
-        },
-        {
-          "en": "One had told him the truth before he asked. The other had made him dig for it.",
-          "ar": "أحدهما أخبره بالحقيقة قبل أن يسأل. والآخر جعله يبحث عنها.",
-          "cues": [
-            { "at": "dig", "icon": "auditor", "label": "made him dig for the truth", "tone": "bad" }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "office_damascus",
-      "chapter": "Silence is a choice",
-      "chapterAr": "الصمت قرار",
-      "lines": [
-        {
-          "en": "Mr. Kamau placed his next order with Al-Hasan, and he reduced his business with the steel company.",
-          "ar": "وضع السيد كاماو طلبيته التالية لدى الحسن، وقلّص تعاملاته مع شركة الفولاذ.",
-          "cues": [
-            { "at": "next", "icon": "paid", "label": "next order → Al-Hasan", "tone": "good", "big": true }
-          ]
-        },
-        {
-          "en": "He explained his reason to his own team in one sentence. \"The storm was nobody's fault,\" he said. \"But silence is a choice.\"",
-          "ar": "وشرح سببه لفريقه في جملة واحدة. قال: «العاصفة لم تكن ذنب أحد. لكن الصمت قرار.»",
-          "cues": [
-            { "at": "silence", "icon": "phone_off", "label": "\"silence is a choice\"", "tone": "bad", "big": true }
-          ]
-        },
-        {
-          "en": "Rami kept that sentence. He wrote it on the wall of the logistics office, where the team could see it when the next storm came.",
-          "ar": "احتفظ رامي بتلك الجملة. وكتبها على جدار مكتب اللوجستيات، حيث يراها الفريق عند قدوم العاصفة التالية.",
-          "cues": [
-            { "at": "wrote", "icon": "broadcast", "label": "on the wall, for next time", "tone": "good" }
-          ]
-        },
-        {
-          "en": "A late ship is an accident. A late phone call is a decision.",
-          "ar": "تأخّر السفينة حادث. أما تأخّر المكالمة فقرار.",
-          "cues": [
-            {
-              "at": "accident", "kind": "compare",
-              "a": { "label": "A late ship", "value": "an accident", "tone": "warn" },
-              "b": { "label": "A late call", "value": "a decision", "tone": "bad" },
-              "note": "only one of them is yours"
-            }
-          ]
-        }
-      ]
-    }
+ "id": "u9text1",
+ "kind": "reading",
+ "unit": "Unit 9 · Problems",
+ "number": "Text 1",
+ "title": "The same storm, two suppliers",
+ "titleAr": "العاصفة ذاتها ومورّدان",
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "narrator": {
+  "voice": "en-US-AndrewNeural",
+  "rate": "-8%",
+  "look": "narrator_m"
+ },
+ "accent": "amber",
+ "speechScale": 0.8,
+ "preview": {
+  "headline": "Before you read",
+  "headlineAr": "قبل القراءة",
+  "lines": [
+   {
+    "en": "A storm closes a port. Two suppliers are both four days late because of it.",
+    "ar": "عاصفة تُغلق ميناءً. ومورّدان يتأخران أربعة أيام بسببها.",
+    "icon": "freeze"
+   },
+   {
+    "en": "The weather treated them exactly the same.",
+    "ar": "الطقس عامل كليهما بالطريقة نفسها تماماً.",
+    "icon": "cargo_ship"
+   },
+   {
+    "en": "Why does the buyer forgive one and drop the other?",
+    "ar": "فلماذا يسامح المشتري أحدهما ويستغني عن الآخر؟",
+    "icon": "question"
+   }
   ],
-
-  "takeaway": {
-    "en": "You cannot control the weather, the port or the traffic. You can always control how quickly the customer hears about it.",
-    "ar": "لا تستطيع التحكم بالطقس ولا بالميناء ولا بالطريق. لكنك تستطيع دائماً التحكم بسرعة إبلاغ العميل.",
-    "icon": "phone_call"
-  },
-
-  "questions": {
-    "headline": "Comprehension",
-    "headlineAr": "أسئلة الفهم",
-    "items": [
-      { "en": "What problem did the storm cause, and to how many suppliers?", "ar": "ما المشكلة التي سببتها العاصفة، ولكم مورّد؟" },
-      { "en": "What did Rami do on the morning the storm began?", "ar": "ماذا فعل رامي في صباح بدء العاصفة؟" },
-      { "en": "How did Mr. Kamau find out about the other supplier's delay?", "ar": "كيف عرف السيد كاماو بتأخّر المورّد الآخر؟" },
-      { "en": "Both orders arrived four days late. Why did Mr. Kamau treat the two suppliers differently?", "ar": "وصلت الطلبيتان متأخرتين أربعة أيام. فلماذا عامل السيد كاماو المورّدين بطريقتين مختلفتين؟" },
-      { "en": "What did Mr. Kamau do about his future business, and what reason did he give?", "ar": "ماذا فعل السيد كاماو بشأن تعاملاته المستقبلية، وما السبب الذي قدّمه؟" },
-      { "en": "What is the difference between a late ship and a late phone call?", "ar": "ما الفرق بين تأخّر السفينة وتأخّر المكالمة الهاتفية؟" }
-    ]
-  },
-
-  "discussion": {
-    "headline": "Talk about it",
-    "headlineAr": "للنقاش",
-    "en": "Mr. Kamau said silence is a choice. Is it always wrong to wait a little before telling a customer about a delay — for example, to be sure the delay is real? Where is the line between checking your facts and hiding bad news?",
-    "ar": "قال السيد كاماو إن الصمت قرار. فهل من الخطأ دائماً الانتظار قليلاً قبل إبلاغ العميل بالتأخير — مثلاً للتأكد من أن التأخير حقيقي؟ أين الحد الفاصل بين التحقق من المعلومات وإخفاء الأخبار السيئة؟"
+  "teaser": {
+   "en": "A late ship is an accident. A late phone call is a decision.",
+   "ar": "تأخّر السفينة حادث. أما تأخّر المكالمة فقرار."
   }
+ },
+ "vocab": {
+  "headline": "Words to listen for",
+  "headlineAr": "كلمات انتبه لها",
+  "items": [
+   {
+    "term": "a delay",
+    "ipa": "/dɪˈleɪ/",
+    "def": "when something arrives later than planned",
+    "ar": "تأخير",
+    "arDef": "وصول الشيء بعد الموعد المخطط له",
+    "icon": "clock_late"
+   },
+   {
+    "term": "a tracking link",
+    "ipa": "/ˈtræk.ɪŋ lɪŋk/",
+    "def": "a website address that shows where a shipment is",
+    "ar": "رابط تتبّع",
+    "arDef": "عنوان إلكتروني يُظهر موقع الشحنة",
+    "icon": "globe_scan"
+   },
+   {
+    "term": "to apologise",
+    "ipa": "/əˈpɒl.ə.dʒaɪz/",
+    "def": "to say you are sorry about a problem",
+    "ar": "يعتذر",
+    "arDef": "أن تقول إنك آسف بشأن مشكلة",
+    "icon": "thanks"
+   },
+   {
+    "term": "silence",
+    "ipa": "/ˈsaɪ.ləns/",
+    "def": "saying nothing when there is something to say",
+    "ar": "الصمت",
+    "arDef": "ألا تقول شيئاً مع وجود ما يُقال",
+    "icon": "phone_off"
+   },
+   {
+    "term": "a vessel",
+    "ipa": "/ˈves.əl/",
+    "def": "a ship that carries goods",
+    "ar": "سفينة",
+    "arDef": "سفينة تنقل البضائع",
+    "icon": "cargo_ship"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "scene": "port",
+   "chapter": "One storm, two ships",
+   "chapterAr": "عاصفةٌ واحدة وسفينتان",
+   "lines": [
+    {
+     "en": "In March, a heavy storm closed the port at Mombasa for three days. Two suppliers were shipping to Savanna Build that week.",
+     "ar": "في آذار، أغلقت عاصفة شديدة ميناء مومباسا ثلاثة أيام. وكان مورّدان يشحنان إلى سافانا بيلد ذلك الأسبوع.",
+     "cues": [
+      {
+       "at": "storm",
+       "icon": "freeze",
+       "label": "Mombasa closed · 3 days",
+       "tone": "bad",
+       "big": true
+      },
+      {
+       "at": "suppliers",
+       "icon": "cargo_ship",
+       "label": "two suppliers, same week"
+      }
+     ]
+    },
+    {
+     "en": "One was Al-Hasan. The other was a steel company from another country. Both shipments were caught behind the same closed port, and both arrived four days late.",
+     "ar": "أحدهما الحسن. والآخر شركة فولاذ من بلد آخر. علقت الشحنتان خلف الميناء المغلق نفسه، ووصلتا متأخرتين أربعة أيام.",
+     "cues": [
+      {
+       "at": "four",
+       "kind": "compare",
+       "term": true,
+       "a": {
+        "label": "Al-Hasan",
+        "value": "4 days late",
+        "tone": "warn"
+       },
+       "b": {
+        "label": "Steel company",
+        "value": "4 days late",
+        "tone": "warn"
+       },
+       "note": "the weather treated them identically"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "office_damascus",
+   "chapter": "One telephone call",
+   "chapterAr": "مكالمةٌ واحدة",
+   "lines": [
+    {
+     "en": "The two suppliers did not behave the same. On the morning the storm began, Rami telephoned Mr. Kamau. He did not wait to be asked.",
+     "ar": "لم يتصرف المورّدان بالطريقة نفسها. ففي صباح بدء العاصفة، اتصل رامي بالسيد كاماو. ولم ينتظر أن يُسأل.",
+     "cues": [
+      {
+       "at": "telephoned",
+       "icon": "phone_call",
+       "label": "Rami calls first",
+       "tone": "good",
+       "big": true
+      },
+      {
+       "at": "wait",
+       "icon": "clock_fast",
+       "label": "before being asked",
+       "tone": "good"
+      }
+     ]
+    },
+    {
+     "en": "\"There is a storm at Mombasa,\" he said. \"Your cement will be about four days late. I am sorry. Here is the new date, and here is the tracking link so you can watch the ship yourself.\"",
+     "ar": "قال: «هناك عاصفة في مومباسا. سيتأخر إسمنتكم نحو أربعة أيام. أنا آسف. وهذا هو الموعد الجديد، وهذا رابط التتبّع لتراقبوا السفينة بأنفسكم.»",
+     "cues": [
+      {
+       "at": "sorry",
+       "icon": "thanks",
+       "label": "sorry + new date",
+       "tone": "good",
+       "term": true
+      },
+      {
+       "at": "tracking",
+       "icon": "globe_scan",
+       "label": "watch the ship yourself",
+       "tone": "good",
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "The steel company said nothing. Mr. Kamau found out about its delay himself, three days later, when he telephoned to ask where his steel was.",
+     "ar": "أما شركة الفولاذ فلم تقل شيئاً. واكتشف السيد كاماو تأخّرها بنفسه بعد ثلاثة أيام، حين اتصل ليسأل أين فولاذه.",
+     "cues": [
+      {
+       "at": "nothing",
+       "icon": "phone_off",
+       "label": "the other supplier: silence",
+       "tone": "bad",
+       "big": true,
+       "term": true
+      },
+      {
+       "at": "three",
+       "icon": "clock_late",
+       "label": "he found out himself, 3 days on",
+       "tone": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "plant",
+   "chapter": "Two places in his mind",
+   "chapterAr": "مكانان في ذهنه",
+   "lines": [
+    {
+     "en": "At the end of the month, both orders were on Mr. Kamau's desk, both four days late. But in his mind the two suppliers were not in the same place at all.",
+     "ar": "في نهاية الشهر، كانت الطلبيتان على مكتب السيد كاماو، وكلتاهما متأخرة أربعة أيام. لكن في ذهنه لم يكن المورّدان في المكانة نفسها إطلاقاً.",
+     "cues": [
+      {
+       "at": "place",
+       "kind": "doc",
+       "tone": "key",
+       "docType": "same facts, different verdict",
+       "title": "both 4 days late",
+       "rows": [
+        [
+         "Al-Hasan — told him first",
+         "trusted"
+        ],
+        [
+         "Steel company — said nothing",
+         "doubted"
+        ]
+       ],
+       "totalLabel": "Difference",
+       "total": "one phone call"
+      }
+     ]
+    },
+    {
+     "en": "One had told him the truth before he asked. The other had made him dig for it.",
+     "ar": "أحدهما أخبره بالحقيقة قبل أن يسأل. والآخر جعله يبحث عنها.",
+     "cues": [
+      {
+       "at": "dig",
+       "icon": "auditor",
+       "label": "made him dig for the truth",
+       "tone": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "office_damascus",
+   "chapter": "Silence is a choice",
+   "chapterAr": "الصمت قرار",
+   "lines": [
+    {
+     "en": "Mr. Kamau placed his next order with Al-Hasan, and he reduced his business with the steel company.",
+     "ar": "وضع السيد كاماو طلبيته التالية لدى الحسن، وقلّص تعاملاته مع شركة الفولاذ.",
+     "cues": [
+      {
+       "at": "next",
+       "icon": "paid",
+       "label": "next order → Al-Hasan",
+       "tone": "good",
+       "big": true
+      }
+     ]
+    },
+    {
+     "en": "He explained his reason to his own team in one sentence. \"The storm was nobody's fault,\" he said. \"But silence is a choice.\"",
+     "ar": "وشرح سببه لفريقه في جملة واحدة. قال: «العاصفة لم تكن ذنب أحد. لكن الصمت قرار.»",
+     "cues": [
+      {
+       "at": "silence",
+       "icon": "phone_off",
+       "label": "\"silence is a choice\"",
+       "tone": "bad",
+       "big": true
+      }
+     ]
+    },
+    {
+     "en": "Rami kept that sentence. He wrote it on the wall of the logistics office, where the team could see it when the next storm came.",
+     "ar": "احتفظ رامي بتلك الجملة. وكتبها على جدار مكتب اللوجستيات، حيث يراها الفريق عند قدوم العاصفة التالية.",
+     "cues": [
+      {
+       "at": "wrote",
+       "icon": "broadcast",
+       "label": "on the wall, for next time",
+       "tone": "good"
+      }
+     ]
+    },
+    {
+     "en": "A late ship is an accident. A late phone call is a decision.",
+     "ar": "تأخّر السفينة حادث. أما تأخّر المكالمة فقرار.",
+     "cues": [
+      {
+       "at": "accident",
+       "kind": "compare",
+       "a": {
+        "label": "A late ship",
+        "value": "an accident",
+        "tone": "warn"
+       },
+       "b": {
+        "label": "A late call",
+        "value": "a decision",
+        "tone": "bad"
+       },
+       "note": "only one of them is yours"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "You cannot control the weather, the port or the traffic. You can always control how quickly the customer hears about it.",
+  "ar": "لا تستطيع التحكم بالطقس ولا بالميناء ولا بالطريق. لكنك تستطيع دائماً التحكم بسرعة إبلاغ العميل.",
+  "icon": "phone_call"
+ },
+ "questions": {
+  "headline": "Comprehension",
+  "headlineAr": "أسئلة الفهم",
+  "items": [
+   {
+    "en": "What problem did the storm cause, and to how many suppliers?",
+    "ar": "ما المشكلة التي سببتها العاصفة، ولكم مورّد؟"
+   },
+   {
+    "en": "What did Rami do on the morning the storm began?",
+    "ar": "ماذا فعل رامي في صباح بدء العاصفة؟"
+   },
+   {
+    "en": "How did Mr. Kamau find out about the other supplier's delay?",
+    "ar": "كيف عرف السيد كاماو بتأخّر المورّد الآخر؟"
+   },
+   {
+    "en": "Both orders arrived four days late. Why did Mr. Kamau treat the two suppliers differently?",
+    "ar": "وصلت الطلبيتان متأخرتين أربعة أيام. فلماذا عامل السيد كاماو المورّدين بطريقتين مختلفتين؟"
+   },
+   {
+    "en": "What did Mr. Kamau do about his future business, and what reason did he give?",
+    "ar": "ماذا فعل السيد كاماو بشأن تعاملاته المستقبلية، وما السبب الذي قدّمه؟"
+   },
+   {
+    "en": "What is the difference between a late ship and a late phone call?",
+    "ar": "ما الفرق بين تأخّر السفينة وتأخّر المكالمة الهاتفية؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "للنقاش",
+  "en": "Mr. Kamau said silence is a choice. Is it always wrong to wait a little before telling a customer about a delay — for example, to be sure the delay is real? Where is the line between checking your facts and hiding bad news?",
+  "ar": "قال السيد كاماو إن الصمت قرار. فهل من الخطأ دائماً الانتظار قليلاً قبل إبلاغ العميل بالتأخير — مثلاً للتأكد من أن التأخير حقيقي؟ أين الحد الفاصل بين التحقق من المعلومات وإخفاء الأخبار السيئة؟"
+ },
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ }
 }

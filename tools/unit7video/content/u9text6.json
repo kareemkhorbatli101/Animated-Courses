@@ -1,250 +1,362 @@
 {
-  "id": "u9text6",
-  "kind": "reading",
-  "unit": "Unit 9 · Problems",
-  "number": "Text 6",
-  "title": "The angry letter was free advice",
-  "titleAr": "الرسالة الغاضبة كانت نصيحة مجانية",
-  "level": "CEFR B1",
-  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
-  "narrator": { "voice": "en-US-AndrewNeural", "rate": "-8%", "look": "narrator_m" },
-  "accent": "amber",
-  "speechScale": 0.8,
-
-  "preview": {
-    "headline": "Before you read",
-    "headlineAr": "قبل القراءة",
-    "lines": [
-      {
-        "en": "A customer writes a long, sharp letter listing everything wrong with your service.",
-        "ar": "يكتب عميل رسالة طويلة لاذعة يعدّد فيها كل خطأ في خدمتك.",
-        "icon": "alert_mail"
-      },
-      {
-        "en": "It is unpleasant to read, and none of it has ever cost you money.",
-        "ar": "قراءتها مزعجة، ولم يكلّفك أيٌّ منها مالاً قط.",
-        "icon": "question"
-      },
-      {
-        "en": "What is it worth?",
-        "ar": "فكم تساوي؟",
-        "icon": "price_tag"
-      }
-    ],
-    "teaser": {
-      "en": "It had arrived in the only form honest advice usually takes: unwelcome, and free.",
-      "ar": "وصلت في الشكل الوحيد الذي تأتي به النصيحة الصادقة عادةً: غير مرحّب بها، ومجانية."
-    }
-  },
-
-  "vocab": {
-    "headline": "Words to listen for",
-    "headlineAr": "كلمات انتبه لها",
-    "items": [
-      {
-        "term": "a consultant",
-        "ipa": "/kənˈsʌl.tənt/",
-        "def": "an expert paid to study a company and give advice",
-        "ar": "مستشار",
-        "arDef": "خبير يُدفع له لدراسة الشركة وتقديم المشورة",
-        "icon": "auditor"
-      },
-      {
-        "term": "a fortnight",
-        "ipa": "/ˈfɔːt.naɪt/",
-        "def": "two weeks",
-        "ar": "أسبوعان",
-        "arDef": "مدة أسبوعين",
-        "icon": "calendar2"
-      },
-      {
-        "term": "a template",
-        "ipa": "/ˈtem.pleɪt/",
-        "def": "the standard document a company fills in each time",
-        "ar": "نموذج",
-        "arDef": "المستند المعياري الذي تملؤه الشركة في كل مرة",
-        "icon": "invoice"
-      },
-      {
-        "term": "defensive",
-        "ipa": "/dɪˈfen.sɪv/",
-        "def": "protecting yourself instead of listening",
-        "ar": "دفاعي",
-        "arDef": "الدفاع عن النفس بدلاً من الإصغاء",
-        "icon": "shield"
-      },
-      {
-        "term": "to take effect",
-        "ipa": "/teɪk ɪˈfekt/",
-        "def": "to start working, from a particular date",
-        "ar": "يسري / يبدأ نفاذه",
-        "arDef": "أن يبدأ العمل به من تاريخ محدد",
-        "icon": "calendar_fri"
-      }
-    ]
-  },
-
-  "paragraphs": [
-    {
-      "scene": "shanghai",
-      "chapter": "Two unpleasant pages",
-      "chapterAr": "صفحتان مزعجتان",
-      "lines": [
-        {
-          "en": "In October, Ms. Chen sent a letter that nobody enjoyed reading. It ran to two pages and it was not gentle.",
-          "ar": "في تشرين الأول، أرسلت السيدة تشين رسالة لم يستمتع أحد بقراءتها. امتدت صفحتين ولم تكن لطيفة.",
-          "cues": [
-            { "at": "letter", "icon": "alert_mail", "label": "two pages, not gentle", "tone": "bad", "big": true }
-          ]
-        },
-        {
-          "en": "Invoices arriving with the wrong purchase order number. Shipping documents sent in three separate emails instead of one. A delivery note written in a font her warehouse scanner could not read.",
-          "ar": "فواتير تصل برقم أمر شراء خاطئ. ومستندات شحن تُرسَل في ثلاث رسائل منفصلة بدل واحدة. وإشعار تسليم بخط لا يستطيع ماسح مستودعها قراءته.",
-          "cues": [
-            {
-              "at": "Invoices", "kind": "doc", "tone": "warn", "docType": "her three points",
-              "title": "the complaint",
-              "rows": [
-                ["Wrong PO number on invoices", "point 1"],
-                ["Shipping docs in three emails", "point 2"],
-                ["Delivery note font unreadable", "point 3"]
-              ],
-              "totalLabel": "Losses caused so far", "total": "none"
-            }
-          ]
-        },
-        {
-          "en": "The first reaction in the Damascus office was defensive, and understandable. None of the three faults had ever caused a real loss. Each was small.",
-          "ar": "كان رد الفعل الأول في مكتب دمشق دفاعياً، وهو مفهوم. فلم يسبب أيٌّ من العيوب الثلاثة خسارة حقيقية قط. وكان كل منها صغيراً.",
-          "cues": [
-            { "at": "defensive", "icon": "shield", "label": "the first reaction: defensive", "tone": "warn", "term": true }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "office_damascus",
-      "chapter": "What a consultant would charge",
-      "chapterAr": "ما كان سيتقاضاه مستشار",
-      "lines": [
-        {
-          "en": "Mr. Tarek read it twice, and then he asked the team a question. \"How much would a consultant charge us to study our paperwork from the customer's side and write this report?\"",
-          "ar": "قرأها السيد طارق مرتين، ثم طرح على الفريق سؤالاً: «كم كان سيتقاضى منا مستشار ليدرس أوراقنا من جهة العميل ويكتب هذا التقرير؟»",
-          "cues": [
-            { "at": "consultant", "icon": "auditor", "label": "what would a consultant charge?", "tone": "key", "big": true, "term": true }
-          ]
-        },
-        {
-          "en": "Nobody answered, because the answer was obvious. A consultant would have cost real money, taken weeks, and known the business less well than Ms. Chen did.",
-          "ar": "لم يجب أحد، لأن الجواب كان بديهياً. فالمستشار كان سيكلّف مالاً حقيقياً، ويستغرق أسابيع، ويعرف العمل أقل مما تعرفه السيدة تشين.",
-          "cues": [
-            {
-              "at": "weeks", "kind": "compare",
-              "a": { "label": "A consultant", "value": "money + weeks", "tone": "bad" },
-              "b": { "label": "Ms. Chen's letter", "value": "free, today", "tone": "good" },
-              "note": "and she knows the business better"
-            }
-          ]
-        },
-        {
-          "en": "She had done the work free, from the only position nobody inside the company can occupy — the receiving end.",
-          "ar": "لقد أدّت العمل مجاناً، من الموقع الوحيد الذي لا يستطيع أحد داخل الشركة أن يشغله — طرف الاستلام.",
-          "cues": [
-            { "at": "receiving", "icon": "buyer", "label": "the one view no insider has", "tone": "key", "big": true }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "office_damascus",
-      "chapter": "Three small changes",
-      "chapterAr": "ثلاثة تغييرات صغيرة",
-      "lines": [
-        {
-          "en": "All three faults were fixed within a fortnight, and none of them was difficult.",
-          "ar": "أُصلحت العيوب الثلاثة كلها خلال أسبوعين، ولم يكن أيٌّ منها صعباً.",
-          "cues": [
-            { "at": "fortnight", "icon": "calendar2", "label": "all three, in a fortnight", "tone": "good", "term": true }
-          ]
-        },
-        {
-          "en": "The purchase order field was moved to the top of the invoice template. The shipping documents were merged into one email. The delivery note font was changed to the one her scanner preferred.",
-          "ar": "نُقل حقل أمر الشراء إلى أعلى نموذج الفاتورة. ودُمجت مستندات الشحن في بريد واحد. وغُيّر خط إشعار التسليم إلى الخط الذي يفضّله ماسحها.",
-          "cues": [
-            {
-              "at": "merged", "kind": "doc", "tone": "good", "docType": "what changed",
-              "title": "and when",
-              "rows": [
-                ["PO number moved to top of invoice", "the 11th"],
-                ["Shipping docs merged into one email", "the 9th"],
-                ["Delivery note font changed", "the 14th"]
-              ],
-              "totalLabel": "Tested against", "total": "her scanner"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "scene": "bank",
-      "chapter": "Answered with dates",
-      "chapterAr": "رُدّ عليها بالتواريخ",
-      "lines": [
-        {
-          "en": "Mr. Tarek then wrote back, and his letter did something unusual. It thanked her — not politely, but specifically.",
-          "ar": "ثم كتب السيد طارق رداً، وفعلت رسالته شيئاً غير مألوف. إذ شكرتها — لا بلباقة، بل بالتحديد.",
-          "cues": [
-            { "at": "specifically", "icon": "thanks", "label": "thanked specifically, not politely", "tone": "good", "big": true }
-          ]
-        },
-        {
-          "en": "It listed each of her three points, said what had been changed, and gave the date the change took effect.",
-          "ar": "عدّدت نقاطها الثلاث، وذكرت ما الذي تغيّر، وأعطت تاريخ سريان كل تغيير.",
-          "cues": [
-            { "at": "date", "icon": "calendar_fri", "label": "a date for every change", "tone": "good", "term": true }
-          ]
-        },
-        {
-          "en": "Ms. Chen's reply was one line, and the team kept it. \"In eleven years, you are the first supplier who answered my complaints with dates.\"",
-          "ar": "كان رد السيدة تشين سطراً واحداً، واحتفظ به الفريق: «في إحدى عشرة سنة، أنتم أول مورّد يردّ على شكاواي بالتواريخ.»",
-          "cues": [
-            { "at": "eleven", "icon": "handshake", "label": "first in eleven years", "tone": "good", "big": true }
-          ]
-        },
-        {
-          "en": "The letter nobody wanted to read became the most useful document Al-Hasan received that year. It had arrived in the only form honest advice usually takes: unwelcome, and free.",
-          "ar": "الرسالة التي لم يرد أحد قراءتها صارت أنفع مستند تلقّاه الحسن ذلك العام. وقد وصلت في الشكل الوحيد الذي تأتي به النصيحة الصادقة عادةً: غير مرحّب بها، ومجانية.",
-          "cues": [
-            { "at": "useful", "icon": "ledger", "label": "the year's most useful document", "tone": "good", "big": true }
-          ]
-        }
-      ]
-    }
-  ],
-
-  "takeaway": {
-    "en": "A complaint is a free audit written by the only person who sees your company from outside. Answer it point by point, with dates.",
-    "ar": "الشكوى تدقيقٌ مجاني يكتبه الشخص الوحيد الذي يرى شركتك من الخارج. فأجب عنها نقطةً نقطة، وبالتواريخ.",
+ "id": "u9text6",
+ "kind": "reading",
+ "unit": "Unit 9 · Problems",
+ "number": "Text 6",
+ "title": "The angry letter was free advice",
+ "titleAr": "الرسالة الغاضبة كانت نصيحة مجانية",
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "narrator": {
+  "voice": "en-US-AndrewNeural",
+  "rate": "-8%",
+  "look": "narrator_m"
+ },
+ "accent": "amber",
+ "speechScale": 0.8,
+ "preview": {
+  "headline": "Before you read",
+  "headlineAr": "قبل القراءة",
+  "lines": [
+   {
+    "en": "A customer writes a long, sharp letter listing everything wrong with your service.",
+    "ar": "يكتب عميل رسالة طويلة لاذعة يعدّد فيها كل خطأ في خدمتك.",
     "icon": "alert_mail"
-  },
-
-  "questions": {
-    "headline": "Comprehension",
-    "headlineAr": "أسئلة الفهم",
-    "items": [
-      { "en": "What three faults did Ms. Chen list in her letter?", "ar": "ما العيوب الثلاثة التي عدّدتها السيدة تشين في رسالتها؟" },
-      { "en": "Why was the office's first reaction defensive?", "ar": "لماذا كان رد فعل المكتب الأول دفاعياً؟" },
-      { "en": "What question did Mr. Tarek ask the team, and why did nobody answer?", "ar": "ما السؤال الذي طرحه السيد طارق على الفريق، ولماذا لم يجب أحد؟" },
-      { "en": "What position could Ms. Chen occupy that nobody inside the company could?", "ar": "ما الموقع الذي تشغله السيدة تشين ولا يستطيع أحد داخل الشركة شغله؟" },
-      { "en": "How were the three faults fixed?", "ar": "كيف أُصلحت العيوب الثلاثة؟" },
-      { "en": "What was unusual about Mr. Tarek's reply, and how did Ms. Chen respond?", "ar": "ما غير المألوف في رد السيد طارق، وبماذا ردّت السيدة تشين؟" }
-    ]
-  },
-
-  "discussion": {
-    "headline": "Talk about it",
-    "headlineAr": "للنقاش",
-    "en": "Ms. Chen's complaints had never caused a real loss, so the team could have ignored them. How do you tell the difference between a customer who is being difficult and a customer who is giving you free advice?",
-    "ar": "لم تسبب شكاوى السيدة تشين خسارة حقيقية قط، فكان بإمكان الفريق تجاهلها. فكيف تميّز بين عميل يتعنّت وعميل يقدّم لك نصيحة مجانية؟"
+   },
+   {
+    "en": "It is unpleasant to read, and none of it has ever cost you money.",
+    "ar": "قراءتها مزعجة، ولم يكلّفك أيٌّ منها مالاً قط.",
+    "icon": "question"
+   },
+   {
+    "en": "What is it worth?",
+    "ar": "فكم تساوي؟",
+    "icon": "price_tag"
+   }
+  ],
+  "teaser": {
+   "en": "It had arrived in the only form honest advice usually takes: unwelcome, and free.",
+   "ar": "وصلت في الشكل الوحيد الذي تأتي به النصيحة الصادقة عادةً: غير مرحّب بها، ومجانية."
   }
+ },
+ "vocab": {
+  "headline": "Words to listen for",
+  "headlineAr": "كلمات انتبه لها",
+  "items": [
+   {
+    "term": "a consultant",
+    "ipa": "/kənˈsʌl.tənt/",
+    "def": "an expert paid to study a company and give advice",
+    "ar": "مستشار",
+    "arDef": "خبير يُدفع له لدراسة الشركة وتقديم المشورة",
+    "icon": "auditor"
+   },
+   {
+    "term": "a fortnight",
+    "ipa": "/ˈfɔːt.naɪt/",
+    "def": "two weeks",
+    "ar": "أسبوعان",
+    "arDef": "مدة أسبوعين",
+    "icon": "calendar2"
+   },
+   {
+    "term": "a template",
+    "ipa": "/ˈtem.pleɪt/",
+    "def": "the standard document a company fills in each time",
+    "ar": "نموذج",
+    "arDef": "المستند المعياري الذي تملؤه الشركة في كل مرة",
+    "icon": "invoice"
+   },
+   {
+    "term": "defensive",
+    "ipa": "/dɪˈfen.sɪv/",
+    "def": "protecting yourself instead of listening",
+    "ar": "دفاعي",
+    "arDef": "الدفاع عن النفس بدلاً من الإصغاء",
+    "icon": "shield"
+   },
+   {
+    "term": "to take effect",
+    "ipa": "/teɪk ɪˈfekt/",
+    "def": "to start working, from a particular date",
+    "ar": "يسري / يبدأ نفاذه",
+    "arDef": "أن يبدأ العمل به من تاريخ محدد",
+    "icon": "calendar_fri"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "scene": "shanghai",
+   "chapter": "Two unpleasant pages",
+   "chapterAr": "صفحتان مزعجتان",
+   "lines": [
+    {
+     "en": "In October, Ms. Chen sent a letter that nobody enjoyed reading. It ran to two pages and it was not gentle.",
+     "ar": "في تشرين الأول، أرسلت السيدة تشين رسالة لم يستمتع أحد بقراءتها. امتدت صفحتين ولم تكن لطيفة.",
+     "cues": [
+      {
+       "at": "letter",
+       "icon": "alert_mail",
+       "label": "two pages, not gentle",
+       "tone": "bad",
+       "big": true
+      }
+     ]
+    },
+    {
+     "en": "Invoices arriving with the wrong purchase order number. Shipping documents sent in three separate emails instead of one. A delivery note written in a font her warehouse scanner could not read.",
+     "ar": "فواتير تصل برقم أمر شراء خاطئ. ومستندات شحن تُرسَل في ثلاث رسائل منفصلة بدل واحدة. وإشعار تسليم بخط لا يستطيع ماسح مستودعها قراءته.",
+     "cues": [
+      {
+       "at": "Invoices",
+       "kind": "doc",
+       "tone": "warn",
+       "docType": "her three points",
+       "title": "the complaint",
+       "rows": [
+        [
+         "Wrong PO number on invoices",
+         "point 1"
+        ],
+        [
+         "Shipping docs in three emails",
+         "point 2"
+        ],
+        [
+         "Delivery note font unreadable",
+         "point 3"
+        ]
+       ],
+       "totalLabel": "Losses caused so far",
+       "total": "none"
+      }
+     ]
+    },
+    {
+     "en": "The first reaction in the Damascus office was defensive, and understandable. None of the three faults had ever caused a real loss. Each was small.",
+     "ar": "كان رد الفعل الأول في مكتب دمشق دفاعياً، وهو مفهوم. فلم يسبب أيٌّ من العيوب الثلاثة خسارة حقيقية قط. وكان كل منها صغيراً.",
+     "cues": [
+      {
+       "at": "defensive",
+       "icon": "shield",
+       "label": "the first reaction: defensive",
+       "tone": "warn",
+       "term": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "office_damascus",
+   "chapter": "What a consultant would charge",
+   "chapterAr": "ما كان سيتقاضاه مستشار",
+   "lines": [
+    {
+     "en": "Mr. Tarek read it twice, and then he asked the team a question. \"How much would a consultant charge us to study our paperwork from the customer's side and write this report?\"",
+     "ar": "قرأها السيد طارق مرتين، ثم طرح على الفريق سؤالاً: «كم كان سيتقاضى منا مستشار ليدرس أوراقنا من جهة العميل ويكتب هذا التقرير؟»",
+     "cues": [
+      {
+       "at": "consultant",
+       "icon": "auditor",
+       "label": "what would a consultant charge?",
+       "tone": "key",
+       "big": true,
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "Nobody answered, because the answer was obvious. A consultant would have cost real money, taken weeks, and known the business less well than Ms. Chen did.",
+     "ar": "لم يجب أحد، لأن الجواب كان بديهياً. فالمستشار كان سيكلّف مالاً حقيقياً، ويستغرق أسابيع، ويعرف العمل أقل مما تعرفه السيدة تشين.",
+     "cues": [
+      {
+       "at": "weeks",
+       "kind": "compare",
+       "a": {
+        "label": "A consultant",
+        "value": "money + weeks",
+        "tone": "bad"
+       },
+       "b": {
+        "label": "Ms. Chen's letter",
+        "value": "free, today",
+        "tone": "good"
+       },
+       "note": "and she knows the business better"
+      }
+     ]
+    },
+    {
+     "en": "She had done the work free, from the only position nobody inside the company can occupy — the receiving end.",
+     "ar": "لقد أدّت العمل مجاناً، من الموقع الوحيد الذي لا يستطيع أحد داخل الشركة أن يشغله — طرف الاستلام.",
+     "cues": [
+      {
+       "at": "receiving",
+       "icon": "buyer",
+       "label": "the one view no insider has",
+       "tone": "key",
+       "big": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "office_damascus",
+   "chapter": "Three small changes",
+   "chapterAr": "ثلاثة تغييرات صغيرة",
+   "lines": [
+    {
+     "en": "All three faults were fixed within a fortnight, and none of them was difficult.",
+     "ar": "أُصلحت العيوب الثلاثة كلها خلال أسبوعين، ولم يكن أيٌّ منها صعباً.",
+     "cues": [
+      {
+       "at": "fortnight",
+       "icon": "calendar2",
+       "label": "all three, in a fortnight",
+       "tone": "good",
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "The purchase order field was moved to the top of the invoice template. The shipping documents were merged into one email. The delivery note font was changed to the one her scanner preferred.",
+     "ar": "نُقل حقل أمر الشراء إلى أعلى نموذج الفاتورة. ودُمجت مستندات الشحن في بريد واحد. وغُيّر خط إشعار التسليم إلى الخط الذي يفضّله ماسحها.",
+     "cues": [
+      {
+       "at": "merged",
+       "kind": "doc",
+       "tone": "good",
+       "docType": "what changed",
+       "title": "and when",
+       "rows": [
+        [
+         "PO number moved to top of invoice",
+         "the 11th"
+        ],
+        [
+         "Shipping docs merged into one email",
+         "the 9th"
+        ],
+        [
+         "Delivery note font changed",
+         "the 14th"
+        ]
+       ],
+       "totalLabel": "Tested against",
+       "total": "her scanner"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scene": "bank",
+   "chapter": "Answered with dates",
+   "chapterAr": "رُدّ عليها بالتواريخ",
+   "lines": [
+    {
+     "en": "Mr. Tarek then wrote back, and his letter did something unusual. It thanked her — not politely, but specifically.",
+     "ar": "ثم كتب السيد طارق رداً، وفعلت رسالته شيئاً غير مألوف. إذ شكرتها — لا بلباقة، بل بالتحديد.",
+     "cues": [
+      {
+       "at": "specifically",
+       "icon": "thanks",
+       "label": "thanked specifically, not politely",
+       "tone": "good",
+       "big": true
+      }
+     ]
+    },
+    {
+     "en": "It listed each of her three points, said what had been changed, and gave the date the change took effect.",
+     "ar": "عدّدت نقاطها الثلاث، وذكرت ما الذي تغيّر، وأعطت تاريخ سريان كل تغيير.",
+     "cues": [
+      {
+       "at": "date",
+       "icon": "calendar_fri",
+       "label": "a date for every change",
+       "tone": "good",
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "Ms. Chen's reply was one line, and the team kept it. \"In eleven years, you are the first supplier who answered my complaints with dates.\"",
+     "ar": "كان رد السيدة تشين سطراً واحداً، واحتفظ به الفريق: «في إحدى عشرة سنة، أنتم أول مورّد يردّ على شكاواي بالتواريخ.»",
+     "cues": [
+      {
+       "at": "eleven",
+       "icon": "handshake",
+       "label": "first in eleven years",
+       "tone": "good",
+       "big": true
+      }
+     ]
+    },
+    {
+     "en": "The letter nobody wanted to read became the most useful document Al-Hasan received that year. It had arrived in the only form honest advice usually takes: unwelcome, and free.",
+     "ar": "الرسالة التي لم يرد أحد قراءتها صارت أنفع مستند تلقّاه الحسن ذلك العام. وقد وصلت في الشكل الوحيد الذي تأتي به النصيحة الصادقة عادةً: غير مرحّب بها، ومجانية.",
+     "cues": [
+      {
+       "at": "useful",
+       "icon": "ledger",
+       "label": "the year's most useful document",
+       "tone": "good",
+       "big": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A complaint is a free audit written by the only person who sees your company from outside. Answer it point by point, with dates.",
+  "ar": "الشكوى تدقيقٌ مجاني يكتبه الشخص الوحيد الذي يرى شركتك من الخارج. فأجب عنها نقطةً نقطة، وبالتواريخ.",
+  "icon": "alert_mail"
+ },
+ "questions": {
+  "headline": "Comprehension",
+  "headlineAr": "أسئلة الفهم",
+  "items": [
+   {
+    "en": "What three faults did Ms. Chen list in her letter?",
+    "ar": "ما العيوب الثلاثة التي عدّدتها السيدة تشين في رسالتها؟"
+   },
+   {
+    "en": "Why was the office's first reaction defensive?",
+    "ar": "لماذا كان رد فعل المكتب الأول دفاعياً؟"
+   },
+   {
+    "en": "What question did Mr. Tarek ask the team, and why did nobody answer?",
+    "ar": "ما السؤال الذي طرحه السيد طارق على الفريق، ولماذا لم يجب أحد؟"
+   },
+   {
+    "en": "What position could Ms. Chen occupy that nobody inside the company could?",
+    "ar": "ما الموقع الذي تشغله السيدة تشين ولا يستطيع أحد داخل الشركة شغله؟"
+   },
+   {
+    "en": "How were the three faults fixed?",
+    "ar": "كيف أُصلحت العيوب الثلاثة؟"
+   },
+   {
+    "en": "What was unusual about Mr. Tarek's reply, and how did Ms. Chen respond?",
+    "ar": "ما غير المألوف في رد السيد طارق، وبماذا ردّت السيدة تشين؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "للنقاش",
+  "en": "Ms. Chen's complaints had never caused a real loss, so the team could have ignored them. How do you tell the difference between a customer who is being difficult and a customer who is giving you free advice?",
+  "ar": "لم تسبب شكاوى السيدة تشين خسارة حقيقية قط، فكان بإمكان الفريق تجاهلها. فكيف تميّز بين عميل يتعنّت وعميل يقدّم لك نصيحة مجانية؟"
+ },
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ }
 }
