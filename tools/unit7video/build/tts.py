@@ -253,6 +253,45 @@ def plan_reading(c):
     return u
 
 
+def plan_quiz(c):
+    """Treatment B. The think pause is silence, so it gets no utterance at
+    all: the timeline reserves its length from the block's own pause field."""
+    sc = float(c.get("speechScale", 1.0))
+    nv, nr = c["narrator"]["voice"], c["narrator"].get("rate", "+0%")
+    u = []
+
+    def add(uid, text, voice=nv, rate=nr, lang="en", **meta):
+        u.append({"id": uid, "text": text, "voice": voice,
+                  "rate": scale_rate(rate, sc), "lang": lang, "meta": meta})
+
+    add("title", f"{c['number']}. {c['title']}.")
+    p = c["preview"]
+    for i, ln in enumerate(p["lines"]):
+        add(f"pv{i}", ln["en"])
+    add("pvt", p["teaser"]["en"], rate="-12%")
+
+    for i, it in enumerate(c["vocab"]["items"]):
+        add(f"vc{i}", f"{it['term']}. {it['def']}.")
+
+    letters = "ABCD"
+    for i, b in enumerate(c["quiz"]):
+        if b.get("teach"):
+            t = b["teach"]
+            note = (" " + t["note"]) if t.get("note") else ""
+            add(f"qz{i}t", t["en"] + note)
+        add(f"qz{i}q", b["q"], rate="-6%")
+        add(f"qz{i}o",
+            " ... ".join(f"{letters[n]}. {o}" for n, o in enumerate(b["options"])),
+            rate="-8%")
+        add(f"qz{i}r",
+            f"{letters[b['answer']]}. {b['options'][b['answer']]}. {b['why']}",
+            rate="-8%")
+
+    add("take", c["takeaway"]["en"], rate="-12%")
+    add("disc", c["discussion"]["en"], rate="-10%")
+    return u
+
+
 def plan_dialogue(c):
     sc = float(c.get("speechScale", 1.0))
     nv, nr = c["narrator"]["voice"], c["narrator"].get("rate", "+0%")
@@ -310,7 +349,9 @@ async def main():
         c = json.load(f)
 
     os.makedirs(os.path.join(args.outdir, "audio"), exist_ok=True)
-    utts = plan_reading(c) if c["kind"] == "reading" else plan_dialogue(c)
+    utts = (plan_quiz(c) if c["kind"] == "quiz"
+            else plan_reading(c) if c["kind"] == "reading"
+            else plan_dialogue(c))
     print(f"[tts] {c['id']}: {len(utts)} utterances", flush=True)
 
     sem = asyncio.Semaphore(args.concurrency)

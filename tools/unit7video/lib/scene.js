@@ -299,6 +299,7 @@ function init(tl) {
     pTeaser: $('#pTeaser'), pVocab: $('#pVocab'), pChapter: $('#pChapter'),
     pLine: $('#pLine'), pTurn: $('#pTurn'), pTakeaway: $('#pTakeaway'),
     pQuestion: $('#pQuestion'), pDiscussion: $('#pDiscussion'), pOutro: $('#pOutro'),
+    pQuiz: $('#pQuiz'),
     cueStage: $('#cueStage'), cueStage2: $('#cueStage2'), rail: $('#rail'),
     rdChar: $('#rdChar'), rdCap: $('#rdCap'), callLink: $('#callLink'),
     sideL: $('#sideL'), sideR: $('#sideR')
@@ -326,7 +327,10 @@ function init(tl) {
   E.sky.style.color = '#8fb6dd';
 
   /* reading narrator */
-  if (tl.kind === 'reading') {
+  /* A quiz lesson has a narrator and no speakers, so it takes the
+     reading path here; without this it falls through to the dialogue
+     branch and dies on a null speakers object. */
+  if (tl.kind === 'reading' || tl.kind === 'quiz') {
     E.rdChar.innerHTML = '<svg viewBox="52 66 296 372" preserveAspectRatio="xMidYMid slice">' +
       CHAR.build(tl.meta.narratorLook) + '</svg>';
     E.rdC = CHAR.cache(E.rdChar);
@@ -387,12 +391,23 @@ function init(tl) {
   window.__ready = true;
 }
 
+/* Countdown ring. Pure function of the segment's elapsed time, so every
+   capture worker draws the identical frame. Never animate it with CSS. */
+function quizRing(frac, remain) {
+  var C = 2 * Math.PI * 56;
+  var bar = document.querySelector('#qzRing .bar');
+  bar.setAttribute('stroke-dasharray', C.toFixed(2));
+  bar.setAttribute('stroke-dashoffset', (C * Math.min(1, Math.max(0, frac))).toFixed(2));
+  $('#qzNum').textContent = remain === undefined ? '' : Math.max(1, Math.ceil(remain));
+}
+
 /* ------------------------------------------------------------ panel map */
 function panelOf(type) {
   return ({
     title: E.pTitle, header: E.pHeader, preview: E.pPreview, teaser: E.pTeaser,
     vocab: E.pVocab, chapter: E.pChapter, line: E.pLine, turn: E.pTurn,
     takeaway: E.pTakeaway, question: E.pQuestion, discussion: E.pDiscussion,
+    teach: E.pQuiz, ask: E.pQuiz, think: E.pQuiz, reveal: E.pQuiz,
     outro: E.pOutro
   })[type];
 }
@@ -489,6 +504,33 @@ function enter(i) {
         E.pQuestion._sig = 'built';
       }
       break;
+    case 'teach': case 'ask': case 'think': case 'reveal': {
+      var tc = d.teach;
+      $('#qzTeach').style.display = tc ? 'flex' : 'none';
+      if (tc) {
+        $('#qzTIco').innerHTML = tc.prop ? window.prop(tc.prop) : window.icon(tc.icon);
+        $('#qzTEn').textContent = tc.en || '';
+        $('#qzTAr').textContent = tc.ar || '';
+        $('#qzTNote').textContent = tc.note || '';
+        $('#qzTNoteAr').textContent = tc.noteAr || '';
+      }
+      var asking = s.type !== 'teach';
+      $('#qzAsk').style.display = asking ? 'flex' : 'none';
+      if (asking) {
+        $('#qzQ').textContent = d.q; $('#qzQAr').textContent = d.qAr || '';
+        var og = $('#qzOpts');
+        og.className = d.options.length <= 2 ? '' : '';
+        og.innerHTML = d.options.map(function (o, n) {
+          return '<div class="qzOpt" data-n="' + n + '"><div class="lt">' +
+            'ABCD'.charAt(n) + '</div><div class="tx">' + esc(o) + '</div></div>';
+        }).join('');
+        E.qzOpts = [].slice.call(og.querySelectorAll('.qzOpt'));
+        $('#qzWIco').innerHTML = window.icon(d.icon || 'check');
+        $('#qzWEn').textContent = d.why || '';
+        $('#qzWAr').textContent = d.whyAr || '';
+      }
+      break;
+    }
     case 'discussion':
       $('#dsLabel').textContent = d.headline;
       $('#dsLabelAr').textContent = d.headlineAr;
@@ -633,6 +675,55 @@ function paint(s, lt, t, alpha) {
       });
       break;
     }
+    case 'teach': {
+      var et = eo4(stag(lt, 0, .55));
+      put($('#qzTeach'), eo3(stag(lt, 0, .45)), 0, (1 - et) * 34, .97 + .03 * et);
+      put($('#qzTIco'), eo3(stag(lt, .18, .5)), 0, 0,
+          .72 + .28 * back(stag(lt, .18, .6)));
+      put($('#qzTEn'), eo3(stag(lt, .22, .55)), 0, (1 - eo3(stag(lt, .22, .55))) * 16);
+      put($('#qzTAr'), eo3(stag(lt, .42, .6)), 0, (1 - eo3(stag(lt, .42, .6))) * 14);
+      put($('#qzTNote'), eo3(stag(lt, .58, .6)), 0, (1 - eo3(stag(lt, .58, .6))) * 12);
+      put($('#qzTNoteAr'), eo3(stag(lt, .7, .6)), 0, 0);
+      break;
+    }
+    case 'ask': {
+      $('#qzTeach').style.opacity = '.42';
+      put($('#qzQ'), eo3(stag(lt, 0, .45)), 0, (1 - eo4(stag(lt, 0, .45))) * 22);
+      put($('#qzQAr'), eo3(stag(lt, .18, .5)), 0, (1 - eo3(stag(lt, .18, .5))) * 16);
+      $('#qzRing').style.opacity = '1';
+      quizRing(0, d.pause);
+      E.qzOpts.forEach(function (el, n) {
+        var a = eo3(stag(lt - n * .06, .3, .5));
+        el.className = 'qzOpt';
+        put(el, a, (1 - a) * 26, 0);
+      });
+      $('#qzWhy').style.opacity = '0';
+      break;
+    }
+    case 'think': {
+      $('#qzTeach').style.opacity = '.42';
+      put($('#qzQ'), 1, 0, 0); put($('#qzQAr'), 1, 0, 0);
+      $('#qzRing').style.opacity = '1';
+      quizRing(s.dur > 0 ? Math.min(1, lt / s.dur) : 1, s.dur - lt);
+      E.qzOpts.forEach(function (el) { el.className = 'qzOpt'; put(el, 1, 0, 0); });
+      $('#qzWhy').style.opacity = '0';
+      break;
+    }
+    case 'reveal': {
+      $('#qzTeach').style.opacity = '.42';
+      put($('#qzQ'), 1, 0, 0); put($('#qzQAr'), 1, 0, 0);
+      quizRing(1);
+      $('#qzRing').style.opacity = (1 - eo3(stag(lt, 0, .3))).toFixed(3);
+      E.qzOpts.forEach(function (el, n) {
+        var right = n === d.answer;
+        el.className = 'qzOpt ' + (right ? 'right' : 'wrong');
+        var pop = right ? (.98 + .02 * back(stag(lt, 0, .5))) : 1;
+        put(el, 1, 0, 0, pop);
+      });
+      var ew = eo3(stag(lt, .22, .6));
+      put($('#qzWhy'), ew, 0, (1 - eo4(stag(lt, .22, .6))) * 24);
+      break;
+    }
     case 'discussion': {
       put($('#dsLabel'), eo3(stag(lt, 0, .45)), 0, (1 - eo3(stag(lt, 0, .45))) * 18);
       put($('#dsLabelAr'), eo3(stag(lt, .15, .5)), 0, (1 - eo3(stag(lt, .15, .5))) * 14);
@@ -717,7 +808,8 @@ function seek(t) {
   var fade = clamp(lt / TR, 0, 1);
 
   [E.pTitle, E.pHeader, E.pPreview, E.pTeaser, E.pVocab, E.pChapter, E.pLine,
-   E.pTurn, E.pTakeaway, E.pQuestion, E.pDiscussion, E.pOutro].forEach(function (p) {
+   E.pTurn, E.pTakeaway, E.pQuestion, E.pDiscussion, E.pOutro,
+   E.pQuiz].forEach(function (p) {
     var want = p === act || (p === prevPanel && prevPanel !== act && fade < 1);
     if (p.classList.contains('hidden') === want) p.classList.toggle('hidden', !want);
   });

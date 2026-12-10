@@ -20,6 +20,7 @@ const P = {
   chapter: 2.3,
   gapTake: 1.7,
   gapQ: 1.5,
+  gapTeach: 0.9, gapAsk: 0.5, gapReveal: 1.5,
   gapDisc: 2.6,
   outro: 3.4
 };
@@ -91,7 +92,43 @@ function main() {
   });
 
   /* ---------------- body ---------------- */
-  if (c.kind === 'reading') {
+  if (c.kind === 'quiz') {
+    /* TEACH -> ASK -> THINK -> REVEAL, once per block. The think segment
+       carries no audio; its length is the block's declared pause, so the
+       silence is exactly as long as the lesson asked for. */
+    c.quiz.forEach((b, i) => {
+      if (b.teach) {
+        seg('teach', P.lead + d(`qz${i}t`) + P.gapTeach, {
+          teach: b.teach, index: i, total: c.quiz.length
+        }, `qz${i}t`);
+      }
+      seg('ask', P.lead + d(`qz${i}q`) + 0.25 + d(`qz${i}o`) + P.gapAsk, {
+        teach: b.teach || null, q: b.q, qAr: b.qAr,
+        options: b.options, answer: b.answer,
+        why: b.why, whyAr: b.whyAr, icon: b.icon || 'check',
+        pause: b.pause, index: i, total: c.quiz.length
+      }, `qz${i}q`);
+      const sa = segs[segs.length - 1];
+      if (U[`qz${i}o`]) {
+        const at = round(sa.t0 + P.lead + d(`qz${i}q`) + 0.25);
+        sa.utt2 = `qz${i}o`; sa.audio2At = at; sa.words2 = U[`qz${i}o`].words;
+        sa.audio2Dur = d(`qz${i}o`);
+        audio.push({ file: U[`qz${i}o`].file, at, dur: d(`qz${i}o`) });
+      }
+      seg('think', b.pause, {
+        teach: b.teach || null, q: b.q, qAr: b.qAr,
+        options: b.options, answer: b.answer,
+        why: b.why, whyAr: b.whyAr, icon: b.icon || 'check',
+        pause: b.pause, index: i, total: c.quiz.length
+      });
+      seg('reveal', P.lead + d(`qz${i}r`) + P.gapReveal, {
+        teach: b.teach || null, q: b.q, qAr: b.qAr,
+        options: b.options, answer: b.answer,
+        why: b.why, whyAr: b.whyAr, icon: b.icon || 'check',
+        index: i, total: c.quiz.length
+      }, `qz${i}r`);
+    });
+  } else if (c.kind === 'reading') {
     c.paragraphs.forEach((para, pi) => {
       seg('chapter', P.chapter, {
         en: para.chapter, ar: para.chapterAr, scene: para.scene,
@@ -144,6 +181,7 @@ function main() {
   }
 
   /* ---------------- questions ---------------- */
+  if (c.questions) {
   seg('header', P.header, {
     en: c.questions.headline, ar: c.questions.headlineAr, step: '3', icon: 'question'
   });
@@ -153,6 +191,7 @@ function main() {
       all: c.questions.items
     }, `q${i}`);
   });
+  }
 
   /* ---------------- discussion + outro ---------------- */
   seg('discussion', P.lead + d('disc') + P.gapDisc, {

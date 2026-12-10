@@ -1,0 +1,408 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 1",
+ "number": "Reading 2",
+ "title": "Why a trading group owns its own trucks",
+ "titleAr": "لماذا تملك مجموعة تجارية شاحناتها الخاصة",
+ "setting": "Extended Reading · one choice, three reasons and one real cost",
+ "settingAr": "قراءة موسّعة · خيار واحد، وثلاثة أسباب، وكلفة حقيقية",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What most trading companies pay others to do",
+    "ar": "ما تدفع معظم الشركات التجارية لغيرها ليفعله",
+    "icon": "money_part"
+   },
+   {
+    "en": "The four steps Al-Hasan owns itself",
+    "ar": "الخطوات الأربع التي تملكها الحسن بنفسها",
+    "icon": "cargo_ship"
+   },
+   {
+    "en": "Three reasons: speed, information, money",
+    "ar": "ثلاثة أسباب: السرعة، والمعلومات، والمال",
+    "icon": "rush"
+   },
+   {
+    "en": "The cost the writer does not hide",
+    "ar": "الكلفة التي لا يخفيها الكاتب",
+    "icon": "cash_tight"
+   }
+  ],
+  "teaser": {
+   "en": "Owning your own trucks costs money every month and saves you only in the months that matter. This text argues it is worth it.",
+   "ar": "امتلاك شاحناتك يكلّفك كل شهر ولا ينقذك إلا في الشهور المهمة. هذا النص يرى أن الأمر يستحق."
+  }
+ },
+ "vocab": {
+  "headline": "Six words before you listen",
+  "headlineAr": "ست كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "to store",
+    "def": "to keep goods in a building",
+    "ar": "يخزّن",
+    "arDef": "يحفظ البضائع في مبنى",
+    "icon": "steel"
+   },
+   {
+    "term": "to clear goods",
+    "def": "to take goods through the customs office",
+    "ar": "يخلّص البضائع",
+    "arDef": "يمرّر البضائع عبر دائرة الجمارك",
+    "icon": "bill_lading"
+   },
+   {
+    "term": "a quiet month",
+    "def": "a month with little business",
+    "ar": "شهر هادئ",
+    "arDef": "شهر قليل العمل",
+    "icon": "cash_tight"
+   },
+   {
+    "term": "a container",
+    "def": "the large steel box a ship carries",
+    "ar": "حاوية",
+    "arDef": "الصندوق الفولاذي الكبير الذي تحمله السفينة",
+    "icon": "crate"
+   },
+   {
+    "term": "transport",
+    "def": "the moving of goods from place to place",
+    "ar": "النقل",
+    "arDef": "نقل البضائع من مكان إلى آخر",
+    "icon": "lorry"
+   },
+   {
+    "term": "not a single one",
+    "def": "not even one",
+    "ar": "ولا واحدة",
+    "arDef": "ولا حتى واحدة",
+    "icon": "approve"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "The simple road",
+   "chapterAr": "الطريق البسيط",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "Many trading companies do one thing: they buy goods and they sell them.",
+     "ar": "كثير من الشركات التجارية تفعل شيئاً واحداً: تشتري البضائع وتبيعها.",
+     "cues": [
+      {
+       "at": "buy",
+       "icon": "swap",
+       "label": "buy · sell"
+      }
+     ]
+    },
+    {
+     "en": "They pay other companies to move the goods, to store them, and to deliver them.",
+     "ar": "وتدفع لشركات أخرى لتنقل البضائع وتخزّنها وتوصّلها.",
+     "cues": [
+      {
+       "at": "pay",
+       "icon": "money_part",
+       "label": "pay someone else"
+      }
+     ]
+    },
+    {
+     "en": "This is simple, but it is not always safe.",
+     "ar": "هذا بسيط، لكنه ليس آمناً دائماً.",
+     "cues": [
+      {
+       "at": "safe",
+       "icon": "shield",
+       "label": "simple ≠ safe"
+      }
+     ]
+    },
+    {
+     "en": "If the transport company is slow, the trader can do nothing. If the warehouse is full, the goods wait outside.",
+     "ar": "إن تباطأت شركة النقل، فلا يملك التاجر شيئاً. وإن امتلأ المستودع، انتظرت البضائع في الخارج.",
+     "cues": [
+      {
+       "at": "slow",
+       "icon": "clock_late",
+       "label": "you can do nothing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A different road",
+   "chapterAr": "طريق مختلف",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Al-Hasan has chosen a different road. The Group owns every step of the journey.",
+     "ar": "اختارت الحسن طريقاً مختلفاً. تملك المجموعة كل خطوة من الرحلة.",
+     "cues": [
+      {
+       "at": "owns",
+       "icon": "partnership",
+       "label": "owns every step"
+      }
+     ]
+    },
+    {
+     "en": "Bashak finds the supplier and places the order.",
+     "ar": "باشاك تجد المورّد وتقدّم الطلب.",
+     "cues": [
+      {
+       "at": "Bashak",
+       "icon": "po",
+       "label": "1 · find and order"
+      }
+     ]
+    },
+    {
+     "en": "Komosh books the ship, and Komosh clears the goods at customs.",
+     "ar": "كوموش تحجز الشحن، وكوموش تخلّص البضائع في الجمارك.",
+     "cues": [
+      {
+       "at": "books",
+       "icon": "cargo_ship",
+       "label": "2 · ship and customs"
+      }
+     ]
+    },
+    {
+     "en": "Komosh also owns the trucks that carry the goods to the depot.",
+     "ar": "وتملك كوموش أيضاً الشاحنات التي تنقل البضائع إلى المستودع.",
+     "cues": [
+      {
+       "at": "trucks",
+       "icon": "lorry",
+       "label": "3 · its own trucks"
+      }
+     ]
+    },
+    {
+     "en": "Then Chemco sells the goods to builders, and Alten IL sells them in shops.",
+     "ar": "ثم تبيع شيمكو البضائع للبنّائين، وتبيعها ألتن إي إل في المتاجر.",
+     "cues": [
+      {
+       "at": "sells",
+       "icon": "shop",
+       "label": "4 · sell"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Three reasons",
+   "chapterAr": "ثلاثة أسباب",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "Why does this matter? Three reasons. First, speed.",
+     "ar": "لماذا يهمّ هذا؟ لثلاثة أسباب. أولاً: السرعة.",
+     "cues": [
+      {
+       "at": "speed",
+       "icon": "rush",
+       "label": "1 · speed"
+      }
+     ]
+    },
+    {
+     "en": "When a container lands at Lattakia, nobody has to telephone a stranger. Komosh is already there, and the driver already has the paper.",
+     "ar": "حين تصل حاوية إلى اللاذقية، لا يحتاج أحد للاتصال بغريب. كوموش هناك بالفعل، والسائق يحمل الورقة بالفعل.",
+     "cues": [
+      {
+       "at": "stranger",
+       "icon": "phone_off",
+       "label": "no stranger to call"
+      }
+     ]
+    },
+    {
+     "en": "Second, information. Rami can tell a customer exactly where the goods are, because the trucks belong to his own group.",
+     "ar": "ثانياً: المعلومات. يستطيع رامي أن يخبر الزبون أين البضاعة بالضبط، لأن الشاحنات تخصّ مجموعته.",
+     "cues": [
+      {
+       "at": "information",
+       "icon": "globe_scan",
+       "label": "2 · information"
+      }
+     ]
+    },
+    {
+     "en": "Third, money. The Group pays itself for the transport, so the money stays inside the family of companies.",
+     "ar": "ثالثاً: المال. تدفع المجموعة لنفسها أجرة النقل، فيبقى المال داخل عائلة الشركات.",
+     "cues": [
+      {
+       "at": "money",
+       "icon": "cashflow",
+       "label": "3 · money stays in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "And the cost",
+   "chapterAr": "وهناك كلفة",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "There is also a cost. Trucks are expensive. A warehouse is expensive.",
+     "ar": "وهناك كلفة أيضاً. الشاحنات غالية. والمستودع غالٍ.",
+     "cues": [
+      {
+       "at": "cost",
+       "icon": "price_gap",
+       "label": "owning costs"
+      }
+     ]
+    },
+    {
+     "en": "A company that owns everything must pay for everything, even in a quiet month.",
+     "ar": "الشركة التي تملك كل شيء عليها أن تدفع عن كل شيء، حتى في شهر هادئ.",
+     "cues": [
+      {
+       "at": "quiet",
+       "icon": "cash_tight",
+       "label": "even in a quiet month"
+      }
+     ]
+    },
+    {
+     "en": "A trader who rents pays only when it needs to.",
+     "ar": "أما التاجر الذي يستأجر فلا يدفع إلا عند الحاجة.",
+     "cues": [
+      {
+       "at": "rents",
+       "icon": "scale_fair",
+       "label": "rent · pay when needed"
+      }
+     ]
+    },
+    {
+     "en": "So the Group has made a choice: it pays more in the quiet months, and it wins in the busy ones.",
+     "ar": "إذاً اتخذت المجموعة خياراً: تدفع أكثر في الشهور الهادئة، وتربح في الشهور المزدحمة.",
+     "cues": [
+      {
+       "at": "choice",
+       "icon": "split",
+       "label": "a choice, not a rule"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "One sentence",
+   "chapterAr": "جملة واحدة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Mr. Adnan explains it in one sentence.",
+     "ar": "يشرحها السيد عدنان في جملة واحدة.",
+     "cues": [
+      {
+       "at": "sentence",
+       "icon": "question",
+       "label": "one sentence"
+      }
+     ]
+    },
+    {
+     "en": "“A ship is late for everybody,” he says. “But if the truck is mine, the truck is never late.”",
+     "ar": "يقول: «السفينة تتأخر على الجميع. لكن إن كانت الشاحنة لي، فالشاحنة لا تتأخر أبداً».",
+     "cues": [
+      {
+       "at": "truck",
+       "icon": "lorry",
+       "label": "my truck is never late"
+      }
+     ]
+    },
+    {
+     "en": "This year, that choice has worked. Komosh has cleared more than forty containers, and the Group has not lost a single one.",
+     "ar": "هذا العام نجح ذلك الخيار. خلّصت كوموش أكثر من أربعين حاوية، ولم تفقد المجموعة ولا واحدة.",
+     "cues": [
+      {
+       "at": "forty",
+       "icon": "stamp_ok",
+       "label": "40+ cleared · 0 lost"
+      }
+     ]
+    },
+    {
+     "en": "For a business that buys abroad and sells at home, that is the whole game.",
+     "ar": "بالنسبة لعمل يشتري من الخارج ويبيع في الداخل، تلك هي اللعبة كلها.",
+     "cues": [
+      {
+       "at": "game",
+       "icon": "approve",
+       "label": "the whole game"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Owning the whole chain is not cheaper. It is more certain — and in trade, certainty is what you are actually selling.",
+  "ar": "امتلاك السلسلة كاملة ليس أرخص، بل أكثر يقيناً — وفي التجارة، اليقين هو ما تبيعه فعلاً.",
+  "icon": "shield"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Which company in the Group books the ship and clears customs?",
+    "ar": "أي شركة في المجموعة تحجز الشحن وتخلّص الجمارك؟"
+   },
+   {
+    "en": "What are the three reasons for owning every step? Name two.",
+    "ar": "ما الأسباب الثلاثة لامتلاك كل خطوة؟ اذكر اثنين."
+   },
+   {
+    "en": "Why can Rami tell a customer exactly where the goods are?",
+    "ar": "لماذا يستطيع رامي أن يخبر الزبون أين البضاعة بالضبط؟"
+   },
+   {
+    "en": "What is the cost of owning everything?",
+    "ar": "ما كلفة امتلاك كل شيء؟"
+   },
+   {
+    "en": "What does Mr. Adnan mean by “the truck is never late”?",
+    "ar": "ماذا يقصد السيد عدنان بقوله «الشاحنة لا تتأخر أبداً»؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Does your company own its transport, or rent it? In a quiet year, which choice would you rather have made?",
+  "ar": "هل تملك شركتك وسائل نقلها أم تستأجرها؟ في عام هادئ، أي الخيارين كنت ستفضّل؟"
+ },
+ "id": "b2u1read2"
+}

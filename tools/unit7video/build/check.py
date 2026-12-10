@@ -83,6 +83,13 @@ def voices_used(c):
 
 
 
+SCENES = {"bank", "boardroom", "damascus", "datacenter", "plant", "port",
+          "shanghai"}
+
+
+NOTES = []
+
+
 def check_content(cid, icons, problems):
     path = os.path.join(ROOT, "content", cid + ".json")
     c = json.load(open(path, encoding="utf-8"))
@@ -149,11 +156,59 @@ def check_content(cid, icons, problems):
                 say(f"dialogue line {i} has no Arabic subtitle")
         lines = [(f"d{i}", ln["en"], ln.get("cues", []))
                  for i, ln in enumerate(c["dialogue"])]
+    elif c["kind"] == "quiz":
+        lines = []
+        blocks = c.get("quiz") or []
+        if not blocks:
+            say("kind is 'quiz' but the quiz section is empty")
+        if c.get("questions"):
+            say("a quiz lesson must not also declare a questions section")
+        unsourced = 0
+        for i, b in enumerate(blocks):
+            opts = b.get("options") or []
+            if not 2 <= len(opts) <= 4:
+                say(f"quiz {i}: {len(opts)} options, expected 2 to 4")
+            a = b.get("answer")
+            if not isinstance(a, int) or not 0 <= a < len(opts):
+                say(f"quiz {i}: answer {a!r} is not an index into its options")
+            pz = b.get("pause")
+            if not isinstance(pz, (int, float)) or not 2 <= pz <= 8:
+                say(f"quiz {i}: pause {pz!r} is not between 2 and 8 seconds")
+            for f in ("q", "qAr", "why", "whyAr"):
+                if not (b.get(f) or "").strip():
+                    say(f"quiz {i}: {f} is empty")
+            if (b.get("why") or "").strip().rstrip(".") in "ABCD":
+                say(f"quiz {i}: why must give a reason, not just the letter")
+            t = b.get("teach")
+            if t:
+                if not (t.get("en") or "").strip():
+                    say(f"quiz {i}: teach card has no English")
+                if not (t.get("ar") or "").strip():
+                    say(f"quiz {i}: teach card has no Arabic")
+                if not t.get("icon") and not t.get("prop"):
+                    say(f"quiz {i}: teach card has neither an icon nor a prop")
+                if t.get("icon") and t["icon"] not in icons:
+                    say(f"quiz {i}: teach icon {t['icon']!r} is not an icon")
+            if b.get("icon") and b["icon"] not in icons:
+                say(f"quiz {i}: reveal icon {b['icon']!r} is not an icon")
+            if not b.get("fromKey"):
+                unsourced += 1
+        if unsourced:
+            # Informational, not a failure: it tells the author which answers a
+            # human still has to check against the book.
+            NOTES.append(
+                f"{cid}: {unsourced} of {len(blocks)} quiz answers are not "
+                f"marked fromKey — check them against the book's answer key")
     else:
         lines = []
         for pi, para in enumerate(c["paragraphs"]):
             if not para.get("scene"):
                 say(f"paragraph {pi} has no scene")
+            elif str(para["scene"]).replace("office_", "") not in SCENES:
+                # An unknown scene does not fail; it silently falls back to
+                # Damascus, so the video looks fine and is simply wrong.
+                say(f"paragraph {pi} scene {para['scene']!r} is not a backdrop "
+                    f"({', '.join(sorted(SCENES))})")
             for li, ln in enumerate(para["lines"]):
                 if not ln.get("ar", "").strip():
                     say(f"p{pi}l{li} has no Arabic subtitle")
@@ -262,6 +317,8 @@ def main():
         if a.built:
             check_built(cid, problems)
 
+    for n in NOTES:
+        print(f"NOTE — {n}")
     if problems:
         print(f"FAIL — {len(problems)} problem(s):")
         for p in problems:
