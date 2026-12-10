@@ -1,0 +1,380 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 4",
+ "number": "Vocabulary",
+ "title": "The purchase order, and paying across a border",
+ "titleAr": "أمر الشراء، والدفع عبر الحدود",
+ "setting": "Part 1 · eight lines on one page, two ends of a transfer, and the amount that decides the signature",
+ "settingAr": "الجزء الأول · ثمانية أسطر على صفحة، وطرفا الحوالة، والمبلغ الذي يقرّر التوقيع",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "A word, a picture, and what it really means",
+    "ar": "كلمة وصورة ومعناها الحقيقي",
+    "icon": "training"
+   },
+   {
+    "en": "Then a question — and the video waits",
+    "ar": "ثم سؤال — والفيديو ينتظر",
+    "icon": "question"
+   },
+   {
+    "en": "Answer out loud before the ring closes",
+    "ar": "أجب بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, with the reason",
+    "ar": "ثم الجواب، مع السبب",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "Three of these words name papers, two name people, and two name dates. Sort them that way and none of them is hard.",
+   "ar": "ثلاث من هذه الكلمات تسمّي أوراقاً، واثنتان تسمّيان أشخاصاً، واثنتان تسمّيان تواريخ. رتّبها هكذا فلا تصعب واحدة منها."
+  }
+ },
+ "vocab": {
+  "headline": "The six that matter most",
+  "headlineAr": "الست الأهم",
+  "items": [
+   {
+    "term": "a purchase order",
+    "def": "the paper that places an order",
+    "ar": "أمر شراء",
+    "arDef": "الورقة التي تضع الطلب",
+    "icon": "po"
+   },
+   {
+    "term": "an order confirmation",
+    "def": "the supplier's paper saying “we accept”",
+    "ar": "تأكيد طلب",
+    "arDef": "ورقة المورّد التي تقول «نقبل»",
+    "icon": "email_confirm"
+   },
+   {
+    "term": "the payment schedule",
+    "def": "when and how much we will pay",
+    "ar": "جدول الدفع",
+    "arDef": "متى وكم سندفع",
+    "icon": "calendar2"
+   },
+   {
+    "term": "the beneficiary",
+    "def": "the company receiving the money",
+    "ar": "المستفيد",
+    "arDef": "الشركة التي تتلقّى المال",
+    "icon": "bank_send"
+   },
+   {
+    "term": "the reference",
+    "def": "the text that says what the payment is for",
+    "ar": "المرجع",
+    "arDef": "النصّ الذي يقول لماذا الدفعة",
+    "icon": "ref_line"
+   },
+   {
+    "term": "the approval limit",
+    "def": "the largest amount one person may approve",
+    "ar": "حدّ الاعتماد",
+    "arDef": "أكبر مبلغ يعتمده شخص واحد",
+    "icon": "block_rule"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "A PURCHASE ORDER is the paper that places an order with a supplier.",
+    "ar": "أمر الشراء هو الورقة التي تضع طلباً عند مورّد.",
+    "icon": "po",
+    "note": "One page. Every line must match the offer exactly.",
+    "noteAr": "صفحة واحدة. وكل سطر يجب أن يطابق العرض بالضبط."
+   },
+   "q": "The paper that places an order with a supplier is the ____.",
+   "qAr": "الورقة التي تضع طلباً عند مورّد هي ____.",
+   "options": [
+    "proforma invoice",
+    "purchase order"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The purchase order places the order. A proforma invoice only helps arrange payment.",
+   "whyAr": "أمر الشراء يضع الطلب. والفاتورة المبدئية تساعد في ترتيب الدفع فقط.",
+   "icon": "po",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The supplier answers with an ORDER CONFIRMATION — their paper saying “we accept”.",
+    "ar": "يردّ المورّد بتأكيد الطلب — ورقته التي تقول «نقبل».",
+    "icon": "email_confirm",
+    "note": "We send the purchase order. They send the confirmation.",
+    "noteAr": "نحن نرسل أمر الشراء. وهم يرسلون التأكيد."
+   },
+   "q": "The supplier's paper saying “we accept” is the ____.",
+   "qAr": "ورقة المورّد التي تقول «نقبل» هي ____.",
+   "options": [
+    "proforma invoice",
+    "order confirmation"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "An order confirmation accepts the order. A proforma invoice is a price document.",
+   "whyAr": "تأكيد الطلب يقبل الطلب. والفاتورة المبدئية وثيقة سعر.",
+   "icon": "email_confirm",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "A price document used to arrange payment is a ____.",
+   "qAr": "وثيقة السعر المستخدمة لترتيب الدفع هي ____.",
+   "options": [
+    "order confirmation",
+    "proforma invoice"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A proforma invoice is what the bank wants in order to send money.",
+   "whyAr": "الفاتورة المبدئية هي ما يريده البنك لإرسال المال.",
+   "icon": "invoice_new",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The PAYMENT SCHEDULE says when and how much we will pay.",
+    "ar": "جدول الدفع يقول متى وكم سندفع.",
+    "icon": "calendar2",
+    "note": "“Thirty per cent on order and seventy before shipment.”",
+    "noteAr": "«ثلاثون بالمئة عند الطلب وسبعون قبل الشحن»."
+   },
+   "q": "“Our ____ is thirty per cent on order and seventy before shipment.”",
+   "qAr": "«إن ____ لدينا ثلاثون بالمئة عند الطلب وسبعون قبل الشحن».",
+   "options": [
+    "approval limit",
+    "payment schedule"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "When and how much — that is the payment schedule.",
+   "whyAr": "متى وكم — ذلك جدول الدفع.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two words for the two ends of a transfer.",
+    "ar": "كلمتان لطرفي الحوالة.",
+    "icon": "bank_send",
+    "note": "the REMITTER sends the money · the BENEFICIARY receives it",
+    "noteAr": "المُحوِّل يرسل المال · والمستفيد يتلقّاه"
+   },
+   "q": "The company receiving the money is the ____.",
+   "qAr": "الشركة التي تتلقّى المال هي ____.",
+   "options": [
+    "remitter",
+    "beneficiary"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The beneficiary receives. The remitter sends.",
+   "whyAr": "المستفيد يتلقّى. والمُحوِّل يرسل.",
+   "icon": "bank_send",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The company sending the money is the ____.",
+   "qAr": "الشركة التي ترسل المال هي ____.",
+   "options": [
+    "beneficiary",
+    "remitter"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The remitter sends it — that is us, when we pay a supplier.",
+   "whyAr": "المُحوِّل يرسله — وهو نحن، حين ندفع لمورّد.",
+   "icon": "swift",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two more words from the instruction itself.",
+    "ar": "كلمتان أخريان من التعليمات نفسها.",
+    "icon": "ref_line",
+    "note": "the VALUE DATE is the day the money is available · the REFERENCE says what it is for",
+    "noteAr": "تاريخ القيمة هو يوم توفّر المال · والمرجع يقول لماذا هو"
+   },
+   "q": "The day the money is available is the ____.",
+   "qAr": "اليوم الذي يتوفّر فيه المال هو ____.",
+   "options": [
+    "reference",
+    "value date"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The value date is when it can be used, not when it was sent.",
+   "whyAr": "تاريخ القيمة هو متى يمكن استخدامه، لا متى أُرسل.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The text that says what a payment is for is the ____.",
+   "qAr": "النصّ الذي يقول لماذا الدفعة هو ____.",
+   "options": [
+    "value date",
+    "reference"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The reference carries the purchase order number. Without it the payment waits.",
+   "whyAr": "المرجع يحمل رقم أمر الشراء. وبدونه تنتظر الدفعة.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two words about who is allowed to sign.",
+    "ar": "كلمتان عمّن يُسمح له بالتوقيع.",
+    "icon": "approve",
+    "note": "an AUTHORISED SIGNATORY is a person · an APPROVAL LIMIT is an amount",
+    "noteAr": "المُوقّع المعتمد شخص · وحدّ الاعتماد مبلغ"
+   },
+   "q": "The largest amount one person may approve is the ____.",
+   "qAr": "أكبر مبلغ يستطيع شخص واحد اعتماده هو ____.",
+   "options": [
+    "budget",
+    "approval limit"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The approval limit is an amount. A budget is what you planned to spend.",
+   "whyAr": "حدّ الاعتماد مبلغ. والموازنة ما خططت لصرفه.",
+   "icon": "block_rule",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The person who is allowed to sign is the ____.",
+   "qAr": "الشخص المسموح له بالتوقيع هو ____.",
+   "options": [
+    "beneficiary",
+    "authorised signatory"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "An authorised signatory is a person; the approval limit is the amount they may sign.",
+   "whyAr": "المُوقّع المعتمد شخص؛ وحدّ الاعتماد هو المبلغ الذي يوقّعه.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Odd one out. Three of these are parts of a payment. One is a place.",
+    "ar": "الكلمة الشاذة. ثلاث من هذه أجزاء من دفعة. وواحدة مكان.",
+    "icon": "question",
+    "note": "deposit · balance · instalment · depot",
+    "noteAr": "العربون · الرصيد · القسط · المستودع"
+   },
+   "q": "Which word is different: deposit · balance · instalment · depot?",
+   "qAr": "أي كلمة مختلفة: العربون · الرصيد · القسط · المستودع؟",
+   "options": [
+    "instalment",
+    "depot"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The first three are parts of a payment. A depot is a building.",
+   "whyAr": "الثلاث الأولى أجزاء من دفعة. والمستودع مبنى.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which word is different: approve · authorise · sign off · deliver?",
+   "qAr": "أي كلمة مختلفة: يعتمد · يأذن · يصادق · يسلّم؟",
+   "options": [
+    "authorise",
+    "deliver"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Three mean giving permission. Delivering is moving goods.",
+   "whyAr": "ثلاث تعني إعطاء الإذن. والتسليم نقل بضاعة.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Fixed pairs. These admin words always travel with the same partner.",
+    "ar": "أزواج ثابتة. كلمات الإدارة هذه تسافر دائماً مع الشريك نفسه.",
+    "icon": "match_docs",
+    "note": "a purchase order · an approval limit · a bank transfer · a payment schedule · the value date · an authorised signatory",
+    "noteAr": "أمر شراء · حدّ اعتماد · حوالة بنكية · جدول دفع · تاريخ القيمة · مُوقّع معتمد"
+   },
+   "q": "Complete the pair: “an authorised ____”.",
+   "qAr": "أكمل الزوج: «مُوقّع ____».",
+   "options": [
+    "limit",
+    "signatory"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "An authorised signatory — the person, not the amount.",
+   "whyAr": "مُوقّع معتمد — الشخص، لا المبلغ.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One paragraph holds the whole chain in order.",
+    "ar": "فقرة واحدة تحمل السلسلة كلها بالترتيب.",
+    "icon": "log_list",
+    "note": "board approval → purchase order → confirmation → deposit by transfer → reference",
+    "noteAr": "اعتماد المجلس → أمر الشراء → التأكيد → العربون بحوالة → المرجع"
+   },
+   "q": "“Above fifty thousand dollars we need board ____.”",
+   "qAr": "«فوق خمسين ألف دولار نحتاج ____ المجلس».",
+   "options": [
+    "confirmation",
+    "approval"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Board approval comes first — before the order is even sent.",
+   "whyAr": "اعتماد المجلس يأتي أولاً — قبل إرسال الطلب حتى.",
+   "icon": "meeting_table",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Sort every word by what kind of thing it is: a paper we send, a paper they send, a person, an amount or a date. The chain then reads itself — approval, order, confirmation, transfer, reference.",
+  "ar": "رتّب كل كلمة حسب نوعها: ورقة نرسلها، أو ورقة يرسلونها، أو شخص، أو مبلغ، أو تاريخ. فتقرأ السلسلة نفسها — اعتماد، فطلب، فتأكيد، فحوالة، فمرجع.",
+  "icon": "log_list"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Name your company's approval limit, who signs above it, and one reference you would put on a payment this week.",
+  "ar": "اذكر حدّ الاعتماد في شركتك، ومن يوقّع فوقه، ومرجعاً واحداً تضعه على دفعة هذا الأسبوع."
+ },
+ "id": "b2u4vocab"
+}

@@ -1,0 +1,368 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 4",
+ "number": "Review",
+ "title": "The whole unit in one chain",
+ "titleAr": "الوحدة كلها في سلسلة واحدة",
+ "setting": "Part 10 · the words, the three futures, and the six steps from a signature to a running machine",
+ "settingAr": "الجزء العاشر · الكلمات، والمستقبلات الثلاثة، والخطوات الست من توقيع إلى آلة تعمل",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "A reminder, then a question",
+    "ar": "تذكير، ثم سؤال",
+    "icon": "training"
+   },
+   {
+    "en": "The video waits while you answer",
+    "ar": "ينتظر الفيديو بينما تجيب",
+    "icon": "question"
+   },
+   {
+    "en": "Before the ring closes",
+    "ar": "قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, and why",
+    "ar": "ثم الجواب، ولماذا",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "Fourteen questions across the words, the grammar and the two readings. If you can put the six steps in order at the end, the unit is yours.",
+   "ar": "أربعة عشر سؤالاً في الكلمات والقواعد والنصّين. فإن رتّبت الخطوات الست في النهاية، فالوحدة لك."
+  }
+ },
+ "vocab": {
+  "headline": "Everything this review tests",
+  "headlineAr": "كل ما يختبره هذا المراجعة",
+  "items": [
+   {
+    "term": "the papers",
+    "def": "purchase order · order confirmation · proforma invoice",
+    "ar": "الأوراق",
+    "arDef": "أمر الشراء · تأكيد الطلب · الفاتورة المبدئية",
+    "icon": "three_docs"
+   },
+   {
+    "term": "the two ends",
+    "def": "the remitter sends · the beneficiary receives",
+    "ar": "الطرفان",
+    "arDef": "المُحوِّل يرسل · والمستفيد يتلقّى",
+    "icon": "bank_send"
+   },
+   {
+    "term": "the two numbers",
+    "def": "the approval limit · the value date",
+    "ar": "الرقمان",
+    "arDef": "حدّ الاعتماد · تاريخ القيمة",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "the reference",
+    "def": "the purchase order number, every time",
+    "ar": "المرجع",
+    "arDef": "رقم أمر الشراء، في كل مرة",
+    "icon": "ref_line"
+   },
+   {
+    "term": "three futures",
+    "def": "will · going to · present continuous",
+    "ar": "ثلاثة مستقبلات",
+    "arDef": "will · going to · المضارع المستمر",
+    "icon": "calendar2"
+   },
+   {
+    "term": "the chain",
+    "def": "approval, order, instruction, transfer, confirmation, production",
+    "ar": "السلسلة",
+    "arDef": "اعتماد، طلب، تعليمات، حوالة، تأكيد، إنتاج",
+    "icon": "batch_pay"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "Six words to put back into a paragraph.",
+    "ar": "ست كلمات لإعادتها إلى فقرة.",
+    "icon": "log_list",
+    "note": "purchase order · beneficiary · approval limit · reference · order confirmation",
+    "noteAr": "أمر الشراء · المستفيد · حدّ الاعتماد · المرجع · تأكيد الطلب"
+   },
+   "q": "“We sent the ____ on Tuesday.” (the paper that places the order)",
+   "qAr": "«أرسلنا ____ الثلاثاء». (الورقة التي تضع الطلب)",
+   "options": [
+    "proforma invoice",
+    "purchase order"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The purchase order places the order.",
+   "whyAr": "أمر الشراء يضع الطلب.",
+   "icon": "po",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“The ____ is Westgate Metals.” (the company receiving the money)",
+   "qAr": "«____ هو ويستغيت ميتالز». (الشركة التي تتلقّى المال)",
+   "options": [
+    "remitter",
+    "beneficiary"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The beneficiary receives; we are the remitter.",
+   "whyAr": "المستفيد يتلقّى؛ ونحن المُحوِّل.",
+   "icon": "bank_send",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“Above fifty thousand dollars, one signature is not enough — that is our ____.”",
+   "qAr": "«فوق خمسين ألف دولار، توقيع واحد لا يكفي — ذاك ____ لدينا».",
+   "options": [
+    "payment schedule",
+    "approval limit"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The approval limit is the largest amount one person may approve.",
+   "whyAr": "حدّ الاعتماد هو أكبر مبلغ يعتمده شخص واحد.",
+   "icon": "block_rule",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six verbs, three tenses, one paragraph.",
+    "ar": "ستة أفعال، ثلاثة أزمنة، فقرة واحدة.",
+    "icon": "three_docs",
+    "note": "is leaving · will ask · are going to order · is meeting · will move · are not going to start",
+    "noteAr": "is leaving · will ask · are going to order · is meeting · will move · are not going to start"
+   },
+   "q": "“The deposit ____ on Sunday.” (the bank has the instruction)",
+   "qAr": "«____ العربون الأحد». (التعليمات عند البنك)",
+   "options": [
+    "will leave",
+    "is leaving"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A fixed arrangement — present continuous.",
+   "whyAr": "ترتيب مثبّت — المضارع المستمر.",
+   "icon": "bank_send",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“I ____ the bank about the charges.” (he decides as he speaks)",
+   "qAr": "«____ البنك عن الرسوم». (يقرّر وهو يتكلّم)",
+   "options": [
+    "am asking",
+    "will ask"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Decided at the moment of speaking — WILL.",
+   "whyAr": "قُرّر لحظة الكلام — will.",
+   "icon": "phone_call",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“They ____ production until the deposit clears.”",
+   "qAr": "«____ الإنتاج حتى يُصفّى العربون».",
+   "options": [
+    "will not start",
+    "are not going to start"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Their plan, already decided — ARE NOT GOING TO START.",
+   "whyAr": "خطّتهم، مُقرّرة سابقاً — are not going to start.",
+   "icon": "factory",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Three numbers from the reading.",
+    "ar": "ثلاثة أرقام من النصّ.",
+    "icon": "statement",
+    "note": "1,200 t · thirty per cent on order · a fifty-thousand-dollar limit",
+    "noteAr": "1,200 طن · ثلاثون بالمئة عند الطلب · حدّ خمسين ألف دولار"
+   },
+   "q": "The order came to USD 729,600. How much was the deposit?",
+   "qAr": "بلغ الطلب 729,600 دولاراً. فكم كان العربون؟",
+   "options": [
+    "USD 72,960",
+    "USD 219,000"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Thirty per cent of 729,600 is about 219,000 — the figure in the passage.",
+   "whyAr": "ثلاثون بالمئة من 729,600 نحو 219,000 — الرقم في النصّ.",
+   "icon": "money_ready",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Why did the deposit need the board, not just Rami?",
+   "qAr": "لماذا احتاج العربون المجلس، لا رامي وحده؟",
+   "options": [
+    "because the supplier asked for it",
+    "because it was above fifty thousand dollars"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The approval limit is fifty thousand dollars; the deposit was far above it.",
+   "whyAr": "حدّ الاعتماد خمسون ألف دولار؛ والعربون كان فوقه بكثير.",
+   "icon": "meeting_table",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "What the bank was told to do, in two instructions.",
+    "ar": "ما طُلب من البنك فعله، في تعليمتين.",
+    "icon": "ref_line",
+    "note": "put the order number in the reference · pay all the bank charges",
+    "noteAr": "ضع رقم الطلب في المرجع · ادفع كل رسوم البنك"
+   },
+   "q": "What went into the reference line?",
+   "qAr": "ماذا وُضع في سطر المرجع؟",
+   "options": [
+    "the supplier's name",
+    "the purchase order number"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The purchase order number — so the supplier can match the money to the order.",
+   "whyAr": "رقم أمر الشراء — ليطابق المورّد المال بالطلب.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two clocks: the day it leaves and the day it is available.",
+    "ar": "ساعتان: يوم خروجه ويوم توفّره.",
+    "icon": "two_clocks",
+    "note": "sent Sunday · value date two working days later",
+    "noteAr": "أُرسل الأحد · وتاريخ القيمة بعد يومي عمل"
+   },
+   "q": "The transfer left on Sunday. When was the money available?",
+   "qAr": "خرجت الحوالة الأحد. فمتى توفّر المال؟",
+   "options": [
+    "the same day",
+    "two working days later"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The value date was two working days later — that is the day production could start.",
+   "whyAr": "كان تاريخ القيمة بعد يومي عمل — وذاك يوم إمكان بدء الإنتاج.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "What did the supplier send on the day the money was available?",
+   "qAr": "ماذا أرسل المورّد يوم توفّر المال؟",
+   "options": [
+    "a proforma invoice",
+    "the confirmation"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The order confirmation came on the day the deposit landed.",
+   "whyAr": "جاء تأكيد الطلب يوم وصول العربون.",
+   "icon": "email_confirm",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Four sentences to correct. Each one uses the wrong future.",
+    "ar": "أربع جمل لتصحيحها. كلٌّ تستخدم مستقبلاً خاطئاً.",
+    "icon": "alert_mail",
+    "note": "✗ What time will you meet the bank?  ✓ What time are you meeting the bank?",
+    "noteAr": "✗ What time will you meet the bank؟  ✓ What time are you meeting the bank؟"
+   },
+   "q": "The meeting is already in the diary. Which is right?",
+   "qAr": "الاجتماع في المفكّرة أصلاً. فما الصحيح؟",
+   "options": [
+    "What time will you meet the bank?",
+    "What time are you meeting the bank?"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "An arrangement with a time and other people — present continuous.",
+   "whyAr": "ترتيب بوقت وأشخاص آخرين — المضارع المستمر.",
+   "icon": "calendar_fri",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“I ____ the auditors at three.” (it is in the diary)",
+   "qAr": "«____ المدقّقين في الثالثة». (إنه في المفكّرة)",
+   "options": [
+    "will see",
+    "am seeing"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Fixed, with a time — present continuous.",
+   "whyAr": "مثبّت، بوقت — المضارع المستمر.",
+   "icon": "audit_trail",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The whole unit is one chain. Put it in order.",
+    "ar": "الوحدة كلها سلسلة واحدة. رتّبها.",
+    "icon": "batch_pay",
+    "note": "board approves → purchase order → bank instruction → transfer → supplier confirms → production starts",
+    "noteAr": "يعتمد المجلس → أمر الشراء → تعليمات البنك → الحوالة → يؤكّد المورّد → يبدأ الإنتاج"
+   },
+   "q": "What comes first in the chain?",
+   "qAr": "ما الذي يأتي أولاً في السلسلة؟",
+   "options": [
+    "we send the purchase order",
+    "the board approves the file"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Approval first. Everything after it waits on the signature.",
+   "whyAr": "الاعتماد أولاً. وكل ما بعده ينتظر التوقيع.",
+   "icon": "approve",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "A price becomes money through six steps, and every step has a paper. Know the paper, know the person who signs, and know the day the money is really available — and nothing in this unit can surprise you.",
+  "ar": "يصبح السعر مالاً عبر ست خطوات، ولكل خطوة ورقة. اعرف الورقة، واعرف من يوقّع، واعرف يوم توفّر المال حقاً — فلا يفاجئك شيء في هذه الوحدة.",
+  "icon": "batch_pay"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Walk through the six steps for one real order of your own, and say at which step your company usually loses a day.",
+  "ar": "امشِ في الخطوات الست لطلب حقيقي لديك، وقل في أي خطوة تخسر شركتك يوماً عادةً."
+ },
+ "id": "b2u4review"
+}
