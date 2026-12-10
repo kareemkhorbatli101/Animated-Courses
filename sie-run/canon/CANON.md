@@ -575,3 +575,281 @@ required item; keeping the items is correct. Do not pad to reach the band.
 - Material that appears only on low-authority domains with no primary gets
   **excluded and the exclusion stated**, even when it would have strengthened
   the section.
+
+---
+
+# CANON v2.2 — rulings from wave 2
+
+## C2c — The venue rule cascades, and that is correct
+
+Applying C2a consistently moves three widely cited results from Grade A to
+**Grade B**: the METR RCT (2507.09089), Peng et al. (2302.06590) and the
+Anthropic skill-formation trial (2601.20245). All three are preprints
+reporting controlled measurement; none is peer-reviewed. The syllabus, the
+chapter-1 registers and the ledgers carry all three at Grade A.
+
+**Re-grade them to B and mark the row "re-graded from A under C2a".** Do not
+quietly differ from the ledger, and do not leave them at A because an earlier
+chapter did. Cui et al. stays Grade A (peer-reviewed, *Management Science*)
+with `, conflicted`. Pearce et al. stays A.
+
+The protocol applies to the programme's own evidence base or it is decoration.
+
+## C13.3 (revised) — DORA 2025, more precisely
+
+The earlier wording said the "~30% report little or no trust" figure appears
+only in third-party reviews. **That is too strong.** It also appears in the
+publisher's own announcement and in renderings of the report's executive
+summary. Carry it as `[C, publisher-secondary]`, and note that **the
+breakdowns disagree as they circulate** (23/7 against 30/5, with a 49%
+"somewhat" in one rendering). Assert no breakdown.
+
+Also: the widely reproduced **−1.5% throughput / −7.2% stability** pair
+belongs to the **previous edition**, not 2025. Exclude it and state the
+exclusion. The 2025 figures that hold: nearly 5,000 respondents, fielded
+13 June–21 July 2025, ~90% adoption, throughput improved year-on-year with
+instability as the counterweight, amplifier framing reported as
+correlational. The "build the wrong thing faster" sentence is consultancy and
+vendor commentary, not report text.
+
+## C12f — Placement ceilings are now live
+
+Wave 2 exhausted two cases in SIE 617: **`CASE-microsoft-field` (Cui et al.)
+and `CASE-copilot-rct` (Peng et al.) are at four placements and may not be
+cited again anywhere in that volume.** Later chapters needing productivity
+evidence use the 2026 pre-registered meta-analysis (arXiv 2605.04779:
+10,115 records screened, 23 studies, 27 effect sizes, productivity Hedges'
+g 0.33, 95% CI 0.09–0.58, p = 0.008, **I² = 99%**, no significant learning
+effect) and the 2026 systematic review (arXiv 2611.21632: **187 distinct
+productivity markers**, roughly five per study, positive results concentrated
+in perceived and tendency-based findings).
+
+The I² of 99% is the quantified form of the heterogeneity argument and is
+better teaching material than any single trial.
+
+**Read your ledger's placement notes before reusing a case.** A back-reference
+in prose to a case cited elsewhere is not a placement; a sentence the case
+supports is.
+
+## C12g — A credibility test worth reusing
+
+Wave 2 found that a vendor's own engineering blog post **was edited to remove
+a claim it could not confirm as significant**. That is strong evidence the
+publisher applies a standard to itself, and it is the right question to ask of
+any interested source: **look for the number that is bad for the publisher.**
+A source that reports only favourable findings has not been shown to be
+dishonest, but it has not been shown to be careful either.
+
+## C17 — Scratchpad hygiene
+
+Agents in a wave share `/tmp/claude-0/s/523762154307/scratchpad` and a wave-2
+agent had a helper script **overwritten mid-task by a sibling**. Any temporary
+file you write must carry a unique name — prefix it with your volume and
+chapter, e.g. `sie611-ch4-count.py`. Never write a scratch file under a
+generic name.
+
+## C16b — A second route to primaries: project blogs live in repositories
+
+Wave 2 found that **a project's blog posts are kept in its `github.io`
+repository under `_posts/`**, and read a serving project's FP8 validation post
+as a primary that way even though the project's own domain does not resolve.
+
+So the routes to try, in order, before accepting a search-index rendering:
+
+1. `raw.githubusercontent.com/<org>/<repo>/<branch>/<path>` — documentation,
+   schemas, standards, licences, policies, READMEs.
+2. `raw.githubusercontent.com/<org>/<org>.github.io/main/_posts/...` — the
+   project's blog, including engineering and validation write-ups.
+3. A project's docs directory in its main repository, which is usually where
+   the published documentation site is generated from.
+
+That post is wave 2's best single find and shows why this matters: on one
+configuration, 128k needle-in-a-haystack accuracy fell from **91% to 13%**,
+traced to accumulation precision in the accelerator's 8-bit tensor cores
+rather than to the cache format, and recovered to 89% once fixed — while
+aggregate reasoning scores moved one to two points. Same configuration, both
+results. No search extract would have given that.
+
+## C13.11 — Provisional: three unverified recovery figures
+
+SIE 613's specification carries three quantisation recovery percentages
+(99.75%, 99.36%, 96.88%, attributed to arXiv 2411.02355 / ACL 2025). Wave 2
+**could not verify any of them** — `arxiv.org` and `aclanthology.org` are both
+unreachable — and search renderings support only the weaker "FP8 effectively
+lossless" and "INT8 roughly 1–3% degradation". The paper's authors are
+employed by an organisation that publishes the checkpoints, the compression
+library and a commercial serving distribution: **conflicted, structurally.**
+
+Carry the figures only as specification-sourced and unverified. If a later
+wave also fails to verify them, they become a full corrections-register item.
+
+## C12h — Teach a live disagreement as a disagreement
+
+Where two credible sources contradict each other and neither settles it, say
+so and name the reason. Wave 2's example: one 2026 preprint reports rare-word
+definition accuracy falling 47.3% under quantisation while common words are
+unchanged; a 2025 preprint finds a milder long-tail impact. **They define
+"tail" differently.** That is the teachable content — not a direction picked
+from the two.
+
+## C16c — A third route: PubMed Central serves full text
+
+`pmc.ncbi.nlm.nih.gov` resolves and serves **full text**. Wave 2 read a
+peer-reviewed JAMA Network Open study directly there. For anything
+biomedical, clinical or health-informatics — which CARELINE material and the
+approval-latency literature both need — try PMC before accepting a search
+extract. `pubmed.ncbi.nlm.nih.gov` serves a cookie wall; PMC does not.
+
+Routes to primaries, consolidated: `raw.githubusercontent.com` for anything in
+a public repository (C16a), the same host's `<org>.github.io/main/_posts/`
+path for project blogs (C16b), and `pmc.ncbi.nlm.nih.gov` for biomedical
+literature (C16c).
+
+## C2c (note) — The re-grade must be back-propagated
+
+Two wave-2 agents independently found the same inconsistency: C2a makes the
+METR trial, Peng et al. and the Anthropic skill-formation trial Grade **B**,
+but chapters already written in SIE 605 and SIE 617 carry them at **A**. Both
+agents re-graded in their own chapters and flagged it rather than inherit the
+inflation.
+
+**This is a known defect in the corpus, recorded for the return cycle.** Rows
+citing those three results in SIE 605 chapters 1–2 and SIE 617 chapters 1–2
+must be re-graded to B with "re-graded from A under C2a" before print. Later
+chapters: grade them B and do not inherit A from the ledger.
+
+That two independent agents caught the programme inflating its own evidence,
+in the volume that teaches against inflation, is the protocol working.
+
+---
+
+# CANON v2.3 — two tier rulings
+
+## C12i — Tier S1: binding standard, statute or regulation
+
+C12a left no tier for the case where **a standard or legal text is itself the
+evidence**, as distinct from being quoted in passing. Wave 2 registered an
+auditing standard as T1 "with the stretch stated". T1 is for published
+commercial terms; this is different.
+
+- **S1 — binding standard, statute, regulation or regulator's published
+  guidance.** Grade **A** for the text as published on a stated date, cited to
+  the clause. It supports a claim about **what is required**, never about what
+  is done. A regulator's guidance is S1 for its own content and says nothing
+  about compliance rates.
+
+Quoted legal and standards text remains **exempt from the density count**
+(C12) — a chapter cannot reach its case floor on statute alone. But an S1 row
+belongs in the register, with its clause, so a reader can check it.
+
+## C12j — A tier is not a grade cap
+
+C2a promotes peer-reviewed work to Grade A; C12a described M2 (modelling
+study, evidence synthesis) as "Grade B where assumptions are published and
+sensitivity tested; C otherwise". Those collide for a peer-reviewed paper
+reporting modelled results, and wave 2 resolved it by taking M2 at B and
+saying so.
+
+**The ruling: the tier says what kind of evidence it is; the grade says how
+strong the method is. Neither caps the other.** A peer-reviewed modelling
+paper is **M2 at Grade A** — Grade A for what the model establishes, and still
+evidence about a model rather than about the world. The tier is what stops a
+reader mistaking the one for the other, so no grade cap is needed and the
+earlier wording is withdrawn.
+
+The same holds throughout: M1 at Grade A for a peer-reviewed meta-analysis,
+P1 at Grade C for an instrumented N=1 with a published method (already in
+C12a), T1 at Grade A for terms as published.
+
+## C16d — A fourth route: government publishing
+
+`www.gov.uk` and `assets.publishing.service.gov.uk` serve full primary text.
+Wave 2 read a department's July 2025 fairness assessment there — stratified
+disparities with 95% confidence intervals, a four-fifths-rule test, a
+randomised control comparison, **and a published statement of which protected
+characteristics could not be measured and why**. That last part is a model of
+the honesty this programme asks for, and it is worth teaching as such wherever
+fairness measurement comes up.
+
+Consolidated routes to primaries: `raw.githubusercontent.com` (C16a),
+`<org>.github.io/main/_posts/` on the same host (C16b),
+`pmc.ncbi.nlm.nih.gov` (C16c), `www.gov.uk` and
+`assets.publishing.service.gov.uk` (C16d). Try these before accepting a
+search-index rendering.
+
+## C12f (note) — Exhausted in SIE 605
+
+`CASE-4o-sycophancy` is at **four of four placements** and may not be cited
+again anywhere in SIE 605. Units 6 and 7 both wanted it; they need their own
+evidence.
+
+## C12k — What counts as a placement
+
+Three keys now sit on this ambiguity, so it needs settling.
+
+**A placement is a sentence the case supports as evidence.** Where a case is
+named as the *object* of discussion rather than as support — in a grading
+section weighing what the evidence establishes, in a methodological aside
+about how a figure was derived, or in a cross-reference back to where the case
+was used — **that is not a placement** and does not count against the
+four-per-volume cap.
+
+The cap exists so density cannot be faked by recycling one case as support for
+many claims. Discussing a case's own evidential standing is the opposite of
+that, and the grading sections this programme requires would otherwise consume
+a volume's placements on exactly the cases it most needs to examine.
+
+So: `CASE-aia-logging` is **not** exhausted; the grading reference in SIE 611
+chapter 2 does not count. Where you make such a mention, mark the row
+"referenced in grading, not a placement" so a later chapter can tell.
+
+**Genuinely exhausted at four placements**, and not to be cited again in their
+volumes: `CASE-microsoft-field` and `CASE-copilot-rct` (SIE 617),
+`CASE-4o-sycophancy` (SIE 605), `CASE-cds-override-pooled` (SIE 611).
+`CASE-cds-override` stands at three in SIE 611, with one left.
+
+## C2d — An aggregate of Grade A inputs is not a Grade A conclusion
+
+Wave 2 wrote the sentence this programme needed and did not have: **a test
+whose inputs are individually Grade A is not thereby a Grade A test.** The
+grid, the ceiling and the floor are all syntheses of well-evidenced
+components, and the synthesis carries its own grade — C — however good its
+parts. Any chapter presenting a composed framework must grade the composition,
+not the ingredients.
+
+## C5a — LEDGERWORKS seeding, made precise
+
+Wave 2 found that a worked example only reproduces if **LEDGERWORKS's three
+mis-named accounts have three different causes**. Fixing that now, since every
+volume uses this system:
+
+- One account was **repurposed by people** — it still carries its original
+  name, and a team began posting something else to it in 2021 because it was
+  the closest fit. Recoverable by asking.
+- One was **mis-mapped by a migration** — the name came across from the prior
+  system and the mapping table sent a different account's postings to it.
+  Recoverable only from the migration record.
+- One is an **adjustment vehicle** — named for a purpose, used as the place
+  where period-end differences are parked. Recoverable only from the pattern
+  of its postings, which cluster at period boundaries.
+
+The three causes need three different recovery methods, which is the teaching
+point. The laboratory programme should say so.
+
+## C2b (settled) — Stop flagging the doctrine/practice line
+
+Three SIE 603 chapters have now independently flagged the specification's
+"Grade A as settled engineering and accounting doctrine" line. **It is
+settled: apply the corrected form and do not flag it again.** Definitions,
+taxonomies and impossibility results are Grade A; claims about what
+organisations do with them need M1, M2, P-tier or an honest absence. Chapter 4
+onward should write the corrected form in a sentence and move on.
+
+## C12i (note) — Statutory text now has its tier
+
+Two wave-2 chapters placed statutes at T1 "with the extension flagged"
+because no tier fitted. **C12i added tier S1 for exactly this.** Statutes,
+regulations, binding standards and regulators' published guidance are S1 at
+Grade A for the text as published, cited to the clause, supporting a claim
+about what is required and never about what is done. Re-tier existing T1
+statutory rows to S1 as you encounter them and mark the change (C12e).

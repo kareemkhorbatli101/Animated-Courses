@@ -115,3 +115,48 @@ Be honest. These notes are how the run gets corrected.
 
 Write only to the path in your instructions. Do not commit. Do not modify
 CANON.md, the ledger, or any other file.
+
+## Scratchpad hygiene (CANON C17)
+
+Eight agents share the scratchpad directory. **Prefix every temporary file you
+write with your volume and chapter** — `sie611-ch4-count.py`, not `count.py`.
+A wave-2 agent lost a helper script to a sibling's identically named file.
+
+## Do not waste tool calls on hosts that will not resolve
+
+Waves 1 and 2 collectively burned a large share of their tool calls on fetches
+that failed DNS. **These hosts are confirmed blocked — do not attempt them:**
+
+`arxiv.org` · `export.arxiv.org` · `ar5iv.labs.arxiv.org` · `aclanthology.org`
+`www.usenix.org` · `proceedings.mlr.press` · `icml.cc` · `neurips.cc`
+`openai.com` · `developers.openai.com` · `platform.openai.com` · `status.openai.com`
+`anthropic.com` · `learn.microsoft.com` · `docs.microsoft.com` · `github.com` (HTML)
+the GitHub API · `owasp.org` · `genai.owasp.org` · `atlas.mitre.org`
+`nvlpubs.nist.gov` · `airc.nist.gov` · `metr.org` · `nber.org` · `dora.dev`
+`services.google.com` · `blog.google` · `research.google` · `cloud.google.com`
+`aws.amazon.com` · `jepsen.io` · `vllm.ai` · `developer.nvidia.com`
+`mlcommons.org` · `postgresql.org` · `sec.gov` · `oversight.gov` · `gao.gov`
+`healthit.gov` · `hhs.gov` · `ecfr.gov` · `law.cornell.edu` · `legislation.gov.uk`
+`judiciary.uk` · `caselaw.nationalarchives.gov.uk` · `edpb.europa.eu`
+`eur-lex.europa.eu` · `auditor.on.ca` · `pcaobus.org` · `acfe.com`
+`docs.oracle.com` · `pubmed.ncbi.nlm.nih.gov` (cookie wall) · `medium.com`
+`stackoverflow.blog` · `survey.stackoverflow.co` · `sciencedirect.com`
+
+**These four routes DO work. Try them first:**
+
+1. `raw.githubusercontent.com/<org>/<repo>/<branch>/<path>` — documentation,
+   schemas, standards, licences, policies, READMEs, source code. This has
+   carried up to a third of a chapter's evidence.
+2. `raw.githubusercontent.com/<org>/<org>.github.io/main/_posts/...` — project
+   engineering blogs and validation write-ups.
+3. `pmc.ncbi.nlm.nih.gov` — biomedical and clinical-informatics full text.
+4. `www.gov.uk` and `assets.publishing.service.gov.uk` — UK government
+   publications, including fairness and audit assessments.
+
+Also reachable: `artificialintelligenceact.eu`, `en.wikipedia.org`,
+`attack.mitre.org`, `csrc.nist.gov`, `ico.org.uk`, `www.oecd.org`,
+`eur-lex.europa.eu` sometimes via search rendering only.
+
+**Budget: 10–14 WebSearch calls and no more than 6 fetch attempts.** If a
+fetch fails twice, stop fetching and work from search renderings, marking the
+rows. Do not spend the chapter's budget proving a host is down.
