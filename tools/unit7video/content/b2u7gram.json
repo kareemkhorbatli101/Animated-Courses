@@ -1,0 +1,368 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 7",
+ "number": "Grammar",
+ "title": "say · tell · ask",
+ "titleAr": "say · tell · ask",
+ "setting": "Part 2 · reported speech · two conversations, carried to one desk",
+ "settingAr": "الجزء الثاني · الكلام المنقول · محادثتان، تُحمَلان إلى مكتب واحد",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "A rule, a picture, and two examples",
+    "ar": "قاعدة وصورة ومثالان",
+    "icon": "training"
+   },
+   {
+    "en": "Then a question — and the video waits",
+    "ar": "ثم سؤال — والفيديو ينتظر",
+    "icon": "question"
+   },
+   {
+    "en": "Answer out loud before the ring closes",
+    "ar": "أجب بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, with the reason",
+    "ar": "ثم الجواب، مع السبب",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "Information inside a company travels by being repeated. Three verbs carry it — say, tell and ask — and the way you choose between them is almost mechanical once you see it.",
+   "ar": "المعلومة داخل الشركة تنتقل بأن تُكرَّر. وثلاثة أفعال تحملها — say وtell وask — وطريقة الاختيار بينها تكاد تكون آلية حين تراها."
+  }
+ },
+ "vocab": {
+  "headline": "The form, in one line",
+  "headlineAr": "الصيغة، في سطر",
+  "items": [
+   {
+    "term": "say (that) + clause",
+    "def": "no listener named: she said that the price was delivered",
+    "ar": "say (that) + جملة",
+    "arDef": "لا مستمع مُسمّى: قالت إنّ السعر مُسلَّم",
+    "icon": "broadcast"
+   },
+   {
+    "term": "tell + somebody + (that) + clause",
+    "def": "listener named: she told him that it was delivered",
+    "ar": "tell + شخص + (that) + جملة",
+    "arDef": "المستمع مُسمّى: أخبرته أنه مُسلَّم",
+    "icon": "clerk"
+   },
+   {
+    "term": "ask + if / whether + statement",
+    "def": "a yes/no question: he asked if we had cement",
+    "ar": "ask + if / whether + جملة خبرية",
+    "arDef": "سؤال نعم/لا: سأل إن كان لدينا إسمنت",
+    "icon": "question"
+   },
+   {
+    "term": "ask + wh-word + statement",
+    "def": "he asked where the site was",
+    "ar": "ask + كلمة استفهام + جملة خبرية",
+    "arDef": "سأل أين كان الموقع",
+    "icon": "ref_line"
+   },
+   {
+    "term": "the verb steps back one tense",
+    "def": "have → had · will → would · can → could",
+    "ar": "يتراجع الفعل زمناً واحداً",
+    "arDef": "have ← had · will ← would · can ← could",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "not: he asked did we have it",
+    "def": "no auxiliary, no question order",
+    "ar": "لا: he asked did we have it",
+    "arDef": "لا فعل مساعد، ولا ترتيب سؤال",
+    "icon": "no_edit"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "The difference that every learner gets wrong once.",
+    "ar": "الفرق الذي يخطئ فيه كل متعلّم مرة.",
+    "icon": "training",
+    "note": "SAY when you do not name the listener · TELL when you do — she SAID that… · she TOLD HIM that…",
+    "noteAr": "say حين لا تسمّي المستمع · وtell حين تسمّيه — she said that… · she told him that…"
+   },
+   "q": "She ____ me the price included delivery.",
+   "qAr": "____ لي إنّ السعر يشمل التسليم.",
+   "options": [
+    "said",
+    "told"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Told — the listener is named. We never say “she said me”.",
+   "whyAr": "told — فالمستمع مُسمّى. ولا نقول «she said me» أبداً.",
+   "icon": "clerk",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "They ____ they would confirm on Thursday.",
+   "qAr": "____ إنهم سيؤكّدون الخميس.",
+   "options": [
+    "told",
+    "said"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Said — no listener is named. We never say “they told that”.",
+   "whyAr": "said — فلا مستمع مُسمّى. ولا نقول «they told that» أبداً.",
+   "icon": "email_confirm",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "I ____ him that we had it in stock.",
+   "qAr": "____ه أنّ لدينا منه مخزوناً.",
+   "options": [
+    "said",
+    "told"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Told him. Say that…, but tell somebody that…",
+   "whyAr": "told him. فـ say that…، أما tell فـ tell somebody that…",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "What was present becomes past.",
+    "ar": "ما كان حاضراً يصير ماضياً.",
+    "icon": "two_clocks",
+    "note": "the verb steps back one tense — “we have it” → she said they HAD it · “I will pay” → he said he WOULD pay",
+    "noteAr": "يتراجع الفعل زمناً واحداً — «we have it» ← she said they had it · «I will pay» ← he said he would pay"
+   },
+   "q": "“We have it in stock.” → She said they ____ it in stock.",
+   "qAr": "«لدينا منه مخزون». ← قالت إنّ لديهم ____ منه مخزوناً.",
+   "options": [
+    "have",
+    "had"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Had. The present steps back to the past.",
+   "whyAr": "had. فالحاضر يتراجع إلى الماضي.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“I will pay in sixty days.” → He said he ____ pay in sixty days.",
+   "qAr": "«سأدفع في ستين يوماً». ← قال إنه ____ يدفع في ستين يوماً.",
+   "options": [
+    "will",
+    "would"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Would. “Will” steps back to “would”.",
+   "whyAr": "would. فـ«will» تتراجع إلى «would».",
+   "icon": "credit_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The pronouns and the times move as well.",
+    "ar": "والضمائر والأزمنة تتحرّك أيضاً.",
+    "icon": "swap",
+    "note": "I → he or she · we → they · today → that day · yesterday → the day before · tomorrow → the next day",
+    "noteAr": "I ← he أو she · we ← they · today ← that day · yesterday ← the day before · tomorrow ← the next day"
+   },
+   "q": "“Our price is firm this month.” → She said their price was firm ____.",
+   "qAr": "«سعرنا ثابت هذا الشهر». ← قالت إنّ سعرهم كان ثابتاً ____.",
+   "options": [
+    "this month",
+    "that month"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "That month. “This” becomes “that” once you are reporting later.",
+   "whyAr": "that month. فـ«this» تصير «that» حين تبلّغ لاحقاً.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A reported question is not a question any more.",
+    "ar": "السؤال المُبلَّغ لم يبقَ سؤالاً.",
+    "icon": "question",
+    "note": "use ASK, put the words back into statement order, and add IF or WHETHER for a yes/no question",
+    "noteAr": "استخدم ask، وأعد الكلمات إلى ترتيب الجملة الخبرية، وأضف if أو whether لسؤال نعم/لا"
+   },
+   "q": "“Do you have cement?” → He asked ____.",
+   "qAr": "«هل لديكم إسمنت؟» ← سأل ____.",
+   "options": [
+    "did we have cement",
+    "if we had cement"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "If we had cement. No question word order, and no auxiliary “did”.",
+   "whyAr": "if we had cement. فلا ترتيب سؤال، ولا فعل مساعد «did».",
+   "icon": "cement",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“Can I pay in sixty days?” → He asked ____.",
+   "qAr": "«هل أستطيع الدفع في ستين يوماً؟» ← سأل ____.",
+   "options": [
+    "if he could pay in sixty days",
+    "could he pay in sixty days"
+   ],
+   "answer": 0,
+   "pause": 3,
+   "why": "If he could pay in sixty days. “Can” steps back to “could”, and “I” becomes “he”.",
+   "whyAr": "if he could pay in sixty days. فـ«can» تتراجع إلى «could»، و«I» تصير «he».",
+   "icon": "credit_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A wh- question keeps its question word.",
+    "ar": "سؤال الاستفهام يحفظ كلمة استفهامه.",
+    "icon": "ref_line",
+    "note": "“Where is the site?” → she asked WHERE THE SITE WAS — the word stays, the order changes",
+    "noteAr": "«Where is the site?» ← she asked where the site was — الكلمة تبقى، والترتيب يتغيّر"
+   },
+   "q": "“Where is the site?” → He asked ____.",
+   "qAr": "«أين الموقع؟» ← سأل ____.",
+   "options": [
+    "where was the site",
+    "where the site was"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Where the site was. Keep the question word, lose the question order.",
+   "whyAr": "where the site was. احفظ كلمة الاستفهام، واترك ترتيب السؤال.",
+   "icon": "globe_scan",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“How much is a tonne?” → The customer asked ____.",
+   "qAr": "«بكم الطنّ؟» ← سأل العميل ____.",
+   "options": [
+    "how much a tonne was",
+    "how much was a tonne"
+   ],
+   "answer": 0,
+   "pause": 3,
+   "why": "How much a tonne was. The same rule, every time.",
+   "whyAr": "how much a tonne was. القاعدة نفسها، في كل مرة.",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Watch out! Never use “say” with a person.",
+    "ar": "احترس! لا تستخدم «say» مع شخص أبداً.",
+    "icon": "no_edit",
+    "note": "WRONG: he said me · RIGHT: he told me — and WRONG: she told that · RIGHT: she said that",
+    "noteAr": "خطأ: he said me · صواب: he told me — وخطأ: she told that · صواب: she said that"
+   },
+   "q": "Correct this: “He said me he needed 200 tonnes.”",
+   "qAr": "صحّح هذه: «He said me he needed 200 tonnes».",
+   "options": [
+    "He told me he needed 200 tonnes.",
+    "He said to me that he needed 200 tonnes."
+   ],
+   "answer": 0,
+   "pause": 3,
+   "why": "He told me. With a listener, use “tell”.",
+   "whyAr": "He told me. فمع مستمع، استخدم tell.",
+   "icon": "clerk",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Correct this: “She told that the price was delivered.”",
+   "qAr": "صحّح هذه: «She told that the price was delivered».",
+   "options": [
+    "She asked that the price was delivered.",
+    "She said that the price was delivered."
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "She said that… “Tell” needs a person after it.",
+   "whyAr": "She said that… فـtell تحتاج شخصاً بعدها.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Watch out! A reported question keeps no auxiliary.",
+    "ar": "احترس! السؤال المُبلَّغ لا يحفظ فعلاً مساعداً.",
+    "icon": "block_rule",
+    "note": "WRONG: he asked did we have it · RIGHT: he asked if we had it — and WRONG: she asked where is the site",
+    "noteAr": "خطأ: he asked did we have it · صواب: he asked if we had it — وخطأ: she asked where is the site"
+   },
+   "q": "Correct this: “He asked did we have cement.”",
+   "qAr": "صحّح هذه: «He asked did we have cement».",
+   "options": [
+    "He asked if we had cement.",
+    "He asked do we have cement."
+   ],
+   "answer": 0,
+   "pause": 3,
+   "why": "He asked if we had cement. The “did” goes, and the order is a statement.",
+   "whyAr": "He asked if we had cement. فـ«did» تذهب، والترتيب ترتيب جملة خبرية.",
+   "icon": "cement",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Correct this: “She asked me where is the site.”",
+   "qAr": "صحّح هذه: «She asked me where is the site».",
+   "options": [
+    "She asked me where was the site.",
+    "She asked me where the site was."
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "She asked me where the site was. The question word stays; the order does not.",
+   "whyAr": "She asked me where the site was. فكلمة الاستفهام تبقى؛ والترتيب لا يبقى.",
+   "icon": "globe_scan",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Name the listener and you need “tell”; leave them out and you need “say”. Report a question with “ask”, add “if” for a yes/no, keep the question word for a wh-, and step every verb back one tense.",
+  "ar": "سمِّ المستمع فتحتاج tell؛ واتركه فتحتاج say. وأبلغ السؤال بـask، وأضف if لسؤال نعم/لا، واحفظ كلمة الاستفهام لسؤال الاستفهام، وتراجع بكل فعل زمناً واحداً.",
+  "icon": "match_docs"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Report two things a colleague or a customer said to you this week — one with “told” and one with “asked if”. Then report one thing you refused, and the reason you gave.",
+  "ar": "أبلغ أمرين قالهما لك زميل أو عميل هذا الأسبوع — واحداً بـ«told» وآخر بـ«asked if». ثم أبلغ أمراً رفضته، والسبب الذي أعطيته."
+ },
+ "id": "b2u7gram"
+}

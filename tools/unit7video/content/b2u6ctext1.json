@@ -1,0 +1,372 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 6",
+ "number": "Case Text 1",
+ "title": "The tolerance nobody agreed",
+ "titleAr": "السماحية التي لم يتّفق عليها أحد",
+ "setting": "Case pack · a claim for two tenths of a millimetre against an order that never stated a tolerance",
+ "settingAr": "حزمة الحالات · مطالبة عن عُشرَي مليمتر في مواجهة طلب لم يذكر سماحية قطّ",
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "What Mr. Delgado's refusal actually said",
+    "ar": "ما قاله رفض السيد دلغادو فعلاً",
+    "icon": "email_doc"
+   },
+   {
+    "en": "The question Mr. Tarek asked twice",
+    "ar": "السؤال الذي سأله السيد طارق مرّتين",
+    "icon": "question"
+   },
+   {
+    "en": "Who fills a silence in a contract",
+    "ar": "من يملأ صمتاً في عقد",
+    "icon": "contract"
+   },
+   {
+    "en": "How the claim was won by changing it",
+    "ar": "كيف كُسبت المطالبة بتغييرها",
+    "icon": "swap"
+   }
+  ],
+  "teaser": {
+   "en": "The supplier was not lying. His mill really does work to two tenths. The Group still lost money — because the order said five millimetre and nothing else, and somebody else got to say what five millimetre meant.",
+   "ar": "لم يكن المورّد يكذب. فمصنعه يعمل فعلاً بعُشرين. ومع ذلك خسرت المجموعة مالاً — لأنّ الطلب قال خمسة مليمترات ولا شيء غيرها، فنال شخص آخر أن يقول ما تعنيه خمسة مليمترات."
+  }
+ },
+ "vocab": {
+  "headline": "Four words before you listen",
+  "headlineAr": "أربع كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "within tolerance",
+    "def": "inside the allowed difference, so not a fault",
+    "ar": "داخل السماحية",
+    "arDef": "داخل الفرق المسموح، فليس عيباً",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "a mill standard",
+    "def": "the accuracy a factory's own machines work to",
+    "ar": "معيار المصنع",
+    "arDef": "الدقة التي تعمل بها آلات المصنع نفسه",
+    "icon": "factory"
+   },
+   {
+    "term": "fit for purpose",
+    "def": "good enough for the use the buyer bought it for",
+    "ar": "صالح للغرض",
+    "arDef": "جيد بما يكفي للاستخدام الذي اشتراه المشتري له",
+    "icon": "steel"
+   },
+   {
+    "term": "to discount",
+    "def": "to reduce the price of goods already delivered",
+    "ar": "يخصم",
+    "arDef": "يخفّض سعر بضاعة سُلّمت سلفاً",
+    "icon": "price_gap"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "A polite refusal",
+   "chapterAr": "رفض مؤدّب",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "Mr. Delgado's answer came back in four days, and it was polite and it was a refusal.",
+     "ar": "عاد جواب السيد دلغادو في أربعة أيام، وكان مؤدّباً وكان رفضاً.",
+     "cues": [
+      {
+       "at": "refusal",
+       "icon": "email_doc",
+       "label": "polite, and a refusal"
+      }
+     ]
+    },
+    {
+     "en": "The forty tonnes, he wrote, were within mill tolerance. Westgate's rolling line worked to plus or minus two tenths of a millimetre, as every mill in the region did.",
+     "ar": "كتب أنّ الأربعين طناً داخل سماحية المصنع. فخطّ الدرفلة في ويستغيت يعمل بزائد أو ناقص عُشرَي مليمتر، كما تفعل كل مصانع المنطقة.",
+     "cues": [
+      {
+       "at": "tolerance",
+       "icon": "scale_fair",
+       "label": "± 0.2 mm, he says"
+      }
+     ]
+    },
+    {
+     "en": "The coils were therefore not defective. He would, as a gesture, credit the missing coil.",
+     "ar": "فاللفّات إذاً غير معيبة. وسيصدر، كبادرة، إشعاراً دائناً عن اللفّة المفقودة.",
+     "cues": [
+      {
+       "at": "credit",
+       "icon": "credit_note",
+       "label": "the coil only"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The question that mattered",
+   "chapterAr": "السؤال المهم",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "Rami took the letter to Mr. Tarek, who read it twice and asked the question that mattered.",
+     "ar": "أخذ رامي الرسالة إلى السيد طارق، الذي قرأها مرّتين وسأل السؤال المهم.",
+     "cues": [
+      {
+       "at": "twice",
+       "icon": "inspect",
+       "label": "read twice"
+      }
+     ]
+    },
+    {
+     "en": "“Where does our order say what tolerance we accept?”",
+     "ar": "«أين يقول طلبنا أيّ سماحية نقبل؟»",
+     "cues": [
+      {
+       "at": "Where",
+       "icon": "question",
+       "label": "“where does it say?”"
+      }
+     ]
+    },
+    {
+     "en": "It did not. The purchase order said 5 mm. It said the grade, the quantity, the delivery window and the price.",
+     "ar": "لم يقل. فأمر الشراء قال خمسة مليمترات. وقال الدرجة والكمية ونافذة التسليم والسعر.",
+     "cues": [
+      {
+       "at": "price",
+       "icon": "po",
+       "label": "grade · quantity · window · price"
+      }
+     ]
+    },
+    {
+     "en": "It said nothing at all about how much difference was allowed, because for eleven years nobody had needed to say it.",
+     "ar": "ولم يقل شيئاً قطّ عن مقدار الفرق المسموح، لأنّ أحداً لم يحتج قوله أحد عشر عاماً.",
+     "cues": [
+      {
+       "at": "nothing",
+       "icon": "no_name",
+       "label": "no tolerance line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Silence filled by somebody else",
+   "chapterAr": "صمت يملؤه شخص آخر",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "That silence had just been filled by somebody else.",
+     "ar": "ذلك الصمت ملأه شخص آخر للتوّ.",
+     "cues": [
+      {
+       "at": "filled",
+       "icon": "block_rule",
+       "label": "silence, filled"
+      }
+     ]
+    },
+    {
+     "en": "In the absence of a number in the contract, the only number in the room was Westgate's own mill standard.",
+     "ar": "في غياب رقم في العقد، كان الرقم الوحيد في الغرفة معيار مصنع ويستغيت نفسه.",
+     "cues": [
+      {
+       "at": "only",
+       "icon": "contract",
+       "label": "his number, by default"
+      }
+     ]
+    },
+    {
+     "en": "And Westgate had written it into its refusal as though it were a law.",
+     "ar": "وقد كتبته ويستغيت في رفضها كأنه قانون.",
+     "cues": [
+      {
+       "at": "law",
+       "icon": "stamp_ok",
+       "label": "quoted as a law"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A builder who needs five",
+   "chapterAr": "بنّاء يحتاج خمسة",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "Ms. Dana was not interested in the law.",
+     "ar": "لم تكن السيدة دانا مهتمّة بالقانون.",
+     "cues": [
+      {
+       "at": "interested",
+       "icon": "inspect",
+       "label": "not the law — the customer"
+      }
+     ]
+    },
+    {
+     "en": "“My customer is a builder who needs five,” she said. “He will not buy 4.8 at any tolerance.”",
+     "ar": "قالت: «عميلي بنّاءٌ يحتاج خمسة. ولن يشتري أربعة وثمانية بأيّ سماحية».",
+     "cues": [
+      {
+       "at": "builder",
+       "icon": "steel",
+       "label": "he needs five"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The claim changes shape",
+   "chapterAr": "تتغيّر هيئة المطالبة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "So the claim changed shape. Rami stopped arguing that the steel was defective.",
+     "ar": "فتغيّرت هيئة المطالبة. وتوقّف رامي عن الاحتجاج بأنّ الحديد معيب.",
+     "cues": [
+      {
+       "at": "stopped",
+       "icon": "swap",
+       "label": "a different argument"
+      }
+     ]
+    },
+    {
+     "en": "He started arguing that it was unusable for the purpose Westgate knew it was bought for.",
+     "ar": "وبدأ يحتجّ بأنه غير قابل للاستخدام للغرض الذي كانت ويستغيت تعرف أنه اشتُري له.",
+     "cues": [
+      {
+       "at": "purpose",
+       "icon": "scale_fair",
+       "label": "fit for purpose"
+      }
+     ]
+    },
+    {
+     "en": "And he offered Westgate a choice: take the forty tonnes back, or discount them to the price of the lower grade.",
+     "ar": "وعرض على ويستغيت خياراً: استعد الأربعين طناً، أو خصمها إلى سعر الدرجة الأدنى.",
+     "cues": [
+      {
+       "at": "choice",
+       "icon": "two_docs",
+       "label": "take it back, or discount"
+      }
+     ]
+    },
+    {
+     "en": "Westgate took the discount, which was eleven per cent, and the Group sold the steel to a fabricator who did not care about two tenths.",
+     "ar": "أخذت ويستغيت الخصم، وكان أحد عشر بالمئة، وباعت المجموعة الحديد لمصنّع لا يهمّه عُشران.",
+     "cues": [
+      {
+       "at": "eleven",
+       "icon": "price_gap",
+       "label": "11% discount"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A line of its own",
+   "chapterAr": "سطر خاص به",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "The money was almost recovered. The lesson cost nothing and was worth more.",
+     "ar": "استُرِدّ المال تقريباً. ولم يكلّف الدرس شيئاً وكان أثمن.",
+     "cues": [
+      {
+       "at": "lesson",
+       "icon": "training",
+       "label": "the lesson was free"
+      }
+     ]
+    },
+    {
+     "en": "From that week the purchase order carried a line of its own — gauge tolerance, plus or minus 0.05 mm, measured at the point of delivery.",
+     "ar": "ومن ذلك الأسبوع حمل أمر الشراء سطراً خاصاً به — سماحية القياس، زائد أو ناقص خمسة من مئة مليمتر، تُقاس عند نقطة التسليم.",
+     "cues": [
+      {
+       "at": "gauge",
+       "icon": "contract",
+       "label": "± 0.05 mm, at delivery"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Anything your contract does not say, your supplier's own standard says for you. Put the number in the order — and if the goods are already here, stop arguing about the fault and start arguing about the use.",
+  "ar": "كل ما لا يقوله عقدك يقوله معيار مورّدك عنك. فضع الرقم في الطلب — وإن كانت البضاعة هنا سلفاً، فتوقّف عن الجدال في العيب وابدأ الجدال في الاستخدام.",
+  "icon": "contract"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What was Mr. Delgado's answer, and what did he offer?",
+    "ar": "ما جواب السيد دلغادو، وما عرضه؟"
+   },
+   {
+    "en": "What question did Mr. Tarek ask, and what was the answer?",
+    "ar": "أيّ سؤال سأله السيد طارق، وما كان الجواب؟"
+   },
+   {
+    "en": "Why was Westgate's mill standard suddenly important?",
+    "ar": "لماذا صار معيار مصنع ويستغيت مهمّاً فجأة؟"
+   },
+   {
+    "en": "How did Rami change the argument?",
+    "ar": "كيف غيّر رامي الحجّة؟"
+   },
+   {
+    "en": "What did Westgate agree to, and what did the Group do with the steel?",
+    "ar": "على ماذا وافقت ويستغيت، وماذا فعلت المجموعة بالحديد؟"
+   },
+   {
+    "en": "What line was added to the purchase order afterwards?",
+    "ar": "أيّ سطر أُضيف إلى أمر الشراء بعد ذلك؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن الأمر",
+  "en": "Westgate was not lying: its mill really does work to two tenths. The Group still lost money. Whose mistake was the bigger one — the mill's, for rolling to its own standard, or the buyer's, for never writing a number down?",
+  "ar": "لم تكن ويستغيت تكذب: فمصنعها يعمل فعلاً بعُشرين. ومع ذلك خسرت المجموعة مالاً. فخطأ من كان الأكبر — خطأ المصنع، بالدرفلة على معياره، أم خطأ المشتري، بعدم كتابة رقم قطّ؟"
+ },
+ "id": "b2u6ctext1"
+}

@@ -1,0 +1,276 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 6",
+ "number": "Conversation 2",
+ "title": "The stock count",
+ "titleAr": "جرد المخزون",
+ "mode": "inPerson",
+ "setting": "Part 3 · four months of one thing and nine days of another, and a number that belongs to nobody",
+ "settingAr": "الجزء الثالث · أربعة أشهر من شيء وتسعة أيام من آخر، ورقم لا يملكه أحد",
+ "speakers": {
+  "karim": {
+   "name": "Karim",
+   "role": "Finance, Al-Hasan Holding Group",
+   "roleAr": "المالية، مجموعة الحسن القابضة",
+   "place": "the depot office, outside Damascus",
+   "placeAr": "مكتب المستودع، خارج دمشق",
+   "backdrop": "plant",
+   "side": "left",
+   "look": "mansour",
+   "color": "#6c8cff",
+   "voice": "en-US-GuyNeural",
+   "rate": "-6%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
+  },
+  "dana": {
+   "name": "Ms. Dana",
+   "role": "Depot Supervisor, Chemco",
+   "roleAr": "مشرفة المستودع، كيمكو",
+   "place": "the depot office, outside Damascus",
+   "placeAr": "مكتب المستودع، خارج دمشق",
+   "backdrop": "plant",
+   "side": "right",
+   "look": "huda",
+   "color": "#4fd1a5",
+   "voice": "en-GB-SoniaNeural",
+   "rate": "-6%",
+   "arVoice": "ar-SY-AmanyNeural",
+   "arRate": "-4%"
+  }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "Tonnes turned into months",
+    "ar": "أطنان تُحوَّل إلى أشهر",
+    "icon": "calendar2"
+   },
+   {
+    "en": "Nine days of cement, and what that means for the shops",
+    "ar": "تسعة أيام من الإسمنت، وما يعنيه ذلك للمحال",
+    "icon": "cement"
+   },
+   {
+    "en": "Why a reorder level needs an owner",
+    "ar": "لماذا يحتاج حدّ إعادة الطلب مالكاً",
+    "icon": "role_card"
+   },
+   {
+    "en": "What should trigger an order — and what should not",
+    "ar": "ما يجب أن يُطلق الطلب — وما لا يجب",
+    "icon": "block_rule"
+   }
+  ],
+  "teaser": {
+   "en": "Six thousand four hundred tonnes sounds like a good year. Eleven tonnes sounds small. Listen to what happens when somebody turns both numbers into days.",
+   "ar": "ستة آلاف وأربعمئة طن تبدو سنةً جيدة. وأحد عشر طناً تبدو قليلة. فاستمع ما يحدث حين يحوّل أحدهم الرقمين إلى أيام."
+  }
+ },
+ "vocab": {
+  "headline": "Six phrases to borrow",
+  "headlineAr": "ست عبارات لتستعيرها",
+  "items": [
+   {
+    "term": "I have your count.",
+    "def": "the figure the shelves actually show",
+    "ar": "لديّ جردك",
+    "arDef": "الرقم الذي تظهره الرفوف فعلاً",
+    "icon": "ledger"
+   },
+   {
+    "term": "At the rate which we sold last quarter",
+    "def": "turn a quantity into time",
+    "ar": "بالمعدّل الذي بعنا به الربع الماضي",
+    "arDef": "حوّل الكمية إلى وقت",
+    "icon": "calendar_q"
+   },
+   {
+    "term": "eleven tonnes, which is nine days",
+    "def": "say the days, and the room sits up",
+    "ar": "أحد عشر طناً، وهي تسعة أيام",
+    "arDef": "قل الأيام، فتنتبه الغرفة",
+    "icon": "cement"
+   },
+   {
+    "term": "Nobody owns that number.",
+    "def": "the real reason a level fails",
+    "ar": "لا أحد يملك ذلك الرقم",
+    "arDef": "السبب الحقيقي لفشل الحدّ",
+    "icon": "no_name"
+   },
+   {
+    "term": "six weeks of cover",
+    "def": "stock measured in time, not tonnes",
+    "ar": "ستة أسابيع من التغطية",
+    "arDef": "مخزون يُقاس بالوقت لا بالأطنان",
+    "icon": "schedule"
+   },
+   {
+    "term": "not when the shop telephones",
+    "def": "a level orders; a complaint is too late",
+    "ar": "لا حين يهاتف المحلّ",
+    "arDef": "الحدّ يطلب؛ والشكوى متأخّرة",
+    "icon": "phone_call"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "karim",
+   "en": "Dana, I have your count. Six thousand four hundred tonnes of steel.",
+   "ar": "دانا، لديّ جردك. ستة آلاف وأربعمئة طن من الحديد.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "thousand",
+     "icon": "steel",
+     "label": "6,400 tonnes of steel"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "That is what is on the shelves, yes.",
+   "ar": "ذلك ما على الرفوف، نعم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "shelves",
+     "icon": "ledger",
+     "label": "what the shelves hold"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "At the rate which we sold last quarter, that is four months.",
+   "ar": "بالمعدّل الذي بعنا به الربع الماضي، تلك أربعة أشهر.",
+   "mood": "serious",
+   "cues": [
+    {
+     "at": "months",
+     "icon": "calendar2",
+     "label": "four months of cover"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "And the cement is eleven tonnes, which is nine days.",
+   "ar": "والإسمنت أحد عشر طناً، وهي تسعة أيام.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "eleven",
+     "icon": "cement",
+     "label": "11 t · nine days"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Nine days. Maya's shops will be empty again before the new order lands.",
+   "ar": "تسعة أيام. محال مايا ستفرغ مرة أخرى قبل أن يحلّ الطلب الجديد.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "shops",
+     "icon": "shop",
+     "label": "empty before the order lands"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Then give me a reorder level for cement and I will watch it. At the moment nobody owns that number.",
+   "ar": "فأعطني حدّ إعادة الطلب للإسمنت وسأراقبه. فالآن لا أحد يملك ذلك الرقم.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "nobody",
+     "icon": "no_name",
+     "label": "nobody owns the number"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "What would you set?",
+   "ar": "ماذا كنتِ ستضعين؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "What",
+     "icon": "question",
+     "label": "“what would you set?”"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Six weeks of cover. When we fall to six weeks, somebody orders — not when the shop telephones.",
+   "ar": "ستة أسابيع من التغطية. فحين نهبط إلى ستة أسابيع، يطلب أحدهم — لا حين يهاتف المحلّ.",
+   "mood": "decisive",
+   "cues": [
+    {
+     "at": "Six",
+     "icon": "block_rule",
+     "label": "six weeks · the level orders, not the phone"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A quantity on a shelf tells you nothing. The same quantity divided by the rate of sale tells you everything — and the level you set from it is only real once it has a name underneath it.",
+  "ar": "الكمية على الرفّ لا تقول لك شيئاً. وتلك الكمية نفسها مقسومةً على معدّل البيع تقول لك كل شيء — والحدّ الذي تضعه منها لا يصير حقيقياً إلا باسم تحته.",
+  "icon": "role_card"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "How much steel is in the depot, and how many months is that?",
+    "ar": "كم حديداً في المستودع، وكم شهراً هذا؟"
+   },
+   {
+    "en": "How much cement is there, and how long will it last?",
+    "ar": "كم إسمنتاً هناك، وكم سيكفي؟"
+   },
+   {
+    "en": "What does Ms. Dana ask Karim for, and why?",
+    "ar": "ماذا تطلب السيدة دانا من كريم، ولماذا؟"
+   },
+   {
+    "en": "What reorder level does she suggest, and what should trigger an order?",
+    "ar": "أيّ حدّ إعادة طلب تقترحه، وما يجب أن يُطلق الطلب؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "لعب الأدوار",
+  "en": "A brings a stock count in tonnes. B must turn each line into weeks of cover and say which line is the emergency. Then agree who owns each reorder level, by name.",
+  "ar": "أ يأتي بجرد مخزون بالأطنان. وعلى ب أن يحوّل كل سطر إلى أسابيع تغطية ويقول أيّ سطر هو الطارئ. ثم اتّفقا من يملك كل حدّ إعادة طلب، بالاسم."
+ },
+ "id": "b2u6conv2"
+}

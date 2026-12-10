@@ -1,0 +1,336 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 6",
+ "number": "Case Conversation 1",
+ "title": "What tolerance does your mill work to?",
+ "titleAr": "أيّ سماحية يعمل بها مصنعك؟",
+ "mode": "phone",
+ "setting": "Case pack · the morning after the refusal letter · a claim that cannot be won, traded for a settlement that can",
+ "settingAr": "حزمة الحالات · صباح اليوم التالي لرسالة الرفض · مطالبة لا تُكسب، تُبادَل بتسوية تُكسب",
+ "speakers": {
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager, Bashak",
+   "roleAr": "مدير الاستيراد، باشاك",
+   "place": "the import desk, Damascus",
+   "placeAr": "مكتب الاستيراد، دمشق",
+   "backdrop": "damascus",
+   "look": "rami",
+   "color": "#6c8cff",
+   "voice": "en-US-EricNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%",
+   "side": "left"
+  },
+  "delgado": {
+   "name": "Mr. Delgado",
+   "role": "Westgate Metals",
+   "roleAr": "ويستغيت ميتالز",
+   "place": "Westgate Metals, abroad",
+   "placeAr": "ويستغيت ميتالز، الخارج",
+   "backdrop": "plant",
+   "look": "delgado",
+   "color": "#f5b942",
+   "voice": "en-GB-ThomasNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%",
+   "side": "right"
+  }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "The question Rami should have asked two years ago",
+    "ar": "السؤال الذي كان على رامي أن يسأله قبل عامين",
+    "icon": "question"
+   },
+   {
+    "en": "Two mill lines, two tolerances, four per cent",
+    "ar": "خطّا مصنع، وسماحيتان، وأربعة بالمئة",
+    "icon": "factory"
+   },
+   {
+    "en": "Conceding the argument and still getting paid",
+    "ar": "التسليم بالحجّة والحصول على المال مع ذلك",
+    "icon": "handshake"
+   },
+   {
+    "en": "Why Rami refuses a credit on the next order",
+    "ar": "لماذا يرفض رامي إشعاراً دائناً على الطلب القادم",
+    "icon": "no_edit"
+   }
+  ],
+  "teaser": {
+   "en": "Rami opens by giving up the only argument he has. Listen to what he gets for it — and to the moment the supplier starts helping him write a better order.",
+   "ar": "يبدأ رامي بالتنازل عن الحجّة الوحيدة التي يملكها. فاستمع ما يناله مقابلها — وللحظة التي يبدأ فيها المورّد بمساعدته على كتابة طلب أفضل."
+  }
+ },
+ "vocab": {
+  "headline": "Six phrases to borrow",
+  "headlineAr": "ست عبارات لتستعيرها",
+  "items": [
+   {
+    "term": "I want to ask you something I should have asked two years ago.",
+    "def": "admit the gap before you ask about it",
+    "ar": "أريد أن أسألك شيئاً كان عليّ أن أسأله قبل عامين",
+    "arDef": "أقرّ بالثغرة قبل أن تسأل عنها",
+    "icon": "question"
+   },
+   {
+    "term": "What tolerance does your mill actually work to?",
+    "def": "ask for the number, not the reassurance",
+    "ar": "أيّ سماحية يعمل بها مصنعك فعلاً؟",
+    "arDef": "اسأل عن الرقم، لا عن الطمأنة",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "It is a fair answer and it is an expensive one for me.",
+    "def": "concede the point and keep the problem",
+    "ar": "إنه جواب عادل وهو مكلف لي",
+    "arDef": "سلّم بالنقطة واحتفظ بالمشكلة",
+    "icon": "cash_tight"
+   },
+   {
+    "term": "What would make it sellable for you?",
+    "def": "ask the other side to name the remedy",
+    "ar": "ما الذي يجعله قابلاً للبيع عندك؟",
+    "arDef": "اطلب من الطرف الآخر أن يسمّي الحلّ",
+    "icon": "price_gap"
+   },
+   {
+    "term": "I would rather close it than carry it.",
+    "def": "refuse a benefit that keeps the file open",
+    "ar": "أفضّل إغلاقها على حملها",
+    "arDef": "ارفض منفعة تُبقي الملف مفتوحاً",
+    "icon": "no_edit"
+   },
+   {
+    "term": "Put the number in and I will tell you what it costs.",
+    "def": "turn a dispute into a specification",
+    "ar": "ضع الرقم وسأقول لك كم يكلّف",
+    "arDef": "حوّل الخلاف إلى مواصفة",
+    "icon": "contract"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "rami",
+   "en": "Mr. Delgado, I am not going to argue about whether your line is accurate. I want to ask you something I should have asked two years ago. What tolerance does your mill actually work to?",
+   "ar": "سيد دلغادو، لن أجادل في دقّة خطّك. أريد أن أسألك شيئاً كان عليّ أن أسأله قبل عامين. أيّ سماحية يعمل بها مصنعك فعلاً؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "tolerance",
+     "icon": "scale_fair",
+     "label": "the real question"
+    }
+   ]
+  },
+  {
+   "sp": "delgado",
+   "en": "Plus or minus two tenths of a millimetre on cold rolled coil. It is in the mill certificate which goes with every shipment.",
+   "ar": "زائد أو ناقص عُشرَي مليمتر على اللفائف المدرفلة على البارد. وهي في شهادة المصنع التي تُرفق بكل شحنة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "certificate",
+     "icon": "stamp_ok",
+     "label": "± 0.2 mm · in the certificate"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "And on your precision line? The one you quoted us for the automotive customer last year?",
+   "ar": "وعلى خطّ الدقّة لديك؟ الذي سعّرته لنا لعميل السيارات العام الماضي؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "precision",
+     "icon": "question",
+     "label": "the other line"
+    }
+   ]
+  },
+  {
+   "sp": "delgado",
+   "en": "Five hundredths. But that line is slower and it is about four per cent more expensive.",
+   "ar": "خمسة من مئة. لكن ذلك الخطّ أبطأ وأغلى بنحو أربعة بالمئة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "four",
+     "icon": "price_tag",
+     "label": "± 0.05 mm · +4%"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Four per cent. So the tolerance I needed was available, and it was never discussed, because my order did not ask for it.",
+   "ar": "أربعة بالمئة. فالسماحية التي احتجتها كانت متاحة، ولم تُناقش قطّ، لأنّ طلبي لم يسألها.",
+   "mood": "serious",
+   "cues": [
+    {
+     "at": "available",
+     "icon": "po",
+     "label": "available, and never asked for"
+    }
+   ]
+  },
+  {
+   "sp": "delgado",
+   "en": "Your order said five millimetre. I sold you five millimetre, to the standard of the line that quotes that price.",
+   "ar": "طلبك قال خمسة مليمترات. وبعتك خمسة مليمترات، بمعيار الخطّ الذي يسعّر بذلك السعر.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "standard",
+     "icon": "contract",
+     "label": "to that line's standard"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "I accept that. It is a fair answer and it is an expensive one for me. Now tell me what you will do about forty tonnes my customer will not take.",
+   "ar": "أقبل ذلك. إنه جواب عادل وهو مكلف لي. والآن قل لي ما ستفعله بأربعين طناً لن يأخذها عميلي.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "expensive",
+     "icon": "cash_tight",
+     "label": "fair, and expensive"
+    }
+   ]
+  },
+  {
+   "sp": "delgado",
+   "en": "I will not call it defective. I will discount it. What would make it sellable for you?",
+   "ar": "لن أسمّيه معيباً. سأخصمه. فما الذي يجعله قابلاً للبيع عندك؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "discount",
+     "icon": "price_gap",
+     "label": "not defective — discounted"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "The price of the next grade down. That is eleven per cent, and I will find a fabricator who does not measure.",
+   "ar": "سعر الدرجة الأدنى التالية. وهو أحد عشر بالمئة، وسأجد مصنّعاً لا يقيس.",
+   "mood": "decisive",
+   "cues": [
+    {
+     "at": "eleven",
+     "icon": "steel",
+     "label": "11% · the lower grade"
+    }
+   ]
+  },
+  {
+   "sp": "delgado",
+   "en": "Eleven is high. Nine, and I will carry the difference on the next order.",
+   "ar": "أحد عشر مرتفع. تسعة، وسأحمل الفرق على الطلب القادم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Nine",
+     "icon": "swap",
+     "label": "nine, plus a carry-over"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Eleven on this one, and no credit on the next. I would rather close it than carry it. And from the next purchase order there will be a line about tolerance, with a number in it.",
+   "ar": "أحد عشر على هذه، ولا إشعار دائن على القادمة. أفضّل إغلاقها على حملها. ومن أمر الشراء القادم سيكون هناك سطر عن السماحية، فيه رقم.",
+   "mood": "decisive",
+   "cues": [
+    {
+     "at": "close",
+     "icon": "no_edit",
+     "label": "close it, don't carry it"
+    }
+   ]
+  },
+  {
+   "sp": "delgado",
+   "en": "Put the number in and I will tell you honestly which line can hold it and what it costs. That is a better conversation than this one.",
+   "ar": "ضع الرقم وسأقول لك بصراحة أيّ خطّ يستطيع الحفاظ عليه وكم يكلّف. تلك محادثة أفضل من هذه.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "better",
+     "icon": "handshake",
+     "label": "a better conversation"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "When the supplier is technically right, stop fighting about the fault and start negotiating the remedy. Then put the missing number into the next order, and ask the supplier himself what it will cost.",
+  "ar": "حين يكون المورّد محقاً تقنياً، توقّف عن القتال على العيب وابدأ التفاوض على الحلّ. ثم ضع الرقم الناقص في الطلب القادم، واسأل المورّد نفسه كم سيكلّف.",
+  "icon": "handshake"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What does Rami say he is not going to argue about?",
+    "ar": "في ماذا يقول رامي إنه لن يجادل؟"
+   },
+   {
+    "en": "What two tolerances does the mill offer, and at what difference in price?",
+    "ar": "أيّ سماحيتين يقدّمهما المصنع، وبأيّ فرق في السعر؟"
+   },
+   {
+    "en": "What does Rami conclude about his own order?",
+    "ar": "ما يستنتجه رامي عن طلبه؟"
+   },
+   {
+    "en": "What does Mr. Delgado refuse to do, and what does he offer instead?",
+    "ar": "ما يرفض السيد دلغادو فعله، وما يعرضه بدلاً منه؟"
+   },
+   {
+    "en": "How is the discount settled in the end?",
+    "ar": "كيف يُسوَّى الخصم في النهاية؟"
+   },
+   {
+    "en": "Find two relative clauses — one with “which” and one with “who”.",
+    "ar": "اعثر على جملتين وصليتين — واحدة بـ«which» وأخرى بـ«who»."
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "لعب الأدوار",
+  "en": "A has been refused a quality claim and accepts that the refusal is technically correct. B is the supplier and will not admit a fault, but will trade. A must get a commercial settlement without calling anybody a liar, and both must leave the call with one change to how future orders are written.",
+  "ar": "أ رُفضت مطالبته بالجودة ويقبل أنّ الرفض صحيح تقنياً. وب المورّد ولن يُقرّ بعيب، لكنه سيُقايض. على أ أن ينال تسوية تجارية دون أن يسمّي أحداً كاذباً، وعلى كليهما أن يخرجا من المكالمة بتغيير واحد في كيفية كتابة الطلبات القادمة."
+ },
+ "id": "b2u6cconv1"
+}

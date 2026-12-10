@@ -1,0 +1,361 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 7",
+ "number": "Reading 2",
+ "title": "The customers who leave without buying",
+ "titleAr": "العملاء الذين يخرجون دون شراء",
+ "setting": "Part 5 · why the most valuable information in a company walks out of the door, and the sheet of paper that keeps it",
+ "settingAr": "الجزء الخامس · لماذا تخرج أثمن معلومة في شركة من الباب، والورقة التي تحفظها",
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "The number almost nobody counts",
+    "ar": "الرقم الذي لا يعدّه أحد تقريباً",
+    "icon": "ledger"
+   },
+   {
+    "en": "Why a “no” never gets written down",
+    "ar": "لماذا لا تُكتب «لا» أبداً",
+    "icon": "profit_loss"
+   },
+   {
+    "en": "How eleven becomes nothing",
+    "ar": "كيف يصير أحد عشر لا شيء",
+    "icon": "split"
+   },
+   {
+    "en": "A sheet of paper, and one line a day",
+    "ar": "ورقة، وسطر في اليوم",
+    "icon": "log_list"
+   }
+  ],
+  "teaser": {
+   "en": "At the end of the year the sales figures will say there is no demand for bar. They will be arithmetically correct, logically sound, and completely wrong — and this reading explains exactly how.",
+   "ar": "في آخر السنة ستقول أرقام البيع إنه لا طلب على القضيب. وستكون صحيحة حسابياً، سليمة منطقياً، وخاطئة تماماً — وهذه القراءة تشرح كيف بالضبط."
+  }
+ },
+ "vocab": {
+  "headline": "Four words before you listen",
+  "headlineAr": "أربع كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "demand",
+    "def": "how much people want to buy",
+    "ar": "الطلب",
+    "arDef": "كم يريد الناس أن يشتروا",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "to conclude",
+    "def": "to decide something after thinking",
+    "ar": "يستنتج",
+    "arDef": "يقرّر شيئاً بعد التفكير",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "the till",
+    "def": "the machine where customers pay in a shop",
+    "ar": "الصندوق",
+    "arDef": "الآلة التي يدفع عندها العملاء في محلّ",
+    "icon": "shop"
+   },
+   {
+    "term": "paying attention",
+    "def": "watching and noticing carefully",
+    "ar": "الانتباه",
+    "arDef": "المراقبة والملاحظة بعناية",
+    "icon": "inspect"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "The number almost nobody counts",
+   "chapterAr": "الرقم الذي لا يعدّه أحد تقريباً",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Every company counts what it sells. Almost no company counts what it was asked for and could not supply.",
+     "ar": "كل شركة تعدّ ما تبيعه. ولا تكاد شركة تعدّ ما سُئلت عنه ولم تستطع توريده.",
+     "cues": [
+      {
+       "at": "counts",
+       "icon": "ledger",
+       "label": "we count only sales"
+      }
+     ]
+    },
+    {
+     "en": "This is strange, because the second number is often more useful than the first.",
+     "ar": "وهذا غريب، لأنّ الرقم الثاني أنفع من الأول في الغالب.",
+     "cues": [
+      {
+       "at": "useful",
+       "icon": "growth_arrow",
+       "label": "the second is more useful"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The past, and the future",
+   "chapterAr": "الماضي، والمستقبل",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "What you sold tells you about your past. It is already in the invoices, it is already money, and it describes a decision you made months ago when you bought the stock.",
+     "ar": "ما بعتَه يحدّثك عن ماضيك. فهو في الفواتير سلفاً، وهو مال سلفاً، ويصف قراراً اتّخذته قبل أشهر حين اشتريت المخزون.",
+     "cues": [
+      {
+       "at": "past",
+       "icon": "invoice",
+       "label": "already money, already past"
+      }
+     ]
+    },
+    {
+     "en": "What you were asked for tells you about your future. It is the market speaking directly, at no cost, in your own shop.",
+     "ar": "وما سُئلتَ عنه يحدّثك عن مستقبلك. إنه السوق يتحدّث مباشرةً، بلا كلفة، في محلّك.",
+     "cues": [
+      {
+       "at": "future",
+       "icon": "broadcast",
+       "label": "the market, speaking free"
+      }
+     ]
+    },
+    {
+     "en": "And in most companies nobody is writing it down.",
+     "ar": "وفي معظم الشركات لا يكتبه أحد.",
+     "cues": [
+      {
+       "at": "nobody",
+       "icon": "no_name",
+       "label": "and nobody records it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A “no” feels like a failure",
+   "chapterAr": "«لا» تبدو فشلاً",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "The reason is simple and human. A “no” feels like a failure, and nobody wants to record their failures eleven times in a week.",
+     "ar": "والسبب بسيط وإنساني. فكلمة «لا» تبدو فشلاً، ولا أحد يريد أن يسجّل فشله أحد عشر مرة في أسبوع.",
+     "cues": [
+      {
+       "at": "failure",
+       "icon": "profit_loss",
+       "label": "a “no” feels like failure"
+      }
+     ]
+    },
+    {
+     "en": "The shop assistant who says “sorry, we don't stock bar” is having a small bad moment, not collecting data.",
+     "ar": "فمساعد المحلّ الذي يقول «آسف، لا نخزّن القضيب» يعيش لحظة سيئة صغيرة، لا يجمع بيانات.",
+     "cues": [
+      {
+       "at": "moment",
+       "icon": "clerk",
+       "label": "a bad moment, not data"
+      }
+     ]
+    },
+    {
+     "en": "And the person who buys the stock is forty kilometres away, looking at a report which contains only the things that sold.",
+     "ar": "والشخص الذي يشتري المخزون على بعد أربعين كيلومتراً، ينظر في تقرير لا يحتوي إلا الأشياء التي بيعت.",
+     "cues": [
+      {
+       "at": "forty",
+       "icon": "statement",
+       "label": "forty km away, reading sales only"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The information dies at the counter",
+   "chapterAr": "تموت المعلومة على المكتب",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "So the information dies at the counter. Eleven people ask for the same product.",
+     "ar": "فتموت المعلومة على المكتب. أحد عشر شخصاً يسألون عن المنتج نفسه.",
+     "cues": [
+      {
+       "at": "dies",
+       "icon": "empty_account",
+       "label": "it dies at the counter"
+      }
+     ]
+    },
+    {
+     "en": "Each one is told no by a different assistant on a different day. No single person ever knows it was eleven.",
+     "ar": "ويُقال لكلٍّ منهم لا، من مساعد مختلف في يوم مختلف. ولا يعرف شخص واحد قطّ أنهم كانوا أحد عشر.",
+     "cues": [
+      {
+       "at": "different",
+       "icon": "split",
+       "label": "different people, different days"
+      }
+     ]
+    },
+    {
+     "en": "Then at the end of the year somebody looks at the sales figures and concludes, quite logically and quite wrongly, that there is no demand for bar.",
+     "ar": "ثم في آخر السنة ينظر أحدهم في أرقام البيع فيستنتج، بمنطق تام وخطأ تام، أنه لا طلب على القضيب.",
+     "cues": [
+      {
+       "at": "wrongly",
+       "icon": "price_gap",
+       "label": "“no demand for bar”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A sheet of paper by the till",
+   "chapterAr": "ورقة بجانب الصندوق",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "The fix is not expensive. It is a sheet of paper by the till with two columns: what they asked for, and whether we had it.",
+     "ar": "والحلّ غير مكلف. إنه ورقة بجانب الصندوق فيها عمودان: ما سألوا عنه، وهل كان لدينا.",
+     "cues": [
+      {
+       "at": "sheet",
+       "icon": "log_list",
+       "label": "two columns"
+      }
+     ]
+    },
+    {
+     "en": "One line a day, written by the person who heard the question.",
+     "ar": "سطر واحد في اليوم، يكتبه الشخص الذي سمع السؤال.",
+     "cues": [
+      {
+       "at": "heard",
+       "icon": "handwritten",
+       "label": "written by whoever heard it"
+      }
+     ]
+    },
+    {
+     "en": "At the end of the month somebody reads it, and for the first time the company hears the sentence that was said eleven times.",
+     "ar": "وفي آخر الشهر يقرؤها أحدهم، فتسمع الشركة لأول مرة الجملة التي قيلت أحد عشر مرة.",
+     "cues": [
+      {
+       "at": "reads",
+       "icon": "inspect",
+       "label": "and somebody reads it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A company cannot depend on one person",
+   "chapterAr": "الشركة لا تستطيع الاعتماد على شخص واحد",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Ms. Maya did not need a system. She kept the number in her head because she was paying attention.",
+     "ar": "لم تحتج السيدة مايا نظاماً. فقد حفظت الرقم في رأسها لأنها كانت تنتبه.",
+     "cues": [
+      {
+       "at": "attention",
+       "icon": "loyalty",
+       "label": "she was paying attention"
+      }
+     ]
+    },
+    {
+     "en": "But a company cannot depend on one person paying attention. It needs the question written down by whoever is standing there.",
+     "ar": "لكنّ الشركة لا تستطيع الاعتماد على انتباه شخص واحد. إنها تحتاج السؤال مكتوباً بيد من يقف هناك.",
+     "cues": [
+      {
+       "at": "needs",
+       "icon": "role_card",
+       "label": "written by whoever is there"
+      }
+     ]
+    },
+    {
+     "en": "Because the market only says things once to each person, and then it walks to Homs.",
+     "ar": "لأنّ السوق لا يقول الأشياء إلا مرة واحدة لكل شخص، ثم يمشي إلى حمص.",
+     "cues": [
+      {
+       "at": "once",
+       "icon": "clock_late",
+       "label": "it says it once"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "What you sold describes a decision you already made; what you were asked for describes the one you have not made yet. Write the question down at the counter, by whoever heard it — because the market says it once and then walks to Homs.",
+  "ar": "ما بعتَه يصف قراراً اتّخذته سلفاً؛ وما سُئلتَ عنه يصف القرار الذي لم تتّخذه بعد. فاكتب السؤال على المكتب، بيد من سمعه — فالسوق يقوله مرة ثم يمشي إلى حمص.",
+  "icon": "log_list"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What do almost no companies count?",
+    "ar": "ما لا تكاد شركة تعدّه؟"
+   },
+   {
+    "en": "What does “what you sold” tell you, and what does “what you were asked for” tell you?",
+    "ar": "ما يقوله «ما بعتَه»، وما يقوله «ما سُئلتَ عنه»؟"
+   },
+   {
+    "en": "Why does nobody write down the “no”?",
+    "ar": "لماذا لا يكتب أحد «لا»؟"
+   },
+   {
+    "en": "Why does no single person know it was eleven?",
+    "ar": "لماذا لا يعرف شخص واحد أنهم كانوا أحد عشر؟"
+   },
+   {
+    "en": "What wrong conclusion is reached at the end of the year?",
+    "ar": "أيّ استنتاج خاطئ يُتوصَّل إليه في آخر السنة؟"
+   },
+   {
+    "en": "What is the fix, and who writes it?",
+    "ar": "ما الحلّ، ومن يكتبه؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Over to you",
+  "headlineAr": "والآن أنت",
+  "en": "Does your company record what customers ask for and do not get? What would you find if you recorded it for one month?",
+  "ar": "هل تسجّل شركتك ما يسأله العملاء ولا يحصلون عليه؟ وما ستجده إن سجّلته شهراً واحداً؟"
+ },
+ "id": "b2u7read2"
+}

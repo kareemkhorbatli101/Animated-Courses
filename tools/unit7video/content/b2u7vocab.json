@@ -1,0 +1,380 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 7",
+ "number": "Vocabulary",
+ "title": "The quotation",
+ "titleAr": "عرض السعر",
+ "setting": "Part 1 · eight lines on one page — leave one out and the customer will ask",
+ "settingAr": "الجزء الأول · ثمانية أسطر على صفحة — اترك واحداً وسيسأل العميل",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "A word, a picture, and what it really means",
+    "ar": "كلمة وصورة ومعناها الحقيقي",
+    "icon": "training"
+   },
+   {
+    "en": "Then a question — and the video waits",
+    "ar": "ثم سؤال — والفيديو ينتظر",
+    "icon": "question"
+   },
+   {
+    "en": "Answer out loud before the ring closes",
+    "ar": "أجب بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, with the reason",
+    "ar": "ثم الجواب، مع السبب",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "A quotation is eight lines long, and a customer will ask about every line you leave out. Learn the fourteen words and you can write one in five minutes.",
+   "ar": "عرض السعر ثمانية أسطر، وسيسأل العميل عن كل سطر تتركه. فتعلّم الكلمات الأربع عشرة وتستطيع كتابته في خمس دقائق."
+  }
+ },
+ "vocab": {
+  "headline": "The six that matter most",
+  "headlineAr": "الست الأهم",
+  "items": [
+   {
+    "term": "a quotation",
+    "def": "a written price for a customer",
+    "ar": "عرض سعر",
+    "arDef": "سعر مكتوب لعميل",
+    "icon": "price_tag"
+   },
+   {
+    "term": "credit terms",
+    "def": "how long the customer has to pay",
+    "ar": "شروط الأجل",
+    "arDef": "كم للعميل من وقت ليدفع",
+    "icon": "credit_line"
+   },
+   {
+    "term": "a delivered price",
+    "def": "a price that includes transport to the customer",
+    "ar": "سعر مُسلَّم",
+    "arDef": "سعر يشمل النقل إلى العميل",
+    "icon": "lorry"
+   },
+   {
+    "term": "collection",
+    "def": "the customer takes the goods away",
+    "ar": "الاستلام",
+    "arDef": "العميل يأخذ البضاعة",
+    "icon": "crate"
+   },
+   {
+    "term": "a walk-in",
+    "def": "a customer who comes into the shop",
+    "ar": "عميل عابر",
+    "arDef": "عميل يدخل المحلّ",
+    "icon": "shop"
+   },
+   {
+    "term": "a lead",
+    "def": "a possible customer who has shown interest",
+    "ar": "عميل محتمل",
+    "arDef": "شخص قد يشتري وأظهر اهتماماً",
+    "icon": "broadcast"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "The paper a project customer is really asking for.",
+    "ar": "الورقة التي يطلبها عميل المشروع فعلاً.",
+    "icon": "price_tag",
+    "note": "a QUOTATION — a written price for a customer, with what it includes and how long it lasts",
+    "noteAr": "عرض سعر — سعر مكتوب لعميل، مع ما يشمله وكم يدوم"
+   },
+   "q": "A written price for a customer is a ____.",
+   "qAr": "سعر مكتوب لعميل هو ____.",
+   "options": [
+    "receipt",
+    "quotation"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A quotation. A receipt records a sale that already happened.",
+   "whyAr": "عرض سعر. أما الإيصال فيسجّل بيعة حدثت سلفاً.",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two kinds of customer, and they want different things.",
+    "ar": "نوعان من العملاء، ويريدان أشياء مختلفة.",
+    "icon": "users_group",
+    "note": "a TRADE customer is a business that buys to use or sell on · a RETAIL customer is a person buying for themselves",
+    "noteAr": "عميل التجارة شركة تشتري لتستخدم أو تبيع · وعميل التجزئة شخص يشتري لنفسه"
+   },
+   "q": "A business that buys to use or sell on is a ____.",
+   "qAr": "شركة تشتري لتستخدم أو تبيع هي ____.",
+   "options": [
+    "retail customer",
+    "trade customer"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A trade customer. They will want paper, credit and a price per tonne.",
+   "whyAr": "عميل تجارة. وسيريد ورقاً وأجلاً وسعراً للطنّ.",
+   "icon": "partnership",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "A person buying for themselves is a ____.",
+   "qAr": "شخص يشتري لنفسه هو ____.",
+   "options": [
+    "trade customer",
+    "retail customer"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A retail customer. They pay cash and carry the goods themselves.",
+   "whyAr": "عميل تجزئة. يدفع نقداً ويحمل البضاعة بنفسه.",
+   "icon": "buyer",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "A customer who comes into the shop without an appointment is a ____.",
+   "qAr": "عميل يدخل المحلّ دون موعد هو ____.",
+   "options": [
+    "lead",
+    "walk-in"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A walk-in. Two minutes, cash, and no quotation.",
+   "whyAr": "عميل عابر. دقيقتان، ونقد، ولا عرض سعر.",
+   "icon": "shop",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "How long the customer has to pay.",
+    "ar": "كم للعميل من وقت ليدفع.",
+    "icon": "credit_line",
+    "note": "CREDIT TERMS — thirty days, sixty days · and credit is paying later, not now",
+    "noteAr": "شروط الأجل — ثلاثون يوماً، ستون يوماً · والأجل هو الدفع لاحقاً لا الآن"
+   },
+   "q": "Our ____ are thirty days for account customers.",
+   "qAr": "____ لدينا ثلاثون يوماً لعملاء الحساب.",
+   "options": [
+    "delivered prices",
+    "credit terms"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Credit terms. They are the sentence a customer reads first.",
+   "whyAr": "شروط الأجل. وهي الجملة التي يقرؤها العميل أولاً.",
+   "icon": "credit_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Who pays for the lorry — and it changes the price.",
+    "ar": "من يدفع أجرة الشاحنة — وهو يغيّر السعر.",
+    "icon": "lorry",
+    "note": "a DELIVERED price includes transport to the customer · COLLECTION means the customer takes the goods away",
+    "noteAr": "السعر المُسلَّم يشمل النقل إلى العميل · والاستلام يعني أنّ العميل يأخذ البضاعة"
+   },
+   "q": "The price is ____ to your site in Homs.",
+   "qAr": "السعر ____ إلى موقعك في حمص.",
+   "options": [
+    "collected",
+    "delivered"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Delivered — transport to the customer is inside the figure.",
+   "whyAr": "مُسلَّم — فالنقل إلى العميل داخل الرقم.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "If you prefer ____, the price is lower — but you need your own trucks.",
+   "qAr": "إن فضّلت ____، كان السعر أقلّ — لكنك تحتاج شاحناتك.",
+   "options": [
+    "delivery",
+    "collection"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Collection. It is cheaper because the customer carries the cost.",
+   "whyAr": "الاستلام. وهو أرخص لأنّ العميل يحمل الكلفة.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The word for somebody who is not yet a customer.",
+    "ar": "الكلمة لمن ليس عميلاً بعد.",
+    "icon": "broadcast",
+    "note": "a LEAD — a possible customer who has shown interest",
+    "noteAr": "عميل محتمل — شخص قد يشتري وأظهر اهتماماً"
+   },
+   "q": "A possible customer who has shown interest is a ____.",
+   "qAr": "شخص قد يشتري وأظهر اهتماماً هو ____.",
+   "options": [
+    "walk-in",
+    "lead"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A lead. A walk-in is already standing in your shop.",
+   "whyAr": "عميل محتمل. أما العابر فهو واقف في محلّك سلفاً.",
+   "icon": "broadcast",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two things a customer always checks on a quotation.",
+    "ar": "أمران يتحقّق منهما العميل دائماً في عرض السعر.",
+    "icon": "due_date",
+    "note": "IN STOCK — we have it now · VALID FOR — how long this price lasts",
+    "noteAr": "متوفّر — لدينا الآن · صالح لمدة — كم يدوم هذا السعر"
+   },
+   "q": "Yes, we have it ____ — two hundred tonnes in the depot.",
+   "qAr": "نعم، لدينا ____ — مئتا طن في المستودع.",
+   "options": [
+    "out of stock",
+    "in stock"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "In stock. It is the answer that decides the delivery date.",
+   "whyAr": "متوفّر. وهو الجواب الذي يحدّد تاريخ التسليم.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The offer is ____ for fourteen days.",
+   "qAr": "العرض ____ أربعة عشر يوماً.",
+   "options": [
+    "delivered",
+    "valid"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Valid for fourteen days. Every quotation needs an end date.",
+   "whyAr": "صالح أربعة عشر يوماً. فكل عرض سعر يحتاج تاريخ انتهاء.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The same tonne of steel, three different customers.",
+    "ar": "الطنّ نفسه من الحديد، وثلاثة عملاء مختلفين.",
+    "icon": "three_docs",
+    "note": "a SITE ENGINEER wants a written quotation and credit · a WALK-IN wants twenty bags, cash, now · an ACCOUNT customer wants a monthly invoice",
+    "noteAr": "مهندس الموقع يريد عرض سعر مكتوباً وأجلاً · والعابر يريد عشرين كيساً نقداً الآن · وعميل الحساب يريد فاتورة شهرية"
+   },
+   "q": "A site engineer wants ____.",
+   "qAr": "مهندس الموقع يريد ____.",
+   "options": [
+    "twenty bags, cash, now",
+    "a written quotation and credit"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A written quotation and credit — and delivery to the site.",
+   "whyAr": "عرض سعر مكتوباً وأجلاً — والتسليم إلى الموقع.",
+   "icon": "po",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "An account customer wants ____.",
+   "qAr": "عميل الحساب يريد ____.",
+   "options": [
+    "a monthly invoice, not a receipt",
+    "to see the product before buying"
+   ],
+   "answer": 0,
+   "pause": 3,
+   "why": "A monthly invoice. A receipt is for the customer who pays at the counter.",
+   "whyAr": "فاتورة شهرية. أما الإيصال فلمن يدفع على المكتب.",
+   "icon": "invoice",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Four pairs that always go together.",
+    "ar": "أربعة أزواج تمشي معاً دائماً.",
+    "icon": "match_docs",
+    "note": "CREDIT terms · a DELIVERED price · a TRADE customer · OUT OF stock · VALID for 14 days · to CLOSE the sale",
+    "noteAr": "شروط الأجل · سعر مُسلَّم · عميل تجارة · غير متوفّر · صالح أربعة عشر يوماً · إتمام البيعة"
+   },
+   "q": "To finish the sale and get the order is to ____ the sale.",
+   "qAr": "إنهاء البيعة ونيل الطلب هو ____ البيعة.",
+   "options": [
+    "open",
+    "close"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "To close the sale. The quotation opens it; the order closes it.",
+   "whyAr": "إتمام البيعة. فعرض السعر يفتحها، والطلب يتمّها.",
+   "icon": "handshake",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One last check: three of these are prices, and one is a place.",
+    "ar": "فحص أخير: ثلاثة من هذه أسعار، وواحد مكان.",
+    "icon": "question",
+    "note": "quotation · offer · price list — all prices · a DEPOT is a building",
+    "noteAr": "عرض سعر · عرض · قائمة أسعار — كلها أسعار · والمستودع مبنى"
+   },
+   "q": "Odd one out: quotation · offer · price list · depot.",
+   "qAr": "الشاذّ: عرض سعر · عرض · قائمة أسعار · مستودع.",
+   "options": [
+    "price list",
+    "depot"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The other three are ways of telling a customer a price. A depot is a building.",
+   "whyAr": "الثلاثة الأخرى طرق لإخبار عميل بسعر. والمستودع مبنى.",
+   "icon": "factory",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Know which kind of customer you are talking to before you open your mouth: one wants paper, credit and a delivered price, the other wants twenty bags and a receipt. Then say what the price includes and how long it lasts.",
+  "ar": "اعرف أيّ نوع من العملاء تخاطب قبل أن تفتح فمك: أحدهما يريد ورقاً وأجلاً وسعراً مُسلَّماً، والآخر يريد عشرين كيساً وإيصالاً. ثم قل ما يشمله السعر وكم يدوم.",
+  "icon": "price_tag"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Describe your company's last two customers in two sentences each: what they wanted, how they paid, and whether they got a quotation or a receipt.",
+  "ar": "صِف آخر عميلين لشركتك في جملتين لكلٍّ منهما: ما أرادا، وكيف دفعا، وهل نالا عرض سعر أم إيصالاً."
+ },
+ "id": "b2u7vocab"
+}

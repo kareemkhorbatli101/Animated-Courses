@@ -1,0 +1,380 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 6",
+ "number": "Vocabulary",
+ "title": "The goods-received note",
+ "titleAr": "إشعار استلام البضاعة",
+ "setting": "Part 1 · what was expected, what came, and the difference — in writing",
+ "settingAr": "الجزء الأول · ما كان متوقّعاً، وما جاء، والفرق — مكتوباً",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "A word, a picture, and what it really means",
+    "ar": "كلمة وصورة ومعناها الحقيقي",
+    "icon": "training"
+   },
+   {
+    "en": "Then a question — and the video waits",
+    "ar": "ثم سؤال — والفيديو ينتظر",
+    "icon": "question"
+   },
+   {
+    "en": "Answer out loud before the ring closes",
+    "ar": "أجب بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, with the reason",
+    "ar": "ثم الجواب، مع السبب",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "A goods-received note answers three questions in one page: what was expected, what came, and what the difference is. Fourteen words and the page writes itself.",
+   "ar": "إشعار استلام البضاعة يجيب ثلاثة أسئلة في صفحة واحدة: ما كان متوقّعاً، وما جاء، وما الفرق. أربع عشرة كلمة فتكتب الصفحة نفسها."
+  }
+ },
+ "vocab": {
+  "headline": "The six that matter most",
+  "headlineAr": "الست الأهم",
+  "items": [
+   {
+    "term": "a shortage",
+    "def": "less than the agreed quantity",
+    "ar": "نقص",
+    "arDef": "أقلّ من الكمية المتّفق عليها",
+    "icon": "variance"
+   },
+   {
+    "term": "the specification",
+    "def": "the exact details goods must meet",
+    "ar": "المواصفة",
+    "arDef": "التفاصيل الدقيقة التي يجب أن تستوفيها البضاعة",
+    "icon": "contract"
+   },
+   {
+    "term": "the tolerance",
+    "def": "how much difference is allowed",
+    "ar": "السماحية",
+    "arDef": "مقدار الفرق المسموح",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "a credit note",
+    "def": "a paper giving money back",
+    "ar": "إشعار دائن",
+    "arDef": "ورقة تعيد المال",
+    "icon": "credit_note"
+   },
+   {
+    "term": "a batch",
+    "def": "a group of goods made at one time",
+    "ar": "دفعة",
+    "arDef": "مجموعة بضاعة صُنعت في وقت واحد",
+    "icon": "log_list"
+   },
+   {
+    "term": "the reorder level",
+    "def": "the stock level at which we order more",
+    "ar": "حدّ إعادة الطلب",
+    "arDef": "مستوى المخزون الذي نطلب عنده المزيد",
+    "icon": "block_rule"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "Two ways a delivery can be wrong: the count, or the goods themselves.",
+    "ar": "طريقتان يكون بهما التسليم خاطئاً: العدد، أو البضاعة نفسها.",
+    "icon": "variance",
+    "note": "a SHORTAGE is less than the agreed quantity · a DEFECT is something wrong with the goods",
+    "noteAr": "النقص أقلّ من الكمية المتّفق عليها · والعيب شيء خاطئ في البضاعة"
+   },
+   "q": "Eleven coils arrived instead of twelve. That is a ____.",
+   "qAr": "وصلت إحدى عشرة لفّة بدل اثنتي عشرة. تلك ____.",
+   "options": [
+    "defect",
+    "shortage"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A shortage is a quantity problem. Count it and you can see it.",
+   "whyAr": "النقص مشكلة كمية. عُدّه فتراه.",
+   "icon": "variance",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "A coil arrives bent and scratched. That is a ____.",
+   "qAr": "تصل لفّة ملتوية ومخدوشة. ذلك ____.",
+   "options": [
+    "shortage",
+    "defect"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A defect is something wrong with the goods, not with the number.",
+   "whyAr": "العيب شيء خاطئ في البضاعة، لا في العدد.",
+   "icon": "bottle_bad",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The exact details, and how much difference is allowed.",
+    "ar": "التفاصيل الدقيقة، ومقدار الفرق المسموح.",
+    "icon": "contract",
+    "note": "the SPECIFICATION is what the goods must meet · the TOLERANCE is how much difference is allowed",
+    "noteAr": "المواصفة ما يجب أن تستوفيه البضاعة · والسماحية مقدار الفرق المسموح"
+   },
+   "q": "The ____ says five millimetre, and this steel is 4.8.",
+   "qAr": "____ تقول خمسة مليمترات، وهذا الحديد أربعة وثمانية من عشرة.",
+   "options": [
+    "tolerance",
+    "specification"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The specification is the exact details the goods must meet.",
+   "whyAr": "المواصفة هي التفاصيل الدقيقة التي يجب أن تستوفيها البضاعة.",
+   "icon": "contract",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "A ____ of 0.1 mm is normal; 0.2 is not.",
+   "qAr": "____ قدرها عُشر مليمتر عادية؛ وعُشران ليست كذلك.",
+   "options": [
+    "specification",
+    "tolerance"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The tolerance is how much difference is allowed before the goods are a different product.",
+   "whyAr": "السماحية هي مقدار الفرق المسموح قبل أن تصير البضاعة منتجاً مختلفاً.",
+   "icon": "scale_fair",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two things you can ask a supplier for — and they are not the same.",
+    "ar": "أمران تطلبهما من مورّد — وهما ليسا نفس الشيء.",
+    "icon": "credit_note",
+    "note": "a CREDIT NOTE gives the money back · a REPLACEMENT sends the goods again",
+    "noteAr": "الإشعار الدائن يعيد المال · والبديل يرسل البضاعة مرة أخرى"
+   },
+   "q": "We asked Westgate for a ____ for the missing coil.",
+   "qAr": "طلبنا من ويستغيت ____ عن اللفّة المفقودة.",
+   "options": [
+    "replacement",
+    "credit note"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A credit note is a paper that gives money back for goods not received.",
+   "whyAr": "الإشعار الدائن ورقة تعيد المال عن بضاعة لم تُستلم.",
+   "icon": "credit_note",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "We also asked for a ____ for the forty tonnes.",
+   "qAr": "وطلبنا أيضاً ____ عن الأربعين طناً.",
+   "options": [
+    "credit note",
+    "replacement"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A replacement is goods sent to replace bad ones. Money does not build anything.",
+   "whyAr": "البديل بضاعة تُرسل لتحلّ محل الرديئة. فالمال لا يبني شيئاً.",
+   "icon": "steel",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The number that tells you which production run the goods came from.",
+    "ar": "الرقم الذي يقول لك من أيّ دفعة إنتاج أتت البضاعة.",
+    "icon": "log_list",
+    "note": "a BATCH is a group of goods made at one time · its number goes on the goods-received note",
+    "noteAr": "الدفعة مجموعة بضاعة صُنعت في وقت واحد · ورقمها يُكتب على إشعار استلام البضاعة"
+   },
+   "q": "A group of goods made at one time is a ____.",
+   "qAr": "مجموعة بضاعة صُنعت في وقت واحد هي ____.",
+   "options": [
+    "pallet",
+    "batch"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A batch is one production run. Write its number down and a claim becomes provable.",
+   "whyAr": "الدفعة دفعة إنتاج واحدة. اكتب رقمها فتصير المطالبة قابلة للإثبات.",
+   "icon": "log_list",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The stock level that places the order for you.",
+    "ar": "مستوى المخزون الذي يضع الطلب عنك.",
+    "icon": "block_rule",
+    "note": "the REORDER LEVEL is the level at which we order more — decided in advance, not when somebody complains",
+    "noteAr": "حدّ إعادة الطلب هو المستوى الذي نطلب عنده المزيد — يُقرَّر مقدّماً، لا حين يشتكي أحد"
+   },
+   "q": "When stock falls to the ____, we place a new order.",
+   "qAr": "حين يهبط المخزون إلى ____، نضع طلباً جديداً.",
+   "options": [
+    "minimum stock",
+    "reorder level"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The reorder level is the point at which we order more.",
+   "whyAr": "حدّ إعادة الطلب هو النقطة التي نطلب عندها المزيد.",
+   "icon": "block_rule",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Four checks at the gate, and each one finds a different thing.",
+    "ar": "أربع فحوص على البوّابة، وكلٌّ منها يجد شيئاً مختلفاً.",
+    "icon": "inspect",
+    "note": "SEAL · who opened it — COUNT · the quantity — GAUGE · the grade — BATCH NUMBER · the production run",
+    "noteAr": "الرصاص · من فتحها — العدّ · الكمية — المقياس · الدرجة — رقم الدفعة · دفعة الإنتاج"
+   },
+   "q": "The seal number tells you ____.",
+   "qAr": "رقم الرصاص يقول لك ____.",
+   "options": [
+    "whether the quantity is right",
+    "whether anyone opened it on the way"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "An intact seal means nobody opened the container on the way.",
+   "whyAr": "الرصاص السليم يعني أنّ أحداً لم يفتح الحاوية في الطريق.",
+   "icon": "padlock",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The gauge tells you ____.",
+   "qAr": "المقياس يقول لك ____.",
+   "options": [
+    "whether the grade is right",
+    "which production run it came from"
+   ],
+   "answer": 0,
+   "pause": 3,
+   "why": "The gauge finds 4.8 against a 5 mm order — a different product.",
+   "whyAr": "المقياس يجد أربعة وثمانية مقابل طلب خمسة مليمترات — منتج مختلف.",
+   "icon": "price_gap",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The batch number tells you ____.",
+   "qAr": "رقم الدفعة يقول لك ____.",
+   "options": [
+    "whether the goods are damaged",
+    "which production run it came from"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The batch number is how a supplier finds the run that went wrong.",
+   "whyAr": "رقم الدفعة هو كيف يجد المورّد الدفعة التي أخطأت.",
+   "icon": "log_list",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two words that describe how stock behaves on the shelf.",
+    "ar": "كلمتان تصفان كيف يتصرّف المخزون على الرفّ.",
+    "icon": "frozen_proj",
+    "note": "FAST-MOVING sells and becomes money again · SLOW-MOVING sits, and while it sits it costs",
+    "noteAr": "سريع الحركة يُباع فيعود مالاً · وبطيء الحركة يجلس، وبينما يجلس يكلّف"
+   },
+   "q": "Steel that sits on the shelf for months is ____.",
+   "qAr": "الحديد الذي يجلس على الرفّ أشهراً ____.",
+   "options": [
+    "fast-moving",
+    "slow-moving"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Slow-moving stock is dangerous even in small amounts, because it costs while it sits.",
+   "whyAr": "المخزون بطيء الحركة خطر ولو كان قليلاً، لأنه يكلّف بينما يجلس.",
+   "icon": "frozen_proj",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "How to say how long the stock will last.",
+    "ar": "كيف تقول كم سيكفي المخزون.",
+    "icon": "schedule",
+    "note": "WEEKS OF COVER — the quantity divided by the rate of sale",
+    "noteAr": "أسابيع التغطية — الكمية مقسومة على معدّل البيع"
+   },
+   "q": "Eleven tonnes at two tonnes a week is five and a half ____.",
+   "qAr": "أحد عشر طناً بمعدّل طنّين أسبوعياً هي خمسة ونصف ____.",
+   "options": [
+    "tonnes of cover",
+    "weeks of cover"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Weeks of cover is how long the stock will last — the only honest way to read a shelf.",
+   "whyAr": "أسابيع التغطية هي كم سيكفي المخزون — الطريقة الصادقة الوحيدة لقراءة رفّ.",
+   "icon": "schedule",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One last check: three of these are delivery problems, and one is a piece of paper.",
+    "ar": "فحص أخير: ثلاثة من هذه مشاكل تسليم، وواحد ورقة.",
+    "icon": "three_docs",
+    "note": "shortage · surplus · defect — all problems with what arrived · an INVOICE is a document",
+    "noteAr": "نقص · فائض · عيب — كلها مشاكل في ما وصل · والفاتورة وثيقة"
+   },
+   "q": "Odd one out: shortage · surplus · defect · invoice.",
+   "qAr": "الشاذّ: نقص · فائض · عيب · فاتورة.",
+   "options": [
+    "defect",
+    "invoice"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The other three describe what arrived. An invoice is a document.",
+   "whyAr": "الثلاثة الأخرى تصف ما وصل. والفاتورة وثيقة.",
+   "icon": "invoice",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Learn each word by the question it answers at the gate: how many came, what are they made to, who opened the box, and which run did it come from. Four questions, and a claim that a stranger can still read in six weeks.",
+  "ar": "تعلّم كل كلمة بالسؤال الذي تجيبه على البوّابة: كم جاء، وعلى أيّ مواصفة صُنع، ومن فتح الصندوق، ومن أيّ دفعة أتى. أربعة أسئلة، ومطالبة يقرأها غريب بعد ستة أسابيع.",
+  "icon": "inspect"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Describe your company's last delivery in four sentences: the count, the specification, the condition and the batch. Then say which of the four nobody actually checked.",
+  "ar": "صِف آخر تسليم لشركتك في أربع جمل: العدّ، والمواصفة، والحالة، والدفعة. ثم قل أيّ الأربع لم يتحقّق منها أحد فعلاً."
+ },
+ "id": "b2u6vocab"
+}
