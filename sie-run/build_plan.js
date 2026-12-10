@@ -76,12 +76,12 @@ add(NL("Six defects resolved. Two are internal inconsistencies between the three
 add(NL("Content augmented where the syllabus has real holes. Eighteen additions across the eight courses, plus four programme-level ones. The strongest are bitemporal record modelling in SIE 603, constrained decoding and calibration in SIE 605, aggregation leakage in SIE 607, and human-approval latency \u2014 which is where propose-then-commit actually fails in production and which appears in none of the eight courses. Part 2.", 1));
 add(NL("A canon pack frozen before any agent writes. Ten volumes written simultaneously, all depending on a protocol defined in SIE 601 and a framework defined in SIE 611, will otherwise each define those things slightly differently. The canon pack is the shared substrate \u2014 grid, protocol, seed bibliography, term bank, sandbox specification, house style, rubric, cross-reference map. Roughly eight thousand words, and the only stage that cannot be parallelised. Part 3.", 1));
 add(NL("Research separated from writing, as its own wave. Every volume is to be referenced throughout and current to the week it is written. The wrong way to get that is to let each writing agent search as it goes: the eight courses share most of their evidence base, the same primaries would be fetched eight times and read eight slightly different ways, and the same claim would be graded differently in different books. Instead, ten research agents build graded evidence ledgers first, those merge into one evidence base, and the writing wave cites only from it. Part 4.", 1));
-add(NL("Case evidence as a hard condition, triggered by the claim rather than by the word count. Wherever the text says use this, this works, or do this and that follows, a practitioner can answer “says who?” — and those sentences carry a documented instance of someone doing it, at a labelled tier. Definitions, legal text and self-standing argument are exempt. Five practice tiers from measured deployment down to vendor marketing, which supports nothing; widely reported practice is a legitimate tier and needs three independent attestations with the chain recorded, because three sites quoting one original is one attestation. Where no instance exists the text says so and says what was searched for, since a density rule imposed on a tool that can fabricate a plausible example at no cost is an instruction to fabricate unless that escape route is explicit and creditable. Part 5.", 2));
-add(NL("Twenty-nine convergence conditions in six groups, with hard fails on evidence integrity, case evidence and honesty. A volume is finished when it passes them, not when it is written. Part 7.", 1));
+add(NL("Case evidence as a hard condition, triggered by the claim rather than by the word count. Wherever the text says use this, this works, or do this and that follows, a practitioner can answer “says who?” — and those sentences carry a documented instance of someone doing it, at a labelled tier. Fifty cases per volume is the floor and four per chapter is the evenness condition, checked chapter by chapter rather than on the average; no case is used more than twice in a volume, so fifty placements cannot be twenty cases recycled. Sixty per cent of every volume's cases fall within twenty-four months, and anything supporting a claim about current practice must, with no structural exemption. Widely reported practice is a legitimate tier and needs three independent attestations with the chain recorded, because three sites quoting one original is one attestation. Where no instance exists the text says so and says what was searched for. Part 5.", 2));
+add(NL("Thirty-four convergence conditions in six groups, with hard fails on evidence integrity, case evidence and honesty. A volume is finished when it passes them, not when it is written. Part 7.", 1));
 add(SP(160));
 add(P("The run is three waves of ten: research, writing, verification. Thirty agent invocations plus two serial stages. Verification is not optional here \u2014 the discipline this programme proposes exists to stop practitioners asserting unverified claims with confidence, and confident assertion of unverified claims is the characteristic failure mode of the tool being used to write it. Part 6."));
 add(SP(160));
-add(P("On time: practice evidence turns out to be abundant where the search is aimed properly, so this costs less than adjudicated record would have. Ten volumes at the full standard is three hours fifty to four hours fifty, against three hours for ten volumes illustrated from the sandbox alone. If three hours is a hard cap, the honest answer is seven volumes at the full standard rather than ten at a relaxed one: the expensive stage is building the case base, and once it exists the rest is the cheap part. Part 8.", {b:true}));
+add(P("On time: ten volumes at this standard is four hours five to five hours five. The binding constraint is no longer the case count but the twenty-four-month quota — recent practice is less documented than settled practice, so the last fifteen per cent of each volume's current cases costs as much as the first eighty. If three hours is a hard cap, the honest answer is six volumes at the full standard rather than ten at a relaxed one: the expensive stage is building the case base, and once it exists the rest is cheap. Part 8.", {b:true}));
 add(SP(160));
 add(P("One decision governs the rest and it is now settled: the programme is international. The field is not defined by where it is practised, and no volume is written around a single jurisdiction, a single language or a single regional constraint. This has consequences beyond tone — the existing design anchors its legal teaching largely to EU and US instruments, and an international volume needs a jurisdiction-mapping method rather than one regime's timetable. That is now the second programme-level augmentation in Part 2.1, and it reshapes units in SIE 603, 605, 611 and 613.", {b:true}));
 add(SP(160));
@@ -270,11 +270,36 @@ add(BL("A warning. “Approval queues go unserviced under volume.” Same standa
 add(SP(120));
 add(P("These do not need one: definitions, taxonomy, the text of a law or standard, arithmetic, and an argument that stands on its own logic. A chapter is not improved by bolting an anecdote to a definition, and the density count excludes such passages rather than forcing them."));
 
-add(H2("5.2 Density"));
-add(P("No stretch of more than seven hundred words of claim-bearing body text without a case. At thirty-five to forty thousand words a volume that is roughly fifty-five to seventy placements per volume and some five hundred and seventy-five across the programme."));
-add(P("Five hundred and seventy-five distinct cases are not needed. A well-documented implementation carries five or six placements across different volumes, each drawing out a different aspect — the same deployment read once for its retrieval design, once for its authority model, once for its cost profile, once for its failure under load. The run targets roughly two hundred distinct cases, each researched once into a dossier and reused under condition B6."));
+add(H2("5.2 Density and distribution"));
+add(P("Fifty cases per volume is the floor, not the target. The target is sixty, and the distribution matters as much as the count: fifty cases with half of them in three chapters is a book with three good chapters."));
+add(SP(100));
+add(TBL(["Rule","Value"],[
+  ["Floor, per volume","50 cases. A volume below fifty does not converge."],
+  ["Target, per volume","60, which at thirty-five to forty thousand words is a case about every six hundred words of claim-bearing text."],
+  ["Floor, per chapter","4. No chapter in any volume carries fewer. This is the evenness condition and it is checked chapter by chapter, not on the volume average."],
+  ["Target, per chapter","5."],
+  ["Ceiling, per chapter","8. A chapter above this is hoarding evidence that the thin chapters need, and it usually means the author found one rich seam and stopped looking."],
+  ["Local rule","No stretch of more than seven hundred words of claim-bearing body text without a case. Catches the gaps that a per-chapter count hides."],
+  ["Reuse within a volume","A case appears at most twice, in different chapters, drawing a different aspect. Fifty placements built from twenty recycled cases is not a dense book and will not pass."],
+  ["Reuse across the programme","At most six volumes. Different readerships, so the repetition costs nothing, and the research economics depend on it."],
+], [2400, 6960]));
+add(SP(140));
+add(P("The arithmetic: a floor of fifty placements at no more than two uses per case means at least twenty-five distinct cases in every volume, and in practice thirty to forty. Across ten volumes, with sharing, the programme needs roughly two hundred to two hundred and forty distinct cases — which is what the case wave in Part 6.2 is sized for."));
 
-add(H2("5.3 What counts: practice evidence"));
+add(H2("5.3 Currency"));
+add(P("A case that is five years old supporting a claim about current practice is not evidence, it is nostalgia. But a flat recency rule would gut SIE 603, where the best cases are structural and do not age. So currency is tiered by what the case is being asked to support."));
+add(SP(100));
+add(TBL(["What the case supports","Currency rule"],[
+  ["Current practice, tooling, technique, cost, model behaviour, or anything the reader might act on this quarter","Within 24 months of writing. No exceptions, no anchors, no structural defence. If the only instance is older, the claim is not about current practice and must be rewritten as history or dropped."],
+  ["A pattern or architecture presented as sound","Within 36 months, or older with a current instance alongside it showing the pattern is still in use."],
+  ["A structural invariant — transaction integrity, authority over a record, audit evidence, migration discipline, blast radius","No limit. Flagged as structural in the case record, with a sentence in the text saying why its age does not weaken it."],
+], [3000, 6360]));
+add(SP(140));
+add(P("Per volume, as a convergence condition: at least sixty per cent of cases dated within 24 months, at least eighty per cent within 48 months, and the remainder structural only. Per chapter, at least half the chapter's cases within 24 months — so that no chapter is carried entirely by old material while the volume average looks healthy.", {b:true}));
+add(SP(120));
+add(P("Every case carries three dates: when the work described happened, when the documenting record was published, and when it was accessed in this run. The first is the one that governs currency, and it is the one most often missing from the source — a 2026 write-up of a 2021 migration is a 2021 case.", {size:21}));
+
+add(H2("5.4 What counts: practice evidence"));
 add(P("These are the tiers for a claim that something works. They map onto the programme's own grades."));
 add(SP(100));
 add(TBL(["Tier","What it is","Grade","Supports a practice claim?"],[
@@ -287,7 +312,7 @@ add(TBL(["Tier","What it is","Grade","Supports a practice claim?"],[
 add(SP(140));
 add(P("P3 is the practical workhorse and it is where most of the honesty risk sits. “Widely reported” is a real category and the programme should use it — but three independent attestations is the floor, and three sites repeating one original is one attestation, not three. The research wave records the chain for every P3 case so that verification can check it.", {b:true}));
 
-add(H2("5.4 What counts: failure evidence"));
+add(H2("5.5 What counts: failure evidence"));
 add(P("A smaller, separate track. The volumes do need failure cases — SIE 603, 615 and 617 teach failure modes directly — but failure is no longer the organising principle, and the sourcing standard differs because failures are documented by different institutions."));
 add(SP(100));
 add(TBL(["Tier","What it is","Grade"],[
@@ -298,7 +323,7 @@ add(TBL(["Tier","What it is","Grade"],[
 add(SP(140));
 add(P("A handful of failures are documented well enough and are structural enough to recur across volumes — a core-banking migration that failed at cutover, a deployment error that produced catastrophic loss within the hour, an accounting system whose records were wrong and were relied on anyway. These are worth researching exhaustively once, as failure anchors, because they teach transaction integrity, blast radius, reversal and audit evidence better than any constructed example and they do not age. Several predate current AI, which is the point: the field's own claim is that these systems fail at integration, authority and control rather than at model quality."));
 
-add(H2("5.5 The hard condition, stated"));
+add(H2("5.6 The hard condition, stated"));
 add(NL("Every practice claim in every volume rests on at least one case at P1, P2 or P3. Every warning rests on P1 to P3 or F1 to F3."));
 add(NL("Tier 4 material never supports a claim anywhere in the programme. Where it appears, it appears as something for the reader to grade."));
 add(NL("A P3 or F3 case carries its attestations — at least three, named and dated, with the chain recorded so that a single original repeated three times is caught."));
@@ -307,7 +332,7 @@ add(NL("Every case carries: tier, the organisation named or the source's stated 
 add(SP(140));
 add(P("The reason for rule 4 is worth stating plainly. A requirement to produce a real example every six hundred words, imposed on a tool that can produce a plausible one at no cost, is an instruction to fabricate unless the escape route is explicit and respectable. Making “no documented instance was found, and this is what was searched for” a compliant and creditable outcome is what prevents that. Verification treats an unlabelled constructed case as a hard fail on the same footing as an invented citation.", {b:true}));
 
-add(H2("5.6 Where the practice evidence actually is"));
+add(H2("5.7 Where the practice evidence actually is"));
 add(P("Pointed at the right sources this is an abundant evidence base, not a scarce one — which is why the schedule in Part 8 is shorter than it would be for adjudicated record alone."));
 add(BL("Engineering accounts from organisations running these systems: platform teams, data teams, internal tooling groups. Richest source for P2, and the one where enough detail survives to follow the approach."));
 add(BL("Conference talks with substance — practitioner tracks rather than keynotes — where the numbers and the things that went wrong usually appear in the second half."));
@@ -317,12 +342,12 @@ add(BL("Sector and professional bodies, user groups and implementer communities 
 add(BL("Academic field studies and industry surveys with disclosed method, for the claims where someone has actually measured."));
 add(BL("For failure evidence specifically: audit offices, data-protection authorities, public inquiries and sector regulators, which describe operational systems in more technical detail, and under far more stringent verification, than any engineering account."));
 
-add(H2("5.7 Where this will be hard, named in advance"));
+add(H2("5.8 Where this will be hard, named in advance"));
 add(BL("SIE 607. The programme's own documents record that no peer-reviewed measurement of permission-aware retrieval leakage, retrieval-evaluation methodology or data-contract outcomes was located. Expect P2 and P3 to carry almost everything here, with the gap stated in the text. This is consistent with the course's existing design, which is built around that absence."));
 add(BL("SIE 605. Measurement practice is mostly unpublished; what is published is benchmark results rather than accounts of anyone measuring their own system. Expect a higher proportion of P3 and of labelled constructed examples than elsewhere."));
 add(BL("Anything touching the most recent twelve months. Practice gets documented eighteen months after it is adopted. Where the volume describes current practice it says how well attested it is, and a thinly attested practice is taught as thinly attested rather than smoothed into doctrine."));
 
-add(H2("5.8 Every chapter yields an artefact"));
+add(H2("5.9 Every chapter yields an artefact"));
 add(P("The distinction between a textbook chapter and a professional one is that the professional chapter leaves the reader holding something they can use on Monday. Each of the twelve chapters in each volume produces at least one of the following, fully worked rather than described:"));
 add(BL("A template or specimen document — an authority matrix, a data contract, a boundary specification section, a topology decision record, a verification dossier, rules of engagement, an incident report."));
 add(BL("A decision table or procedure — the verification standard keyed to the grid cells, the topology decision procedure, the review-protocol selector keyed to consequence."));
@@ -331,7 +356,7 @@ add(BL("A worked example carried end to end on one of the three sandbox systems,
 add(SP(140));
 add(P("The artefacts are collected into an appendix per volume as well as appearing in place, so that the volume doubles as a practitioner's toolkit. This is cheap to do while writing and effectively impossible to retrofit."));
 
-add(H2("5.9 What professional value means here, specifically"));
+add(H2("5.10 What professional value means here, specifically"));
 add(BL("Current practice distinguished from doctrine, explicitly. A practitioner's first question about any claim in this subject is how old it is. Every chapter separates what is invariant from what is current as at the month of writing, and the current material carries its date and its review date in the text, not in a preface."));
 add(BL("The conflicts taught as conflicts. The break-even literature on self-hosting disagrees with itself by a factor of twenty, and the AI-assisted-development trials disagree in sign. A volume that picks a side is worth less than one that explains why the settings differ and gives the reader the procedure for deciding their own case. The syllabus already understands this; the volumes must not smooth it away."));
 add(BL("The failure modes named and attributed. A practitioner buys a book for the things that went wrong, which they cannot learn safely any other way. Each volume carries the characteristic failures of its area, with the mechanism, the signal and the cost."));
@@ -377,25 +402,27 @@ add(BL("The conventions from handover Part 0.4, the Part 2.3 prohibition list, a
 add(BL("Instruction to write chapter by chapter and append as it goes, rather than planning the whole volume first — which is how the tool limit inside a long agent run is avoided."));
 
 add(H2("6.4 Case load per volume"));
-add(P("Listed per volume rather than by group, because the case families differ sharply between them and the research wave is briefed from this table. Distinct-case counts assume reuse under condition B6; placements are what the density requirement in Part 5.1 actually demands."));
+add(P("Listed per volume rather than by group, because the case families differ sharply and the research wave is briefed from this table. Cases is the floor each volume must reach under condition B2; Distinct is how many separate cases that implies once intra-volume reuse is capped at two under B6."));
 add(SP(100));
-add(TBL(["Volume","Principal case families","Distinct cases","Placements"],[
-  ["SIE 601 Foundations","Failure and value evidence across all sectors; practitioner role and accountability; duty of care and refusal; engagement and contracting.","20 to 25","~60"],
-  ["SIE 603 Systems of Record","Financial and ERP ledger integrity; student records and grade amendment; clinical records; public-sector entitlements; records retention and audit; migration. The heaviest structural case load in the programme.","25 to 30","~65"],
-  ["SIE 605 Language Models as Components","Measurement and evaluation practice; non-English and multilingual deployment; benchmark and vendor claims as grading material. The thinnest case base — see Part 5.6.","15 to 20","~55"],
-  ["SIE 607 Data Contracts and Retrieval","Improper data access and confused-deputy incidents; regulator decisions on access beyond entitlement; data sharing without basis. Hardest volume for case evidence — see Part 5.6.","15 to 20","~55"],
-  ["SIE 611 The Determinism Boundary","All families. Authority over entitlement-affecting decisions; automated decision-making under inquiry; human-oversight failures; audit evidence and reversal. Carries the most anchors.","30 to 35","~70"],
-  ["SIE 613 Deployment Topologies","Deployment and serving failures; cost and capacity misjudgement; residency and cross-border constraints; energy, lifecycle and hardware disposal.","20 to 25","~60"],
-  ["SIE 615 Security and Adversarial Exposure","Attacks on tool-using and agentic systems; identity and privilege abuse; secrets exposure; supply chain; insider and authorised misuse; incident response.","25 to 30","~65"],
-  ["SIE 617 AI-Directed Construction","Delivery and migration failures; cutover and rollback; defect classes in delegated code; blast radius from deployment error; productivity measurement.","20 to 25","~60"],
-  ["Volume 0 The field monograph","The strongest anchors, read for the argument rather than for instruction. The gap claim tested against the comparative landscape.","20 to 25","~55"],
-  ["Accreditation rationale","Comparable programmes and their published curricula; accreditation precedents for the three-year professional master's; credit frameworks across systems.","10 to 15","~30"],
-], [1700, 4400, 1500, 1160]));
+add(TBL(["Volume","Principal case families","Distinct","Cases"],[
+  ["SIE 601 Foundations","Failure and value evidence across sectors; practitioner role and accountability; duty of care and refusal; engagement and contracting practice.","30 to 38","55"],
+  ["SIE 603 Systems of Record","Ledger and ERP integrity; student records and grade amendment; clinical records; entitlements; retention and audit; migration. Carries the most structural cases, so the 24-month quota binds here rather than the floor.","35 to 42","60"],
+  ["SIE 605 Language Models as Components","Measurement and evaluation practice; non-English and multilingual deployment; benchmark and vendor claims as grading material. Thinnest base — see Part 5.8.","28 to 34","50"],
+  ["SIE 607 Data Contracts and Retrieval","Entitlement-aware retrieval implementations; identity propagation; improper access and confused-deputy incidents; provenance. Hardest volume — see Part 5.8.","28 to 34","50"],
+  ["SIE 611 The Determinism Boundary","All families. Propose-then-commit implementations; authority over entitlement-affecting decisions; human-oversight design; audit evidence and reversal.","38 to 45","65"],
+  ["SIE 613 Deployment Topologies","Serving and deployment practice; cost and capacity decisions with published numbers; quantisation and edge measurement; residency; energy and lifecycle.","32 to 40","60"],
+  ["SIE 615 Security and Adversarial Exposure","Attacks on tool-using and agentic systems; identity and privilege design; secrets handling; supply chain; insider misuse; incident response practice.","35 to 42","60"],
+  ["SIE 617 AI-Directed Construction","Spec-first and delegated-construction practice; review protocols; migration and rollback rehearsal; defect classes; productivity measurement.","32 to 40","60"],
+  ["Volume 0 The field monograph","The strongest cases in the programme, read for the argument rather than for instruction. The gap claim tested against the comparative landscape.","30 to 38","50"],
+  ["Accreditation rationale","Comparable programmes and their published curricula; accreditation precedents; credit frameworks across systems.","20 to 26","30"],
+], [1700, 4760, 1100, 1800]));
 add(SP(140));
-add(P("Roughly five hundred and seventy-five placements against about two hundred distinct cases. The arithmetic only works because of reuse, which is why the case base is built once in its own wave and why condition B6 exists to stop reuse becoming repetition.", {size:21}));
+add(P("Five hundred and forty placements against roughly two hundred and twenty distinct cases. The accreditation document is the one exception to the fifty floor: it is thirty pages rather than a volume, and its cases are programmes rather than deployments.", {size:21}));
+add(SP(140));
+
 
 add(H2("6.5 Verification"));
-add(P("One verification agent per volume, given the volume, the canon pack, the merged evidence base and the case base — but not the authoring brief, so that it checks the text rather than the intention behind it. The gate list is Part 7: twenty-nine conditions in six groups, with hard fails on evidence integrity, case evidence and honesty."));
+add(P("One verification agent per volume, given the volume, the canon pack, the merged evidence base and the case base — but not the authoring brief, so that it checks the text rather than the intention behind it. The gate list is Part 7: thirty-four conditions in six groups, with hard fails on evidence integrity, case evidence and honesty."));
 
 add(H2("6.6 Binding and delivery"));
 add(P("Each volume is bound as one continuous Word file, appended chapter by chapter as it is written, so that a volume is always a single readable document rather than a folder of fragments. Per-chapter files ship alongside as extras, not instead. Every volume also appends to a single programme compendium, so that the whole Year 1 corpus exists as one continuous file as well — the compendium is the bound book and the ten volumes are its parts."));
@@ -404,7 +431,7 @@ add(P("Each turn delivers one archive containing the compendium as it stands, ev
 // ---------- PART 7 ----------
 add(H1("Part 7 — Convergence conditions"));
 add(P("A volume is not finished when it is written. It is finished when it passes every condition below. These are checked by the verification agent against the canon pack, the merged evidence base and the case base — never against the authoring brief, so that the check is of the text rather than of the intention behind it."));
-add(P("Twenty-nine conditions in six groups. A hard fail returns the volume for targeted rewrite of the failing sections. A return is a defect to be corrected. A fix in place is corrected by the verification agent directly.", {b:true}));
+add(P("Thirty-four conditions in six groups. A hard fail returns the volume for targeted rewrite of the failing sections. A return is a defect to be corrected. A fix in place is corrected by the verification agent directly.", {b:true}));
 
 add(H2("7.1 Group A — Evidence integrity"));
 add(TBL(["","Condition","Disposition"],[
@@ -417,15 +444,20 @@ add(TBL(["","Condition","Disposition"],[
 
 add(H2("7.2 Group B — Case evidence"));
 add(TBL(["","Condition","Disposition"],[
-  ["B1","Trigger: every practice claim, tool or technique claim, causal claim, recommended pattern and warning carries a case. Applied by the says-who test in Part 5.1, sentence by sentence. Definitions, legal text and self-standing argument are exempt and are excluded from the count.","Hard fail"],
-  ["B2","Density: no stretch of more than seven hundred words of claim-bearing body text without a case. Measured mechanically across the volume, not estimated.","Hard fail"],
-  ["B3","Every case carries tier, the organisation named or the source's stated reason for anonymity, the date of the work described, the documenting source, and the access date.","Hard fail"],
-  ["B4","Every chapter contains at least two cases at P1, P2 or F1 — that is, at least two that rest on something stronger than corroborated report.","Hard fail"],
-  ["B5","Every P3 or F3 case carries at least three independent attestations, named and dated, with the chain recorded. Three sites repeating one original is one attestation; verification checks the chain, not the count.","Hard fail"],
-  ["B6","No Tier 4 material supports any claim. Where it appears it is labelled as grading material.","Hard fail"],
-  ["B7","Every constructed example is labelled as constructed in the text, with a statement of what was searched for and not found. An unlabelled constructed case is treated as an invented citation.","Hard fail"],
-  ["B8","Where a case is reused from another volume or chapter, it draws a different aspect. No verbatim repetition of a case treatment anywhere in the programme.","Return"],
-  ["B9","Currency: practice described as current is dated, and its attestation strength stated. A thinly attested recent practice is taught as thinly attested, never smoothed into doctrine.","Return"],
+  ["B1","Trigger: every practice claim, tool or technique claim, causal claim, recommended pattern and warning carries a case, by the says-who test in Part 5.1. Definitions, legal text and self-standing argument are exempt and excluded from the count.","Hard fail"],
+  ["B2","Volume floor: at least 50 cases. Counted mechanically.","Hard fail"],
+  ["B3","Chapter floor: at least 4 cases in every chapter. Checked chapter by chapter, never on the volume average. This is the evenness condition.","Hard fail"],
+  ["B4","Chapter ceiling: no more than 8. A chapter above this is holding evidence the thin chapters need.","Return"],
+  ["B5","Local density: no stretch of more than seven hundred words of claim-bearing body text without a case.","Hard fail"],
+  ["B6","Reuse within the volume: no case used more than twice, and the two uses in different chapters drawing different aspects. Fifty placements from twenty recycled cases fails here.","Hard fail"],
+  ["B7","Currency, volume level: at least 60 per cent of cases dated within 24 months of writing, at least 80 per cent within 48 months, the remainder flagged structural.","Hard fail"],
+  ["B8","Currency, chapter level: at least half of every chapter's cases within 24 months. Stops a healthy volume average hiding a chapter built on old material.","Hard fail"],
+  ["B9","Currency, claim level: any case supporting a claim about current practice, tooling, cost or model behaviour is within 24 months, with no structural exemption available. If the only instance is older, the claim is rewritten as history or dropped.","Hard fail"],
+  ["B10","Every case carries tier, the organisation named or the source's stated reason for anonymity, the date the work described happened, the publication date, the documenting source, and the access date. A 2026 write-up of a 2021 migration is dated 2021.","Hard fail"],
+  ["B11","Every chapter contains at least two cases at P1, P2 or F1 — at least two resting on something stronger than corroborated report.","Hard fail"],
+  ["B12","Every P3 or F3 case carries at least three independent attestations, named and dated, with the chain recorded. Three sites repeating one original is one attestation; verification checks the chain, not the count.","Hard fail"],
+  ["B13","No Tier 4 material supports any claim. Where it appears it is labelled as grading material.","Hard fail"],
+  ["B14","Every constructed example is labelled as constructed, with a statement of what was searched for and not found. An unlabelled constructed case is treated as an invented citation.","Hard fail"],
 ], [420, 6500, 1240]));
 
 add(H2("7.3 Group C — Structural completeness"));
@@ -434,7 +466,7 @@ add(TBL(["","Condition","Disposition"],[
   ["C2","Every learning outcome in the syllabus entry is addressed by at least one chapter, traceably, with the mapping stated.","Return"],
   ["C3","The laboratory manual covers every item in the course's laboratory programme, with seed data, measurement templates and expected result ranges.","Return"],
   ["C4","Assessment bank complete: three variants of the Lane 1 secure instrument, the Lane 2 briefs, and weights matching the syllabus assessment table exactly.","Return"],
-  ["C5","Artefact appendix: at least one fully worked artefact per chapter, per Part 5.8.","Return"],
+  ["C5","Artefact appendix: at least one fully worked artefact per chapter, per Part 5.9.","Return"],
   ["C6","Open-item register complete and matching every reserved token emitted in the text.","Return"],
 ], [420, 6500, 1240]));
 
@@ -478,21 +510,21 @@ add(P("The case requirement moves this estimate, though less than it first appea
 add(H2("8.1 The estimate, at the full standard"));
 add(TBL(["#","Stage","Parallel","Wall clock"],[
   ["1","Canon pack C1 to C8, the case taxonomy, and the anchor shortlist. Serial, by hand, because every volume inherits it.","No","35 to 45 min"],
-  ["2","Research wave: ten evidence agents and eight case agents. Tool-call heavy. The case agents dominate, but practice evidence is abundant where the search is aimed properly — see Part 5.6 — and most of their time goes on recording attestation chains rather than on finding material.","18","40 to 50 min"],
+  ["2","Research wave: ten evidence agents and eight case agents. Tool-call heavy, and the binding constraint is now the 24-month quota rather than the raw count: recent practice is less documented than settled practice, so the last fifteen per cent of each volume's current cases costs as much as the first eighty.","18","45 to 60 min"],
   ["3","Merge: evidence ledgers into one base, case dossiers into one case base, then map cases onto volumes and sections so that no writing agent has to go looking.","No","20 to 25 min"],
   ["4","Writing wave: ten agents. Longer than unillustrated prose, because a case every six hundred words is slower to write and each carries five fields of apparatus.","10","75 to 95 min"],
-  ["5","Verification wave: ten agents against the twenty-nine conditions.","10","25 to 30 min"],
+  ["5","Verification wave: ten agents against the thirty-four conditions.","10","25 to 30 min"],
   ["6","Return cycle: targeted rewrite of failing sections, then re-verification. Partial — typically four to six volumes.","4 to 6","20 to 30 min"],
   ["7","Binding, compendium, archive.","Partly","15 to 20 min"],
 ], [460, 5500, 940, 2460]));
 add(SP(140));
-add(P("Total: three hours fifty to four hours fifty. Call it four and a quarter hours as the planning figure.", {b:true}));
+add(P("Total: four hours five to five hours five. Call it four and a half hours as the planning figure.", {b:true}));
 
 add(H2("8.2 If three hours is a hard cap"));
 add(P("Then something gives, and it should be chosen rather than discovered. Three options, in order of how much I would recommend them."));
 add(SP(100));
 add(TBL(["Option","What changes","What it costs"],[
-  ["Seven volumes at the full standard","SIE 611, 601, 603, 617 and Volume 0 — the author's own first and second waves — plus the accreditation rationale and one of 605, 613 or 615. The remaining three follow in a second session.","Nothing in quality. The case base built in this run carries forward, so the second session is substantially faster than the first. This is the option I would take."],
+  ["Six volumes at the full standard","SIE 611, 601, 603, 617 and Volume 0 — the author's own first and second waves — plus the accreditation rationale. The remaining four follow in a second session.","Nothing in quality. The case base built in this run carries forward, so the second session is substantially faster than the first. This is the option I would take."],
   ["Ten volumes, density relaxed to one case per 1,200 words","Roughly half the placements, about 290 instead of 575. The distinct-case count barely moves, because the research wave still has to build the base.","The books become well-illustrated rather than evidence-led. Defensible, but it is a different book, and the difference is exactly what the requirement was asking for."],
   ["Ten volumes, chapters cut to 1,500 words","Fewer words means fewer case slots at the same density.","Thin at Level 7. A 1,500-word chapter carrying three cases has no room left for the argument. I would not."],
 ], [2200, 4000, 3160]));
@@ -502,10 +534,10 @@ add(P("The reason the first option is better than the second: the expensive stag
 add(H2("8.3 What would push even that over"));
 add(BL("Attestation chains that collapse on inspection. A practice that looks widely reported often turns out to be one account quoted by everyone else, which fails B5 and costs a replacement search. This is the commonest way the case wave loses time, and it is the reason the chain is recorded rather than the count."));
 add(BL("Sources behind paywalls or on hosts that refuse automated fetching. Standards bodies are the specific worry — ISO texts are paid, and several Appendix C items for SIE 603 and SIE 611 are ISO standards. An unreachable primary becomes a recorded finding rather than a blocker, but those open items then close as evidenced-unreachable rather than closed."))
-add(BL("Hard fails clustering in one volume. SIE 607 is the candidate, for the reasons in Part 5.7. If it fails B2 and B4 repeatedly the right answer is condition 7.7, third bullet — let it converge with its gaps stated — not a third rewrite."));
+add(BL("Hard fails clustering in one volume. SIE 607 is the candidate, for the reasons in Part 5.8. If it fails B2 and B3 repeatedly the right answer is condition 7.7, third bullet — let it converge with its gaps stated — not a third rewrite."));
 add(BL("Agent failures. Thirty-eight invocations plus a return cycle; some will fail or return short. One retry is inside the bands above."));
 add(SP(140));
-add(P("Recommendation. Seven volumes at the full standard in this session, three in the next, with the case base built once and shared. If the window is four and a half hours rather than three, all ten fit at the full standard with the return cycle intact.", {b:true}));
+add(P("Recommendation. Six volumes at the full standard in this session, four in the next, with the case base built once and shared. If the window is four and a half to five hours rather than three, all ten fit at the full standard with the return cycle intact.", {b:true}));
 
 add(H1("Part 9 — Launch decisions"));
 add(P("All five are settled. Decision 1 is the one that could not be defaulted and that reshapes content across four volumes; decisions 2 to 5 are taken on the recommended defaults."));
@@ -518,7 +550,7 @@ add(TBL(["#","Decision","Why it mattered","Resolution"],[
   ["5","Invented cases or real ones?","Still open in the master plan. It governs the C5 sandbox specification and every worked example in all ten volumes.","Invented, composited from real constraints, and labelled as such. Real cases are more persuasive but commit the author to disclosing client design detail — and that detail would be distributed across thirty agent invocations and into a published corpus, which is not a trade worth making for rhetorical force."],
 ], [520, 2380, 3300, 3160]));
 add(SP(200));
-add(P("One scope decision remains, and it is Part 8.2: seven volumes at the full case standard in this session, or ten with the density relaxed. Say which, and the run begins at stage 1 — the canon pack — whose first job is to resolve defects D1, D2 and D5 and to fix the case taxonomy.", {b:true, size:23}));
+add(P("One scope decision remains, and it is Part 8.2: six volumes at the full case standard in this session, or ten with the density relaxed. Say which, and the run begins at stage 1 — the canon pack — whose first job is to resolve defects D1, D2 and D5 and to fix the case taxonomy.", {b:true, size:23}));
 
 // ---------- DOC ----------
 const doc = new Document({
