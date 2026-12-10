@@ -46,7 +46,7 @@
 
 **3A** 0 80 years (example) · 1 12 years · 2 14 metres · 3 the school
 
-**3B** 0 1998 (example) · 1 1946 · 2 220 · 3 the Shop
+**3B** 0 1998 (example) · 1 1946 · 2 free · 3 the Shop
 
 **3C** 0 400 m (example) · 1 2 km · 2 900 m · 3 150 m
 

@@ -92,10 +92,13 @@ fig(10, '3', 'data', 'Four people in the class',
 fig(11, '3', 'document', 'The evening timetable',
     lambda: P.register('HILL ROAD SCHOOL · EVENING',
                        (['Class', 'Day', 'Time', 'Room'], [0.28, 0.26, 0.24, 0.22]),
+                       # The three cells 3B asks for are blank: the room for
+                       # 1B, the time for 2A, the day for Computers. They come
+                       # from the audio. Row 1 is the worked example.
                        [('English 1A', 'Monday', '18.00', '11'),
-                        ('English 1B', 'Tuesday', '18.00', '12'),
-                        ('English 2A', 'Monday', '19.30', '14'),
-                        ('Computers', 'Thursday', '18.30', '20')]))
+                        ('English 1B', 'Tuesday', '18.00', ''),
+                        ('English 2A', 'Monday', '', '14'),
+                        ('Computers', '', '18.30', '20')]))
 
 fig(12, '3', 'data', 'Six things on a desk',
     lambda: P.object_cards([(1, 'pen', None), (2, 'key', None), (3, 'bottle', None),

@@ -63,8 +63,10 @@ fig(10, '3', 'data', 'Four voices about hobbies',
                          label_size=34))
 fig(11, '3', 'document', 'A notice about the clubs',
     lambda: P.notice('FREE TIME AT HILL ROAD', [
-        ('Dancing', 'Monday 19.00'), ('Painting', 'Tuesday 18.00'),
-        ('Swimming', 'Thursday 17.30'), ('Chess', 'Friday 19.30'),
+        # Dancing is the worked example; the other three times come from
+        # the audio, which gives all four.
+        ('Dancing', 'Monday 19.00'), ('Painting', ''),
+        ('Swimming', ''), ('Chess', ''),
         'Everyone can come. It is free.']))
 fig(12, '3', 'lexis', 'Four more things to do',
     lambda: P.object_cards([(1, 'camera', None), (2, 'guitar', None),

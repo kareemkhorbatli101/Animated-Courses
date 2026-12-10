@@ -63,9 +63,10 @@ fig(11, '3', 'data', 'A grid to complete',
 fig(12, '3', 'document', 'Who is in which club',
     lambda: P.register('CLUBS · WHO IS IN THEM',
                        (['Name', 'Club', 'Day'], [0.34, 0.34, 0.32]),
-                       [('Omar', 'Football', 'Monday'), ('Ben', 'Music', 'Tuesday'),
-                        ('Nadia', 'Cooking', 'Thursday'), ('Lili', 'Swimming',
-                                                           'Saturday')]))
+                       # Only Omar's club is printed -- the worked example.
+                       # The other three come from the audio.
+                       [('Omar', 'Football', 'Monday'), ('Ben', '', 'Tuesday'),
+                        ('Nadia', '', 'Thursday'), ('Lili', '', 'Saturday')]))
 
 fig(13, '4', 'data', 'Ben asks Omar',
     lambda: P.two_talk('street', 'ben', 'omar', 'Can you play football?',

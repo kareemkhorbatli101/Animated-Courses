@@ -46,10 +46,12 @@ fig(10, '3', 'data', 'Four people, four times',
 fig(11, '3', 'document', 'A week at the school',
     lambda: P.register('HILL ROAD SCHOOL · THIS WEEK',
                        (['Day', 'Class', 'Time'], [0.34, 0.34, 0.32]),
+                       # The day and time 3B asks for are blank: they come
+                       # from the audio. The two 18.00 rows are the example.
                        [('Monday', 'English 1A', '18.00'),
                         ('Wednesday', 'English 1A', '18.00'),
-                        ('Friday', 'English 1B', '19.30'),
-                        ('Saturday', 'Computers', '10.00')]))
+                        ('', 'English 1B', ''),
+                        ('Saturday', 'Computers', '')]))
 fig(12, '3', 'data', 'Three people in a day',
     lambda: P.people_row([('nadia', '1', 'offer', 'tray'), ('sam', '2', 'stand',
                                                             'timetable'),

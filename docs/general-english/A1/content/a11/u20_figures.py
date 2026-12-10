@@ -63,14 +63,17 @@ fig(11, '3', 'document', 'What they will do',
     lambda: P.register('NEXT MONTH · HILL ROAD',
                        (['Who', 'Where', 'When', 'How long'],
                         [0.24, 0.26, 0.24, 0.26]),
-                       [('Lili', 'Spain', '3 June', 'one year'),
-                        ('Omar', 'a new school', '1 September', 'four years'),
+                       # Lili's date is the worked example; the three cells 3B
+                       # asks for come from the audio.
+                       [('Lili', 'Spain', '3 June', ''),
+                        ('Omar', 'a new school', '', 'four years'),
                         ('Ben', 'the same shop', 'every day', 'no end!'),
-                        ('Rosa', 'the lake', 'in July', 'two weeks')]))
+                        ('Rosa', 'the lake', 'in July', '')]))
 fig(12, '3', 'data', 'A year of plans',
     lambda: P.calendar('THE YEAR AHEAD', ['JUNE', 'JULY', 'SEPT', 'DEC'],
-                       {0: ['Lili goes to Spain'], 1: ['Rosa at the lake'],
-                        2: ['Omar starts school'], 3: ['everyone comes home']}))
+                       # June only -- the worked example. The other three
+                       # months are what 3C asks the learner to write.
+                       {0: ['Lili goes to Spain']}))
 
 fig(13, '4', 'data', 'A last word at the cafe',
     lambda: P.two_talk('cafe', 'marek', 'nadia', 'Good luck in your new job!',

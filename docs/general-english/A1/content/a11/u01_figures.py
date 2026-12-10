@@ -112,8 +112,12 @@ fig(10, '3', 'data', 'Four voices',
 fig(11, '3', 'document', 'The class list',
     lambda: P.register('HILL ROAD SCHOOL · CLASS 1A',
                        (['Name', 'Country', 'Class'], [0.40, 0.34, 0.26]),
-                       [('Lili Chen', 'China', '1A'), ('Omar Haddad', 'Egypt', '1A'),
-                        ('Ana Silva', 'Brazil', '1A'), ('Jan Kowalski', 'Poland', '1A')]))
+                       # The Country cells the learner is asked for are blank:
+                       # they come from the audio. Lili's row stays filled as the
+                       # worked example. Printing all four made 3B answerable
+                       # with the sound off.
+                       [('Lili Chen', 'China', '1A'), ('Omar Haddad', '', '1A'),
+                        ('Ana Silva', '', '1A'), ('Jan Kowalski', '', '1A')]))
 
 fig(12, '3', 'lexis', 'Eight countries',
     lambda: P.flags(COUNTRIES, h=440))

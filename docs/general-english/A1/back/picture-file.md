@@ -24,7 +24,7 @@ a notice). There is no fifth job, and no figure is decoration.
 | 1.8 | Part 2 | contrast | Two words become one | I; a; m; I'm; one word; H; e; s; He's; She's; Y; o; u; r |
 | 1.9 | Part 2 | contrast | my, your, his and her | whose?; My; name is Lili; Your; name is Sam; His; name is Ben; Her; name is Nadia |
 | 1.10 | Part 3 | data | Four voices | 1; 2; 3; 4 |
-| 1.11 | Part 3 | document | The class list | HILL ROAD SCHOOL · CLASS 1A; Name; Country; Class; Lili Chen; China; 1A; Omar Haddad; Egypt; Ana Silva; Brazil; Jan Kowalski; Poland |
+| 1.11 | Part 3 | document | The class list | HILL ROAD SCHOOL · CLASS 1A; Name; Country; Class; Lili Chen; China; 1A; Omar Haddad; Ana Silva; Jan Kowalski |
 | 1.12 | Part 3 | lexis | Eight countries | England; Spain; Brazil; Japan; Poland; Nigeria; Egypt; Turkey |
 | 1.13 | Part 4 | contrast | A question and an answer | What's your name?; I'm Lili.; Where are you from?; I'm from China.; Are you a student?; Yes, I am. |
 | 1.14 | Part 4 | data | Marek introduces Omar | 12; Hello, Nadia. This is; Omar.; Hello, Omar! |
@@ -51,7 +51,7 @@ a notice). There is no fifth job, and no figure is decoration.
 | 2.8 | Part 2 | contrast | The short negative | i; s; n; o; t; isn't; one word; a; r; e; aren't; m; I'm not |
 | 2.9 | Part 2 | contrast | Yes and no answers | Is she a nurse?; Yes, she is.; Is he a teacher?; No, he isn't.; Are you from Egypt?; No, I'm not. |
 | 2.10 | Part 3 | data | Four people in the class | 1; 2; 3; 4 |
-| 2.11 | Part 3 | document | The evening timetable | HILL ROAD SCHOOL · EVENING; Class; Day; Time; Room; English 1A; Monday; 18.00; 11; English 1B; Tuesday; 12; English 2A; 19.30 |
+| 2.11 | Part 3 | document | The evening timetable | HILL ROAD SCHOOL · EVENING; Class; Day; Time; Room; English 1A; Monday; 18.00; 11; English 1B; Tuesday; English 2A; 14; Computers |
 | 2.12 | Part 3 | data | Six things on a desk | 1; 2; 3; 4; 5; 6 |
 | 2.13 | Part 4 | data | Asking in the class | Omar, what is this?; It's a ruler. |
 | 2.14 | Part 4 | contrast | Ask and answer | What's this?; It's a pen.; What's that?; It's a window.; Is this your bag?; Yes, it is. |
@@ -132,7 +132,7 @@ a notice). There is no fifth job, and no figure is decoration.
 | 5.8 | Part 2 | contrast | The negative | d; o; n; t; don't; one word |
 | 5.9 | Part 2 | contrast | Questions with do | Do you work on Monday?; Yes, I do.; Do they live here?; No, they don't.; What time do you start?; At nine. |
 | 5.10 | Part 3 | data | Four people, four times | 1; 2; 3; 4 |
-| 5.11 | Part 3 | document | A week at the school | HILL ROAD SCHOOL · THIS WEEK; Day; Class; Time; Monday; English 1A; 18.00; Wednesday; Friday; English 1B; 19.30; Saturday; Computers; 10.00 |
+| 5.11 | Part 3 | document | A week at the school | HILL ROAD SCHOOL · THIS WEEK; Day; Class; Time; Monday; English 1A; 18.00; Wednesday; English 1B; Saturday; Computers |
 | 5.12 | Part 3 | data | Three people in a day | 1; 2; 3 |
 | 5.13 | Part 4 | data | Lili asks about the day | What time do you open?; We open at seven. |
 | 5.14 | Part 4 | contrast | Ask about a day | What time do you get up?; At half past six.; Do you work on Sunday?; No, I don't.; When do you study?; In the evening. |
@@ -186,8 +186,8 @@ a notice). There is no fifth job, and no figure is decoration.
 | 7.8 | Part 2 | contrast | Asking the price | How much is a cake?; It's 2.50.; Do you like fish?; No, I don't.; Would you like tea?; Yes, please. |
 | 7.9 | Part 2 | data | Who likes what | tea; coffee; cake; fish; Nadia; Omar; Rosa |
 | 7.10 | Part 3 | data | Four orders | 1; 2; 3; 4 |
-| 7.11 | Part 3 | document | What the cafe sells | THE CAFE · TODAY; Thing; Price; How many; a sandwich; 3.50; 12; a cake; 2.50; 8; tea; 1.50; a lot; fish |
-| 7.12 | Part 3 | document | A shopping list | SHOPPING; bread; one; milk; two; eggs; six; apples; four; We do not have any fish. |
+| 7.11 | Part 3 | document | What the cafe sells | THE CAFE · TODAY; Thing; Price; How many; a sandwich; 3.50; 12; a cake; 8; tea; a lot; fish; 0 |
+| 7.12 | Part 3 | document | A shopping list | SHOPPING; bread; one; milk; eggs; apples; We do not have any fish. |
 | 7.13 | Part 4 | data | Omar orders | Can I have a cake,; please?; Of course. Anything to; drink? |
 | 7.14 | Part 4 | contrast | At the counter | Can I have a tea, please?; Here you are.; How much is that?; That's 1.50.; Do you have any cake?; Yes, we've got some. |
 | 7.15 | Part 5 | document | A longer menu | THE CAFE · ALL DAY; Food; soup and bread; 4.50; fish and rice; 6.00; a cheese sandwich; 3.50; Drink; coffee; 2.00; juice; 1.80 |
@@ -241,7 +241,7 @@ a notice). There is no fifth job, and no figure is decoration.
 | 9.9 | Part 2 | contrast | Questions with can | Can you swim?; Yes, I can.; Can he drive?; No, he can't.; Can I have some water?; Of course. |
 | 9.10 | Part 3 | data | Four voices to match | 1; 2; 3; 4 |
 | 9.11 | Part 3 | data | A grid to complete | ride a bike; play music; swim; Ben; Rosa; Omar |
-| 9.12 | Part 3 | document | Who is in which club | CLUBS · WHO IS IN THEM; Name; Club; Day; Omar; Football; Monday; Ben; Music; Tuesday; Nadia; Cooking; Thursday; Lili |
+| 9.12 | Part 3 | document | Who is in which club | CLUBS · WHO IS IN THEM; Name; Club; Day; Omar; Football; Monday; Ben; Tuesday; Nadia; Thursday; Lili; Saturday |
 | 9.13 | Part 4 | data | Ben asks Omar | SHOP; CAFE; Can you play football?; Yes, I can! |
 | 9.14 | Part 4 | contrast | Ask a friend | Can you cook?; A little.; Can you speak Spanish?; No, I can't.; Can you help me?; Yes, of course. |
 | 9.15 | Part 5 | document | A notice about the clubs | CLUBS AT HILL ROAD; Football; Monday 17.00; Music; Tuesday 18.00; Cooking; Thursday 18.30; You can come on any day. It is free. |
@@ -268,7 +268,7 @@ a notice). There is no fifth job, and no figure is decoration.
 | 10.9 | Part 2 | contrast | Questions about the past | Were you at home?; Yes, I was.; Was she at work?; No, she wasn't.; Where were they?; At the museum. |
 | 10.10 | Part 3 | data | Four people last weekend | 1; 2; 3; 4 |
 | 10.11 | Part 3 | data | Where everyone was | at home; at work; at the park; Saturday; Sunday |
-| 10.12 | Part 3 | document | The weather last week | LAST WEEK · THE WEATHER; Day; It was; We were; Friday; cold; at home; Saturday; sunny; at the park; Sunday; at the museum |
+| 10.12 | Part 3 | document | The weather last week | LAST WEEK · THE WEATHER; Day; It was; We were; Friday; cold; at home; Saturday; Sunday |
 | 10.13 | Part 4 | data | Nadia asks about the weekend | Where were you on; Sunday?; I was at the beach. |
 | 10.14 | Part 4 | contrast | Ask about the weekend | How was your weekend?; It was great.; Were you at home?; No, I wasn't.; Who were you with?; With my family. |
 | 10.15 | Part 5 | document | A note about a trip | A TRIP ON SATURDAY; Where; the beach; Bus; number 12; Time; 8.00; Price; 6.00; It was sunny. We were very happy. |
@@ -321,7 +321,7 @@ a notice). There is no fifth job, and no figure is decoration.
 | 12.8 | Part 2 | contrast | Questions and answers | Did you go to Spain?; Yes, I did.; Did she see the sea?; No, she didn't.; Where did they go?; To Nigeria. |
 | 12.9 | Part 2 | data | Who did what | went away; saw the sea; took a plane; Sam; Lili; Ben |
 | 12.10 | Part 3 | data | Four voices about last year | 1; 2; 3; 4 |
-| 12.11 | Part 3 | document | A birthday last year | OMAR'S BIRTHDAY; He got; a bike; We ate; a big cake; We gave him; a card; He was; eight; Everybody came to the party. |
+| 12.11 | Part 3 | document | A birthday last year | OMAR'S BIRTHDAY; He got; a bike; We ate; We gave him; He was; Everybody came to the party. |
 | 12.12 | Part 3 | lexis | Four ways to travel | 1; 2; 3; 4 |
 | 12.13 | Part 4 | data | Sam talks about last year | SHOP; CAFE; Where did you go last; year?; I went to Nigeria. |
 | 12.14 | Part 4 | contrast | Ask about last year | Where did you go?; I went to Spain.; Did you take a plane?; Yes, I did.; What did you see?; I saw the sea. |
@@ -349,7 +349,7 @@ a notice). There is no fifth job, and no figure is decoration.
 | 13.9 | Part 2 | contrast | Questions about now | What are you doing?; I'm waiting.; Is she working?; Yes, she is.; Are they eating?; No, they aren't. |
 | 13.10 | Part 3 | data | Four people to find | 1; 2; 3; 4 |
 | 13.11 | Part 3 | data | A moment in the class | Omar, are you; listening?; Yes, I am. |
-| 13.12 | Part 3 | document | Where everyone is | AT TWO O CLOCK; Who; Where; Ben; in the shop; Fatima; at the clinic; Marek; on the stairs; Rosa; in the park |
+| 13.12 | Part 3 | document | Where everyone is | AT TWO O CLOCK; Who; Where; Ben; in the shop; Fatima; Marek; Rosa |
 | 13.13 | Part 4 | data | Ben on the phone | SHOP; CAFE; What are you doing?; I'm waiting for the bus. |
 | 13.14 | Part 4 | contrast | Ask what is happening | What are you doing?; I'm cooking.; Where are you going?; To the shop.; Are you working today?; Yes, I am. |
 | 13.15 | Part 5 | document | A notice on the door | THE CAFE IS OPEN; Nadia; is cooking; Ben; is helping; The kitchen; is working; We are waiting for you. Come in! |
@@ -374,9 +374,9 @@ a notice). There is no fifth job, and no figure is decoration.
 | 14.7 | Part 2 | contrast | The short forms | I; a; m; g; o; n; I'm going; one word; S; h; e; She's going; W; r |
 | 14.8 | Part 2 | contrast | Questions about plans | Are you going to fly?; Yes, I am.; Is she going to stay?; No, she isn't.; When are you going?; On Monday. |
 | 14.9 | Part 2 | data | Who is going where | by plane; by train; next week; Sam; Lili; Rosa |
-| 14.10 | Part 3 | document | A week to complete | MY WEEK; Monday; Tuesday; Wednesday; Thursday; Friday; work; the clinic; the park |
+| 14.10 | Part 3 | document | A week to complete | MY WEEK; Monday; Tuesday; Wednesday; Thursday; Friday; work |
 | 14.11 | Part 3 | data | Four voices with plans | 1; 2; 3; 4 |
-| 14.12 | Part 3 | document | The airport board | HILL AIRPORT · TOMORROW; Flight; To; Time; HR 12; Lagos; 07.40; HR 20; Madrid; 11.15; HR 31; Beijing; 21.00 |
+| 14.12 | Part 3 | document | The airport board | HILL AIRPORT · TOMORROW; Flight; To; Time; HR 12; Lagos; 07.40; HR 20; Madrid; HR 31; Beijing |
 | 14.13 | Part 4 | data | Sam packs a suitcase | 12; I'm going to fly on; Monday.; Are you going to Lagos? |
 | 14.14 | Part 4 | contrast | Ask about a plan | What are you going to do?; I'm going to visit Spain.; When are you going?; Next week.; Are you going to fly?; Yes, I am. |
 | 14.15 | Part 5 | document | A plan on the board | THE SCHOOL TRIP; Where; the beach; When; Saturday; How; by train; Price; 6.00; We are going to meet at the station. |
@@ -429,7 +429,7 @@ a notice). There is no fifth job, and no figure is decoration.
 | 16.8 | Part 2 | contrast | Questions about free time | Do you like dancing?; Yes, I love it.; Does she like cooking?; No, she doesn't.; What do you like doing?; I like painting. |
 | 16.9 | Part 2 | data | Who likes what | music; sport; films; Ben; Omar; Rosa |
 | 16.10 | Part 3 | data | Four voices about hobbies | 1; 2; 3; 4 |
-| 16.11 | Part 3 | document | A notice about the clubs | FREE TIME AT HILL ROAD; Dancing; Monday 19.00; Painting; Tuesday 18.00; Swimming; Thursday 17.30; Chess; Friday 19.30; Everyone can come. It is free. |
+| 16.11 | Part 3 | document | A notice about the clubs | FREE TIME AT HILL ROAD; Dancing; Monday 19.00; Painting; Swimming; Chess; Everyone can come. It is free. |
 | 16.12 | Part 3 | lexis | Four more things to do | 1; 2; 3; 4 |
 | 16.13 | Part 4 | data | Ben asks about free time | What do you like doing?; I love cooking. |
 | 16.14 | Part 4 | contrast | Ask about free time | What do you like doing?; I like swimming.; Do you like music?; Yes, I love it.; Do you hate waiting?; Yes, I do. |
@@ -456,7 +456,7 @@ a notice). There is no fifth job, and no figure is decoration.
 | 17.8 | Part 2 | contrast | Asking and answering | Would you like a coffee?; Yes, please.; Would you like anything else?; No, thanks.; How would you like to pay?; By card, please. |
 | 17.9 | Part 2 | contrast | The short form | I; w; o; u; l; d; k; e; I'd like; one word; H; He'd like |
 | 17.10 | Part 3 | data | Four customers | 1; 2; 3; 4 |
-| 17.11 | Part 3 | document | What they paid | THE SHOP · TODAY; Who; Thing; Price; Paid; Rosa; a coat; 45; cash; Ben; a hat; 11; card; Lili |
+| 17.11 | Part 3 | document | What they paid | THE SHOP · TODAY; Who; Thing; Price; Paid; Rosa; a coat; 45; Ben; a hat; Lili; a bag; 18; Marek |
 | 17.12 | Part 3 | lexis | Four ways to pay | 1; 2; 3; 4 |
 | 17.13 | Part 4 | data | Buying a coat | SHOP; CAFE; I'd like this coat, please.; Would you like a bag? |
 | 17.14 | Part 4 | contrast | In the shop | I'd like this, please.; Of course.; Have you got a bigger one?; Yes, here you are.; How much is that?; That's 45 pounds. |
@@ -482,8 +482,8 @@ a notice). There is no fifth job, and no figure is decoration.
 | 18.7 | Part 2 | contrast | The word the | the + -est, always; It is; the oldest; shop in town.; She is; the busiest; person here. |
 | 18.8 | Part 2 | contrast | Asking which is best | Which shop is the cheapest?; The one on Hill Road.; Who is the busiest?; Nadia is.; What is the best day?; Saturday is the best. |
 | 18.9 | Part 2 | contrast | Two things and all things | TWO THINGS; ALL THE THINGS; My bag is bigger than yours.; My bag is the biggest.; Monday is busier than Sunday.; Monday is the busiest day. |
-| 18.10 | Part 3 | data | Three buildings | The school; The clinic; How old; 80 years; 12 years; How tall; 14 metres; 8 metres; How busy; 400 people; 90 people |
-| 18.11 | Part 3 | document | A table of places | HILL ROAD · THE PLACES; Place; Opened; People a day; Price; The Cafe; 1998; 90; cheap; The Shop; 1975; 220; cheapest; The School |
+| 18.10 | Part 3 | data | Three buildings | The school; The clinic; How old; 80 years; How tall; How busy |
+| 18.11 | Part 3 | document | A table of places | HILL ROAD · THE PLACES; Place; Opened; People a day; Price; The Cafe; 1998; 90; The Shop; 1975; The School; 400 |
 | 18.12 | Part 3 | data | Four people who live near | Nadia; Sam; Lili; Ben |
 | 18.13 | Part 4 | data | Talking about the town | SHOP; CAFE; Which street is the; quietest?; Park Street is. |
 | 18.14 | Part 4 | contrast | Four questions to ask | What is the best shop?; The one by the school.; What is the worst day?; Monday, I think.; Who is the oldest here?; Rosa is.; Which bus is the fastest?; The number 12. |
@@ -510,7 +510,7 @@ a notice). There is no fifth job, and no figure is decoration.
 | 19.8 | Part 2 | contrast | Giving advice | a good idea; a bad idea; do it now; You should; go to bed.; You shouldn't; go to work.; Take; this medicine. |
 | 19.9 | Part 2 | contrast | Have got and have not got | YES; NO; I've got a cold.; I haven't got the flu.; She's got a headache.; She hasn't got a temperature. |
 | 19.10 | Part 3 | data | Four people at the clinic | 1; 2; 3; 4 |
-| 19.11 | Part 3 | document | What the nurse wrote | THE CLINIC · TODAY; Who; The matter; Temperature; Advice; Ben; a headache; 37; drink water; Lili; a toothache; see the dentist; Rosa; a cold |
+| 19.11 | Part 3 | document | What the nurse wrote | THE CLINIC · TODAY; Who; The matter; Temperature; Advice; Ben; a headache; 37; drink water; Lili; a toothache; see the dentist; Rosa; go to bed |
 | 19.12 | Part 3 | document | The clinic times | THE CLINIC · HILL ROAD; Monday to Friday; 8.00 - 18.00; Saturday; 9.00 - 13.00; Sunday; closed; Please telephone for an appointment. |
 | 19.13 | Part 4 | data | Asking how a friend is | SHOP; CAFE; How are you today?; I've got a cold. |
 | 19.14 | Part 4 | contrast | Four things to say | How are you?; Not very well.; What's the matter?; My ear hurts.; You should see a doctor.; Yes, I will.; Get well soon!; Thank you. |
@@ -537,8 +537,8 @@ a notice). There is no fifth job, and no figure is decoration.
 | 20.8 | Part 2 | contrast | Then and next | LAST YEAR; NEXT YEAR; I lived in a small town.; I will live in a city.; I had one friend here.; I will have new friends.; I was a student.; I will be a teacher. |
 | 20.9 | Part 2 | contrast | Four questions from the book | Where are you from?; I am from Hill Road.; What did you do yesterday?; I worked in the cafe.; What will you do next week?; I will go to Spain.; Would you like a coffee?; Yes, please! |
 | 20.10 | Part 3 | data | Four people and their plans | Lili; Omar; Ben; Rosa |
-| 20.11 | Part 3 | document | What they will do | NEXT MONTH · HILL ROAD; Who; Where; When; How long; Lili; Spain; 3 June; one year; Omar; a new school; 1 September; four years; Ben |
-| 20.12 | Part 3 | data | A year of plans | THE YEAR AHEAD; JUNE; JULY; SEPT; DEC; Lili goes to Spain; Rosa at the lake; Omar starts school; everyone comes home |
+| 20.11 | Part 3 | document | What they will do | NEXT MONTH · HILL ROAD; Who; Where; When; How long; Lili; Spain; 3 June; Omar; a new school; four years; Ben; the same shop; every day |
+| 20.12 | Part 3 | data | A year of plans | THE YEAR AHEAD; JUNE; JULY; SEPT; DEC; Lili goes to Spain |
 | 20.13 | Part 4 | data | A last word at the cafe | Good luck in your new; job!; Thank you. I will miss; you. |
 | 20.14 | Part 4 | contrast | Things to say at the end | Good luck!; Thank you!; I will miss you.; I will miss you too.; Keep in touch.; I promise.; See you soon!; See you in June! |
 | 20.15 | Part 5 | document | A letter to everyone | A LETTER FROM LILI; To; everyone on Hill Road; Day; 2 June; News; a new job in Spain; Back; next June; Thank you for a wonderful year. I will write every month. |

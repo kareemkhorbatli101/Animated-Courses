@@ -43,7 +43,10 @@
 
 **Part 3 · Listening**
 
-**3A** 0 the park (example) · 1 the museum · 2 the cafe · 3 the school
+**3A** 0 1 (example) · 1 4 · 2 3 · 3 2
+*(The four sets of directions are numbered in the order they are heard.
+The place names stay on the map: the learner needs them to find the
+building, and the number is what the audio supplies.)*
 
 **3B** 0 ten (example) · 1 21.00 · 2 8.00 · 3 21.00
 

@@ -63,10 +63,12 @@ fig(11, '3', 'document', 'What the nurse wrote',
     lambda: P.register('THE CLINIC · TODAY',
                        (['Who', 'The matter', 'Temperature', 'Advice'],
                         [0.22, 0.28, 0.22, 0.28]),
+                       # Ben's row is the worked example. Rosa's complaint and
+                       # temperature and Omar's advice are what 3B asks for.
                        [('Ben', 'a headache', '37', 'drink water'),
                         ('Lili', 'a toothache', '37', 'see the dentist'),
-                        ('Rosa', 'a cold', '38', 'go to bed'),
-                        ('Omar', 'a backache', '36', 'no football')]))
+                        ('Rosa', '', '', 'go to bed'),
+                        ('Omar', 'a backache', '36', '')]))
 fig(12, '3', 'document', 'The clinic times',
     lambda: P.notice('THE CLINIC · HILL ROAD', [
         ('Monday to Friday', '8.00 - 18.00'), ('Saturday', '9.00 - 13.00'),

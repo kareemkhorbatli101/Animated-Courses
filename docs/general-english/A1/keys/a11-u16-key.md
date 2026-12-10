@@ -42,7 +42,8 @@
 
 **3A** 0 1 (example) · 1 2 · 2 3 · 3 4
 
-**3B** 0 Monday 19.00 (example) · 1 Thursday 17.30 · 2 Friday 19.30 · 3 free
+**3B** 0 Monday 19.00 (example) · 1 Thursday 17.30 · 2 Friday 19.30 ·
+3 Tuesday 18.00
 
 **3C** 0 1 (example) · 1 2 · 2 3 · 3 4
 

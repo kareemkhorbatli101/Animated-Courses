@@ -58,10 +58,12 @@ fig(11, '3', 'document', 'What they paid',
     lambda: P.register('THE SHOP · TODAY',
                        (['Who', 'Thing', 'Price', 'Paid'], [0.24, 0.28, 0.24,
                                                             0.24]),
-                       [('Rosa', 'a coat', '45', 'cash'), ('Ben', 'a hat', '11',
-                                                           'card'),
-                        ('Lili', 'a bag', '18', 'card'), ('Marek', 'a book', '7',
-                                                          'cash')]))
+                       # Rosa's row is the worked example. Ben's price, Marek's
+                       # thing and the whole Paid column are blank: 3B asks for
+                       # them, and leaving two of four Paid cells filled would
+                       # have given the third away by elimination.
+                       [('Rosa', 'a coat', '45', ''), ('Ben', 'a hat', '', ''),
+                        ('Lili', 'a bag', '18', ''), ('Marek', '', '7', '')]))
 fig(12, '3', 'lexis', 'Four ways to pay',
     lambda: P.object_cards([(1, 'coin', None), (2, 'badge', 'blue'),
                             (3, 'phone', None), (4, 'envelope', None)],

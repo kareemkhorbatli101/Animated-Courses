@@ -53,7 +53,9 @@ fig(9, '2', 'data', 'Who is going where',
 
 fig(10, '3', 'document', 'A week to complete',
     lambda: P.calendar('MY WEEK', DAYS,
-                       {0: ['work'], 2: ['the clinic'], 4: ['the park']}))
+                       # Monday only: the rest of the week is what 3A asks the
+                       # learner to fill in from the audio.
+                       {0: ['work']}))
 fig(11, '3', 'data', 'Four voices with plans',
     lambda: P.people_row([('rosa', '1', 'carry', 'basket'),
                           ('marek', '2', 'hold', 'toolbox'),
@@ -62,8 +64,9 @@ fig(11, '3', 'data', 'Four voices with plans',
 fig(12, '3', 'document', 'The airport board',
     lambda: P.register('HILL AIRPORT · TOMORROW',
                        (['Flight', 'To', 'Time'], [0.30, 0.38, 0.32]),
-                       [('HR 12', 'Lagos', '07.40'), ('HR 20', 'Madrid', '11.15'),
-                        ('HR 31', 'Beijing', '21.00')]))
+                       # Two of the three times are blank: 3C asks for them.
+                       [('HR 12', 'Lagos', '07.40'), ('HR 20', 'Madrid', ''),
+                        ('HR 31', 'Beijing', '')]))
 
 fig(13, '4', 'data', 'Sam packs a suitcase',
     lambda: P.two_talk('door', 'sam', 'marek', "I'm going to fly on Monday.",

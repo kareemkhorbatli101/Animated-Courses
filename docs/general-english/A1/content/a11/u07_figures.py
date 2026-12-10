@@ -55,11 +55,14 @@ fig(10, '3', 'data', 'Four orders',
 fig(11, '3', 'document', 'What the cafe sells',
     lambda: P.register('THE CAFE · TODAY',
                        (['Thing', 'Price', 'How many'], [0.40, 0.30, 0.30]),
-                       [('a sandwich', '3.50', '12'), ('a cake', '2.50', '8'),
-                        ('tea', '1.50', 'a lot'), ('fish', '5.00', '0')]))
+                       # Three of the four prices are blank: 3B asks for them
+                       # and they come from the audio. The sandwich is the example.
+                       [('a sandwich', '3.50', '12'), ('a cake', '', '8'),
+                        ('tea', '', 'a lot'), ('fish', '', '0')]))
 fig(12, '3', 'document', 'A shopping list',
     lambda: P.notice('SHOPPING', [
-        ('bread', 'one'), ('milk', 'two'), ('eggs', 'six'), ('apples', 'four'),
+        # 3C asks how many of each: only the example is printed.
+        ('bread', 'one'), ('milk', ''), ('eggs', ''), ('apples', ''),
         'We do not have any fish.']))
 
 fig(13, '4', 'data', 'Omar orders',

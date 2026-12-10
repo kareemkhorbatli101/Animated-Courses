@@ -67,8 +67,10 @@ fig(11, '3', 'data', 'Where everyone was',
 fig(12, '3', 'document', 'The weather last week',
     lambda: P.register('LAST WEEK · THE WEATHER',
                        (['Day', 'It was', 'We were'], [0.34, 0.33, 0.33]),
-                       [('Friday', 'cold', 'at home'), ('Saturday', 'sunny', 'at the park'),
-                        ('Sunday', 'cold', 'at the museum')]))
+                       # Friday is the worked example; Saturday's weather and
+                       # both places come from the audio.
+                       [('Friday', 'cold', 'at home'), ('Saturday', '', ''),
+                        ('Sunday', 'cold', '')]))
 
 fig(13, '4', 'data', 'Nadia asks about the weekend',
     lambda: P.two_talk('cafe', 'lili', 'nadia', 'Where were you on Sunday?',

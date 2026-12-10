@@ -63,8 +63,10 @@ fig(11, '3', 'data', 'A moment in the class',
 fig(12, '3', 'document', 'Where everyone is',
     lambda: P.register('AT TWO O CLOCK',
                        (['Who', 'Where'], [0.42, 0.58]),
-                       [('Ben', 'in the shop'), ('Fatima', 'at the clinic'),
-                        ('Marek', 'on the stairs'), ('Rosa', 'in the park')]))
+                       # Ben's row is the worked example; the other three
+                       # places come from the audio.
+                       [('Ben', 'in the shop'), ('Fatima', ''),
+                        ('Marek', ''), ('Rosa', '')]))
 
 fig(13, '4', 'data', 'Ben on the phone',
     lambda: P.two_talk('street', 'ben', 'lili', 'What are you doing?',

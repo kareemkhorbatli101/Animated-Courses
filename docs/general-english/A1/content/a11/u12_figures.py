@@ -58,8 +58,9 @@ fig(10, '3', 'data', 'Four voices about last year',
                           ('fatima', '4', 'stand', None)], label_size=34))
 fig(11, '3', 'document', 'A birthday last year',
     lambda: P.notice("OMAR'S BIRTHDAY", [
-        ('He got', 'a bike'), ('We ate', 'a big cake'),
-        ('We gave him', 'a card'), ('He was', 'eight'),
+        # Only the bike is printed -- the worked example for 3B.
+        ('He got', 'a bike'), ('We ate', ''),
+        ('We gave him', ''), ('He was', ''),
         'Everybody came to the party.']))
 fig(12, '3', 'lexis', 'Four ways to travel',
     lambda: P.object_cards([(1, 'plane', None), (2, 'train', 'green'),

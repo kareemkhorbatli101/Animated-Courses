@@ -53,16 +53,25 @@ fig(9, '2', 'contrast', 'Two things and all things',
 fig(10, '3', 'data', 'Three buildings',
     lambda: P.compare_two(('The school', 'board', 'blue'),
                           ('The clinic', 'plant', 'teal'),
-                          [('How old', '80 years', '12 years'),
-                           ('How tall', '14 metres', '8 metres'),
-                           ('How busy', '400 people', '90 people')]))
+                          # The school's age is the worked example and every
+                          # other cell is blank -- the audio fills them. The
+                          # clinic's `8 metres` had to go too: a learner reading
+                          # `metres` off the clinic has been told the unit of the
+                          # school's answer, and the two How busy figures gave
+                          # item 3 away by comparison.
+                          [('How old', '80 years', ''),
+                           ('How tall', '', ''),
+                           ('How busy', '', '')]))
 fig(11, '3', 'document', 'A table of places',
     lambda: P.register('HILL ROAD · THE PLACES',
                        (['Place', 'Opened', 'People a day', 'Price'],
                         [0.31, 0.21, 0.26, 0.22]),
-                       [('The Cafe', '1998', '90', 'cheap'),
-                        ('The Shop', '1975', '220', 'cheapest'),
-                        ('The School', '1946', '400', 'free')]))
+                       # The Cafe's row is the worked example. The Price column
+                       # goes entirely: it printed the word `cheapest`, which was
+                       # item 3's answer in full.
+                       [('The Cafe', '1998', '90', ''),
+                        ('The Shop', '1975', '', ''),
+                        ('The School', '', '400', '')]))
 # The distances used to be printed under each face, which made the listening
 # task answerable with the sound off. The picture now says only who the four
 # people are; how far each one lives comes from the audio.
