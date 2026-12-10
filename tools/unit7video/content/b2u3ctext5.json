@@ -1,0 +1,361 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 3",
+ "number": "Case Text 5",
+ "title": "The discount that moved the cost",
+ "titleAr": "الخصم الذي حرّك الكلفة",
+ "setting": "Case pack · the unit price fell seven per cent and the landed cost rose a dollar ten, because freight is charged by the box",
+ "settingAr": "حزمة الحالات · انخفض سعر الوحدة سبعة بالمئة وارتفعت الكلفة الواصلة دولاراً وعشرة سنتات، لأن الشحن يُحسب بالصندوق",
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "What the supplier offered, and on what condition",
+    "ar": "ما عرضه المورّد، وبأي شرط",
+    "icon": "price_gap"
+   },
+   {
+    "en": "Two costs that are charged per container, not per tool",
+    "ar": "كلفتان تُحسبان بالحاوية لا بالأداة",
+    "icon": "cargo_ship"
+   },
+   {
+    "en": "The result of Karim's two calculations",
+    "ar": "نتيجة حسابي كريم",
+    "icon": "variance"
+   },
+   {
+    "en": "The question Rami asked that found a third option",
+    "ar": "السؤال الذي سأله رامي فوجد خياراً ثالثاً",
+    "icon": "question"
+   }
+  ],
+  "teaser": {
+   "en": "A supplier offers seven per cent off if you take enough. The unit price falls. Can the landed cost rise at the same time?",
+   "ar": "يعرض مورّد خصماً سبعة بالمئة إن أخذت كفاية. وينخفض سعر الوحدة. فهل ترتفع الكلفة الواصلة في الوقت نفسه؟"
+  }
+ },
+ "vocab": {
+  "headline": "Four words before you listen",
+  "headlineAr": "أربع كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a volume discount",
+    "def": "money off for a large order",
+    "ar": "خصم الكمية",
+    "arDef": "تخفيض مقابل طلب كبير",
+    "icon": "price_gap"
+   },
+   {
+    "term": "a threshold",
+    "def": "the amount at which a discount starts",
+    "ar": "حدّ",
+    "arDef": "الكمية التي يبدأ عندها الخصم",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "freight",
+    "def": "the cost of carrying goods",
+    "ar": "الشحن",
+    "arDef": "كلفة نقل البضائع",
+    "icon": "cargo_ship"
+   },
+   {
+    "term": "a container",
+    "def": "a large metal box that goods travel in",
+    "ar": "حاوية",
+    "arDef": "صندوق معدني كبير تسافر فيه البضائع",
+    "icon": "crate"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Seven per cent, exactly as promised",
+   "chapterAr": "سبعة بالمئة، تماماً كما وُعد",
+   "scene": "shanghai",
+   "lines": [
+    {
+     "en": "In March a Shanghai supplier offered Alten IL seven per cent off hand tools if the order reached a certain size.",
+     "ar": "في آذار عرض مورّد من شنغهاي على ألتن إي إل خصماً سبعة بالمئة على الأدوات اليدوية إن بلغ الطلب حجماً معيّناً.",
+     "cues": [
+      {
+       "at": "seven",
+       "icon": "price_gap",
+       "label": "−7% above a threshold"
+      }
+     ]
+    },
+    {
+     "en": "Maya wanted the tools, the discount was real, and Rami raised the order to reach it.",
+     "ar": "أرادت مايا الأدوات، وكان الخصم حقيقياً، فرفع رامي الطلب ليبلغه.",
+     "cues": [
+      {
+       "at": "raised",
+       "icon": "growth_arrow",
+       "label": "he raised the order"
+      }
+     ]
+    },
+    {
+     "en": "The unit price fell by seven per cent exactly as promised.",
+     "ar": "وانخفض سعر الوحدة سبعة بالمئة تماماً كما وُعد.",
+     "cues": [
+      {
+       "at": "fell",
+       "icon": "price_tag",
+       "label": "unit price fell 7%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A second container, two-thirds empty",
+   "chapterAr": "حاوية ثانية، ثلثاها فارغ",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "The quantity that earned the discount did not fit in one container.",
+     "ar": "الكمية التي استحقّت الخصم لم تتّسع في حاوية واحدة.",
+     "cues": [
+      {
+       "at": "fit",
+       "icon": "crate",
+       "label": "it did not fit in one"
+      }
+     ]
+    },
+    {
+     "en": "It needed a second, and the second was two-thirds empty.",
+     "ar": "فاحتاجت ثانية، وكانت الثانية فارغة بثلثيها.",
+     "cues": [
+      {
+       "at": "second",
+       "icon": "crate",
+       "label": "a second, two-thirds empty"
+      }
+     ]
+    },
+    {
+     "en": "Freight is charged by the container, not by the tool, so the whole cost of that second container landed on the order,",
+     "ar": "والشحن يُحسب بالحاوية لا بالأداة، فهبطت كلفة تلك الحاوية الثانية كاملةً على الطلب،",
+     "cues": [
+      {
+       "at": "container",
+       "icon": "cargo_ship",
+       "label": "freight per container"
+      }
+     ]
+    },
+    {
+     "en": "and the clearance fee landed twice as well, because a clearance fee is charged per container too.",
+     "ar": "وهبط أجر التخليص مرتين أيضاً، لأن أجر التخليص يُحسب بالحاوية كذلك.",
+     "cues": [
+      {
+       "at": "twice",
+       "icon": "stamp_ok",
+       "label": "clearance charged twice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Twenty minutes of arithmetic",
+   "chapterAr": "عشرون دقيقة من الحساب",
+   "scene": "bank",
+   "lines": [
+    {
+     "en": "Karim ran the landed cost both ways, which took him twenty minutes.",
+     "ar": "حسب كريم الكلفة الواصلة بالطريقتين، وأخذ منه ذلك عشرين دقيقة.",
+     "cues": [
+      {
+       "at": "both",
+       "icon": "ledger",
+       "label": "both ways, twenty minutes"
+      }
+     ]
+    },
+    {
+     "en": "At the smaller quantity, with no discount, the tools landed at a certain figure.",
+     "ar": "في الكمية الأصغر، بلا خصم، وصلت الأدوات برقم معيّن.",
+     "cues": [
+      {
+       "at": "smaller",
+       "icon": "net_balance",
+       "label": "smaller · no discount"
+      }
+     ]
+    },
+    {
+     "en": "At the larger quantity, with the seven per cent, they landed one dollar and ten cents higher per tool.",
+     "ar": "وفي الكمية الأكبر، مع السبعة بالمئة، وصلت أعلى بدولار وعشرة سنتات للأداة.",
+     "cues": [
+      {
+       "at": "higher",
+       "icon": "variance",
+       "label": "+$1.10 per tool"
+      }
+     ]
+    },
+    {
+     "en": "The discount was real and the order was worse.",
+     "ar": "كان الخصم حقيقياً والطلب أسوأ.",
+     "cues": [
+      {
+       "at": "worse",
+       "icon": "profit_loss",
+       "label": "real discount, worse order"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A question instead of arithmetic",
+   "chapterAr": "سؤال بدل الحساب",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "There was a third option that nobody had asked for, and Rami found it by asking a question instead of doing arithmetic:",
+     "ar": "كان هناك خيار ثالث لم يطلبه أحد، ووجده رامي بسؤال بدل الحساب:",
+     "cues": [
+      {
+       "at": "question",
+       "icon": "question",
+       "label": "he asked instead of calculating"
+      }
+     ]
+    },
+    {
+     "en": "he asked the supplier what quantity exactly filled one container.",
+     "ar": "سأل المورّد أي كمية تملأ حاوية واحدة بالضبط.",
+     "cues": [
+      {
+       "at": "filled",
+       "icon": "crate",
+       "label": "what fills one container?"
+      }
+     ]
+    },
+    {
+     "en": "It was below the discount threshold, but only just.",
+     "ar": "كانت تحت حدّ الخصم، لكن بقليل.",
+     "cues": [
+      {
+       "at": "threshold",
+       "icon": "scale_fair",
+       "label": "just below the threshold"
+      }
+     ]
+    },
+    {
+     "en": "Taking that quantity gave no discount and the lowest landed cost of the three.",
+     "ar": "وأخذ تلك الكمية أعطى بلا خصم أدنى كلفة واصلة من الثلاثة.",
+     "cues": [
+      {
+       "at": "lowest",
+       "icon": "approve",
+       "label": "no discount, lowest landed cost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Always look at what else moved",
+   "chapterAr": "انظر دائماً إلى ما تحرّك غيره",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "Maya's comment went into the file. “So the cheapest order was the one the supplier never offered.”",
+     "ar": "دخل تعليق مايا في الملف: «إذاً أرخص طلب هو الذي لم يعرضه المورّد قطّ».",
+     "cues": [
+      {
+       "at": "never",
+       "icon": "no_name",
+       "label": "the order nobody offered"
+      }
+     ]
+    },
+    {
+     "en": "Lina put it differently when she taught it, the following month, to the two juniors in accounts.",
+     "ar": "وقالتها لينا بطريقة مختلفة حين درّستها، الشهر التالي، للمبتدئين في الحسابات.",
+     "cues": [
+      {
+       "at": "taught",
+       "icon": "training",
+       "label": "taught to the juniors"
+      }
+     ]
+    },
+    {
+     "en": "“A discount is a change to one line of the sheet. Always look at what else moved.”",
+     "ar": "«الخصم تغيير في سطر واحد من الورقة. فانظر دائماً إلى ما تحرّك غيره».",
+     "cues": [
+      {
+       "at": "moved",
+       "icon": "variance",
+       "label": "look at what else moved"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A discount changes one line of the sheet. Before you take it, look at every other line it moves — and ask the supplier what quantity fills a container, which is a question no discount table answers.",
+  "ar": "الخصم يغيّر سطراً واحداً من الورقة. وقبل أن تأخذه، انظر إلى كل سطر آخر يحرّكه — واسأل المورّد أي كمية تملأ حاوية، وهو سؤال لا يجيبه جدول خصم.",
+  "icon": "crate"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What did the Shanghai supplier offer, and on what condition?",
+    "ar": "ما عرضه مورّد شنغهاي، وبأي شرط؟"
+   },
+   {
+    "en": "Why did the larger quantity need a second container?",
+    "ar": "لماذا احتاجت الكمية الأكبر حاوية ثانية؟"
+   },
+   {
+    "en": "Which two costs are charged per container rather than per tool?",
+    "ar": "أي كلفتين تُحسبان بالحاوية لا بالأداة؟"
+   },
+   {
+    "en": "What question did Rami ask the supplier, and what did the answer show?",
+    "ar": "أي سؤال سأله رامي للمورّد، وما أظهره الجواب؟"
+   },
+   {
+    "en": "How did Lina sum it up for the juniors in accounts?",
+    "ar": "كيف لخّصتها لينا للمبتدئين في الحسابات؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The supplier's discount threshold did not match its own container size. Carelessness, or does a supplier have no reason to care?",
+  "ar": "لم يطابق حدّ خصم المورّد حجم حاويته. إهمال، أم لا سبب للمورّد أن يهتمّ؟"
+ },
+ "id": "b2u3ctext5"
+}

@@ -1,0 +1,328 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 3",
+ "number": "Case Text 2",
+ "title": "Valid until Friday, in which country?",
+ "titleAr": "ساري حتى الجمعة، في أي بلد؟",
+ "setting": "Case pack · one deadline, two clocks, and twenty-two dollars a tonne that nobody could win",
+ "settingAr": "حزمة الحالات · موعد نهائي واحد، وساعتان، واثنان وعشرون دولاراً للطن لا يستطيع أحد كسبها",
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "When Rami sent it, and when Westgate received it",
+    "ar": "متى أرسله رامي، ومتى تلقّته ويستغيت",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "Why both records were true",
+    "ar": "لماذا كان السجلّان صحيحين",
+    "icon": "scale_fair"
+   },
+   {
+    "en": "The question Rami had never asked before",
+    "ar": "السؤال الذي لم يسأله رامي قبلاً",
+    "icon": "question"
+   },
+   {
+    "en": "The sentence he added to every future offer",
+    "ar": "الجملة التي أضافها إلى كل عرض قادم",
+    "icon": "handwritten"
+   }
+  ],
+  "teaser": {
+   "en": "An offer says “valid until 31 October”. The confirmation is sent at ten minutes to five on 31 October. Is it in time?",
+   "ar": "يقول عرض «ساري حتى الحادي والثلاثين من تشرين الأول». ويُرسل التأكيد عند عشر دقائق قبل الخامسة في ذلك اليوم. فهل وصل في الوقت؟"
+  }
+ },
+ "vocab": {
+  "headline": "Four words before you listen",
+  "headlineAr": "أربع كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "valid until",
+    "def": "the last day a price is good",
+    "ar": "ساري حتى",
+    "arDef": "آخر يوم يكون السعر فيه سارياً",
+    "icon": "due_date"
+   },
+   {
+    "term": "to expire",
+    "def": "to come to an end",
+    "ar": "ينتهي",
+    "arDef": "يصل إلى نهايته",
+    "icon": "clock_late"
+   },
+   {
+    "term": "a record",
+    "def": "a written note of what happened and when",
+    "ar": "سجلّ",
+    "arDef": "ملاحظة مكتوبة بما حدث ومتى",
+    "icon": "ledger"
+   },
+   {
+    "term": "the time difference",
+    "def": "the difference in hours between two places",
+    "ar": "فرق التوقيت",
+    "arDef": "فرق الساعات بين مكانين",
+    "icon": "two_clocks"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Ten minutes to five",
+   "chapterAr": "عشر دقائق قبل الخامسة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "The second Westgate offer was for coated sheet, and it carried the same line as the first: valid until 31 October.",
+     "ar": "كان عرض ويستغيت الثاني لصفائح مطليّة، وحمل السطر نفسه كالأول: ساري حتى الحادي والثلاثين من تشرين الأول.",
+     "cues": [
+      {
+       "at": "valid",
+       "icon": "due_date",
+       "label": "valid until 31 October"
+      }
+     ]
+    },
+    {
+     "en": "Rami had the approval he needed by the afternoon of the thirty-first, and he sent the confirmation at ten minutes to five, Damascus time.",
+     "ar": "حصل رامي على الموافقة التي يحتاجها بعد ظهر الحادي والثلاثين، وأرسل التأكيد عند عشر دقائق قبل الخامسة بتوقيت دمشق.",
+     "cues": [
+      {
+       "at": "five",
+       "icon": "email_confirm",
+       "label": "16:50, Damascus"
+      }
+     ]
+    },
+    {
+     "en": "He noted the time in the file, because he had learned to note times.",
+     "ar": "وسجّل الوقت في الملف، لأنه تعلّم أن يسجّل الأوقات.",
+     "cues": [
+      {
+       "at": "noted",
+       "icon": "log_list",
+       "label": "he noted the time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Two records, both true",
+   "chapterAr": "سجلّان، وكلاهما صحيح",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "On 3 November Westgate wrote back politely. The offer had expired, they said, and the new price was twenty-two dollars a tonne higher.",
+     "ar": "في الثالث من تشرين الثاني ردّت ويستغيت بلطف. قالوا إن العرض انتهى، وإن السعر الجديد أعلى باثنين وعشرين دولاراً للطن.",
+     "cues": [
+      {
+       "at": "expired",
+       "icon": "clock_late",
+       "label": "expired · +$22/t"
+      }
+     ]
+    },
+    {
+     "en": "Rami replied with his own record: sent 31 October, 16:50.",
+     "ar": "ردّ رامي بسجلّه: أُرسل في الحادي والثلاثين من تشرين الأول، الرابعة وخمسون دقيقة.",
+     "cues": [
+      {
+       "at": "record",
+       "icon": "ledger",
+       "label": "sent 31 Oct 16:50"
+      }
+     ]
+    },
+    {
+     "en": "Westgate replied with theirs: received 1 November, 00:20.",
+     "ar": "وردّت ويستغيت بسجلّها: وصل في الأول من تشرين الثاني، الثانية عشرة وعشرون دقيقة.",
+     "cues": [
+      {
+       "at": "received",
+       "icon": "ledger",
+       "label": "received 1 Nov 00:20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Each read it against its own clock",
+   "chapterAr": "كل قرأه بساعته",
+   "scene": "datacenter",
+   "lines": [
+    {
+     "en": "Neither of them was lying.",
+     "ar": "لم يكن أحدهما يكذب.",
+     "cues": [
+      {
+       "at": "lying",
+       "icon": "scale_fair",
+       "label": "neither was lying"
+      }
+     ]
+    },
+    {
+     "en": "Westgate's office sits several hours east of Damascus, and the email crossed midnight on the way.",
+     "ar": "فمكتب ويستغيت يقع ساعات عدة شرق دمشق، وعبرت الرسالة منتصف الليل في الطريق.",
+     "cues": [
+      {
+       "at": "midnight",
+       "icon": "two_clocks",
+       "label": "it crossed midnight"
+      }
+     ]
+    },
+    {
+     "en": "The offer said nothing about which clock it meant, so each side had read it against the only clock on its own wall.",
+     "ar": "ولم يقل العرض شيئاً عن أي ساعة يعني، فقرأ كل طرف الساعة الوحيدة على حائطه.",
+     "cues": [
+      {
+       "at": "clock",
+       "icon": "no_stamp",
+       "label": "no clock named"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The sentence that was missing",
+   "chapterAr": "الجملة الناقصة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Rami did something he had not done before: he asked Westgate what their own rule was.",
+     "ar": "فعل رامي شيئاً لم يفعله قبلاً: سأل ويستغيت ما قاعدتهم هم.",
+     "cues": [
+      {
+       "at": "asked",
+       "icon": "question",
+       "label": "he asked their rule"
+      }
+     ]
+    },
+    {
+     "en": "Mr. Delgado said that their offers expired at the end of the working day in their office, and that nobody had ever asked.",
+     "ar": "قال السيد دلغادو إن عروضهم تنتهي بنهاية يوم العمل في مكتبهم، وإن أحداً لم يسأل قطّ.",
+     "cues": [
+      {
+       "at": "asked",
+       "icon": "no_name",
+       "label": "nobody had ever asked"
+      }
+     ]
+    },
+    {
+     "en": "So Rami wrote the sentence that was missing, and asked for it in every future offer: valid until 17:00 on 31 October, Damascus time.",
+     "ar": "فكتب رامي الجملة الناقصة، وطلبها في كل عرض قادم: ساري حتى الخامسة مساءً في الحادي والثلاثين من تشرين الأول، بتوقيت دمشق.",
+     "cues": [
+      {
+       "at": "17:00",
+       "icon": "handwritten",
+       "label": "17:00 · 31 Oct · Damascus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Two deadlines",
+   "chapterAr": "موعدان نهائيان",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "Westgate held the old price, this once, as a commercial decision.",
+     "ar": "ثبّتت ويستغيت السعر القديم، هذه المرة، كقرار تجاري.",
+     "cues": [
+      {
+       "at": "commercial",
+       "icon": "handshake",
+       "label": "held, as a commercial decision"
+      }
+     ]
+    },
+    {
+     "en": "The twenty-two dollars was never argued again, because the clause stopped being arguable.",
+     "ar": "ولم يُجادل في الاثنين والعشرين دولاراً مرة أخرى، لأن الشرط توقّف عن كونه قابلاً للجدال.",
+     "cues": [
+      {
+       "at": "arguable",
+       "icon": "approve",
+       "label": "no longer arguable"
+      }
+     ]
+    },
+    {
+     "en": "“A deadline with no place in it,” Rami wrote in the file, “is two deadlines.”",
+     "ar": "كتب رامي في الملف: «الموعد النهائي الذي لا مكان فيه هو موعدان».",
+     "cues": [
+      {
+       "at": "two",
+       "icon": "two_clocks",
+       "label": "a deadline with no place is two"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A date is not a deadline until it carries an hour and a place. Without them, both sides are right and the argument has no end in it.",
+  "ar": "التاريخ ليس موعداً نهائياً حتى يحمل ساعة ومكاناً. فبدونهما، الطرفان محقّان والجدال لا نهاية له.",
+  "icon": "two_clocks"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "When did Rami send the confirmation, and when did Westgate record receiving it?",
+    "ar": "متى أرسل رامي التأكيد، ومتى سجّلت ويستغيت تلقّيه؟"
+   },
+   {
+    "en": "Was either side lying? Explain what had happened.",
+    "ar": "هل كان أحد الطرفين يكذب؟ فسّر ما حدث."
+   },
+   {
+    "en": "What did the offer fail to say?",
+    "ar": "ما الذي لم يقله العرض؟"
+   },
+   {
+    "en": "What did Rami ask for in every future offer?",
+    "ar": "ما طلبه رامي في كل عرض قادم؟"
+   },
+   {
+    "en": "Why was the twenty-two dollars never argued again?",
+    "ar": "لماذا لم يُجادل في الاثنين والعشرين دولاراً مرة أخرى؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Westgate held the price as a commercial decision, not because they had to. Would you rely on the same goodwill a second time?",
+  "ar": "ثبّتت ويستغيت السعر كقرار تجاري، لا لأنها مُلزمة. فهل تعتمد على حسن النيّة نفسه مرة ثانية؟"
+ },
+ "id": "b2u3ctext2"
+}

@@ -1,0 +1,372 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 3",
+ "number": "Case Text 4",
+ "title": "Three per cent of what?",
+ "titleAr": "ثلاثة بالمئة من ماذا؟",
+ "setting": "Case pack · a hand-written condition that said what everybody meant and nothing a stranger could test",
+ "settingAr": "حزمة الحالات · شرط مكتوب بخطّ اليد قال ما قصده الجميع ولم يقل شيئاً يستطيع غريب اختباره",
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "What Westgate wrote in February, and what they attached",
+    "ar": "ما كتبته ويستغيت في شباط، وما أرفقوه",
+    "icon": "price_gap"
+   },
+   {
+    "en": "Four things the hand-written clause did not say",
+    "ar": "أربعة أمور لم يقلها الشرط المكتوب بخطّ اليد",
+    "icon": "no_name"
+   },
+   {
+    "en": "What Karim found in an hour",
+    "ar": "ما وجده كريم في ساعة",
+    "icon": "variance"
+   },
+   {
+    "en": "The replacement clause, written out in full",
+    "ar": "الشرط البديل، مكتوباً بالكامل",
+    "icon": "contract"
+   }
+  ],
+  "teaser": {
+   "en": "Mr. Tarek wrote the condition into the order by hand. In February somebody has to use it — and discovers it cannot be measured.",
+   "ar": "كتب السيد طارق الشرط في الطلب بخطّ يده. وفي شباط يحتاج أحد إلى استخدامه — فيكتشف أنه لا يمكن قياسه."
+  }
+ },
+ "vocab": {
+  "headline": "Four words before you listen",
+  "headlineAr": "أربع كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "an index",
+    "def": "a published number that shows how prices move",
+    "ar": "مؤشّر",
+    "arDef": "رقم منشور يُظهر حركة الأسعار",
+    "icon": "profit_loss"
+   },
+   {
+    "term": "a tranche",
+    "def": "part of a larger order, delivered separately",
+    "ar": "دفعة",
+    "arDef": "جزء من طلب أكبر، يُسلّم منفصلاً",
+    "icon": "crate"
+   },
+   {
+    "term": "firm",
+    "def": "not changing",
+    "ar": "ثابت",
+    "arDef": "لا يتغيّر",
+    "icon": "freeze"
+   },
+   {
+    "term": "to replace",
+    "def": "to put something in place of something else",
+    "ar": "يستبدل",
+    "arDef": "يضع شيئاً مكان شيء آخر",
+    "icon": "patch"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "A letter and a chart",
+   "chapterAr": "رسالة ومخطّط",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "On 12 February Westgate wrote that the steel market had moved and that the price of the second tranche would rise by four per cent.",
+     "ar": "في الثاني عشر من شباط كتبت ويستغيت أن سوق الحديد تحرّك وأن سعر الدفعة الثانية سيرتفع أربعة بالمئة.",
+     "cues": [
+      {
+       "at": "four",
+       "icon": "price_gap",
+       "label": "+4% on the second tranche"
+      }
+     ]
+    },
+    {
+     "en": "They attached a chart.",
+     "ar": "وأرفقوا مخطّطاً.",
+     "cues": [
+      {
+       "at": "chart",
+       "icon": "profit_loss",
+       "label": "a chart attached"
+      }
+     ]
+    },
+    {
+     "en": "Rami read Mr. Tarek's hand-written line again, and found that it did not help him.",
+     "ar": "قرأ رامي سطر السيد طارق المكتوب بخطّ اليد مرة أخرى، فوجد أنه لا يساعده.",
+     "cues": [
+      {
+       "at": "help",
+       "icon": "handwritten",
+       "label": "the clause did not help"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Everything it did not say",
+   "chapterAr": "كل ما لم يقله",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "The line said: unless the market moves more than three per cent.",
+     "ar": "قال السطر: إلا إذا تحرّك السوق أكثر من ثلاثة بالمئة.",
+     "cues": [
+      {
+       "at": "unless",
+       "icon": "block_rule",
+       "label": "unless the market moves >3%"
+      }
+     ]
+    },
+    {
+     "en": "It did not say which market. It did not say which index, or who publishes it,",
+     "ar": "ولم يقل أي سوق. ولم يقل أي مؤشّر، ولا من ينشره،",
+     "cues": [
+      {
+       "at": "index",
+       "icon": "no_name",
+       "label": "which index? whose?"
+      }
+     ]
+    },
+    {
+     "en": "or whether the three per cent is measured from the day of the order or the day of the offer,",
+     "ar": "ولا إن كانت الثلاثة بالمئة تُقاس من يوم الطلب أم يوم العرض،",
+     "cues": [
+      {
+       "at": "measured",
+       "icon": "two_clocks",
+       "label": "measured from when?"
+      }
+     ]
+    },
+    {
+     "en": "or whether it is an average over a week or the figure on one morning.",
+     "ar": "ولا إن كانت متوسّطاً على أسبوع أم رقم صباح واحد.",
+     "cues": [
+      {
+       "at": "average",
+       "icon": "variance",
+       "label": "an average, or one morning?"
+      }
+     ]
+    },
+    {
+     "en": "Westgate's chart showed four per cent. A different chart, which Karim found in an hour, showed two.",
+     "ar": "أظهر مخطّط ويستغيت أربعة بالمئة. ومخطّط آخر وجده كريم في ساعة أظهر اثنين.",
+     "cues": [
+      {
+       "at": "two",
+       "icon": "price_gap",
+       "label": "4% · or 2%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Nobody had been dishonest",
+   "chapterAr": "لم يكن أحد غير صادق",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "Nobody had been dishonest.",
+     "ar": "لم يكن أحد غير صادق.",
+     "cues": [
+      {
+       "at": "dishonest",
+       "icon": "scale_fair",
+       "label": "nobody was dishonest"
+      }
+     ]
+    },
+    {
+     "en": "The clause had simply been written in the only form a sentence can take when it is added by hand at the end of a meeting:",
+     "ar": "فقد كُتب الشرط ببساطة بالصيغة الوحيدة التي تأخذها جملة تُضاف بخطّ اليد في نهاية اجتماع:",
+     "cues": [
+      {
+       "at": "hand",
+       "icon": "handwritten",
+       "label": "added by hand, end of a meeting"
+      }
+     ]
+    },
+    {
+     "en": "it said what everybody in the room had meant, and nothing that a stranger could test.",
+     "ar": "قال ما قصده كل من في الغرفة، ولم يقل شيئاً يستطيع غريب أن يختبره.",
+     "cues": [
+      {
+       "at": "stranger",
+       "icon": "no_name",
+       "label": "nothing a stranger could test"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The clause written out in full",
+   "chapterAr": "الشرط مكتوباً بالكامل",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Rami did not argue about the charts, because he could see that the argument had no end in it.",
+     "ar": "لم يجادل رامي في المخطّطات، لأنه رأى أن الجدال لا نهاية له.",
+     "cues": [
+      {
+       "at": "end",
+       "icon": "no_edit",
+       "label": "an argument with no end"
+      }
+     ]
+    },
+    {
+     "en": "He proposed instead that the clause be replaced for the rest of the year, and he wrote it out in full:",
+     "ar": "بل اقترح أن يُستبدل الشرط لبقية العام، وكتبه بالكامل:",
+     "cues": [
+      {
+       "at": "replaced",
+       "icon": "patch",
+       "label": "replace it, in full"
+      }
+     ]
+    },
+    {
+     "en": "the published Monday closing index named in the contract, measured against the index on the date of the order,",
+     "ar": "مؤشّر إغلاق الاثنين المنشور المسمّى في العقد، مقيساً مقابل المؤشّر في تاريخ الطلب،",
+     "cues": [
+      {
+       "at": "named",
+       "icon": "contract",
+       "label": "named index · Monday close · order date"
+      }
+     ]
+    },
+    {
+     "en": "with the first tranche unaffected in any case.",
+     "ar": "والدفعة الأولى غير متأثّرة في كل حال.",
+     "cues": [
+      {
+       "at": "unaffected",
+       "icon": "shield",
+       "label": "first tranche protected"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Somebody who was not in the room",
+   "chapterAr": "شخص لم يكن في الغرفة",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "Mr. Delgado accepted it in two lines, and said something Rami wrote down.",
+     "ar": "قبله السيد دلغادو في سطرين، وقال شيئاً سجّله رامي.",
+     "cues": [
+      {
+       "at": "accepted",
+       "icon": "approve",
+       "label": "accepted in two lines"
+      }
+     ]
+    },
+    {
+     "en": "“Your old clause was better for us. We did not use it that way, but it was.”",
+     "ar": "«شرطك القديم كان أفضل لنا. لم نستخدمه بتلك الطريقة، لكنه كان كذلك».",
+     "cues": [
+      {
+       "at": "better",
+       "icon": "handshake",
+       "label": "“it was better for us”"
+      }
+     ]
+    },
+    {
+     "en": "Mr. Tarek, told about all of it, was not embarrassed. “I wrote it so that it would be in the contract,” he said.",
+     "ar": "ولم يُحرج السيد طارق حين أُخبر بكل ذلك. قال: «كتبته ليكون في العقد».",
+     "cues": [
+      {
+       "at": "contract",
+       "icon": "contract",
+       "label": "“so that it would be in the contract”"
+      }
+     ]
+    },
+    {
+     "en": "“Now write it so that it can be read by somebody who was not in the room.”",
+     "ar": "«والآن اكتبه بحيث يستطيع قراءته شخص لم يكن في الغرفة».",
+     "cues": [
+      {
+       "at": "room",
+       "icon": "training",
+       "label": "write it for a stranger"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A condition nobody can measure is not a condition. Write every clause so that it can be read by somebody who was not in the room.",
+  "ar": "الشرط الذي لا يستطيع أحد قياسه ليس شرطاً. اكتب كل بند بحيث يستطيع قراءته شخص لم يكن في الغرفة.",
+  "icon": "contract"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What did Westgate write on 12 February, and what did they attach?",
+    "ar": "ما كتبته ويستغيت في الثاني عشر من شباط، وما أرفقوه؟"
+   },
+   {
+    "en": "Name three things the hand-written clause did not say.",
+    "ar": "اذكر ثلاثة أمور لم يقلها الشرط المكتوب بخطّ اليد."
+   },
+   {
+    "en": "What did Karim find in an hour?",
+    "ar": "ما وجده كريم في ساعة؟"
+   },
+   {
+    "en": "Why does the writer say nobody had been dishonest?",
+    "ar": "لماذا يقول الكاتب إن أحداً لم يكن غير صادق؟"
+   },
+   {
+    "en": "What did Mr. Delgado admit, and what did Mr. Tarek say?",
+    "ar": "بماذا أقرّ السيد دلغادو، وماذا قال السيد طارق؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Mr. Tarek's instinct — get it into the contract — was right, and his sentence was unusable. Is a rough clause better than none at all?",
+  "ar": "كانت غريزة السيد طارق — أن يُدخله في العقد — صحيحة، وجملته غير قابلة للاستخدام. فهل الشرط الخشن أفضل من لا شرط؟"
+ },
+ "id": "b2u3ctext4"
+}
