@@ -1,0 +1,386 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 2",
+ "number": "Vocabulary",
+ "title": "Asking a supplier",
+ "titleAr": "سؤال مورّد",
+ "setting": "Part 1 · the words of sourcing, in the order you meet them — and the four papers a new supplier must show",
+ "settingAr": "الجزء الأول · كلمات التوريد بترتيب لقائك بها — والأوراق الأربع التي على المورّد الجديد إظهارها",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "A word, a picture, and what it really means",
+    "ar": "كلمة وصورة ومعناها الحقيقي",
+    "icon": "training"
+   },
+   {
+    "en": "Then a question — and the video waits",
+    "ar": "ثم سؤال — والفيديو ينتظر",
+    "icon": "question"
+   },
+   {
+    "en": "Answer out loud before the ring closes",
+    "ar": "أجب بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, with the reason",
+    "ar": "ثم الجواب، مع السبب",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "Four of these words look alike and mean different things: a deadline is not a lead time, and a minimum order is not a trial order.",
+   "ar": "أربع من هذه الكلمات تتشابه وتعني أموراً مختلفة: الموعد النهائي ليس مدة التسليم، والحد الأدنى للطلب ليس الطلب التجريبي."
+  }
+ },
+ "vocab": {
+  "headline": "The six that matter most",
+  "headlineAr": "الست الأهم",
+  "items": [
+   {
+    "term": "an enquiry",
+    "def": "a letter asking a supplier for information",
+    "ar": "استفسار",
+    "arDef": "رسالة تسأل مورّداً عن معلومات",
+    "icon": "email_doc"
+   },
+   {
+    "term": "a quotation",
+    "def": "a written price from a supplier",
+    "ar": "عرض سعر",
+    "arDef": "سعر مكتوب من مورّد",
+    "icon": "price_tag"
+   },
+   {
+    "term": "lead time",
+    "def": "the time between the order and the delivery",
+    "ar": "مدة التسليم",
+    "arDef": "الوقت بين الطلب والتسليم",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "a minimum order",
+    "def": "the smallest amount a supplier will sell",
+    "ar": "حد أدنى للطلب",
+    "arDef": "أصغر كمية يبيعها المورّد",
+    "icon": "crate"
+   },
+   {
+    "term": "a trial order",
+    "def": "a small first order, to test a supplier",
+    "ar": "طلب تجريبي",
+    "arDef": "طلب أول صغير لاختبار مورّد",
+    "icon": "inspect"
+   },
+   {
+    "term": "a shortlist",
+    "def": "the two or three best, chosen from many",
+    "ar": "قائمة مختصرة",
+    "arDef": "الأفضل اثنان أو ثلاثة من كثيرين",
+    "icon": "log_list"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "An ENQUIRY is a letter asking a supplier for information.",
+    "ar": "الاستفسار هو رسالة تسأل مورّداً عن معلومات.",
+    "icon": "email_doc",
+    "note": "It asks. It does not order anything.",
+    "noteAr": "هو يسأل. ولا يطلب شيئاً."
+   },
+   "q": "A letter asking a supplier for information is an ____.",
+   "qAr": "الرسالة التي تسأل مورّداً عن معلومات هي ____.",
+   "options": [
+    "order",
+    "enquiry"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "An enquiry asks; an order buys. Nothing is bought yet.",
+   "whyAr": "الاستفسار يسأل، والطلب يشتري. ولم يُشترَ شيء بعد.",
+   "icon": "email_doc",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A QUOTATION is a written price from a supplier.",
+    "ar": "عرض السعر هو سعر مكتوب من مورّد.",
+    "icon": "price_tag",
+    "note": "Spoken on the phone is not a quotation. Written is.",
+    "noteAr": "ما يُقال على الهاتف ليس عرض سعر. المكتوب هو."
+   },
+   "q": "A written price from a supplier is a ____.",
+   "qAr": "السعر المكتوب من مورّد هو ____.",
+   "options": [
+    "catalogue",
+    "quotation"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A quotation is the price in writing. A catalogue is the book of products.",
+   "whyAr": "عرض السعر هو السعر مكتوباً. والكتالوج هو كتاب المنتجات.",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "LEAD TIME is the time between the order and the delivery.",
+    "ar": "مدة التسليم هي الوقت بين الطلب والتسليم.",
+    "icon": "two_clocks",
+    "note": "Not the date you want it. The time they need.",
+    "noteAr": "ليست التاريخ الذي تريده، بل الوقت الذي يحتاجونه."
+   },
+   "q": "The time between the order and the delivery is the ____.",
+   "qAr": "الوقت بين الطلب والتسليم هو ____.",
+   "options": [
+    "deadline",
+    "lead time"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A deadline is a date. A lead time is a length of time.",
+   "whyAr": "الموعد النهائي تاريخ. ومدة التسليم طول من الزمن.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“Their ____ is ninety days, which is too long for us.”",
+   "qAr": "«إن ____ لديهم تسعون يوماً، وهذا طويل جداً لنا».",
+   "options": [
+    "minimum order",
+    "lead time"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Ninety days is a length of time, so it is the lead time.",
+   "whyAr": "تسعون يوماً طول من الزمن، فهي مدة التسليم.",
+   "icon": "clock_late",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A MINIMUM ORDER is the smallest amount a supplier will sell.",
+    "ar": "الحد الأدنى للطلب هو أصغر كمية يبيعها المورّد.",
+    "icon": "crate",
+    "note": "Below it, they will not sell to you at all.",
+    "noteAr": "تحتها، لن يبيعوا لك إطلاقاً."
+   },
+   "q": "“The ____ is 500 tonnes, so we cannot buy 100.”",
+   "qAr": "«إن ____ خمسمئة طن، فلا نستطيع شراء مئة».",
+   "options": [
+    "trial order",
+    "minimum order"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The smallest amount they will sell is the minimum order.",
+   "whyAr": "أصغر كمية يبيعونها هي الحد الأدنى للطلب.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A TRIAL ORDER is a small first order, to test a supplier.",
+    "ar": "الطلب التجريبي هو طلب أول صغير، لاختبار مورّد.",
+    "icon": "inspect",
+    "note": "Westgate won a trial order, not the big one.",
+    "noteAr": "فازت ويستغيت بطلب تجريبي، لا بالكبير."
+   },
+   "q": "“We never start big. We always place a ____ first.”",
+   "qAr": "«لا نبدأ كبيراً أبداً. بل نضع دائماً ____ أولاً».",
+   "options": [
+    "minimum order",
+    "trial order"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A small first order to test a supplier is a trial order.",
+   "whyAr": "الطلب الأول الصغير لاختبار مورّد هو طلب تجريبي.",
+   "icon": "inspect",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A SHORTLIST is the two or three best, chosen from many.",
+    "ar": "القائمة المختصرة هي الأفضل اثنين أو ثلاثة، مختارين من كثيرين.",
+    "icon": "log_list",
+    "note": "Rami had three replies and put two on the shortlist.",
+    "noteAr": "كان لدى رامي ثلاثة ردود فوضع اثنين في القائمة المختصرة."
+   },
+   "q": "“Three companies replied, and we put two on the ____.”",
+   "qAr": "«ردّت ثلاث شركات، فوضعنا اثنتين في ____».",
+   "options": [
+    "catalogue",
+    "shortlist"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The best few chosen from many is the shortlist.",
+   "whyAr": "الأفضل القليلون المختارون من كثيرين هم القائمة المختصرة.",
+   "icon": "log_list",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A CATALOGUE is a book of all the products a company sells.",
+    "ar": "الكتالوج هو كتاب بكل المنتجات التي تبيعها شركة.",
+    "icon": "books_close",
+    "note": "“Please send us your catalogue and your price list.”",
+    "noteAr": "«أرسلوا لنا كتالوجكم وقائمة أسعاركم»."
+   },
+   "q": "A book of all the products a company sells is a ____.",
+   "qAr": "الكتاب بكل منتجات شركة هو ____.",
+   "options": [
+    "certificate",
+    "catalogue"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "All the products in one book is a catalogue.",
+   "whyAr": "كل المنتجات في كتاب واحد هو كتالوج.",
+   "icon": "books_close",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Four papers, four different questions.",
+    "ar": "أربع أوراق، وأربعة أسئلة مختلفة.",
+    "icon": "three_docs",
+    "note": "licence · bank details · certificate · references",
+    "noteAr": "الرخصة · التفاصيل البنكية · الشهادة · المراجع"
+   },
+   "q": "Which paper answers “Is this a real, registered company?”",
+   "qAr": "أي ورقة تجيب «هل هذه شركة حقيقية مسجّلة؟»",
+   "options": [
+    "bank details",
+    "trade licence"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The trade licence proves the company is real and registered.",
+   "whyAr": "الرخصة التجارية تثبت أن الشركة حقيقية ومسجّلة.",
+   "icon": "stamp_ok",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which paper answers “Are the goods good enough?”",
+   "qAr": "أي ورقة تجيب «هل البضائع جيدة كفاية؟»",
+   "options": [
+    "references",
+    "certificate"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A certificate proves a standard — that the goods are good enough.",
+   "whyAr": "الشهادة تثبت معياراً — أن البضائع جيدة كفاية.",
+   "icon": "stamp_ok",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which paper answers “Who else has bought from them?”",
+   "qAr": "أي ورقة تجيب «من اشترى منهم غيرنا؟»",
+   "options": [
+    "bank details",
+    "references"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "References name other customers. Bank details say where the money goes.",
+   "whyAr": "المراجع تسمّي زبائن آخرين. والتفاصيل البنكية تقول إلى أين يذهب المال.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Odd one out. Five of these words belong to sourcing. One does not.",
+    "ar": "الكلمة الشاذة. خمس من هذه الكلمات تنتمي إلى التوريد، وواحدة لا.",
+    "icon": "question",
+    "note": "licence · certificate · reference · deadline",
+    "noteAr": "الرخصة · الشهادة · المرجع · الموعد النهائي"
+   },
+   "q": "Which word is different: licence · certificate · reference · deadline?",
+   "qAr": "أي كلمة مختلفة: الرخصة · الشهادة · المرجع · الموعد النهائي؟",
+   "options": [
+    "certificate",
+    "deadline"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The first three are papers a supplier sends. A deadline is a date.",
+   "whyAr": "الثلاث الأولى أوراق يرسلها المورّد. والموعد النهائي تاريخ.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Fixed pairs. These words always travel with the same partner.",
+    "ar": "أزواج ثابتة. هذه الكلمات تسافر دائماً مع الشريك نفسه.",
+    "icon": "match_docs",
+    "note": "place an order · send an enquiry · a trade licence · the lead time · in writing",
+    "noteAr": "تضع طلباً · ترسل استفساراً · رخصة تجارية · مدة التسليم · كتابةً"
+   },
+   "q": "You do not “make” an order in trade English. You ____ an order.",
+   "qAr": "لا «تصنع» طلباً في إنجليزية التجارة. بل ____ طلباً.",
+   "options": [
+    "write",
+    "place"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "You place an order, and you send an enquiry.",
+   "whyAr": "تضع طلباً، وترسل استفساراً.",
+   "icon": "po",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Complete the rule: “The General Manager must ____ the choice.”",
+   "qAr": "أكمل القاعدة: «على المدير العام أن ____ الاختيار».",
+   "options": [
+    "compare",
+    "approve"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "He approves it. Comparing is the buyer's job; approving is his.",
+   "whyAr": "هو يعتمده. المقارنة عمل المشتري، والاعتماد عمله هو.",
+   "icon": "approve",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Sourcing words divide into two piles: words about time (lead time, deadline) and words about proof (licence, certificate, references). Know which pile a word is in and you will not confuse it.",
+  "ar": "كلمات التوريد تنقسم إلى كومتين: كلمات عن الوقت (مدة التسليم، الموعد النهائي) وكلمات عن الإثبات (الرخصة، الشهادة، المراجع). اعرف في أي كومة الكلمة فلن تخلط بينها.",
+  "icon": "scale_fair"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Think of the last thing your company bought for the first time. What was the lead time, and did anybody ask for references?",
+  "ar": "فكّر في آخر شيء اشترته شركتك للمرة الأولى. ما كانت مدة التسليم، وهل سأل أحد عن المراجع؟"
+ },
+ "id": "b2u2vocab"
+}

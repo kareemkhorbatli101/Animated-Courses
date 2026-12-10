@@ -1,0 +1,357 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 2",
+ "number": "Reading 3",
+ "title": "Two weeks, two problems",
+ "titleAr": "أسبوعان، ومشكلتان",
+ "setting": "Consolidation · the cheapest has no certificate, the partner he trusts has no reference, and the chairman signs in under a minute",
+ "settingAr": "تثبيت · الأرخص بلا شهادة، والشريك الموثوق بلا مرجع، ورئيس المجلس يوقّع في أقل من دقيقة",
+ "preview": {
+  "headline": "Two problems, one decision",
+  "headlineAr": "مشكلتان، وقرار واحد",
+  "lines": [
+   {
+    "en": "Why eleven per cent cheaper is not cheap enough",
+    "ar": "لماذا الأرخص بأحد عشر بالمئة ليس رخيصاً كفاية",
+    "icon": "price_gap"
+   },
+   {
+    "en": "What NorthBridge has, and what it cannot give",
+    "ar": "ما لدى نورث بريدج، وما لا تستطيع إعطاءه",
+    "icon": "no_name"
+   },
+   {
+    "en": "Mr. Tarek's hard question: does trust count?",
+    "ar": "سؤال السيد طارق الصعب: هل الثقة تُحسب؟",
+    "icon": "question"
+   },
+   {
+    "en": "Why the chairman signs in less than a minute",
+    "ar": "لماذا يوقّع رئيس المجلس في أقل من دقيقة",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "Rami chooses a company nobody knows over a partner he trusts — and then writes to the partner the same afternoon to tell her why.",
+   "ar": "يختار رامي شركة لا يعرفها أحد على شريكة يثق بها — ثم يكتب إليها في العصر نفسه ليخبرها بالسبب."
+  }
+ },
+ "vocab": {
+  "headline": "Six words before you listen",
+  "headlineAr": "ست كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "to reject an offer",
+    "def": "to say no to it",
+    "ar": "يرفض عرضاً",
+    "arDef": "يقول له لا",
+    "icon": "invoice_bad"
+   },
+   {
+    "term": "honestly",
+    "def": "telling the truth",
+    "ar": "بصدق",
+    "arDef": "قائلاً الحقيقة",
+    "icon": "handwritten"
+   },
+   {
+    "term": "a division",
+    "def": "one part of a large company",
+    "ar": "قسم",
+    "arDef": "جزء من شركة كبيرة",
+    "icon": "factory"
+   },
+   {
+    "term": "to slow somebody down",
+    "def": "to make them work more slowly",
+    "ar": "يُبطئ أحداً",
+    "arDef": "يجعله يعمل أبطأ",
+    "icon": "clock_late"
+   },
+   {
+    "term": "a check-list",
+    "def": "a list of things you must check one by one",
+    "ar": "قائمة تحقّق",
+    "arDef": "قائمة أمور عليك فحصها واحداً واحداً",
+    "icon": "log_list"
+   },
+   {
+    "term": "in less than a minute",
+    "def": "in under sixty seconds",
+    "ar": "في أقل من دقيقة",
+    "arDef": "في أقل من ستين ثانية",
+    "icon": "clock_fast"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Three replies, and one put aside",
+   "chapterAr": "ثلاثة ردود، وواحد يُنحّى",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Two weeks later, Rami has three replies on his desk.",
+     "ar": "بعد أسبوعين، أصبح على مكتب رامي ثلاثة ردود.",
+     "cues": [
+      {
+       "at": "three",
+       "icon": "three_docs",
+       "label": "three replies, two weeks"
+      }
+     ]
+    },
+    {
+     "en": "The third supplier is the cheapest by eleven per cent. It has no certificate.",
+     "ar": "المورّد الثالث هو الأرخص بأحد عشر بالمئة. وليست لديه شهادة.",
+     "cues": [
+      {
+       "at": "cheapest",
+       "icon": "price_gap",
+       "label": "cheapest by 11% · no certificate"
+      }
+     ]
+    },
+    {
+     "en": "Rami puts it to one side.",
+     "ar": "ينحّي رامي هذا العرض جانباً.",
+     "cues": [
+      {
+       "at": "side",
+       "icon": "hold_back",
+       "label": "put to one side"
+      }
+     ]
+    },
+    {
+     "en": "“Eleven per cent is nothing,” he says, “if customs stops the machine at the port.”",
+     "ar": "يقول: «أحد عشر بالمئة لا تعني شيئاً إن أوقفت الجمارك الآلة في الميناء».",
+     "cues": [
+      {
+       "at": "customs",
+       "icon": "no_stamp",
+       "label": "stopped at the port"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The partner you trust, and the stranger",
+   "chapterAr": "الشريك الذي تثق به، والغريب",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "That leaves NorthBridge and Westgate.",
+     "ar": "فيبقى نورث بريدج وويستغيت.",
+     "cues": [
+      {
+       "at": "leaves",
+       "icon": "two_docs",
+       "label": "two left"
+      }
+     ]
+    },
+    {
+     "en": "NorthBridge is a company the Group knows well, and Ms. Chen has been a good partner for a year.",
+     "ar": "نورث بريدج شركة تعرفها المجموعة جيداً، والسيدة تشن كانت شريكة جيدة لسنة.",
+     "cues": [
+      {
+       "at": "partner",
+       "icon": "partnership",
+       "label": "a good partner for a year"
+      }
+     ]
+    },
+    {
+     "en": "But her machines division is new, and she cannot give a single machine reference.",
+     "ar": "لكن قسم الآلات لديها جديد، ولا تستطيع أن تعطي ولو مرجعاً واحداً عن آلة.",
+     "cues": [
+      {
+       "at": "single",
+       "icon": "no_name",
+       "label": "no machine reference"
+      }
+     ]
+    },
+    {
+     "en": "Westgate is a company nobody knows, but it has two references, a certificate, and sixty days.",
+     "ar": "وويستغيت شركة لا يعرفها أحد، لكن لديها مرجعان وشهادة وستون يوماً.",
+     "cues": [
+      {
+       "at": "two",
+       "icon": "stamp_ok",
+       "label": "2 references · certificate · 60 days"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Does trust count?",
+   "chapterAr": "هل الثقة تُحسب؟",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "Mr. Tarek asks the hard question. “You trust Ms. Chen. Does that count?”",
+     "ar": "يسأل السيد طارق السؤال الصعب: «أنت تثق بالسيدة تشن. هل هذا يُحسب؟»",
+     "cues": [
+      {
+       "at": "count",
+       "icon": "question",
+       "label": "does trust count?"
+      }
+     ]
+    },
+    {
+     "en": "Rami thinks about it. “It counts,” he says, “but not for machines. She has never sold us one.”",
+     "ar": "يفكّر رامي. ويقول: «يُحسب، لكن ليس للآلات. فهي لم تبعنا آلة قط».",
+     "cues": [
+      {
+       "at": "machines",
+       "icon": "scale_fair",
+       "label": "it counts — but not here"
+      }
+     ]
+    },
+    {
+     "en": "So Westgate wins the trial order.",
+     "ar": "فتفوز ويستغيت بالطلب التجريبي.",
+     "cues": [
+      {
+       "at": "trial",
+       "icon": "handshake",
+       "label": "Westgate wins the trial order"
+      }
+     ]
+    },
+    {
+     "en": "And Rami writes to Ms. Chen the same afternoon.",
+     "ar": "ويكتب رامي إلى السيدة تشن في العصر نفسه.",
+     "cues": [
+      {
+       "at": "writes",
+       "icon": "email_doc",
+       "label": "the same afternoon"
+      }
+     ]
+    },
+    {
+     "en": "He tells her why, honestly, and he asks her to send a reference when she has one.",
+     "ar": "يخبرها بالسبب بصدق، ويطلب منها أن ترسل مرجعاً حين يتوفر لها.",
+     "cues": [
+      {
+       "at": "honestly",
+       "icon": "handwritten",
+       "label": "honestly, and an open door"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "One minute to sign",
+   "chapterAr": "دقيقة واحدة للتوقيع",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "The order goes to the board, because two machines cost fifty-eight thousand dollars.",
+     "ar": "يُرفع الطلب إلى المجلس، لأن آلتين تكلّفان ثمانية وخمسين ألف دولار.",
+     "cues": [
+      {
+       "at": "fifty-eight",
+       "icon": "price_tag",
+       "label": "$58,000 · two machines"
+      }
+     ]
+    },
+    {
+     "en": "Mr. Adnan reads the three replies and the check-list, and he signs in less than a minute.",
+     "ar": "يقرأ السيد عدنان الردود الثلاثة وقائمة التحقق، ويوقّع في أقل من دقيقة.",
+     "cues": [
+      {
+       "at": "signs",
+       "icon": "approve",
+       "label": "signed in under a minute"
+      }
+     ]
+    },
+    {
+     "en": "“This is what the rule is for,” he says.",
+     "ar": "ويقول: «هذا ما وُجدت القاعدة من أجله».",
+     "cues": [
+      {
+       "at": "rule",
+       "icon": "block_rule",
+       "label": "this is what the rule is for"
+      }
+     ]
+    },
+    {
+     "en": "“Not to slow you down. To let me sign quickly.”",
+     "ar": "«ليس لإبطائك. بل ليتيح لي أن أوقّع بسرعة».",
+     "cues": [
+      {
+       "at": "quickly",
+       "icon": "clock_fast",
+       "label": "not slower — faster"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Trust counts — but only for what the person has actually done. And a rule that looks slow at the enquiry stage is what lets the chairman sign fifty-eight thousand dollars in under a minute.",
+  "ar": "الثقة تُحسب — لكن فيما فعله الشخص فعلاً فقط. والقاعدة التي تبدو بطيئة في مرحلة الاستفسار هي ما يتيح لرئيس المجلس أن يوقّع ثمانية وخمسين ألف دولار في أقل من دقيقة.",
+  "icon": "scale_fair"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Why does Rami reject the cheapest supplier?",
+    "ar": "لماذا يرفض رامي المورّد الأرخص؟"
+   },
+   {
+    "en": "What is the problem with NorthBridge?",
+    "ar": "ما المشكلة مع نورث بريدج؟"
+   },
+   {
+    "en": "What does Westgate have that NorthBridge does not?",
+    "ar": "ما لدى ويستغيت وليس لدى نورث بريدج؟"
+   },
+   {
+    "en": "Why does the order have to go to the board?",
+    "ar": "لماذا يجب أن يُرفع الطلب إلى المجلس؟"
+   },
+   {
+    "en": "What does Mr. Adnan say the rule is for?",
+    "ar": "ما الذي يقول السيد عدنان إن القاعدة وُجدت من أجله؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Was Rami right to choose a company nobody knows over a partner he trusts? And how would you write the email to Ms. Chen?",
+  "ar": "هل كان رامي محقاً في اختيار شركة لا يعرفها أحد على شريكة يثق بها؟ وكيف كنت ستكتب الرسالة إلى السيدة تشن؟"
+ },
+ "id": "b2u2read3"
+}

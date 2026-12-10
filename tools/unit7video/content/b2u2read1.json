@@ -1,0 +1,408 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 2",
+ "number": "Reading 1",
+ "title": "Three enquiries, and nothing signed",
+ "titleAr": "ثلاثة استفسارات، ولا شيء موقَّع",
+ "setting": "Aleppo and Damascus · a machine that breaks every month, and the rule for buying something you have never bought",
+ "settingAr": "حلب ودمشق · آلة تتعطل كل شهر، وقاعدة شراء ما لم تشترِه قطّ",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What is wrong with Chemac’s packing machine",
+    "ar": "ما خطب آلة التعبئة في شيماك",
+    "icon": "valve"
+   },
+   {
+    "en": "Why Bashak has never bought a machine",
+    "ar": "لماذا لم تشترِ باشاك آلة قطّ",
+    "icon": "no_name"
+   },
+   {
+    "en": "The four rules for buying something new",
+    "ar": "القواعد الأربع لشراء شيء جديد",
+    "icon": "contract"
+   },
+   {
+    "en": "The problem with Westgate’s reply",
+    "ar": "المشكلة في ردّ ويستغيت",
+    "icon": "clock_late"
+   }
+  ],
+  "teaser": {
+   "en": "A factory stopping every month, a buyer who has never bought a machine, and a rule that takes two weeks.",
+   "ar": "مصنع يتوقف كل شهر، ومشترٍ لم يشترِ آلة قطّ، وقاعدة تستغرق أسبوعين."
+  }
+ },
+ "vocab": {
+  "headline": "Six words before you listen",
+  "headlineAr": "ست كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "an enquiry",
+    "def": "a letter asking a supplier for information",
+    "ar": "استفسار",
+    "arDef": "رسالة تطلب من مورّد معلومات",
+    "icon": "email_doc"
+   },
+   {
+    "term": "a lead time",
+    "def": "the time between the order and the delivery",
+    "ar": "مدة التسليم",
+    "arDef": "الوقت بين الطلب والتسليم",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "to source something",
+    "def": "to find a supplier for it",
+    "ar": "يستجلب",
+    "arDef": "يجد له مورّداً",
+    "icon": "globe_scan"
+   },
+   {
+    "term": "in writing",
+    "def": "on paper, not spoken",
+    "ar": "كتابةً",
+    "arDef": "على الورق، لا شفاهةً",
+    "icon": "handwritten"
+   },
+   {
+    "term": "the board",
+    "def": "the directors who approve large spending",
+    "ar": "مجلس الإدارة",
+    "arDef": "المديرون الذين يوافقون على النفقات الكبيرة",
+    "icon": "meeting_table"
+   },
+   {
+    "term": "to supply",
+    "def": "to provide goods to a buyer",
+    "ar": "يورّد",
+    "arDef": "يقدّم بضائع لمشترٍ",
+    "icon": "lorry"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "A machine twenty years old",
+   "chapterAr": "آلة عمرها عشرون عاماً",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "Chemac, the cement factory in Aleppo, has a problem.",
+     "ar": "لدى شيماك، مصنع الإسمنت في حلب، مشكلة.",
+     "cues": [
+      {
+       "at": "problem",
+       "icon": "factory",
+       "label": "Chemac, Aleppo"
+      }
+     ]
+    },
+    {
+     "en": "Its packing machine is twenty years old. It breaks every month.",
+     "ar": "آلة التعبئة فيها عمرها عشرون عاماً. وتتعطل كل شهر.",
+     "cues": [
+      {
+       "at": "breaks",
+       "icon": "valve",
+       "label": "20 years old · breaks monthly"
+      }
+     ]
+    },
+    {
+     "en": "The factory has to stop, and the bags wait.",
+     "ar": "فيتوقف المصنع، وتنتظر الأكياس.",
+     "cues": [
+      {
+       "at": "stop",
+       "icon": "frozen_proj",
+       "label": "the factory has to stop"
+      }
+     ]
+    },
+    {
+     "en": "Chemac needs two new machines, and it needs them before the winter.",
+     "ar": "تحتاج شيماك آلتين جديدتين، وتحتاجهما قبل الشتاء.",
+     "cues": [
+      {
+       "at": "winter",
+       "icon": "due_date",
+       "label": "two machines, before winter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Monday morning",
+   "chapterAr": "صباح الاثنين",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "The request comes to head office on a Monday morning.",
+     "ar": "يصل الطلب إلى المكتب الرئيسي صباح الاثنين.",
+     "cues": [
+      {
+       "at": "request",
+       "icon": "email_doc",
+       "label": "the request arrives"
+      }
+     ]
+    },
+    {
+     "en": "Fadi reads it and takes it to Rami at Bashak.",
+     "ar": "يقرأه فادي ويحمله إلى رامي في باشاك.",
+     "cues": [
+      {
+       "at": "Fadi",
+       "icon": "clerk",
+       "label": "Fadi → Rami"
+      }
+     ]
+    },
+    {
+     "en": "There is one difficulty. Bashak has bought steel for years, and fuel for years. It has never bought a machine.",
+     "ar": "وهناك صعوبة واحدة. باشاك تشتري الفولاذ سنين، والمحروقات سنين. لكنها لم تشترِ آلة قطّ.",
+     "cues": [
+      {
+       "at": "never",
+       "icon": "no_name",
+       "label": "never bought a machine"
+      }
+     ]
+    },
+    {
+     "en": "“We have no supplier for this,” Rami says. “I have to find one.”",
+     "ar": "يقول رامي: «ليس لدينا مورّد لهذا. عليّ أن أجد واحداً».",
+     "cues": [
+      {
+       "at": "find",
+       "icon": "globe_scan",
+       "label": "I have to find one"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Follow the rule",
+   "chapterAr": "اتبع القاعدة",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "Mr. Tarek nods. “Then follow the rule. Three enquiries, three replies, and nothing signed until we have checked the company.”",
+     "ar": "يوافق السيد طارق بإيماءة: «إذاً اتبع القاعدة. ثلاثة استفسارات، وثلاثة ردود، ولا شيء يُوقَّع حتى نتحقق من الشركة».",
+     "cues": [
+      {
+       "at": "Three",
+       "icon": "three_docs",
+       "label": "three enquiries, three replies"
+      }
+     ]
+    },
+    {
+     "en": "The rule is clear, and everybody at Al-Hasan knows it.",
+     "ar": "القاعدة واضحة، والجميع في الحسن يعرفها.",
+     "cues": [
+      {
+       "at": "clear",
+       "icon": "contract",
+       "label": "everybody knows it"
+      }
+     ]
+    },
+    {
+     "en": "For anything new, you must write to at least three suppliers. You must put the enquiry in writing, never on the telephone only.",
+     "ar": "لأي شيء جديد، عليك أن تكتب إلى ثلاثة مورّدين على الأقل. وعليك أن تضع الاستفسار كتابةً، لا على الهاتف وحده أبداً.",
+     "cues": [
+      {
+       "at": "writing",
+       "icon": "handwritten",
+       "label": "in writing, always"
+      }
+     ]
+    },
+    {
+     "en": "You don't have to choose the cheapest, but you have to explain your choice.",
+     "ar": "لا يلزمك أن تختار الأرخص، لكن عليك أن تفسّر اختيارك.",
+     "cues": [
+      {
+       "at": "explain",
+       "icon": "scale_fair",
+       "label": "don’t have to · have to explain"
+      }
+     ]
+    },
+    {
+     "en": "And you mustn't sign anything over fifty thousand dollars without the board.",
+     "ar": "ولا يجوز لك أن توقّع شيئاً يزيد على خمسين ألف دولار دون المجلس.",
+     "cues": [
+      {
+       "at": "mustn",
+       "icon": "block_rule",
+       "label": "mustn’t sign over $50,000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "So Rami writes",
+   "chapterAr": "فيكتب رامي",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "So Rami writes. He writes to NorthBridge, because Ms. Chen has just opened a machines division.",
+     "ar": "فيكتب رامي. يكتب إلى نورثبريدج، لأن السيدة تشن افتتحت للتوّ قسماً للآلات.",
+     "cues": [
+      {
+       "at": "NorthBridge",
+       "icon": "factory",
+       "label": "1 · NorthBridge"
+      }
+     ]
+    },
+    {
+     "en": "He writes to Westgate Metals, a company he has never used.",
+     "ar": "ويكتب إلى ويستغيت ميتالز، وهي شركة لم يتعامل معها قطّ.",
+     "cues": [
+      {
+       "at": "Westgate",
+       "icon": "steel",
+       "label": "2 · Westgate Metals"
+      }
+     ]
+    },
+    {
+     "en": "And he writes to a third company in the same market.",
+     "ar": "ويكتب إلى شركة ثالثة في السوق نفسها.",
+     "cues": [
+      {
+       "at": "third",
+       "icon": "role_card",
+       "label": "3 · a third company"
+      }
+     ]
+    },
+    {
+     "en": "Each enquiry says the same four things: who we are, what we need, how many, and when.",
+     "ar": "وكل استفسار يقول الأمور الأربعة نفسها: من نحن، وما نحتاج، وكم، ومتى.",
+     "cues": [
+      {
+       "at": "four",
+       "icon": "match_docs",
+       "label": "who · what · how many · when"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The first reply",
+   "chapterAr": "الردّ الأول",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "Two days later the first reply arrives. It is from Mr. Delgado at Westgate.",
+     "ar": "بعد يومين يصل الردّ الأول. وهو من السيد دلغادو في ويستغيت.",
+     "cues": [
+      {
+       "at": "reply",
+       "icon": "email_confirm",
+       "label": "two days later"
+      }
+     ]
+    },
+    {
+     "en": "“We can supply two machines,” he writes, “but you must order before the end of the month. Our lead time is ninety days.”",
+     "ar": "يكتب: «نستطيع توريد آلتين، لكن عليكم أن تطلبوا قبل نهاية الشهر. ومدة التسليم لدينا تسعون يوماً».",
+     "cues": [
+      {
+       "at": "ninety",
+       "icon": "two_clocks",
+       "label": "90 days · order this month"
+      }
+     ]
+    },
+    {
+     "en": "Rami reads it twice. Ninety days takes them past the winter.",
+     "ar": "يقرأه رامي مرتين. فتسعون يوماً تأخذهم إلى ما بعد الشتاء.",
+     "cues": [
+      {
+       "at": "past",
+       "icon": "clock_late",
+       "label": "past the winter"
+      }
+     ]
+    },
+    {
+     "en": "He picks up the phone.",
+     "ar": "فيرفع الهاتف.",
+     "cues": [
+      {
+       "at": "phone",
+       "icon": "phone_call",
+       "label": "he picks up the phone"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Four sentences make the whole rule: write to three, put it in writing, you don’t have to take the cheapest but you have to explain, and nothing over fifty thousand without the board.",
+  "ar": "أربع جملٍ تصنع القاعدة كلها: اكتب إلى ثلاثة، وضعها كتابةً، ولا يلزمك الأرخص لكن عليك أن تفسّر، ولا شيء فوق خمسين ألفاً دون المجلس.",
+  "icon": "contract"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Why has Bashak never bought a machine before?",
+    "ar": "لماذا لم تشترِ باشاك آلة من قبل؟"
+   },
+   {
+    "en": "What are the four rules for buying something new? Name two.",
+    "ar": "ما القواعد الأربع لشراء شيء جديد؟ اذكر اثنتين."
+   },
+   {
+    "en": "Why does Rami write to NorthBridge?",
+    "ar": "لماذا يكتب رامي إلى نورثبريدج؟"
+   },
+   {
+    "en": "What four things does every enquiry say?",
+    "ar": "ما الأمور الأربعة التي يقولها كل استفسار؟"
+   },
+   {
+    "en": "What is the problem with Westgate’s reply?",
+    "ar": "ما المشكلة في ردّ ويستغيت؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "What rules does your company have for buying something new? Do you have to ask permission, and who from?",
+  "ar": "ما القواعد التي لدى شركتك لشراء شيء جديد؟ وهل عليك أن تطلب إذناً، ومن مَن؟"
+ },
+ "id": "b2u2read1"
+}

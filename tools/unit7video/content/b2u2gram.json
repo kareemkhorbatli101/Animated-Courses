@@ -1,0 +1,362 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 2",
+ "number": "Grammar",
+ "title": "Must, have to, mustn't, don't have to",
+ "titleAr": "must وhave to وmustn't وdon't have to",
+ "setting": "Part 2 · two ways to say something is necessary, and the one difference that costs people money",
+ "settingAr": "الجزء الثاني · طريقتان لقول إن شيئاً ضروري، والفرق الوحيد الذي يكلّف الناس مالاً",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "A rule, a picture, and the form written out",
+    "ar": "قاعدة وصورة والصيغة مكتوبة",
+    "icon": "training"
+   },
+   {
+    "en": "Then a question — and the video waits",
+    "ar": "ثم سؤال — والفيديو ينتظر",
+    "icon": "question"
+   },
+   {
+    "en": "Answer out loud before the ring closes",
+    "ar": "أجب بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, with the reason",
+    "ar": "ثم الجواب، مع السبب",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "“You mustn't pay today” and “you don't have to pay today” look like the same sentence. One forbids you. The other sets you free.",
+   "ar": "«You mustn't pay today» و«you don't have to pay today» تبدوان الجملة نفسها. إحداهما تمنعك، والأخرى تحرّرك."
+  }
+ },
+ "vocab": {
+  "headline": "The form, in one screen",
+  "headlineAr": "الصيغة في شاشة واحدة",
+  "items": [
+   {
+    "term": "must + verb",
+    "def": "necessary — our own rule",
+    "ar": "must + فعل",
+    "arDef": "ضروري — قاعدتنا نحن",
+    "icon": "block_rule"
+   },
+   {
+    "term": "have to / has to + verb",
+    "def": "necessary — a rule from outside",
+    "ar": "have to / has to + فعل",
+    "arDef": "ضروري — قاعدة من الخارج",
+    "icon": "role_card"
+   },
+   {
+    "term": "mustn't + verb",
+    "def": "forbidden — never do it",
+    "ar": "mustn't + فعل",
+    "arDef": "محرَّم — لا تفعله أبداً",
+    "icon": "padlock"
+   },
+   {
+    "term": "don't have to + verb",
+    "def": "not necessary — but you may",
+    "ar": "don't have to + فعل",
+    "arDef": "غير ضروري — لكن يمكنك",
+    "icon": "door_open"
+   },
+   {
+    "term": "can + verb",
+    "def": "allowed, or possible",
+    "ar": "can + فعل",
+    "arDef": "مسموح، أو ممكن",
+    "icon": "padlock_open"
+   },
+   {
+    "term": "must takes no “to”, no “-s”",
+    "def": "must write, not must to write or musts",
+    "ar": "must بلا «to» وبلا «s-»",
+    "arDef": "must write لا must to write ولا musts",
+    "icon": "patch"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "MUST and HAVE TO both say that something is necessary. They are very close in meaning.",
+    "ar": "«must» و«have to» كلاهما يقول إن شيئاً ضروري. وهما قريبان جداً في المعنى.",
+    "icon": "block_rule",
+    "note": "must = a rule we make ourselves · have to = a rule from outside",
+    "noteAr": "must = قاعدة نضعها نحن · have to = قاعدة تأتي من الخارج"
+   },
+   "q": "“Every new supplier ____ send a trade licence.” (our own rule)",
+   "qAr": "«على كل مورّد جديد أن ____ رخصة تجارية». (قاعدتنا نحن)",
+   "options": [
+    "mustn't",
+    "must"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "It is necessary, and it is our own rule — so must.",
+   "whyAr": "هو ضروري، وهو قاعدتنا نحن — إذاً must.",
+   "icon": "stamp_ok",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“The enquiry ____ be in writing.”",
+   "qAr": "«على الاستفسار أن ____ كتابةً».",
+   "options": [
+    "doesn't have to",
+    "must"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "In writing is necessary, not optional. Must be in writing.",
+   "whyAr": "الكتابة ضرورية لا اختيارية. must be in writing.",
+   "icon": "email_doc",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "MUSTN'T means it is forbidden. Never do it.",
+    "ar": "«mustn't» تعني أنه محرَّم. لا تفعله أبداً.",
+    "icon": "padlock",
+    "note": "You mustn't pay before the goods arrive = never do it.",
+    "noteAr": "You mustn't pay before the goods arrive = لا تفعله أبداً."
+   },
+   "q": "“You ____ sign a contract over $50,000 without the board.”",
+   "qAr": "«لا ____ أن توقّع عقداً فوق خمسين ألف دولار دون المجلس».",
+   "options": [
+    "don't have to",
+    "mustn't"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "It is forbidden, not merely unnecessary — so mustn't.",
+   "whyAr": "هو محرَّم، لا غير ضروري فقط — إذاً mustn't.",
+   "icon": "padlock",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“We ____ forget to ask for references.”",
+   "qAr": "«لا ____ أن ننسى طلب المراجع».",
+   "options": [
+    "don't have to",
+    "mustn't"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Forgetting is forbidden. We mustn't forget.",
+   "whyAr": "النسيان محرَّم. We mustn't forget.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Here is the most useful difference in this unit.",
+    "ar": "وهذا أنفع فرق في هذه الوحدة.",
+    "icon": "swap",
+    "note": "MUSTN'T = forbidden · DON'T HAVE TO = not necessary, but you may",
+    "noteAr": "MUSTN'T = محرَّم · DON'T HAVE TO = غير ضروري، لكن يمكنك"
+   },
+   "q": "“You ____ take the cheapest offer. You can choose.”",
+   "qAr": "«لا ____ أن تأخذ أرخص عرض. فلك أن تختار».",
+   "options": [
+    "mustn't",
+    "don't have to"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "You are free to take it or not — not necessary, so don't have to.",
+   "whyAr": "أنت حر في أخذه أو تركه — غير ضروري، إذاً don't have to.",
+   "icon": "scale_fair",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“You ____ tell a supplier what another supplier charges.”",
+   "qAr": "«لا ____ أن تخبر مورّداً بما يتقاضاه مورّد آخر».",
+   "options": [
+    "don't have to",
+    "mustn't"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "That is forbidden — it would break the other supplier's trust. Mustn't.",
+   "whyAr": "هذا محرَّم — فهو يخرق ثقة المورّد الآخر. mustn't.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“We ____ answer today. The deadline is Friday.”",
+   "qAr": "«لا ____ أن نجيب اليوم. فالموعد النهائي الجمعة».",
+   "options": [
+    "mustn't",
+    "don't have to"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Answering today is not necessary — Friday is fine. Don't have to.",
+   "whyAr": "الإجابة اليوم غير ضرورية — الجمعة مقبولة. don't have to.",
+   "icon": "calendar_fri",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "HAVE TO changes in the third person: he, she, it and a company name all take HAS TO.",
+    "ar": "«have to» تتغيّر في الغائب المفرد: he وshe وit واسم الشركة كلها تأخذ HAS TO.",
+    "icon": "role_card",
+    "note": "I/you/we/they have to · he/she/it/Chemac has to",
+    "noteAr": "I/you/we/they have to · he/she/it/Chemac has to"
+   },
+   "q": "“Rami ____ find a supplier for machines.”",
+   "qAr": "«على رامي أن ____ مورّداً للآلات».",
+   "options": [
+    "have to",
+    "has to"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Rami is he — one person — so has to.",
+   "whyAr": "رامي هو he — شخص واحد — إذاً has to.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“Chemac ____ stop the line when the machine breaks.”",
+   "qAr": "«على شيماك أن ____ الخط حين تتعطل الآلة».",
+   "options": [
+    "have to",
+    "has to"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A company name is one thing — it, not they. Has to.",
+   "whyAr": "اسم الشركة شيء واحد — it لا they. has to.",
+   "icon": "factory",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "CAN is for what is allowed and for what is possible. CAN'T is for what is not.",
+    "ar": "«can» لما هو مسموح ولما هو ممكن. و«can't» لما ليس كذلك.",
+    "icon": "door_open",
+    "note": "Westgate can supply two machines · You can't order over $50,000 alone",
+    "noteAr": "Westgate can supply two machines · لا يمكنك الطلب فوق خمسين ألفاً وحدك"
+   },
+   "q": "“You ____ order over $50,000 alone — ask the board.”",
+   "qAr": "«لا ____ أن تطلب فوق خمسين ألف دولار وحدك — اسأل المجلس».",
+   "options": [
+    "can",
+    "can't"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "You are not permitted to do it alone, so can't.",
+   "whyAr": "غير مسموح لك أن تفعلها وحدك، إذاً can't.",
+   "icon": "padlock",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Ask for the catalogue politely: “____ I see the catalogue, please?”",
+   "qAr": "اطلب الكتالوج بلطف: «____ أن أرى الكتالوج من فضلك؟»",
+   "options": [
+    "Must",
+    "Can"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Can I…? asks permission politely. Must I…? asks about necessity.",
+   "whyAr": "«?…Can I» تطلب الإذن بلطف. و«?…Must I» تسأل عن الضرورة.",
+   "icon": "books_close",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Watch the form. MUST never takes TO, and it never takes -s.",
+    "ar": "انتبه للصيغة. «must» لا تأخذ «to» أبداً، ولا تأخذ «s-» أبداً.",
+    "icon": "patch",
+    "note": "must write ✓ · must to write ✗ · she musts ✗",
+    "noteAr": "must write ✓ · must to write ✗ · she musts ✗"
+   },
+   "q": "Correct the mistake: “We must to write three enquiries.”",
+   "qAr": "صحّح الخطأ: «We must to write three enquiries».",
+   "options": [
+    "We musts write three enquiries.",
+    "We must write three enquiries."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Must takes the bare verb. Drop the to: we must write.",
+   "whyAr": "«must» تأخذ الفعل المجرّد. احذف «to»: we must write.",
+   "icon": "patch",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Correct the mistake: “He have to check the licence.”",
+   "qAr": "صحّح الخطأ: «He have to check the licence».",
+   "options": [
+    "He has to check the licence.",
+    "He must to check the licence."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "He is third person, so has to — and must never takes to.",
+   "whyAr": "«He» غائب مفرد، إذاً has to — و«must» لا تأخذ «to» أبداً.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Correct the mistake: “You don't must pay today.”",
+   "qAr": "صحّح الخطأ: «You don't must pay today».",
+   "options": [
+    "You don't have to pay today.",
+    "You mustn't pay today."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Must has no don't form. The meaning is “not necessary”, so: don't have to pay.",
+   "whyAr": "«must» لا صيغة «don't» لها. والمعنى «غير ضروري»، إذاً: don't have to pay.",
+   "icon": "swap",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Ask one question and the choice makes itself: is the thing forbidden, or simply not needed? Forbidden is mustn't. Not needed is don't have to. And must never takes to.",
+  "ar": "اسأل سؤالاً واحداً فيتّضح الاختيار: هل الشيء محرَّم أم غير لازم فقط؟ المحرَّم mustn't، وغير اللازم don't have to. و«must» لا تأخذ «to» أبداً.",
+  "icon": "swap"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Say one thing you have to do in your job, and one thing you don't have to do. Then one thing you mustn't do.",
+  "ar": "قل شيئاً عليك أن تفعله في عملك، وشيئاً لا يلزمك فعله. ثم شيئاً لا يجوز لك فعله."
+ },
+ "id": "b2u2gram"
+}

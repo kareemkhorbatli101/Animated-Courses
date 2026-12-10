@@ -1,0 +1,362 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 2",
+ "number": "Review",
+ "title": "Review and can-do",
+ "titleAr": "مراجعة وقدرات",
+ "setting": "Part 10 · the five words, the modals, the four papers, and the two sentences people still get wrong",
+ "settingAr": "الجزء العاشر · الكلمات الخمس، والأفعال الناقصة، والأوراق الأربع، والجملتان التي ما زال الناس يخطئون فيهما",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "Every answer here is in your Answer Key",
+    "ar": "كل جواب هنا موجود في مفتاح الأجوبة",
+    "icon": "log_list"
+   },
+   {
+    "en": "Then a question — and the video waits",
+    "ar": "ثم سؤال — والفيديو ينتظر",
+    "icon": "question"
+   },
+   {
+    "en": "Answer out loud before the ring closes",
+    "ar": "أجب بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, with the reason",
+    "ar": "ثم الجواب، مع السبب",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "If you can answer all fourteen without stopping the video, you can write an enquiry, read a quotation, and say what a supplier must and must not do.",
+   "ar": "إن أجبت الأربعة عشر كلها دون إيقاف الفيديو، فأنت تستطيع كتابة استفسار وقراءة عرض سعر وقول ما على المورّد وما ليس له."
+  }
+ },
+ "vocab": {
+  "headline": "Can-Do check",
+  "headlineAr": "فحص القدرات",
+  "items": [
+   {
+    "term": "I can write a clear enquiry to a new supplier.",
+    "def": "same words, three suppliers, in writing",
+    "ar": "أستطيع كتابة استفسار واضح لمورّد جديد",
+    "arDef": "الكلمات نفسها، ثلاثة مورّدين، كتابةً",
+    "icon": "email_doc"
+   },
+   {
+    "term": "I can say what a supplier must and must not do.",
+    "def": "must · mustn't · have to · don't have to",
+    "ar": "أستطيع قول ما على المورّد وما ليس له",
+    "arDef": "must · mustn't · have to · don't have to",
+    "icon": "block_rule"
+   },
+   {
+    "term": "I can explain our own rules for buying.",
+    "def": "three enquiries, four papers, board over $50,000",
+    "ar": "أستطيع تفسير قواعدنا في الشراء",
+    "arDef": "ثلاثة استفسارات، أربع أوراق، المجلس فوق خمسين ألفاً",
+    "icon": "ledger"
+   },
+   {
+    "term": "I can compare two suppliers simply.",
+    "def": "price, lead time, quality, and the company itself",
+    "ar": "أستطيع المقارنة بين مورّدين ببساطة",
+    "arDef": "السعر، ومدة التسليم، والجودة، والشركة نفسها",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "the four papers",
+    "def": "trade licence · bank details · certificate · references",
+    "ar": "الأوراق الأربع",
+    "arDef": "الرخصة التجارية · التفاصيل البنكية · الشهادة · المراجع",
+    "icon": "three_docs"
+   },
+   {
+    "term": "the one rule to remember",
+    "def": "not the cheapest — the one you can explain",
+    "ar": "القاعدة الوحيدة التي تُحفظ",
+    "arDef": "ليس الأرخص — بل ما تستطيع تفسيره",
+    "icon": "shield"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "Five words carry this whole unit. Here they are again.",
+    "ar": "خمس كلمات تحمل هذه الوحدة كلها. وهذه هي مرة أخرى.",
+    "icon": "training",
+    "note": "enquiry · lead time · trial order · certificate · minimum order",
+    "noteAr": "الاستفسار · مدة التسليم · الطلب التجريبي · الشهادة · الحد الأدنى للطلب"
+   },
+   "q": "A letter asking a supplier for information is an ____.",
+   "qAr": "الرسالة التي تسأل مورّداً عن معلومات هي ____.",
+   "options": [
+    "order",
+    "enquiry"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "An enquiry asks for information. It buys nothing.",
+   "whyAr": "الاستفسار يطلب معلومات. ولا يشتري شيئاً.",
+   "icon": "email_doc",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The time between the order and the delivery is the ____.",
+   "qAr": "الوقت بين الطلب والتسليم هو ____.",
+   "options": [
+    "deadline",
+    "lead time"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A deadline is a date; a lead time is a length of time.",
+   "whyAr": "الموعد النهائي تاريخ، ومدة التسليم طول من الزمن.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "A small first order, to test a supplier, is a ____ order.",
+   "qAr": "الطلب الأول الصغير لاختبار مورّد هو طلب ____.",
+   "options": [
+    "minimum",
+    "trial"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "You test first with a trial order. Westgate won one.",
+   "whyAr": "تختبر أولاً بطلب تجريبي. وقد فازت ويستغيت بواحد.",
+   "icon": "inspect",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "A paper that proves the goods meet a standard is a ____.",
+   "qAr": "الورقة التي تثبت أن البضائع تحقق معياراً هي ____.",
+   "options": [
+    "reference",
+    "certificate"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "A certificate proves a standard. A reference names a customer.",
+   "whyAr": "الشهادة تثبت معياراً. والمرجع يسمّي زبوناً.",
+   "icon": "stamp_ok",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The smallest amount a supplier will sell is the ____ order.",
+   "qAr": "أصغر كمية يبيعها المورّد هي طلب ____.",
+   "options": [
+    "trial",
+    "minimum"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Below the minimum order they will not sell at all.",
+   "whyAr": "تحت الحد الأدنى للطلب لن يبيعوا إطلاقاً.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the modals. One question sorts them: is it forbidden, or simply not needed?",
+    "ar": "الآن الأفعال الناقصة. سؤال واحد يرتّبها: هل هو محرَّم أم غير لازم فقط؟",
+    "icon": "swap",
+    "note": "forbidden → mustn't · not needed → don't have to",
+    "noteAr": "محرَّم → mustn't · غير لازم → don't have to"
+   },
+   "q": "“You ____ sign over $50,000 without the board. It is forbidden.”",
+   "qAr": "«لا ____ أن توقّع فوق خمسين ألف دولار دون المجلس. فهذا محرَّم».",
+   "options": [
+    "don't have to",
+    "mustn't"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The sentence says forbidden, so mustn't.",
+   "whyAr": "الجملة تقول محرَّم، إذاً mustn't.",
+   "icon": "padlock",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“You ____ take the cheapest offer — you can choose.”",
+   "qAr": "«لا ____ أن تأخذ أرخص عرض — فلك أن تختار».",
+   "options": [
+    "mustn't",
+    "don't have to"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "You are free to choose, so it is not necessary: don't have to.",
+   "whyAr": "أنت حر في الاختيار، إذاً غير ضروري: don't have to.",
+   "icon": "scale_fair",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“Rami ____ find a supplier for machines.”",
+   "qAr": "«على رامي أن ____ مورّداً للآلات».",
+   "options": [
+    "have to",
+    "has to"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Rami is one person — he — so has to.",
+   "whyAr": "رامي شخص واحد — he — إذاً has to.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Four papers, four questions. Each paper answers exactly one.",
+    "ar": "أربع أوراق، وأربعة أسئلة. كل ورقة تجيب سؤالاً واحداً بالضبط.",
+    "icon": "three_docs",
+    "note": "licence → real? · bank details → where? · certificate → good enough? · references → reliable?",
+    "noteAr": "الرخصة → حقيقية؟ · التفاصيل البنكية → إلى أين؟ · الشهادة → جيدة كفاية؟ · المراجع → موثوقة؟"
+   },
+   "q": "Which paper answers “Is this a real company?”",
+   "qAr": "أي ورقة تجيب «هل هذه شركة حقيقية؟»",
+   "options": [
+    "certificate",
+    "trade licence"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The trade licence proves the company exists and is registered.",
+   "whyAr": "الرخصة التجارية تثبت أن الشركة موجودة ومسجّلة.",
+   "icon": "stamp_ok",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which paper answers “Do they keep their promises?”",
+   "qAr": "أي ورقة تجيب «هل يحفظون وعودهم؟»",
+   "options": [
+    "bank details",
+    "references"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Only another customer can say that — so references.",
+   "whyAr": "لا يقول ذلك إلا زبون آخر — إذاً المراجع.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Read the rule as Al-Hasan writes it.",
+    "ar": "اقرأ القاعدة كما تكتبها الحسن.",
+    "icon": "ledger",
+    "note": "“You don't have to take the cheapest offer, but you have to explain your choice.”",
+    "noteAr": "«لا يلزمك أخذ أرخص عرض، لكن عليك أن تفسّر اختيارك»."
+   },
+   "q": "What must you do if you don't take the cheapest offer?",
+   "qAr": "ما عليك فعله إن لم تأخذ أرخص عرض؟",
+   "options": [
+    "Ask the board to sign it",
+    "Explain your choice"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "You explain your choice. The freedom comes with a reason.",
+   "whyAr": "تفسّر اختيارك. فالحرية تأتي مع سبب.",
+   "icon": "handwritten",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Listen to the supplier on the telephone.",
+    "ar": "استمع إلى المورّد على الهاتف.",
+    "icon": "phone_call",
+    "note": "“Our lead time is ninety days. But if you order two machines, I can try for sixty.”",
+    "noteAr": "«مدة تسليمنا تسعون يوماً. لكن إن طلبتم آلتين فأستطيع المحاولة لستين»."
+   },
+   "q": "The lead time is ninety days. What can it become, and when?",
+   "qAr": "مدة التسليم تسعون يوماً. إلى كم قد تصبح، ومتى؟",
+   "options": [
+    "Thirty days, if you pay early",
+    "Sixty days, if you order two"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Sixty days — but only if two machines are ordered.",
+   "whyAr": "ستون يوماً — لكن فقط إن طُلبت آلتان.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "What can't the supplier do until the deposit arrives?",
+   "qAr": "ما لا يستطيع المورّد فعله حتى تصل العربون؟",
+   "options": [
+    "Send the quotation",
+    "Start work"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "They can't start until the deposit arrives.",
+   "whyAr": "لا يستطيعون البدء حتى تصل العربون.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Last, the form. MUST never takes TO, and it has no DON'T form.",
+    "ar": "أخيراً، الصيغة. «must» لا تأخذ «to» أبداً، ولا صيغة «don't» لها.",
+    "icon": "patch",
+    "note": "must send ✓ · must to send ✗ · don't must ✗",
+    "noteAr": "must send ✓ · must to send ✗ · don't must ✗"
+   },
+   "q": "Correct the mistake: “You don't must pay in advance.”",
+   "qAr": "صحّح الخطأ: «You don't must pay in advance».",
+   "options": [
+    "You don't have to pay in advance.",
+    "You mustn't pay in advance."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Must has no don't form. The Answer Key gives: you don't have to pay in advance.",
+   "whyAr": "«must» لا صيغة «don't» لها. ومفتاح الأجوبة يعطي: you don't have to pay in advance.",
+   "icon": "patch",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Unit 2 in one line: ask three, in the same words, and keep the papers — so that when somebody asks why you chose this supplier, the answer is on the desk and not in your memory.",
+  "ar": "الوحدة الثانية في سطر: اسأل ثلاثة بالكلمات نفسها، واحفظ الأوراق — حتى يكون الجواب على المكتب لا في ذاكرتك حين يسألك أحد لماذا اخترت هذا المورّد.",
+  "icon": "ledger"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Telephone a new supplier with a partner: introduce yourself, say what you need, and ask for the four papers.",
+  "ar": "اتصل بمورّد جديد مع زميل: عرّف بنفسك، وقل ما تحتاج، واطلب الأوراق الأربع."
+ },
+ "id": "b2u2review"
+}
