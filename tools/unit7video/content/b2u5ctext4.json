@@ -1,0 +1,339 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 5",
+ "number": "Case Text 4",
+ "title": "The door that could not be dated",
+ "titleAr": "الباب الذي لم يمكن تأريخه",
+ "setting": "Case pack · three true passive sentences, none of which says who did it, and one photograph that does",
+ "settingAr": "حزمة الحالات · ثلاث جمل مجهولة صحيحة، لا تقول إحداها من فعلها، وصورة واحدة تقول",
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "What everybody agreed, and what nobody did",
+    "ar": "ما اتّفق عليه الجميع، وما لم يتّفق عليه أحد",
+    "icon": "question"
+   },
+   {
+    "en": "The three positions",
+    "ar": "المواقف الثلاثة",
+    "icon": "three_docs"
+   },
+   {
+    "en": "What was in the photograph",
+    "ar": "ما كان في الصورة",
+    "icon": "match_docs"
+   },
+   {
+    "en": "Why an intact seal settles it",
+    "ar": "لماذا يحسمها ختم سليم",
+    "icon": "padlock"
+   }
+  ],
+  "teaser": {
+   "en": "The container was discharged sound. The damage was found at the depot. It was not opened by customs. All three sentences are true, and not one of them says who bent the door.",
+   "ar": "فُرّغت الحاوية سليمة. ووُجد الضرر في المستودع. ولم تُفتح من الجمارك. الجمل الثلاث صحيحة، ولا واحدة منها تقول من ثنى الباب."
+  }
+ },
+ "vocab": {
+  "headline": "Four words before you listen",
+  "headlineAr": "أربع كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "sound",
+    "def": "in good condition, undamaged",
+    "ar": "سليم",
+    "arDef": "بحال جيدة، غير متضرّر",
+    "icon": "approve"
+   },
+   {
+    "term": "intact",
+    "def": "whole, not broken or opened",
+    "ar": "سليم غير ممسوس",
+    "arDef": "كامل، غير مكسور أو مفتوح",
+    "icon": "padlock"
+   },
+   {
+    "term": "a claim",
+    "def": "a formal request for money for damage or loss",
+    "ar": "مطالبة",
+    "arDef": "طلب رسمي لمال عن ضرر أو خسارة",
+    "icon": "statement"
+   },
+   {
+    "term": "a precedent",
+    "def": "an earlier case that decides how later ones are handled",
+    "ar": "سابقة",
+    "arDef": "حالة أسبق تقرّر كيف تُعالج اللاحقات",
+    "icon": "history_good"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Everybody agreed about the bend",
+   "chapterAr": "اتّفق الجميع على الانثناء",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "One container out of forty-eight had a bent door. Everybody agreed about that.",
+     "ar": "حاوية واحدة من ثمانٍ وأربعين بابها منثنٍ. اتّفق الجميع على ذلك.",
+     "cues": [
+      {
+       "at": "bent",
+       "icon": "crate",
+       "label": "one bent door of 48"
+      }
+     ]
+    },
+    {
+     "en": "Nobody could agree about when.",
+     "ar": "ولم يستطع أحد أن يتّفق على متى.",
+     "cues": [
+      {
+       "at": "when",
+       "icon": "question",
+       "label": "but not on when"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Three positions",
+   "chapterAr": "ثلاثة مواقف",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "The shipping line's position was that the container left the port in the condition recorded at discharge, and that condition was sound.",
+     "ar": "كان موقف خطّ الشحن أنّ الحاوية غادرت الميناء بالحال المسجّلة عند التفريغ، وكانت تلك الحال سليمة.",
+     "cues": [
+      {
+       "at": "sound",
+       "icon": "approve",
+       "label": "“discharged sound”"
+      }
+     ]
+    },
+    {
+     "en": "The depot's position was that the bend was found before unloading, which it was, because Ms. Dana photographed it.",
+     "ar": "وكان موقف المستودع أنّ الانثناء وُجد قبل التفريغ، وقد كان، لأنّ السيدة دانا صوّرته.",
+     "cues": [
+      {
+       "at": "before",
+       "icon": "inspect",
+       "label": "found before unloading"
+      }
+     ]
+    },
+    {
+     "en": "The insurer's position was that a photograph taken at a depot proves damage at a depot, unless something else proves otherwise.",
+     "ar": "وكان موقف المؤمّن أنّ صورة مأخوذة في مستودع تثبت ضرراً في مستودع، ما لم يثبت شيء آخر غير ذلك.",
+     "cues": [
+      {
+       "at": "insurer",
+       "icon": "shield",
+       "label": "the insurer's rule"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The one fact no sentence contains",
+   "chapterAr": "الحقيقة الوحيدة التي لا تحملها جملة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Three statements, all in the passive, and the whole argument lives in the gap between them.",
+     "ar": "ثلاث إفادات، كلها بالمجهول، والجدال كله يسكن في الفجوة بينها.",
+     "cues": [
+      {
+       "at": "passive",
+       "icon": "three_docs",
+       "label": "three passive statements"
+      }
+     ]
+    },
+    {
+     "en": "The container was discharged sound. The damage was found at the depot. It was not opened by customs.",
+     "ar": "فُرّغت الحاوية سليمة. ووُجد الضرر في المستودع. ولم تُفتح من الجمارك.",
+     "cues": [
+      {
+       "at": "discharged",
+       "icon": "log_list",
+       "label": "all three are true"
+      }
+     ]
+    },
+    {
+     "en": "Who bent the door is the one fact that no sentence contains.",
+     "ar": "ومن ثنى الباب هو الحقيقة الوحيدة التي لا تحملها جملة.",
+     "cues": [
+      {
+       "at": "Who",
+       "icon": "no_name",
+       "label": "nobody is named"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Seal, door, number, one frame",
+   "chapterAr": "ختم، وباب، ورقم، وإطار واحد",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "What settled it was something nobody had planned. Ms. Dana's photograph showed the seal, the door and the container number in one frame.",
+     "ar": "وما حسمه شيء لم يخطّطه أحد. فصورة السيدة دانا أظهرت الختم والباب ورقم الحاوية في إطار واحد.",
+     "cues": [
+      {
+       "at": "frame",
+       "icon": "match_docs",
+       "label": "three things, one frame"
+      }
+     ]
+    },
+    {
+     "en": "Because Mr. Samir had told her to do exactly that.",
+     "ar": "لأنّ السيد سمير كان قد أخبرها أن تفعل ذلك بالضبط.",
+     "cues": [
+      {
+       "at": "told",
+       "icon": "training",
+       "label": "because he had told her"
+      }
+     ]
+    },
+    {
+     "en": "The seal was the original mill seal, intact, with the number matching the packing list.",
+     "ar": "كان الختم ختم المصنع الأصلي، سليماً، ورقمه مطابق لقائمة التعبئة.",
+     "cues": [
+      {
+       "at": "intact",
+       "icon": "padlock",
+       "label": "the mill seal, intact"
+      }
+     ]
+    },
+    {
+     "en": "A container whose door has been forced at a depot does not have an intact mill seal, and a container opened by customs does not have a mill seal at all.",
+     "ar": "والحاوية التي فُتح بابها عنوةً في مستودع ليس لها ختم مصنع سليم، والحاوية المفتوحة من الجمارك ليس لها ختم مصنع أصلاً.",
+     "cues": [
+      {
+       "at": "forced",
+       "icon": "padlock_open",
+       "label": "forced ≠ intact"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Eleven weeks, which is fast",
+   "chapterAr": "أحد عشر أسبوعاً، وذلك سريع",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "So the bend happened with the door shut and the seal untouched, which means it was handled, not opened.",
+     "ar": "فحدث الانثناء والباب مغلق والختم غير ممسوس، ومعناه أنها نُقلت، ولم تُفتح.",
+     "cues": [
+      {
+       "at": "handled",
+       "icon": "crane",
+       "label": "handled, not opened"
+      }
+     ]
+    },
+    {
+     "en": "At sea, or by a crane. The claim was accepted against the line's insurance eleven weeks later, which is fast.",
+     "ar": "في البحر، أو من رافعة. وقُبلت المطالبة على تأمين الخطّ بعد أحد عشر أسبوعاً، وذلك سريع.",
+     "cues": [
+      {
+       "at": "claim",
+       "icon": "approve",
+       "label": "accepted in 11 weeks"
+      }
+     ]
+    },
+    {
+     "en": "The steel inside was undamaged. The amount was small. The precedent was not.",
+     "ar": "كان الحديد في الداخل سليماً. وكان المبلغ صغيراً. ولم تكن السابقة صغيرة.",
+     "cues": [
+      {
+       "at": "precedent",
+       "icon": "history_good",
+       "label": "a small amount, a big precedent"
+      }
+     ]
+    },
+    {
+     "en": "Komosh's drivers were issued with a one-line instruction, and it is the shortest document in the company. Seal, door, number, one frame.",
+     "ar": "وأُعطي سائقو كوموش تعليمة من سطر واحد، وهي أقصر وثيقة في الشركة. ختم، وباب، ورقم، وإطار واحد.",
+     "cues": [
+      {
+       "at": "shortest",
+       "icon": "role_card",
+       "label": "the shortest document"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "The passive describes a procedure honestly and hides a doer completely. When the doer is the question, do not argue with sentences — photograph the seal, the door and the number in one frame.",
+  "ar": "المجهول يصف عملية بصدق ويخفي الفاعل تماماً. فحين يكون الفاعل هو السؤال، لا تجادل بالجمل — بل صوّر الختم والباب والرقم في إطار واحد.",
+  "icon": "match_docs"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What did everybody agree about, and what could nobody agree about?",
+    "ar": "ما اتّفق عليه الجميع، وما لم يستطع أحد الاتفاق عليه؟"
+   },
+   {
+    "en": "What were the three positions?",
+    "ar": "ما المواقف الثلاثة؟"
+   },
+   {
+    "en": "What did Ms. Dana's photograph show?",
+    "ar": "ما أظهرته صورة السيدة دانا؟"
+   },
+   {
+    "en": "Why does an intact mill seal settle the question?",
+    "ar": "لماذا يحسم ختم المصنع السليم السؤال؟"
+   },
+   {
+    "en": "What was the claim actually for?",
+    "ar": "علامَ كانت المطالبة فعلاً؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Three true passive sentences left out the one fact that mattered. Is that a weakness of the passive, or of the people writing it?",
+  "ar": "ثلاث جمل مجهولة صحيحة أسقطت الحقيقة الوحيدة المهمّة. فهل ذلك ضعف في المجهول، أم في من يكتبه؟"
+ },
+ "id": "b2u5ctext4"
+}

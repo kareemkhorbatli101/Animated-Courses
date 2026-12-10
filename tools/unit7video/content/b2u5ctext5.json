@@ -1,0 +1,339 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 5",
+ "number": "Case Text 5",
+ "title": "Made where, exactly?",
+ "titleAr": "مصنوع حيث، بالضبط؟",
+ "setting": "Case pack · steel melted in one country and coated in another, and a certificate that was honest and wrong",
+ "settingAr": "حزمة الحالات · حديد مصهور في بلد ومطليّ في آخر، وشهادة كانت صادقة وخاطئة",
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "Why two true documents disagreed",
+    "ar": "لماذا تخالفت وثيقتان صحيحتان",
+    "icon": "price_gap"
+   },
+   {
+    "en": "The question customs asked",
+    "ar": "السؤال الذي سألته الجمارك",
+    "icon": "question"
+   },
+   {
+    "en": "The rule about where goods are from",
+    "ar": "القاعدة عن منشأ البضاعة",
+    "icon": "globe_scan"
+   },
+   {
+    "en": "Why they paid rather than win",
+    "ar": "لماذا دفعوا بدل أن يكسبوا",
+    "icon": "scale_fair"
+   }
+  ],
+  "teaser": {
+   "en": "Nobody lied. The chamber issued a true certificate, the supplier sent a true invoice, and the two of them named different countries. Fourteen thousand dollars hung on one word: substantially.",
+   "ar": "لم يكذب أحد. أصدرت الغرفة شهادة صحيحة، وأرسل المورّد فاتورة صحيحة، وسمّى الاثنان بلدين مختلفين. وتعلّق أربعة عشر ألف دولار بكلمة واحدة: جوهرياً."
+  }
+ },
+ "vocab": {
+  "headline": "Four words before you listen",
+  "headlineAr": "أربع كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "origin",
+    "def": "the country where goods were made",
+    "ar": "المنشأ",
+    "arDef": "البلد الذي صُنعت فيه البضاعة",
+    "icon": "globe_scan"
+   },
+   {
+    "term": "substantially transformed",
+    "def": "changed enough to count as a new product",
+    "ar": "محوَّل جوهرياً",
+    "arDef": "متغيّر بما يكفي ليُعدّ منتجاً جديداً",
+    "icon": "exchange"
+   },
+   {
+    "term": "value added",
+    "def": "how much the price rises because of one step of work",
+    "ar": "القيمة المضافة",
+    "arDef": "كم يرتفع السعر بسبب خطوة عمل واحدة",
+    "icon": "variance"
+   },
+   {
+    "term": "a ruling",
+    "def": "an official decision that applies to later cases",
+    "ar": "قرار",
+    "arDef": "قرار رسمي ينطبق على حالات لاحقة",
+    "icon": "no_edit"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Two true documents",
+   "chapterAr": "وثيقتان صحيحتان",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "The certificate of origin said one country. The invoice came from a company in another.",
+     "ar": "قالت شهادة المنشأ بلداً. وجاءت الفاتورة من شركة في بلد آخر.",
+     "cues": [
+      {
+       "at": "certificate",
+       "icon": "stamp_ok",
+       "label": "origin: one country"
+      }
+     ]
+    },
+    {
+     "en": "Both documents were true, and the rate of duty depended on which answer customs accepted.",
+     "ar": "كانت الوثيقتان صحيحتين، وتوقّفت نسبة الرسوم على أيّ جواب تقبله الجمارك.",
+     "cues": [
+      {
+       "at": "rate",
+       "icon": "statement",
+       "label": "the rate depends on it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Melted here, coated there",
+   "chapterAr": "مصهور هنا، مطليّ هناك",
+   "scene": "shanghai",
+   "lines": [
+    {
+     "en": "NorthBridge melts steel in one country and runs its coating line in a second.",
+     "ar": "تصهر نورث بريدج الحديد في بلد وتشغّل خطّ الطلي في بلد ثانٍ.",
+     "cues": [
+      {
+       "at": "melts",
+       "icon": "factory",
+       "label": "melted in one country"
+      }
+     ]
+    },
+    {
+     "en": "This had never mattered before, because Al-Hasan had only ever bought the uncoated product.",
+     "ar": "ولم يهمّ هذا قبلاً قطّ، لأنّ الحسن لم تشترِ قطّ إلا المنتج غير المطليّ.",
+     "cues": [
+      {
+       "at": "never",
+       "icon": "history_good",
+       "label": "it had never mattered"
+      }
+     ]
+    },
+    {
+     "en": "The certificate had been issued, perfectly honestly, by the chamber in the country where the coating is done.",
+     "ar": "وكانت الشهادة قد صُدرت، بصدق تامّ، من الغرفة في البلد الذي يُجرى فيه الطلي.",
+     "cues": [
+      {
+       "at": "honestly",
+       "icon": "shield",
+       "label": "honestly issued"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "One question, in writing",
+   "chapterAr": "سؤال واحد، كتابةً",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "Customs did not reject it. Customs asked a question, in writing, and the question was the correct one.",
+     "ar": "لم ترفضها الجمارك. بل سألت الجمارك سؤالاً، كتابةً، وكان السؤال هو الصحيح.",
+     "cues": [
+      {
+       "at": "asked",
+       "icon": "question",
+       "label": "a question, in writing"
+      }
+     ]
+    },
+    {
+     "en": "What percentage of the value is added by the coating?",
+     "ar": "ما نسبة القيمة التي يضيفها الطلي؟",
+     "cues": [
+      {
+       "at": "percentage",
+       "icon": "variance",
+       "label": "“what percentage?”"
+      }
+     ]
+    },
+    {
+     "en": "This is the whole of origin law in one sentence, and nobody at Al-Hasan knew it.",
+     "ar": "وهذا قانون المنشأ كله في جملة، ولم يعرفه أحد في الحسن.",
+     "cues": [
+      {
+       "at": "whole",
+       "icon": "training",
+       "label": "the whole rule, in one line"
+      }
+     ]
+    },
+    {
+     "en": "Goods take the origin of the country where they were last substantially transformed.",
+     "ar": "تأخذ البضاعة منشأ البلد الذي حُوِّلت فيه تحويلاً جوهرياً آخر مرة.",
+     "cues": [
+      {
+       "at": "substantially",
+       "icon": "exchange",
+       "label": "last substantial transformation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Eleven per cent",
+   "chapterAr": "أحد عشر بالمئة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Ms. Chen had the figure in an hour: eleven per cent.",
+     "ar": "كان الرقم عند السيدة تشن في ساعة: أحد عشر بالمئة.",
+     "cues": [
+      {
+       "at": "eleven",
+       "icon": "variance",
+       "label": "coating adds 11%"
+      }
+     ]
+    },
+    {
+     "en": "Eleven per cent is not substantial. The origin was the first country, not the second.",
+     "ar": "وأحد عشر بالمئة ليست جوهرية. فكان المنشأ البلد الأول، لا الثاني.",
+     "cues": [
+      {
+       "at": "first",
+       "icon": "globe_scan",
+       "label": "origin: the first country"
+      }
+     ]
+    },
+    {
+     "en": "And the rate was two points higher — about fourteen thousand dollars on this shipment.",
+     "ar": "وكانت النسبة أعلى بنقطتين — نحو أربعة عشر ألف دولار على هذه الشحنة.",
+     "cues": [
+      {
+       "at": "fourteen",
+       "icon": "deduct",
+       "label": "+$14,000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What have we won?",
+   "chapterAr": "ماذا كسبنا؟",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Rami's first instinct was to argue. Mr. Samir talked him out of it in two minutes, with a question of his own.",
+     "ar": "كان أول ما خطر لرامي أن يجادل. فأقنعه السيد سمير بالعدول في دقيقتين، بسؤال من عنده.",
+     "cues": [
+      {
+       "at": "argue",
+       "icon": "scale_fair",
+       "label": "“if we win, what have we won?”"
+      }
+     ]
+    },
+    {
+     "en": "A ruling on file that says our coated sheet is origin second country, which an officer will read for the next ten years, and which is wrong.",
+     "ar": "قرار في الملف يقول إنّ صفائحنا المطليّة منشؤها البلد الثاني، يقرأه ضابط العشر سنوات القادمة، وهو خطأ.",
+     "cues": [
+      {
+       "at": "ruling",
+       "icon": "no_edit",
+       "label": "a wrong ruling, for ten years"
+      }
+     ]
+    },
+    {
+     "en": "They paid the fourteen thousand.",
+     "ar": "فدفعوا الأربعة عشر ألفاً.",
+     "cues": [
+      {
+       "at": "paid",
+       "icon": "paid",
+       "label": "they paid it"
+      }
+     ]
+    },
+    {
+     "en": "Then Lina rebuilt the price card with the higher rate in it, and Maya put the new price in front of Maham before the first delivery.",
+     "ar": "ثم أعادت لينا بناء بطاقة السعر بالنسبة الأعلى فيها، ووضعت مايا السعر الجديد أمام مهام قبل أول تسليم.",
+     "cues": [
+      {
+       "at": "rebuilt",
+       "icon": "price_tag",
+       "label": "a new price card"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Origin follows the last substantial transformation, and substantial means value. Ask your supplier for the value figures before you price a product, not after customs asks you for them.",
+  "ar": "المنشأ يتبع آخر تحويل جوهري، والجوهري يعني القيمة. فاسأل مورّدك عن أرقام القيمة قبل أن تسعّر منتجاً، لا بعد أن تسألك الجمارك عنها.",
+  "icon": "globe_scan"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Why did two true documents give two different origins?",
+    "ar": "لماذا أعطت وثيقتان صحيحتان منشأين مختلفين؟"
+   },
+   {
+    "en": "What question did customs ask?",
+    "ar": "أيّ سؤال سألته الجمارك؟"
+   },
+   {
+    "en": "What is the rule about where goods take their origin from?",
+    "ar": "ما القاعدة عن مصدر منشأ البضاعة؟"
+   },
+   {
+    "en": "What was Ms. Chen's figure, and what did it mean?",
+    "ar": "ما رقم السيدة تشن، وما معناه؟"
+   },
+   {
+    "en": "Why did Mr. Samir advise against arguing?",
+    "ar": "لماذا نصح السيد سمير بعدم الجدال؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Al-Hasan paid fourteen thousand dollars rather than win an argument. Was that right? When is it worth losing money to avoid being right on paper?",
+  "ar": "دفعت الحسن أربعة عشر ألف دولار بدل أن تكسب جدالاً. فهل كان ذلك صحيحاً؟ ومتى يستحقّ خسران المال تفادي أن تكون محقّاً على الورق؟"
+ },
+ "id": "b2u5ctext5"
+}

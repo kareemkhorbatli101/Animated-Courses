@@ -1,0 +1,332 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 5",
+ "number": "Case Conversation 4",
+ "title": "It was not opened by customs",
+ "titleAr": "لم تُفتح من الجمارك",
+ "setting": "Case pack · an insurer's letter that blames your own depot, and one photograph that answers it",
+ "settingAr": "حزمة الحالات · كتاب مؤمّن يلوم مستودعك، وصورة واحدة تجيبه",
+ "speakers": {
+  "karim": {
+   "name": "Karim",
+   "role": "Finance & Accounts",
+   "roleAr": "المالية والحسابات",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "damascus",
+   "look": "mansour",
+   "color": "#6c8cff",
+   "voice": "en-US-GuyNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%",
+   "side": "left"
+  },
+  "dana": {
+   "name": "Ms. Dana",
+   "role": "depot supervisor",
+   "roleAr": "مشرفة المستودع",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "damascus",
+   "look": "huda",
+   "color": "#f28fb1",
+   "voice": "en-US-JennyNeural",
+   "rate": "-4%",
+   "arVoice": "ar-SY-AmanyNeural",
+   "arRate": "-4%",
+   "side": "right"
+  }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "What the insurer says",
+    "ar": "ما يقوله المؤمّن",
+    "icon": "alert_mail"
+   },
+   {
+    "en": "The three things in the frame",
+    "ar": "الأشياء الثلاثة في الإطار",
+    "icon": "match_docs"
+   },
+   {
+    "en": "Why an intact mill seal matters",
+    "ar": "لماذا يهمّ ختم مصنع سليم",
+    "icon": "padlock"
+   },
+   {
+    "en": "What will be sent, and what will not",
+    "ar": "ما سيُرسل، وما لن يُرسل",
+    "icon": "email_doc"
+   }
+  ],
+  "teaser": {
+   "en": "She does not argue with the insurer's rule. She takes him through one photograph, left to right, until the rule has nothing left to apply to.",
+   "ar": "هي لا تجادل قاعدة المؤمّن. بل تأخذه في صورة واحدة، من اليسار إلى اليمين، حتى لا يبقى للقاعدة ما تنطبق عليه."
+  }
+ },
+ "vocab": {
+  "headline": "Six phrases to borrow",
+  "headlineAr": "ست عبارات لتستعيرها",
+  "items": [
+   {
+    "term": "Look at the photograph properly.",
+    "def": "slow somebody down before you argue",
+    "ar": "انظر إلى الصورة كما ينبغي",
+    "arDef": "أبطئ شخصاً قبل أن تجادل",
+    "icon": "inspect"
+   },
+   {
+    "term": "Original, intact, number matching the packing list.",
+    "def": "three facts about one object",
+    "ar": "أصلي، سليم، ورقمه مطابق لقائمة التعبئة",
+    "arDef": "ثلاث حقائق عن شيء واحد",
+    "icon": "padlock"
+   },
+   {
+    "term": "A customs container has no mill seal at all.",
+    "def": "rule out one cause completely",
+    "ar": "حاوية الجمارك ليس لها ختم مصنع أصلاً",
+    "arDef": "استبعد سبباً تماماً",
+    "icon": "no_stamp"
+   },
+   {
+    "term": "It was handled, not opened.",
+    "def": "name the kind of event, not the person",
+    "ar": "نُقلت، ولم تُفتح",
+    "arDef": "سمِّ نوع الحادثة لا الشخص",
+    "icon": "crane"
+   },
+   {
+    "term": "Either way it is theirs.",
+    "def": "close both branches at once",
+    "ar": "وفي الحالين هي عليهم",
+    "arDef": "أغلق الفرعين معاً",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "The picture is the argument.",
+    "def": "send evidence, not prose",
+    "ar": "الصورة هي الحجّة",
+    "arDef": "أرسل دليلاً لا إنشاءً",
+    "icon": "match_docs"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "karim",
+   "en": "Dana, the insurer says a photograph taken at a depot proves damage at a depot. That is us.",
+   "ar": "دانا، يقول المؤمّن إنّ صورة مأخوذة في مستودع تثبت ضرراً في مستودع. وذلك نحن.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "insurer",
+     "icon": "alert_mail",
+     "label": "the insurer's letter"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Then look at the photograph properly. What is on the left of the frame?",
+   "ar": "فانظر إلى الصورة كما ينبغي. ما على يسار الإطار؟",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "properly",
+     "icon": "inspect",
+     "label": "“look properly”"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "The seal.",
+   "ar": "الختم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "seal",
+     "icon": "padlock",
+     "label": "the seal"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Whose seal?",
+   "ar": "ختم مَن؟",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "Whose",
+     "icon": "question",
+     "label": "“whose seal?”"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "I would not know one from another.",
+   "ar": "لا أعرف واحداً من آخر.",
+   "mood": "candid",
+   "cues": [
+    {
+     "at": "know",
+     "icon": "no_name",
+     "label": "he cannot tell"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "It is the mill seal. Original, intact, number matching the packing list. It was not opened by customs — a customs container has no mill seal at all.",
+   "ar": "هو ختم المصنع. أصلي، سليم، ورقمه مطابق لقائمة التعبئة. ولم تُفتح من الجمارك — فحاوية الجمارك ليس لها ختم مصنع أصلاً.",
+   "mood": "clear",
+   "cues": [
+    {
+     "at": "intact",
+     "icon": "padlock",
+     "label": "the mill seal, intact"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "And a depot cannot bend a door without breaking a seal.",
+   "ar": "والمستودع لا يستطيع ثني باب دون كسر ختم.",
+   "mood": "thoughtful",
+   "cues": [
+    {
+     "at": "breaking",
+     "icon": "padlock_open",
+     "label": "forced ≠ intact"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Not that door. So the bend happened with the box shut and the seal untouched, which means it was handled, not opened.",
+   "ar": "ليس ذلك الباب. فحدث الانثناء والصندوق مغلق والختم غير ممسوس، ومعناه أنها نُقلت، ولم تُفتح.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "handled",
+     "icon": "crane",
+     "label": "handled, not opened"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "At sea, or by a crane.",
+   "ar": "في البحر، أو من رافعة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "crane",
+     "icon": "cargo_ship",
+     "label": "at sea, or a crane"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "At sea, or by a crane. Either way it is theirs, and it is in one picture because Samir told me to put three things in one frame.",
+   "ar": "في البحر، أو من رافعة. وفي الحالين هي عليهم، وهي في صورة واحدة لأنّ سمير أخبرني أن أضع ثلاثة أشياء في إطار واحد.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "theirs",
+     "icon": "scale_fair",
+     "label": "either way, it is theirs"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "I am going to send the insurer this photograph and four lines. Nothing else.",
+   "ar": "سأرسل إلى المؤمّن هذه الصورة وأربعة أسطر. ولا شيء غير ذلك.",
+   "mood": "decisive",
+   "cues": [
+    {
+     "at": "four",
+     "icon": "email_doc",
+     "label": "a photograph and four lines"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Four lines is right. The picture is the argument.",
+   "ar": "أربعة أسطر صحيحة. فالصورة هي الحجّة.",
+   "mood": "approving",
+   "cues": [
+    {
+     "at": "picture",
+     "icon": "match_docs",
+     "label": "the picture is the argument"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Evidence beats argument. One photograph with the seal, the door and the number in it answers a letter that four pages of explanation would not.",
+  "ar": "الدليل يسبق الجدال. فصورة واحدة فيها الختم والباب والرقم تجيب كتاباً لن تجيبه أربع صفحات من التفسير.",
+  "icon": "shield"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What is the insurer's position?",
+    "ar": "ما موقف المؤمّن؟"
+   },
+   {
+    "en": "What three things are in the photograph?",
+    "ar": "ما الأشياء الثلاثة في الصورة؟"
+   },
+   {
+    "en": "Why does the intact mill seal matter?",
+    "ar": "لماذا يهمّ ختم المصنع السليم؟"
+   },
+   {
+    "en": "Why could the damage not have happened at the depot?",
+    "ar": "لماذا لم يكن الضرر ليحدث في المستودع؟"
+   },
+   {
+    "en": "What is Karim going to send the insurer?",
+    "ar": "ماذا سيرسل كريم إلى المؤمّن؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "لعب الأدوار",
+  "en": "A has received a letter that blames their own side. B has one photograph that disproves it and must explain, step by step, what is in it. End by agreeing exactly what will be sent, and what will not.",
+  "ar": "أ استلم كتاباً يلوم جهته. وب لديه صورة واحدة تنقضه وعليه أن يشرح، خطوة خطوة، ما فيها. اختموا بالاتفاق على ما سيُرسل بالضبط، وما لن يُرسل."
+ },
+ "mode": "inPerson",
+ "id": "b2u5cconv4"
+}
