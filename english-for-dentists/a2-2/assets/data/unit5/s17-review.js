@@ -25,7 +25,7 @@ DENT.page("u5-s17", {
    },
    {
     "ref": "10.3",
-    "what": "SPEAKING  ·  The nurse who hands you the wrong one: read it, and press a speaker to hear any line"
+    "what": "SPEAKING  ·  The nurse who hands you the wrong one: work through it"
    },
    {
     "ref": "10.4",
@@ -175,7 +175,7 @@ DENT.page("u5-s17", {
    "id": "c3",
    "ref": "10.3",
    "bookRef": "Unit 5 · 10.3",
-   "type": "study",
+   "type": "scene",
    "title": "SPEAKING  ·  The nurse who hands you the wrong one",
    "instruction": "Work through a request that is answered with the wrong instrument. ",
    "solo": "The other speaker already has a voice here: press the speaker on each of their lines in the model and answer it out loud before you press the next one. Say the whole thing, not just the hard line.",
@@ -229,7 +229,8 @@ DENT.page("u5-s17", {
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through, out loud"
+   "doneLabel": "I ran it the whole way through, out loud",
+   "scene": "u5-conv-10-3"
   },
   {
    "id": "c4",

@@ -17,11 +17,11 @@ DENT.page("u2-s11", {
   "steps": [
    {
     "ref": "6.3",
-    "what": "Being asked in the clinic: read it, and press a speaker to hear any line"
+    "what": "Being asked in the clinic: work through it"
    },
    {
     "ref": "6.3 cards",
-    "what": "Run it: answer in your own words in the boxes — then tick, honestly, what you actually said"
+    "what": "The two supervisor cards: answer in your own words in the boxes — then tick, honestly, what you actually said"
    },
    {
     "ref": "6.4",
@@ -43,7 +43,7 @@ DENT.page("u2-s11", {
    "id": "c1",
    "ref": "6.3",
    "bookRef": "Unit 2 · 6.3",
-   "type": "study",
+   "type": "scene",
    "title": "Being asked in the clinic",
    "instruction": "Answer your supervisor’s questions about teeth and numbering, one sentence each.",
    "visual": [
@@ -95,33 +95,28 @@ DENT.page("u2-s11", {
       "say": "I would have to check the Universal number, and I would say so.",
       "role": "leila",
       "who": "You"
-     },
-     {
-      "h": "Supervisor card 1 — Point at teeth 16, 23 and 37. Ask for each: what is it, in which system, and how do you know? Push once with “are you sure?”",
-      "say": "Supervisor card 1 — Point at teeth 16, 23 and 37. Ask for each: what is it, in which system, and how do you know? Push once with “are you sure?”",
-      "role": "leila"
-     },
-     {
-      "h": "Supervisor card 2 — Ask: how many teeth in the permanent dentition? how many in the primary? which quadrants do children’s teeth use? what is 11 in each of the two systems?",
-      "say": "Supervisor card 2 — Ask: how many teeth in the permanent dentition? how many in the primary? which quadrants do children’s teeth use? what is 11 in each of the two systems?",
-      "role": "leila"
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through"
+   "doneLabel": "I ran it the whole way through",
+   "scene": "u2-conv-6-3"
   },
   {
    "id": "c2",
    "ref": "6.3 cards",
    "bookRef": "Unit 2 · 6.3 cards",
    "type": "discuss",
-   "title": "Run it",
-   "instruction": "Run the whole thing out loud. You are the student. Tick what your run had, honestly.",
+   "title": "The two supervisor cards",
+   "instruction": "Run the whole thing out loud. You are the student; your partner holds the card and is your supervisor. Then swap cards and run it again. Tick what your run had, honestly.",
    "solo": "No second person needed: the other speaker’s lines are on the model above, each with its own speaker button in that speaker’s voice. Press their line, answer it out loud, press the next one. Record the whole run and play it back against the checklist.",
    "notes": [
     {
-     "title": "How the book sets this up",
-     "body": "Student A takes a card and is the supervisor. Student B answers. Say which system you are using, every time. Then swap."
+     "title": "Supervisor card 1",
+     "body": "Point at teeth 16, 23 and 37. Ask for each: what is it, in which system, and how do you know? Push once with “are you sure?”"
+    },
+    {
+     "title": "Supervisor card 2",
+     "body": "Ask: how many teeth in the permanent dentition? how many in the primary? which quadrants do children’s teeth use? what is 11 in each of the two systems?"
     }
    ],
    "rubric": [
@@ -145,7 +140,7 @@ DENT.page("u2-s11", {
    "aiCheck": {
     "task": "Unit 2 of this book, The Dentition, and How We Number It. Being asked in the clinic. Answer your supervisor’s questions about teeth and numbering, one sentence each.",
     "grammar": "there is / there are / each / every",
-    "reader": "the listener the task names - a fellow student, a clinical supervisor or a patient - A2 level",
+    "reader": "a supervisor, from one of the two role cards the book prints for this task",
     "must": [
      "every answer named the system",
      "every answer was one sentence",

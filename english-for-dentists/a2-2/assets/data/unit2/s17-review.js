@@ -25,7 +25,7 @@ DENT.page("u2-s17", {
    },
    {
     "ref": "10.3",
-    "what": "SPEAKING  ·  A number that cannot be acted on: read it, and press a speaker to hear any line"
+    "what": "SPEAKING  ·  A number that cannot be acted on: work through it"
    },
    {
     "ref": "10.4",
@@ -193,7 +193,7 @@ DENT.page("u2-s17", {
    "id": "c3",
    "ref": "10.3",
    "bookRef": "Unit 2 · 10.3",
-   "type": "study",
+   "type": "scene",
    "title": "SPEAKING  ·  A number that cannot be acted on",
    "instruction": "Telephone a clinic that has sent you a tooth number with no system named. Student B is the clinic and does not understand why it matters. Student A has to explain the problem and get an answer without accusing anybody. Four minutes, then swap. Use your own clinic’s referral form for the last turn.",
    "solo": "The other speaker already has a voice here: press the speaker on each of their lines in the model and answer it out loud before you press the next one. Say the whole thing, not just the hard line.",
@@ -245,7 +245,8 @@ DENT.page("u2-s17", {
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through, out loud"
+   "doneLabel": "I ran it the whole way through, out loud",
+   "scene": "u2-conv-10-3"
   },
   {
    "id": "c4",

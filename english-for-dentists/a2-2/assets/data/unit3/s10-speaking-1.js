@@ -17,7 +17,7 @@ DENT.page("u3-s10", {
   "steps": [
    {
     "ref": "6.1",
-    "what": "Present one layer in thirty seconds: read it, and press a speaker to hear any line"
+    "what": "Present one layer in thirty seconds: work through it"
    },
    {
     "ref": "6.1 check",
@@ -47,7 +47,7 @@ DENT.page("u3-s10", {
    "id": "c1",
    "ref": "6.1",
    "bookRef": "Unit 3 · 6.1 · model",
-   "type": "study",
+   "type": "scene",
    "title": "Present one layer in thirty seconds",
    "instruction": "Present one layer of a tooth to a partner in thirty seconds.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner beside you; here every speaker’s lines play in that speaker’s own voice.",
@@ -90,7 +90,8 @@ DENT.page("u3-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u3-conv-6-1"
   },
   {
    "id": "c2",

@@ -25,7 +25,7 @@ DENT.page("u1-s17", {
    },
    {
     "ref": "10.3",
-    "what": "SPEAKING  ·  Define it for somebody who has not read the book: read it, and press a speaker to hear any line"
+    "what": "SPEAKING  ·  Define it for somebody who has not read the book: work through it"
    },
    {
     "ref": "10.4",
@@ -183,7 +183,7 @@ DENT.page("u1-s17", {
    "id": "c3",
    "ref": "10.3",
    "bookRef": "Unit 1 · 10.3",
-   "type": "study",
+   "type": "scene",
    "title": "SPEAKING  ·  Define it for somebody who has not read the book",
    "instruction": "Define three structures to a partner who may not use any technical word back. Student B may answer only with everyday words, and must say “I do not follow” the moment a term arrives unexplained. Four minutes, then swap. Use a structure from your own reading this week for the third turn.",
    "solo": "The other speaker already has a voice here: press the speaker on each of their lines in the model and answer it out loud before you press the next one. Say the whole thing, not just the hard line.",
@@ -235,7 +235,8 @@ DENT.page("u1-s17", {
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through, out loud"
+   "doneLabel": "I ran it the whole way through, out loud",
+   "scene": "u1-conv-10-3"
   },
   {
    "id": "c4",

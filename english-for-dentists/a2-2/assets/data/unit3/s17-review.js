@@ -25,7 +25,7 @@ DENT.page("u3-s17", {
    },
    {
     "ref": "10.3",
-    "what": "SPEAKING  ·  The patient who asks what a filling is made of: read it, and press a speaker to hear any line"
+    "what": "SPEAKING  ·  The patient who asks what a filling is made of: work through it"
    },
    {
     "ref": "10.4",
@@ -193,7 +193,7 @@ DENT.page("u3-s17", {
    "id": "c3",
    "ref": "10.3",
    "bookRef": "Unit 3 · 10.3",
-   "type": "study",
+   "type": "scene",
    "title": "SPEAKING  ·  The patient who asks what a filling is made of",
    "instruction": "Answer a patient who wants to know what is under a filling. Student B is a patient who keeps asking “and under that?” until there is nothing left to say. No technical word may be used. Four minutes, then swap. For the last turn, use a question a patient has actually asked you.",
    "solo": "The other speaker already has a voice here: press the speaker on each of their lines in the model and answer it out loud before you press the next one. Say the whole thing, not just the hard line.",
@@ -245,7 +245,8 @@ DENT.page("u3-s17", {
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through, out loud"
+   "doneLabel": "I ran it the whole way through, out loud",
+   "scene": "u3-conv-10-3"
   },
   {
    "id": "c4",

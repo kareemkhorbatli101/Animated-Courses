@@ -21,7 +21,7 @@ DENT.page("u8-s08", {
    },
    {
     "ref": "5.2",
-    "what": "Tutorial: “quite deep” and what it does not say: read it, and press a speaker to hear any line — the script opens once you have tried the task below it"
+    "what": "Tutorial: “quite deep” and what it does not say: work through it — the script opens once you have tried the task below it"
    },
    {
     "ref": "5.2b",
@@ -127,7 +127,7 @@ DENT.page("u8-s08", {
    "id": "c2",
    "ref": "5.2",
    "bookRef": "Unit 8 · 5.2 · script",
-   "type": "study",
+   "type": "scene",
    "title": "Tutorial: “quite deep” and what it does not say",
    "instruction": "You will hear: Daniel grades a lesion as quite deep, and Dr Nilsen makes him compare it with something. Press play and listen. Each person speaks in their own voice. The script stays shut until you have tried the task below — that is the book's own rule.",
    "passage": {
@@ -290,7 +290,8 @@ DENT.page("u8-s08", {
     "untilCard": "c3",
     "why": "What you need is in the recording. Play it as many times as you like — the script opens as soon as you have tried the task below, which is the order the book asks for."
    },
-   "doneLabel": "I listened to the whole recording"
+   "doneLabel": "I listened to the whole recording",
+   "scene": "u8-conv-5-2"
   },
   {
    "id": "c3",

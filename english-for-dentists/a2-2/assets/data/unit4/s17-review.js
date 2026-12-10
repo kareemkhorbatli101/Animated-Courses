@@ -25,7 +25,7 @@ DENT.page("u4-s17", {
    },
    {
     "ref": "10.3",
-    "what": "SPEAKING  ·  Naming a surface you cannot see: read it, and press a speaker to hear any line"
+    "what": "SPEAKING  ·  Naming a surface you cannot see: work through it"
    },
    {
     "ref": "10.4",
@@ -175,7 +175,7 @@ DENT.page("u4-s17", {
    "id": "c3",
    "ref": "10.3",
    "bookRef": "Unit 4 · 10.3",
-   "type": "study",
+   "type": "scene",
    "title": "SPEAKING  ·  Naming a surface you cannot see",
    "instruction": "Explain to a partner how you know something about a surface you never saw. ",
    "solo": "The other speaker already has a voice here: press the speaker on each of their lines in the model and answer it out loud before you press the next one. Say the whole thing, not just the hard line.",
@@ -226,7 +226,8 @@ DENT.page("u4-s17", {
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through, out loud"
+   "doneLabel": "I ran it the whole way through, out loud",
+   "scene": "u4-conv-10-3"
   },
   {
    "id": "c4",

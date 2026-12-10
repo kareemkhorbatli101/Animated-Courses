@@ -17,7 +17,7 @@ DENT.page("u1-s10", {
   "steps": [
    {
     "ref": "6.1",
-    "what": "Present a structure in thirty seconds: read it, and press a speaker to hear any line"
+    "what": "Present a structure in thirty seconds: work through it"
    },
    {
     "ref": "6.1 check",
@@ -25,7 +25,7 @@ DENT.page("u1-s10", {
    },
    {
     "ref": "6.2",
-    "what": "Explain why, not only what: read it, and press a speaker to hear any line"
+    "what": "Explain why, not only what: work through it"
    },
    {
     "ref": "6.2 check",
@@ -47,7 +47,7 @@ DENT.page("u1-s10", {
    "id": "c1",
    "ref": "6.1",
    "bookRef": "Unit 1 · 6.1 · model",
-   "type": "study",
+   "type": "scene",
    "title": "Present a structure in thirty seconds",
    "instruction": "Present one structure to your partner in three sentences.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner beside you; here every speaker’s lines play in that speaker’s own voice.",
@@ -91,7 +91,8 @@ DENT.page("u1-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u1-conv-6-1"
   },
   {
    "id": "c2",
@@ -134,7 +135,7 @@ DENT.page("u1-s10", {
    "id": "c3",
    "ref": "6.2",
    "bookRef": "Unit 1 · 6.2 · model",
-   "type": "study",
+   "type": "scene",
    "title": "Explain why, not only what",
    "instruction": "Explain to your partner why the mucosa is not the same everywhere.",
    "solo": "Read the model, then press the speaker on each line to hear it. The book has a partner beside you; here every speaker’s lines play in that speaker’s own voice.",
@@ -192,7 +193,8 @@ DENT.page("u1-s10", {
      }
     ]
    },
-   "doneLabel": "I read the model twice, out loud"
+   "doneLabel": "I read the model twice, out loud",
+   "scene": "u1-conv-6-2"
   },
   {
    "id": "c4",

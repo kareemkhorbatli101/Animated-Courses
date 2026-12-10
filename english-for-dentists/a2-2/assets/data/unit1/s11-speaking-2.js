@@ -17,11 +17,11 @@ DENT.page("u1-s11", {
   "steps": [
    {
     "ref": "6.3",
-    "what": "Being asked in the clinic: read it, and press a speaker to hear any line"
+    "what": "Being asked in the clinic: work through it"
    },
    {
     "ref": "6.3 cards",
-    "what": "Run it: answer in your own words in the boxes — then tick, honestly, what you actually said"
+    "what": "The two supervisor cards: answer in your own words in the boxes — then tick, honestly, what you actually said"
    },
    {
     "ref": "6.4",
@@ -43,7 +43,7 @@ DENT.page("u1-s11", {
    "id": "c1",
    "ref": "6.3",
    "bookRef": "Unit 1 · 6.3",
-   "type": "study",
+   "type": "scene",
    "title": "Being asked in the clinic",
    "instruction": "Answer your supervisor’s questions at the chair, in one sentence each.",
    "visual": [
@@ -95,33 +95,28 @@ DENT.page("u1-s11", {
       "say": "I do not know what it would cause. I know it limits movement.",
       "role": "leila",
       "who": "You"
-     },
-     {
-      "h": "Supervisor card 1 — Point at the hard palate, then the soft palate. Ask: what is this? what is it made of? how could you tell them apart without touching? Accept one sentence each.",
-      "say": "Supervisor card 1 — Point at the hard palate, then the soft palate. Ask: what is this? what is it made of? how could you tell them apart without touching? Accept one sentence each.",
-      "role": "leila"
-     },
-     {
-      "h": "Supervisor card 2 — Point at the buccal mucosa and the attached gingiva. Ask: which is keratinised? why? what would rub? Push once with “why?” after each answer.",
-      "say": "Supervisor card 2 — Point at the buccal mucosa and the attached gingiva. Ask: which is keratinised? why? what would rub? Push once with “why?” after each answer.",
-      "role": "leila"
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through"
+   "doneLabel": "I ran it the whole way through",
+   "scene": "u1-conv-6-3"
   },
   {
    "id": "c2",
    "ref": "6.3 cards",
    "bookRef": "Unit 1 · 6.3 cards",
    "type": "discuss",
-   "title": "Run it",
-   "instruction": "Run the whole thing out loud. You are the student. Tick what your run had, honestly.",
+   "title": "The two supervisor cards",
+   "instruction": "Run the whole thing out loud. You are the student; your partner holds the card and is your supervisor. Then swap cards and run it again. Tick what your run had, honestly.",
    "solo": "No second person needed: the other speaker’s lines are on the model above, each with its own speaker button in that speaker’s voice. Press their line, answer it out loud, press the next one. Record the whole run and play it back against the checklist.",
    "notes": [
     {
-     "title": "How the book sets this up",
-     "body": "Student A is the supervisor and uses the card. Student B answers. If you do not know, say what you do know and stop. Then swap."
+     "title": "Supervisor card 1",
+     "body": "Point at the hard palate, then the soft palate. Ask: what is this? what is it made of? how could you tell them apart without touching? Accept one sentence each."
+    },
+    {
+     "title": "Supervisor card 2",
+     "body": "Point at the buccal mucosa and the attached gingiva. Ask: which is keratinised? why? what would rub? Push once with “why?” after each answer."
     }
    ],
    "rubric": [
@@ -145,7 +140,7 @@ DENT.page("u1-s11", {
    "aiCheck": {
     "task": "Unit 1 of this book, The Mouth, Part by Part. Being asked in the clinic. Answer your supervisor’s questions at the chair, in one sentence each.",
     "grammar": "is / consists of / is covered with / lies between",
-    "reader": "the listener the task names - a fellow student, a clinical supervisor or a patient - A2 level",
+    "reader": "a supervisor, from one of the two role cards the book prints for this task",
     "must": [
      "every answer was one sentence",
      "you said why when you were asked why",

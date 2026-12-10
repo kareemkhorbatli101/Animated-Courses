@@ -17,7 +17,7 @@ DENT.page("u3-s11", {
   "steps": [
    {
     "ref": "6.3",
-    "what": "Being asked at the chair: read it, and press a speaker to hear any line"
+    "what": "Being asked at the chair: work through it"
    },
    {
     "ref": "6.3 cards",
@@ -43,7 +43,7 @@ DENT.page("u3-s11", {
    "id": "c1",
    "ref": "6.3",
    "bookRef": "Unit 3 · 6.3",
-   "type": "study",
+   "type": "scene",
    "title": "Being asked at the chair",
    "instruction": "Answer six chairside questions in one word or one short sentence each.",
    "visual": [
@@ -98,7 +98,8 @@ DENT.page("u3-s11", {
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through"
+   "doneLabel": "I ran it the whole way through",
+   "scene": "u3-conv-6-3"
   },
   {
    "id": "c2",

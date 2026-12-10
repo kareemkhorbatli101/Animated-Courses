@@ -21,7 +21,7 @@ DENT.page("u6-s09", {
    },
    {
     "ref": "5.3",
-    "what": "In the clinic: handing a finding to somebody who was not there: read it, and press a speaker to hear any line — the script opens once you have tried the task below it"
+    "what": "In the clinic: handing a finding to somebody who was not there: work through it — the script opens once you have tried the task below it"
    },
    {
     "ref": "5.3b",
@@ -127,7 +127,7 @@ DENT.page("u6-s09", {
    "id": "c2",
    "ref": "5.3",
    "bookRef": "Unit 6 · 5.3 · script",
-   "type": "study",
+   "type": "scene",
    "title": "In the clinic: handing a finding to somebody who was not there",
    "instruction": "You will hear: Leila hands over three findings and Dr Rahman stops her at each missing part. Press play and listen. Each person speaks in their own voice. The script stays shut until you have tried the task below — that is the book's own rule.",
    "passage": {
@@ -302,7 +302,8 @@ DENT.page("u6-s09", {
     "untilCard": "c3",
     "why": "What you need is in the recording. Play it as many times as you like — the script opens as soon as you have tried the task below, which is the order the book asks for."
    },
-   "doneLabel": "I listened to the whole recording"
+   "doneLabel": "I listened to the whole recording",
+   "scene": "u6-conv-5-3"
   },
   {
    "id": "c3",

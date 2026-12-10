@@ -25,7 +25,7 @@ DENT.page("u9-s17", {
    },
    {
     "ref": "10.3",
-    "what": "SPEAKING  ·  A patient who wants a film of everything: read it, and press a speaker to hear any line"
+    "what": "SPEAKING  ·  A patient who wants a film of everything: work through it"
    },
    {
     "ref": "10.4",
@@ -188,7 +188,7 @@ DENT.page("u9-s17", {
    "id": "c3",
    "ref": "10.3",
    "bookRef": "Unit 9 · 10.3",
-   "type": "study",
+   "type": "scene",
    "title": "SPEAKING  ·  A patient who wants a film of everything",
    "instruction": "Answer a patient who asks for a full set of films as a check. ",
    "solo": "The other speaker already has a voice here: press the speaker on each of their lines in the model and answer it out loud before you press the next one. Say the whole thing, not just the hard line.",
@@ -239,7 +239,8 @@ DENT.page("u9-s17", {
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through, out loud"
+   "doneLabel": "I ran it the whole way through, out loud",
+   "scene": "u9-conv-10-3"
   },
   {
    "id": "c4",

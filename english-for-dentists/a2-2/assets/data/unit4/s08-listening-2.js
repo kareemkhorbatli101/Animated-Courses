@@ -21,7 +21,7 @@ DENT.page("u4-s08", {
    },
    {
     "ref": "5.2",
-    "what": "Tutorial: a surface named from the student’s own point of view: read it, and press a speaker to hear any line — the script opens once you have tried the task below it"
+    "what": "Tutorial: a surface named from the student’s own point of view: work through it — the script opens once you have tried the task below it"
    },
    {
     "ref": "5.2b",
@@ -127,7 +127,7 @@ DENT.page("u4-s08", {
    "id": "c2",
    "ref": "5.2",
    "bookRef": "Unit 4 · 5.2 · script",
-   "type": "study",
+   "type": "scene",
    "title": "Tutorial: a surface named from the student’s own point of view",
    "instruction": "You will hear: Daniel names a surface by where it appears to him, and Dr Nilsen corrects the reference point rather than the term. Press play and listen. Each person speaks in their own voice. The script stays shut until you have tried the task below — that is the book's own rule.",
    "passage": {
@@ -308,7 +308,8 @@ DENT.page("u4-s08", {
     "untilCard": "c3",
     "why": "What you need is in the recording. Play it as many times as you like — the script opens as soon as you have tried the task below, which is the order the book asks for."
    },
-   "doneLabel": "I listened to the whole recording"
+   "doneLabel": "I listened to the whole recording",
+   "scene": "u4-conv-5-2"
   },
   {
    "id": "c3",

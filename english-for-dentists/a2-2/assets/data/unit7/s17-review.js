@@ -25,7 +25,7 @@ DENT.page("u7-s17", {
    },
    {
     "ref": "10.3",
-    "what": "SPEAKING  ·  A patient who says her gums have always bled: read it, and press a speaker to hear any line"
+    "what": "SPEAKING  ·  A patient who says her gums have always bled: work through it"
    },
    {
     "ref": "10.4",
@@ -193,7 +193,7 @@ DENT.page("u7-s17", {
    "id": "c3",
    "ref": "10.3",
    "bookRef": "Unit 7 · 10.3",
-   "type": "study",
+   "type": "scene",
    "title": "SPEAKING  ·  A patient who says her gums have always bled",
    "instruction": "Answer a patient who believes that bleeding gums are normal for her. ",
    "solo": "The other speaker already has a voice here: press the speaker on each of their lines in the model and answer it out loud before you press the next one. Say the whole thing, not just the hard line.",
@@ -244,7 +244,8 @@ DENT.page("u7-s17", {
      }
     ]
    },
-   "doneLabel": "I ran it the whole way through, out loud"
+   "doneLabel": "I ran it the whole way through, out loud",
+   "scene": "u7-conv-10-3"
   },
   {
    "id": "c4",
