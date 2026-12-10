@@ -73,6 +73,17 @@ button.para-say, button.chip-say, button.ord-say,
   display: inline-flex;
   align-items: center;
 }
+/* A LINK INSIDE AN INSTRUCTION IS A CONTROL TOO. "the preview page (§2)" sits
+   in the running text of twenty-odd instructions per book, and it was a 20px
+   line of text to a finger. A2-1 passed the 44px floor by ACCIDENT: its link
+   wrapped onto two lines, and the box around both lines is 44px tall while
+   each line is 20. A2-2's fitted on one line and showed the truth. Kept on
+   one line (inline-flex) so it is one target, never two half-targets. */
+.instr a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
 
 /* THE CINESCENE TRANSPORT. app.css ships `.tp-btn` at 34x34 and the speed
    segment about 31px tall, and this course never mounted a scene until the
