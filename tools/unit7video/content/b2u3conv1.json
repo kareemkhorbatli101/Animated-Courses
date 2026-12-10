@@ -1,0 +1,312 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 3",
+ "number": "Conversation 1",
+ "title": "Arguing about the discount",
+ "titleAr": "الجدال حول الخصم",
+ "mode": "phone",
+ "setting": "Part 3, Dialogue 1 · the import desk · a counter-offer of 1,200 tonnes, a Friday deadline, and a price that holds unless the market moves",
+ "settingAr": "الجزء الثالث، الحوار الأول · مكتب الاستيراد · عرض مقابل بألف ومئتي طن، وموعد الجمعة، وسعر يثبت إلا إذا تحرّك السوق",
+ "speakers": {
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager, Bashak",
+   "roleAr": "مدير الاستيراد، باشاك",
+   "place": "the import desk, Damascus",
+   "placeAr": "مكتب الاستيراد، دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "rami",
+   "color": "#6c8cff",
+   "voice": "en-US-EricNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
+  },
+  "delgado": {
+   "name": "Mr. Delgado",
+   "role": "Westgate Metals",
+   "roleAr": "ويستغيت ميتالز",
+   "place": "Westgate Metals, abroad",
+   "placeAr": "ويستغيت ميتالز، الخارج",
+   "backdrop": "port",
+   "side": "right",
+   "look": "delgado",
+   "color": "#f5b942",
+   "voice": "en-GB-ThomasNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What Rami says is NOT the problem",
+    "ar": "ما يقول رامي إنه ليس المشكلة",
+    "icon": "price_tag"
+   },
+   {
+    "en": "The counter-offer, and the reason he gives for it",
+    "ar": "العرض المقابل، والسبب الذي يعطيه له",
+    "icon": "scale_fair"
+   },
+   {
+    "en": "Two conditions attached to the five per cent",
+    "ar": "شرطان مرتبطان بالخمسة بالمئة",
+    "icon": "calendar_fri"
+   },
+   {
+    "en": "How long the price holds, and what could break it",
+    "ar": "كم يثبت السعر، وما قد يكسره",
+    "icon": "flag_alert"
+   }
+  ],
+  "teaser": {
+   "en": "Rami cannot take two thousand tonnes and cannot pay full price for five hundred. So he invents a third number.",
+   "ar": "لا يستطيع رامي أخذ ألفي طن ولا دفع السعر الكامل لخمسمئة. فيخترع رقماً ثالثاً."
+  }
+ },
+ "vocab": {
+  "headline": "Five phrases to borrow",
+  "headlineAr": "خمس عبارات لتستعيرها",
+  "items": [
+   {
+    "term": "The price is reasonable; the quantity is my problem.",
+    "def": "agree with one thing, name the other",
+    "ar": "السعر معقول، والكمية مشكلتي",
+    "arDef": "وافق على شيء وسمّ الآخر",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "Let me put something to you.",
+    "def": "a polite way to open a counter-offer",
+    "ar": "دعني أطرح عليك شيئاً",
+    "arDef": "طريقة مهذبة لبدء عرض مقابل",
+    "icon": "handshake"
+   },
+   {
+    "term": "If we take 1,200, will you give us five per cent?",
+    "def": "a conditional question asking for a discount",
+    "ar": "إن أخذنا ألفاً ومئتين، فهل تعطينا خمسة بالمئة؟",
+    "arDef": "سؤال شرطي يطلب خصماً",
+    "icon": "price_gap"
+   },
+   {
+    "term": "Will the price hold for sixty days?",
+    "def": "ask how long an offer is good",
+    "ar": "هل يثبت السعر ستين يوماً؟",
+    "arDef": "اسأل كم يبقى العرض سارياً",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "as soon as Mr. Tarek signs",
+    "def": "a time clause — not “when maybe”",
+    "ar": "حالما يوقّع السيد طارق",
+    "arDef": "عبارة زمنية — لا «حين ربما»",
+    "icon": "email_confirm"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "rami",
+   "en": "Mr. Delgado, thank you for the offer. The price is reasonable. The quantity is my problem.",
+   "ar": "سيد دلغادو، شكراً على العرض. السعر معقول. والكمية هي مشكلتي.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "quantity",
+     "icon": "crate",
+     "label": "not the price — the quantity"
+    }
+   ]
+  },
+  {
+   "sp": "delgado",
+   "en": "Two thousand tonnes is where the discount starts. That is our policy.",
+   "ar": "الخصم يبدأ عند ألفي طن. تلك سياستنا.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "policy",
+     "icon": "block_rule",
+     "label": "2,000 t · our policy"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "I understand. But our depot is half full. If we take 2,000, the steel will sit there until spring.",
+   "ar": "أتفهّم. لكن مستودعنا نصف ممتلئ. وإن أخذنا ألفين، فسيبقى الحديد هناك حتى الربيع.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "spring",
+     "icon": "frozen_proj",
+     "label": "it will sit until spring"
+    }
+   ]
+  },
+  {
+   "sp": "delgado",
+   "en": "Then take 500 at the full price.",
+   "ar": "إذاً خذوا خمسمئة بالسعر الكامل.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "full",
+     "icon": "price_tag",
+     "label": "500 t at full price"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Let me put something to you. If we take 1,200 tonnes, will you give us five per cent?",
+   "ar": "دعني أطرح عليك شيئاً. إن أخذنا ألفاً ومئتي طن، فهل تعطينا خمسة بالمئة؟",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "1,200",
+     "icon": "scale_fair",
+     "label": "1,200 t → 5%?"
+    }
+   ]
+  },
+  {
+   "sp": "delgado",
+   "en": "Twelve hundred is not two thousand, Rami.",
+   "ar": "ألف ومئتان ليست ألفين يا رامي.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "not",
+     "icon": "variance",
+     "label": "1,200 ≠ 2,000"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "No. But 1,200 is more than double the 500 you offered, and we will confirm this week.",
+   "ar": "لا. لكن ألفاً ومئتين أكثر من ضعف الخمسمئة التي عرضتها، وسنؤكّد هذا الأسبوع.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "double",
+     "icon": "growth_arrow",
+     "label": "more than double · confirm this week"
+    }
+   ]
+  },
+  {
+   "sp": "delgado",
+   "en": "Hm. If you confirm before Friday, I can do five per cent on 1,200. After Friday, the offer goes back to 640.",
+   "ar": "همم. إن أكّدتم قبل الجمعة، فأستطيع خمسة بالمئة على ألف ومئتين. وبعد الجمعة يعود العرض إلى ستمئة وأربعين.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Friday",
+     "icon": "calendar_fri",
+     "label": "before Friday → 5%"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "And will the price hold for sixty days?",
+   "ar": "وهل يثبت السعر ستين يوماً؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "hold",
+     "icon": "two_clocks",
+     "label": "will it hold?"
+    }
+   ]
+  },
+  {
+   "sp": "delgado",
+   "en": "It will hold until the end of November, unless the steel market moves more than three per cent.",
+   "ar": "سيثبت حتى نهاية تشرين الثاني، إلا إذا تحرّك سوق الحديد أكثر من ثلاثة بالمئة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "unless",
+     "icon": "flag_alert",
+     "label": "unless the market moves >3%"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "That is fair. I will send you our confirmation as soon as Mr. Tarek signs.",
+   "ar": "هذا منصف. سأرسل تأكيدنا حالما يوقّع السيد طارق.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "soon",
+     "icon": "email_confirm",
+     "label": "as soon as Mr. Tarek signs"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "When you cannot meet the condition, do not just say no. Offer a number of your own and give the seller something back — Rami gives a date.",
+  "ar": "حين لا تستطيع تحقيق الشرط، لا تقل لا فقط. بل اعرض رقماً من عندك وأعطِ البائع شيئاً بالمقابل — رامي يعطي تاريخاً.",
+  "icon": "handshake"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Why can't Bashak take 2,000 tonnes?",
+    "ar": "لماذا لا تستطيع بشاك أخذ ألفي طن؟"
+   },
+   {
+    "en": "What does Rami offer instead, and what does he ask for?",
+    "ar": "ما يعرضه رامي بدلاً من ذلك، وما يطلبه؟"
+   },
+   {
+    "en": "What two conditions does Mr. Delgado attach to the five per cent?",
+    "ar": "أي شرطين يربطهما السيد دلغادو بالخمسة بالمئة؟"
+   },
+   {
+    "en": "Until when will the price hold, and what could change it?",
+    "ar": "حتى متى يثبت السعر، وما قد يغيّره؟"
+   },
+   {
+    "en": "When will Rami send the confirmation?",
+    "ar": "متى سيرسل رامي التأكيد؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Make a conditional offer of your own: “If we ____, will you ____?” Then attach a deadline to it, as Mr. Delgado does.",
+  "ar": "اصنع عرضاً شرطياً من عندك: «إن ____ فهل ____؟» ثم اربط به موعداً نهائياً كما يفعل السيد دلغادو."
+ },
+ "id": "b2u3conv1"
+}

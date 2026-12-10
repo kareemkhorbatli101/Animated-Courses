@@ -1,0 +1,437 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 3",
+ "number": "Reading 2",
+ "title": "Why the price at the port is never the price",
+ "titleAr": "لماذا السعر في الميناء ليس السعر أبداً",
+ "setting": "Extended Reading · four costs between their price and ours, two offers that swap places, and a risk you accept without signing for it",
+ "settingAr": "قراءة موسّعة · أربع كلف بين سعرهم وسعرنا، وعرضان يتبادلان المكانين، ومخاطرة تقبلها دون أن توقّع عليها",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What CFR pays for, and the four bills it does not",
+    "ar": "ما يدفعه CFR، والفواتير الأربع التي لا يدفعها",
+    "icon": "deduct"
+   },
+   {
+    "en": "Why a careful buyer never compares offers",
+    "ar": "لماذا لا يقارن المشتري الحذر العروض أبداً",
+    "icon": "crate"
+   },
+   {
+    "en": "How a dearer offer can land cheaper",
+    "ar": "كيف يصل عرض أغلى أرخص",
+    "icon": "swap"
+   },
+   {
+    "en": "The risk hidden in a foreign-currency price",
+    "ar": "المخاطرة المخفية في سعر بعملة أجنبية",
+    "icon": "exchange"
+   }
+  ],
+  "teaser": {
+   "en": "Nobody lied to the buyer in the first paragraph. He just read the wrong number — and it cost him eleven per cent.",
+   "ar": "لم يكذب أحد على المشتري في الفقرة الأولى. بل قرأ الرقم الخطأ فقط — وكلّفه ذلك أحد عشر بالمئة."
+  }
+ },
+ "vocab": {
+  "headline": "Six words before you listen",
+  "headlineAr": "ست كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "dishonest",
+    "def": "not telling the truth",
+    "ar": "غير صادق",
+    "arDef": "لا يقول الحقيقة",
+    "icon": "invoice_bad"
+   },
+   {
+    "term": "the landed cost",
+    "def": "the cost of one tonne in your own warehouse",
+    "ar": "الكلفة الواصلة",
+    "arDef": "كلفة طن واحد في مخزنك",
+    "icon": "crate"
+   },
+   {
+    "term": "the exchange rate",
+    "def": "the price of one currency in another",
+    "ar": "سعر الصرف",
+    "arDef": "سعر عملة بعملة أخرى",
+    "icon": "exchange"
+   },
+   {
+    "term": "a risk",
+    "def": "the chance that something bad will happen",
+    "ar": "مخاطرة",
+    "arDef": "احتمال أن يحدث شيء سيء",
+    "icon": "flag_alert"
+   },
+   {
+    "term": "a clearance agent",
+    "def": "the person you pay to get goods out of customs",
+    "ar": "وكيل تخليص",
+    "arDef": "من تدفع له لإخراج البضاعة من الجمارك",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "valid until",
+    "def": "the last day the price is good",
+    "ar": "ساري حتى",
+    "arDef": "آخر يوم يكون السعر فيه سارياً",
+    "icon": "due_date"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "The mistake every buyer makes once",
+   "chapterAr": "الخطأ الذي يقع فيه كل مشترٍ مرة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Every buyer learns this lesson once, and usually the hard way.",
+     "ar": "كل مشترٍ يتعلّم هذا الدرس مرة، وعادةً بالطريقة الصعبة.",
+     "cues": [
+      {
+       "at": "once",
+       "icon": "training",
+       "label": "learned once, the hard way"
+      }
+     ]
+    },
+    {
+     "en": "A supplier sends an offer. The number looks good.",
+     "ar": "يرسل مورّد عرضاً. والرقم يبدو جيداً.",
+     "cues": [
+      {
+       "at": "good",
+       "icon": "price_tag",
+       "label": "the number looks good"
+      }
+     ]
+    },
+    {
+     "en": "The buyer compares it with last year's number, says yes, and only later discovers that the goods cost eleven per cent more than the offer said.",
+     "ar": "يقارنه المشتري برقم العام الماضي، ويقول نعم، ولا يكتشف إلا لاحقاً أن البضاعة كلّفت أحد عشر بالمئة أكثر مما قال العرض.",
+     "cues": [
+      {
+       "at": "eleven",
+       "icon": "price_gap",
+       "label": "11% more than the offer said"
+      }
+     ]
+    },
+    {
+     "en": "Nothing was dishonest. The buyer simply looked at the wrong number.",
+     "ar": "لم يكن هناك غشّ. بل نظر المشتري إلى الرقم الخطأ ببساطة.",
+     "cues": [
+      {
+       "at": "wrong",
+       "icon": "variance",
+       "label": "the wrong number"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "One place, one day, one set of rules",
+   "chapterAr": "مكان واحد، ويوم واحد، ومجموعة قواعد واحدة",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "The price in an offer is a price at one place, on one day, under one set of rules.",
+     "ar": "السعر في العرض سعر في مكان واحد، في يوم واحد، تحت مجموعة قواعد واحدة.",
+     "cues": [
+      {
+       "at": "place",
+       "icon": "cargo_ship",
+       "label": "one place, one day"
+      }
+     ]
+    },
+    {
+     "en": "CFR Lattakia means the supplier pays for the ship to Lattakia.",
+     "ar": "CFR اللاذقية تعني أن المورّد يدفع ثمن السفينة إلى اللاذقية.",
+     "cues": [
+      {
+       "at": "ship",
+       "icon": "cargo_ship",
+       "label": "the ship: theirs"
+      }
+     ]
+    },
+    {
+     "en": "It does not mean the supplier pays the Syrian customs duty.",
+     "ar": "ولا تعني أن المورّد يدفع الرسم الجمركي السوري.",
+     "cues": [
+      {
+       "at": "duty",
+       "icon": "deduct",
+       "label": "the duty: not theirs"
+      }
+     ]
+    },
+    {
+     "en": "It does not mean the supplier pays the clearance agent, or the trucks to Damascus, or the men who unload them.",
+     "ar": "ولا تعني أنه يدفع لوكيل التخليص، ولا للشاحنات إلى دمشق، ولا للرجال الذين يفرّغونها.",
+     "cues": [
+      {
+       "at": "trucks",
+       "icon": "lorry",
+       "label": "clearance · trucks · unloading"
+      }
+     ]
+    },
+    {
+     "en": "Each of those is somebody's bill, and each of them lands on the buyer.",
+     "ar": "كل واحدة من تلك فاتورة أحدهم، وكلها تهبط على المشتري.",
+     "cues": [
+      {
+       "at": "lands",
+       "icon": "invoice_due",
+       "label": "every bill lands on the buyer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Never compare offers",
+   "chapterAr": "لا تقارن العروض أبداً",
+   "scene": "bank",
+   "lines": [
+    {
+     "en": "So a careful buyer never compares offers. A careful buyer compares landed costs.",
+     "ar": "فالمشتري الحذر لا يقارن العروض أبداً. بل يقارن الكلف الواصلة.",
+     "cues": [
+      {
+       "at": "landed",
+       "icon": "crate",
+       "label": "compare landed costs"
+      }
+     ]
+    },
+    {
+     "en": "The landed cost is what one tonne costs when it is standing in your own warehouse, with every bill paid.",
+     "ar": "الكلفة الواصلة هي ما يكلّفه طن واحد وهو واقف في مخزنك، وكل فاتورة مدفوعة.",
+     "cues": [
+      {
+       "at": "warehouse",
+       "icon": "crate",
+       "label": "in your own warehouse, all bills paid"
+      }
+     ]
+    },
+    {
+     "en": "It is the only number that can be compared fairly, because it is the only number that includes everything.",
+     "ar": "وهو الرقم الوحيد الذي يمكن مقارنته بإنصاف، لأنه الرقم الوحيد الذي يشمل كل شيء.",
+     "cues": [
+      {
+       "at": "fairly",
+       "icon": "scale_fair",
+       "label": "the only fair comparison"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Two offers from two places",
+   "chapterAr": "عرضان من مكانين",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "This matters most when two offers come from different places.",
+     "ar": "وهذا يهمّ أكثر ما يهمّ حين يأتي عرضان من مكانين مختلفين.",
+     "cues": [
+      {
+       "at": "different",
+       "icon": "globe_scan",
+       "label": "two different places"
+      }
+     ]
+    },
+    {
+     "en": "Imagine a supplier whose price is thirty dollars higher but whose port is four days closer. The higher offer may land cheaper.",
+     "ar": "تصوّر مورّداً سعره أعلى بثلاثين دولاراً لكن ميناءه أقرب بأربعة أيام. فالعرض الأعلى قد يصل أرخص.",
+     "cues": [
+      {
+       "at": "cheaper",
+       "icon": "swap",
+       "label": "the dearer offer lands cheaper"
+      }
+     ]
+    },
+    {
+     "en": "Or imagine two identical prices, where one supplier's goods carry a certificate and the other's do not.",
+     "ar": "أو تصوّر سعرين متماثلين، حيث بضاعة أحد المورّدين تحمل شهادة والآخر لا.",
+     "cues": [
+      {
+       "at": "certificate",
+       "icon": "stamp_ok",
+       "label": "one has a certificate"
+      }
+     ]
+    },
+    {
+     "en": "If the goods without a certificate wait three weeks at customs, the cheaper offer is the expensive one.",
+     "ar": "وإن انتظرت البضاعة بلا شهادة ثلاثة أسابيع في الجمارك، فالعرض الأرخص هو الأغلى.",
+     "cues": [
+      {
+       "at": "expensive",
+       "icon": "clock_late",
+       "label": "three weeks at customs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "And then there is the currency",
+   "chapterAr": "ثم هناك العملة",
+   "scene": "bank",
+   "lines": [
+    {
+     "en": "The offer is in dollars; the shelf price is in Syrian pounds.",
+     "ar": "العرض بالدولار، وسعر الرفّ بالليرة السورية.",
+     "cues": [
+      {
+       "at": "pounds",
+       "icon": "exchange",
+       "label": "dollars in, pounds out"
+      }
+     ]
+    },
+    {
+     "en": "Between the day the price is agreed and the day the money is paid, the exchange rate can move.",
+     "ar": "وبين يوم الاتفاق على السعر ويوم دفع المال، قد يتحرّك سعر الصرف.",
+     "cues": [
+      {
+       "at": "move",
+       "icon": "variance",
+       "label": "the rate can move"
+      }
+     ]
+    },
+    {
+     "en": "A buyer who agrees a price in a foreign currency has quietly agreed to a risk as well.",
+     "ar": "والمشتري الذي يوافق على سعر بعملة أجنبية قد وافق بهدوء على مخاطرة أيضاً.",
+     "cues": [
+      {
+       "at": "risk",
+       "icon": "flag_alert",
+       "label": "a quiet agreement to a risk"
+      }
+     ]
+    },
+    {
+     "en": "That is why a good offer says “valid until” — and why a good buyer asks how long the price will hold.",
+     "ar": "ولهذا يقول العرض الجيد «ساري حتى» — ولهذا يسأل المشتري الجيد كم يثبت السعر.",
+     "cues": [
+      {
+       "at": "valid",
+       "icon": "due_date",
+       "label": "“valid until”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The lesson is short",
+   "chapterAr": "الدرس قصير",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "The offer tells you what the supplier will charge.",
+     "ar": "العرض يخبرك بما سيتقاضاه المورّد.",
+     "cues": [
+      {
+       "at": "charge",
+       "icon": "price_tag",
+       "label": "what they will charge"
+      }
+     ]
+    },
+    {
+     "en": "The landed cost tells you what you will pay.",
+     "ar": "والكلفة الواصلة تخبرك بما ستدفعه.",
+     "cues": [
+      {
+       "at": "pay",
+       "icon": "crate",
+       "label": "what you will pay"
+      }
+     ]
+    },
+    {
+     "en": "Only one of those two numbers belongs in your decision.",
+     "ar": "وواحد فقط من هذين الرقمين ينتمي إلى قرارك.",
+     "cues": [
+      {
+       "at": "decision",
+       "icon": "scale_fair",
+       "label": "only one belongs in the decision"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "The offer tells you what the supplier will charge; the landed cost tells you what you will pay. Compare the second, never the first — and ask how long the price will hold.",
+  "ar": "العرض يخبرك بما سيتقاضاه المورّد، والكلفة الواصلة تخبرك بما ستدفعه. قارن الثانية لا الأول — واسأل كم يثبت السعر.",
+  "icon": "scale_fair"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What does CFR Lattakia pay for, and what does it not pay for?",
+    "ar": "ما يدفعه CFR اللاذقية، وما لا يدفعه؟"
+   },
+   {
+    "en": "What is the landed cost?",
+    "ar": "ما الكلفة الواصلة؟"
+   },
+   {
+    "en": "Why may a higher offer from a closer port land cheaper?",
+    "ar": "لماذا قد يصل عرض أعلى من ميناء أقرب أرخص؟"
+   },
+   {
+    "en": "How can a missing certificate make a cheap offer expensive?",
+    "ar": "كيف تجعل شهادة ناقصة عرضاً رخيصاً غالياً؟"
+   },
+   {
+    "en": "What risk does a buyer accept by agreeing a price in a foreign currency?",
+    "ar": "أي مخاطرة يقبلها المشتري بالموافقة على سعر بعملة أجنبية؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Does your company calculate landed cost, and who does it? How does it protect itself against a moving exchange rate?",
+  "ar": "هل تحسب شركتك الكلفة الواصلة، ومن يفعل ذلك؟ وكيف تحمي نفسها من تحرّك سعر الصرف؟"
+ },
+ "id": "b2u3read2"
+}

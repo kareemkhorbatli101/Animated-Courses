@@ -1,0 +1,368 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 3",
+ "number": "Vocabulary",
+ "title": "Reading an offer",
+ "titleAr": "قراءة عرض",
+ "setting": "Part 1 · eight lines in an offer, four costs between their price and ours, and the two numbers that are ours alone",
+ "settingAr": "الجزء الأول · ثمانية أسطر في العرض، وأربع كلف بين سعرهم وسعرنا، والرقمان اللذان لنا وحدنا",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "A word, a picture, and what it really means",
+    "ar": "كلمة وصورة ومعناها الحقيقي",
+    "icon": "training"
+   },
+   {
+    "en": "Then a question — and the video waits",
+    "ar": "ثم سؤال — والفيديو ينتظر",
+    "icon": "question"
+   },
+   {
+    "en": "Answer out loud before the ring closes",
+    "ar": "أجب بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, with the reason",
+    "ar": "ثم الجواب، مع السبب",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "Six hundred and forty dollars is one line in an offer. Seven hundred and twelve is what a tonne actually costs. These are the words that get you from one to the other.",
+   "ar": "ستمئة وأربعون دولاراً سطر في عرض. وسبعمئة واثنا عشر ما يكلّفه الطن فعلاً. وهذه هي الكلمات التي تنقلك من الأول إلى الثاني."
+  }
+ },
+ "vocab": {
+  "headline": "The six that matter most",
+  "headlineAr": "الست الأهم",
+  "items": [
+   {
+    "term": "the unit price",
+    "def": "the price of one tonne or item",
+    "ar": "سعر الوحدة",
+    "arDef": "سعر طن واحد أو قطعة",
+    "icon": "price_tag"
+   },
+   {
+    "term": "the total value",
+    "def": "unit price × quantity",
+    "ar": "القيمة الإجمالية",
+    "arDef": "سعر الوحدة × الكمية",
+    "icon": "net_balance"
+   },
+   {
+    "term": "a deposit",
+    "def": "the first part of the money, early",
+    "ar": "عربون",
+    "arDef": "الجزء الأول من المال، مبكراً",
+    "icon": "money_part"
+   },
+   {
+    "term": "the balance",
+    "def": "the rest of the money, later",
+    "ar": "الرصيد",
+    "arDef": "باقي المال، لاحقاً",
+    "icon": "net_balance"
+   },
+   {
+    "term": "the landed cost",
+    "def": "what the goods cost us in our own depot",
+    "ar": "الكلفة الواصلة",
+    "arDef": "ما تكلّفه البضاعة في مستودعنا",
+    "icon": "crate"
+   },
+   {
+    "term": "the margin",
+    "def": "what we add on top of our cost",
+    "ar": "الهامش",
+    "arDef": "ما نضيفه فوق كلفتنا",
+    "icon": "growth_arrow"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "An offer has eight lines, and every one of them changes the real cost.",
+    "ar": "للعرض ثمانية أسطر، وكل واحد منها يغيّر الكلفة الحقيقية.",
+    "icon": "email_doc",
+    "note": "unit price · total value · deposit · balance · valid until · volume discount",
+    "noteAr": "سعر الوحدة · القيمة الإجمالية · العربون · الرصيد · ساري حتى · خصم الكمية"
+   },
+   "q": "The price of one tonne or one item is the ____.",
+   "qAr": "سعر طن واحد أو قطعة واحدة هو ____.",
+   "options": [
+    "total value",
+    "unit price"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "One tonne, one item — that is the unit price.",
+   "whyAr": "طن واحد، قطعة واحدة — ذلك سعر الوحدة.",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Unit price multiplied by quantity is the ____.",
+   "qAr": "سعر الوحدة مضروباً بالكمية هو ____.",
+   "options": [
+    "landed cost",
+    "total value"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "640 dollars × 500 tonnes = the total value of the order.",
+   "whyAr": "ستمئة وأربعون دولاراً × خمسمئة طن = القيمة الإجمالية للطلب.",
+   "icon": "net_balance",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Money comes in two parts: the DEPOSIT first, the BALANCE later.",
+    "ar": "المال يأتي على جزأين: العربون أولاً، والرصيد لاحقاً.",
+    "icon": "money_part",
+    "note": "“We pay a 30% deposit before they start. The balance is due when the goods are shipped.”",
+    "noteAr": "«ندفع عربوناً ثلاثين بالمئة قبل أن يبدأوا. والرصيد مستحق حين تُشحن البضاعة»."
+   },
+   "q": "The first part of the money, paid early, is the ____.",
+   "qAr": "الجزء الأول من المال، المدفوع مبكراً، هو ____.",
+   "options": [
+    "balance",
+    "deposit"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The deposit comes first; the balance is the rest.",
+   "whyAr": "العربون يأتي أولاً، والرصيد هو الباقي.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“The ____ is due when the goods are shipped.”",
+   "qAr": "«إن ____ مستحق حين تُشحن البضاعة».",
+   "options": [
+    "deposit",
+    "balance"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The rest of the money, paid later, is the balance.",
+   "whyAr": "باقي المال، المدفوع لاحقاً، هو الرصيد.",
+   "icon": "net_balance",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two lines protect the seller: VALID UNTIL and the VOLUME DISCOUNT.",
+    "ar": "سطران يحميان البائع: «ساري حتى» وخصم الكمية.",
+    "icon": "due_date",
+    "note": "“The offer is valid until 31 October.” · “At 2,000 tonnes we get a discount of seven per cent.”",
+    "noteAr": "«العرض ساري حتى الحادي والثلاثين من تشرين الأول». · «عند ألفي طن نحصل على خصم سبعة بالمئة»."
+   },
+   "q": "The last day the price is good is shown by ____.",
+   "qAr": "آخر يوم يكون السعر فيه سارياً يظهر بعبارة ____.",
+   "options": [
+    "“total value”",
+    "“valid until”"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "“Valid until” is the offer's expiry date.",
+   "whyAr": "«ساري حتى» هو تاريخ انتهاء العرض.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Money off for a large order is a ____.",
+   "qAr": "التخفيض مقابل طلب كبير هو ____.",
+   "options": [
+    "deposit",
+    "volume discount"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Off for quantity — that is a volume discount.",
+   "whyAr": "تخفيض مقابل الكمية — ذلك خصم الكمية.",
+   "icon": "price_gap",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Four costs, four different people being paid.",
+    "ar": "أربع كلف، وأربعة أشخاص مختلفين يُدفع لهم.",
+    "icon": "ledger",
+    "note": "freight → the ship · customs duty → the government · clearance fee → the agent · inland transport → the trucks",
+    "noteAr": "الشحن → السفينة · الرسم الجمركي → الحكومة · أجر التخليص → الوكيل · النقل الداخلي → الشاحنات"
+   },
+   "q": "Which cost pays for the ship from the supplier's port to Lattakia?",
+   "qAr": "أي كلفة تدفع ثمن السفينة من ميناء المورّد إلى اللاذقية؟",
+   "options": [
+    "customs duty",
+    "freight"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Freight is the ship. Duty is the government.",
+   "whyAr": "الشحن هو السفينة. والرسم هو الحكومة.",
+   "icon": "cargo_ship",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which cost is paid to the government on imported goods?",
+   "qAr": "أي كلفة تُدفع للحكومة على البضائع المستوردة؟",
+   "options": [
+    "clearance fee",
+    "customs duty"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The customs duty goes to the government.",
+   "whyAr": "الرسم الجمركي يذهب إلى الحكومة.",
+   "icon": "deduct",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which cost pays the agent who handles the papers at the port?",
+   "qAr": "أي كلفة تدفع للوكيل الذي يتولّى الأوراق في الميناء؟",
+   "options": [
+    "inland transport",
+    "clearance fee"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The clearance fee pays the agent at the port.",
+   "whyAr": "أجر التخليص يُدفع للوكيل في الميناء.",
+   "icon": "stamp_ok",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "At the top of the ladder sit two numbers that are ours, not theirs.",
+    "ar": "في أعلى السلّم يقف رقمان لنا، لا لهم.",
+    "icon": "growth_arrow",
+    "note": "the LANDED COST is what it costs us · the MARGIN is what we add",
+    "noteAr": "الكلفة الواصلة ما يكلّفنا · والهامش ما نضيفه"
+   },
+   "q": "What the goods cost us in our own depot is the ____.",
+   "qAr": "ما تكلّفه البضاعة في مستودعنا هو ____.",
+   "options": [
+    "unit price",
+    "landed cost"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "In your own depot, every bill paid — the landed cost.",
+   "whyAr": "في مستودعك، وكل فاتورة مدفوعة — الكلفة الواصلة.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "What we add on top of our cost is the ____.",
+   "qAr": "ما نضيفه فوق كلفتنا هو ____.",
+   "options": [
+    "duty",
+    "margin"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The margin is our own profit on the sale.",
+   "whyAr": "الهامش هو ربحنا من البيع.",
+   "icon": "growth_arrow",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Odd one out. Three of these are costs somebody charges us. One is ours.",
+    "ar": "الكلمة الشاذة. ثلاث من هذه كلف يتقاضاها أحدهم منا. وواحدة لنا.",
+    "icon": "question",
+    "note": "duty · freight · clearance · margin",
+    "noteAr": "الرسم · الشحن · التخليص · الهامش"
+   },
+   "q": "Which word is different: duty · freight · clearance · margin?",
+   "qAr": "أي كلمة مختلفة: الرسم · الشحن · التخليص · الهامش؟",
+   "options": [
+    "clearance",
+    "margin"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The first three are bills we pay. The margin is what we add.",
+   "whyAr": "الثلاث الأولى فواتير ندفعها. والهامش ما نضيفه.",
+   "icon": "growth_arrow",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which word is different: discount · reduction · increase · cut?",
+   "qAr": "أي كلمة مختلفة: الخصم · التخفيض · الزيادة · القطع؟",
+   "options": [
+    "reduction",
+    "increase"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Three mean the price goes down. Only “increase” goes up.",
+   "whyAr": "ثلاث تعني أن السعر ينزل. و«الزيادة» وحدها ترفعه.",
+   "icon": "growth_arrow",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Fixed pairs. These money words always travel with the same partner.",
+    "ar": "أزواج ثابتة. كلمات المال هذه تسافر دائماً مع الشريك نفسه.",
+    "icon": "match_docs",
+    "note": "a volume discount · the landed cost · the unit price · customs duty · the exchange rate · payment terms",
+    "noteAr": "خصم الكمية · الكلفة الواصلة · سعر الوحدة · الرسم الجمركي · سعر الصرف · شروط الدفع"
+   },
+   "q": "Complete the pair: “the exchange ____”.",
+   "qAr": "أكمل الزوج: «سعر ____».",
+   "options": [
+    "terms",
+    "rate"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The exchange rate — the price of one currency in another.",
+   "whyAr": "سعر الصرف — سعر عملة بعملة أخرى.",
+   "icon": "exchange",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Sort every money word by who is paid. The supplier charges the unit price and the freight. Syria charges the duty and the clearance. We add the margin. Nothing else in an offer matters until those three piles are straight.",
+  "ar": "رتّب كل كلمة مال حسب من يُدفع له. المورّد يتقاضى سعر الوحدة والشحن. وسوريا تتقاضى الرسم والتخليص. ونحن نضيف الهامش. ولا شيء آخر في العرض يهمّ قبل أن تستقيم هذه الكومات الثلاث.",
+  "icon": "ledger"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Take one thing your company imports. Name its unit price, one cost Syria charges, and who decides the margin.",
+  "ar": "خذ شيئاً تستورده شركتك. اذكر سعر وحدته، وكلفة واحدة تتقاضاها سوريا، ومن يقرّر الهامش."
+ },
+ "id": "b2u3vocab"
+}
