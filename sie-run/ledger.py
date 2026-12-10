@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild each volume's ledger from the chapters written so far.
 
-Growth control: full case registers are carried for the two most recent
+Growth control: the full case register is carried for the most recent
 chapters only. Older chapters condense to a one-line index per case (key,
 tier, grade, subject, placements) which is enough to reuse or avoid a case
 without carrying its whole row. Without this the ledger reaches ~15k words
@@ -31,7 +31,7 @@ def condense(r):
 
 for vol, chs in sorted(vols.items()):
     chs.sort()
-    recent = {n for n, _ in chs[-2:]}
+    recent = {n for n, _ in chs[-1:]}
     out = [f"# SIE {vol} — volume ledger", "",
            "What earlier chapters established. Binding: do not redefine these;",
            "no case may exceed 4 placements across the volume; do not repeat an",

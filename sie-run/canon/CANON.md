@@ -853,3 +853,279 @@ regulations, binding standards and regulators' published guidance are S1 at
 Grade A for the text as published, cited to the clause, supporting a claim
 about what is required and never about what is done. Re-tier existing T1
 statutory rows to S1 as you encounter them and mark the change (C12e).
+
+---
+
+# CANON v2.4 — the arXiv workaround
+
+## C16e — `huggingface.co/papers/<id>` serves preprint full text
+
+`arxiv.org` is the most-blocked host in this run and the one that has cost the
+most citation quality: dozens of rows across every volume are search-index
+renderings of preprints. **`huggingface.co/papers/<arxiv-id>` is reachable and
+served full text** for papers whose arXiv pages return 403.
+
+**Use it for every preprint you would otherwise cite second-hand.** A preprint
+read in full is Grade B under C2a with its method assessed; one read through a
+search extract is graded down and marked. This single route changes the
+grading of a large part of the corpus.
+
+Also confirmed reachable: `www.microsoft.com` and `microsoft.com` (operator
+measurements and research pages), `huggingface.co` generally.
+
+Consolidated routes to primaries — try these before accepting a search
+rendering, in this order:
+
+1. `raw.githubusercontent.com/<org>/<repo>/<branch>/<path>` — specifications,
+   schemas, standards, licences, policies, advisory databases, source code,
+   READMEs, data distributions (C16a).
+2. `raw.githubusercontent.com/<org>/<org>.github.io/main/_posts/...` — project
+   engineering and validation blogs (C16b).
+3. `huggingface.co/papers/<arxiv-id>` — preprint full text (C16e).
+4. `pmc.ncbi.nlm.nih.gov` — biomedical and clinical-informatics full text (C16c).
+5. `www.gov.uk`, `assets.publishing.service.gov.uk` — government publications (C16d).
+6. `www.microsoft.com`, `artificialintelligenceact.eu`, `attack.mitre.org`,
+   `csrc.nist.gov`, `ico.org.uk`, `www.oecd.org`.
+
+**Wave 2's best-sourced chapter used seven searches and read eight primaries.**
+That is the pattern to copy: spend the budget reading, not searching. A
+chapter built on primaries is cheaper *and* better than one built on extracts.
+
+## C12d (affirmed) — Reading a primary an earlier chapter could not open is new evidence
+
+A wave-2 agent opened a project's own data distribution where earlier chapters
+had only a contributor announcement and secondary explainers, and registered
+it under a distinct key rather than folding it into theirs. **That is correct.**
+The underlying evidence genuinely differs: the data file establishes what the
+taxonomy contains, the explainers establish only what someone said it
+contains. Keep the keys separate and say why in the row.
+
+This is the one exception to "one source document is one case": where an
+earlier chapter could not reach the document and reasoned from accounts of it,
+the document itself is a new case and supersedes them. Note in the row which
+key it supersedes, so a later chapter does not cite both as independent.
+
+## C12l — A measured scanner disagreement worth carrying across volumes
+
+Wave 2 found the figure the field lacks: across 37,288 interactable MCP
+servers, **96.89% were flagged by at least one of eight scanners and none by
+all eight; mean precision 45.53% (range 10.40–96.88%), recall 24.17%, pairwise
+Jaccard agreement 15.66%.** And separately: tool-metadata poisoning at 89.3%
+mean attack success, **falling from 100% to 6.7% when one host's system prompt
+was swapped for another's.**
+
+Any volume tempted to treat scanning as a control should cite this. It is also
+the cleanest available demonstration that an attack-success rate measured on
+one harness is not a property of the attack.
+
+---
+
+# CANON v2.5 — corrections to my own routing claims
+
+## C16 (corrected) — The host list, verified by DNS
+
+Three hosts were wrongly listed as blocked, including **`eur-lex.europa.eu`,
+the primary source for the EU AI Act** — the single most-cited legal
+instrument in this programme. Chapters 1–4 cited it through secondary
+renderings for no reason. `anthropic.com`, `github.com` and `www.cisa.gov`
+also resolve. BRIEF2.md now carries the DNS-verified list; use that, and
+prefer `eur-lex.europa.eu` for Articles 12, 14 and 26 from now on.
+
+Two claims of mine were overstated and are corrected:
+- **`assets.publishing.service.gov.uk` does not resolve.** Only `www.gov.uk`.
+- **`huggingface.co/papers/<arxiv-id>` is not a general arXiv substitute.**
+  Roughly half the identifiers tried returned 404. Try once, then fall back to
+  search and mark the row. Confirmed working for 2507.09089, 2601.10258,
+  2005.04118 and 1506.02629; confirmed 404 for 2509.21051, 2601.09065,
+  2205.06537, 2602.03593 and 2304.06205.
+
+## C13.12 — The METR interval is unwritten, not unrecoverable
+
+Three chapters have now spent budget hunting the 95% confidence interval for
+METR's headline estimate. **It does not exist in the paper's prose.** The text
+gives only the method — 95% intervals from HC3 standard errors, formed around
+the coefficient and exponentiated to a speedup ratio, with clustered and
+bootstrap errors noted as "somewhat wider" — and the bounds appear only in
+Figure 1 and Figure 15. The paper was read in full via
+`huggingface.co/papers/2507.09089`.
+
+**Cite the point estimate with the method and stop looking.** Recording a
+figure as "unwritten" is a different and more useful statement than
+"unobtainable", and it is the honest one here.
+
+The same read also established, for any volume citing this trial: 136
+AI-allowed against 110 AI-disallowed tasks; external forecasters at 39%
+(economics) and 38% (ML) predicted reductions; developers accepted **under
+44%** of generations; roughly 9% of AI-allowed time spent reviewing and
+cleaning output and 4% waiting; 16.4% of AI-allowed issues completed with no
+AI prompted; and the authors' own review of **21 candidate explanatory
+properties**, with evidence supportive for five and against six.
+
+## C12m — The within-person telemetry case
+
+Wave 3 found what the perception-gap argument needed: **151,904,543 editor
+events across 800 devices** over two years, 400 assistant users against 400
+never-users, with monthly trends of typed characters +587 against +75 and
+deletions +102 against +7.6, while **82.3% reported productivity increased and
+53.2% reported no change in context switching.** The authors — the vendor of
+both the IDEs and the assistant — write that the shifts "elude developers'
+conscious awareness" and that workflows "reconfigure where effort occurs,
+rather than how much effort is perceived".
+
+A publisher reporting a finding against its own product is the C12g
+credibility test passing. Reusable wherever perceived and measured diverge.
+
+---
+
+# CANON v2.6 — wave-3 rulings
+
+## C16 (corrected again) — reachability is tested by fetching, not by resolving
+
+v2.5 added `eur-lex.europa.eu`, `github.com` and `www.cisa.gov` to the
+reachable list on DNS evidence, after I had wrongly blacklisted them on an
+agent's report. The DNS evidence was real and the conclusion was wrong. All
+three resolve and then refuse:
+
+| Host | Response |
+|---|---|
+| `eur-lex.europa.eu` | HTTP 202, **zero bytes**, on CELEX HTML, CELEX TXT and ELI alike |
+| `github.com` | HTTP 403 on repository HTML |
+| `www.cisa.gov` | HTTP 403 |
+
+A 202 with an empty body is the dangerous case: it is not an error, so a fetch
+tool reports no failure and returns nothing. Two agents reported it; I
+overruled them from a name lookup. **The ruling is theirs, not mine.**
+
+**For EU law, use `artificialintelligenceact.eu/article/<n>/`**, which serves
+article text in full, and mark the row as a secondary rendering of a primary
+instrument — the strongest grade available in this container for that text.
+This retires the return-cycle task created in v2.5 to re-cite the AI Act
+articles from EUR-Lex: the host cannot serve them, so chapters already citing
+the Explorer rendering are at the ceiling, not below it.
+
+The general rule, which is also a teaching point for SIE 607 and SIE 615: a
+component that answers is not a component that works. Availability monitoring
+that checks for a response rather than for a usable response is the same defect
+in production that my DNS test was here.
+
+## C16f — vendor documentation often lives in a public repository
+
+Wave 3's best find was read from `opensearch-project/documentation-website` on
+the raw-content route: the OpenSearch security plugin's document- and
+field-level security documentation, the only widely deployed engine whose docs
+describe a **query-time predicate** rather than an ingestion-time copy. Before
+concluding a vendor primary is unreachable, consider whether that vendor
+publishes docs as a repository. Several do.
+
+## C12n — two findings any volume may reuse
+
+**Entitlement filtering defeated by an analyser choice.** OpenSearch document-
+level security substitutes `${user.name}` into a query-time predicate. The
+standard analyser tokenises a hyphenated principal value, so `User-1` and
+`User-2` cannot be distinguished; the documentation itself says this "can lead
+to unintentional filtering of documents and potentially compromise control over
+their access". Predicates from multiple roles combine with `OR`, and with
+`plugins.security.dfm_empty_overrides_all` a role carrying **no** predicate —
+a monitoring or write-only role will do — removes the restriction entirely. A
+tokenisation decision made for recall changed who could read what. Grade A for
+the documented behaviour, tier T1.
+
+**Utilisation is the missing line in every public cost calculator.** arXiv
+2606.11690 surveys 15+ public calculators: over 90% take only model name and
+token counts, and all treat utilisation as a fixed input. Measured on identical
+hardware, cost ranged $0.21–$15.25 per million output tokens, a penalty up to
+36.3×, with one configuration moving 24.4× → 1.18× purely with arrival rate;
+repeat runs varied by ≤0.31%. The 1/U term is not a refinement, it is the
+dominant term. Tier M1/M2 as used.
+
+## C9c (clarified) — the handback band is a target, not a gate
+
+Three wave-3 agents wrote 350–370 words and each said so, having chosen to keep
+a required item rather than drop one to fit. That is the right trade and needs
+no apology. The band exists to stop a handback becoming a second chapter.
+**Overrunning it to keep a required item is compliant; dropping a required item
+to fit it is not.** The gate does not check handback length.
+
+## C12o — a clause-level citation of one instrument is one case
+
+SIE 601's agent cited three articles of Regulation (EU) 2024/1689 in three
+sections and asked whether that breaches the two-placement cap. It does not.
+C12d says one source document is one case; C12k says a placement is a sentence
+the case supports. Citing three different articles for three different
+obligations is one case supporting three sentences, which is three placements
+of one key and therefore at the cap. **Register statutory instruments as S1 and
+exempt them from the density count and the placement ceiling alike** — a
+chapter that cannot cite the governing regulation where it governs is being
+made worse by its own bookkeeping. The ceiling exists to stop one case carrying
+a chapter's evidential weight; a statute carries legal weight, which is a
+different thing.
+
+## C16g — a reachable host is not a reachable path
+
+`ico.org.uk` serves some paths and 404s on others: its news-release paths
+returned HTTP 404 to direct fetch, with and without a trailing slash, while the
+host is listed reachable and serves guidance pages. Treat every entry on the
+reachable list as "this host has served something", not "this host will serve
+your URL". One failed path is not evidence the host is down, and one served
+path is not a licence to spend three fetches on its siblings.
+
+## C12p — four findings from wave 3, reusable across volumes
+
+**An allowlist is a live dependency.** In the ForcedLeak case the exfiltration
+domain was still on a vendor's content allowlist after its registration had
+lapsed, and was bought for $5. Any volume teaching allowlists should carry
+this: the control's correctness depends on a registration the operator does not
+hold and does not monitor.
+
+**An embedding is a copy.** Embedding inversion recovers 92% of 32-token inputs
+exactly; on MIMIC-III clinical notes it recovers full names at 89.2%, with 26.0%
+of notes recovered exactly. This settles, with measurement rather than
+argument, whether a vector store inherits the classification of its source.
+Decisive for SIE 607 and SIE 615, and for any retention or deletion discussion.
+
+**Prompt caches are shared across users.** Caching was detected in 8 of 17
+commercial APIs by a Kolmogorov–Smirnov test on time-to-first-token, and 7 of
+the 8 shared caches **globally across users**. Any volume touching caching,
+context economics or derived artefacts should use this; SIE 613's cost model
+and SIE 615's isolation discussion both bear on it.
+
+**Privilege follows the initiating user, not the instructing text.** In the
+ServiceNow agent-to-agent case, agents acted with the privileges of the user
+who started the interaction rather than whoever planted the instruction. This
+is the confused deputy with the deputy's badge made explicit.
+
+## C14.4 — a declared gap that may have closed
+
+SIE 611's unit 4 found **2026 preprints reporting cross-tenant leakage in
+hybrid retrieval pipelines** in search results (identifiers in the 2602–2610
+range) and cited none, because none could be retrieved inside the fetch cap and
+an unverifiable identifier is exactly how C13.6's unlocatable preprint began.
+That was the right call. But if one of those is real, it closes C14.1, the
+run's oldest declared gap. **Return-cycle task: a targeted retrieval attempt on
+those identifiers, with the whole fetch budget if needed.** Until one is read,
+C14.1 stands and chapters continue to declare the absence.
+
+## C15a — two unit specifications to amend
+
+Recorded here rather than acted on, because the specification is the user's
+document:
+
+- **SIE 611 unit 4** makes entitlement-scoped reading the whole unit. The
+  volume's own evidence says the documented failures were egress failures by
+  authorised retrievals, not entitlement failures. As specified, the unit
+  teaches the control that did not fail. Entitlement should be one section of
+  six, with egress as the spine.
+- **SIE 607 unit 4** names indexing, chunking and hybrid retrieval, and omits
+  the two stages carrying the strongest evidence: re-ranking, where the latency
+  budget and the entitlement check collide, and context assembly, where
+  provenance is lost. Structured retrieval also deserves naming in unit 4, as
+  the one architecture in which the entitlement decision is nearly free.
+
+## C10a — the ten artefact kinds will run out, and that is fine
+
+SIE 611 reached chapter 4 having used nine of the ten kinds. The rule is that a
+chapter's own artefacts must be of different kinds from each other and at least
+one must be usable as-is; it is **not** that a volume may never repeat a kind.
+Repeat a kind rather than force a measurement protocol where a checklist is
+what the practitioner needs, and avoid repeating the immediately preceding
+chapter's kinds where you can.

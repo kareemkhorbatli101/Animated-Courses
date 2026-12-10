@@ -122,41 +122,79 @@ Eight agents share the scratchpad directory. **Prefix every temporary file you
 write with your volume and chapter** — `sie611-ch4-count.py`, not `count.py`.
 A wave-2 agent lost a helper script to a sibling's identically named file.
 
-## Do not waste tool calls on hosts that will not resolve
+## Hosts: verified by fetch, not by DNS and not by rumour
 
-Waves 1 and 2 collectively burned a large share of their tool calls on fetches
-that failed DNS. **These hosts are confirmed blocked — do not attempt them:**
+This list has now been wrong twice, in both directions, and the corrections
+cost agents real budget. The reason is worth internalising: **DNS resolution is
+not reachability.** Three hosts resolve and then refuse — one of them answers
+HTTP 202 with a zero-byte body, which looks like success to a fetch tool and
+yields nothing. Every entry below was checked with an actual HTTP request and
+a byte count, not a name lookup.
 
-`arxiv.org` · `export.arxiv.org` · `ar5iv.labs.arxiv.org` · `aclanthology.org`
-`www.usenix.org` · `proceedings.mlr.press` · `icml.cc` · `neurips.cc`
-`openai.com` · `developers.openai.com` · `platform.openai.com` · `status.openai.com`
-`anthropic.com` · `learn.microsoft.com` · `docs.microsoft.com` · `github.com` (HTML)
-the GitHub API · `owasp.org` · `genai.owasp.org` · `atlas.mitre.org`
-`nvlpubs.nist.gov` · `airc.nist.gov` · `metr.org` · `nber.org` · `dora.dev`
-`services.google.com` · `blog.google` · `research.google` · `cloud.google.com`
-`aws.amazon.com` · `jepsen.io` · `vllm.ai` · `developer.nvidia.com`
-`mlcommons.org` · `postgresql.org` · `sec.gov` · `oversight.gov` · `gao.gov`
-`healthit.gov` · `hhs.gov` · `ecfr.gov` · `law.cornell.edu` · `legislation.gov.uk`
-`judiciary.uk` · `caselaw.nationalarchives.gov.uk` · `edpb.europa.eu`
-`eur-lex.europa.eu` · `auditor.on.ca` · `pcaobus.org` · `acfe.com`
-`docs.oracle.com` · `pubmed.ncbi.nlm.nih.gov` (cookie wall) · `medium.com`
-`stackoverflow.blog` · `survey.stackoverflow.co` · `sciencedirect.com`
+**REACHABLE — fetch-verified, bytes returned:**
 
-**These four routes DO work. Try them first:**
+`raw.githubusercontent.com` · `huggingface.co` · `pmc.ncbi.nlm.nih.gov`
+`www.gov.uk` · `artificialintelligenceact.eu` · `attack.mitre.org`
+`anthropic.com` · `www.microsoft.com` · `csrc.nist.gov` · `ico.org.uk`
+`www.oecd.org` · `en.wikipedia.org`
 
-1. `raw.githubusercontent.com/<org>/<repo>/<branch>/<path>` — documentation,
-   schemas, standards, licences, policies, READMEs, source code. This has
-   carried up to a third of a chapter's evidence.
-2. `raw.githubusercontent.com/<org>/<org>.github.io/main/_posts/...` — project
-   engineering blogs and validation write-ups.
-3. `pmc.ncbi.nlm.nih.gov` — biomedical and clinical-informatics full text.
-4. `www.gov.uk` and `assets.publishing.service.gov.uk` — UK government
-   publications, including fairness and audit assessments.
+**RESOLVES BUT SERVES NOTHING — do not spend a fetch:**
 
-Also reachable: `artificialintelligenceact.eu`, `en.wikipedia.org`,
-`attack.mitre.org`, `csrc.nist.gov`, `ico.org.uk`, `www.oecd.org`,
-`eur-lex.europa.eu` sometimes via search rendering only.
+- **`eur-lex.europa.eu`** — HTTP 202, **zero bytes**, on the CELEX HTML, CELEX
+  TXT and ELI endpoints alike, via WebFetch and via curl with a browser user
+  agent. Two agents reported this independently and I overruled them on DNS
+  evidence; they were right. For Regulation (EU) 2024/1689 use
+  `artificialintelligenceact.eu/article/<n>/`, which serves the article text in
+  full, and mark the row as a secondary rendering of a primary instrument.
+- **`github.com`** — HTTP 403 on repository HTML. Go to
+  `raw.githubusercontent.com` directly.
+- **`www.cisa.gov`** — HTTP 403.
 
-**Budget: 10–14 WebSearch calls and no more than 6 fetch attempts.** If a
-fetch fails twice, stop fetching and work from search renderings, marking the
-rows. Do not spend the chapter's budget proving a host is down.
+**BLOCKED — no DNS answer, do not attempt:**
+
+`arxiv.org` · `aclanthology.org` · `www.usenix.org` · `proceedings.mlr.press`
+`owasp.org` · `genai.owasp.org` · `atlas.mitre.org` · `nvlpubs.nist.gov`
+`metr.org` · `nber.org` · `dora.dev` · `openai.com` · `learn.microsoft.com`
+`jepsen.io` · `postgresql.org` · `docs.oracle.com` · `pcaobus.org`
+`www.sec.gov` · `www.gao.gov` · `www.ecfr.gov` · `www.hhs.gov` · `oig.ssa.gov`
+`www.law.cornell.edu` · `www.judiciary.uk` · `caselaw.nationalarchives.gov.uk`
+`www.edpb.europa.eu` · `www.hl7.org` · `www.nao.org.uk`
+`committees.parliament.uk` · `www.legislation.gov.uk`
+`assets.publishing.service.gov.uk` · `pubmed.ncbi.nlm.nih.gov` (cookie wall)
+`medium.com` · `sciencedirect.com` · `stackoverflow.blog`
+`link.springer.com` · `philarchive.org` · `scholar.harvard.edu`
+`www.fca.org.uk` · `engc.org.uk` · `idpc.org.mt` · `cse.hkust.edu.hk`
+
+## The routes that reach primaries
+
+1. **`raw.githubusercontent.com/<org>/<repo>/<branch>/<path>`** — specifications,
+   schemas, standards, licences, advisory databases, data distributions, source
+   code, READMEs, and vendor documentation published as a docs repository. The
+   strongest route in the run: one chapter read eight primaries this way,
+   another read the OpenSearch security plugin's document- and field-level
+   security documentation from `opensearch-project/documentation-website`.
+   Think about whose docs live in a public repo before you conclude a vendor
+   primary is unreachable.
+2. **`artificialintelligenceact.eu/article/<n>/`** — the AI Act article by
+   article, in full. This is the EU law route. EUR-Lex is not available.
+3. **`huggingface.co/papers/<arxiv-id>`** — preprint full text, **but only
+   where a papers page exists.** Roughly half the identifiers tried have
+   returned 404, and the route does not cover law-review or social-science
+   preprints at all. Try it once; if it 404s, fall back to search and mark the
+   row. Do not spend three fetches on it. Confirmed served: 2507.09089,
+   2601.10258, 2005.04118, 1506.02629, 2606.11690, 2508.21038, 2410.13070,
+   2603.06976, 2004.12832, 2104.08663, 2307.03172, 2502.05167.
+   Confirmed 404: 2509.21051, 2601.09065, 2205.06537, 2602.03593, 2304.06205,
+   2608.00150, 2109.05067, 2509.08514, 2607.13080, 2509.18101.
+4. **`pmc.ncbi.nlm.nih.gov`** — biomedical and clinical-informatics full text.
+   This has produced several of the run's best cases, including measured
+   override rates and alert-burden syntheses that stand in for gaps the
+   software literature has not filled.
+5. **`www.gov.uk`** — UK government publications, including regulator working
+   papers, appointment guidance for named statutory roles, and appraisal
+   guidance. Use the `www.gov.uk` page itself; the assets host does not resolve.
+
+**Budget: 10–14 WebSearch calls, no more than 6 fetch attempts.** If a fetch
+fails twice, stop fetching and work from search renderings, marking the rows.
+The best-sourced chapter in this run used seven searches and read eight
+primaries: spend the budget reading, not searching.

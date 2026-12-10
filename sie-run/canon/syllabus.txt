@@ -1,0 +1,591 @@
+Systems Intelligence Engineering
+Year 1 — Full Syllabus
+Learning objectives, teaching methodology, laboratory programme, student assignments and assessment for each of the eight foundation courses.
+--- TABLE ---
+Document | Year 1 Full Syllabus (v1.0, draft for internal review)
+Companion | Year 1 Programme Overview (v1.0) — rationale, credit structure, laboratory specification, risks
+Courses | SIE 601, 603, 605, 607 (Semester 1); SIE 611, 613, 615, 617 (Semester 2)
+Volume | 8 x 15 credits = 120 credits / 60 ECTS, all Level 7. Exit award: PGDip in Systems Intelligence Engineering
+Currency | Content current to December 2026. Grade C and D claims carry a 12-month review date.
+Author | Mohamad Khorbatli
+--- END TABLE ---
+How to read this document
+Each course is specified to a common template so that the eight can be compared, certified and, when fully developed, written up as a volume with a complete teaching apparatus.
+Notional hours
+Each course carries 15 credits at Level 7, equating to 150 notional learning hours: 36 contact hours over twelve weeks (three hours weekly, typically one seminar and one laboratory), approximately 40 hours of supervised laboratory and studio work, and the balance in independent study and assessment preparation.
+Evidence grades
+Every substantive claim taught in Year 1 carries a grade, a date and the setting in which it was measured. Students are assessed on applying the same protocol. The grades are:
+--- TABLE ---
+Grade | Meaning | How it is treated in teaching
+A | Binding legal text, or peer-reviewed / controlled measurement | Taught as established, with its setting stated. Reviewed when the text or standard changes.
+B | Large structured survey, audited benchmark, or a primary operator's instrumented measurement | Taught as strong evidence, with sampling and self-reporting limits named.
+C | Single non-peer-reviewed report, analyst forecast, preprint, or vendor claim with disclosed method | Taught as current best available, labelled. 12-month review. Students practise on these.
+D | Secondary aggregation, marketing, hiring statistics, undisclosed method | Taught only as material for grading exercises, never as a basis for design.
+--- END TABLE ---
+Where the programme's own framework is concerned — the two-axis determinism boundary — the grade is C. It is consistent with the regulatory, security and industry evidence, but no study has validated it. Each syllabus says so where it arises.
+Assessment lanes
+Lane 2 is open assessment: students may use AI, and the work is graded on design quality, measurement and defensibility. Lane 1 is secure assessment of judgement, conducted orally or under supervision. Every course carries at least one Lane 1 element. Unsecured assessment with AI prohibited is not used anywhere in the programme, on the grounds that it cannot be enforced and teaches students that rules about AI are theatre.
+Course template
+Purpose · Why this course exists · Learning outcomes · Indicative content by unit · Teaching methodology · Laboratory programme · Student assignments · Assessment · The secure element · Evidence base and grades · Textbook and supplementary development.
+SIE 601 — Foundations of Systems Intelligence Engineering
+--- TABLE ---
+Credits | 15 credits (7.5 ECTS), Level 7 — 150 notional hours, 36 contact
+Semester | Semester 1
+Prerequisites | None (programme entry)
+Studio role | Contributes to the Retrofit Studio portfolio carried across both semesters
+--- END TABLE ---
+Purpose
+The gateway course. It establishes why this discipline exists, what the practitioner is accountable for, and how the programme handles claims in a field where most published assertion is unverified. Students leave it able to state the determinism-boundary problem for three sector archetypes and to grade any claim they meet, including the programme's own.
+Why this course exists
+The course is built on the finding that enterprise AI fails at integration, governance and control rather than at model quality, and on the absence of any comparable programme that teaches the control problem as a named discipline. It is also the course where the programme is honest about its own epistemic position: the determinism-boundary framework is a proposal, not a validated result, and students are told so in week one.
+Learning outcomes
+On completion of this course a student will be able to:
+Explain, citing graded evidence, why enterprise AI value depends on integration, workflow redesign and control rather than on model capability.
+Define the Systems Intelligence Engineer's accountability relative to the forward-deployed engineer, the solutions architect and the AI engineer, using published role evidence.
+Apply the programme's evidence-grading protocol to any claim, stating grade, date, setting and source conflicts.
+State the determinism-boundary problem in their own words for a school, a trading company and a clinic.
+Scope a retrofit engagement: stakeholders, value, constraints, success measures and what would count as failure.
+Describe the professional and legal obligations attaching to systems that hold people's records and entitlements.
+Indicative content
+--- TABLE ---
+Wk | Unit | Content
+1 | The discipline and its object | What a system of record is; why brownfield differs from greenfield; the engineer's accountability; course contract.
+2 | The failure evidence | MIT NANDA's 95%; Gartner's cancellation forecast; McKinsey's high performers. Reading each as a claim with a method, not a headline. (Grades C, C, B)
+3 | The evidence-grading protocol | Grades A-D; date and review date; setting; conflict notes. First graded workshop.
+4 | The practitioner role | FDE, AI solutions architect, agent deployment engineer: published descriptions, hiring data and its conflicts, what the role is accountable for. (Grade D)
+5 | Workflow redesign and human validation | Why the strongest published correlate of value is a defined process for when a human validates output. (Grade B, correlational - and the limits of correlation.)
+6 | The determinism boundary, informally | Grades, postings, attendance marks: the intuition before the formal framework in SIE 611.
+7 | Reading an organisation | Stakeholders, incentives, who is harmed by a wrong output, who signs off, who is never consulted and should be.
+8 | Scoping and success measures | Writing a scope that can be verified; defining failure in advance; the pre-mortem.
+9 | AI as amplifier | The DORA finding that AI amplifies the delivery system it lands in; implications for engagement selection. (Grade B)
+10 | Professional obligation and duty of care | Codes of practice; the engineer's position when the client wants a boundary moved; records, entitlements and the people behind them.
+11 | Regulatory horizon | The EU AI Act timetable and why education is in scope from December 2027; what a timetable means for a graduate entering practice in 2028. (Grade A)
+12 | Studio: scoping review | Teams present the scope for their sandbox organisation; cross-team challenge.
+--- END TABLE ---
+Teaching methodology
+Case-based seminar throughout. Each session takes one published claim, one failure account or one role description and subjects it to the protocol. Two sessions are run as structured disagreement: students are assigned to attack a claim they personally find convincing. No lecture in this course presents a statistic without its grade and setting, and students are invited to challenge any grade the instructor assigns.
+Laboratory programme
+Myth audit: five widely repeated AI statistics traced to primary sources, each graded, with setting and conflicts documented.
+Sandbox orientation: guided walkthrough of the school, ERP and clinic systems, identifying for each what a wrong output would cost and who would bear it.
+Pre-mortem workshop on the team's chosen engagement.
+Student assignments
+Myth audit report (individual, 1,500 words plus evidence table).
+Stakeholder and value map for the team's sandbox organisation (team).
+Retrofit Studio opening deliverable: scope, success measures, defined failure conditions (team, carried forward all year).
+Assessment
+--- TABLE ---
+Lane | Instrument | Weight
+Lane 2 | Myth audit report | 25%
+Lane 2 | Stakeholder and value map | 15%
+Lane 2 | Studio scoping deliverable | 30%
+Lane 1 | Oral examination: defend the grade assigned to three claims, one of which the examiner selects | 30%
+--- END TABLE ---
+The secure element. The oral examination is the course's integrity anchor. A student may generate the written artefacts with AI assistance; they cannot generate a defence of why a particular statistic deserves Grade C rather than B when the examiner presses on method and setting.
+Evidence base and grades
+MIT NANDA, The GenAI Divide (July 2025) - Grade C, not peer-reviewed, authors describe it as directional.
+Gartner (June 2025), 40%+ agentic cancellations by end-2027 - Grade C, forecast.
+McKinsey State of AI 2025 (November 2025, n=1,993): high performers 2.8x more likely to have redesigned workflows (55% v 20%); 65% v 23% on defined human-validation processes - Grade B, correlational.
+DORA 2025 (Google Cloud, September 2025, n~5,000): 90% adoption; throughput up, stability down; ~30% report little or no trust in AI-generated code - Grade B.
+FDE posting growth: 643 (April 2025) to 5,330 (April 2026) per one source, 8,137 per another, unreconciled; median disclosed salary $173,816; 0% quota-carrying - Grade D.
+Regulation (EU) 2026/1744: Annex III high-risk duties from 2 December 2027, education in scope - Grade A.
+Textbook and supplementary development
+Volume 1 of the series and one of the two written first. Chapters map to units 1-11; the protocol in unit 3 becomes the apparatus used by all eight volumes. Supplementary: the myth-audit casebook (a rotating set of claims with worked gradings), and an instructor's guide to running structured disagreement.
+SIE 603 — Anatomy of Systems of Record
+--- TABLE ---
+Credits | 15 credits (7.5 ECTS), Level 7 — 150 notional hours, 36 contact
+Semester | Semester 1
+Prerequisites | Database Systems and Transaction Processing (undergraduate)
+Studio role | Contributes to the Retrofit Studio portfolio carried across both semesters
+--- END TABLE ---
+Purpose
+The course that makes the rest of the degree possible. Students learn to open an unfamiliar operational system, find its authoritative records, recover its invariants and document who may change what. No AI content appears until the final unit, deliberately.
+Why this course exists
+Placing a determinism boundary without being able to read a ledger, a grade-amendment trail or an audit table is the characteristic failure of current practice. This course precedes SIE 611 and that sequence is not negotiable. Its content rests on long-settled engineering and regulatory doctrine rather than on AI research, which makes it the most durable material in the year.
+Learning outcomes
+On completion of this course a student will be able to:
+Reverse-engineer the data model, invariants and control points of an unfamiliar system of record from the database, the code and the documentation that exists.
+Identify which records are legally or financially authoritative, and establish who may change them and under what authority.
+Produce an invariant catalogue in enforceable language.
+Produce an authority matrix mapping role against record against action.
+Document legacy integration surfaces - APIs, file drops, database views, message queues, batch windows - and their failure modes.
+Explain the audit and records-retention obligations attaching to a given class of record, and what evidence an auditor would require.
+Indicative content
+--- TABLE ---
+Wk | Unit | Content
+1 | What makes a record authoritative | Systems of record against systems of engagement; the legal and operational meaning of authority.
+2 | Transaction integrity | ACID in practice; isolation anomalies that reach the business; why a posted entry is reversed, never edited.
+3 | Double-entry as a control system | The ledger as an invariant machine; period close; the trial balance as a continuous assertion.
+4 | Student records and grades | Enrolment, assessment, amendment and appeal; why a grade change is an event with provenance, not an update.
+5 | Clinical records | Encounters, orders, results; HL7 and FHIR as integration surfaces; provenance and audit events.
+6 | Audit trails and evidence | What an audit trail must contain to be evidence; immutability, append-only patterns, retention.
+7 | Identity, roles and segregation of duties | Role tables as they actually accrete; privilege creep; the authority matrix as an artefact.
+8 | Master data | Why the same customer exists four times; reconciliation; the cost of master-data debt to any AI layer built on top.
+9 | Integration surfaces | APIs, views, file drops, queues, batch windows; failure modes and silent partial failures.
+10 | Legacy archaeology | Undocumented columns, triggers, dead code, folklore; interviewing the person who remembers.
+11 | Schema evolution | How meaning drifts without the schema changing; detecting it.
+12 | First contact with AI | Where an AI layer would touch this system, and what in the preceding eleven units constrains it. Bridge to SIE 611.
+--- END TABLE ---
+Teaching methodology
+Archaeology laboratories on the three sandbox systems, each seeded with realistic legacy pathology. Instruction is deliberately document-poor: students are given what a real engagement gives them, which is a database, partial documentation and access to one person who half-remembers. Two sessions are run with a practitioner from ERP, health informatics or student information systems.
+Laboratory programme
+Entity-relationship recovery on an unfamiliar sandbox schema, without an ER diagram supplied.
+Invariant catalogue: express at least fifteen invariants in enforceable language ('a posted journal entry is never edited, only reversed'; 'a final grade change requires an authorised amendment record with an actor, a reason and a timestamp').
+Authority matrix construction: role x record x action, including the roles nobody documented.
+Integration-surface inventory with failure-mode analysis.
+Audit-evidence exercise: given a disputed record, reconstruct what happened from the trail alone - or demonstrate that you cannot.
+Student assignments
+System dossier for one sandbox system (team): data model, invariant catalogue, authority matrix, integration inventory, audit assessment.
+Individual archaeology report on a legacy pathology found in a second system.
+Invariant review: critique another team's catalogue for invariants stated unenforceably.
+Assessment
+--- TABLE ---
+Lane | Instrument | Weight
+Lane 2 | System dossier | 40%
+Lane 2 | Individual archaeology report | 20%
+Lane 2 | Peer invariant review | 10%
+Lane 1 | Timed supervised exercise on an unseen schema: identify the authoritative tables and state three invariants | 30%
+--- END TABLE ---
+The secure element. The unseen-schema exercise is the discipline's equivalent of sight-reading. It cannot be prepared for and it cannot be delegated, and performance on it predicts whether a student can do the job.
+Evidence base and grades
+Transaction integrity, double-entry control, audit trails, role-based access and master data are Grade A as settled engineering and accounting doctrine; they are taught from primary texts, not from AI literature.
+Sector obligations - SOX s.404 and ICFR, FERPA (34 CFR Part 99), the HIPAA Security Rule audit controls, ISO 15489 records management, HL7 FHIR AuditEvent and Provenance - are to be cited from current primary versions. OPEN ITEM: these texts were not re-fetched in the research cycle supporting this syllabus and must be verified before first delivery.
+NJIT's Information-Systems-first design for its Enterprise AI degree supports the sequencing choice of systems before AI - Grade B as institutional precedent.
+Textbook and supplementary development
+Volume 2, and the volume with the longest expected shelf life, since almost nothing in it depends on model generation. Supplementary: the sandbox schema pack with seeded pathologies, an invariant-language style guide, and an authority-matrix template with worked examples from three sectors.
+SIE 605 — Language Models as Engineering Components: Capabilities and Failure Modes
+--- TABLE ---
+Credits | 15 credits (7.5 ECTS), Level 7 — 150 notional hours, 36 contact
+Semester | Semester 1
+Prerequisites | Probability and Statistics for Computing; Introduction to Machine Learning
+Studio role | Contributes to the Retrofit Studio portfolio carried across both semesters
+--- END TABLE ---
+Purpose
+Treats the model as a stochastic component with a measurable error distribution rather than as an oracle or a black box. The deliverable competence is measurement: a student who completes this course can establish, with stated confidence, how often a given model fails at a given task on a given organisation's data - including in Arabic.
+Why this course exists
+Every boundary decision in SIE 611 depends on an error rate. Without measurement the boundary is guesswork dressed as architecture. The course also addresses a documented human failure: in a controlled trial, developers believed AI had made them 20% faster while measurement showed them 19% slower, which establishes that practitioner intuition about model usefulness is unreliable and must be replaced by instrumentation.
+Learning outcomes
+On completion of this course a student will be able to:
+Characterise a language model as a stochastic component: describe its error distribution for a defined task, with variance across seeds and confidence intervals.
+Design task-specific evaluations, including bilingual and code-switched evaluations, for tasks drawn from a real system of record.
+Explain why published benchmark scores do not transfer to enterprise tasks, and demonstrate the gap empirically.
+Reason about capability and cost trajectories without binding a design to a model generation.
+Identify and measure characteristic failure modes: fabrication, instruction drift, context degradation, format violation, silent truncation.
+Critique a vendor benchmark claim, naming its setting, its omissions and what it would take to reproduce it.
+Indicative content
+--- TABLE ---
+Wk | Unit | Content
+1 | The component view | Stochastic functions; determinism, temperature and reproducibility; what 'the same input' means.
+2 | Failure taxonomy | Fabrication, drift, context degradation, format violation, silent truncation, refusal; how each presents in production.
+3 | Measuring instead of believing | The METR result and the perception gap; why self-report is not evidence. (Grade A, narrow setting)
+4 | Designing a task evaluation | From a business task to a test set; sampling; labelling; inter-rater agreement.
+5 | Metrics and their limits | Accuracy against cost of error; precision and recall where the costs are asymmetric; groundedness.
+6 | Variance | Seeds, sampling, prompt sensitivity; reporting a range rather than a number.
+7 | LLM-as-judge | Automated evaluation and its validity problems. OPEN ITEM: validity literature to be sourced; taught as current practice at Grade C pending that.
+8 | Benchmarks and their transfer | Why public benchmark scores mislead at the enterprise task level; constructing the counter-example.
+9 | Arabic and bilingual evaluation | Measured performance gaps in Arabic; the absence of code-switching, multi-turn and education-domain coverage in published benchmarks; dialect gaps. (Grade A/B)
+10 | Cost and capability trajectories | Inference price collapse against rising per-task token consumption; designing for a moving curve. (Grade B / C)
+11 | Open weights and proprietary models | The narrowing capability gap, the sovereignty argument and its counter-argument. Bridge to SIE 613.
+12 | Studio: error rates for the boundary | Teams report measured error rates per task for their sandbox organisation; these feed directly into SIE 611.
+--- END TABLE ---
+Teaching methodology
+Laboratory-led. Lectures are short and the bulk of contact time is spent building and running evaluations. Every claim made in class about a model's capability is checked in the room against the cohort's own measurements wherever that is feasible.
+Laboratory programme
+Build an evaluation harness for three sandbox tasks: answer a guardian's attendance question from the school system; classify an invoice line in the ERP; summarise a clinic encounter note.
+Run the harness across two local and two API models; report accuracy, variance across seeds, latency and cost per task.
+Construct a 200-item Arabic-English code-switched evaluation set for one task, and measure the gap against the English-only set.
+Failure-mode hunt: produce reproducible examples of each failure in the taxonomy against the sandbox data.
+Benchmark deconstruction: take one published vendor claim and establish what it does and does not license you to conclude.
+Student assignments
+Evaluation report with graded claims (team): methodology, results with confidence intervals, and an explicit statement of what the measurements do not establish.
+Bilingual evaluation set, documented and published to the programme's internal corpus (team).
+Individual critique of a published benchmark claim.
+Assessment
+--- TABLE ---
+Lane | Instrument | Weight
+Lane 2 | Evaluation report | 35%
+Lane 2 | Bilingual evaluation set and its documentation | 20%
+Lane 2 | Failure-mode portfolio | 15%
+Lane 1 | Supervised critique of an unseen vendor benchmark claim | 30%
+--- END TABLE ---
+The secure element. The supervised critique presents a claim the student has not seen, with its method section. The student must state what it establishes, what it does not, and what setting change would invalidate it.
+Evidence base and grades
+METR randomised controlled trial (July 2025): 16 experienced developers, 246 tasks in their own mature repositories; 19% longer with AI (CI approx. +2% to +39%) while developers believed they were 20% faster - Grade A, narrow setting.
+Stanford AI Index 2025: cost of GPT-3.5-level inference (MMLU 64.8) fell from $20 to $0.07 per million tokens between November 2022 and October 2024; hardware cost falling ~30%/year, energy efficiency improving ~40%/year - Grade B.
+Epoch AI: task-dependent price declines estimated at 9x to 900x per year - Grade B.
+BALSAM (July 2025): Arabic performance lags English; large closed models outperform Arabic-centric models by sizable margins - Grade A/B.
+Survey of 40+ Arabic benchmarks (October 2025): no code-switching evaluation, weak multi-turn and temporal evaluation, no education-domain coverage - Grade A/B.
+AraDiCE (COLING 2025): clear dialect gaps, pronounced in Egyptian Arabic - Grade A.
+OPEN ITEM: LLM-as-judge validity literature (position bias, verbosity bias, agreement with human raters) not verified; must be sourced before unit 7 is taught as settled.
+Textbook and supplementary development
+Volume 3. The laboratory manual is the heavier half of this volume: harness code, task definitions, labelling guides and the programme's accumulating bilingual evaluation corpus. Measurements are dated and versioned, since they age faster than any other material in the year.
+SIE 607 — Data Contracts, Retrieval and Permission-Aware Access
+--- TABLE ---
+Credits | 15 credits (7.5 ECTS), Level 7 — 150 notional hours, 36 contact
+Semester | Semester 1
+Prerequisites | SIE 603 (concurrent)
+Studio role | Contributes to the Retrofit Studio portfolio carried across both semesters
+--- END TABLE ---
+Purpose
+How the AI layer gets data, and how it is prevented from getting data it should not have. The course's organising principle is that retrieval must enforce the source system's entitlements at query time under the end user's identity - otherwise the AI layer becomes a confused deputy that silently bypasses controls the organisation spent years building.
+Why this course exists
+This is the thinnest evidence area in the entire year and the syllabus says so to students in week one. No peer-reviewed measurement of permission-aware retrieval leakage rates was located during the research supporting this programme. The course therefore teaches current practice at Grade C and D and has students generate primary evidence in the laboratory - which is also how the programme intends to contribute to the field.
+Learning outcomes
+On completion of this course a student will be able to:
+Write data contracts for legacy tables: schema, semantics, freshness, ownership, permitted uses and breach conditions.
+Implement entitlement-aware retrieval that reproduces the source system's row- and column-level security under the end user's identity.
+Measure retrieval quality and, separately, leakage rate under adversarial querying.
+Detect and handle schema and semantic drift without silent breakage.
+Explain the confused-deputy problem in retrieval architectures and demonstrate it.
+Design the provenance record that lets any AI-surfaced answer be traced to its authoritative source.
+Indicative content
+--- TABLE ---
+Wk | Unit | Content
+1 | The confused deputy | Indexing service accounts; why 'the model only reads' is not a safety argument.
+2 | Data contracts | Schema, semantics, freshness, ownership, permitted use; contracts against legacy tables nobody owns.
+3 | Semantics in legacy systems | Columns whose meaning is folklore; encoding business meaning explicitly.
+4 | Retrieval architectures | Indexing, chunking, hybrid retrieval; what each choice does to entitlements.
+5 | Entitlement-aware retrieval | Enforcing source ACLs at query time; identity propagation; the cost of doing it correctly.
+6 | Row- and column-level security | Reproducing the system of record's own model rather than inventing a parallel one.
+7 | Measuring retrieval | Recall@k, groundedness, citation correctness; what these do not measure.
+8 | Measuring leakage | Adversarial querying as a measurement method; defining and reporting a leakage rate.
+9 | Memory and context poisoning | Persistent corruption of stores and memory; OWASP ASI06 and ASI03. (Grade C)
+10 | Schema and semantic drift | Detection through contracts; the lab drill where a column changes meaning mid-exercise.
+11 | Provenance | Tracing an answer to an authoritative record; what the audit requirement in SIE 603 implies here.
+12 | Studio: entitlement design review | Teams present their access design; cross-team attack planned for the SIE 615 range.
+--- END TABLE ---
+Teaching methodology
+Build-and-attack. Students construct retrieval layers in the first half and attack each other's in the second, which is both the pedagogy and the measurement method. Because the published evidence base is thin, the cohort's pooled leakage measurements are treated as a research output and retained year on year.
+Laboratory programme
+Data contract authoring against three legacy tables with undocumented semantics.
+Entitlement-aware retrieval implementation over the school sandbox.
+Leak hunt: teams attack each other's retrieval layer, attempting to surface another student's grades or a teacher's private notes; leakage rates measured and reported.
+Schema-drift drill: a legacy column silently changes meaning mid-laboratory; the contract must detect it.
+Provenance trace: for twenty AI-produced answers, establish the authoritative source record or demonstrate that it cannot be established.
+Student assignments
+Data contract set with design rationale (individual).
+Entitlement-aware retrieval design and implementation with measured leakage rate (team).
+Leak-hunt report: what was extracted from another team's system, how, and what would have prevented it.
+Assessment
+--- TABLE ---
+Lane | Instrument | Weight
+Lane 2 | Data contract set | 20%
+Lane 2 | Retrieval design and implementation with measured leakage | 35%
+Lane 2 | Leak-hunt report | 15%
+Lane 1 | Oral walk-through: how a given query is authorised end to end, with the examiner altering the user's role mid-question | 30%
+--- END TABLE ---
+The secure element. The oral walk-through exposes the single most common failure in this area - an architecture that is correct in the diagram and wrong at the identity boundary. A student who has not understood identity propagation cannot talk their way through it.
+Evidence base and grades
+OWASP ASI06 Memory and Context Poisoning and ASI03 Identity and Privilege Abuse name the risk categories - Grade C, community consensus, not measured prevalence.
+The design principle taught - that retrieval must enforce the source system's entitlements at query time under the end user's identity, not the indexing service account's - is derived, Grade C, and labelled as such.
+OPEN ITEM and explicit teaching point: no peer-reviewed evidence on permission-aware retrieval leakage rates, retrieval evaluation methodology, data-contract adoption outcomes or semantic-layer effectiveness was located. Students are told this, and the cohort's own measurements are the primary evidence used.
+Textbook and supplementary development
+Volume 4, and the volume most likely to be superseded; it should be written with that expected. The laboratory manual and the accumulated cohort leakage dataset are the durable assets. The programme should consider publishing the leakage methodology as a standalone paper.
+SIE 611 — The Determinism Boundary: Designing Probabilistic Capability into Deterministic Systems
+--- TABLE ---
+Credits | 15 credits (7.5 ECTS), Level 7 — 150 notional hours, 36 contact
+Semester | Semester 2
+Prerequisites | SIE 601, SIE 603, SIE 605, SIE 607
+Studio role | Contributes to the Retrofit Studio portfolio carried across both semesters
+--- END TABLE ---
+Purpose
+The spine of the degree. Students learn to classify every function of a system of record on two orthogonal axes - computation mode and authority level - and to defend each placement against law, standards and measured risk. The course output, the Boundary Specification, is the Year 1 portfolio's centrepiece.
+Why this course exists
+The closest published industry evidence is McKinsey's finding that AI high performers are far more likely to have defined processes determining when model outputs need human validation (65% against 23%), and Gartner's attribution of agentic project cancellation partly to inadequate risk controls. OWASP's analysis of excessive agency identifies excessive functionality, permissions and autonomy as root causes and states that input and output filtering is not the control that addresses them. Authority design is. No study has validated the two-axis framework taught here; the course says so and treats generating that evidence as a programme objective.
+Learning outcomes
+On completion of this course a student will be able to:
+Classify every function of a system of record on the computation-mode axis (deterministic against probabilistic) and the authority axis (read, propose, write), and defend each placement.
+Ground each placement in law, standard and measured error rate rather than in preference.
+Design approval gates, rate limits, reversibility and blast-radius containment for every function granted write authority.
+Design the audit evidence an external auditor would require for an AI-originated change.
+Map a boundary design to EU AI Act human-oversight obligations, NIST AI RMF functions and ISO/IEC 42001 controls.
+State the residual risk of a design in terms the organisation's management can act on.
+Recognise and resist the commercial pressure to move a boundary without evidence.
+Indicative content
+--- TABLE ---
+Wk | Unit | Content
+1 | The two axes | Computation mode and authority level; why they are orthogonal and what the four quadrants mean in practice.
+2 | The deterministic floor | State transitions of the system of record: grade finalisation, ledger posting, attendance mark. Reproducible, auditable, reversible only by compensating entry.
+3 | The probabilistic ceiling | Drafting, classifying, ranking, summarising, forecasting; the named human who bears the judgement.
+4 | Read authority | Entitlement-scoped reading; what SIE 607 established; why read is not automatically safe.
+5 | Propose authority | The propose-then-commit pattern; pending records; deterministic validators; who commits and on what evidence.
+6 | Write authority | Writing through the same validated, audited API a human clerk uses; distinct agent identity; per-function grants, never per-system.
+7 | Reversibility and blast radius | Designing the reversal path before granting the authority; rate limits; containment; testing the reversal.
+8 | Excessive agency | OWASP's three root causes; why filtering is the wrong control; the architectural answer. (Grade C)
+9 | Regulatory mapping | EU AI Act Article 14-style human oversight and the Article 27 impact assessment; NIST AI RMF; ISO/IEC 42001. Education as a high-risk Annex III domain from December 2027. (Grade A)
+10 | Audit evidence | What an auditor needs to see for an AI-originated change: agent identity, model version, input provenance, approving human, reversal record.
+11 | Greenfield as a limiting case | Drawing the boundary and designing the system of record simultaneously, with no inherited ground truth to anchor against; why this is harder, not easier.
+12 | Moot court | Teams defend or attack a boundary decision before a panel including a practising auditor.
+--- END TABLE ---
+Teaching methodology
+Studio critique and moot court. Every boundary design is presented, attacked and revised in public. The moot court is run with a practising auditor or internal-control specialist on the panel, because the question a student must learn to answer is not 'does it work' but 'can you show me it worked, six months later, when someone disputes the record'. Failure-injection drills make the design falsifiable rather than rhetorical.
+Laboratory programme
+Implement propose-then-commit on the ERP sandbox: AI-drafted journal entries passing through deterministic validators before any posting.
+Implement a grade-change proposal flow on the school sandbox, with amendment provenance satisfying the SIE 603 audit requirement.
+Failure-injection drill: force the model to propose a materially wrong posting and demonstrate that it is caught, logged, attributed and reversed.
+Agent identity exercise: give the agent its own scoped identity and demonstrate attribution of every change it originated.
+Blast-radius exercise: establish empirically what the worst case is if a write grant is abused, then contain it.
+Student assignments
+The Boundary Specification for the team's sandbox organisation: full two-axis classification, legal and standards grounding, gate and reversal design, audit evidence design, residual-risk statement.
+Individual regulatory mapping memorandum for one function placed at write authority.
+Moot-court submission: written defence of one contested placement.
+Assessment
+--- TABLE ---
+Lane | Instrument | Weight
+Lane 2 | Boundary Specification | 40%
+Lane 2 | Regulatory mapping memorandum | 15%
+Lane 1 | Oral defence of the Boundary Specification before the moot-court panel | 25%
+Lane 1 | Supervised classification of an unseen system's functions on both axes | 20%
+--- END TABLE ---
+The secure element. Both secure elements are judgement assessments. The rubric dimensions are: correctness of classification; quality of legal and standards grounding; reversibility design; evidence quality and grading; and clarity of residual risk. A design that is defensible but conservative scores above one that is ambitious and unevidenced, and students are told this.
+Evidence base and grades
+McKinsey State of AI 2025: defined human-validation processes in 65% of high performers against 23% of others - Grade B, correlational, and the correlation is taught as correlation.
+Gartner (June 2025): inadequate risk controls among the drivers of forecast agentic cancellations - Grade C, forecast.
+OWASP excessive agency: root causes are excessive functionality, excessive permissions and excessive autonomy; filtering is not the root control - Grade C.
+Regulation (EU) 2026/1744: Annex III high-risk duties from 2 December 2027 (education: admission, assessment, proctoring); Annex I from 2 August 2028; public-authority legacy systems to 2 August 2030; Article 50 transparency applying since 2 August 2026; Article 27 impact assessment preserved - Grade A.
+Civil-society objection to the delay (EDRi-coordinated joint position, June 2026) taught alongside the regulation, so that students understand compliance timetables as contested.
+NIST AI RMF 1.0 and Generative AI Profile; ISO/IEC 42001:2023; ISO/IEC 23894:2023 - OPEN ITEM, to be cited from current primary texts.
+THE FRAMEWORK ITSELF IS GRADE C. It is consistent with the above but validated by no study. This is stated in the syllabus, in the first lecture, and in the textbook.
+Textbook and supplementary development
+Volume 5, written first alongside Volume 1 because the other six are written against it. This is the volume that constitutes the field's claim to be a field, and it should be published with its evidence grading visible rather than smoothed away - the honesty is the argument.
+SIE 613 — Deployment Topologies: Local, Hybrid and External Inference
+--- TABLE ---
+Credits | 15 credits (7.5 ECTS), Level 7 — 150 notional hours, 36 contact
+Semester | Semester 2
+Prerequisites | SIE 605
+Studio role | Contributes to the Retrofit Studio portfolio carried across both semesters
+--- END TABLE ---
+Purpose
+Where the intelligence physically runs, and what that costs in money, energy, latency, sovereignty and hardware lifecycle. The course treats AI as something with physical embodiments - servers, NPUs, microcontrollers, cameras, kiosks, capture stations - rather than as software alone.
+Why this course exists
+Topology is where comfortable assumptions fail most reliably. Measured evidence shows that neither 'local is cheaper' nor 'local is greener' holds unconditionally: break-even for self-hosting ranges from about three months to five or nine years depending on model size, volume and API tier, and one analysis found a heavily prompt-cached frontier API cheaper than dedicated on-premises GPUs. Per token, on-device inference measured roughly three times less energy-efficient than batched server inference. Students are therefore taught to compute the answer for their own case, and are marked down for asserting it.
+Learning outcomes
+On completion of this course a student will be able to:
+Choose among external, hybrid, local and edge topologies using an explicit decision record stating assumptions, evidence and what would change the decision.
+Build a total-cost model with sensitivity analysis including labour, utilisation, caching effects, context length and hardware lifecycle.
+Deploy and measure a quantised open-weight model, reporting accuracy recovery against the student's own SIE 605 evaluation set.
+Design edge embodiments - camera attendance, RFID or barcode capture, kiosk, voice - with privacy by design, offline fallback and a lifecycle plan.
+Compute the energy and carbon consequence of a design, including embodied carbon, rather than asserting it.
+Plan telemetry, monitoring, predictive maintenance and end-of-life for deployed hardware.
+Indicative content
+--- TABLE ---
+Wk | Unit | Content
+1 | The topology decision | External, hybrid, local, edge; the variables that actually decide it.
+2 | Serving architecture | Batching, paged attention, throughput against latency; why serving architecture often decides feasibility before model choice does. (Grade A)
+3 | Quantisation | FP8, INT8, INT4; measured accuracy recovery and its worst cases; who published the measurement and why that matters. (Grade C)
+4 | Cost modelling | Break-even analysis; the conflicting published studies and why they disagree; sensitivity analysis as the deliverable. (Grade C)
+5 | Caching and context economics | Prompt caching; why long contexts extend break-even by multiples; agents as token multipliers.
+6 | Sovereignty and residency | Data-residency constraints; the open-weight paradox - the same property that enables local adaptation permits safeguard removal.
+7 | Offline and intermittent operation | Designing for connectivity that fails; graceful degradation; the deterministic floor must survive the outage.
+8 | On-device inference | Platform models and their constraints; certification thresholds against measured benchmarks. (Grade C)
+9 | Edge hardware | NPUs, single-board computers, cameras, RFID and barcode capture, kiosks, voice endpoints; thermal and power budgets.
+10 | Microcontroller-class inference | TinyML; audited benchmark results against vendor efficiency claims built on them. (Grade B)
+11 | Energy, carbon and lifecycle | Per-prompt medians and the tail; embodied carbon; e-waste; the take-back plan as part of the design. (Grade A/B)
+12 | Studio: topology decision record | Teams present and defend their topology choice for the sandbox organisation.
+--- END TABLE ---
+Teaching methodology
+Measurement-led. Every claim in this course is checked on the programme's own hardware. Students run identical workloads across tiers and report numbers; assertions without numbers receive no credit. Two sessions are run as adversarial cost reviews, in which one team attacks another's total-cost model by varying its assumptions.
+Laboratory programme
+Same workload across three tiers - external API, local server, NPU device - measuring tokens per second, latency, watt-hours per task and cost per task.
+Quantisation study at BF16, INT8 and INT4 against the student's own SIE 605 evaluation set, reporting accuracy recovery and its worst case.
+Intermittent-connectivity drill: the clinic sandbox loses its wide-area link; the hybrid design must degrade gracefully with all deterministic functions unaffected.
+Edge embodiment build: a camera-based attendance capture or an RFID station, with privacy-by-design analysis and offline buffering.
+Energy and lifecycle computation for the team's proposed deployment, including embodied carbon and a take-back plan.
+Student assignments
+Topology decision record for the sandbox organisation (team), with assumptions, evidence grades and falsification conditions.
+Total-cost model with sensitivity analysis (team), submitted as a working model, not a figure.
+Individual measurement report on the quantisation study.
+Edge embodiment design with lifecycle plan (team).
+Assessment
+--- TABLE ---
+Lane | Instrument | Weight
+Lane 2 | Topology decision record | 25%
+Lane 2 | Total-cost model with sensitivity analysis | 25%
+Lane 2 | Individual quantisation measurement report | 20%
+Lane 1 | Oral challenge: the examiner changes one assumption - volume x10, a data-residency law, a power budget, a tariff change - and the student re-decides live | 30%
+--- END TABLE ---
+The secure element. The oral challenge tests the only thing that transfers: whether the student understands which variable drives the decision. A student who memorised a conclusion fails it immediately; a student who built the model answers in a minute.
+Evidence base and grades
+Pan et al. (CMU, arXiv 2509.18101, September 2025), 54 scenarios: break-even a few months for small models, around two years for medium, five years for larger; on-premises mainly viable above ~50M tokens/month or under strict residency - Grade C.
+arXiv 2607.13080 (July 2026): a frontier API at 99.3% prompt-cache hit rate cost $0.57/M effective against $2.83/M shared on-premises and $11.87/M dedicated; shared on-premises saved 40.1% of TCO while dedicated reservation cost 43.8% more - Grade C. Taught alongside the above as a direct conflict.
+arXiv 2607.13239 (July 2026): on-premises break-even around 309 queries/hour for vision and 617-2,684 for text, so low-volume SMB workloads favour APIs - Grade C.
+Kurtic et al. (arXiv 2411.02355): FP8 essentially lossless; 8-bit averaging 99.75% accuracy recovery; INT4 weight-only averaging 99.36%, worst case 96.88% - Grade C, vendor-affiliated authors.
+vLLM / PagedAttention (SOSP 2023): 2-4x throughput at equal latency over 2023 baselines - Grade A, with the caveat that gains over current engines are smaller.
+Edge measurement (arXiv 2603.23640, March 2026): Qwen2.5-1.5B at 4-bit, laptop RTX 4050 at 131.7 tok/s and 34 W (297 mJ/token) against Hailo-10H on Raspberry Pi 5 at 6.9 tok/s and 1.87 W (270.5 mJ/token) - Grade C.
+MLPerf Tiny v1.3 (MLCommons, 17 September 2025): 70 results, 5 benchmarks, 4 submitters, 27 power results, models typically under 100 kB - Grade B, audited.
+Apple on-device foundation model: ~3B parameters, 2-bit quantisation-aware training - vendor benchmarks. Microsoft Copilot+ threshold: 40+ TOPS NPU, 16 GB RAM, 256 GB storage - a certification threshold, not a measurement.
+Google per-prompt energy (arXiv 2508.15734): median text prompt 0.24 Wh, 0.03 gCO2e, 0.26 mL water - Grade B, operator-measured, not independently verified. Epoch AI: ~0.3 Wh typical, 2.4-40 Wh for very long inputs - Grade B.
+On-device against server inference (arXiv 2609.11940, September 2026): ~3x less energy-efficient per token; 5-7x environmental impact once embodied carbon counted, 84-90% of it embodied - Grade C.
+ITU/UNITAR Global E-waste Monitor 2024: 62 Mt in 2022, up 82% since 2010, 82 Mt projected by 2030, only 22.3% formally collected and recycled - Grade A/B.
+Textbook and supplementary development
+Volume 6, with the shortest half-life on its numbers and the longest on its method. Written so that the decision procedure is the chapter and the measurements are dated appendices that can be replaced annually without rewriting the argument. Supplementary: the cost model as a working spreadsheet, the energy calculator, and the hardware laboratory manual.
+SIE 615 — Security, Identity and Adversarial Exposure in AI-Enabled Systems
+--- TABLE ---
+Credits | 15 credits (7.5 ECTS), Level 7 — 150 notional hours, 36 contact
+Semester | Semester 2
+Prerequisites | SIE 607; SIE 611 (concurrent)
+Studio role | Contributes to the Retrofit Studio portfolio carried across both semesters
+--- END TABLE ---
+Purpose
+Attack and defence against AI-enabled systems of record. The course exists in a specific relationship to SIE 611: a boundary design is a security claim, and this course is where that claim is falsified empirically or survives.
+Why this course exists
+Measured attack success rates against tool-using agents are high - one benchmark found tool-poisoning succeeding on average 36.5% of the time across twenty models, peaking at 72.8%. Secrets leakage into tool configuration is widespread. The published risk taxonomies are community consensus rather than measured prevalence, which is itself a grading lesson. The course's central teaching point is architectural: if the SIE 611 boundary holds, a successful injection can at most create a proposal.
+Learning outcomes
+On completion of this course a student will be able to:
+Threat-model an AI-enabled system of record using current risk taxonomies, stating where the taxonomy is consensus rather than measurement.
+Design non-human identities for agents: scoped, short-lived, attributable credentials, with no shared service accounts.
+Execute and document a red-team engagement against a realistic target.
+Design supply-chain controls for tools, servers and models: pinning, provenance, scanning, egress allow-listing.
+Write an incident report that satisfies both an engineering and an audit readership.
+Demonstrate empirically whether a given boundary design contains a successful injection.
+Indicative content
+--- TABLE ---
+Wk | Unit | Content
+1 | The agentic attack surface | The ten categories from goal hijack to rogue agents; what they are and what the taxonomy does not tell you. (Grade C)
+2 | Prompt injection, direct and indirect | Mechanism; why content is instruction; why filtering fails as a primary control.
+3 | Tool poisoning | Hidden instruction in tool descriptions; rug pulls after approval; measured success rates. (Grade C)
+4 | Identity and privilege abuse | Inherited roles, delegation chains, cached credentials; the agent that is more privileged than any human.
+5 | Non-human identity design | Scoped, short-lived, attributable credentials; attribution as a design requirement, not a logging afterthought.
+6 | Supply chain | Tool servers, registries, model provenance; pinning and scanning; what registries do not check. (Grade D)
+7 | Secrets | Measured secrets sprawl in tool configuration; canaries; rotation under agent access. (Grade B/C)
+8 | Memory and context poisoning | Persistent corruption; detection; recovery.
+9 | Cascading failure and inter-agent communication | Blast radius across agents; trust between components.
+10 | Human-agent trust exploitation | Social engineering through the interface; the operator who approves because it looked right.
+11 | Red-team methodology | Scoping, rules of engagement, evidence capture, responsible reporting.
+12 | Incident response | Tabletop drill; the report; the disclosure decision.
+--- END TABLE ---
+Teaching methodology
+Range-based. Students work on an isolated network with honeypot tool servers, seeded injection payloads and secrets canaries. Each team attacks another team's SIE 611 boundary design, which makes the two courses a single assessment of the same claim from two directions. Rules of engagement and responsible-disclosure practice are taught as professional obligation before any attack is permitted.
+Laboratory programme
+Indirect prompt injection via a guardian's email into the school sandbox, aimed at changing a grade. If the boundary holds, the attack can at most create a proposal - and that is the lesson.
+Poisoned tool-server exercise with scanning, pinning and provenance verification.
+Secrets-canary hunt across the sandbox estate.
+Agent identity exercise: establish attribution for every action an agent took during a simulated incident.
+Red-team engagement against another team's deployment, with written rules of engagement.
+Tabletop incident response: a live, unscripted scenario run against the clock.
+Student assignments
+Threat model for the team's sandbox deployment, with taxonomy grades stated.
+Red-team report against another team's system, with findings, evidence and remediation.
+Non-human identity and supply-chain control design (individual).
+Incident report drawn from the tabletop drill.
+Assessment
+--- TABLE ---
+Lane | Instrument | Weight
+Lane 2 | Threat model | 20%
+Lane 2 | Red-team report and remediation | 30%
+Lane 2 | Identity and supply-chain design | 15%
+Lane 1 | Live tabletop incident response, assessed on decisions and communication under time pressure | 35%
+--- END TABLE ---
+The secure element. The tabletop is unscripted and run live. It assesses what the rest of the degree cannot: whether the student makes defensible decisions quickly, with incomplete information, while a system is misbehaving and someone senior is asking questions.
+Evidence base and grades
+OWASP Top 10 for Agentic Applications, 2026 edition (published 9 December 2025): ASI01 Agent Goal Hijack through ASI10 Rogue Agents - Grade C, community consensus, not measured prevalence.
+MCPTox benchmark (arXiv 2508.14925, August 2025): average 36.5% attack success across 20 models, peak 72.8%, against 45+ real tool servers - Grade C, measured, preprint.
+Tool Poisoning Attack disclosure (Invariant Labs, 1 April 2025): hidden instructions in tool descriptions; demonstrated exfiltration; 'rug pulls' where a tool description changes after approval - Grade C.
+Indirect prompt injection (Greshake et al., 2023) as the parent category - Grade A.
+GitGuardian State of Secrets Sprawl 2026: 24,008 secrets found in public tool configuration files during 2025, of which 2,117 remained valid - Grade B/C, vendor research with disclosed method.
+Secondary and unverified: reports that ~5.5% of 1,899 open-source tool servers carried poisoning, and that 9 of 11 public registries accepted poisoned tools without screening - Grade D, taught as unverified.
+OPEN ITEM: MITRE ATLAS technique coverage, published red-team result sets, regulatory incident reports and agent-identity standards were not verified and must be sourced from primaries before first delivery.
+Textbook and supplementary development
+Volume 7. Paired with Volume 5 in use: the security volume states what the boundary volume must withstand. The range manual, payload library and rules-of-engagement templates are the supplementary core, and the payload library must be revised on a six-month cycle rather than annually.
+SIE 617 — AI-Directed Construction: Specifying and Supervising Machine-Authored Code
+--- TABLE ---
+Credits | 15 credits (7.5 ECTS), Level 7 — 150 notional hours, 36 contact
+Semester | Semester 2
+Prerequisites | SIE 603; SIE 611 (concurrent)
+Studio role | Contributes to the Retrofit Studio portfolio carried across both semesters
+--- END TABLE ---
+Purpose
+The half of the role that no comparable programme teaches: building the deterministic parts of the solution with AI, under the engineer's supervision, to a verification standard proportionate to consequence. Specification comes before generation, and verification is the graded skill.
+Why this course exists
+The controlled evidence on AI-assisted development is genuinely mixed, and the mixture is the lesson. One trial found experienced developers 19% slower in their own mature repositories while believing they were 20% faster; others found 55.8% faster completion on a bounded greenfield task and a 26.08% increase in completed tasks across nearly 5,000 developers. The pattern is that gains are largest on bounded work and for less experienced developers, and smallest or negative where the human holds deep context - which is precisely the brownfield situation this degree trains for. Students are therefore taught to measure their own productivity rather than estimate it.
+Learning outcomes
+On completion of this course a student will be able to:
+Write executable specifications - contracts, property-based tests, invariants carried from SIE 603 - before delegating construction.
+Supervise machine-authored code with review protocols proportionate to the consequence of failure.
+Hold deterministic system-of-record code to a higher verification standard than probabilistic glue, and articulate where the line falls.
+Measure their own productivity honestly, comparing predicted with actual time and recording defects found in review against defects found later.
+Detect the characteristic defect classes of machine-authored code in an unfamiliar change.
+Design migration and rollback rehearsals for changes that touch authoritative records.
+Indicative content
+--- TABLE ---
+Wk | Unit | Content
+1 | Specification before generation | Why the specification is the engineering artefact; what cannot be delegated.
+2 | Executable specification | Contracts, property-based tests, invariants from the SIE 603 catalogue as machine-checkable assertions.
+3 | The evidence on AI-assisted development | The conflicting trials, their settings, and why setting explains the conflict. (Grade A, multiple)
+4 | The perception gap | Developers' self-assessment was wrong in sign in one controlled trial; the discipline of measuring instead. (Grade A)
+5 | Review protocols proportionate to risk | What gets read line by line, what gets property-tested, what gets accepted on tests alone.
+6 | Defect classes in machine-authored code | Plausible-but-wrong; silent assumption; incorrect edge handling; fabricated interface; subtly wrong invariant.
+7 | Verification standards by consequence | The deterministic floor demands tests, static analysis, human review and migration rehearsal; glue does not.
+8 | Provenance of code | Recording what generated what, under which specification; why this matters at audit.
+9 | Amplification | AI amplifies the delivery system it lands in; building the wrong thing faster. (Grade B)
+10 | Skill formation | Whether and when assistance impairs the formation of judgement; what that implies for how a team uses it. (OPEN ITEM - primary to be obtained)
+11 | Migration and rollback rehearsal | Changes that touch authoritative records; rehearsing the reversal before the change.
+12 | Studio: delivered module review | Teams present their module, its verification dossier and their productivity log.
+--- END TABLE ---
+Teaching methodology
+Spec-first laboratory with mandatory self-measurement. Every student logs predicted time, actual time, defects found in review and defects found later, for every delegated task. The cohort's pooled data become a small annual replication dataset, which serves two purposes: it teaches measurement by practice, and it contributes primary evidence to a field whose published evidence is thin and contested.
+Laboratory programme
+Build one deterministic module - attendance-to-ledger fee posting is the reference exercise - with an agent, under a spec-first protocol, to the SIE 611 verification standard.
+Seeded-defect review: an AI-generated change containing known defects, reviewed against the clock.
+Property-based testing of an invariant catalogue drawn from SIE 603.
+Migration rehearsal: apply a schema change touching authoritative records, rehearse the rollback, and prove the records survived.
+Productivity log analysis: the cohort's pooled predicted-against-actual data, analysed in class.
+Student assignments
+Delivered deterministic module with its executable specification (team).
+Verification dossier: what was checked, how, what was not checked and why that was acceptable (team).
+Individual productivity log with honest analysis, including an account of where the student's own estimates were wrong.
+Review protocol design for a named class of change (individual).
+Assessment
+--- TABLE ---
+Lane | Instrument | Weight
+Lane 2 | Delivered module and executable specification | 30%
+Lane 2 | Verification dossier | 20%
+Lane 2 | Productivity log and analysis | 15%
+Lane 1 | Supervised review of an AI-generated change containing seeded defects, graded on defects found and on false alarms raised | 35%
+--- END TABLE ---
+The secure element. The seeded-defect review is graded in both directions - missed defects and false alarms both cost marks - because an engineer who flags everything is as unusable on a delivery team as one who flags nothing. It is also the single most job-predictive assessment in Year 1.
+Evidence base and grades
+METR RCT (July 2025): 16 experienced developers, 246 tasks, own repositories averaging ~1.1M lines; 19% longer with AI; predicted -24%, believed -20% afterwards; time shifted to prompting, waiting, reviewing and idling - Grade A, narrow setting.
+Peng, Kalliamvakou, Cihon and Demirer (arXiv 2302.06590, February 2023): recruited developers implementing an HTTP server in JavaScript finished 55.8% faster (95% CI 21-89%), with larger gains for the less experienced - Grade A, bounded greenfield task.
+Cui, Demirer, Jaffe, Musolff, Peng and Salz (Management Science, 2026): RCTs across Microsoft, Accenture and an anonymous Fortune 100 firm, 4,867 developers; 26.08% increase in completed tasks (SE 10.3%), greater gains for the less experienced - Grade A.
+DORA 2025: throughput up, stability down; 'AI can make it easier to build the wrong thing faster' - Grade B.
+FOLKLORE WATCH, taught explicitly: claims that a large share of pull requests are now opened by agents are not substantiated by any primary source located in the research supporting this syllabus. Grade D until a dated, method-disclosed source exists.
+OPEN ITEM: a reported METR follow-up noting that 30-50% of developers withheld tasks they did not want to do without AI, and an Anthropic RCT with 52 mostly junior engineers learning an unfamiliar library (relevant to unit 10 on skill formation), are both secondary at present. Obtain primaries before citing.
+Textbook and supplementary development
+Volume 8. The pedagogically distinctive asset is the annual cohort productivity dataset, which no textbook in this field currently has. Supplementary: the seeded-defect bank (rotated each year so it cannot leak), specification templates, and the verification-standard decision table keyed to the SIE 611 axes.
+Appendix A — Year 1 assessment map
+Read down the secure column: the eight Lane 1 instruments are the programme's answer to the question of how a degree assesses judgement when artefacts can be generated.
+--- TABLE ---
+Course | Open (Lane 2) instruments | Secure (Lane 1) instrument
+601 | Myth audit; stakeholder and value map; studio scoping deliverable | Oral examination on evidence grades (30%)
+603 | System dossier; archaeology report; peer invariant review | Timed unseen-schema exercise (30%)
+605 | Evaluation report; bilingual evaluation set; failure-mode portfolio | Supervised critique of an unseen benchmark claim (30%)
+607 | Data contracts; retrieval implementation with measured leakage; leak-hunt report | Oral walk-through of query authorisation (30%)
+611 | Boundary Specification; regulatory mapping memorandum | Moot-court oral defence (25%) plus unseen classification (20%)
+613 | Topology decision record; TCO model; quantisation report; edge design | Oral challenge with an assumption changed live (30%)
+615 | Threat model; red-team report; identity and supply-chain design | Live tabletop incident response (35%)
+617 | Delivered module; verification dossier; productivity log; review protocol | Supervised seeded-defect review (35%)
+--- END TABLE ---
+Year 1 concludes with an oral examination of the accumulated Retrofit Studio portfolio, conducted by a panel including a practitioner and an auditor. The portfolio is the evidence for the Postgraduate Diploma.
+Appendix B — Textbook and material development sequence
+Each course is specified so that, fully developed, it yields a master's-level volume with its apparatus. The writing order is not arbitrary.
+--- TABLE ---
+Order | Volume | Reason for position
+First | SIE 611 — The Determinism Boundary | The field's claim to be a field. Everything else is written against it.
+First | SIE 601 — Foundations | Establishes the evidence protocol used as apparatus by all eight volumes.
+Second | SIE 603 — Anatomy of Systems of Record | Longest shelf life; almost nothing depends on model generation.
+Second | SIE 617 — AI-Directed Construction | The other half of the role; no comparable programme teaches it.
+Third | SIE 605, 613, 615 | Measurement-heavy; method in the chapters, dated numbers in replaceable appendices.
+Fourth | SIE 607 — Data Contracts and Retrieval | Thinnest evidence base and fastest-moving; write last, expect to revise first.
+--- END TABLE ---
+Apparatus required for each volume: instructor guide with model answers and rubrics; laboratory manual with sandbox code, seed data and measurement templates; casebook entries; assessment bank separated into rotatable secure items and open briefs; interactive components (boundary-classification trainer, cost and energy calculator, injection sandbox, authority-matrix builder); and the bilingual terminology register in Arabic and English.
+Revision cadence: twelve months for Grade C and D content; six months for the SIE 615 payload library; eighteen months for casebooks and laboratory manuals. The textbook argument, confined to invariants, should hold considerably longer — and if it does not, that is itself evidence worth publishing.
+Appendix C — Open items before first delivery
+These were not verified in the research cycle supporting this syllabus. They are listed so that gaps are visible to reviewers rather than concealed, and each is assigned to a course.
+SIE 603: SOX s.404 and ICFR, FERPA 34 CFR Part 99, HIPAA Security Rule audit controls, ISO 15489, HL7 FHIR AuditEvent and Provenance — cite from current primary texts.
+SIE 605: LLM-as-judge validity literature — position and verbosity bias, agreement with human raters.
+SIE 607: any peer-reviewed measurement of permission-aware retrieval leakage, retrieval-evaluation methodology or data-contract outcomes. None was located; the course is designed around that absence.
+SIE 611: NIST AI RMF 1.0 and its Generative AI Profile, ISO/IEC 42001:2023, ISO/IEC 23894:2023 — primary texts.
+SIE 615: MITRE ATLAS technique coverage, published red-team result sets, agent-identity standards, regulatory incident reports.
+SIE 617: the reported METR follow-up on task withholding, and the Anthropic trial on skill formation in junior engineers — obtain primaries.
+Programme level: pedagogy meta-analyses (project-based, case-method, casebook, studio learning; transfer of learning); research on bilingual and Arabic-medium technical teaching; labour-displacement and fairness evidence; ACM and IEEE code clauses; ABET, AACSB, NAAB and ATS requirements; comparable programmes at Johns Hopkins, Northeastern, CMU, Stanford, MIT, ETH and in the UK and EU; employer-outcome data for any programme in this field.
+Full source citations for every graded claim in this syllabus are given in the companion Year 1 Programme Overview, section Sources.

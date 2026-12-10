@@ -50,9 +50,9 @@ def check(path):
     # CANON C12c states 520-880 per section. Word counting varies by ~4%
     # between methods (hyphenates, inline code, annotation brackets), so the
     # hard fail sits at a 5% tolerance and the band itself is a warning.
-    for i, n in sw:
-        if not (495 <= n <= 925): f.append(f"C-length: section {i} is {n} words, outside 495-925")
-        elif not (520 <= n <= 880): w.append(f"C-length: section {i} is {n} words, outside target 520-880")
+    for i, cnt in sw:
+        if not (495 <= cnt <= 925): f.append(f"C-length: section {i} is {cnt} words, outside 495-925")
+        elif not (520 <= cnt <= 880): w.append(f"C-length: section {i} is {cnt} words, outside target 520-880")
     if not (4 <= len(secs) <= 6): f.append(f"C-sections: {len(secs)}, want 4-6")
     if len(yamls) < len(secs): f.append(f"C-frontmatter: {len(yamls)} yaml blocks for {len(secs)} sections")
     if len(qblocks) < len(secs): f.append(f"C-questions: {len(qblocks)} blocks for {len(secs)} sections")
@@ -68,8 +68,15 @@ def check(path):
     tb = re.split(r"^## Handback note", t, flags=re.M)[0]
     for b in BANNED:
         if b.lower() in tb.lower(): f.append(f"D-canon: banned phrase '{b}'")
+    # CANON C6a: verbatim quotations, institution names and publication titles
+    # keep their source spelling. So flag a US spelling only in lower case and
+    # outside quotation marks: "Vanderbilt University Medical Center", the
+    # title "Behavioral Testing of NLP Models" and the quoted phrase
+    # "thousands of organizations" are all compliant, and flagging them trains
+    # agents to misquote their sources.
+    tq = re.sub(r"[\"“][^\"”]{0,400}[\"”]", " ", tb)
     for u in US:
-        if re.search(r"\b" + u, tb, re.I): w.append(f"D-style: US spelling '{u.strip()}'")
+        if re.search(r"\b" + u.strip().lower(), tq): w.append(f"D-style: US spelling '{u.strip()}'")
     if not any(s in t for s in SANDBOX): f.append("C-sandbox: no sandbox system used")
     # question type discipline
     for blk in re.findall(r"### Questions\n(.*?)(?=\n## |\n### |\Z)", t, re.S):
