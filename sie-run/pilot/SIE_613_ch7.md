@@ -10,10 +10,10 @@ deterministic floor must survive the outage" as a claim to be tested rather
 than a principle to be asserted, and the test has a clear result: the floor
 survives only where the dependency sits on the probabilistic path alone. A
 clinic that cannot record an order because an external endpoint is unreachable
-has not suffered a degraded service; it has discovered that its system of
-record acquired an availability dependency nobody priced. By the end of the
+has not degraded gracefully; its system of record acquired an availability
+dependency nobody priced. By the end of the
 chapter the reader can locate that dependency in a design, enumerate the
-admissible degraded modes rather than discover one during an incident, specify
+admissible degraded modes rather than discover one mid-incident, specify
 an offline buffer whose replay is safe and whose record is not worse than the
 record it replaces, size a standby, and put the whole thing on the cost model
 as named lines with switching values. The deliverable is not a resilient

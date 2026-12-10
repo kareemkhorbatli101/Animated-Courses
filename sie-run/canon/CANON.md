@@ -2056,3 +2056,91 @@ and bypassable by anyone with write access "by specifying a bypass reason".
   And "who signs off" and "who is never consulted" are one question from two
   ends — the party with no route to object is usually the party whose interest
   no approver is accountable for.
+
+---
+
+# CANON v2.9a — SIE 613 ch7 corrections
+
+## C16h (corrected again) — the control titles I gave were wrong
+
+The chapter-7 brief named **SI-13 as "fail-safe procedures"**. In catalogue
+**5.2.0, last modified 2026-10-22**, SI-13 is **"Predictable Failure
+Prevention"** and the fail-safe control is **SI-17**. The route also reaches
+**CP-12 (Safe Mode)** and **CP-13 (Alternative Security Mechanisms)**, which no
+brief of mine named and which carry more of a degraded-operation argument than
+SC-5 does. The chapter used the real titles and flagged the correction rather
+than inheriting it.
+
+That is the **fourth** canon entry of mine corrected by an agent reading the
+primary, and the first where the error was a plain misattribution rather than
+a tightening. Treat every control number in any brief of mine as a lead to the
+catalogue, never as a citation. **Quote a control only from the parsed
+catalogue, with the version field checked in the same retrieval.**
+
+Two clauses from that read worth carrying: CP-13 permits alternative mechanisms
+when the primary is unavailable while conceding "The mechanisms may be less
+effective than the primary mechanisms" — the honest form of a fallback; and
+SI-13's "Standby components remain available at all times except for
+maintenance issues or recovery failures in progress."
+
+## C16o — `status.claude.com` is refused, and status pages are not primaries
+
+HTTP 403 from the network policy on four attempts. The proxy notice said not to
+seek the same material on another host, and the agent did not. **Published
+incident histories are therefore unavailable as primaries on that host**, and
+an incident's duration is asserted only where a reachable primary carries it.
+
+Also newly confirmed: `intercom.help` (no DNS);
+`raw.githubusercontent.com/ietf-wg-httpapi/idempotency-key-header/` 404 on both
+`main` and `master`; `huggingface.co/papers` 404 for three more identifiers,
+holding C16e's roughly-half rate. Newly confirmed reachable: the two
+`platform.claude.com` doc paths **via the fetch offset parameter** — the
+429/503/529 distinctions and the tier language sit past the first 100 kB —
+`raw.githubusercontent.com/HL7/fhir/r4/source/http.html` and
+`source/bundle/bundle-notes.xml`, `artificialintelligenceact.eu/article/15/`,
+and the bare-identifier PMC form.
+
+## C17a — a second divergence of the kind the script was built to kill
+
+SIE 613 chapter 6's **prose** calls `CASE-cache-audit` its "third of four
+placements" while the yaml of chapters 1–6 carries it **twice**. The chapter-7
+agent took the conservative reading, did not cite it, and recorded it. Add it
+to the return cycle with SIE 611's and SIE 617's instances: the pattern is a
+chapter counting an appearance in prose that its own front matter does not
+carry, which is the mirror of the grading-reference case. **Both directions are
+closed by the same rule: the yaml is the count, so every appearance and every
+exclusion is marked there.**
+
+## C12aa — availability of a hosted endpoint is unmeasured in the public record
+
+No published measurement of hosted-model endpoint availability with a stated
+method, denominator and measurement point. Provider service-tier language is a
+**target** ("targets 99.5 percent uptime") and the standard tier is
+"best-effort availability"; neither is a measurement. The measurement would
+have to be taken at the customer's own boundary, and nobody publishes theirs.
+**This is a gap in the record, not in the search** — and it is why the central
+design parameter is a drill output rather than a literature value. Any chapter
+pricing an availability dependency states a switching value, not a point
+estimate.
+
+Likewise absent: any measured field trial of an offline fallback model inside a
+records system under a real link failure. Device-side latency evidence and
+on-device prototypes exist; nothing joins them to a records system losing its
+link.
+
+**And the design target is the wrong one.** In the measured cohort **82% of
+consequential events were impairments, not outages** — partial, slow or
+intermittently erroring service. A design whose only degraded mode is "the link
+is down" fails the common case. Any syllabus row saying "loses its wide-area
+link" should say **"degraded or unreachable"**.
+
+## C15a (extended) — SIE 613 unit 7
+
+"The deterministic floor must survive the outage" is **a conditional dressed as
+a principle**. The floor survives only while the dependency sits on the
+probabilistic path alone. The moment a validated write path calls a hosted
+model — a FHIR conditional create whose match resolution consults one, a
+period-close journal whose narrative is generated before the entry commits —
+the floor has acquired the endpoint's availability and the slogan is false. It
+fails for exactly the LEDGERWORKS and CARELINE configurations the unit names.
+Teach it as a test, not an assertion.
