@@ -1129,3 +1129,28 @@ one must be usable as-is; it is **not** that a volume may never repeat a kind.
 Repeat a kind rather than force a measurement protocol where a checklist is
 what the practitioner needs, and avoid repeating the immediately preceding
 chapter's kinds where you can.
+
+## C2c (discharged) and C13.12 (extended) — the return-cycle re-grading is done
+
+The A→B re-grading recorded in C2c has been applied to the chapters written
+before the ruling: `CASE-metr` in SIE 605 chapters 1 and 2, `CASE-metr-rct` and
+`CASE-anthropic-skill` in SIE 617 chapter 1, and the inline annotations in SIE
+605 chapters 1 and 2. **No chapter now grades a preprint A on venue it does not
+have.** The task is closed; later chapters should not re-open it.
+
+Applying it surfaced a second defect the gate cannot see. Three SIE 605
+chapters asserted METR's 95% interval as **"roughly +2% to +39%"**. C13.12
+established, from a full read of the paper, that the interval is **not in the
+paper's prose at all** — the text gives only the method (intervals from HC3
+standard errors, exponentiated to a speedup ratio) and the bounds appear only in
+Figures 1 and 15. A figure-read bound presented as a reported interval is a
+provenance failure of exactly the kind this programme teaches against, and it
+had propagated across three chapters by ledger reuse before anyone read the
+primary.
+
+All three now state the point estimate, say the interval is given only in the
+paper's figures, and quote no numeric bounds. **The general rule: a number read
+off a chart is cited as read off a chart, or not cited.** This is the mechanism
+by which an unsourced figure spreads in this run — not invention, but
+inheritance. A ledger row is only as good as the primary behind it, and the
+first chapter to read the primary is the one that finds out.
