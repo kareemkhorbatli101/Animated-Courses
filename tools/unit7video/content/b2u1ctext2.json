@@ -1,0 +1,353 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 1",
+ "number": "Case Text 2",
+ "title": "The subsidiary that undersold its own customer",
+ "titleAr": "الشركة التابعة التي باعت بأقل من زبونها",
+ "setting": "March · two companies inside one group, two prices for one cement, and no rule broken",
+ "settingAr": "آذار · شركتان في مجموعة واحدة، وسعران لإسمنت واحد، ولا قاعدة خُرقت",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What Eng. Bilal needed, and who he asked first",
+    "ar": "ما احتاجه المهندس بلال، ومن سأل أولاً",
+    "icon": "cement"
+   },
+   {
+    "en": "Why Alten IL sold it more cheaply",
+    "ar": "لماذا باعته ألتن إي إل بأرخص",
+    "icon": "price_gap"
+   },
+   {
+    "en": "What Chemco lost, although the money stayed inside",
+    "ar": "ما خسرته شيمكو مع أن المال بقي في الداخل",
+    "icon": "write_off"
+   },
+   {
+    "en": "The question Lina asked instead of blaming anybody",
+    "ar": "السؤال الذي سألته لينا بدل أن تلوم أحداً",
+    "icon": "question"
+   }
+  ],
+  "teaser": {
+   "en": "Everyone did their own job correctly, and the Group sold its cement for less than it meant to. That is what a missing rule costs.",
+   "ar": "أدّى كل واحد عمله بإتقان، وباعت المجموعة إسمنتها بأقل مما قصدت. هذا ما تكلّفه قاعدة غائبة."
+  }
+ },
+ "vocab": {
+  "headline": "Six words before you listen",
+  "headlineAr": "ست كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "to quote",
+    "def": "to give a price for goods",
+    "ar": "يعرض سعراً",
+    "arDef": "يحدّد سعراً لبضاعة",
+    "icon": "price_tag"
+   },
+   {
+    "term": "to clear stock",
+    "def": "to sell goods you do not want",
+    "ar": "يصرّف المخزون",
+    "arDef": "يبيع بضائع لا يريدها",
+    "icon": "crate"
+   },
+   {
+    "term": "the wholesale price",
+    "def": "the price for large amounts sold to businesses",
+    "ar": "سعر الجملة",
+    "arDef": "سعر الكميات الكبيرة المبيعة للشركات",
+    "icon": "invoice"
+   },
+   {
+    "term": "a site",
+    "def": "a place where building work happens",
+    "ar": "موقع بناء",
+    "arDef": "مكان يجري فيه عمل بناء",
+    "icon": "crane"
+   },
+   {
+    "term": "a subsidiary",
+    "def": "a company inside a bigger group",
+    "ar": "شركة تابعة",
+    "arDef": "شركة داخل مجموعة أكبر",
+    "icon": "users_group"
+   },
+   {
+    "term": "a salesman",
+    "def": "a person whose job is to sell",
+    "ar": "بائع",
+    "arDef": "شخص عمله البيع",
+    "icon": "buyer"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Six hundred bags",
+   "chapterAr": "ستمئة كيس",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "Maham is a construction company, and it is part of the Al-Hasan Group.",
+     "ar": "مهام شركة إنشاءات، وهي جزء من مجموعة الحسن.",
+     "cues": [
+      {
+       "at": "construction",
+       "icon": "crane",
+       "label": "Maham · construction"
+      }
+     ]
+    },
+    {
+     "en": "It builds, and it buys from the Group too.",
+     "ar": "تبني، وتشتري من المجموعة أيضاً.",
+     "cues": [
+      {
+       "at": "buys",
+       "icon": "swap",
+       "label": "builds and buys"
+      }
+     ]
+    },
+    {
+     "en": "Eng. Bilal runs a site for Maham outside Damascus, and in March he needed six hundred bags of cement.",
+     "ar": "يدير المهندس بلال موقعاً لمهام خارج دمشق، وفي آذار احتاج ستمئة كيس إسمنت.",
+     "cues": [
+      {
+       "at": "hundred",
+       "icon": "cement",
+       "label": "600 bags, March"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Two prices in one afternoon",
+   "chapterAr": "سعران في عصر واحد",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "He asked Chemco, the Group’s wholesale company, and Chemco quoted him the wholesale price.",
+     "ar": "سأل شيمكو، شركة الجملة في المجموعة، فعرضت عليه سعر الجملة.",
+     "cues": [
+      {
+       "at": "wholesale",
+       "icon": "price_tag",
+       "label": "Chemco · wholesale price"
+      }
+     ]
+    },
+    {
+     "en": "Then, on the same afternoon, a salesman from Alten IL — the Group’s retail chain — offered him the same cement for less.",
+     "ar": "ثم في العصر نفسه، عرض عليه بائع من ألتن إي إل — سلسلة التجزئة في المجموعة — الإسمنت نفسه بأقل.",
+     "cues": [
+      {
+       "at": "less",
+       "icon": "price_gap",
+       "label": "the same cement, for less"
+      }
+     ]
+    },
+    {
+     "en": "Alten IL had taken too much stock that month and wanted to clear it.",
+     "ar": "كانت ألتن إي إل قد أخذت مخزوناً أكثر من حاجتها ذلك الشهر وأرادت تصريفه.",
+     "cues": [
+      {
+       "at": "clear",
+       "icon": "crate",
+       "label": "too much stock to clear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Everybody was right",
+   "chapterAr": "كان الجميع على حق",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "Eng. Bilal bought from Alten IL. He was right to: his job is to build cheaply, and he bought cheaply.",
+     "ar": "اشترى المهندس بلال من ألتن إي إل. وكان محقاً: فمهمته أن يبني بأقل كلفة، وقد اشترى بأقل كلفة.",
+     "cues": [
+      {
+       "at": "right",
+       "icon": "approve",
+       "label": "he was right to"
+      }
+     ]
+    },
+    {
+     "en": "Alten IL was pleased: it cleared its stock and recorded a sale.",
+     "ar": "وسُرّت ألتن إي إل: فقد صرّفت مخزونها وسجّلت بيعاً.",
+     "cues": [
+      {
+       "at": "pleased",
+       "icon": "paid",
+       "label": "stock cleared, sale recorded"
+      }
+     ]
+    },
+    {
+     "en": "Nobody broke a rule. Both companies are inside the same Group, so the money did not leave the family.",
+     "ar": "لم يخالف أحد قاعدة. والشركتان داخل المجموعة نفسها، فلم يخرج المال من العائلة.",
+     "cues": [
+      {
+       "at": "rule",
+       "icon": "scale_fair",
+       "label": "no rule was broken"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "But the money changed shape",
+   "chapterAr": "لكن المال تغيّر شكله",
+   "scene": "bank",
+   "lines": [
+    {
+     "en": "The money did change shape.",
+     "ar": "لكن المال تغيّر شكله.",
+     "cues": [
+      {
+       "at": "shape",
+       "icon": "exchange",
+       "label": "same money, different shape"
+      }
+     ]
+    },
+    {
+     "en": "Chemco lost a wholesale customer it had spent two years building — and that customer was its own group.",
+     "ar": "خسرت شيمكو زبون جملة بنته في عامين — وكان ذلك الزبون مجموعتها نفسها.",
+     "cues": [
+      {
+       "at": "lost",
+       "icon": "write_off",
+       "label": "two years of work, lost"
+      }
+     ]
+    },
+    {
+     "en": "Alten IL won a sale at a price it will now find hard to raise, because Eng. Bilal has learned what the cement can cost.",
+     "ar": "وكسبت ألتن إي إل بيعاً بسعر سيصعب عليها رفعه، لأن المهندس بلال عرف بكم يمكن أن يكون الإسمنت.",
+     "cues": [
+      {
+       "at": "raise",
+       "icon": "hold_back",
+       "label": "a price hard to raise"
+      }
+     ]
+    },
+    {
+     "en": "And the Group as a whole sold the same cement for less than it had planned to.",
+     "ar": "وباعت المجموعة ككل الإسمنت نفسه بأقل مما خطّطت له.",
+     "cues": [
+      {
+       "at": "planned",
+       "icon": "variance",
+       "label": "less than planned"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The question nobody had asked",
+   "chapterAr": "السؤال الذي لم يسأله أحد",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "When Lina found it in the accounts, she did not blame anybody.",
+     "ar": "حين وجدتها لينا في الحسابات، لم تلُم أحداً.",
+     "cues": [
+      {
+       "at": "blame",
+       "icon": "ledger",
+       "label": "found in the accounts"
+      }
+     ]
+    },
+    {
+     "en": "She asked a different question: who inside the Group is allowed to sell to whom, and at what price?",
+     "ar": "بل سألت سؤالاً مختلفاً: من يحق له داخل المجموعة أن يبيع لمن، وبأي سعر؟",
+     "cues": [
+      {
+       "at": "allowed",
+       "icon": "question",
+       "label": "who may sell to whom?"
+      }
+     ]
+    },
+    {
+     "en": "Nobody had written that down, because for eleven years nobody had needed to.",
+     "ar": "لم يكن أحد قد كتب ذلك، لأن أحداً لم يحتجه طوال أحد عشر عاماً.",
+     "cues": [
+      {
+       "at": "written",
+       "icon": "no_edit",
+       "label": "never written down"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "When two of your own companies can sell the same thing, you need a written rule before you need it. Eleven quiet years is not proof that you never will.",
+  "ar": "حين تستطيع شركتان من شركاتك بيع الشيء نفسه، تحتاج قاعدة مكتوبة قبل أن تحتاجها. وأحد عشر عاماً هادئاً ليست دليلاً على أنك لن تحتاجها أبداً.",
+  "icon": "contract"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What did Eng. Bilal need, and who did he ask first?",
+    "ar": "ما احتاجه المهندس بلال، ومن سأل أولاً؟"
+   },
+   {
+    "en": "Why did Alten IL offer the cement more cheaply?",
+    "ar": "لماذا عرضت ألتن إي إل الإسمنت بأرخص؟"
+   },
+   {
+    "en": "Why was Eng. Bilal right to buy from Alten IL?",
+    "ar": "لماذا كان المهندس بلال محقاً في الشراء من ألتن إي إل؟"
+   },
+   {
+    "en": "What did Chemco lose, even though the money stayed inside the Group?",
+    "ar": "ما خسرته شيمكو مع أن المال بقي داخل المجموعة؟"
+   },
+   {
+    "en": "Why had nobody written the rule down before?",
+    "ar": "لماذا لم يكتب أحد القاعدة من قبل؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Should companies inside one group be allowed to compete with each other? What would you lose if you forbade it?",
+  "ar": "هل يُسمح لشركات المجموعة الواحدة بالتنافس فيما بينها؟ وما الذي ستخسره إن منعت ذلك؟"
+ },
+ "id": "b2u1ctext2"
+}

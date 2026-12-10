@@ -75,8 +75,12 @@ TOTALS = [
     ("Per unit", "7 book videos + 12 case-pack videos = 19 videos, plus 1 case-pack .docx"),
     ("All ten units", "70 book videos + 120 case-pack videos = 190 videos, plus 10 .docx packs"),
     ("Pilot (Unit 1)", "19 videos and 1 case-pack .docx — the full unit, nothing sampled"),
-    ("Render cost", "about 6–7 minutes of wall clock per video on a 4-core container; "
-     "roughly 2 hours for one unit, start to finish, if authoring is already done"),
+    ("Render cost", "on a 4-core container: about 6–7 minutes of wall clock per "
+     "Treatment A video, and 11–13 minutes per Treatment B video, which is longer "
+     "because it has roughly twice the frames. Roughly two and a half hours for one "
+     "whole unit — 19 videos — if the authoring is already done. Render one video at "
+     "a time with four capture workers; two concurrent builds on four cores is "
+     "slower than one, not faster"),
 ]
 
 # ---------------------------------------------------------------- treatments
@@ -95,7 +99,8 @@ TREATMENT_A = [
      "Takeaway card · Follow-up questions, one at a time · a Discussion prompt · "
      "Outro."),
     ("Reading form (kind: reading).",
-     "One narrator voice. The body is a list of paragraphs. A skyline or set backdrop "
+     "One narrator voice. The text is a list of chapters, each with its own scene "
+     "backdrop and its own lines. A skyline or set backdrop "
      "sits behind the text at low opacity. Cues fire on trigger words to raise a prop "
      "or icon beside the text."),
     ("Dialogue form (kind: dialogue).",
@@ -104,8 +109,10 @@ TREATMENT_A = [
      "extras strip above the cue stage and lights up when they talk. Each line is a "
      "turn with a mood and optional cues."),
     ("Length.",
-     "Four to six and a half minutes. The dentistry set ran 5:20 to 6:20; the Book 1 "
-     "unit videos ran 3:48 to 4:41. Do not pad to hit a number."),
+     "Readings run five and a half to six and a half minutes; dialogues run three "
+     "and a half to four and a half, because a dialogue has fewer words on screen. "
+     "Measured on the Unit 1 pilot: Reading 1 5:57, Reading 2 5:35, Conversation 1 "
+     "3:32. The dentistry set ran 5:20 to 6:20. Do not pad to hit a number."),
 ]
 
 TREATMENT_B = [
@@ -149,7 +156,11 @@ TREATMENT_B = [
      "invoice, a margin bar. Review gets the unit's own figures. A card with nothing "
      "but words on it is a defect in this treatment, not a style choice."),
     ("Length.",
-     "Six to nine minutes. Longer than Treatment A because the pauses are real time."),
+     "Nine to eleven and a half minutes — substantially longer than Treatment A, "
+     "because every THINK pause is real silence the learner spends. Measured on the "
+     "Unit 1 pilot: Grammar 10:47 for fourteen blocks. Fourteen blocks is the "
+     "practical ceiling; above that, split the section into two videos rather than "
+     "shorten the pauses."),
 ]
 
 # ---------------------------------------------------------------- renderer work
@@ -198,8 +209,10 @@ SCHEMA_INTRO = (
 
 SCHEMA_COMMON = [
     ("id", "string", "The file stem. Must match the naming table in section 4."),
-    ("kind", "string", "'reading' | 'dialogue'. A lesson with a quiz section uses "
-     "kind 'reading' and declares quiz instead of body."),
+    ("kind", "string", "'reading' | 'dialogue' | 'quiz'. Treatment B is its own "
+     "kind: 'quiz', which declares a quiz array and no paragraphs, no dialogue and "
+     "no questions. Do not give a Treatment B lesson kind 'reading' — the renderer "
+     "branches on kind at init."),
     ("unit", "string", "The shoulder label, e.g. 'Book 2 · Unit 1'."),
     ("number", "string", "e.g. 'Reading 1', 'Conversation 2', 'Grammar'."),
     ("title / titleAr", "string", "The video's own title, English and Arabic."),
@@ -211,7 +224,9 @@ SCHEMA_COMMON = [
      "distinct from the dentistry set."),
     ("speechScale", "number", "0.8. Scales speech-driven segment lengths."),
     ("badge", "object", "The Created By badge. Always present. See section 9."),
-    ("narrator", "object", "{voice, rate}. Only for kind 'reading'."),
+    ("narrator", "object", "{voice, rate, look}. Required for kind 'reading' and "
+     "kind 'quiz'. 'look' names the portrait; omit it and a quiz lesson has no "
+     "speaker to draw."),
     ("mode", "string", "DIALOGUE ONLY, MANDATORY. 'inPerson' | 'phone' | 'meeting' | "
      "'video'. See the warning in section 11."),
     ("speakers", "object", "DIALOGUE ONLY. Two keys. See section 9."),
@@ -219,7 +234,11 @@ SCHEMA_COMMON = [
     ("preview", "object", "{headline, headlineAr, lines:[{en,ar,icon}], "
      "teaser:{en,ar}}."),
     ("vocab", "object", "{headline, headlineAr, items:[{term,def,ar,arDef,icon}]}."),
-    ("body", "array", "READING ONLY. A list of paragraph objects."),
+    ("paragraphs", "array", "READING ONLY. A list of chapter objects, each "
+     "{chapter, chapterAr, scene, lines:[{en, ar, cues}]}. 'scene' must be one of "
+     "bank, boardroom, damascus, datacenter, plant, port, shanghai — an unrecognised "
+     "name falls back to damascus silently, so check.py validates it. The key is "
+     "'paragraphs', not 'body'."),
     ("dialogue", "array", "DIALOGUE ONLY. A list of {sp, en, ar, mood, cues}."),
     ("quiz", "array", "TREATMENT B ONLY. See the quiz schema below."),
     ("takeaway", "object", "{en, ar, icon}."),

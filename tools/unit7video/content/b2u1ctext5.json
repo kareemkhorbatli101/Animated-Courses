@@ -1,0 +1,364 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 1",
+ "number": "Case Text 5",
+ "title": "Twelve companies, seen from outside",
+ "titleAr": "اثنتا عشرة شركة، كما تُرى من الخارج",
+ "setting": "September · a new assistant, twelve names, and the question that finally worked",
+ "settingAr": "أيلول · مساعد جديد، واثنا عشر اسماً، والسؤال الذي نجح أخيراً",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What Fadi was given on his first morning",
+    "ar": "ما أُعطي فادي في صباحه الأول",
+    "icon": "log_list"
+   },
+   {
+    "en": "Why “Bashak is Rami” did not help him",
+    "ar": "لماذا لم تساعده «باشاك هي رامي»",
+    "icon": "no_name"
+   },
+   {
+    "en": "The chain, in order, from buying to building",
+    "ar": "السلسلة بالترتيب، من الشراء إلى البناء",
+    "icon": "ref_line"
+   },
+   {
+    "en": "Who asked him for a copy of his page",
+    "ar": "من طلب منه نسخة من صفحته",
+    "icon": "duplicate"
+   }
+  ],
+  "teaser": {
+   "en": "Every answer Fadi was given was true. None of them was an explanation. The difference is the whole text.",
+   "ar": "كل جواب أُعطي لفادي كان صحيحاً، ولم يكن أي منها شرحاً. والفرق بينهما هو النص كله."
+  }
+ },
+ "vocab": {
+  "headline": "Six words before you listen",
+  "headlineAr": "ست كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "head office",
+    "def": "the office where the managers work",
+    "ar": "المكتب الرئيسي",
+    "arDef": "المكتب الذي يعمل فيه المديرون",
+    "icon": "city"
+   },
+   {
+    "term": "a crate",
+    "def": "a large box of goods",
+    "ar": "صندوق",
+    "arDef": "صندوق كبير للبضائع",
+    "icon": "crate"
+   },
+   {
+    "term": "a chain",
+    "def": "a series of steps, each one joined to the next",
+    "ar": "سلسلة",
+    "arDef": "سلسلة خطوات، كل واحدة متصلة بالتالية",
+    "icon": "bank_chain"
+   },
+   {
+    "term": "an assistant",
+    "def": "somebody who helps in an office",
+    "ar": "مساعد",
+    "arDef": "من يساعد في مكتب",
+    "icon": "clerk"
+   },
+   {
+    "term": "to pin up",
+    "def": "to fix a page to a wall",
+    "ar": "يعلّق",
+    "arDef": "يثبّت صفحة على جدار",
+    "icon": "handwritten"
+   },
+   {
+    "term": "a copy",
+    "def": "another one exactly the same",
+    "ar": "نسخة",
+    "arDef": "واحدة أخرى مطابقة تماماً",
+    "icon": "duplicate"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "A list on the first morning",
+   "chapterAr": "قائمة في الصباح الأول",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Fadi joined the admin desk in September, and on his first morning he was given a list.",
+     "ar": "انضم فادي إلى مكتب الإدارة في أيلول، وفي صباحه الأول أُعطي قائمة.",
+     "cues": [
+      {
+       "at": "list",
+       "icon": "log_list",
+       "label": "a list, first morning"
+      }
+     ]
+    },
+    {
+     "en": "Bashak. Komosh. Chemco. Chemac. Alten IL. Altintash. Khalifa Iron. Khalifa Concrete. Maham. And three more.",
+     "ar": "باشاك. كوموش. شيمكو. شيماك. ألتن إي إل. ألتنطاش. خليفة للحديد. خليفة للباطون. مهام. وثلاث أخرى.",
+     "cues": [
+      {
+       "at": "three",
+       "icon": "role_card",
+       "label": "twelve names"
+      }
+     ]
+    },
+    {
+     "en": "He asked what they did, and the answers he received were all correct and none of them helped.",
+     "ar": "سأل عمّا تفعله، فكانت الأجوبة التي تلقّاها كلها صحيحة ولم يساعده أي منها.",
+     "cues": [
+      {
+       "at": "correct",
+       "icon": "question",
+       "label": "correct, and no help"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "“Bashak is Rami”",
+   "chapterAr": "«باشاك هي رامي»",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "“Bashak is Rami,” somebody told him. “Komosh is Samir.”",
+     "ar": "قال له أحدهم: «باشاك هي رامي. وكوموش هي سمير».",
+     "cues": [
+      {
+       "at": "Rami",
+       "icon": "role_card",
+       "label": "a name, not a job"
+      }
+     ]
+    },
+    {
+     "en": "This is how people inside a company actually talk: they name the person, because the person is who you telephone.",
+     "ar": "هكذا يتحدث الناس داخل الشركة فعلاً: يسمّون الشخص، لأن الشخص هو من تتصل به.",
+     "cues": [
+      {
+       "at": "telephone",
+       "icon": "phone_call",
+       "label": "the person you ring"
+      }
+     ]
+    },
+    {
+     "en": "But Fadi did not yet know Rami or Samir, so the answer told him nothing except that there were people.",
+     "ar": "لكن فادي لم يكن يعرف رامي ولا سمير بعد، فلم يخبره الجواب بشيء إلا أن هناك أشخاصاً.",
+     "cues": [
+      {
+       "at": "nothing",
+       "icon": "no_name",
+       "label": "it told him nothing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A different question",
+   "chapterAr": "سؤال مختلف",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "He tried a different question. Instead of asking what each company is, he asked what each company does to a crate of steel.",
+     "ar": "جرّب سؤالاً مختلفاً. فبدل أن يسأل ما هي كل شركة، سأل ما تفعله كل شركة بصندوق فولاذ.",
+     "cues": [
+      {
+       "at": "crate",
+       "icon": "crate",
+       "label": "one crate of steel"
+      }
+     ]
+    },
+    {
+     "en": "The answers came in order, and they made a line.",
+     "ar": "جاءت الأجوبة بالترتيب، فصنعت خطّاً.",
+     "cues": [
+      {
+       "at": "line",
+       "icon": "ref_line",
+       "label": "a line, in order"
+      }
+     ]
+    },
+    {
+     "en": "Bashak finds it and buys it. Komosh brings it in, clears it at customs and drives it.",
+     "ar": "باشاك تجده وتشتريه. وكوموش تُدخله، وتخلّصه في الجمارك، وتنقله.",
+     "cues": [
+      {
+       "at": "clears",
+       "icon": "bill_lading",
+       "label": "find · buy · move"
+      }
+     ]
+    },
+    {
+     "en": "The depot keeps it. Chemco sells it to a factory, or Alten IL sells it in a shop. Maham buys it back to build with.",
+     "ar": "والمستودع يحفظه. وشيمكو تبيعه لمصنع، أو تبيعه ألتن إي إل في متجر. ومهام تعيد شراءه لتبني به.",
+     "cues": [
+      {
+       "at": "back",
+       "icon": "swap",
+       "label": "keep · sell · build"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A list and a chain",
+   "chapterAr": "قائمة وسلسلة",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "In one afternoon Fadi had understood the Group better than the list could ever have taught him.",
+     "ar": "في عصر واحد فهم فادي المجموعة أفضل مما كانت القائمة قادرة على تعليمه يوماً.",
+     "cues": [
+      {
+       "at": "afternoon",
+       "icon": "training",
+       "label": "one afternoon"
+      }
+     ]
+    },
+    {
+     "en": "A list is a set of names. A chain is an explanation.",
+     "ar": "القائمة مجموعة أسماء. أما السلسلة فهي شرح.",
+     "cues": [
+      {
+       "at": "chain",
+       "icon": "bank_chain",
+       "label": "a list ≠ a chain"
+      }
+     ]
+    },
+    {
+     "en": "The twelve names had looked like twelve separate things; they were four jobs — buy, move, sell, make — done by twelve companies.",
+     "ar": "كانت الأسماء الاثنا عشر تبدو اثني عشر شيئاً منفصلاً؛ وكانت في الحقيقة أربع وظائف — شراء، ونقل، وبيع، وصناعة — تقوم بها اثنتا عشرة شركة.",
+     "cues": [
+      {
+       "at": "four",
+       "icon": "users_group",
+       "label": "4 jobs · 12 companies"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "One page above a desk",
+   "chapterAr": "صفحة واحدة فوق مكتب",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "He wrote the chain on one page and pinned it above his desk.",
+     "ar": "كتب السلسلة على صفحة واحدة وعلّقها فوق مكتبه.",
+     "cues": [
+      {
+       "at": "page",
+       "icon": "handwritten",
+       "label": "one page, pinned up"
+      }
+     ]
+    },
+    {
+     "en": "Within a month three other people had asked for a copy.",
+     "ar": "وفي غضون شهر طلب ثلاثة أشخاص آخرون نسخة منها.",
+     "cues": [
+      {
+       "at": "three",
+       "icon": "duplicate",
+       "label": "three asked for a copy"
+      }
+     ]
+    },
+    {
+     "en": "Two of them had worked there for years.",
+     "ar": "وكان اثنان منهم يعملان هناك منذ سنوات.",
+     "cues": [
+      {
+       "at": "years",
+       "icon": "history_good",
+       "label": "two had worked there for years"
+      }
+     ]
+    },
+    {
+     "en": "Nobody had ever written the line down. Everybody knew their own part of it.",
+     "ar": "لم يكتب أحد ذلك الخطّ يوماً. وكان كل واحد يعرف جزءه منه فقط.",
+     "cues": [
+      {
+       "at": "part",
+       "icon": "split",
+       "label": "each knew only their part"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Ask what a thing does, not what it is called. The people who had worked there for years wanted Fadi’s page because nobody had ever drawn the line they all stood on.",
+  "ar": "اسأل ما يفعله الشيء، لا ما يُسمّى. أراد من عملوا هناك سنوات صفحة فادي لأن أحداً لم يرسم يوماً الخطّ الذي يقفون عليه جميعاً.",
+  "icon": "ref_line"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What was Fadi given on his first morning, and what did he ask?",
+    "ar": "ما أُعطي فادي في صباحه الأول، وعمّا سأل؟"
+   },
+   {
+    "en": "Why was “Bashak is Rami” a correct answer that did not help?",
+    "ar": "لماذا كانت «باشاك هي رامي» جواباً صحيحاً لم يساعد؟"
+   },
+   {
+    "en": "What better question did Fadi ask?",
+    "ar": "أي سؤال أفضل سأله فادي؟"
+   },
+   {
+    "en": "Put the chain in order, from buying to building.",
+    "ar": "رتّب السلسلة من الشراء إلى البناء."
+   },
+   {
+    "en": "Why did people who had worked there for years want a copy?",
+    "ar": "لماذا أراد من عملوا هناك سنوات نسخة منها؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Draw your own organisation as a chain, not a list. What travels through it, and who touches it at each step?",
+  "ar": "ارسم مؤسستك سلسلةً لا قائمةً. ما الذي يسافر عبرها، ومن يلمسه في كل خطوة؟"
+ },
+ "id": "b2u1ctext5"
+}
