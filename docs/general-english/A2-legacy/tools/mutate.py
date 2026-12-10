@@ -32,7 +32,7 @@ STATIC = {'registry', 'rename', 'sha'}
 # One copy of tools/ serves both levels, so the fixture set is chosen by the
 # level the run is in -- see mutations.for_level and its comment.
 import level as _LV                # noqa: E402
-_LEVEL = os.path.basename(ROOT)
+_LEVEL = _LV.level_of_dir(ROOT)
 _SET = _mut.for_level(_LEVEL)
 
 

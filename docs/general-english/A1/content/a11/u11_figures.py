@@ -4,6 +4,14 @@ from _common import make, runner, P, C
 UNIT, BOOK = 11, 'a11'
 FIGURES, fig = make(UNIT)
 
+# check_coupling reports this one as a LEAK and it is right: W1 asks the
+# learner to complete two sentences the bubbles print in full. Kept on
+# purpose. This is exercise one of the first past-simple unit, and the
+# learner has not met -ed yet; a Warm Up that withheld the form would be
+# testing it, not teaching it. Item 3 is the one that needs the picture.
+# Every other LEAK the rule used to report was a figure that printed only
+# the answers -- names under drawn people, places on a map -- which the
+# rule no longer counts, so this is the only one left and it is read.
 fig(1, 'W', 'data', 'A day out',
     lambda: P.panels([('Morning', 'amber', 'lili', 'walk', 'I walked to the park.'),
                       ('Afternoon', 'sky', 'omar', 'stand', 'We played football.'),

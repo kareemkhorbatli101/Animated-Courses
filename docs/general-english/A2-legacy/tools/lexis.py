@@ -22,7 +22,8 @@ ABOVE = {'A2': 'b1-and-above.txt', 'B1': 'b2-and-above.txt'}
 
 
 def _level() -> str:
-    lv = os.path.basename(_HERE)
+    import level as _LV
+    lv = _LV.level_of_dir(_HERE)      # `A2-legacy` is the A2 level
     if lv not in BAND:
         raise KeyError(f'{_HERE}: no word lists defined for level {lv!r}')
     return lv

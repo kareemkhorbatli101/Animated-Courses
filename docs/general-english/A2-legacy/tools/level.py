@@ -56,6 +56,24 @@ def sibling(book: str) -> str:
     return others[0]
 
 
+def level_of_dir(root: str) -> str:
+    """The level that a level directory names.
+
+    Normally `A2/` or `B1/`. When the second edition of A2 was built, the
+    first edition's directory was renamed `A2-legacy/` and nobody re-ran its
+    suite: `basename` stopped matching this table, and thirty-one checks
+    across ten units died with a KeyError that read like a lexis defect in
+    every unit of the book. A suffix after a hyphen names an edition; the
+    level is what comes before it.
+    """
+    import os
+    base = os.path.basename(os.path.abspath(root))
+    lv = base.split('-')[0]
+    if lv not in {l for l, _, _ in BOOKS.values()}:
+        raise KeyError(f'{root}: not a level directory (read {lv!r})')
+    return lv
+
+
 def books_here(root: str) -> list[str]:
     """The book codes whose level matches the root this toolchain was run from.
 
@@ -63,10 +81,7 @@ def books_here(root: str) -> list[str]:
     ('a21', 'a22'); run from `B1/` that would have walked A2's unit numbers
     over B1's files.
     """
-    import os
-    lv = os.path.basename(os.path.abspath(root))
-    if lv not in {l for l, _, _ in BOOKS.values()}:
-        raise KeyError(f'{root}: not a level directory')
+    lv = level_of_dir(root)
     return sorted(books_of(lv))
 
 

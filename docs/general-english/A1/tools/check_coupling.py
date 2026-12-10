@@ -76,6 +76,58 @@ def norm(s):
     return ' '.join(s.split()).strip(' .·—-').lower()
 
 
+STOP = {'the', 'a', 'an', 'is', 'are', 'was', 'were', 'and',
+        'yes', 'no', 'she', 'he', 'it', 'they', 'does', 'do',
+        'at', 'in', 'on', 'of', 'to'}
+
+
+def content_words(s):
+    return [w for w in re.findall(r"[a-z']+", s.lower())
+            if len(w) > 2 and w not in STOP]
+
+
+def answers_by_num(keyblock):
+    """The same answers as answers(), but kept against their item number.
+
+    LEAK needs the pairing. Whether an exercise can be copied is a question
+    about one item at a time -- this answer, and the cue that asks for it --
+    and a flat list of four answers cannot be asked it.
+    """
+    if VAGUE.search(keyblock):
+        return {}
+    out = {}
+    for part in re.split(r'·', keyblock):
+        m = re.match(r'\s*(\d+)\s*(.*)$', part, re.S)
+        if not m:
+            continue
+        a = norm(re.sub(r'\(example\)|\*', '', m.group(2)))
+        if a and not a.isdigit() and len(a) > 1:
+            out[m.group(1)] = a
+    return out
+
+
+def cue_printed(item, words):
+    """Is the item's own CUE printed in the figure, as well as its answer?
+
+    Copying needs both halves on the page. A figure that prints the answers
+    and nothing else cannot be copied from, because the thing that says which
+    label belongs to which item is not text: it is the picture, or the
+    learner. Four drawn people with their names under them; a family tree;
+    a map used as a word bank -- the names and places have to be printed or
+    the figure says nothing, and in every one of them the cue ("he is holding
+    a phone", "the father", "you see old things here") appears nowhere on it.
+
+    Six of this book's eight LEAK reports were that shape, and reporting them
+    for twenty units taught the reader to skim the list, which is the state a
+    check exists to prevent. The rule now asks for both halves.
+    """
+    ws = content_words(re.sub(r'_{3,}|\*\(example\)\*|\(example\)', ' ', item))
+    if not ws:
+        return False
+    hit = sum(1 for w in ws if any(w.rstrip("'s") in p or p in w for p in words))
+    return hit * 2 >= len(ws)
+
+
 def answers(keyblock):
     """The definite answers in a key entry, as strings."""
     if VAGUE.search(keyblock):
@@ -119,13 +171,8 @@ def main(book, units):
             # match on content words, not on the exact string: the key says
             # "Omar's" where the figure prints "Omar Haddad", and an exact
             # comparison called that unanswerable.
-            STOP = {'the', 'a', 'an', 'is', 'are', 'was', 'were', 'and',
-                    'yes', 'no', 'she', 'he', 'it', 'they', 'does', 'do',
-                    'at', 'in', 'on', 'of', 'to'}
-
             def seen(a):
-                ws = [w for w in re.findall(r"[a-z']+", a)
-                      if len(w) > 2 and w not in STOP]
+                ws = content_words(a)
                 return bool(ws) and all(
                     any(w.rstrip("'s") in p or p in w for p in words) for w in ws)
             hit = [a for a in ans if a in printed or seen(a)]
@@ -144,8 +191,15 @@ def main(book, units):
             # Only a `data` figure, whose job is to carry the task's own
             # information, can give an answer away.
             if SUPPLY.search(rubric) and job == 'data':
-                if len(hit) >= 2:
-                    leaks.append((u, lab, fn, hit[:4], rubric[:54]))
+                # Copyable, not merely printed: the answer is on the figure
+                # AND so is the cue that asks for it. The example is excluded
+                # -- it is given, not answered.
+                items = dict(re.findall(r'^(\d+)\.\s*(.+)$', body, re.M))
+                copyable = [a for n, a in answers_by_num(keys.get(lab, '')).items()
+                            if n != '0' and (a in printed or seen(a))
+                            and cue_printed(items.get(n, ''), words)]
+                if len(copyable) >= 2:
+                    leaks.append((u, lab, fn, copyable[:4], rubric[:54]))
             elif LOOKUP.search(rubric) and not hit:
                 # A figure that prints no content words at all -- a row of
                 # clock faces, a grid of ticks -- answers in pictures, and a
