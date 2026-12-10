@@ -1,0 +1,362 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 3",
+ "number": "Grammar",
+ "title": "First conditional, unless, and time clauses",
+ "titleAr": "الشرطي الأول وunless والعبارات الزمنية",
+ "setting": "Part 2 · the grammar of every offer and every counter-offer, and the three places people wrongly put “will”",
+ "settingAr": "الجزء الثاني · قواعد كل عرض وكل عرض مقابل، والمواضع الثلاثة التي يضع الناس فيها «will» خطأً",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "A rule, a picture, and the form written out",
+    "ar": "قاعدة وصورة والصيغة مكتوبة",
+    "icon": "training"
+   },
+   {
+    "en": "Then a question — and the video waits",
+    "ar": "ثم سؤال — والفيديو ينتظر",
+    "icon": "question"
+   },
+   {
+    "en": "Answer out loud before the ring closes",
+    "ar": "أجب بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, with the reason",
+    "ar": "ثم الجواب، مع السبب",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "Three words decide whether you can make an offer in English: if, unless, and until. All three refuse to take “will” after them.",
+   "ar": "ثلاث كلمات تحدّد إن كنت تستطيع تقديم عرض بالإنجليزية: if وunless وuntil. وكلها ترفض «will» بعدها."
+  }
+ },
+ "vocab": {
+  "headline": "The form, in one screen",
+  "headlineAr": "الصيغة في شاشة واحدة",
+  "items": [
+   {
+    "term": "if + present simple, will + verb",
+    "def": "something that may really happen",
+    "ar": "if + مضارع بسيط، will + فعل",
+    "arDef": "شيء قد يحدث فعلاً",
+    "icon": "block_rule"
+   },
+   {
+    "term": "unless + present simple",
+    "def": "= if … not",
+    "ar": "unless + مضارع بسيط",
+    "arDef": "= إن لم",
+    "icon": "swap"
+   },
+   {
+    "term": "when / as soon as / until + present simple",
+    "def": "the future, with no will",
+    "ar": "when / as soon as / until + مضارع بسيط",
+    "arDef": "المستقبل، بلا will",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "no will in the if-part",
+    "def": "If you order ✓ · If you will order ✗",
+    "ar": "لا will في جزء if",
+    "arDef": "If you order ✓ · If you will order ✗",
+    "icon": "patch"
+   },
+   {
+    "term": "no second negative after unless",
+    "def": "Unless you pay ✓ · Unless you don't pay ✗",
+    "ar": "لا نفي ثانٍ بعد unless",
+    "arDef": "Unless you pay ✓ · Unless you don't pay ✗",
+    "icon": "no_edit"
+   },
+   {
+    "term": "until = a negative up to a point",
+    "def": "We won't ship until you confirm",
+    "ar": "until = نفي حتى نقطة",
+    "arDef": "لن نشحن حتى تؤكّد",
+    "icon": "padlock"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "The FIRST CONDITIONAL is for something that may really happen in the future.",
+    "ar": "الشرطي الأول لشيء قد يحدث فعلاً في المستقبل.",
+    "icon": "block_rule",
+    "note": "if + present simple , will / won't + verb",
+    "noteAr": "if + المضارع البسيط ، will / won't + فعل"
+   },
+   "q": "“If the price ____ (fall), we will buy more.”",
+   "qAr": "«إن ____ السعر، فسنشتري أكثر».",
+   "options": [
+    "will fall",
+    "falls"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The if-part takes the present simple — never will.",
+   "whyAr": "جزء «if» يأخذ المضارع البسيط — لا «will» أبداً.",
+   "icon": "price_gap",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“If the price falls, we ____ (buy) more.”",
+   "qAr": "«إن انخفض السعر، ____ (نشتري) أكثر».",
+   "options": [
+    "buy",
+    "will buy"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The other part takes will. Present in the if-half, will in the other.",
+   "whyAr": "الجزء الآخر يأخذ «will». المضارع في نصف «if»، و«will» في الآخر.",
+   "icon": "growth_arrow",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“They ____ (not / ship) if we don't pay the deposit.”",
+   "qAr": "«____ (لا يشحنون) إن لم ندفع العربون».",
+   "options": [
+    "don't ship",
+    "won't ship"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Won't ship — the result half always takes will or won't.",
+   "whyAr": "won't ship — نصف النتيجة يأخذ دائماً will أو won't.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "UNLESS means IF NOT. One word replaces two.",
+    "ar": "«unless» تعني «إن لم». كلمة واحدة تحلّ محلّ كلمتين.",
+    "icon": "swap",
+    "note": "Unless the price falls = If the price does not fall",
+    "noteAr": "Unless the price falls = If the price does not fall"
+   },
+   "q": "Rewrite with UNLESS: “If we don't pay the deposit, they won't ship.”",
+   "qAr": "أعد الصياغة بـ UNLESS: «إن لم ندفع العربون، فلن يشحنوا».",
+   "options": [
+    "Unless we don't pay the deposit, they won't ship.",
+    "Unless we pay the deposit, they won't ship."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Unless already means “if not”, so the verb after it stays positive.",
+   "whyAr": "«unless» تعني «إن لم» سلفاً، فيبقى الفعل بعدها مثبتاً.",
+   "icon": "swap",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Rewrite with UNLESS: “If you don't confirm today, the offer will expire.”",
+   "qAr": "أعد الصياغة بـ UNLESS: «إن لم تؤكّد اليوم، فسينتهي العرض».",
+   "options": [
+    "Unless you confirm today, the offer will expire.",
+    "Unless you don't confirm today, the offer will expire."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "“Unless you confirm” — no second negative, ever.",
+   "whyAr": "«Unless you confirm» — لا نفي ثانٍ أبداً.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Because UNLESS already means “if not”, we never put another negative after it.",
+    "ar": "لأن «unless» تعني «إن لم» سلفاً، فلا نضع نفياً آخر بعدها أبداً.",
+    "icon": "no_edit",
+    "note": "Unless you pay ✓ · Unless you don't pay ✗",
+    "noteAr": "Unless you pay ✓ · Unless you don't pay ✗"
+   },
+   "q": "Correct the mistake: “Unless you don't pay, we won't ship.”",
+   "qAr": "صحّح الخطأ: «Unless you don't pay, we won't ship».",
+   "options": [
+    "Unless you pay, we won't ship.",
+    "Unless you will pay, we won't ship."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Drop the second negative. Unless you pay, we won't ship.",
+   "whyAr": "احذف النفي الثاني. Unless you pay, we won't ship.",
+   "icon": "patch",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "After WHEN, AS SOON AS, UNTIL, BEFORE and AFTER we use the present simple for the future — exactly as after IF.",
+    "ar": "بعد when وas soon as وuntil وbefore وafter نستخدم المضارع البسيط للمستقبل — تماماً كما بعد if.",
+    "icon": "two_clocks",
+    "note": "We will unload it as soon as it arrives. We won't release the goods until the balance is paid.",
+    "noteAr": "سنفرّغها حالما تصل. ولن نُفرج عن البضاعة حتى يُدفع الرصيد."
+   },
+   "q": "“We will pay the balance ____ the goods reach Lattakia.”",
+   "qAr": "«سندفع الرصيد ____ تصل البضاعة إلى اللاذقية».",
+   "options": [
+    "until",
+    "when"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Payment happens at that moment, so: when the goods reach Lattakia.",
+   "whyAr": "الدفع يحدث في تلك اللحظة، إذاً: when the goods reach Lattakia.",
+   "icon": "cargo_ship",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“I will call you ____ I have the figures — within the hour.”",
+   "qAr": "«سأتصل بك ____ تكون الأرقام بيدي — خلال الساعة».",
+   "options": [
+    "until",
+    "as soon as"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Immediately after, and no later — as soon as.",
+   "whyAr": "فوراً بعد ذلك، ولا أبعد — as soon as.",
+   "icon": "clock_fast",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“We won't release the steel ____ the invoice is paid.”",
+   "qAr": "«لن نُفرج عن الحديد ____ تُدفع الفاتورة».",
+   "options": [
+    "as soon as",
+    "until"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A negative up to a point in time — until.",
+   "whyAr": "نفي حتى نقطة زمنية — until.",
+   "icon": "padlock",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Never use WILL in the if-part, or after when, as soon as or until.",
+    "ar": "لا تستخدم «will» في جزء «if» أبداً، ولا بعد when أو as soon as أو until.",
+    "icon": "patch",
+    "note": "If you order 2,000 t, we will give you 7% ✓ · If you will order… ✗",
+    "noteAr": "If you order 2,000 t, we will give you 7% ✓ · If you will order… ✗"
+   },
+   "q": "Correct the mistake: “We will pay when the goods will arrive.”",
+   "qAr": "صحّح الخطأ: «We will pay when the goods will arrive».",
+   "options": [
+    "We will pay when the goods arrive.",
+    "We pay when the goods will arrive."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "After “when” the verb is present simple: when the goods arrive.",
+   "whyAr": "بعد «when» يكون الفعل مضارعاً بسيطاً: when the goods arrive.",
+   "icon": "patch",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Correct the mistake: “We won't ship until you will confirm.”",
+   "qAr": "صحّح الخطأ: «We won't ship until you will confirm».",
+   "options": [
+    "We won't ship until you confirm.",
+    "We don't ship until you will confirm."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "After “until”, present simple: until you confirm.",
+   "whyAr": "بعد «until» مضارع بسيط: until you confirm.",
+   "icon": "email_confirm",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Correct the mistake: “If the price falls, we buying more.”",
+   "qAr": "صحّح الخطأ: «If the price falls, we buying more».",
+   "options": [
+    "If the price falls, we will buy more.",
+    "If the price will fall, we buy more."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "The result half needs will + the bare verb: we will buy more.",
+   "whyAr": "نصف النتيجة يحتاج will + الفعل المجرّد: we will buy more.",
+   "icon": "growth_arrow",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A negotiation is two sets of conditions meeting.",
+    "ar": "المفاوضة هي لقاء مجموعتين من الشروط.",
+    "icon": "handshake",
+    "note": "If we take 2,000 tonnes, we will get seven per cent off.",
+    "noteAr": "إن أخذنا ألفي طن، فسنحصل على خصم سبعة بالمئة."
+   },
+   "q": "Match the result: “If the duty goes up, ____”",
+   "qAr": "طابق النتيجة: «إن ارتفع الرسم، ____»",
+   "options": [
+    "we will lose the discount.",
+    "our landed cost will rise."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A higher duty is one of the four costs, so the landed cost rises.",
+   "whyAr": "الرسم الأعلى إحدى الكلف الأربع، فترتفع الكلفة الواصلة.",
+   "icon": "deduct",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Match the result: “Unless we pay the deposit, ____”",
+   "qAr": "طابق النتيجة: «ما لم ندفع العربون، ____»",
+   "options": [
+    "Komosh will collect it.",
+    "they won't start production."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "No deposit, no production. The deposit is what starts the work.",
+   "whyAr": "لا عربون، لا إنتاج. فالعربون هو ما يبدأ العمل.",
+   "icon": "factory",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "One rule covers all of it: after if, unless, when, as soon as and until, the verb is present simple. “Will” lives only in the other half of the sentence.",
+  "ar": "قاعدة واحدة تغطّي كل ذلك: بعد if وunless وwhen وas soon as وuntil، يكون الفعل مضارعاً بسيطاً. و«will» تسكن في النصف الآخر من الجملة فقط.",
+  "icon": "block_rule"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Make a conditional offer about your own work: “If we ____, will you ____?” Then say one thing you won't do until something happens.",
+  "ar": "اصنع عرضاً شرطياً عن عملك: «إن ____ فهل ____؟» ثم قل شيئاً لن تفعله حتى يحدث شيء."
+ },
+ "id": "b2u3gram"
+}

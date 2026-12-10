@@ -1,0 +1,356 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 3",
+ "number": "Review",
+ "title": "Review and can-do",
+ "titleAr": "مراجعة وقدرات",
+ "setting": "Part 10 · the five money words, the one grammar rule, the price build-up in order, and the three sentences people still get wrong",
+ "settingAr": "الجزء العاشر · كلمات المال الخمس، والقاعدة الواحدة، وبناء السعر بالترتيب، والجمل الثلاث التي ما زال الناس يخطئون فيها",
+ "preview": {
+  "headline": "What this video does",
+  "headlineAr": "ما يفعله هذا الفيديو",
+  "lines": [
+   {
+    "en": "Every answer here is in your Answer Key",
+    "ar": "كل جواب هنا موجود في مفتاح الأجوبة",
+    "icon": "log_list"
+   },
+   {
+    "en": "Then a question — and the video waits",
+    "ar": "ثم سؤال — والفيديو ينتظر",
+    "icon": "question"
+   },
+   {
+    "en": "Answer out loud before the ring closes",
+    "ar": "أجب بصوت عالٍ قبل أن تُغلق الحلقة",
+    "icon": "countdown"
+   },
+   {
+    "en": "Then the answer, with the reason",
+    "ar": "ثم الجواب، مع السبب",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "If you can answer all fourteen without stopping the video, you can read an offer, build a landed cost, and write a counter-offer.",
+   "ar": "إن أجبت الأربعة عشر كلها دون إيقاف الفيديو، فأنت تستطيع قراءة عرض وبناء كلفة واصلة وكتابة عرض مقابل."
+  }
+ },
+ "vocab": {
+  "headline": "Can-Do check",
+  "headlineAr": "فحص القدرات",
+  "items": [
+   {
+    "term": "I can read and check a supplier's offer.",
+    "def": "eight lines, and what each one changes",
+    "ar": "أستطيع قراءة عرض مورّد وفحصه",
+    "arDef": "ثمانية أسطر، وما يغيّره كل منها",
+    "icon": "email_doc"
+   },
+   {
+    "term": "I can make a conditional offer.",
+    "def": "“If we ____, will you ____?”",
+    "ar": "أستطيع تقديم عرض شرطي",
+    "arDef": "«إن ____ فهل ____؟»",
+    "icon": "handshake"
+   },
+   {
+    "term": "I can explain how we get from cost to selling price.",
+    "def": "unit price → duty → clearance → transport → margin → convert",
+    "ar": "أستطيع تفسير كيف ننتقل من الكلفة إلى سعر البيع",
+    "arDef": "سعر الوحدة → الرسم → التخليص → النقل → الهامش → التحويل",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "I can write a counter-offer.",
+    "def": "a number of my own, with a date attached",
+    "ar": "أستطيع كتابة عرض مقابل",
+    "arDef": "رقم من عندي، مع تاريخ مرفق",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "the four costs",
+    "def": "freight · customs duty · clearance fee · inland transport",
+    "ar": "الكلف الأربع",
+    "arDef": "الشحن · الرسم الجمركي · أجر التخليص · النقل الداخلي",
+    "icon": "ledger"
+   },
+   {
+    "term": "the one rule to remember",
+    "def": "no “will” after if, unless, when, as soon as or until",
+    "ar": "القاعدة الوحيدة التي تُحفظ",
+    "arDef": "لا «will» بعد if أو unless أو when أو as soon as أو until",
+    "icon": "block_rule"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "Five words carry this whole unit. Here they are again.",
+    "ar": "خمس كلمات تحمل هذه الوحدة كلها. وهذه هي مرة أخرى.",
+    "icon": "training",
+    "note": "unit price · volume discount · landed cost · margin · deposit",
+    "noteAr": "سعر الوحدة · خصم الكمية · الكلفة الواصلة · الهامش · العربون"
+   },
+   "q": "The price of one tonne is the ____.",
+   "qAr": "سعر طن واحد هو ____.",
+   "options": [
+    "landed cost",
+    "unit price"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "One tonne, one price — the unit price.",
+   "whyAr": "طن واحد، سعر واحد — سعر الوحدة.",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "What the goods cost in our own depot is the ____.",
+   "qAr": "ما تكلّفه البضاعة في مستودعنا هو ____.",
+   "options": [
+    "total value",
+    "landed cost"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Every bill paid, standing in your depot — the landed cost.",
+   "whyAr": "كل فاتورة مدفوعة، وواقفة في مستودعك — الكلفة الواصلة.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "What we add on top of our cost is the ____.",
+   "qAr": "ما نضيفه فوق كلفتنا هو ____.",
+   "options": [
+    "duty",
+    "margin"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The margin is our own profit on the sale.",
+   "whyAr": "الهامش هو ربحنا من البيع.",
+   "icon": "growth_arrow",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The first part of the money, paid early, is the ____.",
+   "qAr": "الجزء الأول من المال، المدفوع مبكراً، هو ____.",
+   "options": [
+    "balance",
+    "deposit"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The deposit comes first; the balance is the rest.",
+   "whyAr": "العربون يأتي أولاً، والرصيد هو الباقي.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the grammar. After if, unless, when, as soon as and until, the verb is present simple.",
+    "ar": "الآن القواعد. بعد if وunless وwhen وas soon as وuntil، يكون الفعل مضارعاً بسيطاً.",
+    "icon": "block_rule",
+    "note": "“Will” lives only in the other half of the sentence.",
+    "noteAr": "«will» تسكن في النصف الآخر من الجملة فقط."
+   },
+   "q": "“If we ____ (confirm) today, they will hold the price.”",
+   "qAr": "«إن ____ اليوم، فسيثبّتون السعر».",
+   "options": [
+    "will confirm",
+    "confirm"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The if-part takes the present simple: if we confirm.",
+   "whyAr": "جزء «if» يأخذ المضارع البسيط: if we confirm.",
+   "icon": "email_confirm",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“They won't ship unless we ____ (pay) the deposit.”",
+   "qAr": "«لن يشحنوا ما لم ____ العربون».",
+   "options": [
+    "will pay",
+    "pay"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "Unless takes the present simple, and no second negative.",
+   "whyAr": "«unless» تأخذ المضارع البسيط، وبلا نفي ثانٍ.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“We will unload it as soon as it ____ (arrive).”",
+   "qAr": "«سنفرّغها حالما ____».",
+   "options": [
+    "will arrive",
+    "arrives"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "After “as soon as”, present simple: as soon as it arrives.",
+   "whyAr": "بعد «as soon as» مضارع بسيط: as soon as it arrives.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“If the duty rises, our landed cost ____ (go) up.”",
+   "qAr": "«إن ارتفع الرسم، ____ كلفتنا الواصلة».",
+   "options": [
+    "goes",
+    "will go"
+   ],
+   "answer": 1,
+   "pause": 3,
+   "why": "The result half takes will: our landed cost will go up.",
+   "whyAr": "نصف النتيجة يأخذ «will»: our landed cost will go up.",
+   "icon": "deduct",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Four costs, four different people being paid, and one that is ours.",
+    "ar": "أربع كلف، وأربعة أشخاص مختلفين يُدفع لهم، وواحدة لنا.",
+    "icon": "ledger",
+    "note": "freight → the ship · duty → the government · clearance → the agent · inland transport → the trucks · margin → us",
+    "noteAr": "الشحن → السفينة · الرسم → الحكومة · التخليص → الوكيل · النقل الداخلي → الشاحنات · الهامش → نحن"
+   },
+   "q": "Which cost pays for the ship to Lattakia?",
+   "qAr": "أي كلفة تدفع ثمن السفينة إلى اللاذقية؟",
+   "options": [
+    "clearance fee",
+    "freight"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Freight is the ship. The clearance fee pays the agent at the port.",
+   "whyAr": "الشحن هو السفينة. وأجر التخليص يُدفع للوكيل في الميناء.",
+   "icon": "cargo_ship",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which cost pays the trucks to the depot?",
+   "qAr": "أي كلفة تدفع للشاحنات إلى المستودع؟",
+   "options": [
+    "freight",
+    "inland transport"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Inland transport is the trucks from Lattakia to the depot.",
+   "whyAr": "النقل الداخلي هو الشاحنات من اللاذقية إلى المستودع.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The price build-up has a fixed order. Change the order and the number is wrong.",
+    "ar": "لبناء السعر ترتيب ثابت. وتغيير الترتيب يجعل الرقم خطأ.",
+    "icon": "growth_arrow",
+    "note": "unit price → duty → clearance → inland transport → margin → convert",
+    "noteAr": "سعر الوحدة → الرسم → التخليص → النقل الداخلي → الهامش → التحويل"
+   },
+   "q": "In the price build-up, what comes LAST?",
+   "qAr": "في بناء السعر، ما يأتي أخيراً؟",
+   "options": [
+    "add the margin",
+    "convert into the selling currency"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "You convert last, after the margin is added.",
+   "whyAr": "تحوّل أخيراً، بعد إضافة الهامش.",
+   "icon": "exchange",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Last, the three places people wrongly put “will”.",
+    "ar": "أخيراً، المواضع الثلاثة التي يضع الناس فيها «will» خطأً.",
+    "icon": "patch",
+    "note": "not after if · not after when · not after until",
+    "noteAr": "لا بعد if · لا بعد when · لا بعد until"
+   },
+   "q": "Correct the mistake: “If you will order 2,000 t, we will give 7%.”",
+   "qAr": "صحّح الخطأ: «If you will order 2,000 t, we will give 7%».",
+   "options": [
+    "If you order 2,000 t, we will give 7%.",
+    "If you order 2,000 t, we give 7%."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "No will in the if-part. The other half keeps its will.",
+   "whyAr": "لا «will» في جزء «if». والنصف الآخر يحفظ «will» له.",
+   "icon": "patch",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Correct the mistake: “Unless you don't confirm, the offer expires.”",
+   "qAr": "صحّح الخطأ: «Unless you don't confirm, the offer expires».",
+   "options": [
+    "Unless you confirm, the offer expires.",
+    "Unless you will confirm, the offer expires."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Unless already means “if not”, so drop the second negative.",
+   "whyAr": "«unless» تعني «إن لم» سلفاً، فاحذف النفي الثاني.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Correct the mistake: “If the duty rises, our cost rising too.”",
+   "qAr": "صحّح الخطأ: «If the duty rises, our cost rising too».",
+   "options": [
+    "If the duty rises, our cost will rise too.",
+    "If the duty will rise, our cost rises too."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "The result half needs will + the bare verb: our cost will rise.",
+   "whyAr": "نصف النتيجة يحتاج will + الفعل المجرّد: our cost will rise.",
+   "icon": "variance",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Unit 3 in one line: compare landed costs, not offers — and when you answer an offer, put the present simple after if and the will in the other half.",
+  "ar": "الوحدة الثالثة في سطر: قارن الكلف الواصلة لا العروض — وحين تردّ على عرض، ضع المضارع البسيط بعد «if» و«will» في النصف الآخر.",
+  "icon": "scale_fair"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Work in pairs: one asks for a discount on a smaller quantity, the other concedes it with a deadline attached.",
+  "ar": "اعملا ثنائياً: أحدكما يطلب خصماً على كمية أصغر، والآخر يمنحه مع موعد نهائي مرفق."
+ },
+ "id": "b2u3review"
+}
