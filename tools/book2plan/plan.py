@@ -292,6 +292,21 @@ ASSETS = [
      "A prop whose drawn text contradicts the lesson is a visible bug and has shipped "
      "before. Before using a prop, extract its SVG text and read it. If it does not "
      "match, use a text-free icon instead."),
+    ("The speakers object is a DICT, not a list.",
+     "This cost three failed validations in Book 2. 'speakers' maps a short speaker "
+     "key to one record, and the same key is what each dialogue turn's 'sp' field "
+     "names. Pass a list and check.py raises AttributeError: 'list' object has no "
+     "attribute 'items'. Each record is {name, role, roleAr, place, placeAr, "
+     "backdrop, side, look, color, voice, rate, arVoice, arRate}. 'side' is 'left' or "
+     "'right'. There is no 'nameAr' — a speaker's name is never translated."),
+    ("A name that exists in one namespace does not exist in the others.",
+     "Backdrops, sets, looks, icons and props are five separate lists, and a name in "
+     "one of them tells you nothing about the other four. Real examples from Book 2: "
+     "'shop' is a valid icon and is NOT a backdrop; 'no_date' is a prop and is NOT an "
+     "icon; 'container' is neither an icon nor a prop (use 'crate'); and there is no "
+     "'karim' or 'jamil' look, however often those names appear in the book. Grep the "
+     "list you actually need before you type the name, and never reuse a name across "
+     "namespaces on the assumption that it exists in both."),
     ("Cue triggers.",
      "A cue's \"at\" must be a single word that actually appears in that line. "
      "Matching is lowercased, punctuation-stripped, prefix-allowed. A trigger that is "
