@@ -1,0 +1,319 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 4",
+ "number": "Conversation 1",
+ "title": "At the bank",
+ "titleAr": "في البنك",
+ "mode": "inPerson",
+ "setting": "Part 3, Dialogue 1 · the import desk · checking a beneficiary, naming a reference, and choosing who pays forty dollars",
+ "settingAr": "الجزء الثالث، الحوار الأول · مكتب الاستيراد · التحقق من المستفيد، وتسمية مرجع، واختيار من يدفع أربعين دولاراً",
+ "speakers": {
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager, Bashak",
+   "roleAr": "مدير الاستيراد، باشاك",
+   "place": "the bank, Damascus",
+   "placeAr": "البنك، دمشق",
+   "backdrop": "bank",
+   "side": "left",
+   "look": "rami",
+   "color": "#6c8cff",
+   "voice": "en-US-EricNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
+  },
+  "haitham": {
+   "name": "Mr. Haitham",
+   "role": "the import desk, the bank",
+   "roleAr": "مكتب الاستيراد، البنك",
+   "place": "the bank, Damascus",
+   "placeAr": "البنك، دمشق",
+   "backdrop": "bank",
+   "side": "right",
+   "look": "bilal",
+   "color": "#2bb3a3",
+   "voice": "en-GB-ThomasNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What Mr. Haitham checks first, and against what",
+    "ar": "ما يتحقق منه السيد هيثم أولاً، ومقابل ماذا",
+    "icon": "match_docs"
+   },
+   {
+    "en": "When the money leaves, and when it arrives",
+    "ar": "متى يخرج المال، ومتى يصل",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "Why the purchase order number matters so much",
+    "ar": "لماذا يهمّ رقم أمر الشراء كثيراً",
+    "icon": "ref_line"
+   },
+   {
+    "en": "The two choices about bank charges",
+    "ar": "الخياران في رسوم البنك",
+    "icon": "sha_our"
+   }
+  ],
+  "teaser": {
+   "en": "The money can arrive on Tuesday and still do nothing. Without one number in the reference, it sits for a week.",
+   "ar": "قد يصل المال الثلاثاء ولا يفعل شيئاً. فبدون رقم واحد في المرجع، يبقى أسبوعاً."
+  }
+ },
+ "vocab": {
+  "headline": "Six words before you listen",
+  "headlineAr": "ست كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "the beneficiary",
+    "def": "the person or company receiving the money",
+    "ar": "المستفيد",
+    "arDef": "الشخص أو الشركة التي تتلقّى المال",
+    "icon": "bank_send"
+   },
+   {
+    "term": "the reference",
+    "def": "the number that tells them what the money is for",
+    "ar": "المرجع",
+    "arDef": "الرقم الذي يخبرهم لماذا المال",
+    "icon": "ref_line"
+   },
+   {
+    "term": "to clear",
+    "def": "to arrive and be usable",
+    "ar": "يُصفّى",
+    "arDef": "يصل ويصبح قابلاً للاستخدام",
+    "icon": "paid"
+   },
+   {
+    "term": "bank charges",
+    "def": "what the banks take for sending the money",
+    "ar": "رسوم البنك",
+    "arDef": "ما تأخذه البنوك لإرسال المال",
+    "icon": "deduct"
+   },
+   {
+    "term": "shared charges",
+    "def": "each side pays its own bank",
+    "ar": "رسوم مشتركة",
+    "arDef": "كل طرف يدفع لبنكه",
+    "icon": "sha_our"
+   },
+   {
+    "term": "a working day",
+    "def": "a day the banks are open",
+    "ar": "يوم عمل",
+    "arDef": "يوم تفتح فيه البنوك",
+    "icon": "calendar2"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "rami",
+   "en": "Mr. Haitham, we are sending two hundred and nineteen thousand dollars to Westgate Metals. Here is the instruction.",
+   "ar": "سيد هيثم، نرسل مئتين وتسعة عشر ألف دولار إلى ويستغيت ميتالز. وهذه التعليمات.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "sending",
+     "icon": "swift",
+     "label": "$219,000 to Westgate"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Thank you. Let me check the beneficiary details against the invoice. Account name, account number… yes, they match.",
+   "ar": "شكراً. دعني أتحقق من تفاصيل المستفيد مقابل الفاتورة. اسم الحساب، ورقم الحساب… نعم، متطابقة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "beneficiary",
+     "icon": "match_docs",
+     "label": "beneficiary vs invoice"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "When will it reach them?",
+   "ar": "متى تصلهم؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "reach",
+     "icon": "two_clocks",
+     "label": "when will it arrive?"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "It is leaving here on Sunday. It usually arrives two working days later, so Tuesday. I will send you the confirmation the same day.",
+   "ar": "ستخرج من هنا الأحد. وتصل عادةً بعد يومي عمل، أي الثلاثاء. وسأرسل لك التأكيد في اليوم نفسه.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "leaving",
+     "icon": "bank_send",
+     "label": "leaving Sunday · arriving Tuesday"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Good, because production doesn't start until the money clears.",
+   "ar": "جيد، لأن الإنتاج لا يبدأ حتى يُصفّى المال.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "clears",
+     "icon": "frozen_proj",
+     "label": "no production until it clears"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Then I am going to tell you the thing people forget. The reference. Put the purchase order number in it.",
+   "ar": "إذاً سأخبرك بالشيء الذي ينساه الناس. المرجع. ضع رقم أمر الشراء فيه.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "reference",
+     "icon": "ref_line",
+     "label": "the reference"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "PO-4417.",
+   "ar": "أمر شراء ٤٤١٧.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "PO-4417",
+     "icon": "po",
+     "label": "PO-4417"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Exactly. Without it, their accounts department sees an amount and no name they recognise, and it sits for a week.",
+   "ar": "بالضبط. وبدونه، يرى قسم حساباتهم مبلغاً ولا اسماً يعرفونه، فيبقى أسبوعاً.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "week",
+     "icon": "clock_late",
+     "label": "it sits for a week"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "One more question. Who pays the bank charges?",
+   "ar": "سؤال آخر. من يدفع رسوم البنك؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "charges",
+     "icon": "question",
+     "label": "who pays the charges?"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "That depends on your instruction. If you choose “shared”, they will receive a little less than you send. If they need the full amount, you pay all the charges.",
+   "ar": "ذلك يعتمد على تعليماتك. إن اخترت «مشتركة»، فسيتلقّون أقل قليلاً مما ترسل. وإن احتاجوا المبلغ كاملاً، فأنت تدفع كل الرسوم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "shared",
+     "icon": "sha_our",
+     "label": "shared · or all ours"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Then we will pay all the charges. I don't want an argument over forty dollars in December.",
+   "ar": "إذاً سندفع كل الرسوم. لا أريد جدالاً على أربعين دولاراً في كانون الأول.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "argument",
+     "icon": "shield",
+     "label": "no argument in December"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A transfer is three things, not one: the right beneficiary, a reference the supplier can recognise, and a decision about who pays the charges. Get the middle one wrong and the first two do not help.",
+  "ar": "الحوالة ثلاثة أمور لا أمر واحد: المستفيد الصحيح، ومرجع يعرفه المورّد، وقرار بمن يدفع الرسوم. وإن أخطأت الوسط، فالأولان لا يساعدان.",
+  "icon": "ref_line"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What does Mr. Haitham check first, and against what?",
+    "ar": "ما يتحقق منه السيد هيثم أولاً، ومقابل ماذا؟"
+   },
+   {
+    "en": "When will the money leave, and when will it probably arrive?",
+    "ar": "متى يخرج المال، ومتى يصل على الأرجح؟"
+   },
+   {
+    "en": "Why does the purchase order number matter so much?",
+    "ar": "لماذا يهمّ رقم أمر الشراء كثيراً؟"
+   },
+   {
+    "en": "What are the two choices about bank charges?",
+    "ar": "ما الخياران في رسوم البنك؟"
+   },
+   {
+    "en": "Which does Rami choose, and why?",
+    "ar": "أيّهما يختار رامي، ولماذا؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Find the three grammar forms in this dialogue: a present continuous for a fixed arrangement, a “going to” for something decided earlier, and a “will” for a promise.",
+  "ar": "جد الصيغ الثلاث في هذا الحوار: مضارع مستمر لترتيب ثابت، و«going to» لشيء قُرّر سابقاً، و«will» لوعد."
+ },
+ "id": "b2u4conv1"
+}

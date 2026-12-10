@@ -1,0 +1,397 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 4",
+ "number": "Reading 2",
+ "title": "Why a payment needs a name",
+ "titleAr": "لماذا تحتاج الدفعة اسماً",
+ "setting": "Extended Reading · three banks, thirty seconds or a week, forty dollars holding up seven hundred thousand, and one sentence that can be checked",
+ "settingAr": "قراءة موسّعة · ثلاثة بنوك، وثلاثون ثانية أو أسبوع، وأربعون دولاراً تحتجز سبعمئة ألف، وجملة واحدة يمكن التحقق منها",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What a payment looks like when it arrives",
+    "ar": "كيف تبدو الدفعة حين تصل",
+    "icon": "log_list"
+   },
+   {
+    "en": "Thirty seconds, or a problem on a desk",
+    "ar": "ثلاثون ثانية، أو مشكلة على مكتب",
+    "icon": "ref_line"
+   },
+   {
+    "en": "How forty dollars can hold up a large order",
+    "ar": "كيف تحتجز أربعون دولاراً طلباً كبيراً",
+    "icon": "hold_back"
+   },
+   {
+    "en": "The difference between an arrangement and a prediction",
+    "ar": "الفرق بين الترتيب والتوقّع",
+    "icon": "two_clocks"
+   }
+  ],
+  "teaser": {
+   "en": "The money is almost never the problem. One empty field on an instruction can leave seven hundred thousand dollars sitting safely, doing nothing.",
+   "ar": "المال ليس المشكلة تقريباً أبداً. فحقل فارغ واحد في التعليمات قد يترك سبعمئة ألف دولار جالسة بأمان، لا تفعل شيئاً."
+  }
+ },
+ "vocab": {
+  "headline": "Six words before you listen",
+  "headlineAr": "ست كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "the beneficiary",
+    "def": "the company receiving the money",
+    "ar": "المستفيد",
+    "arDef": "الشركة التي تتلقّى المال",
+    "icon": "bank_send"
+   },
+   {
+    "term": "to match a payment",
+    "def": "to find the order it belongs to",
+    "ar": "يطابق دفعة",
+    "arDef": "يجد الطلب الذي تنتمي إليه",
+    "icon": "match_docs"
+   },
+   {
+    "term": "to release an order",
+    "def": "to let the work on it begin",
+    "ar": "يُفرج عن طلب",
+    "arDef": "يسمح ببدء العمل عليه",
+    "icon": "padlock_open"
+   },
+   {
+    "term": "a bank holiday",
+    "def": "a day the banks in a country are closed",
+    "ar": "عطلة بنكية",
+    "arDef": "يوم تُغلق فيه بنوك بلد",
+    "icon": "calendar2"
+   },
+   {
+    "term": "an arrangement",
+    "def": "something already fixed with a date",
+    "ar": "ترتيب",
+    "arDef": "شيء مثبّت سلفاً بتاريخ",
+    "icon": "calendar_fri"
+   },
+   {
+    "term": "a prediction",
+    "def": "what we think will happen, which may be wrong",
+    "ar": "توقّع",
+    "arDef": "ما نظنّ أنه سيحدث، وقد يخطئ",
+    "icon": "flag_alert"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "A number in a list",
+   "chapterAr": "رقم في قائمة",
+   "scene": "bank",
+   "lines": [
+    {
+     "en": "Money sent across a border is not like money handed over a counter.",
+     "ar": "المال المرسل عبر حدود ليس كالمال المسلّم على طاولة.",
+     "cues": [
+      {
+       "at": "counter",
+       "icon": "swift",
+       "label": "not like cash over a counter"
+      }
+     ]
+    },
+    {
+     "en": "It passes through at least three banks, it takes two or three working days,",
+     "ar": "فهو يمرّ بثلاثة بنوك على الأقل، ويستغرق يومي عمل أو ثلاثة،",
+     "cues": [
+      {
+       "at": "three",
+       "icon": "bank_chain",
+       "label": "three banks · two or three days"
+      }
+     ]
+    },
+    {
+     "en": "and when it arrives it is only a number in a list.",
+     "ar": "وحين يصل لا يكون إلا رقماً في قائمة.",
+     "cues": [
+      {
+       "at": "number",
+       "icon": "log_list",
+       "label": "a number in a list"
+      }
+     ]
+    },
+    {
+     "en": "Somebody in the supplier's accounts department has to look at that number and decide what it belongs to.",
+     "ar": "وعلى أحد في قسم حسابات المورّد أن ينظر إلى ذلك الرقم ويقرّر إلى ماذا ينتمي.",
+     "cues": [
+      {
+       "at": "belongs",
+       "icon": "accountant_look",
+       "label": "somebody must match it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Thirty seconds, or a desk",
+   "chapterAr": "ثلاثون ثانية، أو مكتب",
+   "scene": "datacenter",
+   "lines": [
+    {
+     "en": "This is why the reference matters more than almost anything else on the instruction.",
+     "ar": "ولهذا فالمرجع يهمّ أكثر من أي شيء آخر تقريباً في التعليمات.",
+     "cues": [
+      {
+       "at": "reference",
+       "icon": "ref_line",
+       "label": "the reference matters most"
+      }
+     ]
+    },
+    {
+     "en": "A payment with a purchase order number is matched to an order in thirty seconds.",
+     "ar": "الدفعة التي تحمل رقم أمر شراء تُطابق بطلب في ثلاثين ثانية.",
+     "cues": [
+      {
+       "at": "thirty",
+       "icon": "clock_fast",
+       "label": "matched in thirty seconds"
+      }
+     ]
+    },
+    {
+     "en": "A payment with no reference becomes a problem on a desk.",
+     "ar": "والدفعة بلا مرجع تصبح مشكلة على مكتب.",
+     "cues": [
+      {
+       "at": "problem",
+       "icon": "queue",
+       "label": "a problem on a desk"
+      }
+     ]
+    },
+    {
+     "en": "It is not lost — the money is perfectly safe — but it is not doing its job, because the order it was supposed to start is still waiting.",
+     "ar": "وهي ليست ضائعة — فالمال آمن تماماً — لكنها لا تؤدّي عملها، لأن الطلب الذي كان يُفترض أن تبدأه ما زال ينتظر.",
+     "cues": [
+      {
+       "at": "waiting",
+       "icon": "frozen_proj",
+       "label": "safe, but doing nothing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Forty dollars holding up seven hundred thousand",
+   "chapterAr": "أربعون دولاراً تحتجز سبعمئة ألف",
+   "scene": "bank",
+   "lines": [
+    {
+     "en": "The second thing people forget is the charges.",
+     "ar": "والشيء الثاني الذي ينساه الناس هو الرسوم.",
+     "cues": [
+      {
+       "at": "charges",
+       "icon": "deduct",
+       "label": "the charges"
+      }
+     ]
+    },
+    {
+     "en": "If the instruction says “shared”, the beneficiary receives a little less than the sender sent.",
+     "ar": "إن قالت التعليمات «مشتركة»، فالمستفيد يتلقّى أقل قليلاً مما أرسل المرسل.",
+     "cues": [
+      {
+       "at": "shared",
+       "icon": "sha_our",
+       "label": "“shared” → they get less"
+      }
+     ]
+    },
+    {
+     "en": "For a small payment nobody notices. For a deposit against a large order, the supplier's accounts department sees an amount that is not exactly thirty per cent,",
+     "ar": "وفي دفعة صغيرة لا يلاحظ أحد. أما في عربون مقابل طلب كبير، فقسم حسابات المورّد يرى مبلغاً ليس ثلاثين بالمئة بالضبط،",
+     "cues": [
+      {
+       "at": "exactly",
+       "icon": "variance",
+       "label": "not exactly 30%"
+      }
+     ]
+    },
+    {
+     "en": "and a careful clerk will not release the order until somebody explains the difference. Forty dollars can hold up seven hundred thousand.",
+     "ar": "ولن يُفرج كاتب حذر عن الطلب حتى يفسّر أحد الفرق. فأربعون دولاراً قد تحتجز سبعمئة ألف.",
+     "cues": [
+      {
+       "at": "Forty",
+       "icon": "hold_back",
+       "label": "$40 holds up $700,000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "An arrangement, and a prediction",
+   "chapterAr": "ترتيب، وتوقّع",
+   "scene": "datacenter",
+   "lines": [
+    {
+     "en": "The third thing is timing, and this is where the three futures of this unit become practical.",
+     "ar": "والشيء الثالث هو التوقيت، وهنا تصبح مستقبلات هذه الوحدة الثلاثة عملية.",
+     "cues": [
+      {
+       "at": "futures",
+       "icon": "two_clocks",
+       "label": "three futures, made practical"
+      }
+     ]
+    },
+    {
+     "en": "A payment that is leaving on Sunday is an arrangement — the bank has the instruction and a date.",
+     "ar": "الدفعة التي تخرج الأحد ترتيب — فالبنك لديه التعليمات وتاريخ.",
+     "cues": [
+      {
+       "at": "arrangement",
+       "icon": "calendar2",
+       "label": "leaving Sunday = an arrangement"
+      }
+     ]
+    },
+    {
+     "en": "A payment that will probably arrive on Tuesday is a prediction, and predictions can be wrong, because a bank holiday in a third country can add a day.",
+     "ar": "والدفعة التي ستصل الثلاثاء على الأرجح توقّع، والتوقّعات قد تخطئ، لأن عطلة بنكية في بلد ثالث قد تضيف يوماً.",
+     "cues": [
+      {
+       "at": "prediction",
+       "icon": "flag_alert",
+       "label": "arriving Tuesday = a prediction"
+      }
+     ]
+    },
+    {
+     "en": "So a careful buyer never says “the money has been sent” to a supplier.",
+     "ar": "فالمشتري الحذر لا يقول للمورّد أبداً «أُرسل المال».",
+     "cues": [
+      {
+       "at": "never",
+       "icon": "no_edit",
+       "label": "never just “it has been sent”"
+      }
+     ]
+    },
+    {
+     "en": "A careful buyer says “the transfer left our bank on Sunday with reference PO-4417, and we expect it with you on Tuesday.” That sentence can be checked.",
+     "ar": "بل يقول: «خرجت الحوالة من بنكنا الأحد بمرجع أمر الشراء ٤٤١٧، ونتوقّعها عندكم الثلاثاء». وتلك جملة يمكن التحقق منها.",
+     "cues": [
+      {
+       "at": "checked",
+       "icon": "audit_trail",
+       "label": "a sentence that can be checked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The money is never the problem",
+   "chapterAr": "المال ليس المشكلة أبداً",
+   "scene": "boardroom",
+   "lines": [
+    {
+     "en": "None of this is complicated.",
+     "ar": "لا شيء من هذا معقّد.",
+     "cues": [
+      {
+       "at": "complicated",
+       "icon": "training",
+       "label": "none of it is complicated"
+      }
+     ]
+    },
+    {
+     "en": "It is simply the difference between a company whose orders start on time and a company that spends every December asking where its money went.",
+     "ar": "إنه ببساطة الفرق بين شركة تبدأ طلباتها في الوقت وشركة تقضي كل كانون أول تسأل إلى أين ذهب مالها.",
+     "cues": [
+      {
+       "at": "December",
+       "icon": "question",
+       "label": "or asking every December"
+      }
+     ]
+    },
+    {
+     "en": "The money is almost never the problem. The information attached to the money is.",
+     "ar": "المال ليس المشكلة تقريباً أبداً. بل المعلومات المرفقة بالمال.",
+     "cues": [
+      {
+       "at": "information",
+       "icon": "ref_line",
+       "label": "the information is the problem"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Never tell a supplier “the money has been sent”. Tell them when it left, with what reference, and when you expect it — three facts they can check, instead of one they cannot.",
+  "ar": "لا تقل لمورّد أبداً «أُرسل المال». بل أخبره متى خرج، وبأي مرجع، ومتى تتوقّعه — ثلاث وقائع يستطيع التحقق منها، بدل واحدة لا يستطيع.",
+  "icon": "audit_trail"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What happens to a payment with a purchase order number?",
+    "ar": "ما يحدث لدفعة تحمل رقم أمر شراء؟"
+   },
+   {
+    "en": "What happens to a payment with no reference?",
+    "ar": "ما يحدث لدفعة بلا مرجع؟"
+   },
+   {
+    "en": "Why can forty dollars of bank charges hold up a large order?",
+    "ar": "لماذا قد تحتجز أربعون دولاراً من رسوم البنك طلباً كبيراً؟"
+   },
+   {
+    "en": "What is the difference between “leaving on Sunday” and “arriving on Tuesday”?",
+    "ar": "ما الفرق بين «تخرج الأحد» و«تصل الثلاثاء»؟"
+   },
+   {
+    "en": "What does the writer say is almost never the problem?",
+    "ar": "ما يقول الكاتب إنه ليس المشكلة تقريباً أبداً؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Write the careful sentence for your own last payment: when it left, with what reference, and when you expected it.",
+  "ar": "اكتب الجملة الحذرة لآخر دفعة لك: متى خرجت، وبأي مرجع، ومتى توقّعتها."
+ },
+ "id": "b2u4read2"
+}
