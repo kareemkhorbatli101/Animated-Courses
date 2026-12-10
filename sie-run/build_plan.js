@@ -626,7 +626,7 @@ add(BL("A volume that passes every condition except B1 in a named area, and says
 add(H1("Part 10 — Time budget"));
 add(P("The case requirement moves this estimate, though less than it first appeared. Practice evidence — documented implementations, operator accounts, corroborated practice — is far more abundant and far faster to work than adjudicated record, and the P3 tier lets a slot be satisfied by three corroborating accounts rather than by one rigorous source. Three hours still does not fit ten volumes, because the case base must exist before a word is written. It is closer than it was.", {b:true}));
 
-add(H2("8.1 The estimate, at the full standard"));
+add(H2("10.1 The estimate, at the full standard"));
 add(TBL(["#","Stage","Parallel","Wall clock"],[
   ["1","Canon pack C1 to C11, the case taxonomy and the anchor shortlist. Serial, by hand, because every volume inherits it.","No","35 to 45 min"],
   ["2","Research wave: ten evidence agents and eight case agents. Tool-call heavy, and the binding constraint is now the 24-month quota rather than the raw count: recent practice is less documented than settled practice, so the last fifteen per cent of each volume's current cases costs as much as the first eighty.","18","45 to 60 min"],
@@ -639,18 +639,37 @@ add(TBL(["#","Stage","Parallel","Wall clock"],[
 add(SP(140));
 add(P("Total: four hours thirty-five to five hours forty. Call it five hours as the planning figure.", {b:true}));
 
-add(H2("8.2 If three hours is a hard cap"));
-add(P("Then something gives, and it should be chosen rather than discovered. Three options, in order of how much I would recommend them."));
+add(H2("10.2 Five, eight or ten volumes"));
+add(P("The run is dominated by a near-fixed cost and by stages whose wall clock is set by the slowest single agent rather than by how many are running. Cutting volumes therefore saves far less than it looks like it should."));
 add(SP(100));
-add(TBL(["Option","What changes","What it costs"],[
-  ["Five volumes at the full standard","SIE 611, 601, 603, 617 and Volume 0 — the author's own first and second waves — plus the accreditation rationale. The remaining five follow in a second session.","Nothing in quality. The case base built in this run carries forward, so the second session is substantially faster than the first. This is the option I would take."],
-  ["Ten volumes, quotas relaxed","Cases to 30 a volume, artefacts to one a chapter, sections to four.","Saves perhaps fifty minutes and gives up most of what this revision was for. The artefacts in particular are the highest-value, lowest-cost thing in the run; cutting them first is cutting the best part."],
-  ["Drop the question blocks and section metadata","Ten volumes as books, with the online course deferred.","Saves about thirty minutes and costs the course. Retrofitting sections and prerequisites onto finished prose is more work than writing it that way, so this is borrowing at a bad rate."],
-], [2200, 4000, 3160]));
+add(TBL(["Stage","5 vols","8 vols","10 vols"],[
+  ["Canon pack. Near-fixed: grid, protocol, term bank, sandbox, section schema, artefact spec and spectrum must all exist whatever the count.","33 to 40 min","37 to 45 min","38 to 47 min"],
+  ["Research wave. Parallel, and the case families overlap heavily. Five volumes need six families rather than eight, with narrower briefs.","40 to 48 min","44 to 56 min","45 to 60 min"],
+  ["Merge. Serial, and the only stage that scales close to linearly.","12 to 15 min","17 to 21 min","20 to 25 min"],
+  ["Writing wave. Parallel. The clock is set by the slowest volume — SIE 611 or 603 — which is in every scenario. Barely moves.","88 to 110 min","92 to 115 min","95 to 120 min"],
+  ["Verification. Parallel, read-heavy.","22 to 27 min","24 to 29 min","25 to 30 min"],
+  ["Return cycle. Parallel, partial.","18 to 24 min","20 to 27 min","20 to 30 min"],
+  ["Binding, Field Kit, archive.","14 to 18 min","17 to 22 min","20 to 25 min"],
+  ["TOTAL","3h47 to 4h42","4h11 to 5h15","4h23 to 5h37"],
+  ["Planning figure","4h15","4h45","5h00"],
+], [3660, 1900, 1900, 1900]));
 add(SP(140));
-add(P("The reason the first option is better than the second: the expensive stage is building the case base, not writing against it. Once two hundred documented cases exist as dossiers, writing the remaining four volumes is the cheap part. Relaxing density spends the same research time and then declines to use what it bought.", {b:true}));
+add(P("The finding that matters: volumes six to ten cost about forty-five minutes in total. Five volumes do not take half as long as ten, they take roughly eighty-five per cent as long — because the canon pack is fixed, the research wave is parallel over overlapping case families, and the writing wave finishes when its slowest volume finishes rather than when the tenth does.", {b:true}));
+add(SP(120));
+add(P("Consequence for the decision: if the window affords five volumes it very nearly affords eight, and cutting the volume count is close to the worst available lever for saving time. The good lever is stage overlap, below. The bad one is relaxing quotas, which costs quality for about twenty minutes."));
 
-add(H2("8.3 What would push even that over"));
+add(H2("10.3 The one real saving: overlap stages 1 and 2"));
+add(P("The case agents do not need the grid resolved. They need the case taxonomy, the tier definitions and their family brief — about twelve minutes of writing. Producing that first, launching the case agents, then finishing the rest of the canon pack while they work takes roughly twenty-five minutes off every scenario:"));
+add(SP(100));
+add(TBL(["","5 vols","8 vols","10 vols"],[
+  ["With stage overlap","3h20 to 4h20","3h45 to 4h50","4h00 to 5h10"],
+], [3660, 1900, 1900, 1900]));
+add(SP(140));
+add(P("The risk is rework if the finished canon pack contradicts something a case agent assumed. It is low: a case dossier is an evidence record — tier, organisation, dates, source, and what it can be made to teach — and none of those fields depends on how the grid resolves."));
+add(SP(120));
+add(P("The floor. Nothing useful fits in three hours. Three volumes with overlap still runs about 3h05 to 3h55, because the writing wave alone is ninety minutes at its fastest and the canon pack cannot be skipped without losing the coherence the whole design rests on. If three hours is genuinely hard, the honest advice is to run five and accept finishing around 3h30, rather than to compress further.", {b:true}));
+
+add(H2("10.4 What would push it over"));
 add(BL("Attestation chains that collapse on inspection. A practice that looks widely reported often turns out to be one account quoted by everyone else, which fails B5 and costs a replacement search. This is the commonest way the case wave loses time, and it is the reason the chain is recorded rather than the count."));
 add(BL("Sources behind paywalls or on hosts that refuse automated fetching. Standards bodies are the specific worry — ISO texts are paid, and several Appendix C items for SIE 603 and SIE 611 are ISO standards. An unreachable primary becomes a recorded finding rather than a blocker, but those open items then close as evidenced-unreachable rather than closed."))
 add(BL("Hard fails clustering in one volume. SIE 607 is the candidate, for the reasons in Part 5.8. If it fails B2 and B3 repeatedly the right answer is condition 9.8, third bullet — let it converge with its gaps stated — not a third rewrite."));
