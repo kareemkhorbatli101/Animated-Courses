@@ -1,0 +1,332 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 4",
+ "number": "Case Conversation 5",
+ "title": "Will you go, or are you going?",
+ "titleAr": "هل ستذهب، أم أنت ذاهب؟",
+ "setting": "Case pack · a Monday morning, a deadline at noon, and the whole grammar point in eleven lines",
+ "settingAr": "حزمة الحالات · صباح اثنين، وموعد نهائي عند الظهر، والقاعدة كلها في أحد عشر سطراً",
+ "speakers": {
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager, Bashak",
+   "roleAr": "مدير الاستيراد، باشاك",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "rami",
+   "color": "#6c8cff",
+   "voice": "en-US-EricNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
+  },
+  "fadi": {
+   "name": "Fadi",
+   "role": "Admin",
+   "roleAr": "الإدارة",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "damascus",
+   "side": "right",
+   "look": "fadi",
+   "color": "#4fd1a5",
+   "voice": "en-US-BrianNeural",
+   "rate": "-4%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
+  }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "What has to happen today",
+    "ar": "ما الذي يجب أن يحدث اليوم",
+    "icon": "contract"
+   },
+   {
+    "en": "Why “I will go today” is not enough",
+    "ar": "لماذا «سأذهب اليوم» لا تكفي",
+    "icon": "clock_fast"
+   },
+   {
+    "en": "The moment a promise becomes an arrangement",
+    "ar": "اللحظة التي يصير فيها الوعد ترتيباً",
+    "icon": "agenda"
+   },
+   {
+    "en": "The question Rami will ask from now on",
+    "ar": "السؤال الذي سيسأله رامي من الآن",
+    "icon": "schedule"
+   }
+  ],
+  "teaser": {
+   "en": "Fadi means every word he says. He is still not going to get there in time — until one sentence changes tense.",
+   "ar": "فادي يعني كل كلمة يقولها. ومع ذلك لن يصل في الوقت — حتى يتغيّر زمن جملة واحدة."
+  }
+ },
+ "vocab": {
+  "headline": "Six phrases to borrow",
+  "headlineAr": "ست عبارات لتستعيرها",
+  "items": [
+   {
+    "term": "Will you take it? — I will take it.",
+    "def": "a decision, with no time in it",
+    "ar": "هل تأخذه؟ — سآخذه",
+    "arDef": "قرار، لا وقت فيه",
+    "icon": "handshake"
+   },
+   {
+    "term": "That is not an answer.",
+    "def": "refuse a promise that has no hour",
+    "ar": "هذا ليس جواباً",
+    "arDef": "ارفض وعداً لا ساعة فيه",
+    "icon": "question"
+   },
+   {
+    "term": "The morning session only.",
+    "def": "give the real window, not the day",
+    "ar": "الجلسة الصباحية فقط",
+    "arDef": "أعطِ النافذة الحقيقية لا اليوم",
+    "icon": "clock_fast"
+   },
+   {
+    "term": "I am going at eleven. I have the appointment.",
+    "def": "an arrangement — a time, and other people",
+    "ar": "أنا ذاهب في الحادية عشرة. لديّ الموعد",
+    "arDef": "ترتيب — وقت، وأشخاص آخرون",
+    "icon": "calendar_fri"
+   },
+   {
+    "term": "Before, you were promising. Now you are telling me what is in your diary.",
+    "def": "name the difference out loud",
+    "ar": "قبل قليل كنت تعد. والآن تخبرني بما في مفكّرتك",
+    "arDef": "سمِّ الفرق بصوت عالٍ",
+    "icon": "agenda"
+   },
+   {
+    "term": "Not when will you do it. What time are you doing it.",
+    "def": "change the question, not the volume",
+    "ar": "ليس «متى ستفعله». بل «في أيّ ساعة تفعله»",
+    "arDef": "غيّر السؤال، لا الصوت",
+    "icon": "schedule"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "rami",
+   "en": "Fadi, the mandate has to be at the bank today. Will you take it?",
+   "ar": "فادي، لا بدّ أن يكون التفويض في البنك اليوم. هل تأخذه؟",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "today",
+     "icon": "contract",
+     "label": "the mandate, today"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "I will take it.",
+   "ar": "سآخذه.",
+   "mood": "willing",
+   "cues": [
+    {
+     "at": "will",
+     "icon": "handshake",
+     "label": "“I will take it”"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "When?",
+   "ar": "متى؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "When",
+     "icon": "question",
+     "label": "“when?”"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "Today. I will go today.",
+   "ar": "اليوم. سأذهب اليوم.",
+   "mood": "willing",
+   "cues": [
+    {
+     "at": "Today",
+     "icon": "calendar2",
+     "label": "“today”"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Fadi, that is not an answer. Mr. Haitham registers mandates in the morning session only. If you walk in at two o'clock it sits until tomorrow.",
+   "ar": "فادي، هذا ليس جواباً. السيد هيثم يسجّل التفاويض في الجلسة الصباحية فقط. وإن دخلت في الثانية بقي حتى الغد.",
+   "mood": "serious",
+   "cues": [
+    {
+     "at": "morning",
+     "icon": "clock_fast",
+     "label": "morning session only"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "Then I am going at eleven. I am seeing him at eleven — I have the appointment.",
+   "ar": "فإذن أنا ذاهب في الحادية عشرة. أقابله في الحادية عشرة — لديّ الموعد.",
+   "mood": "decisive",
+   "cues": [
+    {
+     "at": "eleven",
+     "icon": "calendar_fri",
+     "label": "11:00 · the appointment"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Now I know something. Before, you were promising. Now you are telling me what is in your diary.",
+   "ar": "الآن أعرف شيئاً. قبل قليل كنت تعد. والآن تخبرني بما في مفكّرتك.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "diary",
+     "icon": "agenda",
+     "label": "a promise · a diary"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "Is there a difference?",
+   "ar": "هل هناك فرق؟",
+   "mood": "curious",
+   "cues": [
+    {
+     "at": "difference",
+     "icon": "question",
+     "label": "“is there a difference?”"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "There is all the difference. I will go today means you have decided. I am going at eleven means the bank is expecting you and somebody will notice if you are not there.",
+   "ar": "هناك كل الفرق. «سأذهب اليوم» تعني أنك قرّرت. و«أنا ذاهب في الحادية عشرة» تعني أنّ البنك يتوقّعك وأنّ أحداً سيلاحظ إن لم تكن هناك.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "expecting",
+     "icon": "two_clocks",
+     "label": "decided · expected"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "Then write it in the file that way.",
+   "ar": "فاكتبه في الملف هكذا.",
+   "mood": "willing",
+   "cues": [
+    {
+     "at": "write",
+     "icon": "ledger",
+     "label": "“write it that way”"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "I am going to write it in the file that way, and I am going to ask for it that way from now on. Not when will you do it. What time are you doing it.",
+   "ar": "سأكتبه في الملف هكذا، وسأطلبه هكذا من الآن. ليس «متى ستفعله». بل «في أيّ ساعة تفعله».",
+   "mood": "decisive",
+   "cues": [
+    {
+     "at": "time",
+     "icon": "schedule",
+     "label": "“what time are you doing it?”"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "Eleven. And I will ring you from the bank when it is registered.",
+   "ar": "الحادية عشرة. وسأتّصل بك من البنك حين يُسجَّل.",
+   "mood": "willing",
+   "cues": [
+    {
+     "at": "ring",
+     "icon": "phone_call",
+     "label": "a call from the bank"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "“I will do it” is a decision. “I am doing it at eleven” is an arrangement somebody else is already expecting. When a deadline has an hour in it, ask for an answer that has one too.",
+  "ar": "«سأفعله» قرار. و«أفعله في الحادية عشرة» ترتيب يتوقّعه شخص آخر أصلاً. فحين يكون للموعد النهائي ساعة، اطلب جواباً فيه ساعة أيضاً.",
+  "icon": "schedule"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What has to happen today?",
+    "ar": "ما الذي يجب أن يحدث اليوم؟"
+   },
+   {
+    "en": "Why is “I will go today” not enough for Rami?",
+    "ar": "لماذا لا تكفي «سأذهب اليوم» رامي؟"
+   },
+   {
+    "en": "What time is Fadi's appointment?",
+    "ar": "في أيّ ساعة موعد فادي؟"
+   },
+   {
+    "en": "What difference does Rami draw between will and the present continuous?",
+    "ar": "أيّ فرق يرسمه رامي بين will والمضارع المستمر؟"
+   },
+   {
+    "en": "What question will Rami ask in future?",
+    "ar": "أيّ سؤال سيسأله رامي مستقبلاً؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "لعب الأدوار",
+  "en": "A needs a task done inside a window and keeps getting promises. B means every promise sincerely. A must not raise their voice; they must change the question until the answer has a time in it.",
+  "ar": "أ يحتاج إنجاز مهمة داخل نافذة ويحصل على وعود باستمرار. وب يعني كل وعد بصدق. على أ ألّا يرفع صوته؛ بل أن يغيّر السؤال حتى يصير في الجواب وقت."
+ },
+ "mode": "inPerson",
+ "id": "b2u4cconv5"
+}

@@ -1,0 +1,332 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 4",
+ "number": "Case Conversation 6",
+ "title": "The price is not the one we agreed",
+ "titleAr": "السعر ليس الذي اتّفقنا عليه",
+ "setting": "Case pack · the Friday the confirmation arrived, eleven dollars a tonne higher, with the deposit already gone",
+ "settingAr": "حزمة الحالات · الجمعة التي وصل فيها التأكيد، أعلى بأحد عشر دولاراً للطن، والعربون قد ذهب أصلاً",
+ "speakers": {
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager, Bashak",
+   "roleAr": "مدير الاستيراد، باشاك",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "rami",
+   "color": "#6c8cff",
+   "voice": "en-US-EricNeural",
+   "rate": "-5%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
+  },
+  "tarek": {
+   "name": "Mr. Tarek",
+   "role": "General Manager",
+   "roleAr": "المدير العام",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "damascus",
+   "side": "right",
+   "look": "tarek",
+   "color": "#f5b942",
+   "voice": "en-US-GuyNeural",
+   "rate": "-6%",
+   "arVoice": "ar-SY-LaithNeural",
+   "arRate": "-4%"
+  }
+ },
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "What the confirmation changed",
+    "ar": "ما غيّره التأكيد",
+    "icon": "price_gap"
+   },
+   {
+    "en": "Why both sides count from different dates",
+    "ar": "لماذا يعدّ الطرفان من تاريخين مختلفين",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "The difference between negotiating and asking",
+    "ar": "الفرق بين التفاوض والسؤال",
+    "icon": "scale_fair"
+   },
+   {
+    "en": "The line that goes into the procedure",
+    "ar": "السطر الذي يدخل الإجراء",
+    "icon": "handwritten"
+   }
+  ],
+  "teaser": {
+   "en": "Rami did something defensible and destroyed his own bargaining position with it. Listen to a manager fix the number without breaking the person.",
+   "ar": "فعل رامي شيئاً يمكن الدفاع عنه وهدم به موقفه التفاوضي. استمع لمدير يصلح الرقم دون أن يكسر الشخص."
+  }
+ },
+ "vocab": {
+  "headline": "Six phrases to borrow",
+  "headlineAr": "ست عبارات لتستعيرها",
+  "items": [
+   {
+    "term": "A mill surcharge effective the first.",
+    "def": "quote their reason before you answer it",
+    "ar": "رسم مصنع سارٍ من الأول",
+    "arDef": "اقتبس سببهم قبل أن تردّ عليه",
+    "icon": "factory"
+   },
+   {
+    "term": "They are counting from their confirmation. I am counting from our order.",
+    "def": "name the disagreement exactly",
+    "ar": "هم يعدّون من تأكيدهم. وأنا أعدّ من طلبنا",
+    "arDef": "سمِّ الخلاف بالضبط",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "If the money were still here, we would be negotiating.",
+    "def": "explain a lost position in one sentence",
+    "ar": "لو كان المال هنا، لكنّا نتفاوض",
+    "arDef": "اشرح موقفاً مفقوداً بجملة واحدة",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "Ask for the eleven and expect six.",
+    "def": "set the opening and the landing before the call",
+    "ar": "اطلب الأحد عشر وتوقّع ستة",
+    "arDef": "حدّد الافتتاح والهبوط قبل المكالمة",
+    "icon": "handshake"
+   },
+   {
+    "term": "Thirteen thousand is not worth the supplier.",
+    "def": "price the relationship, out loud",
+    "ar": "ثلاثة عشر ألفاً لا تستحقّ المورّد",
+    "arDef": "سعّر العلاقة، بصوت عالٍ",
+    "icon": "partnership"
+   },
+   {
+    "term": "No deposit before confirmation.",
+    "def": "turn one loss into one rule",
+    "ar": "لا عربون قبل التأكيد",
+    "arDef": "حوّل خسارة واحدة إلى قاعدة واحدة",
+    "icon": "handwritten"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "rami",
+   "en": "Mr. Tarek, the confirmation came. The tonnage is right. The price is eleven dollars a tonne higher.",
+   "ar": "سيد طارق، وصل التأكيد. الكمية صحيحة. والسعر أعلى بأحد عشر دولاراً للطن.",
+   "mood": "serious",
+   "cues": [
+    {
+     "at": "higher",
+     "icon": "price_gap",
+     "label": "+$11 a tonne"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "On twelve hundred tonnes that is thirteen thousand two hundred dollars. Our margin on Maham is fifty-one. Why?",
+   "ar": "على ألف ومئتي طن تلك ثلاثة عشر ألفاً ومئتا دولار. وهامشنا على مهام واحد وخمسون. لماذا؟",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "margin",
+     "icon": "profit_loss",
+     "label": "$13,200 of $51,000"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "A mill surcharge effective the first. They say it applies to every order confirmed after that date.",
+   "ar": "رسم مصنع سارٍ من الأول. يقولون إنه يسري على كل طلب مؤكّد بعد ذلك التاريخ.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "surcharge",
+     "icon": "factory",
+     "label": "a mill surcharge"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "And we ordered on Wednesday.",
+   "ar": "ونحن طلبنا الأربعاء.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Wednesday",
+     "icon": "po",
+     "label": "ordered Wednesday"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "We ordered on Wednesday and they confirmed on Friday. They are counting from their confirmation. I am counting from our order.",
+   "ar": "طلبنا الأربعاء وأكّدوا الجمعة. هم يعدّون من تأكيدهم. وأنا أعدّ من طلبنا.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "counting",
+     "icon": "two_clocks",
+     "label": "two starting points"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Where is the deposit?",
+   "ar": "وأين العربون؟",
+   "mood": "serious",
+   "cues": [
+    {
+     "at": "deposit",
+     "icon": "question",
+     "label": "“where is the deposit?”"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "In their account. I sent it Thursday morning, because the offer was firm until Thursday.",
+   "ar": "في حسابهم. أرسلته صباح الخميس، لأنّ العرض كان ثابتاً حتى الخميس.",
+   "mood": "quiet",
+   "cues": [
+    {
+     "at": "account",
+     "icon": "empty_account",
+     "label": "already theirs"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "So we have no position. Rami, do you see it? If the money were still here, we would be negotiating. It is there, so we are asking.",
+   "ar": "فإذن لا موقف لنا. يا رامي، أترى؟ لو كان المال هنا، لكنّا نتفاوض. وهو هناك، فنحن نسأل.",
+   "mood": "serious",
+   "cues": [
+    {
+     "at": "asking",
+     "icon": "scale_fair",
+     "label": "negotiating · asking"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "I know. I am going to call Mr. Delgado this afternoon.",
+   "ar": "أعرف. سأتّصل بالسيد دلغادو بعد الظهر.",
+   "mood": "resolved",
+   "cues": [
+    {
+     "at": "call",
+     "icon": "phone_call",
+     "label": "a call this afternoon"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Call him. Ask for the eleven and expect six. Thirteen thousand is not worth the supplier and he knows it.",
+   "ar": "اتّصل به. اطلب الأحد عشر وتوقّع ستة. فثلاثة عشر ألفاً لا تستحقّ المورّد وهو يعرف ذلك.",
+   "mood": "firm",
+   "cues": [
+    {
+     "at": "expect",
+     "icon": "handshake",
+     "label": "ask 11, expect 6"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "And if he says eleven or nothing?",
+   "ar": "وإن قال أحد عشر أو لا شيء؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "nothing",
+     "icon": "block_rule",
+     "label": "“eleven or nothing?”"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Then we pay eleven and I write one line into the ordering procedure on Monday. No deposit before confirmation. It is going to cost us a good offer one day, and it is going to save us this.",
+   "ar": "فندفع أحد عشر وأكتب سطراً واحداً في إجراء الطلب الاثنين. لا عربون قبل التأكيد. سيكلّفنا عرضاً جيداً يوماً، وسينقذنا من هذا.",
+   "mood": "decisive",
+   "cues": [
+    {
+     "at": "line",
+     "icon": "handwritten",
+     "label": "“no deposit before confirmation”"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "The moment your money is in their account you are no longer negotiating — you are asking. Keep the deposit until the confirmation is in your hand and the price on it is the one you ordered.",
+  "ar": "في اللحظة التي يصير مالك في حسابهم لم تعد تتفاوض — بل تسأل. فاحفظ العربون حتى يكون التأكيد في يدك والسعر عليه هو الذي طلبته.",
+  "icon": "scale_fair"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What was right and what was wrong in the confirmation?",
+    "ar": "ما كان صحيحاً وما كان خطأً في التأكيد؟"
+   },
+   {
+    "en": "Why do the two companies disagree about the date?",
+    "ar": "لماذا تختلف الشركتان على التاريخ؟"
+   },
+   {
+    "en": "Why does Mr. Tarek say they have no position?",
+    "ar": "لماذا يقول السيد طارق إنه لا موقف لهم؟"
+   },
+   {
+    "en": "What does he tell Rami to ask for, and what does he expect?",
+    "ar": "بماذا يأمر رامي أن يطلب، وما يتوقّعه؟"
+   },
+   {
+    "en": "What line will go into the ordering procedure?",
+    "ar": "أيّ سطر سيدخل إجراء الطلب؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Role-play",
+  "headlineAr": "لعب الأدوار",
+  "en": "A has done something defensible that destroyed their own bargaining position. B must fix the number without destroying the person, and must leave the room with a rule, not a complaint.",
+  "ar": "أ فعل شيئاً يمكن الدفاع عنه وهدم موقفه التفاوضي. وعلى ب أن يصلح الرقم دون أن يهدم الشخص، وأن يخرج من الغرفة بقاعدة لا بشكوى."
+ },
+ "mode": "inPerson",
+ "id": "b2u4cconv6"
+}

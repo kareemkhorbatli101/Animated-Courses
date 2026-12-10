@@ -1,0 +1,339 @@
+{
+ "level": "CEFR B1",
+ "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
+ "accent": "cyber",
+ "speechScale": 0.8,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "-6%",
+  "look": "narrator_m"
+ },
+ "unit": "Book 2 · Unit 4",
+ "number": "Case Text 6",
+ "title": "We paid first and read later",
+ "titleAr": "دفعنا أولاً وقرأنا لاحقاً",
+ "setting": "Case pack · a deposit sent to beat a deadline, into a price that had already changed",
+ "settingAr": "حزمة الحالات · عربون أُرسل لسبق موعد نهائي، إلى سعر كان قد تغيّر أصلاً",
+ "preview": {
+  "headline": "Before you listen",
+  "headlineAr": "قبل أن تستمع",
+  "lines": [
+   {
+    "en": "Why Rami paid on Thursday morning",
+    "ar": "لماذا دفع رامي صباح الخميس",
+    "icon": "due_date"
+   },
+   {
+    "en": "What the confirmation did not confirm",
+    "ar": "ما لم يؤكّده التأكيد",
+    "icon": "no_stamp"
+   },
+   {
+    "en": "Why both sides were right",
+    "ar": "لماذا كان الطرفان على حق",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "The shortest line in the procedure",
+    "ar": "أقصر سطر في الإجراء",
+    "icon": "handwritten"
+   }
+  ],
+  "teaser": {
+   "en": "He beat the deadline by one day and lost his whole bargaining position by one morning. Listen for the moment the money stopped being his.",
+   "ar": "سبق الموعد النهائي بيوم وخسر موقفه التفاوضي كله بصباح. استمع للحظة التي كفّ فيها المال عن أن يكون له."
+  }
+ },
+ "vocab": {
+  "headline": "Four words before you listen",
+  "headlineAr": "أربع كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a surcharge",
+    "def": "an extra amount added to a price",
+    "ar": "رسم إضافي",
+    "arDef": "مبلغ إضافي يُضاف إلى سعر",
+    "icon": "price_gap"
+   },
+   {
+    "term": "firm until",
+    "def": "a price that cannot change before that date",
+    "ar": "ثابت حتى",
+    "arDef": "سعر لا يتغيّر قبل ذلك التاريخ",
+    "icon": "due_date"
+   },
+   {
+    "term": "in dispute",
+    "def": "not agreed — two sides say different things",
+    "ar": "محلّ خلاف",
+    "arDef": "غير متّفق — كل طرف يقول شيئاً",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "to settle",
+    "def": "to agree an amount in the middle and close it",
+    "ar": "يتّفق على تسوية",
+    "arDef": "يتّفق على مبلغ في المنتصف ويغلق الأمر",
+    "icon": "handshake"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "The offer was expiring",
+   "chapterAr": "كان العرض ينتهي",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "The board approved the file on Wednesday, and the purchase order went out on Wednesday evening.",
+     "ar": "اعتمد المجلس الملف الأربعاء، وخرج أمر الشراء مساء الأربعاء.",
+     "cues": [
+      {
+       "at": "approved",
+       "icon": "approve",
+       "label": "approved Wednesday"
+      }
+     ]
+    },
+    {
+     "en": "On Thursday morning Rami sent the deposit, because the offer was firm until Thursday.",
+     "ar": "وصباح الخميس أرسل رامي العربون، لأنّ العرض كان ثابتاً حتى الخميس.",
+     "cues": [
+      {
+       "at": "firm",
+       "icon": "due_date",
+       "label": "firm until Thursday"
+      }
+     ]
+    },
+    {
+     "en": "The deposit was what made the order real.",
+     "ar": "وكان العربون هو ما يجعل الطلب حقيقياً.",
+     "cues": [
+      {
+       "at": "real",
+       "icon": "money_ready",
+       "label": "the deposit made it real"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "It confirmed almost everything",
+   "chapterAr": "أكّد كل شيء تقريباً",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "The order confirmation arrived on Friday. It confirmed twelve hundred tonnes. It confirmed the payment schedule.",
+     "ar": "وصل تأكيد الطلب الجمعة. أكّد ألفاً ومئتي طن. وأكّد جدول الدفع.",
+     "cues": [
+      {
+       "at": "confirmed",
+       "icon": "email_confirm",
+       "label": "tonnage · schedule"
+      }
+     ]
+    },
+    {
+     "en": "It did not confirm the price in the purchase order.",
+     "ar": "ولم يؤكّد السعر الذي في أمر الشراء.",
+     "cues": [
+      {
+       "at": "not",
+       "icon": "no_stamp",
+       "label": "but not the price"
+      }
+     ]
+    },
+    {
+     "en": "It carried a price eleven dollars a tonne higher, with a short line under it: price adjusted per mill surcharge effective first.",
+     "ar": "بل حمل سعراً أعلى بأحد عشر دولاراً للطن، وتحته سطر قصير: السعر معدّل حسب رسم المصنع السارية من الأول.",
+     "cues": [
+      {
+       "at": "eleven",
+       "icon": "price_gap",
+       "label": "+$11 a tonne"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Thirteen thousand two hundred",
+   "chapterAr": "ثلاثة عشر ألفاً ومئتان",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Eleven dollars a tonne on twelve hundred tonnes is thirteen thousand two hundred dollars.",
+     "ar": "أحد عشر دولاراً للطن على ألف ومئتي طن هي ثلاثة عشر ألفاً ومئتا دولار.",
+     "cues": [
+      {
+       "at": "thirteen",
+       "icon": "deduct",
+       "label": "$13,200"
+      }
+     ]
+    },
+    {
+     "en": "Al-Hasan's margin on the contract with Maham was fifty-one thousand.",
+     "ar": "وكان هامش الحسن على العقد مع مهام واحداً وخمسين ألفاً.",
+     "cues": [
+      {
+       "at": "margin",
+       "icon": "profit_loss",
+       "label": "margin $51,000"
+      }
+     ]
+    },
+    {
+     "en": "Rami's position was simple and weak. He had the offer, the offer was firm until Thursday, and he had ordered on Wednesday.",
+     "ar": "كان موقف رامي بسيطاً وضعيفاً. كان لديه العرض، والعرض ثابت حتى الخميس، وقد طلب الأربعاء.",
+     "cues": [
+      {
+       "at": "weak",
+       "icon": "scale_fair",
+       "label": "simple and weak"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Counting from different ends",
+   "chapterAr": "العدّ من طرفين مختلفين",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "Westgate's position was simple and strong: they had not confirmed, and a surcharge applied from the first of the month to all orders confirmed after it.",
+     "ar": "وكان موقف ويستغيت بسيطاً وقوياً: لم يكونوا قد أكّدوا، والرسم يسري من أول الشهر على كل الطلبات المؤكّدة بعده.",
+     "cues": [
+      {
+       "at": "strong",
+       "icon": "contract",
+       "label": "simple and strong"
+      }
+     ]
+    },
+    {
+     "en": "Both were reading the same two dates and counting from different ends.",
+     "ar": "وكان الطرفان يقرآن التاريخين نفسهما ويعدّان من طرفين مختلفين.",
+     "cues": [
+      {
+       "at": "ends",
+       "icon": "two_clocks",
+       "label": "the same two dates"
+      }
+     ]
+    },
+    {
+     "en": "What made it worse was the deposit. Two hundred and nineteen thousand dollars was already in Westgate's account against an order whose price was now in dispute.",
+     "ar": "وما زاد الأمر سوءاً العربون. فمئتان وتسعة عشر ألف دولار في حساب ويستغيت أصلاً مقابل طلب سعره الآن محلّ خلاف.",
+     "cues": [
+      {
+       "at": "dispute",
+       "icon": "empty_account",
+       "label": "the deposit is theirs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Eleven minutes, six dollars",
+   "chapterAr": "أحد عشر دقيقة، ستة دولارات",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Asking for it back would have ended a relationship that Al-Hasan needed more than it needed thirteen thousand dollars.",
+     "ar": "وطلب استعادته كان سينهي علاقة تحتاجها الحسن أكثر من حاجتها لثلاثة عشر ألف دولار.",
+     "cues": [
+      {
+       "at": "relationship",
+       "icon": "partnership",
+       "label": "the relationship"
+      }
+     ]
+    },
+    {
+     "en": "They settled at six dollars a tonne — seven thousand two hundred — in a phone call that lasted eleven minutes.",
+     "ar": "واتّفقا على ستة دولارات للطن — سبعة آلاف ومئتين — في مكالمة دامت أحد عشر دقيقة.",
+     "cues": [
+      {
+       "at": "settled",
+       "icon": "handshake",
+       "label": "settled at $6 a tonne"
+      }
+     ]
+    },
+    {
+     "en": "It cost Rami, by his own account, more than the money.",
+     "ar": "وكلّف ذلك رامي، بشهادته، أكثر من المال.",
+     "cues": [
+      {
+       "at": "cost",
+       "icon": "cash_tight",
+       "label": "more than the money"
+      }
+     ]
+    },
+    {
+     "en": "Mr. Tarek added one line to the ordering procedure that week, and it is the shortest line in the document: no deposit before confirmation.",
+     "ar": "وأضاف السيد طارق سطراً واحداً إلى إجراء الطلب ذلك الأسبوع، وهو أقصر سطر في الوثيقة: لا عربون قبل التأكيد.",
+     "cues": [
+      {
+       "at": "shortest",
+       "icon": "handwritten",
+       "label": "“no deposit before confirmation”"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Money you have sent is not a position you can argue from. Wait for the confirmation, read the price on it, and only then pay — even when the offer expires tomorrow.",
+  "ar": "المال الذي أرسلته ليس موقفاً تجادل منه. انتظر التأكيد، واقرأ السعر عليه، وادفع بعد ذلك فقط — ولو انتهى العرض غداً.",
+  "icon": "email_confirm"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Why did Rami send the deposit on Thursday morning?",
+    "ar": "لماذا أرسل رامي العربون صباح الخميس؟"
+   },
+   {
+    "en": "What did the order confirmation not confirm?",
+    "ar": "ما الذي لم يؤكّده تأكيد الطلب؟"
+   },
+   {
+    "en": "How much was the surcharge worth on this order?",
+    "ar": "كم كانت قيمة الرسم الإضافي على هذا الطلب؟"
+   },
+   {
+    "en": "Why did Al-Hasan not ask for the deposit back?",
+    "ar": "لماذا لم تطلب الحسن استعادة العربون؟"
+   },
+   {
+    "en": "What line did Mr. Tarek add to the procedure?",
+    "ar": "أيّ سطر أضافه السيد طارق إلى الإجراء؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Rami had a real deadline and the procedure now forbids what he did. What should the company do the next time an offer expires before a supplier confirms?",
+  "ar": "كان لرامي موعد نهائي حقيقي والإجراء يحرّم الآن ما فعله. فما ينبغي أن تفعله الشركة المرة القادمة حين ينتهي عرض قبل أن يؤكّد مورّد؟"
+ },
+ "id": "b2u4ctext6"
+}
