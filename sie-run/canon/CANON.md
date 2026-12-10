@@ -1488,3 +1488,248 @@ did not remove the effect. Decisive against treating a large window as a
 substitute for retrieval. Carry the live disagreement with it (C12h): a
 vendor-published 18-model study finds the decline gradual, this one finds it
 stepped, and the reason is the comparator, not the result.
+
+---
+
+# CANON v2.8 — wave-5 rulings (halfway point)
+
+## C12t — tier for a standards-track RFC
+
+SIE 611's chapter 6 raised the question squarely: a standards-track IETF RFC is
+stronger than vendor documentation but fails C12o's test, since nobody but the
+implementer holds you to it. It registered RFC 8693 as T1 and said why.
+**That is the ruling: a standards-track RFC or a multi-vendor open
+specification is T1, not S1, and carries no C12o exemption.** S1 stays for
+instruments an organisation can be held to by someone other than its supplier.
+Grade on the usual C2 basis — A for what the document says, never for adoption
+or prevalence.
+
+## C12r (refined twice by the chapters that used it)
+
+**Document-level security is inconsistent across operations, not merely
+read-only.** C12r said the control restricts reads and by default not writes.
+SIE 611 read the primary and found the sharper fact: **update operations are an
+exception and are rejected — and the documentation's own remedy is the
+unrestricted operation**, "To update documents, use the index operation". So
+the control is per operation *and* the operation set is internally
+inconsistent, with the published workaround routing around the one write
+restriction it does enforce. Cite the refinement, not the summary.
+
+**The engine refuses the object the pipeline builds.** SIE 607 found the
+strongest form of the modelling argument in a vendor's own documentation:
+indexed views "can't be created on top of tables that have a security policy,
+because row lookups via the index would bypass the policy". A retrieval index
+is that object, built outside the engine's refusal. The same page enumerates
+the leaking derived paths — change data capture "can leak entire rows that
+should be filtered", change tracking leaks "the primary key of rows that
+should be filtered", statistics report "statistics on unfiltered data", and
+security predicates "aren't automatically replicated to the history table", so
+**a bitemporal record is by default a second copy with none of the rules.**
+Decisive for SIE 603 unit 6, SIE 607 and SIE 611.
+
+**Exemption semantics are inverted between two engines of equal standing.** One
+applies policies to all users including the owner, requiring a high-privilege
+exemption to be written into the predicate; the other is owner-centric and runs
+policy expressions with the rights of the querying user. A reproduction built
+against one is silently wrong against the other. With it: one policy
+expression is a **silent filter** on SELECT and a **thrown error** on INSERT —
+"an error is thrown ... whereas *filter* means that the row is silently
+ignored" — and an error and an empty set are identical to a test that counts
+rows.
+
+**The aggregate rule, attested twice at Grade A.** FHIR: "The confidentiality
+of a bundle is always as confidential as the most confidential resource in the
+bundle". SP 800-53 AC-16(1): attributes must be re-associated as information
+"is created and combined", because "characteristics of individual data
+elements are different from the combined elements". Context assembly *is* that
+aggregation step, and nothing computes it unless someone writes the code.
+
+**A platform vendor documents that its own AI index drops its own policies** —
+row filters and column masks on a source table are not applied to the search
+index built from it. The C12g credibility test passing in public.
+
+**Masking is presentation and does not travel with the copy.** The vendor
+publishes the range-narrowing attack on its own feature, states "the data in
+the database isn't changed", and documents that an export is unmasked when the
+exporter holds the unmask privilege — which is what an indexer is usually
+granted.
+
+## C12u — string instability and answer instability are different quantities
+
+SIE 605 re-read the determinism primary in full and found the figure the run
+needed: on the same 1,319 problems, stock serving changed the **output text**
+for 790 and 484 problems while changing the **final answer** for 33 and 16 —
+more than an order of magnitude apart. A pipeline that diffs strings and one
+that compares answers are measuring different things, and the first will
+report instability the second cannot see. The same read priced reproducibility
+(deterministic modes at 2.4–2.6× and 3.4–5.7× a batch-invariant build's p50)
+and recorded that the authors' own pre-registered check failed by 44% and was
+corrected after the data were seen — C12g passing again.
+
+**Seed variance is the smaller term.** Across ~280 models differing only in
+initialisation seed, seed variance was below the 95% item-set interval on every
+one of 13 benchmarks (2.15 against 8.30; 1.11 against 3.98). Repeats control
+the smaller quantity. And repetition has a ceiling: a pooled-binomial interval
+is roughly 2.0× too narrow for new problems and 1.9× too wide for a fixed set,
+with a median variance ceiling of 1.34, so repeats narrow intervals by only
+about 14–23%.
+
+## C12v — residency is about access, not storage
+
+SIE 613 found the regulator's own words: a transfer "isn't just about sending
+personal information. It can also mean making personal information
+accessible", with "allowing remote access to your systems" given as the
+example. The €530m decision of 2 May 2025 turned on data remotely accessed by
+staff in a third country while the operator maintained throughout that it did
+not store that data there. **A prompt is a transfer and nothing has to be
+stored.** Any volume teaching topology, caching or retrieval inherits this.
+
+With it, from the provider's own documentation read in two parts: cache
+representations are "held in memory only and are not stored at rest" and
+deleted "promptly, though not immediately" — and **no region, country or
+facility is named anywhere** in the retention, availability or FAQ material.
+The unstated location is itself the residency finding. Zero-data-retention
+status is recorded as "Eligible (excludes Covered Models)", so retention is a
+**per-model** property, not a platform property.
+
+## C16j — two host corrections
+
+**`cloud.google.com` is effectively unreachable for documentation.** It
+301-redirects every documentation path to `docs.cloud.google.com`, which does
+not resolve. It still served a threat-intelligence advisory in full (C16h), so
+it stays on the reachable list for that path class only. Another instance of
+C16g: a reachable host is not a reachable path.
+
+**Newly confirmed unreachable:** `tea.texas.gov` (HTTP 403 through the proxy),
+`neurips.cc`, `www.sap.com`, `mirror.ircam.fr` (403), `jmir.org`, `rand.org`,
+`www.senat.fr`, `dataprotection.ie`, `escholarship.org`.
+**Unverified and worth one test by whoever maintains the list:** `par.nsf.gov`,
+which holds two primaries that would restore graded-down rows in SIE 617.
+
+## C17a — the ledger's placement counts disagree with themselves
+
+SIE 617's chapter 6 found that its volume's unit 2 and unit 5 notes **disagree
+by one** on two case keys, and chapters 3 and 5 disagree on a third. It counted
+the yaml, marked both exhausted conservatively, and flagged the discrepancy
+rather than picking the convenient reading. SIE 607 flagged the same for a key
+whose count it had to infer from the ledger's condensed index.
+
+**This is a real defect in the pipeline, not in the chapters.** The condensed
+index carries a key's placements as separate lines, so a count read from it can
+differ from the count a chapter's own front matter implies. **Return-cycle
+task: recompute every placement count directly from the chapters' yaml and
+reconcile the ledger to it.** Until that is done, a chapter that cannot resolve
+a count should take the conservative reading — treat the case as spent — and
+say so in its register, which is what both chapters did.
+
+## C12r (corrected) — the advisory count was wrong
+
+C12r recorded "three advisories, three independent products" including one
+where the predicate was not applied to searches run from a scheduled watch.
+SIE 615 went to the primaries and found **four advisories across two engines**,
+and could not locate the watch-triggered instance at all. The chapter claims
+what it read. **Use the corrected form:** four advisories, two engines, one
+defect class — parent/child join relations, field-level object-member
+reconstruction by range query, aliased-index non-filtering (with "There is no
+recommended work around"), and cross-cluster permission non-preservation. If
+the third product exists, finding it is a return-cycle task; until then the
+wording stands corrected downward.
+
+This is the second time a summary of mine, written from an agent's report
+rather than from the source, has been found wrong by the next agent to read the
+source. The rule that follows is the same one the books teach: **a canon entry
+is a pointer to a primary, not a substitute for it.** An agent handed a C12
+finding should read the source before building a section on it, and the canon
+should be corrected, not defended, when the source disagrees.
+
+## C16k — the advisory route
+
+`raw.githubusercontent.com/github/advisory-database/main/advisories/github-reviewed/<year>/<month>/<GHSA>/<GHSA>.json`
+serves full advisory text, affected version ranges and fixed versions as JSON.
+Where the publication date is unknown, iterate the year and month. This is the
+cheapest route to vendor security advisories in this container, and it returns
+structured data rather than prose.
+
+**The ATLAS path trap, verified precisely.** Three paths, three HTTP 200s,
+three different things: `dist/ATLAS.yaml` serves 452,399 bytes at version
+5.6.0, seven monthly releases stale, its deprecation notice present only as a
+YAML comment; `dist/ATLAS-latest.yaml` serves **20 bytes** — the raw transport
+returns a repository symlink as its target's name, not the target; only
+`dist/v6/ATLAS-2026.11.yaml` serves data. The project's publishing is correct
+in every particular and the defect is entirely the consumer's, which is what
+makes it good teaching material as well as a route warning.
+
+**Also refused with HTTP 403 by the network policy:** `api.osv.dev`,
+`par.nsf.gov` (so the SIE 617 rows it would have restored stay graded down),
+`github.blog`, `labs.cloudsecurityalliance.org`, `www.vectra.ai`,
+`govinfo.gov`. **And a qualification to C16h:** `cloud.google.com` served the
+threat-intelligence *blog* page's shell only — about 1.2 kB of text from 145 kB
+of markup, the article body client-rendered — so it serves advisories, not blog
+articles. A third instance of "a component that answers is not a component
+that works", inside one wave.
+
+## C12w — what registries say about themselves
+
+SIE 615 answered "what registries do not check" from the registries' own
+documentation, which is the right method and makes the rows Grade A:
+
+- One package index states that established provenance "does not guarantee the
+  package has no malicious code", and requires a cloud CI/CD provider on a
+  cloud-hosted runner — so **absence of provenance can mean unavailability**,
+  not negligence.
+- Another binds a distribution to a digest and an identity such as a named
+  workflow, and records that one of its supported trusted publishers "does not
+  currently produce attestations" — so **absence of an attestation carries no
+  information**.
+- A model hub states that scanning covers "every file of your repositories that
+  is smaller than 2 GB", that its antivirus engine "doesn't cover pickle
+  exploits", and that its import lists "are maintained in a best-effort
+  manner". A missing badge is not a pass.
+
+**Provenance attests a build path and never the artefact's behaviour.** And
+attestations can be genuine and still wrong about intent: in a May 2026
+campaign, 84 malicious versions across 42 packages of one scoped namespace were
+published in a six-minute window carrying **valid build-level-3 attestations**,
+obtained by extracting a live workflow OIDC token from runner memory. The agent
+that found this also caught a search rendering attaching that property to a
+different, earlier campaign, and cited only the case it could stand behind —
+which is the corrections discipline working before an error reached the page.
+
+## C15a (extended) — amendments from wave 5
+
+- **SIE 615 unit 6** lists pinning and scanning together and names model
+  provenance as something a deployment establishes. On the documents read,
+  scanning belongs **last** in the control order and provenance attests a build
+  path only. The unit's strongest content is an **inventory discipline the
+  specification does not mention at all**: stale references live in
+  repositories, documentation, default arguments, example notebooks and
+  downstream registries, of which a dependency manifest catalogues one.
+  Recommend naming inventory first and scanning last.
+- **SIE 603 unit 6** ("immutability, append-only patterns") invites the claim
+  that these are properties of a store. Every primary read says otherwise: the
+  FHIR convention is not a SHALL, a published hash chain covers eight named
+  fields and orders by sequence prefix rather than date, and a trigger is
+  defeated by `TRUNCATE` and by the replication-role session setting. The
+  chapter is written in the corrected form.
+- **SIE 605 unit 6** says "seeds" where the material holds three distinct
+  quantities — decoding draw, weight initialisation, item draw. The unit now
+  teaches all three; the specification should name them.
+- **SIE 607 unit 6**'s title implies a single mechanism, and at least four
+  current engines compose incompatibly, so it should be taught as a comparison.
+  Its laboratory should require the fidelity map before implementation code,
+  or the exercise builds the parallel model the unit argues against.
+- **SIE 613 unit 6** states the open-weight paradox as a conclusion. C2a
+  requires existence and frequency to be graded separately; the chapter grades
+  both halves and declares the missing prevalence rate.
+- **SIE 617 unit 6** reads as five co-equal defect classes.
+  "Plausible-but-wrong" is the residue of the other four that survives
+  inspection, and students taught five parallel classes will misfile into it.
+
+## C12x — no tier for rule-making in progress
+
+SIE 603 registered a proposed rule of evidence as S1 **with the C12o exemption
+expressly not claimed**, so it counts in density and against the ceiling. That
+is the conservative reading and it is now the rule: **a proposal, consultation
+draft or pending amendment is registered at the tier its final form would
+carry, with the exemption withheld and its status stated in the row.** It is
+evidence of where a regime is heading, not of an obligation anyone is under.
