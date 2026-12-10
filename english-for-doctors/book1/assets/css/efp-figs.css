@@ -1,0 +1,47 @@
+/* English for Doctors - figure kinds (tools/efp/figures.py). Course-owned. */
+.fx{font-size:15px;line-height:1.45;margin:4px 0}
+.fx-clusters{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.fx-cl{border:1px solid var(--line,#d5dde3);border-radius:10px;padding:10px;background:var(--card,#fff)}
+.fx-cl-h{font-weight:700;color:var(--accent,#0b5f6b);margin-bottom:6px}
+.fx-w{display:inline-block;margin:3px 4px;padding:3px 8px;border-radius:6px;font-weight:600}
+.fx-p{border:2px solid var(--accent,#0b5f6b)}
+.fx-r{border:2px dotted #8a97a3;font-weight:500}
+.fx-key{margin-top:8px;font-size:13px}
+.fx-table{border-collapse:collapse;width:100%}
+.fx-table th,.fx-table td{border:1px solid var(--line,#d5dde3);padding:8px 10px;vertical-align:top;text-align:left}
+.fx-table th{background:var(--soft,#eef4f7)}
+.fx-table u{text-decoration:none;border:2px solid #b4531a;border-radius:999px;padding:0 5px}
+.fx-blank{display:inline-block;min-width:80px;border-bottom:1px dashed #8a97a3}
+.fx-flow{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+.fx-flow li{flex:1 1 130px;border:1px solid var(--line,#d5dde3);border-radius:10px;padding:8px;position:relative;background:var(--card,#fff)}
+.fx-flow li:not(:last-child)::after{content:'\2192';position:absolute;right:-8px;top:40%;font-weight:700;color:#8a97a3}
+.fx-flow li.fx-mark{border:2px solid #b4531a}
+.fx-n{display:inline-block;min-width:22px;font-weight:800;color:var(--accent,#0b5f6b)}
+.fx-frame p{font-size:17px;margin:6px 0}
+.fx-slot{display:inline-block;min-width:150px;border-bottom:2px solid var(--accent,#0b5f6b);margin:0 4px}
+.fx-checks ol{margin:0;padding-left:22px}.fx-checks li{margin:4px 0;font-weight:600}
+.fx-doc{border-collapse:collapse;width:100%}
+.fx-doc th{width:130px;text-align:right;padding:6px 12px;color:#b4531a;font-size:13px;letter-spacing:.04em;border-right:3px solid #b4531a}
+.fx-doc td{padding:6px 12px}
+.fx-exchange{border-collapse:collapse;width:100%}
+.fx-exchange th{width:120px;text-align:right;padding:6px 10px;color:var(--accent,#0b5f6b);font-size:12px;letter-spacing:.05em}
+.fx-exchange td{padding:6px 10px;border-bottom:1px solid var(--line,#d5dde3)}
+.fx-exchange .fx-who{width:110px;font-weight:700}
+.fx-exchange tr.fx-boxed td{outline:2px solid #b4531a;outline-offset:-2px;background:#fff6ef}
+.fx-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.fx-card{border:1px dashed #8a97a3;border-radius:10px;padding:10px 12px;background:var(--card,#fff)}
+.fx-card-h{font-weight:800;color:var(--accent,#0b5f6b);margin-bottom:4px}
+.fx-card p{margin:4px 0}
+.fx-emblem{display:flex;align-items:center;gap:16px;padding:18px;border-radius:14px;background:var(--soft,#eef4f7)}
+.fx-em-icon{font-size:40px;color:#b4531a}.fx-em-t{font-size:24px;font-weight:800}
+.fx-shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:12px 10px 0;border-bottom:10px solid #9a7b5a;background:linear-gradient(#f7f3ec,#efe6d8)}
+.fx-prod{display:flex;flex-direction:column;justify-content:flex-end}
+.fx-box{min-height:90px;border-radius:6px 6px 0 0;background:#fff;border:1px solid #cdbfa8;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:13px;padding:6px}
+.fx-edge{background:#fffbe8;border:1px solid #c8a200;font-size:11px;padding:3px 5px;margin-top:4px}
+@media (max-width:560px){.fx-shelf{grid-template-columns:repeat(2,1fr)}}
+.efp-ar{direction:rtl;text-align:right;font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif;font-size:17px;line-height:1.8;background:var(--soft,#eef4f7);border-radius:10px;padding:10px 14px;margin:8px 0}
+.efp-lex td.lx-ar{direction:rtl;text-align:right;font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,sans-serif;font-size:16px}
+.efp-lex .lx-tag{font-size:11px;font-weight:800;border-radius:5px;padding:1px 6px}
+.efp-lex .lx-P{border:2px solid var(--accent,#0b5f6b)}.efp-lex .lx-R{border:2px dotted #8a97a3}
+.efp-ai{border-left:5px solid #b4531a;padding:8px 14px;background:#fff6ef;border-radius:0 10px 10px 0}
+.efp-ai h5{margin:8px 0 2px;letter-spacing:.05em}
