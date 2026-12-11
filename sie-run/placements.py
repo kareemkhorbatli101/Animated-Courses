@@ -72,3 +72,21 @@ if __name__ == "__main__":
         for r in over:
             print(f"  !! CEILING BREACH: {r['key']} at {r['n']} in chapters "
                   + ", ".join(str(c) for c in r["chapters"]))
+        # CANON v2.9i resolved a conflict between C12o and C12t: the S1
+        # exemption belongs to the instrument that creates the obligation,
+        # never to a specification itself. A specification is T1 with no
+        # exemption unless a named statute or regulator's instrument
+        # incorporates it by reference. Rows annotated S1 before that
+        # resolution carry an exemption they may not qualify for, so flag
+        # them instead of silently reclassifying finished chapters -- the
+        # placements are spent either way, and a loud flag is worth more
+        # than a quiet recount (the lesson of the condensed-index defect).
+        SPECY = re.compile(r"mcp|a2a|fhir|rfc|oauth|spiffe|odcs|openlineage"
+                           r"|cyclonedx|spdx|slsa|in-?toto|jsonschema|otel",
+                           re.I)
+        prov = [r for r in rows if r["exempt"] and SPECY.search(r["key"])]
+        for r in sorted(prov, key=lambda x: -x["n"]):
+            mark = "OVER THE CEILING" if r["n"] > 4 else "at the ceiling" if r["n"] == 4 else "within it"
+            print(f"  ?? S1 EXEMPTION UNCERTAIN (v2.9i): {r['key']} at {r['n']} "
+                  f"({mark}) - specification, not a binding instrument; "
+                  f"exempt only if a named regulation incorporates it")

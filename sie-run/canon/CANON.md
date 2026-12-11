@@ -2715,3 +2715,803 @@ that exact misattribution happening once already.
   **No post-incident account anywhere shows recorded provenance bounding a
   blast radius with a figure**, and no measurement exists that a generation
   provenance record has ever been used to answer a question.
+
+---
+
+# CANON v2.9h — SIE 605 ch9: three syllabus absence claims refuted
+
+## C13.10 — UPGRADED from "could not be confirmed" to REFUTED
+
+C13.10 recorded the SIE 605 unit 9 absence claims as unconfirmed and the
+coverage as "sparse and surface-level". That wording is too generous. Three
+primaries read **in full** refute all three claims:
+
+- **Code-switching coverage: FALSE.** A 2025-07 benchmark spans 18 languages
+  and 13 models with an MSA–Egyptian pair; a 2025-06 study embeds Arabic in
+  three benchmarks across 8 models. **The supportable absence is NATURALISTIC
+  code-switched material, not coverage** — both generate items by prompting a
+  model to substitute tokens between parallel sentences, and published figures
+  were measured at a stated synthetic switch rate (20% in one). An
+  organisation's own switch rate is unmeasured.
+- **Multi-turn coverage: FALSE as "absent"**, defensible only in the source
+  survey's own word, "insufficient". Three independent dated resources
+  attested: a 279-question public set (2024-12), a 2025 workshop set of 30,000
+  six-turn conversations across three varieties, and a 2026 journal benchmark
+  of 43,316 synthetic conversations.
+- **Education-domain coverage: DECISIVELY FALSE.** A peer-reviewed benchmark
+  carries 14,575 items across 40 tasks from school examinations in eight
+  countries, with a published level breakdown, items **written in the language
+  rather than translated**, across 35 models.
+
+**The narrower absence that survives, and is the better chapter:** no benchmark
+of **school-administration or school-communication** tasks was located.
+Exam-answering measures subject knowledge, not what a school management system
+does. A gap at the right granularity beats a wrong gap at a convenient one.
+
+**The syllabus also misattributes.** It credits the October 2025 survey with
+the code-switching and education absences. That survey's own stated gaps are
+limited temporal evaluation, insufficient multi-turn assessment, and cultural
+misalignment in translated datasets. **Check what a cited source actually
+claims before inheriting a gap from it.**
+
+C13.10 item 2 (a per-variety dialect ordering) **stands unverified**: the
+primary's per-model tables were not in the part of the page read, so no
+ordering is asserted. C13.12 discipline extended — **a number read off a table
+you did not see is not cited**, exactly as for a chart.
+
+## C12aq — the gap that needs no labels, and the one nobody measures
+
+**Tokenisation is the one gap measurable without any labelled evaluation set**,
+and it is the one the syllabus omits. More tokens per unit of meaning means
+higher cost **and a smaller effective context for the same text** — a silent
+constraint that no accuracy figure reveals. Grade A, peer-reviewed, read at
+source.
+
+A caution from that same primary: **it disagrees with itself** — "up to 15
+times" in the introduction against "up to a factor of 13" in the conclusion.
+Both stated, neither asserted (C12h). A primary is not internally consistent
+merely because it is primary.
+
+**Scores cannot be compared across languages when items are translations
+rather than independently constructed.** The translation-comparability problem
+belongs wherever this corpus compares across populations, and the syllabus
+omits it.
+
+## C12ar — four gaps, different kinds, different consequences
+
+Merging them teaches nothing actionable. They are: **tokenisation and cost**
+(measurable without labels); **task accuracy and cross-language
+comparability**; **register and dialect**, which runs into orthographic
+variation; and **code-switching**, where the measured rate is a property of the
+synthetic switch rate used. A deployment serving a bilingual population has
+**two error profiles behind one interface**, which can place the same function
+at a different authority level per language — the engineering consequence, and
+the only part that changes an outcome.
+
+C14.3 confirmed on a **fourth** independent search: no per-language error rate
+for a deployed function on an operator's own records.
+
+## C15a (extended) — SIE 605 unit 9
+
+Three false absences and one unverified ordering. The title makes a
+language-agnostic method look regional: recommended row — **"evaluating a
+language the published benchmarks underserve — the four gaps, with Arabic as
+the worked instance"**. It omits the tokenisation premium and the
+translation-comparability problem. The laboratory's 200-item code-switched set
+has **no powering step**, so it yields strata of about 50 and verdicts they
+cannot support: it should end in a resolution ratio per stratum (C12ag). And
+the assessment weights **nothing** on the per-language placement decision,
+which is the only part that changes an engineering outcome.
+
+**Grade A/B verdict: justified for three of the four gaps, not for the unit as
+specified.** The absence claims are not Grade A absences — they are errors.
+
+---
+
+# CANON v2.9i — SIE 603 ch9, and a conflict in my own rules resolved
+
+## C12o × C12t — RESOLVED: the exemption attaches to the instrument that binds
+
+The SIE 603 agent found a genuine contradiction between two of my rules.
+**C12o** places HL7 FHIR normative text inside the S1 exemption; **C12t** makes
+a standards-track RFC or multi-vendor open specification T1 with no exemption.
+FHIR is both. The agent registered the row S1 and then built the chapter so
+that **nothing turned on it** — 19 counting cases excluding every documentation
+row the other reading would reclassify. That is the right handling of an
+unresolved rule, and better than picking one and hoping.
+
+**The resolution: the exemption belongs to the instrument that creates the
+obligation, never to the specification itself.**
+
+- A specification — FHIR, an RFC, a multi-vendor schema — is **T1 by default**,
+  no exemption, however normative its own text claims to be. Its authors cannot
+  oblige anyone.
+- It becomes **S1 only where a named statute, regulation or regulator's
+  guidance incorporates it by reference**, and then **the citation is to that
+  instrument naming the specification**, with the instrument's date — not to
+  the specification alone.
+
+This keeps C12o's original test intact ("can an organisation be held to it by
+someone other than its supplier?") while removing the ambiguity: the answer
+depends on a regulation, so the regulation must be in the citation. Amend C12o
+and C12t accordingly. Any earlier row registering FHIR text as S1 without a
+naming instrument is **over-graded**; it is not worth rewriting finished
+chapters for, but place no new one that way.
+
+## C12as — silent partial failure is a property of the consumer, not the surface
+
+The unit row reads "failure modes and silent partial failures" as though the
+second were a subset of the first. **It is not.** A silent partial failure is a
+property of **the consumer's ability to detect**, not of the surface: the same
+endpoint is silent to a caller that ignores its completeness fields and loud to
+one that checks them. The unit is only teachable written that way.
+
+Specifications read at source, each saying so in its own words:
+
+- A container-orchestration API's list semantics: **"Clients should not treat
+  sharded list responses as a complete representation of the resource type"**,
+  with `410 Gone` on an expired continuation token.
+- A search engine's API: **`allow_partial_search_results` defaults to TRUE**,
+  `track_total_hits` defaults to 10,000, with `timed_out` and `_shards.failed`
+  as the only signals.
+- FHIR search: **"servers SHOULD ignore unknown or unsupported parameters"**
+  and **"may return less than the client requested"**, with the self link as
+  the only detection route, and strict/lenient handling via `Prefer`.
+- A database's bulk-load path: `ON_ERROR ignore` skips unbounded rows and
+  `LOG_VERBOSITY silent` **emits nothing**.
+
+So the defaults are set to succeed quietly. **A completeness guarantee is a
+promise a surface either publishes or does not, and "none published" is the
+most common value.**
+
+## C12at — the surface the inventory always omits
+
+The five surfaces the unit names (APIs, views, file drops, queues, batch
+windows) omit the one that matters most in all three sandboxes: **the
+undocumented direct write path.** LEDGERWORKS's period close is bypassable by
+direct insert, so the business holds a control the integration surface evades.
+**Put the undocumented direct write path in the inventory before any named
+interface**, wherever this corpus inventories integration.
+
+## C14.10 — nobody has published how often integrations fail silently
+
+Three absences, each searched and each a record gap:
+
+1. **No published prevalence of silent partial failure.**
+2. **No published reconciliation break rate.** Buy-side and payment searches
+   returned causes, capacity figures, and vendor-reported auto-match rates of
+   99% and ">95%" — all Grade D and mutually conflicted.
+3. **No measured interface error rate for health-interoperability messages in
+   the currency window.** The nearest was a 2018 surveillance study —
+   16,273,963 error messages over 81 days, one submitter producing 87% — a
+   **tally with no denominator**, on a blocked host. Excluded on both grounds.
+
+Also absent: any measurement of **whether consumers read the completeness
+fields their surfaces publish**. A vendor static-analysis detector for missing
+pagination exists, which is a tool's existence, not a rate.
+
+Every candidate figure was a tally, a perception survey or a self-reported
+vendor rate. **The field asks practitioners to defend against a failure mode
+whose frequency nobody has published**, so the local assertion suite is the
+instrument, with zero-finding cells reported as upper bounds (C12ab).
+
+## C16s — newly fetch-verified routes
+
+`raw.githubusercontent.com/opensearch-project/documentation-website/main/_api-reference/search-apis/search.md`;
+`raw.githubusercontent.com/HL7/fhir/r4/source/search.html`;
+`raw.githubusercontent.com/postgres/postgres/master/doc/src/sgml/ref/copy.sgml`
+(**master**, and `postgresql.org` itself stays blocked — the manual is reachable
+only this way); and a UK government attendance-feed guidance path on
+`www.gov.uk`, updated 2026-11-23.
+
+## C15a (extended) — SIE 603 unit 9
+
+Rewrite the row so silent partial failure is a detection property (C12as). Add
+the undocumented direct write path to the surfaces (C12at). And the
+laboratory's integration-surface inventory has **no completeness-guarantee
+column**, so students will hand in endpoint catalogues: that column, with
+"none published" as a permitted value, is the whole exercise.
+
+---
+
+# CANON v2.9j — SIE 607 ch9 rulings
+
+## C12ap (corrected — my own entry was too absolute)
+
+C12ap said the published attestation formats **cannot** record model, prompt or
+specification provenance. Read at source, the checkable form is narrower and
+more useful: **no vetted predicate names** a model, prompt or specification,
+while **two generic predicates can carry one as arbitrary metadata.** So it is
+**recordable but not evaluable** — a consumer cannot interpret it without an
+out-of-band agreement with the producer.
+
+That is a different and sharper claim than mine: the gap is not storage, it is
+**shared semantics**. A field nobody has agreed how to read is not a provenance
+scheme. The SLSA and SPDX halves of C12ap rest on hosts that now refuse, so
+assert nothing from them until a primary is opened again.
+
+Sixth correction, same direction as four of the others: **my summary was
+stronger than its source.**
+
+## C12al (partly remedied, and strengthened where it matters)
+
+The repository front page now carries v0.4 with its own correction note, so the
+"advertises superseded figures" defect is **remedied as at 2026-12-11**. Citing
+the dated results file remains right practice.
+
+But the substantive caveat gets **stronger**, from the author's own record:
+**his reference implementation's consolidation path does not carry `source`
+through**, and the 0.711 recovery completeness is **an upper bound under oracle
+provenance** — provenance the implementation does not guarantee. So the field's
+single measured recovery result is an upper bound obtained with an input the
+measured system does not produce. Cite it at exactly that strength.
+
+**This is the chapter's sharpest finding and it generalises: an internal
+transformation that drops provenance defeats a provenance scheme more
+completely than any attacker does.** Consolidation, summarisation, re-indexing
+and migration are all such transformations, and no specification in this
+corpus's reach addresses them.
+
+## C12au — the taxonomy identifiers are current; their titles are not stable
+
+The two entries the SIE 607 syllabus names are current as read. But in one
+January 2026 document the same entry is titled **"Memory & Context Injection"
+twice and "Memory & Context Poisoning" once**, another entry carries two
+titles, and one slide is marked Release Candidate. So the row needs **a date
+and an edition**, not a correction.
+
+A second taxonomy carries a field the first lacks — a **maturity marker**
+("Realized"), which is the only published signal distinguishing a demonstrated
+technique from an anticipated one. Prefer a taxonomy that says which.
+
+And its mitigation text states, in its own words, that filtering **"does not
+replace memory access control, isolation, provenance, integrity, or
+recovery"** — the architectural point in a primary's words, matching C13.2's
+2026 reversal on the other taxonomy. **Two independent taxonomies now say
+filtering is not the control.**
+
+## C12av — a provenance log and a provenance assertion are different records
+
+Left unexploited by the specification and worth carrying: the **log** serves
+the responder (what else came from this source?) and the **assertion** serves
+the consumer (may I rely on this record now?). They differ in holder,
+granularity and retention, and a scheme built for one does not serve the other.
+This is the C12-series "three readers" rule applied to retrieval.
+
+## C16t — routes, and a ledger grade discrepancy
+
+**Newly reachable:** `csrc.nist.gov/csrc/media/presentations/...` (PDF —
+download and extract locally, never read into context);
+`mitre-atlas/atlas-data` at `dist/v6/` with a checkable version field;
+`OWASP/www-project-agent-memory-guard` (main); `in-toto/attestation` (main).
+**404:** `OWASP/agent-memory-guard` on both branches. `genai.owasp.org` and
+`owasp.org` have **no DNS**, so taxonomy editions are reachable only as
+secondary renderings — record them as such.
+
+**Ledger discrepancy, recorded for the return cycle:** the condensed index
+grades `CASE-prompt-cache` B where the source chapter and the C12p correction
+give A, conflicted. The agent used the higher reading and flagged it. The
+condensed index now carries grades, but rows condensed **before** this wave
+carry whatever the lossy version produced — treat a condensed grade that
+disagrees with a source chapter as the source chapter's.
+
+## C15a (extended) — SIE 607 unit 9
+
+The row **names the store and omits the write path**, which is the only half a
+data-contracts volume can act on. It has no element on the **internal
+transformation that drops provenance** (C12al), which is the unit's sharpest
+available content. And the laboratory programme has **no drill for unit 9**, so
+the integrity suite the chapter builds has nowhere to be exercised.
+
+---
+
+# CANON v2.9k — SIE 601 ch9: the amplification claim may not be measured at all
+
+## C13.3 (extended, and this is serious) — the signature finding is taught from a characterisation, not a measurement
+
+Two findings, both from attempts to reach the primary:
+
+**1. The primary is unreachable by three independent routes.** The programme
+teaches its signature finding from **the publisher's characterisation of its
+own data**, with the methodology section unread and the unit of analysis
+unverified. That is now the grading position, written into the chapter rather
+than hidden.
+
+**2. Nothing in the report, as rendered, measures amplification.** No
+interaction term, no within-organisation comparison, no differential-effect
+estimate appears in any reachable rendering. The visible apparatus is **a
+cluster analysis (seven team profiles) plus a seven-capability model**. **A
+cluster describes co-occurrence, not direction.** So "AI amplifies the delivery
+system it lands in" is a reading of a cluster structure, not an estimated
+effect.
+
+**The sharpest correction, and the best analysis this wave produced: the only
+measured heterogeneity in this corpus runs the OTHER WAY at the individual
+level** — **27–39% gains for juniors against 8–13% for seniors** in the pooled
+field trials, corroborated by the earlier controlled experiment. **"AI
+amplifies the strong" is false at the level most readers picture.** The
+organisation-level claim is a different claim about a different unit of
+analysis, and the two are routinely conflated — including by this syllabus,
+which teaches the claim in **two separate units**.
+
+Grade verdict: **B is justified for the instrument, too generous for the
+claim.** Treat the amplification finding as a hypothesis with cluster-level
+support, never as a measured mechanism, and say which unit of analysis any
+version of it refers to.
+
+## C12aw — my own hypothesis was unmeasured and ran the wrong way
+
+My brief asserted that the organisations most eager to buy are the least able
+to absorb. **It is unmeasured**, and the one quantified cross-tabulation
+located (a vendor benchmark, Grade D) runs **the other way**. The agent
+dropped the population relationship and rebuilt the selection rule on
+**consequence asymmetry** instead — the cost of accepting a bad engagement
+exceeds the cost of declining a good one — which needs no population claim.
+
+That changed the chapter's argument, correctly. **A plausible mechanism in a
+brief of mine is a hypothesis to test, not a premise to build on**, and this is
+the clearest instance yet of an agent catching me supplying one.
+
+## C14.11 — nobody has validated a readiness instrument against outcomes
+
+Five absences, each searched, each a record gap:
+
+1. **No readiness or maturity instrument validated against outcomes.** A 2021
+   peer-reviewed systematic review validates **design models** — whether a
+   maturity model is well constructed — **not predictions**.
+2. **No study that engagement-acceptance screening reduces failure**, here or
+   in audit, where a quality-management standard **mandates** the acceptance
+   decision. A mandated decision with no evidence it works is the same shape as
+   C14.7's consequence ladder.
+3. **No field experiment** with baseline organisational capability as a
+   moderator — which is precisely the study that would test amplification.
+4. **No named organisation's documented decline on readiness grounds.**
+5. **No measurement** that the eager-buyer relationship exists in either
+   direction.
+
+So a practitioner is asked to assess readiness with instruments nobody has
+shown predict anything, and to decline work on grounds no published decision
+demonstrates. Teach the decision as a **consequence-asymmetry judgement with a
+written record**, not as an assessment with predictive validity.
+
+## C16u — hosts
+
+**Newly unreachable (no DNS through the proxy):** `services.google.com` (holds
+the report PDF — hence the three-route failure above), `blog.google`,
+`www.sei.cmu.edu`, `apps.dtic.mil`, `www.frc.org.uk`. Six of eight fetch
+attempts in that chapter returned nothing on DNS failure; two documents cost
+five attempts. **Confirmed working:** `www.gov.uk` serves long HTML in full via
+the **fetch offset parameter** (200,000 of 260,011 characters read); the
+**bare-identifier PMC form** works through the fetch tool.
+
+Where a long document is read in part, **bound every absence claim drawn from
+it to the portion read**, in the text and in the register. Both of that
+chapter's absences are so bounded.
+
+## C15a (extended) — SIE 601 unit 9
+
+The unit's evidence-base line still reads "throughput up, stability down",
+which C13.3 corrects. The row implies the engagement-selection implications
+follow from the finding; **they do not** — they follow from the finding **plus**
+audited governance absences **plus** a consequence-asymmetry argument, which is
+a Grade C composition and must be written as one. The unit has no element on
+**what a decline obliges** (the hand-off to unit 10 on duty of care), and the
+laboratory has no engagement-selection exercise although the studio deliverable
+presupposes the decision was taken. Add the decision record to the studio
+portfolio.
+
+---
+
+# CANON v2.9l — SIE 617 ch9: the amplification claim, tested
+
+## C13.3 (resolved) — half replicates, and not the half the syllabus teaches
+
+The question posed to this chapter was whether the amplification finding
+replicates on evidence independent of the unreachable survey. **Answer: the
+loss claim replicates; the amplification claim proper does not.**
+
+**The loss claim replicates, on independent quasi-experimental evidence.** A
+2026 study of **806 adopting repositories under matched staggered
+difference-in-differences** gives lines added **+28.58%**, warnings
+**+30.26%**, complexity **+41.64%**, commits not significant, and velocity
+**transient** (+281.3% lines in month 1) while the quality costs **persist to
+month 6**. It also prices the mechanism: adoption raises lines added to about
+**1.84× baseline**, cancelled by roughly **5× warnings or 3× complexity**.
+
+**The amplification claim proper does not replicate.** **No study stratifies by
+delivery capability measured independently of the outcome.** A 2026 simulation
+gives the reason: detecting moderation needs roughly **an order of magnitude
+more units than the main effect**. So the claim is not refuted — it is
+**untested, and expensively so.**
+
+**The measured moderation is ASYMMETRIC, and the syllabus's version is
+symmetric.** Prior tool exposure moderates **benefits but not risks**: commits
+**+36.25% against +3.06% (not significant)**, while complexity rises
+**+34.85% against +42.87%** either way. **A team expecting its maturity to
+shield it from the quality cost is contradicted by the only quantified
+moderation available.** The delivery system protects the gain, not against the
+cost. That is the opposite of what the unit implies.
+
+**Grade: B is right for the loss half, over-graded for the moderation half**
+(Grade C, an unvalidated hypothesis). **No Grade A row exists in the chapter** —
+the unit has no binding instrument, and two peer-reviewed quasi-experiments
+were held at B because **their own three estimators disagree in sign on two of
+five outcomes.** That is the correct handling of a disagreeing primary.
+
+**Independence caveat, recorded rather than buried:** three of the strongest
+keys share authors, so they **extend** rather than independently replicate. One
+genuinely separate group's result corroborates (core reviewers **+6.5% review
+load, −19% own output**). Say which when citing.
+
+## C13.14 — a primary disagreeing with itself, third instance this run
+
+The 806-repository study's **discussion cites 25.1% and 25% average complexity
+increase to its own tables, while the table as printed reports 41.64%.** Use
+the table figure, record the discrepancy, and **do not let a later chapter cite
+the discussion's number as the table's.**
+
+With the "up to 15 times / up to a factor of 13" case (C12aq) and the
+irreconcilable denominators of C12ac, this is the third. **Check a figure
+against the table it claims to come from.** An internal inconsistency in a
+primary is not rare enough to treat as an anomaly.
+
+## C14.12 — nobody measures the thing the unit is named for
+
+**No published measurement that these tools increase the share of delivered
+work nobody wanted.** Every instrument in the record measures volume,
+complexity, warnings or review load. Searched: adoption quasi-experiments,
+enterprise telemetry, meta-analyses and systematic reviews, vendor
+delivery-metrics reporting, post-incident accounts.
+
+**"Building the wrong thing faster" is a value claim, and the field has no
+instrument for it.** Gap in the record, not the search. Teach the measurable
+proxies and name what they do not capture.
+
+## C12ax — the cheap step is not the expensive step
+
+The mechanism, which belongs to this volume and nowhere else: if generation is
+cheap and specification is not, **the binding constraint moves to specification
+quality**, and a team that does not notice spends its new capacity producing
+more code against an unexamined specification. This is the unit's only
+mechanism and the only part of it this volume can evidence — and **the
+specification dimension is absent from the syllabus row.**
+
+## C16v — a route that reaches refused primaries
+
+**A research group's publication PDFs on the `master` branch of its
+`*.github.io` repository**, read through `raw.githubusercontent.com` and
+extracted locally with `pdftotext`. This reached two primaries that both
+`arxiv.org` and the group's own `cmustrudel.github.io` (no DNS) refuse.
+Extends C16b beyond `_posts/`. Newly blocked: `cmustrudel.github.io`.
+`huggingface.co/papers` 404'd for three more identifiers.
+
+## C15a (extended) — SIE 617 unit 9
+
+**The row fuses two claims with different evidence and opposite directions of
+support, and quotes a sentence that is not in the cited report.** Recommended
+replacement: *"both sides measured — throughput at the unit of construction
+against rework, escape and review latency at the unit of delivery — with the
+moderation claim taught as an open question, and the specification mechanism
+named: the cheap step is not the expensive step."* The unit also implies the
+delivery system protects **against the cost**; the measured moderation says it
+protects **only the gain**.
+
+---
+
+# CANON v2.9m — SIE 615 ch9, and a sequencing defect in my volume plan
+
+## C17b — THE PLAN SPENT UNIT 9'S EVIDENCE IN UNITS 1–8
+
+SIE 615's three strongest inter-agent cases — agent-to-agent discovery
+privilege inheritance, the marketing-application token campaign, and the
+agent-intrusion rotation decision — were **all at four placements before unit 9
+was written**, which is the unit that needs them. The chapter taught them as
+constraints and evidenced its claims from protocol advisories instead.
+
+**That is a defect in my volume plan, not in any chapter.** I set a
+four-placement ceiling per volume and then briefed waves in order, with no
+reservation of a case for the unit whose subject it is. Early units spent the
+corpus's best evidence on their own arguments, legitimately, and the later unit
+inherited the bill.
+
+**The rule from now on, for units 10, 11 and 12 of every volume:** before
+briefing a wave, read the REMAINING units' rows and reserve any key whose
+subject is plainly theirs. A key reserved is stated in the brief as reserved,
+with the unit it is held for. This cannot be applied retrospectively — the
+placements are spent — but it governs the rest of the run, and a volume plan
+built again should allocate evidence to units before writing any of them.
+
+## C16h — third independent confirmation, with the sharpest instance yet
+
+Three additions, same direction: **AC-4 is absent from the LOW baseline, and
+AC-4(21) and IA-9 are in none of the three.** So **authenticated service
+identity — the first control this unit recommends — is an obligation
+nowhere.** The HIGH profile's 5.1.1 / 5.2.0 metadata mismatch recurs.
+
+Three agents, three families, three confirmations. **The catalogue is a
+vocabulary, not an obligation set**, and a chapter recommending a control
+should say whether any baseline requires it.
+
+## C13.2 and C12ap — both confirmed independently
+
+The 2026 reversal on filtering confirmed from the primary a second time, so
+C13.2's v2.9f correction is settled. C12ap confirmed in its **corrected**
+(v2.9j) form — recordable, not evaluable — with one addition: **a runtime-trace
+predicate exists, scoped to build operations with an identified monitor.**
+
+## C12ay — the smallest grant can hold the largest radius
+
+A blast radius is the set of records a compromised component can reach, and it
+is the **union of the authorities of every component that trusts it
+transitively**. So **the component with the smallest grant may hold the largest
+radius** if many components consume its output — and a privilege audit that
+ranks components by their own authority **ranks the wrong thing**.
+
+Carried at **Grade C as a composition** over three separately graded pieces
+(measured topological sensitivity; incidents where the narrow-grant component
+had the wide radius; instruments that compute only the forward direction) —
+and the chapter says so rather than implying a measurement. **That is the
+correct handling of a true claim with no single source.**
+
+## C14.13 — the field has no blast-radius arithmetic
+
+**No published method for computing a blast radius, no measurement of one for a
+named deployment, no instrument that ranks components by in-degree or by
+consumers' authorities, and no measurement of time-to-establish-reach after an
+agent compromise.** Searched: vendor writing (excluded, Grade D), trade-body
+commentary, agent-dependency-graph preprints, 2026 post-incident accounts,
+threat intelligence, the catalogues. Each gap needs the operator's own
+boundary, which is why nobody publishes it — the same structural shape as
+C14.4, C12aa and C14.3.
+
+So the unit must **supply the arithmetic**, which is a change of kind the
+specification does not signal.
+
+## C16w — two route traps worth more than the routes
+
+1. **A moved project 404s on every entry path**, because the repository changed
+   organisations — its README says so, and nothing else does. Read the README
+   before concluding a path is wrong.
+2. **`huggingface.co/papers/<id>` served two pages carrying the ABSTRACT
+   ONLY.** A 200 from that route is **not** a full read and must not be graded
+   as one. This is new and it matters: every chapter in this run has used that
+   route, and a grade of A for "read at source" is wrong if the page held only
+   an abstract. Check for body text before grading.
+
+Newly reachable: `raw.githubusercontent.com/a2aproject/A2A` (main), the 2026
+final taxonomy directory, `in-toto/attestation/main/spec/predicates/`, and
+advisory-database `2026/10` paths.
+
+## C12o × C12t — return-cycle item from this chapter
+
+`CASE-mcp-auth` sits at four placements and `placements.py` exempts it as S1,
+but under the v2.9i resolution a **multi-vendor open specification is T1 with
+no exemption** unless a named instrument incorporates it. The agent took the
+conservative reading, did not place it, and registered the A2A specification as
+T1 for the same reason. **Correct handling.** Any S1-annotated row that is a
+specification rather than a statute or regulator's instrument is over-graded
+and carries an exemption it should not.
+
+## C15a (extended) — SIE 615 unit 9
+
+The row **assumes a blast radius is a known quantity to teach**; it has no
+published definition, method or measurement (C14.13), so the unit must supply
+the arithmetic. "Trust between components" invites exhortation where the
+implementable set is four checks — and the unit should say that **the baselines
+require none of the first**. And the volume plan's sequencing defect (C17b)
+means this unit's own best evidence was spent before it.
+
+## C12o × C12t — what the v2.9i resolution costs, counted
+
+Audited across the corpus: **eleven S1-exempt rows are specifications rather
+than binding instruments**, and the exemption they carry is the one v2.9i
+withdrew. Counted honestly, worst first:
+
+- **`CASE-fhir-r4-spec` at EIGHT placements in SIE 603** — double the ceiling,
+  under an exemption it no longer qualifies for.
+- **`CASE-mcp-auth` at FOUR in SIE 615** — at the ceiling, which is why that
+  chapter's agent declined to place it.
+- `CASE-fhir-security` at three in SIE 607; `CASE-fhir-conditional-create` at
+  two in SIE 613 and one in SIE 603; `CASE-rfc8693-delegation` at two in SIE
+  603 and one each in SIE 611 and 617; `CASE-rfc8693` and
+  `CASE-fhir-search-semantics` at one each.
+
+**These are not rewritten.** The placements are spent whichever rule applies,
+and rewriting eight sections of finished chapters to satisfy a reclassification
+is the grade-inflation-in-gate-form failure with the sign flipped. `placements.py`
+now prints an explicit `?? S1 EXEMPTION UNCERTAIN` line for every such row,
+with its count and whether it is over the ceiling — because the lesson of the
+condensed-index defect is that **a loud flag is worth more than a quiet
+recount.**
+
+For the return cycle: either find the regulation that incorporates FHIR by
+reference in a named jurisdiction, cite that instrument alongside, and the S1
+grading stands; or re-site placements. The first is likely available and is the
+better fix, because the chapters' claims are about what the specification
+requires of an implementer, which is exactly what a regulation incorporating it
+makes binding.
+
+**My rule change created this, not the agents.** A rule tightened mid-run makes
+earlier work non-conforming, and that cost belongs in the record beside the
+rule.
+
+---
+
+# CANON v2.9n — SIE 613 ch9 rulings
+
+## C16h — fourth confirmation, and it qualifies my own v2.9a recommendation
+
+Three findings, read from the resolved baselines (149 / 287 / 370):
+
+1. **PE-14 is in all three baselines, and its guidance directs it "primarily"
+   at data centres and server rooms.** So the one universal environmental
+   obligation **points away from the kiosk, the corridor and the stock room** —
+   exactly where this programme's devices live.
+2. **SI-13, CP-12, CP-13 and SI-17 appear in NO baseline at any level.** That
+   **qualifies v2.9a**, where I recommended CP-12 (Safe Mode) and CP-13
+   (Alternative Security Mechanisms) as available to any volume: they are
+   available as *vocabulary*, but the whole degraded-mode family is
+   **tailoring-only**, so no chapter may present them as obligations. My own
+   recommendation needed this correction.
+3. **MA-2 is in all three and names "scanners, copiers, and printers"** — the
+   capture chain's one unambiguous obligation, and the only hook a practitioner
+   has for maintaining capture hardware.
+
+The HIGH profile's 5.1.1 title against its 5.2.0 `version` field confirmed
+independently a second time.
+
+## C12az — the capture device sets a ceiling no model raises
+
+Measured, with the conditions stated:
+
+- A single-board-computer pose study across **135 configurations at 21 °C
+  ambient** reached **77.4 °C peak with the throttle flag never raised**, and
+  the authors state long runs were untested — a latency span of **8 ms to 1,350
+  ms** across configurations.
+- An embedded accelerator over **30 minutes above 30 °C** fell **39.2 → 36.1
+  FPS**, which is **7.9%** against the paper's own stated 8–12%, and the figure
+  appears in one table only.
+- The vendor's own documentation states the trade in its own words: **"we trade
+  a short period at 1.4 GHz for a longer period at 1.2 GHz"**, with an 85 °C
+  limit and progressive throttling from 80 °C, a **shared USB and fan current
+  limit**, 4.63 V undervoltage logging, and **peripheral current invisible to
+  the power-management chip.**
+- Capture-side evidence: a **613,868-administration** barcode study; a
+  screening trial at **8.3% against 38% ungradable** (arms confounded, stated);
+  a four-service speech audit at **52.6% against 5.0%** with **capture
+  conditions unreported**, which is the chapter's point about itself.
+
+**A throttled device is an impairment, not an outage**, which connects to
+C12aa's finding that 82% of consequential events are impairments. And a
+recognition figure whose capture conditions are unreported **cannot certify a
+deployment** — the C12am argument, one layer down.
+
+## C12ba — a rendering attributing one group's figures to another's paper
+
+A search rendering attributed an 85% accuracy figure and a 5–8 m → <1 m range
+drop to a prototype evaluation. **Both are other groups' work, cited in that
+paper's discussion.** Corrected before use.
+
+Third instance of this class (with C12w's two). **A figure found in a paper's
+discussion may belong to a different study.** Check whether the paper is
+reporting or citing.
+
+Related: a multichannel-enhancement review whose **figures are internally
+inconsistent** — none asserted (C13.14's rule, fourth instance this run).
+
+## C14.14 — capture-side rates are unmeasured where deployments need them
+
+**No measured read rate for a named production RFID installation** with stated
+tag population, orientation and antenna geometry — the search returned a
+vendor application note, a patent and a 2008 pilot. **No measured error rate
+for camera-based attendance capture in a named school deployment.** Newly
+blocked and holding candidate primaries: `rfid.auburn.edu`, `www.st.com`,
+`core.ac.uk`, `digitalcommons.georgiasouthern.edu` (all 403).
+
+## C16x — routes
+
+**Newly reachable:** `raw.githubusercontent.com/raspberrypi/documentation` on
+**master** (every `develop` path 404s); `ico.org.uk/action-weve-taken/
+enforcement/<slug>/`; the three SP 800-53B resolved-profile JSON paths.
+
+## C15a (extended) — SIE 613 unit 9
+
+The row lists **seven co-equal items**, but "kiosks" is an **enclosure and a
+position**, not a device class — and the enclosure is what makes the thermal
+and power budgets measurable, so it should be named as the **unit of
+specification**. **Capture devices carry the unit's only unrepaired argument
+and belong before the accelerators.** And the laboratory's edge build asks for
+privacy-by-design and offline buffering but **no capture-side measurement**, so
+students will report the recogniser's accuracy: it should require the
+ungradable or unread fraction **measured at the installed position** first.
+
+---
+
+# CANON v2.9o — SIE 611 ch9: the regulatory unit, read at clause level
+
+## C13.15 — three specification errors in the corpus's only Grade A unit
+
+Read at source, clause by clause:
+
+1. **The annex point on education has FOUR entries, and the unit row
+   summarises three.** The omitted entry and a steering clause in another both
+   **bite in a school**. A unit teaching scope cannot omit a quarter of the
+   scope it teaches.
+2. **The row pairs the human-oversight article with the impact-assessment
+   article as if they bound one party.** They do not: the first binds the
+   **provider**, the second only **public-law and public-service deployers**.
+   A student taught them as a pair will attribute an obligation to the wrong
+   party, which is the single most consequential error available in this unit.
+3. **The dual-control provision and the minimum-log-content provision apply
+   only to one Annex III point — and it is not education.** So neither reaches
+   this programme's named high-risk domain. Two provisions this corpus has
+   leaned on do not apply where it applies them. Check scope before citing a
+   provision, every time.
+
+Canon **C13.8's identifier for the amending regulation could not be verified**
+and is asserted nowhere.
+
+## C12bb — the human-oversight provision obliges a person, not a system
+
+The question put to this chapter was whether the provision specifies anything a
+**system** must do. Answer, from the text: **no.** Its sub-paragraphs specify
+**states of a person** — understanding, awareness of automation bias, correct
+interpretation — and the deployer article puts **competence, training,
+authority and the organisation of resources** with the deployer.
+
+**So the provision creates an obligation a well-built system cannot discharge
+alone.** That is the determinism-boundary lesson in its strongest form, and far
+better teaching than a paraphrase. It also inherits unit 8's unresolved
+objection: a validator strong enough to catch what matters may have to encode
+the judgement the model supplied, and **no measured deployment exists either
+way**. Named as an open question in the chapter, not resolved.
+
+## C12bc — three instruments, three grades, and only one earns A
+
+- **The regulation: Grade A** at clause level, read at source though through a
+  rendering — the official route still returns HTTP 202 with zero bytes.
+- **The voluntary framework: Grade B from a publisher abstract**, its full text
+  unreachable on every route (C16p).
+- **The management-system standard: Grade C from renderings only.** Assert only
+  the agreeing parts — that its clauses are auditable, its Annex A control
+  count, and the Statement of Applicability — and **teach the renderings'
+  disagreement about the number of objectives as a fact about the field's
+  access to its own foundations** (C12ac).
+
+So the unit's Grade A marking is justified for one instrument of three. **A
+unit's grade is the grade of its weakest load-bearing instrument, not its
+strongest.**
+
+An oddity recorded and unresolved: the framework's own programme page **renames
+it** while its publication record keeps the original title and number. Do not
+assert either name without saying which source carries it.
+
+## C12bd — four timetable claims unverified, and the rule-making disagrees with itself
+
+Not verified, and therefore not asserted: the amending instrument's own
+official text; **whether any harmonised standard is yet officially referenced
+— the Commission's own policy page and its own FAQ disagree**; whether the
+scope guidelines exist; and the contents of a draft template. The draft
+template and a national framework draft of 2026-12-09 are registered under
+C12x with the exemption withheld.
+
+**When a regulator's own two pages disagree about whether a standard exists,
+that disagreement is the citable fact.** Do not resolve it by choosing.
+
+## C16y — routes
+
+**Newly reachable:** `digital-strategy.ec.europa.eu` (policy pages, FAQ,
+consultation listings); `artificialintelligenceact.eu/annex/<n>/` alongside
+`/article/<n>/`, with the rendering's **amendment markers** usable.
+**Newly blocked, 403:** `www.iso.org`, `airc.nist.gov`, **`tsapps.nist.gov`**
+(this settles C16m's open question and removes the route to the framework's
+full text), `ai-act-service-desk.ec.europa.eu`, `edri.org`. EUR-Lex unchanged:
+HTTP 202, zero bytes.
+
+## C15a (extended) — SIE 611 unit 9
+
+Fix the three errors in C13.15. The unit **implies the oversight article is
+dischargeable by design**; it is not (C12bb), and the honest lesson is the
+opposite. The unit's Grade A marking should fall to the weakest load-bearing
+instrument (C12bc). Unit 10's audit-evidence material is set up by the
+log-scope gap and not pre-empted.

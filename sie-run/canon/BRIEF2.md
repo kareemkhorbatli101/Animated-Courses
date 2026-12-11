@@ -124,6 +124,12 @@ A wave-2 agent lost a helper script to a sibling's identically named file.
 
 ## Hosts: verified by fetch, not by DNS and not by rumour
 
+(Added v2.9i: `raw.githubusercontent.com/opensearch-project/documentation-website`,
+`raw.githubusercontent.com/HL7/fhir/r4/source/search.html`,
+`raw.githubusercontent.com/postgres/postgres/master/doc/src/sgml/` all REACHABLE.
+Newly BLOCKED: `slsa.dev` 403, `www.alphaxiv.org` 403, `blogs.cisco.com`,
+`colab.ws`, `ora.ox.ac.uk`, `www.anao.gov.au`, `www.gwern.net`.)
+
 (Added v2.9d: `www.nist.gov/publications/...` REACHABLE — publisher abstract pages;
 a document read only there is Grade B from the abstract, not A from the text.
 `nvlpubs.nist.gov` remains dead. Newly BLOCKED: `status.claude.com` 403,
