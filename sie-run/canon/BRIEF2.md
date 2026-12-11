@@ -124,6 +124,11 @@ A wave-2 agent lost a helper script to a sibling's identically named file.
 
 ## Hosts: verified by fetch, not by DNS and not by rumour
 
+(Added v2.9d: `www.nist.gov/publications/...` REACHABLE — publisher abstract pages;
+a document read only there is Grade B from the abstract, not A from the text.
+`nvlpubs.nist.gov` remains dead. Newly BLOCKED: `status.claude.com` 403,
+`intercom.help`, `prolangs.cs.vt.edu`, `techrep.csc.ncsu.edu`, `thieme-connect.com`.)
+
 This list has now been wrong twice, in both directions, and the corrections
 cost agents real budget. The reason is worth internalising: **DNS resolution is
 not reachability.** Three hosts resolve and then refuse — one of them answers

@@ -24,10 +24,24 @@ def condense(r):
     if not c or c[0].lower().startswith(('key', 'case key')): return None
     key = c[0].strip('`')
     rest = [x for x in c[1:] if x]
-    tier = next((x for x in rest if re.fullmatch(r'[PFMTS]\d(/\w+)?', x)), rest[0] if rest else '')
-    grade = next((x for x in rest if re.fullmatch(r'[ABCD](/[ABCD])?', x)), '')
-    subj = max((x for x in rest if x not in (tier, grade)), key=len, default='')
-    return f"- `{key}` {tier} {grade} — {subj[:110]}"
+    # A tier cell reads "T1 (published commercial and technical terms)" and a
+    # grade cell reads "A as documentation of the terms as published, consulted
+    # 2026-12-10; D for any availability claim". fullmatch found neither, so
+    # the GRADE WAS SILENTLY DROPPED from every condensed line and the tier
+    # survived only by the rest[0] fallback. Eleven rows in one chapter were
+    # then re-graded upward by an agent drafting a reuse from this index --
+    # C17a's defect in another costume: the index looked authoritative and
+    # was lossy. Match on the leading token instead, and carry the grade
+    # qualifier and the consultation date, because a reuse needs to know how
+    # strong the row was and when it was last checked.
+    tier = next((x for x in rest if re.match(r'^[PFMTS]\d\b', x)), rest[0] if rest else '')
+    graw = next((x for x in rest if re.match(r'^[ABCD]\b|^[ABCD]/[ABCD]\b', x)), '')
+    grade = graw[:70].rstrip(' ,;') + ('...' if len(graw) > 70 else '')
+    date = ''
+    m = re.search(r'\b(20\d\d-\d\d(?:-\d\d)?)\b', r)
+    if m: date = f" [{m.group(1)}]"
+    subj = max((x for x in rest if x not in (tier, graw)), key=len, default='')
+    return f"- `{key}` {tier} | {grade or 'GRADE NOT RECORDED - re-read the chapter'}{date} — {subj[:110]}"
 
 for vol, chs in sorted(vols.items()):
     chs.sort()

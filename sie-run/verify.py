@@ -75,6 +75,12 @@ def check(path):
     # "thousands of organizations" are all compliant, and flagging them trains
     # agents to misquote their sources.
     tq = re.sub(r"[\"“][^\"”]{0,400}[\"”]", " ", tb)
+    # Same principle as C6a, extended: a URL path and an inline-code span are
+    # addresses and identifiers, not prose. "prompt-injection-defenses" is the
+    # real path of a cited page; respelling it to pass a spelling check makes
+    # the citation wrong, which is a worse defect than the one being checked.
+    tq = re.sub(r"`[^`]{0,200}`", " ", tq)
+    tq = re.sub(r"\bhttps?://\S+|\b[a-z0-9.-]+\.(?:com|org|net|gov|edu|io|ai|eu|uk)\S*", " ", tq)
     for u in US:
         if re.search(r"\b" + u.strip().lower(), tq): w.append(f"D-style: US spelling '{u.strip()}'")
     if not any(s in t for s in SANDBOX): f.append("C-sandbox: no sandbox system used")

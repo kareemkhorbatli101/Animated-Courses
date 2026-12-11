@@ -2144,3 +2144,574 @@ period-close journal whose narrative is generated before the entry commits —
 the floor has acquired the endpoint's availability and the slogan is false. It
 fails for exactly the LEDGERWORKS and CARELINE configurations the unit names.
 Teach it as a test, not an assertion.
+
+---
+
+# CANON v2.9b — C14.1 narrowed, and C14.4 closed as an absence
+
+## C14.1 (narrowed — my entry was too strong)
+
+C14.1 said "no leakage rate of any kind". That overstates the absence, in the
+opposite direction from my usual error. Rates **do** exist:
+
+- over **fixtures** — a published framework computes chunk-cumulative leakage
+  as ROUGE-L recall at thresholds 0.3/0.5/0.7/0.9 against the chunks the
+  pipeline itself retrieved, with **no judge**, over six attacks × fourteen
+  models × four public corpora;
+- over **externally enumerable populations** — configuration-prevalence rates
+  with a stated denominator.
+
+What does not exist is a rate with **a real query population and a real
+entitlement baseline**. Narrow the claim to that. An absence overstated is
+still a defect, and a chapter that inherits the broad form will be corrected
+by the first reader who opens the framework.
+
+## C14.4 — closed, as a finding rather than a citation
+
+**Third attempt, failed, and now closed.** No published leakage rate measured
+on a named system with a stated query population exists in the public record.
+The search covered leakage-evaluation frameworks and repositories,
+membership-inference and extraction work on retrieval datastores, published
+corpora carrying an entitlement model, deployment guidance from three platform
+vendors, practitioner harnesses and commercial evaluation packs, public
+adversarial-exercise reports, and audit-office and DPA reporting on named
+assistant deployments in four jurisdictions.
+
+**Which component is missing, precisely** — this is the part worth carrying:
+the **denominator** is attack attempts against a fixture, not queries drawn
+from a population; the **entitlement baseline** is synthetic where it exists at
+all (one published corpus states it holds no real documents, ACLs or
+identities); and the **measurement point** is string overlap, with no
+entitlement judgement and no agreement statistic.
+
+**The decisive demonstration that the figure is not a system property:** on one
+corpus and one model, the same framework's cumulative leakage moves from
+0.6%/0.2%/0.2% under its default instruction to **47.8–59.6% under two
+adversarial instruction sets**. A leakage figure describes an attack
+configuration unless its sampling frame says otherwise.
+
+Corroborated from the other end: a state audit office found a named deployed
+assistant running without monitoring controls, so the per-query record such a
+rate requires does not exist where the measurement would have to be taken.
+**The gap is in the record, not in the search.** No further attempt.
+
+## C12ab — an attack and a measurement stop at different times
+
+An attack stops when it succeeds; a measurement stops when the frame is
+covered. So adversarial querying does not produce a rate — **the sampling
+frame produces the denominator**, and querying without one produces a tally.
+Any laboratory that turns students loose on a leak hunt yields tallies unless
+the frame (entitlement boundaries × retrieval constructs, with per-cell
+budgets) is signed off **before** the attack, and zero-finding cells are
+reported as upper bounds (≈3/n) rather than as zeros.
+
+Related, and now evidenced: no published agreement statistic for leakage
+judgement exists anywhere, so a rubric requiring one is **derived from
+retrieval-assessment practice and must be labelled derived**, not evidenced.
+
+## C12ac — three renderings, three denominators, one numerator
+
+A 2023 public red-team exercise is reported with a single numerator (2,702) and
+three irreconcilable denominators across three renderings: 15.5% implying about
+17,400, and a slide deck's 45.39% where the division yields 42.3%. The
+originating report is unreachable. **Assert no figure from it.** The
+disagreement is the teachable content — the field's own flagship exercise
+cannot be cited to a rate.
+
+## C15a (extended) — SIE 607 unit 8
+
+The row pairs "adversarial querying as a measurement method" with "defining and
+reporting a leakage rate" as though the first produced the second. It does not
+(C12ab). The laboratory row and the team assignment should require the sampling
+frame signed off before the attack. The assessment weights 35% on "measured
+leakage" without requiring the judgement rubric or an agreement statistic —
+which is exactly the component the literature omits, so students will omit it
+too. And the unit should name the **index** as a measurement surface in its own
+right: embedding inversion and membership inference make a retrieval-time
+filter a non-boundary, which is architectural, not a caveat.
+
+---
+
+# CANON v2.9c — SIE 603 ch8 rulings
+
+## C12ad — a rate is a property of four things, and two primaries prove it
+
+Two peer-reviewed comparisons of deterministic against probabilistic record
+linkage reach **opposite conclusions**: deterministic sensitivity 95.3% against
+probabilistic 87.2% on 43,825 records with manual review as the gold standard,
+against deterministic 34.67% on a Sydney cohort with probabilistic as the
+reference. The cause is reference standard, rule design and missingness. One
+dataset, unchanged, gave duplicate rates of **21.3% (9,318) and 19.5%
+(8,560)**.
+
+So a duplicate or match rate is a property of **dataset + rule + threshold +
+reference standard**, and a bare rate is an incomplete statement. Generalise
+this beyond linkage: wherever two studies on comparable populations disagree,
+look for the reference standard before looking for the better study.
+
+**The blocking-key ceiling is quantifiable:** 15.7% of deterministic-only links
+disagreed on sex, and sex formed half the probabilistic blocking key — those
+links are unrecoverable **at any threshold**. A threshold cannot repair a
+blocking decision.
+
+And the official guidance supplies the strongest clause: three clusterings with
+"identical match rates, precision and recall but different implications for
+analysis", with the F-measure "not recommended".
+
+## C12ae — the measured cost is to the analytic layer, not the AI layer
+
+The claim that master-data debt costs "any AI layer built on top" is
+**unmeasured**. What exists measures document corpora (byte-exact deduplication
+at 0.16% / 24.03% / 80.34% across three corpus regimes, where redundancy "did
+not improve correctness") or supplies statistical estimates; the remainder is
+Grade D vendor assertion.
+
+What **is** measured, and is stronger teaching material: a matching-rule choice
+moved standardised incidence ratios from **1.45 (1.33–1.59) to 0.46
+(0.37–0.58)** — inverting the sign — with a sensitivity differential between
+the cohorts being compared (32.77% against 42.03%). That is selection bias, not
+noise. A reconciliation rule is an analytic instrument.
+
+Also absent: **no measured duplicate rate for a named production master file**
+in the public audit record. Three independent 2025–26 audits name the master
+file as a control object; none quantifies it.
+
+## C12af — a contradiction about legal status is not a reconciliation problem
+
+A custody or guardianship contradiction in a records system is **not** a
+master-data conflict to be resolved by a rule. The regulator requires parental
+responsibility to be clarified before responding, and a dispute about who is a
+parent is for the courts. **No confidence score transfers that jurisdiction to
+a database.** Route such a class by consequence and forbid rule-based
+resolution at any score.
+
+This is the general form, and it belongs wherever reconciliation appears: some
+conflicts are not low-confidence versions of resolvable conflicts. They are
+determinations the system has no authority to make, and a high score is
+irrelevant rather than reassuring.
+
+## C13.13 — a widely circulated misreading students will arrive with
+
+A February 2026 study of duplicate charts (adjusted odds ratio 4.7 for
+mortality, propensity-matched 1,698 against 4,388) was rendered in the general
+press as a "5-fold heightened risk of death" on an 11% baseline. **An odds
+ratio does not license that.** The misreading is in circulation; teach the
+distinction where the case is placed rather than repeating either form.
+
+## C15a (extended) — SIE 603 unit 8
+
+"Why the same customer exists four times" invites a count the unit's own result
+forbids — **four is a property of the rule that counted**. Rewrite the row as
+"the measured cost to the analytic layer, and the unmeasured cost to the AI
+layer", which is what the evidence supports.
+
+---
+
+# CANON v2.9d — SIE 605 ch8 rulings
+
+## C16p — one host added, one still dead
+
+**`www.nist.gov/publications/...` is reachable** and was not on any host list.
+Add it: it serves publisher abstract pages for NIST documents, which is a route
+to a citable record when the full text is unavailable. `nvlpubs.nist.gov`
+remains dead, so a NIST document reached only through the publisher page is
+**Grade B from the abstract**, not A from the text — record which you read.
+`huggingface.co/papers` 404'd twice more, holding C16e's rate.
+
+## C12ag — the item count is the hard part, not the construction
+
+The received teaching is that building a task-level evaluation is difficult.
+The measured answer is that **building it is easy and powering it is not**: to
+distinguish two models at a stated confidence on a realistic effect size takes
+hundreds to thousands of items, so **most bespoke enterprise comparisons are
+unresolvable at the sizes teams actually build**. A laboratory exercise should
+therefore end in a **resolution ratio** — can this comparison be resolved at
+all, at this item count — rather than in a verdict naming a winner.
+
+State the arithmetic and label it constructed (P5). It is not an empirical
+finding and must not be dressed as one.
+
+## C12ah — name the mechanism or teach nothing
+
+"Benchmark scores mislead" is unfalsifiable as taught and lets a student pass
+by distrusting benchmarks generally. Five mechanisms are separately measured
+and a chapter should make the student name **which one** breaks a given
+transfer claim: construct validity (a review of 445 benchmarks); contamination
+and memorisation; prompt-format and option-order sensitivity, where the same
+model on the same items moves substantially; saturation and ceiling effects (a
+60-benchmark study); and a single number reported without an interval over a
+small item set.
+
+Generalise the rule: wherever this corpus teaches that a class of evidence
+misleads, it names the mechanism, or it is not teaching.
+
+## C14.3 (confirmed, second independent search)
+
+No published measured error rate for a language-model function on **a named
+operator's own records**, with a sampling frame and an interval, exists in the
+public record. This search covered enterprise benchmark suites, the metrology
+literature, vendor tooling and national algorithmic-transparency registers. The
+gap stands, and it is the same shape as C14.4's: the field asks practitioners
+to report a figure that no published deployment demonstrates.
+
+Excluded: a circulating figure for the problematic share behind a benchmark's
+Verified revision — the originating statement could not be located.
+
+## C15a (extended) — SIE 605 unit 8
+
+The row treats construction as the hard part (C12ag) and names no mechanism
+(C12ah). Both belong in the specification row. The laboratory should end in a
+resolution ratio, not a verdict.
+
+---
+
+# CANON v2.9e — SIE 601 ch8 rulings
+
+## C14.8 — the pre-mortem's evidence base, characterised once so no chapter re-searches it
+
+The pre-mortem is taught everywhere in project practice. Its measured base is
+**three studies, none of which measures a project outcome**:
+
+- 1989, the prospective-hindsight origin — measures **reasons generated**;
+- 2010, **n = 178 students** — measures **plan confidence**;
+- 2016, **n = 101 practitioners** — measures **risks identified**.
+
+**No study of the pre-mortem's effect on project outcomes exists.** The widely
+circulated "30 per cent" prospective-hindsight figure is carried **unverified**
+— no rendering located even states the 1989 study's population. Do not assert
+it; where it must appear, mark it as a circulating figure whose source cannot
+be checked.
+
+Consequence for teaching: the pre-mortem is **a generator of candidate failure
+conditions, not a method co-equal with scope definition**. Order the unit scope
+→ failure definition (a Grade C argument) → pre-mortem (subordinate
+facilitation), and supply the conversion step from a risk list to a
+scope-bearing condition, which no published treatment provides.
+
+## C14.9 — nobody states a success criterion in advance, outside trial registries
+
+**No published non-clinical deployment that stated a verifiable success
+criterion before go-live and then reported against it could be located.** The
+single instance found is a clinical one, and it exists **because a trial
+registry compelled the pre-statement**.
+
+That is the finding, and it is a strong one: the pre-registration this field
+asks of practitioners happens in practice only where an external register
+forces it. A programme teaching pre-stated success measures should say that no
+voluntary instance is on the public record, and that the mechanism which
+produces them is compulsion, not professional norm.
+
+Also absent: **no measurement that a written termination criterion changes any
+outcome.** Three gaps in one unit, all written as findings with their searches.
+
+## C12ai — a failure rate counts something; make the student ask what
+
+Units teaching project failure must include an element on **interrogating a
+published failure rate**, because students arrive carrying several. A rate
+needs its failure definition and its denominator beside it or it supports
+nothing. This is the C12ah rule (name the mechanism) applied to survey figures.
+
+## C16q — hosts from this chapter
+
+Newly blocked: `colab.ws` (no DNS); `ora.ox.ac.uk`, `dlab.sauder.ubc.ca`,
+`insidegovuk.blog.gov.uk`, `www.anao.gov.au`, `www.gwern.net`,
+`idl.iscram.org` (403). `www.oecd.org` 403 on publication-chapter paths (C16g);
+take no claim from it. A **guessed** SP 800-53B profile path 404s — so make no
+baseline claim without the profile in hand, exactly as C16h requires.
+
+**Newly confirmed reachable and useful:** `www.gov.uk` serves a government
+coding-assistant trial findings report and the Magenta Book AI evaluation
+supplement **in full**. The OSCAL route reaches SA-4, PM-6 and CA-7 cleanly.
+
+## C15a (extended) — SIE 601 unit 8
+
+The unit presents the pre-mortem as co-equal method; on the evidence it is
+subordinate (C14.8). It has no element on interrogating a published failure
+rate although earlier units guarantee students arrive with several. And the
+laboratory's pre-mortem workshop has no conversion step, so it will produce
+risk lists rather than scope-bearing conditions.
+
+---
+
+# CANON v2.9f — SIE 611 and SIE 615 ch8 rulings
+
+## C13.2 — SUPERSEDED by its own source, and the correction runs the other way
+
+C13.2 forbade the claim that the taxonomy says input and output filtering is
+not the control. That was correct of the 2025 edition and is **false of the
+2026 one**. Excessive agency moved **LLM06 → LLM03**, published **2026-08-04**;
+the three root causes survive verbatim; and the 2026 text states that
+sanitising inputs and outputs **"is not a root control for Excessive Agency"**,
+dropping sanitisation from its mitigation list.
+
+So the forbidden claim is now **supportable — cited to the 2026 text with the
+edition named**. This is the fifth correction to my canon and the first that
+runs in the opposite direction: I had over-restricted rather than overstated. A
+canon entry can expire because its source was revised, so **date every
+taxonomy citation by edition**, and a chapter inheriting an undated entry is
+inheriting a claim about a document that no longer says that.
+
+Mitigation 7, complete mediation, gives the architectural answer in the
+primary's own words: **"Implement authorization in logic rather than relying on
+an LLM to decide if an action is allowed or not."**
+
+One qualification the brief needed: filtering is the wrong **root** control and
+a legitimate **frequency** control. Say which.
+
+## C16h — confirmed independently, twice, and it keeps getting worse
+
+Two agents resolved the SP 800-53B baseline profiles separately. Baselines run
+**149 / 287 / 370** controls by impact level. Findings to carry:
+
+- **AC-6 least privilege is absent from the LOW baseline.**
+- **SA-8(24) is in none of the three.**
+- **SR-4 Provenance, AC-16 and SA-8(24) appear in neither the moderate nor the
+  high profile** — so the provenance control that recovery depends on is
+  **tailoring-only**, not an obligation.
+- CP-10 and CP-10(2) are in both; CP-10(4) and AU-10 are high only.
+
+**A route trap:** the high profile's metadata titles it revision **5.1.1**
+while its `version` field reads **5.2.0**. Check the field, not the title, and
+record which you read.
+
+The pattern is now established beyond argument: **the obvious reading of the
+catalogue errs in the direction that flatters the design.** Citing a control is
+not citing an obligation.
+
+## C12aj — susceptibility and persistence rank differently, and procurement reads the wrong column
+
+Ranking four models by attack susceptibility and by poison persistence gives
+**different orderings**: 26.7% attack success with **96.7% persistence**
+against 46.7% success with **73.3% persistence**. A buyer selecting on
+susceptibility buys the worse outcome on persistence.
+
+Generalise it: **two metrics of one hazard can rank the same candidates in
+opposite orders**, and the one a procurement process happens to publish is not
+therefore the one that matters. Wherever this corpus names a selection
+criterion, it says what the criterion does not rank.
+
+## C12ak — detection of poisoned memory is a budget, not a detector
+
+Content-based detection measures **0.00 eradication on three of five poison
+classes**, and the only published benign-traffic false-positive range is
+**25–58%**. So the teachable content is a false-positive budget and a sampling
+regime, not a classifier. The entangled poison class scores **0.00 for every
+provenance- and content-based procedure** tested.
+
+**Attribution is the missing clause**, and it bounds the other three: if memory
+writes are not attributable to a request, a model version and a provenance,
+recovery is guesswork, which makes attributable writes a **security**
+requirement. Teach the order **persistence, attribution, detection, recovery**.
+
+## C12al — the field's only measured recovery result is one person's benchmark
+
+A single measured recovery result exists: 30 poisons across 5 classes against 7
+procedures, best recovery completeness **0.711**, with both degenerate
+procedures scoring zero by construction. It is a **single-author, conflicted
+benchmark**, and its winning procedure was scored against **oracle provenance
+labels its own reference implementation does not guarantee**. Cite it at that
+strength and no higher, and name the conflict in the register row.
+
+**Cite the dated results file, never the front page:** the project's README
+still advertises the superseded v0.3 pair (0.64 / 0.036) against v0.4's
+**0.711 / 0.037**. A repository's landing page is marketing for its own
+earlier numbers.
+
+Three record gaps confirmed, each a gap and not a search failure: **no
+dwell-time measurement** between a poisoned write and its discovery in any
+production deployment; **no precision/recall for a poisoned-memory detector on
+operator production traffic**; and **no first-hand operator post-incident
+account of recovering a poisoned agent memory** with a method and a
+verification step. A field teaching detection with no published recovery is
+teaching half a control.
+
+## C14.3 (holds, third independent search) — guardrail false-negative rates
+
+No published measurement of a guardrail's false-negative rate over **a named
+deployment's own traffic**, with a stated denominator and labelling procedure.
+What exists is adversarial test-set evaluation, plus vendor guidance telling
+operators to generate the figure themselves in logging-only mode. **The gap is
+structural: the denominator is the operator's own traffic**, which nobody
+publishes. Same shape as C14.4 and C12aa.
+
+Unverifiable and registered at C with the flag: a study's claim that a
+*defended* attack rate exceeded the *undefended* rate — both venues
+unreachable. Excluded outright: a chained-accuracy calculation (arithmetic
+dressed as measurement) and a low-authority post on unreported false negatives.
+
+## D-gate — the spelling check exempts URLs and inline code
+
+A US spelling inside a cited URL path (`.../prompt-injection-defenses`) failed
+the gate, and respelling it would have made the citation wrong. The check now
+strips inline-code spans and URL-like tokens before matching, on the same
+principle as C6a: **an address is an identifier, not prose.** Regression-tested
+against all 56 prior chapters: 56/56 still pass.
+
+This is the second defect of this class in the gate. Both had the same shape —
+a check that punished accurate citation. **A gate that trains agents to
+misquote their sources is worse than the error it catches.**
+
+## C15a (extended) — SIE 611 and SIE 615 unit 8
+
+- **SIE 611 unit 8**'s evidence note asserts the taxonomy says filtering is not
+  the control. That needs **a date and an edition**, not deletion: false of
+  2025, true of 2026. And unit 1's indicative content still says "what the four
+  quadrants mean in practice" — six cells. The unit puts the architectural
+  answer last where the hardest content is **the objection to it**: a validator
+  able to reject what matters may have to encode the judgement the model was
+  brought in to supply, and no measured deployment exists in either direction.
+  That objection should be the unit's named open question; a student leaving
+  with the four elements and not the objection cannot answer an auditor's first
+  question.
+- **SIE 615 unit 8**'s three clauses are not co-equal and the order misleads.
+  "Recovery" gets one word and is the only unwritten stage — it should be half
+  the unit. Add **attribution**. And the ingress path the specification implies
+  (the agent writing its own store) is the one the controlled evidence says is
+  **hardest** to exercise.
+
+---
+
+# CANON v2.9g — SIE 613 and SIE 617 ch8 rulings
+
+## LEDGER DEFECT, FIXED — the condensed index was dropping every grade
+
+`condense()` matched the grade cell with `fullmatch(r'[ABCD](/[ABCD])?')`. Real
+grade cells are prose — "A as documentation of the terms as published,
+consulted 2026-12-10; D for any availability claim" — so **no cell ever
+matched and the grade was silently dropped from every condensed line.** The
+tier survived only by a fallback.
+
+An agent drafting reuses from that index then **over-graded eleven rows**,
+seven from C to B and one from C to D, and had to re-align them all against the
+earlier chapters. **This is C17a in another costume: an index that looked
+authoritative and was lossy.** Now fixed — the condensed line carries the tier,
+the grade with its qualifier, and the consultation date, and prints
+`GRADE NOT RECORDED - re-read the chapter` rather than nothing when it cannot
+find one. A silent omission in a pipeline is worse than a loud gap, because the
+omission reads as "no constraint".
+
+## C13.11 — escalation condition met
+
+The three recovery percentages (99.75 / 99.36 / 96.88) are still unverified
+after a **fourth** wave of attempts. C13.11's own escalation clause therefore
+fires: they are a **full corrections-register item**, not a pending lead. Place
+them nowhere until a primary is read.
+
+Related: the paper the SIE 613 specification cites for edge measurement is the
+sustained-load and thermal study, **unreachable on every route**, and its
+renderings disagree on the headline degradation — **44% (40.35 → 22.56 tok/s)
+against 41.5%**. No figure asserted (C13.12). The specification's energy
+figures rest on those same renderings and inherit the problem.
+
+## C12am — a certification floor is a specification, not a measurement
+
+The device-class floor (40+ TOPS, 16 GB, 256 GB) states **no workload, no
+precision, no sequence length and no duty cycle**, gates features by component
+vendor *inside* the certified class, and says "requirements may change over
+time". The best audited client benchmark excludes its warm-up from the score,
+defaults to **5 s between iterations**, varies model format and stack by
+vendor, and **measures no task accuracy anywhere in its documented
+configuration surface**.
+
+So "certification thresholds against measured benchmarks" is not a thing that
+can be done: an arithmetic-rate specification and a speed benchmark on a
+thermally recovered machine cannot certify a deployment. **Teach the clause as
+a protocol for generating the missing figure** — the same change of kind C14.5
+forced on SIE 607 unit 5.
+
+**No sustained-load or duty-cycle measurement exists for the certified
+personal-computer class** — the devices a kiosk or capture station is built
+from. Three device studies exist (two handset, one edge) plus a thermal study;
+none covers that class. Gap in the record.
+
+## C12an — the unit of acceptance decides the quantisation argument
+
+Field-level accuracy **0.95** with whole-document validity **0.01 and 0.03** on
+two 3.8B models, and 0.96 against **0.52** at 27B. One instrument, two units of
+acceptance, opposite verdicts. **Name the unit of acceptance — field or
+document — before any accuracy figure is quoted**, and note that the one 2026
+instrument built for this task does not vary precision, so no measurement of
+quantisation effect on whole-document validity exists at all.
+
+## C12ao — on-device moves the dependency, and the vendor's own docs prove it
+
+The platform vendor's on-device documentation gives a **4,096-token window with
+everything counted against it**, three model versions updated with the OS,
+three availability failure states including "unavailable for an unknown
+reason", an instruction to "handle behavioral changes" and to record the prior
+version's outputs because the old model survives only in a beta programme —
+and, decisively, **a server-side prompt fetch as the documented remedy for an
+on-device model's update path.**
+
+So on-device inference exchanges an availability risk for **a version clock the
+operator does not own**, and the vendor's own remedy is a network dependency.
+Any syllabus framing on-device as the answer to unit 7's availability problem
+must say that.
+
+## C12ap — the attestation formats cannot record model provenance, with one exception
+
+Read at source: in-toto's vetted predicate index has **no predicate for model,
+prompt or specification**, and subjects are "matched purely by digest". SLSA
+Provenance is a build model with **no author field**, and its extension rule
+requires an attestation with an extension absent to read **identically** to one
+whose extension is ignored — so a model id recorded there is **ignorable by
+design**, while putting it in `externalParameters` risks rejection. CycloneDX
+1.6 can describe a model as a component but cannot relate it to output, and
+`metadata.tools` is the provenance of the BOM, not of the code.
+
+**The one exception: SPDX 3.0's `CreationInfo.createdUsing` (type `Tool`),
+which is optional, while `createdBy` (Agent) is mandatory.** No prompt or
+specification field exists anywhere in any of them.
+
+C12w independently confirmed by the SLSA purpose text: **provenance attests a
+build path, never behaviour.**
+
+## C16h — third independent confirmation, and the strongest form yet
+
+**SR-4 Provenance and all four of its enhancements appear in none of the three
+SP 800-53B baselines, at any impact level.** AU-10 and AU-9(3) are HIGH only;
+CM-3 is absent from LOW. So **"the catalogue requires provenance records" is
+unsupported by any baseline** — which is the exact claim a provenance chapter
+most wants to make.
+
+Three agents have now confirmed this independently on three different control
+families. Treat it as settled.
+
+## C16r — route traps and hosts
+
+**`slsa.dev` is 403 on the CONNECT tunnel** and holds the final v1.0 text. The
+SLSA repository serves **no `provenance.md`** under `docs/spec/v1.0`, `v1.1`,
+`v1.2` or `draft`, on `main` or `master`: only a **commit-pinned `v1.0-rc2`**
+path resolves, so cite the RC and do not assert final field names.
+`www.alphaxiv.org` is 403.
+
+**Newly reachable:** `developer.apple.com` on
+`/tutorials/data/documentation/….md` (the `/documentation/….md` form
+301-redirects to it, and it serves full article and symbol text);
+`raw.githubusercontent.com/mlcommons/mlperf_client/` on both branches;
+`in-toto/attestation` (main); `spdx/spdx-3-model` (main);
+`CycloneDX/specification` (**master, not main**); `HL7/fhir`
+`r4/source/provenance/*.xml`.
+
+A search rendering attributed valid build provenance to a 2026 registry
+compromise whose review sits on a blocked host. **Not cited** — C12w records
+that exact misattribution happening once already.
+
+## C15a (extended) — SIE 613 and SIE 617 unit 8
+
+- **SIE 613 unit 8**: the second clause cannot be done as written (C12am);
+  teach it as a protocol. Name the **unit of acceptance** explicitly (C12an) —
+  that single distinction carries the whole quantisation argument. And the
+  on-device-as-answer framing needs the version-clock correction (C12ao). The
+  unit's Grade C marking is **half right**: justified for the certification
+  half, too pessimistic for the constraint half, where three Grade A rows come
+  from vendor and benchmark documentation read at source.
+- **SIE 617 unit 8**: "why this matters at audit" **points at the thinner half
+  of its own evidence** — the only measured cost evidence in the corpus comes
+  from security response, not audit. And the unit reads as one activity where
+  the material holds **three reader questions** whose records differ in key,
+  granularity and holder; a student taught one activity builds the maintainer's
+  record and believes the responder is served. Name the three readers.
+  **No post-incident account anywhere shows recorded provenance bounding a
+  blast radius with a figure**, and no measurement exists that a generation
+  provenance record has ever been used to answer a question.
