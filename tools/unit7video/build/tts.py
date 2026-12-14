@@ -136,9 +136,30 @@ def align(disp, spoken_words):
 # Synthesis
 # --------------------------------------------------------------------------
 
-async def synth_one(utt, outdir, sem, attempts=10):
+def rate_ladder(rate):
+    """Rates to try for one utterance, in order.
+
+    The service fails with NoAudioReceived for particular (text, rate) pairs
+    and stays failing for them, while a rate one or two percent away answers
+    straight away. One percent of speaking rate is inaudible, so walking the
+    neighbours costs the listener nothing and rescues the render. The base
+    rate is tried several times first, since most failures are transient.
+    """
+    m = re.match(r"^([+-]?\d+)%$", str(rate).strip())
+    if not m:
+        return [rate] * 10
+    base = int(m.group(1))
+    ladder = [rate] * 4
+    for d in (1, -1, 2, -2, 3, -3):
+        ladder.append(f"{base + d:+d}%")
+    return ladder
+
+
+async def synth_one(utt, outdir, sem, attempts=None):
     path = os.path.join(outdir, "audio", utt["id"] + ".mp3")
     spoken = to_spoken(utt["text"])
+    ladder = rate_ladder(utt.get("rate", "+0%"))
+    attempts = attempts or len(ladder)
     last_err = None
 
     for attempt in range(attempts):
@@ -147,7 +168,7 @@ async def synth_one(utt, outdir, sem, attempts=10):
                 comm = edge_tts.Communicate(
                     spoken,
                     utt["voice"],
-                    rate=utt.get("rate", "+0%"),
+                    rate=ladder[min(attempt, len(ladder) - 1)],
                     pitch=utt.get("pitch", "+0Hz"),
                     boundary="WordBoundary",
                 )
