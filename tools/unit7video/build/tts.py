@@ -11,6 +11,7 @@ import asyncio
 import difflib
 import json
 import os
+import random
 import re
 import ssl
 import subprocess
@@ -135,7 +136,7 @@ def align(disp, spoken_words):
 # Synthesis
 # --------------------------------------------------------------------------
 
-async def synth_one(utt, outdir, sem, attempts=4):
+async def synth_one(utt, outdir, sem, attempts=10):
     path = os.path.join(outdir, "audio", utt["id"] + ".mp3")
     spoken = to_spoken(utt["text"])
     last_err = None
@@ -166,8 +167,15 @@ async def synth_one(utt, outdir, sem, attempts=4):
                     f.write(buf)
                 break
             except Exception as e:  # noqa: BLE001 - retry any transport failure
+                # The service returns NoAudioReceived unpredictably: the same
+                # text and rate can fail three times and then succeed, and a
+                # string one character shorter can fail where the longer one
+                # worked. It is not the text and not the rate, so the only
+                # cure is to keep asking, backing off with jitter so a batch
+                # does not retry in lockstep.
                 last_err = e
-                await asyncio.sleep(1.5 * (attempt + 1))
+                delay = min(1.5 * (2 ** attempt), 20.0)
+                await asyncio.sleep(delay * (0.7 + 0.6 * random.random()))
     else:
         raise RuntimeError(f"TTS failed for {utt['id']}: {last_err}")
 
