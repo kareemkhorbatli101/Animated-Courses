@@ -70,6 +70,11 @@ tools/cyberpack/out/
 # Slow editions are derived from the normal lesson by build/make_slow.py
 tools/unit7video/content/*_slow*.json
 
+# Basic-B1 editions are derived by their own script under tools/*/simple/,
+# for the same reason: a correction to the source lesson must not leave a
+# derived edition behind saying something else.
+tools/unit7video/content/*_b1.json
+
 # Unit 8 pack build output (docx is regenerated from pack.py)
 tools/alhasan8pack/out/
 
