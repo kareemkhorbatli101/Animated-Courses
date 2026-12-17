@@ -1,0 +1,134 @@
+/* TOEFL iBT 2026 - this course's own styles (tools/toefl/assets/tfl.css).
+   Strand colours read from the book's own section banners (Unit 1). */
+:root { --tR: #2f6db5; --tL: #c97730; --tS: #1f7a68; --tW: #6d3f80; --tInk: #343a78; }
+
+/* section banner (built from structure; the book's banners are pictures) */
+.tfl-banner { display: flex; align-items: center; gap: 14px; border-left: 6px solid var(--tc, var(--tInk));
+  background: var(--surface-2, #f4f5fb); border-radius: 10px; padding: 12px 16px; margin: 4px 0 14px; flex-wrap: wrap; }
+.tfl-banner .k { font: 700 13px/1.2 system-ui; letter-spacing: .06em; color: var(--tc); text-transform: uppercase; }
+.tfl-banner .t { font: 700 20px/1.25 system-ui; color: var(--text, #222); }
+.tfl-banner .task { margin-left: auto; background: var(--tc); color: #fff; border-radius: 999px; padding: 6px 14px;
+  font: 700 14px system-ui; }
+.tR { --tc: var(--tR); } .tL { --tc: var(--tL); } .tS { --tc: var(--tS); } .tW { --tc: var(--tW); }
+
+/* skill box */
+.tfl-skill { border: 2px solid var(--tc, var(--tInk)); border-radius: 10px; padding: 10px 14px; margin: 2px 0 6px; }
+.tfl-skill b.h { display: block; color: var(--tc, var(--tInk)); margin-bottom: 4px; }
+.tfl-skill ul { margin: 4px 0 0 18px; padding: 0; } .tfl-skill li { margin: 3px 0; }
+
+/* study / exam switch */
+.tfl-mode { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 0 0 12px; }
+.tfl-mode .btn.on { background: var(--tInk); color: #fff; border-color: var(--tInk); }
+.tfl-note { margin-top: 6px; font-style: italic; }
+
+/* word lists */
+.tfl-cover { display: inline-flex; gap: 8px; align-items: center; margin: 0 0 10px; font-weight: 600; cursor: pointer; }
+.tfl-words { display: grid; grid-template-columns: 1fr; gap: 4px; }
+@media (min-width: 760px) { .tfl-words { grid-template-columns: 1fr 1fr; column-gap: 18px; } }
+.tfl-word { display: grid; grid-template-columns: auto minmax(90px, auto) 1fr auto; gap: 8px; align-items: center;
+  border-bottom: 1px solid var(--line, #e3e5ee); padding: 4px 0; }
+.tfl-w { font-weight: 700; } .tfl-g { color: var(--text-2, #555); }
+.tfl-words.covered .tfl-g:not(.shown) { color: transparent; background: var(--surface-2, #eef0f7); border-radius: 6px;
+  cursor: pointer; min-height: 1.4em; }
+.tfl-knew.on, .tfl-knew[aria-pressed="true"] { background: var(--ok, #1d7a3a); color: #fff; border-color: var(--ok, #1d7a3a); }
+
+/* Complete the Words: one box per missing letter */
+.tfl-ctest { line-height: 2.3; font-size: 17px; }
+.tfl-gap { white-space: nowrap; border-radius: 6px; padding: 1px 2px; }
+.tfl-stem { font-weight: 600; }
+.tfl-cell { width: 1.25em; height: 1.55em; text-align: center; font: 600 17px/1 ui-monospace, Consolas, monospace;
+  border: 0; border-bottom: 2px solid var(--tR); background: var(--surface-2, #f1f4fb); margin: 0 1px; padding: 0;
+  text-transform: lowercase; color: var(--text, #222); }
+.tfl-cell:focus { outline: 2px solid var(--tR); outline-offset: 1px; }
+.tfl-cell.worked { background: #e9f3e9; border-bottom-color: var(--ok, #1d7a3a); }
+.tfl-gn { color: var(--text-2, #666); font-size: 11px; margin-left: 2px; }
+.tfl-gap.ok .tfl-cell { border-bottom-color: var(--ok, #1d7a3a); background: #e9f3e9; }
+.tfl-gap.no .tfl-cell { border-bottom-color: var(--no, #b3261e); background: #fbeaea; }
+
+/* documents: built as real text after the book's pictures */
+.tfl-doc { border-radius: 10px; overflow: hidden; margin: 6px 0 12px; max-width: 760px; }
+.tfl-web { border: 1px solid #d9dce7; }
+.tfl-web .bar { background: #1f7a68; color: #fff; display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 18px; font: 700 19px system-ui; gap: 10px; flex-wrap: wrap; }
+.tfl-web .bar small { font: 700 12px system-ui; letter-spacing: .06em; }
+.tfl-web .in { padding: 12px 18px 16px; background: #fff; color: #222; }
+.tfl-web h4 { margin: 10px 0 2px; font-size: 16px; }
+.tfl-web ul { margin: 2px 0 0 18px; padding: 0; }
+.tfl-mail { border: 8px solid #c97730; background: #fff; color: #222; }
+.tfl-mail table { width: 100%; border-collapse: separate; border-spacing: 6px; }
+.tfl-mail th, .tfl-mail td { border: 1px solid #dfe2ea; border-radius: 4px; padding: 6px 10px; text-align: left; font-weight: 400; }
+.tfl-mail th { width: 22%; white-space: nowrap; }
+.tfl-mail .body { border: 1px solid #dfe2ea; margin: 0 6px 6px; padding: 10px 14px; border-radius: 4px; min-height: 60px; }
+.tfl-mail .body p { margin: 0 0 10px; }
+.tfl-thread { border: 1px solid #d9dce7; border-radius: 10px; overflow: hidden; background: #fff; color: #222; }
+.tfl-thread .bar { background: var(--tW); color: #fff; padding: 10px 16px; font: 700 16px system-ui; display: flex;
+  justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.tfl-thread .bar small { font-weight: 400; }
+.tfl-post { padding: 10px 16px; } .tfl-post + .tfl-post { border-top: 1px solid #eceef4; }
+.tfl-post.reply { margin-left: 18px; }
+.tfl-post b { color: var(--tW); display: block; }
+.tfl-post.prof b { color: #222; }
+
+/* the passage beside its questions (wide screens only; tfl.js moves the cards) */
+/* the sticky one is the CARD inside a full-height column, never the column: a column that is only
+   as tall as its card has nowhere to travel, and the passage scrolls away with the page. */
+.tfl-split { display: grid; grid-template-columns: minmax(340px, 44%) 1fr; gap: 20px; align-items: stretch; }
+.tfl-split-l > .card { position: sticky; top: 86px; max-height: calc(100vh - 170px); overflow: auto; }
+.tfl-split-l > .card, .tfl-split-r > .card:first-child { margin-top: 0; }
+
+/* band estimate */
+.tfl-band { border: 1px solid var(--line, #e3e5ee); border-left: 5px solid var(--tW); border-radius: 10px;
+  padding: 10px 14px; margin: 14px 0 4px; }
+.tfl-band-h { margin-bottom: 8px; }
+.tfl-band-out { margin-top: 8px; }
+.tfl-band-n { font: 700 24px/1.2 system-ui; color: var(--tW); margin: 4px 0 8px; }
+.tfl-band textarea.ta { width: 100%; margin-top: 8px; }
+
+/* academic passage: paragraph numbers, because the questions say "in paragraph 2" */
+.tfl-pn { display: inline-block; min-width: 1.6em; font: 700 12px system-ui; color: var(--tR); }
+
+/* listening */
+.tfl-scene { margin: 0 0 10px; } .tfl-scene img { width: 100%; max-width: 760px; height: auto; border-radius: 8px; display: block; }
+.tfl-scene figcaption { font-size: 13px; color: var(--text-2, #555); margin-top: 4px; }
+.tfl-player { align-items: center; }
+.tfl-script { margin: 10px 0 0 18px; padding: 0; } .tfl-script li { margin: 4px 0; padding: 2px 4px; border-radius: 4px; }
+.tfl-script li.now { background: #fff3e2; }
+.tfl-line { margin: 6px 0; padding: 6px 10px; background: var(--surface-2, #f4f5fb); border-radius: 6px; }
+
+/* speaking */
+.tfl-rep, .tfl-iq { border: 1px solid var(--line, #e3e5ee); border-radius: 10px; padding: 10px 12px; margin: 8px 0; }
+.tfl-rep { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: start; }
+.tfl-rep .btn-row, .tfl-rep .wc { grid-column: 2; }
+.tfl-n { background: var(--tS); color: #fff; border-radius: 50%; width: 26px; height: 26px; display: inline-grid;
+  place-items: center; font: 700 13px system-ui; }
+.tfl-rep-t { font-size: 17px; } .tfl-iq-t { margin-top: 6px; font-size: 16px; }
+
+/* Build a Sentence */
+.tfl-bas { border: 1px solid #ddd6e5; border-radius: 10px; padding: 10px 12px; margin: 10px 0; display: grid;
+  grid-template-columns: auto 1fr; gap: 6px 10px; }
+.tfl-bas > .tfl-slots, .tfl-bas > .tfl-pool, .tfl-bas > .wc { grid-column: 2; }
+.tfl-bas-n { font-weight: 700; color: var(--tW); } .tfl-bas-p { font-weight: 700; }
+.tfl-slots { display: flex; flex-wrap: wrap; gap: 6px; }
+.tfl-slot { min-width: 64px; min-height: 34px; border: 1px dashed #b9b2c6; border-radius: 7px; background: #faf9fc;
+  font: 15px system-ui; padding: 4px 8px; cursor: pointer; color: var(--text, #222); }
+.tfl-slot.full { border-style: solid; border-color: var(--tW); background: #fff; }
+.tfl-pool { display: flex; flex-wrap: wrap; gap: 6px; }
+.tfl-chip { border: 1.5px solid var(--tW); border-radius: 7px; background: #fff; padding: 5px 10px; font: 15px system-ui; cursor: pointer; color: #222; }
+.tfl-chip:disabled { opacity: .3; cursor: default; }
+.tfl-bas.worked { background: #f6f3f9; } .tfl-bas.ok { border-color: var(--ok, #1d7a3a); } .tfl-bas.no { border-color: var(--no, #b3261e); }
+
+/* timer */
+.tfl-clock { font: 700 22px ui-monospace, Consolas, monospace; padding: 4px 12px; border-radius: 8px; background: var(--surface-2, #f1f2f8); }
+.tfl-clock.running { background: #fff3e2; } .tfl-clock.up { background: #fbeaea; color: var(--no, #b3261e); }
+
+/* unit hub: four strands x three cycles */
+.tfl-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 12px 0; }
+@media (min-width: 720px) { .tfl-grid { grid-template-columns: repeat(4, 1fr); } }
+.tfl-col { border-top: 5px solid var(--tc); border-radius: 10px; background: var(--surface, #fff); padding: 8px 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.tfl-col h3 { margin: 2px 0 8px; color: var(--tc); font-size: 16px; }
+.tfl-col a { display: block; text-decoration: none; color: inherit; border: 1px solid var(--line, #e3e5ee); border-radius: 8px;
+  padding: 7px 9px; margin: 6px 0; }
+.tfl-col a:hover, .tfl-col a:focus { border-color: var(--tc); }
+.tfl-col a small { display: block; color: var(--text-2, #666); font-size: 12px; }
+.tfl-tm { font-size: 12px; color: var(--text-2, #666); border-top: 1px solid var(--line, #e3e5ee); margin-top: 18px; padding-top: 10px; }
