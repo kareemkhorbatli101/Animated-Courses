@@ -76,6 +76,14 @@
 .tfl-split-l > .card { position: sticky; top: 86px; max-height: calc(100vh - 170px); overflow: auto; }
 .tfl-split-l > .card, .tfl-split-r > .card:first-child { margin-top: 0; }
 
+/* THE PAGE-PROGRESS BAR IS FIXED TO THE FOOT OF THE SCREEN - 61px on a laptop, 165px on a phone -
+   and the browser's own "scroll this into view" parks whatever it scrolled to underneath it. Found
+   on the LIVE site: pressing Check on the grammar page did nothing, because the bar's .meter was on
+   top of the button's centre. The page already keeps 120px of padding so nothing is hidden at the
+   END of a page; this is for every card above it, and for anyone who reaches a button by keyboard. */
+.card-foot, .tfl-band, .tfl-bas, .tfl-rep, .tfl-iq { scroll-margin-bottom: 190px; }
+.card-foot .btn { scroll-margin-bottom: 190px; }
+
 /* band estimate */
 .tfl-band { border: 1px solid var(--line, #e3e5ee); border-left: 5px solid var(--tW); border-radius: 10px;
   padding: 10px 14px; margin: 14px 0 4px; }
