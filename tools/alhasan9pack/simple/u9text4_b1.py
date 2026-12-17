@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 """Basic-B1 edition of Unit 9, Text 4 — "The fast fix that cost a week"."""
 import argparse
-import _derive
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                "..", "..", "simplify"))
+import derive as _derive  # noqa: E402
 
 PREVIEW = [
     ("A customer is short of a hundred bags. You can send another lorry this afternoon.",

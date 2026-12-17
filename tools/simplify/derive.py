@@ -9,8 +9,10 @@ lesson cannot leave an edition behind saying something else.
 import json
 import os
 
+# This file sits at tools/simplify/, one level under tools/, so the video
+# tool is one hop up — not two, as it was from tools/<pack>/simple/.
 VID = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                                   "..", "..", "unit7video"))
+                                   "..", "unit7video"))
 
 
 def derive(src_id, scale, *, preview, teaser, vocab_def, paras,

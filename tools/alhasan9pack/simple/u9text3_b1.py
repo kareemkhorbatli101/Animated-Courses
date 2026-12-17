@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 """Basic-B1 edition of Unit 9, Text 3 — "The third time is not bad luck"."""
 import argparse
-import _derive
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                "..", "..", "simplify"))
+import derive as _derive  # noqa: E402
 
 PREVIEW = [
     ("The same document goes missing on three shipments, one after the other.",
