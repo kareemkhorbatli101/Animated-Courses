@@ -91,9 +91,18 @@ def page_for(label, op, txt):
         for k in op:
             if k.lower().startswith("starting point"): return op[k]
         return None
-    if l.lower().startswith("back matter"):     return op.get("Grammar reference")
+    if l.lower().startswith("back matter"):
+        if "Grammar reference" in op: return op["Grammar reference"]
+        l = "Grammar reference"
     for k in op:
         if k.lower() == l.lower() or k.lower().startswith(l.lower()[:14]): return op[k]
+    # A back-matter heading does not always open its own page. Look for it as a
+    # line of its own after the last unit, so the contents page is never the answer.
+    last = op.get("UNIT 12")
+    if last:
+        for i, pg in enumerate(txt.split("\f"), 1):
+            if i > last and any(x.strip().lower() == l.lower() for x in pg.split("\n")):
+                return i
     return first_page_containing(txt, l)
 
 def rewrite(front, txt):
@@ -113,7 +122,9 @@ def rewrite(front, txt):
     for r in body:
         cells = r.strip().strip("|").split("|")
         # Books 1-3 label the row in cell 0; Books 4-6 in cell 1.
-        label = norm(cells[0]) or norm(cells[1] if len(cells) > 1 else "")
+        label = norm(cells[0])
+        if label in ("", "\u2014", "-"):          # an unnumbered row is named in cell 1
+            label = norm(cells[1] if len(cells) > 1 else "")
         p = page_for(label, op, txt)
         if has_page:
             old = norm(cells[-1])

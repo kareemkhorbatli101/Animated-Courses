@@ -36,22 +36,22 @@ say it.
 
 ## Contents
 
-| | Unit | At work | Grammar |
-|---|---|---|---|
-| | **Starting Point** | Names, numbers, and saying what you do | *be*; numbers and spelling aloud |
-| 1 | **Who's Who** | Who does what, and who to ask | *be*; possessives; jobs and departments |
-| 2 | **What We Do** | The company, the product, the customer | Present simple; third person *-s* |
-| 3 | **The Working Day** | Shifts, times, and when things happen | Prepositions of time; adverbs of frequency |
-| 4 | **On the Phone** | Taking a call and a message | Imperatives; *can* for requests |
-| 5 | **Where Things Are** | The warehouse, the shelf, the pallet | *there is / there are*; prepositions of place |
-| 6 | **Orders and Numbers** | Quantities, prices, units | *how much / how many*; countable and uncountable |
-| 7 | **Right Now** | What is happening at this moment | Present continuous against present simple |
-| 8 | **Last Week** | What happened, and what you did about it | Past simple, regular and irregular |
-| 9 | **Getting There** | A trip, a booking, a visitor | *be going to*; future time words |
-| 10 | **Can You …?** | Asking, offering, and saying no politely | *can* / *could* / *would you mind* |
-| 11 | **Something's Wrong** | A delay, a mistake, an apology | Past simple with *because*; *there was / were* |
-| 12 | **Next Steps** | Plans, deadlines, and a short email | *will* against *going to*; a first email |
-| | **Back matter** | Grammar reference · Audio index · Word list · Sources | |
+| | Unit | At work | Grammar | Page |
+|---|---|---|---|---|
+| | **Starting Point** | Names, numbers, and saying what you do | *be*; numbers and spelling aloud | 6 |
+| 1 | **Who's Who** | Who does what, and who to ask | *be*; possessives; jobs and departments | 11 |
+| 2 | **What We Do** | The company, the product, the customer | Present simple; third person *-s* | 30 |
+| 3 | **The Working Day** | Shifts, times, and when things happen | Prepositions of time; adverbs of frequency | 48 |
+| 4 | **On the Phone** | Taking a call and a message | Imperatives; *can* for requests | 66 |
+| 5 | **Where Things Are** | The warehouse, the shelf, the pallet | *there is / there are*; prepositions of place | 84 |
+| 6 | **Orders and Numbers** | Quantities, prices, units | *how much / how many*; countable and uncountable | 102 |
+| 7 | **Right Now** | What is happening at this moment | Present continuous against present simple | 121 |
+| 8 | **Last Week** | What happened, and what you did about it | Past simple, regular and irregular | 139 |
+| 9 | **Getting There** | A trip, a booking, a visitor | *be going to*; future time words | 159 |
+| 10 | **Can You …?** | Asking, offering, and saying no politely | *can* / *could* / *would you mind* | 178 |
+| 11 | **Something's Wrong** | A delay, a mistake, an apology | Past simple with *because*; *there was / were* | 197 |
+| 12 | **Next Steps** | Plans, deadlines, and a short email | *will* against *going to*; a first email | 216 |
+| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 235 |
 
 ## Scope and sequence
 
