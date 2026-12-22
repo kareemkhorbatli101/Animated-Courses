@@ -61,16 +61,16 @@ anything.
 | 1 | **Boiling, One Drop at a Time** | The distillation test | Procedure; repeatability | 9 |
 | 2 | **The Book That Taught the Industry** | Correlations and rules of thumb | Hedging a generalization | 29 |
 | 3 | **The Catalyst That Changed the War** | Catalytic cracking | Narrative past; the passive | 49 |
-| 4 | **A Specification Written by a Parliament** | A fuel quality law | Deadlines and phasing | 68 |
-| 5 | **Two Numbers for One Fuel** | Octane rating | *Whereas*, *while*, contrast | 87 |
-| 6 | **The Fuel That Has to Reach a Ship** | A marine fuel specification | *Maximum*, *free from* | 107 |
-| 7 | **Nameplate and Actual** | Published capacity figures | Attributing a figure | 127 |
-| 8 | **The Heat You Already Have** | Heat integration | Targets and theoretical limits | 147 |
-| 9 | **Where It Goes When It Has Nowhere to Go** | Pressure relief systems | Scenarios; the governing case | 167 |
-| 10 | **Counting What Goes Up** | Greenhouse gas reporting | Boundaries; *attributable to* | 187 |
-| 11 | **The Label on the Tanker** | Dangerous goods classification | Classifying and assigning | 207 |
-| 12 | **The Number Nobody at the Plant Sees** | Review; the crack spread | Review; explaining a market figure | 227 |
-| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 247 |
+| 4 | **A Specification Written by a Parliament** | A fuel quality law | Deadlines and phasing | 69 |
+| 5 | **Two Numbers for One Fuel** | Octane rating | *Whereas*, *while*, contrast | 89 |
+| 6 | **The Fuel That Has to Reach a Ship** | A marine fuel specification | *Maximum*, *free from* | 109 |
+| 7 | **Nameplate and Actual** | Published capacity figures | Attributing a figure | 130 |
+| 8 | **The Heat You Already Have** | Heat integration | Targets and theoretical limits | 150 |
+| 9 | **Where It Goes When It Has Nowhere to Go** | Pressure relief systems | Scenarios; the governing case | 170 |
+| 10 | **Counting What Goes Up** | Greenhouse gas reporting | Boundaries; *attributable to* | 190 |
+| 11 | **The Label on the Tanker** | Dangerous goods classification | Classifying and assigning | 211 |
+| 12 | **The Number Nobody at the Plant Sees** | Review; the crack spread | Review; explaining a market figure | 231 |
+| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 252 |
 
 ## The people
 

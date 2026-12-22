@@ -52,18 +52,18 @@ currency you pay in. Where a figure matters, the text says what it is a figure o
 |---|---|---|---|---|
 | | **Starting Point** | What the test measures, and what it does not | | 5 |
 | 1 | **Four Papers, One Morning** | The shape of the test | Present simple for facts; *there is* / *there are* | 9 |
-| 2 | **Nought to Nine** | The band scale and the rounding rule | Numbers, *out of*, fractions | 27 |
-| 3 | **A Band Somewhere Else** | What a band means outside the test | *Can* for ability; *enough* | 46 |
-| 4 | **The Averages and You** | What the published figures say | Past simple for reported figures | 64 |
-| 5 | **Heard Once** | Why listening is not reading | *While* and *when*; past continuous | 83 |
-| 6 | **What You May Bring** | The rules for test day | *Must*, *may*, *must not* | 102 |
-| 7 | **How Many Words Is Enough** | Vocabulary size and coverage | Quantifiers; percentages | 120 |
-| 8 | **The First Two Thousand** | A word list from 1953 | Word families; parts of speech | 139 |
-| 9 | **Testing Beats Reading It Again** | What actually works when you study | Comparatives of usefulness | 158 |
-| 10 | **The Curve That Drops** | Forgetting, and spacing | *Will* with time clauses | 177 |
-| 11 | **The Thing You Did Not Notice** | Why correction sometimes does nothing | Present perfect; *still*, *yet* | 195 |
-| 12 | **One Page Before the Test** | Review; your own plan | Review | 214 |
-| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 233 |
+| 2 | **Nought to Nine** | The band scale and the rounding rule | Numbers, *out of*, fractions | 28 |
+| 3 | **A Band Somewhere Else** | What a band means outside the test | *Can* for ability; *enough* | 47 |
+| 4 | **The Averages and You** | What the published figures say | Past simple for reported figures | 66 |
+| 5 | **Heard Once** | Why listening is not reading | *While* and *when*; past continuous | 85 |
+| 6 | **What You May Bring** | The rules for test day | *Must*, *may*, *must not* | 105 |
+| 7 | **How Many Words Is Enough** | Vocabulary size and coverage | Quantifiers; percentages | 124 |
+| 8 | **The First Two Thousand** | A word list from 1953 | Word families; parts of speech | 144 |
+| 9 | **Testing Beats Reading It Again** | What actually works when you study | Comparatives of usefulness | 163 |
+| 10 | **The Curve That Drops** | Forgetting, and spacing | *Will* with time clauses | 182 |
+| 11 | **The Thing You Did Not Notice** | Why correction sometimes does nothing | Present perfect; *still*, *yet* | 201 |
+| 12 | **One Page Before the Test** | Review; your own plan | Review | 220 |
+| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 240 |
 
 ## The people
 

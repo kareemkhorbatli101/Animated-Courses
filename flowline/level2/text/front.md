@@ -53,18 +53,18 @@ documents that govern it. It does not authorize you to do anything.
 |---|---|---|---|---|
 | | **Starting Point** | The rock, and why the oil is in it | | 5 |
 | 1 | **How Oil Moves Through Rock** | Permeability and pressure difference | The passive; comparatives | 9 |
-| 2 | **What Pushes It Out** | Drive mechanisms and the material balance | Present perfect | 28 |
-| 3 | **The Stack on the Wellhead** | Well control equipment | First conditional; warnings | 48 |
-| 4 | **Nine Decisions in a Row** | What a public inquiry found | Past simple; sequencers | 68 |
-| 5 | **How Fast Will It Flow** | Inflow performance | *The more … the less*; proportion | 87 |
-| 6 | **Lifting It With Gas** | Artificial lift | Purpose: *so that*, *in order to* | 107 |
-| 7 | **The Curve That Goes Down** | Decline and forecasting | *Will* and *going to*; hedging | 127 |
-| 8 | **Three Streams Out of One Vessel** | Separation | Relative clauses | 147 |
-| 9 | **Where the Water Goes** | Produced water and injection wells | *Shall*, *must*, *may not* | 167 |
-| 10 | **Proving the Meter** | Meter proving and quantity calculation | *Unless*; conditions | 187 |
-| 11 | **Counting Failures Properly** | Reliability and maintenance data | Defining: *counts as* | 207 |
-| 12 | **How Much Oil Do We Have** | Review; reserves and resources | Review; degrees of certainty | 227 |
-| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 247 |
+| 2 | **What Pushes It Out** | Drive mechanisms and the material balance | Present perfect | 29 |
+| 3 | **The Stack on the Wellhead** | Well control equipment | First conditional; warnings | 49 |
+| 4 | **Nine Decisions in a Row** | What a public inquiry found | Past simple; sequencers | 69 |
+| 5 | **How Fast Will It Flow** | Inflow performance | *The more … the less*; proportion | 89 |
+| 6 | **Lifting It With Gas** | Artificial lift | Purpose: *so that*, *in order to* | 109 |
+| 7 | **The Curve That Goes Down** | Decline and forecasting | *Will* and *going to*; hedging | 129 |
+| 8 | **Three Streams Out of One Vessel** | Separation | Relative clauses | 149 |
+| 9 | **Where the Water Goes** | Produced water and injection wells | *Shall*, *must*, *may not* | 170 |
+| 10 | **Proving the Meter** | Meter proving and quantity calculation | *Unless*; conditions | 190 |
+| 11 | **Counting Failures Properly** | Reliability and maintenance data | Defining: *counts as* | 210 |
+| 12 | **How Much Oil Do We Have** | Review; reserves and resources | Review; degrees of certainty | 231 |
+| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 251 |
 
 ## The people
 

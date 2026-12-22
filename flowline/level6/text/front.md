@@ -70,16 +70,16 @@ language course about how to read documents of this kind and how to write carefu
 | 1 | **Who Gets What** | Fiscal systems and production sharing | Shares and conditions | 11 |
 | 2 | **Reading the Contract** | What is actually in an agreement | Clauses; reporting terms | 32 |
 | 3 | **Partners Who Disagree** | The joint operating agreement | Rights and obligations | 53 |
-| 4 | **The Payment You Do Not Make** | An anti-bribery convention | Prohibition; reporting a demand | 73 |
-| 5 | **Local, and What That Means** | Local content | Defining; measuring | 93 |
-| 6 | **What May Be Published** | A transparency standard | Disclosure; reconciliation | 114 |
-| 7 | **The Argument About the Curse** | The resource curse literature | Correlation and causation | 134 |
-| 8 | **Energy and the State** | A political history | Attributing an argument | 154 |
-| 9 | **How Fast to Use It Up** | Exhaustible resources | Assumptions and models | 174 |
-| 10 | **What You Leave Behind** | Decommissioning | Obligations and derogations | 194 |
-| 11 | **Twelve Precepts** | A natural resource charter | Recommending; sequencing | 215 |
-| 12 | **Can It Be Escaped?** | Review; the whole question | Review; a long argument | 236 |
-| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 257 |
+| 4 | **The Payment You Do Not Make** | An anti-bribery convention | Prohibition; reporting a demand | 74 |
+| 5 | **Local, and What That Means** | Local content | Defining; measuring | 95 |
+| 6 | **What May Be Published** | A transparency standard | Disclosure; reconciliation | 116 |
+| 7 | **The Argument About the Curse** | The resource curse literature | Correlation and causation | 137 |
+| 8 | **Energy and the State** | A political history | Attributing an argument | 158 |
+| 9 | **How Fast to Use It Up** | Exhaustible resources | Assumptions and models | 179 |
+| 10 | **What You Leave Behind** | Decommissioning | Obligations and derogations | 200 |
+| 11 | **Twelve Precepts** | A natural resource charter | Recommending; sequencing | 221 |
+| 12 | **Can It Be Escaped?** | Review; the whole question | Review; a long argument | 243 |
+| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 265 |
 
 ## The people
 

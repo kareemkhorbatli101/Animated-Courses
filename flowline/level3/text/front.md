@@ -55,17 +55,17 @@ It does not authorize you to design, operate, inspect or repair anything.
 | | **Starting Point** | Where the oil goes, and what the pipe costs | | 5 |
 | 1 | **The Code on the Shelf** | A liquid pipeline design code | Scope: *applies to*, *excludes* | 9 |
 | 2 | **Smooth or Not** | Laminar and turbulent flow | Thresholds: *below*, *above*, *once* | 29 |
-| 3 | **The Chart Everybody Still Uses** | Friction factor and pressure drop | *Depends on*, *varies with* | 48 |
-| 4 | **When There Are Two Things in the Pipe** | Multiphase flow regimes | *Depending on whether* | 68 |
-| 5 | **The Pump Curve** | Centrifugal pumps and suction head | *Enough*, *too*, sufficiency | 88 |
-| 6 | **The Thing That Runs Inside the Pipe** | In-line inspection | Reporting with tolerance | 108 |
-| 7 | **Keeping the Steel** | External corrosion control | Prevention: *protect from*, *keep out* | 128 |
-| 8 | **The Wrong Steel** | Materials for sour service | Restriction: *only if*, *not permitted* | 148 |
-| 9 | **One Standard, Many Countries** | An international pipeline standard | Generalization and exception | 168 |
-| 10 | **The Tank That Overflowed** | Storage tanks and overfill protection | Layers: *in the event that* | 187 |
-| 11 | **Ship and Shore** | The tanker at the terminal | Joint responsibility | 207 |
-| 12 | **A System, Not a Weld** | Review; pipeline safety management | Review; undoing nominalization | 227 |
-| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 248 |
+| 3 | **The Chart Everybody Still Uses** | Friction factor and pressure drop | *Depends on*, *varies with* | 49 |
+| 4 | **When There Are Two Things in the Pipe** | Multiphase flow regimes | *Depending on whether* | 69 |
+| 5 | **The Pump Curve** | Centrifugal pumps and suction head | *Enough*, *too*, sufficiency | 89 |
+| 6 | **The Thing That Runs Inside the Pipe** | In-line inspection | Reporting with tolerance | 109 |
+| 7 | **Keeping the Steel** | External corrosion control | Prevention: *protect from*, *keep out* | 129 |
+| 8 | **The Wrong Steel** | Materials for sour service | Restriction: *only if*, *not permitted* | 149 |
+| 9 | **One Standard, Many Countries** | An international pipeline standard | Generalization and exception | 169 |
+| 10 | **The Tank That Overflowed** | Storage tanks and overfill protection | Layers: *in the event that* | 189 |
+| 11 | **Ship and Shore** | The tanker at the terminal | Joint responsibility | 209 |
+| 12 | **A System, Not a Weld** | Review; pipeline safety management | Review; undoing nominalization | 229 |
+| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 250 |
 
 ## The people
 

@@ -52,17 +52,17 @@ because this book is used in many countries and the unit is whatever currency yo
 | | **Starting Point** | What thirty minutes actually contains | | 5 |
 | 1 | **Four Parts, Forty Questions** | What each part of the paper is | Prepositions of place and direction | 9 |
 | 2 | **The Stream** | Speech is not a row of words | Contractions, and what they hide | 28 |
-| 3 | **The Words That Disappear** | Weak forms and elision | Articles and prepositions you cannot hear | 46 |
-| 4 | **Slips of the Ear** | Real misperceptions, collected | Compound nouns; where a word ends | 65 |
-| 5 | **The Brain Guesses Early** | Word recognition from the first sound | Reduced relative clauses | 84 |
-| 6 | **Holding It While You Write** | Working memory and note-taking | Ellipsis in notes; full sentences | 103 |
-| 7 | **The Lecture Has a Shape** | Signposting in Part 4 | Discourse markers | 122 |
-| 8 | **Where the Stress Falls** | Strong first syllables, and why they help | Stress in nouns and verbs | 141 |
-| 9 | **Accents You Have Not Heard** | What the research actually found | Comparatives; *used to* and *be used to* | 160 |
-| 10 | **Being Taught to Listen** | A classroom study that worked | Sequencing a routine; *before*, *while*, *after* | 178 |
-| 11 | **The Score You Cannot Feel** | Reliability and the error around a number | *May*, *might*, *could*, *probably* | 197 |
-| 12 | **Forty Marks, One Band** | Review; numbers, dates and spelling | Review | 216 |
-| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 235 |
+| 3 | **The Words That Disappear** | Weak forms and elision | Articles and prepositions you cannot hear | 47 |
+| 4 | **Slips of the Ear** | Real misperceptions, collected | Compound nouns; where a word ends | 66 |
+| 5 | **The Brain Guesses Early** | Word recognition from the first sound | Reduced relative clauses | 85 |
+| 6 | **Holding It While You Write** | Working memory and note-taking | Ellipsis in notes; full sentences | 104 |
+| 7 | **The Lecture Has a Shape** | Signposting in Part 4 | Discourse markers | 124 |
+| 8 | **Where the Stress Falls** | Strong first syllables, and why they help | Stress in nouns and verbs | 144 |
+| 9 | **Accents You Have Not Heard** | What the research actually found | Comparatives; *used to* and *be used to* | 163 |
+| 10 | **Being Taught to Listen** | A classroom study that worked | Sequencing a routine; *before*, *while*, *after* | 182 |
+| 11 | **The Score You Cannot Feel** | Reliability and the error around a number | *May*, *might*, *could*, *probably* | 202 |
+| 12 | **Forty Marks, One Band** | Review; numbers, dates and spelling | Review | 222 |
+| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 242 |
 
 ## The people
 

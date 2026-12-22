@@ -53,17 +53,17 @@ it.
 | | **Starting Point** | Twenty minutes, a hundred and fifty words | | 5 |
 | 1 | **Four Criteria, Equally Weighted** | What the public descriptors ask for | The language of an overview | 9 |
 | 2 | **The First Line Graph** | An atlas from 1786 | Verbs and adverbs of change | 28 |
-| 3 | **Making a Number Visible** | A diagram from 1858 | Proportions, fractions, percentages | 46 |
-| 4 | **What the Eye Does Accurately** | Experiments from 1984 | Comparison; *twice as many as* | 65 |
-| 5 | **Four Data Sets, One Average** | A paper from 1973 | What an average conceals | 84 |
-| 6 | **Ink That Carries No Data** | A design argument from 1983 | Packing data into one sentence | 102 |
-| 7 | **A Process Has Stages** | A standard for flowcharts | The passive; sequence | 120 |
-| 8 | **A Map Is a Selection** | A book about maps from 1991 | Place, and change over time | 138 |
-| 9 | **Two Effective Digits** | A paper on tables from 1977 | Rounding and approximation | 156 |
-| 10 | **A True Figure, Misleading** | A book from 1954 | Hedging a comparison; axes | 174 |
-| 11 | **Where the Figures Came From** | Principles of official statistics | Attribution; *according to* | 192 |
-| 12 | **How to Write a Quantity** | Review; a standard for units | Numbers, units and ranges | 210 |
-| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 229 |
+| 3 | **Making a Number Visible** | A diagram from 1858 | Proportions, fractions, percentages | 47 |
+| 4 | **What the Eye Does Accurately** | Experiments from 1984 | Comparison; *twice as many as* | 66 |
+| 5 | **Four Data Sets, One Average** | A paper from 1973 | What an average conceals | 86 |
+| 6 | **Ink That Carries No Data** | A design argument from 1983 | Packing data into one sentence | 106 |
+| 7 | **A Process Has Stages** | A standard for flowcharts | The passive; sequence | 125 |
+| 8 | **A Map Is a Selection** | A book about maps from 1991 | Place, and change over time | 145 |
+| 9 | **Two Effective Digits** | A paper on tables from 1977 | Rounding and approximation | 164 |
+| 10 | **A True Figure, Misleading** | A book from 1954 | Hedging a comparison; axes | 183 |
+| 11 | **Where the Figures Came From** | Principles of official statistics | Attribution; *according to* | 203 |
+| 12 | **How to Write a Quantity** | Review; a standard for units | Numbers, units and ranges | 222 |
+| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 242 |
 
 ## The people
 

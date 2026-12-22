@@ -71,18 +71,18 @@ language course is not a substitute for a competent person, a procedure and a pe
 |---|---|---|---|---|
 | | **Starting Point** | How things actually go wrong | | 6 |
 | 1 | **The Pyramid on the Wall** | A 1931 book and its ratio | Generalizing; attributing a claim | 10 |
-| 2 | **The Year the Injury Figures Were Good** | A refinery explosion inquiry | Lagging and leading; contrast | 29 |
-| 3 | **Imagining It Before It Happens** | Hazard and operability study | Guide words; hypothesizing | 49 |
-| 4 | **Choosing the Method** | Hazard identification standard | Selecting and justifying | 69 |
-| 5 | **The Permit and the Handover** | A public inquiry into a disaster | Reporting an inquiry; responsibility | 89 |
-| 6 | **Why Plants Drift** | Risk in a dynamic society | Gradual change; pressure | 109 |
-| 7 | **Going Inside the Vessel** | Confined space entry | Conditions; authorizing | 130 |
-| 8 | **Proving the Line Is Dead** | The safe isolation of plant | Proportionality; proving | 150 |
-| 9 | **The Day It Is in the Water** | Tiered preparedness and response | Tiers; escalation | 170 |
-| 10 | **Sixty Years of Small Leaks** | An environmental assessment | Reporting findings; hedging | 191 |
-| 11 | **Why Nobody Learned** | Failure to learn | Cause and inference | 211 |
-| 12 | **Counting the Wrong Things** | Review; Safety-I and Safety-II | Review; argument and concession | 231 |
-| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 252 |
+| 2 | **The Year the Injury Figures Were Good** | A refinery explosion inquiry | Lagging and leading; contrast | 30 |
+| 3 | **Imagining It Before It Happens** | Hazard and operability study | Guide words; hypothesizing | 50 |
+| 4 | **Choosing the Method** | Hazard identification standard | Selecting and justifying | 71 |
+| 5 | **The Permit and the Handover** | A public inquiry into a disaster | Reporting an inquiry; responsibility | 92 |
+| 6 | **Why Plants Drift** | Risk in a dynamic society | Gradual change; pressure | 112 |
+| 7 | **Going Inside the Vessel** | Confined space entry | Conditions; authorizing | 133 |
+| 8 | **Proving the Line Is Dead** | The safe isolation of plant | Proportionality; proving | 154 |
+| 9 | **The Day It Is in the Water** | Tiered preparedness and response | Tiers; escalation | 175 |
+| 10 | **Sixty Years of Small Leaks** | An environmental assessment | Reporting findings; hedging | 196 |
+| 11 | **Why Nobody Learned** | Failure to learn | Cause and inference | 218 |
+| 12 | **Counting the Wrong Things** | Review; Safety-I and Safety-II | Review; argument and concession | 239 |
+| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 261 |
 
 ## The people
 

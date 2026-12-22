@@ -51,18 +51,18 @@ written for it.
 |---|---|---|---|---|
 | | **Starting Point** | Fourteen minutes, three parts | | 5 |
 | 1 | **Four Criteria, Spoken** | What the public descriptors ask for | Self-correction | 8 |
-| 2 | **The List That Replaced the List** | A word list from 2014 | Families and lemmas | 26 |
-| 3 | **The Word That Goes With It** | A book from 1991 | Collocation | 45 |
-| 4 | **Why the Commonest Words Are Short** | An observation from 1949 | General and specific | 64 |
-| 5 | **What Fluent Speakers Do Not Build** | A paper from 1983 | Formulaic sequences | 84 |
-| 6 | **From Intention to Articulation** | A book from 1989 | Repair and hesitation | 104 |
-| 7 | **Three Things at Once** | A book from 1998 | Complexity and accuracy | 124 |
-| 8 | **Which Sounds Actually Matter** | A proposal from 2000 | Stress and meaning | 143 |
-| 9 | **Accent, and Being Understood** | A paper from 2005 | Reporting a distinction | 162 |
-| 10 | **A Language of Your Own** | A paper from 1972 | What an error is evidence of | 182 |
-| 11 | **What a Score Must Show** | A set of standards from 2014 | Evidence and its limits | 202 |
-| 12 | **The Last Half Band** | Review; a book from 1995 | What a test is for | 221 |
-| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 241 |
+| 2 | **The List That Replaced the List** | A word list from 2014 | Families and lemmas | 28 |
+| 3 | **The Word That Goes With It** | A book from 1991 | Collocation | 48 |
+| 4 | **Why the Commonest Words Are Short** | An observation from 1949 | General and specific | 68 |
+| 5 | **What Fluent Speakers Do Not Build** | A paper from 1983 | Formulaic sequences | 88 |
+| 6 | **From Intention to Articulation** | A book from 1989 | Repair and hesitation | 108 |
+| 7 | **Three Things at Once** | A book from 1998 | Complexity and accuracy | 128 |
+| 8 | **Which Sounds Actually Matter** | A proposal from 2000 | Stress and meaning | 148 |
+| 9 | **Accent, and Being Understood** | A paper from 2005 | Reporting a distinction | 168 |
+| 10 | **A Language of Your Own** | A paper from 1972 | What an error is evidence of | 188 |
+| 11 | **What a Score Must Show** | A set of standards from 2014 | Evidence and its limits | 208 |
+| 12 | **The Last Half Band** | Review; a book from 1995 | What a test is for | 228 |
+| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 248 |
 
 ## The people
 

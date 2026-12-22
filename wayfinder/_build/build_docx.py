@@ -222,9 +222,28 @@ def _is_struct(t):
             re.match(r'^\*\*\d+[A-Z]?\s', t) or re.match(r'^\*\*[A-Z]\s', t) or
             re.match(r'^\d+\.\s', t) or t.startswith(("- ","• ")))
 
+def _split_numbered(lines):
+    """Questions written one per line as "1 ...", "2 ..." are a list, not wrapped
+    prose. Only the next number in sequence breaks a line, so a sentence that
+    happens to wrap onto a figure ("900 cubic meters") stays where it is."""
+    out, nxt = [], None
+    for l in lines:
+        t = l.strip()
+        if not t:
+            nxt = None; out.append(l); continue
+        m = re.match(r'^(\d+) \S', t)
+        if m and nxt == int(m.group(1)):
+            out.append(""); nxt += 1
+        elif m and m.group(1) == "1":
+            prev = out[-1].strip() if out else ""
+            if not prev or prev[-1] in ".?!:*": nxt = 2
+        out.append(l)
+    return out
+
 def _blocks(lines):
     """Group soft-wrapped lines into one paragraph each. Markdown wraps at the
     margin; without this every wrapped line became its own Word paragraph."""
+    lines = _split_numbered(lines)
     out, buf, i, n = [], [], 0, len(lines)
     def flush():
         if buf: out.append(" ".join(buf)); buf.clear()
@@ -385,6 +404,7 @@ def render_unit(doc, path, first=False):
                     opener = (b.startswith(("#", "|"))
                               or re.match(r'^\*\*\d+[A-Z]?\s', b)
                               or re.match(r'^\*\*[^*]+:\*\*', b)
+                              or re.match(r'^\*\*\d+\*\*\s', b)      # a numbered paragraph
                               or re.match(r'^\*\*[^*]+\*\*\s*(\u2014|-)\s', b)
                               or (b.startswith("**") and re.search(r'[.!?:\u2014]$', block[-1] if block else "")))
                     if (block and not opener

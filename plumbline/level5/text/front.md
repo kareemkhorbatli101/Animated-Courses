@@ -52,18 +52,18 @@ written for it.
 |---|---|---|---|---|
 | | **Starting Point** | Forty minutes, two hundred and fifty words | | 5 |
 | 1 | **A Position, Not a Topic** | What the public descriptors ask for | Stating a position | 9 |
-| 2 | **Claim, Grounds, Warrant** | A book from 1958 | *Since*, *because*, *given that* | 28 |
-| 3 | **What You Can Leave Unsaid** | A lecture from 1975 | *Of course*, *admittedly* | 47 |
-| 4 | **The Sentence After the First One** | A paper from 1965 | Subordination; levels | 66 |
-| 5 | **The Questions It Has to Survive** | A textbook on argument | Questioning an argument | 84 |
-| 6 | **What Would Change Your Mind** | A study from 1991 | Concession and refutation | 103 |
-| 7 | **Why Writing Is Not Speech** | A corpus study from 1988 | Register; nominalization | 122 |
-| 8 | **Three Moves in an Introduction** | A framework from 1990 | Establishing a gap | 141 |
-| 9 | **Telling, and Transforming** | A book from 1987 | Planning in language | 159 |
-| 10 | **Planning, Writing, Reviewing** | A paper from 1981 | The language of a redraft | 178 |
-| 11 | **Two Examiners, One Script** | A book on assessing writing | Reporting a judgment | 198 |
-| 12 | **What a Score Does Next** | Review; a paper from 1996 | Consequence; *it follows that* | 217 |
-| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 237 |
+| 2 | **Claim, Grounds, Warrant** | A book from 1958 | *Since*, *because*, *given that* | 29 |
+| 3 | **What You Can Leave Unsaid** | A lecture from 1975 | *Of course*, *admittedly* | 49 |
+| 4 | **The Sentence After the First One** | A paper from 1965 | Subordination; levels | 69 |
+| 5 | **The Questions It Has to Survive** | A textbook on argument | Questioning an argument | 89 |
+| 6 | **What Would Change Your Mind** | A study from 1991 | Concession and refutation | 109 |
+| 7 | **Why Writing Is Not Speech** | A corpus study from 1988 | Register; nominalization | 129 |
+| 8 | **Three Moves in an Introduction** | A framework from 1990 | Establishing a gap | 149 |
+| 9 | **Telling, and Transforming** | A book from 1987 | Planning in language | 169 |
+| 10 | **Planning, Writing, Reviewing** | A paper from 1981 | The language of a redraft | 189 |
+| 11 | **Two Examiners, One Script** | A book on assessing writing | Reporting a judgment | 210 |
+| 12 | **What a Score Does Next** | Review; a paper from 1996 | Consequence; *it follows that* | 230 |
+| | **Back matter** | Grammar reference · Audio index · Word list · Sources | | 250 |
 
 ## The people
 
