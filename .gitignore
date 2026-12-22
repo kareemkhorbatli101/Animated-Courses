@@ -68,3 +68,9 @@ coursegen2/*/out/*.docx
 coursegen/*/media/
 coursegen2/den2/out/English_for_Dentists*In_the_Chair_print.pdf
 coursegen2/dens/out/English_for_Dental_Students*Clinic_print.pdf
+
+# syllabus-2e build artefacts: assemble.py and pack.py regenerate all of these
+# from syllabi/<code>_[ABC].md, so the derived copies do not belong in git.
+syllabus-2e/docx/
+syllabus-2e/syllabi/*_FULL.md
+syllabus-2e/syllabi/_OVERVIEW.md
