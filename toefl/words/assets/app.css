@@ -1,0 +1,159 @@
+/* 450 Academic Words for TOEFL - this course's own stylesheet.
+   Owner's decision 2026-11-17: a new course keeps its own engine and its own
+   styles.  Nothing here is shared with another course and nothing is fetched
+   from the network: the page opens from a folder with no server. */
+
+:root{
+  --ink:#16181c; --muted:#5f6672; --faint:#8b93a1;
+  --line:#e3e6ea; --line2:#eef1f4;
+  --bg:#ffffff; --card:#f8fafc; --card2:#f1f5f9;
+  --accent:#1d4ed8; --accent-ink:#ffffff;
+  --ok:#0f7a3d; --ok-bg:#e8f6ee;
+  --no:#b3261e; --no-bg:#fdeceb;
+  --ar:#5b3fa8;
+  --shadow:0 1px 2px rgba(15,23,42,.06),0 4px 14px rgba(15,23,42,.05);
+  --r:12px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --ink:#e8eaee; --muted:#a2abb8; --faint:#79828f;
+    --line:#2a2f38; --line2:#20242c;
+    --bg:#111317; --card:#171a20; --card2:#1d2129;
+    --accent:#8fb2ff; --accent-ink:#0b1020;
+    --ok:#6ee7a8; --ok-bg:#12291d;
+    --no:#ff9e97; --no-bg:#2a1413;
+    --ar:#c4b2ff;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  padding:0 1rem 5rem;
+}
+.wrap{max-width:62rem;margin:0 auto}
+a{color:var(--accent)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--accent);color:var(--accent-ink);
+  padding:.5rem .8rem;border-radius:.4rem;z-index:50}
+
+/* ---------- chrome ---------- */
+.top{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;
+  padding:.9rem 0;border-bottom:1px solid var(--line);position:sticky;top:0;
+  background:var(--bg);z-index:10}
+.top .home{font-weight:700;text-decoration:none;letter-spacing:-.01em}
+.top .sp{flex:1}
+.btn{font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:.42rem .8rem;border-radius:.45rem}
+.btn:hover{border-color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:default;border-color:var(--line)}
+.btn.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+
+header.page{padding:1.8rem 0 1rem}
+header.page h1{margin:0 0 .35rem;font-size:1.75rem;letter-spacing:-.022em;line-height:1.2}
+header.page .kick{margin:0 0 .5rem;color:var(--accent);font-size:.76rem;
+  font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+header.page p{margin:.4rem 0;color:var(--muted);font-size:.95rem}
+
+h2{font-size:1.1rem;margin:2.2rem 0 .3rem;letter-spacing:-.01em}
+h2 .n{color:var(--faint);font-weight:600;margin-right:.4rem}
+.lede{margin:.2rem 0 1rem;color:var(--muted);font-size:.9rem}
+
+/* ---------- the word cards ---------- */
+.words{display:grid;gap:.7rem}
+.w{border:1px solid var(--line);border-radius:var(--r);background:var(--card);
+  padding:.85rem 1rem;box-shadow:var(--shadow)}
+.w .hd{display:flex;align-items:baseline;gap:.55rem;flex-wrap:wrap}
+.w .hw{font-size:1.18rem;font-weight:700;letter-spacing:-.015em}
+.w .pos{font-size:.74rem;color:var(--muted);font-style:italic}
+.w .no{font-size:.72rem;color:var(--faint);font-weight:700}
+.w .say{margin-left:auto;font-size:.74rem;padding:.2rem .5rem}
+.w .gloss{color:var(--ar);font-weight:700;font-size:1.05rem;margin:.15rem 0 .4rem;
+  direction:rtl;text-align:right}
+.w .def{margin:.2rem 0}
+.w .eg{margin:.45rem 0 0;padding-left:.7rem;border-left:3px solid var(--line);
+  color:var(--muted);font-style:italic}
+.w .eg b{color:var(--ink);font-style:normal}
+.w .fam{margin:.5rem 0 0;font-size:.78rem;color:var(--faint)}
+.ar{direction:rtl;text-align:right;color:var(--ar);font-size:.95rem;
+  line-height:1.9;display:block}
+body:not(.ar-on) .ar{display:none}
+body:not(.ar-on) .w .gloss{display:none}
+
+/* ---------- exercises ---------- */
+.ex{border:1px solid var(--line);border-radius:var(--r);background:var(--card);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);margin:.8rem 0}
+.ex > h3{margin:0 0 .15rem;font-size:1rem}
+.ex > .task{margin:0 0 .9rem;color:var(--muted);font-size:.87rem}
+ol.gap{margin:0;padding-left:1.4rem}
+ol.gap > li{margin:0 0 .85rem}
+ol.gap .q{display:block}
+.inp{font:inherit;font-size:.95rem;padding:.26rem .5rem;min-width:9rem;
+  border:1px solid var(--line);border-radius:.35rem;background:var(--bg);
+  color:var(--ink);text-align:center}
+.inp:focus{outline:2px solid var(--accent);outline-offset:1px}
+li.is-ok .inp{border-color:var(--ok);background:var(--ok-bg);color:var(--ok)}
+li.is-no .inp{border-color:var(--no);background:var(--no-bg);color:var(--no)}
+.sol{display:none;margin:.3rem 0 0;font-size:.86rem;color:var(--ok);font-weight:600}
+li.is-no .sol,li.show .sol{display:block}
+li.is-no .sol{color:var(--no)}
+.mark{font-weight:700;margin-left:.4rem}
+li.is-ok .mark::after{content:"\2713";color:var(--ok)}
+li.is-no .mark::after{content:"\2717";color:var(--no)}
+
+/* match */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+@media (max-width:40rem){.match{grid-template-columns:1fr}}
+.col h4{margin:0 0 .4rem;font-size:.78rem;text-transform:uppercase;
+  letter-spacing:.06em;color:var(--faint)}
+.tile{display:block;width:100%;text-align:left;font:inherit;font-size:.88rem;
+  cursor:pointer;border:1px solid var(--line);background:var(--bg);
+  color:var(--ink);padding:.45rem .6rem;border-radius:.4rem;margin:0 0 .35rem}
+.tile:hover{border-color:var(--accent)}
+.tile.sel{border-color:var(--accent);background:var(--card2)}
+.tile.done{border-color:var(--ok);background:var(--ok-bg);color:var(--ok);
+  cursor:default;opacity:.85}
+.tile.wrong{border-color:var(--no);background:var(--no-bg)}
+
+.btns{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem;
+  padding-top:.8rem;border-top:1px solid var(--line2)}
+.score{font-size:.86rem;font-weight:700;align-self:center;margin-left:auto}
+.score.good{color:var(--ok)} .score.bad{color:var(--no)}
+
+/* ---------- index ---------- */
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:.6rem}
+.unit{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);
+  border-radius:var(--r);background:var(--card);padding:.7rem .85rem;box-shadow:var(--shadow)}
+.unit:hover{border-color:var(--accent)}
+.unit .u{font-size:.72rem;font-weight:700;color:var(--accent);
+  text-transform:uppercase;letter-spacing:.06em}
+.unit .r{font-weight:700;margin:.1rem 0 .05rem;letter-spacing:-.01em}
+.unit .c{font-size:.78rem;color:var(--muted)}
+.unit.seen{border-color:var(--ok)}
+.unit.seen .u::after{content:" \2713";color:var(--ok)}
+
+.find{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 .4rem}
+#q{flex:1;min-width:13rem;font:inherit;padding:.5rem .7rem;border:1px solid var(--line);
+  border-radius:.45rem;background:var(--card);color:var(--ink)}
+#hits{margin:.6rem 0 0;font-size:.86rem;color:var(--muted)}
+.hit{border:1px solid var(--line);border-radius:.5rem;background:var(--card);
+  padding:.5rem .7rem;margin:0 0 .4rem}
+.hit b{font-size:1rem}
+.hit .u{float:right;font-size:.74rem;color:var(--faint)}
+.hit .g{color:var(--ar);direction:rtl;display:inline-block}
+
+.nav{display:flex;gap:.6rem;align-items:center;margin:2rem 0 0;
+  padding-top:1rem;border-top:1px solid var(--line)}
+.nav .sp{flex:1}
+
+.note{border-left:3px solid var(--accent);background:var(--card2);
+  padding:.6rem .85rem;border-radius:0 .4rem .4rem 0;margin:1rem 0;font-size:.9rem}
+.note b{display:block;margin-bottom:.15rem}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);
+  color:var(--faint);font-size:.8rem}
+@media print{.top,.btns,.nav,.find{display:none}.w,.ex{break-inside:avoid}
+  .ar,.w .gloss{display:block!important}}
