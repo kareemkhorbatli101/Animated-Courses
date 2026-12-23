@@ -1,0 +1,214 @@
+/* The picture dictionary's own stylesheet.
+   Every course on this site carries its own CSS and its own JS; nothing here
+   is shared with another course, and nothing here reaches for a font or an
+   icon over the network.  The page has to open from a folder on a phone with
+   the aeroplane mode switch on. */
+
+:root {
+  --ink: #1d2430;
+  --ink2: #4a5365;
+  --mute: #6b7689;
+  --line: #d9e0ea;
+  --bg: #f5f8fc;
+  --card: #ffffff;
+  --accent: #1f6aa8;
+  --accent-soft: #e5f0f9;
+  --good: #1f7a46;
+  --good-soft: #e3f3e9;
+  --warn: #a8341f;
+  --warn-soft: #fae7e3;
+  --shadow: 0 1px 2px rgba(20, 32, 48, .06), 0 6px 18px rgba(20, 32, 48, .06);
+  --radius: 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #e9eef5; --ink2: #b9c3d2; --mute: #8b97a9;
+    --line: #2b3444; --bg: #121823; --card: #1a2230;
+    --accent: #6fb0e4; --accent-soft: #1b2c3d;
+    --good: #7fd4a3; --good-soft: #163022;
+    --warn: #f0a292; --warn-soft: #3a1f1a;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 6px 18px rgba(0, 0, 0, .35);
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.65 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 16px 72px; }
+
+/* ------------------------------------------------------------------ head */
+header.top {
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  position: sticky; top: 0; z-index: 20;
+}
+header.top .wrap { padding: 12px 16px; display: flex; align-items: center;
+                   gap: 12px; flex-wrap: wrap; }
+.brand { font-weight: 700; letter-spacing: .2px; }
+.brand a { color: var(--ink); text-decoration: none; }
+.spacer { flex: 1 1 auto; }
+
+button.pill, a.pill {
+  font: inherit; font-size: 14px; cursor: pointer;
+  background: var(--card); color: var(--ink2);
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 6px 14px; text-decoration: none; white-space: nowrap;
+}
+button.pill:hover, a.pill:hover { border-color: var(--accent); color: var(--accent); }
+button.pill[aria-pressed="true"] {
+  background: var(--accent-soft); border-color: var(--accent); color: var(--accent);
+  font-weight: 600;
+}
+button.pill:disabled { opacity: .45; cursor: not-allowed; }
+
+h1 { font-size: clamp(24px, 4vw, 34px); line-height: 1.2; margin: 28px 0 6px; }
+h2 { font-size: 21px; margin: 34px 0 12px; }
+h3 { font-size: 17px; margin: 0 0 6px; }
+.lede { color: var(--ink2); margin: 0 0 18px; max-width: 62ch; }
+.note {
+  background: var(--card); border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px; padding: 12px 16px; margin: 18px 0;
+  color: var(--ink2); font-size: 15px;
+}
+
+/* --------------------------------------------------------------- Arabic */
+.ar { display: none; direction: rtl; text-align: right; font-size: 16px; }
+body.ar-on .ar { display: block; }
+.ar-inline { display: none; direction: rtl; unicode-bidi: isolate; }
+body.ar-on .ar-inline { display: inline; }
+
+/* ------------------------------------------------------------- the cards */
+/* 232px, not 168: at 168 the definition and its Arabic become a ribbon four
+   words wide, and a definition nobody can read is a caption. */
+.grid {
+  display: grid; gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+}
+.card {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  overflow: hidden; display: flex; flex-direction: column;
+}
+.card .pic-wrap { aspect-ratio: 1; background: var(--card); }
+svg.pic { width: 100%; height: 100%; display: block; }
+.card .body { padding: 10px 12px 12px; border-top: 1px solid var(--line); }
+.card .name { font-weight: 700; font-size: 15px; }
+.card .ar { font-weight: 600; color: var(--ink2); margin-top: 2px; }
+.card .def { font-size: 13.5px; color: var(--ink2); margin-top: 6px; }
+.card .eg { font-size: 13px; color: var(--mute); margin-top: 6px; font-style: italic; }
+.card .row { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+
+/* a card opened on its own: the picture gets the room */
+.single { display: grid; grid-template-columns: minmax(0, 320px) 1fr; gap: 24px; }
+@media (max-width: 640px) { .single { grid-template-columns: 1fr; } }
+
+/* ------------------------------------------------------------ categories */
+.cats { display: grid; gap: 14px;
+        grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+a.cat {
+  display: block; text-decoration: none; color: inherit;
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  overflow: hidden;
+}
+a.cat:hover { border-color: var(--accent); }
+a.cat .strip { display: grid; grid-template-columns: repeat(3, 1fr); }
+a.cat .strip svg.pic { border-right: 1px solid var(--line); }
+a.cat .strip > :last-child svg.pic { border-right: 0; }
+a.cat .body { padding: 10px 14px 12px; border-top: 1px solid var(--line); }
+a.cat .n { font-size: 13px; color: var(--mute); }
+.tick { color: var(--good); font-weight: 700; }
+
+/* ---------------------------------------------------------------- search */
+.search { position: relative; margin: 16px 0 6px; }
+.search input {
+  width: 100%; font: inherit; padding: 11px 14px;
+  border: 1px solid var(--line); border-radius: 10px;
+  background: var(--card); color: var(--ink);
+}
+.search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+#results { margin-top: 10px; }
+#results a {
+  display: block; padding: 8px 12px; text-decoration: none; color: inherit;
+  border: 1px solid var(--line); border-radius: 8px; margin-bottom: 6px;
+  background: var(--card);
+}
+#results a:hover { border-color: var(--accent); }
+#results .k { font-weight: 600; }
+#results .v { color: var(--mute); font-size: 13px; }
+
+/* ------------------------------------------------------------------ quiz */
+.quiz { background: var(--card); border: 1px solid var(--line);
+        border-radius: var(--radius); box-shadow: var(--shadow);
+        padding: 18px; margin: 18px 0; }
+.quiz ol { margin: 0; padding-left: 0; list-style: none; counter-reset: q; }
+.quiz li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.quiz li:last-child { border-bottom: 0; }
+.quiz .q { display: grid; grid-template-columns: 112px 1fr; gap: 14px;
+           align-items: start; }
+@media (max-width: 480px) { .quiz .q { grid-template-columns: 84px 1fr; } }
+.quiz .q .thumb { border: 1px solid var(--line); border-radius: 10px;
+                  overflow: hidden; background: var(--card); }
+.quiz label { display: block; font-size: 14px; color: var(--ink2);
+              margin-bottom: 6px; }
+.quiz input[type="text"] {
+  width: 100%; max-width: 320px; font: inherit; padding: 8px 10px;
+  border: 1px solid var(--line); border-radius: 8px;
+  background: var(--bg); color: var(--ink);
+}
+.quiz input[type="text"]:focus { outline: 2px solid var(--accent);
+                                 outline-offset: 1px; }
+.quiz li.is-yes input[type="text"] { border-color: var(--good);
+                                     background: var(--good-soft); }
+.quiz li.is-no input[type="text"] { border-color: var(--warn);
+                                    background: var(--warn-soft); }
+.mark { font-weight: 700; margin-left: 8px; }
+li.is-yes .mark { color: var(--good); }
+li.is-no .mark { color: var(--warn); }
+
+/* The answer is never in the page a learner is answering from.  It is
+   written into the markup, and it stays hidden until they have been marked
+   or have asked to see it. */
+.sol { display: none; margin-top: 6px; font-size: 14px; color: var(--ink2); }
+li.is-no .sol, li.show .sol { display: block; }
+.sol b { color: var(--good); }
+
+.bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+       margin-top: 16px; }
+.score { font-weight: 700; margin-left: auto; }
+
+/* -------------------------------------------------------------- matching */
+.pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pairs .col { display: flex; flex-direction: column; gap: 8px; }
+.pairs button {
+  font: inherit; text-align: left; cursor: pointer;
+  background: var(--bg); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px;
+}
+.pairs button[aria-pressed="true"] { border-color: var(--accent);
+                                     background: var(--accent-soft); }
+.pairs button.done { border-color: var(--good); background: var(--good-soft);
+                     color: var(--good); cursor: default; }
+.pairs button.wrong { border-color: var(--warn); background: var(--warn-soft); }
+.pairs .pic-btn { padding: 4px; display: flex; justify-content: center; }
+.pairs .pic-btn svg.pic { width: 78px; height: 78px; }
+.pairs .col.words button { display: flex; flex-wrap: wrap; gap: 4px;
+                           align-items: center; min-height: 48px; }
+
+/* ------------------------------------------------------------------ misc */
+nav.crumbs { font-size: 14px; color: var(--mute); margin: 18px 0 0; }
+nav.crumbs a { color: var(--accent); text-decoration: none; }
+.pager { display: flex; gap: 10px; justify-content: space-between;
+         margin-top: 36px; }
+footer.foot { border-top: 1px solid var(--line); margin-top: 48px;
+              padding-top: 16px; color: var(--mute); font-size: 14px; }
+.hid { display: none !important; }
