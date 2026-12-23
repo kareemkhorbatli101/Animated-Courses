@@ -1,0 +1,1 @@
+EFDOC2.glossary({});
