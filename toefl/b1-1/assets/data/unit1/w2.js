@@ -118,7 +118,7 @@ TFL1.page("u1-w2", {
       "t": "Covers the third bullet: Ask whether she would like one of the free places."
      },
      {
-      "t": "Opens and closes properly (Dear … / Best wishes, + name)"
+      "t": "Opens and closes properly (Dear Dr Whitfield, / Best wishes, + name)"
      },
      {
       "t": "Asks a real question, with a question mark"

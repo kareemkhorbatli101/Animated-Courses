@@ -119,7 +119,7 @@ TFL1.page("u2-w2", {
       "t": "Covers the third bullet: Ask about one thing the programme does not tell you."
      },
      {
-      "t": "Opens and closes properly (Dear … / Best wishes, + name)"
+      "t": "Opens and closes properly (Dear Box Office, / Kind regards, + name)"
      },
      {
       "t": "Asks a real question, with a question mark"
