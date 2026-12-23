@@ -50,11 +50,23 @@ BRIEF = [
      "teaches the whole unit."),
     ("Weight is unchanged.",
      "The companion carries the same load as Student Book 2 unit for unit: "
-     "about 61 exercises, 11 teaching sections, four pieces of audio and "
+     "about 71 exercises, 11 teaching sections, four pieces of audio and "
      "roughly 1,000 words of reading in each unit. The language inside that "
      "frame is simpler; the amount of it is not. Measurements taken from the "
      "main book are in the Weight Budget section, with the companion's target "
      "beside each one."),
+    ("Every section ends with two question sets.",
+     "Each of the seven sections closes with the same two tasks, whatever "
+     "the section teaches — vocabulary, the story, grammar, the "
+     "conversation, the reading, the teamwork case or the writing. First "
+     "Discuss: three questions with no single right answer, for the class "
+     "or the pair to argue about. Then Ask your classmates: three questions "
+     "a learner takes to three other people in the room and writes the "
+     "answers down. Both sets are always about the section just finished, "
+     "never general warm-up talk. This is the one addition to the framework "
+     "that Step Forward does not have, and it is why a section of this book "
+     "always ends with learners talking to each other rather than with a "
+     "gap-fill."),
     ("Exercise types are matched one for one.",
      "Almost every task in the companion has a counterpart in the main book, "
      "in the same order and with the same rubric wording, so a learner moving "
@@ -73,39 +85,43 @@ FRAMEWORK = [
      "Part 1 — Vocabulary and Terminology",
      "Topic-Specific words (8), Al-Hasan Connection (two picture sets, "
      "standing in for Step Forward's Oxford Picture Dictionary link), and "
-     "Academic language (3). Eight exercises, A to H. 2 pages."),
+     "Academic language (3). Ten exercises, A to J, the last two being Discuss and Ask "
+     "your classmates. 2 pages."),
     ("Lesson 2", "Lesson 2 · The Story",
      "Read + Part 8 — Consolidation",
      "Step Forward's Life Stories lesson. One new Al-Hasan case, 270–310 "
-     "words, in four short chapters, then four exercises A to D. 2 pages."),
+     "words, in four short chapters, then six exercises A to F, the last two being Discuss "
+     "and Ask your classmates. 2 pages."),
     ("Lesson 3", "Lesson 3 · Grammar",
      "Part 2 — Grammar",
      "The same grammar point as the matching unit of Student Book 2, staged "
-     "in smaller steps: a Form box, a Watch out! box, then ten exercises A "
-     "to J running from recognition to production. 2 pages."),
+     "in smaller steps: a Form box, a Watch out! box, then twelve exercises A to L, running from "
+     "recognition to production and closing with Discuss and Ask your "
+     "classmates. 2 pages."),
     ("Lesson 4", "Lesson 4 · Everyday Conversation at Work",
      "Part 3 — Listening and Dialogue + Part 4 — Speaking and Your Role",
      "Conversation 1 (18–20 turns) with its script printed, then a Focused "
      "Listening (10–12 turns) with its script, a Pronunciation point, and "
-     "the speaking tasks: role-play, Your Role, Ask your partner, Discuss. "
+     "the speaking tasks: role-play, Your Role, then the "
+     "unit’s Discuss and Ask your classmates. Ten exercises, A to J. "
      "3 pages."),
     ("Lesson 5", "Lesson 5 · Real-Life Reading",
      "Part 5 — Extended Reading + Part 7 — Trade-Skills Track",
      "A longer reading (300–340 words) and a real workplace document to read "
-     "— an offer, a packing list, a statement, a report. Ten exercises A to "
-     "J, including the third piece of audio. 3 pages."),
+     "— an offer, a packing list, a statement, a report. Eleven exercises A to K, including the third piece of "
+     "audio and closing with Discuss and Ask your classmates. 3 pages."),
     ("Teamwork", "Teamwork & Language Review",
      "Part 9 — Case Studies + Part 10 — Review and Can-Do "
      "+ Part 11 — Foundations",
      "A team task built on a short case, then the language review (nine "
-     "exercises A to I, one per skill), the fourth piece of audio, the Can-Do "
-     "check, and Think about it — three questions on the idea behind the "
-     "unit. 3 pages."),
+     "exercises A to I, one per skill), the fourth piece of audio, the Can-Do check, Think about it — three questions on "
+     "the idea behind the unit, which is this section’s Discuss — and Ask "
+     "your classmates. Sixteen exercises, A to P. 3 pages."),
     ("Lesson 6", "Lesson 6 · Writing  (moved to the end)",
      "Part 6 — Writing (a real email)",
-     "A model document, four exercises A to D, the writing task itself "
-     "(70–100 words) and a checklist. Test Yourself closes the unit. "
-     "2 pages."),
+     "A model document, six exercises A to F — the writing task "
+     "itself (70–100 words), a checklist, then Discuss and Ask your "
+     "classmates. Test Yourself closes the unit. 2 pages."),
 ]
 
 # -------------------------------------------------------- measured weights
@@ -115,8 +131,9 @@ WEIGHT = [
      "11 (opener + Lessons 1–6 + Teamwork, counting Lesson 4 and Lesson 5 "
      "as two sections each)"),
     ("Exercises a unit", "61 in every unit, with no exception",
-     "61, matched one for one — see the Exercise Map"),
-    ("Words a unit", "6,087 to 6,895 (mean 6,520)", "6,200 to 6,800"),
+     "71 — the 61 matched one for one, plus the Discuss and Ask your "
+     "classmates sets that close each of the seven sections"),
+    ("Words a unit", "6,087 to 6,895 (mean 6,520)", "6,600 to 7,200"),
     ("Main reading", "269 to 324 words (mean 293)", "270 to 310 words"),
     ("Extended reading", "313 to 428 words (mean 368)", "300 to 340 words"),
     ("Workplace / skills text", "185 to 286 words (mean 235)",
@@ -127,8 +144,9 @@ WEIGHT = [
     ("Pieces of audio a unit", "4 (two dialogues, one skills listening, "
      "one review listening)",
      "4, the same four, each with its script printed in the unit"),
-    ("Pages a unit", "about 14", "about 18 — the extra pages are the printed "
-     "audio scripts and the wider line spacing a lower level needs"),
+    ("Pages a unit", "about 14", "about 20 — the extra pages are the printed "
+     "audio scripts, the two closing question sets in every section, and "
+     "the wider line spacing a lower level needs"),
 ]
 
 # --------------------------------------------------------------- the level
@@ -170,6 +188,7 @@ LEVEL = [
 EXERCISES = [
     ("Unit opener", "Before you start — 3 questions on the picture",
      "Warm Up — 3 questions", "3"),
+
     ("Lesson 1", "A. Match each word (1–7) with its meaning (a–h). "
      "There is one you do not need.", "Part 1 A — same", "7 + 1 extra"),
     ("Lesson 1", "B. Complete the sentences with the words in the word bank.",
@@ -185,6 +204,11 @@ EXERCISES = [
      "Part 1 G — same", "6"),
     ("Lesson 1", "H. Complete the paragraph with the words in the box.",
      "Part 1 H — same", "8 gaps"),
+    ("Lesson 1", "I. Discuss. Talk in pairs or as a class.",
+     "NEW — the closing discussion set", "3"),
+    ("Lesson 1", "J. Ask your classmates. Ask three people and write the "
+     "answers.", "NEW — the closing peer set", "3"),
+
     ("Lesson 2", "A. Comprehension. Answer in your own words.",
      "Read A — same", "6"),
     ("Lesson 2", "B. True or False? Write T or F.", "Read B — same", "6"),
@@ -192,6 +216,11 @@ EXERCISES = [
      "that means:", "Read C — same", "4"),
     ("Lesson 2", "D. Over to you. Answer about yourself.",
      "Read D — same", "3"),
+    ("Lesson 2", "E. Discuss. Talk in pairs or as a class.",
+     "NEW — the closing discussion set", "3"),
+    ("Lesson 2", "F. Ask your classmates. Ask three people and write the "
+     "answers.", "NEW — the closing peer set", "3"),
+
     ("Lesson 3", "A. Complete with the auxiliary.",
      "Part 2 A — same", "5"),
     ("Lesson 3", "B. Write the form.", "Part 2 B — same", "6"),
@@ -208,6 +237,11 @@ EXERCISES = [
     ("Lesson 3", "I. Complete with the target form.", "Part 2 I — same", "5"),
     ("Lesson 3", "J. Rewrite, using the prompt in brackets.",
      "Part 2 J — same", "4"),
+    ("Lesson 3", "K. Discuss. Talk in pairs or as a class.",
+     "NEW — the closing discussion set", "3"),
+    ("Lesson 3", "L. Ask your classmates. Ask three people, using the "
+     "unit's grammar in every question.", "NEW — the closing peer set", "3"),
+
     ("Lesson 4", "A. Comprehension. Answer in your own words.",
      "Part 3 A — same", "6"),
     ("Lesson 4", "B. True or False? Write T or F.", "Part 3 B — same", "6"),
@@ -218,14 +252,16 @@ EXERCISES = [
     ("Lesson 4", "E. Listen again and choose the best answer (A–D).",
      "Part 3 (dialogue 2) B — same", "4"),
     ("Lesson 4", "F. Pronunciation. Listen and repeat. Mark the stress.",
-     "new — Step Forward's Pronunciation strand", "6"),
+     "NEW — Step Forward's Pronunciation strand", "6"),
     ("Lesson 4", "G. Role-play. Student A and Student B.",
      "Part 4 A — same", "1 task"),
     ("Lesson 4", "H. Your Role. Do it from YOUR job.",
      "Part 4 B — same", "1 task"),
-    ("Lesson 4", "I. Ask your partner. Ask three people.",
-     "Part 4 C — same", "3"),
-    ("Lesson 4", "J. Discuss. Ask and answer.", "Part 4 D — same", "3"),
+    ("Lesson 4", "I. Discuss. Talk in pairs or as a class.",
+     "Part 4 D — the closing discussion set", "3"),
+    ("Lesson 4", "J. Ask your classmates. Ask three people and write the "
+     "answers.", "Part 4 C — the closing peer set", "3"),
+
     ("Lesson 5", "A. Comprehension. Answer in your own words.",
      "Part 5 A — same", "6"),
     ("Lesson 5", "B. Choose the best answer (A–D).", "Part 5 B — same", "5"),
@@ -233,16 +269,20 @@ EXERCISES = [
      "Part 5 C — same", "5"),
     ("Lesson 5", "D. Complete the summary with ONE word in each gap.",
      "Part 5 D — same", "8 gaps"),
-    ("Lesson 5", "E. Discuss. Talk in pairs.", "Part 5 E — same", "3"),
-    ("Lesson 5", "F. True, False or NOT GIVEN.", "Part 5 F — same", "6"),
-    ("Lesson 5", "G. Read the document and answer in your own words.",
+    ("Lesson 5", "E. True, False or NOT GIVEN.", "Part 5 F — same", "6"),
+    ("Lesson 5", "F. Read the document and answer in your own words.",
      "Part 7 A — same", "5"),
-    ("Lesson 5", "H. Listen and complete. Write the missing word.",
+    ("Lesson 5", "G. Listen and complete. Write the missing word.",
      "Part 7 B — same", "8 gaps"),
-    ("Lesson 5", "I. Practice. Make the same document for YOUR work.",
+    ("Lesson 5", "H. Practice. Make the same document for YOUR work.",
      "Part 7 C — same", "1 task"),
-    ("Lesson 5", "J. Who do you ask? Answer with a name.",
+    ("Lesson 5", "I. Who do you ask? Answer with a name.",
      "Part 7 D — same", "5"),
+    ("Lesson 5", "J. Discuss. Talk in pairs or as a class.",
+     "Part 5 E — the closing discussion set", "3"),
+    ("Lesson 5", "K. Ask your classmates. Ask three people and write the "
+     "answers.", "NEW — the closing peer set", "3"),
+
     ("Teamwork", "A. Read the case. Answer in your own words.",
      "Part 8 A — same", "5"),
     ("Teamwork", "B. Complete each sentence with ONE word from the text.",
@@ -270,8 +310,11 @@ EXERCISES = [
      "Part 10 I — same", "4"),
     ("Teamwork", "N. Can-Do check. Tick what you can do.",
      "Part 10 Can-Do — same", "4"),
-    ("Teamwork", "O. Think about it. Answer in your own words.",
-     "Part 11 A–C + Concept Spotlight", "3"),
+    ("Teamwork", "O. Think about it. Discuss the idea behind the unit.",
+     "Part 11 A–C + Concept Spotlight — the closing discussion set", "3"),
+    ("Teamwork", "P. Ask your classmates. Ask three people and write the "
+     "answers.", "NEW — the closing peer set", "3"),
+
     ("Lesson 6", "A. Answer about the model document.",
      "Part 6 A — same", "5"),
     ("Lesson 6", "B. Put the document in order (1–6).",
@@ -280,6 +323,10 @@ EXERCISES = [
      "Part 6 C — same", "1 task"),
     ("Lesson 6", "D. Checklist. Tick each one when you have checked it.",
      "Part 6 D — same", "6"),
+    ("Lesson 6", "E. Discuss. Talk in pairs or as a class.",
+     "NEW — the closing discussion set", "3"),
+    ("Lesson 6", "F. Ask your classmates. Ask three people and write the "
+     "answers.", "NEW — the closing peer set", "3"),
 ]
 
 # ----------------------------------------------------------------- the units

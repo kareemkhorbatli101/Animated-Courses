@@ -176,9 +176,11 @@ def build(path):
     doc.add_page_break()
     heading(doc, "4 · The exercise map", size=16, before=0, rule=True)
     para(doc,
-         "All 61 lettered exercises, matched one for one with Student Book 2 "
-         "and in the same order, so a learner moving between the two books "
-         "never meets an unfamiliar instruction.", after=9)
+         "All 71 lettered exercises. The 61 that come from Student Book 2 are "
+         "matched one for one and in the same order, so a learner moving "
+         "between the two books never meets an unfamiliar instruction. The "
+         "other 10 are the Discuss and Ask your classmates sets that close "
+         "each of the seven sections.", after=9)
     table(doc, ["Section", "Companion task", "Student Book 2", "Items"],
           [[a, b, c, d] for a, b, c, d in plan.EXERCISES],
           widths=[0.95, 3.0, 1.75, 0.55], size=9)
