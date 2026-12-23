@@ -1,0 +1,182 @@
+/* The Olive Hill readers' own stylesheet.
+   Its own, and no other course's: the owner's standing decision is that each
+   course carries its own CSS and JS. Nothing here loads over the network, so
+   a story opens from a folder on a phone in aeroplane mode. */
+
+:root {
+  --ink: #2a2520;
+  --ink2: #5b5247;
+  --mute: #857a6c;
+  --line: #e4dbc9;
+  --bg: #fdf8ee;
+  --card: #ffffff;
+  --accent: #b4543c;
+  --accent2: #8e3e2c;
+  --accent-soft: #fbeee8;
+  --good: #3f7a46;
+  --good-soft: #e6f2e7;
+  --warn: #a8341f;
+  --warn-soft: #fae7e3;
+  --shadow: 0 1px 2px rgba(60, 44, 30, .07), 0 8px 24px rgba(60, 44, 30, .07);
+  --radius: 16px;
+  --ar-size: 1.28rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #f3ece0; --ink2: #cbbfae; --mute: #9d9183;
+    --line: #3b332a; --bg: #16130f; --card: #211c17;
+    --accent: #e08a6d; --accent2: #f0a68a; --accent-soft: #33231c;
+    --good: #8fcf96; --good-soft: #1b2d1d;
+    --warn: #f0a292; --warn-soft: #3a1f1a;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .45), 0 8px 24px rgba(0, 0, 0, .4);
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 16px 80px; }
+
+/* ------------------------------------------------------------------ head */
+header.top {
+  background: var(--card); border-bottom: 1px solid var(--line);
+  position: sticky; top: 0; z-index: 20;
+}
+header.top .wrap { padding: 10px 16px; display: flex; align-items: center;
+                   gap: 10px; flex-wrap: wrap; }
+.brand { font-weight: 700; }
+.brand a { color: var(--ink); text-decoration: none; }
+.spacer { flex: 1 1 auto; }
+
+button.pill, a.pill {
+  font: inherit; font-size: 14px; cursor: pointer;
+  background: var(--card); color: var(--ink2);
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 6px 14px; text-decoration: none; white-space: nowrap;
+}
+button.pill:hover, a.pill:hover { border-color: var(--accent);
+                                  color: var(--accent); }
+button.pill[aria-pressed="true"] {
+  background: var(--accent-soft); border-color: var(--accent);
+  color: var(--accent); font-weight: 600;
+}
+button.pill:disabled { opacity: .45; cursor: not-allowed; }
+
+h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.15; margin: 26px 0 4px; }
+h2 { font-size: 22px; margin: 34px 0 10px; }
+h3 { font-size: 18px; margin: 0 0 6px; }
+.lede { color: var(--ink2); margin: 0 0 18px; max-width: 60ch; }
+
+/* --------------------------------------------------------------- Arabic */
+.ar, .ar-line {
+  direction: rtl; text-align: right;
+  font-size: var(--ar-size); line-height: 2.05;
+  font-family: "Segoe UI", "Tahoma", "Arial", sans-serif;
+}
+.ar-off .ar, .ar-off .ar-line, .ar-off .ar-inline { display: none !important; }
+.ar-inline { direction: rtl; unicode-bidi: isolate; }
+
+/* -------------------------------------------------------------- the book */
+.shelf { display: grid; gap: 16px;
+         grid-template-columns: repeat(auto-fill, minmax(238px, 1fr)); }
+a.story {
+  display: block; text-decoration: none; color: inherit;
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden;
+}
+a.story:hover { border-color: var(--accent); }
+a.story .cover { background: var(--card); }
+a.story .body { padding: 11px 14px 14px; border-top: 1px solid var(--line); }
+a.story .no { font-size: 13px; color: var(--mute); letter-spacing: .04em; }
+a.story .t { font-weight: 700; font-size: 16px; margin-top: 2px; }
+a.story .ta { color: var(--ink2); margin-top: 2px; font-size: 1.05rem; }
+a.story .tick { color: var(--good); font-weight: 700; font-size: 13px; }
+
+svg.scene, svg.cover-art { width: 100%; height: auto; display: block; }
+
+/* ------------------------------------------------------------- a spread */
+.spread {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  overflow: hidden; margin: 0 0 22px;
+}
+.spread .pic { background: var(--card); border-bottom: 1px solid var(--line); }
+.spread .text { padding: 16px 20px 18px; }
+.spread .n {
+  font-size: 12px; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--mute); margin-bottom: 6px;
+}
+.spread .en p { margin: 0 0 2px; font-size: 1.22rem; line-height: 1.55;
+                font-weight: 600; }
+.spread .ar-line { margin-top: 10px; padding-top: 10px;
+                   border-top: 1px dashed var(--line); }
+.spread .ar-line p { margin: 0 0 2px; }
+.spread .row { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+
+/* ------------------------------------------------------------ the extras */
+.panel {
+  background: var(--card); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 18px 20px; margin: 0 0 20px;
+}
+.panel h3 { display: flex; align-items: baseline; gap: 10px; }
+.panel h3 .ar-inline { font-size: 1.05rem; color: var(--ink2);
+                       font-weight: 500; }
+
+.bank { display: grid; gap: 8px;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.bank .w {
+  border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px;
+  background: var(--bg);
+}
+.bank .w b { display: block; }
+.bank .w .ar-inline { color: var(--ink2); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.chip { border: 1px solid var(--line); border-radius: 999px;
+        padding: 3px 11px; font-size: 14px; background: var(--bg); }
+.chip.phon { border-color: var(--accent); color: var(--accent); }
+
+/* ------------------------------------------------------------- questions */
+.quiz ol { margin: 0; padding: 0; list-style: none; }
+.quiz li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.quiz li:last-child { border-bottom: 0; }
+.quiz .q { font-weight: 600; }
+.quiz .q .ar-inline { display: block; font-weight: 500; color: var(--ink2);
+                      margin-top: 2px; }
+.opts { display: grid; gap: 8px; margin-top: 10px; }
+.opts button {
+  font: inherit; text-align: left; cursor: pointer;
+  background: var(--bg); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px;
+  display: flex; justify-content: space-between; gap: 12px;
+  align-items: baseline;
+}
+.opts button:hover { border-color: var(--accent); }
+.opts button .ar-inline { color: var(--ink2); font-size: 1.05rem; }
+.opts button.right { border-color: var(--good); background: var(--good-soft);
+                     color: var(--good); font-weight: 600; }
+.opts button.wrong { border-color: var(--warn); background: var(--warn-soft);
+                     color: var(--warn); }
+.opts button[disabled] { cursor: default; }
+.mark { font-weight: 700; font-size: 14px; margin-left: 8px; }
+.score { font-weight: 700; margin-top: 12px; }
+
+/* ------------------------------------------------------------------ misc */
+nav.crumbs { font-size: 14px; color: var(--mute); margin: 16px 0 0; }
+nav.crumbs a { color: var(--accent); text-decoration: none; }
+.pager { display: flex; gap: 10px; justify-content: space-between;
+         margin-top: 32px; flex-wrap: wrap; }
+footer.foot { border-top: 1px solid var(--line); margin-top: 48px;
+              padding-top: 16px; color: var(--mute); font-size: 14px; }
+
+/* a bigger Arabic, for a child reading from the back of the room */
+body.big-ar { --ar-size: 1.62rem; }
