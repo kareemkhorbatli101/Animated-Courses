@@ -75,11 +75,9 @@ EFP1.page("u8-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c4",
-   "text": "1. When you finished it? &nbsp;→&nbsp; [[1]]<br>2. Where you left the rest? &nbsp;→&nbsp; [[2]]<br>3. You brought any more with you? &nbsp;→&nbsp; [[3]]<br>4. When you last saw your doctor? &nbsp;→&nbsp; [[4]]<br>5. What the doctor gave you? &nbsp;→&nbsp; [[5]]<br>6. Your last tablet is on Friday? &nbsp;→&nbsp; [[6]]",
+   "text": "<span class=\"qn\">1.</span> When you finished it? <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Where you left the rest? <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> You brought any more with you? <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> When you last saw your doctor? <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> What the doctor gave you? <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> Your last tablet is on Friday? <span class=\"wc\">&rarr;</span> [[6]]",
    "answers": {
-    "1": [
-     "When did you finish it?"
-    ],
+    "1": "When did you finish it?",
     "2": [
      "Where did you leave the rest?",
      "Where did you leave the rest of it?"
@@ -88,15 +86,9 @@ EFP1.page("u8-s03", {
      "Did you bring any more with you?",
      "Did you bring any more?"
     ],
-    "4": [
-     "When did you last see your doctor?"
-    ],
-    "5": [
-     "What did the doctor give you?"
-    ],
-    "6": [
-     "Was your last tablet on Friday?"
-    ]
+    "4": "When did you last see your doctor?",
+    "5": "What did the doctor give you?",
+    "6": "Was your last tablet on Friday?"
    }
   },
   {

@@ -73,27 +73,21 @@ EFDOC1.page("u3-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c3",
-   "text": "1. The pain is in the left side. &nbsp;→&nbsp; [[1]]<br>2. It’s in the middle from the chest. &nbsp;→&nbsp; [[2]]<br>3. It hurts around of the belly button. &nbsp;→&nbsp; [[3]]<br>4. It’s on the both sides. &nbsp;→&nbsp; [[4]]<br>5. The pain is on the lower back. &nbsp;→&nbsp; [[5]]<br>6. It’s just below of the ribs. &nbsp;→&nbsp; [[6]]",
+   "text": "<span class=\"qn\">1.</span> The pain is in the left side. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> It’s in the middle from the chest. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> It hurts around of the belly button. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> It’s on the both sides. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> The pain is on the lower back. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> It’s just below of the ribs. <span class=\"wc\">&rarr;</span> [[6]]",
    "answers": {
-    "1": [
-     "The pain is on the left side."
-    ],
+    "1": "The pain is on the left side.",
     "2": [
      "It’s in the middle of the chest.",
      "It's in the middle of the chest.",
      "It is in the middle of the chest."
     ],
-    "3": [
-     "It hurts around the belly button."
-    ],
+    "3": "It hurts around the belly button.",
     "4": [
      "It’s on both sides.",
      "It's on both sides.",
      "It is on both sides."
     ],
-    "5": [
-     "The pain is in the lower back."
-    ],
+    "5": "The pain is in the lower back.",
     "6": [
      "It’s just below the ribs.",
      "It's just below the ribs.",

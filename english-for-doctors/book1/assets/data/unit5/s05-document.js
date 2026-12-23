@@ -268,7 +268,7 @@ EFDOC1.page("u5-s05", {
    "type": "cloze",
    "kind": "answer",
    "id": "c6",
-   "text": "1. The chest is listened to with a stethoscope. &nbsp;→&nbsp; [[1]]<br>2. Clothing may need to be loosened. &nbsp;→&nbsp; [[2]]<br>3. The curtain is closed for your privacy. &nbsp;→&nbsp; [[3]]",
+   "text": "<span class=\"qn\">1.</span> The chest is listened to with a stethoscope. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Clothing may need to be loosened. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> The curtain is closed for your privacy. <span class=\"wc\">&rarr;</span> [[3]]",
    "answers": {
     "1": [
      "Could I listen to your chest?",

@@ -37,26 +37,14 @@ EFP1.page("u2-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c2",
-   "text": "1. the tablets of my husband &nbsp;→&nbsp; [[1]]<br>2. the prescription of Mrs Suhaila &nbsp;→&nbsp; [[2]]<br>3. the bag of your grandmother &nbsp;→&nbsp; [[3]]<br>4. the name of the doctor &nbsp;→&nbsp; [[4]]<br>5. the date of birth of Nadia &nbsp;→&nbsp; [[5]]<br>6. the medicine of my father &nbsp;→&nbsp; [[6]]",
+   "text": "<span class=\"qn\">1.</span> the tablets of my husband <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> the prescription of Mrs Suhaila <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> the bag of your grandmother <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> the name of the doctor <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> the date of birth of Nadia <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> the medicine of my father <span class=\"wc\">&rarr;</span> [[6]]",
    "answers": {
-    "1": [
-     "my husband’s tablets"
-    ],
-    "2": [
-     "Mrs Suhaila’s prescription"
-    ],
-    "3": [
-     "your grandmother’s bag"
-    ],
-    "4": [
-     "the doctor’s name"
-    ],
-    "5": [
-     "Nadia’s date of birth"
-    ],
-    "6": [
-     "my father’s medicine"
-    ]
+    "1": "my husband’s tablets",
+    "2": "Mrs Suhaila’s prescription",
+    "3": "your grandmother’s bag",
+    "4": "the doctor’s name",
+    "5": "Nadia’s date of birth",
+    "6": "my father’s medicine"
    }
   },
   {

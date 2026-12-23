@@ -32,7 +32,7 @@ EFDOC1.page("u9-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c2",
-   "text": "1. Does she sleep well? (Mrs Rawya) &nbsp;→&nbsp; [[1]]<br>2. Is she eating? (Mrs Rawya) &nbsp;→&nbsp; [[2]]<br>3. Can she walk to the market? (Mrs Rawya) &nbsp;→&nbsp; [[3]]<br>4. Does he have any pain? (Mr Bakri) &nbsp;→&nbsp; [[4]]<br>5. Where does she feel it? (Mrs Rawya) &nbsp;→&nbsp; [[5]]",
+   "text": "<span class=\"qn\">1.</span> Does she sleep well? (Mrs Rawya) <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Is she eating? (Mrs Rawya) <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Can she walk to the market? (Mrs Rawya) <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Does he have any pain? (Mr Bakri) <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Where does she feel it? (Mrs Rawya) <span class=\"wc\">&rarr;</span> [[5]]",
    "answers": {
     "1": [
      "Mrs Rawya, do you sleep well?",

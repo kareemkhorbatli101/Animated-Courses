@@ -37,15 +37,13 @@ EFP1.page("u10-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c2",
-   "text": "1. I check the fridge now. &nbsp;→&nbsp; [[1]]<br>2. Mr Faris phones the maker. &nbsp;→&nbsp; [[2]]<br>3. It takes about twenty minutes. &nbsp;→&nbsp; [[3]]<br>4. We order new pens for tomorrow. &nbsp;→&nbsp; [[4]]<br>5. I phone you before six. &nbsp;→&nbsp; [[5]]<br>6. Lina helps everyone else. &nbsp;→&nbsp; [[6]]",
+   "text": "<span class=\"qn\">1.</span> I check the fridge now. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Mr Faris phones the maker. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> It takes about twenty minutes. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> We order new pens for tomorrow. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> I phone you before six. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> Lina helps everyone else. <span class=\"wc\">&rarr;</span> [[6]]",
    "answers": {
     "1": [
      "I’m going to check the fridge now.",
      "I am going to check the fridge now."
     ],
-    "2": [
-     "Mr Faris is going to phone the maker."
-    ],
+    "2": "Mr Faris is going to phone the maker.",
     "3": [
      "It’s going to take about twenty minutes.",
      "It is going to take about twenty minutes."

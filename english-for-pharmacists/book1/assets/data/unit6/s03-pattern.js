@@ -37,7 +37,7 @@ EFP1.page("u6-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c2",
-   "text": "1. the small white box one? (comes) &nbsp;→&nbsp; [[1]]<br>2. the morning one? (you take) &nbsp;→&nbsp; [[2]]<br>3. the red line box one? (has) &nbsp;→&nbsp; [[3]]<br>4. the before-bed one? (she takes) &nbsp;→&nbsp; [[4]]<br>5. the big oval one? (is) &nbsp;→&nbsp; [[5]]<br>6. the after-food one? (you take) &nbsp;→&nbsp; [[6]]",
+   "text": "<span class=\"qn\">1.</span> the small white box one? (comes) <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> the morning one? (you take) <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> the red line box one? (has) <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> the before-bed one? (she takes) <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> the big oval one? (is) <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> the after-food one? (you take) <span class=\"wc\">&rarr;</span> [[6]]",
    "answers": {
     "1": [
      "Is it the one that comes in a small white box?",

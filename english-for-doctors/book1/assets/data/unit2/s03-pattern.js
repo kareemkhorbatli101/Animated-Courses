@@ -32,7 +32,7 @@ EFDOC1.page("u2-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c2",
-   "text": "1. You’re Mr Bakri? &nbsp;→&nbsp; [[1]]<br>2. You were born in 1956, yes? &nbsp;→&nbsp; [[2]]<br>3. It’s B-A-K-R-I, right? &nbsp;→&nbsp; [[3]]<br>4. Your first name is Mahmoud? &nbsp;→&nbsp; [[4]]<br>5. You live in Dahr al-Jalil, don’t you? &nbsp;→&nbsp; [[5]]<br>6. This is your wristband, yes? &nbsp;→&nbsp; [[6]]",
+   "text": "<span class=\"qn\">1.</span> You’re Mr Bakri? <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> You were born in 1956, yes? <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> It’s B-A-K-R-I, right? <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Your first name is Mahmoud? <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> You live in Dahr al-Jalil, don’t you? <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> This is your wristband, yes? <span class=\"wc\">&rarr;</span> [[6]]",
    "answers": {
     "1": [
      "Can you tell me your full name?",

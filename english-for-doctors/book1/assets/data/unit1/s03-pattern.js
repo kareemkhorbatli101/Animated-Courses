@@ -45,7 +45,7 @@ EFDOC1.page("u1-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c3",
-   "text": "1. I house officer. &nbsp;→&nbsp; [[1]]<br>2. Omar my senior. &nbsp;→&nbsp; [[2]]<br>3. Sister Ghada nurse in charge. &nbsp;→&nbsp; [[3]]<br>4. We on Ward 4 today. &nbsp;→&nbsp; [[4]]<br>5. Youssef medical student. &nbsp;→&nbsp; [[5]]<br>6. You my patient this morning. &nbsp;→&nbsp; [[6]]",
+   "text": "<span class=\"qn\">1.</span> I house officer. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Omar my senior. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Sister Ghada nurse in charge. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> We on Ward 4 today. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Youssef medical student. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> You my patient this morning. <span class=\"wc\">&rarr;</span> [[6]]",
    "answers": {
     "1": [
      "I’m a house officer.",
@@ -66,9 +66,7 @@ EFDOC1.page("u1-s03", {
      "We are on Ward 4 today.",
      "We're on Ward 4 today."
     ],
-    "5": [
-     "Youssef is a medical student."
-    ],
+    "5": "Youssef is a medical student.",
     "6": [
      "You’re my patient this morning.",
      "You are my patient this morning.",

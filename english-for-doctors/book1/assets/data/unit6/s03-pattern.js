@@ -86,7 +86,7 @@ EFDOC1.page("u6-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c4",
-   "text": "1. No food. (the scan / an empty stomach) &nbsp;→&nbsp; [[1]]<br>2. Don’t get up. (the nurse comes / the drip) &nbsp;→&nbsp; [[2]]<br>3. No water. (two o’clock / the test) &nbsp;→&nbsp; [[3]]",
+   "text": "<span class=\"qn\">1.</span> No food. (the scan / an empty stomach) <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Don’t get up. (the nurse comes / the drip) <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> No water. (two o’clock / the test) <span class=\"wc\">&rarr;</span> [[3]]",
    "answers": {
     "1": [
      "Nothing to eat until after the scan, because it needs an empty stomach.",

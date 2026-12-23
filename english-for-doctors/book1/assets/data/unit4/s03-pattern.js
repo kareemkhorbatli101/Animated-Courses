@@ -73,7 +73,7 @@ EFDOC1.page("u4-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c3",
-   "text": "1. Temperature three seven nine. &nbsp;→&nbsp; [[1]]<br>2. Pulse one one two. &nbsp;→&nbsp; [[2]]<br>3. Temperature thirty-eight comma two. &nbsp;→&nbsp; [[3]]<br>4. Pressure one one zero, seven zero. &nbsp;→&nbsp; [[4]]<br>5. Pulse nine nine. &nbsp;→&nbsp; [[5]]",
+   "text": "<span class=\"qn\">1.</span> Temperature three seven nine. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Pulse one one two. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Temperature thirty-eight comma two. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Pressure one one zero, seven zero. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Pulse nine nine. <span class=\"wc\">&rarr;</span> [[5]]",
    "answers": {
     "1": [
      "A temperature of thirty-seven point nine.",

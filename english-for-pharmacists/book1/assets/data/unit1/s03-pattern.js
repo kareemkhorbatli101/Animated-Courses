@@ -37,24 +37,16 @@ EFP1.page("u1-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c2",
-   "text": "1. You need a bag? &nbsp;→&nbsp; [[1]]<br>2. What she takes for the pain? &nbsp;→&nbsp; [[2]]<br>3. He is taking anything for the pain? &nbsp;→&nbsp; [[3]]<br>4. How long he has the temperature? &nbsp;→&nbsp; [[4]]<br>5. It is for you? &nbsp;→&nbsp; [[5]]<br>6. Your son has other problems? &nbsp;→&nbsp; [[6]]",
+   "text": "<span class=\"qn\">1.</span> You need a bag? <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> What she takes for the pain? <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> He is taking anything for the pain? <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> How long he has the temperature? <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> It is for you? <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> Your son has other problems? <span class=\"wc\">&rarr;</span> [[6]]",
    "answers": {
-    "1": [
-     "Do you need a bag?"
-    ],
-    "2": [
-     "What does she take for the pain?"
-    ],
-    "3": [
-     "Is he taking anything for the pain?"
-    ],
+    "1": "Do you need a bag?",
+    "2": "What does she take for the pain?",
+    "3": "Is he taking anything for the pain?",
     "4": [
      "How long has he had the temperature?",
      "How long has he had a temperature?"
     ],
-    "5": [
-     "Is it for you?"
-    ],
+    "5": "Is it for you?",
     "6": [
      "Does your son have other problems?",
      "Does your son have any other problems?",

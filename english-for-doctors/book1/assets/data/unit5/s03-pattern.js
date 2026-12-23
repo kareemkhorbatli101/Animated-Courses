@@ -32,23 +32,13 @@ EFDOC1.page("u5-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c2",
-   "text": "1. Open your mouth. &nbsp;→&nbsp; [[1]]<br>2. Turn onto your side, please. &nbsp;→&nbsp; [[2]]<br>3. Bend your knees. &nbsp;→&nbsp; [[3]]<br>4. Cough, please. &nbsp;→&nbsp; [[4]]<br>5. Stand up. &nbsp;→&nbsp; [[5]]",
+   "text": "<span class=\"qn\">1.</span> Open your mouth. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Turn onto your side, please. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Bend your knees. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Cough, please. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Stand up. <span class=\"wc\">&rarr;</span> [[5]]",
    "answers": {
-    "1": [
-     "Could you open your mouth for me?"
-    ],
-    "2": [
-     "Could you turn onto your side for me?"
-    ],
-    "3": [
-     "Could you bend your knees for me?"
-    ],
-    "4": [
-     "Could you cough for me?"
-    ],
-    "5": [
-     "Could you stand up for me?"
-    ]
+    "1": "Could you open your mouth for me?",
+    "2": "Could you turn onto your side for me?",
+    "3": "Could you bend your knees for me?",
+    "4": "Could you cough for me?",
+    "5": "Could you stand up for me?"
    }
   },
   {

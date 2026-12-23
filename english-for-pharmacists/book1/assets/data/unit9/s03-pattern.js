@@ -37,7 +37,7 @@ EFP1.page("u9-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c2",
-   "text": "1. Come back on Friday. I have a new box here for you. &nbsp;→&nbsp; [[1]]<br>2. Pay today. You take it home today. &nbsp;→&nbsp; [[2]]<br>3. Leave your phone number. I call you on Thursday morning. &nbsp;→&nbsp; [[3]]<br>4. Phone us on Wednesday. I tell you the time. &nbsp;→&nbsp; [[4]]<br>5. I order it today. It comes on Thursday. &nbsp;→&nbsp; [[5]]<br>6. Bring the old box. I check the name. &nbsp;→&nbsp; [[6]]",
+   "text": "<span class=\"qn\">1.</span> Come back on Friday. I have a new box here for you. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Pay today. You take it home today. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Leave your phone number. I call you on Thursday morning. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Phone us on Wednesday. I tell you the time. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> I order it today. It comes on Thursday. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> Bring the old box. I check the name. <span class=\"wc\">&rarr;</span> [[6]]",
    "answers": {
     "1": [
      "If you come back on Friday, I’ll have a new box here for you.",

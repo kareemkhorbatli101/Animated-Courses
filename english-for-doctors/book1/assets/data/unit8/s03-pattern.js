@@ -73,7 +73,7 @@ EFDOC1.page("u8-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c3",
-   "text": "1. I call you about a patient on Ward 4. &nbsp;→&nbsp; [[1]]<br>2. He breathes very fast now. &nbsp;→&nbsp; [[2]]<br>3. He is taking a water tablet every morning. &nbsp;→&nbsp; [[3]]<br>4. I stay with him now. &nbsp;→&nbsp; [[4]]",
+   "text": "<span class=\"qn\">1.</span> I call you about a patient on Ward 4. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> He breathes very fast now. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> He is taking a water tablet every morning. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> I stay with him now. <span class=\"wc\">&rarr;</span> [[4]]",
    "answers": {
     "1": [
      "I’m calling you about a patient on Ward 4.",
@@ -87,9 +87,7 @@ EFDOC1.page("u8-s03", {
      "He's breathing very fast now.",
      "He is breathing very fast now."
     ],
-    "3": [
-     "He takes a water tablet every morning."
-    ],
+    "3": "He takes a water tablet every morning.",
     "4": [
      "I’m staying with him now.",
      "I'm staying with him now.",

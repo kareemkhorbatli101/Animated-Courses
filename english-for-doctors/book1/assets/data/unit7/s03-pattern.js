@@ -73,7 +73,7 @@ EFDOC1.page("u7-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c3",
-   "text": "1. Two in the morning. (Mrs Rawya) &nbsp;→&nbsp; [[1]]<br>2. For her heart. (her son) &nbsp;→&nbsp; [[2]]<br>3. No allergies. (the patient) &nbsp;→&nbsp; [[3]]<br>4. Stopped last month. (Mrs Rawya) &nbsp;→&nbsp; [[4]]",
+   "text": "<span class=\"qn\">1.</span> Two in the morning. (Mrs Rawya) <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> For her heart. (her son) <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> No allergies. (the patient) <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Stopped last month. (Mrs Rawya) <span class=\"wc\">&rarr;</span> [[4]]",
    "answers": {
     "1": [
      "Mrs Rawya says she takes two in the morning.",
@@ -107,7 +107,7 @@ EFDOC1.page("u7-s03", {
    "type": "cloze",
    "kind": "answer",
    "id": "c4",
-   "text": "1. He said me it is for her heart. &nbsp;→&nbsp; [[1]]<br>2. She told that she takes two. &nbsp;→&nbsp; [[2]]<br>3. The pharmacy said us it isn’t on the list. &nbsp;→&nbsp; [[3]]",
+   "text": "<span class=\"qn\">1.</span> He said me it is for her heart. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> She told that she takes two. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> The pharmacy said us it isn’t on the list. <span class=\"wc\">&rarr;</span> [[3]]",
    "answers": {
     "1": [
      "He told me it is for her heart.",
