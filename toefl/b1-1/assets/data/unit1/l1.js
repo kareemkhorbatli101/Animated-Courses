@@ -7,7 +7,7 @@ TFL1.page("u1-l1", {
   "lesson": "Unit 1",
   "title": "Listening 1 · Conversations"
  },
- "objective": "Follow a conversation and answer the questions.",
+ "objective": "Follow a conversation in which one speaker has got something wrong.",
  "intro": "<span class=\"tfl-banner tL\" style=\"display:flex\"><span><span class=\"k\" style=\"display:block\">LISTENING · Cycle 1</span><span class=\"t\" style=\"display:block\">A museum visit</span></span><span class=\"task\">Conversations</span></span>",
  "cards": [
   {
@@ -132,8 +132,7 @@ TFL1.page("u1-l1", {
    "instruction": "Listen first. Then answer Exercise B.",
    "photo": {
     "src": "assets/img/unit1/listening1.png",
-    "alt": "Two students talking: a man asks a question and a woman answers.",
-    "caption": "Two students check the date of the museum trip"
+    "alt": "Two students talking: a man asks a question and a woman answers."
    },
    "lines": [
     {

@@ -7,7 +7,7 @@ TFL1.page("u1-w3", {
   "lesson": "Unit 1",
   "title": "Writing 3 · Academic Discussion"
  },
- "objective": "Write a discussion post that names a classmate and adds something new.",
+ "objective": "Write an email asking for something, and a discussion post with a reason.",
  "intro": "<span class=\"tfl-banner tW\" style=\"display:flex\"><span><span class=\"k\" style=\"display:block\">WRITING · Cycle 3</span><span class=\"t\" style=\"display:block\">Why cities grew where they did</span></span><span class=\"task\">Write for an Academic Discussion</span></span>",
  "cards": [
   {
@@ -46,11 +46,11 @@ TFL1.page("u1-w3", {
    "type": "writer",
    "title": "Now write your own. 10 minutes, at least 100 words.",
    "kind": "model",
-   "instruction": "Write your post: at least 100 words. Name one classmate, then add a point neither of them made.",
+   "instruction": "Write your post: at least 100 words. Name one classmate (Marco or Hana), then add a point neither of them made.",
    "paras": [
     {
      "label": "Your post",
-     "purpose": "Start from one of the two posts by name.",
+     "purpose": "Start from Marco or Hana by name.",
      "rows": 12
     }
    ],
@@ -100,7 +100,7 @@ TFL1.page("u1-w3", {
     "task": "Many museums in Europe and North America hold objects that were taken from other countries during the colonial period. Some people argue that these objects should be returned. Should museums return objects to their country of origin? Why or why not?",
     "parts": [
      "Takes a position",
-     "Answers one of the two posts by name",
+     "Answers Marco or Hana by name",
      "Adds a reason neither post used"
     ],
     "minWords": 100,

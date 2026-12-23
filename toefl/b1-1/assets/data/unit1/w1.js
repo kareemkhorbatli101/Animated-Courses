@@ -7,7 +7,7 @@ TFL1.page("u1-w1", {
   "lesson": "Unit 1",
   "title": "Writing 1 · Build a Sentence"
  },
- "objective": "Put words in order to make a correct question.",
+ "objective": "Write an email asking for something, and a discussion post with a reason.",
  "intro": "<span class=\"tfl-banner tW\" style=\"display:flex\"><span><span class=\"k\" style=\"display:block\">WRITING · Cycle 1</span><span class=\"t\" style=\"display:block\">The first railroads</span></span><span class=\"task\">Build a Sentence</span></span>",
  "cards": [
   {

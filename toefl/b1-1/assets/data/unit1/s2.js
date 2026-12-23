@@ -7,7 +7,7 @@ TFL1.page("u1-s2", {
   "lesson": "Unit 1",
   "title": "Speaking 2 · Repeat and Interview"
  },
- "objective": "Speak without preparation: repeat a sentence, then answer four questions.",
+ "objective": "Ask and answer questions about the past without preparing.",
  "intro": "<span class=\"tfl-banner tS\" style=\"display:flex\"><span><span class=\"k\" style=\"display:block\">SPEAKING · Cycle 2</span><span class=\"t\" style=\"display:block\">A museum visit</span></span><span class=\"task\">Listen and Repeat + Take an Interview</span></span>",
  "cards": [
   {

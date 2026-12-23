@@ -7,7 +7,7 @@ TFL1.page("u1-r1", {
   "lesson": "Unit 1",
   "title": "Reading 1 · Complete the Words"
  },
- "objective": "Complete missing word endings in a paragraph.",
+ "objective": "Complete missing word endings in a paragraph about the past.",
  "intro": "<span class=\"tfl-banner tR\" style=\"display:flex\"><span><span class=\"k\" style=\"display:block\">READING · Cycle 1</span><span class=\"t\" style=\"display:block\">The first railroads</span></span><span class=\"task\">Complete the Words</span></span>",
  "cards": [
   {

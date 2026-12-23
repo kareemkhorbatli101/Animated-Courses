@@ -7,7 +7,7 @@ TFL1.page("u1-l3", {
   "lesson": "Unit 1",
   "title": "Listening 3 · Academic Talks"
  },
- "objective": "Follow a short talk and answer the questions.",
+ "objective": "Follow a conversation in which one speaker has got something wrong.",
  "intro": "<span class=\"tfl-banner tL\" style=\"display:flex\"><span><span class=\"k\" style=\"display:block\">LISTENING · Cycle 3</span><span class=\"t\" style=\"display:block\">Why cities grew where they did</span></span><span class=\"task\">Academic Talks</span></span>",
  "cards": [
   {
@@ -132,8 +132,7 @@ TFL1.page("u1-l3", {
    "instruction": "Listen first. Then answer Exercise B.",
    "photo": {
     "src": "assets/img/unit1/listening3.png",
-    "alt": "A professor (a woman) beside a board that reads: 1803 Louisiana Purchase; 1825 Erie Canal; 1862 Homestead Act; 1869 First line across the continent.",
-    "caption": "A talk on westward settlement"
+    "alt": "A professor (a woman) beside a board that reads: 1803 Louisiana Purchase; 1825 Erie Canal; 1862 Homestead Act; 1869 First line across the continent."
    },
    "lines": [
     {

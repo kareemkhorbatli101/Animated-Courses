@@ -7,7 +7,7 @@ TFL1.page("u1-grammar", {
   "lesson": "Unit 1",
   "title": "Grammar focus"
  },
- "objective": "Use the past simple and the present perfect, and ask direct questions.",
+ "objective": "Use past simple and present perfect · direct question forms.",
  "intro": "The grammar of this unit, and how the test checks it.",
  "cards": [
   {
@@ -24,9 +24,9 @@ TFL1.page("u1-grammar", {
   },
   {
    "ref": "1",
-   "type": "cloze",
    "title": "Put the verb in the past simple or the present perfect.",
    "kind": "answer",
+   "type": "cloze",
    "text": "1. The first line [[1]] (open) in Baltimore in 1830.<br>2. I [[2]] (never / be) to the United States.<br>3. The museum [[3]] (change) its opening hours last month.<br>4. How long [[4]] (the exhibition / be) in Gallery 3?<br>5. Chicago [[5]] (grow) very quickly between 1840 and 1870.<br>6. We [[6]] (already / book) the coach.",
    "answers": {
     "1": [
@@ -58,9 +58,9 @@ TFL1.page("u1-grammar", {
   },
   {
    "ref": "2",
-   "type": "cloze",
    "title": "Write the question for each answer.",
    "kind": "answer",
+   "type": "cloze",
    "text": "1. [[1]]?  — It opened in 1830.<br>2. [[2]]?  — Because the gallery changed the dates.<br>3. [[3]]?  — Chicago did.<br>4. [[4]]?  — For about three months.",
    "answers": {
     "1": [
@@ -84,9 +84,9 @@ TFL1.page("u1-grammar", {
   },
   {
    "ref": "3",
-   "type": "quizset",
    "title": "One sentence in each pair is wrong. Correct it.",
    "kind": "answer",
+   "type": "quizset",
    "display": "cards",
    "items": [
     {
@@ -95,7 +95,7 @@ TFL1.page("u1-grammar", {
       {
        "t": "a) When have you visited the museum?",
        "ok": true,
-       "why": "Correct version: When did you visit…"
+       "why": "It should be: When did you visit…"
       },
       {
        "t": "b) When did you visit the museum?",
@@ -115,7 +115,7 @@ TFL1.page("u1-grammar", {
       {
        "t": "b) Which company did build the bridge?",
        "ok": true,
-       "why": "Correct version: Which company built…"
+       "why": "It should be: Which company built…"
       }
      ]
     },
@@ -125,7 +125,7 @@ TFL1.page("u1-grammar", {
       {
        "t": "a) I have seen the exhibition last week.",
        "ok": true,
-       "why": "Correct version: I saw the exhibition last week"
+       "why": "It should be: I saw the exhibition last week"
       },
       {
        "t": "b) I saw the exhibition last week.",

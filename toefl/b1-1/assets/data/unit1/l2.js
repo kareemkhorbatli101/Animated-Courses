@@ -7,7 +7,7 @@ TFL1.page("u1-l2", {
   "lesson": "Unit 1",
   "title": "Listening 2 · Announcements"
  },
- "objective": "Follow an announcement and answer the questions.",
+ "objective": "Follow a conversation in which one speaker has got something wrong.",
  "intro": "<span class=\"tfl-banner tL\" style=\"display:flex\"><span><span class=\"k\" style=\"display:block\">LISTENING · Cycle 2</span><span class=\"t\" style=\"display:block\">A museum visit</span></span><span class=\"task\">Announcements</span></span>",
  "cards": [
   {
@@ -132,8 +132,7 @@ TFL1.page("u1-l2", {
    "instruction": "Listen first. Then answer Exercise B.",
    "photo": {
     "src": "assets/img/unit1/listening2.png",
-    "alt": "A notice headed ANNOUNCEMENT: Coach now leaves from the LIBRARY CAR PARK. New departure time: 9.15, not 9.30. Bring your student card.",
-    "caption": "An announcement about Saturday’s trip"
+    "alt": "A notice headed ANNOUNCEMENT: Coach now leaves from the LIBRARY CAR PARK. New departure time: 9.15, not 9.30. Bring your student card."
    },
    "lines": [
     {

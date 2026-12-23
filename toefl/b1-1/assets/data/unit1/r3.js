@@ -7,7 +7,7 @@ TFL1.page("u1-r3", {
   "lesson": "Unit 1",
   "title": "Reading 3 · Academic Passage"
  },
- "objective": "Understand the main idea of a short academic passage.",
+ "objective": "Understand the main idea of a short academic passage about history.",
  "intro": "<span class=\"tfl-banner tR\" style=\"display:flex\"><span><span class=\"k\" style=\"display:block\">READING · Cycle 3</span><span class=\"t\" style=\"display:block\">Why cities grew where they did</span></span><span class=\"task\">Read an Academic Passage</span></span>",
  "cards": [
   {

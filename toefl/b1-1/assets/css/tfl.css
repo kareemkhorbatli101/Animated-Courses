@@ -28,6 +28,15 @@
 .tfl-word { display: grid; grid-template-columns: auto minmax(90px, auto) 1fr auto; gap: 8px; align-items: center;
   border-bottom: 1px solid var(--line, #e3e5ee); padding: 4px 0; }
 .tfl-w { font-weight: 700; } .tfl-g { color: var(--text-2, #555); }
+/* On a phone the four columns squeezed the MEANING into about ten characters, one word a line.
+   The meaning is the thing being learnt, so below this width it takes a line of its own. */
+@media (max-width: 620px) {
+  .tfl-word { grid-template-columns: auto 1fr auto; row-gap: 2px; padding: 7px 0; }
+  /* the rows are pinned, or the gloss spanning the width pushes "I knew it" onto a third line */
+  .tfl-word .tfl-w { grid-row: 1; grid-column: 2; }
+  .tfl-word .tfl-knew { grid-row: 1; grid-column: 3; }
+  .tfl-word .tfl-g { grid-row: 2; grid-column: 1 / -1; }
+}
 .tfl-words.covered .tfl-g:not(.shown) { color: transparent; background: var(--surface-2, #eef0f7); border-radius: 6px;
   cursor: pointer; min-height: 1.4em; }
 .tfl-knew.on, .tfl-knew[aria-pressed="true"] { background: var(--ok, #1d7a3a); color: #fff; border-color: var(--ok, #1d7a3a); }

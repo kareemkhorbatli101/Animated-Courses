@@ -7,7 +7,7 @@ TFL1.page("u1-s1", {
   "lesson": "Unit 1",
   "title": "Speaking 1 · Repeat and Interview"
  },
- "objective": "Speak without preparation: repeat a sentence, then answer four questions.",
+ "objective": "Ask and answer questions about the past without preparing.",
  "intro": "<span class=\"tfl-banner tS\" style=\"display:flex\"><span><span class=\"k\" style=\"display:block\">SPEAKING · Cycle 1</span><span class=\"t\" style=\"display:block\">The first railroads</span></span><span class=\"task\">Listen and Repeat + Take an Interview</span></span>",
  "cards": [
   {

@@ -7,7 +7,7 @@ TFL1.page("u1-w2", {
   "lesson": "Unit 1",
   "title": "Writing 2 · Write an Email"
  },
- "objective": "Write an email that answers all three bullet points.",
+ "objective": "Write an email asking for something, and a discussion post with a reason.",
  "intro": "<span class=\"tfl-banner tW\" style=\"display:flex\"><span><span class=\"k\" style=\"display:block\">WRITING · Cycle 2</span><span class=\"t\" style=\"display:block\">A museum visit</span></span><span class=\"task\">Write an Email</span></span>",
  "cards": [
   {

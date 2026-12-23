@@ -391,8 +391,10 @@
     /* `photo`, not `picture`: the engine's chrome draws card.picture as one of its own art drawings */
     if (card.photo) {
       var fig = mk('figure', 'tfl-scene');
+      /* the book's picture already carries its caption as a bar across the foot, and the card's own
+         title repeats it, so a figcaption here would be the same sentence a third time */
       fig.innerHTML = '<img src="' + esc(NS.base + card.photo.src) + '" alt="' + esc(card.photo.alt) + '" loading="lazy">' +
-        '<figcaption>' + esc(card.photo.caption) + '</figcaption>';
+        (card.photo.caption ? '<figcaption>' + esc(card.photo.caption) + '</figcaption>' : '');
       host.appendChild(fig);
     }
     var st = api.rec.state || {}, plays = st.plays || 0, player = null, rate = 1;
