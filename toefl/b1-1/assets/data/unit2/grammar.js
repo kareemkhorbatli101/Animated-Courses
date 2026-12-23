@@ -110,43 +110,62 @@ TFL1.page("u2-grammar", {
    "ref": "3",
    "title": "Correct the mistake in each sentence.",
    "kind": "answer",
-   "type": "shortanswer",
+   "type": "editor",
    "items": [
     {
-     "q": "Saturday is the most expensivest evening.",
-     "keys": [
-      "the most expensive"
+     "wrong": "Saturday is the *most expensivest* evening.",
+     "fix": [
+      {
+       "t": "most expensivest",
+       "ok": false,
+       "why": "One superlative only: the most expensive, not most + -est as well."
+      },
+      {
+       "t": "most expensive",
+       "ok": true,
+       "why": "One superlative only: the most expensive, not most + -est as well."
+      }
      ],
-     "need": 1,
-     "accept": [
-      "the most expensive"
-     ],
-     "placeholder": "Write the sentence correctly"
+     "model": "Saturday is the most expensive evening.",
+     "why": "One superlative only: the most expensive, not most + -est as well."
     },
     {
-     "q": "Radar is more accurate that parallax.",
-     "keys": [
-      "more accurate than parallax"
+     "wrong": "Radar is more accurate *that* parallax.",
+     "fix": [
+      {
+       "t": "that",
+       "ok": false,
+       "why": "A comparison takes than. That introduces a clause, not a comparison."
+      },
+      {
+       "t": "than",
+       "ok": true,
+       "why": "A comparison takes than. That introduces a clause, not a comparison."
+      }
      ],
-     "need": 1,
-     "accept": [
-      "more accurate than parallax"
-     ],
-     "placeholder": "Write the sentence correctly"
+     "model": "Radar is more accurate than parallax.",
+     "why": "A comparison takes than. That introduces a clause, not a comparison."
     },
     {
-     "q": "This telescope is more big than that one.",
-     "keys": [
-      "bigger than that one"
+     "wrong": "This telescope is *more big* than that one.",
+     "fix": [
+      {
+       "t": "more big",
+       "ok": false,
+       "why": "A short adjective takes -er: bigger, not more big."
+      },
+      {
+       "t": "bigger",
+       "ok": true,
+       "why": "A short adjective takes -er: bigger, not more big."
+      }
      ],
-     "need": 1,
-     "accept": [
-      "bigger than that one"
-     ],
-     "placeholder": "Write the sentence correctly"
+     "model": "This telescope is bigger than that one.",
+     "why": "A short adjective takes -er: bigger, not more big."
     }
    ],
-   "instruction": "Write each sentence again, correctly. The marked part is the one the book corrects, so your sentence has to contain it.",
+   "whyTitle": "The one fault in each sentence",
+   "instruction": "Choose the right form. Then write the whole corrected sentence in the box - that box is practice and is not marked.",
    "id": "c4"
   },
   {

@@ -63,6 +63,9 @@
 .tfl-web .in { padding: 12px 18px 16px; background: #fff; color: #222; }
 .tfl-web h4 { margin: 10px 0 2px; font-size: 16px; }
 .tfl-web ul { margin: 2px 0 0 18px; padding: 0; }
+/* the handle of a social media post (Unit 4's second daily-life document) */
+.tfl-handle { color: #5a6072; font-size: 14px; margin: 0 0 8px; }
+.tfl-web .tfl-handle + p { margin-top: 0; }
 .tfl-mail { border: 8px solid #c97730; background: #fff; color: #222; }
 .tfl-mail table { width: 100%; border-collapse: separate; border-spacing: 6px; }
 .tfl-mail th, .tfl-mail td { border: 1px solid #dfe2ea; border-radius: 4px; padding: 6px 10px; text-align: left; font-weight: 400; }
