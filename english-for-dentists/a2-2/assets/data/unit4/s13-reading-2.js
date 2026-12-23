@@ -133,96 +133,79 @@ DENT.page("u4-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 4 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How old was the patient?  (thirty-four)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "occlusal, buccal and palatal",
-     "keys": [
-      "occlusal",
-      "buccal",
-      "palatal"
-     ],
-     "need": 3,
-     "q": "Which three surfaces were recorded as sound in March?"
+     "q": "Which three surfaces were recorded as sound in March?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "occlusal, buccal and palatal"
     },
     {
-     "accept": "the distal",
-     "q": "Which surface carried no entry?"
+     "q": "Which surface carried no entry?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the distal"
     },
     {
-     "accept": "pain on biting",
-     "keys": [
-      "pain",
-      "biting"
-     ],
-     "need": 2,
-     "q": "What brought her back in the third March?"
+     "q": "What brought her back in the third March?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "pain on biting"
     },
     {
-     "accept": "into dentine",
-     "keys": [
-      "into",
-      "dentine"
-     ],
-     "need": 2,
-     "q": "How far had the caries extended?"
+     "q": "How far had the caries extended?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "into dentine"
     },
     {
-     "accept": "that the surface had not been seen",
-     "keys": [
-      "surface",
-      "had",
-      "seen"
-     ],
-     "need": 3,
-     "q": "What would not visible have made clear to the next clinician?"
+     "q": "What would not visible have made clear to the next clinician?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "that the surface had not been seen"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 4 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the chart entry that should have appeared in each place.",
    "instruction": "Example:  UR6 distal, March, contact tight  (UR6 distal, not visible, contact tight)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "UR5 mesial, not visible",
-     "keys": [
-      "UR5",
-      "mesial",
-      "visible"
-     ],
-     "need": 3,
-     "q": "UR5 mesial, March, contact tight"
+     "q": "UR5 mesial, March, contact tight",
+     "minWords": 1,
+     "rows": 2,
+     "model": "UR5 mesial, not visible"
     },
     {
-     "accept": "bitewing radiograph",
-     "keys": [
-      "bitewing",
-      "radiograph"
-     ],
-     "need": 2,
-     "q": "the action that follows from two not visible entries"
+     "q": "the action that follows from two not visible entries",
+     "minWords": 1,
+     "rows": 2,
+     "model": "bitewing radiograph"
     },
     {
-     "accept": "UR6 occlusal, sound",
-     "keys": [
-      "UR6",
-      "occlusal",
-      "sound"
-     ],
-     "need": 3,
-     "q": "UR6 occlusal, examined directly and sound"
+     "q": "UR6 occlusal, examined directly and sound",
+     "minWords": 1,
+     "rows": 2,
+     "model": "UR6 occlusal, sound"
     },
     {
-     "accept": "not visible",
-     "q": "the entry a blank space should never be allowed to replace"
+     "q": "the entry a blank space should never be allowed to replace",
+     "minWords": 1,
+     "rows": 2,
+     "model": "not visible"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

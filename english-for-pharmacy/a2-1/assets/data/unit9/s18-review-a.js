@@ -215,43 +215,37 @@ PHRM.page("u9-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 9 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that is not phone call language in each of the four sets",
    "instruction": "Choose the word that is not phone call language in each of the four sets.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "1",
-     "keys": [
-      "1"
-     ],
-     "need": 1,
-     "q": "a) hold on     b) half past     c) hold the line     d) put you through"
+     "q": "a) hold on     b) half past     c) hold the line     d) put you through",
+     "minWords": 1,
+     "rows": 2,
+     "model": "1"
     },
     {
-     "accept": "2",
-     "keys": [
-      "2"
-     ],
-     "need": 1,
-     "q": "a) spell     b) letter     c) quarter to     d) alphabet"
+     "q": "a) spell     b) letter     c) quarter to     d) alphabet",
+     "minWords": 1,
+     "rows": 2,
+     "model": "2"
     },
     {
-     "accept": "3",
-     "keys": [
-      "3"
-     ],
-     "need": 1,
-     "q": "a) the line is bad     b) o'clock     c) break up     d) say again"
+     "q": "a) the line is bad     b) o'clock     c) break up     d) say again",
+     "minWords": 1,
+     "rows": 2,
+     "model": "3"
     },
     {
-     "accept": "4",
-     "keys": [
-      "4"
-     ],
-     "need": 1,
-     "q": "a) call back     b) call-back number     c) return a call     d) weekday"
+     "q": "a) call back     b) call-back number     c) return a call     d) weekday",
+     "minWords": 1,
+     "rows": 2,
+     "model": "4"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -338,42 +332,31 @@ PHRM.page("u9-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 9 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the three phone sentences.",
    "instruction": "Correct the mistake in each of the three phone sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Could you spell your name, please?",
-     "keys": [
-      "spell",
-      "name"
-     ],
-     "need": 1,
-     "q": "Could you to spell your name, please?"
+     "q": "Could you to spell your name, please?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Could you spell your name, please?"
     },
     {
-     "accept": "I'm calling about my refill. Is it ready?",
-     "keys": [
-      "calling",
-      "refill",
-      "ready"
-     ],
-     "need": 1,
-     "q": "I'm call about my refill. Is it ready?"
+     "q": "I'm call about my refill. Is it ready?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I'm calling about my refill. Is it ready?"
     },
     {
-     "accept": "Dana will call you back tomorrow morning.",
-     "keys": [
-      "Dana",
-      "call",
-      "back",
-      "tomorrow",
-      "morning"
-     ],
-     "need": 3,
-     "q": "Dana will calls you back tomorrow morning."
+     "q": "Dana will calls you back tomorrow morning.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Dana will call you back tomorrow morning."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

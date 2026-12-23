@@ -289,45 +289,31 @@ PHRM2.page("u1-s05", {
    "id": "c5",
    "ref": "4.3",
    "bookRef": "Unit 1 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to three questions about the conversation.",
    "instruction": "Write short answers to three questions about the conversation.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Prednisone.",
-     "keys": [
-      "Prednisone"
-     ],
-     "need": 1,
-     "q": "Which medicine did Mrs. Thompson stop last week?"
+     "q": "Which medicine did Mrs. Thompson stop last week?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Prednisone."
     },
     {
-     "accept": "A follow-up and a reminder; she also plans to check for interactions.",
-     "keys": [
-      "follow-up",
-      "reminder",
-      "also",
-      "plans",
-      "check",
-      "interactions"
-     ],
-     "need": 3,
-     "q": "What does Dana plan to set up for Mrs. Thompson?"
+     "q": "What does Dana plan to set up for Mrs. Thompson?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "A follow-up and a reminder; she also plans to check for interactions."
     },
     {
-     "accept": "She runs out of the water pill (furosemide) and forgets to reorder it.",
-     "keys": [
-      "runs",
-      "water",
-      "pill",
-      "furosemide",
-      "forgets",
-      "reorder"
-     ],
-     "need": 3,
-     "q": "Dana asks about missed doses. What reason does Mrs. Thompson give, and which medicine is involved?"
+     "q": "Dana asks about missed doses. What reason does Mrs. Thompson give, and which medicine is involved?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "She runs out of the water pill (furosemide) and forgets to reorder it."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

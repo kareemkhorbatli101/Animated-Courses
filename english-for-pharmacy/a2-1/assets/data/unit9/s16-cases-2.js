@@ -80,75 +80,43 @@ PHRM.page("u9-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 9 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions. Decide, then explain your decision to Jada.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Jada Reyes calls. Mrs. Thompson is her grandmother.",
-     "keys": [
-      "Jada",
-      "Reyes",
-      "calls",
-      "Thompson",
-      "grandmother"
-     ],
-     "need": 3,
-     "q": "1. Who calls Riverside Pharmacy? Who is Mrs. Thompson to Jada?"
+     "q": "1. Who calls Riverside Pharmacy? Who is Mrs. Thompson to Jada?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Jada Reyes calls. Mrs. Thompson is her grandmother."
     },
     {
-     "accept": "Jada wants to know what her grandmother takes and when. She says the line was bad and nobody called her back.",
-     "keys": [
-      "Jada",
-      "wants",
-      "know",
-      "grandmother",
-      "takes",
-      "says"
-     ],
-     "need": 3,
-     "q": "2. What does Jada want? What does she say about her first call?"
+     "q": "2. What does Jada want? What does she say about her first call?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Jada wants to know what her grandmother takes and when. She says the line was bad and nobody called her back."
     },
     {
-     "accept": "No. Defensible reason: Mrs. Thompson is not in the room, so the pharmacy cannot share the label with Jada yet.",
-     "keys": [
-      "Defensible",
-      "reason",
-      "Thompson",
-      "room",
-      "pharmacy",
-      "cannot"
-     ],
-     "need": 3,
-     "q": "3. Priya can see the prescription. Can she read it to Jada? Give one reason."
+     "q": "3. Priya can see the prescription. Can she read it to Jada? Give one reason.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "No. Defensible reason: Mrs. Thompson is not in the room, so the pharmacy cannot share the label with Jada yet."
     },
     {
-     "accept": "Defensible: 'I am sorry about the wait. The line was bad, and I am sorry.' Then: 'I cannot read the label to you, but I can take a message and call you back at half past four.'",
-     "keys": [
-      "Defensible",
-      "sorry",
-      "wait",
-      "line",
-      "Then",
-      "cannot"
-     ],
-     "need": 3,
-     "q": "4. Jada is angry about the wait. Write two sentences for Priya: one about the wait, one about the decision."
+     "q": "4. Jada is angry about the wait. Write two sentences for Priya: one about the wait, one about the decision.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: 'I am sorry about the wait. The line was bad, and I am sorry.' Then: 'I cannot read the label to you, but I can take a message and call you back at half past four.'"
     },
     {
-     "accept": "Defensible: Priya takes a message with the spelling of the name and a call-back number, asks Mrs. Thompson for permission, and writes the message for Omar Haddad. Also defensible: put Jada through to Omar Haddad now, and let him speak to Mrs. Thompson first.",
-     "keys": [
-      "Defensible",
-      "Priya",
-      "takes",
-      "message",
-      "spelling",
-      "name"
-     ],
-     "need": 3,
-     "q": "5. What does Priya do next? Write the message for Omar Haddad. Why does she ask Mrs. Thompson first?"
+     "q": "5. What does Priya do next? Write the message for Omar Haddad. Why does she ask Mrs. Thompson first?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: Priya takes a message with the spelling of the name and a call-back number, asks Mrs. Thompson for permission, and writes the message for Omar Haddad. Also defensible: put Jada through to Omar Haddad now, and let him speak to Mrs. Thompson first."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

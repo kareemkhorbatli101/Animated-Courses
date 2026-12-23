@@ -234,37 +234,25 @@ NGOC.page("u1-s12", {
    "id": "c4",
    "ref": "P7.40",
    "bookRef": "Unit 1 · P7.40",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: NGOs and the Spirit of Helping in Syria",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "It comes from strong community values: for many years families and neighbours have shared food, money and time with people in need, and when one family has a problem the whole community often helps.",
-     "keys": [
-      "comes",
-      "strong",
-      "community",
-      "values",
-      "many",
-      "years"
-     ],
-     "need": 3,
-     "q": "Where does the Syrian tradition of helping others come from?"
+     "q": "Where does the Syrian tradition of helping others come from?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "It comes from strong community values: for many years families and neighbours have shared food, money and time with people in need, and when one family has a problem the whole community often helps."
     },
     {
-     "accept": "They volunteer because they care about people and want to build a better future for their communities, not because they are paid.",
-     "keys": [
-      "volunteer",
-      "because",
-      "care",
-      "about",
-      "want",
-      "build"
-     ],
-     "need": 3,
-     "q": "Why do many young Syrians choose to work as volunteers?"
+     "q": "Why do many young Syrians choose to work as volunteers?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "They volunteer because they care about people and want to build a better future for their communities, not because they are paid."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c5",

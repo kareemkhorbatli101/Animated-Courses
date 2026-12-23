@@ -88,76 +88,43 @@ PHRM2.page("u10-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 10 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions in your group, from what happened to what you would do.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Dana Whitfield, the store manager, asked you to sign the accuracy check log for twelve bags, and you did not see her check any of them.",
-     "keys": [
-      "Dana",
-      "Whitfield",
-      "store",
-      "manager",
-      "asked",
-      "sign"
-     ],
-     "need": 3,
-     "q": "1. What happened at 5:40 p.m.? Answer in two factual sentences."
+     "q": "1. What happened at 5:40 p.m.? Answer in two factual sentences.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Dana Whitfield, the store manager, asked you to sign the accuracy check log for twelve bags, and you did not see her check any of them."
     },
     {
-     "accept": "The signature would say that you performed a check you did not perform. Accept any answer that names the false record and the risk to the patient.",
-     "keys": [
-      "signature",
-      "performed",
-      "check",
-      "perform",
-      "Accept",
-      "answer"
-     ],
-     "need": 3,
-     "q": "2. What exactly is Dana asking you to sign, and what would that signature say about you?"
+     "q": "2. What exactly is Dana asking you to sign, and what would that signature say about you?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The signature would say that you performed a check you did not perform. Accept any answer that names the false record and the risk to the patient."
     },
     {
-     "accept": "Defensible: decline and ask Dana to sign; ask her to check the bags now while you hold the queue; do the check yourself under her supervision and let her sign. Also defensible: sign nothing tonight and raise it with your mentor tomorrow.",
-     "keys": [
-      "Defensible",
-      "decline",
-      "Dana",
-      "sign",
-      "check",
-      "bags"
-     ],
-     "need": 3,
-     "q": "3. Give two options you have. Say which one you would choose and why."
+     "q": "3. Give two options you have. Say which one you would choose and why.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: decline and ask Dana to sign; ask her to check the bags now while you hold the queue; do the check yourself under her supervision and let her sign. Also defensible: sign nothing tonight and raise it with your mentor tomorrow."
     },
     {
-     "accept": "Accept any polite refusal that names the reason and offers an alternative, for example: 'I would be grateful if you could sign these yourself, because I have not done the check.'",
-     "keys": [
-      "Accept",
-      "polite",
-      "refusal",
-      "names",
-      "reason",
-      "offers"
-     ],
-     "need": 3,
-     "q": "4. Write the exact words you would say to Dana. Include one formal request."
+     "q": "4. Write the exact words you would say to Dana. Include one formal request.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept any polite refusal that names the reason and offers an alternative, for example: 'I would be grateful if you could sign these yourself, because I have not done the check.'"
     },
     {
-     "accept": "Accept a reflective practice entry: what happened, why it was difficult, one specific target, a review date, and a note in the portfolio before the next appraisal.",
-     "keys": [
-      "Accept",
-      "reflective",
-      "practice",
-      "entry",
-      "happened",
-      "difficult"
-     ],
-     "need": 3,
-     "q": "5. What would you do after the shift, and how would this become a learning need in your portfolio?"
+     "q": "5. What would you do after the shift, and how would this become a learning need in your portfolio?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept a reflective practice entry: what happened, why it was difficult, one specific target, a review date, and a note in the portfolio before the next appraisal."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -207,76 +174,43 @@ PHRM2.page("u10-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 10 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions with a partner and justify each decision you make.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "You handed over the repeat prescription, said it was all on the label, pointed at the bag and did not check that he understood.",
-     "keys": [
-      "handed",
-      "over",
-      "repeat",
-      "prescription",
-      "said",
-      "label"
-     ],
-     "need": 3,
-     "q": "1. What did you do at the counter, and what did Mr. Byrne experience?"
+     "q": "1. What did you do at the counter, and what did Mr. Byrne experience?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "You handed over the repeat prescription, said it was all on the label, pointed at the bag and did not check that he understood."
     },
     {
-     "accept": "Accept any two of: speaking too fast, using the label as the only explanation, not asking him to say the instructions back, not asking what he needed to know, not noticing that he was worried.",
-     "keys": [
-      "Accept",
-      "speaking",
-      "fast",
-      "using",
-      "label",
-      "only"
-     ],
-     "need": 3,
-     "q": "2. Which two things in your communication caused the complaint? Name them."
+     "q": "2. Which two things in your communication caused the complaint? Name them.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept any two of: speaking too fast, using the label as the only explanation, not asking him to say the instructions back, not asking what he needed to know, not noticing that he was worried."
     },
     {
-     "accept": "Accept an apology, an offer to go through the label together now, and one question that checks understanding, for example: 'I am sorry you had to ask a neighbor. I would be grateful if we could go through the label together now.'",
-     "keys": [
-      "Accept",
-      "apology",
-      "offer",
-      "through",
-      "label",
-      "together"
-     ],
-     "need": 3,
-     "q": "3. Write two or three sentences you would say to Mr. Byrne when he comes in next."
+     "q": "3. Write two or three sentences you would say to Mr. Byrne when he comes in next.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept an apology, an offer to go through the label together now, and one question that checks understanding, for example: 'I am sorry you had to ask a neighbor. I would be grateful if we could go through the label together now.'"
     },
     {
-     "accept": "Accept a short professional email: a subject line about the complaint, a greeting, an acknowledgment of what he said, one specific change such as always asking the carer to repeat the instructions, a deadline for that change, and a sign-off.",
-     "keys": [
-      "Accept",
-      "short",
-      "professional",
-      "email",
-      "subject",
-      "line"
-     ],
-     "need": 3,
-     "q": "4. Write your reply to Dana. Include a subject line, a greeting, one specific change and a sign-off."
+     "q": "4. Write your reply to Dana. Include a subject line, a greeting, one specific change and a sign-off.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept a short professional email: a subject line about the complaint, a greeting, an acknowledgment of what he said, one specific change such as always asking the carer to repeat the instructions, a deadline for that change, and a sign-off."
     },
     {
-     "accept": "Accept a specific, measured target, such as asking every carer to repeat the instructions back for one week, with a review at the next appraisal and a note in the portfolio.",
-     "keys": [
-      "Accept",
-      "specific",
-      "measured",
-      "target",
-      "such",
-      "asking"
-     ],
-     "need": 3,
-     "q": "5. Turn the complaint into a CPD entry: one learning need, one specific and measured target, one review date."
+     "q": "5. Turn the complaint into a CPD entry: one learning need, one specific and measured target, one review date.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept a specific, measured target, such as asking every carer to repeat the instructions back for one week, with a review at the next appraisal and a note in the portfolio."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

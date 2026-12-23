@@ -361,43 +361,37 @@ DENT.page("u1-s07", {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 1 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in one or two words.",
    "instruction": "Example:  What is the patient’s family name?  (Mabaso)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "no",
-     "q": "Does the patient hang up the coat?"
+     "q": "Does the patient hang up the coat?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "the neck is low",
-     "keys": [
-      "neck",
-      "low"
-     ],
-     "need": 2,
-     "q": "What is wrong at first?"
+     "q": "What is wrong at first?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the neck is low"
     },
     {
-     "accept": "moves the headrest",
-     "keys": [
-      "moves",
-      "headrest"
-     ],
-     "need": 2,
-     "q": "What does Nadia do about it?"
+     "q": "What does Nadia do about it?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "moves the headrest"
     },
     {
-     "accept": "to tell the patient first",
-     "keys": [
-      "tell",
-      "patient",
-      "first"
-     ],
-     "need": 3,
-     "q": "What does Nadia promise?"
+     "q": "What does Nadia promise?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "to tell the patient first"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

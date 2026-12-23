@@ -127,95 +127,73 @@ DENT.page("u2-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 2 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer with a number or a few words.",
    "instruction": "Example:  How long should brushing take?  (two minutes)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the one at night",
-     "keys": [
-      "one",
-      "night"
-     ],
-     "need": 2,
-     "q": "Which brushing matters more?"
+     "q": "Which brushing matters more?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the one at night"
     },
     {
-     "accept": "once a day",
-     "keys": [
-      "once",
-      "day"
-     ],
-     "need": 2,
-     "q": "How often should you clean between the teeth?"
+     "q": "How often should you clean between the teeth?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "once a day"
     },
     {
-     "accept": "rinse with water",
-     "keys": [
-      "rinse",
-      "water"
-     ],
-     "need": 2,
-     "q": "What should you not do after brushing?"
+     "q": "What should you not do after brushing?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "rinse with water"
     },
     {
-     "accept": "how often",
-     "q": "What matters about sugar?"
+     "q": "What matters about sugar?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "how often"
     },
     {
-     "accept": "pain at night, or with cold",
-     "keys": [
-      "pain",
-      "night",
-      "cold"
-     ],
-     "need": 3,
-     "q": "When should a patient telephone?"
+     "q": "When should a patient telephone?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "pain at night, or with cold"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 2 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Explain it to a patient in one sentence.",
    "instruction": "Example:  Why not rinse?  (The toothpaste keeps working, and water washes it away.)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The mouth is dry while you sleep.",
-     "keys": [
-      "mouth",
-      "dry",
-      "while",
-      "sleep"
-     ],
-     "need": 4,
-     "q": "Why does night brushing matter more?"
+     "q": "Why does night brushing matter more?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The mouth is dry while you sleep."
     },
     {
-     "accept": "The sugar is on the teeth for longer.",
-     "keys": [
-      "sugar",
-      "teeth",
-      "longer"
-     ],
-     "need": 3,
-     "q": "Why is a slow sweet drink worse?"
+     "q": "Why is a slow sweet drink worse?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The sugar is on the teeth for longer."
     },
     {
-     "accept": "It is common when you start cleaning between the teeth.",
-     "keys": [
-      "common",
-      "start",
-      "cleaning",
-      "between",
-      "teeth"
-     ],
-     "need": 5,
-     "q": "Why does the gum bleed in the first week?"
+     "q": "Why does the gum bleed in the first week?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "It is common when you start cleaning between the teeth."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

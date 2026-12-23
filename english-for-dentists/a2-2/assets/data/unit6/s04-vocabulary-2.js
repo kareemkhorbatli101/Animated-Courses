@@ -59,36 +59,20 @@ DENT.page("u6-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 6 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write F for a finding, C for a conclusion drawn from one and A for an action that follows.",
    "instruction": "Then say which of the three your own clinic writes in the same column of the chart, and whether it should. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "A",
-     "q": "Restoration at the next appointment."
-    },
-    {
-     "accept": "A",
-     "q": "Bitewing radiograph at the next visit."
-    },
-    {
-     "accept": "F",
-     "q": "The distal surface could not be inspected."
-    },
-    {
-     "accept": "C",
-     "q": "The patient is at high risk of further caries."
-    },
-    {
-     "accept": "F",
-     "q": "A cavity on the occlusal surface."
-    },
-    {
-     "accept": "C",
-     "q": "The lesion is active."
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Restoration at the next appointment. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Bitewing radiograph at the next visit. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> The distal surface could not be inspected. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> The patient is at high risk of further caries. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> A cavity on the occlusal surface. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> The lesion is active. <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "A",
+    "2": "A",
+    "3": "F",
+    "4": "C",
+    "5": "F",
+    "6": "C"
+   }
   }
  ]
 });

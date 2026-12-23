@@ -309,110 +309,79 @@ DENT.page("u6-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 6 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  What had Daniel written?  (that the lesion is active) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "soft, pale, caught the probe",
-     "keys": [
-      "soft",
-      "pale",
-      "caught",
-      "probe"
-     ],
-     "need": 4,
-     "q": "What had he actually observed?"
+     "q": "What had he actually observed?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "soft, pale, caught the probe"
     },
     {
-     "accept": "he wrote what it added up to",
-     "keys": [
-      "wrote",
-      "added",
-      "up"
-     ],
-     "need": 3,
-     "q": "Why did he not write it?"
+     "q": "Why did he not write it?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "he wrote what it added up to"
     },
     {
-     "accept": "nine words",
-     "keys": [
-      "nine",
-      "words"
-     ],
-     "need": 2,
-     "q": "How much longer is the better version?"
+     "q": "How much longer is the better version?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "nine words"
     },
     {
-     "accept": "somebody to disagree without re-examining",
-     "keys": [
-      "somebody",
-      "disagree",
-      "without",
-      "re-examining"
-     ],
-     "need": 4,
-     "q": "What does writing both allow?"
+     "q": "What does writing both allow?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "somebody to disagree without re-examining"
     },
     {
-     "accept": "yes",
-     "q": "Should he keep the conclusion?"
+     "q": "Should he keep the conclusion?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "yes"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 6 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each of Daniel’s answers as a finding.",
    "instruction": "Example:  “It looked active.”  (soft, pale, catches the probe)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it extends into dentine",
-     "keys": [
-      "extends",
-      "into",
-      "dentine"
-     ],
-     "need": 3,
-     "q": "“It is quite deep.”"
+     "q": "“It is quite deep.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it extends into dentine"
     },
     {
-     "accept": "no gap at the margin on direct examination",
-     "keys": [
-      "gap",
-      "margin",
-      "direct",
-      "examination"
-     ],
-     "need": 4,
-     "q": "“The filling is fine.”"
+     "q": "“The filling is fine.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "no gap at the margin on direct examination"
     },
     {
-     "accept": "the surface could not be inspected and is recorded as not visible",
-     "keys": [
-      "surface",
-      "could",
-      "inspected",
-      "recorded",
-      "visible"
-     ],
-     "need": 5,
-     "q": "“I could not really see it.”"
+     "q": "“I could not really see it.”",
+     "minWords": 4,
+     "rows": 2,
+     "model": "the surface could not be inspected and is recorded as not visible"
     },
     {
-     "accept": "appears active; monitor or restore",
-     "keys": [
-      "appears",
-      "active",
-      "monitor",
-      "restore"
-     ],
-     "need": 4,
-     "q": "“It is probably going to need doing.”"
+     "q": "“It is probably going to need doing.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "appears active; monitor or restore"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

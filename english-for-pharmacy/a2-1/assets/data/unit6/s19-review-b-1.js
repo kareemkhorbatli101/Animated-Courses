@@ -572,21 +572,19 @@ PHRM.page("u6-s19", {
    "id": "c11",
    "ref": "17.5",
    "bookRef": "Unit 6 · 17.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write one short answer about the note.",
    "instruction": "Write one short answer about the note.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "A full glass of water.",
-     "keys": [
-      "full",
-      "glass",
-      "water"
-     ],
-     "need": 1,
-     "q": "What does Priya say to drink with the iron tablet?"
+     "q": "What does Priya say to drink with the iron tablet?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "A full glass of water."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c12",

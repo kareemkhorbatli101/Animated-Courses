@@ -333,29 +333,25 @@ PHRM2.page("u4-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 4 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write a short answer for each of the two questions.",
    "instruction": "Write a short answer for each of the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Alcohol.",
-     "keys": [
-      "Alcohol"
-     ],
-     "need": 1,
-     "q": "What can be a hidden ingredient in some cough syrups?"
+     "q": "What can be a hidden ingredient in some cough syrups?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Alcohol."
     },
     {
-     "accept": "He will not drive if he feels sleepy.",
-     "keys": [
-      "drive",
-      "feels",
-      "sleepy"
-     ],
-     "need": 1,
-     "q": "Mr. Petrov says he will not drink alcohol. What else does he say he will not do?"
+     "q": "Mr. Petrov says he will not drink alcohol. What else does he say he will not do?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He will not drive if he feels sleepy."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

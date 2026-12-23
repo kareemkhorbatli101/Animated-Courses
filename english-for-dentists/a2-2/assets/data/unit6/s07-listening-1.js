@@ -315,88 +315,79 @@ DENT.page("u6-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 6 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  How many kinds of chart line are there?  (three) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "could another clinician have observed it",
-     "keys": [
-      "could",
-      "another",
-      "clinician",
-      "have",
-      "observed"
-     ],
-     "need": 5,
-     "q": "What is the test for a finding?"
+     "q": "What is the test for a finding?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "could another clinician have observed it"
     },
     {
-     "accept": "a conclusion",
-     "q": "What kind of line is “the lesion is active”?"
+     "q": "What kind of line is “the lesion is active”?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a conclusion"
     },
     {
-     "accept": "it is in the wrong column",
-     "keys": [
-      "wrong",
-      "column"
-     ],
-     "need": 2,
-     "q": "What is wrong with it?"
+     "q": "What is wrong with it?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it is in the wrong column"
     },
     {
-     "accept": "the method",
-     "q": "What is the fourth thing, which is not a kind of line?"
+     "q": "What is the fourth thing, which is not a kind of line?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the method"
     },
     {
-     "accept": "it is worth more than a guess",
-     "keys": [
-      "worth",
-      "more",
-      "than",
-      "guess"
-     ],
-     "need": 4,
-     "q": "Why record that a surface could not be seen?"
+     "q": "Why record that a surface could not be seen?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it is worth more than a guess"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 6 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer Dr Nilsen’s questions as Leila does.",
    "instruction": "Example:  “Could another clinician have observed it?”  (yes, it is a finding)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "no, I worked it out",
-     "keys": [
-      "worked",
-      "out"
-     ],
-     "need": 2,
-     "q": "“Did you observe activity?”"
+     "q": "“Did you observe activity?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "no, I worked it out"
     },
     {
-     "accept": "at the end",
-     "q": "“Where does an action belong?”"
+     "q": "“Where does an action belong?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "at the end"
     },
     {
-     "accept": "the method",
-     "q": "“What travels with the finding?”"
+     "q": "“What travels with the finding?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the method"
     },
     {
-     "accept": "it is better than a guess",
-     "keys": [
-      "better",
-      "than",
-      "guess"
-     ],
-     "need": 3,
-     "q": "“Why record what could not be seen?”"
+     "q": "“Why record what could not be seen?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it is better than a guess"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

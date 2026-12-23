@@ -213,63 +213,49 @@ PHRM2.page("u6-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 6 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the six passive, reported speech and time",
    "instruction": "Correct the mistake in each of the six passive, reported speech and time linker sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "was admitted",
-     "keys": [
-      "admitted"
-     ],
-     "need": 1,
-     "q": "On admission, the patient was admit to the medical ward."
+     "q": "On admission, the patient was admit to the medical ward.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "was admitted"
     },
     {
-     "accept": "had been checked",
-     "keys": [
-      "checked"
-     ],
-     "need": 1,
-     "q": "The nurse in charge said that the MAR has been checked already."
+     "q": "The nurse in charge said that the MAR has been checked already.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "had been checked"
     },
     {
-     "accept": "was being given",
-     "keys": [
-      "being",
-      "given"
-     ],
-     "need": 1,
-     "q": "Subsequently, the infusion was being give through a pump."
+     "q": "Subsequently, the infusion was being give through a pump.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "was being given"
     },
     {
-     "accept": "asked that the dose be held",
-     "keys": [
-      "asked",
-      "dose",
-      "held"
-     ],
-     "need": 1,
-     "q": "Dr. Boateng asked that the dose was held until the ward round."
+     "q": "Dr. Boateng asked that the dose was held until the ward round.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "asked that the dose be held"
     },
     {
-     "accept": "On admission",
-     "keys": [
-      "admission"
-     ],
-     "need": 1,
-     "q": "In admission, an allergy band was placed on the patient's wrist."
+     "q": "In admission, an allergy band was placed on the patient's wrist.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "On admission"
     },
     {
-     "accept": "told the nurse",
-     "keys": [
-      "told",
-      "nurse"
-     ],
-     "need": 1,
-     "q": "The pharmacist told to the nurse that the patient was NBM."
+     "q": "The pharmacist told to the nurse that the patient was NBM.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "told the nurse"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

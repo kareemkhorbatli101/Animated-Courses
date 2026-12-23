@@ -59,36 +59,20 @@ DENT.page("u7-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 7 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write R for something reversible and N for something that is not.",
    "instruction": "Then say which of the six your own patients most often believe can be undone. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "N",
-     "q": "A pocket caused by bone loss."
-    },
-    {
-     "accept": "R",
-     "q": "Bleeding on probing."
-    },
-    {
-     "accept": "N",
-     "q": "Loss of attachment."
-    },
-    {
-     "accept": "R",
-     "q": "A deposit of plaque."
-    },
-    {
-     "accept": "R",
-     "q": "Inflammation of the gingiva."
-    },
-    {
-     "accept": "N",
-     "q": "Loss of alveolar bone."
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> A pocket caused by bone loss. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Bleeding on probing. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Loss of attachment. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> A deposit of plaque. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Inflammation of the gingiva. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> Loss of alveolar bone. <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "N",
+    "2": "R",
+    "3": "N",
+    "4": "R",
+    "5": "R",
+    "6": "N"
+   }
   }
  ]
 });

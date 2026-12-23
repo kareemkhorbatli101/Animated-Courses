@@ -59,36 +59,20 @@ DENT.page("u7-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 7 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write N for something that is normal and T for something the patient should telephone about.",
    "instruction": "Then say which of these your own practice tells patients about, and which it leaves them to work out. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "T",
-     "q": "Numbness that is still there tomorrow."
-    },
-    {
-     "accept": "N",
-     "q": "Some swelling tomorrow morning."
-    },
-    {
-     "accept": "T",
-     "q": "Swelling that is bigger on Thursday than on Tuesday."
-    },
-    {
-     "accept": "N",
-     "q": "A sore gum for a day or two."
-    },
-    {
-     "accept": "N",
-     "q": "A little bleeding this evening."
-    },
-    {
-     "accept": "T",
-     "q": "Bleeding that has not stopped by bedtime."
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Numbness that is still there tomorrow. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Some swelling tomorrow morning. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Swelling that is bigger on Thursday than on Tuesday. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> A sore gum for a day or two. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> A little bleeding this evening. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> Bleeding that has not stopped by bedtime. <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "T",
+    "2": "N",
+    "3": "T",
+    "4": "N",
+    "5": "N",
+    "6": "T"
+   }
   }
  ]
 });

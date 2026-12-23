@@ -184,63 +184,37 @@ NGOC.page("u1-s03", {
    "id": "c4",
    "ref": "P1.12",
    "bookRef": "Unit 1 · P1.12",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Syria's NGO Sector and Local Organizations",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The Syrian Arab Red Crescent is one of the oldest and largest NGOs in Syria that provides healthcare, emergency relief, and community support services.",
-     "keys": [
-      "Syrian",
-      "Arab",
-      "Crescent",
-      "oldest",
-      "largest",
-      "NGOs"
-     ],
-     "need": 3,
-     "q": "What is the Syrian Arab Red Crescent and what does it do?"
+     "q": "What is the Syrian Arab Red Crescent and what does it do?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The Syrian Arab Red Crescent is one of the oldest and largest NGOs in Syria that provides healthcare, emergency relief, and community support services."
     },
     {
-     "accept": "Education NGOs, women's rights NGOs, environmental protection NGOs, and humanitarian relief organizations.",
-     "keys": [
-      "Education",
-      "NGOs",
-      "women's",
-      "rights",
-      "environmental",
-      "protection"
-     ],
-     "need": 3,
-     "q": "Name three types of NGOs that work in Syria."
+     "q": "Name three types of NGOs that work in Syria.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Education NGOs, women's rights NGOs, environmental protection NGOs, and humanitarian relief organizations."
     },
     {
-     "accept": "International NGOs bring funding, technical expertise, and resources to support community programs and strengthen local capacity.",
-     "keys": [
-      "International",
-      "NGOs",
-      "bring",
-      "funding",
-      "technical",
-      "expertise"
-     ],
-     "need": 3,
-     "q": "What do international NGOs contribute to Syrian communities?"
+     "q": "What do international NGOs contribute to Syrian communities?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "International NGOs bring funding, technical expertise, and resources to support community programs and strengthen local capacity."
     },
     {
-     "accept": "Limited funding, security concerns, and difficult working conditions.",
-     "keys": [
-      "Limited",
-      "funding",
-      "security",
-      "concerns",
-      "difficult",
-      "working"
-     ],
-     "need": 3,
-     "q": "What challenges do Syrian NGO workers face?"
+     "q": "What challenges do Syrian NGO workers face?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Limited funding, security concerns, and difficult working conditions."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

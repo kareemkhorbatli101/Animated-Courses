@@ -70,73 +70,43 @@ PHRM.page("u6-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 6 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the case and answer the five questions about Yusuf's new schedule.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "He asks Priya to move all four medicines to the evening, at dinner.",
-     "keys": [
-      "asks",
-      "Priya",
-      "move",
-      "four",
-      "medicines",
-      "evening"
-     ],
-     "need": 3,
-     "q": "What does Yusuf ask for?"
+     "q": "What does Yusuf ask for?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "He asks Priya to move all four medicines to the evening, at dinner."
     },
     {
-     "accept": "He uses the inhaler as needed.",
-     "keys": [
-      "uses",
-      "inhaler",
-      "needed"
-     ],
-     "need": 1,
-     "q": "Which medicine does Yusuf use as needed?"
+     "q": "Which medicine does Yusuf use as needed?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He uses the inhaler as needed."
     },
     {
-     "accept": "One defensible plan: inhaler as needed, at any time; pain reliever after the morning meal, after the evening meal, and at bedtime; antihistamine at bedtime; antacid after the evening meal. No dose moves into the daytime.",
-     "keys": [
-      "defensible",
-      "plan",
-      "inhaler",
-      "needed",
-      "time",
-      "pain"
-     ],
-     "need": 3,
-     "q": "Write one new schedule for the four medicines, with a time for each one."
+     "q": "Write one new schedule for the four medicines, with a time for each one.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "One defensible plan: inhaler as needed, at any time; pain reliever after the morning meal, after the evening meal, and at bedtime; antihistamine at bedtime; antacid after the evening meal. No dose moves into the daytime."
     },
     {
-     "accept": "Model: 'You should take the pain reliever after your morning meal and after dinner. You shouldn't take a double dose. You should use the inhaler when you need it.'",
-     "keys": [
-      "Model",
-      "take",
-      "pain",
-      "reliever",
-      "after",
-      "morning"
-     ],
-     "need": 3,
-     "q": "Explain the schedule to Yusuf in three sentences. Use should and shouldn't."
+     "q": "Explain the schedule to Yusuf in three sentences. Use should and shouldn't.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model: 'You should take the pain reliever after your morning meal and after dinner. You shouldn't take a double dose. You should use the inhaler when you need it.'"
     },
     {
-     "accept": "Model: 'Dr. Alvarez, Yusuf fasts for 30 days. I moved three doses to the evening, and I kept the inhaler as needed. Please check this schedule.'",
-     "keys": [
-      "Model",
-      "Alvarez",
-      "Yusuf",
-      "fasts",
-      "days",
-      "moved"
-     ],
-     "need": 3,
-     "q": "What do you say to Dr. Alvarez? Give two reasons for your decision."
+     "q": "What do you say to Dr. Alvarez? Give two reasons for your decision.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model: 'Dr. Alvarez, Yusuf fasts for 30 days. I moved three doses to the evening, and I kept the inhaler as needed. Please check this schedule.'"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

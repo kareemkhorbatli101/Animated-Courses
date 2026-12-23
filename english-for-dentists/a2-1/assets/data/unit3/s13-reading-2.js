@@ -154,64 +154,53 @@ DENT.page("u3-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 3 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  What goes on the first line?  (the trouble, in the patient’s words)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "a day",
-     "q": "What does the second line want?"
+     "q": "What does the second line want?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a day"
     },
     {
-     "accept": "the fourth",
-     "q": "Which line asks for a length of time?"
+     "q": "Which line asks for a length of time?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the fourth"
     },
     {
-     "accept": "on the form and at the top",
-     "keys": [
-      "form",
-      "top"
-     ],
-     "need": 2,
-     "q": "Where is the allergy written twice?"
+     "q": "Where is the allergy written twice?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "on the form and at the top"
     },
     {
-     "accept": "the next question you ask",
-     "keys": [
-      "next",
-      "question",
-      "ask"
-     ],
-     "need": 3,
-     "q": "What is an empty line?"
+     "q": "What is an empty line?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the next question you ask"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 3 · 7.2c",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write the missing word from the reading.",
    "instruction": "Example:  A day goes on the second line.",
-   "items": [
-    {
-     "accept": "red",
-     "q": "The allergy is written in ____________."
-    },
-    {
-     "accept": "medicine",
-     "q": "Every ____________ goes on the form."
-    },
-    {
-     "accept": "question",
-     "q": "An empty line is the next ____________ you ask."
-    },
-    {
-     "accept": "patient’s",
-     "q": "The trouble is written in the ____________ own words."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> The allergy is written in ____________. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Every ____________ goes on the form. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> An empty line is the next ____________ you ask. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> The trouble is written in the ____________ own words. <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "red",
+    "2": "medicine",
+    "3": "question",
+    "4": "patient’s"
+   }
   }
  ]
 });

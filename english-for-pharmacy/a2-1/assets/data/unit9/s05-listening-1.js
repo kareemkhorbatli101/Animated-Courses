@@ -271,34 +271,25 @@ PHRM.page("u9-s05", {
    "id": "c5",
    "ref": "4.3",
    "bookRef": "Unit 9 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the answers to the two questions.",
    "instruction": "Write the answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Tuesday morning at half past ten.",
-     "keys": [
-      "Tuesday",
-      "morning",
-      "half",
-      "past"
-     ],
-     "need": 2,
-     "q": "Write the day and the time of Mrs. Thompson's flu shot."
+     "q": "Write the day and the time of Mrs. Thompson's flu shot.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Tuesday morning at half past ten."
     },
     {
-     "accept": "Zero two one, five five five, one nine eight four (021-555-1984).",
-     "keys": [
-      "Zero",
-      "five",
-      "nine",
-      "eight",
-      "four"
-     ],
-     "need": 3,
-     "q": "Write the call-back number Mrs. Thompson gives."
+     "q": "Write the call-back number Mrs. Thompson gives.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Zero two one, five five five, one nine eight four (021-555-1984)."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

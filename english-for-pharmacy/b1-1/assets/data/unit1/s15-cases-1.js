@@ -83,76 +83,43 @@ PHRM2.page("u1-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 1 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions in Case 1 and justify every decision the group reaches.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "About an hour after the first dose she felt sick to her stomach and lay down; there was no rash, no swelling and no breathing trouble, and she stopped after two days.",
-     "keys": [
-      "hour",
-      "after",
-      "first",
-      "dose",
-      "felt",
-      "sick"
-     ],
-     "need": 3,
-     "q": "What exactly happened after Jada's first dose of amoxicillin two years ago?"
+     "q": "What exactly happened after Jada's first dose of amoxicillin two years ago?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "About an hour after the first dose she felt sick to her stomach and lay down; there was no rash, no swelling and no breathing trouble, and she stopped after two days."
     },
     {
-     "accept": "The timing after a first dose, the single digestive symptom, the absence of rash, swelling or breathing difficulty, and the fact that she has taken amoxicillin twice since without a problem.",
-     "keys": [
-      "timing",
-      "after",
-      "first",
-      "dose",
-      "single",
-      "digestive"
-     ],
-     "need": 3,
-     "q": "Which details in her account fit nausea rather than an allergy?"
+     "q": "Which details in her account fit nausea rather than an allergy?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The timing after a first dose, the single digestive symptom, the absence of rash, swelling or breathing difficulty, and the fact that she has taken amoxicillin twice since without a problem."
     },
     {
-     "accept": "Any two open questions work, for example when the nausea started and how long it lasted, and whether she has taken amoxicillin or another penicillin since then.",
-     "keys": [
-      "open",
-      "questions",
-      "work",
-      "example",
-      "nausea",
-      "started"
-     ],
-     "need": 3,
-     "q": "Which two questions would you ask to find out how long the nausea lasted and whether she has taken amoxicillin since?"
+     "q": "Which two questions would you ask to find out how long the nausea lasted and whether she has taken amoxicillin since?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Any two open questions work, for example when the nausea started and how long it lasted, and whether she has taken amoxicillin or another penicillin since then."
     },
     {
-     "accept": "A description of the reaction rather than the word 'allergy', a request that the record be changed to an intolerance, and agreement on what happens next time an antibiotic is needed.",
-     "keys": [
-      "description",
-      "reaction",
-      "rather",
-      "than",
-      "word",
-      "allergy'"
-     ],
-     "need": 3,
-     "q": "What would you say to Dr. Alvarez, and would you ask for a follow-up before the next antibiotic?"
+     "q": "What would you say to Dr. Alvarez, and would you ask for a follow-up before the next antibiotic?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "A description of the reaction rather than the word 'allergy', a request that the record be changed to an intolerance, and agreement on what happens next time an antibiotic is needed."
     },
     {
-     "accept": "The label is a permanent contraindication that removes a first-line antibiotic, while the description is an adverse effect that can be documented and reviewed; the record should carry the reaction, the timing and the date.",
-     "keys": [
-      "label",
-      "permanent",
-      "contraindication",
-      "removes",
-      "first-line",
-      "antibiotic"
-     ],
-     "need": 3,
-     "q": "Why does the label 'penicillin allergy' create a contraindication problem, and what would you write on the record instead?"
+     "q": "Why does the label 'penicillin allergy' create a contraindication problem, and what would you write on the record instead?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The label is a permanent contraindication that removes a first-line antibiotic, while the description is an adverse effect that can be documented and reviewed; the record should carry the reaction, the timing and the date."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -197,76 +164,43 @@ PHRM2.page("u1-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 1 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions in Case 2 and justify the advice you would give.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The naproxen sodium 220 mg twice a day was his own choice; the meloxicam 7.5 mg once a day was prescribed.",
-     "keys": [
-      "naproxen",
-      "sodium",
-      "twice",
-      "choice",
-      "meloxicam",
-      "once"
-     ],
-     "need": 3,
-     "q": "Which of Arthur's two pain medicines did he choose himself, and which was prescribed?"
+     "q": "Which of Arthur's two pain medicines did he choose himself, and which was prescribed?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The naproxen sodium 220 mg twice a day was his own choice; the meloxicam 7.5 mg once a day was prescribed."
     },
     {
-     "accept": "Meloxicam since March, naproxen sodium for three weeks, and the pain got worse about three weeks ago; the exact duration of the meloxicam is unclear and worth asking about.",
-     "keys": [
-      "Meloxicam",
-      "since",
-      "March",
-      "naproxen",
-      "sodium",
-      "three"
-     ],
-     "need": 3,
-     "q": "How long has he taken each one, and when did the pain in his knee get worse?"
+     "q": "How long has he taken each one, and when did the pain in his knee get worse?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Meloxicam since March, naproxen sodium for three weeks, and the pain got worse about three weeks ago; the exact duration of the meloxicam is unclear and worth asking about."
     },
     {
-     "accept": "Both are defensible: overuse of an over-the-counter NSAID while a prescription NSAID continues, and misuse in the sense that he did not report it; the record should say what he took, how much and for how long.",
-     "keys": [
-      "Both",
-      "defensible",
-      "overuse",
-      "over-the-counter",
-      "NSAID",
-      "while"
-     ],
-     "need": 3,
-     "q": "Is this overuse, misuse or both, and which word would you use in the record?"
+     "q": "Is this overuse, misuse or both, and which word would you use in the record?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Both are defensible: overuse of an over-the-counter NSAID while a prescription NSAID continues, and misuse in the sense that he did not report it; the record should say what he took, how much and for how long."
     },
     {
-     "accept": "Thank him for bringing the box in, explain that two NSAIDs together raise the risk of stomach bleeding and kidney harm, ask him to stop the naproxen sodium today, and tell him the meloxicam stays as it is until Dr. Alvarez reviews it.",
-     "keys": [
-      "Thank",
-      "bringing",
-      "explain",
-      "NSAIDs",
-      "together",
-      "raise"
-     ],
-     "need": 3,
-     "q": "What would you say to Arthur today about the naproxen sodium he chose to self-medicate with, before anyone reduces the dose or stops the meloxicam?"
+     "q": "What would you say to Arthur today about the naproxen sodium he chose to self-medicate with, before anyone reduces the dose or stops the meloxicam?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Thank him for bringing the box in, explain that two NSAIDs together raise the risk of stomach bleeding and kidney harm, ask him to stop the naproxen sodium today, and tell him the meloxicam stays as it is until Dr. Alvarez reviews it."
     },
     {
-     "accept": "A full entry with both medicines, the over-the-counter source, the start dates, the statin at night, the fish oil, and a note that the prescriber will review at follow-up.",
-     "keys": [
-      "full",
-      "entry",
-      "both",
-      "medicines",
-      "over-the-counter",
-      "source"
-     ],
-     "need": 3,
-     "q": "How would you record his full regimen, including the fish oil and the statin, so the next pharmacist sees his adherence and the long-term picture at follow-up?"
+     "q": "How would you record his full regimen, including the fish oil and the statin, so the next pharmacist sees his adherence and the long-term picture at follow-up?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "A full entry with both medicines, the over-the-counter source, the start dates, the statin at night, the fish oil, and a note that the prescriber will review at follow-up."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

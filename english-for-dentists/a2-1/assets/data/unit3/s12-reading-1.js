@@ -144,67 +144,54 @@ DENT.page("u3-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 3 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  What must a patient bring?  (the boxes or a list)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the ones they buy",
-     "keys": [
-      "ones",
-      "buy"
-     ],
-     "need": 2,
-     "q": "Which kind do people forget?"
+     "q": "Which kind do people forget?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the ones they buy"
     },
     {
-     "accept": "yes",
-     "q": "Is a painkiller a medicine?"
+     "q": "Is a painkiller a medicine?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "yes"
     },
     {
-     "accept": "at the top, in red",
-     "keys": [
-      "top",
-      "red"
-     ],
-     "need": 2,
-     "q": "Where is an allergy written?"
+     "q": "Where is an allergy written?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "at the top, in red"
     },
     {
-     "accept": "the desk",
-     "q": "Who do you ask if you are not sure?"
+     "q": "Who do you ask if you are not sure?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the desk"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 3 · 7.1c",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Match the line of the notice with its job.",
    "instruction": "Example:  Please bring the boxes.  —  it asks the patient to do one thing",
-   "items": [
-    {
-     "accept": "c",
-     "q": "Please bring the boxes."
-    },
-    {
-     "accept": "d",
-     "q": "A painkiller is a medicine."
-    },
-    {
-     "accept": "e",
-     "q": "We write that in red."
-    },
-    {
-     "accept": "b",
-     "q": "Tell us even if you are not sure."
-    },
-    {
-     "accept": "a",
-     "q": "Ask at the desk."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Please bring the boxes. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> A painkiller is a medicine. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> We write that in red. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Tell us even if you are not sure. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Ask at the desk. <span class=\"wc\">&rarr;</span> [[5]]",
+   "answers": {
+    "1": "c",
+    "2": "d",
+    "3": "e",
+    "4": "b",
+    "5": "a"
+   }
   }
  ]
 });

@@ -547,28 +547,25 @@ PHRM2.page("u1-s08", {
    "id": "c10",
    "ref": "7.5",
    "bookRef": "Unit 1 · 7.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the two missing details from the chart.",
    "instruction": "Write the two missing details from the chart.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "09/01/2026.",
-     "keys": [
-      "09",
-      "01"
-     ],
-     "need": 1,
-     "q": "Write the exact date when Mrs. Thompson ran out of furosemide."
+     "q": "Write the exact date when Mrs. Thompson ran out of furosemide.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "09/01/2026."
     },
     {
-     "accept": "Betamethasone 0.1%, Qty 30 g.",
-     "keys": [
-      "Betamethasone"
-     ],
-     "need": 1,
-     "q": "Write the strength and the quantity of the ointment on this chart."
+     "q": "Write the strength and the quantity of the ointment on this chart.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Betamethasone 0.1%, Qty 30 g."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

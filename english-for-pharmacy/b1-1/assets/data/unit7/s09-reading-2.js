@@ -281,37 +281,25 @@ PHRM2.page("u7-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 7 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions about the writer's reasoning.",
    "instruction": "Write short answers to the two questions about the writer's reasoning.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Because the confidence interval was very wide and the endpoint had been changed halfway through the trial.",
-     "keys": [
-      "Because",
-      "confidence",
-      "interval",
-      "very",
-      "wide",
-      "endpoint"
-     ],
-     "need": 3,
-     "q": "Why does the writer say the level of evidence was lower than the abstract suggested? Answer in one sentence."
+     "q": "Why does the writer say the level of evidence was lower than the abstract suggested? Answer in one sentence.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Because the confidence interval was very wide and the endpoint had been changed halfway through the trial."
     },
     {
-     "accept": "She sees uncertainty as an honest answer rather than a failure; she thinks patients can accept it when it is explained in plain language.",
-     "keys": [
-      "sees",
-      "uncertainty",
-      "honest",
-      "answer",
-      "rather",
-      "than"
-     ],
-     "need": 3,
-     "q": "How does the writer feel about uncertainty in medicines information? Explain in one or two sentences."
+     "q": "How does the writer feel about uncertainty in medicines information? Explain in one or two sentences.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She sees uncertainty as an honest answer rather than a failure; she thinks patients can accept it when it is explained in plain language."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

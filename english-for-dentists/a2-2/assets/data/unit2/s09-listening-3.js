@@ -361,47 +361,37 @@ DENT.page("u2-s09", {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 2 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  Why does Leila repeat each tooth back?  (so an error is caught at once)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "because the patient knows it",
-     "keys": [
-      "because",
-      "patient",
-      "knows"
-     ],
-     "need": 3,
-     "q": "Why is the reason for a missing tooth noted?"
+     "q": "Why is the reason for a missing tooth noted?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "because the patient knows it"
     },
     {
-     "accept": "they are all first molars",
-     "keys": [
-      "all",
-      "first",
-      "molars"
-     ],
-     "need": 3,
-     "q": "What do the four teeth have in common?"
+     "q": "What do the four teeth have in common?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "they are all first molars"
     },
     {
-     "accept": "they erupt first and have been in the mouth longest",
-     "keys": [
-      "erupt",
-      "first",
-      "have",
-      "mouth",
-      "longest"
-     ],
-     "need": 5,
-     "q": "Why are first molars affected most?"
+     "q": "Why are first molars affected most?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "they erupt first and have been in the mouth longest"
     },
     {
-     "accept": "the supervisor",
-     "q": "Who asked the patient about the missing tooth?"
+     "q": "Who asked the patient about the missing tooth?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the supervisor"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

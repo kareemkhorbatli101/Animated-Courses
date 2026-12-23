@@ -327,37 +327,25 @@ PHRM2.page("u8-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 8 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two short answers in your own words after listening again.",
    "instruction": "Write two short answers in your own words after listening again.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Eight, twelve, four and eight, which is one dose every four hours.",
-     "keys": [
-      "Eight",
-      "twelve",
-      "four",
-      "eight",
-      "dose",
-      "every"
-     ],
-     "need": 3,
-     "q": "Write the four times of day the pharmacist gives for the doses."
+     "q": "Write the four times of day the pharmacist gives for the doses.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Eight, twelve, four and eight, which is one dose every four hours."
     },
     {
-     "accept": "Keep it in the fridge, and use it within seven days; write the date it was made up on the box.",
-     "keys": [
-      "Keep",
-      "fridge",
-      "within",
-      "seven",
-      "days",
-      "write"
-     ],
-     "need": 3,
-     "q": "Write two things the pharmacist says about storing the liquid once it is made up."
+     "q": "Write two things the pharmacist says about storing the liquid once it is made up.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Keep it in the fridge, and use it within seven days; write the date it was made up on the box."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

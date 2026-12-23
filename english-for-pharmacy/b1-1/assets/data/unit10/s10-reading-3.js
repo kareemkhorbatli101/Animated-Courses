@@ -486,24 +486,19 @@ PHRM2.page("u10-s10", {
    "id": "c10",
    "ref": "9.5",
    "bookRef": "Unit 10 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and scan the six section headings, then answer the one question.",
    "instruction": "Read and scan the six section headings, then answer the one question.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Section 3, Written communication, for the subject line rule; Section 6, Limits, for who decides a clinical question.",
-     "keys": [
-      "Section",
-      "Written",
-      "communication",
-      "subject",
-      "line",
-      "rule"
-     ],
-     "need": 3,
-     "q": "You have thirty seconds and cannot read every word. Which two sections would you scan first to find the rule for email subject lines and the rule for who decides a clinical question? Give both section numbers and one key word from each heading."
+     "q": "You have thirty seconds and cannot read every word. Which two sections would you scan first to find the rule for email subject lines and the rule for who decides a clinical question? Give both section numbers and one key word from each heading.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Section 3, Written communication, for the subject line rule; Section 6, Limits, for who decides a clinical question."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

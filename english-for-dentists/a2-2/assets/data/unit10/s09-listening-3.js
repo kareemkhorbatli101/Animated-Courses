@@ -297,109 +297,79 @@ DENT.page("u10-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 10 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  Whose words is the complaint in?  (the patient’s own) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "outside and inside the mouth",
-     "keys": [
-      "outside",
-      "inside",
-      "mouth"
-     ],
-     "need": 3,
-     "q": "What has Leila examined?"
+     "q": "What has Leila examined?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "outside and inside the mouth"
     },
     {
-     "accept": "two",
-     "q": "How many slight lesions are there?"
+     "q": "How many slight lesions are there?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two"
     },
     {
-     "accept": "the bitewings",
-     "q": "What has not been taken?"
+     "q": "What has not been taken?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the bitewings"
     },
     {
-     "accept": "written, not discussed",
-     "keys": [
-      "written",
-      "discussed"
-     ],
-     "need": 2,
-     "q": "What has happened to the plan?"
+     "q": "What has happened to the plan?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "written, not discussed"
     },
     {
-     "accept": "that it was handed over, who took it over, and at what point",
-     "keys": [
-      "handed",
-      "over",
-      "took",
-      "over",
-      "point"
-     ],
-     "need": 5,
-     "q": "What goes in the record about the handover?"
+     "q": "What goes in the record about the handover?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "that it was handed over, who took it over, and at what point"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 10 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the handover line for each step.",
    "instruction": "Example:  the complaint  (“It hurts when I drink something cold”, two weeks)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "nothing found outside the mouth",
-     "keys": [
-      "nothing",
-      "found",
-      "outside",
-      "mouth"
-     ],
-     "need": 4,
-     "q": "the extraoral examination"
+     "q": "the extraoral examination",
+     "minWords": 2,
+     "rows": 2,
+     "model": "nothing found outside the mouth"
     },
     {
-     "accept": "one cavitated lesion on the lower left six, two slight ones",
-     "keys": [
-      "one",
-      "cavitated",
-      "lesion",
-      "lower",
-      "left",
-      "six",
-      "two",
-      "slight",
-      "ones"
-     ],
-     "need": 9,
-     "q": "the teeth"
+     "q": "the teeth",
+     "minWords": 3,
+     "rows": 2,
+     "model": "one cavitated lesion on the lower left six, two slight ones"
     },
     {
-     "accept": "not taken, so the depth is not established",
-     "keys": [
-      "taken",
-      "so",
-      "depth",
-      "established"
-     ],
-     "need": 4,
-     "q": "the bitewings"
+     "q": "the bitewings",
+     "minWords": 2,
+     "rows": 2,
+     "model": "not taken, so the depth is not established"
     },
     {
-     "accept": "written, not discussed, and the estimate not seen",
-     "keys": [
-      "written",
-      "discussed",
-      "estimate",
-      "seen"
-     ],
-     "need": 4,
-     "q": "the plan"
+     "q": "the plan",
+     "minWords": 2,
+     "rows": 2,
+     "model": "written, not discussed, and the estimate not seen"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

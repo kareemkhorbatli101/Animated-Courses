@@ -345,71 +345,53 @@ DENT.page("u3-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 3 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What three things did Daniel say first?  (tubules, yellow, softer) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "he had not said what it is",
-     "keys": [
-      "had",
-      "said"
-     ],
-     "need": 2,
-     "q": "Why did the lecturer stop him?"
+     "q": "Why did the lecturer stop him?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "he had not said what it is"
     },
     {
-     "accept": "a hard tissue of the tooth",
-     "keys": [
-      "hard",
-      "tissue",
-      "tooth"
-     ],
-     "need": 3,
-     "q": "What class does dentine belong to?"
+     "q": "What class does dentine belong to?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a hard tissue of the tooth"
     },
     {
-     "accept": "so",
-     "q": "Which word earned the mark?"
+     "q": "Which word earned the mark?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "so"
     },
     {
-     "accept": "class, position, material, function",
-     "keys": [
-      "class",
-      "position",
-      "material",
-      "function"
-     ],
-     "need": 4,
-     "q": "What is the order she gives?"
+     "q": "What is the order she gives?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "class, position, material, function"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 3 · 5.2c",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Put each line of a student answer in its right place.",
    "instruction": "Example:  “It is softer than enamel.”  (material)",
-   "items": [
-    {
-     "accept": "position",
-     "q": "“It lies beneath the enamel.”"
-    },
-    {
-     "accept": "material",
-     "q": "“It contains tubules running outwards.”"
-    },
-    {
-     "accept": "function",
-     "q": "“It carries feeling to the pulp.”"
-    },
-    {
-     "accept": "material",
-     "q": "“It is yellow.”"
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> “It lies beneath the enamel.” <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> “It contains tubules running outwards.” <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> “It carries feeling to the pulp.” <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> “It is yellow.” <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "position",
+    "2": "material",
+    "3": "function",
+    "4": "material"
+   }
   }
  ]
 });

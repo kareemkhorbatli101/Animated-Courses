@@ -149,49 +149,43 @@ DENT.page("u5-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 5 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  What is a tray laid from?  (the plan)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "four",
-     "q": "How many instruments does an examination need?"
+     "q": "How many instruments does an examination need?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "four"
     },
     {
-     "accept": "it makes a gap visible",
-     "keys": [
-      "makes",
-      "gap",
-      "visible"
-     ],
-     "need": 3,
-     "q": "Why does the same order matter?"
+     "q": "Why does the same order matter?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it makes a gap visible"
     },
     {
-     "accept": "it has to be sterilised again",
-     "keys": [
-      "has",
-      "sterilised",
-      "again"
-     ],
-     "need": 3,
-     "q": "Why is a spare instrument not harmless?"
+     "q": "Why is a spare instrument not harmless?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it has to be sterilised again"
     },
     {
-     "accept": "it polishes it",
-     "q": "What does a blunt scaler do to calculus?"
+     "q": "What does a blunt scaler do to calculus?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it polishes it"
     },
     {
-     "accept": "about twenty seconds",
-     "keys": [
-      "about",
-      "twenty",
-      "seconds"
-     ],
-     "need": 3,
-     "q": "How long does the checking step take?"
+     "q": "How long does the checking step take?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "about twenty seconds"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

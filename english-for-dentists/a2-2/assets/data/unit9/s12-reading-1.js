@@ -189,92 +189,85 @@ DENT.page("u9-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 9 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  What is a radiograph a record of?  (what the beam did)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "radiopaque",
-     "q": "What is a light area called?"
+     "q": "What is a light area called?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "radiopaque"
     },
     {
-     "accept": "mineral has been lost",
-     "keys": [
-      "mineral",
-      "has",
-      "lost"
-     ],
-     "need": 3,
-     "q": "Why is a carious lesion dark?"
+     "q": "Why is a carious lesion dark?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "mineral has been lost"
     },
     {
-     "accept": "underestimates it",
-     "q": "What does a radiograph do to the depth of a lesion?"
+     "q": "What does a radiograph do to the depth of a lesion?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "underestimates it"
     },
     {
-     "accept": "a bitewing",
-     "q": "Which film is used for the surfaces where two teeth touch?"
+     "q": "Which film is used for the surfaces where two teeth touch?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a bitewing"
     },
     {
-     "accept": "by its shape",
-     "keys": [
-      "its",
-      "shape"
-     ],
-     "need": 2,
-     "q": "How is an artefact usually recognised?"
+     "q": "How is an artefact usually recognised?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "by its shape"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 9 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in eight words or fewer.",
    "instruction": "Then say which of these your own textbook states differently.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — it records what the beam did",
-     "keys": [
-      "false",
-      "—",
-      "records",
-      "beam"
-     ],
-     "need": 4,
-     "q": "A radiograph is a photograph of a tooth."
+     "q": "A radiograph is a photograph of a tooth.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it records what the beam did"
     },
     {
-     "accept": "true",
-     "q": "Enamel is light because it absorbs much of the beam."
+     "q": "Enamel is light because it absorbs much of the beam.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — it underestimates it",
-     "keys": [
-      "false",
-      "—",
-      "underestimates"
-     ],
-     "need": 3,
-     "q": "A radiograph overestimates the depth of a lesion."
+     "q": "A radiograph overestimates the depth of a lesion.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "false — it underestimates it"
     },
     {
-     "accept": "false — it does not reach the apex",
-     "keys": [
-      "false",
-      "—",
-      "reach",
-      "apex"
-     ],
-     "need": 4,
-     "q": "A bitewing reaches the tips of the roots."
+     "q": "A bitewing reaches the tips of the roots.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it does not reach the apex"
     },
     {
-     "accept": "true",
-     "q": "Every film must be justified before it is taken."
+     "q": "Every film must be justified before it is taken.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

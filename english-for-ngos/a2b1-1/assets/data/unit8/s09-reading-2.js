@@ -39,47 +39,37 @@ NGOC.page("u8-s09", {
    "id": "c1",
    "ref": "P4.27",
    "bookRef": "Unit 8 · P4.27",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading About Learning from Evaluation",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Acceptable answers should include: sharing findings helps all staff learn; it builds collective responsibility for improvement; it allows frontline workers to understand what data means; it motivates staff seeing program success; it builds organizational culture of learning; it allows staff in different areas to learn from each other; it demonstrates value of evaluation. Any answer showing that sharing findings creates wider organizational learning is acceptable.",
-     "keys": [
-      "Acceptable",
-      "answers",
-      "include",
-      "sharing",
-      "findings",
-      "helps"
-     ],
-     "need": 3,
-     "q": "Based on reading about organizational learning, explain why evaluation findings should be widely shared rather than kept only in reports."
+     "q": "Based on reading about organizational learning, explain why evaluation findings should be widely shared rather than kept only in reports.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Acceptable answers should include: sharing findings helps all staff learn; it builds collective responsibility for improvement; it allows frontline workers to understand what data means; it motivates staff seeing program success; it builds organizational culture of learning; it allows staff in different areas to learn from each other; it demonstrates value of evaluation. Any answer showing that sharing findings creates wider organizational learning is acceptable."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c2",
    "ref": "P4.28",
    "bookRef": "Unit 8 · P4.28",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading About Theories of Change",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Not Given - The text explains what a theory of change is and its value, but does not state or discuss whether it eliminates evaluation risks.",
-     "keys": [
-      "Given",
-      "text",
-      "explains",
-      "theory",
-      "change",
-      "value"
-     ],
-     "need": 3,
-     "q": "Read: \"A theory of change explains the relationship between program activities and expected outcomes. It shows how activities are supposed to lead to results. For example, if we train health workers, they will provide better care. If they provide better care, communities will trust health services more. If communities trust services, they will use them more. If they use services more, health outcomes improve. A theory of change helps staff understand the path from activities to long-term goal.\"             According to the text, does having a clear theory of change eliminate evaluation risks?"
+     "q": "Read: \"A theory of change explains the relationship between program activities and expected outcomes. It shows how activities are supposed to lead to results. For example, if we train health workers, they will provide better care. If they provide better care, communities will trust health services more. If communities trust services, they will use them more. If they use services more, health outcomes improve. A theory of change helps staff understand the path from activities to long-term goal.\"             According to the text, does having a clear theory of change eliminate evaluation risks?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Not Given - The text explains what a theory of change is and its value, but does not state or discuss whether it eliminates evaluation risks."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",

@@ -60,76 +60,43 @@ PHRM.page("u4-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 4 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Read and answer the five questions in Case 3.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Six medicines. Some labels are clear; one says 'Take as directed'.",
-     "keys": [
-      "medicines",
-      "Some",
-      "labels",
-      "clear",
-      "says",
-      "Take"
-     ],
-     "need": 3,
-     "q": "1. What does Arthur bring to the counter?"
+     "q": "1. What does Arthur bring to the counter?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Six medicines. Some labels are clear; one says 'Take as directed'."
     },
     {
-     "accept": "The one that says 'Take as directed' - the text says that label does not give a dose.",
-     "keys": [
-      "says",
-      "Take",
-      "directed'",
-      "text",
-      "label",
-      "give"
-     ],
-     "need": 3,
-     "q": "2. Which label is not clear?"
+     "q": "2. Which label is not clear?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "The one that says 'Take as directed' - the text says that label does not give a dose."
     },
     {
-     "accept": "Whether to let a dose be given from a label that does not state one, or to stop and get the prescriber's instruction first.",
-     "keys": [
-      "Whether",
-      "dose",
-      "given",
-      "label",
-      "state",
-      "stop"
-     ],
-     "need": 3,
-     "q": "3. What decision must you make?"
+     "q": "3. What decision must you make?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Whether to let a dose be given from a label that does not state one, or to stop and get the prescriber's instruction first."
     },
     {
-     "accept": "MODEL: 'One of these labels doesn't give a dose, so I won't guess at it. I'll check with the prescriber, and then I'll write it clearly for you.'",
-     "keys": [
-      "MODEL",
-      "these",
-      "labels",
-      "doesn't",
-      "give",
-      "dose"
-     ],
-     "need": 3,
-     "q": "4. How would you explain the decision to Arthur?"
+     "q": "4. How would you explain the decision to Arthur?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: 'One of these labels doesn't give a dose, so I won't guess at it. I'll check with the prescriber, and then I'll write it clearly for you.'"
     },
     {
-     "accept": "MODEL: tell Priya that an 'as directed' label carries no dose, so it has to be clarified before the caregiver gives it - so that she does the same thing next time and the patient's record says one thing, not two.",
-     "keys": [
-      "MODEL",
-      "tell",
-      "Priya",
-      "directed'",
-      "label",
-      "carries"
-     ],
-     "need": 3,
-     "q": "5. How would you explain it to Priya Raman, and why?"
+     "q": "5. How would you explain it to Priya Raman, and why?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: tell Priya that an 'as directed' label carries no dose, so it has to be clarified before the caregiver gives it - so that she does the same thing next time and the patient's record says one thing, not two."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

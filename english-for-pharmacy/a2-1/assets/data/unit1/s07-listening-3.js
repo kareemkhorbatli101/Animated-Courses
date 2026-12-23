@@ -285,30 +285,25 @@ PHRM.page("u1-s07", {
    "id": "c5",
    "ref": "6.3",
    "bookRef": "Unit 1 · 6.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to these two questions.",
    "instruction": "Write short answers to these two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "In the back room, by the sharps container.",
-     "keys": [
-      "back",
-      "room",
-      "sharps",
-      "container"
-     ],
-     "need": 2,
-     "q": "Where is the new box? Write the place."
+     "q": "Where is the new box? Write the place.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "In the back room, by the sharps container."
     },
     {
-     "accept": "Two boxes.",
-     "keys": [
-      "boxes"
-     ],
-     "need": 1,
-     "q": "How many boxes are for walk-in patients?"
+     "q": "How many boxes are for walk-in patients?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Two boxes."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

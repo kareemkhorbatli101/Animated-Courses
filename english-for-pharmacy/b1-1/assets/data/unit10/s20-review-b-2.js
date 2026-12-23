@@ -60,36 +60,25 @@ PHRM2.page("u10-s20", {
    "id": "c1",
    "ref": "17.8",
    "bookRef": "Unit 10 · 17.8",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and write short answers to the two questions.",
    "instruction": "Read and write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Her mentor, Omar Haddad, and he confirmed it in writing.",
-     "keys": [
-      "mentor",
-      "Omar",
-      "Haddad",
-      "confirmed",
-      "writing"
-     ],
-     "need": 3,
-     "q": "Who agreed Priya's target with her, and how did he confirm it?"
+     "q": "Who agreed Priya's target with her, and how did he confirm it?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Her mentor, Omar Haddad, and he confirmed it in writing."
     },
     {
-     "accept": "To show that keeping the portfolio up to date every week is much quicker than leaving it until the deadline.",
-     "keys": [
-      "show",
-      "keeping",
-      "portfolio",
-      "date",
-      "every",
-      "week"
-     ],
-     "need": 3,
-     "q": "Why does the writer mention minutes a week and hours at the end?"
+     "q": "Why does the writer mention minutes a week and hours at the end?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "To show that keeping the portfolio up to date every week is much quicker than leaving it until the deadline."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c2",

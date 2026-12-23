@@ -271,32 +271,25 @@ PHRM.page("u1-s05", {
    "id": "c5",
    "ref": "4.3",
    "bookRef": "Unit 1 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to these two questions.",
    "instruction": "Write short answers to these two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The top shelf.",
-     "keys": [
-      "shelf"
-     ],
-     "need": 1,
-     "q": "Which shelf are the vitamins on?"
+     "q": "Which shelf are the vitamins on?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "The top shelf."
     },
     {
-     "accept": "The vitamins are on aisle two. The customer pays at the cashier by the counter.",
-     "keys": [
-      "vitamins",
-      "aisle",
-      "customer",
-      "pays",
-      "cashier",
-      "counter"
-     ],
-     "need": 3,
-     "q": "Give two facts: which aisle the vitamins are on, and where the customer pays."
+     "q": "Give two facts: which aisle the vitamins are on, and where the customer pays.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "The vitamins are on aisle two. The customer pays at the cashier by the counter."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

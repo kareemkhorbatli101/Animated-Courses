@@ -303,128 +303,79 @@ DENT.page("u8-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 8 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  How many lesions are there?  (four) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the upper right seven",
-     "keys": [
-      "upper",
-      "right",
-      "seven"
-     ],
-     "need": 3,
-     "q": "Which tooth is treated this morning?"
+     "q": "Which tooth is treated this morning?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the upper right seven"
     },
     {
-     "accept": "it is the most extensive",
-     "keys": [
-      "most",
-      "extensive"
-     ],
-     "need": 2,
-     "q": "Why that one?"
+     "q": "Why that one?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it is the most extensive"
     },
     {
-     "accept": "the lower right five",
-     "keys": [
-      "lower",
-      "right",
-      "five"
-     ],
-     "need": 3,
-     "q": "Which tooth does the patient complain about?"
+     "q": "Which tooth does the patient complain about?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the lower right five"
     },
     {
-     "accept": "fluoride and a bitewing in six months",
-     "keys": [
-      "fluoride",
-      "bitewing",
-      "six",
-      "months"
-     ],
-     "need": 4,
-     "q": "What do the two slight lesions get today?"
+     "q": "What do the two slight lesions get today?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "fluoride and a bitewing in six months"
     },
     {
-     "accept": "watched, fluoride applied, review at six months",
-     "keys": [
-      "watched",
-      "fluoride",
-      "applied",
-      "review",
-      "six",
-      "months"
-     ],
-     "need": 6,
-     "q": "What is written if nothing has changed?"
+     "q": "What is written if nothing has changed?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "watched, fluoride applied, review at six months"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 8 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the line Leila would record for each tooth.",
    "instruction": "Example:  upper right seven  (occlusal, extensive, pulp at risk; restore today)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "occlusal, moderate, into dentine; restore next visit",
-     "keys": [
-      "occlusal",
-      "moderate",
-      "into",
-      "dentine",
-      "restore",
-      "next",
-      "visit"
-     ],
-     "need": 7,
-     "q": "lower left six"
+     "q": "lower left six",
+     "minWords": 2,
+     "rows": 2,
+     "model": "occlusal, moderate, into dentine; restore next visit"
     },
     {
-     "accept": "buccal, slight, white spot; fluoride, watched",
-     "keys": [
-      "buccal",
-      "slight",
-      "white",
-      "spot",
-      "fluoride",
-      "watched"
-     ],
-     "need": 6,
-     "q": "upper left four"
+     "q": "upper left four",
+     "minWords": 2,
+     "rows": 2,
+     "model": "buccal, slight, white spot; fluoride, watched"
     },
     {
-     "accept": "distal, slight, not cavitated; fluoride, watched",
-     "keys": [
-      "distal",
-      "slight",
-      "cavitated",
-      "fluoride",
-      "watched"
-     ],
-     "need": 5,
-     "q": "lower right five"
+     "q": "lower right five",
+     "minWords": 2,
+     "rows": 2,
+     "model": "distal, slight, not cavitated; fluoride, watched"
     },
     {
-     "accept": "bitewing in six months to see whether anything has progressed",
-     "keys": [
-      "bitewing",
-      "six",
-      "months",
-      "see",
-      "whether",
-      "anything",
-      "has",
-      "progressed"
-     ],
-     "need": 8,
-     "q": "the review"
+     "q": "the review",
+     "minWords": 3,
+     "rows": 2,
+     "model": "bitewing in six months to see whether anything has progressed"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

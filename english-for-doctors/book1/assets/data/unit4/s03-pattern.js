@@ -70,55 +70,36 @@ EFDOC1.page("u4-s03", {
    "bookRef": "Unit 4 · 3.2",
    "title": "Repair the report",
    "instruction": "Each report is said digit by digit, or with a comma. Write it the English way.",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "Temperature three seven nine.",
-     "accept": [
-      "A temperature of thirty-seven point nine.",
-      "Temperature thirty-seven point nine.",
-      "A temperature of thirty-seven point nine degrees."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Pulse one one two.",
-     "accept": [
-      "A pulse of a hundred and twelve.",
-      "Pulse a hundred and twelve.",
-      "A pulse of one hundred and twelve."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Temperature thirty-eight comma two.",
-     "accept": [
-      "A temperature of thirty-eight point two.",
-      "Temperature thirty-eight point two."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Pressure one one zero, seven zero.",
-     "accept": [
-      "A hundred and ten over seventy.",
-      "Blood pressure a hundred and ten over seventy.",
-      "A blood pressure of a hundred and ten over seventy."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Pulse nine nine.",
-     "accept": [
-      "A pulse of ninety-nine.",
-      "Pulse ninety-nine.",
-      "A pulse of ninety nine."
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c3"
+   "id": "c3",
+   "text": "1. Temperature three seven nine. &nbsp;→&nbsp; [[1]]<br>2. Pulse one one two. &nbsp;→&nbsp; [[2]]<br>3. Temperature thirty-eight comma two. &nbsp;→&nbsp; [[3]]<br>4. Pressure one one zero, seven zero. &nbsp;→&nbsp; [[4]]<br>5. Pulse nine nine. &nbsp;→&nbsp; [[5]]",
+   "answers": {
+    "1": [
+     "A temperature of thirty-seven point nine.",
+     "Temperature thirty-seven point nine.",
+     "A temperature of thirty-seven point nine degrees."
+    ],
+    "2": [
+     "A pulse of a hundred and twelve.",
+     "Pulse a hundred and twelve.",
+     "A pulse of one hundred and twelve."
+    ],
+    "3": [
+     "A temperature of thirty-eight point two.",
+     "Temperature thirty-eight point two."
+    ],
+    "4": [
+     "A hundred and ten over seventy.",
+     "Blood pressure a hundred and ten over seventy.",
+     "A blood pressure of a hundred and ten over seventy."
+    ],
+    "5": [
+     "A pulse of ninety-nine.",
+     "Pulse ninety-nine.",
+     "A pulse of ninety nine."
+    ]
+   }
   },
   {
    "ref": "3.3",

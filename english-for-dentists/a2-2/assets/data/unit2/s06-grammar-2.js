@@ -42,154 +42,96 @@ DENT.page("u2-s06", {
    "id": "c1",
    "ref": "4.2",
    "bookRef": "Unit 2 · 4.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the sentence. Write it out in full.",
    "instruction": "Example:  There is thirty-two teeth.  →  There are thirty-two teeth.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Each quadrant contains eight teeth.",
-     "keys": [
-      "Each",
-      "quadrant",
-      "contains",
-      "eight",
-      "teeth"
-     ],
-     "need": 5,
-     "q": "Each quadrant contain eight teeth."
+     "q": "Each quadrant contain eight teeth.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Each quadrant contains eight teeth."
     },
     {
-     "accept": "The first molar erupts first.",
-     "keys": [
-      "first",
-      "molar",
-      "erupts",
-      "first"
-     ],
-     "need": 4,
-     "q": "The molar one erupts first."
+     "q": "The molar one erupts first.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The first molar erupts first."
     },
     {
-     "accept": "Teeth are divided into four types.",
-     "keys": [
-      "Teeth",
-      "divided",
-      "into",
-      "four",
-      "types"
-     ],
-     "need": 5,
-     "q": "Teeth divide in four types."
+     "q": "Teeth divide in four types.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Teeth are divided into four types."
     },
     {
-     "accept": "Every quadrant has one canine.",
-     "keys": [
-      "Every",
-      "quadrant",
-      "has",
-      "one",
-      "canine"
-     ],
-     "need": 5,
-     "q": "Every quadrants has one canine."
+     "q": "Every quadrants has one canine.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Every quadrant has one canine."
     },
     {
-     "accept": "There is one midline.",
-     "keys": [
-      "There",
-      "one",
-      "midline"
-     ],
-     "need": 3,
-     "q": "There are one midline."
+     "q": "There are one midline.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "There is one midline."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 2 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Classify it. Write one sentence with is a type of or are called.",
    "instruction": "Example:  a premolar  (A premolar is a type of posterior tooth.)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Incisors and canines are called the anterior teeth.",
-     "keys": [
-      "Incisors",
-      "canines",
-      "called",
-      "anterior",
-      "teeth"
-     ],
-     "need": 5,
-     "q": "incisors and canines"
+     "q": "incisors and canines",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Incisors and canines are called the anterior teeth."
     },
     {
-     "accept": "A third molar is a type of molar.",
-     "keys": [
-      "third",
-      "molar",
-      "type",
-      "molar"
-     ],
-     "need": 4,
-     "q": "a third molar"
+     "q": "a third molar",
+     "minWords": 2,
+     "rows": 2,
+     "model": "A third molar is a type of molar."
     },
     {
-     "accept": "The primary dentition is the first set of teeth.",
-     "keys": [
-      "primary",
-      "dentition",
-      "first",
-      "set",
-      "teeth"
-     ],
-     "need": 5,
-     "q": "the primary dentition"
+     "q": "the primary dentition",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The primary dentition is the first set of teeth."
     },
     {
-     "accept": "FDI is a type of dental notation.",
-     "keys": [
-      "FDI",
-      "type",
-      "dental",
-      "notation"
-     ],
-     "need": 4,
-     "q": "FDI"
+     "q": "FDI",
+     "minWords": 2,
+     "rows": 2,
+     "model": "FDI is a type of dental notation."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 2 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong. Write the right word.",
    "instruction": "Example:  There is two premolars in each quadrant. → are",
-   "items": [
-    {
-     "accept": "has",
-     "q": "Each quadrant have eight teeth."
-    },
-    {
-     "accept": "begins",
-     "q": "Counting begin at the midline."
-    },
-    {
-     "accept": "gives",
-     "q": "The first digit give the quadrant."
-    },
-    {
-     "accept": "into",
-     "q": "Teeth are divided in four types."
-    },
-    {
-     "accept": "has",
-     "q": "Every tooth have a number."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Each quadrant have eight teeth. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Counting begin at the midline. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> The first digit give the quadrant. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Teeth are divided in four types. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Every tooth have a number. <span class=\"wc\">&rarr;</span> [[5]]",
+   "answers": {
+    "1": "has",
+    "2": "begins",
+    "3": "gives",
+    "4": "into",
+    "5": "has"
+   }
   }
  ]
 });

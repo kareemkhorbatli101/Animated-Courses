@@ -302,33 +302,25 @@ PHRM.page("u4-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 4 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Seven days.",
-     "keys": [
-      "Seven",
-      "days"
-     ],
-     "need": 1,
-     "q": "How many days does the course last?"
+     "q": "How many days does the course last?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Seven days."
     },
     {
-     "accept": "Yes. Jada takes four tablets a day, and twenty-eight tablets last seven days.",
-     "keys": [
-      "Jada",
-      "takes",
-      "four",
-      "tablets",
-      "twenty-eight",
-      "last"
-     ],
-     "need": 3,
-     "q": "The box has twenty-eight tablets. Is that enough for the whole course? Write yes or no."
+     "q": "The box has twenty-eight tablets. Is that enough for the whole course? Write yes or no.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Yes. Jada takes four tablets a day, and twenty-eight tablets last seven days."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

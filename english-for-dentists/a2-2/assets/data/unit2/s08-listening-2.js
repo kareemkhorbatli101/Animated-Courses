@@ -343,46 +343,37 @@ DENT.page("u2-s08", {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 2 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  Why did the tutor ask “are you sure?”  (to see if she would name the system)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "in FDI, yes",
-     "q": "What answer did he want?"
+     "q": "What answer did he want?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "in FDI, yes"
     },
     {
-     "accept": "on paper that leaves the building",
-     "keys": [
-      "paper",
-      "leaves",
-      "building"
-     ],
-     "need": 3,
-     "q": "Where must you always name the system?"
+     "q": "Where must you always name the system?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "on paper that leaves the building"
     },
     {
-     "accept": "letters and laboratory forms",
-     "keys": [
-      "letters",
-      "laboratory",
-      "forms"
-     ],
-     "need": 3,
-     "q": "Name two documents that leave the building."
+     "q": "Name two documents that leave the building.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "letters and laboratory forms"
     },
     {
-     "accept": "everyone uses the same one",
-     "keys": [
-      "everyone",
-      "uses",
-      "same",
-      "one"
-     ],
-     "need": 4,
-     "q": "Why is it safe inside the practice?"
+     "q": "Why is it safe inside the practice?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "everyone uses the same one"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

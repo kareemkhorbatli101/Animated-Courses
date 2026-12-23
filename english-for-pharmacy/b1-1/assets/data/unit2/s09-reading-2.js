@@ -276,62 +276,37 @@ PHRM2.page("u2-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 2 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the four questions about the post.",
    "instruction": "Write short answers to the four questions about the post.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "What the medicine is for, how to take it and when to take it, and what to expect in the first few days.",
-     "keys": [
-      "medicine",
-      "take",
-      "expect",
-      "first",
-      "days"
-     ],
-     "need": 3,
-     "q": "Which three things does the writer say you'll need to ask about every new medicine?"
+     "q": "Which three things does the writer say you'll need to ask about every new medicine?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "What the medicine is for, how to take it and when to take it, and what to expect in the first few days."
     },
     {
-     "accept": "Because most people say yes in order to keep the queue moving, so the answer tells the pharmacist nothing.",
-     "keys": [
-      "Because",
-      "most",
-      "people",
-      "order",
-      "keep",
-      "queue"
-     ],
-     "need": 3,
-     "q": "Why does the writer think \"Do you understand?\" is almost useless?"
+     "q": "Why does the writer think \"Do you understand?\" is almost useless?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because most people say yes in order to keep the queue moving, so the answer tells the pharmacist nothing."
     },
     {
-     "accept": "She is surprised and pleased: \"The results surprised me.\" or \"Ninety seconds cost nothing.\"",
-     "keys": [
-      "surprised",
-      "pleased",
-      "results",
-      "Ninety",
-      "seconds",
-      "cost"
-     ],
-     "need": 3,
-     "q": "How does the writer feel about the change at the counter? Quote one sentence that shows her attitude."
+     "q": "How does the writer feel about the change at the counter? Quote one sentence that shows her attitude.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "She is surprised and pleased: \"The results surprised me.\" or \"Ninety seconds cost nothing.\""
     },
     {
-     "accept": "Teach-back tests whether your own explanation was clear enough, not whether the patient is clever or careful.",
-     "keys": [
-      "Teach-back",
-      "tests",
-      "whether",
-      "explanation",
-      "clear",
-      "enough"
-     ],
-     "need": 3,
-     "q": "What does the writer mean by \"you are checking yourself, not the patient\"?"
+     "q": "What does the writer mean by \"you are checking yourself, not the patient\"?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "Teach-back tests whether your own explanation was clear enough, not whether the patient is clever or careful."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

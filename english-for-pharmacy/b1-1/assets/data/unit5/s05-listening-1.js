@@ -357,37 +357,25 @@ PHRM2.page("u5-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 5 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Omar suggests a pill box with an alarm. Mr. Castellanos's wife already uses one.",
-     "keys": [
-      "Omar",
-      "suggests",
-      "pill",
-      "alarm",
-      "Castellanos's",
-      "wife"
-     ],
-     "need": 3,
-     "q": "Mr. Castellanos is not keen on notifications. What does Omar suggest instead, and who at home already uses one?"
+     "q": "Mr. Castellanos is not keen on notifications. What does Omar suggest instead, and who at home already uses one?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Omar suggests a pill box with an alarm. Mr. Castellanos's wife already uses one."
     },
     {
-     "accept": "He gives eight out of ten. He says he will take the dose when the alarm goes off.",
-     "keys": [
-      "gives",
-      "eight",
-      "says",
-      "take",
-      "dose",
-      "alarm"
-     ],
-     "need": 3,
-     "q": "What score out of ten does Mr. Castellanos give, and what will he do when the alarm goes off?"
+     "q": "What score out of ten does Mr. Castellanos give, and what will he do when the alarm goes off?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "He gives eight out of ten. He says he will take the dose when the alarm goes off."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

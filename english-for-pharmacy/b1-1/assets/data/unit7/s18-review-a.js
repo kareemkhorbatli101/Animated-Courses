@@ -171,44 +171,37 @@ PHRM2.page("u7-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 7 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that does not fit each named category: study type, evide",
    "instruction": "Choose the word that does not fit each named category: study type, evidence strength, study part, quality term.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "placebo",
-     "keys": [
-      "placebo"
-     ],
-     "need": 1,
-     "q": "a) cohort study     b) case report     c) placebo     d) meta-analysis"
+     "q": "a) cohort study     b) case report     c) placebo     d) meta-analysis",
+     "minWords": 1,
+     "rows": 2,
+     "model": "placebo"
     },
     {
-     "accept": "sample size",
-     "keys": [
-      "sample",
-      "size"
-     ],
-     "need": 1,
-     "q": "a) strong evidence     b) limited evidence     c) conflicting evidence     d) sample size"
+     "q": "a) strong evidence     b) limited evidence     c) conflicting evidence     d) sample size",
+     "minWords": 1,
+     "rows": 2,
+     "model": "sample size"
     },
     {
-     "accept": "dilution",
-     "keys": [
-      "dilution"
-     ],
-     "need": 1,
-     "q": "a) dilution     b) abstract     c) citation     d) endpoint"
+     "q": "a) dilution     b) abstract     c) citation     d) endpoint",
+     "minWords": 1,
+     "rows": 2,
+     "model": "dilution"
     },
     {
-     "accept": "randomized",
-     "keys": [
-      "randomized"
-     ],
-     "need": 1,
-     "q": "a) bias     b) reliable     c) randomized     d) level of evidence"
+     "q": "a) bias     b) reliable     c) randomized     d) level of evidence",
+     "minWords": 1,
+     "rows": 2,
+     "model": "randomized"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -297,54 +290,37 @@ PHRM2.page("u7-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 7 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the four sentences.",
    "instruction": "Correct the mistake in each of the four sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The authors conclude that the evidence is limited.",
-     "keys": [
-      "authors",
-      "conclude",
-      "evidence",
-      "limited"
-     ],
-     "need": 2,
-     "q": "The authors concludes that the evidence is limited."
+     "q": "The authors concludes that the evidence is limited.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The authors conclude that the evidence is limited."
     },
     {
-     "accept": "The benefit is thought to be small.",
-     "keys": [
-      "benefit",
-      "thought",
-      "small"
-     ],
-     "need": 1,
-     "q": "The benefit is think to be small."
+     "q": "The benefit is think to be small.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The benefit is thought to be small."
     },
     {
-     "accept": "The guideline which recommends a lower dose is new.",
-     "keys": [
-      "guideline",
-      "recommends",
-      "lower",
-      "dose"
-     ],
-     "need": 2,
-     "q": "The guideline which it recommends a lower dose is new."
+     "q": "The guideline which it recommends a lower dose is new.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The guideline which recommends a lower dose is new."
     },
     {
-     "accept": "The drug may reduce the risk of stroke.",
-     "keys": [
-      "drug",
-      "reduce",
-      "risk",
-      "stroke"
-     ],
-     "need": 2,
-     "q": "The drug may reduces the risk of stroke."
+     "q": "The drug may reduces the risk of stroke.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The drug may reduce the risk of stroke."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

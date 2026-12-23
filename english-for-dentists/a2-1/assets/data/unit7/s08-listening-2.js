@@ -303,108 +303,79 @@ DENT.page("u7-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 7 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  How many questions does the desk ask?  (three) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "has it stopped",
-     "keys": [
-      "has",
-      "stopped"
-     ],
-     "need": 2,
-     "q": "What is the first one?"
+     "q": "What is the first one?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "has it stopped"
     },
     {
-     "accept": "decide",
-     "q": "What must the desk not do?"
+     "q": "What must the desk not do?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "decide"
     },
     {
-     "accept": "on his card",
-     "keys": [
-      "his",
-      "card"
-     ],
-     "need": 2,
-     "q": "Where is the out-of-hours number?"
+     "q": "Where is the out-of-hours number?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "on his card"
     },
     {
-     "accept": "his answers in his words, and the time",
-     "keys": [
-      "his",
-      "answers",
-      "his",
-      "words",
-      "time"
-     ],
-     "need": 5,
-     "q": "What exactly does the desk write?"
+     "q": "What exactly does the desk write?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "his answers in his words, and the time"
     },
     {
-     "accept": "the message goes in front of the dentist",
-     "keys": [
-      "message",
-      "goes",
-      "front",
-      "dentist"
-     ],
-     "need": 4,
-     "q": "What happens in the morning?"
+     "q": "What happens in the morning?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the message goes in front of the dentist"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 7 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the desk says to each thing the patient says.",
    "instruction": "Example:  “It is still bleeding.”  (How long has it been going on?)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Is there any pain?",
-     "keys": [
-      "there",
-      "any",
-      "pain"
-     ],
-     "need": 3,
-     "q": "“About four hours.”"
+     "q": "“About four hours.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Is there any pain?"
     },
     {
-     "accept": "you are not making trouble",
-     "keys": [
-      "making",
-      "trouble"
-     ],
-     "need": 2,
-     "q": "“I do not want to be any trouble.”"
+     "q": "“I do not want to be any trouble.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "you are not making trouble"
     },
     {
-     "accept": "the dentist will telephone you back",
-     "keys": [
-      "dentist",
-      "will",
-      "telephone",
-      "back"
-     ],
-     "need": 4,
-     "q": "“What should I do now?”"
+     "q": "“What should I do now?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the dentist will telephone you back"
     },
     {
-     "accept": "we will put the message in front of her",
-     "keys": [
-      "will",
-      "put",
-      "message",
-      "front",
-      "her"
-     ],
-     "need": 5,
-     "q": "“Shall I ring in the morning?”"
+     "q": "“Shall I ring in the morning?”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "we will put the message in front of her"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

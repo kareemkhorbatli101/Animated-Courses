@@ -210,86 +210,67 @@ PHRM.page("u10-s10", {
    "id": "c6",
    "ref": "9.3",
    "bookRef": "Unit 10 · 9.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and practice scanning for one specific rule.",
    "instruction": "Read and practice scanning for one specific rule.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "scanning for specific information",
-     "keys": [
-      "scanning",
-      "specific",
-      "information"
-     ],
-     "need": 1,
-     "q": "Which reading skill did you use?"
+     "q": "Which reading skill did you use?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "scanning for specific information"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",
    "ref": "9.4",
    "bookRef": "Unit 10 · 9.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer the six questions about the SOP.",
    "instruction": "Read and answer the six questions about the SOP.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "2°C to 8°C",
-     "keys": [
-      "2",
-      "C"
-     ],
-     "need": 1,
-     "q": "What is the safe fridge temperature range?"
+     "q": "What is the safe fridge temperature range?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "2°C to 8°C"
     },
     {
-     "accept": "in the temperature log",
-     "keys": [
-      "temperature"
-     ],
-     "need": 1,
-     "q": "Where do you record the temperature?"
+     "q": "Where do you record the temperature?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "in the temperature log"
     },
     {
-     "accept": "the expiry check",
-     "keys": [
-      "expiry",
-      "check"
-     ],
-     "need": 1,
-     "q": "What must staff complete before restock?"
+     "q": "What must staff complete before restock?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the expiry check"
     },
     {
-     "accept": "the pharmacy technician",
-     "keys": [
-      "pharmacy",
-      "technician"
-     ],
-     "need": 1,
-     "q": "Who usually checks the fridge after lunch?"
+     "q": "Who usually checks the fridge after lunch?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the pharmacy technician"
     },
     {
-     "accept": "the handover notes",
-     "keys": [
-      "handover",
-      "notes"
-     ],
-     "need": 1,
-     "q": "What does the late shift have to read?"
+     "q": "What does the late shift have to read?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the handover notes"
     },
     {
-     "accept": "Do not use the stock and call the pharmacist on duty.",
-     "keys": [
-      "stock",
-      "call",
-      "pharmacist",
-      "duty"
-     ],
-     "need": 2,
-     "q": "If the fridge temperature is outside the safe range, what should staff do?"
+     "q": "If the fridge temperature is outside the safe range, what should staff do?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Do not use the stock and call the pharmacist on duty."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

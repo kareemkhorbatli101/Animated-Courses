@@ -347,37 +347,25 @@ PHRM2.page("u5-s07", {
    "id": "c6",
    "ref": "6.3",
    "bookRef": "Unit 5 · 6.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two short answers in your own words.",
    "instruction": "Write two short answers in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Since March. He stopped the statin itself about six weeks before the call.",
-     "keys": [
-      "Since",
-      "March",
-      "stopped",
-      "statin",
-      "itself",
-      "weeks"
-     ],
-     "need": 3,
-     "q": "How long has Mr. Byrne been skipping doses altogether?"
+     "q": "How long has Mr. Byrne been skipping doses altogether?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Since March. He stopped the statin itself about six weeks before the call."
     },
     {
-     "accept": "An alarm on his phone for half past five, and the pill box filled on Sundays.",
-     "keys": [
-      "alarm",
-      "phone",
-      "half",
-      "past",
-      "five",
-      "pill"
-     ],
-     "need": 3,
-     "q": "Name the two things Tomas offers as the first small step."
+     "q": "Name the two things Tomas offers as the first small step.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "An alarm on his phone for half past five, and the pill box filled on Sundays."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

@@ -283,50 +283,43 @@ PHRM.page("u2-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 2 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in the pharmacist's read-back.",
    "instruction": "Correct the mistake in the pharmacist's read-back.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "He should say: \"So this syrup is for you. You are pregnant. Right?\" (or: \"This syrup is for you, not for your sister.\")",
-     "keys": [
-      "syrup",
-      "pregnant",
-      "Right",
-      "sister"
-     ],
-     "need": 2,
-     "q": "The pharmacist says: \"So this syrup is for your sister. She is twelve weeks pregnant. Right?\" Write what he should say."
+     "q": "The pharmacist says: \"So this syrup is for your sister. She is twelve weeks pregnant. Right?\" Write what he should say.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "He should say: \"So this syrup is for you. You are pregnant. Right?\" (or: \"This syrup is for you, not for your sister.\")"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",
    "ref": "5.4",
    "bookRef": "Unit 2 · 5.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two short answers about the conversation.",
    "instruction": "Write two short answers about the conversation.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "She is twenty-seven years old.",
-     "keys": [
-      "twenty-seven",
-      "years"
-     ],
-     "need": 1,
-     "q": "How old is the patient?"
+     "q": "How old is the patient?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "She is twenty-seven years old."
     },
     {
-     "accept": "She should ask her obstetrician first.",
-     "keys": [
-      "obstetrician",
-      "first"
-     ],
-     "need": 1,
-     "q": "What does the pharmacist tell the patient to do before she takes the syrup?"
+     "q": "What does the pharmacist tell the patient to do before she takes the syrup?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "She should ask her obstetrician first."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

@@ -40,58 +40,43 @@ PHRM.page("u9-s11", {
    "id": "c1",
    "ref": "10.1",
    "bookRef": "Unit 9 · 10.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the five message pad fields with words from the bank.",
    "instruction": "Complete the five message pad fields with words from the bank.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Mrs. Thompson",
-     "keys": [
-      "Thompson"
-     ],
-     "need": 1,
-     "q": "Caller: This is Mrs. Thompson. Write the name."
+     "q": "Caller: This is Mrs. Thompson. Write the name.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Mrs. Thompson"
     },
     {
-     "accept": "555-0142",
-     "keys": [
-      "555",
-      "0142"
-     ],
-     "need": 1,
-     "q": "Caller: My phone number is 555-0142. Write the number."
+     "q": "Caller: My phone number is 555-0142. Write the number.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "555-0142"
     },
     {
-     "accept": "Thursday, June 6",
-     "keys": [
-      "Thursday",
-      "June"
-     ],
-     "need": 1,
-     "q": "Call date: Thursday, June 6. Write the date."
+     "q": "Call date: Thursday, June 6. Write the date.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Thursday, June 6"
     },
     {
-     "accept": "half past four",
-     "keys": [
-      "half",
-      "past",
-      "four"
-     ],
-     "need": 1,
-     "q": "Caller: My appointment is at half past four. Write the answer for When."
+     "q": "Caller: My appointment is at half past four. Write the answer for When.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "half past four"
     },
     {
-     "accept": "call back tomorrow morning",
-     "keys": [
-      "call",
-      "back",
-      "tomorrow",
-      "morning"
-     ],
-     "need": 2,
-     "q": "Caller: Could you call me back tomorrow morning? Write the message in four words."
+     "q": "Caller: Could you call me back tomorrow morning? Write the message in four words.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "call back tomorrow morning"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c2",

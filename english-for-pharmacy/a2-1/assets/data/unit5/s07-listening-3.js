@@ -303,24 +303,19 @@ PHRM.page("u5-s07", {
    "id": "c6",
    "ref": "6.3",
    "bookRef": "Unit 5 · 6.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write one sentence to answer the question.",
    "instruction": "Write one sentence to answer the question.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "She chooses the twin pack, because it is small enough for the shelf.",
-     "keys": [
-      "chooses",
-      "twin",
-      "pack",
-      "because",
-      "small",
-      "enough"
-     ],
-     "need": 3,
-     "q": "Which pack does Priya choose, and why?"
+     "q": "Which pack does Priya choose, and why?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "She chooses the twin pack, because it is small enough for the shelf."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

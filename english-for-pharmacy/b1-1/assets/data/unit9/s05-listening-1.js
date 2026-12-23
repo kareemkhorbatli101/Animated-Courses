@@ -308,46 +308,31 @@ PHRM2.page("u9-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 9 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write short answers to the three questions.",
    "instruction": "Listen and write short answers to the three questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "predniSONE and prednisoLONE.",
-     "keys": [
-      "predniSONE",
-      "prednisoLONE"
-     ],
-     "need": 1,
-     "q": "Which two drug names were confused?"
+     "q": "Which two drug names were confused?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "predniSONE and prednisoLONE."
     },
     {
-     "accept": "Any two of: the workload at that hour, the unclear handwriting, the storage area.",
-     "keys": [
-      "workload",
-      "hour",
-      "unclear",
-      "handwriting",
-      "storage",
-      "area"
-     ],
-     "need": 3,
-     "q": "Name two contributing factors that Dana mentions."
+     "q": "Name two contributing factors that Dana mentions.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Any two of: the workload at that hour, the unclear handwriting, the storage area."
     },
     {
-     "accept": "It was on the shelf label but not on the bottles, which meant the two names looked identical.",
-     "keys": [
-      "shelf",
-      "label",
-      "bottles",
-      "meant",
-      "names",
-      "looked"
-     ],
-     "need": 3,
-     "q": "The tall-man lettering was already in use. Why did it not prevent the mix-up?"
+     "q": "The tall-man lettering was already in use. Why did it not prevent the mix-up?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "It was on the shelf label but not on the bottles, which meant the two names looked identical."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

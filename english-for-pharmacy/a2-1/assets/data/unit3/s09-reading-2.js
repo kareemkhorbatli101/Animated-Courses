@@ -281,54 +281,37 @@ PHRM.page("u3-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 3 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the four questions. Use one or two sentences.",
    "instruction": "Write short answers to the four questions. Use one or two sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Viktor Petrov came first. He had a headache.",
-     "keys": [
-      "Viktor",
-      "Petrov",
-      "came",
-      "first",
-      "headache"
-     ],
-     "need": 3,
-     "q": "Which patient came first, and what was his problem?"
+     "q": "Which patient came first, and what was his problem?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Viktor Petrov came first. He had a headache."
     },
     {
-     "accept": "She tells him to drink water and to rest today.",
-     "keys": [
-      "tells",
-      "drink",
-      "water",
-      "rest",
-      "today"
-     ],
-     "need": 3,
-     "q": "What two things does the writer tell Viktor to do?"
+     "q": "What two things does the writer tell Viktor to do?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "She tells him to drink water and to rest today."
     },
     {
-     "accept": "For 15 minutes.",
-     "keys": [
-      "minutes"
-     ],
-     "need": 1,
-     "q": "How long does the writer say to put the ice pack on the ankle?"
+     "q": "How long does the writer say to put the ice pack on the ankle?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "For 15 minutes."
     },
     {
-     "accept": "She likes it. The text says \"I like my job.\"",
-     "keys": [
-      "likes",
-      "text",
-      "says",
-      "like"
-     ],
-     "need": 2,
-     "q": "How does the writer feel about her job? Write the sentence from the text."
+     "q": "How does the writer feel about her job? Write the sentence from the text.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "She likes it. The text says \"I like my job.\""
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

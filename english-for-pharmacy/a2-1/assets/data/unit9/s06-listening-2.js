@@ -314,33 +314,25 @@ PHRM.page("u9-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 9 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the answers to the two questions.",
    "instruction": "Write the answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Albuterol. He is calling about his albuterol inhaler.",
-     "keys": [
-      "Albuterol",
-      "calling",
-      "albuterol",
-      "inhaler"
-     ],
-     "need": 2,
-     "q": "Write the name of the medicine Yusuf needs."
+     "q": "Write the name of the medicine Yusuf needs.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Albuterol. He is calling about his albuterol inhaler."
     },
     {
-     "accept": "612 555 0142. Six, one, two, double five, five, zero, one, four, two.",
-     "keys": [
-      "double",
-      "five",
-      "zero",
-      "four"
-     ],
-     "need": 2,
-     "q": "Write Yusuf's call-back number in digits."
+     "q": "Write Yusuf's call-back number in digits.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "612 555 0142. Six, one, two, double five, five, zero, one, four, two."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

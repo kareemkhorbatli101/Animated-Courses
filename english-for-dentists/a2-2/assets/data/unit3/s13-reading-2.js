@@ -153,112 +153,79 @@ DENT.page("u3-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 3 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How long had the pain gone on?  (about three weeks)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "a few seconds",
-     "keys": [
-      "few",
-      "seconds"
-     ],
-     "need": 2,
-     "q": "How long did each episode last?"
+     "q": "How long did each episode last?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a few seconds"
     },
     {
-     "accept": "a worn, uncovered band",
-     "keys": [
-      "worn",
-      "uncovered",
-      "band"
-     ],
-     "need": 3,
-     "q": "What was found at the neck of the tooth?"
+     "q": "What was found at the neck of the tooth?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a worn, uncovered band"
     },
     {
-     "accept": "about two millimetres",
-     "keys": [
-      "about",
-      "two",
-      "millimetres"
-     ],
-     "need": 3,
-     "q": "How far had the gum receded?"
+     "q": "How far had the gum receded?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "about two millimetres"
     },
     {
-     "accept": "a normal response",
-     "keys": [
-      "normal",
-      "response"
-     ],
-     "need": 2,
-     "q": "What did the pulp test show?"
+     "q": "What did the pulp test show?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a normal response"
     },
     {
-     "accept": "dentine, and then the pulp",
-     "keys": [
-      "dentine",
-      "then",
-      "pulp"
-     ],
-     "need": 3,
-     "q": "Which tissue is the cold reaching?"
+     "q": "Which tissue is the cold reaching?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "dentine, and then the pulp"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 3 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what each line of the record rules in or out.",
    "instruction": "Example:  “Nothing wakes her at night.”  (argues against an inflamed pulp)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "fits exposed dentine, not pulpitis",
-     "keys": [
-      "fits",
-      "exposed",
-      "dentine",
-      "pulpitis"
-     ],
-     "need": 4,
-     "q": "“Lasts a few seconds, then stops.”"
+     "q": "“Lasts a few seconds, then stops.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "fits exposed dentine, not pulpitis"
     },
     {
-     "accept": "argues against caries",
-     "keys": [
-      "argues",
-      "against",
-      "caries"
-     ],
-     "need": 3,
-     "q": "“No hole, no softness.”"
+     "q": "“No hole, no softness.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "argues against caries"
     },
     {
-     "accept": "explains how the dentine became exposed",
-     "keys": [
-      "explains",
-      "dentine",
-      "became",
-      "exposed"
-     ],
-     "need": 4,
-     "q": "“Gum receded two millimetres.”"
+     "q": "“Gum receded two millimetres.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "explains how the dentine became exposed"
     },
     {
-     "accept": "says the pulp is alive and not inflamed",
-     "keys": [
-      "says",
-      "pulp",
-      "alive",
-      "inflamed"
-     ],
-     "need": 4,
-     "q": "“Pulp responds normally.”"
+     "q": "“Pulp responds normally.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "says the pulp is alive and not inflamed"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

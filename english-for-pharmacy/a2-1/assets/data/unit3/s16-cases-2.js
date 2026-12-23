@@ -70,76 +70,43 @@ PHRM.page("u3-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 3 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Read and answer the five questions about Arthur's wife.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The same cough syrup again. He brings the empty bottle to the counter.",
-     "keys": [
-      "same",
-      "cough",
-      "syrup",
-      "again",
-      "brings",
-      "empty"
-     ],
-     "need": 3,
-     "q": "What does Arthur want to buy?"
+     "q": "What does Arthur want to buy?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The same cough syrup again. He brings the empty bottle to the counter."
     },
     {
-     "accept": "Three weeks, and it is worse at night. She feels dizzy when she stands up.",
-     "keys": [
-      "Three",
-      "weeks",
-      "worse",
-      "night",
-      "feels",
-      "dizzy"
-     ],
-     "need": 3,
-     "q": "How long does his wife's cough last, and when does she feel dizzy?"
+     "q": "How long does his wife's cough last, and when does she feel dizzy?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Three weeks, and it is worse at night. She feels dizzy when she stands up."
     },
     {
-     "accept": "MODEL: do not sell the syrup again - ask his wife to see the doctor. Three weeks, hoarseness since yesterday and dizziness on standing are together more than a counter sale.",
-     "keys": [
-      "MODEL",
-      "sell",
-      "syrup",
-      "again",
-      "wife",
-      "doctor"
-     ],
-     "need": 3,
-     "q": "What do you decide: sell the syrup or ask his wife to see the doctor? Why?"
+     "q": "What do you decide: sell the syrup or ask his wife to see the doctor? Why?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: do not sell the syrup again - ask his wife to see the doctor. Three weeks, hoarseness since yesterday and dizziness on standing are together more than a counter sale."
     },
     {
-     "accept": "MODEL: 'I know she does not like doctors, but three weeks is a long time, and the dizziness when she stands up needs checking.'",
-     "keys": [
-      "MODEL",
-      "know",
-      "like",
-      "doctors",
-      "three",
-      "weeks"
-     ],
-     "need": 3,
-     "q": "Arthur says his wife does not like doctors. What do you say to him?"
+     "q": "Arthur says his wife does not like doctors. What do you say to him?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: 'I know she does not like doctors, but three weeks is a long time, and the dizziness when she stands up needs checking.'"
     },
     {
-     "accept": "MODEL: ask him to tell you the plan back in his own words, and write down what to do - see the doctor, and what to watch for in the meantime.",
-     "keys": [
-      "MODEL",
-      "tell",
-      "plan",
-      "back",
-      "words",
-      "write"
-     ],
-     "need": 3,
-     "q": "How do you check that Arthur understands the plan, and what do you write down?"
+     "q": "How do you check that Arthur understands the plan, and what do you write down?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: ask him to tell you the plan back in his own words, and write down what to do - see the doctor, and what to watch for in the meantime."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

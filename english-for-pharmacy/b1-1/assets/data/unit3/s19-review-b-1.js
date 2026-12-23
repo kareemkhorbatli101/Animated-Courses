@@ -678,36 +678,25 @@ PHRM2.page("u3-s19", {
    "id": "c13",
    "ref": "17.6",
    "bookRef": "Unit 3 · 17.6",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write a short answer to each of the two questions.",
    "instruction": "Write a short answer to each of the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The broken sleep, waking at three in the morning.",
-     "keys": [
-      "broken",
-      "sleep",
-      "waking",
-      "three",
-      "morning"
-     ],
-     "need": 3,
-     "q": "Which symptom did Dana say was worth reporting?"
+     "q": "Which symptom did Dana say was worth reporting?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The broken sleep, waking at three in the morning."
     },
     {
-     "accept": "His notebook, so the dates could go on the adverse drug reaction form.",
-     "keys": [
-      "notebook",
-      "dates",
-      "adverse",
-      "drug",
-      "reaction",
-      "form"
-     ],
-     "need": 3,
-     "q": "What did Arthur leave with Dana, and why?"
+     "q": "What did Arthur leave with Dana, and why?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "His notebook, so the dates could go on the adverse drug reaction form."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c14",

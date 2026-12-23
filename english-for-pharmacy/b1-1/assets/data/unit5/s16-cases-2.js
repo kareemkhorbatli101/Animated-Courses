@@ -70,76 +70,43 @@ PHRM2.page("u5-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 5 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Read and answer the five questions, then explain your decision.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Since spring his tablets have grown to eight a day, the co-payment has gone up, his automatic refill has stopped, and there is a three-week treatment gap on the record; he puts his confidence at about four out of ten.",
-     "keys": [
-      "Since",
-      "spring",
-      "tablets",
-      "grown",
-      "eight",
-      "co-payment"
-     ],
-     "need": 3,
-     "q": "What has changed for Mr. Castellanos since spring?"
+     "q": "What has changed for Mr. Castellanos since spring?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Since spring his tablets have grown to eight a day, the co-payment has gone up, his automatic refill has stopped, and there is a three-week treatment gap on the record; he puts his confidence at about four out of ten."
     },
     {
-     "accept": "Defensible either way, with a reason from the record. Cost first: he is skipping a dose to make the pack last, so the price is what is removing doses. The regimen first: he is mixing up the morning and evening tablets, so even a cheaper pack would be taken wrongly. Accept either with a reason drawn from the case.",
-     "keys": [
-      "Defensible",
-      "either",
-      "reason",
-      "record",
-      "Cost",
-      "first"
-     ],
-     "need": 3,
-     "q": "Decide which problem comes first, the co-payment or the complicated regimen, and give one reason."
+     "q": "Decide which problem comes first, the co-payment or the complicated regimen, and give one reason.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible either way, with a reason from the record. Cost first: he is skipping a dose to make the pack last, so the price is what is removing doses. The regimen first: he is mixing up the morning and evening tablets, so even a cheaper pack would be taken wrongly. Accept either with a reason drawn from the case."
     },
     {
-     "accept": "Whether cost is still the barrier once packaging is added, whether he can manage the pack himself, which of the eight tablets are morning and which evening, and whether the stopped automatic refill and the three-week gap mean supply is the first problem to fix.",
-     "keys": [
-      "Whether",
-      "cost",
-      "still",
-      "barrier",
-      "once",
-      "packaging"
-     ],
-     "need": 3,
-     "q": "What would you need to check before you decide that adherence packaging is the right answer?"
+     "q": "What would you need to check before you decide that adherence packaging is the right answer?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Whether cost is still the barrier once packaging is added, whether he can manage the pack himself, which of the eight tablets are morning and which evening, and whether the stopped automatic refill and the three-week gap mean supply is the first problem to fix."
     },
     {
-     "accept": "Model, with one goal and one small step: 'Mr. Castellanos has been skipping doses since the co-payment went up, and the record shows a three-week gap. The goal is a full week of morning doses within a month. As a small step, could we look at whether a cheaper pack size or a once-daily option is possible?' Accept any three sentences carrying a goal and a small step.",
-     "keys": [
-      "Model",
-      "goal",
-      "small",
-      "step",
-      "Castellanos",
-      "skipping"
-     ],
-     "need": 3,
-     "q": "Write the three sentences you would say to Dr. Alvarez, including one goal and one small step."
+     "q": "Write the three sentences you would say to Dr. Alvarez, including one goal and one small step.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model, with one goal and one small step: 'Mr. Castellanos has been skipping doses since the co-payment went up, and the record shows a three-week gap. The goal is a full week of morning doses within a month. As a small step, could we look at whether a cheaper pack size or a once-daily option is possible?' Accept any three sentences carrying a goal and a small step."
     },
     {
-     "accept": "Model: 'Your morning tablets are the ones we start with. I will ask Dr. Alvarez about the cost, and we will keep the evening ones as they are for now. Can you tell me the plan back in your own words?' Listen for whether he names the morning tablet, says a time he will take it, and says what he will do if he misses it - and whether he uses his own words rather than repeating yours.",
-     "keys": [
-      "Model",
-      "morning",
-      "tablets",
-      "ones",
-      "start",
-      "Alvarez"
-     ],
-     "need": 3,
-     "q": "Explain the same decision to Mr. Castellanos, then ask him to say the plan back in his own words. What do you listen for?"
+     "q": "Explain the same decision to Mr. Castellanos, then ask him to say the plan back in his own words. What do you listen for?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model: 'Your morning tablets are the ones we start with. I will ask Dr. Alvarez about the cost, and we will keep the evening ones as they are for now. Can you tell me the plan back in your own words?' Listen for whether he names the morning tablet, says a time he will take it, and says what he will do if he misses it - and whether he uses his own words rather than repeating yours."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

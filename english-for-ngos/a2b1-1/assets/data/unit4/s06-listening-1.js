@@ -73,37 +73,25 @@ NGOC.page("u4-s06", {
     "id": "c2q",
     "ref": "P3.20",
     "bookRef": "Unit 4 · P3.20",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "The doctor combines medical science with compassion. She treats patients with medical knowledge but also takes time to listen to emotional needs. She understands that trauma from conflict requires both physical and psychological care. This requires both technical medical skills and human connection skills.",
-      "keys": [
-       "doctor",
-       "combines",
-       "medical",
-       "science",
-       "compassion",
-       "treats"
-      ],
-      "need": 3,
-      "q": "What does the doctor combine in her work?"
+      "q": "What does the doctor combine in her work?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The doctor combines medical science with compassion. She treats patients with medical knowledge but also takes time to listen to emotional needs. She understands that trauma from conflict requires both physical and psychological care. This requires both technical medical skills and human connection skills."
      },
      {
-      "accept": "The community worker explains that building trust takes time and cannot be rushed. Lasting change comes from trusting relationships built over months and years. Communities will accept solutions when they come from someone they trust. The worker must be humble to learn from the community rather than imposing outside ideas. Relationship-building is the foundation for all other community development work.",
-      "keys": [
-       "community",
-       "worker",
-       "explains",
-       "building",
-       "trust",
-       "takes"
-      ],
-      "need": 3,
-      "q": "Why does the community worker emphasize relationship-building?"
+      "q": "Why does the community worker emphasize relationship-building?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The community worker explains that building trust takes time and cannot be rushed. Lasting change comes from trusting relationships built over months and years. Communities will accept solutions when they come from someone they trust. The worker must be humble to learn from the community rather than imposing outside ideas. Relationship-building is the foundation for all other community development work."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {

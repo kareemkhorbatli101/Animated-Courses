@@ -189,48 +189,43 @@ DENT.page("u8-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 8 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  What has the dentist found?  (a small mark on a tooth)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "some of its mineral",
-     "keys": [
-      "some",
-      "its",
-      "mineral"
-     ],
-     "need": 3,
-     "q": "What has the tooth lost?"
+     "q": "What has the tooth lost?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "some of its mineral"
     },
     {
-     "accept": "take mineral back",
-     "keys": [
-      "take",
-      "mineral",
-      "back"
-     ],
-     "need": 3,
-     "q": "What can a surface that is still whole do?"
+     "q": "What can a surface that is still whole do?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "take mineral back"
     },
     {
-     "accept": "a filling",
-     "q": "What cannot mend?"
+     "q": "What cannot mend?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a filling"
     },
     {
-     "accept": "three",
-     "q": "How many things decide whether the mark mends?"
+     "q": "How many things decide whether the mark mends?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "three"
     },
     {
-     "accept": "in six months",
-     "keys": [
-      "six",
-      "months"
-     ],
-     "need": 2,
-     "q": "When will the tooth be looked at again?"
+     "q": "When will the tooth be looked at again?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "in six months"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

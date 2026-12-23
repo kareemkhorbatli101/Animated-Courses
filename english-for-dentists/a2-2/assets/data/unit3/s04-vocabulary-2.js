@@ -61,53 +61,38 @@ DENT.page("u3-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 3 · 3.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Say whether each statement is true or false, and why.",
    "instruction": "Write true or false, then write the correction in six words or fewer. Say the sentence OUT LOUD first, then type what you said. (0 is done for you: Enamel covers the root.   (false — cementum covers the root))",
-   "items": [
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "model",
+   "questions": [
     {
-     "accept": "true",
-     "q": "Dentine surrounds the pulp."
+     "q": "Dentine surrounds the pulp.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — the pulp is soft and living",
-     "keys": [
-      "false",
-      "—",
-      "pulp",
-      "soft",
-      "living"
-     ],
-     "need": 5,
-     "q": "The pulp is a hard tissue."
+     "q": "The pulp is a hard tissue.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — the pulp is soft and living"
     },
     {
-     "accept": "false — the root sits in the bone",
-     "keys": [
-      "false",
-      "—",
-      "root",
-      "sits",
-      "bone"
-     ],
-     "need": 5,
-     "q": "The crown sits inside the bone."
+     "q": "The crown sits inside the bone.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — the root sits in the bone"
     },
     {
-     "accept": "false — incisors have an edge, not cusps",
-     "keys": [
-      "false",
-      "—",
-      "incisors",
-      "have",
-      "edge",
-      "cusps"
-     ],
-     "need": 6,
-     "q": "A cusp is found on an incisor."
+     "q": "A cusp is found on an incisor.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — incisors have an edge, not cusps"
     }
    ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

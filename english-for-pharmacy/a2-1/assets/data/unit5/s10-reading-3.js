@@ -199,67 +199,49 @@ PHRM.page("u5-s10", {
    "id": "c4",
    "ref": "9.2",
    "bookRef": "Unit 5 · 9.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the six cells. Write one word or number in each.",
    "instruction": "Complete the six cells. Write one word or number in each.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "200 mg",
-     "keys": [
-      "200",
-      "mg"
-     ],
-     "need": 1,
-     "q": "Write the regular strength of ibuprofen."
+     "q": "Write the regular strength of ibuprofen.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "200 mg"
     },
     {
-     "accept": "ibuprofen",
-     "keys": [
-      "ibuprofen"
-     ],
-     "need": 1,
-     "q": "Write the generic name of Advil."
+     "q": "Write the generic name of Advil.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "ibuprofen"
     },
     {
-     "accept": "aspirin",
-     "keys": [
-      "aspirin"
-     ],
-     "need": 1,
-     "q": "Write the name of the product with no children's strength."
+     "q": "Write the name of the product with no children's strength.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "aspirin"
     },
     {
-     "accept": "Any two of 24, 50 and 100.",
-     "keys": [
-      "Any",
-      "two"
-     ],
-     "need": 1,
-     "q": "Write two pack sizes for acetaminophen."
+     "q": "Write two pack sizes for acetaminophen.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Any two of 24, 50 and 100."
     },
     {
-     "accept": "Acetaminophen is the most gentle one. Aspirin is the least gentle.",
-     "keys": [
-      "Acetaminophen",
-      "most",
-      "gentle",
-      "Aspirin",
-      "least"
-     ],
-     "need": 3,
-     "q": "Write the most gentle product for the stomach and the least gentle product."
+     "q": "Write the most gentle product for the stomach and the least gentle product.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Acetaminophen is the most gentle one. Aspirin is the least gentle."
     },
     {
-     "accept": "It can hurt the stomach lining.",
-     "keys": [
-      "hurt",
-      "stomach",
-      "lining"
-     ],
-     "need": 1,
-     "q": "Write the reason to take ibuprofen after food."
+     "q": "Write the reason to take ibuprofen after food.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "It can hurt the stomach lining."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c5",
@@ -409,24 +391,19 @@ PHRM.page("u5-s10", {
    "id": "c8",
    "ref": "9.4",
    "bookRef": "Unit 5 · 9.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and scan the guide for numbers. Write one scanning tip.",
    "instruction": "Read and scan the guide for numbers. Write one scanning tip.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Read the row name on the left first, then move across that row to the product column.",
-     "keys": [
-      "Read",
-      "name",
-      "left",
-      "first",
-      "then",
-      "move"
-     ],
-     "need": 3,
-     "q": "Write one tip that helps you scan this guide for a strength or a pack size."
+     "q": "Write one tip that helps you scan this guide for a strength or a pack size.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Read the row name on the left first, then move across that row to the product column."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",

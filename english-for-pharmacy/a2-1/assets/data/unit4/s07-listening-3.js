@@ -304,27 +304,25 @@ PHRM.page("u4-s07", {
    "id": "c6",
    "ref": "6.3",
    "bookRef": "Unit 4 · 6.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "10 days.",
-     "keys": [
-      "days"
-     ],
-     "need": 1,
-     "q": "How many days is Arthur's course?"
+     "q": "How many days is Arthur's course?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "10 days."
     },
     {
-     "accept": "Two new labels.",
-     "keys": [
-      "labels"
-     ],
-     "need": 1,
-     "q": "What does Omar print at the end of the call?"
+     "q": "What does Omar print at the end of the call?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Two new labels."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

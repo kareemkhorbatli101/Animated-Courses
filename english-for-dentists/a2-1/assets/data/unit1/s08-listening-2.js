@@ -373,39 +373,37 @@ DENT.page("u1-s08", {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 1 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in one or two words.",
    "instruction": "Example:  Who is running late?  (Mr Alvarez)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it is a first visit",
-     "keys": [
-      "first",
-      "visit"
-     ],
-     "need": 2,
-     "q": "Why will Nadia go slowly at ten?"
+     "q": "Why will Nadia go slowly at ten?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it is a first visit"
     },
     {
-     "accept": "an emergency",
-     "q": "What is the ten thirty space for?"
+     "q": "What is the ten thirty space for?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "an emergency"
     },
     {
-     "accept": "yes",
-     "q": "Is the surgery ready?"
+     "q": "Is the surgery ready?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "yes"
     },
     {
-     "accept": "call Mrs Mabaso through",
-     "keys": [
-      "call",
-      "Mrs",
-      "Mabaso",
-      "through"
-     ],
-     "need": 4,
-     "q": "What does Nadia ask Mei-Ling to do?"
+     "q": "What does Nadia ask Mei-Ling to do?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "call Mrs Mabaso through"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -160,74 +160,43 @@ PHRM.page("u4-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 4 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that does not fit each group's category: forms, containe",
    "instruction": "Choose the word that does not fit each group's category: forms, containers, how often, skin, measures.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "forms you swallow with water — cream — A cream goes on the skin.",
-     "keys": [
-      "forms",
-      "swallow",
-      "water",
-      "cream",
-      "goes",
-      "skin"
-     ],
-     "need": 3,
-     "q": "a) tablet     b) capsule     c) syrup     d) cream"
+     "q": "a) tablet     b) capsule     c) syrup     d) cream",
+     "minWords": 4,
+     "rows": 2,
+     "model": "forms you swallow with water — cream — A cream goes on the skin."
     },
     {
-     "accept": "tools that measure a dose — tube — A tube is a container, not a measure tool.",
-     "keys": [
-      "tools",
-      "measure",
-      "dose",
-      "tube",
-      "container",
-      "tool"
-     ],
-     "need": 3,
-     "q": "a) measure cup     b) tube     c) oral syringe     d) teaspoon"
+     "q": "a) measure cup     b) tube     c) oral syringe     d) teaspoon",
+     "minWords": 5,
+     "rows": 2,
+     "model": "tools that measure a dose — tube — A tube is a container, not a measure tool."
     },
     {
-     "accept": "phrases that say how often — with meals — With meals says when.",
-     "keys": [
-      "phrases",
-      "often",
-      "meals",
-      "says"
-     ],
-     "need": 2,
-     "q": "a) once a day     b) twice a day     c) three times a day     d) with meals"
+     "q": "a) once a day     b) twice a day     c) three times a day     d) with meals",
+     "minWords": 3,
+     "rows": 2,
+     "model": "phrases that say how often — with meals — With meals says when."
     },
     {
-     "accept": "things you put on the skin — drops — Drops go in the eyes or the ears.",
-     "keys": [
-      "things",
-      "skin",
-      "drops",
-      "Drops",
-      "eyes",
-      "ears"
-     ],
-     "need": 3,
-     "q": "a) drops     b) cream     c) ointment     d) patch"
+     "q": "a) drops     b) cream     c) ointment     d) patch",
+     "minWords": 5,
+     "rows": 2,
+     "model": "things you put on the skin — drops — Drops go in the eyes or the ears."
     },
     {
-     "accept": "measure words for liquid — tablet — A tablet is a solid form.",
-     "keys": [
-      "measure",
-      "words",
-      "liquid",
-      "tablet",
-      "solid",
-      "form"
-     ],
-     "need": 3,
-     "q": "a) tablespoon     b) milliliter     c) tablet     d) drop"
+     "q": "a) tablespoon     b) milliliter     c) tablet     d) drop",
+     "minWords": 3,
+     "rows": 2,
+     "model": "measure words for liquid — tablet — A tablet is a solid form."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -312,42 +281,31 @@ PHRM.page("u4-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 4 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the three sentences.",
    "instruction": "Correct the mistake in each of the three sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "How many tablets do you take in the morning?",
-     "keys": [
-      "many",
-      "tablets",
-      "take",
-      "morning"
-     ],
-     "need": 2,
-     "q": "How much tablets do you take in the morning?"
+     "q": "How much tablets do you take in the morning?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "How many tablets do you take in the morning?"
     },
     {
-     "accept": "Always apply the cream at bedtime.",
-     "keys": [
-      "Always",
-      "apply",
-      "cream",
-      "bedtime"
-     ],
-     "need": 2,
-     "q": "Apply always the cream at bedtime."
+     "q": "Apply always the cream at bedtime.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Always apply the cream at bedtime."
     },
     {
-     "accept": "Do you have any syrup for a cough?",
-     "keys": [
-      "syrup",
-      "cough"
-     ],
-     "need": 1,
-     "q": "Do you have some syrup for a cough?"
+     "q": "Do you have some syrup for a cough?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Do you have any syrup for a cough?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

@@ -120,61 +120,37 @@ DENT.page("u3-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 3 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each loose sentence so that an examiner could mark it.",
    "instruction": "Name the class, then the position. Keep it to one sentence. (0 is done for you: “Enamel is on the outside.”   (Enamel covers the crown of the tooth.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The pulp lies at the centre, surrounded by dentine.",
-     "keys": [
-      "pulp",
-      "lies",
-      "centre",
-      "surrounded",
-      "dentine"
-     ],
-     "need": 5,
-     "q": "“The pulp is in the middle.”"
+     "q": "“The pulp is in the middle.”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The pulp lies at the centre, surrounded by dentine."
     },
     {
-     "accept": "Cementum is the thin layer that covers the root.",
-     "keys": [
-      "Cementum",
-      "thin",
-      "layer",
-      "covers",
-      "root"
-     ],
-     "need": 5,
-     "q": "“Cementum is on the root.”"
+     "q": "“Cementum is on the root.”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Cementum is the thin layer that covers the root."
     },
     {
-     "accept": "Dentine makes up most of the hard tissue of a tooth.",
-     "keys": [
-      "Dentine",
-      "makes",
-      "up",
-      "most",
-      "hard",
-      "tissue",
-      "tooth"
-     ],
-     "need": 7,
-     "q": "“Dentine is most of it.”"
+     "q": "“Dentine is most of it.”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Dentine makes up most of the hard tissue of a tooth."
     },
     {
-     "accept": "A cusp is a raised point on the biting surface.",
-     "keys": [
-      "cusp",
-      "raised",
-      "point",
-      "biting",
-      "surface"
-     ],
-     "need": 5,
-     "q": "“A cusp is the top bit.”"
+     "q": "“A cusp is the top bit.”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "A cusp is a raised point on the biting surface."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

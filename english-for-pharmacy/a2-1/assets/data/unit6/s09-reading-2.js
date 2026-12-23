@@ -281,45 +281,31 @@ PHRM.page("u6-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 6 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the three questions.",
    "instruction": "Write short answers to the three questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "breakfast, lunch, dinner, and bedtime",
-     "keys": [
-      "breakfast",
-      "lunch",
-      "dinner",
-      "bedtime"
-     ],
-     "need": 2,
-     "q": "Write the four times of day that they put in the diary first."
+     "q": "Write the four times of day that they put in the diary first.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "breakfast, lunch, dinner, and bedtime"
     },
     {
-     "accept": "He almost gave her a double dose.",
-     "keys": [
-      "almost",
-      "gave",
-      "double",
-      "dose"
-     ],
-     "need": 2,
-     "q": "What did Arthur almost give his wife at midnight?"
+     "q": "What did Arthur almost give his wife at midnight?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He almost gave her a double dose."
     },
     {
-     "accept": "She thinks the diary is a big help, and she agrees with Arthur.",
-     "keys": [
-      "thinks",
-      "diary",
-      "help",
-      "agrees",
-      "Arthur"
-     ],
-     "need": 3,
-     "q": "What does the writer think about the diary? Write one sentence."
+     "q": "What does the writer think about the diary? Write one sentence.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "She thinks the diary is a big help, and she agrees with Arthur."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

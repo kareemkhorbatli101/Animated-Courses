@@ -62,74 +62,44 @@ DENT.page("u1-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 1 · 3.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write a definition of each term in one sentence.",
    "instruction": "Use one of the three defining frames from <a href=\"s02-preview.html\">the preview page (&sect;2)</a>. Say the sentence OUT LOUD first, then type what you said. (0 is done for you: the vestibule   (The vestibule is the space between the cheek and the teeth.))",
-   "items": [
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The hard palate is the bony roof at the front of the mouth.",
-     "keys": [
-      "hard",
-      "palate",
-      "bony",
-      "roof",
-      "front",
-      "mouth"
-     ],
-     "need": 6,
-     "q": "the hard palate"
+     "q": "the hard palate",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The hard palate is the bony roof at the front of the mouth."
     },
     {
-     "accept": "Mucosa is the soft moist lining of the mouth.",
-     "keys": [
-      "Mucosa",
-      "soft",
-      "moist",
-      "lining",
-      "mouth"
-     ],
-     "need": 5,
-     "q": "mucosa"
+     "q": "mucosa",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Mucosa is the soft moist lining of the mouth."
     },
     {
-     "accept": "The frenum is a fold of tissue that joins the lip to the gum.",
-     "keys": [
-      "frenum",
-      "fold",
-      "tissue",
-      "joins",
-      "lip",
-      "gum"
-     ],
-     "need": 6,
-     "q": "the frenum"
+     "q": "the frenum",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The frenum is a fold of tissue that joins the lip to the gum."
     },
     {
-     "accept": "The floor of the mouth is the area under the tongue.",
-     "keys": [
-      "floor",
-      "mouth",
-      "area",
-      "under",
-      "tongue"
-     ],
-     "need": 5,
-     "q": "the floor of the mouth"
+     "q": "the floor of the mouth",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The floor of the mouth is the area under the tongue."
     },
     {
-     "accept": "The gingiva is the tissue around the neck of the tooth.",
-     "keys": [
-      "gingiva",
-      "tissue",
-      "around",
-      "neck",
-      "tooth"
-     ],
-     "need": 5,
-     "q": "the gingiva"
+     "q": "the gingiva",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The gingiva is the tissue around the neck of the tooth."
     }
    ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

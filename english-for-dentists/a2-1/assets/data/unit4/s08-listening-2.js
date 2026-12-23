@@ -339,99 +339,79 @@ DENT.page("u4-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 4 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the time or the thing.",
    "instruction": "Example:  How long will it take?  (about twenty minutes) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "half an hour",
-     "keys": [
-      "half",
-      "hour"
-     ],
-     "need": 2,
-     "q": "How long will she book?"
+     "q": "How long will she book?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "half an hour"
     },
     {
-     "accept": "a filling tray and the shade guide",
-     "keys": [
-      "filling",
-      "tray",
-      "shade",
-      "guide"
-     ],
-     "need": 4,
-     "q": "What goes on the tray?"
+     "q": "What goes on the tray?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a filling tray and the shade guide"
     },
     {
-     "accept": "yes",
-     "q": "Is the tooth being numbed?"
+     "q": "Is the tooth being numbed?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "yes"
     },
     {
-     "accept": "at ten",
-     "q": "When is the next patient?"
+     "q": "When is the next patient?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "at ten"
     },
     {
-     "accept": "twenty past",
-     "keys": [
-      "twenty",
-      "past"
-     ],
-     "need": 2,
-     "q": "When will she call him through?"
+     "q": "When will she call him through?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "twenty past"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 4 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write why the nurse books longer than the treatment takes.",
    "instruction": "Example:  The treatment takes twenty minutes.  (she books half an hour)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "she does not give another",
-     "keys": [
-      "give",
-      "another"
-     ],
-     "need": 2,
-     "q": "The patient has the estimate already."
+     "q": "The patient has the estimate already.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she does not give another"
     },
     {
-     "accept": "the dentist writes it down",
-     "keys": [
-      "dentist",
-      "writes",
-      "down"
-     ],
-     "need": 3,
-     "q": "The patient has agreed."
+     "q": "The patient has agreed.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the dentist writes it down"
     },
     {
-     "accept": "the nurse waits two minutes",
-     "keys": [
-      "nurse",
-      "waits",
-      "two",
-      "minutes"
-     ],
-     "need": 4,
-     "q": "The dentist is washing her hands."
+     "q": "The dentist is washing her hands.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the nurse waits two minutes"
     },
     {
-     "accept": "they must finish before then",
-     "keys": [
-      "must",
-      "finish",
-      "before",
-      "then"
-     ],
-     "need": 4,
-     "q": "The next patient is at ten."
+     "q": "The next patient is at ten.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "they must finish before then"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

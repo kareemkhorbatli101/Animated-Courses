@@ -351,87 +351,73 @@ DENT.page("u3-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 3 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What day is the appointment?  (Thursday) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "ten past ten",
-     "keys": [
-      "ten",
-      "past",
-      "ten"
-     ],
-     "need": 3,
-     "q": "What time?"
+     "q": "What time?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "ten past ten"
     },
     {
-     "accept": "small and white",
-     "keys": [
-      "small",
-      "white"
-     ],
-     "need": 2,
-     "q": "What does the third medicine look like?"
+     "q": "What does the third medicine look like?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "small and white"
     },
     {
-     "accept": "at home",
-     "q": "Where is the third box?"
+     "q": "Where is the third box?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "at home"
     },
     {
-     "accept": "not that she remembers",
-     "q": "What does the patient say about an allergy?"
+     "q": "What does the patient say about an allergy?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "not that she remembers"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 3 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the message must say.",
    "instruction": "Example:  The patient knows two medicines.  (write the two)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "write that one is missing",
-     "keys": [
-      "write",
-      "one",
-      "missing"
-     ],
-     "need": 3,
-     "q": "One medicine has no name."
+     "q": "One medicine has no name.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "write that one is missing"
     },
     {
-     "accept": "write the day",
-     "keys": [
-      "write",
-      "day"
-     ],
-     "need": 2,
-     "q": "The patient will bring the boxes."
+     "q": "The patient will bring the boxes.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "write the day"
     },
     {
-     "accept": "write none known",
-     "keys": [
-      "write",
-      "none",
-      "known"
-     ],
-     "need": 3,
-     "q": "The patient knows of no allergy."
+     "q": "The patient knows of no allergy.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "write none known"
     },
     {
-     "accept": "put it on her desk",
-     "keys": [
-      "put",
-      "her",
-      "desk"
-     ],
-     "need": 3,
-     "q": "The dentist needs it before Thursday."
+     "q": "The dentist needs it before Thursday.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "put it on her desk"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

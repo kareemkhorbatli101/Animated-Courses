@@ -655,40 +655,31 @@ PHRM2.page("u1-s19", {
    "id": "c13",
    "ref": "17.6",
    "bookRef": "Unit 1 · 17.6",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and write one short answer for each of the three questions.",
    "instruction": "Read and write one short answer for each of the three questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "A herbal remedy, fish oil and melatonin.",
-     "keys": [
-      "herbal",
-      "remedy",
-      "fish",
-      "melatonin"
-     ],
-     "need": 2,
-     "q": "Which three self-care products does the article mention?"
+     "q": "Which three self-care products does the article mention?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "A herbal remedy, fish oil and melatonin."
     },
     {
-     "accept": "Ten minutes.",
-     "keys": [
-      "minutes"
-     ],
-     "need": 1,
-     "q": "How long did the pharmacist spend on the student's labels?"
+     "q": "How long did the pharmacist spend on the student's labels?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Ten minutes."
     },
     {
-     "accept": "Everything, including the packaging.",
-     "keys": [
-      "Everything",
-      "including",
-      "packaging"
-     ],
-     "need": 1,
-     "q": "What does the article ask patients to bring to the counter?"
+     "q": "What does the article ask patients to bring to the counter?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Everything, including the packaging."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c14",

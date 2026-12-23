@@ -42,62 +42,39 @@ EFDOC1.page("u1-s03", {
    "bookRef": "Unit 1 · 3.1",
    "title": "Join the person to the role",
    "instruction": "Each introduction has no joining word. Rewrite it as a full English sentence.",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "I house officer.",
-     "accept": [
-      "I’m a house officer.",
-      "I am a house officer.",
-      "I'm a house officer."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Omar my senior.",
-     "accept": [
-      "Omar is my senior.",
-      "Omar’s my senior.",
-      "Omar's my senior."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Sister Ghada nurse in charge.",
-     "accept": [
-      "Sister Ghada is the nurse in charge.",
-      "Sister Ghada is nurse in charge."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "We on Ward 4 today.",
-     "accept": [
-      "We’re on Ward 4 today.",
-      "We are on Ward 4 today.",
-      "We're on Ward 4 today."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Youssef medical student.",
-     "accept": [
-      "Youssef is a medical student."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "You my patient this morning.",
-     "accept": [
-      "You’re my patient this morning.",
-      "You are my patient this morning.",
-      "You're my patient this morning."
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c3"
+   "id": "c3",
+   "text": "1. I house officer. &nbsp;→&nbsp; [[1]]<br>2. Omar my senior. &nbsp;→&nbsp; [[2]]<br>3. Sister Ghada nurse in charge. &nbsp;→&nbsp; [[3]]<br>4. We on Ward 4 today. &nbsp;→&nbsp; [[4]]<br>5. Youssef medical student. &nbsp;→&nbsp; [[5]]<br>6. You my patient this morning. &nbsp;→&nbsp; [[6]]",
+   "answers": {
+    "1": [
+     "I’m a house officer.",
+     "I am a house officer.",
+     "I'm a house officer."
+    ],
+    "2": [
+     "Omar is my senior.",
+     "Omar’s my senior.",
+     "Omar's my senior."
+    ],
+    "3": [
+     "Sister Ghada is the nurse in charge.",
+     "Sister Ghada is nurse in charge."
+    ],
+    "4": [
+     "We’re on Ward 4 today.",
+     "We are on Ward 4 today.",
+     "We're on Ward 4 today."
+    ],
+    "5": [
+     "Youssef is a medical student."
+    ],
+    "6": [
+     "You’re my patient this morning.",
+     "You are my patient this morning.",
+     "You're my patient this morning."
+    ]
+   }
   },
   {
    "ref": "3.2",

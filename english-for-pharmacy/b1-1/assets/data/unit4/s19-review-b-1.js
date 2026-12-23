@@ -440,54 +440,37 @@ PHRM2.page("u4-s19", {
    "id": "c9",
    "ref": "17.4",
    "bookRef": "Unit 4 · 17.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the four questions about the conversation.",
    "instruction": "Write short answers to the four questions about the conversation.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Iron tablets and a calcium supplement.",
-     "keys": [
-      "Iron",
-      "tablets",
-      "calcium",
-      "supplement"
-     ],
-     "need": 2,
-     "q": "Which two products does the patient ask for?"
+     "q": "Which two products does the patient ask for?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Iron tablets and a calcium supplement."
     },
     {
-     "accept": "It drops, because less iron is absorbed.",
-     "keys": [
-      "drops",
-      "because",
-      "less",
-      "iron",
-      "absorbed"
-     ],
-     "need": 3,
-     "q": "What does the technician say happens to the blood level if the products are taken together?"
+     "q": "What does the technician say happens to the blood level if the products are taken together?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "It drops, because less iron is absorbed."
     },
     {
-     "accept": "Two hours.",
-     "keys": [
-      "hours"
-     ],
-     "need": 1,
-     "q": "How long should the patient leave between the two products?"
+     "q": "How long should the patient leave between the two products?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Two hours."
     },
     {
-     "accept": "Come back to the pharmacy, where the pain will be monitored.",
-     "keys": [
-      "Come",
-      "back",
-      "pharmacy",
-      "pain",
-      "monitored"
-     ],
-     "need": 3,
-     "q": "What does the technician ask the patient to do if he gets stomach pain?"
+     "q": "What does the technician ask the patient to do if he gets stomach pain?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Come back to the pharmacy, where the pain will be monitored."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c10",

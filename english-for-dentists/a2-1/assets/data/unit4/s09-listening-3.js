@@ -363,94 +363,79 @@ DENT.page("u4-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 4 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What is the visit for?  (a clean and a check of the filling) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "about thirty minutes",
-     "keys": [
-      "about",
-      "thirty",
-      "minutes"
-     ],
-     "need": 3,
-     "q": "How long does the dentist say?"
+     "q": "How long does the dentist say?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "about thirty minutes"
     },
     {
-     "accept": "thirty-five",
-     "q": "How long does reception book?"
+     "q": "How long does reception book?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "thirty-five"
     },
     {
-     "accept": "on the telephone, not on the day",
-     "keys": [
-      "telephone",
-      "day"
-     ],
-     "need": 2,
-     "q": "When is the cost told?"
+     "q": "When is the cost told?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "on the telephone, not on the day"
     },
     {
-     "accept": "six",
-     "q": "How many weeks ahead?"
+     "q": "How many weeks ahead?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "six"
     },
     {
-     "accept": "morning",
-     "q": "Morning or afternoon?"
+     "q": "Morning or afternoon?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "morning"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 4 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what reception does about each thing.",
    "instruction": "Example:  The dentist says thirty minutes.  (books thirty-five)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "tells her on the telephone and sends a card",
-     "keys": [
-      "tells",
-      "her",
-      "telephone",
-      "sends",
-      "card"
-     ],
-     "need": 5,
-     "q": "There is a cost."
+     "q": "There is a cost.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "tells her on the telephone and sends a card"
     },
     {
-     "accept": "books a morning",
-     "keys": [
-      "books",
-      "morning"
-     ],
-     "need": 2,
-     "q": "The patient works in the afternoons."
+     "q": "The patient works in the afternoons.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "books a morning"
     },
     {
-     "accept": "books nothing for the hygienist",
-     "keys": [
-      "books",
-      "nothing",
-      "hygienist"
-     ],
-     "need": 3,
-     "q": "The hygienist is not needed."
+     "q": "The hygienist is not needed.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "books nothing for the hygienist"
     },
     {
-     "accept": "puts it in the post the same day",
-     "keys": [
-      "puts",
-      "post",
-      "same",
-      "day"
-     ],
-     "need": 4,
-     "q": "The card must go today."
+     "q": "The card must go today.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "puts it in the post the same day"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

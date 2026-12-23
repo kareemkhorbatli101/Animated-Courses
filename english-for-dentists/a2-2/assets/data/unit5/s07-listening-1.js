@@ -309,97 +309,79 @@ DENT.page("u5-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 5 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  How many purposes does the lecture name?  (four, or five with the syringe) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the handpiece",
-     "q": "Which name records where the instrument is held?"
+     "q": "Which name records where the instrument is held?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the handpiece"
     },
     {
-     "accept": "three",
-     "q": "How many of the eight names are no help?"
+     "q": "How many of the eight names are no help?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "three"
     },
     {
-     "accept": "so that it does not cut the tissue",
-     "keys": [
-      "so",
-      "cut",
-      "tissue"
-     ],
-     "need": 3,
-     "q": "Why is a periodontal probe blunt?"
+     "q": "Why is a periodontal probe blunt?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "so that it does not cut the tissue"
     },
     {
-     "accept": "it has to feel a surface",
-     "keys": [
-      "has",
-      "feel",
-      "surface"
-     ],
-     "need": 3,
-     "q": "Why is an ordinary probe sharp?"
+     "q": "Why is an ordinary probe sharp?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it has to feel a surface"
     },
     {
-     "accept": "you cannot see a lingual surface directly",
-     "keys": [
-      "cannot",
-      "see",
-      "lingual",
-      "surface",
-      "directly"
-     ],
-     "need": 5,
-     "q": "Why does a mirror exist?"
+     "q": "Why does a mirror exist?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "you cannot see a lingual surface directly"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 5 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer Dr Nilsen’s questions as Leila does.",
    "instruction": "Example:  “What does a scaler do?”  (it scales)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "where it is held",
-     "q": "“What does the name handpiece record?”"
+     "q": "“What does the name handpiece record?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "where it is held"
     },
     {
-     "accept": "so that it does not cut the tissue",
-     "keys": [
-      "so",
-      "cut",
-      "tissue"
-     ],
-     "need": 3,
-     "q": "“Why is a periodontal probe blunt?”"
+     "q": "“Why is a periodontal probe blunt?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "so that it does not cut the tissue"
     },
     {
-     "accept": "the probe and the periodontal probe",
-     "keys": [
-      "probe",
-      "periodontal",
-      "probe"
-     ],
-     "need": 3,
-     "q": "“Which two instruments do students confuse?”"
+     "q": "“Which two instruments do students confuse?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the probe and the periodontal probe"
     },
     {
-     "accept": "some surfaces cannot be seen directly",
-     "keys": [
-      "some",
-      "surfaces",
-      "cannot",
-      "seen",
-      "directly"
-     ],
-     "need": 5,
-     "q": "“Why does a mirror exist at all?”"
+     "q": "“Why does a mirror exist at all?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "some surfaces cannot be seen directly"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -138,106 +138,79 @@ DENT.page("u5-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 5 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  What was she trying to measure?  (the depth round the first molar)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the pointed one, for under the gum",
-     "keys": [
-      "pointed",
-      "one",
-      "under",
-      "gum"
-     ],
-     "need": 4,
-     "q": "What did she ask for?"
+     "q": "What did she ask for?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the pointed one, for under the gum"
     },
     {
-     "accept": "an ordinary probe",
-     "keys": [
-      "ordinary",
-      "probe"
-     ],
-     "need": 2,
-     "q": "What was handed to her?"
+     "q": "What was handed to her?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "an ordinary probe"
     },
     {
-     "accept": "the tissue bled",
-     "keys": [
-      "tissue",
-      "bled"
-     ],
-     "need": 2,
-     "q": "What happened when she used it?"
+     "q": "What happened when she used it?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the tissue bled"
     },
     {
-     "accept": "neither person’s",
-     "keys": [
-      "neither",
-      "person’s"
-     ],
-     "need": 2,
-     "q": "Whose error was it, according to the passage?"
+     "q": "Whose error was it, according to the passage?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "neither person’s"
     },
     {
-     "accept": "asking for instruments by name",
-     "keys": [
-      "asking",
-      "instruments",
-      "name"
-     ],
-     "need": 3,
-     "q": "What does the passage say prevents it?"
+     "q": "What does the passage say prevents it?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "asking for instruments by name"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 5 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each request so that only one instrument could answer it.",
    "instruction": "Example:  “The pointed one, for under the gum.”  (The periodontal probe, please.)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The probe, not the periodontal probe.",
-     "keys": [
-      "probe",
-      "periodontal",
-      "probe"
-     ],
-     "need": 3,
-     "q": "“The sharp one.”"
+     "q": "“The sharp one.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The probe, not the periodontal probe."
     },
     {
-     "accept": "The excavator, please.",
-     "keys": [
-      "excavator",
-      "please"
-     ],
-     "need": 2,
-     "q": "“The spoon-shaped one.”"
+     "q": "“The spoon-shaped one.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "The excavator, please."
     },
     {
-     "accept": "The scaler, please.",
-     "keys": [
-      "scaler",
-      "please"
-     ],
-     "need": 2,
-     "q": "“The one for the hard stuff on the back of the teeth.”"
+     "q": "“The one for the hard stuff on the back of the teeth.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "The scaler, please."
     },
     {
-     "accept": "The handpiece, please.",
-     "keys": [
-      "handpiece",
-      "please"
-     ],
-     "need": 2,
-     "q": "“The one the bur goes in.”"
+     "q": "“The one the bur goes in.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "The handpiece, please."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -171,43 +171,37 @@ PHRM.page("u1-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 1 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that does not fit each category: people, places, service",
    "instruction": "Choose the word that does not fit each category: people, places, services, time.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "shelf",
-     "keys": [
-      "shelf"
-     ],
-     "need": 1,
-     "q": "a) pharmacist     b) shelf     c) cashier     d) pharmacy technician"
+     "q": "a) pharmacist     b) shelf     c) cashier     d) pharmacy technician",
+     "minWords": 1,
+     "rows": 2,
+     "model": "shelf"
     },
     {
-     "accept": "doctor",
-     "keys": [
-      "doctor"
-     ],
-     "need": 1,
-     "q": "a) entrance     b) window     c) doctor     d) back room"
+     "q": "a) entrance     b) window     c) doctor     d) back room",
+     "minWords": 1,
+     "rows": 2,
+     "model": "doctor"
     },
     {
-     "accept": "parking lot",
-     "keys": [
-      "parking"
-     ],
-     "need": 1,
-     "q": "a) parking lot     b) flu shot     c) medication review     d) blood pressure check"
+     "q": "a) parking lot     b) flu shot     c) medication review     d) blood pressure check",
+     "minWords": 1,
+     "rows": 2,
+     "model": "parking lot"
     },
     {
-     "accept": "counter",
-     "keys": [
-      "counter"
-     ],
-     "need": 1,
-     "q": "a) today     b) tomorrow     c) weekend     d) counter"
+     "q": "a) today     b) tomorrow     c) weekend     d) counter",
+     "minWords": 1,
+     "rows": 2,
+     "model": "counter"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -294,44 +288,31 @@ PHRM.page("u1-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 1 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the three sentences.",
    "instruction": "Correct the mistake in each of the three sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "He is the store manager at Riverside Pharmacy.",
-     "keys": [
-      "store",
-      "manager",
-      "Riverside",
-      "Pharmacy"
-     ],
-     "need": 2,
-     "q": "He are the store manager at Riverside Pharmacy."
+     "q": "He are the store manager at Riverside Pharmacy.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He is the store manager at Riverside Pharmacy."
     },
     {
-     "accept": "Does she work at the counter on the weekend?",
-     "keys": [
-      "work",
-      "counter",
-      "weekend"
-     ],
-     "need": 1,
-     "q": "Do she work at the counter on the weekend?"
+     "q": "Do she work at the counter on the weekend?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Does she work at the counter on the weekend?"
     },
     {
-     "accept": "I need an appointment for a blood pressure check.",
-     "keys": [
-      "need",
-      "appointment",
-      "blood",
-      "pressure",
-      "check"
-     ],
-     "need": 3,
-     "q": "I need a appointment for a blood pressure check."
+     "q": "I need a appointment for a blood pressure check.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "I need an appointment for a blood pressure check."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

@@ -286,50 +286,31 @@ PHRM2.page("u9-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 9 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write full-sentence answers to the three questions below.",
    "instruction": "Write full-sentence answers to the three questions below.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "prednisoLONE and predniSONE were confused. The two names look almost identical and the boxes are similar packaging, so the wrong box was easy to pick up.",
-     "keys": [
-      "prednisoLONE",
-      "predniSONE",
-      "confused",
-      "names",
-      "look",
-      "almost"
-     ],
-     "need": 3,
-     "q": "Which two medicines were confused, and why was the mix-up so easy to make?"
+     "q": "Which two medicines were confused, and why was the mix-up so easy to make?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "prednisoLONE and predniSONE were confused. The two names look almost identical and the boxes are similar packaging, so the wrong box was easy to pick up."
     },
     {
-     "accept": "Any two of: the two products had been stored next to each other; tall-man lettering had not been used on the shelf labels; barcode scanning was not yet part of the workflow at the final check.",
-     "keys": [
-      "products",
-      "stored",
-      "next",
-      "each",
-      "other",
-      "tall-man"
-     ],
-     "need": 3,
-     "q": "Name two contributing factors that the incident report identified."
+     "q": "Name two contributing factors that the incident report identified.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Any two of: the two products had been stored next to each other; tall-man lettering had not been used on the shelf labels; barcode scanning was not yet part of the workflow at the final check."
     },
     {
-     "accept": "Model answer: he calls it a near miss because the error was caught only at the final check, so preventable harm was one distracted minute away. The last sentence shows an open, blame-free safety culture: he reports and shares his own habit, and he does not mind being teased, so colleagues are willing to speak up.",
-     "keys": [
-      "Model",
-      "answer",
-      "calls",
-      "near",
-      "miss",
-      "because"
-     ],
-     "need": 3,
-     "q": "The writer says that nobody was harmed. Why does he still call this a near miss, and what does his last sentence show about the safety culture in his pharmacy?"
+     "q": "The writer says that nobody was harmed. Why does he still call this a near miss, and what does his last sentence show about the safety culture in his pharmacy?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: he calls it a near miss because the error was caught only at the final check, so preventable harm was one distracted minute away. The last sentence shows an open, blame-free safety culture: he reports and shares his own habit, and he does not mind being teased, so colleagues are willing to speak up."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

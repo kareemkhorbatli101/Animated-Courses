@@ -337,37 +337,25 @@ PHRM2.page("u9-s07", {
    "id": "c6",
    "ref": "6.3",
    "bookRef": "Unit 9 · 6.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write a short answer to each of the two questions.",
    "instruction": "Write a short answer to each of the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Because a patient could have been taking double the dose without knowing, so each person needs to be told to stop and have the bottle checked.",
-     "keys": [
-      "Because",
-      "patient",
-      "taking",
-      "double",
-      "dose",
-      "without"
-     ],
-     "need": 3,
-     "q": "Why does the coordinator want the pharmacy to telephone every patient who collected the product?"
+     "q": "Why does the coordinator want the pharmacy to telephone every patient who collected the product?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because a patient could have been taking double the dose without knowing, so each person needs to be told to stop and have the bottle checked."
     },
     {
-     "accept": "The lot number on the patient's bottle label, so the ward can confirm whether her tablets came from lot 44B.",
-     "keys": [
-      "number",
-      "patient's",
-      "bottle",
-      "label",
-      "ward",
-      "confirm"
-     ],
-     "need": 3,
-     "q": "What does Dana promise to read to Hannah, and why does Hannah need it?"
+     "q": "What does Dana promise to read to Hannah, and why does Hannah need it?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The lot number on the patient's bottle label, so the ward can confirm whether her tablets came from lot 44B."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

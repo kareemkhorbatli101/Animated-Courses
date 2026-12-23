@@ -40,81 +40,61 @@ PHRM2.page("u8-s11", {
    "id": "c1",
    "ref": "10.1",
    "bookRef": "Unit 8 · 10.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the eight entries in the four-row dose table. Write numbers and",
    "instruction": "Complete the eight entries in the four-row dose table. Write numbers and units only.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "240 mg",
-     "keys": [
-      "240",
-      "mg"
-     ],
-     "need": 1,
-     "q": "Row 1, column 'Dose in mg'. Claire Dubois's son is 4 years old and weighs 16 kg. This is a pediatric dose: the order is amoxicillin 15 mg/kg per dose, three times a day. Calculate by weight and write the dose in mg."
+     "q": "Row 1, column 'Dose in mg'. Claire Dubois's son is 4 years old and weighs 16 kg. This is a pediatric dose: the order is amoxicillin 15 mg/kg per dose, three times a day. Calculate by weight and write the dose in mg.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "240 mg"
     },
     {
-     "accept": "8 mL",
-     "keys": [
-      "8",
-      "mL"
-     ],
-     "need": 1,
-     "q": "Row 1, column 'Volume to measure'. The amoxicillin suspension is 250 mg in 5 mL. Measure the dose with a 5 mL oral syringe so that the volume is accurate, and write the volume in mL."
+     "q": "Row 1, column 'Volume to measure'. The amoxicillin suspension is 250 mg in 5 mL. Measure the dose with a 5 mL oral syringe so that the volume is accurate, and write the volume in mL.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "8 mL"
     },
     {
-     "accept": "400 mg",
-     "keys": [
-      "400",
-      "mg"
-     ],
-     "need": 1,
-     "q": "Row 2, column 'Dose in mg'. Claire Dubois's daughter is 12 years old, an adolescent who weighs 41 kg. The order is ibuprofen 10 mg/kg per dose, and the pediatric dose ceiling is 400 mg per dose. If the calculated dose is above the ceiling, record the ceiling. Write the dose in mg."
+     "q": "Row 2, column 'Dose in mg'. Claire Dubois's daughter is 12 years old, an adolescent who weighs 41 kg. The order is ibuprofen 10 mg/kg per dose, and the pediatric dose ceiling is 400 mg per dose. If the calculated dose is above the ceiling, record the ceiling. Write the dose in mg.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "400 mg"
     },
     {
-     "accept": "2 tablets",
-     "keys": [
-      "tablets"
-     ],
-     "need": 1,
-     "q": "Row 2, column 'Number of tablets'. The ibuprofen tablets are 200 mg each. Write the number of tablets for one dose, and do not write a partial tablet."
+     "q": "Row 2, column 'Number of tablets'. The ibuprofen tablets are 200 mg each. Write the number of tablets for one dose, and do not write a partial tablet.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "2 tablets"
     },
     {
-     "accept": "5 mg",
-     "keys": [
-      "5",
-      "mg"
-     ],
-     "need": 1,
-     "q": "Row 3, column 'Calculated dose'. Mrs. Thompson is 74 years old and weighs 52 kg, and frailty is recorded on her drug chart. The order is oxycodone 0.1 mg/kg as a one-off dose. Write the dose in mg, rounded to the nearest 0.5 mg so that the label is easy to read."
+     "q": "Row 3, column 'Calculated dose'. Mrs. Thompson is 74 years old and weighs 52 kg, and frailty is recorded on her drug chart. The order is oxycodone 0.1 mg/kg as a one-off dose. Write the dose in mg, rounded to the nearest 0.5 mg so that the label is easy to read.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "5 mg"
     },
     {
-     "accept": "5 mg",
-     "keys": [
-      "5",
-      "mg"
-     ],
-     "need": 1,
-     "q": "Row 3, column 'Dose on the label'. The geriatric guideline says that you must halve the dose when frailty is recorded. Write the dose in mg that must appear on the label."
+     "q": "Row 3, column 'Dose on the label'. The geriatric guideline says that you must halve the dose when frailty is recorded. Write the dose in mg that must appear on the label.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "5 mg"
     },
     {
-     "accept": "2 tablets",
-     "keys": [
-      "tablets"
-     ],
-     "need": 1,
-     "q": "Row 4, column 'Tablets in 24 hours'. Mr. Castellanos is 58 years old and his renal function is reduced: his eGFR is 38 mL/min/1.73 m². If the eGFR is between 30 and 44 mL/min/1.73 m², the hospital maximum is 1000 mg in 24 hours. The metformin modified-release tablets are 500 mg each. Write the number of tablets in 24 hours."
+     "q": "Row 4, column 'Tablets in 24 hours'. Mr. Castellanos is 58 years old and his renal function is reduced: his eGFR is 38 mL/min/1.73 m². If the eGFR is between 30 and 44 mL/min/1.73 m², the hospital maximum is 1000 mg in 24 hours. The metformin modified-release tablets are 500 mg each. Write the number of tablets in 24 hours.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "2 tablets"
     },
     {
-     "accept": "500 mg",
-     "keys": [
-      "500",
-      "mg"
-     ],
-     "need": 1,
-     "q": "Row 4, column 'Dose at each time'. The prescriber divides the same daily maximum into two doses, so that the total stays below the maximum. Write the dose in mg at each time."
+     "q": "Row 4, column 'Dose at each time'. The prescriber divides the same daily maximum into two doses, so that the total stays below the maximum. Write the dose in mg at each time.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "500 mg"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c2",

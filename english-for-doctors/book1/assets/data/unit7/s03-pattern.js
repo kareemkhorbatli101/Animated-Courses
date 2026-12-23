@@ -70,90 +70,64 @@ EFDOC1.page("u7-s03", {
    "bookRef": "Unit 7 · 3.2",
    "title": "Put the speaker back",
    "instruction": "Each line was dropped into the record with no speaker. Rewrite it with the speaker in brackets.",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "Two in the morning. (Mrs Rawya)",
-     "accept": [
-      "Mrs Rawya says she takes two in the morning.",
-      "She says she takes two in the morning."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "For her heart. (her son)",
-     "accept": [
-      "Her son says it is for her heart.",
-      "Her son told me it is for her heart.",
-      "Her son says it’s for her heart.",
-      "Her son told me it’s for her heart.",
-      "Her son says it's for her heart.",
-      "Her son told me it's for her heart."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "No allergies. (the patient)",
-     "accept": [
-      "The patient says she has no allergies.",
-      "She says she has no allergies."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Stopped last month. (Mrs Rawya)",
-     "accept": [
-      "Mrs Rawya says it was stopped last month.",
-      "She says it was stopped last month.",
-      "Mrs Rawya told me it was stopped last month.",
-      "She told me it was stopped last month."
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c3"
+   "id": "c3",
+   "text": "1. Two in the morning. (Mrs Rawya) &nbsp;→&nbsp; [[1]]<br>2. For her heart. (her son) &nbsp;→&nbsp; [[2]]<br>3. No allergies. (the patient) &nbsp;→&nbsp; [[3]]<br>4. Stopped last month. (Mrs Rawya) &nbsp;→&nbsp; [[4]]",
+   "answers": {
+    "1": [
+     "Mrs Rawya says she takes two in the morning.",
+     "She says she takes two in the morning."
+    ],
+    "2": [
+     "Her son says it is for her heart.",
+     "Her son told me it is for her heart.",
+     "Her son says it’s for her heart.",
+     "Her son told me it’s for her heart.",
+     "Her son says it's for her heart.",
+     "Her son told me it's for her heart."
+    ],
+    "3": [
+     "The patient says she has no allergies.",
+     "She says she has no allergies."
+    ],
+    "4": [
+     "Mrs Rawya says it was stopped last month.",
+     "She says it was stopped last month.",
+     "Mrs Rawya told me it was stopped last month.",
+     "She told me it was stopped last month."
+    ]
+   }
   },
   {
    "ref": "3.3",
    "bookRef": "Unit 7 · 3.3",
    "title": "said me, told that",
    "instruction": "Each sentence has one mistake with say or tell. Write it correctly.",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "He said me it is for her heart.",
-     "accept": [
-      "He told me it is for her heart.",
-      "He told me it’s for her heart.",
-      "He told me it's for her heart.",
-      "He said it is for her heart."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "She told that she takes two.",
-     "accept": [
-      "She said that she takes two.",
-      "She said she takes two.",
-      "She told me that she takes two.",
-      "She told me she takes two."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "The pharmacy said us it isn’t on the list.",
-     "accept": [
-      "The pharmacy told us it isn’t on the list.",
-      "The pharmacy told us it isn't on the list.",
-      "The pharmacy said it isn’t on the list.",
-      "The pharmacy said it isn't on the list."
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c4"
+   "id": "c4",
+   "text": "1. He said me it is for her heart. &nbsp;→&nbsp; [[1]]<br>2. She told that she takes two. &nbsp;→&nbsp; [[2]]<br>3. The pharmacy said us it isn’t on the list. &nbsp;→&nbsp; [[3]]",
+   "answers": {
+    "1": [
+     "He told me it is for her heart.",
+     "He told me it’s for her heart.",
+     "He told me it's for her heart.",
+     "He said it is for her heart."
+    ],
+    "2": [
+     "She said that she takes two.",
+     "She said she takes two.",
+     "She told me that she takes two.",
+     "She told me she takes two."
+    ],
+    "3": [
+     "The pharmacy told us it isn’t on the list.",
+     "The pharmacy told us it isn't on the list.",
+     "The pharmacy said it isn’t on the list.",
+     "The pharmacy said it isn't on the list."
+    ]
+   }
   },
   {
    "ref": "F02",

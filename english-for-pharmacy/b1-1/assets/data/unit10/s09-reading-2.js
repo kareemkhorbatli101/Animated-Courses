@@ -286,50 +286,31 @@ PHRM2.page("u10-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 10 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write full answers to the three questions, using words from the post.",
    "instruction": "Write full answers to the three questions, using words from the post.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "'Stop talking, and let the patient finish.' He says this target stung, because he had been interrupting patients while they explained their week.",
-     "keys": [
-      "Stop",
-      "talking",
-      "patient",
-      "finish",
-      "says",
-      "target"
-     ],
-     "need": 3,
-     "q": "Which of the three targets did the writer find hardest to hear? Write the target, then one sentence about why."
+     "q": "Which of the three targets did the writer find hardest to hear? Write the target, then one sentence about why.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "'Stop talking, and let the patient finish.' He says this target stung, because he had been interrupting patients while they explained their week."
     },
     {
-     "accept": "He can complete the CPD section of his registration renewal without inventing anything, because he now has real evidence of competence.",
-     "keys": [
-      "complete",
-      "section",
-      "registration",
-      "renewal",
-      "without",
-      "inventing"
-     ],
-     "need": 3,
-     "q": "What can the writer now do at his registration renewal that he could not do the year before?"
+     "q": "What can the writer now do at his registration renewal that he could not do the year before?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "He can complete the CPD section of his registration renewal without inventing anything, because he now has real evidence of competence."
     },
     {
-     "accept": "Warm and positive, not dismissive: he says the counter was never the limit, it was the place where he learned to listen.",
-     "keys": [
-      "Warm",
-      "positive",
-      "dismissive",
-      "says",
-      "counter",
-      "never"
-     ],
-     "need": 3,
-     "q": "What is the writer's attitude toward his old job on the counter? Give one detail from the last paragraph."
+     "q": "What is the writer's attitude toward his old job on the counter? Give one detail from the last paragraph.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Warm and positive, not dismissive: he says the counter was never the limit, it was the place where he learned to listen."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

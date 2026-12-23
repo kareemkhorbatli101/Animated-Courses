@@ -277,33 +277,25 @@ PHRM.page("u2-s05", {
    "id": "c5",
    "ref": "4.3",
    "bookRef": "Unit 2 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two short answers about the conversation.",
    "instruction": "Write two short answers about the conversation.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Twelve kilograms.",
-     "keys": [
-      "Twelve",
-      "kilograms"
-     ],
-     "need": 1,
-     "q": "Write the child's weight."
+     "q": "Write the child's weight.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Twelve kilograms."
     },
     {
-     "accept": "Five milliliters; no more than five doses in twenty-four hours.",
-     "keys": [
-      "Five",
-      "milliliters",
-      "more",
-      "than",
-      "five",
-      "doses"
-     ],
-     "need": 3,
-     "q": "Write the dose and the number of doses in twenty-four hours."
+     "q": "Write the dose and the number of doses in twenty-four hours.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Five milliliters; no more than five doses in twenty-four hours."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

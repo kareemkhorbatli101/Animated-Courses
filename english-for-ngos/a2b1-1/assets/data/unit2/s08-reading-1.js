@@ -88,32 +88,25 @@ NGOC.page("u2-s08", {
    "id": "c3",
    "ref": "P4.25",
    "bookRef": "Unit 2 · P4.25",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading - NGO Staff Structure",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The Executive Director",
-     "keys": [
-      "Executive",
-      "Director"
-     ],
-     "need": 2,
-     "q": "Who makes major decisions in an NGO?"
+     "q": "Who makes major decisions in an NGO?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "The Executive Director"
     },
     {
-     "accept": "They ensure essential services reach communities",
-     "keys": [
-      "ensure",
-      "essential",
-      "services",
-      "reach",
-      "communities"
-     ],
-     "need": 3,
-     "q": "Why are support staff important?"
+     "q": "Why are support staff important?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "They ensure essential services reach communities"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

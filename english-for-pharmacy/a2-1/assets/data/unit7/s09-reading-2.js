@@ -291,47 +291,31 @@ PHRM.page("u7-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 7 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write answers to the three questions. Use one or two sentences.",
    "instruction": "Write answers to the three questions. Use one or two sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Take one tablet twice a day with meals.",
-     "keys": [
-      "Take",
-      "tablet",
-      "twice",
-      "meals"
-     ],
-     "need": 2,
-     "q": "What did the Sig say? Write the full direction."
+     "q": "What did the Sig say? Write the full direction.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Take one tablet twice a day with meals."
     },
     {
-     "accept": "He needed 60 tablets. The label showed only 30 tablets.",
-     "keys": [
-      "needed",
-      "tablets",
-      "label",
-      "showed",
-      "only"
-     ],
-     "need": 3,
-     "q": "How many tablets did Arthur need, and how many did the label show?"
+     "q": "How many tablets did Arthur need, and how many did the label show?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He needed 60 tablets. The label showed only 30 tablets."
     },
     {
-     "accept": "The writer feels the work has purpose: \"A prescription is only the start. My work turns it into a medicine for a real person.\" Accept any answer that shows pride or purpose and quotes or refers to the last paragraph.",
-     "keys": [
-      "writer",
-      "feels",
-      "work",
-      "purpose",
-      "prescription",
-      "only"
-     ],
-     "need": 3,
-     "q": "How does the writer feel about the job? Give one line from the text."
+     "q": "How does the writer feel about the job? Give one line from the text.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The writer feels the work has purpose: \"A prescription is only the start. My work turns it into a medicine for a real person.\" Accept any answer that shows pride or purpose and quotes or refers to the last paragraph."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

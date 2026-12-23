@@ -158,52 +158,43 @@ DENT.page("u8-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 8 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  Is “it will not hurt” usually true?  (yes)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "that you did not know, or said otherwise",
-     "keys": [
-      "know",
-      "said",
-      "otherwise"
-     ],
-     "need": 3,
-     "q": "What does the patient learn when it is not?"
+     "q": "What does the patient learn when it is not?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "that you did not know, or said otherwise"
     },
     {
-     "accept": "that it hurt",
-     "q": "Which of the two things passes?"
+     "q": "Which of the two things passes?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "that it hurt"
     },
     {
-     "accept": "what they will feel",
-     "keys": [
-      "will",
-      "feel"
-     ],
-     "need": 2,
-     "q": "What should you say instead?"
+     "q": "What should you say instead?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "what they will feel"
     },
     {
-     "accept": "it can be checked",
-     "keys": [
-      "can",
-      "checked"
-     ],
-     "need": 2,
-     "q": "Why is a description better?"
+     "q": "Why is a description better?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it can be checked"
     },
     {
-     "accept": "say what you do not know",
-     "keys": [
-      "say",
-      "know"
-     ],
-     "need": 2,
-     "q": "What is the one more thing?"
+     "q": "What is the one more thing?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "say what you do not know"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

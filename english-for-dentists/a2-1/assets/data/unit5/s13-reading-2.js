@@ -143,84 +143,73 @@ DENT.page("u5-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 5 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  What does the first line say?  (what signal was agreed)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "whether it was practised",
-     "keys": [
-      "whether",
-      "practised"
-     ],
-     "need": 2,
-     "q": "Which line does nobody write?"
+     "q": "Which line does nobody write?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "whether it was practised"
     },
     {
-     "accept": "two",
-     "q": "How many words are enough for the third line?"
+     "q": "How many words are enough for the third line?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two"
     },
     {
-     "accept": "the fourth line",
-     "keys": [
-      "fourth",
-      "line"
-     ],
-     "need": 2,
-     "q": "Where is a complaint answered?"
+     "q": "Where is a complaint answered?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the fourth line"
     },
     {
-     "accept": "in the patient’s words",
-     "keys": [
-      "patient’s",
-      "words"
-     ],
-     "need": 2,
-     "q": "How should the reason be written?"
+     "q": "How should the reason be written?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "in the patient’s words"
     },
     {
-     "accept": "while the patient rinses",
-     "keys": [
-      "while",
-      "patient",
-      "rinses"
-     ],
-     "need": 3,
-     "q": "When are these lines written?"
+     "q": "When are these lines written?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "while the patient rinses"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 5 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "What is missing? Write the line that is not there.",
    "instruction": "Example:  Agreed, used, what happened, reason, carried on.  (whether it was practised)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "whether it was used",
-     "keys": [
-      "whether",
-      "used"
-     ],
-     "need": 2,
-     "q": "Agreed, practised, what happened, reason, carried on."
+     "q": "Agreed, practised, what happened, reason, carried on.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "whether it was used"
     },
     {
-     "accept": "what signal was agreed",
-     "keys": [
-      "signal",
-      "agreed"
-     ],
-     "need": 2,
-     "q": "Practised, used, what happened, reason, carried on."
+     "q": "Practised, used, what happened, reason, carried on.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "what signal was agreed"
     },
     {
-     "accept": "what you did when it came",
-     "q": "Agreed, practised, used, reason, carried on."
+     "q": "Agreed, practised, used, reason, carried on.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "what you did when it came"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

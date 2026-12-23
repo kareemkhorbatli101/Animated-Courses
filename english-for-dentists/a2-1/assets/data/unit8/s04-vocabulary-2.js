@@ -59,36 +59,20 @@ DENT.page("u8-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 8 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write C for a sentence that gives the patient a choice and T for one that tells them something.",
    "instruction": "Then say how many of each you used with your last nervous patient. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "T",
-     "q": "I am going to do this very slowly."
-    },
-    {
-     "accept": "C",
-     "q": "Shall I tell you first, or just do it?"
-    },
-    {
-     "accept": "T",
-     "q": "Nothing is going to hurt in the next ten minutes."
-    },
-    {
-     "accept": "C",
-     "q": "Would you rather come when the practice is quiet?"
-    },
-    {
-     "accept": "C",
-     "q": "Would you rather sit up or lie back?"
-    },
-    {
-     "accept": "T",
-     "q": "I am not going to use the drill today."
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> I am going to do this very slowly. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Shall I tell you first, or just do it? <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Nothing is going to hurt in the next ten minutes. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Would you rather come when the practice is quiet? <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Would you rather sit up or lie back? <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> I am not going to use the drill today. <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "T",
+    "2": "C",
+    "3": "T",
+    "4": "C",
+    "5": "C",
+    "6": "T"
+   }
   }
  ]
 });

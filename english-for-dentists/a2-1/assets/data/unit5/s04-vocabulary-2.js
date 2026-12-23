@@ -59,36 +59,20 @@ DENT.page("u5-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 5 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write A for something said before the treatment and D for something said during it.",
    "instruction": "Then say which of these your own practice says, and which it never says. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "D",
-     "q": "We are about halfway. Tell me if you feel anything."
-    },
-    {
-     "accept": "A",
-     "q": "Lift your left hand, like this. Try it once."
-    },
-    {
-     "accept": "D",
-     "q": "Would you like a break for a moment?"
-    },
-    {
-     "accept": "A",
-     "q": "I will stop as soon as I see it."
-    },
-    {
-     "accept": "A",
-     "q": "Let us agree a signal before I start."
-    },
-    {
-     "accept": "D",
-     "q": "Are you all right to carry on?"
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> We are about halfway. Tell me if you feel anything. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Lift your left hand, like this. Try it once. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Would you like a break for a moment? <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> I will stop as soon as I see it. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Let us agree a signal before I start. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> Are you all right to carry on? <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "D",
+    "2": "A",
+    "3": "D",
+    "4": "A",
+    "5": "A",
+    "6": "D"
+   }
   }
  ]
 });

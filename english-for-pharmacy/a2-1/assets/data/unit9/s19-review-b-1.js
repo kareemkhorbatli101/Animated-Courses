@@ -585,23 +585,19 @@ PHRM.page("u9-s19", {
    "id": "c11",
    "ref": "17.5",
    "bookRef": "Unit 9 · 17.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write one short sentence for this question.",
    "instruction": "Write one short sentence for this question.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Leave a message, and the pharmacy will put it through to the dispensary.",
-     "keys": [
-      "Leave",
-      "message",
-      "pharmacy",
-      "through",
-      "dispensary"
-     ],
-     "need": 3,
-     "q": "What does the notice say to do for a refill?"
+     "q": "What does the notice say to do for a refill?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Leave a message, and the pharmacy will put it through to the dispensary."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c12",

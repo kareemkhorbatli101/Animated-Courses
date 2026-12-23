@@ -289,40 +289,37 @@ PHRM.page("u9-s07", {
    "id": "c7",
    "ref": "6.5",
    "bookRef": "Unit 9 · 6.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the answer in your notebook.",
    "instruction": "Write the answer in your notebook.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "555 0142, extension 3",
-     "keys": [
-      "extension"
-     ],
-     "need": 1,
-     "q": "Write the call-back number and the extension."
+     "q": "Write the call-back number and the extension.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "555 0142, extension 3"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",
    "ref": "6.6",
    "bookRef": "Unit 9 · 6.6",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the answer in your notebook.",
    "instruction": "Write the answer in your notebook.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Transfer the prescription to the pharmacy on Oak Street.",
-     "keys": [
-      "Transfer",
-      "prescription",
-      "pharmacy",
-      "Street"
-     ],
-     "need": 2,
-     "q": "Write the second thing Dr. Alvarez wants."
+     "q": "Write the second thing Dr. Alvarez wants.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Transfer the prescription to the pharmacy on Oak Street."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",

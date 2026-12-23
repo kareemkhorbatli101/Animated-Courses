@@ -291,91 +291,79 @@ DENT.page("u4-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 4 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  What is every surface named by?  (what it faces) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "palatal",
-     "q": "Which term is used only in the upper arch?"
+     "q": "Which term is used only in the upper arch?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "palatal"
     },
     {
-     "accept": "the midline",
-     "q": "What are mesial and distal measured from?"
+     "q": "What are mesial and distal measured from?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the midline"
     },
     {
-     "accept": "the curve of the arch",
-     "keys": [
-      "curve",
-      "arch"
-     ],
-     "need": 2,
-     "q": "Along what are they measured?"
+     "q": "Along what are they measured?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the curve of the arch"
     },
     {
-     "accept": "there is almost no area to it",
-     "keys": [
-      "there",
-      "almost",
-      "area"
-     ],
-     "need": 3,
-     "q": "Why does an incisor have an edge rather than a surface?"
+     "q": "Why does an incisor have an edge rather than a surface?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "there is almost no area to it"
     },
     {
-     "accept": "on a radiograph",
-     "q": "Where is interproximal caries often found first?"
+     "q": "Where is interproximal caries often found first?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "on a radiograph"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 4 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer Dr Nilsen’s questions as Leila does.",
    "instruction": "Example:  “What does buccal face?”  (the cheek)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "there is no palate below",
-     "keys": [
-      "there",
-      "palate",
-      "below"
-     ],
-     "need": 3,
-     "q": "“Why is palatal not used below?”"
+     "q": "“Why is palatal not used below?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "there is no palate below"
     },
     {
-     "accept": "it is less precise",
-     "keys": [
-      "less",
-      "precise"
-     ],
-     "need": 2,
-     "q": "“Is lingual wrong for an upper tooth?”"
+     "q": "“Is lingual wrong for an upper tooth?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it is less precise"
     },
     {
-     "accept": "it is measured along the curve of the arch",
-     "keys": [
-      "measured",
-      "along",
-      "curve",
-      "arch"
-     ],
-     "need": 4,
-     "q": "“Why does a second molar have a distal surface facing nothing?”"
+     "q": "“Why does a second molar have a distal surface facing nothing?”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "it is measured along the curve of the arch"
     },
     {
-     "accept": "nearly all of them",
-     "keys": [
-      "nearly",
-      "all"
-     ],
-     "need": 2,
-     "q": "“How many terms follow from the principle?”"
+     "q": "“How many terms follow from the principle?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "nearly all of them"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

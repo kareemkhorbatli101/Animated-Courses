@@ -171,43 +171,37 @@ PHRM2.page("u8-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 8 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that is not one of the groups of patients in each set.",
    "instruction": "Choose the word that is not one of the groups of patients in each set.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "excipient",
-     "keys": [
-      "excipient"
-     ],
-     "need": 1,
-     "q": "a) pediatric     b) geriatric     c) excipient     d) neonate"
+     "q": "a) pediatric     b) geriatric     c) excipient     d) neonate",
+     "minWords": 1,
+     "rows": 2,
+     "model": "excipient"
     },
     {
-     "accept": "capacity",
-     "keys": [
-      "capacity"
-     ],
-     "need": 1,
-     "q": "a) capacity     b) adolescent     c) neonate     d) pediatric"
+     "q": "a) capacity     b) adolescent     c) neonate     d) pediatric",
+     "minWords": 1,
+     "rows": 2,
+     "model": "capacity"
     },
     {
-     "accept": "guardian",
-     "keys": [
-      "guardian"
-     ],
-     "need": 1,
-     "q": "a) adolescent     b) neonate     c) geriatric     d) guardian"
+     "q": "a) adolescent     b) neonate     c) geriatric     d) guardian",
+     "minWords": 1,
+     "rows": 2,
+     "model": "guardian"
     },
     {
-     "accept": "lactation",
-     "keys": [
-      "lactation"
-     ],
-     "need": 1,
-     "q": "a) neonate     b) geriatric     c) lactation     d) adolescent"
+     "q": "a) neonate     b) geriatric     c) lactation     d) adolescent",
+     "minWords": 1,
+     "rows": 2,
+     "model": "lactation"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -296,62 +290,37 @@ PHRM2.page("u8-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 8 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the four ward sentences.",
    "instruction": "Correct the mistake in each of the four ward sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "If the ward is busy, you must check the dose band twice, because it is a hospital rule.",
-     "keys": [
-      "ward",
-      "busy",
-      "check",
-      "dose",
-      "band",
-      "twice"
-     ],
-     "need": 3,
-     "q": "If the ward is busy, you should check the dose band twice, because it is a hospital rule."
+     "q": "If the ward is busy, you should check the dose band twice, because it is a hospital rule.",
+     "minWords": 6,
+     "rows": 2,
+     "model": "If the ward is busy, you must check the dose band twice, because it is a hospital rule."
     },
     {
-     "accept": "If the child's weight changes, we will calculate by weight again.",
-     "keys": [
-      "child's",
-      "weight",
-      "changes",
-      "calculate",
-      "again"
-     ],
-     "need": 3,
-     "q": "If the child's weight will change, we will calculate by weight again."
+     "q": "If the child's weight will change, we will calculate by weight again.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "If the child's weight changes, we will calculate by weight again."
     },
     {
-     "accept": "Hannah Kessler labels the bottle in large print to avoid mistakes at home.",
-     "keys": [
-      "Hannah",
-      "Kessler",
-      "labels",
-      "bottle",
-      "large",
-      "print"
-     ],
-     "need": 3,
-     "q": "Hannah Kessler labels the bottle in large print for to avoid mistakes at home."
+     "q": "Hannah Kessler labels the bottle in large print for to avoid mistakes at home.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Hannah Kessler labels the bottle in large print to avoid mistakes at home."
     },
     {
-     "accept": "A sprinkle on food is easier to give than a tablet to a young child.",
-     "keys": [
-      "sprinkle",
-      "food",
-      "easier",
-      "give",
-      "than",
-      "tablet"
-     ],
-     "need": 3,
-     "q": "A sprinkle on food is more easier to give than a tablet to a young child."
+     "q": "A sprinkle on food is more easier to give than a tablet to a young child.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "A sprinkle on food is easier to give than a tablet to a young child."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

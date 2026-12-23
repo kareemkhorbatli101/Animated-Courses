@@ -276,49 +276,31 @@ PHRM.page("u2-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 2 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the three questions.",
    "instruction": "Write short answers to the three questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "She is three years old, and she weighs fourteen kilograms.",
-     "keys": [
-      "three",
-      "years",
-      "weighs",
-      "fourteen",
-      "kilograms"
-     ],
-     "need": 3,
-     "q": "How old is the father's daughter, and how much does she weigh?"
+     "q": "How old is the father's daughter, and how much does she weigh?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "She is three years old, and she weighs fourteen kilograms."
     },
     {
-     "accept": "Because her mother has got a rash from a similar medicine, so the family may have an allergy.",
-     "keys": [
-      "Because",
-      "mother",
-      "rash",
-      "similar",
-      "medicine",
-      "family"
-     ],
-     "need": 3,
-     "q": "Why does the writer ask about allergies?"
+     "q": "Why does the writer ask about allergies?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "Because her mother has got a rash from a similar medicine, so the family may have an allergy."
     },
     {
-     "accept": "The writer wants customers to wait patiently and to give their date of birth, their weight, and their allergies, because these details keep them safe.",
-     "keys": [
-      "writer",
-      "wants",
-      "customers",
-      "wait",
-      "patiently",
-      "give"
-     ],
-     "need": 3,
-     "q": "What does the writer want customers to do at the end of the post?"
+     "q": "What does the writer want customers to do at the end of the post?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The writer wants customers to wait patiently and to give their date of birth, their weight, and their allergies, because these details keep them safe."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

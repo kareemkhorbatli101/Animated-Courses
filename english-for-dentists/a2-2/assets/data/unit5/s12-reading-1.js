@@ -144,111 +144,85 @@ DENT.page("u5-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 5 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How many purposes are named?  (four, or five with the syringe)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "to hold the cheek or tongue away",
-     "keys": [
-      "hold",
-      "cheek",
-      "tongue",
-      "away"
-     ],
-     "need": 4,
-     "q": "What is the second use of a mouth mirror?"
+     "q": "What is the second use of a mouth mirror?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "to hold the cheek or tongue away"
     },
     {
-     "accept": "a sharp instrument would cut the tissue",
-     "keys": [
-      "sharp",
-      "instrument",
-      "would",
-      "cut",
-      "tissue"
-     ],
-     "need": 5,
-     "q": "Why is a periodontal probe blunt?"
+     "q": "Why is a periodontal probe blunt?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a sharp instrument would cut the tissue"
     },
     {
-     "accept": "control",
-     "q": "Why does a hand excavator survive beside a handpiece?"
+     "q": "Why does a hand excavator survive beside a handpiece?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "control"
     },
     {
-     "accept": "whatever it touches",
-     "keys": [
-      "whatever",
-      "touches"
-     ],
-     "need": 2,
-     "q": "What does a bur remove?"
+     "q": "What does a bur remove?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "whatever it touches"
     },
     {
-     "accept": "three",
-     "q": "How many of the eight names record what the instrument does?"
+     "q": "How many of the eight names record what the instrument does?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "three"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 5 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in eight words or fewer.",
    "instruction": "Then say which of these statements your own clinic would put differently.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — it takes a plural verb",
-     "keys": [
-      "false",
-      "—",
-      "takes",
-      "plural",
-      "verb"
-     ],
-     "need": 5,
-     "q": "Tweezers takes a singular verb."
+     "q": "Tweezers takes a singular verb.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it takes a plural verb"
     },
     {
-     "accept": "false — it also holds the cheek away",
-     "keys": [
-      "false",
-      "—",
-      "also",
-      "holds",
-      "cheek",
-      "away"
-     ],
-     "need": 6,
-     "q": "A mouth mirror has only one use."
+     "q": "A mouth mirror has only one use.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it also holds the cheek away"
     },
     {
-     "accept": "false — it is sharp",
-     "keys": [
-      "false",
-      "—",
-      "sharp"
-     ],
-     "need": 3,
-     "q": "An ordinary probe is blunt."
+     "q": "An ordinary probe is blunt.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "false — it is sharp"
     },
     {
-     "accept": "true",
-     "q": "An excavator removes only what is soft."
+     "q": "An excavator removes only what is soft.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — it is named for the hand",
-     "keys": [
-      "false",
-      "—",
-      "named",
-      "hand"
-     ],
-     "need": 4,
-     "q": "A handpiece is named for what it does."
+     "q": "A handpiece is named for what it does.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it is named for the hand"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

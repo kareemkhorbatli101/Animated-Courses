@@ -460,36 +460,25 @@ PHRM.page("u9-s10", {
    "id": "c10",
    "ref": "9.5",
    "bookRef": "Unit 9 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions about the protocol.",
    "instruction": "Write short answers to the two questions about the protocol.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The name, the phone number, and the reason for the call.",
-     "keys": [
-      "name",
-      "phone",
-      "number",
-      "reason",
-      "call"
-     ],
-     "need": 3,
-     "q": "Which three things does the protocol tell staff to write on the message pad?"
+     "q": "Which three things does the protocol tell staff to write on the message pad?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The name, the phone number, and the reason for the call."
     },
     {
-     "accept": "A patient in the waiting area can hear the call, so the call is not private.",
-     "keys": [
-      "patient",
-      "waiting",
-      "area",
-      "hear",
-      "call",
-      "private"
-     ],
-     "need": 3,
-     "q": "Why does the protocol say 'Do not use the speakerphone'? Use two sentences from the text."
+     "q": "Why does the protocol say 'Do not use the speakerphone'? Use two sentences from the text.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "A patient in the waiting area can hear the call, so the call is not private."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",
@@ -524,24 +513,19 @@ PHRM.page("u9-s10", {
    "id": "c12",
    "ref": "9.6",
    "bookRef": "Unit 9 · 9.6",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and scan for numbers: write the three numbers in the protocol.",
    "instruction": "Read and scan for numbers: write the three numbers in the protocol.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Three: staff answer the phone within three rings. 12: the dispensary extension for transfers. 5 o'clock: the call-back time, before 5 o'clock today.",
-     "keys": [
-      "Three",
-      "staff",
-      "answer",
-      "phone",
-      "within",
-      "three"
-     ],
-     "need": 3,
-     "q": "Strategy box: scan for numbers, then read the sentence around each number. Write each number and what it is for."
+     "q": "Strategy box: scan for numbers, then read the sentence around each number. Write each number and what it is for.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Three: staff answer the phone within three rings. 12: the dispensary extension for transfers. 5 o'clock: the call-back time, before 5 o'clock today."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c13",

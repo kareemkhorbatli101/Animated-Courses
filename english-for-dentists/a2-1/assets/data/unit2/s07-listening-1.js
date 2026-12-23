@@ -373,32 +373,37 @@ DENT.page("u2-s07", {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 2 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  How many teeth are missing?  (none)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the lower right",
-     "keys": [
-      "lower",
-      "right"
-     ],
-     "need": 2,
-     "q": "Where is the filling?"
+     "q": "Where is the filling?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the lower right"
     },
     {
-     "accept": "no",
-     "q": "Is the filling broken?"
+     "q": "Is the filling broken?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "plaque",
-     "q": "What is along the gum?"
+     "q": "What is along the gum?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "plaque"
     },
     {
-     "accept": "a little",
-     "q": "Was the cold air sore?"
+     "q": "Was the cold air sore?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a little"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

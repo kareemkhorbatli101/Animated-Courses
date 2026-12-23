@@ -202,89 +202,49 @@ PHRM2.page("u4-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 4 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each sentence about the passive, first conditiona",
    "instruction": "Correct the mistake in each sentence about the passive, first conditional, unless, so, or neither.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "A lower dose is recommended unless kidney function is checked.",
-     "keys": [
-      "lower",
-      "dose",
-      "recommended",
-      "unless",
-      "kidney",
-      "function"
-     ],
-     "need": 3,
-     "q": "A lower dose are recommended unless kidney function is checked."
+     "q": "A lower dose are recommended unless kidney function is checked.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "A lower dose is recommended unless kidney function is checked."
     },
     {
-     "accept": "If a warning sign appears, the patient should seek advice.",
-     "keys": [
-      "warning",
-      "sign",
-      "appears",
-      "patient",
-      "seek",
-      "advice"
-     ],
-     "need": 3,
-     "q": "If a warning sign appear, the patient should seek advice."
+     "q": "If a warning sign appear, the patient should seek advice.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "If a warning sign appears, the patient should seek advice."
     },
     {
-     "accept": "Unless the patient reports a hidden ingredient, the pharmacist cannot check.",
-     "keys": [
-      "Unless",
-      "patient",
-      "reports",
-      "hidden",
-      "ingredient",
-      "pharmacist"
-     ],
-     "need": 3,
-     "q": "Unless the patient report a hidden ingredient, the pharmacist cannot check."
+     "q": "Unless the patient report a hidden ingredient, the pharmacist cannot check.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Unless the patient reports a hidden ingredient, the pharmacist cannot check."
     },
     {
-     "accept": "The patient should not double up, so the pharmacist should not ignore a warning sign.",
-     "keys": [
-      "patient",
-      "double",
-      "pharmacist",
-      "ignore",
-      "warning",
-      "sign"
-     ],
-     "need": 3,
-     "q": "The patient should not double up, so the pharmacist should not ignores a warning sign."
+     "q": "The patient should not double up, so the pharmacist should not ignores a warning sign.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "The patient should not double up, so the pharmacist should not ignore a warning sign."
     },
     {
-     "accept": "Neither the patient nor the pharmacist should ignore a hidden ingredient.",
-     "keys": [
-      "Neither",
-      "patient",
-      "pharmacist",
-      "ignore",
-      "hidden",
-      "ingredient"
-     ],
-     "need": 3,
-     "q": "Neither the patient nor the pharmacist should ignores a hidden ingredient."
+     "q": "Neither the patient nor the pharmacist should ignores a hidden ingredient.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Neither the patient nor the pharmacist should ignore a hidden ingredient."
     },
     {
-     "accept": "A food interaction is not recommended with a dairy product and an iron tablet.",
-     "keys": [
-      "food",
-      "interaction",
-      "recommended",
-      "dairy",
-      "product",
-      "iron"
-     ],
-     "need": 3,
-     "q": "A food interaction is not recommend with a dairy product and an iron tablet."
+     "q": "A food interaction is not recommend with a dairy product and an iron tablet.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "A food interaction is not recommended with a dairy product and an iron tablet."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

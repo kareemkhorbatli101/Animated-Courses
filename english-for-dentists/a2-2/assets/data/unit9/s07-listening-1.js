@@ -297,89 +297,79 @@ DENT.page("u9-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 9 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  What does Leila see on the lower six?  (a dark area on the distal surface) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the mineral has gone",
-     "keys": [
-      "mineral",
-      "has",
-      "gone"
-     ],
-     "need": 3,
-     "q": "Why is the area dark?"
+     "q": "Why is the area dark?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the mineral has gone"
     },
     {
-     "accept": "less of it is absorbed",
-     "keys": [
-      "less",
-      "absorbed"
-     ],
-     "need": 2,
-     "q": "What does missing mineral do to the beam?"
+     "q": "What does missing mineral do to the beam?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "less of it is absorbed"
     },
     {
-     "accept": "it absorbs almost all of the beam",
-     "keys": [
-      "absorbs",
-      "almost",
-      "all",
-      "beam"
-     ],
-     "need": 4,
-     "q": "Why is metal white?"
+     "q": "Why is metal white?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it absorbs almost all of the beam"
     },
     {
-     "accept": "a bitewing",
-     "q": "Which film is taken for caries between two molars?"
+     "q": "Which film is taken for caries between two molars?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a bitewing"
     },
     {
-     "accept": "the question",
-     "q": "What does the film follow?"
+     "q": "What does the film follow?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the question"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 9 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer Dr Nilsen’s questions as Leila does.",
    "instruction": "Example:  “Why is the lesion dark?”  (the mineral has gone)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it absorbs a great deal of the beam",
-     "keys": [
-      "absorbs",
-      "great",
-      "deal",
-      "beam"
-     ],
-     "need": 4,
-     "q": "“Why is enamel light?”"
+     "q": "“Why is enamel light?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it absorbs a great deal of the beam"
     },
     {
-     "accept": "nothing gets past it to report on",
-     "keys": [
-      "nothing",
-      "gets",
-      "past",
-      "report"
-     ],
-     "need": 4,
-     "q": "“Why does a filling hide what is under it?”"
+     "q": "“Why does a filling hide what is under it?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "nothing gets past it to report on"
     },
     {
-     "accept": "a periapical",
-     "q": "“Which film reaches the apex?”"
+     "q": "“Which film reaches the apex?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a periapical"
     },
     {
-     "accept": "the question",
-     "q": "“What does the film follow?”"
+     "q": "“What does the film follow?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the question"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

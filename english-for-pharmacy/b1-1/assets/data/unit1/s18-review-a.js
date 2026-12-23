@@ -171,44 +171,37 @@ PHRM2.page("u1-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 1 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the odd word in each set: self-care products, dose changes, durat",
    "instruction": "Choose the odd word in each set: self-care products, dose changes, duration words, blood pressure medicines.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "anticoagulant",
-     "keys": [
-      "anticoagulant"
-     ],
-     "need": 1,
-     "q": "a) melatonin     b) anticoagulant     c) echinacea     d) probiotic"
+     "q": "a) melatonin     b) anticoagulant     c) echinacea     d) probiotic",
+     "minWords": 1,
+     "rows": 2,
+     "model": "anticoagulant"
     },
     {
-     "accept": "first dose",
-     "keys": [
-      "first",
-      "dose"
-     ],
-     "need": 1,
-     "q": "a) first dose     b) reduce the dose     c) increase the dose     d) titrate"
+     "q": "a) first dose     b) reduce the dose     c) increase the dose     d) titrate",
+     "minWords": 1,
+     "rows": 2,
+     "model": "first dose"
     },
     {
-     "accept": "overdose",
-     "keys": [
-      "overdose"
-     ],
-     "need": 1,
-     "q": "a) duration     b) long-term     c) short-term     d) overdose"
+     "q": "a) duration     b) long-term     c) short-term     d) overdose",
+     "minWords": 1,
+     "rows": 2,
+     "model": "overdose"
     },
     {
-     "accept": "antifungal",
-     "keys": [
-      "antifungal"
-     ],
-     "need": 1,
-     "q": "a) ACE inhibitor     b) antifungal     c) beta blocker     d) diuretic"
+     "q": "a) ACE inhibitor     b) antifungal     c) beta blocker     d) diuretic",
+     "minWords": 1,
+     "rows": 2,
+     "model": "antifungal"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -297,63 +290,37 @@ PHRM2.page("u1-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 1 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the four sentences.",
    "instruction": "Correct the mistake in each of the four sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I started the echinacea last winter. Use the past simple with a finished time.",
-     "keys": [
-      "started",
-      "echinacea",
-      "last",
-      "winter",
-      "past",
-      "simple"
-     ],
-     "need": 3,
-     "q": "I have started the echinacea last winter."
+     "q": "I have started the echinacea last winter.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "I started the echinacea last winter. Use the past simple with a finished time."
     },
     {
-     "accept": "Mrs. Thompson has taken the water pill since last March. Use since for a point in time.",
-     "keys": [
-      "Thompson",
-      "taken",
-      "water",
-      "pill",
-      "since",
-      "last"
-     ],
-     "need": 3,
-     "q": "Mrs. Thompson has taken the water pill for last March."
+     "q": "Mrs. Thompson has taken the water pill for last March.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Mrs. Thompson has taken the water pill since last March. Use since for a point in time."
     },
     {
-     "accept": "How long have you taken the statin? Put the auxiliary before the subject.",
-     "keys": [
-      "long",
-      "taken",
-      "statin",
-      "auxiliary",
-      "before",
-      "subject"
-     ],
-     "need": 3,
-     "q": "How long you have taken the statin?"
+     "q": "How long you have taken the statin?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "How long have you taken the statin? Put the auxiliary before the subject."
     },
     {
-     "accept": "Arthur Byrne has taken the glucosamine since 2019. Use the present perfect for a situation that continues now.",
-     "keys": [
-      "Arthur",
-      "Byrne",
-      "taken",
-      "glucosamine",
-      "since",
-      "present"
-     ],
-     "need": 3,
-     "q": "Arthur Byrne takes the glucosamine since 2019."
+     "q": "Arthur Byrne takes the glucosamine since 2019.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Arthur Byrne has taken the glucosamine since 2019. Use the present perfect for a situation that continues now."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

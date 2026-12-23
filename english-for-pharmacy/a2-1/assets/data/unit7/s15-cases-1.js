@@ -78,76 +78,43 @@ PHRM.page("u7-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 7 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions about Mrs. Thompson's hard copy in your group.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The letter U is the abbreviation for units. The problem is the error-prone abbreviation in the Sig. The word units is written in full.",
-     "keys": [
-      "letter",
-      "abbreviation",
-      "units",
-      "problem",
-      "error-prone",
-      "word"
-     ],
-     "need": 3,
-     "q": "What does the letter U in the Sig stand for, and what is the problem?"
+     "q": "What does the letter U in the Sig stand for, and what is the problem?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The letter U is the abbreviation for units. The problem is the error-prone abbreviation in the Sig. The word units is written in full."
     },
     {
-     "accept": "Complete: the date written, the prescriber's signature, the Rx number, the Qty, the day supply, and the lot number and expiration date on the vial. The Sig is the field with the problem.",
-     "keys": [
-      "Complete",
-      "date",
-      "written",
-      "prescriber's",
-      "signature",
-      "number"
-     ],
-     "need": 3,
-     "q": "Which fields on the hard copy are complete?"
+     "q": "Which fields on the hard copy are complete?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Complete: the date written, the prescriber's signature, the Rx number, the Qty, the day supply, and the lot number and expiration date on the vial. The Sig is the field with the problem."
     },
     {
-     "accept": "Luis wants to fill the prescription today. His reason is that the number and the frequency look clear to him.",
-     "keys": [
-      "Luis",
-      "wants",
-      "fill",
-      "prescription",
-      "today",
-      "reason"
-     ],
-     "need": 3,
-     "q": "What does Luis Ferreira want to do, and what is his reason?"
+     "q": "What does Luis Ferreira want to do, and what is his reason?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Luis wants to fill the prescription today. His reason is that the number and the frequency look clear to him."
     },
     {
-     "accept": "Defensible: the pharmacist talks to Luis first, then contacts Dr. Alvarez's office for a new hard copy with the word units. Also defensible: the pharmacist takes a verbal clarification, documents the call, initials the hard copy, and fills it. Not defensible: the technician changes the Sig alone.",
-     "keys": [
-      "Defensible",
-      "pharmacist",
-      "talks",
-      "Luis",
-      "first",
-      "then"
-     ],
-     "need": 3,
-     "q": "What do you do first, and who do you contact?"
+     "q": "What do you do first, and who do you contact?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: the pharmacist talks to Luis first, then contacts Dr. Alvarez's office for a new hard copy with the word units. Also defensible: the pharmacist takes a verbal clarification, documents the call, initials the hard copy, and fills it. Not defensible: the technician changes the Sig alone."
     },
     {
-     "accept": "Defensible: \"Your hard copy has one unclear direction, so I am checking it with Dr. Alvarez's office. The wait is about 15 minutes, and I will call you.\" Also defensible: keeping the prescription and phoning her when it is ready.",
-     "keys": [
-      "Defensible",
-      "hard",
-      "copy",
-      "unclear",
-      "direction",
-      "checking"
-     ],
-     "need": 3,
-     "q": "What do you say to Mrs. Thompson about the wait? Give two sentences and one reason."
+     "q": "What do you say to Mrs. Thompson about the wait? Give two sentences and one reason.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: \"Your hard copy has one unclear direction, so I am checking it with Dr. Alvarez's office. The wait is about 15 minutes, and I will call you.\" Also defensible: keeping the prescription and phoning her when it is ready."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -187,75 +154,43 @@ PHRM.page("u7-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 7 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions about the child's e-prescription with your partner.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The child's weight is missing. The e-prescription has no weight, so the dose by weight is not checked.",
-     "keys": [
-      "child's",
-      "weight",
-      "missing",
-      "e-prescription",
-      "dose",
-      "checked"
-     ],
-     "need": 3,
-     "q": "What is missing from this e-prescription?"
+     "q": "What is missing from this e-prescription?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The child's weight is missing. The e-prescription has no weight, so the dose by weight is not checked."
     },
     {
-     "accept": "The Qty is a 150 mL bottle. The day supply is 10 days. There are no refills left.",
-     "keys": [
-      "bottle",
-      "supply",
-      "days",
-      "refills",
-      "left"
-     ],
-     "need": 3,
-     "q": "What is the Qty, and what is the day supply?"
+     "q": "What is the Qty, and what is the day supply?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "The Qty is a 150 mL bottle. The day supply is 10 days. There are no refills left."
     },
     {
-     "accept": "The dose by weight needs the child's weight. The Sig says 5 mL three times a day, and the pharmacy cannot check that dose against the maximum in 24 hours without the weight.",
-     "keys": [
-      "dose",
-      "weight",
-      "needs",
-      "child's",
-      "says",
-      "three"
-     ],
-     "need": 3,
-     "q": "Why can't the pharmacy check the dose by weight today?"
+     "q": "Why can't the pharmacy check the dose by weight today?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The dose by weight needs the child's weight. The Sig says 5 mL three times a day, and the pharmacy cannot check that dose against the maximum in 24 hours without the weight."
     },
     {
-     "accept": "Defensible: \"What is the child's weight, and do you want 5 mL three times a day for a 4-year-old?\" Also defensible: asking for the weight and a new e-prescription with the weight on it.",
-     "keys": [
-      "Defensible",
-      "child's",
-      "weight",
-      "want",
-      "three",
-      "times"
-     ],
-     "need": 3,
-     "q": "What do you ask the prescriber's office? Give one clear question."
+     "q": "What do you ask the prescriber's office? Give one clear question.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: \"What is the child's weight, and do you want 5 mL three times a day for a 4-year-old?\" Also defensible: asking for the weight and a new e-prescription with the weight on it."
     },
     {
-     "accept": "Defensible: \"This e-prescription has no weight for your child, so I am checking the dose with Dr. Lindqvist. Please wait about 10 minutes, and then I will show you the dose and the oral syringe.\" Also defensible: asking her to weigh the child and to come back today.",
-     "keys": [
-      "Defensible",
-      "e-prescription",
-      "weight",
-      "child",
-      "checking",
-      "dose"
-     ],
-     "need": 3,
-     "q": "What do you say to Claire Dubois at the counter? Give three sentences."
+     "q": "What do you say to Claire Dubois at the counter? Give three sentences.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: \"This e-prescription has no weight for your child, so I am checking the dose with Dr. Lindqvist. Please wait about 10 minutes, and then I will show you the dose and the oral syringe.\" Also defensible: asking her to weigh the child and to come back today."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

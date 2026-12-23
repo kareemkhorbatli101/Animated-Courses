@@ -40,81 +40,61 @@ PHRM2.page("u4-s11", {
    "id": "c1",
    "ref": "10.1",
    "bookRef": "Unit 4 · 10.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the eight cells in the risk-flag summary.",
    "instruction": "Complete the eight cells in the risk-flag summary.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "separate by two hours",
-     "keys": [
-      "separate",
-      "hours"
-     ],
-     "need": 1,
-     "q": "Calcium supplement + iron tablet"
+     "q": "Calcium supplement + iron tablet",
+     "minWords": 1,
+     "rows": 2,
+     "model": "separate by two hours"
     },
     {
-     "accept": "bleeding risk",
-     "keys": [
-      "bleeding",
-      "risk"
-     ],
-     "need": 1,
-     "q": "NSAID + stomach ulcer"
+     "q": "NSAID + stomach ulcer",
+     "minWords": 1,
+     "rows": 2,
+     "model": "bleeding risk"
     },
     {
-     "accept": "serotonin syndrome",
-     "keys": [
-      "serotonin",
-      "syndrome"
-     ],
-     "need": 1,
-     "q": "SSRI + St. John's wort"
+     "q": "SSRI + St. John's wort",
+     "minWords": 1,
+     "rows": 2,
+     "model": "serotonin syndrome"
     },
     {
-     "accept": "leave a gap",
-     "keys": [
-      "leave"
-     ],
-     "need": 1,
-     "q": "Antibiotic + dairy product"
+     "q": "Antibiotic + dairy product",
+     "minWords": 1,
+     "rows": 2,
+     "model": "leave a gap"
     },
     {
-     "accept": "duplicate therapy",
-     "keys": [
-      "duplicate",
-      "therapy"
-     ],
-     "need": 1,
-     "q": "Two medicines in one drug class"
+     "q": "Two medicines in one drug class",
+     "minWords": 1,
+     "rows": 2,
+     "model": "duplicate therapy"
     },
     {
-     "accept": "liver enzyme",
-     "keys": [
-      "liver",
-      "enzyme"
-     ],
-     "need": 1,
-     "q": "Patient with liver condition"
+     "q": "Patient with liver condition",
+     "minWords": 1,
+     "rows": 2,
+     "model": "liver enzyme"
     },
     {
-     "accept": "driving",
-     "keys": [
-      "driving"
-     ],
-     "need": 1,
-     "q": "Medicine causes drowsiness"
+     "q": "Medicine causes drowsiness",
+     "minWords": 1,
+     "rows": 2,
+     "model": "driving"
     },
     {
-     "accept": "protective clothing",
-     "keys": [
-      "protective",
-      "clothing"
-     ],
-     "need": 1,
-     "q": "Sun-sensitive medicine"
+     "q": "Sun-sensitive medicine",
+     "minWords": 1,
+     "rows": 2,
+     "model": "protective clothing"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c2",

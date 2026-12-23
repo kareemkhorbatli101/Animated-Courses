@@ -297,116 +297,79 @@ DENT.page("u10-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 10 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  How many items are in the plan?  (four) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "whichever she can pay for",
-     "keys": [
-      "whichever",
-      "can",
-      "pay"
-     ],
-     "need": 3,
-     "q": "What was Daniel’s first answer about the order?"
+     "q": "What was Daniel’s first answer about the order?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "whichever she can pay for"
     },
     {
-     "accept": "the pain, and it is extensive",
-     "keys": [
-      "pain",
-      "extensive"
-     ],
-     "need": 2,
-     "q": "What comes first, and why?"
+     "q": "What comes first, and why?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the pain, and it is extensive"
     },
     {
-     "accept": "the periodontal treatment",
-     "keys": [
-      "periodontal",
-      "treatment"
-     ],
-     "need": 2,
-     "q": "What comes second?"
+     "q": "What comes second?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the periodontal treatment"
     },
     {
-     "accept": "fourth",
-     "q": "Where does the front tooth come?"
+     "q": "Where does the front tooth come?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "fourth"
     },
     {
-     "accept": "how long each item takes, and the cost",
-     "keys": [
-      "long",
-      "each",
-      "item",
-      "takes",
-      "cost"
-     ],
-     "need": 5,
-     "q": "What two things were missing from the plan?"
+     "q": "What two things were missing from the plan?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "how long each item takes, and the cost"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 10 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the reason for each item’s place in the order.",
    "instruction": "Example:  the lower left six, first  (she is in pain, and the lesion is extensive)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it is progressing while we wait",
-     "keys": [
-      "progressing",
-      "while",
-      "wait"
-     ],
-     "need": 3,
-     "q": "the periodontal treatment, second"
+     "q": "the periodontal treatment, second",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it is progressing while we wait"
     },
     {
-     "accept": "fluoride holds them, and six months will show whether they moved",
-     "keys": [
-      "fluoride",
-      "holds",
-      "six",
-      "months",
-      "will",
-      "show",
-      "whether",
-      "moved"
-     ],
-     "need": 8,
-     "q": "the two slight lesions, third"
+     "q": "the two slight lesions, third",
+     "minWords": 3,
+     "rows": 2,
+     "model": "fluoride holds them, and six months will show whether they moved"
     },
     {
-     "accept": "it is appearance, and nothing is being lost by waiting",
-     "keys": [
-      "appearance",
-      "nothing",
-      "being",
-      "lost",
-      "waiting"
-     ],
-     "need": 5,
-     "q": "the front tooth, fourth"
+     "q": "the front tooth, fourth",
+     "minWords": 3,
+     "rows": 2,
+     "model": "it is appearance, and nothing is being lost by waiting"
     },
     {
-     "accept": "six months with bitewings, whether or not all four are done",
-     "keys": [
-      "six",
-      "months",
-      "bitewings",
-      "whether",
-      "all",
-      "four",
-      "done"
-     ],
-     "need": 7,
-     "q": "the recall"
+     "q": "the recall",
+     "minWords": 3,
+     "rows": 2,
+     "model": "six months with bitewings, whether or not all four are done"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

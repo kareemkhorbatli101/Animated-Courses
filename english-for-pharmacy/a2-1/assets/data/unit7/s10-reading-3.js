@@ -388,42 +388,31 @@ PHRM.page("u7-s10", {
    "id": "c8",
    "ref": "9.4",
    "bookRef": "Unit 7 · 9.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the three table rows about the SOP.",
    "instruction": "Complete the three table rows about the SOP.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "How to take the medicine.",
-     "keys": [
-      "take",
-      "medicine"
-     ],
-     "need": 1,
-     "q": "What does the Sig tell the patient?"
+     "q": "What does the Sig tell the patient?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How to take the medicine."
     },
     {
-     "accept": "Refills left.",
-     "keys": [
-      "Refills",
-      "left"
-     ],
-     "need": 1,
-     "q": "What must you check for refills?"
+     "q": "What must you check for refills?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Refills left."
     },
     {
-     "accept": "Because U can mean units, and the SOP says to clarify error-prone abbreviations before you Disp.",
-     "keys": [
-      "Because",
-      "mean",
-      "units",
-      "says",
-      "clarify",
-      "error-prone"
-     ],
-     "need": 3,
-     "q": "Why must the pharmacy technician call the prescriber before dispensing a handwritten order with U?"
+     "q": "Why must the pharmacy technician call the prescriber before dispensing a handwritten order with U?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Because U can mean units, and the SOP says to clarify error-prone abbreviations before you Disp."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",
@@ -458,22 +447,19 @@ PHRM.page("u7-s10", {
    "id": "c10",
    "ref": "9.5",
    "bookRef": "Unit 7 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer one question about scanning for abbreviations.",
    "instruction": "Read and answer one question about scanning for abbreviations.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Scanning for the specific abbreviations and numbers.",
-     "keys": [
-      "Scanning",
-      "specific",
-      "abbreviations",
-      "numbers"
-     ],
-     "need": 2,
-     "q": "What reading skill helps you find error-prone abbreviations quickly?"
+     "q": "What reading skill helps you find error-prone abbreviations quickly?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Scanning for the specific abbreviations and numbers."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

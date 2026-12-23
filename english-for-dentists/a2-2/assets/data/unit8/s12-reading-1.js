@@ -184,107 +184,85 @@ DENT.page("u8-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 8 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  What do the bacteria take from what the patient has eaten?  (sugar)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "demineralisation",
-     "q": "What is the loss of mineral from a surface called?"
+     "q": "What is the loss of mineral from a surface called?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "demineralisation"
     },
     {
-     "accept": "a white spot",
-     "keys": [
-      "white",
-      "spot"
-     ],
-     "need": 2,
-     "q": "What is the first thing that can be seen?"
+     "q": "What is the first thing that can be seen?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a white spot"
     },
     {
-     "accept": "saliva",
-     "q": "What returns mineral to the surface?"
+     "q": "What returns mineral to the surface?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "saliva"
     },
     {
-     "accept": "how often the acid arrives",
-     "keys": [
-      "often",
-      "acid",
-      "arrives"
-     ],
-     "need": 3,
-     "q": "What decides the outcome?"
+     "q": "What decides the outcome?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "how often the acid arrives"
     },
     {
-     "accept": "much of the crown",
-     "keys": [
-      "much",
-      "crown"
-     ],
-     "need": 2,
-     "q": "What does extensive caries reach?"
+     "q": "What does extensive caries reach?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "much of the crown"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 8 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in eight words or fewer.",
    "instruction": "Then say which of these your own textbook states differently.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — caries is a process",
-     "keys": [
-      "false",
-      "—",
-      "caries",
-      "process"
-     ],
-     "need": 4,
-     "q": "Caries is a hole in a tooth."
+     "q": "Caries is a hole in a tooth.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — caries is a process"
     },
     {
-     "accept": "false — the surface is still whole",
-     "keys": [
-      "false",
-      "—",
-      "surface",
-      "still",
-      "whole"
-     ],
-     "need": 5,
-     "q": "A white spot means the surface has broken."
+     "q": "A white spot means the surface has broken.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — the surface is still whole"
     },
     {
-     "accept": "true",
-     "q": "Remineralisation happens every day in every mouth."
+     "q": "Remineralisation happens every day in every mouth.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — how often the acid arrives",
-     "keys": [
-      "false",
-      "—",
-      "often",
-      "acid",
-      "arrives"
-     ],
-     "need": 5,
-     "q": "What decides the outcome is how much sugar there is."
+     "q": "What decides the outcome is how much sugar there is.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — how often the acid arrives"
     },
     {
-     "accept": "false — it is left alone",
-     "keys": [
-      "false",
-      "—",
-      "left",
-      "alone"
-     ],
-     "need": 4,
-     "q": "An arrested lesion needs a filling."
+     "q": "An arrested lesion needs a filling.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it is left alone"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

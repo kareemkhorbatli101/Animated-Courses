@@ -208,78 +208,49 @@ PHRM2.page("u7-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 7 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the six sentences about reporting verbs, ",
    "instruction": "Correct the mistake in each of the six sentences about reporting verbs, passive hedging and relative clauses.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The study found that the benefit is small.",
-     "keys": [
-      "study",
-      "found",
-      "benefit",
-      "small"
-     ],
-     "need": 2,
-     "q": "The study find that the benefit is small."
+     "q": "The study find that the benefit is small.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The study found that the benefit is small."
     },
     {
-     "accept": "A meta-analysis is thought to give a clearer answer.",
-     "keys": [
-      "meta-analysis",
-      "thought",
-      "give",
-      "clearer",
-      "answer"
-     ],
-     "need": 3,
-     "q": "A meta-analysis is think to give a clearer answer."
+     "q": "A meta-analysis is think to give a clearer answer.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "A meta-analysis is thought to give a clearer answer."
     },
     {
-     "accept": "The monograph, which summarizes the evidence, is on the formulary.",
-     "keys": [
-      "monograph",
-      "summarizes",
-      "evidence",
-      "formulary"
-     ],
-     "need": 2,
-     "q": "The monograph, that summarizes the evidence, is on the formulary."
+     "q": "The monograph, that summarizes the evidence, is on the formulary.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The monograph, which summarizes the evidence, is on the formulary."
     },
     {
-     "accept": "The authors conclude that the endpoint was reached.",
-     "keys": [
-      "authors",
-      "conclude",
-      "endpoint",
-      "reached"
-     ],
-     "need": 2,
-     "q": "The authors concludes that the endpoint was reached."
+     "q": "The authors concludes that the endpoint was reached.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The authors conclude that the endpoint was reached."
     },
     {
-     "accept": "This is the cohort study which followed 400 patients.",
-     "keys": [
-      "cohort",
-      "study",
-      "followed",
-      "patients"
-     ],
-     "need": 2,
-     "q": "This is the cohort study which it followed 400 patients."
+     "q": "This is the cohort study which it followed 400 patients.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "This is the cohort study which followed 400 patients."
     },
     {
-     "accept": "The evidence suggests that the risk may reduce.",
-     "keys": [
-      "evidence",
-      "suggests",
-      "risk",
-      "reduce"
-     ],
-     "need": 2,
-     "q": "The evidence suggest that the risk may reduces."
+     "q": "The evidence suggest that the risk may reduces.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The evidence suggests that the risk may reduce."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

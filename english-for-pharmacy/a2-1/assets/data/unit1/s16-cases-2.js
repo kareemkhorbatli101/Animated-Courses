@@ -60,75 +60,43 @@ PHRM.page("u1-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 1 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Read and answer the five questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Something for a cold. She points at the vitamins on the shelf.",
-     "keys": [
-      "Something",
-      "cold",
-      "points",
-      "vitamins",
-      "shelf"
-     ],
-     "need": 3,
-     "q": "What does Mrs. Thompson want?"
+     "q": "What does Mrs. Thompson want?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Something for a cold. She points at the vitamins on the shelf."
     },
     {
-     "accept": "She cannot find the prescription counter: the sign near the entrance is small, the line is long and the waiting area is full.",
-     "keys": [
-      "cannot",
-      "find",
-      "prescription",
-      "counter",
-      "sign",
-      "near"
-     ],
-     "need": 3,
-     "q": "What is the problem with the counter?"
+     "q": "What is the problem with the counter?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She cannot find the prescription counter: the sign near the entrance is small, the line is long and the waiting area is full."
     },
     {
-     "accept": "MODEL: she takes Mrs. Thompson to the pharmacist before anything is sold from the shelf.",
-     "keys": [
-      "MODEL",
-      "takes",
-      "Thompson",
-      "pharmacist",
-      "before",
-      "anything"
-     ],
-     "need": 3,
-     "q": "What does Priya decide to do first?"
+     "q": "What does Priya decide to do first?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "MODEL: she takes Mrs. Thompson to the pharmacist before anything is sold from the shelf."
     },
     {
-     "accept": "MODEL: 'Luis, I'm taking Mrs. Thompson to Dana - she takes several medicines, so the pharmacist should advise her. Can you keep the line moving?'",
-     "keys": [
-      "MODEL",
-      "Luis",
-      "taking",
-      "Thompson",
-      "Dana",
-      "takes"
-     ],
-     "need": 3,
-     "q": "What does Priya say to Luis?"
+     "q": "What does Priya say to Luis?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: 'Luis, I'm taking Mrs. Thompson to Dana - she takes several medicines, so the pharmacist should advise her. Can you keep the line moving?'"
     },
     {
-     "accept": "MODEL: so Luis knows the reason and can do the same next time, and so the team gives the patient one consistent message.",
-     "keys": [
-      "MODEL",
-      "Luis",
-      "knows",
-      "reason",
-      "same",
-      "next"
-     ],
-     "need": 3,
-     "q": "Why does Priya explain the decision to Luis?"
+     "q": "Why does Priya explain the decision to Luis?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: so Luis knows the reason and can do the same next time, and so the team gives the patient one consistent message."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

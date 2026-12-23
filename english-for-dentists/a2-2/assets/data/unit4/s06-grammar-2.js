@@ -153,85 +153,47 @@ DENT.page("u4-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 4 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each description as a definition, using which faces and is called.",
    "instruction": "One sentence each. Keep the passive. (0 is done for you: buccal: the cheek   (The surface which faces the cheek is called the buccal surface.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The surface of an upper tooth which faces the palate is called the palatal surface.",
-     "keys": [
-      "surface",
-      "upper",
-      "tooth",
-      "which",
-      "faces",
-      "palate",
-      "called",
-      "palatal",
-      "surface"
-     ],
-     "need": 9,
-     "q": "palatal: the palate, on an upper tooth"
+     "q": "palatal: the palate, on an upper tooth",
+     "minWords": 5,
+     "rows": 2,
+     "model": "The surface of an upper tooth which faces the palate is called the palatal surface."
     },
     {
-     "accept": "The surface which faces towards the midline is called the mesial surface.",
-     "keys": [
-      "surface",
-      "which",
-      "faces",
-      "towards",
-      "midline",
-      "called",
-      "mesial",
-      "surface"
-     ],
-     "need": 8,
-     "q": "mesial: towards the midline"
+     "q": "mesial: towards the midline",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The surface which faces towards the midline is called the mesial surface."
     },
     {
-     "accept": "The area which lies between two neighbouring teeth is called the interproximal area.",
-     "keys": [
-      "area",
-      "which",
-      "lies",
-      "between",
-      "two",
-      "neighbouring",
-      "teeth",
-      "called",
-      "interproximal",
-      "area"
-     ],
-     "need": 10,
-     "q": "interproximal: between two neighbouring teeth"
+     "q": "interproximal: between two neighbouring teeth",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The area which lies between two neighbouring teeth is called the interproximal area."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 4 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One term is wrong in each sentence. Write the correct one.",
    "instruction": "Example:  The palatal surface of a lower molar is hard to see.  →  lingual",
-   "items": [
-    {
-     "accept": "incisal",
-     "q": "The occlusal edge of an upper central incisor is worn."
-    },
-    {
-     "accept": "distal",
-     "q": "The mesial surface of the upper left seven faces the second molar."
-    },
-    {
-     "accept": "interproximal",
-     "q": "Caries at the contact point is described as occlusal."
-    },
-    {
-     "accept": "labial",
-     "q": "The surface of an upper incisor which the patient can see is lingual."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> The occlusal edge of an upper central incisor is worn. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> The mesial surface of the upper left seven faces the second molar. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Caries at the contact point is described as occlusal. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> The surface of an upper incisor which the patient can see is lingual. <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "incisal",
+    "2": "distal",
+    "3": "interproximal",
+    "4": "labial"
+   }
   }
  ]
 });

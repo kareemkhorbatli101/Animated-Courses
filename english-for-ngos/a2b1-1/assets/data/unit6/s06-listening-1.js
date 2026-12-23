@@ -73,37 +73,25 @@ NGOC.page("u6-s06", {
     "id": "c2q",
     "ref": "P3.20",
     "bookRef": "Unit 6 · P3.20",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "The NGO worker explains that they have limited resources and donor requirements that sometimes conflict with community wishes. They must navigate between all three. The solution is honest conversation about constraints. Communities accept limitations when explained transparently and when decisions include community voice. Communities feel disrespected when NGOs pretend to have resources they lack rather than being honest about limits.",
-      "keys": [
-       "worker",
-       "explains",
-       "limited",
-       "resources",
-       "donor",
-       "requirements"
-      ],
-      "need": 3,
-      "q": "What does the NGO worker say about managing conflicting demands?"
+      "q": "What does the NGO worker say about managing conflicting demands?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The NGO worker explains that they have limited resources and donor requirements that sometimes conflict with community wishes. They must navigate between all three. The solution is honest conversation about constraints. Communities accept limitations when explained transparently and when decisions include community voice. Communities feel disrespected when NGOs pretend to have resources they lack rather than being honest about limits."
      },
      {
-      "accept": "The community member values respect, honesty, and genuine influence. They understand NGO constraints but want their voice to actually matter in decisions. They do not want to be passive recipients treated as if they participated. They want recognition for their contributions. They want to know that their participation actually changes what happens. Being heard matters more than getting everything they want if decisions are fair and include their voice.",
-      "keys": [
-       "community",
-       "member",
-       "values",
-       "respect",
-       "honesty",
-       "genuine"
-      ],
-      "need": 3,
-      "q": "What does the community member value most in partnership?"
+      "q": "What does the community member value most in partnership?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The community member values respect, honesty, and genuine influence. They understand NGO constraints but want their voice to actually matter in decisions. They do not want to be passive recipients treated as if they participated. They want recognition for their contributions. They want to know that their participation actually changes what happens. Being heard matters more than getting everything they want if decisions are fair and include their voice."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {

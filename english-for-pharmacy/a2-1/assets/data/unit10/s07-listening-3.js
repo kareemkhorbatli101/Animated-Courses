@@ -260,50 +260,31 @@ PHRM.page("u10-s07", {
    "id": "c5",
    "ref": "6.3",
    "bookRef": "Unit 10 · 6.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short notes for the three questions.",
    "instruction": "Write short notes for the three questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Grace must finish the queue and check the fridge temperature log.",
-     "keys": [
-      "Grace",
-      "finish",
-      "queue",
-      "check",
-      "fridge",
-      "temperature"
-     ],
-     "need": 3,
-     "q": "What does Priya ask Grace to do? Write two notes."
+     "q": "What does Priya ask Grace to do? Write two notes.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Grace must finish the queue and check the fridge temperature log."
     },
     {
-     "accept": "Omar must count the short-date shelf, rotate the stock, and do the expiry check.",
-     "keys": [
-      "Omar",
-      "count",
-      "short-date",
-      "shelf",
-      "rotate",
-      "stock"
-     ],
-     "need": 3,
-     "q": "What three jobs does Priya give Omar? Write three notes."
+     "q": "What three jobs does Priya give Omar? Write three notes.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Omar must count the short-date shelf, rotate the stock, and do the expiry check."
     },
     {
-     "accept": "The checklist is by the till. The team must sign the incident book.",
-     "keys": [
-      "checklist",
-      "till",
-      "team",
-      "sign",
-      "incident",
-      "book"
-     ],
-     "need": 3,
-     "q": "Where is the checklist, and what must the team sign?"
+     "q": "Where is the checklist, and what must the team sign?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The checklist is by the till. The team must sign the incident book."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

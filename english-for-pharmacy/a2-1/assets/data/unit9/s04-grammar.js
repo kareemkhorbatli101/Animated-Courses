@@ -205,73 +205,49 @@ PHRM.page("u9-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 9 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the six present continuous sentences.",
    "instruction": "Correct the mistake in each of the six present continuous sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I'm calling about a refill for Mr. Castellanos.",
-     "keys": [
-      "calling",
-      "refill",
-      "Castellanos"
-     ],
-     "need": 1,
-     "q": "I call about a refill for Mr. Castellanos."
+     "q": "I call about a refill for Mr. Castellanos.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I'm calling about a refill for Mr. Castellanos."
     },
     {
-     "accept": "Omar is talking to Dr. Alvarez on the phone now.",
-     "keys": [
-      "Omar",
-      "talking",
-      "Alvarez",
-      "phone"
-     ],
-     "need": 2,
-     "q": "Omar talk to Dr. Alvarez on the phone now."
+     "q": "Omar talk to Dr. Alvarez on the phone now.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Omar is talking to Dr. Alvarez on the phone now."
     },
     {
-     "accept": "Can I speak to Dr. Lindqvist, please?",
-     "keys": [
-      "speak",
-      "Lindqvist"
-     ],
-     "need": 1,
-     "q": "Can I speaking to Dr. Lindqvist, please?"
+     "q": "Can I speaking to Dr. Lindqvist, please?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Can I speak to Dr. Lindqvist, please?"
     },
     {
-     "accept": "Nadia Rahman is calling about her prenatal vitamins.",
-     "keys": [
-      "Nadia",
-      "Rahman",
-      "calling",
-      "prenatal",
-      "vitamins"
-     ],
-     "need": 3,
-     "q": "Nadia Rahman is call about her prenatal vitamins."
+     "q": "Nadia Rahman is call about her prenatal vitamins.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Nadia Rahman is calling about her prenatal vitamins."
     },
     {
-     "accept": "What are you doing on the phone?",
-     "keys": [
-      "doing",
-      "phone"
-     ],
-     "need": 1,
-     "q": "What you are doing on the phone?"
+     "q": "What you are doing on the phone?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "What are you doing on the phone?"
     },
     {
-     "accept": "Why aren't you calling back today?",
-     "keys": [
-      "aren't",
-      "calling",
-      "back",
-      "today"
-     ],
-     "need": 2,
-     "q": "Why you aren't calling back today?"
+     "q": "Why you aren't calling back today?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Why aren't you calling back today?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

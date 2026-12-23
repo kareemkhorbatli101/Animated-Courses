@@ -507,34 +507,25 @@ PHRM2.page("u10-s19", {
    "id": "c11",
    "ref": "17.5",
    "bookRef": "Unit 10 · 17.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write short answers to the two questions.",
    "instruction": "Listen and write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Being confident about the competence section of her portfolio; she wants to be observed supervising Luis at the counter.",
-     "keys": [
-      "Being",
-      "confident",
-      "competence",
-      "section",
-      "portfolio",
-      "wants"
-     ],
-     "need": 3,
-     "q": "What is Priya's learning need about?"
+     "q": "What is Priya's learning need about?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Being confident about the competence section of her portfolio; she wants to be observed supervising Luis at the counter."
     },
     {
-     "accept": "Half past eight.",
-     "keys": [
-      "Half",
-      "past",
-      "eight"
-     ],
-     "need": 1,
-     "q": "What time does Omar suggest on Thursday?"
+     "q": "What time does Omar suggest on Thursday?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Half past eight."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c12",

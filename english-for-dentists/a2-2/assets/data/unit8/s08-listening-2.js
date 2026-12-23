@@ -297,109 +297,79 @@ DENT.page("u8-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 8 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  What had Daniel written?  (occlusal caries, quite deep) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "into dentine, not as far as the pulp",
-     "keys": [
-      "into",
-      "dentine",
-      "far",
-      "pulp"
-     ],
-     "need": 4,
-     "q": "How far does the occlusal lesion go?"
+     "q": "How far does the occlusal lesion go?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "into dentine, not as far as the pulp"
     },
     {
-     "accept": "moderate",
-     "q": "What grade is that?"
+     "q": "What grade is that?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "moderate"
     },
     {
-     "accept": "slight",
-     "q": "What grade is the buccal lesion?"
+     "q": "What grade is the buccal lesion?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "slight"
     },
     {
-     "accept": "fluoride, and another look in six months",
-     "keys": [
-      "fluoride",
-      "another",
-      "look",
-      "six",
-      "months"
-     ],
-     "need": 5,
-     "q": "What does the slight lesion get?"
+     "q": "What does the slight lesion get?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "fluoride, and another look in six months"
     },
     {
-     "accept": "a filling cannot go the other way",
-     "keys": [
-      "filling",
-      "cannot",
-      "go",
-      "other",
-      "way"
-     ],
-     "need": 5,
-     "q": "Why is a filling different from fluoride?"
+     "q": "Why is a filling different from fluoride?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a filling cannot go the other way"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 8 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what each phrase establishes and what it leaves out.",
    "instruction": "Example:  quite deep  (it establishes nothing; it leaves out the extent and the limit)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "a comparison, but not how far it goes",
-     "keys": [
-      "comparison",
-      "but",
-      "far",
-      "goes"
-     ],
-     "need": 4,
-     "q": "deeper than the buccal lesion"
+     "q": "deeper than the buccal lesion",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a comparison, but not how far it goes"
     },
     {
-     "accept": "the extent, but not where it stops",
-     "keys": [
-      "extent",
-      "but",
-      "stops"
-     ],
-     "need": 3,
-     "q": "extends into dentine"
+     "q": "extends into dentine",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the extent, but not where it stops"
     },
     {
-     "accept": "the limit, which is what decides the treatment",
-     "keys": [
-      "limit",
-      "which",
-      "decides",
-      "treatment"
-     ],
-     "need": 4,
-     "q": "not as far as the pulp"
+     "q": "not as far as the pulp",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the limit, which is what decides the treatment"
     },
     {
-     "accept": "the grade, which is the whole entry in one word",
-     "keys": [
-      "grade",
-      "which",
-      "whole",
-      "entry",
-      "one",
-      "word"
-     ],
-     "need": 6,
-     "q": "moderate"
+     "q": "moderate",
+     "minWords": 3,
+     "rows": 2,
+     "model": "the grade, which is the whole entry in one word"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

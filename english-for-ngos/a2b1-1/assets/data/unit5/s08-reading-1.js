@@ -88,37 +88,25 @@ NGOC.page("u5-s08", {
    "id": "c3",
    "ref": "P4.25",
    "bookRef": "Unit 5 · P4.25",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading - Project Cycle in Detail",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Security risks, population displacement, and damaged infrastructure from ongoing conflict",
-     "keys": [
-      "Security",
-      "risks",
-      "population",
-      "displacement",
-      "damaged",
-      "infrastructure"
-     ],
-     "need": 3,
-     "q": "What are the unique challenges for project planning in Syria?"
+     "q": "What are the unique challenges for project planning in Syria?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Security risks, population displacement, and damaged infrastructure from ongoing conflict"
     },
     {
-     "accept": "Because conflict, displacement, and staff availability change unexpectedly",
-     "keys": [
-      "Because",
-      "conflict",
-      "displacement",
-      "staff",
-      "availability",
-      "change"
-     ],
-     "need": 3,
-     "q": "Why do successful Syrian projects build flexibility into timelines and budgets?"
+     "q": "Why do successful Syrian projects build flexibility into timelines and budgets?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Because conflict, displacement, and staff availability change unexpectedly"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

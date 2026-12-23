@@ -359,37 +359,25 @@ PHRM2.page("u3-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 3 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the two answers in full sentences.",
    "instruction": "Listen and write the two answers in full sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Four out of ten | About four out of ten, and it does not keep her awake. | She scores it about four out of ten; it is uncomfortable but it doesn't keep her awake.",
-     "keys": [
-      "Four",
-      "four",
-      "keep",
-      "awake",
-      "scores",
-      "uncomfortable"
-     ],
-     "need": 3,
-     "q": "Write Jada's score out of ten, and say whether the rash keeps her awake."
+     "q": "Write Jada's score out of ten, and say whether the rash keeps her awake.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Four out of ten | About four out of ten, and it does not keep her awake. | She scores it about four out of ten; it is uncomfortable but it doesn't keep her awake."
     },
     {
-     "accept": "Stop the antibiotic and call 911 | She must stop the antibiotic and call 911 straight away.",
-     "keys": [
-      "Stop",
-      "antibiotic",
-      "call",
-      "stop",
-      "straight",
-      "away"
-     ],
-     "need": 3,
-     "q": "Write the two things Jada must do straight away if a red flag appears."
+     "q": "Write the two things Jada must do straight away if a red flag appears.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Stop the antibiotic and call 911 | She must stop the antibiotic and call 911 straight away."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

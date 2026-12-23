@@ -134,109 +134,85 @@ DENT.page("u4-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 4 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  What is every surface named according to?  (what it faces)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "labial",
-     "q": "Which term may be used instead of buccal at the front?"
+     "q": "Which term may be used instead of buccal at the front?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "labial"
     },
     {
-     "accept": "it faces the tongue below and the palate above",
-     "keys": [
-      "faces",
-      "tongue",
-      "below",
-      "palate",
-      "above"
-     ],
-     "need": 5,
-     "q": "Why does the inner surface have two names?"
+     "q": "Why does the inner surface have two names?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "it faces the tongue below and the palate above"
     },
     {
-     "accept": "the curve of the arch",
-     "keys": [
-      "curve",
-      "arch"
-     ],
-     "need": 2,
-     "q": "Along what are mesial and distal measured?"
+     "q": "Along what are mesial and distal measured?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the curve of the arch"
     },
     {
-     "accept": "they do not change when the observer moves",
-     "keys": [
-      "change",
-      "observer",
-      "moves"
-     ],
-     "need": 3,
-     "q": "What advantage have mesial and distal over left and right?"
+     "q": "What advantage have mesial and distal over left and right?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "they do not change when the observer moves"
     },
     {
-     "accept": "it could not be inspected",
-     "keys": [
-      "could",
-      "inspected"
-     ],
-     "need": 2,
-     "q": "Why should an uninspected surface not be recorded as sound?"
+     "q": "Why should an uninspected surface not be recorded as sound?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it could not be inspected"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 4 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in eight words or fewer.",
    "instruction": "Then say which of these statements your own textbook states differently.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — they call it palatal",
-     "keys": [
-      "false",
-      "—",
-      "call",
-      "palatal"
-     ],
-     "need": 4,
-     "q": "Most textbooks call the inner surface of an upper molar lingual."
+     "q": "Most textbooks call the inner surface of an upper molar lingual.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — they call it palatal"
     },
     {
-     "accept": "true",
-     "q": "Mesial and distal are measured along the curve of the arch."
+     "q": "Mesial and distal are measured along the curve of the arch.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — an occlusal surface can",
-     "keys": [
-      "false",
-      "—",
-      "occlusal",
-      "surface",
-      "can"
-     ],
-     "need": 5,
-     "q": "An incisal edge can usually hold a filling."
+     "q": "An incisal edge can usually hold a filling.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — an occlusal surface can"
     },
     {
-     "accept": "false — it lies below what the mirror reaches",
-     "keys": [
-      "false",
-      "—",
-      "lies",
-      "below",
-      "mirror",
-      "reaches"
-     ],
-     "need": 6,
-     "q": "The contact point can be inspected with a mirror."
+     "q": "The contact point can be inspected with a mirror.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it lies below what the mirror reaches"
     },
     {
-     "accept": "true",
-     "q": "A surface that was not inspected should be recorded as not visible."
+     "q": "A surface that was not inspected should be recorded as not visible.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

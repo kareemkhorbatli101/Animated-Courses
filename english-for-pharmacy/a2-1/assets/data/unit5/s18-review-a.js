@@ -160,53 +160,43 @@ PHRM.page("u5-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 5 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the odd word in five groups: product type, pack size, brand word,",
    "instruction": "Choose the odd word in five groups: product type, pack size, brand word, product description, price word.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "twin pack",
-     "keys": [
-      "twin",
-      "pack"
-     ],
-     "need": 1,
-     "q": "a) antacid     b) twin pack     c) laxative     d) sunscreen"
+     "q": "a) antacid     b) twin pack     c) laxative     d) sunscreen",
+     "minWords": 1,
+     "rows": 2,
+     "model": "twin pack"
     },
     {
-     "accept": "drowsy",
-     "keys": [
-      "drowsy"
-     ],
-     "need": 1,
-     "q": "a) value pack     b) twin pack     c) pack size     d) drowsy"
+     "q": "a) value pack     b) twin pack     c) pack size     d) drowsy",
+     "minWords": 1,
+     "rows": 2,
+     "model": "drowsy"
     },
     {
-     "accept": "fast-acting",
-     "keys": [
-      "fast-acting"
-     ],
-     "need": 1,
-     "q": "a) fast-acting     b) brand name     c) generic name     d) original brand"
+     "q": "a) fast-acting     b) brand name     c) generic name     d) original brand",
+     "minWords": 1,
+     "rows": 2,
+     "model": "fast-acting"
     },
     {
-     "accept": "in stock",
-     "keys": [
-      "stock"
-     ],
-     "need": 1,
-     "q": "a) gentle     b) in stock     c) long-lasting     d) non-drowsy"
+     "q": "a) gentle     b) in stock     c) long-lasting     d) non-drowsy",
+     "minWords": 1,
+     "rows": 2,
+     "model": "in stock"
     },
     {
-     "accept": "active ingredient",
-     "keys": [
-      "active",
-      "ingredient"
-     ],
-     "need": 1,
-     "q": "a) cheaper     b) good value     c) the cheapest     d) active ingredient"
+     "q": "a) cheaper     b) good value     c) the cheapest     d) active ingredient",
+     "minWords": 1,
+     "rows": 2,
+     "model": "active ingredient"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -293,42 +283,31 @@ PHRM.page("u5-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 5 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the three sentences.",
    "instruction": "Correct the mistake in each of the three sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "This brand is cheaper than the generic.",
-     "keys": [
-      "brand",
-      "cheaper",
-      "than",
-      "generic"
-     ],
-     "need": 2,
-     "q": "This brand is more cheaper than the generic."
+     "q": "This brand is more cheaper than the generic.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "This brand is cheaper than the generic."
     },
     {
-     "accept": "The generic one is not as cheap as the brand.",
-     "keys": [
-      "generic",
-      "cheap",
-      "brand"
-     ],
-     "need": 1,
-     "q": "The generic one is not as cheaper as the brand."
+     "q": "The generic one is not as cheaper as the brand.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The generic one is not as cheap as the brand."
     },
     {
-     "accept": "This pack is big enough for my family.",
-     "keys": [
-      "pack",
-      "enough",
-      "family"
-     ],
-     "need": 1,
-     "q": "This pack is enough big for my family."
+     "q": "This pack is enough big for my family.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "This pack is big enough for my family."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

@@ -171,44 +171,37 @@ PHRM2.page("u3-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 3 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that does not fit each group: severity, timing, emergenc",
    "instruction": "Choose the word that does not fit each group: severity, timing, emergency signs, causes.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "delayed",
-     "keys": [
-      "delayed"
-     ],
-     "need": 1,
-     "q": "a) moderate     b) tolerable     c) manageable     d) delayed"
+     "q": "a) moderate     b) tolerable     c) manageable     d) delayed",
+     "minWords": 1,
+     "rows": 2,
+     "model": "delayed"
     },
     {
-     "accept": "hives",
-     "keys": [
-      "hives"
-     ],
-     "need": 1,
-     "q": "a) hives     b) within hours     c) after the first dose     d) gradually"
+     "q": "a) hives     b) within hours     c) after the first dose     d) gradually",
+     "minWords": 1,
+     "rows": 2,
+     "model": "hives"
     },
     {
-     "accept": "dry mouth",
-     "keys": [
-      "mouth"
-     ],
-     "need": 1,
-     "q": "a) swollen tongue     b) wheeze     c) dry mouth     d) fainting"
+     "q": "a) swollen tongue     b) wheeze     c) dry mouth     d) fainting",
+     "minWords": 1,
+     "rows": 2,
+     "model": "dry mouth"
     },
     {
-     "accept": "out of ten",
-     "keys": [
-      "out",
-      "of"
-     ],
-     "need": 1,
-     "q": "a) may be caused by     b) could be related to     c) due to     d) out of ten"
+     "q": "a) may be caused by     b) could be related to     c) due to     d) out of ten",
+     "minWords": 1,
+     "rows": 2,
+     "model": "out of ten"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -297,54 +290,37 @@ PHRM2.page("u3-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 3 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the four sentences.",
    "instruction": "Correct the mistake in each of the four sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I noticed the rash yesterday evening.",
-     "keys": [
-      "noticed",
-      "rash",
-      "yesterday",
-      "evening"
-     ],
-     "need": 2,
-     "q": "I've noticed the rash yesterday evening."
+     "q": "I've noticed the rash yesterday evening.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I noticed the rash yesterday evening."
     },
     {
-     "accept": "It may be caused by the new inhaler.",
-     "keys": [
-      "caused",
-      "inhaler"
-     ],
-     "need": 1,
-     "q": "It may caused by the new inhaler."
+     "q": "It may caused by the new inhaler.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "It may be caused by the new inhaler."
     },
     {
-     "accept": "He stopped the tablets because he had muscle pain.",
-     "keys": [
-      "stopped",
-      "tablets",
-      "because",
-      "muscle",
-      "pain"
-     ],
-     "need": 3,
-     "q": "He stopped the tablets due to he had muscle pain."
+     "q": "He stopped the tablets due to he had muscle pain.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "He stopped the tablets because he had muscle pain."
     },
     {
-     "accept": "It could be a side effect of the statin, but we are not sure yet.",
-     "keys": [
-      "side",
-      "effect",
-      "statin",
-      "sure"
-     ],
-     "need": 2,
-     "q": "It can be a side effect of the statin, but we are not sure yet."
+     "q": "It can be a side effect of the statin, but we are not sure yet.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "It could be a side effect of the statin, but we are not sure yet."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

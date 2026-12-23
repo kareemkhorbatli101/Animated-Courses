@@ -120,49 +120,37 @@ DENT.page("u3-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 3 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read the answer. Write the question that was asked.",
    "instruction": "Example:  “On Friday night.”  (When did it start?)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "How long does it hurt for?",
-     "keys": [
-      "long",
-      "hurt"
-     ],
-     "need": 2,
-     "q": "“About a minute.”"
+     "q": "“About a minute.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How long does it hurt for?"
     },
     {
-     "accept": "Does it hurt when you bite?",
-     "keys": [
-      "hurt",
-      "bite"
-     ],
-     "need": 2,
-     "q": "“Yes, when I bite on it.”"
+     "q": "“Yes, when I bite on it.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Does it hurt when you bite?"
     },
     {
-     "accept": "How many painkillers did you take?",
-     "keys": [
-      "many",
-      "painkillers",
-      "take"
-     ],
-     "need": 3,
-     "q": "“Four, yesterday.”"
+     "q": "“Four, yesterday.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How many painkillers did you take?"
     },
     {
-     "accept": "Are you taking any medicine?",
-     "keys": [
-      "taking",
-      "any",
-      "medicine"
-     ],
-     "need": 3,
-     "q": "“One for the heart.”"
+     "q": "“One for the heart.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Are you taking any medicine?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -68,63 +68,37 @@ PHRM.page("u1-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 1 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Read and answer the four questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Something for a cold. She points at the vitamins on the shelf and asks, 'Do you have something for a cold?'",
-     "keys": [
-      "Something",
-      "cold",
-      "points",
-      "vitamins",
-      "shelf",
-      "asks"
-     ],
-     "need": 3,
-     "q": "What does Mrs. Thompson want?"
+     "q": "What does Mrs. Thompson want?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Something for a cold. She points at the vitamins on the shelf and asks, 'Do you have something for a cold?'"
     },
     {
-     "accept": "At the counter at Riverside Pharmacy, on a busy morning. The line is short and the waiting area is quiet.",
-     "keys": [
-      "counter",
-      "Riverside",
-      "Pharmacy",
-      "busy",
-      "morning",
-      "line"
-     ],
-     "need": 3,
-     "q": "Where is she?"
+     "q": "Where is she?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "At the counter at Riverside Pharmacy, on a busy morning. The line is short and the waiting area is quiet."
     },
     {
-     "accept": "MODEL: she does not sell from the shelf. She asks the pharmacist first, because Mrs. Thompson is 74 and takes several medicines.",
-     "keys": [
-      "MODEL",
-      "sell",
-      "shelf",
-      "asks",
-      "pharmacist",
-      "first"
-     ],
-     "need": 3,
-     "q": "What does Priya do first?"
+     "q": "What does Priya do first?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: she does not sell from the shelf. She asks the pharmacist first, because Mrs. Thompson is 74 and takes several medicines."
     },
     {
-     "accept": "MODEL: a new medicine can act against the ones she already takes, so the pharmacist is the person who should advise her.",
-     "keys": [
-      "MODEL",
-      "medicine",
-      "against",
-      "ones",
-      "already",
-      "takes"
-     ],
-     "need": 3,
-     "q": "Why is this a good first step?"
+     "q": "Why is this a good first step?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: a new medicine can act against the ones she already takes, so the pharmacist is the person who should advise her."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -154,70 +128,43 @@ PHRM.page("u1-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 1 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Read and answer the five questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Viktor Petrov. He is 45 and he works at night.",
-     "keys": [
-      "Viktor",
-      "Petrov",
-      "works",
-      "night"
-     ],
-     "need": 2,
-     "q": "Who is the patient?"
+     "q": "Who is the patient?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Viktor Petrov. He is 45 and he works at night."
     },
     {
-     "accept": "He cannot find the prescription counter. The sign near the entrance is small, the waiting area is full, and he says he does not have time.",
-     "keys": [
-      "cannot",
-      "find",
-      "prescription",
-      "counter",
-      "sign",
-      "near"
-     ],
-     "need": 3,
-     "q": "What is the problem?"
+     "q": "What is the problem?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "He cannot find the prescription counter. The sign near the entrance is small, the waiting area is full, and he says he does not have time."
     },
     {
-     "accept": "He is irritated, and he is in a hurry.",
-     "keys": [
-      "irritated",
-      "hurry"
-     ],
-     "need": 1,
-     "q": "How does Viktor feel?"
+     "q": "How does Viktor feel?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "He is irritated, and he is in a hurry."
     },
     {
-     "accept": "MODEL: repair the conversation in a calm tone - apologise briefly, then take him to the prescription counter.",
-     "keys": [
-      "MODEL",
-      "repair",
-      "conversation",
-      "calm",
-      "tone",
-      "apologise"
-     ],
-     "need": 3,
-     "q": "What does Luis need to do first?"
+     "q": "What does Luis need to do first?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "MODEL: repair the conversation in a calm tone - apologise briefly, then take him to the prescription counter."
     },
     {
-     "accept": "MODEL: 'I'm sorry you couldn't find it - the prescription counter is just behind the line, and I'll take you there now.' / 'I can see you're in a hurry. Let me check how long your prescription will be.'",
-     "keys": [
-      "MODEL",
-      "sorry",
-      "couldn't",
-      "find",
-      "prescription",
-      "counter"
-     ],
-     "need": 3,
-     "q": "Write two calm sentences Luis can say."
+     "q": "Write two calm sentences Luis can say.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: 'I'm sorry you couldn't find it - the prescription counter is just behind the line, and I'll take you there now.' / 'I can see you're in a hurry. Let me check how long your prescription will be.'"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

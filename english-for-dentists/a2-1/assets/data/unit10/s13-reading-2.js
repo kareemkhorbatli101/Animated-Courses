@@ -163,96 +163,79 @@ DENT.page("u10-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 10 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  What is the first thing?  (a copy of the letter)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "they know it exists",
-     "keys": [
-      "know",
-      "exists"
-     ],
-     "need": 2,
-     "q": "Why the letter and not a promise?"
+     "q": "Why the letter and not a promise?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "they know it exists"
     },
     {
-     "accept": "a date",
-     "q": "What is the second thing?"
+     "q": "What is the second thing?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a date"
     },
     {
-     "accept": "the wait has an end",
-     "keys": [
-      "wait",
-      "has",
-      "end"
-     ],
-     "need": 3,
-     "q": "Why does a date matter?"
+     "q": "Why does a date matter?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the wait has an end"
     },
     {
-     "accept": "something that helps today",
-     "keys": [
-      "something",
-      "helps",
-      "today"
-     ],
-     "need": 3,
-     "q": "What is the third thing?"
+     "q": "What is the third thing?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "something that helps today"
     },
     {
-     "accept": "the third",
-     "q": "Which decides how the appointment felt?"
+     "q": "Which decides how the appointment felt?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the third"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 10 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what is missing from each ending.",
    "instruction": "Example:  Letter promised, date given, pain relieved.  (a copy of the letter)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "a date to telephone by",
-     "keys": [
-      "date",
-      "telephone"
-     ],
-     "need": 2,
-     "q": "Copy given, pain relieved, no date."
+     "q": "Copy given, pain relieved, no date.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a date to telephone by"
     },
     {
-     "accept": "something that helps today",
-     "keys": [
-      "something",
-      "helps",
-      "today"
-     ],
-     "need": 3,
-     "q": "Copy given, date given, nothing done."
+     "q": "Copy given, date given, nothing done.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "something that helps today"
     },
     {
-     "accept": "the letter written today",
-     "keys": [
-      "letter",
-      "written",
-      "today"
-     ],
-     "need": 3,
-     "q": "Pain relieved, date given, letter next week."
+     "q": "Pain relieved, date given, letter next week.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the letter written today"
     },
     {
-     "accept": "all three of them",
-     "keys": [
-      "all",
-      "three"
-     ],
-     "need": 2,
-     "q": "Everything explained, nothing written."
+     "q": "Everything explained, nothing written.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "all three of them"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

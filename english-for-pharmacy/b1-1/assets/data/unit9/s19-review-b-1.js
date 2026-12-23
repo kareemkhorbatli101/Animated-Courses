@@ -439,55 +439,37 @@ PHRM2.page("u9-s19", {
    "id": "c9",
    "ref": "17.4",
    "bookRef": "Unit 9 · 17.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the four questions about the recording.",
    "instruction": "Write short answers to the four questions about the recording.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "predniSONE and prednisoLONE.",
-     "keys": [
-      "predniSONE",
-      "prednisoLONE"
-     ],
-     "need": 1,
-     "q": "Which two names were confused? Write both."
+     "q": "Which two names were confused? Write both.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "predniSONE and prednisoLONE."
     },
     {
-     "accept": "Hannah Kessler, the hospital clinical pharmacist.",
-     "keys": [
-      "Hannah",
-      "Kessler",
-      "hospital",
-      "clinical",
-      "pharmacist"
-     ],
-     "need": 3,
-     "q": "Who wrote the incident report?"
+     "q": "Who wrote the incident report?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Hannah Kessler, the hospital clinical pharmacist."
     },
     {
-     "accept": "Two identifiers were checked, so the medicine was never given to the wrong patient.",
-     "keys": [
-      "identifiers",
-      "checked",
-      "medicine",
-      "never",
-      "given",
-      "wrong"
-     ],
-     "need": 3,
-     "q": "Why was no patient harmed? Give one reason."
+     "q": "Why was no patient harmed? Give one reason.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Two identifiers were checked, so the medicine was never given to the wrong patient."
     },
     {
-     "accept": "He will double-check the tall-man lettering.",
-     "keys": [
-      "double-check",
-      "tall-man",
-      "lettering"
-     ],
-     "need": 1,
-     "q": "What does Samuel promise to do differently next time?"
+     "q": "What does Samuel promise to do differently next time?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He will double-check the tall-man lettering."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c10",

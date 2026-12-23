@@ -216,81 +216,49 @@ PHRM.page("u1-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 1 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in the six sentences about be, a, an, the, do and th",
    "instruction": "Correct the mistake in the six sentences about be, a, an, the, do and these, those.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Dana Whitfield is the pharmacist at Riverside Pharmacy.",
-     "keys": [
-      "Dana",
-      "Whitfield",
-      "pharmacist",
-      "Riverside",
-      "Pharmacy"
-     ],
-     "need": 3,
-     "q": "Dana Whitfield are the pharmacist at Riverside Pharmacy."
+     "q": "Dana Whitfield are the pharmacist at Riverside Pharmacy.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Dana Whitfield is the pharmacist at Riverside Pharmacy."
     },
     {
-     "accept": "Nadia Rahman has an appointment at ten o'clock.",
-     "keys": [
-      "Nadia",
-      "Rahman",
-      "appointment",
-      "o'clock"
-     ],
-     "need": 2,
-     "q": "Nadia Rahman has a appointment at ten o'clock."
+     "q": "Nadia Rahman has a appointment at ten o'clock.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Nadia Rahman has an appointment at ten o'clock."
     },
     {
-     "accept": "Where do the patients wait for a refill?",
-     "keys": [
-      "patients",
-      "wait",
-      "refill"
-     ],
-     "need": 1,
-     "q": "Where do the patients waits for a refill?"
+     "q": "Where do the patients waits for a refill?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Where do the patients wait for a refill?"
     },
     {
-     "accept": "These shelves hold our blister packs.",
-     "keys": [
-      "These",
-      "shelves",
-      "hold",
-      "blister",
-      "packs"
-     ],
-     "need": 3,
-     "q": "This shelves hold our blister packs."
+     "q": "This shelves hold our blister packs.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "These shelves hold our blister packs."
     },
     {
-     "accept": "Priya Raman is a pharmacy technician in the back room.",
-     "keys": [
-      "Priya",
-      "Raman",
-      "pharmacy",
-      "technician",
-      "back",
-      "room"
-     ],
-     "need": 3,
-     "q": "Priya Raman is pharmacy technician in the back room."
+     "q": "Priya Raman is pharmacy technician in the back room.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Priya Raman is a pharmacy technician in the back room."
     },
     {
-     "accept": "Those patients are in the line near the window.",
-     "keys": [
-      "Those",
-      "patients",
-      "line",
-      "near",
-      "window"
-     ],
-     "need": 3,
-     "q": "Those patients is in the line near the window."
+     "q": "Those patients is in the line near the window.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Those patients are in the line near the window."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

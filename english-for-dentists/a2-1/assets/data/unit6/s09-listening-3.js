@@ -339,99 +339,79 @@ DENT.page("u6-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 6 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What is still numb?  (the lower lip and part of the chin) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the left side only",
-     "keys": [
-      "left",
-      "side",
-      "only"
-     ],
-     "need": 3,
-     "q": "One side or both?"
+     "q": "One side or both?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the left side only"
     },
     {
-     "accept": "six and a half",
-     "keys": [
-      "six",
-      "half"
-     ],
-     "need": 2,
-     "q": "How many hours is it?"
+     "q": "How many hours is it?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "six and a half"
     },
     {
-     "accept": "no",
-     "q": "Is there any bleeding?"
+     "q": "Is there any bleeding?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "no",
-     "q": "Is there any pain?"
+     "q": "Is there any pain?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "the dentist will telephone within the hour",
-     "keys": [
-      "dentist",
-      "will",
-      "telephone",
-      "within",
-      "hour"
-     ],
-     "need": 5,
-     "q": "What will happen next?"
+     "q": "What will happen next?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the dentist will telephone within the hour"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 6 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the question the desk asks to find out each thing.",
    "instruction": "Example:  the time of the appointment  (What time was your appointment?)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Which part is numb?",
-     "keys": [
-      "Which",
-      "part",
-      "numb"
-     ],
-     "need": 3,
-     "q": "which part is numb"
+     "q": "which part is numb",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Which part is numb?"
     },
     {
-     "accept": "One side, or both?",
-     "keys": [
-      "One",
-      "side",
-      "both"
-     ],
-     "need": 3,
-     "q": "one side or both"
+     "q": "one side or both",
+     "minWords": 1,
+     "rows": 2,
+     "model": "One side, or both?"
     },
     {
-     "accept": "Any bleeding?",
-     "keys": [
-      "Any",
-      "bleeding"
-     ],
-     "need": 2,
-     "q": "whether there is bleeding"
+     "q": "whether there is bleeding",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Any bleeding?"
     },
     {
-     "accept": "Any pain at all?",
-     "keys": [
-      "Any",
-      "pain",
-      "all"
-     ],
-     "need": 3,
-     "q": "whether there is pain"
+     "q": "whether there is pain",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Any pain at all?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

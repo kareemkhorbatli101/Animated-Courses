@@ -88,76 +88,43 @@ PHRM2.page("u6-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 6 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions in Case 1 and defend your decision.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The medicine was omitted and marked withheld on the MAR because the patient was made NBM for a procedure. The procedure was canceled, so the reason for the hold no longer applies.",
-     "keys": [
-      "medicine",
-      "omitted",
-      "marked",
-      "withheld",
-      "because",
-      "patient"
-     ],
-     "need": 3,
-     "q": "1. What happened to Mrs. Thompson's regular medicine on admission, and why was it withheld?"
+     "q": "1. What happened to Mrs. Thompson's regular medicine on admission, and why was it withheld?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The medicine was omitted and marked withheld on the MAR because the patient was made NBM for a procedure. The procedure was canceled, so the reason for the hold no longer applies."
     },
     {
-     "accept": "The medication history, the chart, the MAR, the allergy band and the observation chart. Any order is defensible if the learner says what each record is used for.",
-     "keys": [
-      "medication",
-      "history",
-      "chart",
-      "allergy",
-      "band",
-      "observation"
-     ],
-     "need": 3,
-     "q": "2. Which records would you check first? Say what you expect to find in each one."
+     "q": "2. Which records would you check first? Say what you expect to find in each one.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The medication history, the chart, the MAR, the allergy band and the observation chart. Any order is defensible if the learner says what each record is used for."
     },
     {
-     "accept": "The risk is that the omission continues for another day with no documented reason and no owner. Waiting for the ward round is the defensible wrong answer here: it sounds reasonable because the consultant does review on the round, but it leaves the problem unowned for another day.",
-     "keys": [
-      "risk",
-      "omission",
-      "continues",
-      "another",
-      "documented",
-      "reason"
-     ],
-     "need": 3,
-     "q": "3. Samuel Adeyemi says the omission can wait for tomorrow's ward round. Explain why that is risky, and say what you would tell him."
+     "q": "3. Samuel Adeyemi says the omission can wait for tomorrow's ward round. Explain why that is risky, and say what you would tell him.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The risk is that the omission continues for another day with no documented reason and no owner. Waiting for the ward round is the defensible wrong answer here: it sounds reasonable because the consultant does review on the round, but it leaves the problem unowned for another day."
     },
     {
-     "accept": "Situation: a regular medicine has been withheld since Monday. Background: the patient was made NBM for a procedure that was canceled. Assessment: the reason for the hold no longer applies. Recommendation: review the medicine today, restart it, or prescribe it by the oral or IV route, and document the decision. Any clear recommendation with a time is defensible; a stat review is the strongest version.",
-     "keys": [
-      "Situation",
-      "regular",
-      "medicine",
-      "withheld",
-      "since",
-      "Monday"
-     ],
-     "need": 3,
-     "q": "4. Write the SBAR you would give to Dr. Boateng today. Which part carries the recommendation, and what do you ask for?"
+     "q": "4. Write the SBAR you would give to Dr. Boateng today. Which part carries the recommendation, and what do you ask for?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Situation: a regular medicine has been withheld since Monday. Background: the patient was made NBM for a procedure that was canceled. Assessment: the reason for the hold no longer applies. Recommendation: review the medicine today, restart it, or prescribe it by the oral or IV route, and document the decision. Any clear recommendation with a time is defensible; a stat review is the strongest version."
     },
     {
-     "accept": "Defensible answers escalate to the nurse in charge and to the consultant, record the omission, the time and the person contacted in the notes and the care plan, and hand the issue over at the next handoff. Doing nothing until the ward round is not defensible.",
-     "keys": [
-      "Defensible",
-      "answers",
-      "escalate",
-      "nurse",
-      "charge",
-      "consultant"
-     ],
-     "need": 3,
-     "q": "5. If no prescriber can be reached today, what would you do next, and how would you record the omission and your escalation?"
+     "q": "5. If no prescriber can be reached today, what would you do next, and how would you record the omission and your escalation?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible answers escalate to the nurse in charge and to the consultant, record the omission, the time and the person contacted in the notes and the care plan, and hand the issue over at the next handoff. Doing nothing until the ward round is not defensible."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -202,76 +169,43 @@ PHRM2.page("u6-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 6 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions in Case 2 and agree on a plan.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Two items were missing from the pack, one item was a different strength from the one on the chart, and one item in the pack had been stopped on the ward on Tuesday.",
-     "keys": [
-      "items",
-      "missing",
-      "pack",
-      "item",
-      "different",
-      "strength"
-     ],
-     "need": 3,
-     "q": "1. What three problems did Hannah Kessler find when the take-home pack was checked?"
+     "q": "1. What three problems did Hannah Kessler find when the take-home pack was checked?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Two items were missing from the pack, one item was a different strength from the one on the chart, and one item in the pack had been stopped on the ward on Tuesday."
     },
     {
-     "accept": "The discharge prescription. The take-home pack must match it, and the community pharmacy dispenses against it at home.",
-     "keys": [
-      "discharge",
-      "prescription",
-      "take-home",
-      "pack",
-      "match",
-      "community"
-     ],
-     "need": 3,
-     "q": "2. Which document shows what Mr. Byrne should take at home, and why is that the correct source?"
+     "q": "2. Which document shows what Mr. Byrne should take at home, and why is that the correct source?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The discharge prescription. The take-home pack must match it, and the community pharmacy dispenses against it at home."
     },
     {
-     "accept": "Acknowledge the delay, explain it without blaming a colleague, give a time, name the person who is fixing it, and ask the patient to say the plan back to you. Any wording that does these four things is defensible.",
-     "keys": [
-      "Acknowledge",
-      "delay",
-      "explain",
-      "without",
-      "blaming",
-      "colleague"
-     ],
-     "need": 3,
-     "q": "3. What would you say to Mr. Byrne in the first two minutes? Say what you can do today and when he can leave."
+     "q": "3. What would you say to Mr. Byrne in the first two minutes? Say what you can do today and when he can leave.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Acknowledge the delay, explain it without blaming a colleague, give a time, name the person who is fixing it, and ask the patient to say the plan back to you. Any wording that does these four things is defensible."
     },
     {
-     "accept": "The stopped item comes out of the pack, and the discharge summary and the GP letter are corrected. The family physician and the community pharmacy both need to know. Defensible answers differ about who is telephoned first.",
-     "keys": [
-      "stopped",
-      "item",
-      "comes",
-      "pack",
-      "discharge",
-      "summary"
-     ],
-     "need": 3,
-     "q": "4. The discharge summary and the GP letter have already gone to the family physician. What would you do about the item that was stopped, and who needs to know?"
+     "q": "4. The discharge summary and the GP letter have already gone to the family physician. What would you do about the item that was stopped, and who needs to know?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The stopped item comes out of the pack, and the discharge summary and the GP letter are corrected. The family physician and the community pharmacy both need to know. Defensible answers differ about who is telephoned first."
     },
     {
-     "accept": "A handoff with the corrected list, the item that was stopped, and what the pharmacist should check before the first dose at home. A read-back from the patient or from the community pharmacy is the strongest version.",
-     "keys": [
-      "handoff",
-      "corrected",
-      "list",
-      "item",
-      "stopped",
-      "pharmacist"
-     ],
-     "need": 3,
-     "q": "5. What would you hand over to the community pharmacy, and what would you ask the pharmacist there to check before the first dose at home?"
+     "q": "5. What would you hand over to the community pharmacy, and what would you ask the pharmacist there to check before the first dose at home?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "A handoff with the corrected list, the item that was stopped, and what the pharmacist should check before the first dose at home. A read-back from the patient or from the community pharmacy is the strongest version."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

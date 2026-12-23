@@ -62,60 +62,44 @@ DENT.page("u1-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 1 · 3.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Say these out loud to your partner. Then write them.",
    "instruction": "Use the sentences from <a href=\"s02-preview.html\">the preview page (&sect;2)</a>. Say the sentence OUT LOUD first, then type what you said. (0 is done for you: Say your own name and your nurse’s name.   (My name is … This is …))",
-   "items": [
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Can you tell me your name, please?",
-     "keys": [
-      "Can",
-      "tell",
-      "me",
-      "name",
-      "please"
-     ],
-     "need": 5,
-     "q": "Ask the patient their name."
+     "q": "Ask the patient their name.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Can you tell me your name, please?"
     },
     {
-     "accept": "And your date of birth?",
-     "keys": [
-      "date",
-      "birth"
-     ],
-     "need": 2,
-     "q": "Ask for the date of birth."
+     "q": "Ask for the date of birth.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "And your date of birth?"
     },
     {
-     "accept": "Please sit down in the chair.",
-     "keys": [
-      "Please",
-      "sit",
-      "down",
-      "chair"
-     ],
-     "need": 4,
-     "q": "Ask the patient to sit down."
+     "q": "Ask the patient to sit down.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Please sit down in the chair."
     },
     {
-     "accept": "I am going to put the chair back now.",
-     "keys": [
-      "going",
-      "put",
-      "chair",
-      "back",
-      "now"
-     ],
-     "need": 5,
-     "q": "Say you are moving the chair."
+     "q": "Say you are moving the chair.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "I am going to put the chair back now."
     },
     {
-     "accept": "Is that comfortable?",
-     "q": "Ask about the chair."
+     "q": "Ask about the chair.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Is that comfortable?"
     }
    ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

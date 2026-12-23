@@ -103,37 +103,25 @@ NGOC.page("u7-s07", {
     "id": "c2q",
     "ref": "P3.23",
     "bookRef": "Unit 7 · P3.23",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "Parasites caused the girl to be tired, weak, and frequently sick missing school regularly. These health problems prevented her from learning despite being enrolled. Once parasites were treated, she had energy and attended school consistently, allowing rapid learning. Health problems were the barrier to education, not lack of school access.",
-      "keys": [
-       "Parasites",
-       "caused",
-       "girl",
-       "tired",
-       "weak",
-       "frequently"
-      ],
-      "need": 3,
-      "q": "What health problem did the girl's health barrier cause to her education?"
+      "q": "What health problem did the girl's health barrier cause to her education?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Parasites caused the girl to be tired, weak, and frequently sick missing school regularly. These health problems prevented her from learning despite being enrolled. Once parasites were treated, she had energy and attended school consistently, allowing rapid learning. Health problems were the barrier to education, not lack of school access."
      },
      {
-      "accept": "The school taught the son about nutrition and health. He shared this learning with family at home. He monitored younger siblings' health practices. Previously health and education were disconnected—school taught one thing and health services taught another. With integration, information connected creating coherent family health improvement. Family health improved and children learned better because health and education supported each other together.",
-      "keys": [
-       "school",
-       "taught",
-       "about",
-       "nutrition",
-       "health",
-       "shared"
-      ],
-      "need": 3,
-      "q": "How did school health education affect the father's family?"
+      "q": "How did school health education affect the father's family?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The school taught the son about nutrition and health. He shared this learning with family at home. He monitored younger siblings' health practices. Previously health and education were disconnected—school taught one thing and health services taught another. With integration, information connected creating coherent family health improvement. Family health improved and children learned better because health and education supported each other together."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   }
  ]

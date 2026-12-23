@@ -315,104 +315,79 @@ DENT.page("u7-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 7 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  How many sites are measured?  (six) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "distolingual",
-     "q": "Which site is deepest?"
+     "q": "Which site is deepest?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "distolingual"
     },
     {
-     "accept": "two",
-     "q": "How many sites bleed?"
+     "q": "How many sites bleed?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two"
     },
     {
-     "accept": "the deepest site",
-     "keys": [
-      "deepest",
-      "site"
-     ],
-     "need": 2,
-     "q": "What is recorded for the tooth?"
+     "q": "What is recorded for the tooth?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the deepest site"
     },
     {
-     "accept": "cleaning is reaching the buccal and not the lingual",
-     "keys": [
-      "cleaning",
-      "reaching",
-      "buccal",
-      "lingual"
-     ],
-     "need": 4,
-     "q": "What does the pattern suggest?"
+     "q": "What does the pattern suggest?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "cleaning is reaching the buccal and not the lingual"
     },
     {
-     "accept": "we can stop it and we cannot undo it",
-     "keys": [
-      "can",
-      "stop",
-      "cannot",
-      "undo"
-     ],
-     "need": 4,
-     "q": "What is the patient told?"
+     "q": "What is the patient told?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "we can stop it and we cannot undo it"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 7 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the line Leila would record for each thing.",
    "instruction": "Example:  the six depths  (5, 3, 3 buccal; 6, 4, 4 lingual)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "bleeding on probing at two sites, both lingual",
-     "keys": [
-      "bleeding",
-      "probing",
-      "two",
-      "sites",
-      "both",
-      "lingual"
-     ],
-     "need": 6,
-     "q": "the bleeding"
+     "q": "the bleeding",
+     "minWords": 2,
+     "rows": 2,
+     "model": "bleeding on probing at two sites, both lingual"
     },
     {
-     "accept": "6 millimetres, distolingual",
-     "keys": [
-      "6",
-      "millimetres",
-      "distolingual"
-     ],
-     "need": 3,
-     "q": "the number for the tooth"
+     "q": "the number for the tooth",
+     "minWords": 1,
+     "rows": 2,
+     "model": "6 millimetres, distolingual"
     },
     {
-     "accept": "appears consistent with periodontitis",
-     "keys": [
-      "appears",
-      "consistent",
-      "periodontitis"
-     ],
-     "need": 3,
-     "q": "the conclusion"
+     "q": "the conclusion",
+     "minWords": 1,
+     "rows": 2,
+     "model": "appears consistent with periodontitis"
     },
     {
-     "accept": "show the lingual surfaces with a mirror",
-     "keys": [
-      "show",
-      "lingual",
-      "surfaces",
-      "mirror"
-     ],
-     "need": 4,
-     "q": "what she would do"
+     "q": "what she would do",
+     "minWords": 2,
+     "rows": 2,
+     "model": "show the lingual surfaces with a mirror"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

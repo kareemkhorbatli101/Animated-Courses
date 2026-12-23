@@ -153,80 +153,47 @@ DENT.page("u7-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 7 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Join each pair of facts into one sentence with a cause in it.",
    "instruction": "Use leads to, results in, because or if … then. Do not use all four the same way. (0 is done for you: plaque at the gum margin / inflammation   (Plaque at the gum margin leads to inflammation of the gingiva.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Subgingival calculus holds plaque because it cannot be brushed away.",
-     "keys": [
-      "Subgingival",
-      "calculus",
-      "holds",
-      "plaque",
-      "because",
-      "cannot",
-      "brushed",
-      "away"
-     ],
-     "need": 8,
-     "q": "calculus below the gum / plaque that cannot be removed"
+     "q": "calculus below the gum / plaque that cannot be removed",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Subgingival calculus holds plaque because it cannot be brushed away."
     },
     {
-     "accept": "Loss of attachment results in a pocket of five millimetres.",
-     "keys": [
-      "Loss",
-      "attachment",
-      "results",
-      "pocket",
-      "five",
-      "millimetres"
-     ],
-     "need": 6,
-     "q": "loss of attachment / a pocket of five millimetres"
+     "q": "loss of attachment / a pocket of five millimetres",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Loss of attachment results in a pocket of five millimetres."
     },
     {
-     "accept": "If the pocket is deep, then a toothbrush cannot reach the base.",
-     "keys": [
-      "If",
-      "pocket",
-      "deep",
-      "then",
-      "toothbrush",
-      "cannot",
-      "reach",
-      "base"
-     ],
-     "need": 8,
-     "q": "a deep pocket / a toothbrush cannot reach the base"
+     "q": "a deep pocket / a toothbrush cannot reach the base",
+     "minWords": 4,
+     "rows": 2,
+     "model": "If the pocket is deep, then a toothbrush cannot reach the base."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 7 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each sentence. Write the correct one.",
    "instruction": "Example:  Plaque leads in inflammation.  →  to",
-   "items": [
-    {
-     "accept": "in",
-     "q": "Loss of attachment results to a deeper pocket."
-    },
-    {
-     "accept": "not",
-     "q": "Bone loss is reversible if the plaque is removed."
-    },
-    {
-     "accept": "periodontitis",
-     "q": "Gingivitis has destroyed the attachment."
-    },
-    {
-     "accept": "depth",
-     "q": "The probe measures the activity of the disease."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Loss of attachment results to a deeper pocket. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Bone loss is reversible if the plaque is removed. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Gingivitis has destroyed the attachment. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> The probe measures the activity of the disease. <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "in",
+    "2": "not",
+    "3": "periodontitis",
+    "4": "depth"
+   }
   }
  ]
 });

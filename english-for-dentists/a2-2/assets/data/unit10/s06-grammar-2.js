@@ -153,83 +153,47 @@ DENT.page("u10-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 10 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each line so that it says what is still outstanding.",
    "instruction": "Use the present perfect in every answer, and name one thing not yet done. (0 is done for you: I examined her and charted the teeth.   (I have examined her and charted the teeth; the bitewing has not yet been taken.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I have taken the history; the medical part has not yet been checked with her doctor.",
-     "keys": [
-      "have",
-      "taken",
-      "history",
-      "medical",
-      "part",
-      "has",
-      "yet",
-      "checked",
-      "her",
-      "doctor"
-     ],
-     "need": 10,
-     "q": "I took the history."
+     "q": "I took the history.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "I have taken the history; the medical part has not yet been checked with her doctor."
     },
     {
-     "accept": "The plan has been written; it has not yet been agreed with the patient.",
-     "keys": [
-      "plan",
-      "has",
-      "written",
-      "has",
-      "yet",
-      "agreed",
-      "patient"
-     ],
-     "need": 7,
-     "q": "The plan is four items."
+     "q": "The plan is four items.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The plan has been written; it has not yet been agreed with the patient."
     },
     {
-     "accept": "She has been given the estimate; she has not yet said whether she accepts it.",
-     "keys": [
-      "has",
-      "given",
-      "estimate",
-      "has",
-      "yet",
-      "said",
-      "whether",
-      "accepts"
-     ],
-     "need": 8,
-     "q": "I gave her the estimate."
+     "q": "I gave her the estimate.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "She has been given the estimate; she has not yet said whether she accepts it."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 10 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each sentence. Write the correction.",
    "instruction": "Example:  I have examine the mouth.  →  examined",
-   "items": [
-    {
-     "accept": "have",
-     "q": "Six sites has been charted round every tooth."
-    },
-    {
-     "accept": "since",
-     "q": "There has been no change from the last examination."
-    },
-    {
-     "accept": "extraoral",
-     "q": "The intraoral examination found no swelling outside the mouth."
-    },
-    {
-     "accept": "first",
-     "q": "The provisional diagnosis is the last line of the plan."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Six sites has been charted round every tooth. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> There has been no change from the last examination. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> The intraoral examination found no swelling outside the mouth. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> The provisional diagnosis is the last line of the plan. <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "have",
+    "2": "since",
+    "3": "extraoral",
+    "4": "first"
+   }
   }
  ]
 });

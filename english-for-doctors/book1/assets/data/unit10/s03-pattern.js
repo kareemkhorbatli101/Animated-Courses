@@ -29,48 +29,29 @@ EFDOC1.page("u10-s03", {
    "bookRef": "Unit 10 · 3.1",
    "title": "Put it on the timeline",
    "instruction": "Rewrite each line in the past simple with ‘at’ and the time in brackets.",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "I see the patient. (14:20)",
-     "accept": [
-      "I saw the patient at 14:20.",
-      "I saw him at 14:20."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "I have explained the plan. (14:40)",
-     "accept": [
-      "I explained the plan at 14:40."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "The nurse gives the injection. (14:35)",
-     "accept": [
-      "The nurse gave the injection at 14:35.",
-      "The nurse gave it at 14:35."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "I have called Dr Saleh. (15:05)",
-     "accept": [
-      "I called Dr Saleh at 15:05."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "I examine him. (14:25)",
-     "accept": [
-      "I examined him at 14:25."
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c2"
+   "id": "c2",
+   "text": "1. I see the patient. (14:20) &nbsp;→&nbsp; [[1]]<br>2. I have explained the plan. (14:40) &nbsp;→&nbsp; [[2]]<br>3. The nurse gives the injection. (14:35) &nbsp;→&nbsp; [[3]]<br>4. I have called Dr Saleh. (15:05) &nbsp;→&nbsp; [[4]]<br>5. I examine him. (14:25) &nbsp;→&nbsp; [[5]]",
+   "answers": {
+    "1": [
+     "I saw the patient at 14:20.",
+     "I saw him at 14:20."
+    ],
+    "2": [
+     "I explained the plan at 14:40."
+    ],
+    "3": [
+     "The nurse gave the injection at 14:35.",
+     "The nurse gave it at 14:35."
+    ],
+    "4": [
+     "I called Dr Saleh at 15:05."
+    ],
+    "5": [
+     "I examined him at 14:25."
+    ]
+   }
   },
   {
    "ref": "3.2",

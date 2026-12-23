@@ -88,37 +88,25 @@ NGOC.page("u4-s08", {
    "id": "c3",
    "ref": "P4.25",
    "bookRef": "Unit 4 · P4.25",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading - NGO Skills Framework",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Technical Knowledge, Interpersonal Skills, Leadership, Cultural Competence, and Self-Care",
-     "keys": [
-      "Technical",
-      "Knowledge",
-      "Interpersonal",
-      "Skills",
-      "Leadership",
-      "Cultural"
-     ],
-     "need": 3,
-     "q": "What are the five competency areas for NGO workers?"
+     "q": "What are the five competency areas for NGO workers?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Technical Knowledge, Interpersonal Skills, Leadership, Cultural Competence, and Self-Care"
     },
     {
-     "accept": "Workers who ignore self-care become exhausted and less effective in helping others",
-     "keys": [
-      "Workers",
-      "ignore",
-      "self-care",
-      "become",
-      "exhausted",
-      "less"
-     ],
-     "need": 3,
-     "q": "Why is self-care capacity important for NGO workers?"
+     "q": "Why is self-care capacity important for NGO workers?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Workers who ignore self-care become exhausted and less effective in helping others"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

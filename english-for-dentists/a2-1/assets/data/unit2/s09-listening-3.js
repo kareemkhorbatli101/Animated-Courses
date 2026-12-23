@@ -349,45 +349,37 @@ DENT.page("u2-s09", {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 2 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  Which side is the tooth on?  (the lower right)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "since Saturday",
-     "keys": [
-      "since",
-      "Saturday"
-     ],
-     "need": 2,
-     "q": "How long has it hurt?"
+     "q": "How long has it hurt?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "since Saturday"
     },
     {
-     "accept": "cold water, and night",
-     "keys": [
-      "cold",
-      "water",
-      "night"
-     ],
-     "need": 3,
-     "q": "What makes it hurt?"
+     "q": "What makes it hurt?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "cold water, and night"
     },
     {
-     "accept": "no",
-     "q": "Is there swelling?"
+     "q": "Is there swelling?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "today at half past ten",
-     "keys": [
-      "today",
-      "half",
-      "past",
-      "ten"
-     ],
-     "need": 4,
-     "q": "When will he be seen?"
+     "q": "When will he be seen?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "today at half past ten"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -331,37 +331,25 @@ PHRM2.page("u1-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 1 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two short answers about the conversation.",
    "instruction": "Write two short answers about the conversation.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "She read the brown bottle as the water pill, one in the morning. The patient stopped her and said it was the statin, the round white tablet, and that the water pill is the small oval tablet he takes before breakfast. The pharmacist thanked him and wrote the correct details down.",
-     "keys": [
-      "read",
-      "brown",
-      "bottle",
-      "water",
-      "pill",
-      "morning"
-     ],
-     "need": 3,
-     "q": "What did the pharmacist get wrong about the brown bottle, and how did the patient put it right?"
+     "q": "What did the pharmacist get wrong about the brown bottle, and how did the patient put it right?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She read the brown bottle as the water pill, one in the morning. The patient stopped her and said it was the statin, the round white tablet, and that the water pill is the small oval tablet he takes before breakfast. The pharmacist thanked him and wrote the correct details down."
     },
     {
-     "accept": "She will type up one regimen and print it for him. She wants him to bring the bag back on Friday so that they can go through his wife's boxes together.",
-     "keys": [
-      "type",
-      "regimen",
-      "print",
-      "wants",
-      "bring",
-      "back"
-     ],
-     "need": 3,
-     "q": "What does the pharmacist say she will do, and when does she want to see the patient again?"
+     "q": "What does the pharmacist say she will do, and when does she want to see the patient again?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She will type up one regimen and print it for him. She wants him to bring the bag back on Friday so that they can go through his wife's boxes together."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

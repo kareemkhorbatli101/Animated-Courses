@@ -351,47 +351,37 @@ PHRM2.page("u5-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 5 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the day and date the pharmacist gives for the review.",
    "instruction": "Write the day and date the pharmacist gives for the review.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Tuesday the fourteenth. The technician first says the twenty-first, and the pharmacist corrects her.",
-     "keys": [
-      "Tuesday",
-      "fourteenth",
-      "technician",
-      "first",
-      "says",
-      "twenty-first"
-     ],
-     "need": 3,
-     "q": "Which day and date does the pharmacist give for the medication review?"
+     "q": "Which day and date does the pharmacist give for the medication review?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Tuesday the fourteenth. The technician first says the twenty-first, and the pharmacist corrects her."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",
    "ref": "5.4",
    "bookRef": "Unit 5 · 5.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write, in your own words, why the pharmacist says one thing at a time.",
    "instruction": "Write, in your own words, why the pharmacist says one thing at a time.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Because if they simplify or change too fast, the patient is likely to stop taking his medicines altogether. One small step, then a check-in, is more likely to last.",
-     "keys": [
-      "Because",
-      "simplify",
-      "change",
-      "fast",
-      "patient",
-      "likely"
-     ],
-     "need": 3,
-     "q": "Why does the pharmacist want a small step first rather than several changes at once?"
+     "q": "Why does the pharmacist want a small step first rather than several changes at once?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because if they simplify or change too fast, the patient is likely to stop taking his medicines altogether. One small step, then a check-in, is more likely to last."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

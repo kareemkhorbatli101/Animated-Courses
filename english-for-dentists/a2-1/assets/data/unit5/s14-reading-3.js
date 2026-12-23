@@ -143,53 +143,43 @@ DENT.page("u5-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 5 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  How many reasons are there?  (four)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "three",
-     "q": "How many of them does a signal fix?"
+     "q": "How many of them does a signal fix?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "three"
     },
     {
-     "accept": "put up with it",
-     "keys": [
-      "put",
-      "up"
-     ],
-     "need": 2,
-     "q": "What does a patient who thinks stopping is rude do?"
+     "q": "What does a patient who thinks stopping is rude do?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "put up with it"
     },
     {
-     "accept": "their mouth is full",
-     "keys": [
-      "their",
-      "mouth",
-      "full"
-     ],
-     "need": 3,
-     "q": "Why can they not speak?"
+     "q": "Why can they not speak?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "their mouth is full"
     },
     {
-     "accept": "thinking the feeling is normal",
-     "keys": [
-      "thinking",
-      "feeling",
-      "normal"
-     ],
-     "need": 3,
-     "q": "Which reason does a signal not fix?"
+     "q": "Which reason does a signal not fix?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "thinking the feeling is normal"
     },
     {
-     "accept": "thirty seconds",
-     "keys": [
-      "thirty",
-      "seconds"
-     ],
-     "need": 2,
-     "q": "How long does agreeing a signal take?"
+     "q": "How long does agreeing a signal take?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "thirty seconds"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

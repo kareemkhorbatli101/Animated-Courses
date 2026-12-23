@@ -153,78 +153,47 @@ DENT.page("u7-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 7 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Add a number or a time to each sentence.",
    "instruction": "Every sentence needs something the patient can measure. (0 is done for you: It may bleed a bit.   (It may bleed a little until about bedtime.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Do not eat for two hours.",
-     "keys": [
-      "eat",
-      "two",
-      "hours"
-     ],
-     "need": 3,
-     "q": "Do not eat for a while."
+     "q": "Do not eat for a while.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Do not eat for two hours."
     },
     {
-     "accept": "Telephone us before ten tomorrow if it has not stopped.",
-     "keys": [
-      "Telephone",
-      "us",
-      "before",
-      "ten",
-      "tomorrow",
-      "if",
-      "has",
-      "stopped"
-     ],
-     "need": 8,
-     "q": "Give us a ring if you are worried."
+     "q": "Give us a ring if you are worried.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Telephone us before ten tomorrow if it has not stopped."
     },
     {
-     "accept": "There may be some swelling tomorrow, and it should go down by Thursday.",
-     "keys": [
-      "There",
-      "may",
-      "some",
-      "swelling",
-      "tomorrow",
-      "should",
-      "go",
-      "down",
-      "Thursday"
-     ],
-     "need": 9,
-     "q": "There may be some swelling."
+     "q": "There may be some swelling.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "There may be some swelling tomorrow, and it should go down by Thursday."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 7 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each line. Write the right word.",
    "instruction": "Example:  The gum may bleeds a little.  →  bleed",
-   "items": [
-    {
-     "accept": "eat",
-     "q": "Do not to eat for two hours."
-    },
-    {
-     "accept": "settled",
-     "q": "Telephone us if it has not settle."
-    },
-    {
-     "accept": "soft",
-     "q": "Eat a soft food today."
-    },
-    {
-     "accept": "worry",
-     "q": "There is nothing to worried about."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Do not to eat for two hours. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Telephone us if it has not settle. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Eat a soft food today. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> There is nothing to worried about. <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "eat",
+    "2": "settled",
+    "3": "soft",
+    "4": "worry"
+   }
   }
  ]
 });

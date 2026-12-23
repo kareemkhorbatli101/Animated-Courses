@@ -302,29 +302,25 @@ PHRM.page("u7-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 7 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The Sig line.",
-     "keys": [
-      "line"
-     ],
-     "need": 1,
-     "q": "Which line has 'bd': the drug name line or the Sig line?"
+     "q": "Which line has 'bd': the drug name line or the Sig line?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "The Sig line."
     },
     {
-     "accept": "10 days. The pack is a 10-day supply.",
-     "keys": [
-      "days",
-      "pack",
-      "supply"
-     ],
-     "need": 1,
-     "q": "How many days does the 20-tablet pack last?"
+     "q": "How many days does the 20-tablet pack last?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "10 days. The pack is a 10-day supply."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

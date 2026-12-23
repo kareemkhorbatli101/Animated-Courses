@@ -223,78 +223,49 @@ PHRM2.page("u5-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 5 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the six sentences: present perfect contin",
    "instruction": "Correct the mistake in each of the six sentences: present perfect continuous, second conditional, or why don't we.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Mrs. Thompson has been skipping her evening dose all week.",
-     "keys": [
-      "Thompson",
-      "skipping",
-      "evening",
-      "dose",
-      "week"
-     ],
-     "need": 3,
-     "q": "Mrs. Thompson has been skip her evening dose all week."
+     "q": "Mrs. Thompson has been skip her evening dose all week.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Mrs. Thompson has been skipping her evening dose all week."
     },
     {
-     "accept": "How long have you been taking your tablets off schedule?",
-     "keys": [
-      "long",
-      "taking",
-      "tablets",
-      "schedule"
-     ],
-     "need": 2,
-     "q": "How long have you taking your tablets off schedule?"
+     "q": "How long have you taking your tablets off schedule?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "How long have you been taking your tablets off schedule?"
     },
     {
-     "accept": "If you had a reminder app, would you stay on schedule?",
-     "keys": [
-      "reminder",
-      "stay",
-      "schedule"
-     ],
-     "need": 1,
-     "q": "If you had a reminder app, would you stayed on schedule?"
+     "q": "If you had a reminder app, would you stayed on schedule?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "If you had a reminder app, would you stay on schedule?"
     },
     {
-     "accept": "Why don't we start with one small step at your own pace?",
-     "keys": [
-      "don't",
-      "start",
-      "small",
-      "step",
-      "pace"
-     ],
-     "need": 3,
-     "q": "Why don't we starts with one small step at your own pace?"
+     "q": "Why don't we starts with one small step at your own pace?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Why don't we start with one small step at your own pace?"
     },
     {
-     "accept": "Did you try a pill box last month?",
-     "keys": [
-      "pill",
-      "last",
-      "month"
-     ],
-     "need": 1,
-     "q": "Have you tried a pill box last month?"
+     "q": "Have you tried a pill box last month?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Did you try a pill box last month?"
     },
     {
-     "accept": "Yusuf Demir has been setting an alarm for two weeks.",
-     "keys": [
-      "Yusuf",
-      "Demir",
-      "setting",
-      "alarm",
-      "weeks"
-     ],
-     "need": 3,
-     "q": "Yusuf Demir has been setting an alarm since two weeks."
+     "q": "Yusuf Demir has been setting an alarm since two weeks.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Yusuf Demir has been setting an alarm for two weeks."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

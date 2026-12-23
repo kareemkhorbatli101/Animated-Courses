@@ -85,24 +85,19 @@ NGOC.page("u8-s08", {
    "id": "c3",
    "ref": "P4.26",
    "bookRef": "Unit 8 · P4.26",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading About Data Quality",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "False - The text explicitly states that \"Communities can participate in checking data quality by reviewing results and identifying errors,\" showing that community participation is valuable in M&E.",
-     "keys": [
-      "False",
-      "text",
-      "explicitly",
-      "states",
-      "Communities",
-      "participate"
-     ],
-     "need": 3,
-     "q": "Read: \"Data quality depends on clear data collection forms, well-trained staff, and regular checking of collected data. Forms should ask specific questions to avoid confusion. Staff should understand why they are collecting each piece of information. Data should be checked for errors and missing values before analysis. Communities can participate in checking data quality by reviewing results and identifying errors.\"             Is the following true, false, or not given? \"Communities should never participate in M&E processes because they lack technical skills.\""
+     "q": "Read: \"Data quality depends on clear data collection forms, well-trained staff, and regular checking of collected data. Forms should ask specific questions to avoid confusion. Staff should understand why they are collecting each piece of information. Data should be checked for errors and missing values before analysis. Communities can participate in checking data quality by reviewing results and identifying errors.\"             Is the following true, false, or not given? \"Communities should never participate in M&E processes because they lack technical skills.\"",
+     "minWords": 6,
+     "rows": 3,
+     "model": "False - The text explicitly states that \"Communities can participate in checking data quality by reviewing results and identifying errors,\" showing that community participation is valuable in M&E."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

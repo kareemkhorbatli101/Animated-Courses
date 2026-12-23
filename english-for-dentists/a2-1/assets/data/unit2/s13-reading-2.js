@@ -133,79 +133,79 @@ DENT.page("u2-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 2 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer from the chart and the text.",
    "instruction": "Example:  Which tooth has decay?  (46)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the quadrant",
-     "q": "What does the first digit mean?"
+     "q": "What does the first digit mean?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the quadrant"
     },
     {
-     "accept": "the upper left first molar",
-     "keys": [
-      "upper",
-      "left",
-      "first",
-      "molar"
-     ],
-     "need": 4,
-     "q": "Which tooth is 26?"
+     "q": "Which tooth is 26?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the upper left first molar"
     },
     {
-     "accept": "sound",
-     "q": "What word do you add to a filling you checked?"
+     "q": "What word do you add to a filling you checked?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "sound"
     },
     {
-     "accept": "plaque, bleeding, and where",
-     "keys": [
-      "plaque",
-      "bleeding"
-     ],
-     "need": 2,
-     "q": "What goes on the gums line?"
+     "q": "What goes on the gums line?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "plaque, bleeding, and where"
     },
     {
-     "accept": "the plan",
-     "q": "What is the last line for?"
+     "q": "What is the last line for?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the plan"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 2 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Is this good charting? Write yes or no, and why.",
    "instruction": "Example:  46 decay.  (no — say how big)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "yes",
-     "q": "26 filling, sound."
+     "q": "26 filling, sound.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "yes"
     },
     {
-     "accept": "no — say what and where",
-     "keys": [
-      "—",
-      "say"
-     ],
-     "need": 2,
-     "q": "Gums: not good."
+     "q": "Gums: not good.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "no — say what and where"
     },
     {
-     "accept": "no — say what and when",
-     "keys": [
-      "—",
-      "say"
-     ],
-     "need": 2,
-     "q": "Plan: keep an eye on it."
+     "q": "Plan: keep an eye on it.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "no — say what and when"
     },
     {
-     "accept": "yes",
-     "q": "Plan: fill 46 next visit."
+     "q": "Plan: fill 46 next visit.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "yes"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

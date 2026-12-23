@@ -171,43 +171,37 @@ PHRM.page("u2-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 2 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that is not a word for a person in each set.",
    "instruction": "Choose the word that is not a word for a person in each set.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "kilogram",
-     "keys": [
-      "kilogram"
-     ],
-     "need": 1,
-     "q": "a) newborn     b) toddler     c) kilogram     d) teenager"
+     "q": "a) newborn     b) toddler     c) kilogram     d) teenager",
+     "minWords": 1,
+     "rows": 2,
+     "model": "kilogram"
     },
     {
-     "accept": "scale",
-     "keys": [
-      "scale"
-     ],
-     "need": 1,
-     "q": "a) nursing mother     b) policyholder     c) dependent     d) scale"
+     "q": "a) nursing mother     b) policyholder     c) dependent     d) scale",
+     "minWords": 1,
+     "rows": 2,
+     "model": "scale"
     },
     {
-     "accept": "allergic",
-     "keys": [
-      "allergic"
-     ],
-     "need": 1,
-     "q": "a) obstetrician     b) allergic     c) adult     d) older adult"
+     "q": "a) obstetrician     b) allergic     c) adult     d) older adult",
+     "minWords": 1,
+     "rows": 2,
+     "model": "allergic"
     },
     {
-     "accept": "birthday",
-     "keys": [
-      "birthday"
-     ],
-     "need": 1,
-     "q": "a) birthday     b) infant     c) child     d) parent"
+     "q": "a) birthday     b) infant     c) child     d) parent",
+     "minWords": 1,
+     "rows": 2,
+     "model": "birthday"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -293,41 +287,31 @@ PHRM.page("u2-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 2 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the three sentences.",
    "instruction": "Correct the mistake in each of the three sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Whose medicine is this? It is for my child.",
-     "keys": [
-      "Whose",
-      "medicine",
-      "child"
-     ],
-     "need": 1,
-     "q": "Who's medicine is this? It is for my child."
+     "q": "Who's medicine is this? It is for my child.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Whose medicine is this? It is for my child."
     },
     {
-     "accept": "Claire has got two children.",
-     "keys": [
-      "Claire",
-      "children"
-     ],
-     "need": 1,
-     "q": "Claire have got two children."
+     "q": "Claire have got two children.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Claire has got two children."
     },
     {
-     "accept": "How much does your child weigh in pounds?",
-     "keys": [
-      "much",
-      "child",
-      "weigh",
-      "pounds"
-     ],
-     "need": 2,
-     "q": "How much your child weighs in pounds?"
+     "q": "How much your child weighs in pounds?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How much does your child weigh in pounds?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

@@ -335,33 +335,25 @@ PHRM2.page("u7-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 7 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Small; it is thought to be small.",
-     "keys": [
-      "Small",
-      "thought",
-      "small"
-     ],
-     "need": 1,
-     "q": "What does Dana say the benefit is thought to be in older patients?"
+     "q": "What does Dana say the benefit is thought to be in older patients?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Small; it is thought to be small."
     },
     {
-     "accept": "Pull the SPC and the formulary, then check the guideline.",
-     "keys": [
-      "Pull",
-      "formulary",
-      "then",
-      "check",
-      "guideline"
-     ],
-     "need": 3,
-     "q": "What does Tomas plan to do before he calls the ward back?"
+     "q": "What does Tomas plan to do before he calls the ward back?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Pull the SPC and the formulary, then check the guideline."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

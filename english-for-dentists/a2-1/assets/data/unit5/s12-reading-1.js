@@ -149,112 +149,85 @@ DENT.page("u5-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 5 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  What is the signal?  (lift your left hand)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "no",
-     "q": "Do you need a reason?"
+     "q": "Do you need a reason?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "speaking is hard with your mouth open",
-     "keys": [
-      "speaking",
-      "hard",
-      "mouth",
-      "open"
-     ],
-     "need": 4,
-     "q": "Why is it a hand and not a word?"
+     "q": "Why is it a hand and not a word?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "speaking is hard with your mouth open"
     },
     {
-     "accept": "they take everything out of your mouth",
-     "keys": [
-      "take",
-      "everything",
-      "out",
-      "mouth"
-     ],
-     "need": 4,
-     "q": "What happens first when they stop?"
+     "q": "What happens first when they stop?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "they take everything out of your mouth"
     },
     {
-     "accept": "make any noise or movement",
-     "keys": [
-      "make",
-      "any",
-      "noise",
-      "movement"
-     ],
-     "need": 4,
-     "q": "What if you forget the signal?"
+     "q": "What if you forget the signal?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "make any noise or movement"
     },
     {
-     "accept": "try it once",
-     "keys": [
-      "try",
-      "once"
-     ],
-     "need": 2,
-     "q": "What does the dentist ask you to do before each treatment?"
+     "q": "What does the dentist ask you to do before each treatment?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "try it once"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 5 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in six words or fewer.",
    "instruction": "Then say which of these lines your own practice does not have anywhere.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — you do not need a reason",
-     "keys": [
-      "false",
-      "—",
-      "need",
-      "reason"
-     ],
-     "need": 4,
-     "q": "You must give a reason before they stop."
+     "q": "You must give a reason before they stop.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — you do not need a reason"
     },
     {
-     "accept": "true",
-     "q": "The signal is lifting your left hand."
+     "q": "The signal is lifting your left hand.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — they take everything out first",
-     "keys": [
-      "false",
-      "—",
-      "take",
-      "everything",
-      "out",
-      "first"
-     ],
-     "need": 6,
-     "q": "They ask what you felt before taking anything out."
+     "q": "They ask what you felt before taking anything out.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — they take everything out first"
     },
     {
-     "accept": "true",
-     "q": "A break is a good enough reason."
+     "q": "A break is a good enough reason.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — make any noise or movement",
-     "keys": [
-      "false",
-      "—",
-      "make",
-      "any",
-      "noise",
-      "movement"
-     ],
-     "need": 6,
-     "q": "If you forget the signal, you must wait until the end."
+     "q": "If you forget the signal, you must wait until the end.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — make any noise or movement"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

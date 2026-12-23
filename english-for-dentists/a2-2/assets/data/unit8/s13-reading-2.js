@@ -178,122 +178,79 @@ DENT.page("u8-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 8 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How old was the patient?  (thirty-eight)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "cut down on sugar",
-     "keys": [
-      "cut",
-      "down",
-      "sugar"
-     ],
-     "need": 3,
-     "q": "What was she told to do?"
+     "q": "What was she told to do?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "cut down on sugar"
     },
     {
-     "accept": "sugar in her tea",
-     "keys": [
-      "sugar",
-      "her",
-      "tea"
-     ],
-     "need": 3,
-     "q": "What did she stop?"
+     "q": "What did she stop?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "sugar in her tea"
     },
     {
-     "accept": "a bottle of sweet juice",
-     "keys": [
-      "bottle",
-      "sweet",
-      "juice"
-     ],
-     "need": 3,
-     "q": "What did she carry to work?"
+     "q": "What did she carry to work?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a bottle of sweet juice"
     },
     {
-     "accept": "three hours",
-     "keys": [
-      "three",
-      "hours"
-     ],
-     "need": 2,
-     "q": "How long did that bottle last?"
+     "q": "How long did that bottle last?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "three hours"
     },
     {
-     "accept": "seven",
-     "q": "How many occasions did she count at the third visit?"
+     "q": "How many occasions did she count at the third visit?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "seven"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 8 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each instruction so that it asks about how often.",
    "instruction": "Example:  Cut down on sugar.  (How many times a day does something sweet go into your mouth?)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Let us count the occasions, and see which we can join together.",
-     "keys": [
-      "Let",
-      "us",
-      "count",
-      "occasions",
-      "see",
-      "which",
-      "can",
-      "join",
-      "together"
-     ],
-     "need": 9,
-     "q": "Eat less sweet food."
+     "q": "Eat less sweet food.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Let us count the occasions, and see which we can join together."
     },
     {
-     "accept": "Keep the sweet things to meals, and nothing sweet between them.",
-     "keys": [
-      "Keep",
-      "sweet",
-      "things",
-      "meals",
-      "nothing",
-      "sweet",
-      "between"
-     ],
-     "need": 7,
-     "q": "Stop the sugar in your tea."
+     "q": "Stop the sugar in your tea.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Keep the sweet things to meals, and nothing sweet between them."
     },
     {
-     "accept": "Water between meals, and the juice with a meal if you want it.",
-     "keys": [
-      "Water",
-      "between",
-      "meals",
-      "juice",
-      "meal",
-      "if",
-      "want"
-     ],
-     "need": 7,
-     "q": "Drink water instead."
+     "q": "Drink water instead.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Water between meals, and the juice with a meal if you want it."
     },
     {
-     "accept": "Seven occasions today. Could we get that down to four?",
-     "keys": [
-      "Seven",
-      "occasions",
-      "today",
-      "Could",
-      "get",
-      "down",
-      "four"
-     ],
-     "need": 7,
-     "q": "Try to be careful."
+     "q": "Try to be careful.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Seven occasions today. Could we get that down to four?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

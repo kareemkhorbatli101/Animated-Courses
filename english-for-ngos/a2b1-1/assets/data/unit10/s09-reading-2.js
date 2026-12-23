@@ -65,24 +65,19 @@ NGOC.page("u10-s09", {
    "id": "c2",
    "ref": "P4.28",
    "bookRef": "Unit 10 · P4.28",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading About Power Analysis in Advocacy",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "True - The text explicitly states that one power source is \"numbers (communities)\" and that \"Effective advocacy...mobilizes communities (power through numbers),\" and describes how to \"create new power (coalition, evidence, public pressure) where little existed before,\" showing communities can create power through organizing.",
-     "keys": [
-      "True",
-      "text",
-      "explicitly",
-      "states",
-      "power",
-      "source"
-     ],
-     "need": 3,
-     "q": "Read: \"Understanding power dynamics is essential for effective advocacy. Power analysis examines who holds decision-making authority, who influences decisions, who would benefit from change, who benefits from current system, and how power is distributed among stakeholders. Different stakeholders have different power sources—formal authority (government), financial resources (wealthy individuals), knowledge (experts), numbers (communities), collective voice (unions). Effective advocacy identifies where power lies, builds coalitions with power holders who can be influenced, mobilizes communities (power through numbers), and creates new power (coalition, evidence, public pressure) where little existed before.\"             According to the text, can communities create power through organizing even if they lack formal authority or money?"
+     "q": "Read: \"Understanding power dynamics is essential for effective advocacy. Power analysis examines who holds decision-making authority, who influences decisions, who would benefit from change, who benefits from current system, and how power is distributed among stakeholders. Different stakeholders have different power sources—formal authority (government), financial resources (wealthy individuals), knowledge (experts), numbers (communities), collective voice (unions). Effective advocacy identifies where power lies, builds coalitions with power holders who can be influenced, mobilizes communities (power through numbers), and creates new power (coalition, evidence, public pressure) where little existed before.\"             According to the text, can communities create power through organizing even if they lack formal authority or money?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "True - The text explicitly states that one power source is \"numbers (communities)\" and that \"Effective advocacy...mobilizes communities (power through numbers),\" and describes how to \"create new power (coalition, evidence, public pressure) where little existed before,\" showing communities can create power through organizing."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",

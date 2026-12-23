@@ -387,34 +387,25 @@ PHRM.page("u8-s19", {
    "id": "c8",
    "ref": "17.4",
    "bookRef": "Unit 8 · 17.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Cash. She pays cash and she gets four dollars change.",
-     "keys": [
-      "Cash",
-      "pays",
-      "cash",
-      "gets",
-      "four",
-      "dollars"
-     ],
-     "need": 3,
-     "q": "How does Jada pay at the till?"
+     "q": "How does Jada pay at the till?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Cash. She pays cash and she gets four dollars change."
     },
     {
-     "accept": "The big pack. Grace can order the big pack for her.",
-     "keys": [
-      "pack",
-      "Grace",
-      "order"
-     ],
-     "need": 1,
-     "q": "What can Grace order for Jada?"
+     "q": "What can Grace order for Jada?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The big pack. Grace can order the big pack for her."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",

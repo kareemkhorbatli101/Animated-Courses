@@ -292,50 +292,31 @@ PHRM2.page("u5-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 5 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write answers to the three questions about the blog post.",
    "instruction": "Write answers to the three questions about the blog post.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "It cost him an afternoon in the waiting area, and it cost the pharmacy a month of medicines that he was not taking.",
-     "keys": [
-      "cost",
-      "afternoon",
-      "waiting",
-      "area",
-      "pharmacy",
-      "month"
-     ],
-     "need": 3,
-     "q": "What did the missed return visit cost Mr. Byrne, and what did it cost the pharmacy?"
+     "q": "What did the missed return visit cost Mr. Byrne, and what did it cost the pharmacy?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "It cost him an afternoon in the waiting area, and it cost the pharmacy a month of medicines that he was not taking."
     },
     {
-     "accept": "Any two of these: Omar wrote a simplified regimen; they moved him onto a calendar pack; they printed a large-print label; they set up an automatic refill; they used an alarm on the kitchen radio instead of a reminder app.",
-     "keys": [
-      "these",
-      "Omar",
-      "wrote",
-      "simplified",
-      "regimen",
-      "moved"
-     ],
-     "need": 3,
-     "q": "Write two changes the team made to make Mr. Byrne's regimen simpler."
+     "q": "Write two changes the team made to make Mr. Byrne's regimen simpler.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Any two of these: Omar wrote a simplified regimen; they moved him onto a calendar pack; they printed a large-print label; they set up an automatic refill; they used an alarm on the kitchen radio instead of a reminder app."
     },
     {
-     "accept": "She is not critical of him. She thinks forgetting is usually a barrier that nobody has asked about, as in 'Forgetting is rarely carelessness' or 'It is usually a barrier nobody has asked about yet.'",
-     "keys": [
-      "critical",
-      "thinks",
-      "forgetting",
-      "usually",
-      "barrier",
-      "nobody"
-     ],
-     "need": 3,
-     "q": "How does Priya feel about people who forget their medicines? Quote the sentence that shows it."
+     "q": "How does Priya feel about people who forget their medicines? Quote the sentence that shows it.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She is not critical of him. She thinks forgetting is usually a barrier that nobody has asked about, as in 'Forgetting is rarely carelessness' or 'It is usually a barrier nobody has asked about yet.'"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

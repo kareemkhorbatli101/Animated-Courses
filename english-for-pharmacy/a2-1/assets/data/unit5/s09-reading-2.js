@@ -276,44 +276,31 @@ PHRM.page("u5-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 5 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the three questions about the blog post.",
    "instruction": "Write short answers to the three questions about the blog post.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Because the manufacturer does not pay for new research.",
-     "keys": [
-      "Because",
-      "manufacturer",
-      "research"
-     ],
-     "need": 1,
-     "q": "Why does the writer say a generic product is often cheaper?"
+     "q": "Why does the writer say a generic product is often cheaper?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Because the manufacturer does not pay for new research."
     },
     {
-     "accept": "He is positive about it. He says 'That is fine' and gives reasons why a brand can be better for some people.",
-     "keys": [
-      "positive",
-      "says",
-      "fine'",
-      "gives",
-      "reasons",
-      "brand"
-     ],
-     "need": 3,
-     "q": "What is the writer's attitude to a customer who still wants the brand? Write one sentence."
+     "q": "What is the writer's attitude to a customer who still wants the brand? Write one sentence.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "He is positive about it. He says 'That is fine' and gives reasons why a brand can be better for some people."
     },
     {
-     "accept": "He wants them to ask him, and he will compare the two products for them.",
-     "keys": [
-      "wants",
-      "compare",
-      "products"
-     ],
-     "need": 1,
-     "q": "In your own words, what does the writer want customers to do next time?"
+     "q": "In your own words, what does the writer want customers to do next time?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "He wants them to ask him, and he will compare the two products for them."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

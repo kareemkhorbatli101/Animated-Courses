@@ -60,36 +60,20 @@ DENT.page("u6-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 6 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write W for something said as a warning and C for something said as a check.",
    "instruction": "Then say which of these you already say, and which you have never said. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "C",
-     "q": "Is your lip still numb?"
-    },
-    {
-     "accept": "W",
-     "q": "This next part is cold."
-    },
-    {
-     "accept": "C",
-     "q": "Still all right?"
-    },
-    {
-     "accept": "W",
-     "q": "You will feel pressure in a second."
-    },
-    {
-     "accept": "W",
-     "q": "I am going to count to three."
-    },
-    {
-     "accept": "C",
-     "q": "Is it sharp, or is it only pressure?"
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Is your lip still numb? <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> This next part is cold. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Still all right? <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> You will feel pressure in a second. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> I am going to count to three. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> Is it sharp, or is it only pressure? <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "C",
+    "2": "W",
+    "3": "C",
+    "4": "W",
+    "5": "W",
+    "6": "C"
+   }
   }
  ]
 });

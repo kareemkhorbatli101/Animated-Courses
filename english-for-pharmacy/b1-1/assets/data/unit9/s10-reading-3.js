@@ -457,30 +457,25 @@ PHRM2.page("u9-s10", {
    "id": "c10",
    "ref": "9.5",
    "bookRef": "Unit 9 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two answers using scanning: find names, strengths and deadlines.",
    "instruction": "Write two answers using scanning: find names, strengths and deadlines.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "500 mg metFORMIN tablets and 400 mg metroNIDAZOLE tablets.",
-     "keys": [
-      "metFORMIN",
-      "tablets",
-      "metroNIDAZOLE"
-     ],
-     "need": 1,
-     "q": "Scan the extract for the two strengths named in the March near miss, and write both."
+     "q": "Scan the extract for the two strengths named in the March near miss, and write both.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "500 mg metFORMIN tablets and 400 mg metroNIDAZOLE tablets."
     },
     {
-     "accept": "Within 24 hours.",
-     "keys": [
-      "Within",
-      "hours"
-     ],
-     "need": 1,
-     "q": "Scan the extract for the deadline for entering a near miss in the incident report, and write it."
+     "q": "Scan the extract for the deadline for entering a near miss in the incident report, and write it.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Within 24 hours."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

@@ -297,103 +297,79 @@ DENT.page("u9-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 9 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  What does Leila see?  (a dark line across three teeth) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the shape",
-     "q": "What rules out her first answer?"
+     "q": "What rules out her first answer?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the shape"
     },
     {
-     "accept": "look at the other films from today",
-     "keys": [
-      "look",
-      "other",
-      "films",
-      "from",
-      "today"
-     ],
-     "need": 5,
-     "q": "What is her next step?"
+     "q": "What is her next step?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "look at the other films from today"
     },
     {
-     "accept": "no, only on this one",
-     "keys": [
-      "only",
-      "one"
-     ],
-     "need": 2,
-     "q": "Is the line on the other films?"
+     "q": "Is the line on the other films?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "no, only on this one"
     },
     {
-     "accept": "they are sound",
-     "q": "What does the probe say about the three surfaces?"
+     "q": "What does the probe say about the three surfaces?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "they are sound"
     },
     {
-     "accept": "a reason, written down",
-     "keys": [
-      "reason",
-      "written",
-      "down"
-     ],
-     "need": 3,
-     "q": "What makes a second film justified?"
+     "q": "What makes a second film justified?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a reason, written down"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 9 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what each step established about the line.",
    "instruction": "Example:  its shape  (that caries does not cross teeth in a straight line)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "that the line belongs to this receptor only",
-     "keys": [
-      "line",
-      "belongs",
-      "receptor",
-      "only"
-     ],
-     "need": 4,
-     "q": "the other films"
+     "q": "the other films",
+     "minWords": 2,
+     "rows": 2,
+     "model": "that the line belongs to this receptor only"
     },
     {
-     "accept": "that the three surfaces are sound",
-     "keys": [
-      "three",
-      "surfaces",
-      "sound"
-     ],
-     "need": 3,
-     "q": "looking in the mouth"
+     "q": "looking in the mouth",
+     "minWords": 2,
+     "rows": 2,
+     "model": "that the three surfaces are sound"
     },
     {
-     "accept": "what is on those surfaces under the line",
-     "keys": [
-      "those",
-      "surfaces",
-      "under",
-      "line"
-     ],
-     "need": 4,
-     "q": "the repeat film"
+     "q": "the repeat film",
+     "minWords": 2,
+     "rows": 2,
+     "model": "what is on those surfaces under the line"
     },
     {
-     "accept": "that there was an artefact and that the film was repeated",
-     "keys": [
-      "there",
-      "artefact",
-      "film",
-      "repeated"
-     ],
-     "need": 4,
-     "q": "the record"
+     "q": "the record",
+     "minWords": 3,
+     "rows": 2,
+     "model": "that there was an artefact and that the film was repeated"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

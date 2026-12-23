@@ -153,71 +153,47 @@ DENT.page("u6-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 6 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Turn each yes-or-no question into a question with two answers in it.",
    "instruction": "Give the patient two things to choose between. (0 is done for you: Are you all right?   (Is it sharp, or is it only pressure?))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Is it sore, or is it only cold?",
-     "keys": [
-      "sore",
-      "only",
-      "cold"
-     ],
-     "need": 3,
-     "q": "Does that hurt?"
+     "q": "Does that hurt?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Is it sore, or is it only cold?"
     },
     {
-     "accept": "Is your lip numb, or can you still feel it?",
-     "keys": [
-      "lip",
-      "numb",
-      "can",
-      "still",
-      "feel"
-     ],
-     "need": 5,
-     "q": "Is the anaesthetic working?"
+     "q": "Is the anaesthetic working?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Is your lip numb, or can you still feel it?"
     },
     {
-     "accept": "Shall I carry on, or would you like a break?",
-     "keys": [
-      "Shall",
-      "carry",
-      "would",
-      "like",
-      "break"
-     ],
-     "need": 5,
-     "q": "Do you want a break?"
+     "q": "Do you want a break?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Shall I carry on, or would you like a break?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 6 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each line. Write the right word.",
    "instruction": "Example:  I am going to count at three.  →  to",
-   "items": [
-    {
-     "accept": "or",
-     "q": "Is it sharp, and is it only pressure?"
-    },
-    {
-     "accept": "once",
-     "q": "Nod one for yes."
-    },
-    {
-     "accept": "as",
-     "q": "Keep as still than you can."
-    },
-    {
-     "accept": "numb",
-     "q": "Is your lip still numbed?"
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Is it sharp, and is it only pressure? <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Nod one for yes. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Keep as still than you can. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Is your lip still numbed? <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "or",
+    "2": "once",
+    "3": "as",
+    "4": "numb"
+   }
   }
  ]
 });

@@ -88,33 +88,25 @@ NGOC.page("u3-s08", {
    "id": "c3",
    "ref": "P4.25",
    "bookRef": "Unit 3 · P4.25",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading - Humanitarian Decision-Making",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Based on medical urgency and vulnerability",
-     "keys": [
-      "Based",
-      "medical",
-      "urgency",
-      "vulnerability"
-     ],
-     "need": 2,
-     "q": "How do humanitarian organizations decide who receives assistance first?"
+     "q": "How do humanitarian organizations decide who receives assistance first?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Based on medical urgency and vulnerability"
     },
     {
-     "accept": "To build trust and maintain transparency",
-     "keys": [
-      "build",
-      "trust",
-      "maintain",
-      "transparency"
-     ],
-     "need": 2,
-     "q": "Why do organizations explain their prioritization decisions to communities?"
+     "q": "Why do organizations explain their prioritization decisions to communities?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "To build trust and maintain transparency"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

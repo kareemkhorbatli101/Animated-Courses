@@ -42,161 +42,102 @@ DENT.page("u1-s06", {
    "id": "c1",
    "ref": "4.2",
    "bookRef": "Unit 1 · 4.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Make the short sentence polite.",
    "instruction": "Example:  Sit back.  →  Can you sit back for me?",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Can you tell me your name, please?",
-     "keys": [
-      "Can",
-      "tell",
-      "me",
-      "name",
-      "please"
-     ],
-     "need": 5,
-     "q": "Name?"
+     "q": "Name?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Can you tell me your name, please?"
     },
     {
-     "accept": "And your date of birth?",
-     "keys": [
-      "date",
-      "birth"
-     ],
-     "need": 2,
-     "q": "Date of birth?"
+     "q": "Date of birth?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "And your date of birth?"
     },
     {
-     "accept": "Can you open for me?",
-     "keys": [
-      "Can",
-      "open",
-      "me"
-     ],
-     "need": 3,
-     "q": "Open."
+     "q": "Open.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Can you open for me?"
     },
     {
-     "accept": "Would you like to put your coat here?",
-     "keys": [
-      "Would",
-      "like",
-      "put",
-      "coat",
-      "here"
-     ],
-     "need": 5,
-     "q": "Coat."
+     "q": "Coat.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Would you like to put your coat here?"
     },
     {
-     "accept": "I am going to put the chair back now.",
-     "keys": [
-      "going",
-      "put",
-      "chair",
-      "back",
-      "now"
-     ],
-     "need": 5,
-     "q": "Chair back."
+     "q": "Chair back.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "I am going to put the chair back now."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 1 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "What do you say first? Write the sentence.",
    "instruction": "Example:  You are going to move the chair.  →  I am going to put the chair back now.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I am going to move the headrest.",
-     "keys": [
-      "going",
-      "move",
-      "headrest"
-     ],
-     "need": 3,
-     "q": "You are going to move the headrest."
+     "q": "You are going to move the headrest.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I am going to move the headrest."
     },
     {
-     "accept": "I am just going to look first.",
-     "keys": [
-      "just",
-      "going",
-      "look",
-      "first"
-     ],
-     "need": 4,
-     "q": "You are going to look in the mouth."
+     "q": "You are going to look in the mouth.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I am just going to look first."
     },
     {
-     "accept": "I am going to put the light on now.",
-     "keys": [
-      "going",
-      "put",
-      "light",
-      "now"
-     ],
-     "need": 4,
-     "q": "You are going to turn the light on."
+     "q": "You are going to turn the light on.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "I am going to put the light on now."
     },
     {
-     "accept": "Can you sit back for me?",
-     "keys": [
-      "Can",
-      "sit",
-      "back",
-      "me"
-     ],
-     "need": 4,
-     "q": "You want the patient to sit back."
+     "q": "You want the patient to sit back.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Can you sit back for me?"
     },
     {
-     "accept": "Can you tell me your name, please?",
-     "keys": [
-      "Can",
-      "tell",
-      "me",
-      "name",
-      "please"
-     ],
-     "need": 5,
-     "q": "You want the name."
+     "q": "You want the name.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Can you tell me your name, please?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 1 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each line. Write the right word.",
    "instruction": "Example:  Can you tell me your name, please? — correct",
-   "items": [
-    {
-     "accept": "sit",
-     "q": "Can you sits back for me?"
-    },
-    {
-     "accept": "to",
-     "q": "Would you like put your coat here?"
-    },
-    {
-     "accept": "you",
-     "q": "Is that comfortable for your?"
-    },
-    {
-     "accept": "is",
-     "q": "This are Mei-Ling, my dental nurse."
-    },
-    {
-     "accept": "in",
-     "q": "Please sit down on the chair."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Can you sits back for me? <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Would you like put your coat here? <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Is that comfortable for your? <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> This are Mei-Ling, my dental nurse. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Please sit down on the chair. <span class=\"wc\">&rarr;</span> [[5]]",
+   "answers": {
+    "1": "sit",
+    "2": "to",
+    "3": "you",
+    "4": "is",
+    "5": "in"
+   }
   }
  ]
 });

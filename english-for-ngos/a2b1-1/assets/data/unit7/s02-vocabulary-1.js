@@ -229,37 +229,25 @@ NGOC.page("u7-s02", {
    "id": "c5",
    "ref": "P1.9",
    "bookRef": "Unit 7 · P1.9",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Health Education Models - Fact Questions",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "They provide basic care, teach health education, refer complex cases, and bridge community-facility gap",
-     "keys": [
-      "provide",
-      "basic",
-      "care",
-      "teach",
-      "health",
-      "education"
-     ],
-     "need": 3,
-     "q": "Why is knowledge about disease prevention not enough for behavior change?"
+     "q": "Why is knowledge about disease prevention not enough for behavior change?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "They provide basic care, teach health education, refer complex cases, and bridge community-facility gap"
     },
     {
-     "accept": "People need knowledge, access to tools, and motivation to change behaviors",
-     "keys": [
-      "need",
-      "knowledge",
-      "access",
-      "tools",
-      "motivation",
-      "change"
-     ],
-     "need": 3,
-     "q": "What role do community health workers play in health service delivery?"
+     "q": "What role do community health workers play in health service delivery?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "People need knowledge, access to tools, and motivation to change behaviors"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

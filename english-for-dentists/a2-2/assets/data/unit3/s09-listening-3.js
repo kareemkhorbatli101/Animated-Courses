@@ -363,97 +363,73 @@ DENT.page("u3-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 3 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What is the drill through at the edge?  (the enamel) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "yellow",
-     "q": "What colour is the floor of the cavity?"
+     "q": "What colour is the floor of the cavity?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "yellow"
     },
     {
-     "accept": "pink showing through",
-     "keys": [
-      "pink",
-      "showing",
-      "through"
-     ],
-     "need": 3,
-     "q": "What tells the dentist to stop?"
+     "q": "What tells the dentist to stop?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "pink showing through"
     },
     {
-     "accept": "the patient feels more",
-     "keys": [
-      "patient",
-      "feels",
-      "more"
-     ],
-     "need": 3,
-     "q": "What is the second sign?"
+     "q": "What is the second sign?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the patient feels more"
     },
     {
-     "accept": "the colour, because the patient may be numb",
-     "keys": [
-      "colour",
-      "because",
-      "patient",
-      "may",
-      "numb"
-     ],
-     "need": 5,
-     "q": "Which sign does the student trust, and why?"
+     "q": "Which sign does the student trust, and why?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the colour, because the patient may be numb"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 3 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what each observation tells a clinician.",
    "instruction": "Example:  “It is white and very hard.”  (still in enamel)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "now in dentine",
-     "keys": [
-      "now",
-      "dentine"
-     ],
-     "need": 2,
-     "q": "“It is yellow and softer.”"
+     "q": "“It is yellow and softer.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "now in dentine"
     },
     {
-     "accept": "the pulp is close; stop",
-     "keys": [
-      "pulp",
-      "close",
-      "stop"
-     ],
-     "need": 3,
-     "q": "“Pink is showing through.”"
+     "q": "“Pink is showing through.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the pulp is close; stop"
     },
     {
-     "accept": "the tubules are open",
-     "keys": [
-      "tubules",
-      "open"
-     ],
-     "need": 2,
-     "q": "“The patient feels cold here.”"
+     "q": "“The patient feels cold here.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the tubules are open"
     },
     {
-     "accept": "their feeling cannot be trusted as a sign",
-     "keys": [
-      "their",
-      "feeling",
-      "cannot",
-      "trusted",
-      "sign"
-     ],
-     "need": 5,
-     "q": "“The patient is numb.”"
+     "q": "“The patient is numb.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "their feeling cannot be trusted as a sign"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

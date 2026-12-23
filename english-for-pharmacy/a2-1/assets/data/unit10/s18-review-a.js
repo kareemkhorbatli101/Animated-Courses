@@ -171,59 +171,37 @@ PHRM.page("u10-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 10 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that is not a back-of-store thing or job in all four gro",
    "instruction": "Choose the word that is not a back-of-store thing or job in all four groups.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "restock, rotate, unpack → queue",
-     "keys": [
-      "restock",
-      "rotate",
-      "unpack",
-      "queue"
-     ],
-     "need": 2,
-     "q": "a) restock     b) rotate     c) unpack     d) queue"
+     "q": "a) restock     b) rotate     c) unpack     d) queue",
+     "minWords": 1,
+     "rows": 2,
+     "model": "restock, rotate, unpack → queue"
     },
     {
-     "accept": "count, expiry check, temperature log → loyalty card",
-     "keys": [
-      "count",
-      "expiry",
-      "check",
-      "temperature",
-      "loyalty",
-      "card"
-     ],
-     "need": 3,
-     "q": "a) loyalty card     b) count     c) expiry check     d) temperature log"
+     "q": "a) loyalty card     b) count     c) expiry check     d) temperature log",
+     "minWords": 2,
+     "rows": 2,
+     "model": "count, expiry check, temperature log → loyalty card"
     },
     {
-     "accept": "carton, short date, delivery note → contactless",
-     "keys": [
-      "carton",
-      "short",
-      "date",
-      "delivery",
-      "note",
-      "contactless"
-     ],
-     "need": 3,
-     "q": "a) carton     b) short date     c) delivery note     d) contactless"
+     "q": "a) carton     b) short date     c) delivery note     d) contactless",
+     "minWords": 2,
+     "rows": 2,
+     "model": "carton, short date, delivery note → contactless"
     },
     {
-     "accept": "gloves, apron, sharps bin → basket",
-     "keys": [
-      "gloves",
-      "apron",
-      "sharps",
-      "basket"
-     ],
-     "need": 2,
-     "q": "a) basket     b) gloves     c) apron     d) sharps bin"
+     "q": "a) basket     b) gloves     c) apron     d) sharps bin",
+     "minWords": 2,
+     "rows": 2,
+     "model": "gloves, apron, sharps bin → basket"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -310,48 +288,31 @@ PHRM.page("u10-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 10 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the three sentences.",
    "instruction": "Correct the mistake in each of the three sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "You must sign the delivery note before you unpack the carton.",
-     "keys": [
-      "sign",
-      "delivery",
-      "note",
-      "before",
-      "unpack",
-      "carton"
-     ],
-     "need": 3,
-     "q": "You must to sign the delivery note before you unpack the carton."
+     "q": "You must to sign the delivery note before you unpack the carton.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "You must sign the delivery note before you unpack the carton."
     },
     {
-     "accept": "Dana is doing the expiry check now.",
-     "keys": [
-      "Dana",
-      "doing",
-      "expiry",
-      "check"
-     ],
-     "need": 2,
-     "q": "Dana is do the expiry check now."
+     "q": "Dana is do the expiry check now.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Dana is doing the expiry check now."
     },
     {
-     "accept": "Grace always works the late shift on Friday.",
-     "keys": [
-      "Grace",
-      "always",
-      "works",
-      "late",
-      "shift",
-      "Friday"
-     ],
-     "need": 3,
-     "q": "Grace works always the late shift on Friday."
+     "q": "Grace works always the late shift on Friday.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Grace always works the late shift on Friday."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

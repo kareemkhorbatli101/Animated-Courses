@@ -58,37 +58,25 @@ NGOC.page("u5-s12", {
    "id": "c2",
    "ref": "P7.38",
    "bookRef": "Unit 5 · P7.38",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Cultural Respect in Syrian Projects",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Local staff understand cultural values, speak languages, and build community trust",
-     "keys": [
-      "Local",
-      "staff",
-      "understand",
-      "cultural",
-      "values",
-      "speak"
-     ],
-     "need": 3,
-     "q": "Why do successful Syrian projects hire local staff?"
+     "q": "Why do successful Syrian projects hire local staff?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Local staff understand cultural values, speak languages, and build community trust"
     },
     {
-     "accept": "By connecting health practices to Islamic values and teachings that communities respect",
-     "keys": [
-      "connecting",
-      "health",
-      "practices",
-      "Islamic",
-      "values",
-      "teachings"
-     ],
-     "need": 3,
-     "q": "How can projects explain health programs to communities?"
+     "q": "How can projects explain health programs to communities?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "By connecting health practices to Islamic values and teachings that communities respect"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",

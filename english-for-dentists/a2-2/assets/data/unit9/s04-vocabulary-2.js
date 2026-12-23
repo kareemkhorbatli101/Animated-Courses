@@ -59,36 +59,20 @@ DENT.page("u9-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 9 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write Y for something a single film can establish and N for something it cannot.",
    "instruction": "Then say why the two answers in column N are the two that get reported anyway in your own experience. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "N",
-     "q": "That the lesion is getting worse."
-    },
-    {
-     "accept": "N",
-     "q": "That the surface of the tooth is cavitated."
-    },
-    {
-     "accept": "N",
-     "q": "The exact depth of the lesion in the mouth."
-    },
-    {
-     "accept": "Y",
-     "q": "That the bone level is lower than the neighbouring tooth."
-    },
-    {
-     "accept": "Y",
-     "q": "That there is a radiolucency on the distal surface."
-    },
-    {
-     "accept": "Y",
-     "q": "That the lesion has reached dentine in the image."
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> That the lesion is getting worse. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> That the surface of the tooth is cavitated. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> The exact depth of the lesion in the mouth. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> That the bone level is lower than the neighbouring tooth. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> That there is a radiolucency on the distal surface. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> That the lesion has reached dentine in the image. <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "N",
+    "2": "N",
+    "3": "N",
+    "4": "Y",
+    "5": "Y",
+    "6": "Y"
+   }
   }
  ]
 });

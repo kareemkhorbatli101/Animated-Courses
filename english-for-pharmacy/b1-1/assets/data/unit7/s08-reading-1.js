@@ -546,30 +546,25 @@ PHRM2.page("u7-s08", {
    "id": "c10",
    "ref": "7.5",
    "bookRef": "Unit 7 · 7.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the two details below in the words the leaflet uses.",
    "instruction": "Write the two details below in the words the leaflet uses.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The oral syringe supplied in the carton.",
-     "keys": [
-      "oral",
-      "syringe",
-      "supplied",
-      "carton"
-     ],
-     "need": 2,
-     "q": "Write the name of the device used to measure each 5 mL dose."
+     "q": "Write the name of the device used to measure each 5 mL dose.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The oral syringe supplied in the carton."
     },
     {
-     "accept": "Section 3.",
-     "keys": [
-      "Section"
-     ],
-     "need": 1,
-     "q": "Write the section number that tells you how to store the bottle."
+     "q": "Write the section number that tells you how to store the bottle.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Section 3."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

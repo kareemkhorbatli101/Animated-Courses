@@ -208,85 +208,49 @@ PHRM2.page("u9-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 9 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the six past passive or past perfect sent",
    "instruction": "Correct the mistake in each of the six past passive or past perfect sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The wrong drug was given to the patient on the ward.",
-     "keys": [
-      "wrong",
-      "drug",
-      "given",
-      "patient",
-      "ward"
-     ],
-     "need": 3,
-     "q": "The wrong drug was gave to the patient on the ward."
+     "q": "The wrong drug was gave to the patient on the ward.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The wrong drug was given to the patient on the ward."
     },
     {
-     "accept": "The incident report was written by the nurse in charge.",
-     "keys": [
-      "incident",
-      "report",
-      "written",
-      "nurse",
-      "charge"
-     ],
-     "need": 3,
-     "q": "The incident report was wrote by the nurse in charge."
+     "q": "The incident report was wrote by the nurse in charge.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The incident report was written by the nurse in charge."
     },
     {
-     "accept": "The mix-up happened because the two boxes had similar packaging.",
-     "keys": [
-      "mix-up",
-      "happened",
-      "because",
-      "boxes",
-      "similar",
-      "packaging"
-     ],
-     "need": 3,
-     "q": "The mix-up was happened because the two boxes had similar packaging."
+     "q": "The mix-up was happened because the two boxes had similar packaging.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The mix-up happened because the two boxes had similar packaging."
     },
     {
-     "accept": "Due to the unclear handwriting, the dose was misread by the technician.",
-     "keys": [
-      "unclear",
-      "handwriting",
-      "dose",
-      "misread",
-      "technician"
-     ],
-     "need": 3,
-     "q": "Due to the unclear handwriting, the dose were misread by the technician."
+     "q": "Due to the unclear handwriting, the dose were misread by the technician.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Due to the unclear handwriting, the dose was misread by the technician."
     },
     {
-     "accept": "The final check had been done before the bag was labeled.",
-     "keys": [
-      "final",
-      "check",
-      "done",
-      "before",
-      "labeled"
-     ],
-     "need": 3,
-     "q": "The final check had been done after the bag was already labeled."
+     "q": "The final check had been done after the bag was already labeled.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The final check had been done before the bag was labeled."
     },
     {
-     "accept": "The high-alert medicine was stored in a locked cabinet, but the second signature was not required.",
-     "keys": [
-      "high-alert",
-      "medicine",
-      "stored",
-      "locked",
-      "cabinet",
-      "second"
-     ],
-     "need": 3,
-     "q": "The high-alert medicine was stored in a locked cabinet, but the second signature were not required."
+     "q": "The high-alert medicine was stored in a locked cabinet, but the second signature were not required.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "The high-alert medicine was stored in a locked cabinet, but the second signature was not required."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

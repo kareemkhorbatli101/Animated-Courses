@@ -159,99 +159,85 @@ DENT.page("u6-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 6 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  What is the commonest feeling?  (pressure)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "being pushed",
-     "keys": [
-      "being",
-      "pushed"
-     ],
-     "need": 2,
-     "q": "What does pressure mean?"
+     "q": "What does pressure mean?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "being pushed"
     },
     {
-     "accept": "sharp",
-     "q": "Which feeling do they want to know about?"
+     "q": "Which feeling do they want to know about?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "sharp"
     },
     {
-     "accept": "at the time",
-     "q": "When should you tell them?"
+     "q": "When should you tell them?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "at the time"
     },
     {
-     "accept": "nod twice",
-     "keys": [
-      "nod",
-      "twice"
-     ],
-     "need": 2,
-     "q": "How do you say no?"
+     "q": "How do you say no?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "nod twice"
     },
     {
-     "accept": "two or three hours",
-     "keys": [
-      "two",
-      "three",
-      "hours"
-     ],
-     "need": 3,
-     "q": "How long does numbness last?"
+     "q": "How long does numbness last?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two or three hours"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 6 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in six words or fewer.",
    "instruction": "Then say which of these lines your own practice never says out loud.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — pressure is normal",
-     "keys": [
-      "false",
-      "—",
-      "pressure",
-      "normal"
-     ],
-     "need": 4,
-     "q": "Pressure means something is wrong."
+     "q": "Pressure means something is wrong.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "false — pressure is normal"
     },
     {
-     "accept": "false — tell them at the time",
-     "keys": [
-      "false",
-      "—",
-      "tell",
-      "time"
-     ],
-     "need": 4,
-     "q": "You should wait until the end to say it was sharp."
+     "q": "You should wait until the end to say it was sharp.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — tell them at the time"
     },
     {
-     "accept": "true",
-     "q": "Two nods mean no."
+     "q": "Two nods mean no.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "true",
-     "q": "You can lift your hand at any time."
+     "q": "You can lift your hand at any time.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — two or three hours",
-     "keys": [
-      "false",
-      "—",
-      "two",
-      "three",
-      "hours"
-     ],
-     "need": 5,
-     "q": "Numbness wears off in ten minutes."
+     "q": "Numbness wears off in ten minutes.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — two or three hours"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

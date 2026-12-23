@@ -391,27 +391,25 @@ PHRM.page("u5-s19", {
    "id": "c9",
    "ref": "17.4",
    "bookRef": "Unit 5 · 17.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the answers to the two questions.",
    "instruction": "Write the answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The non-drowsy one.",
-     "keys": [
-      "non-drowsy"
-     ],
-     "need": 1,
-     "q": "Which box does Viktor take in the end?"
+     "q": "Which box does Viktor take in the end?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "The non-drowsy one."
     },
     {
-     "accept": "Cheaper.",
-     "keys": [
-      "Cheaper"
-     ],
-     "need": 1,
-     "q": "Write one word Luis uses for the price of the non-drowsy box."
+     "q": "Write one word Luis uses for the price of the non-drowsy box.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Cheaper."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c10",
@@ -586,21 +584,19 @@ PHRM.page("u5-s19", {
    "id": "c13",
    "ref": "17.6",
    "bookRef": "Unit 5 · 17.6",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the answer in one or two words.",
    "instruction": "Write the answer in one or two words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The regular strength, the milder one.",
-     "keys": [
-      "regular",
-      "strength",
-      "milder"
-     ],
-     "need": 1,
-     "q": "Which one is enough for a patient with a runny nose and sneezing?"
+     "q": "Which one is enough for a patient with a runny nose and sneezing?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The regular strength, the milder one."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c14",

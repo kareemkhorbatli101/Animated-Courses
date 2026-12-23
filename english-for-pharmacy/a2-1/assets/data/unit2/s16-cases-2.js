@@ -80,75 +80,43 @@ PHRM.page("u2-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 2 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions in Case 3. Decide, then explain your decision.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "She wants the adult-strength pack for her sister. She also brings her sister's prescription.",
-     "keys": [
-      "wants",
-      "adult-strength",
-      "pack",
-      "sister",
-      "also",
-      "brings"
-     ],
-     "need": 3,
-     "q": "What does Jada want today?"
+     "q": "What does Jada want today?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "She wants the adult-strength pack for her sister. She also brings her sister's prescription."
     },
     {
-     "accept": "Her sister is 11 years old. 'Nearly 12' means 11 today.",
-     "keys": [
-      "sister",
-      "years",
-      "Nearly",
-      "means",
-      "today"
-     ],
-     "need": 3,
-     "q": "How old is her sister?"
+     "q": "How old is her sister?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Her sister is 11 years old. 'Nearly 12' means 11 today."
     },
     {
-     "accept": "Problem one: the pack is for patients 12 and over, and her sister is 11. Problem two: the address Jada gives is not the address on the record.",
-     "keys": [
-      "Problem",
-      "pack",
-      "patients",
-      "over",
-      "sister",
-      "address"
-     ],
-     "need": 3,
-     "q": "Which two problems has Dana got?"
+     "q": "Which two problems has Dana got?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Problem one: the pack is for patients 12 and over, and her sister is 11. Problem two: the address Jada gives is not the address on the record."
     },
     {
-     "accept": "Model: 'Your sister is 11, so this pack is not for her, because the label starts at 12. I will ask the pharmacist for a product for her age and her weight. The address on the record is different too, so I need one minute to check it.'",
-     "keys": [
-      "Model",
-      "sister",
-      "pack",
-      "because",
-      "label",
-      "starts"
-     ],
-     "need": 3,
-     "q": "Explain the decision to Jada in three sentences. Use because."
+     "q": "Explain the decision to Jada in three sentences. Use because.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model: 'Your sister is 11, so this pack is not for her, because the label starts at 12. I will ask the pharmacist for a product for her age and her weight. The address on the record is different too, so I need one minute to check it.'"
     },
     {
-     "accept": "Against is the stronger answer: the label age is 12 and her sister is 11, and the address needs a check before the pharmacy hands over the medicine. A learner who argues for the colleague needs a reason that puts the patient first, not the line.",
-     "keys": [
-      "Against",
-      "stronger",
-      "answer",
-      "label",
-      "sister",
-      "address"
-     ],
-     "need": 3,
-     "q": "A colleague says: 'Her sister is nearly 12, and Jada is 19. Sell the pack and finish the line.' Are you for or against? Give two reasons."
+     "q": "A colleague says: 'Her sister is nearly 12, and Jada is 19. Sell the pack and finish the line.' Are you for or against? Give two reasons.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Against is the stronger answer: the label age is 12 and her sister is 11, and the address needs a check before the pharmacy hands over the medicine. A learner who argues for the colleague needs a reason that puts the patient first, not the line."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

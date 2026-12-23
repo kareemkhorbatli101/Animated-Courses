@@ -171,43 +171,37 @@ PHRM.page("u6-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 6 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that is not a time of day in each group.",
    "instruction": "Choose the word that is not a time of day in each group.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "snack",
-     "keys": [
-      "snack"
-     ],
-     "need": 1,
-     "q": "a) noon     b) midday     c) afternoon     d) snack"
+     "q": "a) noon     b) midday     c) afternoon     d) snack",
+     "minWords": 1,
+     "rows": 2,
+     "model": "snack"
     },
     {
-     "accept": "breakfast",
-     "keys": [
-      "breakfast"
-     ],
-     "need": 1,
-     "q": "a) evening     b) breakfast     c) midnight     d) dinnertime"
+     "q": "a) evening     b) breakfast     c) midnight     d) dinnertime",
+     "minWords": 1,
+     "rows": 2,
+     "model": "breakfast"
     },
     {
-     "accept": "nap",
-     "keys": [
-      "nap"
-     ],
-     "need": 1,
-     "q": "a) daytime     b) nighttime     c) nap     d) afternoon"
+     "q": "a) daytime     b) nighttime     c) nap     d) afternoon",
+     "minWords": 1,
+     "rows": 2,
+     "model": "nap"
     },
     {
-     "accept": "lunch",
-     "keys": [
-      "lunch"
-     ],
-     "need": 1,
-     "q": "a) midday     b) lunch     c) noon     d) evening"
+     "q": "a) midday     b) lunch     c) noon     d) evening",
+     "minWords": 1,
+     "rows": 2,
+     "model": "lunch"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -293,41 +287,31 @@ PHRM.page("u6-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 6 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the three sentences.",
    "instruction": "Correct the mistake in each of the three sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "She takes her tablet at breakfast.",
-     "keys": [
-      "takes",
-      "tablet",
-      "breakfast"
-     ],
-     "need": 1,
-     "q": "She take her tablet at breakfast."
+     "q": "She take her tablet at breakfast.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "She takes her tablet at breakfast."
     },
     {
-     "accept": "I take my tablet in the morning.",
-     "keys": [
-      "take",
-      "tablet",
-      "morning"
-     ],
-     "need": 1,
-     "q": "I take my tablet on the morning."
+     "q": "I take my tablet on the morning.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I take my tablet in the morning."
     },
     {
-     "accept": "You shouldn't forget the tablet.",
-     "keys": [
-      "shouldn't",
-      "forget",
-      "tablet"
-     ],
-     "need": 1,
-     "q": "You shouldn't to forget the tablet."
+     "q": "You shouldn't to forget the tablet.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "You shouldn't forget the tablet."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

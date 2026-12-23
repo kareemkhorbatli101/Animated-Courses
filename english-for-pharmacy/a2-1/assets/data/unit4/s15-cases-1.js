@@ -68,76 +68,43 @@ PHRM.page("u4-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 4 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Read and answer the five questions in Case 1.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Six medicines: a tablet, a capsule, a cough syrup, a cream for her rash, drops and a patch.",
-     "keys": [
-      "medicines",
-      "tablet",
-      "capsule",
-      "cough",
-      "syrup",
-      "cream"
-     ],
-     "need": 3,
-     "q": "1. What does Mrs. Thompson bring to the counter?"
+     "q": "1. What does Mrs. Thompson bring to the counter?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "Six medicines: a tablet, a capsule, a cough syrup, a cream for her rash, drops and a patch."
     },
     {
-     "accept": "The ones with no clock time. 'Apply the cream after food' and 'put on a new patch every other day' do not say when, which is why she forgets which to take in the morning and which at night.",
-     "keys": [
-      "ones",
-      "clock",
-      "time",
-      "Apply",
-      "cream",
-      "after"
-     ],
-     "need": 3,
-     "q": "2. Which label is not clear to her?"
+     "q": "2. Which label is not clear to her?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The ones with no clock time. 'Apply the cream after food' and 'put on a new patch every other day' do not say when, which is why she forgets which to take in the morning and which at night."
     },
     {
-     "accept": "MODEL: go through the six labels one at a time and check each against what she actually takes and when.",
-     "keys": [
-      "MODEL",
-      "through",
-      "labels",
-      "time",
-      "check",
-      "each"
-     ],
-     "need": 3,
-     "q": "3. What would you check first?"
+     "q": "3. What would you check first?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: go through the six labels one at a time and check each against what she actually takes and when."
     },
     {
-     "accept": "MODEL: write a simple schedule, or fill a pill organiser, so that every dose has a time on paper rather than in her memory.",
-     "keys": [
-      "MODEL",
-      "write",
-      "simple",
-      "schedule",
-      "fill",
-      "pill"
-     ],
-     "need": 3,
-     "q": "4. What would you do next, and why?"
+     "q": "4. What would you do next, and why?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: write a simple schedule, or fill a pill organiser, so that every dose has a time on paper rather than in her memory."
     },
     {
-     "accept": "MODEL: 'Let's go through them one at a time and write a time next to each one. Then you'll have it all on paper.'",
-     "keys": [
-      "MODEL",
-      "Let's",
-      "through",
-      "time",
-      "write",
-      "next"
-     ],
-     "need": 3,
-     "q": "5. What would you say to Mrs. Thompson?"
+     "q": "5. What would you say to Mrs. Thompson?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: 'Let's go through them one at a time and write a time next to each one. Then you'll have it all on paper.'"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -167,74 +134,43 @@ PHRM.page("u4-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 4 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Read and answer the five questions in Case 2.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "A bottle of syrup and a tube of cream.",
-     "keys": [
-      "bottle",
-      "syrup",
-      "tube",
-      "cream"
-     ],
-     "need": 2,
-     "q": "1. What does Jada bring to the counter?"
+     "q": "1. What does Jada bring to the counter?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "A bottle of syrup and a tube of cream."
     },
     {
-     "accept": "'Take as directed.' The text says that means the label does not give a dose.",
-     "keys": [
-      "Take",
-      "directed",
-      "text",
-      "says",
-      "means",
-      "label"
-     ],
-     "need": 3,
-     "q": "2. What does the syrup label say?"
+     "q": "2. What does the syrup label say?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "'Take as directed.' The text says that means the label does not give a dose."
     },
     {
-     "accept": "The dose and the frequency: how much, how often, and whether to take it with meals or before food.",
-     "keys": [
-      "dose",
-      "frequency",
-      "much",
-      "often",
-      "whether",
-      "take"
-     ],
-     "need": 3,
-     "q": "3. What is missing from the label?"
+     "q": "3. What is missing from the label?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The dose and the frequency: how much, how often, and whether to take it with meals or before food."
     },
     {
-     "accept": "MODEL: \"'As directed' means the prescriber's own instructions, and they are not written on this label, so I can't give you a dose from it.\"",
-     "keys": [
-      "MODEL",
-      "directed'",
-      "means",
-      "prescriber's",
-      "instructions",
-      "written"
-     ],
-     "need": 3,
-     "q": "4. What would you say first?"
+     "q": "4. What would you say first?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: \"'As directed' means the prescriber's own instructions, and they are not written on this label, so I can't give you a dose from it.\""
     },
     {
-     "accept": "MODEL: ask the pharmacist, and contact the prescriber for the dose. Do not guess a dose from an unclear label.",
-     "keys": [
-      "MODEL",
-      "pharmacist",
-      "contact",
-      "prescriber",
-      "dose",
-      "guess"
-     ],
-     "need": 3,
-     "q": "5. What would you do if the label still does not help?"
+     "q": "5. What would you do if the label still does not help?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: ask the pharmacist, and contact the prescriber for the dose. Do not guess a dose from an unclear label."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -144,59 +144,43 @@ DENT.page("u4-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 4 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  What is named before any tooth?  (the quadrant)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "so that no tooth is passed over",
-     "keys": [
-      "so",
-      "tooth",
-      "passed",
-      "over"
-     ],
-     "need": 4,
-     "q": "Why does the direction have to stay constant?"
+     "q": "Why does the direction have to stay constant?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "so that no tooth is passed over"
     },
     {
-     "accept": "the biting surface",
-     "keys": [
-      "biting",
-      "surface"
-     ],
-     "need": 2,
-     "q": "Which surface is taken first within a tooth?"
+     "q": "Which surface is taken first within a tooth?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the biting surface"
     },
     {
-     "accept": "the inner surface",
-     "keys": [
-      "inner",
-      "surface"
-     ],
-     "need": 2,
-     "q": "Which surface needs the mirror?"
+     "q": "Which surface needs the mirror?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the inner surface"
     },
     {
-     "accept": "a bitewing radiograph",
-     "keys": [
-      "bitewing",
-      "radiograph"
-     ],
-     "need": 2,
-     "q": "What do two adjacent not visible entries ordinarily indicate?"
+     "q": "What do two adjacent not visible entries ordinarily indicate?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a bitewing radiograph"
     },
     {
-     "accept": "two to three minutes",
-     "keys": [
-      "two",
-      "three",
-      "minutes"
-     ],
-     "need": 3,
-     "q": "How long does one quadrant take once it is habitual?"
+     "q": "How long does one quadrant take once it is habitual?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two to three minutes"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

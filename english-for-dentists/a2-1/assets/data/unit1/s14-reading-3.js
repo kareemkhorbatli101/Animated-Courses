@@ -127,54 +127,43 @@ DENT.page("u1-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 1 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer with a few words.",
    "instruction": "Example:  How many things do you check?  (two)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the patient",
-     "q": "Who says the name?"
+     "q": "Who says the name?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the patient"
     },
     {
-     "accept": "the record in front of you",
-     "keys": [
-      "record",
-      "front"
-     ],
-     "need": 2,
-     "q": "What do you compare the answer with?"
+     "q": "What do you compare the answer with?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the record in front of you"
     },
     {
-     "accept": "stop and ask reception",
-     "keys": [
-      "stop",
-      "ask",
-      "reception"
-     ],
-     "need": 3,
-     "q": "What do you do if one is different?"
+     "q": "What do you do if one is different?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "stop and ask reception"
     },
     {
-     "accept": "about eight seconds",
-     "keys": [
-      "about",
-      "eight",
-      "seconds"
-     ],
-     "need": 3,
-     "q": "How long does the check take?"
+     "q": "How long does the check take?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "about eight seconds"
     },
     {
-     "accept": "local law and the practice",
-     "keys": [
-      "local",
-      "law",
-      "practice"
-     ],
-     "need": 3,
-     "q": "Who sets what must be checked?"
+     "q": "Who sets what must be checked?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "local law and the practice"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

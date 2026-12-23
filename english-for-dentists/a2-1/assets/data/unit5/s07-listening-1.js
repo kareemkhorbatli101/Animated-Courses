@@ -333,100 +333,79 @@ DENT.page("u5-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 5 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What is the signal?  (lift the left hand) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "no",
-     "q": "Does the patient have to speak?"
+     "q": "Does the patient have to speak?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "take everything out of the mouth",
-     "keys": [
-      "take",
-      "everything",
-      "out",
-      "mouth"
-     ],
-     "need": 4,
-     "q": "What will the dentist do first when she stops?"
+     "q": "What will the dentist do first when she stops?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "take everything out of the mouth"
     },
     {
-     "accept": "once",
-     "q": "How many times does the patient practise it?"
+     "q": "How many times does the patient practise it?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "once"
     },
     {
-     "accept": "if it hurts",
-     "keys": [
-      "if",
-      "hurts"
-     ],
-     "need": 2,
-     "q": "Name one reason the patient may use it."
+     "q": "Name one reason the patient may use it.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "if it hurts"
     },
     {
-     "accept": "all right to carry on",
-     "keys": [
-      "all",
-      "right",
-      "carry"
-     ],
-     "need": 3,
-     "q": "What does the dentist ask at halfway?"
+     "q": "What does the dentist ask at halfway?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "all right to carry on"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 5 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the dentist says after each thing the patient says.",
    "instruction": "Example:  “How do I tell you?”  (lift your left hand, like this)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "you do not have to say anything",
-     "keys": [
-      "have",
-      "say",
-      "anything"
-     ],
-     "need": 3,
-     "q": "“Just lift it?”"
+     "q": "“Just lift it?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "you do not have to say anything"
     },
     {
-     "accept": "I will stop as soon as I see it",
-     "keys": [
-      "will",
-      "stop",
-      "soon",
-      "see"
-     ],
-     "need": 4,
-     "q": "“And then what?”"
+     "q": "“And then what?”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "I will stop as soon as I see it"
     },
     {
-     "accept": "any reason at all",
-     "keys": [
-      "any",
-      "reason",
-      "all"
-     ],
-     "need": 3,
-     "q": "“Or if the chair is uncomfortable?”"
+     "q": "“Or if the chair is uncomfortable?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "any reason at all"
     },
     {
-     "accept": "nearly finished now",
-     "keys": [
-      "nearly",
-      "finished",
-      "now"
-     ],
-     "need": 3,
-     "q": "“Yes, carry on.”"
+     "q": "“Yes, carry on.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "nearly finished now"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

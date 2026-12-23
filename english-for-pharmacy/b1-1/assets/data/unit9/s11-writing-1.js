@@ -107,89 +107,67 @@ PHRM2.page("u9-s11", {
    "id": "c2",
    "ref": "10.1",
    "bookRef": "Unit 9 · 10.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the nine incident form fields with single words from the transc",
    "instruction": "Complete the nine incident form fields with single words from the transcript.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "apixaban",
-     "keys": [
-      "apixaban"
-     ],
-     "need": 1,
-     "q": "Write the name of the medicine in one word."
+     "q": "Write the name of the medicine in one word.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "apixaban"
     },
     {
-     "accept": "Arthur Byrne",
-     "keys": [
-      "Arthur",
-      "Byrne"
-     ],
-     "need": 1,
-     "q": "Write the patient's full name."
+     "q": "Write the patient's full name.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Arthur Byrne"
     },
     {
-     "accept": "5 mg twice daily",
-     "keys": [
-      "twice",
-      "daily"
-     ],
-     "need": 1,
-     "q": "Write the strength and frequency that were prescribed."
+     "q": "Write the strength and frequency that were prescribed.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "5 mg twice daily"
     },
     {
-     "accept": "wrong strength",
-     "keys": [
-      "wrong",
-      "strength"
-     ],
-     "need": 1,
-     "q": "Write the unit term for this kind of error."
+     "q": "Write the unit term for this kind of error.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "wrong strength"
     },
     {
-     "accept": "final check",
-     "keys": [
-      "final",
-      "check"
-     ],
-     "need": 1,
-     "q": "Write the check during which the error was found."
+     "q": "Write the check during which the error was found.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "final check"
     },
     {
-     "accept": "unclear handwriting",
-     "keys": [
-      "unclear",
-      "handwriting"
-     ],
-     "need": 1,
-     "q": "Write the problem with the prescription itself."
+     "q": "Write the problem with the prescription itself.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "unclear handwriting"
     },
     {
-     "accept": "similar packaging",
-     "keys": [
-      "similar",
-      "packaging"
-     ],
-     "need": 1,
-     "q": "Write the unit term for the packaging problem."
+     "q": "Write the unit term for the packaging problem.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "similar packaging"
     },
     {
-     "accept": "workload",
-     "keys": [
-      "workload"
-     ],
-     "need": 1,
-     "q": "Write the unit word for how busy the team was."
+     "q": "Write the unit word for how busy the team was.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "workload"
     },
     {
-     "accept": "quarantine",
-     "keys": [
-      "quarantine"
-     ],
-     "need": 1,
-     "q": "Write the unit word for the place the medicine was kept."
+     "q": "Write the unit word for the place the medicine was kept.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "quarantine"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",

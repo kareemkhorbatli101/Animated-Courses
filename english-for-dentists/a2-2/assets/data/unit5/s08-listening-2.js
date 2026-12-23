@@ -309,105 +309,79 @@ DENT.page("u5-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 5 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  Which quadrant had Daniel examined?  (the lower left) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "by its round blunt end and its markings",
-     "keys": [
-      "its",
-      "round",
-      "blunt",
-      "end",
-      "its",
-      "markings"
-     ],
-     "need": 6,
-     "q": "How did Daniel first describe the instrument?"
+     "q": "How did Daniel first describe the instrument?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "by its round blunt end and its markings"
     },
     {
-     "accept": "a nurse in the next room",
-     "keys": [
-      "nurse",
-      "next",
-      "room"
-     ],
-     "need": 3,
-     "q": "Who would not understand that description?"
+     "q": "Who would not understand that description?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a nurse in the next room"
     },
     {
-     "accept": "a periodontal probe",
-     "keys": [
-      "periodontal",
-      "probe"
-     ],
-     "need": 2,
-     "q": "What is the instrument called?"
+     "q": "What is the instrument called?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a periodontal probe"
     },
     {
-     "accept": "accurate and useless",
-     "keys": [
-      "accurate",
-      "useless"
-     ],
-     "need": 2,
-     "q": "What does Dr Nilsen call the description?"
+     "q": "What does Dr Nilsen call the description?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "accurate and useless"
     },
     {
-     "accept": "with a patient",
-     "q": "When may you describe by shape?"
+     "q": "When may you describe by shape?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "with a patient"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 5 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each of Daniel’s descriptions as a name with a purpose.",
    "instruction": "Example:  “The one with the round blunt end.”  (a periodontal probe, for measuring depth)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "an excavator, for removing soft caries",
-     "keys": [
-      "excavator",
-      "removing",
-      "soft",
-      "caries"
-     ],
-     "need": 4,
-     "q": "“The small spoon-shaped one.”"
+     "q": "“The small spoon-shaped one.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "an excavator, for removing soft caries"
     },
     {
-     "accept": "a scaler",
-     "q": "“The one that removes calculus.”"
+     "q": "“The one that removes calculus.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a scaler"
     },
     {
-     "accept": "a mouth mirror, for seeing surfaces you cannot look at directly",
-     "keys": [
-      "mouth",
-      "mirror",
-      "seeing",
-      "surfaces",
-      "cannot",
-      "look",
-      "directly"
-     ],
-     "need": 7,
-     "q": "“The one with the mirror on the end.”"
+     "q": "“The one with the mirror on the end.”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "a mouth mirror, for seeing surfaces you cannot look at directly"
     },
     {
-     "accept": "a handpiece, for cutting enamel",
-     "keys": [
-      "handpiece",
-      "cutting",
-      "enamel"
-     ],
-     "need": 3,
-     "q": "“The one the bur goes into.”"
+     "q": "“The one the bur goes into.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a handpiece, for cutting enamel"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

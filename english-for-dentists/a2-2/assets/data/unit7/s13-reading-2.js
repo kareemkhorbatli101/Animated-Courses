@@ -163,120 +163,79 @@ DENT.page("u7-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 7 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How old was the patient?  (fifty-two)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "to brush better",
-     "keys": [
-      "brush",
-      "better"
-     ],
-     "need": 2,
-     "q": "What was she told in March?"
+     "q": "What was she told in March?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "to brush better"
     },
     {
-     "accept": "they improved",
-     "q": "What happened to the buccal sites?"
+     "q": "What happened to the buccal sites?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "they improved"
     },
     {
-     "accept": "they got deeper",
-     "keys": [
-      "got",
-      "deeper"
-     ],
-     "need": 2,
-     "q": "What happened to the lingual sites?"
+     "q": "What happened to the lingual sites?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "they got deeper"
     },
     {
-     "accept": "recession on two upper canines",
-     "keys": [
-      "recession",
-      "two",
-      "upper",
-      "canines"
-     ],
-     "need": 4,
-     "q": "What else developed?"
+     "q": "What else developed?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "recession on two upper canines"
     },
     {
-     "accept": "a clinician with instruments",
-     "keys": [
-      "clinician",
-      "instruments"
-     ],
-     "need": 2,
-     "q": "What cleans a six-millimetre pocket?"
+     "q": "What cleans a six-millimetre pocket?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a clinician with instruments"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 7 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each instruction so that it names who does what.",
    "instruction": "Example:  Brush better.  (Clean the lingual surfaces with the brush at the gum margin; I shall clean below it with instruments.)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Two minutes, and spend half of it on the surfaces you cannot see.",
-     "keys": [
-      "Two",
-      "minutes",
-      "spend",
-      "half",
-      "surfaces",
-      "cannot",
-      "see"
-     ],
-     "need": 7,
-     "q": "Brush for longer."
+     "q": "Brush for longer.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Two minutes, and spend half of it on the surfaces you cannot see."
     },
     {
-     "accept": "The buccal surfaces are clean; the lingual ones are not.",
-     "keys": [
-      "buccal",
-      "surfaces",
-      "clean",
-      "lingual",
-      "ones"
-     ],
-     "need": 5,
-     "q": "Your cleaning is not good enough."
+     "q": "Your cleaning is not good enough.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The buccal surfaces are clean; the lingual ones are not."
     },
     {
-     "accept": "Harder will not reach further. Let me show you where to aim.",
-     "keys": [
-      "Harder",
-      "will",
-      "reach",
-      "further",
-      "Let",
-      "me",
-      "show",
-      "aim"
-     ],
-     "need": 8,
-     "q": "You need to try harder."
+     "q": "You need to try harder.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Harder will not reach further. Let me show you where to aim."
     },
     {
-     "accept": "Come back in six months so that we can compare these numbers.",
-     "keys": [
-      "Come",
-      "back",
-      "six",
-      "months",
-      "so",
-      "can",
-      "compare",
-      "these",
-      "numbers"
-     ],
-     "need": 9,
-     "q": "Come back in six months."
+     "q": "Come back in six months.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Come back in six months so that we can compare these numbers."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

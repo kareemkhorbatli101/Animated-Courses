@@ -153,54 +153,43 @@ DENT.page("u6-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 6 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  How many reasons are there?  (four)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the question itself",
-     "keys": [
-      "question",
-      "itself"
-     ],
-     "need": 2,
-     "q": "Which reason is yours?"
+     "q": "Which reason is yours?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the question itself"
     },
     {
-     "accept": "it feels like complaining",
-     "keys": [
-      "feels",
-      "like",
-      "complaining"
-     ],
-     "need": 3,
-     "q": "Why does saying no feel hard?"
+     "q": "Why does saying no feel hard?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it feels like complaining"
     },
     {
-     "accept": "three",
-     "q": "How many of the four does an or-question fix?"
+     "q": "How many of the four does an or-question fix?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "three"
     },
     {
-     "accept": "two answers and the words",
-     "keys": [
-      "two",
-      "answers",
-      "words"
-     ],
-     "need": 3,
-     "q": "What does an or-question give the patient?"
+     "q": "What does an or-question give the patient?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "two answers and the words"
     },
     {
-     "accept": "asking during the work",
-     "keys": [
-      "asking",
-      "during",
-      "work"
-     ],
-     "need": 3,
-     "q": "What fixes the fourth reason?"
+     "q": "What fixes the fourth reason?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "asking during the work"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

@@ -345,90 +345,73 @@ DENT.page("u3-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 3 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What day did it start?  (Friday) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "cold only",
-     "keys": [
-      "cold",
-      "only"
-     ],
-     "need": 2,
-     "q": "Cold water only, or hot as well?"
+     "q": "Cold water only, or hot as well?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "cold only"
     },
     {
-     "accept": "four",
-     "q": "How many painkillers?"
+     "q": "How many painkillers?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "four"
     },
     {
-     "accept": "in red at the top",
-     "keys": [
-      "red",
-      "top"
-     ],
-     "need": 2,
-     "q": "Where does the allergy go?"
+     "q": "Where does the allergy go?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "in red at the top"
     },
     {
-     "accept": "how bad the pain is",
-     "keys": [
-      "bad",
-      "pain"
-     ],
-     "need": 2,
-     "q": "What has no answer yet?"
+     "q": "What has no answer yet?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "how bad the pain is"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 3 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what you would do with each line.",
    "instruction": "Example:  The line says “a few painkillers”.  (ask for a number)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "ask which one",
-     "keys": [
-      "ask",
-      "which",
-      "one"
-     ],
-     "need": 3,
-     "q": "The line says “hot and cold”."
+     "q": "The line says “hot and cold”.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "ask which one"
     },
     {
-     "accept": "write it in red",
-     "keys": [
-      "write",
-      "red"
-     ],
-     "need": 2,
-     "q": "The allergy is not in red."
+     "q": "The allergy is not in red.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "write it in red"
     },
     {
-     "accept": "ask it before you look",
-     "keys": [
-      "ask",
-      "before",
-      "look"
-     ],
-     "need": 3,
-     "q": "One question has no answer."
+     "q": "One question has no answer.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "ask it before you look"
     },
     {
-     "accept": "ask for a day",
-     "keys": [
-      "ask",
-      "day"
-     ],
-     "need": 2,
-     "q": "The day is missing."
+     "q": "The day is missing.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "ask for a day"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

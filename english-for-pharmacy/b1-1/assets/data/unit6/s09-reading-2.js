@@ -281,50 +281,31 @@ PHRM2.page("u6-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 6 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write full-sentence answers to the three questions about the post.",
    "instruction": "Write full-sentence answers to the three questions about the post.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Because the MAR and the observation chart disagreed about the last withheld dose, so he asked for a read-back and had the insulin order repeated back to him before he signed.",
-     "keys": [
-      "Because",
-      "observation",
-      "chart",
-      "disagreed",
-      "last",
-      "withheld"
-     ],
-     "need": 3,
-     "q": "Why did Samuel Adeyemi not simply give the next insulin dose?"
+     "q": "Why did Samuel Adeyemi not simply give the next insulin dose?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because the MAR and the observation chart disagreed about the last withheld dose, so he asked for a read-back and had the insulin order repeated back to him before he signed."
     },
     {
-     "accept": "She does not blame them. Each of them was careful, but each was working from a different page, and nobody had done anything wrong.",
-     "keys": [
-      "blame",
-      "Each",
-      "careful",
-      "each",
-      "working",
-      "different"
-     ],
-     "need": 3,
-     "q": "How does the writer feel about the four prescribers? Give one detail from the text."
+     "q": "How does the writer feel about the four prescribers? Give one detail from the text.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She does not blame them. Each of them was careful, but each was working from a different page, and nobody had done anything wrong."
     },
     {
-     "accept": "A take-home pack and a discharge prescription were prepared, the GP letter was sent, and the community pharmacy received a copy.",
-     "keys": [
-      "take-home",
-      "pack",
-      "discharge",
-      "prescription",
-      "prepared",
-      "letter"
-     ],
-     "need": 3,
-     "q": "What was prepared or sent at discharge so that the medicine list stayed safe after Mr. Castellanos left?"
+     "q": "What was prepared or sent at discharge so that the medicine list stayed safe after Mr. Castellanos left?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "A take-home pack and a discharge prescription were prepared, the GP letter was sent, and the community pharmacy received a copy."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

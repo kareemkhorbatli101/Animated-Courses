@@ -153,80 +153,47 @@ DENT.page("u10-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 10 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Add the second half to each sentence.",
    "instruction": "Every no needs an instead, with a time in it. (0 is done for you: I cannot do this today.   (I cannot do this today, but I can take the pain away now.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "This needs the hospital, and I am writing the letter today.",
-     "keys": [
-      "needs",
-      "hospital",
-      "writing",
-      "letter",
-      "today"
-     ],
-     "need": 5,
-     "q": "This needs the hospital."
+     "q": "This needs the hospital.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "This needs the hospital, and I am writing the letter today."
     },
     {
-     "accept": "I cannot plan it without a radiograph, but I can take one on Thursday.",
-     "keys": [
-      "cannot",
-      "plan",
-      "without",
-      "radiograph",
-      "but",
-      "can",
-      "take",
-      "one",
-      "Thursday"
-     ],
-     "need": 9,
-     "q": "I cannot plan it without a radiograph."
+     "q": "I cannot plan it without a radiograph.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "I cannot plan it without a radiograph, but I can take one on Thursday."
     },
     {
-     "accept": "We have run out of time, but I am booking you in before you leave.",
-     "keys": [
-      "have",
-      "run",
-      "out",
-      "time",
-      "but",
-      "booking",
-      "before",
-      "leave"
-     ],
-     "need": 8,
-     "q": "We have run out of time."
+     "q": "We have run out of time.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "We have run out of time, but I am booking you in before you leave."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 10 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each line. Write the right word.",
    "instruction": "Example:  I cannot to do it today.  →  do",
-   "items": [
-    {
-     "accept": "to",
-     "q": "I am going to send you at the hospital."
-    },
-    {
-     "accept": "leave",
-     "q": "I can book you in before you will leave."
-    },
-    {
-     "accept": "changed",
-     "q": "Nothing has change about the plan."
-    },
-    {
-     "accept": "another",
-     "q": "Can you come back on other day?"
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> I am going to send you at the hospital. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> I can book you in before you will leave. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Nothing has change about the plan. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Can you come back on other day? <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "to",
+    "2": "leave",
+    "3": "changed",
+    "4": "another"
+   }
   }
  ]
 });

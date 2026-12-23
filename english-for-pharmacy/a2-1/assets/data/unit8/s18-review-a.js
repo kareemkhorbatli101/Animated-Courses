@@ -171,45 +171,37 @@ PHRM.page("u8-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 8 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that is not about paying at the till in each of the four",
    "instruction": "Choose the word that is not about paying at the till in each of the four groups.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "wholesaler",
-     "keys": [
-      "wholesaler"
-     ],
-     "need": 1,
-     "q": "a) receipt     b) change     c) till     d) wholesaler"
+     "q": "a) receipt     b) change     c) till     d) wholesaler",
+     "minWords": 1,
+     "rows": 2,
+     "model": "wholesaler"
     },
     {
-     "accept": "back order",
-     "keys": [
-      "back",
-      "order"
-     ],
-     "need": 1,
-     "q": "a) card reader     b) coupon     c) back order     d) refund"
+     "q": "a) card reader     b) coupon     c) back order     d) refund",
+     "minWords": 1,
+     "rows": 2,
+     "model": "back order"
     },
     {
-     "accept": "deductible",
-     "keys": [
-      "deductible"
-     ],
-     "need": 1,
-     "q": "a) deductible     b) discount     c) price tag     d) cash"
+     "q": "a) deductible     b) discount     c) price tag     d) cash",
+     "minWords": 1,
+     "rows": 2,
+     "model": "deductible"
     },
     {
-     "accept": "lead time",
-     "keys": [
-      "lead",
-      "time"
-     ],
-     "need": 1,
-     "q": "a) expensive     b) lead time     c) total     d) voucher"
+     "q": "a) expensive     b) lead time     c) total     d) voucher",
+     "minWords": 1,
+     "rows": 2,
+     "model": "lead time"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -296,48 +288,31 @@ PHRM.page("u8-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 8 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the three sentences.",
    "instruction": "Correct the mistake in each of the three sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "How many boxes of this liquid do we have on the shelf? (we count boxes, so we use 'how many')",
-     "keys": [
-      "many",
-      "boxes",
-      "liquid",
-      "shelf",
-      "count",
-      "many'"
-     ],
-     "need": 3,
-     "q": "How much boxes of this liquid do we have on the shelf?"
+     "q": "How much boxes of this liquid do we have on the shelf?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "How many boxes of this liquid do we have on the shelf? (we count boxes, so we use 'how many')"
     },
     {
-     "accept": "Can you scan the barcode on this box, please? (no 'to' after 'can')",
-     "keys": [
-      "scan",
-      "barcode",
-      "after",
-      "can'"
-     ],
-     "need": 2,
-     "q": "Can you to scan the barcode on this box, please?"
+     "q": "Can you to scan the barcode on this box, please?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Can you scan the barcode on this box, please? (no 'to' after 'can')"
     },
     {
-     "accept": "The delivery is late. I will call the wholesaler right now. (a new offer uses 'will', not 'going to')",
-     "keys": [
-      "delivery",
-      "late",
-      "call",
-      "wholesaler",
-      "right",
-      "offer"
-     ],
-     "need": 3,
-     "q": "The delivery is late. I am going to call the wholesaler right now."
+     "q": "The delivery is late. I am going to call the wholesaler right now.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The delivery is late. I will call the wholesaler right now. (a new offer uses 'will', not 'going to')"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

@@ -253,30 +253,25 @@ PHRM.page("u7-s05", {
    "id": "c5",
    "ref": "4.3",
    "bookRef": "Unit 7 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions about the prescription.",
    "instruction": "Write short answers to the two questions about the prescription.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Two refills.",
-     "keys": [
-      "refills"
-     ],
-     "need": 1,
-     "q": "How many refills are left on the prescription?"
+     "q": "How many refills are left on the prescription?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Two refills."
     },
     {
-     "accept": "The prescriber's signature and the date written.",
-     "keys": [
-      "prescriber's",
-      "signature",
-      "date",
-      "written"
-     ],
-     "need": 2,
-     "q": "Priya reads two things that are on the hard copy. What are they?"
+     "q": "Priya reads two things that are on the hard copy. What are they?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The prescriber's signature and the date written."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

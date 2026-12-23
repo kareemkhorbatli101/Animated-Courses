@@ -58,37 +58,25 @@ NGOC.page("u7-s12", {
    "id": "c2",
    "ref": "P7.38",
    "bookRef": "Unit 7 · P7.38",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Health and Education in Islamic Perspective",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "\"Tawheed\" (unity) teaches that everything is interconnected through divine unity supporting integrated approaches",
-     "keys": [
-      "Tawheed",
-      "unity",
-      "teaches",
-      "everything",
-      "interconnected",
-      "through"
-     ],
-     "need": 3,
-     "q": "How does Islamic teaching support education as important activity?"
+     "q": "How does Islamic teaching support education as important activity?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "\"Tawheed\" (unity) teaches that everything is interconnected through divine unity supporting integrated approaches"
     },
     {
-     "accept": "Islam teaches gaining knowledge is religious duty and first revelation commanded reading",
-     "keys": [
-      "Islam",
-      "teaches",
-      "gaining",
-      "knowledge",
-      "religious",
-      "duty"
-     ],
-     "need": 3,
-     "q": "What Islamic concept supports health-education integration?"
+     "q": "What Islamic concept supports health-education integration?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Islam teaches gaining knowledge is religious duty and first revelation commanded reading"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",

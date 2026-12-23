@@ -58,33 +58,25 @@ NGOC.page("u3-s12", {
    "id": "c2",
    "ref": "P7.38",
    "bookRef": "Unit 3 · P7.38",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Humanitarian Work in Syrian Contexts",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Ongoing conflict and security restrictions",
-     "keys": [
-      "Ongoing",
-      "conflict",
-      "security",
-      "restrictions"
-     ],
-     "need": 2,
-     "q": "Why is humanitarian access in Syria particularly challenging?"
+     "q": "Why is humanitarian access in Syria particularly challenging?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Ongoing conflict and security restrictions"
     },
     {
-     "accept": "Over 11 million people displaced or as refugees",
-     "keys": [
-      "Over",
-      "million",
-      "displaced",
-      "refugees"
-     ],
-     "need": 2,
-     "q": "What is the scale of Syria's humanitarian emergency?"
+     "q": "What is the scale of Syria's humanitarian emergency?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Over 11 million people displaced or as refugees"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",

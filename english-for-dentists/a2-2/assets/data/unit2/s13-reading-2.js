@@ -147,121 +147,85 @@ DENT.page("u2-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 2 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  Which system did the clinic use?  (FDI)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the second digit never goes above eight",
-     "keys": [
-      "second",
-      "digit",
-      "never",
-      "goes",
-      "above",
-      "eight"
-     ],
-     "need": 6,
-     "q": "Why is 19 not a valid FDI number?"
+     "q": "Why is 19 not a valid FDI number?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the second digit never goes above eight"
     },
     {
-     "accept": "the lower left first molar",
-     "keys": [
-      "lower",
-      "left",
-      "first",
-      "molar"
-     ],
-     "need": 4,
-     "q": "What did the technician think 19 meant?"
+     "q": "What did the technician think 19 meant?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the lower left first molar"
     },
     {
-     "accept": "forty-six",
-     "q": "Which tooth did the student mean?"
+     "q": "Which tooth did the student mean?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "forty-six"
     },
     {
-     "accept": "he was told the laboratory used American numbers",
-     "keys": [
-      "told",
-      "laboratory",
-      "used",
-      "American",
-      "numbers"
-     ],
-     "need": 5,
-     "q": "Why did he write 19?"
+     "q": "Why did he write 19?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "he was told the laboratory used American numbers"
     },
     {
-     "accept": "the notation line became a tick box",
-     "keys": [
-      "notation",
-      "line",
-      "became",
-      "tick",
-      "box"
-     ],
-     "need": 5,
-     "q": "What did the clinic change?"
+     "q": "What did the clinic change?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the notation line became a tick box"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 2 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in six words or fewer.",
    "instruction": "Decide each one from the case you have just read, and say which line of the case tells you.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — he reasoned from missing information",
-     "keys": [
-      "false",
-      "—",
-      "reasoned",
-      "from",
-      "missing",
-      "information"
-     ],
-     "need": 6,
-     "q": "The student wrote 19 because he was careless."
+     "q": "The student wrote 19 because he was careless.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — he reasoned from missing information"
     },
     {
-     "accept": "true",
-     "q": "The form had a blank line where the notation should be."
+     "q": "The form had a blank line where the notation should be.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "true",
-     "q": "He caught his own transposed digits."
+     "q": "He caught his own transposed digits.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — nothing told him the clinic system",
-     "keys": [
-      "false",
-      "—",
-      "nothing",
-      "told",
-      "him",
-      "clinic",
-      "system"
-     ],
-     "need": 7,
-     "q": "He could have checked what he had assumed."
+     "q": "He could have checked what he had assumed.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — nothing told him the clinic system"
     },
     {
-     "accept": "false — it never goes above eight",
-     "keys": [
-      "false",
-      "—",
-      "never",
-      "goes",
-      "above",
-      "eight"
-     ],
-     "need": 6,
-     "q": "A second digit of nine is valid in FDI."
+     "q": "A second digit of nine is valid in FDI.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it never goes above eight"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

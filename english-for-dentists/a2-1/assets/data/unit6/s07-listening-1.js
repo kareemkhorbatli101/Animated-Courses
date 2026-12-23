@@ -331,97 +331,79 @@ DENT.page("u6-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 6 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What does the dentist do before she starts?  (counts to three) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "nods twice",
-     "keys": [
-      "nods",
-      "twice"
-     ],
-     "need": 2,
-     "q": "How does the patient say no?"
+     "q": "How does the patient say no?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "nods twice"
     },
     {
-     "accept": "sharp",
-     "q": "What did the patient feel at the cold part?"
+     "q": "What did the patient feel at the cold part?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "sharp"
     },
     {
-     "accept": "a second",
-     "q": "How long did it last?"
+     "q": "How long did it last?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a second"
     },
     {
-     "accept": "gives more anaesthetic",
-     "keys": [
-      "gives",
-      "more",
-      "anaesthetic"
-     ],
-     "need": 3,
-     "q": "What does the dentist do about it?"
+     "q": "What does the dentist do about it?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "gives more anaesthetic"
     },
     {
-     "accept": "two minutes",
-     "keys": [
-      "two",
-      "minutes"
-     ],
-     "need": 2,
-     "q": "How long will they wait?"
+     "q": "How long will they wait?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two minutes"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 6 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the dentist says at each moment.",
    "instruction": "Example:  Before the drill.  (I am going to count to three.)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Is it sharp, or is it only pressure?",
-     "keys": [
-      "sharp",
-      "only",
-      "pressure"
-     ],
-     "need": 3,
-     "q": "When she wants to know which feeling it was."
+     "q": "When she wants to know which feeling it was.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Is it sharp, or is it only pressure?"
     },
     {
-     "accept": "still all right",
-     "keys": [
-      "still",
-      "all",
-      "right"
-     ],
-     "need": 3,
-     "q": "At halfway."
+     "q": "At halfway.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "still all right"
     },
     {
-     "accept": "this next part is cold",
-     "keys": [
-      "next",
-      "part",
-      "cold"
-     ],
-     "need": 3,
-     "q": "Before the cold part."
+     "q": "Before the cold part.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "this next part is cold"
     },
     {
-     "accept": "is your lip still numb",
-     "keys": [
-      "lip",
-      "still",
-      "numb"
-     ],
-     "need": 3,
-     "q": "When she wants to know about the anaesthetic."
+     "q": "When she wants to know about the anaesthetic.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "is your lip still numb"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

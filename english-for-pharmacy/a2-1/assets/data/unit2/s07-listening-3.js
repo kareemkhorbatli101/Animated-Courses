@@ -316,37 +316,25 @@ PHRM.page("u2-s07", {
    "id": "c6",
    "ref": "6.3",
    "bookRef": "Unit 2 · 6.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "March 14, 2019. Learners may also write it as March fourteenth, twenty nineteen.",
-     "keys": [
-      "March",
-      "Learners",
-      "also",
-      "write",
-      "fourteenth",
-      "twenty"
-     ],
-     "need": 3,
-     "q": "What is the child's date of birth?"
+     "q": "What is the child's date of birth?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "March 14, 2019. Learners may also write it as March fourteenth, twenty nineteen."
     },
     {
-     "accept": "Her mother, Claire Dubois. The child is a dependent on her mother's insurance.",
-     "keys": [
-      "mother",
-      "Claire",
-      "Dubois",
-      "child",
-      "dependent",
-      "mother's"
-     ],
-     "need": 3,
-     "q": "Who is the policyholder on the child's insurance?"
+     "q": "Who is the policyholder on the child's insurance?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Her mother, Claire Dubois. The child is a dependent on her mother's insurance."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

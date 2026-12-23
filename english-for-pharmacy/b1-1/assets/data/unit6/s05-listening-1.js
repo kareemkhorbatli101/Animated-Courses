@@ -335,34 +335,25 @@ PHRM2.page("u6-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 6 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write short answers to the two questions.",
    "instruction": "Listen and write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "An ACE inhibitor and spironolactone, in either order.",
-     "keys": [
-      "inhibitor",
-      "spironolactone",
-      "either",
-      "order"
-     ],
-     "need": 2,
-     "q": "Write the two medicines Hannah says are involved in the problem."
+     "q": "Write the two medicines Hannah says are involved in the problem.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "An ACE inhibitor and spironolactone, in either order."
     },
     {
-     "accept": "14:00, four hours after the call; Dr. Boateng.",
-     "keys": [
-      "four",
-      "hours",
-      "after",
-      "call",
-      "Boateng"
-     ],
-     "need": 3,
-     "q": "Write the time the repeat bloods are due and the name of the doctor who will review the prescription."
+     "q": "Write the time the repeat bloods are due and the name of the doctor who will review the prescription.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "14:00, four hours after the call; Dr. Boateng."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

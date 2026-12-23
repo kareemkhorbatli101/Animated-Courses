@@ -465,24 +465,19 @@ PHRM2.page("u1-s10", {
    "id": "c10",
    "ref": "9.5",
    "bookRef": "Unit 1 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and use the strategy box; write two scanning questions and answer t",
    "instruction": "Read and use the strategy box; write two scanning questions and answer them.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Model answer: 1. How long had Mr. Byrne taken the ibuprofen? Ten days. 2. When did the apixaban start? At his first dose in March, eight months earlier. Any two questions about a date, a number, or a duration are accepted, with the paragraph number given.",
-     "keys": [
-      "Model",
-      "answer",
-      "long",
-      "Byrne",
-      "taken",
-      "ibuprofen"
-     ],
-     "need": 3,
-     "q": "Write the two scanning questions you used to find the times and durations in the review, then answer both."
+     "q": "Write the two scanning questions you used to find the times and durations in the review, then answer both.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: 1. How long had Mr. Byrne taken the ibuprofen? Ten days. 2. When did the apixaban start? At his first dose in March, eight months earlier. Any two questions about a date, a number, or a duration are accepted, with the paragraph number given."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",
@@ -517,24 +512,19 @@ PHRM2.page("u1-s10", {
    "id": "c12",
    "ref": "9.6",
    "bookRef": "Unit 1 · 9.6",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two sentences about which new question would have prevented the ha",
    "instruction": "Write two sentences about which new question would have prevented the harm.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Model answer: The question 'What do you take, including herbal products and dietary supplements?' would have revealed the ibuprofen, because Mr. Byrne did not think of it as a medicine and nobody had asked. 'How long have you taken each one?' would also have shown that he had taken it for ten days at the same time as apixaban.",
-     "keys": [
-      "Model",
-      "answer",
-      "question",
-      "take",
-      "including",
-      "herbal"
-     ],
-     "need": 3,
-     "q": "Which of the three new questions would have revealed the ibuprofen, and why? Answer in two sentences."
+     "q": "Which of the three new questions would have revealed the ibuprofen, and why? Answer in two sentences.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: The question 'What do you take, including herbal products and dietary supplements?' would have revealed the ibuprofen, because Mr. Byrne did not think of it as a medicine and nobody had asked. 'How long have you taken each one?' would also have shown that he had taken it for ten days at the same time as apixaban."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c13",

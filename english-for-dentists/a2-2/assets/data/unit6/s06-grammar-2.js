@@ -153,89 +153,47 @@ DENT.page("u6-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 6 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each description in the fixed order, as one sentence.",
    "instruction": "Tooth, surface, finding, extent, method. Nothing else. (0 is done for you: There is caries on the back tooth, quite deep, I saw it on the film.   (A carious lesion on the upper right first molar extends into dentine and was detected on a bitewing radiograph.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The restoration on the occlusal surface of the lower right first molar has a sound margin on direct examination.",
-     "keys": [
-      "restoration",
-      "occlusal",
-      "surface",
-      "lower",
-      "right",
-      "first",
-      "molar",
-      "has",
-      "sound",
-      "margin",
-      "direct",
-      "examination"
-     ],
-     "need": 12,
-     "q": "The filling in the lower six looks all right to me."
+     "q": "The filling in the lower six looks all right to me.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The restoration on the occlusal surface of the lower right first molar has a sound margin on direct examination."
     },
     {
-     "accept": "The distal surface of the upper right second premolar could not be inspected and is recorded as not visible.",
-     "keys": [
-      "distal",
-      "surface",
-      "upper",
-      "right",
-      "second",
-      "premolar",
-      "could",
-      "inspected",
-      "recorded",
-      "visible"
-     ],
-     "need": 10,
-     "q": "I could not get in between the five and the six."
+     "q": "I could not get in between the five and the six.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The distal surface of the upper right second premolar could not be inspected and is recorded as not visible."
     },
     {
-     "accept": "A cavity on the occlusal surface of the lower left second molar is confined to enamel.",
-     "keys": [
-      "cavity",
-      "occlusal",
-      "surface",
-      "lower",
-      "left",
-      "second",
-      "molar",
-      "confined",
-      "enamel"
-     ],
-     "need": 9,
-     "q": "Small hole in the top of the lower left seven, only in the enamel."
+     "q": "Small hole in the top of the lower left seven, only in the enamel.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "A cavity on the occlusal surface of the lower left second molar is confined to enamel."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 6 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each sentence. Write the correct one.",
    "instruction": "Example:  The lesion extends to dentine.  →  into",
-   "items": [
-    {
-     "accept": "on",
-     "q": "It was detected in a bitewing radiograph."
-    },
-    {
-     "accept": "visible",
-     "q": "The surface was recorded as sound, although it was not inspected."
-    },
-    {
-     "accept": "was",
-     "q": "I detected it on the radiograph."
-    },
-    {
-     "accept": "carious",
-     "q": "The lesion is active on the distal surface."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> It was detected in a bitewing radiograph. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> The surface was recorded as sound, although it was not inspected. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> I detected it on the radiograph. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> The lesion is active on the distal surface. <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "on",
+    "2": "visible",
+    "3": "was",
+    "4": "carious"
+   }
   }
  ]
 });

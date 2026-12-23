@@ -142,58 +142,43 @@ DENT.page("u1-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 1 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  What do you do before you touch?  (explain and ask permission)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "into the floor of the mouth",
-     "keys": [
-      "into",
-      "floor",
-      "mouth"
-     ],
-     "need": 3,
-     "q": "Where should the light fall?"
+     "q": "Where should the light fall?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "into the floor of the mouth"
     },
     {
-     "accept": "lifted to the palate",
-     "keys": [
-      "lifted",
-      "palate"
-     ],
-     "need": 2,
-     "q": "What position is the tongue in?"
+     "q": "What position is the tongue in?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "lifted to the palate"
     },
     {
-     "accept": "with two hands",
-     "keys": [
-      "two",
-      "hands"
-     ],
-     "need": 2,
-     "q": "What does bimanual mean?"
+     "q": "What does bimanual mean?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "with two hands"
     },
     {
-     "accept": "anything firm or tender",
-     "keys": [
-      "anything",
-      "firm",
-      "tender"
-     ],
-     "need": 3,
-     "q": "What are you feeling for?"
+     "q": "What are you feeling for?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "anything firm or tender"
     },
     {
-     "accept": "what you saw and what you felt",
-     "keys": [
-      "saw",
-      "felt"
-     ],
-     "need": 2,
-     "q": "What two things are recorded separately?"
+     "q": "What two things are recorded separately?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "what you saw and what you felt"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

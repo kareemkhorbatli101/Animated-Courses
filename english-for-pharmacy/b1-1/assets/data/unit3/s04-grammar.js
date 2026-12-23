@@ -210,80 +210,49 @@ PHRM2.page("u3-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 3 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the six sentences about present perfect, ",
    "instruction": "Correct the mistake in each of the six sentences about present perfect, past simple, modals and linkers.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I noticed the puffiness yesterday morning.",
-     "keys": [
-      "noticed",
-      "puffiness",
-      "yesterday",
-      "morning"
-     ],
-     "need": 2,
-     "q": "I have noticed the puffiness yesterday morning."
+     "q": "I have noticed the puffiness yesterday morning.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I noticed the puffiness yesterday morning."
     },
     {
-     "accept": "The dry cough has kept me awake since Tuesday.",
-     "keys": [
-      "cough",
-      "kept",
-      "awake",
-      "since",
-      "Tuesday"
-     ],
-     "need": 3,
-     "q": "The dry cough have kept me awake since Tuesday."
+     "q": "The dry cough have kept me awake since Tuesday.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The dry cough has kept me awake since Tuesday."
     },
     {
-     "accept": "When did the loose stool start?",
-     "keys": [
-      "loose",
-      "stool",
-      "start"
-     ],
-     "need": 1,
-     "q": "When the loose stool have started?"
+     "q": "When the loose stool have started?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "When did the loose stool start?"
     },
     {
-     "accept": "The dry mouth could be related to the new inhaler.",
-     "keys": [
-      "mouth",
-      "related",
-      "inhaler"
-     ],
-     "need": 1,
-     "q": "The dry mouth could related to the new inhaler."
+     "q": "The dry mouth could related to the new inhaler.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The dry mouth could be related to the new inhaler."
     },
     {
-     "accept": "Because the hives appeared within hours, Priya has written the onset in the incident book.",
-     "keys": [
-      "Because",
-      "hives",
-      "appeared",
-      "within",
-      "hours",
-      "Priya"
-     ],
-     "need": 3,
-     "q": "Because the hives appeared within hours, so Priya has written the onset in the incident book."
+     "q": "Because the hives appeared within hours, so Priya has written the onset in the incident book.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Because the hives appeared within hours, Priya has written the onset in the incident book."
     },
     {
-     "accept": "Omar notified Dr. Alvarez about the suspected adverse drug reaction yesterday.",
-     "keys": [
-      "Omar",
-      "notified",
-      "Alvarez",
-      "suspected",
-      "adverse",
-      "drug"
-     ],
-     "need": 3,
-     "q": "Omar has notify Dr. Alvarez about the suspected adverse drug reaction yesterday."
+     "q": "Omar has notify Dr. Alvarez about the suspected adverse drug reaction yesterday.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Omar notified Dr. Alvarez about the suspected adverse drug reaction yesterday."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

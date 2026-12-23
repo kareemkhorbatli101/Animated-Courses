@@ -34,53 +34,30 @@ EFP1.page("u2-s03", {
     "caption": "<b>F02 · The owner first, then ’s.</b> The same six meanings twice. On the right, the owner moves to the front and takes ’s (marked). Cover one column and say the other.",
     "wide": true
    },
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "the tablets of my husband",
-     "accept": [
-      "my husband’s tablets"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "the prescription of Mrs Suhaila",
-     "accept": [
-      "Mrs Suhaila’s prescription"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "the bag of your grandmother",
-     "accept": [
-      "your grandmother’s bag"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "the name of the doctor",
-     "accept": [
-      "the doctor’s name"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "the date of birth of Nadia",
-     "accept": [
-      "Nadia’s date of birth"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "the medicine of my father",
-     "accept": [
-      "my father’s medicine"
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c2"
+   "id": "c2",
+   "text": "1. the tablets of my husband &nbsp;→&nbsp; [[1]]<br>2. the prescription of Mrs Suhaila &nbsp;→&nbsp; [[2]]<br>3. the bag of your grandmother &nbsp;→&nbsp; [[3]]<br>4. the name of the doctor &nbsp;→&nbsp; [[4]]<br>5. the date of birth of Nadia &nbsp;→&nbsp; [[5]]<br>6. the medicine of my father &nbsp;→&nbsp; [[6]]",
+   "answers": {
+    "1": [
+     "my husband’s tablets"
+    ],
+    "2": [
+     "Mrs Suhaila’s prescription"
+    ],
+    "3": [
+     "your grandmother’s bag"
+    ],
+    "4": [
+     "the doctor’s name"
+    ],
+    "5": [
+     "Nadia’s date of birth"
+    ],
+    "6": [
+     "my father’s medicine"
+    ]
+   }
   },
   {
    "ref": "3.2",

@@ -347,29 +347,25 @@ PHRM2.page("u2-s07", {
    "id": "c6",
    "ref": "6.3",
    "bookRef": "Unit 2 · 6.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two short answers about the conversation.",
    "instruction": "Write two short answers about the conversation.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Tea and milk.",
-     "keys": [
-      "milk"
-     ],
-     "need": 1,
-     "q": "Name the two drinks Omar tells Nadia not to have with the tablet."
+     "q": "Name the two drinks Omar tells Nadia not to have with the tablet.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Tea and milk."
     },
     {
-     "accept": "She was blocked (she could not go to the toilet) for a week.",
-     "keys": [
-      "blocked",
-      "toilet",
-      "week"
-     ],
-     "need": 1,
-     "q": "What does Claire say happened the last time Nadia took iron tablets?"
+     "q": "What does Claire say happened the last time Nadia took iron tablets?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "She was blocked (she could not go to the toilet) for a week."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

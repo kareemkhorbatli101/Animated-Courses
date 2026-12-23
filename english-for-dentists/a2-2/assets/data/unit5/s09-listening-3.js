@@ -309,116 +309,79 @@ DENT.page("u5-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 5 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  What is the first instrument asked for?  (the mirror) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "to see the floor of the cavity",
-     "keys": [
-      "see",
-      "floor",
-      "cavity"
-     ],
-     "need": 3,
-     "q": "What is it used for here?"
+     "q": "What is it used for here?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "to see the floor of the cavity"
     },
     {
-     "accept": "there are two on the tray",
-     "keys": [
-      "there",
-      "two",
-      "tray"
-     ],
-     "need": 3,
-     "q": "Why does Dr Rahman ask which probe?"
+     "q": "Why does Dr Rahman ask which probe?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "there are two on the tray"
     },
     {
-     "accept": "the cavity is narrow at the top",
-     "keys": [
-      "cavity",
-      "narrow",
-      "top"
-     ],
-     "need": 3,
-     "q": "Why does Leila want the small excavator?"
+     "q": "Why does Leila want the small excavator?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the cavity is narrow at the top"
     },
     {
-     "accept": "the calculus on the lingual surfaces",
-     "keys": [
-      "calculus",
-      "lingual",
-      "surfaces"
-     ],
-     "need": 3,
-     "q": "What is the scaler for here?"
+     "q": "What is the scaler for here?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the calculus on the lingual surfaces"
     },
     {
-     "accept": "the name, the surface and the reason",
-     "keys": [
-      "name",
-      "surface",
-      "reason"
-     ],
-     "need": 3,
-     "q": "What goes in the record?"
+     "q": "What goes in the record?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the name, the surface and the reason"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 5 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what Leila says in each situation.",
    "instruction": "Example:  She needs to see the floor of the cavity.  (Could I have the mirror, please?)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The probe, please, not the periodontal probe.",
-     "keys": [
-      "probe",
-      "please",
-      "periodontal",
-      "probe"
-     ],
-     "need": 4,
-     "q": "She needs to feel whether the floor is hard."
+     "q": "She needs to feel whether the floor is hard.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The probe, please, not the periodontal probe."
     },
     {
-     "accept": "The excavator, please. The small one.",
-     "keys": [
-      "excavator",
-      "please",
-      "small",
-      "one"
-     ],
-     "need": 4,
-     "q": "The cavity is narrow at the top."
+     "q": "The cavity is narrow at the top.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The excavator, please. The small one."
     },
     {
-     "accept": "The scaler, please.",
-     "keys": [
-      "scaler",
-      "please"
-     ],
-     "need": 2,
-     "q": "There is calculus on the lingual surfaces."
+     "q": "There is calculus on the lingual surfaces.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "The scaler, please."
     },
     {
-     "accept": "it takes off the hard material behind your lower teeth",
-     "keys": [
-      "takes",
-      "off",
-      "hard",
-      "material",
-      "behind",
-      "lower",
-      "teeth"
-     ],
-     "need": 7,
-     "q": "The patient asks what the scaler is for."
+     "q": "The patient asks what the scaler is for.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "it takes off the hard material behind your lower teeth"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

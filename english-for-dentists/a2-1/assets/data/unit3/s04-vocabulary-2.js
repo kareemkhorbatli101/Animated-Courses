@@ -59,36 +59,20 @@ DENT.page("u3-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 3 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "What does each question ask for? Write T for a time, N for a number, Y for yes or no, and W for a word.",
    "instruction": "Say the shape of the answer out loud before you write the letter. Then ask a partner the same questions about their own practice. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "Y",
-     "q": "Do you have an allergy to any medicine?"
-    },
-    {
-     "accept": "Y",
-     "q": "Does it hurt when you bite?"
-    },
-    {
-     "accept": "W",
-     "q": "What makes it worse?"
-    },
-    {
-     "accept": "T",
-     "q": "How long does it hurt for?"
-    },
-    {
-     "accept": "T",
-     "q": "When did it start?"
-    },
-    {
-     "accept": "N",
-     "q": "How many painkillers did you take?"
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Do you have an allergy to any medicine? <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Does it hurt when you bite? <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> What makes it worse? <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> How long does it hurt for? <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> When did it start? <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> How many painkillers did you take? <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "Y",
+    "2": "Y",
+    "3": "W",
+    "4": "T",
+    "5": "T",
+    "6": "N"
+   }
   }
  ]
 });

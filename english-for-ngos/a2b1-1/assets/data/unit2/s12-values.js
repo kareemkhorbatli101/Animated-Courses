@@ -58,32 +58,25 @@ NGOC.page("u2-s12", {
    "id": "c2",
    "ref": "P7.38",
    "bookRef": "Unit 2 · P7.38",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: NGO Sector in Syria and the Region",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Response to humanitarian needs from conflict",
-     "keys": [
-      "Response",
-      "humanitarian",
-      "needs",
-      "conflict"
-     ],
-     "need": 2,
-     "q": "Why has the NGO sector grown in Syria?"
+     "q": "Why has the NGO sector grown in Syria?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Response to humanitarian needs from conflict"
     },
     {
-     "accept": "They are recognized for commitment and resilience",
-     "keys": [
-      "recognized",
-      "commitment",
-      "resilience"
-     ],
-     "need": 2,
-     "q": "What characteristic is emphasized about Syrian NGO workers?"
+     "q": "What characteristic is emphasized about Syrian NGO workers?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "They are recognized for commitment and resilience"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",

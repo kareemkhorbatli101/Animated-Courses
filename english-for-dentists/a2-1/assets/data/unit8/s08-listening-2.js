@@ -303,102 +303,79 @@ DENT.page("u8-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 8 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  When should she be booked?  (first thing) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "so she is not waiting and listening",
-     "keys": [
-      "so",
-      "waiting",
-      "listening"
-     ],
-     "need": 3,
-     "q": "Why?"
+     "q": "Why?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "so she is not waiting and listening"
     },
     {
-     "accept": "no",
-     "q": "Should she be telephoned in after a cancellation?"
+     "q": "Should she be telephoned in after a cancellation?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "twice what it needs",
-     "keys": [
-      "twice",
-      "needs"
-     ],
-     "need": 2,
-     "q": "How long a slot?"
+     "q": "How long a slot?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "twice what it needs"
     },
     {
-     "accept": "that she is first and the practice will be quiet",
-     "keys": [
-      "first",
-      "practice",
-      "will",
-      "quiet"
-     ],
-     "need": 4,
-     "q": "What does the nurse say when she telephones?"
+     "q": "What does the nurse say when she telephones?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "that she is first and the practice will be quiet"
     },
     {
-     "accept": "the patient’s",
-     "q": "Whose words go on the card?"
+     "q": "Whose words go on the card?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the patient’s"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 8 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write why each thing is done.",
    "instruction": "Example:  She is booked first thing.  (so she is not waiting and listening)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "she needs to know when",
-     "keys": [
-      "needs",
-      "know"
-     ],
-     "need": 2,
-     "q": "Never after a cancellation."
+     "q": "Never after a cancellation.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she needs to know when"
     },
     {
-     "accept": "so nothing has to be hurried",
-     "keys": [
-      "so",
-      "nothing",
-      "has",
-      "hurried"
-     ],
-     "need": 4,
-     "q": "Twice the usual time."
+     "q": "Twice the usual time.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "so nothing has to be hurried"
     },
     {
-     "accept": "the dentist will keep it",
-     "keys": [
-      "dentist",
-      "will",
-      "keep"
-     ],
-     "need": 3,
-     "q": "The nurse promises on the telephone."
+     "q": "The nurse promises on the telephone.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the dentist will keep it"
     },
     {
-     "accept": "so nobody has to ask her again",
-     "keys": [
-      "so",
-      "nobody",
-      "has",
-      "ask",
-      "her",
-      "again"
-     ],
-     "need": 6,
-     "q": "Her own words on the card."
+     "q": "Her own words on the card.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "so nobody has to ask her again"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

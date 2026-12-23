@@ -525,36 +525,25 @@ PHRM.page("u2-s10", {
    "id": "c10",
    "ref": "9.5",
    "bookRef": "Unit 2 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer the two questions with the reading skill of combining se",
    "instruction": "Read and answer the two questions with the reading skill of combining sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "5 mL. The dose is 5 mg to 10 mg for each kilogram, and 10-12 kg in the table goes with 5 mL.",
-     "keys": [
-      "dose",
-      "each",
-      "kilogram",
-      "table",
-      "goes"
-     ],
-     "need": 3,
-     "q": "A child weighs 12 kg. How much does this child get? Use the dose line and the table."
+     "q": "A child weighs 12 kg. How much does this child get? Use the dose line and the table.",
+     "minWords": 6,
+     "rows": 2,
+     "model": "5 mL. The dose is 5 mg to 10 mg for each kilogram, and 10-12 kg in the table goes with 5 mL."
     },
     {
-     "accept": "Age is only a guide and weight is better, so he uses the weight. 15 kg is in the 13-19 kg row, so the dose is 7.5 mL, and the pharmacist can weigh the child on the scale in the pharmacy.",
-     "keys": [
-      "only",
-      "guide",
-      "weight",
-      "better",
-      "uses",
-      "dose"
-     ],
-     "need": 3,
-     "q": "A father says his son is 2 years old and weighs 15 kg. The table has no row for 15 kg. What does the leaflet tell him to do? Use two sentences from the text."
+     "q": "A father says his son is 2 years old and weighs 15 kg. The table has no row for 15 kg. What does the leaflet tell him to do? Use two sentences from the text.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Age is only a guide and weight is better, so he uses the weight. 15 kg is in the 13-19 kg row, so the dose is 7.5 mL, and the pharmacist can weigh the child on the scale in the pharmacy."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

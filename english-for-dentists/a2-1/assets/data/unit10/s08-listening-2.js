@@ -309,112 +309,79 @@ DENT.page("u10-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 10 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  When is the letter written?  (today) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "waiting at the desk",
-     "keys": [
-      "waiting",
-      "desk"
-     ],
-     "need": 2,
-     "q": "Where is the patient while the letter is printed?"
+     "q": "Where is the patient while the letter is printed?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "waiting at the desk"
     },
     {
-     "accept": "the end of September",
-     "keys": [
-      "end",
-      "September"
-     ],
-     "need": 2,
-     "q": "What goes in the diary?"
+     "q": "What goes in the diary?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the end of September"
     },
     {
-     "accept": "we chase it, not him",
-     "keys": [
-      "chase",
-      "him"
-     ],
-     "need": 2,
-     "q": "Who chases it?"
+     "q": "Who chases it?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "we chase it, not him"
     },
     {
-     "accept": "he will not want to make a fuss",
-     "keys": [
-      "will",
-      "want",
-      "make",
-      "fuss"
-     ],
-     "need": 4,
-     "q": "Why not the patient?"
+     "q": "Why not the patient?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "he will not want to make a fuss"
     },
     {
-     "accept": "on his copy, in pen",
-     "keys": [
-      "his",
-      "copy",
-      "pen"
-     ],
-     "need": 3,
-     "q": "Where is the chasing date written for him?"
+     "q": "Where is the chasing date written for him?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "on his copy, in pen"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 10 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write why each thing is done.",
    "instruction": "Example:  The letter is written today.  (because the patient was told today)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "so he has something he keeps",
-     "keys": [
-      "so",
-      "has",
-      "something",
-      "keeps"
-     ],
-     "need": 4,
-     "q": "The patient gets a copy."
+     "q": "The patient gets a copy.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "so he has something he keeps"
     },
     {
-     "accept": "so somebody chases it",
-     "keys": [
-      "so",
-      "somebody",
-      "chases"
-     ],
-     "need": 3,
-     "q": "It goes in the diary."
+     "q": "It goes in the diary.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "so somebody chases it"
     },
     {
-     "accept": "he will not want to make a fuss",
-     "keys": [
-      "will",
-      "want",
-      "make",
-      "fuss"
-     ],
-     "need": 4,
-     "q": "The practice chases, not the patient."
+     "q": "The practice chases, not the patient.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "he will not want to make a fuss"
     },
     {
-     "accept": "so he knows it is being done",
-     "keys": [
-      "so",
-      "knows",
-      "being",
-      "done"
-     ],
-     "need": 4,
-     "q": "The date is written on his copy."
+     "q": "The date is written on his copy.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "so he knows it is being done"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

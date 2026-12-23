@@ -174,114 +174,85 @@ DENT.page("u9-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 9 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  When should a parent tell the child?  (the day before)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "two",
-     "q": "How many sentences?"
+     "q": "How many sentences?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two"
     },
     {
-     "accept": "we are going to count your teeth, and you can hold the mirror",
-     "keys": [
-      "going",
-      "count",
-      "teeth",
-      "can",
-      "hold",
-      "mirror"
-     ],
-     "need": 6,
-     "q": "What are they?"
+     "q": "What are they?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "we are going to count your teeth, and you can hold the mirror"
     },
     {
-     "accept": "hurt and needle",
-     "keys": [
-      "hurt",
-      "needle"
-     ],
-     "need": 2,
-     "q": "Name two words not to use."
+     "q": "Name two words not to use.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "hurt and needle"
     },
     {
-     "accept": "it tells the child something frightening is coming",
-     "keys": [
-      "tells",
-      "child",
-      "something",
-      "frightening",
-      "coming"
-     ],
-     "need": 5,
-     "q": "Why is brave on the list?"
+     "q": "Why is brave on the list?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it tells the child something frightening is coming"
     },
     {
-     "accept": "where the child can see their face",
-     "keys": [
-      "child",
-      "can",
-      "see",
-      "their",
-      "face"
-     ],
-     "need": 5,
-     "q": "Where should the parent sit?"
+     "q": "Where should the parent sit?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "where the child can see their face"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 9 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in six words or fewer.",
    "instruction": "Then say which of these your own practice tells parents.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — the day before",
-     "keys": [
-      "false",
-      "—",
-      "day",
-      "before"
-     ],
-     "need": 4,
-     "q": "Tell the child weeks ahead."
+     "q": "Tell the child weeks ahead.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "false — the day before"
     },
     {
-     "accept": "true",
-     "q": "Two sentences is enough."
+     "q": "Two sentences is enough.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — it warns them something is coming",
-     "keys": [
-      "false",
-      "—",
-      "warns",
-      "something",
-      "coming"
-     ],
-     "need": 5,
-     "q": "Telling a child to be brave helps."
+     "q": "Telling a child to be brave helps.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it warns them something is coming"
     },
     {
-     "accept": "false — where the child can see them",
-     "keys": [
-      "false",
-      "—",
-      "child",
-      "can",
-      "see"
-     ],
-     "need": 5,
-     "q": "The parent should sit behind the chair."
+     "q": "The parent should sit behind the chair.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — where the child can see them"
     },
     {
-     "accept": "true",
-     "q": "A nervous parent should say so."
+     "q": "A nervous parent should say so.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

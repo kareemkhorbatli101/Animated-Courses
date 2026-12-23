@@ -171,43 +171,37 @@ PHRM2.page("u10-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 10 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that does not fit the category in each group.",
    "instruction": "Choose the word that does not fit the category in each group.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "deadline",
-     "keys": [
-      "deadline"
-     ],
-     "need": 1,
-     "q": "a) portfolio     b) deadline     c) CPD     d) reflective practice"
+     "q": "a) portfolio     b) deadline     c) CPD     d) reflective practice",
+     "minWords": 1,
+     "rows": 2,
+     "model": "deadline"
     },
     {
-     "accept": "punctual",
-     "keys": [
-      "punctual"
-     ],
-     "need": 1,
-     "q": "a) measured     b) confident     c) rehearsed     d) punctual"
+     "q": "a) measured     b) confident     c) rehearsed     d) punctual",
+     "minWords": 1,
+     "rows": 2,
+     "model": "punctual"
     },
     {
-     "accept": "rehearse",
-     "keys": [
-      "rehearse"
-     ],
-     "need": 1,
-     "q": "a) rehearse     b) attach     c) confirm     d) forward"
+     "q": "a) rehearse     b) attach     c) confirm     d) forward",
+     "minWords": 1,
+     "rows": 2,
+     "model": "rehearse"
     },
     {
-     "accept": "license",
-     "keys": [
-      "license"
-     ],
-     "need": 1,
-     "q": "a) placement     b) rotation     c) license     d) orientation"
+     "q": "a) placement     b) rotation     c) license     d) orientation",
+     "minWords": 1,
+     "rows": 2,
+     "model": "license"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -296,55 +290,37 @@ PHRM2.page("u10-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 10 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the four sentences.",
    "instruction": "Correct the mistake in each of the four sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I worked at Riverside Pharmacy in 2019.",
-     "keys": [
-      "worked",
-      "Riverside",
-      "Pharmacy"
-     ],
-     "need": 1,
-     "q": "I have worked at Riverside Pharmacy in 2019."
+     "q": "I have worked at Riverside Pharmacy in 2019.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I worked at Riverside Pharmacy in 2019."
     },
     {
-     "accept": "Keeping a portfolio takes time every week.",
-     "keys": [
-      "Keeping",
-      "portfolio",
-      "takes",
-      "time",
-      "every",
-      "week"
-     ],
-     "need": 3,
-     "q": "Keeping a portfolio take time every week."
+     "q": "Keeping a portfolio take time every week.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Keeping a portfolio takes time every week."
     },
     {
-     "accept": "I would be grateful if you could send me the form.",
-     "keys": [
-      "grateful",
-      "send",
-      "form"
-     ],
-     "need": 1,
-     "q": "I would be grateful if you send me the form."
+     "q": "I would be grateful if you send me the form.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "I would be grateful if you could send me the form."
     },
     {
-     "accept": "Could you tell me when the next rotation starts?",
-     "keys": [
-      "tell",
-      "next",
-      "rotation",
-      "starts"
-     ],
-     "need": 2,
-     "q": "Could you tell me when does the next rotation start?"
+     "q": "Could you tell me when does the next rotation start?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Could you tell me when the next rotation starts?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

@@ -75,76 +75,43 @@ PHRM.page("u7-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 7 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions, then role-play the decision and the explanation.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The Sig has the letter U, an error-prone abbreviation, and the hard copy has no weight for a 4-year-old child.",
-     "keys": [
-      "letter",
-      "error-prone",
-      "abbreviation",
-      "hard",
-      "copy",
-      "weight"
-     ],
-     "need": 3,
-     "q": "Which two things are a problem on this hard copy?"
+     "q": "Which two things are a problem on this hard copy?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The Sig has the letter U, an error-prone abbreviation, and the hard copy has no weight for a 4-year-old child."
     },
     {
-     "accept": "Priya wants to fill it today. Her reason is that the number and the frequency look clear to her.",
-     "keys": [
-      "Priya",
-      "wants",
-      "fill",
-      "today",
-      "reason",
-      "number"
-     ],
-     "need": 3,
-     "q": "What does Priya Raman want to do, and what is her reason?"
+     "q": "What does Priya Raman want to do, and what is her reason?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Priya wants to fill it today. Her reason is that the number and the frequency look clear to her."
     },
     {
-     "accept": "Defensible: Dana does not fill it. She contacts Dr. Alvarez's office for a new hard copy with the word units and the child's weight. Also defensible: she fills nothing today and documents the query in the notes.",
-     "keys": [
-      "Defensible",
-      "Dana",
-      "fill",
-      "contacts",
-      "Alvarez's",
-      "office"
-     ],
-     "need": 3,
-     "q": "What is your decision about the Sig? Give one reason."
+     "q": "What is your decision about the Sig? Give one reason.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: Dana does not fill it. She contacts Dr. Alvarez's office for a new hard copy with the word units and the child's weight. Also defensible: she fills nothing today and documents the query in the notes."
     },
     {
-     "accept": "Defensible: \"This hard copy has one unclear direction, and it has no weight for your child. I am not filling it yet. I am asking Dr. Alvarez's office, and I will phone you when it is ready.\"",
-     "keys": [
-      "Defensible",
-      "hard",
-      "copy",
-      "unclear",
-      "direction",
-      "weight"
-     ],
-     "need": 3,
-     "q": "Explain your decision to Claire Dubois. Use the words hard copy, Sig and weight."
+     "q": "Explain your decision to Claire Dubois. Use the words hard copy, Sig and weight.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: \"This hard copy has one unclear direction, and it has no weight for your child. I am not filling it yet. I am asking Dr. Alvarez's office, and I will phone you when it is ready.\""
     },
     {
-     "accept": "Defensible: \"The Sig on this hard copy has the letter U. Please send a new hard copy with the word units and the child's weight. Which dose do you want for a 4-year-old?\"",
-     "keys": [
-      "Defensible",
-      "hard",
-      "copy",
-      "letter",
-      "send",
-      "word"
-     ],
-     "need": 3,
-     "q": "What do you ask the prescriber's office for? Give your reason."
+     "q": "What do you ask the prescriber's office for? Give your reason.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: \"The Sig on this hard copy has the letter U. Please send a new hard copy with the word units and the child's weight. Which dose do you want for a 4-year-old?\""
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

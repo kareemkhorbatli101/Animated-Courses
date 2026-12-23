@@ -309,88 +309,79 @@ DENT.page("u6-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 6 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  Which tooth is the first finding on?  (the upper right six) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the distal",
-     "q": "Which surface?"
+     "q": "Which surface?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the distal"
     },
     {
-     "accept": "into dentine, not to the pulp",
-     "keys": [
-      "into",
-      "dentine",
-      "pulp"
-     ],
-     "need": 3,
-     "q": "How far does the lesion extend?"
+     "q": "How far does the lesion extend?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "into dentine, not to the pulp"
     },
     {
-     "accept": "on a bitewing",
-     "q": "How was it detected?"
+     "q": "How was it detected?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "on a bitewing"
     },
     {
-     "accept": "three",
-     "q": "How many questions did the supervisor have to ask?"
+     "q": "How many questions did the supervisor have to ask?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "three"
     },
     {
-     "accept": "something was found: that it could not be seen",
-     "keys": [
-      "something",
-      "found",
-      "could",
-      "seen"
-     ],
-     "need": 4,
-     "q": "Why is “not visible” a finding?"
+     "q": "Why is “not visible” a finding?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "something was found: that it could not be seen"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 6 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the question the supervisor asks to get each missing part.",
    "instruction": "Example:  the surface  (Which surface?)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "How far does it go?",
-     "keys": [
-      "far",
-      "go"
-     ],
-     "need": 2,
-     "q": "the extent"
+     "q": "the extent",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How far does it go?"
     },
     {
-     "accept": "How do you know that?",
-     "q": "the method"
+     "q": "the method",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How do you know that?"
     },
     {
-     "accept": "Say the whole thing in one sentence.",
-     "keys": [
-      "Say",
-      "whole",
-      "thing",
-      "one",
-      "sentence"
-     ],
-     "need": 5,
-     "q": "the whole thing at once"
+     "q": "the whole thing at once",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Say the whole thing in one sentence."
     },
     {
-     "accept": "What could you not see?",
-     "keys": [
-      "could",
-      "see"
-     ],
-     "need": 2,
-     "q": "a surface that was not inspected"
+     "q": "a surface that was not inspected",
+     "minWords": 2,
+     "rows": 2,
+     "model": "What could you not see?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -366,19 +366,19 @@ PHRM2.page("u1-s07", {
    "id": "c6",
    "ref": "6.4",
    "bookRef": "Unit 1 · 6.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write one short answer about the handover.",
    "instruction": "Write one short answer about the handover.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Fish oil.",
-     "keys": [
-      "Fish"
-     ],
-     "need": 1,
-     "q": "Which supplement does Mr. Castellanos take for omega-3?"
+     "q": "Which supplement does Mr. Castellanos take for omega-3?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Fish oil."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

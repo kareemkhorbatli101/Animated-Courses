@@ -72,55 +72,32 @@ EFP1.page("u8-s03", {
    "bookRef": "Unit 8 · 3.2",
    "title": "Make them real history questions",
    "instruction": "These history questions have no did, or the wrong verb. Rewrite each one as a correct past question.",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "When you finished it?",
-     "accept": [
-      "When did you finish it?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Where you left the rest?",
-     "accept": [
-      "Where did you leave the rest?",
-      "Where did you leave the rest of it?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "You brought any more with you?",
-     "accept": [
-      "Did you bring any more with you?",
-      "Did you bring any more?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "When you last saw your doctor?",
-     "accept": [
-      "When did you last see your doctor?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "What the doctor gave you?",
-     "accept": [
-      "What did the doctor give you?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Your last tablet is on Friday?",
-     "accept": [
-      "Was your last tablet on Friday?"
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c4"
+   "id": "c4",
+   "text": "1. When you finished it? &nbsp;→&nbsp; [[1]]<br>2. Where you left the rest? &nbsp;→&nbsp; [[2]]<br>3. You brought any more with you? &nbsp;→&nbsp; [[3]]<br>4. When you last saw your doctor? &nbsp;→&nbsp; [[4]]<br>5. What the doctor gave you? &nbsp;→&nbsp; [[5]]<br>6. Your last tablet is on Friday? &nbsp;→&nbsp; [[6]]",
+   "answers": {
+    "1": [
+     "When did you finish it?"
+    ],
+    "2": [
+     "Where did you leave the rest?",
+     "Where did you leave the rest of it?"
+    ],
+    "3": [
+     "Did you bring any more with you?",
+     "Did you bring any more?"
+    ],
+    "4": [
+     "When did you last see your doctor?"
+    ],
+    "5": [
+     "What did the doctor give you?"
+    ],
+    "6": [
+     "Was your last tablet on Friday?"
+    ]
+   }
   },
   {
    "ref": "3.3",

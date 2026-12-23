@@ -163,53 +163,43 @@ DENT.page("u10-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 10 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  Is “we are very busy” true?  (usually yes)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "a fact about themselves",
-     "keys": [
-      "fact",
-      "about",
-      "themselves"
-     ],
-     "need": 3,
-     "q": "What does the patient hear?"
+     "q": "What does the patient hear?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a fact about themselves"
     },
     {
-     "accept": "that you stay late",
-     "keys": [
-      "stay",
-      "late"
-     ],
-     "need": 2,
-     "q": "What will the patient suggest?"
+     "q": "What will the patient suggest?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "that you stay late"
     },
     {
-     "accept": "one about the treatment",
-     "keys": [
-      "one",
-      "about",
-      "treatment"
-     ],
-     "need": 3,
-     "q": "What kind of reason should you give?"
+     "q": "What kind of reason should you give?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "one about the treatment"
     },
     {
-     "accept": "one",
-     "q": "How many reasons?"
+     "q": "How many reasons?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "one"
     },
     {
-     "accept": "something you are inventing",
-     "keys": [
-      "something",
-      "inventing"
-     ],
-     "need": 2,
-     "q": "What does a third reason sound like?"
+     "q": "What does a third reason sound like?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "something you are inventing"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

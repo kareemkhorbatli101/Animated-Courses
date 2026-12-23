@@ -201,82 +201,49 @@ PHRM2.page("u8-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 8 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the six mistakes in these rules about must, should and condition",
    "instruction": "Correct the six mistakes in these rules about must, should and conditionals.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "If a neonate needs an antibiotic, we calculate by weight.",
-     "keys": [
-      "neonate",
-      "needs",
-      "antibiotic",
-      "calculate",
-      "weight"
-     ],
-     "need": 3,
-     "q": "If a neonate need an antibiotic, we calculate by weight."
+     "q": "If a neonate need an antibiotic, we calculate by weight.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "If a neonate needs an antibiotic, we calculate by weight."
     },
     {
-     "accept": "Nurses must not crush a tablet for a patient with dysphagia.",
-     "keys": [
-      "Nurses",
-      "crush",
-      "tablet",
-      "patient",
-      "dysphagia"
-     ],
-     "need": 3,
-     "q": "Nurses must not to crush a tablet for a patient with dysphagia."
+     "q": "Nurses must not to crush a tablet for a patient with dysphagia.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Nurses must not crush a tablet for a patient with dysphagia."
     },
     {
-     "accept": "They should ask for a dispersible form.",
-     "keys": [
-      "dispersible",
-      "form"
-     ],
-     "need": 1,
-     "q": "They should asking for a dispersible form."
+     "q": "They should asking for a dispersible form.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "They should ask for a dispersible form."
     },
     {
-     "accept": "A pediatric dose is usually smaller than an adult dose.",
-     "keys": [
-      "pediatric",
-      "dose",
-      "usually",
-      "smaller",
-      "than",
-      "adult"
-     ],
-     "need": 3,
-     "q": "A pediatric dose is usually more small than an adult dose."
+     "q": "A pediatric dose is usually more small than an adult dose.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "A pediatric dose is usually smaller than an adult dose."
     },
     {
-     "accept": "We halve the dose so that the patient stays inside the therapeutic range.",
-     "keys": [
-      "halve",
-      "dose",
-      "patient",
-      "stays",
-      "inside",
-      "therapeutic"
-     ],
-     "need": 3,
-     "q": "We halve the dose so that the patient stay inside the therapeutic range."
+     "q": "We halve the dose so that the patient stay inside the therapeutic range.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "We halve the dose so that the patient stays inside the therapeutic range."
     },
     {
-     "accept": "We record every excipient to avoid a reaction.",
-     "keys": [
-      "record",
-      "every",
-      "excipient",
-      "avoid",
-      "reaction"
-     ],
-     "need": 3,
-     "q": "We record every excipient for avoid a reaction."
+     "q": "We record every excipient for avoid a reaction.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "We record every excipient to avoid a reaction."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

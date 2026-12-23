@@ -88,37 +88,25 @@ NGOC.page("u7-s08", {
    "id": "c3",
    "ref": "P4.25",
    "bookRef": "Unit 7 · P4.25",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading - Primary Health Care Philosophy",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "PHC emphasizes vaccination, education, nutrition, and sanitation preventing diseases before they occur",
-     "keys": [
-      "emphasizes",
-      "vaccination",
-      "education",
-      "nutrition",
-      "sanitation",
-      "preventing"
-     ],
-     "need": 3,
-     "q": "How does primary health care prevent health problems instead of just treating them?"
+     "q": "How does primary health care prevent health problems instead of just treating them?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "PHC emphasizes vaccination, education, nutrition, and sanitation preventing diseases before they occur"
     },
     {
-     "accept": "Health, education, agriculture, and water/sanitation must coordinate around community health goals",
-     "keys": [
-      "Health",
-      "education",
-      "agriculture",
-      "water",
-      "sanitation",
-      "must"
-     ],
-     "need": 3,
-     "q": "What sectors must coordinate for health to improve?"
+     "q": "What sectors must coordinate for health to improve?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Health, education, agriculture, and water/sanitation must coordinate around community health goals"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

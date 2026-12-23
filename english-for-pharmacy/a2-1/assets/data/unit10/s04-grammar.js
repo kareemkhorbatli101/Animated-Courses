@@ -210,80 +210,49 @@ PHRM.page("u10-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 10 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in the six sentences about imperatives, frequency ad",
    "instruction": "Correct the mistake in the six sentences about imperatives, frequency adverbs and present continuous.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Make sure you do the expiry check.",
-     "keys": [
-      "Make",
-      "sure",
-      "expiry",
-      "check"
-     ],
-     "need": 2,
-     "q": "Make sure you to do the expiry check."
+     "q": "Make sure you to do the expiry check.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Make sure you do the expiry check."
     },
     {
-     "accept": "Priya is unpacking a carton near the stockroom now.",
-     "keys": [
-      "Priya",
-      "unpacking",
-      "carton",
-      "near",
-      "stockroom"
-     ],
-     "need": 3,
-     "q": "Priya unpack a carton near the stockroom now."
+     "q": "Priya unpack a carton near the stockroom now.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Priya is unpacking a carton near the stockroom now."
     },
     {
-     "accept": "We must rotate the stock every week.",
-     "keys": [
-      "rotate",
-      "stock",
-      "every",
-      "week"
-     ],
-     "need": 2,
-     "q": "We must to rotate the stock every week."
+     "q": "We must to rotate the stock every week.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "We must rotate the stock every week."
     },
     {
-     "accept": "Don't forget the temperature log.",
-     "keys": [
-      "Don't",
-      "forget",
-      "temperature"
-     ],
-     "need": 1,
-     "q": "Don't forgetting the temperature log."
+     "q": "Don't forgetting the temperature log.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Don't forget the temperature log."
     },
     {
-     "accept": "Luis is always counting the boxes on the sales floor.",
-     "keys": [
-      "Luis",
-      "always",
-      "counting",
-      "boxes",
-      "sales",
-      "floor"
-     ],
-     "need": 3,
-     "q": "Luis is always count the boxes on the sales floor."
+     "q": "Luis is always count the boxes on the sales floor.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Luis is always counting the boxes on the sales floor."
     },
     {
-     "accept": "Do you mind covering my early shift on the weekend?",
-     "keys": [
-      "mind",
-      "covering",
-      "early",
-      "shift",
-      "weekend"
-     ],
-     "need": 3,
-     "q": "Do you mind to cover my early shift on the weekend?"
+     "q": "Do you mind to cover my early shift on the weekend?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Do you mind covering my early shift on the weekend?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

@@ -229,37 +229,25 @@ NGOC.page("u5-s02", {
    "id": "c5",
    "ref": "P1.9",
    "bookRef": "Unit 5 · P1.9",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Project Planning in Context - Fact Questions",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "To understand problems and what communities need before designing projects",
-     "keys": [
-      "understand",
-      "problems",
-      "communities",
-      "need",
-      "before",
-      "designing"
-     ],
-     "need": 3,
-     "q": "What is the purpose of the assessment phase?"
+     "q": "What is the purpose of the assessment phase?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "To understand problems and what communities need before designing projects"
     },
     {
-     "accept": "Whether activities are happening as planned and solving problems immediately",
-     "keys": [
-      "Whether",
-      "activities",
-      "happening",
-      "planned",
-      "solving",
-      "problems"
-     ],
-     "need": 3,
-     "q": "What does monitoring measure in a project?"
+     "q": "What does monitoring measure in a project?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Whether activities are happening as planned and solving problems immediately"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

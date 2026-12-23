@@ -542,32 +542,25 @@ PHRM2.page("u5-s08", {
    "id": "c10",
    "ref": "7.5",
    "bookRef": "Unit 5 · 7.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "78%",
-     "keys": [
-      "78"
-     ],
-     "need": 1,
-     "q": "Write the percentage shown for February."
+     "q": "Write the percentage shown for February.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "78%"
     },
     {
-     "accept": "Any one of: adherence packaging, a pill box, a large-print label, an alarm, a reminder app, a calendar pack, a sticker on the fridge.",
-     "keys": [
-      "adherence",
-      "packaging",
-      "pill",
-      "large-print",
-      "label",
-      "alarm"
-     ],
-     "need": 3,
-     "q": "Write one aid from the notice that could help you remember a dose."
+     "q": "Write one aid from the notice that could help you remember a dose.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Any one of: adherence packaging, a pill box, a large-print label, an alarm, a reminder app, a calendar pack, a sticker on the fridge."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

@@ -229,37 +229,25 @@ NGOC.page("u6-s02", {
    "id": "c5",
    "ref": "P1.9",
    "bookRef": "Unit 6 · P1.9",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Community Work in Context - Fact Questions",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Token is inviting people to meetings; genuine is including them in actual decisions",
-     "keys": [
-      "Token",
-      "inviting",
-      "meetings",
-      "genuine",
-      "including",
-      "actual"
-     ],
-     "need": 3,
-     "q": "What is the difference between token and genuine community participation?"
+     "q": "What is the difference between token and genuine community participation?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Token is inviting people to meetings; genuine is including them in actual decisions"
     },
     {
-     "accept": "It takes months of consistent follow-through and trustworthy actions",
-     "keys": [
-      "takes",
-      "months",
-      "consistent",
-      "follow-through",
-      "trustworthy",
-      "actions"
-     ],
-     "need": 3,
-     "q": "How long does trust typically take to build in partnerships?"
+     "q": "How long does trust typically take to build in partnerships?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "It takes months of consistent follow-through and trustworthy actions"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

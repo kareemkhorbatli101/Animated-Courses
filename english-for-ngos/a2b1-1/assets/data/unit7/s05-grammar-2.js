@@ -66,37 +66,25 @@ NGOC.page("u7-s05", {
     "id": "c2q",
     "ref": "P2.17",
     "bookRef": "Unit 7 · P2.17",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "Quality services require well-trained staff, essential medicines and supplies, clean facilities, strong supervision, and consistency over time. Quality means good service every time not just sometimes. Quality also requires staff competence combined with respectful attitude. Listening to community perspectives on what quality means helps services meet actual community expectations. Communities judge quality based on both technical skill and how they are treated.",
-      "keys": [
-       "Quality",
-       "services",
-       "require",
-       "well-trained",
-       "staff",
-       "essential"
-      ],
-      "need": 3,
-      "q": "What components create quality health and education services?"
+      "q": "What components create quality health and education services?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Quality services require well-trained staff, essential medicines and supplies, clean facilities, strong supervision, and consistency over time. Quality means good service every time not just sometimes. Quality also requires staff competence combined with respectful attitude. Listening to community perspectives on what quality means helps services meet actual community expectations. Communities judge quality based on both technical skill and how they are treated."
      },
      {
-      "accept": "Communities experience services differently than staff plan them. What staff thinks is quality might not feel like quality to communities. Communities value staff attitude and respect as much as technical skill. Regular feedback helps services understand what matters to communities and adjust accordingly. Quality that communities do not perceive is not truly quality.",
-      "keys": [
-       "Communities",
-       "experience",
-       "services",
-       "differently",
-       "than",
-       "staff"
-      ],
-      "need": 3,
-      "q": "Why is listening to community feedback important for quality?"
+      "q": "Why is listening to community feedback important for quality?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Communities experience services differently than staff plan them. What staff thinks is quality might not feel like quality to communities. Communities value staff attitude and respect as much as technical skill. Regular feedback helps services understand what matters to communities and adjust accordingly. Quality that communities do not perceive is not truly quality."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {

@@ -47,24 +47,19 @@ NGOC.page("u9-s06", {
     "id": "c1q",
     "ref": "P3.19",
     "bookRef": "Unit 9 · P3.19",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "The director learned that rapid scaling without adequate preparation resulted in quality problems, staff burnout, and communities receiving poor services. When they tried to open five new clinics at once without training enough staff, the original clinic's quality also suffered because managers became overwhelmed. The director now recommends training staff and establishing strong systems in the first location before expanding. Scaling too fast created problems requiring costly fixes later. Slower, more intentional scaling with careful preparation would have been more cost-effective and resulted in better outcomes for communities.",
-      "keys": [
-       "director",
-       "learned",
-       "rapid",
-       "scaling",
-       "without",
-       "adequate"
-      ],
-      "need": 3,
-      "q": "What was the main lesson the director learned from attempting to scale too quickly?"
+      "q": "What was the main lesson the director learned from attempting to scale too quickly?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The director learned that rapid scaling without adequate preparation resulted in quality problems, staff burnout, and communities receiving poor services. When they tried to open five new clinics at once without training enough staff, the original clinic's quality also suffered because managers became overwhelmed. The director now recommends training staff and establishing strong systems in the first location before expanding. Scaling too fast created problems requiring costly fixes later. Slower, more intentional scaling with careful preparation would have been more cost-effective and resulted in better outcomes for communities."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {
@@ -119,24 +114,19 @@ NGOC.page("u9-s06", {
     "id": "c3q",
     "ref": "P3.21",
     "bookRef": "Unit 9 · P3.21",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "The officer used multiple indicators. First, communities had trained local leaders who understood program management. Second, communities contributed financial resources, showing commitment. Third, communities made decisions about program priorities. Fourth, staff reported to community committees, not just NGO supervisors. Fifth, communities could articulate why program mattered and its benefits. Sixth, communities had begun advocating with government for support. Seventh, communities had plans for continuing when NGO left. When most indicators were present, communities were ready. If key indicators were missing, more preparation was needed before transition.",
-      "keys": [
-       "officer",
-       "used",
-       "multiple",
-       "indicators",
-       "First",
-       "communities"
-      ],
-      "need": 3,
-      "q": "What specific indicators did the officer use to determine if communities were ready for the NGO to transition management?"
+      "q": "What specific indicators did the officer use to determine if communities were ready for the NGO to transition management?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The officer used multiple indicators. First, communities had trained local leaders who understood program management. Second, communities contributed financial resources, showing commitment. Third, communities made decisions about program priorities. Fourth, staff reported to community committees, not just NGO supervisors. Fifth, communities could articulate why program mattered and its benefits. Sixth, communities had begun advocating with government for support. Seventh, communities had plans for continuing when NGO left. When most indicators were present, communities were ready. If key indicators were missing, more preparation was needed before transition."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   }
  ]

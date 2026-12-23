@@ -163,116 +163,79 @@ DENT.page("u9-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 9 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  What is the commonest note?  (good patient)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it tells the next person nothing",
-     "keys": [
-      "tells",
-      "next",
-      "person",
-      "nothing"
-     ],
-     "need": 4,
-     "q": "What is wrong with it?"
+     "q": "What is wrong with it?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it tells the next person nothing"
     },
     {
-     "accept": "what worked",
-     "q": "Name one thing to write instead."
+     "q": "Name one thing to write instead.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "what worked"
     },
     {
-     "accept": "they will choose it again",
-     "keys": [
-      "will",
-      "choose",
-      "again"
-     ],
-     "need": 3,
-     "q": "Why write what the child chose?"
+     "q": "Why write what the child chose?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "they will choose it again"
     },
     {
-     "accept": "how the child behaved",
-     "keys": [
-      "child",
-      "behaved"
-     ],
-     "need": 2,
-     "q": "What should never be written?"
+     "q": "What should never be written?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "how the child behaved"
     },
     {
-     "accept": "a parent",
-     "q": "Who has a right to read the card?"
+     "q": "Who has a right to read the card?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a parent"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 9 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each note so that the next clinician knows where to start.",
    "instruction": "Example:  Good patient.  (Counting game; chose the big chair, sitting up.)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Would not open; counted fingers instead; front teeth only.",
-     "keys": [
-      "Would",
-      "open",
-      "counted",
-      "fingers",
-      "instead",
-      "front",
-      "teeth",
-      "only"
-     ],
-     "need": 8,
-     "q": "Would not co-operate."
+     "q": "Would not co-operate.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Would not open; counted fingers instead; front teeth only."
     },
     {
-     "accept": "Looks at his mother first; let her sit in view.",
-     "keys": [
-      "Looks",
-      "his",
-      "mother",
-      "first",
-      "let",
-      "her",
-      "sit",
-      "view"
-     ],
-     "need": 8,
-     "q": "Anxious child."
+     "q": "Anxious child.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Looks at his mother first; let her sit in view."
     },
     {
-     "accept": "Needs to hold something; gave him the mirror.",
-     "keys": [
-      "Needs",
-      "hold",
-      "something",
-      "gave",
-      "him",
-      "mirror"
-     ],
-     "need": 6,
-     "q": "Difficult."
+     "q": "Difficult.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Needs to hold something; gave him the mirror."
     },
     {
-     "accept": "Held the mirror; chose the red sticker; no probe needed.",
-     "keys": [
-      "Held",
-      "mirror",
-      "chose",
-      "red",
-      "sticker",
-      "probe",
-      "needed"
-     ],
-     "need": 7,
-     "q": "Fine, no problems."
+     "q": "Fine, no problems.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Held the mirror; chose the red sticker; no probe needed."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

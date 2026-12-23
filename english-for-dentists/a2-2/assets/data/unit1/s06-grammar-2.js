@@ -42,152 +42,90 @@ DENT.page("u1-s06", {
    "id": "c1",
    "ref": "4.2",
    "bookRef": "Unit 1 · 4.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Make the weak definition strong. Add the category and the feature.",
    "instruction": "Example:  The gingiva is the gum.  →  The gingiva is the tissue around the neck of the tooth.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The palate is the roof of the oral cavity.",
-     "keys": [
-      "palate",
-      "roof",
-      "oral",
-      "cavity"
-     ],
-     "need": 4,
-     "q": "The palate is in the mouth."
+     "q": "The palate is in the mouth.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The palate is the roof of the oral cavity."
     },
     {
-     "accept": "The vestibule is the space between the cheek and the teeth.",
-     "keys": [
-      "vestibule",
-      "space",
-      "between",
-      "cheek",
-      "teeth"
-     ],
-     "need": 5,
-     "q": "The vestibule is a space."
+     "q": "The vestibule is a space.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The vestibule is the space between the cheek and the teeth."
     },
     {
-     "accept": "Mucosa is the soft moist lining of the oral cavity.",
-     "keys": [
-      "Mucosa",
-      "soft",
-      "moist",
-      "lining",
-      "oral",
-      "cavity"
-     ],
-     "need": 6,
-     "q": "Mucosa covers things."
+     "q": "Mucosa covers things.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Mucosa is the soft moist lining of the oral cavity."
     },
     {
-     "accept": "The frenum is a fold of tissue that joins the lip to the gum.",
-     "keys": [
-      "frenum",
-      "fold",
-      "tissue",
-      "joins",
-      "lip",
-      "gum"
-     ],
-     "need": 6,
-     "q": "The frenum is a fold."
+     "q": "The frenum is a fold.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The frenum is a fold of tissue that joins the lip to the gum."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 1 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write one sentence of position for each structure.",
    "instruction": "Example:  the vestibule  (The vestibule lies between the cheek and the teeth.)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The soft palate lies behind the hard palate.",
-     "keys": [
-      "soft",
-      "palate",
-      "lies",
-      "behind",
-      "hard",
-      "palate"
-     ],
-     "need": 6,
-     "q": "the soft palate"
+     "q": "the soft palate",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The soft palate lies behind the hard palate."
     },
     {
-     "accept": "The floor of the mouth lies under the tongue.",
-     "keys": [
-      "floor",
-      "mouth",
-      "lies",
-      "under",
-      "tongue"
-     ],
-     "need": 5,
-     "q": "the floor of the mouth"
+     "q": "the floor of the mouth",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The floor of the mouth lies under the tongue."
     },
     {
-     "accept": "The oral cavity extends from the lips to the soft palate.",
-     "keys": [
-      "oral",
-      "cavity",
-      "extends",
-      "from",
-      "lips",
-      "soft",
-      "palate"
-     ],
-     "need": 7,
-     "q": "the oral cavity"
+     "q": "the oral cavity",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The oral cavity extends from the lips to the soft palate."
     },
     {
-     "accept": "The alveolar ridge lies above and below the teeth.",
-     "keys": [
-      "alveolar",
-      "ridge",
-      "lies",
-      "above",
-      "below",
-      "teeth"
-     ],
-     "need": 6,
-     "q": "the alveolar ridge"
+     "q": "the alveolar ridge",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The alveolar ridge lies above and below the teeth."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 1 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each definition. Write the right word.",
    "instruction": "Example:  The gingiva is covered to the bone. → attached",
-   "items": [
-    {
-     "accept": "of",
-     "q": "The palate consists in two parts."
-    },
-    {
-     "accept": "between",
-     "q": "The vestibule lies among the cheek and the teeth."
-    },
-    {
-     "accept": "with",
-     "q": "The hard palate is covered by keratinised mucosa."
-    },
-    {
-     "accept": "from",
-     "q": "The oral cavity extends of the lips to the soft palate."
-    },
-    {
-     "accept": "of",
-     "q": "Mucosa is a kind for soft lining."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> The palate consists in two parts. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> The vestibule lies among the cheek and the teeth. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> The hard palate is covered by keratinised mucosa. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> The oral cavity extends of the lips to the soft palate. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Mucosa is a kind for soft lining. <span class=\"wc\">&rarr;</span> [[5]]",
+   "answers": {
+    "1": "of",
+    "2": "between",
+    "3": "with",
+    "4": "from",
+    "5": "of"
+   }
   }
  ]
 });

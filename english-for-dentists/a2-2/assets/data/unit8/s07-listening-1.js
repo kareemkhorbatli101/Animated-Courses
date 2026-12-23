@@ -315,101 +315,79 @@ DENT.page("u8-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 8 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  What is inside the plaque?  (bacteria) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "acid",
-     "q": "What do the bacteria make from sugar?"
+     "q": "What do the bacteria make from sugar?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "acid"
     },
     {
-     "accept": "mineral from the saliva",
-     "keys": [
-      "mineral",
-      "from",
-      "saliva"
-     ],
-     "need": 3,
-     "q": "What comes back when the acid has gone?"
+     "q": "What comes back when the acid has gone?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "mineral from the saliva"
     },
     {
-     "accept": "which one has more time",
-     "keys": [
-      "which",
-      "one",
-      "has",
-      "more",
-      "time"
-     ],
-     "need": 5,
-     "q": "What decides which direction wins?"
+     "q": "What decides which direction wins?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "which one has more time"
     },
     {
-     "accept": "six small ones",
-     "keys": [
-      "six",
-      "small",
-      "ones"
-     ],
-     "need": 3,
-     "q": "Which is worse, six small sweet drinks or one large one?"
+     "q": "Which is worse, six small sweet drinks or one large one?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "six small ones"
     },
     {
-     "accept": "a white spot",
-     "keys": [
-      "white",
-      "spot"
-     ],
-     "need": 2,
-     "q": "What does the first visible stage look like?"
+     "q": "What does the first visible stage look like?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a white spot"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 8 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer Dr Nilsen’s questions as Leila does.",
    "instruction": "Example:  “What is on a back tooth now?”  (plaque)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "acid",
-     "q": "“What do bacteria make from sugar?”"
+     "q": "“What do bacteria make from sugar?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "acid"
     },
     {
-     "accept": "mineral from the saliva",
-     "keys": [
-      "mineral",
-      "from",
-      "saliva"
-     ],
-     "need": 3,
-     "q": "“What comes back between meals?”"
+     "q": "“What comes back between meals?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "mineral from the saliva"
     },
     {
-     "accept": "more often",
-     "keys": [
-      "more",
-      "often"
-     ],
-     "need": 2,
-     "q": "“More sugar or more often?”"
+     "q": "“More sugar or more often?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "more often"
     },
     {
-     "accept": "it is cavitated and saliva cannot reach the bottom",
-     "keys": [
-      "cavitated",
-      "saliva",
-      "cannot",
-      "reach",
-      "bottom"
-     ],
-     "need": 5,
-     "q": "“What happens when the surface breaks?”"
+     "q": "“What happens when the surface breaks?”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "it is cavitated and saliva cannot reach the bottom"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

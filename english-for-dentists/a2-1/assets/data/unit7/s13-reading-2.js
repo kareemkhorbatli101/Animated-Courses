@@ -168,84 +168,73 @@ DENT.page("u7-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 7 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  Is an evening call part of the treatment?  (yes)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "in their own words",
-     "keys": [
-      "their",
-      "own",
-      "words"
-     ],
-     "need": 3,
-     "q": "How should the patient’s words be written?"
+     "q": "How should the patient’s words be written?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "in their own words"
     },
     {
-     "accept": "three",
-     "q": "How many questions are answered?"
+     "q": "How many questions are answered?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "three"
     },
     {
-     "accept": "a number",
-     "q": "What must the instruction have in it?"
+     "q": "What must the instruction have in it?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a number"
     },
     {
-     "accept": "what happened",
-     "q": "Which line do most records not have?"
+     "q": "Which line do most records not have?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "what happened"
     },
     {
-     "accept": "while the call is still in your head",
-     "keys": [
-      "while",
-      "call",
-      "still",
-      "head"
-     ],
-     "need": 4,
-     "q": "When are the lines written?"
+     "q": "When are the lines written?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "while the call is still in your head"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 7 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "What is missing? Write the line that is not there.",
    "instruction": "Example:  Who, what they said, three answers, instruction, outcome.  (when to telephone again)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "what they said in their own words",
-     "keys": [
-      "said",
-      "their",
-      "own",
-      "words"
-     ],
-     "need": 4,
-     "q": "Who, three answers, instruction, telephone again, outcome."
+     "q": "Who, three answers, instruction, telephone again, outcome.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "what they said in their own words"
     },
     {
-     "accept": "who telephoned and what they had done",
-     "keys": [
-      "telephoned",
-      "had",
-      "done"
-     ],
-     "need": 3,
-     "q": "What they said, three answers, instruction, telephone again, outcome."
+     "q": "What they said, three answers, instruction, telephone again, outcome.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "who telephoned and what they had done"
     },
     {
-     "accept": "what actually happened",
-     "keys": [
-      "actually",
-      "happened"
-     ],
-     "need": 2,
-     "q": "Who, what they said, three answers, instruction, telephone again."
+     "q": "Who, what they said, three answers, instruction, telephone again.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "what actually happened"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -171,58 +171,37 @@ PHRM2.page("u5-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 5 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that does not belong to the category named in each group",
    "instruction": "Choose the word that does not belong to the category named in each group of four.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "ways to help a patient remember a dose",
-     "keys": [
-      "ways",
-      "help",
-      "patient",
-      "remember",
-      "dose"
-     ],
-     "need": 3,
-     "q": "a) pill burden     b) alarm     c) reminder app     d) sticker"
+     "q": "a) pill burden     b) alarm     c) reminder app     d) sticker",
+     "minWords": 2,
+     "rows": 2,
+     "model": "ways to help a patient remember a dose"
     },
     {
-     "accept": "phrases that describe following the agreed plan",
-     "keys": [
-      "phrases",
-      "describe",
-      "following",
-      "agreed",
-      "plan"
-     ],
-     "need": 3,
-     "q": "a) take as prescribed     b) on schedule     c) skip a dose     d) get back on track"
+     "q": "a) take as prescribed     b) on schedule     c) skip a dose     d) get back on track",
+     "minWords": 2,
+     "rows": 2,
+     "model": "phrases that describe following the agreed plan"
     },
     {
-     "accept": "services or aids the pharmacy can set up for a patient",
-     "keys": [
-      "services",
-      "aids",
-      "pharmacy",
-      "patient"
-     ],
-     "need": 2,
-     "q": "a) automatic refill     b) no-show     c) large-print label     d) calendar pack"
+     "q": "a) automatic refill     b) no-show     c) large-print label     d) calendar pack",
+     "minWords": 3,
+     "rows": 2,
+     "model": "services or aids the pharmacy can set up for a patient"
     },
     {
-     "accept": "phrases a pharmacist uses to encourage a patient",
-     "keys": [
-      "phrases",
-      "pharmacist",
-      "uses",
-      "encourage",
-      "patient"
-     ],
-     "need": 3,
-     "q": "a) that's a good start     b) keep it up     c) well done     d) what gets in the way?"
+     "q": "a) that's a good start     b) keep it up     c) well done     d) what gets in the way?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "phrases a pharmacist uses to encourage a patient"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -311,58 +290,37 @@ PHRM2.page("u5-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 5 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the four sentences and write the full sen",
    "instruction": "Correct the mistake in each of the four sentences and write the full sentence.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "How long have you been skipping your blood pressure tablets?",
-     "keys": [
-      "long",
-      "skipping",
-      "blood",
-      "pressure",
-      "tablets"
-     ],
-     "need": 3,
-     "q": "How long do you skip your blood pressure tablets?"
+     "q": "How long do you skip your blood pressure tablets?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "How long have you been skipping your blood pressure tablets?"
     },
     {
-     "accept": "If you had a reminder app, would you take your tablets on time?",
-     "keys": [
-      "reminder",
-      "take",
-      "tablets",
-      "time"
-     ],
-     "need": 2,
-     "q": "If you had a reminder app, will you take your tablets on time?"
+     "q": "If you had a reminder app, will you take your tablets on time?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "If you had a reminder app, would you take your tablets on time?"
     },
     {
-     "accept": "Why don't we put your morning tablets in a pill box?",
-     "keys": [
-      "don't",
-      "morning",
-      "tablets",
-      "pill"
-     ],
-     "need": 2,
-     "q": "Why don't we to put your morning tablets in a pill box?"
+     "q": "Why don't we to put your morning tablets in a pill box?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Why don't we put your morning tablets in a pill box?"
     },
     {
-     "accept": "I have been forgetting my evening dose for three weeks, so I fall behind.",
-     "keys": [
-      "forgetting",
-      "evening",
-      "dose",
-      "three",
-      "weeks",
-      "fall"
-     ],
-     "need": 3,
-     "q": "I am forgetting my evening dose since three weeks, so I fall behind."
+     "q": "I am forgetting my evening dose since three weeks, so I fall behind.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "I have been forgetting my evening dose for three weeks, so I fall behind."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

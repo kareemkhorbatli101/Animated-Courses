@@ -321,108 +321,79 @@ DENT.page("u8-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 8 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What does he want to do?  (cancel tomorrow) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "is it the day or coming at all",
-     "keys": [
-      "day",
-      "coming",
-      "all"
-     ],
-     "need": 3,
-     "q": "What question does the desk ask?"
+     "q": "What question does the desk ask?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "is it the day or coming at all"
     },
     {
-     "accept": "coming at all",
-     "keys": [
-      "coming",
-      "all"
-     ],
-     "need": 2,
-     "q": "What is his honest answer?"
+     "q": "What is his honest answer?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "coming at all"
     },
     {
-     "accept": "first thing, a quiet morning",
-     "keys": [
-      "first",
-      "thing",
-      "quiet",
-      "morning"
-     ],
-     "need": 4,
-     "q": "What is offered about the time?"
+     "q": "What is offered about the time?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "first thing, a quiet morning"
     },
     {
-     "accept": "looking only",
-     "keys": [
-      "looking",
-      "only"
-     ],
-     "need": 2,
-     "q": "What will be done on the day?"
+     "q": "What will be done on the day?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "looking only"
     },
     {
-     "accept": "a telephone call the day before",
-     "keys": [
-      "telephone",
-      "call",
-      "day",
-      "before"
-     ],
-     "need": 4,
-     "q": "What does he ask for?"
+     "q": "What does he ask for?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a telephone call the day before"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 8 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the desk says in answer to each thing.",
    "instruction": "Example:  “I will ring back.”  (Can I ask you something first?)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "thank you for telling me",
-     "keys": [
-      "thank",
-      "telling",
-      "me"
-     ],
-     "need": 3,
-     "q": "“It is coming at all, if I am honest.”"
+     "q": "“It is coming at all, if I am honest.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "thank you for telling me"
     },
     {
-     "accept": "nobody in the waiting room and no noise",
-     "keys": [
-      "nobody",
-      "waiting",
-      "room",
-      "noise"
-     ],
-     "need": 4,
-     "q": "“Quiet how?”"
+     "q": "“Quiet how?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "nobody in the waiting room and no noise"
     },
     {
-     "accept": "you do",
-     "q": "“Who decides that?”"
+     "q": "“Who decides that?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "you do"
     },
     {
-     "accept": "then we shall talk you back into it",
-     "keys": [
-      "then",
-      "shall",
-      "talk",
-      "back",
-      "into"
-     ],
-     "need": 5,
-     "q": "“I might talk myself out of it.”"
+     "q": "“I might talk myself out of it.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "then we shall talk you back into it"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

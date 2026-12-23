@@ -133,92 +133,73 @@ DENT.page("u1-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 1 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer with a few words.",
    "instruction": "Example:  Which name is the family name?  (Mabaso)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "in full",
-     "q": "How is the date of birth written?"
+     "q": "How is the date of birth written?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "in full"
     },
     {
-     "accept": "it means something else in some countries",
-     "keys": [
-      "means",
-      "something",
-      "else",
-      "some",
-      "countries"
-     ],
-     "need": 5,
-     "q": "Why not write 4/7?"
+     "q": "Why not write 4/7?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it means something else in some countries"
     },
     {
-     "accept": "two",
-     "q": "How many names of staff go on the card?"
+     "q": "How many names of staff go on the card?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two"
     },
     {
-     "accept": "one line",
-     "keys": [
-      "one",
-      "line"
-     ],
-     "need": 2,
-     "q": "What is enough on a day when nothing was done?"
+     "q": "What is enough on a day when nothing was done?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "one line"
     },
     {
-     "accept": "the same day",
-     "keys": [
-      "same",
-      "day"
-     ],
-     "need": 2,
-     "q": "When do you write the record?"
+     "q": "When do you write the record?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the same day"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 1 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "What is wrong? Write the line correctly.",
    "instruction": "Example:  Record says: Mabaso Thandiwe, 4/7/68.  (Family name Mabaso, given name Thandiwe, 4 July 1968)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the nurse’s name is missing",
-     "keys": [
-      "nurse’s",
-      "name",
-      "missing"
-     ],
-     "need": 3,
-     "q": "Record says: seen by N. Haddad. Nurse: —"
+     "q": "Record says: seen by N. Haddad. Nurse: —",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the nurse’s name is missing"
     },
     {
-     "accept": "write examination; nothing done today",
-     "keys": [
-      "write",
-      "examination",
-      "nothing",
-      "done",
-      "today"
-     ],
-     "need": 5,
-     "q": "Record says nothing under Notes."
+     "q": "Record says nothing under Notes.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "write examination; nothing done today"
     },
     {
-     "accept": "write the record the same day",
-     "keys": [
-      "write",
-      "record",
-      "same",
-      "day"
-     ],
-     "need": 4,
-     "q": "Record written on Friday for Tuesday."
+     "q": "Record written on Friday for Tuesday.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "write the record the same day"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -153,86 +153,47 @@ DENT.page("u5-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 5 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Make the short sentence into an agreement.",
    "instruction": "Use if, then an instruction, then a promise. (0 is done for you: Say if it hurts.   (If it hurts, lift your left hand. I will stop at once.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "If you want a break, lift your hand. I will stop and you can rinse out.",
-     "keys": [
-      "If",
-      "want",
-      "break",
-      "lift",
-      "hand",
-      "will",
-      "stop",
-      "can",
-      "rinse",
-      "out"
-     ],
-     "need": 10,
-     "q": "Tell me if you want a break."
+     "q": "Tell me if you want a break.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "If you want a break, lift your hand. I will stop and you can rinse out."
     },
     {
-     "accept": "If the chair becomes uncomfortable, lift your hand. I will sit you up.",
-     "keys": [
-      "If",
-      "chair",
-      "becomes",
-      "uncomfortable",
-      "lift",
-      "hand",
-      "will",
-      "sit",
-      "up"
-     ],
-     "need": 9,
-     "q": "Say if the chair is bad."
+     "q": "Say if the chair is bad.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "If the chair becomes uncomfortable, lift your hand. I will sit you up."
     },
     {
-     "accept": "If you feel the cold water, lift your hand. I will stop and warm it.",
-     "keys": [
-      "If",
-      "feel",
-      "cold",
-      "water",
-      "lift",
-      "hand",
-      "will",
-      "stop",
-      "warm"
-     ],
-     "need": 9,
-     "q": "Say if you feel the cold water."
+     "q": "Say if you feel the cold water.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "If you feel the cold water, lift your hand. I will stop and warm it."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 5 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each line. Write the right word.",
    "instruction": "Example:  If it will hurt, lift your hand.  →  hurts",
-   "items": [
-    {
-     "accept": "will",
-     "q": "I am stop as soon as I see it."
-    },
-    {
-     "accept": "to",
-     "q": "Are you all right for carry on?"
-    },
-    {
-     "accept": "becomes",
-     "q": "Lift your hand if it become uncomfortable."
-    },
-    {
-     "accept": "moment",
-     "q": "Would you like a break for one moments?"
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> I am stop as soon as I see it. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Are you all right for carry on? <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Lift your hand if it become uncomfortable. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Would you like a break for one moments? <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "will",
+    "2": "to",
+    "3": "becomes",
+    "4": "moment"
+   }
   }
  ]
 });

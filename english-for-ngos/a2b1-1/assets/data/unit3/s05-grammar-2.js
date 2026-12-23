@@ -66,37 +66,25 @@ NGOC.page("u3-s05", {
     "id": "c2q",
     "ref": "P2.17",
     "bookRef": "Unit 3 · P2.17",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "They must mobilize immediately and respond as quickly as possible. Teams should be prepared to leave at any moment. They prioritize saving lives and helping vulnerable people.",
-      "keys": [
-       "must",
-       "mobilize",
-       "immediately",
-       "respond",
-       "quickly",
-       "possible"
-      ],
-      "need": 3,
-      "q": "What must humanitarian teams do when crises occur?"
+      "q": "What must humanitarian teams do when crises occur?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "They must mobilize immediately and respond as quickly as possible. Teams should be prepared to leave at any moment. They prioritize saving lives and helping vulnerable people."
      },
      {
-      "accept": "Coordination prevents duplication of efforts and ensures better coverage. When agencies work together, they can serve more people efficiently. It also reduces confusion and improves the overall response to crises.",
-      "keys": [
-       "Coordination",
-       "prevents",
-       "duplication",
-       "efforts",
-       "ensures",
-       "better"
-      ],
-      "need": 3,
-      "q": "Why should humanitarian organizations coordinate with each other?"
+      "q": "Why should humanitarian organizations coordinate with each other?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Coordination prevents duplication of efforts and ensures better coverage. When agencies work together, they can serve more people efficiently. It also reduces confusion and improves the overall response to crises."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {

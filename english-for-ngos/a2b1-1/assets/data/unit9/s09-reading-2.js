@@ -39,47 +39,37 @@ NGOC.page("u9-s09", {
    "id": "c1",
    "ref": "P4.27",
    "bookRef": "Unit 9 · P4.27",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading About Exit Strategies",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Acceptable answers should include: to ensure the program continues after the NGO leaves; to transition management gradually to local leaders; to build community capacity before NGO departs; to ensure sustainable funding alternatives exist; to prevent program collapse; to create local ownership and independence; to demonstrate that the NGO's goal was always program independence. Any answer showing that exit strategies exist to ensure programs continue independently and sustainably is acceptable.",
-     "keys": [
-      "Acceptable",
-      "answers",
-      "include",
-      "ensure",
-      "program",
-      "continues"
-     ],
-     "need": 3,
-     "q": "Based on reading material, what is the primary purpose of a well-designed exit strategy for an NGO program?"
+     "q": "Based on reading material, what is the primary purpose of a well-designed exit strategy for an NGO program?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Acceptable answers should include: to ensure the program continues after the NGO leaves; to transition management gradually to local leaders; to build community capacity before NGO departs; to ensure sustainable funding alternatives exist; to prevent program collapse; to create local ownership and independence; to demonstrate that the NGO's goal was always program independence. Any answer showing that exit strategies exist to ensure programs continue independently and sustainably is acceptable."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c2",
    "ref": "P4.28",
    "bookRef": "Unit 9 · P4.28",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading About Adaptation vs Replication",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "False - The text states \"Most successful scaling mixes both approaches\" rather than requiring exact replication. It explicitly advocates for adaptation to local circumstances, contradicting the idea that programs should never change when scaling.",
-     "keys": [
-      "False",
-      "text",
-      "states",
-      "Most",
-      "successful",
-      "scaling"
-     ],
-     "need": 3,
-     "q": "Read: \"Programs can take two approaches when expanding to new locations. Replication means copying the exact program model to new places. Adaptation means changing program elements for new contexts. Most successful scaling mixes both approaches—keeping proven core elements while adapting implementation to local circumstances.\"             Is the following statement true, false, or not given? \"All programs should replicate exactly without any changes in new locations.\""
+     "q": "Read: \"Programs can take two approaches when expanding to new locations. Replication means copying the exact program model to new places. Adaptation means changing program elements for new contexts. Most successful scaling mixes both approaches—keeping proven core elements while adapting implementation to local circumstances.\"             Is the following statement true, false, or not given? \"All programs should replicate exactly without any changes in new locations.\"",
+     "minWords": 6,
+     "rows": 3,
+     "model": "False - The text states \"Most successful scaling mixes both approaches\" rather than requiring exact replication. It explicitly advocates for adaptation to local circumstances, contradicting the idea that programs should never change when scaling."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",

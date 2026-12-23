@@ -495,24 +495,19 @@ PHRM2.page("u4-s10", {
    "id": "c10",
    "ref": "9.5",
    "bookRef": "Unit 4 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and scan for detail: write the one sentence about a missed dose.",
    "instruction": "Read and scan for detail: write the one sentence about a missed dose.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "If a dose is missed, a make-up dose is not taken the next day, because doubling up is not recommended.",
-     "keys": [
-      "dose",
-      "missed",
-      "make-up",
-      "taken",
-      "next",
-      "because"
-     ],
-     "need": 3,
-     "q": "Which sentence tells the patient what to do about a missed dose? Write it exactly as it appears."
+     "q": "Which sentence tells the patient what to do about a missed dose? Write it exactly as it appears.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "If a dose is missed, a make-up dose is not taken the next day, because doubling up is not recommended."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

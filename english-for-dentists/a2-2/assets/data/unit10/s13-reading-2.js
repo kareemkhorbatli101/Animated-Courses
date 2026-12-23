@@ -178,120 +178,79 @@ DENT.page("u10-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 10 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How old was the patient?  (forty-six)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "five",
-     "q": "How many items were on the plan?"
+     "q": "How many items were on the plan?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "five"
     },
     {
-     "accept": "eleven months",
-     "keys": [
-      "eleven",
-      "months"
-     ],
-     "need": 2,
-     "q": "How long was it before she attended again?"
+     "q": "How long was it before she attended again?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "eleven months"
     },
     {
-     "accept": "extracting",
-     "q": "What did the lower left six then need?"
+     "q": "What did the lower left six then need?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "extracting"
     },
     {
-     "accept": "she had not known where to start",
-     "keys": [
-      "had",
-      "known",
-      "start"
-     ],
-     "need": 3,
-     "q": "What reason did she give?"
+     "q": "What reason did she give?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she had not known where to start"
     },
     {
-     "accept": "it did not order, time or price the items",
-     "keys": [
-      "order",
-      "time",
-      "price",
-      "items"
-     ],
-     "need": 4,
-     "q": "What was wrong with the plan?"
+     "q": "What was wrong with the plan?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "it did not order, time or price the items"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 10 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each list item as a line of a plan.",
    "instruction": "Example:  root canal LL6  (1  LL6 root canal — pain, one hour, this week)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "2  periodontal treatment — progressing, two visits of forty minutes",
-     "keys": [
-      "2",
-      "periodontal",
-      "treatment",
-      "—",
-      "progressing",
-      "two",
-      "visits",
-      "forty",
-      "minutes"
-     ],
-     "need": 9,
-     "q": "periodontal treatment"
+     "q": "periodontal treatment",
+     "minWords": 2,
+     "rows": 2,
+     "model": "2  periodontal treatment — progressing, two visits of forty minutes"
     },
     {
-     "accept": "3  UR7 extraction — no pain now, thirty minutes",
-     "keys": [
-      "3",
-      "UR7",
-      "extraction",
-      "—",
-      "pain",
-      "now",
-      "thirty",
-      "minutes"
-     ],
-     "need": 8,
-     "q": "extraction UR7"
+     "q": "extraction UR7",
+     "minWords": 2,
+     "rows": 2,
+     "model": "3  UR7 extraction — no pain now, thirty minutes"
     },
     {
-     "accept": "4  two fillings — slight lesions, thirty minutes",
-     "keys": [
-      "4",
-      "two",
-      "fillings",
-      "—",
-      "slight",
-      "lesions",
-      "thirty",
-      "minutes"
-     ],
-     "need": 8,
-     "q": "two fillings"
+     "q": "two fillings",
+     "minWords": 2,
+     "rows": 2,
+     "model": "4  two fillings — slight lesions, thirty minutes"
     },
     {
-     "accept": "5  UR4 crown — appearance, after the rest is done",
-     "keys": [
-      "5",
-      "UR4",
-      "crown",
-      "—",
-      "appearance",
-      "after",
-      "rest",
-      "done"
-     ],
-     "need": 8,
-     "q": "crown UR4"
+     "q": "crown UR4",
+     "minWords": 2,
+     "rows": 2,
+     "model": "5  UR4 crown — appearance, after the rest is done"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

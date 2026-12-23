@@ -29,74 +29,51 @@ EFDOC1.page("u2-s03", {
    "bookRef": "Unit 2 · 3.1",
    "title": "Open the question",
    "instruction": "Each check hands the answer to the patient. Rewrite it as an open question.",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "You’re Mr Bakri?",
-     "accept": [
-      "Can you tell me your full name?",
-      "What’s your full name?",
-      "What is your full name?",
-      "Can you tell me your name?",
-      "What’s your name?",
-      "What is your name?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "You were born in 1956, yes?",
-     "accept": [
-      "What’s your date of birth?",
-      "What is your date of birth?",
-      "Can you tell me your date of birth?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "It’s B-A-K-R-I, right?",
-     "accept": [
-      "Can you spell your family name for me?",
-      "How do you spell your family name?",
-      "Can you spell it for me?",
-      "How do you spell it?",
-      "Can you spell your name for me?",
-      "How do you spell your name?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Your first name is Mahmoud?",
-     "accept": [
-      "What’s your first name?",
-      "What is your first name?",
-      "Can you tell me your first name?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "You live in Dahr al-Jalil, don’t you?",
-     "accept": [
-      "Where do you live?",
-      "Can you tell me where you live?",
-      "What’s your address?",
-      "What is your address?",
-      "Can you tell me your address?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "This is your wristband, yes?",
-     "accept": [
-      "Can I check your wristband?",
-      "Let me check your wristband.",
-      "Can I see your wristband?",
-      "Can I look at your wristband?"
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c2"
+   "id": "c2",
+   "text": "1. You’re Mr Bakri? &nbsp;→&nbsp; [[1]]<br>2. You were born in 1956, yes? &nbsp;→&nbsp; [[2]]<br>3. It’s B-A-K-R-I, right? &nbsp;→&nbsp; [[3]]<br>4. Your first name is Mahmoud? &nbsp;→&nbsp; [[4]]<br>5. You live in Dahr al-Jalil, don’t you? &nbsp;→&nbsp; [[5]]<br>6. This is your wristband, yes? &nbsp;→&nbsp; [[6]]",
+   "answers": {
+    "1": [
+     "Can you tell me your full name?",
+     "What’s your full name?",
+     "What is your full name?",
+     "Can you tell me your name?",
+     "What’s your name?",
+     "What is your name?"
+    ],
+    "2": [
+     "What’s your date of birth?",
+     "What is your date of birth?",
+     "Can you tell me your date of birth?"
+    ],
+    "3": [
+     "Can you spell your family name for me?",
+     "How do you spell your family name?",
+     "Can you spell it for me?",
+     "How do you spell it?",
+     "Can you spell your name for me?",
+     "How do you spell your name?"
+    ],
+    "4": [
+     "What’s your first name?",
+     "What is your first name?",
+     "Can you tell me your first name?"
+    ],
+    "5": [
+     "Where do you live?",
+     "Can you tell me where you live?",
+     "What’s your address?",
+     "What is your address?",
+     "Can you tell me your address?"
+    ],
+    "6": [
+     "Can I check your wristband?",
+     "Let me check your wristband.",
+     "Can I see your wristband?",
+     "Can I look at your wristband?"
+    ]
+   }
   },
   {
    "ref": "3.2",

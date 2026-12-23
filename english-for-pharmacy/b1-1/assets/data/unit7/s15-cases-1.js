@@ -88,76 +88,43 @@ PHRM2.page("u7-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 7 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions and decide what you would recommend.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Dr. Boateng is asking whether amitriptyline 10 mg at night can be started for nerve pain, which sits outside the licensed indication.",
-     "keys": [
-      "Boateng",
-      "asking",
-      "whether",
-      "amitriptyline",
-      "night",
-      "started"
-     ],
-     "need": 3,
-     "q": "What is the enquiry, and who is asking for the answer?"
+     "q": "What is the enquiry, and who is asking for the answer?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Dr. Boateng is asking whether amitriptyline 10 mg at night can be started for nerve pain, which sits outside the licensed indication."
     },
     {
-     "accept": "Off-label means the medicine is used for an indication that the summary of product characteristics does not list.",
-     "keys": [
-      "Off-label",
-      "means",
-      "medicine",
-      "used",
-      "indication",
-      "summary"
-     ],
-     "need": 3,
-     "q": "What does off-label mean here, and which document shows that the indication is missing?"
+     "q": "What does off-label mean here, and which document shows that the indication is missing?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Off-label means the medicine is used for an indication that the summary of product characteristics does not list."
     },
     {
-     "accept": "Start with the summary of product characteristics and the formulary, then a database search using search terms such as amitriptyline, nerve pain and randomized.",
-     "keys": [
-      "Start",
-      "summary",
-      "product",
-      "characteristics",
-      "formulary",
-      "then"
-     ],
-     "need": 3,
-     "q": "Which sources would you search first, and which search terms would you use?"
+     "q": "Which sources would you search first, and which search terms would you use?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Start with the summary of product characteristics and the formulary, then a database search using search terms such as amitriptyline, nerve pain and randomized."
     },
     {
-     "accept": "Model answer: support the start, record that the use is off-label and the evidence is limited, and set a review date. Asking for more information first is equally defensible.",
-     "keys": [
-      "Model",
-      "answer",
-      "support",
-      "start",
-      "record",
-      "off-label"
-     ],
-     "need": 3,
-     "q": "Decide: would you support the off-label start, ask for more information, or advise against it? Give two reasons."
+     "q": "Decide: would you support the off-label start, ask for more information, or advise against it? Give two reasons.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: support the start, record that the use is off-label and the evidence is limited, and set a review date. Asking for more information first is equally defensible."
     },
     {
-     "accept": "Model answer: the authors conclude that pain may be reduced, but the sample size was small and the evidence base is thought to be thin.",
-     "keys": [
-      "Model",
-      "answer",
-      "authors",
-      "conclude",
-      "pain",
-      "reduced"
-     ],
-     "need": 3,
-     "q": "How would you describe the level of evidence to Dr. Boateng without overstating it?"
+     "q": "How would you describe the level of evidence to Dr. Boateng without overstating it?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: the authors conclude that pain may be reduced, but the sample size was small and the evidence base is thought to be thin."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -207,76 +174,43 @@ PHRM2.page("u7-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 7 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions and plan what you would say to Jada.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "A video she follows says echinacea boosts the immune system and stops colds before they start; the account also sells its own brand.",
-     "keys": [
-      "video",
-      "follows",
-      "says",
-      "echinacea",
-      "boosts",
-      "immune"
-     ],
-     "need": 3,
-     "q": "What claim did Jada see, and where did it come from?"
+     "q": "What claim did Jada see, and where did it come from?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "A video she follows says echinacea boosts the immune system and stops colds before they start; the account also sells its own brand."
     },
     {
-     "accept": "The claim about stopping colds can be checked against publications; the promise that it works for everyone cannot.",
-     "keys": [
-      "claim",
-      "stopping",
-      "colds",
-      "checked",
-      "against",
-      "publications"
-     ],
-     "need": 3,
-     "q": "Which parts of the claim can be checked against a publication, and which cannot?"
+     "q": "Which parts of the claim can be checked against a publication, and which cannot?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "The claim about stopping colds can be checked against publications; the promise that it works for everyone cannot."
     },
     {
-     "accept": "Model answer: the meta-analyses show conflicting evidence, one cohort study suggests a small benefit, and the evidence base is thought to be weak.",
-     "keys": [
-      "Model",
-      "answer",
-      "meta-analyses",
-      "show",
-      "conflicting",
-      "evidence"
-     ],
-     "need": 3,
-     "q": "What does the evidence suggest about echinacea and colds? Use a reporting verb."
+     "q": "What does the evidence suggest about echinacea and colds? Use a reporting verb.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: the meta-analyses show conflicting evidence, one cohort study suggests a small benefit, and the evidence base is thought to be weak."
     },
     {
-     "accept": "The account sells the product, so it has a commercial interest in a positive claim; that is a source of bias.",
-     "keys": [
-      "account",
-      "sells",
-      "product",
-      "commercial",
-      "interest",
-      "positive"
-     ],
-     "need": 3,
-     "q": "What bias might the account that sells its own brand have?"
+     "q": "What bias might the account that sells its own brand have?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The account sells the product, so it has a commercial interest in a positive claim; that is a source of bias."
     },
     {
-     "accept": "Model answer: 'Some studies suggest it may help a little, but the evidence is not reliable.' 'I cannot promise it will stop your colds.'",
-     "keys": [
-      "Model",
-      "answer",
-      "Some",
-      "studies",
-      "suggest",
-      "help"
-     ],
-     "need": 3,
-     "q": "Write two plain-language sentences you would say to Jada about uncertainty."
+     "q": "Write two plain-language sentences you would say to Jada about uncertainty.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: 'Some studies suggest it may help a little, but the evidence is not reliable.' 'I cannot promise it will stop your colds.'"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -189,109 +189,85 @@ DENT.page("u10-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 10 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How many steps are there?  (nine)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the patient’s own",
-     "keys": [
-      "patient’s",
-      "own"
-     ],
-     "need": 2,
-     "q": "Whose words is the complaint written in?"
+     "q": "Whose words is the complaint written in?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the patient’s own"
     },
     {
-     "accept": "the medical history",
-     "keys": [
-      "medical",
-      "history"
-     ],
-     "need": 2,
-     "q": "Which history is taken first?"
+     "q": "Which history is taken first?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the medical history"
     },
     {
-     "accept": "the soft tissues",
-     "keys": [
-      "soft",
-      "tissues"
-     ],
-     "need": 2,
-     "q": "What is examined before the teeth?"
+     "q": "What is examined before the teeth?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the soft tissues"
     },
     {
-     "accept": "some of the evidence is still outstanding",
-     "keys": [
-      "some",
-      "evidence",
-      "still",
-      "outstanding"
-     ],
-     "need": 4,
-     "q": "Why is a diagnosis called provisional?"
+     "q": "Why is a diagnosis called provisional?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "some of the evidence is still outstanding"
     },
     {
-     "accept": "pain",
-     "q": "What are items prioritised by first?"
+     "q": "What are items prioritised by first?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "pain"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 10 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in eight words or fewer.",
    "instruction": "Then say which of these your own textbook states differently.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — soft tissues come first",
-     "keys": [
-      "false",
-      "—",
-      "soft",
-      "tissues",
-      "come",
-      "first"
-     ],
-     "need": 6,
-     "q": "The teeth are examined before the soft tissues."
+     "q": "The teeth are examined before the soft tissues.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — soft tissues come first"
     },
     {
-     "accept": "true",
-     "q": "The complaint is written in the patient’s own words."
+     "q": "The complaint is written in the patient’s own words.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — it is taken before",
-     "keys": [
-      "false",
-      "—",
-      "taken",
-      "before"
-     ],
-     "need": 4,
-     "q": "The medical history is taken after the examination."
+     "q": "The medical history is taken after the examination.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it is taken before"
     },
     {
-     "accept": "false — it also carries order, time and cost",
-     "keys": [
-      "false",
-      "—",
-      "also",
-      "carries",
-      "order",
-      "time",
-      "cost"
-     ],
-     "need": 7,
-     "q": "A plan is a list of treatments."
+     "q": "A plan is a list of treatments.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it also carries order, time and cost"
     },
     {
-     "accept": "true",
-     "q": "A recall is written as a date and a reason."
+     "q": "A recall is written as a date and a reason.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

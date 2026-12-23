@@ -207,76 +207,49 @@ PHRM.page("u3-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 3 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in the six present simple questions and imperatives.",
    "instruction": "Correct the mistake in the six present simple questions and imperatives.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "How long does the sore throat last?",
-     "keys": [
-      "long",
-      "sore",
-      "throat",
-      "last"
-     ],
-     "need": 2,
-     "q": "How long the sore throat last?"
+     "q": "How long the sore throat last?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How long does the sore throat last?"
     },
     {
-     "accept": "How often do you feel dizzy?",
-     "keys": [
-      "often",
-      "feel",
-      "dizzy"
-     ],
-     "need": 1,
-     "q": "How often does you feel dizzy?"
+     "q": "How often does you feel dizzy?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How often do you feel dizzy?"
     },
     {
-     "accept": "What does it feel like?",
-     "keys": [
-      "feel",
-      "like"
-     ],
-     "need": 1,
-     "q": "What it feel like?"
+     "q": "What it feel like?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "What does it feel like?"
     },
     {
-     "accept": "Was the cough here last night?",
-     "keys": [
-      "cough",
-      "here",
-      "last",
-      "night"
-     ],
-     "need": 2,
-     "q": "Were the cough here last night?"
+     "q": "Were the cough here last night?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Was the cough here last night?"
     },
     {
-     "accept": "Don't forget to ask about side effects.",
-     "keys": [
-      "Don't",
-      "forget",
-      "side",
-      "effects"
-     ],
-     "need": 2,
-     "q": "Not forget to ask about side effects."
+     "q": "Not forget to ask about side effects.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Don't forget to ask about side effects."
     },
     {
-     "accept": "How often do you cough, and was the headache here last night?",
-     "keys": [
-      "often",
-      "cough",
-      "headache",
-      "here",
-      "last",
-      "night"
-     ],
-     "need": 3,
-     "q": "How often you cough, and were the headache here last night?"
+     "q": "How often you cough, and were the headache here last night?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "How often do you cough, and was the headache here last night?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

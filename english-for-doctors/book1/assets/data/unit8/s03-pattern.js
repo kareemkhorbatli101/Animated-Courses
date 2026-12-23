@@ -70,49 +70,34 @@ EFDOC1.page("u8-s03", {
    "bookRef": "Unit 8 · 3.2",
    "title": "Fix the tense",
    "instruction": "Each sentence uses the wrong present. Write it correctly.",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "I call you about a patient on Ward 4.",
-     "accept": [
-      "I’m calling you about a patient on Ward 4.",
-      "I'm calling you about a patient on Ward 4.",
-      "I am calling you about a patient on Ward 4.",
-      "I’m calling about a patient on Ward 4.",
-      "I'm calling about a patient on Ward 4."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "He breathes very fast now.",
-     "accept": [
-      "He’s breathing very fast now.",
-      "He's breathing very fast now.",
-      "He is breathing very fast now."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "He is taking a water tablet every morning.",
-     "accept": [
-      "He takes a water tablet every morning."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "I stay with him now.",
-     "accept": [
-      "I’m staying with him now.",
-      "I'm staying with him now.",
-      "I am staying with him now.",
-      "I’m with him now.",
-      "I'm with him now."
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c3"
+   "id": "c3",
+   "text": "1. I call you about a patient on Ward 4. &nbsp;→&nbsp; [[1]]<br>2. He breathes very fast now. &nbsp;→&nbsp; [[2]]<br>3. He is taking a water tablet every morning. &nbsp;→&nbsp; [[3]]<br>4. I stay with him now. &nbsp;→&nbsp; [[4]]",
+   "answers": {
+    "1": [
+     "I’m calling you about a patient on Ward 4.",
+     "I'm calling you about a patient on Ward 4.",
+     "I am calling you about a patient on Ward 4.",
+     "I’m calling about a patient on Ward 4.",
+     "I'm calling about a patient on Ward 4."
+    ],
+    "2": [
+     "He’s breathing very fast now.",
+     "He's breathing very fast now.",
+     "He is breathing very fast now."
+    ],
+    "3": [
+     "He takes a water tablet every morning."
+    ],
+    "4": [
+     "I’m staying with him now.",
+     "I'm staying with him now.",
+     "I am staying with him now.",
+     "I’m with him now.",
+     "I'm with him now."
+    ]
+   }
   },
   {
    "ref": "3.3",

@@ -431,30 +431,25 @@ PHRM2.page("u3-s10", {
    "id": "c9",
    "ref": "9.5",
    "bookRef": "Unit 3 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and scan the text for names and numbers, then answer both questions",
    "instruction": "Read and scan the text for names and numbers, then answer both questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "1-800-FDA-1088",
-     "keys": [
-      "FDA-"
-     ],
-     "need": 1,
-     "q": "Which phone number does the text give for reporting a problem?"
+     "q": "Which phone number does the text give for reporting a problem?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "1-800-FDA-1088"
     },
     {
-     "accept": "FDA Adverse Event Reporting System",
-     "keys": [
-      "Adverse",
-      "Event",
-      "Reporting",
-      "System"
-     ],
-     "need": 2,
-     "q": "What does the abbreviation FAERS stand for?"
+     "q": "What does the abbreviation FAERS stand for?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "FDA Adverse Event Reporting System"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c10",

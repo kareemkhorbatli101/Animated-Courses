@@ -160,69 +160,43 @@ PHRM2.page("u4-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 4 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that is not in the category named for each of the five g",
    "instruction": "Choose the word that is not in the category named for each of the five groups.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "cautions about timing → start low",
-     "keys": [
-      "cautions",
-      "timing",
-      "start"
-     ],
-     "need": 1,
-     "q": "a) separate by two hours     b) leave a gap     c) space out     d) start low"
+     "q": "a) separate by two hours     b) leave a gap     c) space out     d) start low",
+     "minWords": 2,
+     "rows": 2,
+     "model": "cautions about timing → start low"
     },
     {
-     "accept": "things measured in a blood test → check-up",
-     "keys": [
-      "things",
-      "measured",
-      "blood",
-      "test",
-      "check-up"
-     ],
-     "need": 3,
-     "q": "a) check-up     b) blood test     c) liver enzyme     d) kidney function"
+     "q": "a) check-up     b) blood test     c) liver enzyme     d) kidney function",
+     "minWords": 2,
+     "rows": 2,
+     "model": "things measured in a blood test → check-up"
     },
     {
-     "accept": "things a patient swallows → asthma",
-     "keys": [
-      "things",
-      "patient",
-      "swallows",
-      "asthma"
-     ],
-     "need": 2,
-     "q": "a) dairy product     b) calcium supplement     c) iron tablet     d) asthma"
+     "q": "a) dairy product     b) calcium supplement     c) iron tablet     d) asthma",
+     "minWords": 2,
+     "rows": 2,
+     "model": "things a patient swallows → asthma"
     },
     {
-     "accept": "actions rather than things → warning sign",
-     "keys": [
-      "actions",
-      "rather",
-      "than",
-      "things",
-      "warning",
-      "sign"
-     ],
-     "need": 3,
-     "q": "a) monitor     b) report     c) warning sign     d) seek advice"
+     "q": "a) monitor     b) report     c) warning sign     d) seek advice",
+     "minWords": 2,
+     "rows": 2,
+     "model": "actions rather than things → warning sign"
     },
     {
-     "accept": "conditions that are risk factors → kidney function",
-     "keys": [
-      "conditions",
-      "risk",
-      "factors",
-      "kidney",
-      "function"
-     ],
-     "need": 3,
-     "q": "a) liver condition     b) kidney function     c) stomach ulcer     d) type 2 diabetes"
+     "q": "a) liver condition     b) kidney function     c) stomach ulcer     d) type 2 diabetes",
+     "minWords": 2,
+     "rows": 2,
+     "model": "conditions that are risk factors → kidney function"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -311,56 +285,37 @@ PHRM2.page("u4-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 4 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the four sentences.",
    "instruction": "Correct the mistake in each of the four sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "This medicine is not recommended with alcohol.",
-     "keys": [
-      "medicine",
-      "recommended",
-      "alcohol"
-     ],
-     "need": 1,
-     "q": "This medicine is not recommend with alcohol."
+     "q": "This medicine is not recommend with alcohol.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "This medicine is not recommended with alcohol."
     },
     {
-     "accept": "If you feel drowsy, you should not drive.",
-     "keys": [
-      "feel",
-      "drowsy",
-      "drive"
-     ],
-     "need": 1,
-     "q": "If you will feel drowsy, you should not drive."
+     "q": "If you will feel drowsy, you should not drive.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "If you feel drowsy, you should not drive."
     },
     {
-     "accept": "This medicine is safe unless you have a liver condition.",
-     "keys": [
-      "medicine",
-      "safe",
-      "unless",
-      "liver",
-      "condition"
-     ],
-     "need": 3,
-     "q": "This medicine is safe unless you don't have a liver condition."
+     "q": "This medicine is safe unless you don't have a liver condition.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "This medicine is safe unless you have a liver condition."
     },
     {
-     "accept": "I don't take a make-up dose, and neither does my child.",
-     "keys": [
-      "don't",
-      "take",
-      "make-up",
-      "dose",
-      "neither",
-      "child"
-     ],
-     "need": 3,
-     "q": "I don't take a make-up dose, and so does my child."
+     "q": "I don't take a make-up dose, and so does my child.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "I don't take a make-up dose, and neither does my child."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

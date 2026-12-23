@@ -208,76 +208,49 @@ PHRM2.page("u10-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 10 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the six sentences about present perfect, ",
    "instruction": "Correct the mistake in each of the six sentences about present perfect, gerunds and requests.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "He has worked at Riverside Pharmacy since June.",
-     "keys": [
-      "worked",
-      "Riverside",
-      "Pharmacy",
-      "since",
-      "June"
-     ],
-     "need": 3,
-     "q": "He have worked at Riverside Pharmacy since June."
+     "q": "He have worked at Riverside Pharmacy since June.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He has worked at Riverside Pharmacy since June."
     },
     {
-     "accept": "Keeping a portfolio is important for your appraisal.",
-     "keys": [
-      "Keeping",
-      "portfolio",
-      "important",
-      "appraisal"
-     ],
-     "need": 2,
-     "q": "Keeping a portfolio are important for your appraisal."
+     "q": "Keeping a portfolio are important for your appraisal.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Keeping a portfolio is important for your appraisal."
     },
     {
-     "accept": "I would be grateful if you could confirm the date of my renewal meeting.",
-     "keys": [
-      "grateful",
-      "confirm",
-      "date",
-      "renewal",
-      "meeting"
-     ],
-     "need": 3,
-     "q": "I would be grateful if you confirm the date of my renewal meeting."
+     "q": "I would be grateful if you confirm the date of my renewal meeting.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "I would be grateful if you could confirm the date of my renewal meeting."
     },
     {
-     "accept": "She has been responsible for the CPD log for two years.",
-     "keys": [
-      "responsible",
-      "years"
-     ],
-     "need": 1,
-     "q": "She has been responsible for the CPD log since two years."
+     "q": "She has been responsible for the CPD log since two years.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "She has been responsible for the CPD log for two years."
     },
     {
-     "accept": "Have you ever led a rotation in the dispensary?",
-     "keys": [
-      "ever",
-      "rotation",
-      "dispensary"
-     ],
-     "need": 1,
-     "q": "Have you ever lead a rotation in the dispensary?"
+     "q": "Have you ever lead a rotation in the dispensary?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Have you ever led a rotation in the dispensary?"
     },
     {
-     "accept": "Would you mind clarifying the deadline for my portfolio?",
-     "keys": [
-      "mind",
-      "clarifying",
-      "deadline",
-      "portfolio"
-     ],
-     "need": 2,
-     "q": "Would you mind to clarify the deadline for my portfolio?"
+     "q": "Would you mind to clarify the deadline for my portfolio?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Would you mind clarifying the deadline for my portfolio?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

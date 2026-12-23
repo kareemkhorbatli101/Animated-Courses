@@ -169,116 +169,85 @@ DENT.page("u6-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 6 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How many kinds of statement does a record hold?  (three)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "whether another clinician could have observed it",
-     "keys": [
-      "whether",
-      "another",
-      "clinician",
-      "could",
-      "have",
-      "observed"
-     ],
-     "need": 6,
-     "q": "What is the test for a finding?"
+     "q": "What is the test for a finding?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "whether another clinician could have observed it"
     },
     {
-     "accept": "otherwise the next clinician starts from the beginning",
-     "keys": [
-      "otherwise",
-      "next",
-      "clinician",
-      "starts",
-      "from",
-      "beginning"
-     ],
-     "need": 6,
-     "q": "Why are conclusions still worth writing?"
+     "q": "Why are conclusions still worth writing?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "otherwise the next clinician starts from the beginning"
     },
     {
-     "accept": "the extent",
-     "q": "What comes fourth in the order?"
+     "q": "What comes fourth in the order?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the extent"
     },
     {
-     "accept": "its limit",
-     "keys": [
-      "its",
-      "limit"
-     ],
-     "need": 2,
-     "q": "What makes an extent complete?"
+     "q": "What makes an extent complete?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "its limit"
     },
     {
-     "accept": "how it was found matters more than who found it",
-     "keys": [
-      "found",
-      "matters",
-      "more",
-      "than",
-      "found"
-     ],
-     "need": 5,
-     "q": "Why is the method written in the passive?"
+     "q": "Why is the method written in the passive?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "how it was found matters more than who found it"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 6 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in eight words or fewer.",
    "instruction": "Then say which of these your own clinic does differently.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — they should be kept separate",
-     "keys": [
-      "false",
-      "—",
-      "should",
-      "kept",
-      "separate"
-     ],
-     "need": 5,
-     "q": "Conclusions should be left out of a record."
+     "q": "Conclusions should be left out of a record.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — they should be kept separate"
     },
     {
-     "accept": "true",
-     "q": "That a surface could not be inspected is a finding."
+     "q": "That a surface could not be inspected is a finding.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — it also needs its limit",
-     "keys": [
-      "false",
-      "—",
-      "also",
-      "needs",
-      "its",
-      "limit"
-     ],
-     "need": 6,
-     "q": "An extent is complete once you say what it reaches."
+     "q": "An extent is complete once you say what it reaches.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it also needs its limit"
     },
     {
-     "accept": "false — it is written in the passive",
-     "keys": [
-      "false",
-      "—",
-      "written",
-      "passive"
-     ],
-     "need": 4,
-     "q": "The method is written in the active voice."
+     "q": "The method is written in the active voice.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it is written in the passive"
     },
     {
-     "accept": "true",
-     "q": "Actions belong at the end of the entry."
+     "q": "Actions belong at the end of the entry.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

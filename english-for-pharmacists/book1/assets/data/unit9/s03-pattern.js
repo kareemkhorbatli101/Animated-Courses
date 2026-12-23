@@ -34,67 +34,44 @@ EFP1.page("u9-s03", {
     "caption": "<b>F02 · Two sentences, or one offer?.</b> Left: two short sentences, the learner’s default under pressure. Right: one sentence. If and the modal (can, ’ll, will) are ringed.",
     "wide": true
    },
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "Come back on Friday. I have a new box here for you.",
-     "accept": [
-      "If you come back on Friday, I’ll have a new box here for you.",
-      "If you come back on Friday, I will have a new box here for you.",
-      "If you come back on Friday, I can have a new box here for you."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Pay today. You take it home today.",
-     "accept": [
-      "If you pay today, you can take it home today.",
-      "If you pay today, you’ll take it home today.",
-      "If you pay today, you can take it home."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Leave your phone number. I call you on Thursday morning.",
-     "accept": [
-      "If you leave your phone number, I’ll call you on Thursday morning.",
-      "If you leave your phone number, I will call you on Thursday morning.",
-      "If you leave your phone number, I can call you on Thursday morning.",
-      "If you leave your number, I’ll call you on Thursday morning."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Phone us on Wednesday. I tell you the time.",
-     "accept": [
-      "If you phone us on Wednesday, I can tell you the time.",
-      "If you phone us on Wednesday, I’ll tell you the time.",
-      "If you phone us on Wednesday, I will tell you the time."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "I order it today. It comes on Thursday.",
-     "accept": [
-      "If I order it today, it will come on Thursday.",
-      "If I order it today, it’ll come on Thursday.",
-      "If I order it today, it can come on Thursday."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Bring the old box. I check the name.",
-     "accept": [
-      "If you bring the old box, I can check the name.",
-      "If you bring the old box, I’ll check the name.",
-      "If you bring the old box, I will check the name.",
-      "If you bring the old box in, I can check the name."
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c2"
+   "id": "c2",
+   "text": "1. Come back on Friday. I have a new box here for you. &nbsp;→&nbsp; [[1]]<br>2. Pay today. You take it home today. &nbsp;→&nbsp; [[2]]<br>3. Leave your phone number. I call you on Thursday morning. &nbsp;→&nbsp; [[3]]<br>4. Phone us on Wednesday. I tell you the time. &nbsp;→&nbsp; [[4]]<br>5. I order it today. It comes on Thursday. &nbsp;→&nbsp; [[5]]<br>6. Bring the old box. I check the name. &nbsp;→&nbsp; [[6]]",
+   "answers": {
+    "1": [
+     "If you come back on Friday, I’ll have a new box here for you.",
+     "If you come back on Friday, I will have a new box here for you.",
+     "If you come back on Friday, I can have a new box here for you."
+    ],
+    "2": [
+     "If you pay today, you can take it home today.",
+     "If you pay today, you’ll take it home today.",
+     "If you pay today, you can take it home."
+    ],
+    "3": [
+     "If you leave your phone number, I’ll call you on Thursday morning.",
+     "If you leave your phone number, I will call you on Thursday morning.",
+     "If you leave your phone number, I can call you on Thursday morning.",
+     "If you leave your number, I’ll call you on Thursday morning."
+    ],
+    "4": [
+     "If you phone us on Wednesday, I can tell you the time.",
+     "If you phone us on Wednesday, I’ll tell you the time.",
+     "If you phone us on Wednesday, I will tell you the time."
+    ],
+    "5": [
+     "If I order it today, it will come on Thursday.",
+     "If I order it today, it’ll come on Thursday.",
+     "If I order it today, it can come on Thursday."
+    ],
+    "6": [
+     "If you bring the old box, I can check the name.",
+     "If you bring the old box, I’ll check the name.",
+     "If you bring the old box, I will check the name.",
+     "If you bring the old box in, I can check the name."
+    ]
+   }
   },
   {
    "ref": "3.2",

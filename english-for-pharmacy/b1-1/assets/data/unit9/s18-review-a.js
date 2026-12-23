@@ -193,46 +193,37 @@ PHRM2.page("u9-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 9 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that is not a storage or stock word in each group.",
    "instruction": "Choose the word that is not a storage or stock word in each group.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "set a → verification",
-     "keys": [
-      "verification"
-     ],
-     "need": 1,
-     "q": "a) refrigerator     b) room temperature     c) direct sunlight     d) verification"
+     "q": "a) refrigerator     b) room temperature     c) direct sunlight     d) verification",
+     "minWords": 1,
+     "rows": 2,
+     "model": "set a → verification"
     },
     {
-     "accept": "set b → tall-man lettering",
-     "keys": [
-      "tall-man",
-      "lettering"
-     ],
-     "need": 1,
-     "q": "a) segregated storage     b) locked cabinet     c) tall-man lettering     d) storage area"
+     "q": "a) segregated storage     b) locked cabinet     c) tall-man lettering     d) storage area",
+     "minWords": 2,
+     "rows": 2,
+     "model": "set b → tall-man lettering"
     },
     {
-     "accept": "set c → prescribing error",
-     "keys": [
-      "prescribing",
-      "error"
-     ],
-     "need": 1,
-     "q": "a) prescribing error     b) stock rotation     c) expiring stock     d) quarantine"
+     "q": "a) prescribing error     b) stock rotation     c) expiring stock     d) quarantine",
+     "minWords": 1,
+     "rows": 2,
+     "model": "set c → prescribing error"
     },
     {
-     "accept": "set d → similar packaging",
-     "keys": [
-      "similar",
-      "packaging"
-     ],
-     "need": 1,
-     "q": "a) temperature range     b) similar packaging     c) refrigerator     d) locked cabinet"
+     "q": "a) temperature range     b) similar packaging     c) refrigerator     d) locked cabinet",
+     "minWords": 1,
+     "rows": 2,
+     "model": "set d → similar packaging"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -321,63 +312,37 @@ PHRM2.page("u9-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 9 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the four sentences.",
    "instruction": "Correct the mistake in each of the four sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The wrong strength was dispensed because the label was not checked by anybody. (by nobody is a double negative; use not ... anybody)",
-     "keys": [
-      "wrong",
-      "strength",
-      "dispensed",
-      "because",
-      "label",
-      "checked"
-     ],
-     "need": 3,
-     "q": "The wrong strength was dispensed because the label was checked by nobody."
+     "q": "The wrong strength was dispensed because the label was checked by nobody.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The wrong strength was dispensed because the label was not checked by anybody. (by nobody is a double negative; use not ... anybody)"
     },
     {
-     "accept": "The near miss was reported after the patient had gone home. (the past participle of go is gone)",
-     "keys": [
-      "near",
-      "miss",
-      "reported",
-      "after",
-      "patient",
-      "gone"
-     ],
-     "need": 3,
-     "q": "The near miss was reported after the patient had went home."
+     "q": "The near miss was reported after the patient had went home.",
+     "minWords": 6,
+     "rows": 2,
+     "model": "The near miss was reported after the patient had gone home. (the past participle of go is gone)"
     },
     {
-     "accept": "The refrigerator temperature was recorded every morning, due to the nurse being on the early shift. (due to is followed by a noun or an -ing form, not a clause; or use because the nurse was on the early shift)",
-     "keys": [
-      "refrigerator",
-      "temperature",
-      "recorded",
-      "every",
-      "morning",
-      "nurse"
-     ],
-     "need": 3,
-     "q": "The refrigerator temperature was recorded every morning, due to the nurse was on the early shift."
+     "q": "The refrigerator temperature was recorded every morning, due to the nurse was on the early shift.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The refrigerator temperature was recorded every morning, due to the nurse being on the early shift. (due to is followed by a noun or an -ing form, not a clause; or use because the nurse was on the early shift)"
     },
     {
-     "accept": "The wrong product was picked; as a result, the second signature was not required. (as a result cannot join two clauses without a semicolon or a full stop)",
-     "keys": [
-      "wrong",
-      "product",
-      "picked",
-      "result",
-      "second",
-      "signature"
-     ],
-     "need": 3,
-     "q": "The wrong product was picked, as a result the second signature was not required."
+     "q": "The wrong product was picked, as a result the second signature was not required.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The wrong product was picked; as a result, the second signature was not required. (as a result cannot join two clauses without a semicolon or a full stop)"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

@@ -34,58 +34,35 @@ EFP1.page("u10-s03", {
     "caption": "<b>F02 · No future, or a plan and a time?.</b> Left: what a learner often says. Right: the plan (going to) and the time from now (in), underlined. Picture a clock face under the right-hand column: every sentence points to a time on it.",
     "wide": true
    },
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "I check the fridge now.",
-     "accept": [
-      "I’m going to check the fridge now.",
-      "I am going to check the fridge now."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Mr Faris phones the maker.",
-     "accept": [
-      "Mr Faris is going to phone the maker."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "It takes about twenty minutes.",
-     "accept": [
-      "It’s going to take about twenty minutes.",
-      "It is going to take about twenty minutes."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "We order new pens for tomorrow.",
-     "accept": [
-      "We’re going to order new pens for tomorrow.",
-      "We are going to order new pens for tomorrow."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "I phone you before six.",
-     "accept": [
-      "I’m going to phone you before six.",
-      "I am going to phone you before six."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Lina helps everyone else.",
-     "accept": [
-      "Lina is going to help everyone else.",
-      "Lina’s going to help everyone else."
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c2"
+   "id": "c2",
+   "text": "1. I check the fridge now. &nbsp;→&nbsp; [[1]]<br>2. Mr Faris phones the maker. &nbsp;→&nbsp; [[2]]<br>3. It takes about twenty minutes. &nbsp;→&nbsp; [[3]]<br>4. We order new pens for tomorrow. &nbsp;→&nbsp; [[4]]<br>5. I phone you before six. &nbsp;→&nbsp; [[5]]<br>6. Lina helps everyone else. &nbsp;→&nbsp; [[6]]",
+   "answers": {
+    "1": [
+     "I’m going to check the fridge now.",
+     "I am going to check the fridge now."
+    ],
+    "2": [
+     "Mr Faris is going to phone the maker."
+    ],
+    "3": [
+     "It’s going to take about twenty minutes.",
+     "It is going to take about twenty minutes."
+    ],
+    "4": [
+     "We’re going to order new pens for tomorrow.",
+     "We are going to order new pens for tomorrow."
+    ],
+    "5": [
+     "I’m going to phone you before six.",
+     "I am going to phone you before six."
+    ],
+    "6": [
+     "Lina is going to help everyone else.",
+     "Lina’s going to help everyone else."
+    ]
+   }
   },
   {
    "ref": "3.2",

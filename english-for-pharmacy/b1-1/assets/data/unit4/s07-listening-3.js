@@ -361,35 +361,25 @@ PHRM2.page("u4-s07", {
    "id": "c6",
    "ref": "6.3",
    "bookRef": "Unit 4 · 6.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write a short answer to each of the two questions.",
    "instruction": "Write a short answer to each of the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Drowsiness, sweating and a fast heartbeat.",
-     "keys": [
-      "Drowsiness",
-      "sweating",
-      "fast",
-      "heartbeat"
-     ],
-     "need": 2,
-     "q": "Which three warning signs does Omar name for Mrs. Thompson to watch for?"
+     "q": "Which three warning signs does Omar name for Mrs. Thompson to watch for?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Drowsiness, sweating and a fast heartbeat."
     },
     {
-     "accept": "He will send a note, and then he will speak to Mrs. Thompson's daughter.",
-     "keys": [
-      "send",
-      "note",
-      "then",
-      "speak",
-      "Thompson's",
-      "daughter"
-     ],
-     "need": 3,
-     "q": "What does Omar say he will send to Dr. Alvarez, and what will he do next?"
+     "q": "What does Omar say he will send to Dr. Alvarez, and what will he do next?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "He will send a note, and then he will speak to Mrs. Thompson's daughter."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

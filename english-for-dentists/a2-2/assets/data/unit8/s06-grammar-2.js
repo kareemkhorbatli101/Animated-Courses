@@ -153,78 +153,47 @@ DENT.page("u8-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 8 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write one sentence comparing the two lesions in each pair.",
    "instruction": "Use a different pattern for each pair. Do not use deeper four times. (0 is done for you: distal 3 mm / mesial 1 mm   (The distal lesion is deeper than the mesial one.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The occlusal lesion is more extensive than the buccal one.",
-     "keys": [
-      "occlusal",
-      "lesion",
-      "more",
-      "extensive",
-      "than",
-      "buccal",
-      "one"
-     ],
-     "need": 7,
-     "q": "occlusal, into dentine / buccal, enamel only"
+     "q": "occlusal, into dentine / buccal, enamel only",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The occlusal lesion is more extensive than the buccal one."
     },
     {
-     "accept": "The lower left six is as badly affected as the lower right six.",
-     "keys": [
-      "lower",
-      "left",
-      "six",
-      "badly",
-      "affected",
-      "lower",
-      "right",
-      "six"
-     ],
-     "need": 8,
-     "q": "lower left six, 4 mm / lower right six, 4 mm"
+     "q": "lower left six, 4 mm / lower right six, 4 mm",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The lower left six is as badly affected as the lower right six."
     },
     {
-     "accept": "The most extensive of the four is the five-millimetre lesion.",
-     "keys": [
-      "most",
-      "extensive",
-      "four",
-      "five-millimetre",
-      "lesion"
-     ],
-     "need": 5,
-     "q": "four lesions: 1 mm, 1 mm, 2 mm, 5 mm"
+     "q": "four lesions: 1 mm, 1 mm, 2 mm, 5 mm",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The most extensive of the four is the five-millimetre lesion."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 8 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each sentence. Write the correction.",
    "instruction": "Example:  The lesion is more deep than the other.  →  deeper",
-   "items": [
-    {
-     "accept": "more",
-     "q": "The occlusal lesion is extensiver than the buccal one."
-    },
-    {
-     "accept": "as",
-     "q": "This one is as deep than the other."
-    },
-    {
-     "accept": "not",
-     "q": "A white spot is already cavitated."
-    },
-    {
-     "accept": "not",
-     "q": "An arrested lesion is still progressing."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> The occlusal lesion is extensiver than the buccal one. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> This one is as deep than the other. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> A white spot is already cavitated. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> An arrested lesion is still progressing. <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "more",
+    "2": "as",
+    "3": "not",
+    "4": "not"
+   }
   }
  ]
 });

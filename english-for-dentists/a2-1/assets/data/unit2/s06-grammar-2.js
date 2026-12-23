@@ -42,164 +42,96 @@ DENT.page("u2-s06", {
    "id": "c1",
    "ref": "4.2",
    "bookRef": "Unit 2 · 4.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Add the place. Write the whole sentence.",
    "instruction": "Example:  There is a filling.  →  There is a filling in the lower right.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I can see a small hole in the upper left.",
-     "keys": [
-      "can",
-      "see",
-      "small",
-      "hole",
-      "upper",
-      "left"
-     ],
-     "need": 6,
-     "q": "I can see a small hole."
+     "q": "I can see a small hole.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "I can see a small hole in the upper left."
     },
     {
-     "accept": "There are two crowns on the upper right.",
-     "keys": [
-      "There",
-      "two",
-      "crowns",
-      "upper",
-      "right"
-     ],
-     "need": 5,
-     "q": "There are two crowns."
+     "q": "There are two crowns.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "There are two crowns on the upper right."
     },
     {
-     "accept": "The gum is red at the lower front.",
-     "keys": [
-      "gum",
-      "red",
-      "lower",
-      "front"
-     ],
-     "need": 4,
-     "q": "The gum is red."
+     "q": "The gum is red.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The gum is red at the lower front."
     },
     {
-     "accept": "There is some decay in the back tooth.",
-     "keys": [
-      "There",
-      "some",
-      "decay",
-      "back",
-      "tooth"
-     ],
-     "need": 5,
-     "q": "There is some decay."
+     "q": "There is some decay.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "There is some decay in the back tooth."
     },
     {
-     "accept": "I can see an old filling in the lower left.",
-     "keys": [
-      "can",
-      "see",
-      "old",
-      "filling",
-      "lower",
-      "left"
-     ],
-     "need": 6,
-     "q": "I can see an old filling."
+     "q": "I can see an old filling.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "I can see an old filling in the lower left."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 2 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Say it to the patient in a kinder way, and keep the place.",
    "instruction": "Example:  Big hole, upper right.  →  There is a hole in the upper right. I can fill it today.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The gum is bleeding a little at the lower front.",
-     "keys": [
-      "gum",
-      "bleeding",
-      "little",
-      "lower",
-      "front"
-     ],
-     "need": 5,
-     "q": "Gum bleeding, lower front."
+     "q": "Gum bleeding, lower front.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The gum is bleeding a little at the lower front."
     },
     {
-     "accept": "There is an old filling in the lower left, and it is broken.",
-     "keys": [
-      "There",
-      "old",
-      "filling",
-      "lower",
-      "left",
-      "broken"
-     ],
-     "need": 6,
-     "q": "Old filling broken, lower left."
+     "q": "Old filling broken, lower left.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "There is an old filling in the lower left, and it is broken."
     },
     {
-     "accept": "There is some plaque along the gum. We can clean that today.",
-     "keys": [
-      "There",
-      "some",
-      "plaque",
-      "along",
-      "gum",
-      "can",
-      "clean",
-      "today"
-     ],
-     "need": 8,
-     "q": "Plaque everywhere."
+     "q": "Plaque everywhere.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "There is some plaque along the gum. We can clean that today."
     },
     {
-     "accept": "There is a tooth missing in the upper left.",
-     "keys": [
-      "There",
-      "tooth",
-      "missing",
-      "upper",
-      "left"
-     ],
-     "need": 5,
-     "q": "Tooth missing, upper left."
+     "q": "Tooth missing, upper left.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "There is a tooth missing in the upper left."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 2 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong. Write the right word.",
    "instruction": "Example:  There is two fillings here. → are",
-   "items": [
-    {
-     "accept": "is",
-     "q": "There are a crown on the left."
-    },
-    {
-     "accept": "left",
-     "q": "I can see a hole in the upper lefts."
-    },
-    {
-     "accept": "is",
-     "q": "There are some decay at the back."
-    },
-    {
-     "accept": "wide",
-     "q": "Can you open widely for me?"
-    },
-    {
-     "accept": "bowl",
-     "q": "You can spit in the bowls."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> There are a crown on the left. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> I can see a hole in the upper lefts. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> There are some decay at the back. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Can you open widely for me? <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> You can spit in the bowls. <span class=\"wc\">&rarr;</span> [[5]]",
+   "answers": {
+    "1": "is",
+    "2": "left",
+    "3": "is",
+    "4": "wide",
+    "5": "bowl"
+   }
   }
  ]
 });

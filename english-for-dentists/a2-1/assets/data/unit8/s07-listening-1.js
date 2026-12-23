@@ -328,104 +328,79 @@ DENT.page("u8-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 8 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  How long since her last visit?  (nine years) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the noise",
-     "q": "What is the worst part for her?"
+     "q": "What is the worst part for her?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the noise"
     },
     {
-     "accept": "nothing that makes a noise",
-     "keys": [
-      "nothing",
-      "makes",
-      "noise"
-     ],
-     "need": 3,
-     "q": "What does the dentist promise?"
+     "q": "What does the dentist promise?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "nothing that makes a noise"
     },
     {
-     "accept": "looking and counting",
-     "keys": [
-      "looking",
-      "counting"
-     ],
-     "need": 2,
-     "q": "What is done today?"
+     "q": "What is done today?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "looking and counting"
     },
     {
-     "accept": "to lie back a little",
-     "keys": [
-      "lie",
-      "back",
-      "little"
-     ],
-     "need": 3,
-     "q": "What does the patient choose about the chair?"
+     "q": "What does the patient choose about the chair?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "to lie back a little"
     },
     {
-     "accept": "no",
-     "q": "Does she look in the mirror?"
+     "q": "Does she look in the mirror?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 8 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the dentist says at each moment.",
    "instruction": "Example:  Before anything else.  (What is the worst part for you?)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I am not going to use anything that makes a noise today.",
-     "keys": [
-      "going",
-      "use",
-      "anything",
-      "makes",
-      "noise",
-      "today"
-     ],
-     "need": 6,
-     "q": "After the patient says it is the noise."
+     "q": "After the patient says it is the noise.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "I am not going to use anything that makes a noise today."
     },
     {
-     "accept": "nothing at all, I promise",
-     "keys": [
-      "nothing",
-      "all",
-      "promise"
-     ],
-     "need": 3,
-     "q": "When the patient asks “nothing at all?”"
+     "q": "When the patient asks “nothing at all?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "nothing at all, I promise"
     },
     {
-     "accept": "would you rather sit up, or lie back a little",
-     "keys": [
-      "would",
-      "rather",
-      "sit",
-      "up",
-      "lie",
-      "back",
-      "little"
-     ],
-     "need": 7,
-     "q": "About the chair."
+     "q": "About the chair.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "would you rather sit up, or lie back a little"
     },
     {
-     "accept": "then you do not have to",
-     "keys": [
-      "then",
-      "have"
-     ],
-     "need": 2,
-     "q": "When the patient does not want to look."
+     "q": "When the patient does not want to look.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "then you do not have to"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

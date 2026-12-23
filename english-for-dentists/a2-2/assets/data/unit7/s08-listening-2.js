@@ -297,115 +297,79 @@ DENT.page("u7-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 7 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  What had Daniel written?  (six millimetres, so periodontitis is active) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the depth on that day",
-     "keys": [
-      "depth",
-      "day"
-     ],
-     "need": 2,
-     "q": "What does one measurement establish?"
+     "q": "What does one measurement establish?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the depth on that day"
     },
     {
-     "accept": "an earlier measurement",
-     "keys": [
-      "earlier",
-      "measurement"
-     ],
-     "need": 2,
-     "q": "What would he need to know whether it is worse?"
+     "q": "What would he need to know whether it is worse?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "an earlier measurement"
     },
     {
-     "accept": "that the tissue is inflamed",
-     "keys": [
-      "tissue",
-      "inflamed"
-     ],
-     "need": 2,
-     "q": "What does bleeding on probing tell him?"
+     "q": "What does bleeding on probing tell him?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "that the tissue is inflamed"
     },
     {
-     "accept": "the bone level",
-     "keys": [
-      "bone",
-      "level"
-     ],
-     "need": 2,
-     "q": "What does the radiograph show?"
+     "q": "What does the radiograph show?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the bone level"
     },
     {
-     "accept": "the three findings, and the conclusion separately",
-     "keys": [
-      "three",
-      "findings",
-      "conclusion",
-      "separately"
-     ],
-     "need": 4,
-     "q": "What should he have written instead?"
+     "q": "What should he have written instead?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the three findings, and the conclusion separately"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 7 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what each piece of evidence does and does not establish.",
    "instruction": "Example:  six millimetres  (the depth today, not whether it is changing)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "inflammation today, not loss of attachment today",
-     "keys": [
-      "inflammation",
-      "today",
-      "loss",
-      "attachment",
-      "today"
-     ],
-     "need": 5,
-     "q": "bleeding on probing"
+     "q": "bleeding on probing",
+     "minWords": 2,
+     "rows": 2,
+     "model": "inflammation today, not loss of attachment today"
     },
     {
-     "accept": "the bone level, not the rate",
-     "keys": [
-      "bone",
-      "level",
-      "rate"
-     ],
-     "need": 3,
-     "q": "bone loss on a radiograph"
+     "q": "bone loss on a radiograph",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the bone level, not the rate"
     },
     {
-     "accept": "what it was then, so change can be seen",
-     "keys": [
-      "then",
-      "so",
-      "change",
-      "can",
-      "seen"
-     ],
-     "need": 5,
-     "q": "a measurement six months ago"
+     "q": "a measurement six months ago",
+     "minWords": 3,
+     "rows": 2,
+     "model": "what it was then, so change can be seen"
     },
     {
-     "accept": "a picture of one day, which is why we measure again",
-     "keys": [
-      "picture",
-      "one",
-      "day",
-      "which",
-      "measure",
-      "again"
-     ],
-     "need": 6,
-     "q": "all three together"
+     "q": "all three together",
+     "minWords": 3,
+     "rows": 2,
+     "model": "a picture of one day, which is why we measure again"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

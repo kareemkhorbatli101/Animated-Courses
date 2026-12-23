@@ -265,36 +265,25 @@ PHRM.page("u3-s05", {
    "id": "c5",
    "ref": "4.3",
    "bookRef": "Unit 3 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Any two of these, from two different turns: a runny nose, sneezing, a headache.",
-     "keys": [
-      "these",
-      "different",
-      "turns",
-      "runny",
-      "nose",
-      "sneezing"
-     ],
-     "need": 3,
-     "q": "What two symptoms does Jada have besides the sore throat?"
+     "q": "What two symptoms does Jada have besides the sore throat?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Any two of these, from two different turns: a runny nose, sneezing, a headache."
     },
     {
-     "accept": "Rest her voice and drink warm water.",
-     "keys": [
-      "Rest",
-      "voice",
-      "drink",
-      "warm",
-      "water"
-     ],
-     "need": 3,
-     "q": "What does Dana tell Jada to do?"
+     "q": "What does Dana tell Jada to do?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Rest her voice and drink warm water."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

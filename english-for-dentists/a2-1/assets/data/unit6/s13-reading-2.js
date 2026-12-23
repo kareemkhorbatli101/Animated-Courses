@@ -163,80 +163,73 @@ DENT.page("u6-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 6 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  Whose word is comfortable?  (yours)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "four",
-     "q": "How many words is the question?"
+     "q": "How many words is the question?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "four"
     },
     {
-     "accept": "in the patient’s words",
-     "keys": [
-      "patient’s",
-      "words"
-     ],
-     "need": 2,
-     "q": "How should the answer be written?"
+     "q": "How should the answer be written?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "in the patient’s words"
     },
     {
-     "accept": "the time",
-     "q": "What else goes on the line?"
+     "q": "What else goes on the line?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the time"
     },
     {
-     "accept": "what you did",
-     "q": "What goes on the same line as the answer?"
+     "q": "What goes on the same line as the answer?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "what you did"
     },
     {
-     "accept": "the last check",
-     "keys": [
-      "last",
-      "check"
-     ],
-     "need": 2,
-     "q": "Which line does nobody write?"
+     "q": "Which line does nobody write?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the last check"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 6 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "What is missing? Write the line that is not there.",
    "instruction": "Example:  Asked at 4 min, answer, time.  (what you did about it)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the question you asked",
-     "keys": [
-      "question",
-      "asked"
-     ],
-     "need": 2,
-     "q": "The answer, the time, what you did."
+     "q": "The answer, the time, what you did.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the question you asked"
     },
     {
-     "accept": "the answer in their words",
-     "keys": [
-      "answer",
-      "their",
-      "words"
-     ],
-     "need": 3,
-     "q": "The question, what you did, the time."
+     "q": "The question, what you did, the time.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the answer in their words"
     },
     {
-     "accept": "the check after the change",
-     "keys": [
-      "check",
-      "after",
-      "change"
-     ],
-     "need": 3,
-     "q": "The question, the answer, what you did."
+     "q": "The question, the answer, what you did.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the check after the change"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

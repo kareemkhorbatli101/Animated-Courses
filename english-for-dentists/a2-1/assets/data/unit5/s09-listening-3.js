@@ -327,97 +327,79 @@ DENT.page("u5-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 5 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What hurt?  (her back) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "no",
-     "q": "Did she tell the dentist?"
+     "q": "Did she tell the dentist?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "she did not know how to",
-     "q": "Why not?"
+     "q": "Why not?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she did not know how to"
     },
     {
-     "accept": "no",
-     "q": "Does she want anything?"
+     "q": "Does she want anything?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "a signal will be agreed",
-     "keys": [
-      "signal",
-      "will",
-      "agreed"
-     ],
-     "need": 3,
-     "q": "What will happen next time?"
+     "q": "What will happen next time?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a signal will be agreed"
     },
     {
-     "accept": "lifting her hand",
-     "keys": [
-      "lifting",
-      "her",
-      "hand"
-     ],
-     "need": 3,
-     "q": "What is the signal?"
+     "q": "What is the signal?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "lifting her hand"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 5 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the desk does about each thing she says.",
    "instruction": "Example:  “My back hurt the whole time.”  (writes it in her own words)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "writes that she did not know",
-     "keys": [
-      "writes",
-      "know"
-     ],
-     "need": 2,
-     "q": "“I did not know how to.”"
+     "q": "“I did not know how to.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "writes that she did not know"
     },
     {
-     "accept": "says she is not making trouble",
-     "keys": [
-      "says",
-      "making",
-      "trouble"
-     ],
-     "need": 3,
-     "q": "“I do not want to make trouble.”"
+     "q": "“I do not want to make trouble.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "says she is not making trouble"
     },
     {
-     "accept": "explains it and says the dentist will show her",
-     "keys": [
-      "explains",
-      "says",
-      "dentist",
-      "will",
-      "show",
-      "her"
-     ],
-     "need": 6,
-     "q": "“What kind of signal?”"
+     "q": "“What kind of signal?”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "explains it and says the dentist will show her"
     },
     {
-     "accept": "puts it to the dentist before the next visit",
-     "keys": [
-      "puts",
-      "dentist",
-      "before",
-      "next",
-      "visit"
-     ],
-     "need": 5,
-     "q": "“Yes, please.”"
+     "q": "“Yes, please.”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "puts it to the dentist before the next visit"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

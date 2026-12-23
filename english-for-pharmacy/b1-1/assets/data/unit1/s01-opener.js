@@ -713,31 +713,25 @@ PHRM2.page("u1-s01", {
    "id": "c12",
    "ref": "1.6",
    "bookRef": "Unit 1 · 1.6",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the odd one out in the allergy-field set and the brown-bag set.",
    "instruction": "Choose the odd one out in the allergy-field set and the brown-bag set.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "an upset stomach that settled in two days",
-     "keys": [
-      "upset",
-      "stomach",
-      "settled",
-      "days"
-     ],
-     "need": 2,
-     "q": "a) swelling of the lips after a dose     b) a rash after an antibiotic     c) an upset stomach that settled in two days     d) trouble breathing after a dose"
+     "q": "a) swelling of the lips after a dose     b) a rash after an antibiotic     c) an upset stomach that settled in two days     d) trouble breathing after a dose",
+     "minWords": 2,
+     "rows": 2,
+     "model": "an upset stomach that settled in two days"
     },
     {
-     "accept": "a beta blocker",
-     "keys": [
-      "beta",
-      "blocker"
-     ],
-     "need": 1,
-     "q": "a) echinacea     b) a beta blocker     c) fish oil     d) glucosamine"
+     "q": "a) echinacea     b) a beta blocker     c) fish oil     d) glucosamine",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a beta blocker"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c13",

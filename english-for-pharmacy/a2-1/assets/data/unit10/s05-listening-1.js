@@ -271,37 +271,25 @@ PHRM.page("u10-s05", {
    "id": "c5",
    "ref": "4.3",
    "bookRef": "Unit 10 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answers to the two questions.",
    "instruction": "Listen and write the answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Check the fridge temperature log. 2. Unpack the two cartons from Caldwell Wholesale. 3. Do the expiry check and rotate the short date stock. 4. Write the spill in the incident book and put out the wet floor sign.",
-     "keys": [
-      "Check",
-      "fridge",
-      "temperature",
-      "Unpack",
-      "cartons",
-      "Caldwell"
-     ],
-     "need": 3,
-     "q": "Write the four jobs in order."
+     "q": "Write the four jobs in order.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Check the fridge temperature log. 2. Unpack the two cartons from Caldwell Wholesale. 3. Do the expiry check and rotate the short date stock. 4. Write the spill in the incident book and put out the wet floor sign."
     },
     {
-     "accept": "Omar is on the late shift. Luis is restocking the sales floor.",
-     "keys": [
-      "Omar",
-      "late",
-      "shift",
-      "Luis",
-      "restocking",
-      "sales"
-     ],
-     "need": 3,
-     "q": "Who is on the late shift, and who is restocking the sales floor?"
+     "q": "Who is on the late shift, and who is restocking the sales floor?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Omar is on the late shift. Luis is restocking the sales floor."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

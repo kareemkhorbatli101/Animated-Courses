@@ -138,112 +138,85 @@ DENT.page("u2-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 2 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer with a number or a few words.",
    "instruction": "Example:  How many teeth are in the primary dentition?  (twenty)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "eight",
-     "q": "How many teeth are in each permanent quadrant?"
+     "q": "How many teeth are in each permanent quadrant?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "eight"
     },
     {
-     "accept": "it guides the jaw",
-     "keys": [
-      "guides",
-      "jaw"
-     ],
-     "need": 2,
-     "q": "What does a canine do, besides tearing?"
+     "q": "What does a canine do, besides tearing?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it guides the jaw"
     },
     {
-     "accept": "premolars",
-     "q": "Which teeth does the primary dentition not have?"
+     "q": "Which teeth does the primary dentition not have?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "premolars"
     },
     {
-     "accept": "the first molar",
-     "keys": [
-      "first",
-      "molar"
-     ],
-     "need": 2,
-     "q": "Which permanent tooth erupts first?"
+     "q": "Which permanent tooth erupts first?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the first molar"
     },
     {
-     "accept": "towards the midline",
-     "keys": [
-      "towards",
-      "midline"
-     ],
-     "need": 2,
-     "q": "What does mesial mean?"
+     "q": "What does mesial mean?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "towards the midline"
     },
     {
-     "accept": "position three",
-     "keys": [
-      "position",
-      "three"
-     ],
-     "need": 2,
-     "q": "Which position is always a canine?"
+     "q": "Which position is always a canine?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "position three"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 2 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer the examiner’s “why”.",
    "instruction": "Example:  Why is the first molar most often filled?  (it erupts first and is in the mouth longest)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it arrives behind the primary molars, replacing nothing",
-     "keys": [
-      "arrives",
-      "behind",
-      "primary",
-      "molars",
-      "replacing",
-      "nothing"
-     ],
-     "need": 6,
-     "q": "Why do parents often not notice the first molar?"
+     "q": "Why do parents often not notice the first molar?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it arrives behind the primary molars, replacing nothing"
     },
     {
-     "accept": "the premolar that replaces it has too little space",
-     "keys": [
-      "premolar",
-      "replaces",
-      "has",
-      "too",
-      "little",
-      "space"
-     ],
-     "need": 6,
-     "q": "Why may early loss of a primary molar cause crowding?"
+     "q": "Why may early loss of a primary molar cause crowding?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "the premolar that replaces it has too little space"
     },
     {
-     "accept": "because the arch curves",
-     "keys": [
-      "because",
-      "arch",
-      "curves"
-     ],
-     "need": 3,
-     "q": "Why are mesial and distal better than front and back?"
+     "q": "Why are mesial and distal better than front and back?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "because the arch curves"
     },
     {
-     "accept": "the position number gives the type",
-     "keys": [
-      "position",
-      "number",
-      "gives",
-      "type"
-     ],
-     "need": 4,
-     "q": "Why can you name a tooth from its number?"
+     "q": "Why can you name a tooth from its number?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the position number gives the type"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

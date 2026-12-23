@@ -153,82 +153,47 @@ DENT.page("u9-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 9 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each line so that it claims only what the film can support.",
    "instruction": "Use a different one of the four strengths in at least three of your answers. (0 is done for you: Caries on the distal of the lower left six.   (A radiolucency on the distal surface of the lower left six, consistent with caries.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The lesion extends into dentine in the image; the true depth is probably greater.",
-     "keys": [
-      "lesion",
-      "extends",
-      "into",
-      "dentine",
-      "image",
-      "true",
-      "depth",
-      "probably",
-      "greater"
-     ],
-     "need": 9,
-     "q": "The lesion is two millimetres deep."
+     "q": "The lesion is two millimetres deep.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The lesion extends into dentine in the image; the true depth is probably greater."
     },
     {
-     "accept": "No earlier film is available, so progression cannot be established.",
-     "keys": [
-      "earlier",
-      "film",
-      "available",
-      "so",
-      "progression",
-      "cannot",
-      "established"
-     ],
-     "need": 7,
-     "q": "The lesion is getting worse."
+     "q": "The lesion is getting worse.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "No earlier film is available, so progression cannot be established."
     },
     {
-     "accept": "No abnormality detected; interproximal caries cannot be excluded where the surfaces are superimposed.",
-     "keys": [
-      "abnormality",
-      "detected",
-      "interproximal",
-      "caries",
-      "cannot",
-      "excluded",
-      "surfaces",
-      "superimposed"
-     ],
-     "need": 8,
-     "q": "There is no caries anywhere."
+     "q": "There is no caries anywhere.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "No abnormality detected; interproximal caries cannot be excluded where the surfaces are superimposed."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 9 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each sentence. Write the correction.",
    "instruction": "Example:  The appearance is consistent to caries.  →  with",
-   "items": [
-    {
-     "accept": "excluded",
-     "q": "Caries cannot be included on this film alone."
-    },
-    {
-     "accept": "underestimates",
-     "q": "A radiograph overestimates the depth of a lesion."
-    },
-    {
-     "accept": "not",
-     "q": "A dark area is where the beam was absorbed."
-    },
-    {
-     "accept": "periapical",
-     "q": "A bitewing shows one tooth from crown to root tip."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Caries cannot be included on this film alone. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> A radiograph overestimates the depth of a lesion. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> A dark area is where the beam was absorbed. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> A bitewing shows one tooth from crown to root tip. <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "excluded",
+    "2": "underestimates",
+    "3": "not",
+    "4": "periapical"
+   }
   }
  ]
 });

@@ -59,36 +59,20 @@ DENT.page("u5-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 5 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write E for an instrument used in an examination, T for one used in a treatment, and B for one used in both.",
    "instruction": "Then say which of these you have actually held, and which you have only watched somebody else use. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "B",
-     "q": "tweezers"
-    },
-    {
-     "accept": "E",
-     "q": "a periodontal probe"
-    },
-    {
-     "accept": "T",
-     "q": "a handpiece"
-    },
-    {
-     "accept": "T",
-     "q": "a syringe"
-    },
-    {
-     "accept": "B",
-     "q": "a mouth mirror"
-    },
-    {
-     "accept": "E",
-     "q": "a probe"
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> tweezers <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> a periodontal probe <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> a handpiece <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> a syringe <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> a mouth mirror <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> a probe <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "B",
+    "2": "E",
+    "3": "T",
+    "4": "T",
+    "5": "B",
+    "6": "E"
+   }
   }
  ]
 });

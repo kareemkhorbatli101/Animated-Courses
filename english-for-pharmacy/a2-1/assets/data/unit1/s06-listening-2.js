@@ -271,34 +271,25 @@ PHRM.page("u1-s06", {
    "id": "c5",
    "ref": "5.3",
    "bookRef": "Unit 1 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the two answers in full sentences.",
    "instruction": "Write the two answers in full sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "He works at night this week.",
-     "keys": [
-      "works",
-      "night",
-      "week"
-     ],
-     "need": 1,
-     "q": "Write one sentence about the patient's work this week."
+     "q": "Write one sentence about the patient's work this week.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He works at night this week."
     },
     {
-     "accept": "The patient says \"Sorry, Saturday? I only asked about Sunday.\"",
-     "keys": [
-      "patient",
-      "says",
-      "Sorry",
-      "Saturday",
-      "only",
-      "asked"
-     ],
-     "need": 3,
-     "q": "Write what the patient says when the technician says \"Saturday\"."
+     "q": "Write what the patient says when the technician says \"Saturday\".",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The patient says \"Sorry, Saturday? I only asked about Sunday.\""
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

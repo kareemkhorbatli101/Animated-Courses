@@ -321,92 +321,79 @@ DENT.page("u6-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 6 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What changed?  (her face) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "when the dentist went in deeper",
-     "keys": [
-      "dentist",
-      "went",
-      "deeper"
-     ],
-     "need": 3,
-     "q": "When?"
+     "q": "When?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "when the dentist went in deeper"
     },
     {
-     "accept": "no",
-     "q": "Did she lift her hand?"
+     "q": "Did she lift her hand?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "stopped and asked",
-     "keys": [
-      "stopped",
-      "asked"
-     ],
-     "need": 2,
-     "q": "What did the dentist do about it?"
+     "q": "What did the dentist do about it?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "stopped and asked"
     },
     {
-     "accept": "pressure",
-     "q": "What had she felt?"
+     "q": "What had she felt?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "pressure"
     },
     {
-     "accept": "strong pressure, and no signal",
-     "keys": [
-      "strong",
-      "pressure",
-      "signal"
-     ],
-     "need": 3,
-     "q": "What goes in the record?"
+     "q": "What goes in the record?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "strong pressure, and no signal"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 6 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write why each thing matters.",
    "instruction": "Example:  The nurse watches the face.  (the dentist cannot see it)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "she cannot answer with it in",
-     "keys": [
-      "cannot",
-      "answer"
-     ],
-     "need": 2,
-     "q": "The suction comes out first."
+     "q": "The suction comes out first.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she cannot answer with it in"
     },
     {
-     "accept": "a nod then means something",
-     "keys": [
-      "nod",
-      "then",
-      "means",
-      "something"
-     ],
-     "need": 4,
-     "q": "The question has two answers in it."
+     "q": "The question has two answers in it.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a nod then means something"
     },
     {
-     "accept": "she did not think it was bad enough",
-     "keys": [
-      "think",
-      "bad",
-      "enough"
-     ],
-     "need": 3,
-     "q": "She did not use the signal."
+     "q": "She did not use the signal.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she did not think it was bad enough"
     },
     {
-     "accept": "what she felt and what she did not do",
-     "q": "Both things go in the record."
+     "q": "Both things go in the record.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "what she felt and what she did not do"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -673,37 +673,25 @@ PHRM2.page("u2-s19", {
    "id": "c13",
    "ref": "17.6",
    "bookRef": "Unit 2 · 17.6",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer the two questions in full sentences.",
    "instruction": "Read and answer the two questions in full sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Because it helps him keep to the same routine, so he is less likely to forget a dose.",
-     "keys": [
-      "Because",
-      "helps",
-      "keep",
-      "same",
-      "routine",
-      "less"
-     ],
-     "need": 3,
-     "q": "Why does the sheet say that a fixed time works best?"
+     "q": "Why does the sheet say that a fixed time works best?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "Because it helps him keep to the same routine, so he is less likely to forget a dose."
     },
     {
-     "accept": "He should read the leaflet, check that he understands the label, and bring the pack to his next visit.",
-     "keys": [
-      "read",
-      "leaflet",
-      "check",
-      "understands",
-      "label",
-      "bring"
-     ],
-     "need": 3,
-     "q": "What does the sheet tell Mr. Petrov to do before his next visit?"
+     "q": "What does the sheet tell Mr. Petrov to do before his next visit?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "He should read the leaflet, check that he understands the label, and bring the pack to his next visit."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c14",

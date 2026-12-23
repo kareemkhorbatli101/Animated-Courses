@@ -265,42 +265,31 @@ EFDOC1.page("u5-s05", {
     "label": "Read the document again",
     "evidence": "NAWRAS GENERAL HOSPITAL — When a doctor examines you"
    },
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "The chest is listened to with a stethoscope.",
-     "accept": [
-      "Could I listen to your chest?",
-      "Could I listen to your chest with a stethoscope?",
-      "Can I listen to your chest?",
-      "Would you mind if I listened to your chest?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Clothing may need to be loosened.",
-     "accept": [
-      "Could you loosen your clothes for me?",
-      "Could you loosen your clothing for me?",
-      "Would you mind loosening your clothes?",
-      "Could you loosen your top for me?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "The curtain is closed for your privacy.",
-     "accept": [
-      "I’ll close the curtain.",
-      "I'll close the curtain.",
-      "Shall I close the curtain?",
-      "I’ll close the curtain for your privacy.",
-      "I'll close the curtain for your privacy."
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c6"
+   "id": "c6",
+   "text": "1. The chest is listened to with a stethoscope. &nbsp;→&nbsp; [[1]]<br>2. Clothing may need to be loosened. &nbsp;→&nbsp; [[2]]<br>3. The curtain is closed for your privacy. &nbsp;→&nbsp; [[3]]",
+   "answers": {
+    "1": [
+     "Could I listen to your chest?",
+     "Could I listen to your chest with a stethoscope?",
+     "Can I listen to your chest?",
+     "Would you mind if I listened to your chest?"
+    ],
+    "2": [
+     "Could you loosen your clothes for me?",
+     "Could you loosen your clothing for me?",
+     "Would you mind loosening your clothes?",
+     "Could you loosen your top for me?"
+    ],
+    "3": [
+     "I’ll close the curtain.",
+     "I'll close the curtain.",
+     "Shall I close the curtain?",
+     "I’ll close the curtain for your privacy.",
+     "I'll close the curtain for your privacy."
+    ]
+   }
   },
   {
    "ref": "5.5",

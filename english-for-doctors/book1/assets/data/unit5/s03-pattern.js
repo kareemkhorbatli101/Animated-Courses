@@ -29,46 +29,27 @@ EFDOC1.page("u5-s03", {
    "bookRef": "Unit 5 · 3.1",
    "title": "From order to request",
    "instruction": "Each line is an order. Rewrite it as a request with Could you … for me?",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "Open your mouth.",
-     "accept": [
-      "Could you open your mouth for me?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Turn onto your side, please.",
-     "accept": [
-      "Could you turn onto your side for me?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Bend your knees.",
-     "accept": [
-      "Could you bend your knees for me?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Cough, please.",
-     "accept": [
-      "Could you cough for me?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Stand up.",
-     "accept": [
-      "Could you stand up for me?"
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c2"
+   "id": "c2",
+   "text": "1. Open your mouth. &nbsp;→&nbsp; [[1]]<br>2. Turn onto your side, please. &nbsp;→&nbsp; [[2]]<br>3. Bend your knees. &nbsp;→&nbsp; [[3]]<br>4. Cough, please. &nbsp;→&nbsp; [[4]]<br>5. Stand up. &nbsp;→&nbsp; [[5]]",
+   "answers": {
+    "1": [
+     "Could you open your mouth for me?"
+    ],
+    "2": [
+     "Could you turn onto your side for me?"
+    ],
+    "3": [
+     "Could you bend your knees for me?"
+    ],
+    "4": [
+     "Could you cough for me?"
+    ],
+    "5": [
+     "Could you stand up for me?"
+    ]
+   }
   },
   {
    "ref": "3.2",

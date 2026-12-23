@@ -585,33 +585,25 @@ PHRM2.page("u2-s10", {
    "id": "c13",
    "ref": "9.6",
    "bookRef": "Unit 2 · 9.6",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer the two skimming questions using the strategy box.",
    "instruction": "Read and answer the two skimming questions using the strategy box.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "you should, you'll need to and try to.",
-     "keys": [
-      "you'll",
-      "need"
-     ],
-     "need": 1,
-     "q": "Skimming question 1: which three phrases does the box say show how strong a piece of advice is?"
+     "q": "Skimming question 1: which three phrases does the box say show how strong a piece of advice is?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "you should, you'll need to and try to."
     },
     {
-     "accept": "Because as a rule the exceptions carry the risk, and they tell you what to do if a patient reports something that is not on the list.",
-     "keys": [
-      "Because",
-      "rule",
-      "exceptions",
-      "carry",
-      "risk",
-      "tell"
-     ],
-     "need": 3,
-     "q": "Skimming question 2: why does point 4 of the box tell you to read the exceptions twice?"
+     "q": "Skimming question 2: why does point 4 of the box tell you to read the exceptions twice?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because as a rule the exceptions carry the risk, and they tell you what to do if a patient reports something that is not on the list."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c14",

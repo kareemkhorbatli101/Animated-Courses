@@ -138,58 +138,43 @@ DENT.page("u3-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 3 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How many steps are there?  (four)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the first",
-     "q": "Which step do students skip most often?"
+     "q": "Which step do students skip most often?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the first"
     },
     {
-     "accept": "a marker cannot credit what is not written",
-     "keys": [
-      "marker",
-      "cannot",
-      "credit",
-      "written"
-     ],
-     "need": 4,
-     "q": "Why does skipping it cost marks?"
+     "q": "Why does skipping it cost marks?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a marker cannot credit what is not written"
     },
     {
-     "accept": "when the layer goes all the way round",
-     "keys": [
-      "layer",
-      "goes",
-      "all",
-      "way",
-      "round"
-     ],
-     "need": 5,
-     "q": "When do you use surrounds rather than beneath?"
+     "q": "When do you use surrounds rather than beneath?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "when the layer goes all the way round"
     },
     {
-     "accept": "the fourth, with its consequence",
-     "keys": [
-      "fourth",
-      "its",
-      "consequence"
-     ],
-     "need": 3,
-     "q": "Which step carries the marks?"
+     "q": "Which step carries the marks?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the fourth, with its consequence"
     },
     {
-     "accept": "only the length, not the order",
-     "keys": [
-      "only",
-      "length",
-      "order"
-     ],
-     "need": 3,
-     "q": "What changes with the length of the answer?"
+     "q": "What changes with the length of the answer?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "only the length, not the order"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

@@ -309,103 +309,79 @@ DENT.page("u9-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 9 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  How old is the son?  (seven) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I hate it myself",
-     "keys": [
-      "hate",
-      "myself"
-     ],
-     "need": 2,
-     "q": "Why has the father not told him?"
+     "q": "Why has the father not told him?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "I hate it myself"
     },
     {
-     "accept": "two",
-     "q": "How many sentences should he use?"
+     "q": "How many sentences should he use?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two"
     },
     {
-     "accept": "we are going to count your teeth, and you can hold the mirror",
-     "keys": [
-      "going",
-      "count",
-      "teeth",
-      "can",
-      "hold",
-      "mirror"
-     ],
-     "need": 6,
-     "q": "What are they?"
+     "q": "What are they?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "we are going to count your teeth, and you can hold the mirror"
     },
     {
-     "accept": "Wednesday",
-     "q": "When should he tell him?"
+     "q": "When should he tell him?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Wednesday"
     },
     {
-     "accept": "where his son can see him",
-     "keys": [
-      "his",
-      "son",
-      "can",
-      "see",
-      "him"
-     ],
-     "need": 5,
-     "q": "Where should the father sit?"
+     "q": "Where should the father sit?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "where his son can see him"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 9 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the desk says to each thing.",
    "instruction": "Example:  “He does not know yet.”  (May I ask why not?)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it is very common",
-     "keys": [
-      "very",
-      "common"
-     ],
-     "need": 2,
-     "q": "“Is it stupid?”"
+     "q": "“Is it stupid?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it is very common"
     },
     {
-     "accept": "two sentences, and no more",
-     "keys": [
-      "two",
-      "sentences",
-      "more"
-     ],
-     "need": 3,
-     "q": "“What should I tell him?”"
+     "q": "“What should I tell him?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "two sentences, and no more"
     },
     {
-     "accept": "especially then",
-     "keys": [
-      "especially",
-      "then"
-     ],
-     "need": 2,
-     "q": "“Even if he gets it wrong?”"
+     "q": "“Even if he gets it wrong?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "especially then"
     },
     {
-     "accept": "say so to the dentist, quietly, at the start",
-     "keys": [
-      "say",
-      "so",
-      "dentist",
-      "quietly",
-      "start"
-     ],
-     "need": 5,
-     "q": "“And if I am the one who goes white?”"
+     "q": "“And if I am the one who goes white?”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "say so to the dentist, quietly, at the start"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

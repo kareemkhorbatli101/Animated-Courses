@@ -160,51 +160,43 @@ PHRM.page("u7-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 7 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that is not a prescription field, a route, a form, a fre",
    "instruction": "Choose the word that is not a prescription field, a route, a form, a frequency, or substitution.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "1",
-     "keys": [
-      "1"
-     ],
-     "need": 1,
-     "q": "a) Rx number     b) date written     c) lot number     d) refills left"
+     "q": "a) Rx number     b) date written     c) lot number     d) refills left",
+     "minWords": 1,
+     "rows": 2,
+     "model": "1"
     },
     {
-     "accept": "2",
-     "keys": [
-      "2"
-     ],
-     "need": 1,
-     "q": "a) bd     b) po     c) pr     d) od"
+     "q": "a) bd     b) po     c) pr     d) od",
+     "minWords": 1,
+     "rows": 2,
+     "model": "2"
     },
     {
-     "accept": "3",
-     "keys": [
-      "3"
-     ],
-     "need": 1,
-     "q": "a) tab     b) cap     c) susp     d) sig"
+     "q": "a) tab     b) cap     c) susp     d) sig",
+     "minWords": 1,
+     "rows": 2,
+     "model": "3"
     },
     {
-     "accept": "4",
-     "keys": [
-      "4"
-     ],
-     "need": 1,
-     "q": "a) tds     b) po     c) qds     d) PRN"
+     "q": "a) tds     b) po     c) qds     d) PRN",
+     "minWords": 1,
+     "rows": 2,
+     "model": "4"
     },
     {
-     "accept": "5",
-     "keys": [
-      "5"
-     ],
-     "need": 1,
-     "q": "a) DAW     b) dispense as written     c) generic substitution     d) no substitution"
+     "q": "a) DAW     b) dispense as written     c) generic substitution     d) no substitution",
+     "minWords": 1,
+     "rows": 2,
+     "model": "5"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -291,41 +283,31 @@ PHRM.page("u7-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 7 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the three prescription lines.",
    "instruction": "Correct the mistake in each of the three prescription lines.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "We have a 20-tablet pack for Mrs. Thompson.",
-     "keys": [
-      "tablet",
-      "pack",
-      "Thompson"
-     ],
-     "need": 1,
-     "q": "The Qty line says 20. Luis Ferreira says: 'We have a 20 tablets pack for Mrs. Thompson.'"
+     "q": "The Qty line says 20. Luis Ferreira says: 'We have a 20 tablets pack for Mrs. Thompson.'",
+     "minWords": 2,
+     "rows": 2,
+     "model": "We have a 20-tablet pack for Mrs. Thompson."
     },
     {
-     "accept": "Which of the two prescriptions is for Mr. Castellanos?",
-     "keys": [
-      "prescriptions",
-      "Castellanos"
-     ],
-     "need": 1,
-     "q": "Tomas Nowak asks: 'What of the two prescriptions is for Mr. Castellanos?'"
+     "q": "Tomas Nowak asks: 'What of the two prescriptions is for Mr. Castellanos?'",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Which of the two prescriptions is for Mr. Castellanos?"
     },
     {
-     "accept": "This hard copy has no prescriber's signature.",
-     "keys": [
-      "hard",
-      "copy",
-      "prescriber's",
-      "signature"
-     ],
-     "need": 2,
-     "q": "Priya Raman says: 'This hard copy has no prescriber signature.'"
+     "q": "Priya Raman says: 'This hard copy has no prescriber signature.'",
+     "minWords": 2,
+     "rows": 2,
+     "model": "This hard copy has no prescriber's signature."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

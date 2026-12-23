@@ -350,44 +350,37 @@ PHRM.page("u8-s10", {
    "id": "c6",
    "ref": "9.3",
    "bookRef": "Unit 8 · 9.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the four rows of the table with words from the text.",
    "instruction": "Complete the four rows of the table with words from the text.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Priya Raman",
-     "keys": [
-      "Priya",
-      "Raman"
-     ],
-     "need": 1,
-     "q": "Row 1, column B (Who): the person who checks the stockroom on Monday."
+     "q": "Row 1, column B (Who): the person who checks the stockroom on Monday.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Priya Raman"
     },
     {
-     "accept": "compares",
-     "keys": [
-      "compares"
-     ],
-     "need": 1,
-     "q": "Row 2, column C (What): the verb for what Priya does with the two numbers."
+     "q": "Row 2, column C (What): the verb for what Priya does with the two numbers.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "compares"
     },
     {
-     "accept": "two days",
-     "keys": [
-      "days"
-     ],
-     "need": 1,
-     "q": "Row 3, column B (How long): the lead time for most items."
+     "q": "Row 3, column B (How long): the lead time for most items.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two days"
     },
     {
-     "accept": "the invoice",
-     "keys": [
-      "invoice"
-     ],
-     "need": 1,
-     "q": "Row 4, column C (What): what Priya puts in the log at the end."
+     "q": "Row 4, column C (What): what Priya puts in the log at the end.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the invoice"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",
@@ -422,37 +415,25 @@ PHRM.page("u8-s10", {
    "id": "c8",
    "ref": "9.4",
    "bookRef": "Unit 8 · 9.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two answers about scanning this procedure for order words.",
    "instruction": "Write two answers about scanning this procedure for order words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "First, Next, After that, Then, Finally (any four).",
-     "keys": [
-      "First",
-      "Next",
-      "After",
-      "Then",
-      "Finally",
-      "four"
-     ],
-     "need": 3,
-     "q": "Strategy box. Skill: scanning for order words. Write four order words from this text that show the sequence."
+     "q": "Strategy box. Skill: scanning for order words. Write four order words from this text that show the sequence.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "First, Next, After that, Then, Finally (any four)."
     },
     {
-     "accept": "A sentence such as: They show me the order, so I find the step I need fast.",
-     "keys": [
-      "sentence",
-      "such",
-      "show",
-      "order",
-      "find",
-      "step"
-     ],
-     "need": 3,
-     "q": "Strategy box. Skill: scanning for order words. Write one sentence about how these words help you find a step fast."
+     "q": "Strategy box. Skill: scanning for order words. Write one sentence about how these words help you find a step fast.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "A sentence such as: They show me the order, so I find the step I need fast."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",

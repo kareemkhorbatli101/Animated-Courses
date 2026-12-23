@@ -512,29 +512,25 @@ PHRM2.page("u8-s07", {
    "id": "c8",
    "ref": "6.4",
    "bookRef": "Unit 8 · 6.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "He must not crush it.",
-     "keys": [
-      "crush"
-     ],
-     "need": 1,
-     "q": "What does Hannah say Arthur must not do with the slow-release tablet?"
+     "q": "What does Hannah say Arthur must not do with the slow-release tablet?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He must not crush it."
     },
     {
-     "accept": "The same colors and the same frequency.",
-     "keys": [
-      "same",
-      "colors",
-      "frequency"
-     ],
-     "need": 1,
-     "q": "What two things does Arthur want to be the same for his wife's tablets?"
+     "q": "What two things does Arthur want to be the same for his wife's tablets?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The same colors and the same frequency."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",

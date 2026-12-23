@@ -384,24 +384,19 @@ PHRM2.page("u8-s10", {
    "id": "c8",
    "ref": "9.4",
    "bookRef": "Unit 8 · 9.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write one scanning strategy you would use to find a rule quickly in this",
    "instruction": "Write one scanning strategy you would use to find a rule quickly in this guideline.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Any real scanning step is accepted: read the numbered headings first, then scan section 5 for the key words lactation, breast milk, or relative infant dose. A summary of the whole text is not a scanning strategy.",
-     "keys": [
-      "real",
-      "scanning",
-      "step",
-      "accepted",
-      "read",
-      "numbered"
-     ],
-     "need": 3,
-     "q": "Name one scanning strategy, and say which section you would scan first for a question about breastfeeding."
+     "q": "Name one scanning strategy, and say which section you would scan first for a question about breastfeeding.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Any real scanning step is accepted: read the numbered headings first, then scan section 5 for the key words lactation, breast milk, or relative infant dose. A summary of the whole text is not a scanning strategy."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",

@@ -303,108 +303,79 @@ DENT.page("u10-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 10 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  How far did he come?  (two hours) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the root is curved and must be cut",
-     "keys": [
-      "root",
-      "curved",
-      "must",
-      "cut"
-     ],
-     "need": 4,
-     "q": "Why can she not do it?"
+     "q": "Why can she not do it?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the root is curved and must be cut"
     },
     {
-     "accept": "take the pain away",
-     "keys": [
-      "take",
-      "pain",
-      "away"
-     ],
-     "need": 3,
-     "q": "What can she do today?"
+     "q": "What can she do today?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "take the pain away"
     },
     {
-     "accept": "this afternoon",
-     "q": "When is the letter written?"
+     "q": "When is the letter written?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "this afternoon"
     },
     {
-     "accept": "about eight weeks",
-     "keys": [
-      "about",
-      "eight",
-      "weeks"
-     ],
-     "need": 3,
-     "q": "How long will the hospital take?"
+     "q": "How long will the hospital take?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "about eight weeks"
     },
     {
-     "accept": "me, not the hospital",
-     "keys": [
-      "me",
-      "hospital"
-     ],
-     "need": 2,
-     "q": "Who does he telephone if he hears nothing?"
+     "q": "Who does he telephone if he hears nothing?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "me, not the hospital"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 10 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the dentist says at each moment.",
    "instruction": "Example:  In the first sentence.  (I am not going to be able to take it out today.)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I know, and I am sorry",
-     "keys": [
-      "know",
-      "sorry"
-     ],
-     "need": 2,
-     "q": "When he says he came two hours."
+     "q": "When he says he came two hours.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I know, and I am sorry"
     },
     {
-     "accept": "what I can do is take the pain away now",
-     "keys": [
-      "can",
-      "take",
-      "pain",
-      "away",
-      "now"
-     ],
-     "need": 5,
-     "q": "When he asks what happens."
+     "q": "When he asks what happens.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "what I can do is take the pain away now"
     },
     {
-     "accept": "you will have a copy before you leave",
-     "keys": [
-      "will",
-      "have",
-      "copy",
-      "before",
-      "leave"
-     ],
-     "need": 5,
-     "q": "About the letter."
+     "q": "About the letter.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "you will have a copy before you leave"
     },
     {
-     "accept": "telephone me, not the hospital",
-     "keys": [
-      "telephone",
-      "me",
-      "hospital"
-     ],
-     "need": 3,
-     "q": "If he hears nothing."
+     "q": "If he hears nothing.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "telephone me, not the hospital"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

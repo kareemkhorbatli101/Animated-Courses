@@ -85,24 +85,19 @@ NGOC.page("u9-s08", {
    "id": "c3",
    "ref": "P4.26",
    "bookRef": "Unit 9 · P4.26",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading About Community Participation",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "True - The text states that \"Communities that participate...develop stronger ownership\" and \"Ownership is the most important predictor of program sustainability,\" establishing this direct relationship between participation and sustainability outcomes.",
-     "keys": [
-      "True",
-      "text",
-      "states",
-      "Communities",
-      "participate",
-      "develop"
-     ],
-     "need": 3,
-     "q": "Read: \"Communities that participate in program planning, management, and resource contribution develop stronger ownership. Ownership is the most important predictor of program sustainability. When communities feel they designed and manage the program, they work to sustain it. Programs where external organizations make all decisions often collapse when external support ends because communities have not developed investment.\"             Is the following statement true, false, or not given? \"Community participation in program management directly causes sustainability.\""
+     "q": "Read: \"Communities that participate in program planning, management, and resource contribution develop stronger ownership. Ownership is the most important predictor of program sustainability. When communities feel they designed and manage the program, they work to sustain it. Programs where external organizations make all decisions often collapse when external support ends because communities have not developed investment.\"             Is the following statement true, false, or not given? \"Community participation in program management directly causes sustainability.\"",
+     "minWords": 6,
+     "rows": 3,
+     "model": "True - The text states that \"Communities that participate...develop stronger ownership\" and \"Ownership is the most important predictor of program sustainability,\" establishing this direct relationship between participation and sustainability outcomes."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

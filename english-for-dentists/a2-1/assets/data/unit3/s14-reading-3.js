@@ -138,43 +138,37 @@ DENT.page("u3-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 3 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  What can a mirror not show?  (when the pain started)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "four",
-     "q": "How many things come only from the patient?"
+     "q": "How many things come only from the patient?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "four"
     },
     {
-     "accept": "looks at everything",
-     "keys": [
-      "looks",
-      "everything"
-     ],
-     "need": 2,
-     "q": "What does a dentist who knows nothing do?"
+     "q": "What does a dentist who knows nothing do?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "looks at everything"
     },
     {
-     "accept": "before anything is given",
-     "keys": [
-      "before",
-      "anything",
-      "given"
-     ],
-     "need": 3,
-     "q": "When must the allergy be on the record?"
+     "q": "When must the allergy be on the record?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "before anything is given"
     },
     {
-     "accept": "two minutes",
-     "keys": [
-      "two",
-      "minutes"
-     ],
-     "need": 2,
-     "q": "How long does asking take?"
+     "q": "How long does asking take?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two minutes"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

@@ -40,93 +40,73 @@ PHRM.page("u8-s11", {
    "id": "c1",
    "ref": "10.1",
    "bookRef": "Unit 8 · 10.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the ten order form gaps with words or numbers from the bank.",
    "instruction": "Complete the ten order form gaps with words or numbers from the bank.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "wholesaler",
-     "keys": [
-      "wholesaler"
-     ],
-     "need": 1,
-     "q": "The order form goes to Caldwell Wholesale. Write the word for a company that sells goods to pharmacies."
+     "q": "The order form goes to Caldwell Wholesale. Write the word for a company that sells goods to pharmacies.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "wholesaler"
     },
     {
-     "accept": "5 boxes",
-     "keys": [
-      "boxes"
-     ],
-     "need": 1,
-     "q": "The shelf has 9 boxes. We have 4 boxes left. Write the quantity to order."
+     "q": "The shelf has 9 boxes. We have 4 boxes left. Write the quantity to order.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "5 boxes"
     },
     {
-     "accept": "30 dollars",
-     "keys": [
-      "dollars"
-     ],
-     "need": 1,
-     "q": "Line 1 is 5 boxes at 6 dollars each. Write the line total."
+     "q": "Line 1 is 5 boxes at 6 dollars each. Write the line total.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "30 dollars"
     },
     {
-     "accept": "5 dollars",
-     "keys": [
-      "dollars"
-     ],
-     "need": 1,
-     "q": "Line 2 is 4 boxes at 5 dollars each. Write the unit price."
+     "q": "Line 2 is 4 boxes at 5 dollars each. Write the unit price.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "5 dollars"
     },
     {
-     "accept": "50 dollars",
-     "keys": [
-      "dollars"
-     ],
-     "need": 1,
-     "q": "Line 1 is 30 dollars. Line 2 is 20 dollars. Write the order total."
+     "q": "Line 1 is 30 dollars. Line 2 is 20 dollars. Write the order total.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "50 dollars"
     },
     {
-     "accept": "Wednesday",
-     "keys": [
-      "Wednesday"
-     ],
-     "need": 1,
-     "q": "The lead time is two working days. We order on Monday. Write the delivery day."
+     "q": "The lead time is two working days. We order on Monday. Write the delivery day.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Wednesday"
     },
     {
-     "accept": "back order",
-     "keys": [
-      "back",
-      "order"
-     ],
-     "need": 1,
-     "q": "The wholesaler has no stock (no goods on the shelf) of line 3 today. Write the two-word term for this."
+     "q": "The wholesaler has no stock (no goods on the shelf) of line 3 today. Write the two-word term for this.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "back order"
     },
     {
-     "accept": "quantity limit",
-     "keys": [
-      "quantity",
-      "limit"
-     ],
-     "need": 1,
-     "q": "The plan allows one box per patient each month. Write the two-word term for this rule."
+     "q": "The plan allows one box per patient each month. Write the two-word term for this rule.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "quantity limit"
     },
     {
-     "accept": "invoice",
-     "keys": [
-      "invoice"
-     ],
-     "need": 1,
-     "q": "The wholesaler sends the bill with the delivery. Write the one-word term for this bill."
+     "q": "The wholesaler sends the bill with the delivery. Write the one-word term for this bill.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "invoice"
     },
     {
-     "accept": "reorder",
-     "keys": [
-      "reorder"
-     ],
-     "need": 1,
-     "q": "We order again when 3 boxes are left on the shelf. Write the one-word term for this action."
+     "q": "We order again when 3 boxes are left on the shelf. Write the one-word term for this action.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "reorder"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c2",

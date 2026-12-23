@@ -296,33 +296,25 @@ PHRM.page("u8-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 8 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write short answers for the two questions.",
    "instruction": "Listen and write short answers for the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Twenty dollars.",
-     "keys": [
-      "Twenty",
-      "dollars"
-     ],
-     "need": 1,
-     "q": "How much cash does Mrs. Thompson give Grace?"
+     "q": "How much cash does Mrs. Thompson give Grace?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Twenty dollars."
     },
     {
-     "accept": "Eleven dollars - twenty dollars minus the nine dollar total.",
-     "keys": [
-      "Eleven",
-      "dollars",
-      "twenty",
-      "minus",
-      "nine",
-      "dollar"
-     ],
-     "need": 3,
-     "q": "How much change does Mrs. Thompson get? Use both amounts."
+     "q": "How much change does Mrs. Thompson get? Use both amounts.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Eleven dollars - twenty dollars minus the nine dollar total."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

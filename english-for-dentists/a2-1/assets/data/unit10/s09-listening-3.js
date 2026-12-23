@@ -309,104 +309,79 @@ DENT.page("u10-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 10 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  Why is the practice telephoning?  (they said they would chase it) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "nothing is wrong",
-     "keys": [
-      "nothing",
-      "wrong"
-     ],
-     "need": 2,
-     "q": "What is the first thing Amara says after her name?"
+     "q": "What is the first thing Amara says after her name?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "nothing is wrong"
     },
     {
-     "accept": "he is on the list",
-     "q": "What does the hospital say?"
+     "q": "What does the hospital say?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "he is on the list"
     },
     {
-     "accept": "in ten days",
-     "keys": [
-      "ten",
-      "days"
-     ],
-     "need": 2,
-     "q": "When should he ring if no letter comes?"
+     "q": "When should he ring if no letter comes?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "in ten days"
     },
     {
-     "accept": "quiet",
-     "q": "How has the tooth been?"
+     "q": "How has the tooth been?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "quiet"
     },
     {
-     "accept": "the pain relief has held",
-     "keys": [
-      "pain",
-      "relief",
-      "has",
-      "held"
-     ],
-     "need": 4,
-     "q": "Why does that matter?"
+     "q": "Why does that matter?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the pain relief has held"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 10 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the desk says in answer to each thing.",
    "instruction": "Example:  “I was going to ring you next week.”  (you do not have to)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "and if it has not come in ten days, ring me",
-     "keys": [
-      "if",
-      "has",
-      "come",
-      "ten",
-      "days",
-      "ring",
-      "me"
-     ],
-     "need": 7,
-     "q": "“So I just wait.”"
+     "q": "“So I just wait.”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "and if it has not come in ten days, ring me"
     },
     {
-     "accept": "the pain relief has held for two weeks",
-     "keys": [
-      "pain",
-      "relief",
-      "has",
-      "held",
-      "two",
-      "weeks"
-     ],
-     "need": 6,
-     "q": "“Is that important?”"
+     "q": "“Is that important?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the pain relief has held for two weeks"
     },
     {
-     "accept": "nobody would, and that is why we telephone",
-     "keys": [
-      "nobody",
-      "would",
-      "telephone"
-     ],
-     "need": 3,
-     "q": "“I would not have telephoned to tell you that.”"
+     "q": "“I would not have telephoned to tell you that.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "nobody would, and that is why we telephone"
     },
     {
-     "accept": "it still stands",
-     "keys": [
-      "still",
-      "stands"
-     ],
-     "need": 2,
-     "q": "“Even without an appointment.”"
+     "q": "“Even without an appointment.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it still stands"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

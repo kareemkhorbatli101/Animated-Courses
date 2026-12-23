@@ -421,43 +421,37 @@ DENT.page("u2-s08", {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 2 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  Which tooth has decay?  (four six)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "no, small",
-     "q": "Is the decay large?"
+     "q": "Is the decay large?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no, small"
     },
     {
-     "accept": "the biting surface",
-     "keys": [
-      "biting",
-      "surface"
-     ],
-     "need": 2,
-     "q": "Which surface is the filling on in 26?"
+     "q": "Which surface is the filling on in 26?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the biting surface"
     },
     {
-     "accept": "reads it back",
-     "keys": [
-      "reads",
-      "back"
-     ],
-     "need": 2,
-     "q": "What does Mei-Ling do at the end?"
+     "q": "What does Mei-Ling do at the end?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "reads it back"
     },
     {
-     "accept": "to check she wrote it right",
-     "keys": [
-      "check",
-      "wrote",
-      "right"
-     ],
-     "need": 3,
-     "q": "Why does she read it back?"
+     "q": "Why does she read it back?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "to check she wrote it right"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

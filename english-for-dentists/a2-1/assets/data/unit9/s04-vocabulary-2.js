@@ -59,36 +59,20 @@ DENT.page("u9-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 9 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write C for something said to the child and A for something said to the adult.",
    "instruction": "Then say which of these you say to the wrong person in your own surgery. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "A",
-     "q": "There is one small thing I would like to show you."
-    },
-    {
-     "accept": "C",
-     "q": "You can touch it. It is just a little mirror."
-    },
-    {
-     "accept": "A",
-     "q": "Could you sit where she can see you?"
-    },
-    {
-     "accept": "C",
-     "q": "You can choose: this chair or that one."
-    },
-    {
-     "accept": "C",
-     "q": "How old are you?"
-    },
-    {
-     "accept": "A",
-     "q": "She has done very well today."
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> There is one small thing I would like to show you. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> You can touch it. It is just a little mirror. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Could you sit where she can see you? <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> You can choose: this chair or that one. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> How old are you? <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> She has done very well today. <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "A",
+    "2": "C",
+    "3": "A",
+    "4": "C",
+    "5": "C",
+    "6": "A"
+   }
   }
  ]
 });

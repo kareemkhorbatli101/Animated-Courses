@@ -333,37 +333,25 @@ PHRM2.page("u2-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 2 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions below.",
    "instruction": "Write short answers to the two questions below.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "As a rule it is long-term: most people stay on it for years, so he should keep taking it.",
-     "keys": [
-      "rule",
-      "long-term",
-      "most",
-      "people",
-      "stay",
-      "years"
-     ],
-     "need": 3,
-     "q": "How long does Omar say Mr. Byrne will usually take the tablets? Write one sentence."
+     "q": "How long does Omar say Mr. Byrne will usually take the tablets? Write one sentence.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "As a rule it is long-term: most people stay on it for years, so he should keep taking it."
     },
     {
-     "accept": "Any two of: \"Don't stop suddenly without asking first, OK?\", \"Does that make sense?\", \"Any questions about how to take it?\"",
-     "keys": [
-      "Don't",
-      "stop",
-      "suddenly",
-      "without",
-      "asking",
-      "first"
-     ],
-     "need": 3,
-     "q": "Write two of the phrases Omar uses to check that Mr. Byrne has understood."
+     "q": "Write two of the phrases Omar uses to check that Mr. Byrne has understood.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Any two of: \"Don't stop suddenly without asking first, OK?\", \"Does that make sense?\", \"Any questions about how to take it?\""
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

@@ -609,37 +609,25 @@ PHRM2.page("u7-s19", {
    "id": "c13",
    "ref": "17.7",
    "bookRef": "Unit 7 · 17.7",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and write full answers for the two questions.",
    "instruction": "Read and write full answers for the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Because the sample size is limited, the bulletin reports limited evidence rather than a firm rule; the trial is small, so the finding is not treated as strong evidence.",
-     "keys": [
-      "Because",
-      "sample",
-      "size",
-      "limited",
-      "bulletin",
-      "reports"
-     ],
-     "need": 3,
-     "q": "Which sentence in the bulletin reports limited evidence, and why is the evidence limited?"
+     "q": "Which sentence in the bulletin reports limited evidence, and why is the evidence limited?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because the sample size is limited, the bulletin reports limited evidence rather than a firm rule; the trial is small, so the finding is not treated as strong evidence."
     },
     {
-     "accept": "Because a beyond-use date is thought to depend on the storage condition as much as on the dilution, so the monograph is the reference for how the medicine must be stored.",
-     "keys": [
-      "Because",
-      "beyond-use",
-      "date",
-      "thought",
-      "depend",
-      "storage"
-     ],
-     "need": 3,
-     "q": "Why are enquiries about storage conditions checked against the manufacturer's monograph?"
+     "q": "Why are enquiries about storage conditions checked against the manufacturer's monograph?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because a beyond-use date is thought to depend on the storage condition as much as on the dilution, so the monograph is the reference for how the medicine must be stored."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c14",

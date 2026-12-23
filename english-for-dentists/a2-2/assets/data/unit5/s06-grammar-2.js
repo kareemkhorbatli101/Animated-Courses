@@ -153,72 +153,47 @@ DENT.page("u5-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 5 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each sentence with the other pattern, keeping the meaning.",
    "instruction": "If the sentence has to, use for, and if it has for, use to. (0 is done for you: The scaler is used to remove calculus.   (The scaler is used for removing calculus.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Tweezers are used to carry a cotton roll.",
-     "keys": [
-      "Tweezers",
-      "used",
-      "carry",
-      "cotton",
-      "roll"
-     ],
-     "need": 5,
-     "q": "Tweezers are used for carrying a cotton roll."
+     "q": "Tweezers are used for carrying a cotton roll.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Tweezers are used to carry a cotton roll."
     },
     {
-     "accept": "The mirror is used for holding the cheek back.",
-     "keys": [
-      "mirror",
-      "used",
-      "holding",
-      "cheek",
-      "back"
-     ],
-     "need": 5,
-     "q": "The mirror is used to hold the cheek back."
+     "q": "The mirror is used to hold the cheek back.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The mirror is used for holding the cheek back."
     },
     {
-     "accept": "The handpiece is used to cut enamel.",
-     "keys": [
-      "handpiece",
-      "used",
-      "cut",
-      "enamel"
-     ],
-     "need": 4,
-     "q": "The handpiece is used for cutting enamel."
+     "q": "The handpiece is used for cutting enamel.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The handpiece is used to cut enamel."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 5 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each sentence. Write the right one.",
    "instruction": "Example:  Tweezers is used to carry things.  →  are",
-   "items": [
-    {
-     "accept": "removing",
-     "q": "The excavator is used for remove soft caries."
-    },
-    {
-     "accept": "to",
-     "q": "A periodontal probe is marked in order measure depth."
-    },
-    {
-     "accept": "that",
-     "q": "The handpiece turns the bur so what enamel can be cut."
-    },
-    {
-     "accept": "remove",
-     "q": "The scaler is used to removing calculus."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> The excavator is used for remove soft caries. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> A periodontal probe is marked in order measure depth. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> The handpiece turns the bur so what enamel can be cut. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> The scaler is used to removing calculus. <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "removing",
+    "2": "to",
+    "3": "that",
+    "4": "remove"
+   }
   }
  ]
 });

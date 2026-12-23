@@ -323,20 +323,19 @@ PHRM.page("u6-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 6 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write one short answer in a full sentence.",
    "instruction": "Write one short answer in a full sentence.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "He tells him to set an alarm.",
-     "keys": [
-      "tells",
-      "alarm"
-     ],
-     "need": 1,
-     "q": "What does the pharmacist tell Viktor to set, so he wakes up for the daytime dose?"
+     "q": "What does the pharmacist tell Viktor to set, so he wakes up for the daytime dose?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He tells him to set an alarm."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

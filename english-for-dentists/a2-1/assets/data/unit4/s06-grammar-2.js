@@ -153,90 +153,47 @@ DENT.page("u4-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 4 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Make the list into a plan. Write one sentence.",
    "instruction": "Use first, then and after that in one sentence. (0 is done for you: Numb. Clean. Fill.   (First I will numb the tooth, then I will clean it, and after that I will fill it.))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "First I will look, then I will clean the teeth, and after that we will book the next visit.",
-     "keys": [
-      "First",
-      "will",
-      "look",
-      "then",
-      "will",
-      "clean",
-      "teeth",
-      "after",
-      "will",
-      "book",
-      "next",
-      "visit"
-     ],
-     "need": 12,
-     "q": "Look. Clean. Book."
+     "q": "Look. Clean. Book.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "First I will look, then I will clean the teeth, and after that we will book the next visit."
     },
     {
-     "accept": "First I will numb it, then I will clean the tooth, and after that I will check the bite.",
-     "keys": [
-      "First",
-      "will",
-      "numb",
-      "then",
-      "will",
-      "clean",
-      "tooth",
-      "after",
-      "will",
-      "check",
-      "bite"
-     ],
-     "need": 11,
-     "q": "Numb. Clean. Check."
+     "q": "Numb. Clean. Check.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "First I will numb it, then I will clean the tooth, and after that I will check the bite."
     },
     {
-     "accept": "First I will clean it, then I will check the bite, and after that we are finished.",
-     "keys": [
-      "First",
-      "will",
-      "clean",
-      "then",
-      "will",
-      "check",
-      "bite",
-      "after",
-      "finished"
-     ],
-     "need": 9,
-     "q": "Clean. Check the bite. Finish."
+     "q": "Clean. Check the bite. Finish.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "First I will clean it, then I will check the bite, and after that we are finished."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 4 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each line. Write the right word.",
    "instruction": "Example:  It will take twenty minutes about.  →  about twenty minutes",
-   "items": [
-    {
-     "accept": "then",
-     "q": "First I numb it, after I clean it."
-    },
-    {
-     "accept": "tell",
-     "q": "I will telling you before each step."
-    },
-    {
-     "accept": "to",
-     "q": "Do you agree go ahead today?"
-    },
-    {
-     "accept": "for me",
-     "q": "Are you ready that I start?"
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> First I numb it, after I clean it. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> I will telling you before each step. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Do you agree go ahead today? <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Are you ready that I start? <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "then",
+    "2": "tell",
+    "3": "to",
+    "4": "for me"
+   }
   }
  ]
 });

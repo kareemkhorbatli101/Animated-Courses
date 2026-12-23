@@ -138,47 +138,43 @@ DENT.page("u4-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 4 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  How many new facts do most people hold?  (two or three)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the first two",
-     "keys": [
-      "first",
-      "two"
-     ],
-     "need": 2,
-     "q": "What does a six-fact explanation deliver?"
+     "q": "What does a six-fact explanation deliver?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the first two"
     },
     {
-     "accept": "it is a test",
-     "q": "What is the question after each piece for?"
+     "q": "What is the question after each piece for?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it is a test"
     },
     {
-     "accept": "a number they did not expect",
-     "keys": [
-      "number",
-      "expect"
-     ],
-     "need": 2,
-     "q": "What takes all a patient’s attention?"
+     "q": "What takes all a patient’s attention?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a number they did not expect"
     },
     {
-     "accept": "before the number is said",
-     "keys": [
-      "before",
-      "number",
-      "said"
-     ],
-     "need": 3,
-     "q": "When is the card given?"
+     "q": "When is the card given?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "before the number is said"
     },
     {
-     "accept": "no",
-     "q": "Does explaining in pieces take longer?"
+     "q": "Does explaining in pieces take longer?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

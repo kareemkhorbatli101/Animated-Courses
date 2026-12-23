@@ -59,36 +59,20 @@ DENT.page("u10-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 10 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write S for a symptom, F for a finding and P for part of the plan.",
    "instruction": "Then say why a symptom in the patient’s own words is worth more than the same thing in yours. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "P",
-     "q": "Recall at six months with bitewings."
-    },
-    {
-     "accept": "S",
-     "q": "“The gum bleeds when I brush.”"
-    },
-    {
-     "accept": "F",
-     "q": "Pockets of five millimetres at four sites."
-    },
-    {
-     "accept": "P",
-     "q": "Restore the lower left six at the next visit."
-    },
-    {
-     "accept": "S",
-     "q": "“It hurts when I drink something cold.”"
-    },
-    {
-     "accept": "F",
-     "q": "A radiolucency on the distal of the lower left six."
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Recall at six months with bitewings. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> “The gum bleeds when I brush.” <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Pockets of five millimetres at four sites. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> Restore the lower left six at the next visit. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> “It hurts when I drink something cold.” <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> A radiolucency on the distal of the lower left six. <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "P",
+    "2": "S",
+    "3": "F",
+    "4": "P",
+    "5": "S",
+    "6": "F"
+   }
   }
  ]
 });

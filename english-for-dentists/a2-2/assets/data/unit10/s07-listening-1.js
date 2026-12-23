@@ -297,99 +297,79 @@ DENT.page("u10-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 10 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  How many steps are there?  (nine) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the first one",
-     "keys": [
-      "first",
-      "one"
-     ],
-     "need": 2,
-     "q": "Which step does Leila want to drop?"
+     "q": "Which step does Leila want to drop?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the first one"
     },
     {
-     "accept": "it directs it",
-     "q": "What does the complaint do to the examination?"
+     "q": "What does the complaint do to the examination?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it directs it"
     },
     {
-     "accept": "in quotation marks",
-     "keys": [
-      "quotation",
-      "marks"
-     ],
-     "need": 2,
-     "q": "How are the patient’s words recorded?"
+     "q": "How are the patient’s words recorded?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "in quotation marks"
     },
     {
-     "accept": "it changes what you are allowed to do",
-     "keys": [
-      "changes",
-      "allowed"
-     ],
-     "need": 2,
-     "q": "Why does the history come before the mouth?"
+     "q": "Why does the history come before the mouth?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it changes what you are allowed to do"
     },
     {
-     "accept": "the soft tissues",
-     "keys": [
-      "soft",
-      "tissues"
-     ],
-     "need": 2,
-     "q": "What is examined before the teeth?"
+     "q": "What is examined before the teeth?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the soft tissues"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 10 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer Dr Nilsen’s questions as Leila does.",
    "instruction": "Example:  “Which step goes if you are late?”  (none of them)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "what to look for first",
-     "keys": [
-      "look",
-      "first"
-     ],
-     "need": 2,
-     "q": "“What does the complaint tell you?”"
+     "q": "“What does the complaint tell you?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "what to look for first"
     },
     {
-     "accept": "yours already contain your conclusion",
-     "keys": [
-      "yours",
-      "already",
-      "contain",
-      "conclusion"
-     ],
-     "need": 4,
-     "q": "“Why keep her own words?”"
+     "q": "“Why keep her own words?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "yours already contain your conclusion"
     },
     {
-     "accept": "it changes what you may do",
-     "keys": [
-      "changes",
-      "may"
-     ],
-     "need": 2,
-     "q": "“Why the history first?”"
+     "q": "“Why the history first?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it changes what you may do"
     },
     {
-     "accept": "the soft tissues",
-     "keys": [
-      "soft",
-      "tissues"
-     ],
-     "need": 2,
-     "q": "“Soft tissues or teeth first?”"
+     "q": "“Soft tissues or teeth first?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the soft tissues"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

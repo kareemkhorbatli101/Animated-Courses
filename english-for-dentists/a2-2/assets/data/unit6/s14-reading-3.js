@@ -179,51 +179,43 @@ DENT.page("u6-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 6 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  What comes first in an entry?  (the findings)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "five",
-     "q": "How many places are there inside a finding?"
+     "q": "How many places are there inside a finding?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "five"
     },
     {
-     "accept": "its limit",
-     "keys": [
-      "its",
-      "limit"
-     ],
-     "need": 2,
-     "q": "What must every extent have?"
+     "q": "What must every extent have?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "its limit"
     },
     {
-     "accept": "it feels like recording nothing",
-     "keys": [
-      "feels",
-      "like",
-      "recording",
-      "nothing"
-     ],
-     "need": 4,
-     "q": "Why do students skip the uninspected surfaces?"
+     "q": "Why do students skip the uninspected surfaces?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it feels like recording nothing"
     },
     {
-     "accept": "a time",
-     "q": "What must an action have?"
+     "q": "What must an action have?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a time"
     },
     {
-     "accept": "they are the only part that cannot be reconstructed later",
-     "keys": [
-      "only",
-      "part",
-      "cannot",
-      "reconstructed",
-      "later"
-     ],
-     "need": 5,
-     "q": "Why do findings come first?"
+     "q": "Why do findings come first?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "they are the only part that cannot be reconstructed later"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

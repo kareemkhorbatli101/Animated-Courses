@@ -178,111 +178,79 @@ DENT.page("u6-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 6 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How old was the patient?  (forty-one)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "early caries, monitor",
-     "keys": [
-      "early",
-      "caries",
-      "monitor"
-     ],
-     "need": 3,
-     "q": "What did the March entry say?"
+     "q": "What did the March entry say?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "early caries, monitor"
     },
     {
-     "accept": "a conclusion and an action",
-     "keys": [
-      "conclusion",
-      "action"
-     ],
-     "need": 2,
-     "q": "What kind of statement is that?"
+     "q": "What kind of statement is that?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a conclusion and an action"
     },
     {
-     "accept": "compare it with March",
-     "keys": [
-      "compare",
-      "March"
-     ],
-     "need": 2,
-     "q": "What could the September clinician not do?"
+     "q": "What could the September clinician not do?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "compare it with March"
     },
     {
-     "accept": "nine",
-     "q": "How many extra words would have fixed it?"
+     "q": "How many extra words would have fixed it?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "nine"
     },
     {
-     "accept": "no",
-     "q": "Was the March judgement unreasonable?"
+     "q": "Was the March judgement unreasonable?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 6 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the finding that should have appeared beside each conclusion.",
    "instruction": "Example:  early caries, monitor  (confined to enamel, no cavitation, detected on a bitewing)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "visible gap at the mesial margin on direct examination",
-     "keys": [
-      "visible",
-      "gap",
-      "mesial",
-      "margin",
-      "direct",
-      "examination"
-     ],
-     "need": 6,
-     "q": "leaking restoration, replace"
+     "q": "leaking restoration, replace",
+     "minWords": 3,
+     "rows": 2,
+     "model": "visible gap at the mesial margin on direct examination"
     },
     {
-     "accept": "three new lesions since the last visit",
-     "keys": [
-      "three",
-      "new",
-      "lesions",
-      "since",
-      "last",
-      "visit"
-     ],
-     "need": 6,
-     "q": "high caries risk"
+     "q": "high caries risk",
+     "minWords": 2,
+     "rows": 2,
+     "model": "three new lesions since the last visit"
     },
     {
-     "accept": "all surfaces inspected and sound; two surfaces not visible",
-     "keys": [
-      "all",
-      "surfaces",
-      "inspected",
-      "sound",
-      "two",
-      "surfaces",
-      "visible"
-     ],
-     "need": 7,
-     "q": "healthy, review in a year"
+     "q": "healthy, review in a year",
+     "minWords": 3,
+     "rows": 2,
+     "model": "all surfaces inspected and sound; two surfaces not visible"
     },
     {
-     "accept": "crown broken to gum level, root mobile on palpation",
-     "keys": [
-      "crown",
-      "broken",
-      "gum",
-      "level",
-      "root",
-      "mobile",
-      "palpation"
-     ],
-     "need": 7,
-     "q": "needs extraction"
+     "q": "needs extraction",
+     "minWords": 3,
+     "rows": 2,
+     "model": "crown broken to gum level, root mobile on palpation"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

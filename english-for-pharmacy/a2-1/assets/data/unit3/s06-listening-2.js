@@ -326,34 +326,25 @@ PHRM.page("u3-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 3 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The place: the rash is on her neck, not her arm. The start time: it started last night, not yesterday.",
-     "keys": [
-      "place",
-      "rash",
-      "neck",
-      "start",
-      "time",
-      "started"
-     ],
-     "need": 3,
-     "q": "Claire corrects two details in the call. Write both details."
+     "q": "Claire corrects two details in the call. Write both details.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The place: the rash is on her neck, not her arm. The start time: it started last night, not yesterday."
     },
     {
-     "accept": "Dana Whitfield, the pharmacist.",
-     "keys": [
-      "Dana",
-      "Whitfield",
-      "pharmacist"
-     ],
-     "need": 1,
-     "q": "Who telephones Claire back? Write the name and the job."
+     "q": "Who telephones Claire back? Write the name and the job.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Dana Whitfield, the pharmacist."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

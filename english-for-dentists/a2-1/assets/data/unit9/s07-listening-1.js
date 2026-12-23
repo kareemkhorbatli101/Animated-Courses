@@ -323,97 +323,79 @@ DENT.page("u9-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 9 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  How old is she?  (six) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "count the teeth",
-     "keys": [
-      "count",
-      "teeth"
-     ],
-     "need": 2,
-     "q": "What do they do first?"
+     "q": "What do they do first?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "count the teeth"
     },
     {
-     "accept": "a mirror",
-     "q": "What is she shown?"
+     "q": "What is she shown?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a mirror"
     },
     {
-     "accept": "the big chair, sitting up",
-     "keys": [
-      "big",
-      "chair",
-      "sitting",
-      "up"
-     ],
-     "need": 4,
-     "q": "What does she choose?"
+     "q": "What does she choose?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the big chair, sitting up"
     },
     {
-     "accept": "that was brave",
-     "q": "What is she told at the end?"
+     "q": "What is she told at the end?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "that was brave"
     },
     {
-     "accept": "she has done very well today",
-     "keys": [
-      "has",
-      "done",
-      "very",
-      "well",
-      "today"
-     ],
-     "need": 5,
-     "q": "What is the mother told?"
+     "q": "What is the mother told?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she has done very well today"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 9 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the dentist says at each moment.",
    "instruction": "Example:  The child sits down.  (How old are you?)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I am going to show you this",
-     "keys": [
-      "going",
-      "show"
-     ],
-     "need": 2,
-     "q": "Before the mirror goes in."
+     "q": "Before the mirror goes in.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I am going to show you this"
     },
     {
-     "accept": "you can choose: this chair or that one",
-     "keys": [
-      "can",
-      "choose",
-      "chair",
-      "one"
-     ],
-     "need": 4,
-     "q": "When the child must decide something."
+     "q": "When the child must decide something.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "you can choose: this chair or that one"
     },
     {
-     "accept": "that was brave",
-     "q": "At the end, to the child."
+     "q": "At the end, to the child.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "that was brave"
     },
     {
-     "accept": "she has done very well today",
-     "keys": [
-      "has",
-      "done",
-      "very",
-      "well",
-      "today"
-     ],
-     "need": 5,
-     "q": "At the end, to the mother."
+     "q": "At the end, to the mother.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she has done very well today"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -211,73 +211,49 @@ PHRM2.page("u1-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 1 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in the six present perfect or past simple sentences.",
    "instruction": "Correct the mistake in the six present perfect or past simple sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I have taken the fish oil for three weeks.",
-     "keys": [
-      "taken",
-      "fish",
-      "three",
-      "weeks"
-     ],
-     "need": 2,
-     "q": "I have took the fish oil for three weeks."
+     "q": "I have took the fish oil for three weeks.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "I have taken the fish oil for three weeks."
     },
     {
-     "accept": "When did you start the statin?",
-     "keys": [
-      "start",
-      "statin"
-     ],
-     "need": 1,
-     "q": "When you started the statin?"
+     "q": "When you started the statin?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "When did you start the statin?"
     },
     {
-     "accept": "How long have you used the herbal remedy?",
-     "keys": [
-      "long",
-      "used",
-      "herbal",
-      "remedy"
-     ],
-     "need": 2,
-     "q": "How long you have used the herbal remedy?"
+     "q": "How long you have used the herbal remedy?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How long have you used the herbal remedy?"
     },
     {
-     "accept": "She has carried on with the regimen since January.",
-     "keys": [
-      "carried",
-      "regimen",
-      "since",
-      "January"
-     ],
-     "need": 2,
-     "q": "She have carried on with the regimen since January."
+     "q": "She have carried on with the regimen since January.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "She has carried on with the regimen since January."
     },
     {
-     "accept": "We ran out of the probiotic yesterday.",
-     "keys": [
-      "probiotic",
-      "yesterday"
-     ],
-     "need": 1,
-     "q": "We has run out of the probiotic yesterday."
+     "q": "We has run out of the probiotic yesterday.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "We ran out of the probiotic yesterday."
     },
     {
-     "accept": "Have you ever taken St. John's wort?",
-     "keys": [
-      "ever",
-      "taken",
-      "John's",
-      "wort"
-     ],
-     "need": 2,
-     "q": "Have you ever took St. John's wort?"
+     "q": "Have you ever took St. John's wort?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Have you ever taken St. John's wort?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

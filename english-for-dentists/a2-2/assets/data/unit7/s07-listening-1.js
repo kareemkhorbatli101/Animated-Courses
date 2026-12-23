@@ -315,92 +315,79 @@ DENT.page("u7-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 7 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  What does the chain begin with?  (plaque) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "inflammation",
-     "q": "What does plaque at the gum margin lead to?"
+     "q": "What does plaque at the gum margin lead to?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "inflammation"
     },
     {
-     "accept": "when attachment is lost",
-     "keys": [
-      "attachment",
-      "lost"
-     ],
-     "need": 2,
-     "q": "Where does it stop being reversible?"
+     "q": "Where does it stop being reversible?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "when attachment is lost"
     },
     {
-     "accept": "instruments",
-     "q": "What removes calculus?"
+     "q": "What removes calculus?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "instruments"
     },
     {
-     "accept": "alveolar bone",
-     "keys": [
-      "alveolar",
-      "bone"
-     ],
-     "need": 2,
-     "q": "What is lost along with attachment?"
+     "q": "What is lost along with attachment?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "alveolar bone"
     },
     {
-     "accept": "we can stop it and we cannot undo it",
-     "keys": [
-      "can",
-      "stop",
-      "cannot",
-      "undo"
-     ],
-     "need": 4,
-     "q": "What two things should a patient be told?"
+     "q": "What two things should a patient be told?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "we can stop it and we cannot undo it"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 7 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer Dr Nilsen’s questions as Leila does.",
    "instruction": "Example:  “What is on every tooth in this room?”  (plaque)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it hardens into calculus",
-     "keys": [
-      "hardens",
-      "into",
-      "calculus"
-     ],
-     "need": 3,
-     "q": "“What happens if the plaque stays?”"
+     "q": "“What happens if the plaque stays?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it hardens into calculus"
     },
     {
-     "accept": "no, not alone",
-     "q": "“Can the patient fix it alone then?”"
+     "q": "“Can the patient fix it alone then?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no, not alone"
     },
     {
-     "accept": "yes, but not undone",
-     "keys": [
-      "but",
-      "undone"
-     ],
-     "need": 2,
-     "q": "“Can periodontitis be stopped?”"
+     "q": "“Can periodontitis be stopped?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "yes, but not undone"
     },
     {
-     "accept": "one is hopeful and the other is true",
-     "keys": [
-      "one",
-      "hopeful",
-      "other",
-      "true"
-     ],
-     "need": 4,
-     "q": "“Why does the sentence have two halves?”"
+     "q": "“Why does the sentence have two halves?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "one is hopeful and the other is true"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

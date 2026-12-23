@@ -142,78 +142,60 @@ DENT.page("u1-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 1 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  What is the first line of the note?  (that the patient agreed)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it did not move",
-     "q": "How did she know it was the hard palate?"
+     "q": "How did she know it was the hard palate?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it did not move"
     },
     {
-     "accept": "she wrote “normal”",
-     "keys": [
-      "wrote",
-      "normal"
-     ],
-     "need": 2,
-     "q": "What was her first mistake?"
+     "q": "What was her first mistake?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "she wrote “normal”"
     },
     {
-     "accept": "descriptions",
-     "q": "What is a first-year student asked to write?"
+     "q": "What is a first-year student asked to write?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "descriptions"
     },
     {
-     "accept": "she had remembered it, not seen it",
-     "keys": [
-      "had",
-      "remembered",
-      "seen"
-     ],
-     "need": 3,
-     "q": "Why did the supervisor stop her about keratin?"
+     "q": "Why did the supervisor stop her about keratin?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she had remembered it, not seen it"
     },
     {
-     "accept": "length can be seen",
-     "keys": [
-      "length",
-      "can",
-      "seen"
-     ],
-     "need": 3,
-     "q": "Why was “normal length” allowed?"
+     "q": "Why was “normal length” allowed?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "length can be seen"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 1 · 7.2c",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Description or judgement? Write one word for each.",
    "instruction": "Example:  pale pink  (description)",
-   "items": [
-    {
-     "accept": "judgement",
-     "q": "healthy"
-    },
-    {
-     "accept": "description",
-     "q": "moves on swallowing"
-    },
-    {
-     "accept": "judgement",
-     "q": "normal"
-    },
-    {
-     "accept": "judgement",
-     "q": "non-keratinised, from a lecture"
-    },
-    {
-     "accept": "description",
-     "q": "present, 8 mm long"
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> healthy <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> moves on swallowing <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> normal <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> non-keratinised, from a lecture <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> present, 8 mm long <span class=\"wc\">&rarr;</span> [[5]]",
+   "answers": {
+    "1": "judgement",
+    "2": "description",
+    "3": "judgement",
+    "4": "judgement",
+    "5": "description"
+   }
   }
  ]
 });

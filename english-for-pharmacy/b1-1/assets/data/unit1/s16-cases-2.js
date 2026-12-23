@@ -80,76 +80,43 @@ PHRM2.page("u1-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 1 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions in Case 3, then agree one decision and explain it.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "He wants to start the amoxicillin tonight and carry on with both pain tablets; the minor ailment is the pain in his knee.",
-     "keys": [
-      "wants",
-      "start",
-      "amoxicillin",
-      "tonight",
-      "carry",
-      "both"
-     ],
-     "need": 3,
-     "q": "What does Mr. Castellanos want to do tonight, and which minor ailment has he been self-medicating?"
+     "q": "What does Mr. Castellanos want to do tonight, and which minor ailment has he been self-medicating?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "He wants to start the amoxicillin tonight and carry on with both pain tablets; the minor ailment is the pain in his knee."
     },
     {
-     "accept": "Either order is defensible if the group justifies it; the allergy label decides whether the amoxicillin leaves the pharmacy, and both points can be made in one call before the office closes.",
-     "keys": [
-      "Either",
-      "order",
-      "defensible",
-      "group",
-      "justifies",
-      "allergy"
-     ],
-     "need": 3,
-     "q": "Which decision comes first: the penicillin allergy label or the overuse of pain tablets in his regimen?"
+     "q": "Which decision comes first: the penicillin allergy label or the overuse of pain tablets in his regimen?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Either order is defensible if the group justifies it; the allergy label decides whether the amoxicillin leaves the pharmacy, and both points can be made in one call before the office closes."
     },
     {
-     "accept": "Any two plain sentences work, for example: 'What you had was sickness about an hour after the first dose, not an allergy.' 'I will ask Dr. Alvarez to note that, so you can have this antibiotic.'",
-     "keys": [
-      "plain",
-      "sentences",
-      "work",
-      "example",
-      "sickness",
-      "hour"
-     ],
-     "need": 3,
-     "q": "How would you explain the allergy decision to him in two sentences, without saying 'contraindication'?"
+     "q": "How would you explain the allergy decision to him in two sentences, without saying 'contraindication'?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Any two plain sentences work, for example: 'What you had was sickness about an hour after the first dose, not an allergy.' 'I will ask Dr. Alvarez to note that, so you can have this antibiotic.'"
     },
     {
-     "accept": "Ask the prescriber to review the meloxicam and to confirm the allergy entry, and set up a medication review at follow-up so the over-the-counter tablets are on the record.",
-     "keys": [
-      "prescriber",
-      "review",
-      "meloxicam",
-      "confirm",
-      "allergy",
-      "entry"
-     ],
-     "need": 3,
-     "q": "What would you ask Dr. Alvarez's office to stop or change, and what would you set up at follow-up?"
+     "q": "What would you ask Dr. Alvarez's office to stop or change, and what would you set up at follow-up?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Ask the prescriber to review the meloxicam and to confirm the allergy entry, and set up a medication review at follow-up so the over-the-counter tablets are on the record."
     },
     {
-     "accept": "Meloxicam was prescribed and stays until the prescriber agrees; the naproxen sodium is a second NSAID he bought himself, and two together raise the risk of stomach bleeding and kidney harm, which matters more quickly in a patient with type 2 diabetes.",
-     "keys": [
-      "Meloxicam",
-      "prescribed",
-      "stays",
-      "until",
-      "prescriber",
-      "agrees"
-     ],
-     "need": 3,
-     "q": "Why can he carry on with one pain medicine and not both, and how does his long-term condition change the urgency?"
+     "q": "Why can he carry on with one pain medicine and not both, and how does his long-term condition change the urgency?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Meloxicam was prescribed and stays until the prescriber agrees; the naproxen sodium is a second NSAID he bought himself, and two together raise the risk of stomach bleeding and kidney harm, which matters more quickly in a patient with type 2 diabetes."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

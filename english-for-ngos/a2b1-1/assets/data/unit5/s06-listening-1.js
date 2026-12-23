@@ -73,37 +73,25 @@ NGOC.page("u5-s06", {
     "id": "c2q",
     "ref": "P3.20",
     "bookRef": "Unit 5 · P3.20",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "The manager improved compensation and security for staff so they would stay. The manager also hired extra teachers and cross-trained them so the program would continue even if some staff left. The learning was that planning must consider staff retention and safety from the beginning.",
-      "keys": [
-       "manager",
-       "improved",
-       "compensation",
-       "security",
-       "staff",
-       "stay"
-      ],
-      "need": 3,
-      "q": "How did the education manager solve the staff retention problem?"
+      "q": "How did the education manager solve the staff retention problem?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The manager improved compensation and security for staff so they would stay. The manager also hired extra teachers and cross-trained them so the program would continue even if some staff left. The learning was that planning must consider staff retention and safety from the beginning."
      },
      {
-      "accept": "The water manager learned that funding may arrive late and communities become frustrated by delays. The solution was transparent communication explaining real reasons and involving community leaders in timeline adjustments. The important lesson was to build extra time into project timelines from the beginning to accommodate unexpected delays.",
-      "keys": [
-       "water",
-       "manager",
-       "learned",
-       "funding",
-       "arrive",
-       "late"
-      ],
-      "need": 3,
-      "q": "What did the water manager learn about planning and timelines?"
+      "q": "What did the water manager learn about planning and timelines?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The water manager learned that funding may arrive late and communities become frustrated by delays. The solution was transparent communication explaining real reasons and involving community leaders in timeline adjustments. The important lesson was to build extra time into project timelines from the beginning to accommodate unexpected delays."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {

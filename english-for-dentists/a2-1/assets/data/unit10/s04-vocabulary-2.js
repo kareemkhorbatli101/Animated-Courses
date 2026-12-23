@@ -59,36 +59,20 @@ DENT.page("u10-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 10 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write N for the part that says no and I for the part that says what instead.",
    "instruction": "Then say which half your own practice usually leaves out. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "I",
-     "q": "I am writing the letter today."
-    },
-    {
-     "accept": "N",
-     "q": "This needs somebody who does it every week."
-    },
-    {
-     "accept": "I",
-     "q": "I can book you in for Thursday, first thing."
-    },
-    {
-     "accept": "N",
-     "q": "I am not going to start until you have the estimate."
-    },
-    {
-     "accept": "N",
-     "q": "I cannot do it properly in the time we have left."
-    },
-    {
-     "accept": "I",
-     "q": "What I can do is take the pain away today."
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> I am writing the letter today. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> This needs somebody who does it every week. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> I can book you in for Thursday, first thing. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> I am not going to start until you have the estimate. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> I cannot do it properly in the time we have left. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> What I can do is take the pain away today. <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "I",
+    "2": "N",
+    "3": "I",
+    "4": "N",
+    "5": "N",
+    "6": "I"
+   }
   }
  ]
 });

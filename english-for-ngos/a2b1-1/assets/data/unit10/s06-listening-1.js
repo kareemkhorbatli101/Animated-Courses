@@ -47,24 +47,19 @@ NGOC.page("u10-s06", {
     "id": "c1q",
     "ref": "P3.19",
     "bookRef": "Unit 10 · P3.19",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "The community leader described how residents demanded that government establish a girls' secondary school in their district. For two years they conducted meetings, gathered petitions, submitted proposals to government, and mobilized communities to attend demonstrations. Eventually government approved building the school. The leader emphasized that victory required sustained effort, united community, clear demands, and persistent engagement with government. The leader noted that government initially dismissed them but eventually compliance came from combination of community pressure, evidence showing need, and finding a government official willing to champion the cause. The experience taught that advocacy requires stamina, strategic thinking, and willingness to negotiate while maintaining core demands.",
-      "keys": [
-       "community",
-       "leader",
-       "described",
-       "residents",
-       "demanded",
-       "government"
-      ],
-      "need": 3,
-      "q": "What change did the community leader say resulted from their advocacy efforts?"
+      "q": "What change did the community leader say resulted from their advocacy efforts?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The community leader described how residents demanded that government establish a girls' secondary school in their district. For two years they conducted meetings, gathered petitions, submitted proposals to government, and mobilized communities to attend demonstrations. Eventually government approved building the school. The leader emphasized that victory required sustained effort, united community, clear demands, and persistent engagement with government. The leader noted that government initially dismissed them but eventually compliance came from combination of community pressure, evidence showing need, and finding a government official willing to champion the cause. The experience taught that advocacy requires stamina, strategic thinking, and willingness to negotiate while maintaining core demands."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {
@@ -119,24 +114,19 @@ NGOC.page("u10-s06", {
     "id": "c3q",
     "ref": "P3.21",
     "bookRef": "Unit 10 · P3.21",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "First challenge: different organizations had different structures, decision-making styles, and organizational cultures. Solution: they spent time building relationships and trust before making decisions, wrote clear coalition agreements explaining how decisions would be made, and had regular reflection meetings discussing how partnership was working. Second challenge: funding competition—donors sometimes supported individual organizations rather than coalition. Solution: they advocated together with donors about benefits of coordinated work, demonstrated cost efficiency of coalition approach, created funding mechanisms supporting both individual organizations and collaborative work, and maintained transparency about funding with all coalition members. The leaders emphasized that coalition building requires investment in relationship development—time spent early building trust prevented later conflicts. Successful coalitions balance autonomy of member organizations with commitment to shared coalition goals.",
-      "keys": [
-       "First",
-       "challenge",
-       "different",
-       "organizations",
-       "structures",
-       "decision-making"
-      ],
-      "need": 3,
-      "q": "What were two main challenges the coalition faced when bringing organizations together and how did they address them?"
+      "q": "What were two main challenges the coalition faced when bringing organizations together and how did they address them?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "First challenge: different organizations had different structures, decision-making styles, and organizational cultures. Solution: they spent time building relationships and trust before making decisions, wrote clear coalition agreements explaining how decisions would be made, and had regular reflection meetings discussing how partnership was working. Second challenge: funding competition—donors sometimes supported individual organizations rather than coalition. Solution: they advocated together with donors about benefits of coordinated work, demonstrated cost efficiency of coalition approach, created funding mechanisms supporting both individual organizations and collaborative work, and maintained transparency about funding with all coalition members. The leaders emphasized that coalition building requires investment in relationship development—time spent early building trust prevented later conflicts. Successful coalitions balance autonomy of member organizations with commitment to shared coalition goals."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   }
  ]

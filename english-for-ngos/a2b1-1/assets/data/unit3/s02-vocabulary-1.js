@@ -229,34 +229,25 @@ NGOC.page("u3-s02", {
    "id": "c5",
    "ref": "P1.9",
    "bookRef": "Unit 3 · P1.9",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Vocabulary in Context - Humanitarian Scenarios",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Quickly organize resources and people for action",
-     "keys": [
-      "Quickly",
-      "organize",
-      "resources",
-      "action"
-     ],
-     "need": 2,
-     "q": "What does 'mobilize' mean in crisis response?"
+     "q": "What does 'mobilize' mean in crisis response?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Quickly organize resources and people for action"
     },
     {
-     "accept": "To prevent duplication and ensure comprehensive help",
-     "keys": [
-      "prevent",
-      "duplication",
-      "ensure",
-      "comprehensive",
-      "help"
-     ],
-     "need": 3,
-     "q": "Why is 'coordination' important among humanitarian agencies?"
+     "q": "Why is 'coordination' important among humanitarian agencies?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "To prevent duplication and ensure comprehensive help"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

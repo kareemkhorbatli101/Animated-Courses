@@ -169,67 +169,55 @@ PHRM.page("u3-s10", {
    "id": "c4",
    "ref": "9.2",
    "bookRef": "Unit 3 · 9.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two steps for scanning the text for time words.",
    "instruction": "Write two steps for scanning the text for time words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "I read the question first. 2. I look for time words in the text, for example a few days, and then I read that line again.",
-     "keys": [
-      "read",
-      "question",
-      "first",
-      "look",
-      "time",
-      "words"
-     ],
-     "need": 3,
-     "q": "Write two steps you follow when you scan a text for time words like a few days and three days."
+     "q": "Write two steps you follow when you scan a text for time words like a few days and three days.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "I read the question first. 2. I look for time words in the text, for example a few days, and then I read that line again."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c5",
    "ref": "9.3",
    "bookRef": "Unit 3 · 9.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the four rows of the table with words from the text.",
    "instruction": "Complete the four rows of the table with words from the text.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "slowly",
-     "keys": [
-      "slowly"
-     ],
-     "need": 1,
-     "q": "Write one word."
+     "q": "Write one word.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "slowly"
     },
     {
-     "accept": "suddenly",
-     "keys": [
-      "suddenly"
-     ],
-     "need": 1,
-     "q": "Write one word."
+     "q": "Write one word.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "suddenly"
     },
     {
-     "accept": "better",
-     "keys": [
-      "better"
-     ],
-     "need": 1,
-     "q": "Write one word."
+     "q": "Write one word.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "better"
     },
     {
-     "accept": "They do not help a virus.",
-     "keys": [
-      "help",
-      "virus"
-     ],
-     "need": 1,
-     "q": "Write a short answer of three or four words."
+     "q": "Write a short answer of three or four words.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "They do not help a virus."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

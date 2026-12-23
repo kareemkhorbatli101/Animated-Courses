@@ -29,51 +29,32 @@ EFDOC1.page("u9-s03", {
    "bookRef": "Unit 9 · 3.1",
    "title": "Turn it to her",
    "instruction": "Each question is about the patient, in front of her. Rewrite it to her, with her name and ‘you’.",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "Does she sleep well? (Mrs Rawya)",
-     "accept": [
-      "Mrs Rawya, do you sleep well?",
-      "Do you sleep well, Mrs Rawya?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Is she eating? (Mrs Rawya)",
-     "accept": [
-      "Mrs Rawya, are you eating?",
-      "Are you eating, Mrs Rawya?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Can she walk to the market? (Mrs Rawya)",
-     "accept": [
-      "Mrs Rawya, can you walk to the market?",
-      "Can you walk to the market, Mrs Rawya?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Does he have any pain? (Mr Bakri)",
-     "accept": [
-      "Mr Bakri, do you have any pain?",
-      "Do you have any pain, Mr Bakri?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Where does she feel it? (Mrs Rawya)",
-     "accept": [
-      "Mrs Rawya, where do you feel it?",
-      "Where do you feel it, Mrs Rawya?"
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c2"
+   "id": "c2",
+   "text": "1. Does she sleep well? (Mrs Rawya) &nbsp;→&nbsp; [[1]]<br>2. Is she eating? (Mrs Rawya) &nbsp;→&nbsp; [[2]]<br>3. Can she walk to the market? (Mrs Rawya) &nbsp;→&nbsp; [[3]]<br>4. Does he have any pain? (Mr Bakri) &nbsp;→&nbsp; [[4]]<br>5. Where does she feel it? (Mrs Rawya) &nbsp;→&nbsp; [[5]]",
+   "answers": {
+    "1": [
+     "Mrs Rawya, do you sleep well?",
+     "Do you sleep well, Mrs Rawya?"
+    ],
+    "2": [
+     "Mrs Rawya, are you eating?",
+     "Are you eating, Mrs Rawya?"
+    ],
+    "3": [
+     "Mrs Rawya, can you walk to the market?",
+     "Can you walk to the market, Mrs Rawya?"
+    ],
+    "4": [
+     "Mr Bakri, do you have any pain?",
+     "Do you have any pain, Mr Bakri?"
+    ],
+    "5": [
+     "Mrs Rawya, where do you feel it?",
+     "Where do you feel it, Mrs Rawya?"
+    ]
+   }
   },
   {
    "ref": "3.2",

@@ -498,27 +498,25 @@ PHRM.page("u4-s10", {
    "id": "c10",
    "ref": "9.5",
    "bookRef": "Unit 4 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and scan the leaflet. Write two signal words from section 3.",
    "instruction": "Read and scan the leaflet. Write two signal words from section 3.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "However",
-     "keys": [
-      "However"
-     ],
-     "need": 1,
-     "q": "Scan section 3. Write the one word that shows a change from the first idea."
+     "q": "Scan section 3. Write the one word that shows a change from the first idea.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "However"
     },
     {
-     "accept": "so",
-     "keys": [
-      "so"
-     ],
-     "need": 1,
-     "q": "Scan section 3 again. Write the one word that shows a result."
+     "q": "Scan section 3 again. Write the one word that shows a result.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "so"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

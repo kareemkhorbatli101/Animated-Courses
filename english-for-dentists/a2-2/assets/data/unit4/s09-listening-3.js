@@ -315,98 +315,79 @@ DENT.page("u4-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 4 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  Which quadrant is dictated?  (the upper right) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "a small cavity",
-     "keys": [
-      "small",
-      "cavity"
-     ],
-     "need": 2,
-     "q": "What is found on the occlusal surface of the six?"
+     "q": "What is found on the occlusal surface of the six?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a small cavity"
     },
     {
-     "accept": "the contact is tight",
-     "keys": [
-      "contact",
-      "tight"
-     ],
-     "need": 2,
-     "q": "Why can the distal surface not be seen?"
+     "q": "Why can the distal surface not be seen?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the contact is tight"
     },
     {
-     "accept": "not visible",
-     "q": "What should be written instead of sound?"
+     "q": "What should be written instead of sound?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "not visible"
     },
     {
-     "accept": "a bitewing",
-     "q": "What will be taken before treatment is planned?"
+     "q": "What will be taken before treatment is planned?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a bitewing"
     },
     {
-     "accept": "incisal edges",
-     "keys": [
-      "incisal",
-      "edges"
-     ],
-     "need": 2,
-     "q": "What do the anterior teeth have?"
+     "q": "What do the anterior teeth have?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "incisal edges"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 4 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the chart line for each thing Leila says.",
    "instruction": "Example:  “I cannot see. The contact is tight.”  (UR6 distal, not visible)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "UR6 occlusal, cavity in enamel",
-     "keys": [
-      "UR6",
-      "occlusal",
-      "cavity",
-      "enamel"
-     ],
-     "need": 4,
-     "q": "“In the enamel only, as far as I can tell.”"
+     "q": "“In the enamel only, as far as I can tell.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "UR6 occlusal, cavity in enamel"
     },
     {
-     "accept": "UR6 buccal, sound",
-     "keys": [
-      "UR6",
-      "buccal",
-      "sound"
-     ],
-     "need": 3,
-     "q": "“The buccal surface of the six is clear.”"
+     "q": "“The buccal surface of the six is clear.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "UR6 buccal, sound"
     },
     {
-     "accept": "UR6 palatal, sound",
-     "keys": [
-      "UR6",
-      "palatal",
-      "sound"
-     ],
-     "need": 3,
-     "q": "“With the mirror … sound.”"
+     "q": "“With the mirror … sound.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "UR6 palatal, sound"
     },
     {
-     "accept": "anterior teeth: incisal edges",
-     "keys": [
-      "anterior",
-      "teeth",
-      "incisal",
-      "edges"
-     ],
-     "need": 4,
-     "q": "“Incisal edges, not occlusal surfaces.”"
+     "q": "“Incisal edges, not occlusal surfaces.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "anterior teeth: incisal edges"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

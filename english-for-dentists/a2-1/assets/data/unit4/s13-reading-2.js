@@ -159,88 +159,67 @@ DENT.page("u4-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 4 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  Who is the first line written for?  (the next dentist)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "what the patient was told",
-     "keys": [
-      "patient",
-      "told"
-     ],
-     "need": 2,
-     "q": "What does the third line record?"
+     "q": "What does the third line record?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "what the patient was told"
     },
     {
-     "accept": "the patient can say they never heard it",
-     "keys": [
-      "patient",
-      "can",
-      "say",
-      "never",
-      "heard"
-     ],
-     "need": 5,
-     "q": "What happens to a cost that is not written?"
+     "q": "What happens to a cost that is not written?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the patient can say they never heard it"
     },
     {
-     "accept": "before",
-     "q": "Which word matters most in the last line?"
+     "q": "Which word matters most in the last line?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "before"
     },
     {
-     "accept": "before you start",
-     "keys": [
-      "before",
-      "start"
-     ],
-     "need": 2,
-     "q": "When should the plan be written?"
+     "q": "When should the plan be written?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "before you start"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 4 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "What is missing? Write the line that is not there.",
    "instruction": "Example:  Found, plan, steps, time, cost.  (the line that says the patient agreed)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the line that says what the patient was told",
-     "keys": [
-      "line",
-      "says",
-      "patient",
-      "told"
-     ],
-     "need": 4,
-     "q": "Found, plan, time, cost, agreed."
+     "q": "Found, plan, time, cost, agreed.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "the line that says what the patient was told"
     },
     {
-     "accept": "the line that says what was found",
-     "keys": [
-      "line",
-      "says",
-      "found"
-     ],
-     "need": 3,
-     "q": "Plan, steps, time, cost, agreed."
+     "q": "Plan, steps, time, cost, agreed.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the line that says what was found"
     },
     {
-     "accept": "the line that says how long it will take",
-     "keys": [
-      "line",
-      "says",
-      "long",
-      "will",
-      "take"
-     ],
-     "need": 5,
-     "q": "Found, plan, steps, cost, agreed."
+     "q": "Found, plan, steps, cost, agreed.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "the line that says how long it will take"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

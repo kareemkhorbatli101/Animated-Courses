@@ -171,47 +171,37 @@ PHRM2.page("u6-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 6 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the odd word in each set of four: MAR terms, SBAR headings, disch",
    "instruction": "Choose the odd word in each set of four: MAR terms, SBAR headings, discharge documents, ways a medicine is given.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "MAR terms",
-     "keys": [
-      "terms"
-     ],
-     "need": 1,
-     "q": "a) omit     b) stat     c) vitals     d) withheld"
+     "q": "a) omit     b) stat     c) vitals     d) withheld",
+     "minWords": 1,
+     "rows": 2,
+     "model": "MAR terms"
     },
     {
-     "accept": "SBAR headings",
-     "keys": [
-      "SBAR",
-      "headings"
-     ],
-     "need": 1,
-     "q": "a) escalation     b) Situation     c) Background     d) Recommendation"
+     "q": "a) escalation     b) Situation     c) Background     d) Recommendation",
+     "minWords": 1,
+     "rows": 2,
+     "model": "SBAR headings"
     },
     {
-     "accept": "discharge documents",
-     "keys": [
-      "discharge",
-      "documents"
-     ],
-     "need": 1,
-     "q": "a) discharge summary     b) GP letter     c) discharge prescription     d) cannula"
+     "q": "a) discharge summary     b) GP letter     c) discharge prescription     d) cannula",
+     "minWords": 1,
+     "rows": 2,
+     "model": "discharge documents"
     },
     {
-     "accept": "ways a medicine is given",
-     "keys": [
-      "ways",
-      "medicine",
-      "given"
-     ],
-     "need": 1,
-     "q": "a) IV     b) consultant     c) oral     d) infusion"
+     "q": "a) IV     b) consultant     c) oral     d) infusion",
+     "minWords": 2,
+     "rows": 2,
+     "model": "ways a medicine is given"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -300,63 +290,37 @@ PHRM2.page("u6-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 6 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the four clinical sentences.",
    "instruction": "Correct the mistake in each of the four clinical sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The patient was admitted to the bay at 16:20 and the cannula was inserted on the same evening.",
-     "keys": [
-      "patient",
-      "admitted",
-      "cannula",
-      "inserted",
-      "same",
-      "evening"
-     ],
-     "need": 3,
-     "q": "The patient was admitted to the bay at 16:20 and the cannula inserted on the same evening."
+     "q": "The patient was admitted to the bay at 16:20 and the cannula inserted on the same evening.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "The patient was admitted to the bay at 16:20 and the cannula was inserted on the same evening."
     },
     {
-     "accept": "On admission, the patient's medicines were checked against the list from the community pharmacy.",
-     "keys": [
-      "admission",
-      "patient's",
-      "medicines",
-      "checked",
-      "against",
-      "list"
-     ],
-     "need": 3,
-     "q": "On admission, the patient's medicines are checked against the list from the community pharmacy."
+     "q": "On admission, the patient's medicines are checked against the list from the community pharmacy.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "On admission, the patient's medicines were checked against the list from the community pharmacy."
     },
     {
-     "accept": "The nurse in charge said that the allergy band would be checked before the next dose round.",
-     "keys": [
-      "nurse",
-      "charge",
-      "said",
-      "allergy",
-      "band",
-      "checked"
-     ],
-     "need": 3,
-     "q": "The nurse in charge said that the allergy band will be checked before the next dose round."
+     "q": "The nurse in charge said that the allergy band will be checked before the next dose round.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "The nurse in charge said that the allergy band would be checked before the next dose round."
     },
     {
-     "accept": "On admission the pharmacist reviewed the MAR; subsequently, two doses were found to be omitted.",
-     "keys": [
-      "admission",
-      "pharmacist",
-      "reviewed",
-      "subsequently",
-      "doses",
-      "found"
-     ],
-     "need": 3,
-     "q": "On admission the pharmacist reviewed the MAR; on admission, two doses were found to be omitted."
+     "q": "On admission the pharmacist reviewed the MAR; on admission, two doses were found to be omitted.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "On admission the pharmacist reviewed the MAR; subsequently, two doses were found to be omitted."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

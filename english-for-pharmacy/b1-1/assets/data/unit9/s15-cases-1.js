@@ -78,63 +78,37 @@ PHRM2.page("u9-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 9 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the case and answer the four questions in your group.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "A wrong strength medication error was about to reach the patient; it was caught at the final check, during the independent check before handover.",
-     "keys": [
-      "wrong",
-      "strength",
-      "medication",
-      "error",
-      "reach",
-      "patient"
-     ],
-     "need": 3,
-     "q": "Say what happened in one sentence: name the type of medication error and the check that caught it."
+     "q": "Say what happened in one sentence: name the type of medication error and the check that caught it.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "A wrong strength medication error was about to reach the patient; it was caught at the final check, during the independent check before handover."
     },
     {
-     "accept": "Check the strength on the box against the prescription and against the printed label, then check the patient name and date of birth. The standard operating procedure requires a final check and a second signature before handover.",
-     "keys": [
-      "Check",
-      "strength",
-      "against",
-      "prescription",
-      "printed",
-      "label"
-     ],
-     "need": 3,
-     "q": "Compare the box with the label. Say which details you check, and what the standard operating procedure requires before handover."
+     "q": "Compare the box with the label. Say which details you check, and what the standard operating procedure requires before handover.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Check the strength on the box against the prescription and against the printed label, then check the patient name and date of birth. The standard operating procedure requires a final check and a second signature before handover."
     },
     {
-     "accept": "Acceptable: the bag is opened, the predniSONE 20 mg box is replaced with predniSONE 5 mg, the label is checked again, and the 20 mg stock is quarantined. Also acceptable: Mrs. Thompson is asked to wait while the pharmacist repeats the independent check. Not acceptable: handing over the bag and calling her later, or telling her to break a 20 mg tablet into quarters.",
-     "keys": [
-      "Acceptable",
-      "opened",
-      "predniSONE",
-      "replaced",
-      "label",
-      "checked"
-     ],
-     "need": 3,
-     "q": "Decide what happens now to the predniSONE 20 mg box and to Mrs. Thompson's bag. Say clearly what you would not do."
+     "q": "Decide what happens now to the predniSONE 20 mg box and to Mrs. Thompson's bag. Say clearly what you would not do.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Acceptable: the bag is opened, the predniSONE 20 mg box is replaced with predniSONE 5 mg, the label is checked again, and the 20 mg stock is quarantined. Also acceptable: Mrs. Thompson is asked to wait while the pharmacist repeats the independent check. Not acceptable: handing over the bag and calling her later, or telling her to break a 20 mg tablet into quarters."
     },
     {
-     "accept": "A near miss is recorded on an incident report even though no harm reached the patient, because the same mix-up could reach the next patient. The intern and the checking pharmacist sign, and the report is discussed at the next safety talk.",
-     "keys": [
-      "near",
-      "miss",
-      "recorded",
-      "incident",
-      "report",
-      "even"
-     ],
-     "need": 3,
-     "q": "Justify your decision: what is recorded, who signs, and why an incident report is still required for a near miss."
+     "q": "Justify your decision: what is recorded, who signs, and why an incident report is still required for a near miss.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "A near miss is recorded on an incident report even though no harm reached the patient, because the same mix-up could reach the next patient. The intern and the checking pharmacist sign, and the report is discussed at the next safety talk."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -184,76 +158,43 @@ PHRM2.page("u9-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 9 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the case and answer the five questions with your partner.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "A wrong patient dispensing error was made: the two bags were swapped at the counter, and the mix-up was found ten minutes later during an accuracy check.",
-     "keys": [
-      "wrong",
-      "patient",
-      "dispensing",
-      "error",
-      "made",
-      "bags"
-     ],
-     "need": 3,
-     "q": "Say what kind of error this was and how it was found."
+     "q": "Say what kind of error this was and how it was found.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "A wrong patient dispensing error was made: the two bags were swapped at the counter, and the mix-up was found ten minutes later during an accuracy check."
     },
     {
-     "accept": "Patient identification with two identifiers was skipped, and no second signature was taken; the ambiguous label and the similar packaging were not noticed either.",
-     "keys": [
-      "Patient",
-      "identification",
-      "identifiers",
-      "skipped",
-      "second",
-      "signature"
-     ],
-     "need": 3,
-     "q": "List two things that were missed at the counter before the bags were handed over."
+     "q": "List two things that were missed at the counter before the bags were handed over.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Patient identification with two identifiers was skipped, and no second signature was taken; the ambiguous label and the similar packaging were not noticed either."
     },
     {
-     "accept": "Acceptable: a pharmacist calls, either Dana Whitfield or Omar Haddad; Priya Raman does not call alone. Opening: 'Good evening, this is Omar Haddad, the pharmacist at Riverside Pharmacy. Can I confirm your full name and date of birth before I explain why I am calling?'",
-     "keys": [
-      "Acceptable",
-      "pharmacist",
-      "calls",
-      "either",
-      "Dana",
-      "Whitfield"
-     ],
-     "need": 3,
-     "q": "Decide who calls Mr. Byrne, and write the first two sentences of that call."
+     "q": "Decide who calls Mr. Byrne, and write the first two sentences of that call.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Acceptable: a pharmacist calls, either Dana Whitfield or Omar Haddad; Priya Raman does not call alone. Opening: 'Good evening, this is Omar Haddad, the pharmacist at Riverside Pharmacy. Can I confirm your full name and date of birth before I explain why I am calling?'"
     },
     {
-     "accept": "Acceptable order: 1. Call Mr. Byrne and confirm two identifiers. 2. Ask him not to take anything from the bag and arrange the swap. 3. Telephone the prescriber and, for the discharge prescription, Hannah Kessler at St. Brendan's Hospital. 4. Complete the incident report and record the corrective action before the end of the shift.",
-     "keys": [
-      "Acceptable",
-      "order",
-      "Call",
-      "Byrne",
-      "confirm",
-      "identifiers"
-     ],
-     "need": 3,
-     "q": "Put the next four actions in order, from the call itself to the end of the shift."
+     "q": "Put the next four actions in order, from the call itself to the end of the shift.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Acceptable order: 1. Call Mr. Byrne and confirm two identifiers. 2. Ask him not to take anything from the bag and arrange the swap. 3. Telephone the prescriber and, for the discharge prescription, Hannah Kessler at St. Brendan's Hospital. 4. Complete the incident report and record the corrective action before the end of the shift."
     },
     {
-     "accept": "Acceptable: do not say 'you were given the wrong medicine and it could be dangerous' before you know which bag he has, and do not blame Priya Raman; the root cause was the similar packaging and the layout of the shelf, not a person. Also acceptable: do not promise that nothing similar will ever happen again.",
-     "keys": [
-      "Acceptable",
-      "given",
-      "wrong",
-      "medicine",
-      "dangerous'",
-      "before"
-     ],
-     "need": 3,
-     "q": "Justify one thing you would not say on the call, and explain why."
+     "q": "Justify one thing you would not say on the call, and explain why.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Acceptable: do not say 'you were given the wrong medicine and it could be dangerous' before you know which bag he has, and do not blame Priya Raman; the root cause was the similar packaging and the layout of the shelf, not a person. Also acceptable: do not promise that nothing similar will ever happen again."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

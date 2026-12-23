@@ -321,96 +321,79 @@ DENT.page("u7-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 7 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  How long may it bleed?  (until about bedtime) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "two hours",
-     "keys": [
-      "two",
-      "hours"
-     ],
-     "need": 2,
-     "q": "How long before he can eat?"
+     "q": "How long before he can eat?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two hours"
     },
     {
-     "accept": "something soft",
-     "keys": [
-      "something",
-      "soft"
-     ],
-     "need": 2,
-     "q": "What should he eat?"
+     "q": "What should he eat?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "something soft"
     },
     {
-     "accept": "rinse hard",
-     "keys": [
-      "rinse",
-      "hard"
-     ],
-     "need": 2,
-     "q": "What should he not do tonight?"
+     "q": "What should he not do tonight?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "rinse hard"
     },
     {
-     "accept": "by Thursday",
-     "q": "When should the swelling go down?"
+     "q": "When should the swelling go down?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "by Thursday"
     },
     {
-     "accept": "on the card",
-     "q": "Where is everything written?"
+     "q": "Where is everything written?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "on the card"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 7 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the dentist says in answer to each question.",
    "instruction": "Example:  “Is that all right?”  (that is normal)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "from now",
-     "keys": [
-      "from",
-      "now"
-     ],
-     "need": 2,
-     "q": "“Two hours from now?”"
+     "q": "“Two hours from now?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "from now"
     },
     {
-     "accept": "soup is perfect, but warm not hot",
-     "keys": [
-      "soup",
-      "perfect",
-      "but",
-      "warm",
-      "hot"
-     ],
-     "need": 5,
-     "q": "“Soup is all right?”"
+     "q": "“Soup is all right?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "soup is perfect, but warm not hot"
     },
     {
-     "accept": "sore enough for a painkiller",
-     "keys": [
-      "sore",
-      "enough",
-      "painkiller"
-     ],
-     "need": 3,
-     "q": "“How sore?”"
+     "q": "“How sore?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "sore enough for a painkiller"
     },
     {
-     "accept": "telephone us",
-     "keys": [
-      "telephone",
-      "us"
-     ],
-     "need": 2,
-     "q": "“And if it has not?”"
+     "q": "“And if it has not?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "telephone us"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

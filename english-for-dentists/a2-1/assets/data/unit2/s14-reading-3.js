@@ -122,54 +122,43 @@ DENT.page("u2-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 2 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer with a number or a few words.",
    "instruction": "Example:  What does the first digit give?  (the quadrant)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "lower right",
-     "keys": [
-      "lower",
-      "right"
-     ],
-     "need": 2,
-     "q": "Which quadrant is number four?"
+     "q": "Which quadrant is number four?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "lower right"
     },
     {
-     "accept": "the lower right first molar",
-     "keys": [
-      "lower",
-      "right",
-      "first",
-      "molar"
-     ],
-     "need": 4,
-     "q": "What is tooth 46?"
+     "q": "What is tooth 46?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the lower right first molar"
     },
     {
-     "accept": "five to eight",
-     "keys": [
-      "five",
-      "eight"
-     ],
-     "need": 2,
-     "q": "Which quadrants do children’s teeth use?"
+     "q": "Which quadrants do children’s teeth use?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "five to eight"
     },
     {
-     "accept": "thirty-two",
-     "q": "How many teeth does the Universal system number?"
+     "q": "How many teeth does the Universal system number?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "thirty-two"
     },
     {
-     "accept": "an upper left canine",
-     "keys": [
-      "upper",
-      "left",
-      "canine"
-     ],
-     "need": 3,
-     "q": "What is 11 in the Universal system?"
+     "q": "What is 11 in the Universal system?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "an upper left canine"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

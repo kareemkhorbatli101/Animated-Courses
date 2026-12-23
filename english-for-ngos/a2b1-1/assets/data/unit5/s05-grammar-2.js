@@ -66,37 +66,25 @@ NGOC.page("u5-s05", {
     "id": "c2q",
     "ref": "P2.17",
     "bookRef": "Unit 5 · P2.17",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "Modals like \"must\" and \"can\" express obligation, possibility, and what should happen in projects. They help explain requirements like \"Communities must participate\" and options like \"We can choose different approaches.\" Modals make project language precise about what is required versus optional.",
-      "keys": [
-       "Modals",
-       "like",
-       "must",
-       "express",
-       "obligation",
-       "possibility"
-      ],
-      "need": 3,
-      "q": "What purpose do modals serve in project discussion?"
+      "q": "What purpose do modals serve in project discussion?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Modals like \"must\" and \"can\" express obligation, possibility, and what should happen in projects. They help explain requirements like \"Communities must participate\" and options like \"We can choose different approaches.\" Modals make project language precise about what is required versus optional."
      },
      {
-      "accept": "Using varied structures like modals, conditionals, passive voice, and sequencing words helps communicate project concepts clearly to different audiences. Each audience—donors, communities, staff—understands better with different grammatical patterns. Varied language also makes explanations clearer and more interesting than repeating the same structures.",
-      "keys": [
-       "Using",
-       "varied",
-       "structures",
-       "like",
-       "modals",
-       "conditionals"
-      ],
-      "need": 3,
-      "q": "Why does the coordinator use multiple grammatical structures?"
+      "q": "Why does the coordinator use multiple grammatical structures?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Using varied structures like modals, conditionals, passive voice, and sequencing words helps communicate project concepts clearly to different audiences. Each audience—donors, communities, staff—understands better with different grammatical patterns. Varied language also makes explanations clearer and more interesting than repeating the same structures."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {

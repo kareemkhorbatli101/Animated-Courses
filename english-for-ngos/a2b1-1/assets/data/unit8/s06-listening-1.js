@@ -47,24 +47,19 @@ NGOC.page("u8-s06", {
     "id": "c1q",
     "ref": "P3.19",
     "bookRef": "Unit 8 · P3.19",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "The main challenge was that communities in remote areas could not be reached regularly for data collection. Transportation was difficult and expensive. Staff had to travel many hours to reach villages. This made monthly data collection impossible. The solution was training community volunteers to collect data locally and report monthly to the main office. This reduced costs and increased frequency of data collection.",
-      "keys": [
-       "main",
-       "challenge",
-       "communities",
-       "remote",
-       "areas",
-       "reached"
-      ],
-      "need": 3,
-      "q": "What was the main challenge the M&E officer faced when trying to collect monitoring data?"
+      "q": "What was the main challenge the M&E officer faced when trying to collect monitoring data?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The main challenge was that communities in remote areas could not be reached regularly for data collection. Transportation was difficult and expensive. Staff had to travel many hours to reach villages. This made monthly data collection impossible. The solution was training community volunteers to collect data locally and report monthly to the main office. This reduced costs and increased frequency of data collection."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {
@@ -119,24 +114,19 @@ NGOC.page("u8-s06", {
     "id": "c3q",
     "ref": "P3.21",
     "bookRef": "Unit 8 · P3.21",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "First, they reduced clinic hours that had low attendance and increased hours during high demand times. Second, they added community health workers in an area because data showed insufficient coverage. Staff base equipment placement decisions on monthly attendance data. They identified that travel time was a barrier when few people came on certain days. By adjusting operations based on data, they serve communities more effectively.",
-      "keys": [
-       "First",
-       "reduced",
-       "clinic",
-       "hours",
-       "attendance",
-       "increased"
-      ],
-      "need": 3,
-      "q": "Describe two ways the program staff changed their work based on monitoring data."
+      "q": "Describe two ways the program staff changed their work based on monitoring data.",
+      "minWords": 6,
+      "rows": 3,
+      "model": "First, they reduced clinic hours that had low attendance and increased hours during high demand times. Second, they added community health workers in an area because data showed insufficient coverage. Staff base equipment placement decisions on monthly attendance data. They identified that travel time was a barrier when few people came on certain days. By adjusting operations based on data, they serve communities more effectively."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   }
  ]

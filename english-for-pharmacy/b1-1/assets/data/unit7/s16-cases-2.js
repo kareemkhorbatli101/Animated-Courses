@@ -80,76 +80,43 @@ PHRM2.page("u7-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 7 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Decide the two answers, then discuss the five questions in pairs.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "First, whether to support the off-label amitriptyline; second, what to say about the echinacea claim she printed.",
-     "keys": [
-      "First",
-      "whether",
-      "support",
-      "off-label",
-      "amitriptyline",
-      "second"
-     ],
-     "need": 3,
-     "q": "What are the two decisions Dana has to make in this appointment?"
+     "q": "What are the two decisions Dana has to make in this appointment?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "First, whether to support the off-label amitriptyline; second, what to say about the echinacea claim she printed."
     },
     {
-     "accept": "The amitriptyline decision depends on the level of evidence; the echinacea conversation depends on how the evidence is explained.",
-     "keys": [
-      "amitriptyline",
-      "decision",
-      "depends",
-      "level",
-      "evidence",
-      "echinacea"
-     ],
-     "need": 3,
-     "q": "Which decision depends on the evidence base, and which depends on how you explain it?"
+     "q": "Which decision depends on the evidence base, and which depends on how you explain it?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The amitriptyline decision depends on the level of evidence; the echinacea conversation depends on how the evidence is explained."
     },
     {
-     "accept": "Model answer: support the amitriptyline start with a review date and a note that the use is off-label; say the echinacea evidence is conflicting and that it is not a licensed medicine.",
-     "keys": [
-      "Model",
-      "answer",
-      "support",
-      "amitriptyline",
-      "start",
-      "review"
-     ],
-     "need": 3,
-     "q": "Decide: what will you recommend about the amitriptyline, and what will you say about the echinacea?"
+     "q": "Decide: what will you recommend about the amitriptyline, and what will you say about the echinacea?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: support the amitriptyline start with a review date and a note that the use is off-label; say the echinacea evidence is conflicting and that it is not a licensed medicine."
     },
     {
-     "accept": "Model answer: 'The evidence for this medicine is limited, but it may help your pain.' 'We will start low and review it.' 'For the supplement, the evidence is conflicting, so I cannot promise a benefit.'",
-     "keys": [
-      "Model",
-      "answer",
-      "evidence",
-      "medicine",
-      "limited",
-      "help"
-     ],
-     "need": 3,
-     "q": "Write the three key messages you would give Mrs. Thompson in plain language."
+     "q": "Write the three key messages you would give Mrs. Thompson in plain language.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: 'The evidence for this medicine is limited, but it may help your pain.' 'We will start low and review it.' 'For the supplement, the evidence is conflicting, so I cannot promise a benefit.'"
     },
     {
-     "accept": "Model answer: ask her to say back what she will take and when; if she disagrees, accept the decision, summarize her reason, and offer a follow-up.",
-     "keys": [
-      "Model",
-      "answer",
-      "back",
-      "take",
-      "disagrees",
-      "accept"
-     ],
-     "need": 3,
-     "q": "How would you check that she has understood, and what would you say if she disagreed?"
+     "q": "How would you check that she has understood, and what would you say if she disagreed?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: ask her to say back what she will take and when; if she disagrees, accept the decision, summarize her reason, and offer a follow-up."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

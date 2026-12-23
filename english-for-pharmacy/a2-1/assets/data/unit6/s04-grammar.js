@@ -211,76 +211,49 @@ PHRM.page("u6-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 6 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the six mistakes in prepositions of time, present simple, and sh",
    "instruction": "Correct the six mistakes in prepositions of time, present simple, and should.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Mrs. Thompson takes a tablet at noon.",
-     "keys": [
-      "Thompson",
-      "takes",
-      "tablet",
-      "noon"
-     ],
-     "need": 2,
-     "q": "Mrs. Thompson takes a tablet in noon."
+     "q": "Mrs. Thompson takes a tablet in noon.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Mrs. Thompson takes a tablet at noon."
     },
     {
-     "accept": "She fills the pill organizer on Sunday.",
-     "keys": [
-      "fills",
-      "pill",
-      "organizer",
-      "Sunday"
-     ],
-     "need": 2,
-     "q": "She fills the pill organizer in Sunday."
+     "q": "She fills the pill organizer in Sunday.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "She fills the pill organizer on Sunday."
     },
     {
-     "accept": "You should take it with a full glass of water.",
-     "keys": [
-      "take",
-      "full",
-      "glass",
-      "water"
-     ],
-     "need": 2,
-     "q": "You should to take it with a full glass of water."
+     "q": "You should to take it with a full glass of water.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "You should take it with a full glass of water."
     },
     {
-     "accept": "He takes a dose every 6 hours.",
-     "keys": [
-      "takes",
-      "dose",
-      "every",
-      "hours"
-     ],
-     "need": 2,
-     "q": "He take a dose every 6 hours."
+     "q": "He take a dose every 6 hours.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He takes a dose every 6 hours."
     },
     {
-     "accept": "You shouldn't take it on an empty stomach.",
-     "keys": [
-      "shouldn't",
-      "take",
-      "empty",
-      "stomach"
-     ],
-     "need": 2,
-     "q": "You shouldn't take it in an empty stomach."
+     "q": "You shouldn't take it in an empty stomach.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "You shouldn't take it on an empty stomach."
     },
     {
-     "accept": "She has to take the bedtime dose.",
-     "keys": [
-      "take",
-      "bedtime",
-      "dose"
-     ],
-     "need": 1,
-     "q": "She have to take the bedtime dose."
+     "q": "She have to take the bedtime dose.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "She has to take the bedtime dose."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

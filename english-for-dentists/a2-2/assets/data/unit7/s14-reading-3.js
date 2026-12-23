@@ -169,54 +169,43 @@ DENT.page("u7-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 7 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How many numbers in a full adult chart?  (about a hundred and seventy)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the starting site",
-     "keys": [
-      "starting",
-      "site"
-     ],
-     "need": 2,
-     "q": "What is agreed before you begin?"
+     "q": "What is agreed before you begin?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the starting site"
     },
     {
-     "accept": "the depth and the bleeding",
-     "keys": [
-      "depth",
-      "bleeding"
-     ],
-     "need": 2,
-     "q": "What is called together?"
+     "q": "What is called together?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the depth and the bleeding"
     },
     {
-     "accept": "the chart could not be compared with anything",
-     "keys": [
-      "chart",
-      "could",
-      "compared",
-      "anything"
-     ],
-     "need": 4,
-     "q": "Why must a number not be rounded?"
+     "q": "Why must a number not be rounded?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the chart could not be compared with anything"
     },
     {
-     "accept": "the deepest",
-     "q": "Which site is recorded for the tooth?"
+     "q": "Which site is recorded for the tooth?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the deepest"
     },
     {
-     "accept": "comparing with the previous chart",
-     "keys": [
-      "comparing",
-      "previous",
-      "chart"
-     ],
-     "need": 3,
-     "q": "Which step justifies the word active?"
+     "q": "Which step justifies the word active?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "comparing with the previous chart"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

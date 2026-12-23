@@ -427,32 +427,25 @@ PHRM.page("u7-s07", {
    "id": "c8",
    "ref": "6.4",
    "bookRef": "Unit 7 · 6.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the two answers in full.",
    "instruction": "Write the two answers in full.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Take one 500 mg tablet three times a day with meals.",
-     "keys": [
-      "Take",
-      "tablet",
-      "three",
-      "times",
-      "meals"
-     ],
-     "need": 3,
-     "q": "Write the new directions for the label."
+     "q": "Write the new directions for the label.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Take one 500 mg tablet three times a day with meals."
     },
     {
-     "accept": "bd. It means twice a day.",
-     "keys": [
-      "means",
-      "twice"
-     ],
-     "need": 1,
-     "q": "Which abbreviation must not appear on the new label, and what does it mean?"
+     "q": "Which abbreviation must not appear on the new label, and what does it mean?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "bd. It means twice a day."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",

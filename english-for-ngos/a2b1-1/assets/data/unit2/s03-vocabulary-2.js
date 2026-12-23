@@ -122,30 +122,25 @@ NGOC.page("u2-s03", {
    "id": "c3",
    "ref": "P1.11",
    "bookRef": "Unit 2 · P1.11",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading - NGO Career Path",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "As volunteers",
-     "keys": [
-      "volunteers"
-     ],
-     "need": 1,
-     "q": "How do most people start their careers in NGOs?"
+     "q": "How do most people start their careers in NGOs?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "As volunteers"
     },
     {
-     "accept": "They may become paid staff members",
-     "keys": [
-      "become",
-      "paid",
-      "staff",
-      "members"
-     ],
-     "need": 2,
-     "q": "What happens to volunteers after they gain experience?"
+     "q": "What happens to volunteers after they gain experience?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "They may become paid staff members"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

@@ -59,36 +59,20 @@ DENT.page("u4-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 4 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write B for something you say before you start and D for something you say during the treatment.",
    "instruction": "Then say which of these your own practice says and which it leaves out. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "D",
-     "q": "Half way. You are doing well."
-    },
-    {
-     "accept": "B",
-     "q": "It will take about twenty minutes."
-    },
-    {
-     "accept": "D",
-     "q": "That is the first step finished."
-    },
-    {
-     "accept": "B",
-     "q": "The cost is on this card."
-    },
-    {
-     "accept": "B",
-     "q": "The plan for today is a filling."
-    },
-    {
-     "accept": "D",
-     "q": "I am going to start now. Tell me if you need to stop."
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> Half way. You are doing well. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> It will take about twenty minutes. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> That is the first step finished. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> The cost is on this card. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> The plan for today is a filling. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> I am going to start now. Tell me if you need to stop. <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "D",
+    "2": "B",
+    "3": "D",
+    "4": "B",
+    "5": "B",
+    "6": "D"
+   }
   }
  ]
 });

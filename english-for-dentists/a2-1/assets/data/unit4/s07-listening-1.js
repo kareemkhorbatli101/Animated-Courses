@@ -327,102 +327,79 @@ DENT.page("u4-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 4 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What is the plan?  (a filling) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "three",
-     "q": "How many steps are there?"
+     "q": "How many steps are there?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "three"
     },
     {
-     "accept": "about twenty minutes",
-     "keys": [
-      "about",
-      "twenty",
-      "minutes"
-     ],
-     "need": 3,
-     "q": "How long will it take?"
+     "q": "How long will it take?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "about twenty minutes"
     },
     {
-     "accept": "numb the tooth",
-     "keys": [
-      "numb",
-      "tooth"
-     ],
-     "need": 2,
-     "q": "What is the first step?"
+     "q": "What is the first step?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "numb the tooth"
     },
     {
-     "accept": "the bite",
-     "q": "What does she check at the end?"
+     "q": "What does she check at the end?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the bite"
     },
     {
-     "accept": "today’s look",
-     "keys": [
-      "today’s",
-      "look"
-     ],
-     "need": 2,
-     "q": "What has no cost?"
+     "q": "What has no cost?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "today’s look"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 4 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the dentist does after each thing the patient says.",
    "instruction": "Example:  “Is that bad?”  (says it is small, and that they caught it early)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "says yes, and how long it will feel",
-     "keys": [
-      "says",
-      "long",
-      "will",
-      "feel"
-     ],
-     "need": 4,
-     "q": "“A needle?”"
+     "q": "“A needle?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "says yes, and how long it will feel"
     },
     {
-     "accept": "says yes, and that it should not hurt",
-     "keys": [
-      "says",
-      "should",
-      "hurt"
-     ],
-     "need": 3,
-     "q": "“Is that the drill?”"
+     "q": "“Is that the drill?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "says yes, and that it should not hurt"
     },
     {
-     "accept": "says she will check the bite first",
-     "keys": [
-      "says",
-      "will",
-      "check",
-      "bite",
-      "first"
-     ],
-     "need": 5,
-     "q": "“And then I can go?”"
+     "q": "“And then I can go?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "says she will check the bite first"
     },
     {
-     "accept": "gives the card, and says the look is free",
-     "keys": [
-      "gives",
-      "card",
-      "says",
-      "look",
-      "free"
-     ],
-     "need": 5,
-     "q": "“What about the cost?”"
+     "q": "“What about the cost?”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "gives the card, and says the look is free"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

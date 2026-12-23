@@ -297,102 +297,79 @@ DENT.page("u9-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 9 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  How many sentences had Daniel written?  (three) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "a radiolucency",
-     "q": "What is in the image, rather than caries?"
+     "q": "What is in the image, rather than caries?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a radiolucency"
     },
     {
-     "accept": "underestimates it",
-     "q": "What does a film do to the depth of a lesion?"
+     "q": "What does a film do to the depth of a lesion?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "underestimates it"
     },
     {
-     "accept": "an earlier film",
-     "keys": [
-      "earlier",
-      "film"
-     ],
-     "need": 2,
-     "q": "What would the third claim need?"
+     "q": "What would the third claim need?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "an earlier film"
     },
     {
-     "accept": "they claimed too much",
-     "keys": [
-      "claimed",
-      "too",
-      "much"
-     ],
-     "need": 3,
-     "q": "Were his sentences wrong?"
+     "q": "Were his sentences wrong?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "they claimed too much"
     },
     {
-     "accept": "consistent with caries",
-     "keys": [
-      "consistent",
-      "caries"
-     ],
-     "need": 2,
-     "q": "What is the conclusion written as?"
+     "q": "What is the conclusion written as?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "consistent with caries"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 9 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what each of these claims needs before it can be made.",
    "instruction": "Example:  caries  (a radiolucency in the image, and a conclusion in its own sentence)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "in the image, and probably greater in the mouth",
-     "keys": [
-      "image",
-      "probably",
-      "greater",
-      "mouth"
-     ],
-     "need": 4,
-     "q": "two millimetres deep"
+     "q": "two millimetres deep",
+     "minWords": 3,
+     "rows": 2,
+     "model": "in the image, and probably greater in the mouth"
     },
     {
-     "accept": "an earlier film taken in the same way",
-     "keys": [
-      "earlier",
-      "film",
-      "taken",
-      "same",
-      "way"
-     ],
-     "need": 5,
-     "q": "getting worse"
+     "q": "getting worse",
+     "minWords": 2,
+     "rows": 2,
+     "model": "an earlier film taken in the same way"
     },
     {
-     "accept": "an eye and a probe, not a film",
-     "keys": [
-      "eye",
-      "probe",
-      "film"
-     ],
-     "need": 3,
-     "q": "the surface is cavitated"
+     "q": "the surface is cavitated",
+     "minWords": 2,
+     "rows": 2,
+     "model": "an eye and a probe, not a film"
     },
     {
-     "accept": "a note that superimposed surfaces cannot be excluded",
-     "keys": [
-      "note",
-      "superimposed",
-      "surfaces",
-      "cannot",
-      "excluded"
-     ],
-     "need": 5,
-     "q": "no caries anywhere"
+     "q": "no caries anywhere",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a note that superimposed surfaces cannot be excluded"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

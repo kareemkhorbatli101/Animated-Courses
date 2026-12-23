@@ -142,63 +142,43 @@ DENT.page("u2-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 2 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  How many people chart?  (two)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "who calls and who writes",
-     "keys": [
-      "calls",
-      "writes"
-     ],
-     "need": 2,
-     "q": "What is agreed before you begin?"
+     "q": "What is agreed before you begin?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "who calls and who writes"
     },
     {
-     "accept": "quadrant, tooth, finding",
-     "keys": [
-      "quadrant",
-      "tooth",
-      "finding"
-     ],
-     "need": 3,
-     "q": "In what order is each entry called?"
+     "q": "In what order is each entry called?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "quadrant, tooth, finding"
     },
     {
-     "accept": "six and seven sound alike, and the room is noisy",
-     "keys": [
-      "six",
-      "seven",
-      "sound",
-      "alike",
-      "room",
-      "noisy"
-     ],
-     "need": 6,
-     "q": "Why does the writer repeat it back?"
+     "q": "Why does the writer repeat it back?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "six and seven sound alike, and the room is noisy"
     },
     {
-     "accept": "the order they are numbered",
-     "keys": [
-      "order",
-      "numbered"
-     ],
-     "need": 2,
-     "q": "In what order are the quadrants worked?"
+     "q": "In what order are the quadrants worked?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the order they are numbered"
     },
     {
-     "accept": "reading the whole chart back",
-     "keys": [
-      "reading",
-      "whole",
-      "chart",
-      "back"
-     ],
-     "need": 4,
-     "q": "What is the second check?"
+     "q": "What is the second check?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "reading the whole chart back"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

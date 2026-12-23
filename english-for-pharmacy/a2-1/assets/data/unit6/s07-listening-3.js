@@ -255,33 +255,25 @@ PHRM.page("u6-s07", {
    "id": "c5",
    "ref": "6.3",
    "bookRef": "Unit 6 · 6.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the two missing details from the phone call.",
    "instruction": "Write the two missing details from the phone call.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "At four in the afternoon.",
-     "keys": [
-      "four",
-      "afternoon"
-     ],
-     "need": 1,
-     "q": "Write the time when Priya plans to call Mr. Byrne."
+     "q": "Write the time when Priya plans to call Mr. Byrne.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "At four in the afternoon."
     },
     {
-     "accept": "He has to skip the tablet. He takes no extra dose tonight.",
-     "keys": [
-      "skip",
-      "tablet",
-      "takes",
-      "extra",
-      "dose",
-      "tonight"
-     ],
-     "need": 3,
-     "q": "Write what Mr. Byrne has to do if it is nearly bedtime."
+     "q": "Write what Mr. Byrne has to do if it is nearly bedtime.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "He has to skip the tablet. He takes no extra dose tonight."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

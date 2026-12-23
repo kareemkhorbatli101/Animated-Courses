@@ -432,49 +432,31 @@ PHRM2.page("u7-s10", {
    "id": "c8",
    "ref": "9.4",
    "bookRef": "Unit 7 · 9.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the three empty cells in the evidence table.",
    "instruction": "Complete the three empty cells in the evidence table.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "A randomized, double-blind, placebo-controlled clinical trial.",
-     "keys": [
-      "randomized",
-      "double-blind",
-      "placebo-controlled",
-      "clinical",
-      "trial"
-     ],
-     "need": 3,
-     "q": "Row A, column 'Type of evidence': complete the cell for the primary study."
+     "q": "Row A, column 'Type of evidence': complete the cell for the primary study.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "A randomized, double-blind, placebo-controlled clinical trial."
     },
     {
-     "accept": "It reports that 41% of a daily-dose group had nausea, but confounding bias may explain part of the difference.",
-     "keys": [
-      "reports",
-      "daily-dose",
-      "group",
-      "nausea",
-      "confounding",
-      "bias"
-     ],
-     "need": 3,
-     "q": "Row B, column 'What it can tell you': complete the cell for the 2021 cohort study."
+     "q": "Row B, column 'What it can tell you': complete the cell for the 2021 cohort study.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "It reports that 41% of a daily-dose group had nausea, but confounding bias may explain part of the difference."
     },
     {
-     "accept": "Daily ferrous sulfate is still first-line and remains the standard of care for this indication.",
-     "keys": [
-      "Daily",
-      "ferrous",
-      "sulfate",
-      "still",
-      "first-line",
-      "remains"
-     ],
-     "need": 3,
-     "q": "Row C, column 'Status in practice': complete the cell for the formulary guideline."
+     "q": "Row C, column 'Status in practice': complete the cell for the formulary guideline.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Daily ferrous sulfate is still first-line and remains the standard of care for this indication."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",
@@ -509,37 +491,25 @@ PHRM2.page("u7-s10", {
    "id": "c10",
    "ref": "9.5",
    "bookRef": "Unit 7 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two short answers that combine sentences to test a claim.",
    "instruction": "Write two short answers that combine sentences to test a claim.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Model answer: the trial measured hemoglobin against a placebo and not against daily dosing, and the difference was not statistically significant, so the headline goes further than the evidence base allows.",
-     "keys": [
-      "Model",
-      "answer",
-      "trial",
-      "measured",
-      "hemoglobin",
-      "against"
-     ],
-     "need": 3,
-     "q": "A news headline says 'Iron works better every other day, study finds.' Write one sentence that combines the Results and the Conclusions to test the claim."
+     "q": "A news headline says 'Iron works better every other day, study finds.' Write one sentence that combines the Results and the Conclusions to test the claim.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: the trial measured hemoglobin against a placebo and not against daily dosing, and the difference was not statistically significant, so the headline goes further than the evidence base allows."
     },
     {
-     "accept": "Model answer: taking iron every other day may upset your stomach less, but the evidence is not strong enough yet to say it works better, so we will follow the guideline for now.",
-     "keys": [
-      "Model",
-      "answer",
-      "taking",
-      "iron",
-      "every",
-      "other"
-     ],
-     "need": 3,
-     "q": "Write the one sentence you would say to a patient in plain language, using the word 'may'."
+     "q": "Write the one sentence you would say to a patient in plain language, using the word 'may'.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model answer: taking iron every other day may upset your stomach less, but the evidence is not strong enough yet to say it works better, so we will follow the guideline for now."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

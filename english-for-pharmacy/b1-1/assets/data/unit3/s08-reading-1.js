@@ -580,30 +580,25 @@ PHRM2.page("u3-s08", {
    "id": "c10",
    "ref": "7.5",
    "bookRef": "Unit 3 · 7.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and write short answers to the two questions.",
    "instruction": "Read and write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "out of ten (Score the discomfort out of ten).",
-     "keys": [
-      "Score",
-      "discomfort"
-     ],
-     "need": 1,
-     "q": "Find the exact phrase the form uses for the discomfort score and write it."
+     "q": "Find the exact phrase the form uses for the discomfort score and write it.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "out of ten (Score the discomfort out of ten)."
     },
     {
-     "accept": "Call 911 straight away.",
-     "keys": [
-      "Call",
-      "straight",
-      "away"
-     ],
-     "need": 1,
-     "q": "A patient's tongue is swollen and they are wheezing. What does the form tell them to do, and how quickly?"
+     "q": "A patient's tongue is swollen and they are wheezing. What does the form tell them to do, and how quickly?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Call 911 straight away."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

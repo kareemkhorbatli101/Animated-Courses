@@ -132,90 +132,73 @@ DENT.page("u1-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 1 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer with a number or a few words.",
    "instruction": "Example:  What time does the practice open?  (half past eight)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the day before",
-     "keys": [
-      "day",
-      "before"
-     ],
-     "need": 2,
-     "q": "When should you telephone if you cannot come?"
+     "q": "When should you telephone if you cannot come?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the day before"
     },
     {
-     "accept": "name and date of birth",
-     "keys": [
-      "name",
-      "date",
-      "birth"
-     ],
-     "need": 3,
-     "q": "What two things do you say at the desk?"
+     "q": "What two things do you say at the desk?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "name and date of birth"
     },
     {
-     "accept": "before ten",
-     "keys": [
-      "before",
-      "ten"
-     ],
-     "need": 2,
-     "q": "When do you telephone for an emergency?"
+     "q": "When do you telephone for an emergency?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "before ten"
     },
     {
-     "accept": "the dentist",
-     "q": "Who telephones you back?"
+     "q": "Who telephones you back?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the dentist"
     },
     {
-     "accept": "at the end of the day",
-     "keys": [
-      "end",
-      "day"
-     ],
-     "need": 2,
-     "q": "When does the dentist telephone?"
+     "q": "When does the dentist telephone?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "at the end of the day"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 1 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Why does the practice do this? Answer in a few words.",
    "instruction": "Example:  Why does the desk ask for the date of birth?  (two people can have the same name)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "so somebody else can have the time",
-     "keys": [
-      "so",
-      "somebody",
-      "else",
-      "can",
-      "have",
-      "time"
-     ],
-     "need": 6,
-     "q": "Why telephone the day before?"
+     "q": "Why telephone the day before?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "so somebody else can have the time"
     },
     {
-     "accept": "for emergencies",
-     "q": "Why is a short time kept free?"
+     "q": "Why is a short time kept free?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "for emergencies"
     },
     {
-     "accept": "the next patient is already there",
-     "keys": [
-      "next",
-      "patient",
-      "already",
-      "there"
-     ],
-     "need": 4,
-     "q": "Why might a late patient not be seen?"
+     "q": "Why might a late patient not be seen?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the next patient is already there"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

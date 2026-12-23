@@ -502,32 +502,25 @@ PHRM.page("u5-s08", {
    "id": "c10",
    "ref": "7.5",
    "bookRef": "Unit 5 · 7.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the answers to the two questions.",
    "instruction": "Write the answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "48 tablets.",
-     "keys": [
-      "tablets"
-     ],
-     "need": 1,
-     "q": "Write the number of tablets in the twin pack."
+     "q": "Write the number of tablets in the twin pack.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "48 tablets."
     },
     {
-     "accept": "Claim: any of 'good value', 'this one is cheaper', 'gentle on the stomach'. Fact: any of '24 tablets', 'the active ingredient is the same as the original brand', 'sugar-free and dye-free', 'the extra strength ones are not for children'.",
-     "keys": [
-      "Claim",
-      "good",
-      "value'",
-      "cheaper'",
-      "gentle",
-      "stomach'"
-     ],
-     "need": 3,
-     "q": "Write one claim from the shelf-talker and one fact."
+     "q": "Write one claim from the shelf-talker and one fact.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Claim: any of 'good value', 'this one is cheaper', 'gentle on the stomach'. Fact: any of '24 tablets', 'the active ingredient is the same as the original brand', 'sugar-free and dye-free', 'the extra strength ones are not for children'."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

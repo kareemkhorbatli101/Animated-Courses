@@ -160,51 +160,43 @@ PHRM2.page("u2-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 2 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the odd phrase in each of the five groups: reason, continuing, si",
    "instruction": "Choose the odd phrase in each of the five groups: reason, continuing, side effects, frequency, finishing.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "1",
-     "keys": [
-      "1"
-     ],
-     "need": 1,
-     "q": "a) what it's for     b) how to take it     c) this is for     d) the reason for"
+     "q": "a) what it's for     b) how to take it     c) this is for     d) the reason for",
+     "minWords": 1,
+     "rows": 2,
+     "model": "1"
     },
     {
-     "accept": "2",
-     "keys": [
-      "2"
-     ],
-     "need": 1,
-     "q": "a) come off     b) keep taking     c) carry on taking     d) complete the course"
+     "q": "a) come off     b) keep taking     c) carry on taking     d) complete the course",
+     "minWords": 1,
+     "rows": 2,
+     "model": "2"
     },
     {
-     "accept": "3",
-     "keys": [
-      "3"
-     ],
-     "need": 1,
-     "q": "a) being sick     b) the runs     c) itchy skin     d) the first few days"
+     "q": "a) being sick     b) the runs     c) itchy skin     d) the first few days",
+     "minWords": 1,
+     "rows": 2,
+     "model": "3"
     },
     {
-     "accept": "4",
-     "keys": [
-      "4"
-     ],
-     "need": 1,
-     "q": "a) most people     b) a few people     c) hardly ever     d) in most cases"
+     "q": "a) most people     b) a few people     c) hardly ever     d) in most cases",
+     "minWords": 1,
+     "rows": 2,
+     "model": "4"
     },
     {
-     "accept": "5",
-     "keys": [
-      "5"
-     ],
-     "need": 1,
-     "q": "a) the full course     b) finish the pack     c) the last few tablets     d) step it down"
+     "q": "a) the full course     b) finish the pack     c) the last few tablets     d) step it down",
+     "minWords": 1,
+     "rows": 2,
+     "model": "5"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -293,56 +285,37 @@ PHRM2.page("u2-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 2 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the four sentences.",
    "instruction": "Correct the mistake in each of the four sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "You should take it after food.",
-     "keys": [
-      "take",
-      "after",
-      "food"
-     ],
-     "need": 1,
-     "q": "You should to take it after food."
+     "q": "You should to take it after food.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "You should take it after food."
     },
     {
-     "accept": "You'll need to finish the pack, even the last few tablets.",
-     "keys": [
-      "You'll",
-      "need",
-      "finish",
-      "pack",
-      "even",
-      "last"
-     ],
-     "need": 3,
-     "q": "You'll needs to finish the pack, even the last few tablets."
+     "q": "You'll needs to finish the pack, even the last few tablets.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "You'll need to finish the pack, even the last few tablets."
     },
     {
-     "accept": "Does that make sense?",
-     "keys": [
-      "make",
-      "sense"
-     ],
-     "need": 1,
-     "q": "Does that make sense, doesn't it?"
+     "q": "Does that make sense, doesn't it?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Does that make sense?"
     },
     {
-     "accept": "Just read the leaflet before your first dose, OK?",
-     "keys": [
-      "Just",
-      "read",
-      "leaflet",
-      "before",
-      "first",
-      "dose"
-     ],
-     "need": 3,
-     "q": "Just to read the leaflet before your first dose, OK?"
+     "q": "Just to read the leaflet before your first dose, OK?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Just read the leaflet before your first dose, OK?"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

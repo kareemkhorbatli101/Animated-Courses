@@ -315,100 +315,79 @@ DENT.page("u4-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 4 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and answer in your own words.",
    "instruction": "Example:  Which quadrant had Daniel examined?  (the upper left) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the left-hand side as he looked at it",
-     "keys": [
-      "left-hand",
-      "side",
-      "looked"
-     ],
-     "need": 3,
-     "q": "How did Daniel first describe the surface?"
+     "q": "How did Daniel first describe the surface?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "the left-hand side as he looked at it"
     },
     {
-     "accept": "where the observer stands",
-     "keys": [
-      "observer",
-      "stands"
-     ],
-     "need": 2,
-     "q": "What does that description depend on?"
+     "q": "What does that description depend on?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "where the observer stands"
     },
     {
-     "accept": "mesial",
-     "q": "Which term was correct?"
+     "q": "Which term was correct?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "mesial"
     },
     {
-     "accept": "the contact point",
-     "keys": [
-      "contact",
-      "point"
-     ],
-     "need": 2,
-     "q": "What is the place where two teeth touch called?"
+     "q": "What is the place where two teeth touch called?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the contact point"
     },
     {
-     "accept": "of quadrants",
-     "q": "When may left and right be used?"
+     "q": "When may left and right be used?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "of quadrants"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 4 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each of Daniel’s answers as Dr Nilsen would have him say it.",
    "instruction": "Example:  “On the left-hand side of it.”  (on the mesial surface)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "on the surface nearest the midline",
-     "keys": [
-      "surface",
-      "nearest",
-      "midline"
-     ],
-     "need": 3,
-     "q": "“On the side nearest the front of the mouth.”"
+     "q": "“On the side nearest the front of the mouth.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "on the surface nearest the midline"
     },
     {
-     "accept": "at the contact point",
-     "keys": [
-      "contact",
-      "point"
-     ],
-     "need": 2,
-     "q": "“Where it touches the second premolar.”"
+     "q": "“Where it touches the second premolar.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "at the contact point"
     },
     {
-     "accept": "a lesion on the upper left six",
-     "keys": [
-      "lesion",
-      "upper",
-      "left",
-      "six"
-     ],
-     "need": 4,
-     "q": "“A lesion on the back tooth.”"
+     "q": "“A lesion on the back tooth.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a lesion on the upper left six"
     },
     {
-     "accept": "the examination was sound but the reference point was wrong",
-     "keys": [
-      "examination",
-      "sound",
-      "but",
-      "reference",
-      "point",
-      "wrong"
-     ],
-     "need": 6,
-     "q": "“I saw the right thing.”"
+     "q": "“I saw the right thing.”",
+     "minWords": 3,
+     "rows": 2,
+     "model": "the examination was sound but the reference point was wrong"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

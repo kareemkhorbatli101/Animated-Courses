@@ -153,69 +153,47 @@ DENT.page("u9-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 9 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Turn each sentence about the child into one spoken to the child.",
    "instruction": "Ask the child something the child can answer. (0 is done for you: Is she a good patient?   (How old are you?))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Which tooth is the wobbly one?",
-     "keys": [
-      "Which",
-      "tooth",
-      "wobbly",
-      "one"
-     ],
-     "need": 4,
-     "q": "Has she got any wobbly teeth?"
+     "q": "Has she got any wobbly teeth?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Which tooth is the wobbly one?"
     },
     {
-     "accept": "I am going to show you this first.",
-     "keys": [
-      "going",
-      "show",
-      "first"
-     ],
-     "need": 3,
-     "q": "Tell her it will not hurt."
+     "q": "Tell her it will not hurt.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I am going to show you this first."
     },
     {
-     "accept": "You can choose: this chair or that one.",
-     "keys": [
-      "can",
-      "choose",
-      "chair",
-      "one"
-     ],
-     "need": 4,
-     "q": "She can sit in the chair now."
+     "q": "She can sit in the chair now.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "You can choose: this chair or that one."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 9 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each line. Write the right word.",
    "instruction": "Example:  I am going to showing you this.  →  show",
-   "items": [
-    {
-     "accept": "touch",
-     "q": "You can to touch it."
-    },
-    {
-     "accept": "move",
-     "q": "That was brave. You did not moved at all."
-    },
-    {
-     "accept": "sit",
-     "q": "Could you to sit where she can see you?"
-    },
-    {
-     "accept": "game",
-     "q": "We are going to play a counting games."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> You can to touch it. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> That was brave. You did not moved at all. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Could you to sit where she can see you? <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> We are going to play a counting games. <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "touch",
+    "2": "move",
+    "3": "sit",
+    "4": "game"
+   }
   }
  ]
 });

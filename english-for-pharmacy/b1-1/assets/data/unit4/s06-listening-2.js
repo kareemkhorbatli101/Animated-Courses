@@ -323,31 +323,25 @@ PHRM2.page("u4-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 4 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write the two short answers in full sentences.",
    "instruction": "Write the two short answers in full sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "It increases the bleeding risk.",
-     "keys": [
-      "increases",
-      "bleeding",
-      "risk"
-     ],
-     "need": 1,
-     "q": "Write one reason why the NSAID is contraindicated for a patient with a stomach ulcer."
+     "q": "Write one reason why the NSAID is contraindicated for a patient with a stomach ulcer.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "It increases the bleeding risk."
     },
     {
-     "accept": "A blood test and a check-up.",
-     "keys": [
-      "blood",
-      "test",
-      "check-up"
-     ],
-     "need": 1,
-     "q": "Write what Tomas should arrange after the conversation."
+     "q": "Write what Tomas should arrange after the conversation.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "A blood test and a check-up."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

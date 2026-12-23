@@ -302,36 +302,25 @@ PHRM.page("u6-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 6 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write short answers for the last two questions.",
    "instruction": "Listen and write short answers for the last two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "At noon for the other tablets. With breakfast and with dinner for the new medicine.",
-     "keys": [
-      "noon",
-      "other",
-      "tablets",
-      "breakfast",
-      "dinner",
-      "medicine"
-     ],
-     "need": 3,
-     "q": "Mrs. Thompson takes her other tablets at one time. She takes the new medicine at two times. Write all three times."
+     "q": "Mrs. Thompson takes her other tablets at one time. She takes the new medicine at two times. Write all three times.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "At noon for the other tablets. With breakfast and with dinner for the new medicine."
     },
     {
-     "accept": "She must avoid grapefruit juice. Milk is fine.",
-     "keys": [
-      "avoid",
-      "grapefruit",
-      "juice",
-      "Milk",
-      "fine"
-     ],
-     "need": 3,
-     "q": "Write one drink Mrs. Thompson must avoid. Write one drink that is fine."
+     "q": "Write one drink Mrs. Thompson must avoid. Write one drink that is fine.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "She must avoid grapefruit juice. Milk is fine."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

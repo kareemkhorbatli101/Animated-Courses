@@ -438,24 +438,19 @@ PHRM2.page("u6-s10", {
    "id": "c10",
    "ref": "9.5",
    "bookRef": "Unit 6 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and apply the scanning strategy box, then write two sentences about",
    "instruction": "Read and apply the scanning strategy box, then write two sentences about changes.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The antibiotic was changed from an IV form to an oral form at the ward round on March 5, because his temperature had settled. His usual metformin 500 mg twice daily had been omitted for four days in hospital, and subsequently it was restarted on the discharge prescription.",
-     "keys": [
-      "antibiotic",
-      "changed",
-      "form",
-      "oral",
-      "ward",
-      "round"
-     ],
-     "need": 3,
-     "q": "Write two sentences: one about the antibiotic and one about the metformin."
+     "q": "Write two sentences: one about the antibiotic and one about the metformin.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The antibiotic was changed from an IV form to an oral form at the ward round on March 5, because his temperature had settled. His usual metformin 500 mg twice daily had been omitted for four days in hospital, and subsequently it was restarted on the discharge prescription."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c11",

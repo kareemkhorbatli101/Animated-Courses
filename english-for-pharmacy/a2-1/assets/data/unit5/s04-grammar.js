@@ -223,77 +223,49 @@ PHRM.page("u5-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 5 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in these six sentences about comparatives, superlati",
    "instruction": "Correct the mistake in these six sentences about comparatives, superlatives, too and enough.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "This sunscreen is milder than that one.",
-     "keys": [
-      "sunscreen",
-      "milder",
-      "than"
-     ],
-     "need": 1,
-     "q": "This sunscreen is mild than that one."
+     "q": "This sunscreen is mild than that one.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "This sunscreen is milder than that one."
     },
     {
-     "accept": "The value pack is cheaper than the twin pack.",
-     "keys": [
-      "value",
-      "pack",
-      "cheaper",
-      "than",
-      "twin"
-     ],
-     "need": 3,
-     "q": "The value pack is more cheap than the twin pack."
+     "q": "The value pack is more cheap than the twin pack.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The value pack is cheaper than the twin pack."
     },
     {
-     "accept": "This antacid is not as gentle as that one.",
-     "keys": [
-      "antacid",
-      "gentle"
-     ],
-     "need": 1,
-     "q": "This antacid is not as gentle that one."
+     "q": "This antacid is not as gentle that one.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "This antacid is not as gentle as that one."
     },
     {
-     "accept": "The maximum strength tablet is the strongest product here.",
-     "keys": [
-      "maximum",
-      "strength",
-      "tablet",
-      "strongest",
-      "product",
-      "here"
-     ],
-     "need": 3,
-     "q": "The maximum strength tablet is the strong product here."
+     "q": "The maximum strength tablet is the strong product here.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The maximum strength tablet is the strongest product here."
     },
     {
-     "accept": "The children's strength is not strong enough for an adult.",
-     "keys": [
-      "children's",
-      "strength",
-      "strong",
-      "enough",
-      "adult"
-     ],
-     "need": 3,
-     "q": "The children's strength is not enough strong for an adult."
+     "q": "The children's strength is not enough strong for an adult.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The children's strength is not strong enough for an adult."
     },
     {
-     "accept": "This one is more fast-acting of the two, and that one is not as long-lasting as this one.",
-     "keys": [
-      "more",
-      "fast-acting",
-      "long-lasting"
-     ],
-     "need": 1,
-     "q": "This one is the most fast-acting of the two, and that one is not as long-lasting as this."
+     "q": "This one is the most fast-acting of the two, and that one is not as long-lasting as this.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "This one is more fast-acting of the two, and that one is not as long-lasting as this one."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

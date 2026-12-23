@@ -340,24 +340,19 @@ PHRM.page("u5-s06", {
    "id": "c7",
    "ref": "5.4",
    "bookRef": "Unit 5 · 5.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write one reason for the patient's choice.",
    "instruction": "Write one reason for the patient's choice.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "It is cheaper, ninety-nine cents less, and the active ingredient is the same as the brand.",
-     "keys": [
-      "cheaper",
-      "ninety-nine",
-      "cents",
-      "less",
-      "active",
-      "ingredient"
-     ],
-     "need": 3,
-     "q": "Write one reason the patient chooses the own-brand product."
+     "q": "Write one reason the patient chooses the own-brand product.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "It is cheaper, ninety-nine cents less, and the active ingredient is the same as the brand."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

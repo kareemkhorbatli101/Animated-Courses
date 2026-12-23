@@ -208,70 +208,49 @@ PHRM.page("u4-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 4 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the six sentences about imperatives and s",
    "instruction": "Correct the mistake in each of the six sentences about imperatives and some/any/much/many.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Take two tablets with meals.",
-     "keys": [
-      "Take",
-      "tablets",
-      "meals"
-     ],
-     "need": 1,
-     "q": "Take two tablet with meals."
+     "q": "Take two tablet with meals.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Take two tablets with meals."
     },
     {
-     "accept": "How many tablets are in this box?",
-     "keys": [
-      "many",
-      "tablets"
-     ],
-     "need": 1,
-     "q": "How much tablets are in this box?"
+     "q": "How much tablets are in this box?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How many tablets are in this box?"
     },
     {
-     "accept": "Shake the bottle well.",
-     "keys": [
-      "Shake",
-      "bottle",
-      "well"
-     ],
-     "need": 1,
-     "q": "Shake well the bottle."
+     "q": "Shake well the bottle.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Shake the bottle well."
     },
     {
-     "accept": "Do not crush the tablet.",
-     "keys": [
-      "crush",
-      "tablet"
-     ],
-     "need": 1,
-     "q": "Do not crushing the tablet."
+     "q": "Do not crushing the tablet.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Do not crush the tablet."
     },
     {
-     "accept": "I do not have any sachets on the shelf.",
-     "keys": [
-      "sachets",
-      "shelf"
-     ],
-     "need": 1,
-     "q": "I do not have some sachets on the shelf."
+     "q": "I do not have some sachets on the shelf.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "I do not have any sachets on the shelf."
     },
     {
-     "accept": "Dana always writes the directions in big letters.",
-     "keys": [
-      "Dana",
-      "always",
-      "writes",
-      "directions",
-      "letters"
-     ],
-     "need": 3,
-     "q": "Dana writes always the directions in big letters."
+     "q": "Dana writes always the directions in big letters.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Dana always writes the directions in big letters."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

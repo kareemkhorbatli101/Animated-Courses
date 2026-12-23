@@ -83,76 +83,43 @@ PHRM.page("u6-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 6 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the case and answer the five questions about Mrs. Thompson's four medicines.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "She takes the antihistamine at bedtime, because it makes her drowsy.",
-     "keys": [
-      "takes",
-      "antihistamine",
-      "bedtime",
-      "because",
-      "makes",
-      "drowsy"
-     ],
-     "need": 3,
-     "q": "What time does Mrs. Thompson take the antihistamine, and why?"
+     "q": "What time does Mrs. Thompson take the antihistamine, and why?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "She takes the antihistamine at bedtime, because it makes her drowsy."
     },
     {
-     "accept": "She forgets doses, and she forgets the midday dose most. The pill organizer is empty because she does not fill it, and no one at home gives a reminder.",
-     "keys": [
-      "forgets",
-      "doses",
-      "midday",
-      "dose",
-      "most",
-      "pill"
-     ],
-     "need": 3,
-     "q": "What does Mrs. Thompson forget, and why is the pill organizer empty?"
+     "q": "What does Mrs. Thompson forget, and why is the pill organizer empty?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She forgets doses, and she forgets the midday dose most. The pill organizer is empty because she does not fill it, and no one at home gives a reminder."
     },
     {
-     "accept": "One defensible schedule: pain reliever at 6 in the morning, at noon, at 6 in the evening, and at midnight; cough preparation at 6 in the morning, at 2 in the afternoon, and at 10 in the evening; antacid after breakfast, after lunch, and after dinner; antihistamine at bedtime. Fill the pill organizer weekly, on the same day of the week, and set a phone reminder.",
-     "keys": [
-      "defensible",
-      "schedule",
-      "pain",
-      "reliever",
-      "morning",
-      "noon"
-     ],
-     "need": 3,
-     "q": "Put the four medicines in order on one daily schedule, and write the times."
+     "q": "Put the four medicines in order on one daily schedule, and write the times.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "One defensible schedule: pain reliever at 6 in the morning, at noon, at 6 in the evening, and at midnight; cough preparation at 6 in the morning, at 2 in the afternoon, and at 10 in the evening; antacid after breakfast, after lunch, and after dinner; antihistamine at bedtime. Fill the pill organizer weekly, on the same day of the week, and set a phone reminder."
     },
     {
-     "accept": "She should skip that dose and take the next dose at the normal time. She shouldn't take a double dose or an extra dose. If she is late and not sure, she should phone the pharmacy.",
-     "keys": [
-      "skip",
-      "dose",
-      "take",
-      "next",
-      "normal",
-      "time"
-     ],
-     "need": 3,
-     "q": "What should Mrs. Thompson do if she forgets the midday dose? What shouldn't she do?"
+     "q": "What should Mrs. Thompson do if she forgets the midday dose? What shouldn't she do?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She should skip that dose and take the next dose at the normal time. She shouldn't take a double dose or an extra dose. If she is late and not sure, she should phone the pharmacy."
     },
     {
-     "accept": "One schedule is easier to remember than four. The times match her meals and her bedtime. The drowsy antihistamine stays at night, so she does not lose sleep and she is safer in the daytime.",
-     "keys": [
-      "schedule",
-      "easier",
-      "remember",
-      "than",
-      "four",
-      "times"
-     ],
-     "need": 3,
-     "q": "Why is your schedule better than four separate times? Give two reasons."
+     "q": "Why is your schedule better than four separate times? Give two reasons.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "One schedule is easier to remember than four. The times match her meals and her bedtime. The drowsy antihistamine stays at night, so she does not lose sleep and she is safer in the daytime."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -202,76 +169,43 @@ PHRM.page("u6-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 6 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the case and answer the five questions about Nadia Rahman's fast.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "She fasts for her faith. She has no food and no drink from morning to evening for 30 days.",
-     "keys": [
-      "fasts",
-      "faith",
-      "food",
-      "drink",
-      "morning",
-      "evening"
-     ],
-     "need": 3,
-     "q": "What does Nadia do, and why does she do it?"
+     "q": "What does Nadia do, and why does she do it?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "She fasts for her faith. She has no food and no drink from morning to evening for 30 days."
     },
     {
-     "accept": "A pain reliever three times a day with meals, after breakfast, after lunch, and after dinner. An antacid at bedtime, with a full glass of water.",
-     "keys": [
-      "pain",
-      "reliever",
-      "three",
-      "times",
-      "meals",
-      "after"
-     ],
-     "need": 3,
-     "q": "Which two medicines does Nadia take, and when does she take them now?"
+     "q": "Which two medicines does Nadia take, and when does she take them now?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "A pain reliever three times a day with meals, after breakfast, after lunch, and after dinner. An antacid at bedtime, with a full glass of water."
     },
     {
-     "accept": "One defensible plan: pain reliever after the morning meal, before the fast starts, then after the evening meal, then at bedtime; antacid at bedtime; a full glass of water with each dose. The number of doses in 24 hours stays the same.",
-     "keys": [
-      "defensible",
-      "plan",
-      "pain",
-      "reliever",
-      "after",
-      "morning"
-     ],
-     "need": 3,
-     "q": "Write a new schedule for the 30 days, with a time for each dose."
+     "q": "Write a new schedule for the 30 days, with a time for each dose.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "One defensible plan: pain reliever after the morning meal, before the fast starts, then after the evening meal, then at bedtime; antacid at bedtime; a full glass of water with each dose. The number of doses in 24 hours stays the same."
     },
     {
-     "accept": "You shouldn't say: 'Take it in the daytime, it is fine.' You should say: 'I understand. Let us find times that work for you, and I will check with Dr. Alvarez.'",
-     "keys": [
-      "shouldn't",
-      "Take",
-      "daytime",
-      "fine",
-      "understand",
-      "find"
-     ],
-     "need": 3,
-     "q": "What shouldn't you say to Nadia? Write one sentence you shouldn't say, and one sentence you should say."
+     "q": "What shouldn't you say to Nadia? Write one sentence you shouldn't say, and one sentence you should say.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "You shouldn't say: 'Take it in the daytime, it is fine.' You should say: 'I understand. Let us find times that work for you, and I will check with Dr. Alvarez.'"
     },
     {
-     "accept": "Dr. Alvarez, her family physician, or her obstetrician, because she is pregnant and a schedule change needs their approval.",
-     "keys": [
-      "Alvarez",
-      "family",
-      "physician",
-      "obstetrician",
-      "because",
-      "pregnant"
-     ],
-     "need": 3,
-     "q": "Who do you ask before you change the schedule, and why?"
+     "q": "Who do you ask before you change the schedule, and why?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Dr. Alvarez, her family physician, or her obstetrician, because she is pregnant and a schedule change needs their approval."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

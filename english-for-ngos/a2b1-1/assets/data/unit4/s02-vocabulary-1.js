@@ -218,36 +218,25 @@ NGOC.page("u4-s02", {
    "id": "c5",
    "ref": "P1.9",
    "bookRef": "Unit 4 · P1.9",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: NGO Skills in Context - Fact Questions",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Technical skills are specific knowledge; soft skills are personal abilities",
-     "keys": [
-      "Technical",
-      "skills",
-      "specific",
-      "knowledge",
-      "soft",
-      "personal"
-     ],
-     "need": 3,
-     "q": "What is the difference between technical skills and soft skills?"
+     "q": "What is the difference between technical skills and soft skills?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Technical skills are specific knowledge; soft skills are personal abilities"
     },
     {
-     "accept": "NGO workers explain programs so people understand and cooperate",
-     "keys": [
-      "workers",
-      "explain",
-      "programs",
-      "understand",
-      "cooperate"
-     ],
-     "need": 3,
-     "q": "Why is communication important in NGO work?"
+     "q": "Why is communication important in NGO work?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "NGO workers explain programs so people understand and cooperate"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

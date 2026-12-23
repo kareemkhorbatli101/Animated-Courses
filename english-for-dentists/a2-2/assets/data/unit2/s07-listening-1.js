@@ -294,46 +294,37 @@ DENT.page("u2-s07", {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 2 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "How did she tell you something mattered?",
    "instruction": "Four moments. Name what each one was doing. (0 is done for you: “This next slide is the dangerous one.”   (she warned you))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "she told you it is assessed",
-     "keys": [
-      "told",
-      "assessed"
-     ],
-     "need": 2,
-     "q": "“I will ask you this in the examination.”"
+     "q": "“I will ask you this in the examination.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she told you it is assessed"
     },
     {
-     "accept": "she ranked it",
-     "q": "“If you remember one sentence today.”"
+     "q": "“If you remember one sentence today.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "she ranked it"
     },
     {
-     "accept": "say which system you are using",
-     "keys": [
-      "say",
-      "which",
-      "system",
-      "using"
-     ],
-     "need": 4,
-     "q": "What is the one rule?"
+     "q": "What is the one rule?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "say which system you are using"
     },
     {
-     "accept": "it is a different tooth in each system",
-     "keys": [
-      "different",
-      "tooth",
-      "each",
-      "system"
-     ],
-     "need": 4,
-     "q": "Why is 11 dangerous?"
+     "q": "Why is 11 dangerous?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it is a different tooth in each system"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

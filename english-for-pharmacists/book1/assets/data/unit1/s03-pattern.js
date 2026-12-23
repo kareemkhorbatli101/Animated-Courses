@@ -34,57 +34,34 @@ EFP1.page("u1-s03", {
     "caption": "<b>F02 · Statement, or question?.</b> Left: the order of a statement with a question mark. Right: the helper word (do, does, is, has) moves in front of the person. The helper word is marked.",
     "wide": true
    },
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "You need a bag?",
-     "accept": [
-      "Do you need a bag?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "What she takes for the pain?",
-     "accept": [
-      "What does she take for the pain?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "He is taking anything for the pain?",
-     "accept": [
-      "Is he taking anything for the pain?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "How long he has the temperature?",
-     "accept": [
-      "How long has he had the temperature?",
-      "How long has he had a temperature?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "It is for you?",
-     "accept": [
-      "Is it for you?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Your son has other problems?",
-     "accept": [
-      "Does your son have other problems?",
-      "Does your son have any other problems?",
-      "Has your son got other problems?",
-      "Has your son got any other problems?"
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c2"
+   "id": "c2",
+   "text": "1. You need a bag? &nbsp;→&nbsp; [[1]]<br>2. What she takes for the pain? &nbsp;→&nbsp; [[2]]<br>3. He is taking anything for the pain? &nbsp;→&nbsp; [[3]]<br>4. How long he has the temperature? &nbsp;→&nbsp; [[4]]<br>5. It is for you? &nbsp;→&nbsp; [[5]]<br>6. Your son has other problems? &nbsp;→&nbsp; [[6]]",
+   "answers": {
+    "1": [
+     "Do you need a bag?"
+    ],
+    "2": [
+     "What does she take for the pain?"
+    ],
+    "3": [
+     "Is he taking anything for the pain?"
+    ],
+    "4": [
+     "How long has he had the temperature?",
+     "How long has he had a temperature?"
+    ],
+    "5": [
+     "Is it for you?"
+    ],
+    "6": [
+     "Does your son have other problems?",
+     "Does your son have any other problems?",
+     "Has your son got other problems?",
+     "Has your son got any other problems?"
+    ]
+   }
   },
   {
    "ref": "3.2",

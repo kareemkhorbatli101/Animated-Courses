@@ -323,36 +323,25 @@ PHRM2.page("u3-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 3 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write full answers to the two questions below.",
    "instruction": "Write full answers to the two questions below.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Real muscle weakness and dark urine.",
-     "keys": [
-      "Real",
-      "muscle",
-      "weakness",
-      "dark",
-      "urine"
-     ],
-     "need": 3,
-     "q": "Which two symptoms does Dr. Alvarez say mean the patient must be seen straight away?"
+     "q": "Which two symptoms does Dr. Alvarez say mean the patient must be seen straight away?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Real muscle weakness and dark urine."
     },
     {
-     "accept": "Her version: stop the atorvastatin today, blood work in two weeks, then restart at 10 milligrams at night. Correction: the statin is stopped, not restarted; there is no plan to restart it, and a different statin may be tried later at a lower dose.",
-     "keys": [
-      "version",
-      "stop",
-      "atorvastatin",
-      "today",
-      "blood",
-      "work"
-     ],
-     "need": 3,
-     "q": "The pharmacist reads the plan back with one mistake. Write her version, then write Dr. Alvarez's correction."
+     "q": "The pharmacist reads the plan back with one mistake. Write her version, then write Dr. Alvarez's correction.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Her version: stop the atorvastatin today, blood work in two weeks, then restart at 10 milligrams at night. Correction: the statin is stopped, not restarted; there is no plan to restart it, and a different statin may be tried later at a lower dose."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

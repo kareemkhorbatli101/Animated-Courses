@@ -66,37 +66,25 @@ NGOC.page("u6-s05", {
     "id": "c2q",
     "ref": "P2.17",
     "bookRef": "Unit 6 · P2.17",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "Real partners use language like \"together we decided\" showing shared decision-making. They use passive voice showing they value community input. They express gratitude making communities feel valued. Their language reveals respect even when discussing disagreements. Command language suggests top-down control while partnership language suggests equals working together. Listening to how people talk reveals whether partnerships are genuine or just words.",
-      "keys": [
-       "Real",
-       "partners",
-       "language",
-       "like",
-       "together",
-       "decided"
-      ],
-      "need": 3,
-      "q": "How does language reflect whether partnerships are genuine?"
+      "q": "How does language reflect whether partnerships are genuine?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Real partners use language like \"together we decided\" showing shared decision-making. They use passive voice showing they value community input. They express gratitude making communities feel valued. Their language reveals respect even when discussing disagreements. Command language suggests top-down control while partnership language suggests equals working together. Listening to how people talk reveals whether partnerships are genuine or just words."
      },
      {
-      "accept": "Real partners use respectful language like \"we understand your perspective\" showing they have listened. They acknowledge the other viewpoint as valid even if they see things differently. They work toward solutions saying \"let us find a way to address both concerns.\" They avoid language that dismisses or belittles. Respectful disagreement language maintains partnership even through conflicts.",
-      "keys": [
-       "Real",
-       "partners",
-       "respectful",
-       "language",
-       "like",
-       "understand"
-      ],
-      "need": 3,
-      "q": "What language do real partners use when they disagree?"
+      "q": "What language do real partners use when they disagree?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Real partners use respectful language like \"we understand your perspective\" showing they have listened. They acknowledge the other viewpoint as valid even if they see things differently. They work toward solutions saying \"let us find a way to address both concerns.\" They avoid language that dismisses or belittles. Respectful disagreement language maintains partnership even through conflicts."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {

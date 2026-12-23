@@ -286,46 +286,31 @@ PHRM.page("u9-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 9 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the three questions.",
    "instruction": "Write short answers to the three questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Who's calling? What is the date of birth? And what is the call about?",
-     "keys": [
-      "Who's",
-      "calling",
-      "date",
-      "birth",
-      "call"
-     ],
-     "need": 3,
-     "q": "Write the three questions the writer asks at the start of a call."
+     "q": "Write the three questions the writer asks at the start of a call.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Who's calling? What is the date of birth? And what is the call about?"
     },
     {
-     "accept": "The name, the number, and the reason.",
-     "keys": [
-      "name",
-      "number",
-      "reason"
-     ],
-     "need": 1,
-     "q": "What does the writer write on the message pad?"
+     "q": "What does the writer write on the message pad?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The name, the number, and the reason."
     },
     {
-     "accept": "Dana will call the patient back before lunch.",
-     "keys": [
-      "Dana",
-      "call",
-      "patient",
-      "back",
-      "before",
-      "lunch"
-     ],
-     "need": 3,
-     "q": "Who will call the patient back, and when?"
+     "q": "Who will call the patient back, and when?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Dana will call the patient back before lunch."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

@@ -58,37 +58,25 @@ NGOC.page("u4-s12", {
    "id": "c2",
    "ref": "P7.38",
    "bookRef": "Unit 4 · P7.38",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: NGO Worker Excellence in Syria",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Damaged facilities, conflict-related security risks, resource scarcity, and personal losses",
-     "keys": [
-      "Damaged",
-      "facilities",
-      "conflict-related",
-      "security",
-      "risks",
-      "resource"
-     ],
-     "need": 3,
-     "q": "What challenges do Syrian humanitarian workers face?"
+     "q": "What challenges do Syrian humanitarian workers face?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Damaged facilities, conflict-related security risks, resource scarcity, and personal losses"
     },
     {
-     "accept": "It enables culturally appropriate programming that communities trust and support",
-     "keys": [
-      "enables",
-      "culturally",
-      "appropriate",
-      "programming",
-      "communities",
-      "trust"
-     ],
-     "need": 3,
-     "q": "Why is local knowledge valuable in NGO work?"
+     "q": "Why is local knowledge valuable in NGO work?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "It enables culturally appropriate programming that communities trust and support"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",

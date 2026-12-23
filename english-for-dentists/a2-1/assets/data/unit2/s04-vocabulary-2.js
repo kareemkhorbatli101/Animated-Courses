@@ -62,68 +62,44 @@ DENT.page("u2-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 2 · 3.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Say these out loud, then write them.",
    "instruction": "Example:  Ask the patient to open.  (Can you open wide for me?) Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "model",
+   "questions": [
     {
-     "accept": "A little wider, thank you.",
-     "keys": [
-      "little",
-      "wider",
-      "thank"
-     ],
-     "need": 3,
-     "q": "Ask for a little more."
+     "q": "Ask for a little more.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "A little wider, thank you."
     },
     {
-     "accept": "I am going to use a small mirror.",
-     "keys": [
-      "going",
-      "use",
-      "small",
-      "mirror"
-     ],
-     "need": 4,
-     "q": "Say you are using a mirror."
+     "q": "Say you are using a mirror.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I am going to use a small mirror."
     },
     {
-     "accept": "You will feel some cold air now.",
-     "keys": [
-      "will",
-      "feel",
-      "some",
-      "cold",
-      "air",
-      "now"
-     ],
-     "need": 6,
-     "q": "Warn about cold air."
+     "q": "Warn about cold air.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "You will feel some cold air now."
     },
     {
-     "accept": "Would you like to rinse?",
-     "keys": [
-      "Would",
-      "like",
-      "rinse"
-     ],
-     "need": 3,
-     "q": "Offer water."
+     "q": "Offer water.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Would you like to rinse?"
     },
     {
-     "accept": "Thank you. You can sit up now.",
-     "keys": [
-      "Thank",
-      "can",
-      "sit",
-      "up",
-      "now"
-     ],
-     "need": 5,
-     "q": "End the examination."
+     "q": "End the examination.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Thank you. You can sit up now."
     }
    ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

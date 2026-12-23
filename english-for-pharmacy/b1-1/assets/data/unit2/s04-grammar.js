@@ -198,80 +198,49 @@ PHRM2.page("u2-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 2 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each of the six advice or checking-tag sentences.",
    "instruction": "Correct the mistake in each of the six advice or checking-tag sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Delete 'to': You should take this after food.",
-     "keys": [
-      "Delete",
-      "take",
-      "after",
-      "food"
-     ],
-     "need": 2,
-     "q": "You should to take this after food."
+     "q": "You should to take this after food.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Delete 'to': You should take this after food."
     },
     {
-     "accept": "Use the base form: Just take one tablet every morning.",
-     "keys": [
-      "base",
-      "form",
-      "Just",
-      "take",
-      "tablet",
-      "every"
-     ],
-     "need": 3,
-     "q": "Just takes one tablet every morning."
+     "q": "Just takes one tablet every morning.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Use the base form: Just take one tablet every morning."
     },
     {
-     "accept": "Use 'read': You'll need to read the leaflet first.",
-     "keys": [
-      "read'",
-      "You'll",
-      "need",
-      "read",
-      "leaflet",
-      "first"
-     ],
-     "need": 3,
-     "q": "You'll need to reading the leaflet first."
+     "q": "You'll need to reading the leaflet first.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Use 'read': You'll need to read the leaflet first."
     },
     {
-     "accept": "Use 'make': Does that make sense?",
-     "keys": [
-      "make'",
-      "make",
-      "sense"
-     ],
-     "need": 1,
-     "q": "Does that makes sense?"
+     "q": "Does that makes sense?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Use 'make': Does that make sense?"
     },
     {
-     "accept": "Use 'keep': Try to keep taking it every day.",
-     "keys": [
-      "keep'",
-      "keep",
-      "taking",
-      "every"
-     ],
-     "need": 2,
-     "q": "Try to keeping taking it every day."
+     "q": "Try to keeping taking it every day.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Use 'keep': Try to keep taking it every day."
     },
     {
-     "accept": "Use 'shouldn't': You shouldn't stop suddenly.",
-     "keys": [
-      "shouldn't'",
-      "shouldn't",
-      "stop",
-      "suddenly"
-     ],
-     "need": 2,
-     "q": "You should don't stop suddenly."
+     "q": "You should don't stop suddenly.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Use 'shouldn't': You shouldn't stop suddenly."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

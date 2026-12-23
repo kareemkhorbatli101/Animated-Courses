@@ -375,27 +375,25 @@ PHRM2.page("u10-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 10 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions below.",
    "instruction": "Write short answers to the two questions below.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "1",
-     "keys": [
-      "1"
-     ],
-     "need": 1,
-     "q": "Write the exact words Dana uses to correct the date."
+     "q": "Write the exact words Dana uses to correct the date.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "1"
     },
     {
-     "accept": "2",
-     "keys": [
-      "2"
-     ],
-     "need": 1,
-     "q": "Write one thing Priya offers to do before the deadline."
+     "q": "Write one thing Priya offers to do before the deadline.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "2"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

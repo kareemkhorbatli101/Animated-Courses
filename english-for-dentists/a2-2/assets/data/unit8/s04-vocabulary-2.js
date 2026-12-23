@@ -59,36 +59,20 @@ DENT.page("u8-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 8 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write S for slight, M for moderate and E for extensive.",
    "instruction": "Then say why the grade and not the pain decides which tooth is treated first. Say the sentence OUT LOUD first, then type what you said.",
-   "items": [
-    {
-     "accept": "E",
-     "q": "A tooth broken down to the gum."
-    },
-    {
-     "accept": "E",
-     "q": "Most of the crown destroyed, with the pulp involved."
-    },
-    {
-     "accept": "S",
-     "q": "A white spot on the buccal surface of an upper canine."
-    },
-    {
-     "accept": "M",
-     "q": "A cavitated lesion halfway through the dentine."
-    },
-    {
-     "accept": "S",
-     "q": "Demineralisation of enamel, with no cavitation."
-    },
-    {
-     "accept": "M",
-     "q": "A cavity that extends into dentine but not as far as the pulp."
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> A tooth broken down to the gum. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> Most of the crown destroyed, with the pulp involved. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> A white spot on the buccal surface of an upper canine. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> A cavitated lesion halfway through the dentine. <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> Demineralisation of enamel, with no cavitation. <span class=\"wc\">&rarr;</span> [[5]]<br><span class=\"qn\">6.</span> A cavity that extends into dentine but not as far as the pulp. <span class=\"wc\">&rarr;</span> [[6]]",
+   "answers": {
+    "1": "E",
+    "2": "E",
+    "3": "S",
+    "4": "M",
+    "5": "S",
+    "6": "M"
+   }
   }
  ]
 });

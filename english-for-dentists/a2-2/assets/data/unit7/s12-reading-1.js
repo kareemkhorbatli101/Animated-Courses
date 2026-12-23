@@ -164,105 +164,85 @@ DENT.page("u7-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 7 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How many tissues make up the periodontium?  (four)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "one to three millimetres",
-     "keys": [
-      "one",
-      "three",
-      "millimetres"
-     ],
-     "need": 3,
-     "q": "How deep is a healthy sulcus?"
+     "q": "How deep is a healthy sulcus?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "one to three millimetres"
     },
     {
-     "accept": "cementum and bone",
-     "keys": [
-      "cementum",
-      "bone"
-     ],
-     "need": 2,
-     "q": "What are the ligament fibres fixed into?"
+     "q": "What are the ligament fibres fixed into?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "cementum and bone"
     },
     {
-     "accept": "calculus",
-     "q": "What hardens from plaque?"
+     "q": "What hardens from plaque?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "calculus"
     },
     {
-     "accept": "whether attachment has been lost",
-     "keys": [
-      "whether",
-      "attachment",
-      "has",
-      "lost"
-     ],
-     "need": 4,
-     "q": "What is the clinical difference between the two conditions?"
+     "q": "What is the clinical difference between the two conditions?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "whether attachment has been lost"
     },
     {
-     "accept": "whether the pocket is deepening",
-     "keys": [
-      "whether",
-      "pocket",
-      "deepening"
-     ],
-     "need": 3,
-     "q": "What does one measurement not establish?"
+     "q": "What does one measurement not establish?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "whether the pocket is deepening"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 7 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in eight words or fewer.",
    "instruction": "Then say which of these your own textbook states differently.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — it is reversible",
-     "keys": [
-      "false",
-      "—",
-      "reversible"
-     ],
-     "need": 3,
-     "q": "Gingivitis is not reversible."
+     "q": "Gingivitis is not reversible.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "false — it is reversible"
     },
     {
-     "accept": "true",
-     "q": "A healthy sulcus measures one to three millimetres."
+     "q": "A healthy sulcus measures one to three millimetres.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — it is loss of attachment",
-     "keys": [
-      "false",
-      "—",
-      "loss",
-      "attachment"
-     ],
-     "need": 4,
-     "q": "The difference between the two conditions is how much it bleeds."
+     "q": "The difference between the two conditions is how much it bleeds.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it is loss of attachment"
     },
     {
-     "accept": "false — it needs instruments",
-     "keys": [
-      "false",
-      "—",
-      "needs",
-      "instruments"
-     ],
-     "need": 4,
-     "q": "Calculus can be removed with a toothbrush."
+     "q": "Calculus can be removed with a toothbrush.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "false — it needs instruments"
     },
     {
-     "accept": "true",
-     "q": "Treatment can arrest periodontitis."
+     "q": "Treatment can arrest periodontitis.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

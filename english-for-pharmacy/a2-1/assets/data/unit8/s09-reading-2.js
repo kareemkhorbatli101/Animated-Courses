@@ -272,49 +272,31 @@ PHRM.page("u8-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 8 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write answers to the three questions in full sentences.",
    "instruction": "Write answers to the three questions in full sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "How much does it cost? How many days will I wait?",
-     "keys": [
-      "much",
-      "cost",
-      "many",
-      "days",
-      "wait"
-     ],
-     "need": 3,
-     "q": "Write the two questions that patients ask the writer every day."
+     "q": "Write the two questions that patients ask the writer every day.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "How much does it cost? How many days will I wait?"
     },
     {
-     "accept": "She writes an order form and she reorders it. Then she calls the patient.",
-     "keys": [
-      "writes",
-      "order",
-      "form",
-      "reorders",
-      "Then",
-      "calls"
-     ],
-     "need": 3,
-     "q": "Write one thing the writer does when a medicine is on back order."
+     "q": "Write one thing the writer does when a medicine is on back order.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "She writes an order form and she reorders it. Then she calls the patient."
     },
     {
-     "accept": "Model answer: She understands the patient. She is not angry, and she wants to help.",
-     "keys": [
-      "Model",
-      "answer",
-      "understands",
-      "patient",
-      "angry",
-      "wants"
-     ],
-     "need": 3,
-     "q": "How does the writer feel about the patient who was not happy? Write one sentence."
+     "q": "How does the writer feel about the patient who was not happy? Write one sentence.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Model answer: She understands the patient. She is not angry, and she wants to help."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

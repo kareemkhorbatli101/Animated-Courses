@@ -321,94 +321,79 @@ DENT.page("u7-s09", {
    "id": "c3",
    "ref": "5.3b",
    "bookRef": "Unit 7 · 5.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  Since when has it been bleeding?  (since this afternoon) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "no",
-     "q": "Is there any pain?"
+     "q": "Is there any pain?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "rinsing",
-     "q": "What had the patient been doing?"
+     "q": "What had the patient been doing?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "rinsing"
     },
     {
-     "accept": "clean gauze",
-     "keys": [
-      "clean",
-      "gauze"
-     ],
-     "need": 2,
-     "q": "What is she told to bite on?"
+     "q": "What is she told to bite on?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "clean gauze"
     },
     {
-     "accept": "twenty minutes",
-     "keys": [
-      "twenty",
-      "minutes"
-     ],
-     "need": 2,
-     "q": "For how long?"
+     "q": "For how long?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "twenty minutes"
     },
     {
-     "accept": "at ten",
-     "q": "When should she telephone again?"
+     "q": "When should she telephone again?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "at ten"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 7 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write what the dentist says in answer to each thing.",
    "instruction": "Example:  “I am sorry to telephone so late.”  (you are not late)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "bleeding without pain is usually simple",
-     "keys": [
-      "bleeding",
-      "without",
-      "pain",
-      "usually",
-      "simple"
-     ],
-     "need": 5,
-     "q": "“Is it bad?”"
+     "q": "“Is it bad?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "bleeding without pain is usually simple"
     },
     {
-     "accept": "rinsing keeps it going",
-     "keys": [
-      "rinsing",
-      "keeps",
-      "going"
-     ],
-     "need": 3,
-     "q": "“A few times. It tasted of blood.”"
+     "q": "“A few times. It tasted of blood.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "rinsing keeps it going"
     },
     {
-     "accept": "looking is what makes it start again",
-     "keys": [
-      "looking",
-      "makes",
-      "start",
-      "again"
-     ],
-     "need": 4,
-     "q": "“Twenty minutes without looking?”"
+     "q": "“Twenty minutes without looking?”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "looking is what makes it start again"
     },
     {
-     "accept": "telephone me anyway",
-     "keys": [
-      "telephone",
-      "me",
-      "anyway"
-     ],
-     "need": 3,
-     "q": "“And if it has?”"
+     "q": "“And if it has?”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "telephone me anyway"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

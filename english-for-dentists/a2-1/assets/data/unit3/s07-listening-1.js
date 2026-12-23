@@ -381,97 +381,79 @@ DENT.page("u3-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 3 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  When did it start?  (Friday) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "about a minute",
-     "keys": [
-      "about",
-      "minute"
-     ],
-     "need": 2,
-     "q": "How long does it hurt for?"
+     "q": "How long does it hurt for?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "about a minute"
     },
     {
-     "accept": "cold water",
-     "keys": [
-      "cold",
-      "water"
-     ],
-     "need": 2,
-     "q": "What makes it worse?"
+     "q": "What makes it worse?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "cold water"
     },
     {
-     "accept": "four",
-     "q": "How many painkillers?"
+     "q": "How many painkillers?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "four"
     },
     {
-     "accept": "the heart",
-     "q": "What is the other medicine for?"
+     "q": "What is the other medicine for?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the heart"
     },
     {
-     "accept": "on a card in his bag",
-     "keys": [
-      "card",
-      "his",
-      "bag"
-     ],
-     "need": 3,
-     "q": "Where is the name of the allergy?"
+     "q": "Where is the name of the allergy?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "on a card in his bag"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 3 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "After you listen, write what the dentist does next.",
    "instruction": "Example:  The patient says “a while ago”.  (ask for a day)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "ask for the box or the card",
-     "keys": [
-      "ask",
-      "box",
-      "card"
-     ],
-     "need": 3,
-     "q": "The patient does not know the medicine."
+     "q": "The patient does not know the medicine.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "ask for the box or the card"
     },
     {
-     "accept": "write the number down",
-     "keys": [
-      "write",
-      "number",
-      "down"
-     ],
-     "need": 3,
-     "q": "The patient says four painkillers."
+     "q": "The patient says four painkillers.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "write the number down"
     },
     {
-     "accept": "write it in red",
-     "keys": [
-      "write",
-      "red"
-     ],
-     "need": 2,
-     "q": "The patient names an allergy."
+     "q": "The patient names an allergy.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "write it in red"
     },
     {
-     "accept": "say it back, then look",
-     "keys": [
-      "say",
-      "back",
-      "then",
-      "look"
-     ],
-     "need": 4,
-     "q": "The history is finished."
+     "q": "The history is finished.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "say it back, then look"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

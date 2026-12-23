@@ -197,65 +197,49 @@ PHRM.page("u7-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 7 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in each number/unit phrase, question word, or each/e",
    "instruction": "Correct the mistake in each number/unit phrase, question word, or each/every sentence.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Take a 500 mg tablet.",
-     "keys": [
-      "Take",
-      "tablet"
-     ],
-     "need": 1,
-     "q": "Take a 500 mg tablets."
+     "q": "Take a 500 mg tablets.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Take a 500 mg tablet."
     },
     {
-     "accept": "The pack is a 20-tablet pack.",
-     "keys": [
-      "pack",
-      "tablet"
-     ],
-     "need": 1,
-     "q": "The pack is a 20-tablets pack."
+     "q": "The pack is a 20-tablets pack.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The pack is a 20-tablet pack."
     },
     {
-     "accept": "What is the Rx number?",
-     "keys": [
-      "number"
-     ],
-     "need": 1,
-     "q": "How many is the Rx number?"
+     "q": "How many is the Rx number?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "What is the Rx number?"
     },
     {
-     "accept": "How many refills left do you have?",
-     "keys": [
-      "many",
-      "refills",
-      "left"
-     ],
-     "need": 1,
-     "q": "How much refills left do you have?"
+     "q": "How much refills left do you have?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How many refills left do you have?"
     },
     {
-     "accept": "Mrs. Thompson's Rx is new.",
-     "keys": [
-      "Thompson's"
-     ],
-     "need": 1,
-     "q": "Mrs. Thompson Rx is new."
+     "q": "Mrs. Thompson Rx is new.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Mrs. Thompson's Rx is new."
     },
     {
-     "accept": "Every capsule is the same.",
-     "keys": [
-      "Every",
-      "capsule",
-      "same"
-     ],
-     "need": 1,
-     "q": "Every capsule are the same."
+     "q": "Every capsule are the same.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Every capsule is the same."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

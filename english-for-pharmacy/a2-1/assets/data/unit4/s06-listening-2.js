@@ -265,30 +265,25 @@ PHRM.page("u4-s06", {
    "id": "c5",
    "ref": "5.3",
    "bookRef": "Unit 4 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "In the morning, with meals, and at night.",
-     "keys": [
-      "morning",
-      "meals",
-      "night"
-     ],
-     "need": 1,
-     "q": "Write the three times of day for the dose."
+     "q": "Write the three times of day for the dose.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "In the morning, with meals, and at night."
     },
     {
-     "accept": "She shakes the bottle.",
-     "keys": [
-      "shakes",
-      "bottle"
-     ],
-     "need": 1,
-     "q": "What does Claire do to the bottle before each dose?"
+     "q": "What does Claire do to the bottle before each dose?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "She shakes the bottle."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

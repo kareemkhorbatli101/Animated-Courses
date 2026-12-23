@@ -341,37 +341,25 @@ PHRM2.page("u8-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 8 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions about the call.",
    "instruction": "Write short answers to the two questions about the call.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "She reads back every 24 hours by mistake; the correct frequency is every 48 hours.",
-     "keys": [
-      "reads",
-      "back",
-      "every",
-      "hours",
-      "mistake",
-      "correct"
-     ],
-     "need": 3,
-     "q": "Which frequency does the pharmacist read back by mistake, and which frequency is correct?"
+     "q": "Which frequency does the pharmacist read back by mistake, and which frequency is correct?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "She reads back every 24 hours by mistake; the correct frequency is every 48 hours."
     },
     {
-     "accept": "He asks whether the tablet is dispersible, because the patient has dysphagia and cannot swallow a whole tablet.",
-     "keys": [
-      "asks",
-      "whether",
-      "tablet",
-      "dispersible",
-      "because",
-      "patient"
-     ],
-     "need": 3,
-     "q": "What does the consultant ask about after the order is corrected, and why does it matter for this patient?"
+     "q": "What does the consultant ask about after the order is corrected, and why does it matter for this patient?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "He asks whether the tablet is dispersible, because the patient has dysphagia and cannot swallow a whole tablet."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

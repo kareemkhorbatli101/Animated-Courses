@@ -178,51 +178,43 @@ DENT.page("u7-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 7 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  How many reasons are there?  (four)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "three",
-     "q": "How many are yours to fix?"
+     "q": "How many are yours to fix?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "three"
     },
     {
-     "accept": "a complaint",
-     "q": "What does a patient think a call is?"
+     "q": "What does a patient think a call is?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a complaint"
     },
     {
-     "accept": "it was said out loud while they were numb",
-     "keys": [
-      "said",
-      "out",
-      "loud",
-      "while",
-      "numb"
-     ],
-     "need": 5,
-     "q": "Why can they not find the number?"
+     "q": "Why can they not find the number?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "it was said out loud while they were numb"
     },
     {
-     "accept": "before the patient leaves",
-     "keys": [
-      "before",
-      "patient",
-      "leaves"
-     ],
-     "need": 3,
-     "q": "When are the first three fixed?"
+     "q": "When are the first three fixed?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "before the patient leaves"
     },
     {
-     "accept": "you will not be making a fuss",
-     "keys": [
-      "will",
-      "making",
-      "fuss"
-     ],
-     "need": 3,
-     "q": "Which sentence do patients repeat to themselves?"
+     "q": "Which sentence do patients repeat to themselves?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "you will not be making a fuss"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

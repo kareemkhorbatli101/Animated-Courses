@@ -512,37 +512,25 @@ PHRM2.page("u8-s19", {
    "id": "c11",
    "ref": "17.5",
    "bookRef": "Unit 8 · 17.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Because an effervescent product needs a full glass of water, so it is not suitable for a patient with dysphagia.",
-     "keys": [
-      "Because",
-      "effervescent",
-      "product",
-      "needs",
-      "full",
-      "glass"
-     ],
-     "need": 3,
-     "q": "Why does the pharmacist mention the effervescent sachets?"
+     "q": "Why does the pharmacist mention the effervescent sachets?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because an effervescent product needs a full glass of water, so it is not suitable for a patient with dysphagia."
     },
     {
-     "accept": "The dose and the frequency stay the same; only the form changes.",
-     "keys": [
-      "dose",
-      "frequency",
-      "stay",
-      "same",
-      "only",
-      "form"
-     ],
-     "need": 3,
-     "q": "What stays the same when only the form changes?"
+     "q": "What stays the same when only the form changes?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The dose and the frequency stay the same; only the form changes."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c12",
@@ -717,37 +705,25 @@ PHRM2.page("u8-s19", {
    "id": "c15",
    "ref": "17.7",
    "bookRef": "Unit 8 · 17.7",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two short answers in your own words.",
    "instruction": "Write two short answers in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Any one correct pair: lactose for patients who are intolerant to lactose; a sulfite preservative for patients who are intolerant to sulfites; sorbitol for pediatric patients when the quantity is large.",
-     "keys": [
-      "correct",
-      "pair",
-      "lactose",
-      "patients",
-      "intolerant",
-      "sulfite"
-     ],
-     "need": 3,
-     "q": "Name one excipient in the guideline and the patients it can affect."
+     "q": "Name one excipient in the guideline and the patients it can affect.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Any one correct pair: lactose for patients who are intolerant to lactose; a sulfite preservative for patients who are intolerant to sulfites; sorbitol for pediatric patients when the quantity is large."
     },
     {
-     "accept": "Because the question prevents a near miss later, and it takes less time than a dose that has to be stopped.",
-     "keys": [
-      "Because",
-      "question",
-      "prevents",
-      "near",
-      "miss",
-      "later"
-     ],
-     "need": 3,
-     "q": "Why does the guideline say a two-minute question is worth asking?"
+     "q": "Why does the guideline say a two-minute question is worth asking?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because the question prevents a near miss later, and it takes less time than a dose that has to be stopped."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c16",

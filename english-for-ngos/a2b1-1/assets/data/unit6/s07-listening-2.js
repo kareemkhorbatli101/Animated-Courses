@@ -103,37 +103,25 @@ NGOC.page("u6-s07", {
     "id": "c2q",
     "ref": "P3.23",
     "bookRef": "Unit 6 · P3.23",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "The worker compares partnership building to building friendships. Both require time and consistency. You must spend time together, show up regularly not just when you need something, remember what people said, keep promises, and admit mistakes. Rushing prevents real relationships from developing. Learning about people deeply creates partnerships that can weather difficulties and challenges.",
-      "keys": [
-       "worker",
-       "compares",
-       "partnership",
-       "building",
-       "friendships",
-       "Both"
-      ],
-      "need": 3,
-      "q": "What does the first worker compare partnership building to?"
+      "q": "What does the first worker compare partnership building to?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The worker compares partnership building to building friendships. Both require time and consistency. You must spend time together, show up regularly not just when you need something, remember what people said, keep promises, and admit mistakes. Rushing prevents real relationships from developing. Learning about people deeply creates partnerships that can weather difficulties and challenges."
      },
      {
-      "accept": "The second worker recommends starting with small manageable projects where success is visible and quick. These build confidence and trust for larger work together. She also emphasizes celebrating successes together and naming them as community achievements. This builds community pride, ownership, and motivation for next phases. Small visible successes create momentum toward bigger sustainable partnerships.",
-      "keys": [
-       "second",
-       "worker",
-       "recommends",
-       "starting",
-       "small",
-       "manageable"
-      ],
-      "need": 3,
-      "q": "What strategy does the second worker recommend for building strong partnerships?"
+      "q": "What strategy does the second worker recommend for building strong partnerships?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The second worker recommends starting with small manageable projects where success is visible and quick. These build confidence and trust for larger work together. She also emphasizes celebrating successes together and naming them as community achievements. This builds community pride, ownership, and motivation for next phases. Small visible successes create momentum toward bigger sustainable partnerships."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   }
  ]

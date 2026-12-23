@@ -78,76 +78,43 @@ PHRM.page("u3-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 3 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Read and answer the five questions about the cough syrup.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "A bottle of cough syrup. He puts it on the counter and says 'I need this'.",
-     "keys": [
-      "bottle",
-      "cough",
-      "syrup",
-      "puts",
-      "counter",
-      "says"
-     ],
-     "need": 3,
-     "q": "What does Viktor want from the pharmacy?"
+     "q": "What does Viktor want from the pharmacy?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "A bottle of cough syrup. He puts it on the counter and says 'I need this'."
     },
     {
-     "accept": "It started three weeks ago and it has lasted three weeks. It is worse at night and better in the day.",
-     "keys": [
-      "started",
-      "three",
-      "weeks",
-      "lasted",
-      "worse",
-      "night"
-     ],
-     "need": 3,
-     "q": "When did the cough start, and how long does it last?"
+     "q": "When did the cough start, and how long does it last?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "It started three weeks ago and it has lasted three weeks. It is worse at night and better in the day."
     },
     {
-     "accept": "Because three weeks is too long for a cough syrup bought at the counter, and he is also hoarse and tired all day. Dana's own question - 'How long does the cough last?' - is the one that matters here.",
-     "keys": [
-      "Because",
-      "three",
-      "weeks",
-      "long",
-      "cough",
-      "syrup"
-     ],
-     "need": 3,
-     "q": "Why is selling the cough syrup a problem here?"
+     "q": "Why is selling the cough syrup a problem here?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because three weeks is too long for a cough syrup bought at the counter, and he is also hoarse and tired all day. Dana's own question - 'How long does the cough last?' - is the one that matters here."
     },
     {
-     "accept": "MODEL: 'I'm sorry you've had it for so long. A cough that lasts three weeks needs the pharmacist to look at it, so let me ask Dana to speak with you now.'",
-     "keys": [
-      "MODEL",
-      "sorry",
-      "you've",
-      "long",
-      "cough",
-      "lasts"
-     ],
-     "need": 3,
-     "q": "What do you say to Viktor? Write two or three sentences."
+     "q": "What do you say to Viktor? Write two or three sentences.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: 'I'm sorry you've had it for so long. A cough that lasts three weeks needs the pharmacist to look at it, so let me ask Dana to speak with you now.'"
     },
     {
-     "accept": "MODEL: 'I see your point, but the cough is three weeks old and he's hoarse, so we refer instead of selling. Let's ask Dana.'",
-     "keys": [
-      "MODEL",
-      "point",
-      "cough",
-      "three",
-      "weeks",
-      "he's"
-     ],
-     "need": 3,
-     "q": "Tomas wants to sell the syrup. What do you say to him, and why?"
+     "q": "Tomas wants to sell the syrup. What do you say to him, and why?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: 'I see your point, but the cough is three weeks old and he's hoarse, so we refer instead of selling. Let's ask Dana.'"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -182,72 +149,43 @@ PHRM.page("u3-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 3 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Read and answer the five questions about the baby.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Eight months old.",
-     "keys": [
-      "Eight",
-      "months"
-     ],
-     "need": 1,
-     "q": "How old is the baby?"
+     "q": "How old is the baby?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Eight months old."
     },
     {
-     "accept": "She wants a syrup for the fever. Her mother says she can give the baby half of her own tablet.",
-     "keys": [
-      "wants",
-      "syrup",
-      "fever",
-      "mother",
-      "says",
-      "give"
-     ],
-     "need": 3,
-     "q": "What does Claire want, and what does her mother say?"
+     "q": "What does Claire want, and what does her mother say?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She wants a syrup for the fever. Her mother says she can give the baby half of her own tablet."
     },
     {
-     "accept": "MODEL: how long the baby has been hot, and whether she has seen a doctor. The text says Priya 'needs to ask more questions' first.",
-     "keys": [
-      "MODEL",
-      "long",
-      "baby",
-      "whether",
-      "seen",
-      "doctor"
-     ],
-     "need": 3,
-     "q": "What two questions does Priya ask Claire first?"
+     "q": "What two questions does Priya ask Claire first?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: how long the baby has been hot, and whether she has seen a doctor. The text says Priya 'needs to ask more questions' first."
     },
     {
-     "accept": "MODEL: 'Please don't give her half of your tablet. An adult tablet is not a baby's dose.'",
-     "keys": [
-      "MODEL",
-      "don't",
-      "give",
-      "half",
-      "tablet",
-      "adult"
-     ],
-     "need": 3,
-     "q": "What do you say to Claire about the tablet?"
+     "q": "What do you say to Claire about the tablet?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "MODEL: 'Please don't give her half of your tablet. An adult tablet is not a baby's dose.'"
     },
     {
-     "accept": "MODEL: 'I understand you are worried. She is only eight months old and she is still hot, so she needs to see a doctor today. Can I check that this is clear - you'll take her to the doctor, and you won't give her your tablet?'",
-     "keys": [
-      "MODEL",
-      "understand",
-      "worried",
-      "only",
-      "eight",
-      "months"
-     ],
-     "need": 3,
-     "q": "Claire is worried and in a hurry. What do you say, and how do you check she understands?"
+     "q": "Claire is worried and in a hurry. What do you say, and how do you check she understands?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "MODEL: 'I understand you are worried. She is only eight months old and she is still hot, so she needs to see a doctor today. Can I check that this is clear - you'll take her to the doctor, and you won't give her your tablet?'"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

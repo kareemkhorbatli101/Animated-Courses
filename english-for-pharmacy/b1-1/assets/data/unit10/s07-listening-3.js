@@ -466,37 +466,25 @@ PHRM2.page("u10-s07", {
    "id": "c8",
    "ref": "6.4",
    "bookRef": "Unit 10 · 6.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two short answers about the handover conversation.",
    "instruction": "Write two short answers about the handover conversation.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "She asks him to confirm the date of the final check and to clarify who does that final check.",
-     "keys": [
-      "asks",
-      "confirm",
-      "date",
-      "final",
-      "check",
-      "clarify"
-     ],
-     "need": 3,
-     "q": "Which two things does Priya ask Luis to check with Dana?"
+     "q": "Which two things does Priya ask Luis to check with Dana?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She asks him to confirm the date of the final check and to clarify who does that final check."
     },
     {
-     "accept": "She will attach the handover checklist tonight; the shared folder already holds the tracker, the recipient list and the covering email with the subject line.",
-     "keys": [
-      "attach",
-      "handover",
-      "checklist",
-      "tonight",
-      "shared",
-      "folder"
-     ],
-     "need": 3,
-     "q": "What will Priya send tonight, and what is already in the shared folder?"
+     "q": "What will Priya send tonight, and what is already in the shared folder?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She will attach the handover checklist tonight; the shared folder already holds the tracker, the recipient list and the covering email with the subject line."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",

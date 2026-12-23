@@ -83,24 +83,19 @@ NGOC.page("u9-s07", {
     "id": "c2q",
     "ref": "P3.23",
     "bookRef": "Unit 9 · P3.23",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "First, they conducted community needs assessments and discovered health priorities differed from the original region. They adjusted program focus accordingly while maintaining core approach. Second, they worked with local government health office to align the program with existing health systems rather than creating parallel services. This made it easier for government to eventually support the program. The NGO learned that successful scaling required flexibility, respect for local context, and partnership rather than imposing identical program model everywhere. They also trained local staff to lead program changes rather than NGO staff making decisions from outside.",
-      "keys": [
-       "First",
-       "conducted",
-       "community",
-       "needs",
-       "assessments",
-       "discovered"
-      ],
-      "need": 3,
-      "q": "Describe two ways the NGO successfully adapted its program when scaling to a new region."
+      "q": "Describe two ways the NGO successfully adapted its program when scaling to a new region.",
+      "minWords": 6,
+      "rows": 3,
+      "model": "First, they conducted community needs assessments and discovered health priorities differed from the original region. They adjusted program focus accordingly while maintaining core approach. Second, they worked with local government health office to align the program with existing health systems rather than creating parallel services. This made it easier for government to eventually support the program. The NGO learned that successful scaling required flexibility, respect for local context, and partnership rather than imposing identical program model everywhere. They also trained local staff to lead program changes rather than NGO staff making decisions from outside."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   }
  ]

@@ -83,24 +83,19 @@ NGOC.page("u10-s07", {
     "id": "c2q",
     "ref": "P3.23",
     "bookRef": "Unit 10 · P3.23",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "Leaders credited success to: clear, focused goals that communities understood and supported; sustained effort over years rather than one-time campaign; multiple advocacy tools used simultaneously (media, lobbying, mobilization, evidence); strong community participation—communities drove campaign not NGOs; finding government champions who became advocates; combining pressure with negotiation and relationship-building; adapting strategy when initial approaches were not working; documenting successes to maintain momentum and attract media attention. They noted that they fell short in some goals they had set initially. Reasons included: some issues proved more difficult than anticipated; opposition was stronger than expected; political context changed unexpectedly; funding for campaign was insufficient; some coalition members withdrew reducing collective power. Leaders learned that advocacy requires long-term commitment. Quick victories are rare. Sustained engagement, flexibility to adapt, and willingness to celebrate partial progress matter more than all-or-nothing approach. They emphasized that advocating changes power relationships—powerful interests may resist—requiring realistic expectations and celebration of incremental progress toward larger goals.",
-      "keys": [
-       "Leaders",
-       "credited",
-       "success",
-       "clear",
-       "focused",
-       "goals"
-      ],
-      "need": 3,
-      "q": "How did the advocacy leaders describe what made their campaign successful versus where they fell short?"
+      "q": "How did the advocacy leaders describe what made their campaign successful versus where they fell short?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Leaders credited success to: clear, focused goals that communities understood and supported; sustained effort over years rather than one-time campaign; multiple advocacy tools used simultaneously (media, lobbying, mobilization, evidence); strong community participation—communities drove campaign not NGOs; finding government champions who became advocates; combining pressure with negotiation and relationship-building; adapting strategy when initial approaches were not working; documenting successes to maintain momentum and attract media attention. They noted that they fell short in some goals they had set initially. Reasons included: some issues proved more difficult than anticipated; opposition was stronger than expected; political context changed unexpectedly; funding for campaign was insufficient; some coalition members withdrew reducing collective power. Leaders learned that advocacy requires long-term commitment. Quick victories are rare. Sustained engagement, flexibility to adapt, and willingness to celebrate partial progress matter more than all-or-nothing approach. They emphasized that advocating changes power relationships—powerful interests may resist—requiring realistic expectations and celebration of incremental progress toward larger goals."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   }
  ]

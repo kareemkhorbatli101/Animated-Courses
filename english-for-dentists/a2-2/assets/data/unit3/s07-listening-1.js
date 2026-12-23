@@ -303,71 +303,60 @@ DENT.page("u3-s07", {
    "id": "c3",
    "ref": "5.1b",
    "bookRef": "Unit 3 · 5.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  In what order does she describe the layers?  (outside inwards) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it has no cells",
-     "keys": [
-      "has",
-      "cells"
-     ],
-     "need": 2,
-     "q": "Why can enamel not repair itself?"
+     "q": "Why can enamel not repair itself?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it has no cells"
     },
     {
-     "accept": "dentine",
-     "q": "What makes up most of the tooth by volume?"
+     "q": "What makes up most of the tooth by volume?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "dentine"
     },
     {
-     "accept": "the tubules in dentine",
-     "keys": [
-      "tubules",
-      "dentine"
-     ],
-     "need": 2,
-     "q": "Why does a patient feel cold water?"
+     "q": "Why does a patient feel cold water?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the tubules in dentine"
     },
     {
-     "accept": "the pulp",
-     "q": "Which tissue is living?"
+     "q": "Which tissue is living?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the pulp"
     },
     {
-     "accept": "cementum",
-     "q": "Which layer covers the root only?"
+     "q": "Which layer covers the root only?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "cementum"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 3 · 5.1c",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Match what the lecturer said with why she said it.",
    "instruction": "Example:  “Write the order. The detail can wait.”  —  she is telling you how to take notes",
-   "items": [
-    {
-     "accept": "c",
-     "q": "“Write the order. The detail can wait.”"
-    },
-    {
-     "accept": "d",
-     "q": "“A tissue with no cells cannot repair itself.”"
-    },
-    {
-     "accept": "b",
-     "q": "“Those tubules are why a patient feels cold water.”"
-    },
-    {
-     "accept": "a",
-     "q": "“They meet at the neck, and that join matters later.”"
-    },
-    {
-     "accept": "e",
-     "q": "“Next week we lose one of them.”"
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> “Write the order. The detail can wait.” <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> “A tissue with no cells cannot repair itself.” <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> “Those tubules are why a patient feels cold water.” <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> “They meet at the neck, and that join matters later.” <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> “Next week we lose one of them.” <span class=\"wc\">&rarr;</span> [[5]]",
+   "answers": {
+    "1": "c",
+    "2": "d",
+    "3": "b",
+    "4": "a",
+    "5": "e"
+   }
   }
  ]
 });

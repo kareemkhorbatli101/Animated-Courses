@@ -267,42 +267,31 @@ PHRM.page("u10-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 10 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the three questions about the diary.",
    "instruction": "Write short answers to the three questions about the diary.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The temperature log.",
-     "keys": [
-      "temperature"
-     ],
-     "need": 1,
-     "q": "What does Dana ask Priya to sign at handover?"
+     "q": "What does Dana ask Priya to sign at handover?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "The temperature log."
     },
     {
-     "accept": "Tomas has to go home early.",
-     "keys": [
-      "Tomas",
-      "home",
-      "early"
-     ],
-     "need": 1,
-     "q": "Why does Priya cover the late shift for Tomas?"
+     "q": "Why does Priya cover the late shift for Tomas?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Tomas has to go home early."
     },
     {
-     "accept": "She does not mind. She gets some overtime for the late shift.",
-     "keys": [
-      "mind",
-      "gets",
-      "some",
-      "overtime",
-      "late",
-      "shift"
-     ],
-     "need": 3,
-     "q": "How does Priya feel about the overtime? Why?"
+     "q": "How does Priya feel about the overtime? Why?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "She does not mind. She gets some overtime for the late shift."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

@@ -70,59 +70,36 @@ EFDOC1.page("u3-s03", {
    "bookRef": "Unit 3 · 3.2",
    "title": "In or on?",
    "instruction": "Each line has one mistake with a placing word. Write it correctly.",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "The pain is in the left side.",
-     "accept": [
-      "The pain is on the left side."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "It’s in the middle from the chest.",
-     "accept": [
-      "It’s in the middle of the chest.",
-      "It's in the middle of the chest.",
-      "It is in the middle of the chest."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "It hurts around of the belly button.",
-     "accept": [
-      "It hurts around the belly button."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "It’s on the both sides.",
-     "accept": [
-      "It’s on both sides.",
-      "It's on both sides.",
-      "It is on both sides."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "The pain is on the lower back.",
-     "accept": [
-      "The pain is in the lower back."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "It’s just below of the ribs.",
-     "accept": [
-      "It’s just below the ribs.",
-      "It's just below the ribs.",
-      "It is just below the ribs."
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c3"
+   "id": "c3",
+   "text": "1. The pain is in the left side. &nbsp;→&nbsp; [[1]]<br>2. It’s in the middle from the chest. &nbsp;→&nbsp; [[2]]<br>3. It hurts around of the belly button. &nbsp;→&nbsp; [[3]]<br>4. It’s on the both sides. &nbsp;→&nbsp; [[4]]<br>5. The pain is on the lower back. &nbsp;→&nbsp; [[5]]<br>6. It’s just below of the ribs. &nbsp;→&nbsp; [[6]]",
+   "answers": {
+    "1": [
+     "The pain is on the left side."
+    ],
+    "2": [
+     "It’s in the middle of the chest.",
+     "It's in the middle of the chest.",
+     "It is in the middle of the chest."
+    ],
+    "3": [
+     "It hurts around the belly button."
+    ],
+    "4": [
+     "It’s on both sides.",
+     "It's on both sides.",
+     "It is on both sides."
+    ],
+    "5": [
+     "The pain is in the lower back."
+    ],
+    "6": [
+     "It’s just below the ribs.",
+     "It's just below the ribs.",
+     "It is just below the ribs."
+    ]
+   }
   },
   {
    "ref": "3.3",

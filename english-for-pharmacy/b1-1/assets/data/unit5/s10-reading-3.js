@@ -388,64 +388,49 @@ PHRM2.page("u5-s10", {
    "id": "c8",
    "ref": "9.4",
    "bookRef": "Unit 5 · 9.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write two short answers in your own words.",
    "instruction": "Write two short answers in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Because a patient who chooses the goal is more likely to keep it, while a list of instructions is handed to the patient rather than agreed with them.",
-     "keys": [
-      "Because",
-      "patient",
-      "chooses",
-      "goal",
-      "more",
-      "likely"
-     ],
-     "need": 3,
-     "q": "Section 4 says to end with a goal the patient has chosen. In your own words, why does the procedure prefer that to a list of instructions?"
+     "q": "Section 4 says to end with a goal the patient has chosen. In your own words, why does the procedure prefer that to a list of instructions?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because a patient who chooses the goal is more likely to keep it, while a list of instructions is handed to the patient rather than agreed with them."
     },
     {
-     "accept": "It suggests that most patients who saw the demonstration went on using the pill box, so the demonstration works.",
-     "keys": [
-      "suggests",
-      "most",
-      "patients",
-      "demonstration",
-      "went",
-      "using"
-     ],
-     "need": 3,
-     "q": "Section 3 says that few patients have gone back to a loose bottle since March. In your own words, what does that suggest about the pill box demonstration?"
+     "q": "Section 3 says that few patients have gone back to a loose bottle since March. In your own words, what does that suggest about the pill box demonstration?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "It suggests that most patients who saw the demonstration went on using the pill box, so the demonstration works."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",
    "ref": "9.5",
    "bookRef": "Unit 5 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and complete the two strategy-box notes on scanning for headings an",
    "instruction": "Read and complete the two strategy-box notes on scanning for headings and signpost words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "What not to do",
-     "keys": [
-      "What",
-      "not"
-     ],
-     "need": 1,
-     "q": "Strategy note 1. Headings tell you what a section is for. Write the heading of the section that tells staff what to avoid."
+     "q": "Strategy note 1. Headings tell you what a section is for. Write the heading of the section that tells staff what to avoid.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "What not to do"
     },
     {
-     "accept": "Where",
-     "keys": [
-      "Where"
-     ],
-     "need": 1,
-     "q": "Strategy note 2. Signpost words map the text. Write the one word that opens the condition in section 3."
+     "q": "Strategy note 2. Signpost words map the text. Write the one word that opens the condition in section 3.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Where"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c10",

@@ -384,28 +384,25 @@ PHRM.page("u8-s07", {
    "id": "c7",
    "ref": "6.4",
    "bookRef": "Unit 8 · 6.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to these two questions.",
    "instruction": "Write short answers to these two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Thirty cents.",
-     "keys": [
-      "Thirty",
-      "cents"
-     ],
-     "need": 1,
-     "q": "What is the price difference for one bottle?"
+     "q": "What is the price difference for one bottle?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Thirty cents."
     },
     {
-     "accept": "Thursday, May 14 and Thursday, May 21.",
-     "keys": [
-      "Thursday"
-     ],
-     "need": 1,
-     "q": "Which two dates does the representative give?"
+     "q": "Which two dates does the representative give?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Thursday, May 14 and Thursday, May 21."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

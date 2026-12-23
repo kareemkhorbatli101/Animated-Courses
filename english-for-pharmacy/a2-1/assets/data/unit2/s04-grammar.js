@@ -205,66 +205,49 @@ PHRM.page("u2-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 2 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in the six sentences with possessives, have got, or ",
    "instruction": "Correct the mistake in the six sentences with possessives, have got, or question forms.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Her due date is in June.",
-     "keys": [
-      "date",
-      "June"
-     ],
-     "need": 1,
-     "q": "This is Nadia. His due date is in June."
+     "q": "This is Nadia. His due date is in June.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Her due date is in June."
     },
     {
-     "accept": "How old is your child?",
-     "keys": [
-      "child"
-     ],
-     "need": 1,
-     "q": "How old your child is?"
+     "q": "How old your child is?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How old is your child?"
     },
     {
-     "accept": "Claire has got two children.",
-     "keys": [
-      "Claire",
-      "children"
-     ],
-     "need": 1,
-     "q": "Claire have got two children."
+     "q": "Claire have got two children.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Claire has got two children."
     },
     {
-     "accept": "How much does he weigh?",
-     "keys": [
-      "much",
-      "weigh"
-     ],
-     "need": 1,
-     "q": "How much does he weights?"
+     "q": "How much does he weights?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How much does he weigh?"
     },
     {
-     "accept": "Your member number is on the card.",
-     "keys": [
-      "member",
-      "number",
-      "card"
-     ],
-     "need": 1,
-     "q": "You member number is on the card."
+     "q": "You member number is on the card.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Your member number is on the card."
     },
     {
-     "accept": "Each patient has a number.",
-     "keys": [
-      "Each",
-      "patient",
-      "number"
-     ],
-     "need": 1,
-     "q": "Each patients has a number."
+     "q": "Each patients has a number.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Each patient has a number."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

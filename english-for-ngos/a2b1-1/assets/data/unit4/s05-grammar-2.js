@@ -66,37 +66,25 @@ NGOC.page("u4-s05", {
     "id": "c2q",
     "ref": "P2.17",
     "bookRef": "Unit 4 · P2.17",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "Technical skills and soft skills. Technical skills are job-specific knowledge like medical procedures or organization. Soft skills include communication, leadership, and resilience. Both are equally important for effective NGO work.",
-      "keys": [
-       "Technical",
-       "skills",
-       "soft",
-       "job-specific",
-       "knowledge",
-       "like"
-      ],
-      "need": 3,
-      "q": "What two types of skills must NGO workers develop?"
+      "q": "What two types of skills must NGO workers develop?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Technical skills and soft skills. Technical skills are job-specific knowledge like medical procedures or organization. Soft skills include communication, leadership, and resilience. Both are equally important for effective NGO work."
      },
      {
-      "accept": "Resilience is developed through practice and handling challenges with team support. Workers learn by facing difficulties and learning from failures. Avoiding risks is not the goal; instead, workers learn to be brave and try new approaches with support.",
-      "keys": [
-       "Resilience",
-       "developed",
-       "through",
-       "practice",
-       "handling",
-       "challenges"
-      ],
-      "need": 3,
-      "q": "How do workers develop resilience according to the trainer?"
+      "q": "How do workers develop resilience according to the trainer?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Resilience is developed through practice and handling challenges with team support. Workers learn by facing difficulties and learning from failures. Avoiding risks is not the goal; instead, workers learn to be brave and try new approaches with support."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {

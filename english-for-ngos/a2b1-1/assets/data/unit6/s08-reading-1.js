@@ -88,37 +88,25 @@ NGOC.page("u6-s08", {
    "id": "c3",
    "ref": "P4.25",
    "bookRef": "Unit 6 · P4.25",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading - Models of Community Engagement",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Participation invites input but NGO keeps control; Partnership means shared decision-making as equals",
-     "keys": [
-      "Participation",
-      "invites",
-      "input",
-      "keeps",
-      "control",
-      "Partnership"
-     ],
-     "need": 3,
-     "q": "What is the main difference between the Participation Model and the Partnership Model?"
+     "q": "What is the main difference between the Participation Model and the Partnership Model?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Participation invites input but NGO keeps control; Partnership means shared decision-making as equals"
     },
     {
-     "accept": "Partnership and Community Leadership models create more lasting benefits and stronger communities",
-     "keys": [
-      "Partnership",
-      "Community",
-      "Leadership",
-      "models",
-      "create",
-      "more"
-     ],
-     "need": 3,
-     "q": "What does research show about different engagement models and lasting results?"
+     "q": "What does research show about different engagement models and lasting results?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Partnership and Community Leadership models create more lasting benefits and stronger communities"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

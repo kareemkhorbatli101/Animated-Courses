@@ -657,37 +657,25 @@ PHRM2.page("u6-s19", {
    "id": "c13",
    "ref": "17.6",
    "bookRef": "Unit 6 · 17.6",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers for the two questions about the audit report.",
    "instruction": "Write short answers for the two questions about the audit report.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Each take-home pack was checked against the MAR, and each discharge summary was compared with the discharge prescription.",
-     "keys": [
-      "Each",
-      "take-home",
-      "pack",
-      "checked",
-      "against",
-      "each"
-     ],
-     "need": 3,
-     "q": "Write what each take-home pack was checked against, and what each discharge summary was compared with."
+     "q": "Write what each take-home pack was checked against, and what each discharge summary was compared with.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Each take-home pack was checked against the MAR, and each discharge summary was compared with the discharge prescription."
     },
     {
-     "accept": "Each care plan now includes a discharge checklist.",
-     "keys": [
-      "Each",
-      "care",
-      "plan",
-      "includes",
-      "discharge",
-      "checklist"
-     ],
-     "need": 3,
-     "q": "Write one sentence about what each care plan now includes."
+     "q": "Write one sentence about what each care plan now includes.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Each care plan now includes a discharge checklist."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c14",

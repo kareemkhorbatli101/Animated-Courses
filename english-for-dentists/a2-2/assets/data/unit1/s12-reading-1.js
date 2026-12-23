@@ -138,117 +138,85 @@ DENT.page("u1-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 1 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  Where does the oral cavity begin?  (at the lips)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the teeth and the bone",
-     "keys": [
-      "teeth",
-      "bone"
-     ],
-     "need": 2,
-     "q": "What divides it into two parts?"
+     "q": "What divides it into two parts?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the teeth and the bone"
     },
     {
-     "accept": "the vestibule",
-     "q": "What is the part outside the teeth called?"
+     "q": "What is the part outside the teeth called?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the vestibule"
     },
     {
-     "accept": "the hard palate and attached gingiva",
-     "keys": [
-      "hard",
-      "palate",
-      "attached",
-      "gingiva"
-     ],
-     "need": 4,
-     "q": "Which two areas are keratinised?"
+     "q": "Which two areas are keratinised?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the hard palate and attached gingiva"
     },
     {
-     "accept": "it must move",
-     "keys": [
-      "must",
-      "move"
-     ],
-     "need": 2,
-     "q": "Why is the cheek not keratinised?"
+     "q": "Why is the cheek not keratinised?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it must move"
     },
     {
-     "accept": "the lingual frenum",
-     "keys": [
-      "lingual",
-      "frenum"
-     ],
-     "need": 2,
-     "q": "Which frenum joins the tongue to the floor?"
+     "q": "Which frenum joins the tongue to the floor?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the lingual frenum"
     },
     {
-     "accept": "because it does not move",
-     "keys": [
-      "because",
-      "move"
-     ],
-     "need": 2,
-     "q": "Why does the attached gingiva form a seal?"
+     "q": "Why does the attached gingiva form a seal?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "because it does not move"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 1 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer the examiner’s “why”.",
    "instruction": "Example:  Why is the hard palate keratinised?  (food is pressed against it)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it is stiff, and speech needs movement",
-     "keys": [
-      "stiff",
-      "speech",
-      "needs",
-      "movement"
-     ],
-     "need": 4,
-     "q": "Why would a keratinised floor of the mouth be a problem?"
+     "q": "Why would a keratinised floor of the mouth be a problem?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it is stiff, and speech needs movement"
     },
     {
-     "accept": "the mucosa is thin with a rich blood supply",
-     "keys": [
-      "mucosa",
-      "thin",
-      "rich",
-      "blood",
-      "supply"
-     ],
-     "need": 5,
-     "q": "Why are some medicines placed under the tongue?"
+     "q": "Why are some medicines placed under the tongue?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "the mucosa is thin with a rich blood supply"
     },
     {
-     "accept": "there are several",
-     "keys": [
-      "there",
-      "several"
-     ],
-     "need": 2,
-     "q": "Why must you say which frenum?"
+     "q": "Why must you say which frenum?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "there are several"
     },
     {
-     "accept": "because the tissue below is then open to the mouth",
-     "keys": [
-      "because",
-      "tissue",
-      "below",
-      "then",
-      "open",
-      "mouth"
-     ],
-     "need": 6,
-     "q": "Why does periodontal disease begin at the seal?"
+     "q": "Why does periodontal disease begin at the seal?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "because the tissue below is then open to the mouth"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -80,76 +80,43 @@ PHRM2.page("u10-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 10 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions, then decide and explain your decision to your partner.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Whether to sign the accuracy check log for six bags you did not see checked, before the pharmacy closes at six.",
-     "keys": [
-      "Whether",
-      "sign",
-      "accuracy",
-      "check",
-      "bags",
-      "checked"
-     ],
-     "need": 3,
-     "q": "1. What decision do you have to make, and how long do you have?"
+     "q": "1. What decision do you have to make, and how long do you have?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Whether to sign the accuracy check log for six bags you did not see checked, before the pharmacy closes at six."
     },
     {
-     "accept": "Accept any refusal that gives a reason and an alternative, for example: 'I would be grateful if you could check these six bags yourself, or let me check them with you and then you sign.'",
-     "keys": [
-      "Accept",
-      "refusal",
-      "gives",
-      "reason",
-      "alternative",
-      "example"
-     ],
-     "need": 3,
-     "q": "2. Write what you would say to Dana. Include one formal request and one reason."
+     "q": "2. Write what you would say to Dana. Include one formal request and one reason.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept any refusal that gives a reason and an alternative, for example: 'I would be grateful if you could check these six bags yourself, or let me check them with you and then you sign.'"
     },
     {
-     "accept": "Accept an apology for the wait, a plain reason such as the pharmacist doing the last safety check, a time and an offer of a seat, for example: 'I am sorry to keep you waiting. The pharmacist is doing the last safety check on your wife's prescription. It will be about ten minutes.'",
-     "keys": [
-      "Accept",
-      "apology",
-      "wait",
-      "plain",
-      "reason",
-      "such"
-     ],
-     "need": 3,
-     "q": "3. Write two sentences in plain language that explain the delay to Mr. Byrne."
+     "q": "3. Write two sentences in plain language that explain the delay to Mr. Byrne.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept an apology for the wait, a plain reason such as the pharmacist doing the last safety check, a time and an offer of a seat, for example: 'I am sorry to keep you waiting. The pharmacist is doing the last safety check on your wife's prescription. It will be about ten minutes.'"
     },
     {
-     "accept": "Accept an answer that agrees Dana is responsible and still declines, for example: 'I accept that you are responsible, and I would still argue that my signature has to be true. Signing for a check I did not do would put the record and my registration at risk.'",
-     "keys": [
-      "Accept",
-      "answer",
-      "agrees",
-      "Dana",
-      "responsible",
-      "still"
-     ],
-     "need": 3,
-     "q": "4. Dana answers, 'The pharmacist is responsible, not you.' Respond and justify your decision."
+     "q": "4. Dana answers, 'The pharmacist is responsible, not you.' Respond and justify your decision.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept an answer that agrees Dana is responsible and still declines, for example: 'I accept that you are responsible, and I would still argue that my signature has to be true. Signing for a check I did not do would put the record and my registration at risk.'"
     },
     {
-     "accept": "Accept a portfolio note plus a specific target, such as rehearsing the refusal with a mentor before the next late shift and reviewing it at the appraisal.",
-     "keys": [
-      "Accept",
-      "portfolio",
-      "note",
-      "plus",
-      "specific",
-      "target"
-     ],
-     "need": 3,
-     "q": "5. What would you record that evening, and what target would you agree with your mentor?"
+     "q": "5. What would you record that evening, and what target would you agree with your mentor?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept a portfolio note plus a specific target, such as rehearsing the refusal with a mentor before the next late shift and reviewing it at the appraisal."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

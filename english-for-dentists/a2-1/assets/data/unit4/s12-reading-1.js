@@ -159,116 +159,85 @@ DENT.page("u4-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 4 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  How long is the filling?  (about twenty minutes)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the bite is checked at the end",
-     "keys": [
-      "bite",
-      "checked",
-      "end"
-     ],
-     "need": 3,
-     "q": "Why is the visit half an hour?"
+     "q": "Why is the visit half an hour?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the bite is checked at the end"
     },
     {
-     "accept": "we numb the tooth",
-     "keys": [
-      "numb",
-      "tooth"
-     ],
-     "need": 2,
-     "q": "What is step one?"
+     "q": "What is step one?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "we numb the tooth"
     },
     {
-     "accept": "lift your left hand",
-     "keys": [
-      "lift",
-      "left",
-      "hand"
-     ],
-     "need": 3,
-     "q": "What do you do if you feel anything?"
+     "q": "What do you do if you feel anything?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "lift your left hand"
     },
     {
-     "accept": "two or three hours",
-     "keys": [
-      "two",
-      "three",
-      "hours"
-     ],
-     "need": 3,
-     "q": "How long does the numbness last?"
+     "q": "How long does the numbness last?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two or three hours"
     },
     {
-     "accept": "when the numbness has gone",
-     "keys": [
-      "numbness",
-      "has",
-      "gone"
-     ],
-     "need": 3,
-     "q": "When can you eat?"
+     "q": "When can you eat?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "when the numbness has gone"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 4 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in six words or fewer.",
    "instruction": "Then say which of the five your own leaflet does not say.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "true",
-     "q": "The filling takes about twenty minutes."
+     "q": "The filling takes about twenty minutes.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — wait until the numbness has gone",
-     "keys": [
-      "false",
-      "—",
-      "wait",
-      "until",
-      "numbness",
-      "has",
-      "gone"
-     ],
-     "need": 7,
-     "q": "You can eat as soon as you leave."
+     "q": "You can eat as soon as you leave.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — wait until the numbness has gone"
     },
     {
-     "accept": "false — lift your left hand",
-     "keys": [
-      "false",
-      "—",
-      "lift",
-      "left",
-      "hand"
-     ],
-     "need": 5,
-     "q": "If you feel anything, you must wait until the end."
+     "q": "If you feel anything, you must wait until the end.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — lift your left hand"
     },
     {
-     "accept": "true",
-     "q": "The filling is hard a minute after it goes in."
+     "q": "The filling is hard a minute after it goes in.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — telephone the same day",
-     "keys": [
-      "false",
-      "—",
-      "telephone",
-      "same",
-      "day"
-     ],
-     "need": 5,
-     "q": "If your bite feels high, wait for the next appointment."
+     "q": "If your bite feels high, wait for the next appointment.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — telephone the same day"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

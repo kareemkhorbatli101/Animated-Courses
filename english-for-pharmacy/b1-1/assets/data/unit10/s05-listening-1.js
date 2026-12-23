@@ -315,36 +315,25 @@ PHRM2.page("u10-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 10 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "His qualifications and registration. 2. The rotation that taught him the most. 3. A challenge he handled. 4. His experience of supervising a new technician.",
-     "keys": [
-      "qualifications",
-      "registration",
-      "rotation",
-      "taught",
-      "most",
-      "challenge"
-     ],
-     "need": 3,
-     "q": "List the four topics Dana asks about, in order."
+     "q": "List the four topics Dana asks about, in order.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "His qualifications and registration. 2. The rotation that taught him the most. 3. A challenge he handled. 4. His experience of supervising a new technician."
     },
     {
-     "accept": "He asks her to confirm the start date of the post.",
-     "keys": [
-      "asks",
-      "confirm",
-      "start",
-      "date",
-      "post"
-     ],
-     "need": 3,
-     "q": "What does Tomas ask Dana to confirm at the end?"
+     "q": "What does Tomas ask Dana to confirm at the end?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "He asks her to confirm the start date of the post."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

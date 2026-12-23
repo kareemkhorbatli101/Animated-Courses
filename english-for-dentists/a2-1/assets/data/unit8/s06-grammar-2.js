@@ -153,75 +153,47 @@ DENT.page("u8-s06", {
    "id": "c2",
    "ref": "4.3",
    "bookRef": "Unit 8 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Turn each instruction into an offer with two things in it.",
    "instruction": "Give the patient two things to choose between. (0 is done for you: Lie back for me.   (Would you rather sit up or lie back?))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Shall I tell you first, or would you rather I just did it?",
-     "keys": [
-      "Shall",
-      "tell",
-      "first",
-      "would",
-      "rather",
-      "just"
-     ],
-     "need": 6,
-     "q": "I am going to explain it first."
+     "q": "I am going to explain it first.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Shall I tell you first, or would you rather I just did it?"
     },
     {
-     "accept": "Would you rather come first thing, or at the end of the day?",
-     "keys": [
-      "Would",
-      "rather",
-      "come",
-      "first",
-      "thing",
-      "end",
-      "day"
-     ],
-     "need": 7,
-     "q": "Come on Tuesday at four."
+     "q": "Come on Tuesday at four.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Would you rather come first thing, or at the end of the day?"
     },
     {
-     "accept": "Open when you are ready, in your own time.",
-     "keys": [
-      "Open",
-      "ready",
-      "own",
-      "time"
-     ],
-     "need": 4,
-     "q": "Open wide."
+     "q": "Open wide.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Open when you are ready, in your own time."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
    "ref": "4.4",
    "bookRef": "Unit 8 · 4.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "One word is wrong in each line. Write the right word.",
    "instruction": "Example:  Would you rather to sit up?  →  sit",
-   "items": [
-    {
-     "accept": "going",
-     "q": "I am not go to use the drill."
-    },
-    {
-     "accept": "hold",
-     "q": "You can to hold this mirror."
-    },
-    {
-     "accept": "slowly",
-     "q": "Breathe out slow, through your nose."
-    },
-    {
-     "accept": "stop",
-     "q": "I promise you that I will stopping."
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> I am not go to use the drill. <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> You can to hold this mirror. <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> Breathe out slow, through your nose. <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> I promise you that I will stopping. <span class=\"wc\">&rarr;</span> [[4]]",
+   "answers": {
+    "1": "going",
+    "2": "hold",
+    "3": "slowly",
+    "4": "stop"
+   }
   }
  ]
 });

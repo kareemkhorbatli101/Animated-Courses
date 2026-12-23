@@ -85,24 +85,19 @@ NGOC.page("u10-s08", {
    "id": "c3",
    "ref": "P4.26",
    "bookRef": "Unit 10 · P4.26",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Reading About Systems Change Theory",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "False - The text states that \"systems change requires coordinated action across multiple organizations and sectors\" and explicitly says this explains why coalitions are essential, contradicting the notion that single organizations can achieve systems change.",
-     "keys": [
-      "False",
-      "text",
-      "states",
-      "systems",
-      "change",
-      "requires"
-     ],
-     "need": 3,
-     "q": "Read: \"Systems change occurs when multiple interventions at different levels create reinforcing effects. One policy change alone may have limited impact, but when combined with capacity building, incentives, and shifted mindsets, change becomes self-sustaining. Effective systems change requires coordinated action across multiple organizations and sectors. This explains why coalitions become essential for advocacy work focused on systems change rather than just program implementation.\"             Is the following statement true, false, or not given? \"Systems change can be achieved through single-organization programs without need for coalitions.\""
+     "q": "Read: \"Systems change occurs when multiple interventions at different levels create reinforcing effects. One policy change alone may have limited impact, but when combined with capacity building, incentives, and shifted mindsets, change becomes self-sustaining. Effective systems change requires coordinated action across multiple organizations and sectors. This explains why coalitions become essential for advocacy work focused on systems change rather than just program implementation.\"             Is the following statement true, false, or not given? \"Systems change can be achieved through single-organization programs without need for coalitions.\"",
+     "minWords": 6,
+     "rows": 3,
+     "model": "False - The text states that \"systems change requires coordinated action across multiple organizations and sectors\" and explicitly says this explains why coalitions are essential, contradicting the notion that single organizations can achieve systems change."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

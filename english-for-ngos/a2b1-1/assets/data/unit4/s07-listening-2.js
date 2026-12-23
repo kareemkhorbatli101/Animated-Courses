@@ -103,37 +103,25 @@ NGOC.page("u4-s07", {
     "id": "c2q",
     "ref": "P3.23",
     "bookRef": "Unit 4 · P3.23",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "A patient supervisor who showed her how to teach in new difficult situations. She made mistakes during her first year but with guidance, she developed strong new skills. Now she can teach when schools are damaged and children are traumatized. Over time and with support, she became much stronger and can mentor others.",
-      "keys": [
-       "patient",
-       "supervisor",
-       "showed",
-       "teach",
-       "difficult",
-       "situations"
-      ],
-      "need": 3,
-      "q": "What helped the teacher develop skills in emergency contexts?"
+      "q": "What helped the teacher develop skills in emergency contexts?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "A patient supervisor who showed her how to teach in new difficult situations. She made mistakes during her first year but with guidance, she developed strong new skills. Now she can teach when schools are damaged and children are traumatized. Over time and with support, she became much stronger and can mentor others."
      },
      {
-      "accept": "The manager learned that perfect solutions with unlimited resources are less valuable than good enough solutions accomplished with almost nothing. She had to change her mindset about what success means. In NGOs, reaching people with limited resources is more important than achieving perfection. This change in values was more important than the business skills she already had.",
-      "keys": [
-       "manager",
-       "learned",
-       "perfect",
-       "solutions",
-       "unlimited",
-       "resources"
-      ],
-      "need": 3,
-      "q": "What was the bigger lesson the business manager learned in NGO work?"
+      "q": "What was the bigger lesson the business manager learned in NGO work?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The manager learned that perfect solutions with unlimited resources are less valuable than good enough solutions accomplished with almost nothing. She had to change her mindset about what success means. In NGOs, reaching people with limited resources is more important than achieving perfection. This change in values was more important than the business skills she already had."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   }
  ]

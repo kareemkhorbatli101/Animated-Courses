@@ -335,35 +335,25 @@ PHRM2.page("u7-s05", {
    "id": "c6",
    "ref": "4.3",
    "bookRef": "Unit 7 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions. Use one sentence each.",
    "instruction": "Write short answers to the two questions. Use one sentence each.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The trials were randomized, double-blind and placebo-controlled.",
-     "keys": [
-      "trials",
-      "randomized",
-      "double-blind",
-      "placebo-controlled"
-     ],
-     "need": 2,
-     "q": "Name the three features Dana gives for the trials inside the meta-analysis."
+     "q": "Name the three features Dana gives for the trials inside the meta-analysis.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "The trials were randomized, double-blind and placebo-controlled."
     },
     {
-     "accept": "He asks her to send it over, and she says she will send it within the hour.",
-     "keys": [
-      "asks",
-      "send",
-      "over",
-      "says",
-      "within",
-      "hour"
-     ],
-     "need": 3,
-     "q": "What does Dr. Alvarez ask for at the end, and when will Dana send it?"
+     "q": "What does Dr. Alvarez ask for at the end, and when will Dana send it?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "He asks her to send it over, and she says she will send it within the hour."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

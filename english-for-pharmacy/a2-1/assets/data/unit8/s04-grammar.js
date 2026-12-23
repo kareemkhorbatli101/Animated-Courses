@@ -203,69 +203,49 @@ PHRM.page("u8-s04", {
    "id": "c6",
    "ref": "3.3",
    "bookRef": "Unit 8 · 3.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the six sentences that use how much, how many, this one, that on",
    "instruction": "Correct the six sentences that use how much, how many, this one, that one, will, going to, can or could.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "How much is the total?",
-     "keys": [
-      "much",
-      "total"
-     ],
-     "need": 1,
-     "q": "How many is the total?"
+     "q": "How many is the total?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How much is the total?"
     },
     {
-     "accept": "How many boxes are in the delivery?",
-     "keys": [
-      "many",
-      "boxes",
-      "delivery"
-     ],
-     "need": 1,
-     "q": "How much boxes are in the delivery?"
+     "q": "How much boxes are in the delivery?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How many boxes are in the delivery?"
     },
     {
-     "accept": "This one here in my hand is the cheaper one.",
-     "keys": [
-      "here",
-      "hand",
-      "cheaper"
-     ],
-     "need": 1,
-     "q": "That one here in my hand is the cheaper one."
+     "q": "That one here in my hand is the cheaper one.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "This one here in my hand is the cheaper one."
     },
     {
-     "accept": "We are going to order the supply on Monday.",
-     "keys": [
-      "going",
-      "order",
-      "supply",
-      "Monday"
-     ],
-     "need": 2,
-     "q": "We going to order the supply on Monday."
+     "q": "We going to order the supply on Monday.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "We are going to order the supply on Monday."
     },
     {
-     "accept": "Could you scan my coupon?",
-     "keys": [
-      "scan",
-      "coupon"
-     ],
-     "need": 1,
-     "q": "Could you to scan my coupon?"
+     "q": "Could you to scan my coupon?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Could you scan my coupon?"
     },
     {
-     "accept": "I will reserve the pack for you.",
-     "keys": [
-      "reserve",
-      "pack"
-     ],
-     "need": 1,
-     "q": "I will to reserve the pack for you."
+     "q": "I will to reserve the pack for you.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "I will reserve the pack for you."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

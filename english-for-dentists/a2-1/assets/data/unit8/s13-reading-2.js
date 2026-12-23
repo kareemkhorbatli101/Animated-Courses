@@ -163,127 +163,79 @@ DENT.page("u8-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 8 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  What is the commonest note?  (nervous patient)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it says nothing about what to do",
-     "keys": [
-      "says",
-      "nothing",
-      "about"
-     ],
-     "need": 3,
-     "q": "What is wrong with it?"
+     "q": "What is wrong with it?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it says nothing about what to do"
     },
     {
-     "accept": "in their own words, in quotation marks",
-     "keys": [
-      "their",
-      "own",
-      "words",
-      "quotation",
-      "marks"
-     ],
-     "need": 5,
-     "q": "How should the patient’s words be written?"
+     "q": "How should the patient’s words be written?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "in their own words, in quotation marks"
     },
     {
-     "accept": "the next clinician will break it without knowing",
-     "keys": [
-      "next",
-      "clinician",
-      "will",
-      "break",
-      "without",
-      "knowing"
-     ],
-     "need": 6,
-     "q": "Why write down a promise?"
+     "q": "Why write down a promise?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the next clinician will break it without knowing"
     },
     {
-     "accept": "less than was planned",
-     "keys": [
-      "less",
-      "than",
-      "planned"
-     ],
-     "need": 3,
-     "q": "What is usually done with these patients?"
+     "q": "What is usually done with these patients?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "less than was planned"
     },
     {
-     "accept": "about twenty seconds",
-     "keys": [
-      "about",
-      "twenty",
-      "seconds"
-     ],
-     "need": 3,
-     "q": "How long do the four lines take?"
+     "q": "How long do the four lines take?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "about twenty seconds"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 8 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each note so that the next reader knows what to do.",
    "instruction": "Example:  Nervous patient.  (“The noise, and not knowing what is coming.”)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "“I need to be told what is coming, before it comes.”",
-     "keys": [
-      "need",
-      "told",
-      "coming",
-      "before",
-      "comes"
-     ],
-     "need": 5,
-     "q": "Very anxious, handle with care."
+     "q": "Very anxious, handle with care.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "“I need to be told what is coming, before it comes.”"
     },
     {
-     "accept": "“It is the needle, not the pain.” Show it to her first.",
-     "keys": [
-      "needle",
-      "pain",
-      "Show",
-      "her",
-      "first"
-     ],
-     "need": 5,
-     "q": "Does not like injections."
+     "q": "Does not like injections.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "“It is the needle, not the pain.” Show it to her first."
     },
     {
-     "accept": "“I was held down as a child.” Nothing without agreeing it first.",
-     "keys": [
-      "held",
-      "down",
-      "child",
-      "Nothing",
-      "without",
-      "agreeing",
-      "first"
-     ],
-     "need": 7,
-     "q": "Difficult patient."
+     "q": "Difficult patient.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "“I was held down as a child.” Nothing without agreeing it first."
     },
     {
-     "accept": "Book first thing; telephone the day before.",
-     "keys": [
-      "Book",
-      "first",
-      "thing",
-      "telephone",
-      "day",
-      "before"
-     ],
-     "need": 6,
-     "q": "Cancelled twice."
+     "q": "Cancelled twice.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Book first thing; telephone the day before."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

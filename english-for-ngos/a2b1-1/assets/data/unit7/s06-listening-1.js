@@ -73,37 +73,25 @@ NGOC.page("u7-s06", {
     "id": "c2q",
     "ref": "P3.20",
     "bookRef": "Unit 7 · P3.20",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "Health workers recognized families could not travel to distant clinics easily. They moved services closer by training community health workers in villages to provide basic services locally. They helped families reach main clinic for complex cases. Bringing health services to communities instead of expecting communities to reach the clinic greatly reduced the distance barrier and increased service attendance.",
-      "keys": [
-       "Health",
-       "workers",
-       "recognized",
-       "families",
-       "travel",
-       "distant"
-      ],
-      "need": 3,
-      "q": "How did health workers address the distance barrier?"
+      "q": "How did health workers address the distance barrier?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Health workers recognized families could not travel to distant clinics easily. They moved services closer by training community health workers in villages to provide basic services locally. They helped families reach main clinic for complex cases. Bringing health services to communities instead of expecting communities to reach the clinic greatly reduced the distance barrier and increased service attendance."
      },
      {
-      "accept": "Workers found that flexible payment worked better than free services. They created payment plans allowing families to pay over time instead of one lump sum. They provided fee waivers for the poorest families. They charged government staff and NGO staff full price to help subsidize poor community families. This mixed approach sustained services while ensuring poor families could access care.",
-      "keys": [
-       "Workers",
-       "found",
-       "flexible",
-       "payment",
-       "worked",
-       "better"
-      ],
-      "need": 3,
-      "q": "What payment approach did workers find most effective?"
+      "q": "What payment approach did workers find most effective?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Workers found that flexible payment worked better than free services. They created payment plans allowing families to pay over time instead of one lump sum. They provided fee waivers for the poorest families. They charged government staff and NGO staff full price to help subsidize poor community families. This mixed approach sustained services while ensuring poor families could access care."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {

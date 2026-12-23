@@ -291,50 +291,31 @@ PHRM2.page("u8-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 8 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the three questions about the blog post.",
    "instruction": "Write short answers to the three questions about the blog post.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Arthur has mild dysphagia and two of his tablets were large, so a tablet that is too big could be aspirated; a dispersible form is easier and safer for him to swallow.",
-     "keys": [
-      "Arthur",
-      "mild",
-      "dysphagia",
-      "tablets",
-      "large",
-      "tablet"
-     ],
-     "need": 3,
-     "q": "Why did the team change one of Arthur's tablets to a dispersible form?"
+     "q": "Why did the team change one of Arthur's tablets to a dispersible form?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Arthur has mild dysphagia and two of his tablets were large, so a tablet that is too big could be aspirated; a dispersible form is easier and safer for him to swallow."
     },
     {
-     "accept": "She means Arthur felt relieved and less burdened, not only that the bag weighed less, because nine medicines instead of fourteen is a simpler life.",
-     "keys": [
-      "means",
-      "Arthur",
-      "felt",
-      "relieved",
-      "less",
-      "burdened"
-     ],
-     "need": 3,
-     "q": "What does the writer mean when she says the bag \"felt lighter\"?"
+     "q": "What does the writer mean when she says the bag \"felt lighter\"?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She means Arthur felt relieved and less burdened, not only that the bag weighed less, because nine medicines instead of fourteen is a simpler life."
     },
     {
-     "accept": "She respects it and treats it as skilled work that needs time and care, not as a quick cut; she gives it forty minutes with the consultant, the nurse and the patient.",
-     "keys": [
-      "respects",
-      "treats",
-      "skilled",
-      "work",
-      "needs",
-      "time"
-     ],
-     "need": 3,
-     "q": "The writer calls deprescribing \"the careful part\". What does this word choice tell you about her attitude to it?"
+     "q": "The writer calls deprescribing \"the careful part\". What does this word choice tell you about her attitude to it?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She respects it and treats it as skilled work that needs time and care, not as a quick cut; she gives it forty minutes with the consultant, the nurse and the patient."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

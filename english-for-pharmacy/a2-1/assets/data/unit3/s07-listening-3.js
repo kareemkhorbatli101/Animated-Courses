@@ -307,28 +307,25 @@ PHRM.page("u3-s07", {
    "id": "c6",
    "ref": "6.3",
    "bookRef": "Unit 3 · 6.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions.",
    "instruction": "Write short answers to the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "He is 31 years old.",
-     "keys": [
-      "years"
-     ],
-     "need": 1,
-     "q": "How old is Mr. Demir?"
+     "q": "How old is Mr. Demir?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "He is 31 years old."
     },
     {
-     "accept": "No, he takes no medicine.",
-     "keys": [
-      "takes",
-      "medicine"
-     ],
-     "need": 1,
-     "q": "Does Mr. Demir take any medicine?"
+     "q": "Does Mr. Demir take any medicine?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "No, he takes no medicine."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

@@ -327,114 +327,79 @@ DENT.page("u9-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 9 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  What is the first thing she does?  (asks questions the child can answer) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "shows things before using them",
-     "keys": [
-      "shows",
-      "things",
-      "before",
-      "using"
-     ],
-     "need": 4,
-     "q": "What is the second?"
+     "q": "What is the second?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "shows things before using them"
     },
     {
-     "accept": "lets her choose",
-     "keys": [
-      "lets",
-      "her",
-      "choose"
-     ],
-     "need": 3,
-     "q": "What is the third?"
+     "q": "What is the third?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "lets her choose"
     },
     {
-     "accept": "twenty seconds",
-     "keys": [
-      "twenty",
-      "seconds"
-     ],
-     "need": 2,
-     "q": "How long does showing take?"
+     "q": "How long does showing take?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "twenty seconds"
     },
     {
-     "accept": "she talks to the mother and starts working",
-     "keys": [
-      "talks",
-      "mother",
-      "starts",
-      "working"
-     ],
-     "need": 4,
-     "q": "What happens when the dentist is late?"
+     "q": "What happens when the dentist is late?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she talks to the mother and starts working"
     },
     {
-     "accept": "what worked and what she chose",
-     "keys": [
-      "worked",
-      "chose"
-     ],
-     "need": 2,
-     "q": "What goes on the card?"
+     "q": "What goes on the card?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "what worked and what she chose"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 9 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write why each thing matters.",
    "instruction": "Example:  Asking her a question.  (she becomes a person in the room)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "nothing arrives unannounced",
-     "keys": [
-      "nothing",
-      "arrives",
-      "unannounced"
-     ],
-     "need": 3,
-     "q": "Showing the instrument first."
+     "q": "Showing the instrument first.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "nothing arrives unannounced"
     },
     {
-     "accept": "she has decided something",
-     "keys": [
-      "has",
-      "decided",
-      "something"
-     ],
-     "need": 3,
-     "q": "Letting her choose."
+     "q": "Letting her choose.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "she has decided something"
     },
     {
-     "accept": "the next visit starts where this one ended",
-     "keys": [
-      "next",
-      "visit",
-      "starts",
-      "one",
-      "ended"
-     ],
-     "need": 5,
-     "q": "Writing what worked."
+     "q": "Writing what worked.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the next visit starts where this one ended"
     },
     {
-     "accept": "it tells the next person nothing",
-     "keys": [
-      "tells",
-      "next",
-      "person",
-      "nothing"
-     ],
-     "need": 4,
-     "q": "Not writing “good patient”."
+     "q": "Not writing “good patient”.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it tells the next person nothing"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

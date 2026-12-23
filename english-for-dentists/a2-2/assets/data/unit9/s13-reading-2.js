@@ -178,122 +178,79 @@ DENT.page("u9-s13", {
    "id": "c3",
    "ref": "7.2b",
    "bookRef": "Unit 9 · 7.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How old was the patient?  (forty-one)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the outer third of the dentine",
-     "keys": [
-      "outer",
-      "third",
-      "dentine"
-     ],
-     "need": 3,
-     "q": "How far did the lesion appear to reach on the film?"
+     "q": "How far did the lesion appear to reach on the film?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the outer third of the dentine"
     },
     {
-     "accept": "forty minutes",
-     "keys": [
-      "forty",
-      "minutes"
-     ],
-     "need": 2,
-     "q": "How long was booked?"
+     "q": "How long was booked?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "forty minutes"
     },
     {
-     "accept": "the pulp",
-     "q": "What did the lesion actually reach?"
+     "q": "What did the lesion actually reach?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the pulp"
     },
     {
-     "accept": "a root canal treatment",
-     "keys": [
-      "root",
-      "canal",
-      "treatment"
-     ],
-     "need": 3,
-     "q": "What did the appointment become?"
+     "q": "What did the appointment become?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a root canal treatment"
     },
     {
-     "accept": "the outer part, where some mineral is still present",
-     "keys": [
-      "outer",
-      "part",
-      "some",
-      "mineral",
-      "still",
-      "present"
-     ],
-     "need": 6,
-     "q": "Which part of a lesion does not appear on the film?"
+     "q": "Which part of a lesion does not appear on the film?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "the outer part, where some mineral is still present"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.2c",
    "bookRef": "Unit 9 · 7.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Rewrite each line so that it carries the limit of the film with it.",
    "instruction": "Example:  A filling, forty minutes.  (A filling, one hour, pulp may be involved.)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "This is probably deeper than it looks, and I shall know when I open it.",
-     "keys": [
-      "probably",
-      "deeper",
-      "than",
-      "looks",
-      "shall",
-      "know",
-      "open"
-     ],
-     "need": 7,
-     "q": "Nothing to worry about."
+     "q": "Nothing to worry about.",
+     "minWords": 5,
+     "rows": 2,
+     "model": "This is probably deeper than it looks, and I shall know when I open it."
     },
     {
-     "accept": "It reaches the outer dentine in the image, and probably further.",
-     "keys": [
-      "reaches",
-      "outer",
-      "dentine",
-      "image",
-      "probably",
-      "further"
-     ],
-     "need": 6,
-     "q": "The lesion reaches the outer dentine."
+     "q": "The lesion reaches the outer dentine.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "It reaches the outer dentine in the image, and probably further."
     },
     {
-     "accept": "Radiolucency on the occlusal of the lower left six, consistent with caries.",
-     "keys": [
-      "Radiolucency",
-      "occlusal",
-      "lower",
-      "left",
-      "six",
-      "consistent",
-      "caries"
-     ],
-     "need": 7,
-     "q": "Caries, lower left six."
+     "q": "Caries, lower left six.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Radiolucency on the occlusal of the lower left six, consistent with caries."
     },
     {
-     "accept": "Review in six months with a film taken in the same way.",
-     "keys": [
-      "Review",
-      "six",
-      "months",
-      "film",
-      "taken",
-      "same",
-      "way"
-     ],
-     "need": 7,
-     "q": "Review in six months."
+     "q": "Review in six months.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Review in six months with a film taken in the same way."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -355,38 +355,37 @@ DENT.page("u1-s08", {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 1 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  What was wrong with Leila’s first answer?  (it was the everyday word)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "say what he knew and stop",
-     "keys": [
-      "say",
-      "knew",
-      "stop"
-     ],
-     "need": 3,
-     "q": "What did the tutor tell Daniel to do?"
+     "q": "What did the tutor tell Daniel to do?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "say what he knew and stop"
     },
     {
-     "accept": "yes, in the end",
-     "q": "Did Daniel know the answer?"
+     "q": "Did Daniel know the answer?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "yes, in the end"
     },
     {
-     "accept": "one sentence",
-     "keys": [
-      "one",
-      "sentence"
-     ],
-     "need": 2,
-     "q": "How long should each answer be?"
+     "q": "How long should each answer be?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "one sentence"
     },
     {
-     "accept": "it moves",
-     "q": "Why is the cheek not keratinised?"
+     "q": "Why is the cheek not keratinised?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it moves"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -327,99 +327,79 @@ DENT.page("u5-s08", {
    "id": "c3",
    "ref": "5.2b",
    "bookRef": "Unit 5 · 5.2b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write the answer.",
    "instruction": "Example:  Which hand was agreed?  (the left) Play the recording again as many times as you like — the book asks you to listen more than once.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it is nearer the nurse",
-     "keys": [
-      "nearer",
-      "nurse"
-     ],
-     "need": 2,
-     "q": "Why that hand?"
+     "q": "Why that hand?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it is nearer the nurse"
     },
     {
-     "accept": "say my name",
-     "keys": [
-      "say",
-      "my",
-      "name"
-     ],
-     "need": 3,
-     "q": "What does the nurse say if she sees it?"
+     "q": "What does the nurse say if she sees it?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "say my name"
     },
     {
-     "accept": "say it from there",
-     "keys": [
-      "say",
-      "from",
-      "there"
-     ],
-     "need": 3,
-     "q": "What if the nurse is behind the dentist?"
+     "q": "What if the nurse is behind the dentist?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "say it from there"
     },
     {
-     "accept": "that she practised",
-     "q": "What does the nurse write on the record?"
+     "q": "What does the nurse write on the record?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "that she practised"
     },
     {
-     "accept": "no",
-     "q": "Is moving the head the signal?"
+     "q": "Is moving the head the signal?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "5.2c",
    "bookRef": "Unit 5 · 5.2c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write why each thing was agreed.",
    "instruction": "Example:  The nurse watches the hand.  (the dentist cannot see it)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "it is nearer the nurse",
-     "keys": [
-      "nearer",
-      "nurse"
-     ],
-     "need": 2,
-     "q": "The left hand, not the right."
+     "q": "The left hand, not the right.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it is nearer the nurse"
     },
     {
-     "accept": "waiting costs the patient time",
-     "keys": [
-      "waiting",
-      "costs",
-      "patient",
-      "time"
-     ],
-     "need": 4,
-     "q": "She says the name and does not wait."
+     "q": "She says the name and does not wait.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "waiting costs the patient time"
     },
     {
-     "accept": "it is not the signal but it is information",
-     "keys": [
-      "signal",
-      "but",
-      "information"
-     ],
-     "need": 3,
-     "q": "She reports a moved head too."
+     "q": "She reports a moved head too.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "it is not the signal but it is information"
     },
     {
-     "accept": "a signal nobody tried is not used",
-     "keys": [
-      "signal",
-      "nobody",
-      "tried",
-      "used"
-     ],
-     "need": 4,
-     "q": "The practice goes on the record."
+     "q": "The practice goes on the record.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a signal nobody tried is not used"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

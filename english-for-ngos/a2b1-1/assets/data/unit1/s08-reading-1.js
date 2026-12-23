@@ -270,61 +270,37 @@ NGOC.page("u1-s08", {
    "id": "c4",
    "ref": "P4.26",
    "bookRef": "Unit 1 · P4.26",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: NGOs in Syria - Fact Questions",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Education, healthcare, food security, emergency relief, women's rights, and environmental protection.",
-     "keys": [
-      "Education",
-      "healthcare",
-      "food",
-      "security",
-      "emergency",
-      "relief"
-     ],
-     "need": 3,
-     "q": "When was the Syrian Arab Red Crescent founded?"
+     "q": "When was the Syrian Arab Red Crescent founded?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Education, healthcare, food security, emergency relief, women's rights, and environmental protection."
     },
     {
-     "accept": "The Syrian Arab Red Crescent was founded in 1946.",
-     "keys": [
-      "Syrian",
-      "Arab",
-      "Crescent",
-      "founded"
-     ],
-     "need": 2,
-     "q": "What are three areas that NGOs work in Syria?"
+     "q": "What are three areas that NGOs work in Syria?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The Syrian Arab Red Crescent was founded in 1946."
     },
     {
-     "accept": "Schools, scholarships, and training programs to help children continue learning.",
-     "keys": [
-      "Schools",
-      "scholarships",
-      "training",
-      "programs",
-      "help",
-      "children"
-     ],
-     "need": 3,
-     "q": "What do education NGOs provide to Syrian children?"
+     "q": "What do education NGOs provide to Syrian children?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Schools, scholarships, and training programs to help children continue learning."
     },
     {
-     "accept": "Limited funding and difficult working conditions but they remain committed to helping.",
-     "keys": [
-      "Limited",
-      "funding",
-      "difficult",
-      "working",
-      "conditions",
-      "remain"
-     ],
-     "need": 3,
-     "q": "What challenges do NGOs in Syria face?"
+     "q": "What challenges do NGOs in Syria face?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Limited funding and difficult working conditions but they remain committed to helping."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

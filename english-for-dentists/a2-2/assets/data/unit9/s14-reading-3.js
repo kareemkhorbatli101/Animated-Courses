@@ -169,54 +169,43 @@ DENT.page("u9-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 9 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  What do you begin with?  (the name on the film and the date)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "from the back forwards",
-     "keys": [
-      "from",
-      "back",
-      "forwards"
-     ],
-     "need": 3,
-     "q": "In which direction are the teeth named?"
+     "q": "In which direction are the teeth named?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "from the back forwards"
     },
     {
-     "accept": "they are easy to pass over",
-     "keys": [
-      "easy",
-      "pass",
-      "over"
-     ],
-     "need": 3,
-     "q": "Why are the contact surfaces looked at in a fixed direction?"
+     "q": "Why are the contact surfaces looked at in a fixed direction?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "they are easy to pass over"
     },
     {
-     "accept": "a diagnosis",
-     "q": "What does a finding sentence contain no part of?"
+     "q": "What does a finding sentence contain no part of?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a diagnosis"
     },
     {
-     "accept": "the bone levels",
-     "keys": [
-      "bone",
-      "levels"
-     ],
-     "need": 2,
-     "q": "What is looked at after the findings?"
+     "q": "What is looked at after the findings?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the bone levels"
     },
     {
-     "accept": "about three minutes",
-     "keys": [
-      "about",
-      "three",
-      "minutes"
-     ],
-     "need": 3,
-     "q": "How long does a set of four bitewings take?"
+     "q": "How long does a set of four bitewings take?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "about three minutes"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

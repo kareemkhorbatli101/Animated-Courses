@@ -291,63 +291,37 @@ PHRM2.page("u3-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 3 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the four questions below.",
    "instruction": "Write short answers to the four questions below.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "About six weeks. She had started it about six weeks earlier, after a blood pressure check.",
-     "keys": [
-      "weeks",
-      "started",
-      "earlier",
-      "after",
-      "blood",
-      "pressure"
-     ],
-     "need": 3,
-     "q": "How long before her second visit had Mrs. Thompson started ramipril?"
+     "q": "How long before her second visit had Mrs. Thompson started ramipril?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "About six weeks. She had started it about six weeks earlier, after a blood pressure check."
     },
     {
-     "accept": "Shortness of breath, wheeze, and swelling of the tongue or face.",
-     "keys": [
-      "Shortness",
-      "breath",
-      "wheeze",
-      "swelling",
-      "tongue",
-      "face"
-     ],
-     "need": 3,
-     "q": "Which three red flags did the writer ask about?"
+     "q": "Which three red flags did the writer ask about?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Shortness of breath, wheeze, and swelling of the tongue or face."
     },
     {
-     "accept": "She feels the important skill is asking the right question rather than simply selling a product. She is thoughtful about her work and proud of noticing patterns, and she is still thinking about the patient who almost bought a second bottle of cough syrup.",
-     "keys": [
-      "feels",
-      "important",
-      "skill",
-      "asking",
-      "right",
-      "question"
-     ],
-     "need": 3,
-     "q": "What does the last paragraph tell you about how the writer feels about her work?"
+     "q": "What does the last paragraph tell you about how the writer feels about her work?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She feels the important skill is asking the right question rather than simply selling a product. She is thoughtful about her work and proud of noticing patterns, and she is still thinking about the patient who almost bought a second bottle of cough syrup."
     },
     {
-     "accept": "Because a cough is a common cold symptom, so the patient and the staff may not look for another cause.",
-     "keys": [
-      "Because",
-      "cough",
-      "common",
-      "cold",
-      "symptom",
-      "patient"
-     ],
-     "need": 3,
-     "q": "Why is a dry cough easy to mistake for a cold, according to the writer?"
+     "q": "Why is a dry cough easy to mistake for a cold, according to the writer?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because a cough is a common cold symptom, so the patient and the staff may not look for another cause."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

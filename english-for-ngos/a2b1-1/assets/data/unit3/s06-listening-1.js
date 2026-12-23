@@ -73,37 +73,25 @@ NGOC.page("u3-s06", {
     "id": "c2q",
     "ref": "P3.20",
     "bookRef": "Unit 3 · P3.20",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "Assessment teams interview survivors about what happened and their needs. They observe physical damage to buildings and infrastructure. They count injured people and evaluate available medical resources. They assess water and sanitation systems. They identify missing persons and separated families. The assessment typically takes 24 to 48 hours and guides all humanitarian interventions.",
-      "keys": [
-       "Assessment",
-       "teams",
-       "interview",
-       "survivors",
-       "about",
-       "happened"
-      ],
-      "need": 3,
-      "q": "What information do assessment teams collect at disaster sites?"
+      "q": "What information do assessment teams collect at disaster sites?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Assessment teams interview survivors about what happened and their needs. They observe physical damage to buildings and infrastructure. They count injured people and evaluate available medical resources. They assess water and sanitation systems. They identify missing persons and separated families. The assessment typically takes 24 to 48 hours and guides all humanitarian interventions."
      },
      {
-      "accept": "Immediate priorities are saving lives through medical care and rescue. Second priority is shelter and emergency supplies. Then they focus on disease prevention through water, sanitation, and health education. Long-term recovery planning comes after the acute emergency phase. Assessment information is shared to avoid duplication.",
-      "keys": [
-       "Immediate",
-       "priorities",
-       "saving",
-       "lives",
-       "through",
-       "medical"
-      ],
-      "need": 3,
-      "q": "What are the priorities for humanitarian assistance based on assessment?"
+      "q": "What are the priorities for humanitarian assistance based on assessment?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "Immediate priorities are saving lives through medical care and rescue. Second priority is shelter and emergency supplies. Then they focus on disease prevention through water, sanitation, and health education. Long-term recovery planning comes after the acute emergency phase. Assessment information is shared to avoid duplication."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   },
   {

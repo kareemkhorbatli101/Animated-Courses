@@ -171,44 +171,37 @@ PHRM.page("u3-s18", {
    "id": "c3",
    "ref": "16.2",
    "bookRef": "Unit 3 · 16.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Choose the word that is not a symptom, a time word, or a pain word in ea",
    "instruction": "Choose the word that is not a symptom, a time word, or a pain word in each group.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "sprain",
-     "keys": [
-      "sprain"
-     ],
-     "need": 1,
-     "q": "a) sprain     b) cough     c) sneezing     d) runny nose"
+     "q": "a) sprain     b) cough     c) sneezing     d) runny nose",
+     "minWords": 1,
+     "rows": 2,
+     "model": "sprain"
     },
     {
-     "accept": "throbbing",
-     "keys": [
-      "throbbing"
-     ],
-     "need": 1,
-     "q": "a) since yesterday     b) throbbing     c) for a few days     d) all day"
+     "q": "a) since yesterday     b) throbbing     c) for a few days     d) all day",
+     "minWords": 1,
+     "rows": 2,
+     "model": "throbbing"
     },
     {
-     "accept": "sore throat",
-     "keys": [
-      "sore",
-      "throat"
-     ],
-     "need": 1,
-     "q": "a) sharp     b) dull     c) aching     d) sore throat"
+     "q": "a) sharp     b) dull     c) aching     d) sore throat",
+     "minWords": 1,
+     "rows": 2,
+     "model": "sore throat"
     },
     {
-     "accept": "headache",
-     "keys": [
-      "headache"
-     ],
-     "need": 1,
-     "q": "a) nausea     b) headache     c) heartburn     d) constipation"
+     "q": "a) nausea     b) headache     c) heartburn     d) constipation",
+     "minWords": 1,
+     "rows": 2,
+     "model": "headache"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
@@ -294,40 +287,31 @@ PHRM.page("u3-s18", {
    "id": "c7",
    "ref": "16.4",
    "bookRef": "Unit 3 · 16.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Correct the mistake in the three sentences.",
    "instruction": "Correct the mistake in the three sentences.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "How long does the pain last?",
-     "keys": [
-      "long",
-      "pain",
-      "last"
-     ],
-     "need": 1,
-     "q": "Correct the mistake: 'How long the pain last?'"
+     "q": "Correct the mistake: 'How long the pain last?'",
+     "minWords": 2,
+     "rows": 2,
+     "model": "How long does the pain last?"
     },
     {
-     "accept": "It started last night.",
-     "keys": [
-      "started",
-      "last",
-      "night"
-     ],
-     "need": 1,
-     "q": "Correct the mistake: 'It was start last night.'"
+     "q": "Correct the mistake: 'It was start last night.'",
+     "minWords": 1,
+     "rows": 2,
+     "model": "It started last night."
     },
     {
-     "accept": "Measure your weight.",
-     "keys": [
-      "Measure",
-      "weight"
-     ],
-     "need": 1,
-     "q": "Correct the mistake: 'Measure you weight.'"
+     "q": "Correct the mistake: 'Measure you weight.'",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Measure your weight."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",

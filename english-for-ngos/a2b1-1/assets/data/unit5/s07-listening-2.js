@@ -103,37 +103,25 @@ NGOC.page("u5-s07", {
     "id": "c2q",
     "ref": "P3.23",
     "bookRef": "Unit 5 · P3.23",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "The manager says clear communication prevents 90 percent of problems. When donors, communities, and staff all understand the same goals and timelines, they work together. Misunderstandings in communication grow into conflicts. Clear communication about what will happen, when, and with what resources prevents assumptions and surprises.",
-      "keys": [
-       "manager",
-       "says",
-       "clear",
-       "communication",
-       "prevents",
-       "percent"
-      ],
-      "need": 3,
-      "q": "What percentage of problems does the first manager say clear communication prevents?"
+      "q": "What percentage of problems does the first manager say clear communication prevents?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The manager says clear communication prevents 90 percent of problems. When donors, communities, and staff all understand the same goals and timelines, they work together. Misunderstandings in communication grow into conflicts. Clear communication about what will happen, when, and with what resources prevents assumptions and surprises."
      },
      {
-      "accept": "According to the second manager, relationships should be built before emergencies occur, over months of consistent and respectful presence. If relationships exist before crises, communities will trust and cooperate when quick action is needed. Trust is not built during emergencies but beforehand through regular interaction and demonstrated integrity.",
-      "keys": [
-       "According",
-       "second",
-       "manager",
-       "relationships",
-       "built",
-       "before"
-      ],
-      "need": 3,
-      "q": "When should relationships with community leaders be built according to the second manager?"
+      "q": "When should relationships with community leaders be built according to the second manager?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "According to the second manager, relationships should be built before emergencies occur, over months of consistent and respectful presence. If relationships exist before crises, communities will trust and cooperate when quick action is needed. Trust is not built during emergencies but beforehand through regular interaction and demonstrated integrity."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   }
  ]

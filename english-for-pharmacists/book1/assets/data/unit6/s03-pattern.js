@@ -34,61 +34,38 @@ EFP1.page("u6-s03", {
     "caption": "<b>F02 · A string of words, or ‘the one that…’?.</b> Left: words piled up in front of ‘one’. Right: ‘the one’, then ‘that’ (circled), then a full description. Put ‘Is it…?’ in front of the right column and you have a question.",
     "wide": true
    },
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "the small white box one? (comes)",
-     "accept": [
-      "Is it the one that comes in a small white box?",
-      "Is it the one that comes in a small, white box?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "the morning one? (you take)",
-     "accept": [
-      "Is it the one that you take in the morning?",
-      "Is it the one you take in the morning?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "the red line box one? (has)",
-     "accept": [
-      "Is it the one that has a red line on the box?",
-      "Is it the one that has a red line on it?",
-      "Is it the one that has a red line?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "the before-bed one? (she takes)",
-     "accept": [
-      "Is it the one that she takes before bed?",
-      "Is it the one she takes before bed?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "the big oval one? (is)",
-     "accept": [
-      "Is it the one that is big and oval?",
-      "Is it the one that’s big and oval?",
-      "Is it the one that's big and oval?"
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "the after-food one? (you take)",
-     "accept": [
-      "Is it the one that you take after food?",
-      "Is it the one you take after food?"
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c2"
+   "id": "c2",
+   "text": "1. the small white box one? (comes) &nbsp;→&nbsp; [[1]]<br>2. the morning one? (you take) &nbsp;→&nbsp; [[2]]<br>3. the red line box one? (has) &nbsp;→&nbsp; [[3]]<br>4. the before-bed one? (she takes) &nbsp;→&nbsp; [[4]]<br>5. the big oval one? (is) &nbsp;→&nbsp; [[5]]<br>6. the after-food one? (you take) &nbsp;→&nbsp; [[6]]",
+   "answers": {
+    "1": [
+     "Is it the one that comes in a small white box?",
+     "Is it the one that comes in a small, white box?"
+    ],
+    "2": [
+     "Is it the one that you take in the morning?",
+     "Is it the one you take in the morning?"
+    ],
+    "3": [
+     "Is it the one that has a red line on the box?",
+     "Is it the one that has a red line on it?",
+     "Is it the one that has a red line?"
+    ],
+    "4": [
+     "Is it the one that she takes before bed?",
+     "Is it the one she takes before bed?"
+    ],
+    "5": [
+     "Is it the one that is big and oval?",
+     "Is it the one that’s big and oval?",
+     "Is it the one that's big and oval?"
+    ],
+    "6": [
+     "Is it the one that you take after food?",
+     "Is it the one you take after food?"
+    ]
+   }
   },
   {
    "ref": "3.2",

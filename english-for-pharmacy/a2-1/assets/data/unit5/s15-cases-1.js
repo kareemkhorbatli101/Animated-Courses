@@ -88,63 +88,37 @@ PHRM.page("u5-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 5 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the four questions in Case 1. Give a reason for every answer.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Arthur asks for the strongest painkiller, so he asks for the maximum strength product. The maximum strength product is the strongest of the two, and it is in stock. The regular strength product is cheaper and milder.",
-     "keys": [
-      "Arthur",
-      "asks",
-      "strongest",
-      "painkiller",
-      "maximum",
-      "strength"
-     ],
-     "need": 3,
-     "q": "What does Arthur ask for, and which product is the strongest?"
+     "q": "What does Arthur ask for, and which product is the strongest?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Arthur asks for the strongest painkiller, so he asks for the maximum strength product. The maximum strength product is the strongest of the two, and it is in stock. The regular strength product is cheaper and milder."
     },
     {
-     "accept": "You know his age, that he has a headache, that it started in the morning, and that he takes one medicine every day. You do not know the name of that medicine. You do not know about allergy, and you do not know if he has a breathing problem such as asthma.",
-     "keys": [
-      "know",
-      "headache",
-      "started",
-      "morning",
-      "takes",
-      "medicine"
-     ],
-     "need": 3,
-     "q": "What do you know about Arthur, and what do you not know?"
+     "q": "What do you know about Arthur, and what do you not know?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "You know his age, that he has a headache, that it started in the morning, and that he takes one medicine every day. You do not know the name of that medicine. You do not know about allergy, and you do not know if he has a breathing problem such as asthma."
     },
     {
-     "accept": "Accept any three questions, for example: What is the name of your medicine? Do you have any allergy? Do you have asthma or a stomach problem? When did the headache start, and how bad is it? If the headache started suddenly and is very bad, Arthur needs a doctor today. You can also ask: do you want the brand name, the generic name, or the generic version? Do you want a brand or a generic? Do you want a fast-acting or a long-lasting product?",
-     "keys": [
-      "Accept",
-      "three",
-      "questions",
-      "example",
-      "name",
-      "medicine"
-     ],
-     "need": 3,
-     "q": "Write three questions to ask Arthur before you choose a product."
+     "q": "Write three questions to ask Arthur before you choose a product.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept any three questions, for example: What is the name of your medicine? Do you have any allergy? Do you have asthma or a stomach problem? When did the headache start, and how bad is it? If the headache started suddenly and is very bad, Arthur needs a doctor today. You can also ask: do you want the brand name, the generic name, or the generic version? Do you want a brand or a generic? Do you want a fast-acting or a long-lasting product?"
     },
     {
-     "accept": "Defensible answer: ask the questions first, then choose, and say why. For example: 'The regular strength product is cheaper, and it is gentle. The maximum strength product is the strongest, but I need to check your other medicine first. Please wait two minutes, and I will ask the pharmacist.' If the regular strength product is out of stock, check the pack size and the quantity, or offer the value pack. Defensible wrong answer: sell the maximum strength product now, because Arthur is an adult, the product is over the counter, and he asked for the strongest one. That answer is wrong, because you did not ask about his other medicine.",
-     "keys": [
-      "Defensible",
-      "answer",
-      "questions",
-      "first",
-      "then",
-      "choose"
-     ],
-     "need": 3,
-     "q": "What do you say to Arthur, and why? Give two reasons."
+     "q": "What do you say to Arthur, and why? Give two reasons.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible answer: ask the questions first, then choose, and say why. For example: 'The regular strength product is cheaper, and it is gentle. The maximum strength product is the strongest, but I need to check your other medicine first. Please wait two minutes, and I will ask the pharmacist.' If the regular strength product is out of stock, check the pack size and the quantity, or offer the value pack. Defensible wrong answer: sell the maximum strength product now, because Arthur is an adult, the product is over the counter, and he asked for the strongest one. That answer is wrong, because you did not ask about his other medicine."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -189,76 +163,43 @@ PHRM.page("u5-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 5 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions in Case 2, and give reasons from the label.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Yusuf wants help with a runny nose and sneezing. He wants to know which antihistamine product is better for him. The drowsy product is cheaper.",
-     "keys": [
-      "Yusuf",
-      "wants",
-      "help",
-      "runny",
-      "nose",
-      "sneezing"
-     ],
-     "need": 3,
-     "q": "What does Yusuf want, and which product is cheaper?"
+     "q": "What does Yusuf want, and which product is cheaper?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Yusuf wants help with a runny nose and sneezing. He wants to know which antihistamine product is better for him. The drowsy product is cheaper."
     },
     {
-     "accept": "The label says: ask a doctor before use if you have a breathing problem such as asthma. Yusuf has asthma, so the label is about him.",
-     "keys": [
-      "label",
-      "says",
-      "doctor",
-      "before",
-      "breathing",
-      "problem"
-     ],
-     "need": 3,
-     "q": "What does the label on the drowsy product say?"
+     "q": "What does the label on the drowsy product say?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The label says: ask a doctor before use if you have a breathing problem such as asthma. Yusuf has asthma, so the label is about him."
     },
     {
-     "accept": "The drowsy product carries the asthma words. The non-drowsy product does not carry those words. Yusuf also does not want to feel drowsy today, so the non-drowsy product is the better choice for him.",
-     "keys": [
-      "drowsy",
-      "product",
-      "carries",
-      "asthma",
-      "words",
-      "non-drowsy"
-     ],
-     "need": 3,
-     "q": "Why does Yusuf's asthma matter for this choice?"
+     "q": "Why does Yusuf's asthma matter for this choice?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The drowsy product carries the asthma words. The non-drowsy product does not carry those words. Yusuf also does not want to feel drowsy today, so the non-drowsy product is the better choice for him."
     },
     {
-     "accept": "Accept any clear version, for example: 'This one is non-drowsy. That one is drowsy, and it is cheaper. But the label on that one says: ask a doctor before use if you have asthma. You have asthma, so this one is better for you.'",
-     "keys": [
-      "Accept",
-      "clear",
-      "version",
-      "example",
-      "non-drowsy",
-      "drowsy"
-     ],
-     "need": 3,
-     "q": "Write two or three sentences to explain the label to Yusuf."
+     "q": "Write two or three sentences to explain the label to Yusuf.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Accept any clear version, for example: 'This one is non-drowsy. That one is drowsy, and it is cheaper. But the label on that one says: ask a doctor before use if you have asthma. You have asthma, so this one is better for you.'"
     },
     {
-     "accept": "Defensible answer: do not sell the drowsy product today. Ask Dana Whitfield, the pharmacist, to talk with Yusuf, and read the label words and the ingredient list with him. Defensible wrong answers: tell Yusuf that he can never use that product, or sell it because the label only says 'ask a doctor' and Yusuf asks for it. Both answers skip the pharmacist.",
-     "keys": [
-      "Defensible",
-      "answer",
-      "sell",
-      "drowsy",
-      "product",
-      "today"
-     ],
-     "need": 3,
-     "q": "Yusuf still wants the cheaper product. What do you do next, and why?"
+     "q": "Yusuf still wants the cheaper product. What do you do next, and why?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible answer: do not sell the drowsy product today. Ask Dana Whitfield, the pharmacist, to talk with Yusuf, and read the label words and the ingredient list with him. Defensible wrong answers: tell Yusuf that he can never use that product, or sell it because the label only says 'ask a doctor' and Yusuf asks for it. Both answers skip the pharmacist."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

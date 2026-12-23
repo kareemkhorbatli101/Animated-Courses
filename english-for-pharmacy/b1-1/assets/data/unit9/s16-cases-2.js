@@ -80,76 +80,43 @@ PHRM2.page("u9-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 9 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the case, answer the five questions, and justify your final decision.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The wrong strength had been picked and the bag had already been handed over; no verification was repeated, no incident report has been started, and the predniSONE 20 mg stock has not been quarantined.",
-     "keys": [
-      "wrong",
-      "strength",
-      "picked",
-      "already",
-      "handed",
-      "over"
-     ],
-     "need": 3,
-     "q": "Say what has already happened and what has not been done yet."
+     "q": "Say what has already happened and what has not been done yet.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The wrong strength had been picked and the bag had already been handed over; no verification was repeated, no incident report has been started, and the predniSONE 20 mg stock has not been quarantined."
     },
     {
-     "accept": "Acceptable: 1. Quarantine the 20 mg stock in segregated storage. 2. Ask Omar Haddad to take over the counter while the call is made. 3. Call Claire Dubois, confirm two identifiers, and ask her not to take any tablet from the box.",
-     "keys": [
-      "Acceptable",
-      "Quarantine",
-      "stock",
-      "segregated",
-      "storage",
-      "Omar"
-     ],
-     "need": 3,
-     "q": "List the three things that must happen in the next ten minutes, in order."
+     "q": "List the three things that must happen in the next ten minutes, in order.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Acceptable: 1. Quarantine the 20 mg stock in segregated storage. 2. Ask Omar Haddad to take over the counter while the call is made. 3. Call Claire Dubois, confirm two identifiers, and ask her not to take any tablet from the box."
     },
     {
-     "accept": "Acceptable: Omar Haddad calls as the only pharmacist on duty, or Tomas Nowak calls with Omar Haddad beside him; the intern does not call alone. She must be told that the box is the wrong strength, that she should not take any tablet from it, that a correctly labeled predniSONE 5 mg box will be brought to her, and that the prescriber, Dr. Alvarez, will be informed.",
-     "keys": [
-      "Acceptable",
-      "Omar",
-      "Haddad",
-      "calls",
-      "only",
-      "pharmacist"
-     ],
-     "need": 3,
-     "q": "Decide who calls Claire Dubois, and say what she must be told about the 20 mg box."
+     "q": "Decide who calls Claire Dubois, and say what she must be told about the 20 mg box.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Acceptable: Omar Haddad calls as the only pharmacist on duty, or Tomas Nowak calls with Omar Haddad beside him; the intern does not call alone. She must be told that the box is the wrong strength, that she should not take any tablet from it, that a correctly labeled predniSONE 5 mg box will be brought to her, and that the prescriber, Dr. Alvarez, will be informed."
     },
     {
-     "accept": "Model: 'The 20 mg stock had not been quarantined, so the wrong box was picked again. I decided to call the patient before I finished the paperwork, which meant the incident report was started after the call.'",
-     "keys": [
-      "Model",
-      "stock",
-      "quarantined",
-      "wrong",
-      "picked",
-      "again"
-     ],
-     "need": 3,
-     "q": "Explain your decision to Omar Haddad in three sentences, using two past passives and one cause linker."
+     "q": "Explain your decision to Omar Haddad in three sentences, using two past passives and one cause linker.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model: 'The 20 mg stock had not been quarantined, so the wrong box was picked again. I decided to call the patient before I finished the paperwork, which meant the incident report was started after the call.'"
     },
     {
-     "accept": "Acceptable: explain that the final check had been rushed and no verification was repeated, without blaming Tomas Nowak, and add the corrective action, for example a second signature for this medicine and segregated storage for the two strengths.",
-     "keys": [
-      "Acceptable",
-      "explain",
-      "final",
-      "check",
-      "rushed",
-      "verification"
-     ],
-     "need": 3,
-     "q": "Justify what you would say if Claire Dubois asks why the error was not caught before she left."
+     "q": "Justify what you would say if Claire Dubois asks why the error was not caught before she left.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Acceptable: explain that the final check had been rushed and no verification was repeated, without blaming Tomas Nowak, and add the corrective action, for example a second signature for this medicine and segregated storage for the two strengths."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

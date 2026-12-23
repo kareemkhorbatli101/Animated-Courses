@@ -261,46 +261,31 @@ PHRM.page("u4-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 4 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the three questions about the post.",
    "instruction": "Write short answers to the three questions about the post.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The dose and how often.",
-     "keys": [
-      "dose",
-      "often"
-     ],
-     "need": 1,
-     "q": "Which two things does the writer tell you to read on the label?"
+     "q": "Which two things does the writer tell you to read on the label?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The dose and how often."
     },
     {
-     "accept": "She thinks it is a mistake. She says patients need to finish the course.",
-     "keys": [
-      "thinks",
-      "mistake",
-      "says",
-      "patients",
-      "need",
-      "finish"
-     ],
-     "need": 3,
-     "q": "What does the writer think about patients who stop the course early?"
+     "q": "What does the writer think about patients who stop the course early?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "She thinks it is a mistake. She says patients need to finish the course."
     },
     {
-     "accept": "To help patients read the label well and to stop these five mistakes.",
-     "keys": [
-      "help",
-      "patients",
-      "read",
-      "label",
-      "well",
-      "stop"
-     ],
-     "need": 3,
-     "q": "Why does the writer write this post?"
+     "q": "Why does the writer write this post?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "To help patients read the label well and to stop these five mistakes."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

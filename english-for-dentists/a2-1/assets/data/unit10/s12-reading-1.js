@@ -169,109 +169,85 @@ DENT.page("u10-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 10 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  How many things does a referral letter do?  (four)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "who the patient is",
-     "q": "Which one does everybody manage?"
+     "q": "Which one does everybody manage?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "who the patient is"
     },
     {
-     "accept": "so the hospital knows whether somebody has tried",
-     "keys": [
-      "so",
-      "hospital",
-      "knows",
-      "whether",
-      "somebody",
-      "has",
-      "tried"
-     ],
-     "need": 7,
-     "q": "Why say what you have already done?"
+     "q": "Why say what you have already done?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "so the hospital knows whether somebody has tried"
     },
     {
-     "accept": "in facts rather than adjectives",
-     "keys": [
-      "facts",
-      "rather",
-      "than",
-      "adjectives"
-     ],
-     "need": 4,
-     "q": "How should pain be described?"
+     "q": "How should pain be described?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "in facts rather than adjectives"
     },
     {
-     "accept": "it asks for nothing in particular",
-     "keys": [
-      "asks",
-      "nothing",
-      "particular"
-     ],
-     "need": 3,
-     "q": "What is wrong with “please look and write back”?"
+     "q": "What is wrong with “please look and write back”?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it asks for nothing in particular"
     },
     {
-     "accept": "the same day",
-     "keys": [
-      "same",
-      "day"
-     ],
-     "need": 2,
-     "q": "When should the letter be written?"
+     "q": "When should the letter be written?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the same day"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 10 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in six words or fewer.",
    "instruction": "Then say which of the four your own letters leave out.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — most do two",
-     "keys": [
-      "false",
-      "—",
-      "most",
-      "two"
-     ],
-     "need": 4,
-     "q": "Most letters do all four things."
+     "q": "Most letters do all four things.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "false — most do two"
     },
     {
-     "accept": "false — it is an opinion",
-     "keys": [
-      "false",
-      "—",
-      "opinion"
-     ],
-     "need": 3,
-     "q": "“Very painful” is a fact."
+     "q": "“Very painful” is a fact.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it is an opinion"
     },
     {
-     "accept": "false — it asks for nothing",
-     "keys": [
-      "false",
-      "—",
-      "asks",
-      "nothing"
-     ],
-     "need": 4,
-     "q": "“Please look and write back” asks for something definite."
+     "q": "“Please look and write back” asks for something definite.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it asks for nothing"
     },
     {
-     "accept": "true",
-     "q": "The letter should be written the same day."
+     "q": "The letter should be written the same day.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "true",
-     "q": "The patient should have a copy."
+     "q": "The patient should have a copy.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

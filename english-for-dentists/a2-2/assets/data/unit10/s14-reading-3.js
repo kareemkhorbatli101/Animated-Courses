@@ -179,55 +179,43 @@ DENT.page("u10-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 10 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  When is the record written?  (the same day)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the complaint, in her own words",
-     "keys": [
-      "complaint",
-      "her",
-      "own",
-      "words"
-     ],
-     "need": 4,
-     "q": "What goes in quotation marks?"
+     "q": "What goes in quotation marks?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the complaint, in her own words"
     },
     {
-     "accept": "the extraoral findings",
-     "keys": [
-      "extraoral",
-      "findings"
-     ],
-     "need": 2,
-     "q": "Which findings are recorded first?"
+     "q": "Which findings are recorded first?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the extraoral findings"
     },
     {
-     "accept": "what it is waiting for",
-     "q": "What is written beside a provisional diagnosis?"
+     "q": "What is written beside a provisional diagnosis?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "what it is waiting for"
     },
     {
-     "accept": "what you advised and what the patient chose",
-     "keys": [
-      "advised",
-      "patient",
-      "chose"
-     ],
-     "need": 3,
-     "q": "Which two lines are almost always left out?"
+     "q": "Which two lines are almost always left out?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "what you advised and what the patient chose"
     },
     {
-     "accept": "about six minutes",
-     "keys": [
-      "about",
-      "six",
-      "minutes"
-     ],
-     "need": 3,
-     "q": "How long does a full record take?"
+     "q": "How long does a full record take?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "about six minutes"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

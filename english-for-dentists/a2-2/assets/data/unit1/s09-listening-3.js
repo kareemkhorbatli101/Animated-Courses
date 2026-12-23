@@ -361,33 +361,37 @@ DENT.page("u1-s09", {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 1 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in a few words.",
    "instruction": "Example:  How do you tell hard palate from soft palate in the mouth? (watch it when the patient swallows)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "bone",
-     "q": "What is the hard palate made of?"
+     "q": "What is the hard palate made of?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "bone"
     },
     {
-     "accept": "muscle",
-     "q": "What is the soft palate made of?"
+     "q": "What is the soft palate made of?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "muscle"
     },
     {
-     "accept": "say which frenum",
-     "keys": [
-      "say",
-      "which",
-      "frenum"
-     ],
-     "need": 3,
-     "q": "What correction did Daniel get?"
+     "q": "What correction did Daniel get?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "say which frenum"
     },
     {
-     "accept": "thank you",
-     "q": "What did the supervisor say to the patient?"
+     "q": "What did the supervisor say to the patient?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "thank you"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

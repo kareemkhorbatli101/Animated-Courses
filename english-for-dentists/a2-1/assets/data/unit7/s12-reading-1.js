@@ -164,107 +164,85 @@ DENT.page("u7-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 7 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  When should the bleeding stop?  (by bedtime)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "two hours",
-     "keys": [
-      "two",
-      "hours"
-     ],
-     "need": 2,
-     "q": "How long before eating?"
+     "q": "How long before eating?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two hours"
     },
     {
-     "accept": "it keeps the bleeding going",
-     "keys": [
-      "keeps",
-      "bleeding",
-      "going"
-     ],
-     "need": 3,
-     "q": "Why should they not rinse hard?"
+     "q": "Why should they not rinse hard?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it keeps the bleeding going"
     },
     {
-     "accept": "by Thursday",
-     "q": "When should the swelling go down?"
+     "q": "When should the swelling go down?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "by Thursday"
     },
     {
-     "accept": "bleeding that has not stopped by bedtime",
-     "keys": [
-      "bleeding",
-      "has",
-      "stopped",
-      "bedtime"
-     ],
-     "need": 4,
-     "q": "Name one thing that is not normal."
+     "q": "Name one thing that is not normal.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "bleeding that has not stopped by bedtime"
     },
     {
-     "accept": "two",
-     "q": "How many numbers are on the card?"
+     "q": "How many numbers are on the card?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "two"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 7 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in six words or fewer.",
    "instruction": "Then say which of these lines is missing from your own practice’s card.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — rinsing keeps it going",
-     "keys": [
-      "false",
-      "—",
-      "rinsing",
-      "keeps",
-      "going"
-     ],
-     "need": 5,
-     "q": "Rinsing hard helps the bleeding stop."
+     "q": "Rinsing hard helps the bleeding stop.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — rinsing keeps it going"
     },
     {
-     "accept": "true",
-     "q": "Some swelling tomorrow is normal."
+     "q": "Some swelling tomorrow is normal.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — two hours",
-     "keys": [
-      "false",
-      "—",
-      "two",
-      "hours"
-     ],
-     "need": 4,
-     "q": "They should wait four hours before eating."
+     "q": "They should wait four hours before eating.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "false — two hours"
     },
     {
-     "accept": "false — there are two",
-     "keys": [
-      "false",
-      "—",
-      "there",
-      "two"
-     ],
-     "need": 4,
-     "q": "There is one telephone number on the card."
+     "q": "There is one telephone number on the card.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "false — there are two"
     },
     {
-     "accept": "false — it is not normal",
-     "keys": [
-      "false",
-      "—",
-      "normal"
-     ],
-     "need": 3,
-     "q": "Numbness tomorrow morning is normal."
+     "q": "Numbness tomorrow morning is normal.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — it is not normal"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

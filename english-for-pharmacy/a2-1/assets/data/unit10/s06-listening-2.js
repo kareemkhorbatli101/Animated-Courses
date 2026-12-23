@@ -299,29 +299,25 @@ PHRM.page("u10-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 10 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers for the two questions.",
    "instruction": "Write short answers for the two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "eight (accept 8, at eight, eight o'clock)",
-     "keys": [
-      "eight",
-      "accept",
-      "o'clock"
-     ],
-     "need": 1,
-     "q": "What time does the late shift finish? Write the time."
+     "q": "What time does the late shift finish? Write the time.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "eight (accept 8, at eight, eight o'clock)"
     },
     {
-     "accept": "a day off (accept day off)",
-     "keys": [
-      "accept"
-     ],
-     "need": 1,
-     "q": "What does Priya have on Friday? Write two words."
+     "q": "What does Priya have on Friday? Write two words.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a day off (accept day off)"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

@@ -134,82 +134,60 @@ DENT.page("u3-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 3 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer in your own words.",
    "instruction": "Example:  How many tissues is a tooth built of?  (four)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "the pulp",
-     "q": "Which of them is soft?"
+     "q": "Which of them is soft?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the pulp"
     },
     {
-     "accept": "it contains no cells",
-     "keys": [
-      "contains",
-      "cells"
-     ],
-     "need": 2,
-     "q": "Why can enamel not repair itself?"
+     "q": "Why can enamel not repair itself?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "it contains no cells"
     },
     {
-     "accept": "the tubules carry it inwards",
-     "keys": [
-      "tubules",
-      "carry",
-      "inwards"
-     ],
-     "need": 3,
-     "q": "Why does a patient feel cold through dentine?"
+     "q": "Why does a patient feel cold through dentine?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the tubules carry it inwards"
     },
     {
-     "accept": "cementum and bone",
-     "keys": [
-      "cementum",
-      "bone"
-     ],
-     "need": 2,
-     "q": "What are the ligament fibres fixed into?"
+     "q": "What are the ligament fibres fixed into?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "cementum and bone"
     },
     {
-     "accept": "at the neck of the tooth",
-     "keys": [
-      "neck",
-      "tooth"
-     ],
-     "need": 2,
-     "q": "Where do enamel and cementum meet?"
+     "q": "Where do enamel and cementum meet?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "at the neck of the tooth"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 3 · 7.1c",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Match each sentence from the text with what it is doing.",
    "instruction": "Example:  “A tissue without cells cannot repair itself.”  —  giving the reason behind a fact",
-   "items": [
-    {
-     "accept": "c",
-     "q": "“A tissue without cells cannot repair itself.”"
-    },
-    {
-     "accept": "d",
-     "q": "“Everything a dentist does to a worn crown is a replacement.”"
-    },
-    {
-     "accept": "e",
-     "q": "“It is not solid.”"
-    },
-    {
-     "accept": "b",
-     "q": "“In most mouths they meet exactly.”"
-    },
-    {
-     "accept": "a",
-     "q": "“Although it may stay in the mouth for many years.”"
-    }
-   ]
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> “A tissue without cells cannot repair itself.” <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> “Everything a dentist does to a worn crown is a replacement.” <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> “It is not solid.” <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> “In most mouths they meet exactly.” <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> “Although it may stay in the mouth for many years.” <span class=\"wc\">&rarr;</span> [[5]]",
+   "answers": {
+    "1": "c",
+    "2": "d",
+    "3": "e",
+    "4": "b",
+    "5": "a"
+   }
   }
  ]
 });

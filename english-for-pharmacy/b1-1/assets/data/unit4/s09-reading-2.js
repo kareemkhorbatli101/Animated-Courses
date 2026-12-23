@@ -281,50 +281,31 @@ PHRM2.page("u4-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 4 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write full-sentence answers to the three questions below.",
    "instruction": "Write full-sentence answers to the three questions below.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "St. John's wort and sertraline should not be taken together, because the additive effect on serotonin can bring on serotonin syndrome.",
-     "keys": [
-      "John's",
-      "wort",
-      "sertraline",
-      "taken",
-      "together",
-      "because"
-     ],
-     "need": 3,
-     "q": "Which two products does the writer say should not be taken together, and what risk does he describe?"
+     "q": "Which two products does the writer say should not be taken together, and what risk does he describe?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "St. John's wort and sertraline should not be taken together, because the additive effect on serotonin can bring on serotonin syndrome."
     },
     {
-     "accept": "Because the herbal product was bought without a prescription, it was not on her record and belonged to no drug class the computer knew, so the interaction check said nothing.",
-     "keys": [
-      "Because",
-      "herbal",
-      "product",
-      "bought",
-      "without",
-      "prescription"
-     ],
-     "need": 3,
-     "q": "Why did the interaction check on the pharmacy computer not flag the problem?"
+     "q": "Why did the interaction check on the pharmacy computer not flag the problem?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Because the herbal product was bought without a prescription, it was not on her record and belonged to no drug class the computer knew, so the interaction check said nothing."
     },
     {
-     "accept": "He treats it as essential rather than optional: he says that unless we ask about everything in the basket an interaction stays invisible, and that every herbal product is now flagged 'use with caution'.",
-     "keys": [
-      "treats",
-      "essential",
-      "rather",
-      "than",
-      "optional",
-      "says"
-     ],
-     "need": 3,
-     "q": "What is the writer's attitude toward asking customers about products bought without a prescription? Support your answer with one detail from the text."
+     "q": "What is the writer's attitude toward asking customers about products bought without a prescription? Support your answer with one detail from the text.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "He treats it as essential rather than optional: he says that unless we ask about everything in the basket an interaction stays invisible, and that every herbal product is now flagged 'use with caution'."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

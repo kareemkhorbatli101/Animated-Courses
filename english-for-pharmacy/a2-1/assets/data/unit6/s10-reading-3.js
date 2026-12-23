@@ -381,74 +381,55 @@ PHRM.page("u6-s10", {
    "id": "c7",
    "ref": "9.4",
    "bookRef": "Unit 6 · 9.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the three rows of the table with words from the text.",
    "instruction": "Complete the three rows of the table with words from the text.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Take the missed dose now.",
-     "keys": [
-      "Take",
-      "missed",
-      "dose"
-     ],
-     "need": 1,
-     "q": "Row 1. Situation: you remember a missed dose at midday, and the next dose is at dinnertime. Write the action."
+     "q": "Row 1. Situation: you remember a missed dose at midday, and the next dose is at dinnertime. Write the action.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Take the missed dose now."
     },
     {
-     "accept": "The pharmacy. Riverside Pharmacy.",
-     "keys": [
-      "pharmacy",
-      "Riverside",
-      "Pharmacy"
-     ],
-     "need": 1,
-     "q": "Row 2. Situation: you forget a dose two days in a row. Write who you call."
+     "q": "Row 2. Situation: you forget a dose two days in a row. Write who you call.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "The pharmacy. Riverside Pharmacy."
     },
     {
-     "accept": "Stay on the schedule. Do not wait for the evening.",
-     "keys": [
-      "Stay",
-      "schedule",
-      "wait",
-      "evening"
-     ],
-     "need": 2,
-     "q": "Row 3. Situation: your medicine needs a dose every 8 hours. Write what you have to do."
+     "q": "Row 3. Situation: your medicine needs a dose every 8 hours. Write what you have to do.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Stay on the schedule. Do not wait for the evening."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c8",
    "ref": "9.5",
    "bookRef": "Unit 6 · 9.5",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Complete the strategy box: scanning for time words and signal words.",
    "instruction": "Complete the strategy box: scanning for time words and signal words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Any three of: midday, dinnertime, evening, breakfast, nighttime, bedtime, morning.",
-     "keys": [
-      "three",
-      "midday",
-      "dinnertime",
-      "evening",
-      "breakfast",
-      "nighttime"
-     ],
-     "need": 3,
-     "q": "Scanning for time words: write any three time words you find in the text."
+     "q": "Scanning for time words: write any three time words you find in the text.",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Any three of: midday, dinnertime, evening, breakfast, nighttime, bedtime, morning."
     },
     {
-     "accept": "If. It appears two times.",
-     "keys": [
-      "appears",
-      "times"
-     ],
-     "need": 1,
-     "q": "Scanning for signal words: write the one word that starts a condition, and write how many times it appears."
+     "q": "Scanning for signal words: write the one word that starts a condition, and write how many times it appears.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "If. It appears two times."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",

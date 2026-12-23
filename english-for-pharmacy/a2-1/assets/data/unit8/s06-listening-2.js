@@ -326,30 +326,25 @@ PHRM.page("u8-s06", {
    "id": "c6",
    "ref": "5.3",
    "bookRef": "Unit 8 · 5.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the two questions about the conversation.",
    "instruction": "Write short answers to the two questions about the conversation.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "He says, \"No, thirty. Three-zero.\"",
-     "keys": [
-      "says",
-      "thirty",
-      "Three-zero"
-     ],
-     "need": 1,
-     "q": "What does Arthur say to correct Grace?"
+     "q": "What does Arthur say to correct Grace?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "He says, \"No, thirty. Three-zero.\""
     },
     {
-     "accept": "When the delivery comes in.",
-     "keys": [
-      "delivery",
-      "comes"
-     ],
-     "need": 1,
-     "q": "When will Priya call Arthur?"
+     "q": "When will Priya call Arthur?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "When the delivery comes in."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

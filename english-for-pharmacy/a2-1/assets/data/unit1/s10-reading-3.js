@@ -170,29 +170,25 @@ PHRM.page("u1-s10", {
    "id": "c4",
    "ref": "9.2",
    "bookRef": "Unit 1 · 9.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and scan the text for numbers. Write the two answers.",
    "instruction": "Read and scan the text for numbers. Write the two answers.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "About fifteen minutes.",
-     "keys": [
-      "fifteen",
-      "minutes"
-     ],
-     "need": 1,
-     "q": "Scan the prescriptions part. How long does a refill take?"
+     "q": "Scan the prescriptions part. How long does a refill take?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "About fifteen minutes."
     },
     {
-     "accept": "On the sign at the entrance.",
-     "keys": [
-      "sign",
-      "entrance"
-     ],
-     "need": 1,
-     "q": "Scan the last part. Where do you find the opening hours?"
+     "q": "Scan the last part. Where do you find the opening hours?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "On the sign at the entrance."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c5",

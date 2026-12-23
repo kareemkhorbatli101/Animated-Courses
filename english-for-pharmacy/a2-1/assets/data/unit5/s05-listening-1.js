@@ -259,35 +259,25 @@ PHRM.page("u5-s05", {
    "id": "c5",
    "ref": "4.3",
    "bookRef": "Unit 5 · 4.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Listen and write short answers to these two questions.",
    "instruction": "Listen and write short answers to these two questions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Because the patient works nights, and the other product can make him drowsy.",
-     "keys": [
-      "Because",
-      "patient",
-      "works",
-      "nights",
-      "other",
-      "product"
-     ],
-     "need": 3,
-     "q": "Why does the pharmacist recommend the non-drowsy product for this patient?"
+     "q": "Why does the pharmacist recommend the non-drowsy product for this patient?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Because the patient works nights, and the other product can make him drowsy."
     },
     {
-     "accept": "The non-drowsy one, the cheaper cough preparation.",
-     "keys": [
-      "non-drowsy",
-      "cheaper",
-      "cough",
-      "preparation"
-     ],
-     "need": 2,
-     "q": "Which product does the patient decide to buy?"
+     "q": "Which product does the patient decide to buy?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "The non-drowsy one, the cheaper cough preparation."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c6",

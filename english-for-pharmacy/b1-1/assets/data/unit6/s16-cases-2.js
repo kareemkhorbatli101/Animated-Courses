@@ -75,76 +75,43 @@ PHRM2.page("u6-s16", {
    "id": "c2",
    "ref": "14.3",
    "bookRef": "Unit 6 · 14.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions in Case 3 and defend both decisions.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "A regular medicine was omitted on admission and marked withheld on the MAR, and no reason was documented. The problem was found during reconciliation on the morning of discharge.",
-     "keys": [
-      "regular",
-      "medicine",
-      "omitted",
-      "admission",
-      "marked",
-      "withheld"
-     ],
-     "need": 3,
-     "q": "1. What was omitted on admission, and when was the problem found?"
+     "q": "1. What was omitted on admission, and when was the problem found?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "A regular medicine was omitted on admission and marked withheld on the MAR, and no reason was documented. The problem was found during reconciliation on the morning of discharge."
     },
     {
-     "accept": "Either decision is defensible if it is justified: discharge goes ahead once the prescriber has reviewed the medicine and the documents have been corrected, or discharge is delayed until that review is written down. Handing over a pack that does not match the discharge prescription is not defensible.",
-     "keys": [
-      "Either",
-      "decision",
-      "defensible",
-      "justified",
-      "discharge",
-      "goes"
-     ],
-     "need": 3,
-     "q": "2. Give your decision: can Mr. Petrov go home this afternoon? Support it with two reasons."
+     "q": "2. Give your decision: can Mr. Petrov go home this afternoon? Support it with two reasons.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Either decision is defensible if it is justified: discharge goes ahead once the prescriber has reviewed the medicine and the documents have been corrected, or discharge is delayed until that review is written down. Handing over a pack that does not match the discharge prescription is not defensible."
     },
     {
-     "accept": "The patient is told which medicine was omitted, that a prescriber is reviewing it now, what he will take at home, and when he will know. A read-back from the patient is the strongest version.",
-     "keys": [
-      "patient",
-      "told",
-      "medicine",
-      "omitted",
-      "prescriber",
-      "reviewing"
-     ],
-     "need": 3,
-     "q": "3. Explain your decision to Mr. Petrov in plain language. What will he take at home, and what happens next?"
+     "q": "3. Explain your decision to Mr. Petrov in plain language. What will he take at home, and what happens next?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The patient is told which medicine was omitted, that a prescriber is reviewing it now, what he will take at home, and when he will know. A read-back from the patient is the strongest version."
     },
     {
-     "accept": "The learner asks Dr. Boateng for a stat review and a corrected discharge prescription, gives a time, and states the fallback: discharge is delayed and the bed is held. The escalation is documented.",
-     "keys": [
-      "learner",
-      "asks",
-      "Boateng",
-      "stat",
-      "review",
-      "corrected"
-     ],
-     "need": 3,
-     "q": "4. What would you say to the nurse in charge and to Dr. Boateng? Say what you need, by when, and what you will do if you do not get it."
+     "q": "4. What would you say to the nurse in charge and to Dr. Boateng? Say what you need, by when, and what you will do if you do not get it.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The learner asks Dr. Boateng for a stat review and a corrected discharge prescription, gives a time, and states the fallback: discharge is delayed and the bed is held. The escalation is documented."
     },
     {
-     "accept": "The discharge prescription is corrected first, then the discharge summary and the GP letter, then the pack is dispensed to match, and the community pharmacy receives a handoff naming the change and what to check. Any order is defensible if the reason given is that no document may contradict the discharge prescription.",
-     "keys": [
-      "discharge",
-      "prescription",
-      "corrected",
-      "first",
-      "then",
-      "summary"
-     ],
-     "need": 3,
-     "q": "5. In what order would you correct the take-home pack, the discharge summary and the GP letter? Give a reason for your order, and say what the community pharmacy needs from you."
+     "q": "5. In what order would you correct the take-home pack, the discharge summary and the GP letter? Give a reason for your order, and say what the community pharmacy needs from you.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The discharge prescription is corrected first, then the discharge summary and the GP letter, then the pack is dispensed to match, and the community pharmacy receives a handoff naming the change and what to check. Any order is defensible if the reason given is that no document may contradict the discharge prescription."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

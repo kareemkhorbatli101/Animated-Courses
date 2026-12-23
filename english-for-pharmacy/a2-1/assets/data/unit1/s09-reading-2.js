@@ -276,42 +276,31 @@ PHRM.page("u1-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 1 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to the three questions about the blog post.",
    "instruction": "Write short answers to the three questions about the blog post.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "It was a special order, so the box was not on the shelf yet.",
-     "keys": [
-      "special",
-      "order",
-      "shelf"
-     ],
-     "need": 1,
-     "q": "Why was the repeat prescription not on the shelf on Wednesday?"
+     "q": "Why was the repeat prescription not on the shelf on Wednesday?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "It was a special order, so the box was not on the shelf yet."
     },
     {
-     "accept": "Ten minutes.",
-     "keys": [
-      "minutes"
-     ],
-     "need": 1,
-     "q": "How many minutes did the patient wait for her blood pressure check?"
+     "q": "How many minutes did the patient wait for her blood pressure check?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Ten minutes."
     },
     {
-     "accept": "He does not know the job well yet, but he asks questions every day and he thinks next week is better.",
-     "keys": [
-      "know",
-      "well",
-      "asks",
-      "questions",
-      "every",
-      "thinks"
-     ],
-     "need": 3,
-     "q": "How does Tomas feel at the end of the week? Write one sentence."
+     "q": "How does Tomas feel at the end of the week? Write one sentence.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "He does not know the job well yet, but he asks questions every day and he thinks next week is better."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

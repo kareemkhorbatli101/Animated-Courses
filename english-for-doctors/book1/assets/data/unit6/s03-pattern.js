@@ -83,43 +83,32 @@ EFDOC1.page("u6-s03", {
    "bookRef": "Unit 6 · 3.2",
    "title": "Anchor it",
    "instruction": "Each instruction is bare. Rewrite it with until and because, using the words in brackets.",
-   "type": "shortanswer",
+   "type": "cloze",
    "kind": "answer",
-   "items": [
-    {
-     "q": "No food. (the scan / an empty stomach)",
-     "accept": [
-      "Nothing to eat until after the scan, because it needs an empty stomach.",
-      "No food until after the scan, because it needs an empty stomach.",
-      "Please don't eat until after the scan, because it needs an empty stomach.",
-      "Please don’t eat until after the scan, because it needs an empty stomach.",
-      "Please don't eat anything until after the scan, because it needs an empty stomach.",
-      "Please don’t eat anything until after the scan, because it needs an empty stomach."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "Don’t get up. (the nurse comes / the drip)",
-     "accept": [
-      "Please don’t get up until the nurse comes, because of the drip.",
-      "Please don't get up until the nurse comes, because of the drip.",
-      "Don't get up until the nurse comes, because of the drip.",
-      "Don’t get up until the nurse comes, because of the drip."
-     ],
-     "placeholder": "Write it correctly"
-    },
-    {
-     "q": "No water. (two o’clock / the test)",
-     "accept": [
-      "No water until two o’clock, because of the test.",
-      "No water until two o'clock, because of the test.",
-      "Please don't drink water until two o'clock, because of the test.",
-      "Please don’t drink water until two o’clock, because of the test."
-     ],
-     "placeholder": "Write it correctly"
-    }
-   ],
-   "id": "c4"
+   "id": "c4",
+   "text": "1. No food. (the scan / an empty stomach) &nbsp;→&nbsp; [[1]]<br>2. Don’t get up. (the nurse comes / the drip) &nbsp;→&nbsp; [[2]]<br>3. No water. (two o’clock / the test) &nbsp;→&nbsp; [[3]]",
+   "answers": {
+    "1": [
+     "Nothing to eat until after the scan, because it needs an empty stomach.",
+     "No food until after the scan, because it needs an empty stomach.",
+     "Please don't eat until after the scan, because it needs an empty stomach.",
+     "Please don’t eat until after the scan, because it needs an empty stomach.",
+     "Please don't eat anything until after the scan, because it needs an empty stomach.",
+     "Please don’t eat anything until after the scan, because it needs an empty stomach."
+    ],
+    "2": [
+     "Please don’t get up until the nurse comes, because of the drip.",
+     "Please don't get up until the nurse comes, because of the drip.",
+     "Don't get up until the nurse comes, because of the drip.",
+     "Don’t get up until the nurse comes, because of the drip."
+    ],
+    "3": [
+     "No water until two o’clock, because of the test.",
+     "No water until two o'clock, because of the test.",
+     "Please don't drink water until two o'clock, because of the test.",
+     "Please don’t drink water until two o’clock, because of the test."
+    ]
+   }
   },
   {
    "ref": "3.3",

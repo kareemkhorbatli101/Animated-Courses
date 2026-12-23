@@ -58,37 +58,25 @@ NGOC.page("u6-s12", {
    "id": "c2",
    "ref": "P7.38",
    "bookRef": "Unit 6 · P7.38",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on: Syrian Values of Cooperation and Community",
    "instruction": "Answer from the text above, in your own words.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Islamic teaching about community responsibility for member welfare supports partnerships mobilizing communities",
-     "keys": [
-      "Islamic",
-      "teaching",
-      "about",
-      "community",
-      "responsibility",
-      "member"
-     ],
-     "need": 3,
-     "q": "What does karama mean and how does partnership honor this value?"
+     "q": "What does karama mean and how does partnership honor this value?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Islamic teaching about community responsibility for member welfare supports partnerships mobilizing communities"
     },
     {
-     "accept": "Karama means dignity and partnership respects it through equal treatment",
-     "keys": [
-      "Karama",
-      "means",
-      "dignity",
-      "partnership",
-      "respects",
-      "through"
-     ],
-     "need": 3,
-     "q": "How do Islamic teachings support community partnership approaches?"
+     "q": "How do Islamic teachings support community partnership approaches?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Karama means dignity and partnership respects it through equal treatment"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",

@@ -88,73 +88,43 @@ PHRM.page("u2-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 2 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions in Case 1. Give a reason for each answer.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "The patient is Jada's sister. Jada is the customer, not the patient.",
-     "keys": [
-      "patient",
-      "Jada's",
-      "sister",
-      "Jada",
-      "customer"
-     ],
-     "need": 3,
-     "q": "Who is the patient for the adult-strength pack?"
+     "q": "Who is the patient for the adult-strength pack?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "The patient is Jada's sister. Jada is the customer, not the patient."
     },
     {
-     "accept": "Her sister is 11 years old. She weighs 38 kilograms.",
-     "keys": [
-      "sister",
-      "years",
-      "weighs",
-      "kilograms"
-     ],
-     "need": 2,
-     "q": "How old is her sister, and how much does she weigh?"
+     "q": "How old is her sister, and how much does she weigh?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Her sister is 11 years old. She weighs 38 kilograms."
     },
     {
-     "accept": "The label is for patients 12 years old and over. Her sister is 11, so the pack is not for her.",
-     "keys": [
-      "label",
-      "patients",
-      "years",
-      "over",
-      "sister",
-      "pack"
-     ],
-     "need": 3,
-     "q": "What does the label on the pack say about age?"
+     "q": "What does the label on the pack say about age?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "The label is for patients 12 years old and over. Her sister is 11, so the pack is not for her."
     },
     {
-     "accept": "Half right. Jada is 19, so adult strength is fine for Jada herself. But the patient is her sister, and 11 is under the label age of 12. So the answer is wrong for this patient.",
-     "keys": [
-      "Half",
-      "right",
-      "Jada",
-      "adult",
-      "strength",
-      "fine"
-     ],
-     "need": 3,
-     "q": "A classmate says: 'Jada is 19. She is an adult. Sell her the pack.' Is this answer right or wrong? Give a reason."
+     "q": "A classmate says: 'Jada is 19. She is an adult. Sell her the pack.' Is this answer right or wrong? Give a reason.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Half right. Jada is 19, so adult strength is fine for Jada herself. But the patient is her sister, and 11 is under the label age of 12. So the answer is wrong for this patient."
     },
     {
-     "accept": "Model: 'This pack is for patients 12 and over. Your sister is 11, so I cannot sell it for her. I will ask the pharmacist for a product for her age and her weight.' Next: I ask Dana Whitfield for help, and I put the pack back on the shelf.",
-     "keys": [
-      "Model",
-      "pack",
-      "patients",
-      "over",
-      "sister",
-      "cannot"
-     ],
-     "need": 3,
-     "q": "What do you say to Jada? Write two sentences. Then say what you do next."
+     "q": "What do you say to Jada? Write two sentences. Then say what you do next.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model: 'This pack is for patients 12 and over. Your sister is 11, so I cannot sell it for her. I will ask the pharmacist for a product for her age and her weight.' Next: I ask Dana Whitfield for help, and I put the pack back on the shelf."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -204,63 +174,37 @@ PHRM.page("u2-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 2 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the four questions in Case 2. Give a reason for each answer.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "It is his wife's prescription. Her name is on the label. Arthur is the caregiver.",
-     "keys": [
-      "wife's",
-      "prescription",
-      "name",
-      "label",
-      "Arthur",
-      "caregiver"
-     ],
-     "need": 3,
-     "q": "Whose prescription is it?"
+     "q": "Whose prescription is it?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "It is his wife's prescription. Her name is on the label. Arthur is the caregiver."
     },
     {
-     "accept": "He gives his own name, and he gives his own address, 8 Mill Road. The record has 21 Cedar Street.",
-     "keys": [
-      "gives",
-      "name",
-      "address",
-      "Mill",
-      "Road",
-      "record"
-     ],
-     "need": 3,
-     "q": "Which two things does Arthur give that are different from the record?"
+     "q": "Which two things does Arthur give that are different from the record?",
+     "minWords": 6,
+     "rows": 2,
+     "model": "He gives his own name, and he gives his own address, 8 Mill Road. The record has 21 Cedar Street."
     },
     {
-     "accept": "She asks Arthur to wait in the waiting area, and she asks the pharmacist for help. She does not change the record.",
-     "keys": [
-      "asks",
-      "Arthur",
-      "wait",
-      "waiting",
-      "area",
-      "pharmacist"
-     ],
-     "need": 3,
-     "q": "What does Priya do, and what does she not do?"
+     "q": "What does Priya do, and what does she not do?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "She asks Arthur to wait in the waiting area, and she asks the pharmacist for help. She does not change the record."
     },
     {
-     "accept": "Model: 'Thank you, Mr. Byrne. The address on the record is different. The pharmacist needs to check it with your wife first. Please wait a few minutes. Then your medicine is ready.'",
-     "keys": [
-      "Model",
-      "Thank",
-      "Byrne",
-      "address",
-      "record",
-      "different"
-     ],
-     "need": 3,
-     "q": "Write two sentences to Arthur. Explain why the medicine is not ready today."
+     "q": "Write two sentences to Arthur. Explain why the medicine is not ready today.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Model: 'Thank you, Mr. Byrne. The address on the record is different. The pharmacist needs to check it with your wife first. Please wait a few minutes. Then your medicine is ready.'"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

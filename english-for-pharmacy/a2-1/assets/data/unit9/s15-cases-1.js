@@ -88,75 +88,43 @@ PHRM.page("u9-s15", {
    "id": "c2",
    "ref": "14.1",
    "bookRef": "Unit 9 · 14.1",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Decide what Priya says, then discuss the five questions with a partner.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Arthur Byrne calls. He wants the dose from his wife's prescription, and he wants the pharmacist.",
-     "keys": [
-      "Arthur",
-      "Byrne",
-      "calls",
-      "wants",
-      "dose",
-      "wife's"
-     ],
-     "need": 3,
-     "q": "1. Who calls Riverside Pharmacy? What does he want?"
+     "q": "1. Who calls Riverside Pharmacy? What does he want?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Arthur Byrne calls. He wants the dose from his wife's prescription, and he wants the pharmacist."
     },
     {
-     "accept": "Priya can see the prescription in the dispensary. The patient is not in the room.",
-     "keys": [
-      "Priya",
-      "prescription",
-      "dispensary",
-      "patient",
-      "room"
-     ],
-     "need": 3,
-     "q": "2. What can Priya see in the dispensary? Who is not in the room?"
+     "q": "2. What can Priya see in the dispensary? Who is not in the room?",
+     "minWords": 5,
+     "rows": 2,
+     "model": "Priya can see the prescription in the dispensary. The patient is not in the room."
     },
     {
-     "accept": "Any two polite sentences work, for example: 'Riverside Pharmacy, this is Priya. Hold on, please. I can put you through to the pharmacist.'",
-     "keys": [
-      "polite",
-      "sentences",
-      "work",
-      "example",
-      "Riverside",
-      "Pharmacy"
-     ],
-     "need": 3,
-     "q": "3. Write Priya's first two sentences. Use 'hold on' and 'the pharmacist'."
+     "q": "3. Write Priya's first two sentences. Use 'hold on' and 'the pharmacist'.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Any two polite sentences work, for example: 'Riverside Pharmacy, this is Priya. Hold on, please. I can put you through to the pharmacist.'"
     },
     {
-     "accept": "Defensible reasons: the caller is not the patient; the pharmacy cannot share the label with a caller it cannot check; the pharmacist decides, not the technician.",
-     "keys": [
-      "Defensible",
-      "reasons",
-      "caller",
-      "patient",
-      "pharmacy",
-      "cannot"
-     ],
-     "need": 3,
-     "q": "4. Priya has the prescription in front of her. What does she say to Mr. Byrne? Give one reason."
+     "q": "4. Priya has the prescription in front of her. What does she say to Mr. Byrne? Give one reason.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible reasons: the caller is not the patient; the pharmacy cannot share the label with a caller it cannot check; the pharmacist decides, not the technician."
     },
     {
-     "accept": "Defensible: take a message, ask Mr. Byrne to spell his name, give a call-back number and a time when Omar Haddad can return the call. Also defensible: transfer the call to Omar Haddad now. Not defensible: reading the dose.",
-     "keys": [
-      "Defensible",
-      "take",
-      "message",
-      "Byrne",
-      "spell",
-      "name"
-     ],
-     "need": 3,
-     "q": "5. What does Priya write in the message? When can Mr. Byrne call back? Give your reason."
+     "q": "5. What does Priya write in the message? When can Mr. Byrne call back? Give your reason.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: take a message, ask Mr. Byrne to spell his name, give a call-back number and a time when Omar Haddad can return the call. Also defensible: transfer the call to Omar Haddad now. Not defensible: reading the dose."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c3",
@@ -206,73 +174,43 @@ PHRM.page("u9-s15", {
    "id": "c4",
    "ref": "14.2",
    "bookRef": "Unit 9 · 14.2",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Questions on the case",
    "instruction": "Discuss the five questions in pairs. Use the phrases in the frame.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Viktor Petrov calls. He is in the parking lot.",
-     "keys": [
-      "Viktor",
-      "Petrov",
-      "calls",
-      "parking"
-     ],
-     "need": 2,
-     "q": "1. Who calls the pharmacy? Where is he?"
+     "q": "1. Who calls the pharmacy? Where is he?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "Viktor Petrov calls. He is in the parking lot."
     },
     {
-     "accept": "He finishes work at 8 o'clock. It is quarter to nine.",
-     "keys": [
-      "finishes",
-      "work",
-      "o'clock",
-      "quarter",
-      "nine"
-     ],
-     "need": 3,
-     "q": "2. What time does Mr. Petrov finish work? What time is it now?"
+     "q": "2. What time does Mr. Petrov finish work? What time is it now?",
+     "minWords": 3,
+     "rows": 2,
+     "model": "He finishes work at 8 o'clock. It is quarter to nine."
     },
     {
-     "accept": "Luis puts him on hold for six minutes and the line is bad. Mr. Petrov is angry because he works all night and he cannot wait all morning.",
-     "keys": [
-      "Luis",
-      "puts",
-      "hold",
-      "minutes",
-      "line",
-      "Petrov"
-     ],
-     "need": 3,
-     "q": "3. What does Luis do before Mr. Petrov calls again? Why is Mr. Petrov angry?"
+     "q": "3. What does Luis do before Mr. Petrov calls again? Why is Mr. Petrov angry?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Luis puts him on hold for six minutes and the line is bad. Mr. Petrov is angry because he works all night and he cannot wait all morning."
     },
     {
-     "accept": "Any three sentences that say sorry once, give a new and honest time, and take a call-back number with the area code.",
-     "keys": [
-      "three",
-      "sentences",
-      "sorry",
-      "once",
-      "give",
-      "honest"
-     ],
-     "need": 3,
-     "q": "4. Write three sentences for Luis. Say sorry, give a new time, and ask for a call-back number."
+     "q": "4. Write three sentences for Luis. Say sorry, give a new time, and ask for a call-back number.",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Any three sentences that say sorry once, give a new and honest time, and take a call-back number with the area code."
     },
     {
-     "accept": "Defensible: Grace says Dana is unavailable now, offers a message or a call back at a set time, and says the time. Also defensible: Grace asks Omar Haddad to take the call. Weak: 'the pharmacist will call you back today' with no time.",
-     "keys": [
-      "Defensible",
-      "Grace",
-      "says",
-      "Dana",
-      "unavailable",
-      "offers"
-     ],
-     "need": 3,
-     "q": "5. Dana is with a patient. What does Grace say to Mr. Petrov? Why does she say it?"
+     "q": "5. Dana is with a patient. What does Grace say to Mr. Petrov? Why does she say it?",
+     "minWords": 6,
+     "rows": 3,
+     "model": "Defensible: Grace says Dana is unavailable now, offers a message or a call back at a set time, and says the time. Also defensible: Grace asks Omar Haddad to take the call. Weak: 'the pharmacist will call you back today' with no time."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

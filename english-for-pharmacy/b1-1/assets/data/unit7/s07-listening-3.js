@@ -476,36 +476,25 @@ PHRM2.page("u7-s07", {
    "id": "c8",
    "ref": "6.4",
    "bookRef": "Unit 7 · 6.4",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write short answers to two questions about the call.",
    "instruction": "Write short answers to two questions about the call.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Warfarin, a new antibiotic, ward four and no clear prescriber — any two of these.",
-     "keys": [
-      "Warfarin",
-      "antibiotic",
-      "ward",
-      "four",
-      "clear",
-      "prescriber"
-     ],
-     "need": 3,
-     "q": "Which details does Hannah repeat back when she summarizes the query?"
+     "q": "Which details does Hannah repeat back when she summarizes the query?",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Warfarin, a new antibiotic, ward four and no clear prescriber — any two of these."
     },
     {
-     "accept": "Whether the guideline they follow is still current.",
-     "keys": [
-      "Whether",
-      "guideline",
-      "follow",
-      "still",
-      "current"
-     ],
-     "need": 3,
-     "q": "What does Dr. Boateng want to know about the guideline?"
+     "q": "What does Dr. Boateng want to know about the guideline?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "Whether the guideline they follow is still current."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c9",

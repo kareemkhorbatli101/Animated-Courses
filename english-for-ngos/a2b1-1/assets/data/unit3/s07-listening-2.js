@@ -103,37 +103,25 @@ NGOC.page("u3-s07", {
     "id": "c2q",
     "ref": "P3.23",
     "bookRef": "Unit 3 · P3.23",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "The worker found the first year overwhelming because they witnessed suffering they had never imagined. They saw challenges they did not expect. However, positive moments like family reunions and home rebuilding motivated them to continue. The rewards of helping people made the challenges worthwhile.",
-      "keys": [
-       "worker",
-       "found",
-       "first",
-       "year",
-       "overwhelming",
-       "because"
-      ],
-      "need": 3,
-      "q": "What was the worker's initial reaction to humanitarian work?"
+      "q": "What was the worker's initial reaction to humanitarian work?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The worker found the first year overwhelming because they witnessed suffering they had never imagined. They saw challenges they did not expect. However, positive moments like family reunions and home rebuilding motivated them to continue. The rewards of helping people made the challenges worthwhile."
      },
      {
-      "accept": "The worker believes humanitarian workers need both technical skills and emotional resilience. They must learn to handle difficult situations while maintaining compassion. They need the ability to cope with trauma and suffering. They also need commitment and dedication to continue working despite challenges.",
-      "keys": [
-       "worker",
-       "believes",
-       "humanitarian",
-       "workers",
-       "need",
-       "both"
-      ],
-      "need": 3,
-      "q": "What qualities does the worker believe are important for humanitarian work?"
+      "q": "What qualities does the worker believe are important for humanitarian work?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The worker believes humanitarian workers need both technical skills and emotional resilience. They must learn to handle difficult situations while maintaining compassion. They need the ability to cope with trauma and suffering. They also need commitment and dedication to continue working despite challenges."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   }
  ]

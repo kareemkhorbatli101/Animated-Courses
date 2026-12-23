@@ -281,44 +281,31 @@ PHRM2.page("u1-s09", {
    "id": "c6",
    "ref": "8.3",
    "bookRef": "Unit 1 · 8.3",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Write full answers to these three questions about the post.",
    "instruction": "Write full answers to these three questions about the post.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "Fish oil and glucosamine.",
-     "keys": [
-      "Fish",
-      "glucosamine"
-     ],
-     "need": 1,
-     "q": "Write the two products Arthur buys himself without a prescription."
+     "q": "Write the two products Arthur buys himself without a prescription.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "Fish oil and glucosamine."
     },
     {
-     "accept": "Tomas asked how long he had taken the melatonin, and Arthur answered, \"Since March.\"",
-     "keys": [
-      "Tomas",
-      "asked",
-      "long",
-      "taken",
-      "melatonin",
-      "Arthur"
-     ],
-     "need": 3,
-     "q": "Write the question about the melatonin that Tomas asked, and Arthur's answer."
+     "q": "Write the question about the melatonin that Tomas asked, and Arthur's answer.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "Tomas asked how long he had taken the melatonin, and Arthur answered, \"Since March.\""
     },
     {
-     "accept": "It is not what a patient remembers. It is what somebody has asked about.",
-     "keys": [
-      "patient",
-      "remembers",
-      "somebody",
-      "asked"
-     ],
-     "need": 2,
-     "q": "Write what Tomas says a good medication history really is."
+     "q": "Write what Tomas says a good medication history really is.",
+     "minWords": 4,
+     "rows": 2,
+     "model": "It is not what a patient remembers. It is what somebody has asked about."
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c7",

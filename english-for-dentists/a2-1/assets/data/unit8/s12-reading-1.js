@@ -164,104 +164,85 @@ DENT.page("u8-s12", {
    "id": "c3",
    "ref": "7.1b",
    "bookRef": "Unit 8 · 7.1b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  How old was she the first time?  (nineteen)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "she was held down",
-     "keys": [
-      "held",
-      "down"
-     ],
-     "need": 2,
-     "q": "What happened?"
+     "q": "What happened?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "she was held down"
     },
     {
-     "accept": "four",
-     "q": "How many appointments has she cancelled?"
+     "q": "How many appointments has she cancelled?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "four"
     },
     {
-     "accept": "a tooth that woke her at night",
-     "keys": [
-      "tooth",
-      "woke",
-      "her",
-      "night"
-     ],
-     "need": 4,
-     "q": "What brought her back?"
+     "q": "What brought her back?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "a tooth that woke her at night"
     },
     {
-     "accept": "what is coming, before it comes",
-     "keys": [
-      "coming",
-      "before",
-      "comes"
-     ],
-     "need": 3,
-     "q": "What does she want to be told?"
+     "q": "What does she want to be told?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "what is coming, before it comes"
     },
     {
-     "accept": "that it will not hurt",
-     "keys": [
-      "will",
-      "hurt"
-     ],
-     "need": 2,
-     "q": "What does she not want to be told?"
+     "q": "What does she not want to be told?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "that it will not hurt"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",
    "ref": "7.1c",
    "bookRef": "Unit 8 · 7.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "True or false? If it is false, write the correction in six words or fewer.",
    "instruction": "Then say which of her two requests your own practice already meets.",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "false — she says she is not",
-     "keys": [
-      "false",
-      "—",
-      "says"
-     ],
-     "need": 3,
-     "q": "She is writing to complain about her first dentist."
+     "q": "She is writing to complain about her first dentist.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — she says she is not"
     },
     {
-     "accept": "true",
-     "q": "She has cancelled four appointments."
+     "q": "She has cancelled four appointments.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     },
     {
-     "accept": "false — just a few words",
-     "keys": [
-      "false",
-      "—",
-      "just",
-      "few",
-      "words"
-     ],
-     "need": 5,
-     "q": "She wants the treatment explained in detail."
+     "q": "She wants the treatment explained in detail.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — just a few words"
     },
     {
-     "accept": "false — she asks them not to",
-     "keys": [
-      "false",
-      "—",
-      "asks"
-     ],
-     "need": 3,
-     "q": "She wants to be told that it will not hurt."
+     "q": "She wants to be told that it will not hurt.",
+     "minWords": 2,
+     "rows": 2,
+     "model": "false — she asks them not to"
     },
     {
-     "accept": "true",
-     "q": "A tooth that woke her at night brought her back."
+     "q": "A tooth that woke her at night brought her back.",
+     "minWords": 1,
+     "rows": 2,
+     "model": "true"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

@@ -62,32 +62,19 @@ DENT.page("u2-s04", {
    "id": "c2",
    "ref": "3.4",
    "bookRef": "Unit 2 · 3.4",
-   "type": "shortanswer",
+   "type": "cloze",
    "title": "Write the FDI number.",
    "instruction": "First digit: quadrant, clockwise from the patient’s upper right. Second digit: position from the midline. Say the sentence OUT LOUD first, then type what you said. (0 is done for you: the upper right central incisor   (11))",
-   "items": [
-    {
-     "accept": "23",
-     "q": "the upper left canine"
-    },
-    {
-     "accept": "36",
-     "q": "the lower left first molar"
-    },
-    {
-     "accept": "46",
-     "q": "the lower right first molar"
-    },
-    {
-     "accept": "15",
-     "q": "the upper right second premolar"
-    },
-    {
-     "accept": "38",
-     "q": "the lower left third molar"
-    }
-   ],
-   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back."
+   "solo": "The book says to say these to a partner. On your own, say each one aloud to the empty chair in front of you — the saying is the exercise, the typing only proves you got there — then press the speaker on the preview screen to hear it said back.",
+   "kind": "answer",
+   "text": "<span class=\"qn\">1.</span> the upper left canine <span class=\"wc\">&rarr;</span> [[1]]<br><span class=\"qn\">2.</span> the lower left first molar <span class=\"wc\">&rarr;</span> [[2]]<br><span class=\"qn\">3.</span> the lower right first molar <span class=\"wc\">&rarr;</span> [[3]]<br><span class=\"qn\">4.</span> the upper right second premolar <span class=\"wc\">&rarr;</span> [[4]]<br><span class=\"qn\">5.</span> the lower left third molar <span class=\"wc\">&rarr;</span> [[5]]",
+   "answers": {
+    "1": "23",
+    "2": "36",
+    "3": "46",
+    "4": "15",
+    "5": "38"
+   }
   }
  ]
 });

@@ -163,41 +163,43 @@ DENT.page("u9-s14", {
    "id": "c3",
    "ref": "7.3b",
    "bookRef": "Unit 9 · 7.3b",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Read and answer.",
    "instruction": "Example:  What does a child learn from “be brave”?  (that something is coming)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "that they might fail",
-     "keys": [
-      "might",
-      "fail"
-     ],
-     "need": 2,
-     "q": "What is the second thing they learn?"
+     "q": "What is the second thing they learn?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "that they might fail"
     },
     {
-     "accept": "a test",
-     "q": "What does “be a good girl” turn the appointment into?"
+     "q": "What does “be a good girl” turn the appointment into?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a test"
     },
     {
-     "accept": "afterwards",
-     "q": "When is brave a useful word?"
+     "q": "When is brave a useful word?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "afterwards"
     },
     {
-     "accept": "it names something they did",
-     "keys": [
-      "names",
-      "something"
-     ],
-     "need": 2,
-     "q": "Why?"
+     "q": "Why?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "it names something they did"
     },
     {
-     "accept": "a job",
-     "q": "What is worth more before a treatment?"
+     "q": "What is worth more before a treatment?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "a job"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   },
   {
    "id": "c4",

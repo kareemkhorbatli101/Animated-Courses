@@ -270,42 +270,37 @@ DENT.page("u1-s07", {
    "id": "c4",
    "ref": "5.1c",
    "bookRef": "Unit 1 · 5.1c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Five times the lecturer told you something mattered. How did she say it?",
    "instruction": "This is the skill. A lecturer never says “this is important” only once, and rarely in those words. (0 is done for you: “This is the part people get wrong.”   (she warned you))",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "she asked you to rehearse it",
-     "keys": [
-      "asked",
-      "rehearse"
-     ],
-     "need": 2,
-     "q": "“Say that back to yourself.”"
+     "q": "“Say that back to yourself.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she asked you to rehearse it"
     },
     {
-     "accept": "she ranked it",
-     "q": "“If you remember one thing from this hour.”"
+     "q": "“If you remember one thing from this hour.”",
+     "minWords": 1,
+     "rows": 2,
+     "model": "she ranked it"
     },
     {
-     "accept": "she told you it is assessed",
-     "keys": [
-      "told",
-      "assessed"
-     ],
-     "need": 2,
-     "q": "“In the examination I will ask you where, and why.”"
+     "q": "“In the examination I will ask you where, and why.”",
+     "minWords": 2,
+     "rows": 2,
+     "model": "she told you it is assessed"
     },
     {
-     "accept": "the cheek is not keratinised",
-     "keys": [
-      "cheek",
-      "keratinised"
-     ],
-     "need": 2,
-     "q": "Why does a denture rub the cheek and not the palate?"
+     "q": "Why does a denture rub the cheek and not the palate?",
+     "minWords": 2,
+     "rows": 2,
+     "model": "the cheek is not keratinised"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

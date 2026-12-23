@@ -373,42 +373,37 @@ DENT.page("u1-s09", {
    "id": "c4",
    "ref": "5.3c",
    "bookRef": "Unit 1 · 5.3c",
-   "type": "shortanswer",
+   "type": "discuss",
    "title": "Answer in one or two words.",
    "instruction": "Example:  What time will Mr Alvarez arrive?  (twenty to ten)",
-   "items": [
+   "kind": "model",
+   "questions": [
     {
-     "accept": "ten minutes",
-     "keys": [
-      "ten",
-      "minutes"
-     ],
-     "need": 2,
-     "q": "How late is that?"
+     "q": "How late is that?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "ten minutes"
     },
     {
-     "accept": "no",
-     "q": "Is it a problem?"
+     "q": "Is it a problem?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "no"
     },
     {
-     "accept": "her father",
-     "keys": [
-      "her",
-      "father"
-     ],
-     "need": 2,
-     "q": "Who is with the child?"
+     "q": "Who is with the child?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "her father"
     },
     {
-     "accept": "the waiting room",
-     "keys": [
-      "waiting",
-      "room"
-     ],
-     "need": 2,
-     "q": "Where do they wait?"
+     "q": "Where do they wait?",
+     "minWords": 1,
+     "rows": 2,
+     "model": "the waiting room"
     }
-   ]
+   ],
+   "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
   }
  ]
 });

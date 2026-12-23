@@ -83,24 +83,19 @@ NGOC.page("u8-s07", {
     "id": "c2q",
     "ref": "P3.23",
     "bookRef": "Unit 8 · P3.23",
-    "type": "shortanswer",
+    "type": "discuss",
     "title": "After listening",
     "instruction": "Answer from what you heard.",
-    "items": [
+    "kind": "model",
+    "questions": [
      {
-      "accept": "The evaluator recommended investigating why some results were positive while others were not. They suggested looking at differences between communities and program sites. Some areas might have implementation challenges while others were very successful. Understanding differences allows learning about what works in different contexts. Rather than viewing mixed results as program failure, evaluators should see them as learning opportunities. They recommended adjusting strategies in lower-performing areas based on successes in other areas.",
-      "keys": [
-       "evaluator",
-       "recommended",
-       "investigating",
-       "some",
-       "results",
-       "positive"
-      ],
-      "need": 3,
-      "q": "When some program results were positive and others negative, what did the evaluator recommend?"
+      "q": "When some program results were positive and others negative, what did the evaluator recommend?",
+      "minWords": 6,
+      "rows": 3,
+      "model": "The evaluator recommended investigating why some results were positive while others were not. They suggested looking at differences between communities and program sites. Some areas might have implementation challenges while others were very successful. Understanding differences allows learning about what works in different contexts. Rather than viewing mixed results as program failure, evaluators should see them as learning opportunities. They recommended adjusting strategies in lower-performing areas based on successes in other areas."
      }
-    ]
+    ],
+    "okMsg": "Your answers are saved. Press “Show me” to put the book's answer beside your own."
    }
   }
  ]
