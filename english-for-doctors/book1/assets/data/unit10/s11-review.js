@@ -8,7 +8,7 @@ EFDOC1.page("u10-s11", {
   "title": "Review"
  },
  "objective": "Remember it without looking back.",
- "intro": "The last review: this unit, then one SAY item from every unit of the book.",
+ "intro": "The last review: this unit, then every one of the seventy-two things units 1 to 9 taught you to say.",
  "cards": [
   {
    "ref": "11.1",
@@ -471,6 +471,64 @@ EFDOC1.page("u10-s11", {
    ],
    "whyTitle": "The words, and the unit they came from",
    "id": "c5"
+  },
+  {
+   "ref": "11.6",
+   "bookRef": "Unit 10 · 11.6",
+   "title": "Everything you can say: units 1 to 5",
+   "instruction": "Without looking back: for each unit, write the eight things you learned to say. Then press Show me and tick the ones you had. Say the ones you missed out loud, twice.",
+   "type": "discuss",
+   "questions": [
+    {
+     "q": "UNIT 1 — opening a visit: your name, your grade, your role, and asking to begin (8):",
+     "model": "a house officer · my grade · on duty · the team looking after you · to ask you some questions · to have a look at · I’ll come back · Is that all right?"
+    },
+    {
+     "q": "UNIT 2 — checking who the patient is, and reading it back (8):",
+     "model": "your full name · date of birth · to spell · to check your details · the first name · the family name · Is that right? · So that’s"
+    },
+    {
+     "q": "UNIT 3 — getting the patient to show you where it hurts (8):",
+     "model": "the upper abdomen · the lower back · the left side · the chest · just below · in the middle of · around · Can you point to"
+    },
+    {
+     "q": "UNIT 4 — giving a number, and checking it arrived (8):",
+     "model": "a temperature of · a pulse of · beats a minute · point · just under · just over · I’ve just taken · Did you get that?"
+    },
+    {
+     "q": "UNIT 5 — asking permission before you touch or uncover (8):",
+     "model": "Could you · Would you mind · for me · to roll up your sleeve · to loosen · to cover you up · in private · someone with you"
+    }
+   ],
+   "kind": "model",
+   "id": "c6"
+  },
+  {
+   "ref": "11.7",
+   "bookRef": "Unit 10 · 11.7",
+   "title": "Everything you can say: units 6 to 9",
+   "instruction": "The same again for the last four units. Then count: out of seventy-two, how many came back without the book?",
+   "type": "discuss",
+   "questions": [
+    {
+     "q": "UNIT 6 — a fasting instruction with its reason (8):",
+     "model": "nothing to eat or drink · from midnight · until after · an empty stomach · the scan · to be cancelled · Have you had anything? · to tell the nurse"
+    },
+    {
+     "q": "UNIT 7 — reporting what the patient told you, and marking what is not confirmed (8):",
+     "model": "a tablet · twice a day · a blood-pressure tablet · She says she takes · She told me · to check with the pharmacy · the printed list · she isn’t sure"
+    },
+    {
+     "q": "UNIT 8 — a telephone call: who you are, where you are, and whether you are heard (8):",
+     "model": "the on-call doctor · This is Dr · I’m calling from · the bay and the bed · He was moved · I’m with him now · Can you hear me? · to say that again"
+    },
+    {
+     "q": "UNIT 9 — putting the question to the patient, not to the relative (8):",
+     "model": "Mrs …, can I ask you? · I’d like to hear from you · in your own words · her daughter · who lives with her · one at a time · to step outside for a moment · Is everyone happy with that?"
+    }
+   ],
+   "kind": "model",
+   "id": "c7"
   }
  ]
 });
