@@ -6,11 +6,19 @@
    not shared: the course owns it.
 
    The three rooms of Nawras General Hospital that Book 1's conversations
-   happen in:
+   happen in. This list is the WHOLE of the truth as of the finished
+   book: every scene of units 1-10 and of the exit task was counted to
+   write it. The line for `station` used to say "units 2, 6, 10", and
+   unit 2's scenes had been repointed to the bay long before - a
+   declaration rots the moment a scene moves, and nothing in the build
+   checks it. (Book 2's art file carries the same note, for the same
+   reason: it had rotted there too.)
 
-     bay       a Ward 4 bay - a bed, its curtain, the panel, a team board most units
+     bay       a Ward 4 bay - a bed, its curtain, the panel, a team board
+               units 1, 2, 3, 4, 5, 6, 7, 9, 10 - every unit but 8
      station   the Ward 4 nurses' station - Qirtas, the obs rack,
-               and the plastic wallet that is Sister Ghada's folder       units 2, 6, 10
+               and the plastic wallet that is Sister Ghada's folder
+               units 6 and 10, and the exit task's handover
      phone     a call: Ward 4 at night on the left (side "in"),
                the medical admissions unit on the right (side "out")      unit 8
 
