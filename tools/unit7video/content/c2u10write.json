@@ -1,0 +1,338 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 10",
+ "number": "Writing",
+ "title": "Building a one-page proposal",
+ "titleAr": "بناء اقتراح من صفحة واحدة",
+ "setting": "Lesson 6 of the unit · the model proposal assembled one heading at a time",
+ "settingAr": "الدرس السادس من الوحدة · بناء الاقتراح النموذجي عنواناً عنواناً",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Costs split into year one and every year after",
+    "ar": "الكلفة مقسومة إلى العام الأول وما بعده",
+    "icon": "money_ready"
+   },
+   {
+    "en": "An earning figure that is net, not gross",
+    "ar": "رقم عائد صافٍ لا إجمالي",
+    "icon": "swap"
+   },
+   {
+    "en": "The heading that wins the argument",
+    "ar": "العنوان الذي يكسب الجدال",
+    "icon": "write_off"
+   },
+   {
+    "en": "A recommendation the board can simply say yes to",
+    "ar": "توصية يستطيع المجلس أن يقول لها نعم ببساطة",
+    "icon": "approve"
+   }
+  ],
+  "teaser": {
+   "en": "This is the last thing you will write in the course, and it is the only one that asks somebody for money.",
+   "ar": "هذا آخر ما ستكتبه في المنهج، وهو الوحيد الذي يطلب من أحد مالاً."
+  }
+ },
+ "vocab": {
+  "headline": "Five words for writing",
+  "headlineAr": "خمس كلمات للكتابة",
+  "items": [
+   {
+    "term": "a proposal",
+    "def": "a written argument for doing something new",
+    "ar": "اقتراح",
+    "arDef": "حجة مكتوبة لفعل شيء جديد",
+    "icon": "contract"
+   },
+   {
+    "term": "fitting-out",
+    "def": "the one-off cost of making a place ready",
+    "ar": "تجهيز",
+    "arDef": "كلفة تهيئة المكان لمرة واحدة",
+    "icon": "factory"
+   },
+   {
+    "term": "net of",
+    "def": "after taking something away",
+    "ar": "صافياً بعد",
+    "arDef": "بعد حسم شيء",
+    "icon": "deduct"
+   },
+   {
+    "term": "a review",
+    "def": "a date to look at it again",
+    "ar": "مراجعة",
+    "arDef": "موعد لإعادة النظر فيه",
+    "icon": "restart"
+   },
+   {
+    "term": "to recommend",
+    "def": "to say what you think should be done",
+    "ar": "يوصي",
+    "arDef": "يقول ما يرى أنه ينبغي فعله",
+    "icon": "approve"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "A proposal is one page with a title and four headings. Nothing else.",
+    "ar": "الاقتراح صفحة واحدة بعنوان وأربعة عناوين فرعية، ولا شيء سواها.",
+    "icon": "contract",
+    "note": "A third depot at Hama",
+    "noteAr": "مستودع ثالث في حماة"
+   },
+   "q": "What should the title say?",
+   "qAr": "ماذا ينبغي أن يقول العنوان؟",
+   "options": [
+    "Proposal for the consideration of the board",
+    "A third depot at Hama"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Name the thing. The reader knows it is a proposal.",
+   "whyAr": "سمِّ الأمر. فالقارئ يعرف أنه اقتراح.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Heading 1: WHAT IT COSTS. Year one and every year after, separately.",
+    "ar": "العنوان الأول: ماذا يكلّف. العام الأول وكل عام بعده، منفصلين.",
+    "icon": "money_ready",
+    "note": "118,000 in year one · 74,000 a year after that",
+    "noteAr": "١١٨٠٠٠ في العام الأول · ٧٤٠٠٠ سنوياً بعده"
+   },
+   "q": "Why separate the first year?",
+   "qAr": "لماذا تفصل العام الأول؟",
+   "options": [
+    "Because fitting-out happens once and rent happens forever.",
+    "Because it looks more thorough."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "One figure hides the difference between a one-off and a commitment.",
+   "whyAr": "الرقم الواحد يخفي الفرق بين كلفة لمرة واحدة والتزام دائم.",
+   "icon": "calendar_q",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "List what it includes. Which belongs?",
+   "qAr": "عدّد ما يشمله. أيها يناسب؟",
+   "options": [
+    "Rent, staff, two vehicles and fitting-out.",
+    "All the usual set-up costs."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Four named items. The reader can argue with any one of them, which is the point.",
+   "whyAr": "أربعة بنود مسمّاة، ويستطيع القارئ الاعتراض على أي منها، وهذا هو المقصود.",
+   "icon": "log_list",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Heading 2: WHAT IT EARNS — and it must be NET.",
+    "ar": "العنوان الثاني: ماذا يُدرّ — ويجب أن يكون صافياً.",
+    "icon": "swap",
+    "note": "net of the 40 per cent that would simply move from Homs",
+    "noteAr": "صافياً بعد حسم ٤٠٪ كانت ستنتقل من حمص"
+   },
+   "q": "Which earning figure survives a board meeting?",
+   "qAr": "أي رقم عائد ينجو من اجتماع مجلس؟",
+   "options": [
+    "9,000 tonnes a year at 8.40 a tonne.",
+    "9,000 tonnes a year at 8.40, net of the 40 per cent that moves from Homs."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Somebody will find the 40 per cent. Find it first and the whole page is believed.",
+   "whyAr": "سيجد أحدهم الأربعين بالمئة. جدها أولاً فتُصدَّق الصفحة كلها.",
+   "icon": "shield",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Give the arithmetic. Which sentence does it properly?",
+   "qAr": "أعطِ الحساب. أي جملة تفعل ذلك كما ينبغي؟",
+   "options": [
+    "That is 75,000 dollars, and it is net.",
+    "That is a substantial sum."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "A figure the reader can check in his head.",
+   "whyAr": "رقم يستطيع القارئ التحقق منه في رأسه.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Heading 3: WHAT HAPPENS IF WE DO NOTHING. This is the heading that wins.",
+    "ar": "العنوان الثالث: ماذا يحدث إن لم نفعل شيئاً. وهذا هو العنوان الذي يكسب.",
+    "icon": "write_off",
+    "note": "Two competitors opened in Hama this year.",
+    "noteAr": "افتتح منافسان في حماة هذا العام."
+   },
+   "q": "Why is this heading the strongest?",
+   "qAr": "لماذا هذا العنوان الأقوى؟",
+   "options": [
+    "Because refusing now looks like a decision too.",
+    "Because it is dramatic."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Without it the board compares spending against zero. With it, they compare two costs.",
+   "whyAr": "بدونه يقارن المجلس الإنفاق بالصفر، ومعه يقارن كلفتين.",
+   "icon": "scale_fair",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Put a figure on it. Which?",
+   "qAr": "ضع رقماً عليها. أيهما؟",
+   "options": [
+    "We lost 1,400 tonnes there in the second half, and the fall is steady.",
+    "We are losing ground in Hama."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Tonnes, a half-year and a trend. Losing ground is a feeling.",
+   "whyAr": "أطنان ونصف عام واتجاه. أما «نخسر أرضاً» فشعور.",
+   "icon": "variance",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Heading 4: RECOMMENDATION. One sentence, saying exactly what to approve.",
+    "ar": "العنوان الرابع: التوصية. جملة واحدة تقول بالضبط بماذا يُقرَّ.",
+    "icon": "approve",
+    "note": "Approve the depot on a smaller forecast, with a review after four quarters.",
+    "noteAr": "أقرّوا المستودع بتوقع أصغر، مع مراجعة بعد أربعة أرباع."
+   },
+   "q": "Why attach a review to the recommendation?",
+   "qAr": "لماذا تُرفق مراجعة بالتوصية؟",
+   "options": [
+    "To soften it.",
+    "Because a reversible yes is far easier to give than a permanent one."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Four quarters, and then the figures decide instead of the meeting.",
+   "whyAr": "أربعة أرباع، ثم تقرر الأرقام بدل الاجتماع.",
+   "icon": "restart",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Use the past simple for the year that has finished, and BY or FROM–TO correctly.",
+    "ar": "استخدم الماضي البسيط للعام المنتهي، و by أو from–to كما ينبغي.",
+    "icon": "growth_arrow",
+    "note": "volumes rose by 19 per cent · turnover rose from 41 to 47",
+    "noteAr": "ارتفعت الكميات ١٩٪ · وارتفعت العوائد من ٤١ إلى ٤٧"
+   },
+   "q": "Find the mistake.",
+   "qAr": "جد الخطأ.",
+   "options": [
+    "Turnover rose from 41 million to 47 million.",
+    "Turnover rose by 41 million to 47 million."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "BY is the size of the change; FROM and TO are the two ends.",
+   "whyAr": "by مقدار التغيّر، و from و to الطرفان.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And: “The price raised in March.”",
+   "qAr": "و: «The price raised in March».",
+   "options": [
+    "The price rose in March.",
+    "The price was raised in March."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "RISE takes no object. (The passive version is also correct English, but it says somebody did it.)",
+   "whyAr": "rise لا تأخذ مفعولاً. (والصيغة المبنية للمجهول صحيحة أيضاً، لكنها تقول إن أحداً رفعه.)",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Keep it to one page. Two pages is a sign you have not decided what matters.",
+    "ar": "أبقِها في صفحة واحدة، فالصفحتان علامة أنك لم تقرر ما المهم.",
+    "icon": "scissors",
+    "note": "one page, four headings, three numbers",
+    "noteAr": "صفحة واحدة وأربعة عناوين وثلاثة أرقام"
+   },
+   "q": "Your proposal is two pages. What do you cut first?",
+   "qAr": "اقتراحك في صفحتين. ماذا تحذف أولاً؟",
+   "options": [
+    "the cost table",
+    "the background and the history"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The board knows the background. It does not know your three numbers.",
+   "whyAr": "المجلس يعرف الخلفية، ولا يعرف أرقامك الثلاثة.",
+   "icon": "agenda",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six checks before you send.",
+    "ar": "ست مراجعات قبل الإرسال.",
+    "icon": "approve",
+    "note": "a plain title · year one and after · a NET earning figure · the cost of doing nothing · one recommendation · one page",
+    "noteAr": "عنوان صريح · العام الأول وما بعده · عائد صافٍ · كلفة اللافعل · توصية واحدة · صفحة واحدة"
+   },
+   "q": "Which check does the printed lesson NOT ask for?",
+   "qAr": "أي مراجعة لا يطلبها الدرس المطبوع؟",
+   "options": [
+    "I gave a net earning figure.",
+    "I named what doing nothing costs.",
+    "I listed everybody who agrees with the proposal."
+   ],
+   "answer": 2,
+   "pause": 5,
+   "why": "A proposal is an argument, not a petition.",
+   "whyAr": "الاقتراح حجة لا عريضة.",
+   "icon": "shield",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Four headings, three numbers, one page. Cost it honestly, earn it net, price the refusal — and end with one sentence the board can approve without rewriting it.",
+  "ar": "أربعة عناوين وثلاثة أرقام وصفحة واحدة. كلّفها بصدق، واحسب العائد صافياً، وسعّر الرفض — واختم بجملة يستطيع المجلس إقرارها دون إعادة صياغة.",
+  "icon": "contract"
+ },
+ "discussion": {
+  "headline": "Now write it",
+  "headlineAr": "اكتبه الآن",
+  "en": "Write the one page for something your branch has wanted for a year. Then read only the third heading aloud: is there a number in it?",
+  "ar": "اكتب الصفحة الواحدة لأمر أراده فرعك منذ عام. ثم اقرأ العنوان الثالث وحده بصوت عالٍ: هل فيه رقم؟"
+ },
+ "id": "c2u10write"
+}

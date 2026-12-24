@@ -1,0 +1,437 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 10",
+ "number": "Listening 1 · Audio 1",
+ "mode": "inPerson",
+ "title": "Sales are up, so why is profit down?",
+ "titleAr": "المبيعات مرتفعة، فلماذا الربح منخفض؟",
+ "setting": "head office in January · two charts, and a year nobody decided on",
+ "settingAr": "الإدارة العامة في كانون الثاني · رسمان بيانيان وعام لم يقرره أحد",
+ "speakers": {
+  "lina": {
+   "name": "Lina",
+   "role": "Accounts",
+   "roleAr": "الحسابات",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "practice_office",
+   "side": "left",
+   "look": "lina",
+   "color": "#ef8aa8",
+   "voice": "en-US-JennyNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "adnan": {
+   "name": "Mr. Adnan",
+   "role": "Board, Al-Hasan Holding Group",
+   "roleAr": "مجلس الإدارة، مجموعة الحسن",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "practice_office",
+   "side": "right",
+   "look": "delgado",
+   "color": "#8fa5c9",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Two numbers that move in opposite directions",
+    "ar": "رقمان يتحركان في اتجاهين متعاكسين",
+    "icon": "profit_loss"
+   },
+   {
+    "en": "Which product rose, and which stayed flat",
+    "ar": "أي منتج ارتفع وأيها بقي ثابتاً",
+    "icon": "cement"
+   },
+   {
+    "en": "Who made the decision",
+    "ar": "من اتخذ القرار",
+    "icon": "no_name"
+   },
+   {
+    "en": "Why nobody could see it in March",
+    "ar": "لماذا لم يستطع أحد رؤيتها في آذار",
+    "icon": "two_docs"
+   }
+  ],
+  "teaser": {
+   "en": "Sales up fourteen, profit down three, and no decision anywhere in the year that caused it.",
+   "ar": "المبيعات مرتفعة أربعة عشر والربح منخفض ثلاثة، ولا قرار في العام كله تسبب في ذلك."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a margin",
+    "def": "what is left between cost and price",
+    "ar": "هامش",
+    "arDef": "ما يتبقى بين الكلفة والسعر",
+    "icon": "price_gap"
+   },
+   {
+    "term": "volumes",
+    "def": "how much was sold, in tonnes or units",
+    "ar": "كميات",
+    "arDef": "كم بيع بالأطنان أو بالوحدات",
+    "icon": "crate"
+   },
+   {
+    "term": "to stay flat",
+    "def": "not to change at all",
+    "ar": "يبقى ثابتاً",
+    "arDef": "لا يتغير إطلاقاً",
+    "icon": "net_balance"
+   },
+   {
+    "term": "a gap",
+    "def": "the space between two lines on a chart",
+    "ar": "فجوة",
+    "arDef": "المسافة بين خطين في رسم بياني",
+    "icon": "variance"
+   },
+   {
+    "term": "to raise",
+    "def": "to bring a matter up for discussion",
+    "ar": "يثير",
+    "arDef": "يطرح أمراً للنقاش",
+    "icon": "question"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "lina",
+   "en": "Two charts. Sales on the left, margin on the right.",
+   "ar": "رسمان بيانيان: المبيعات يساراً والهامش يميناً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "charts",
+     "icon": "profit_loss",
+     "label": "two charts, side by side",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "Sales are up fourteen per cent.",
+   "ar": "المبيعات مرتفعة أربعة عشر بالمئة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "fourteen",
+     "icon": "growth_arrow",
+     "label": "sales +14%",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "They are. Now look at the right-hand chart.",
+   "ar": "نعم. والآن انظر إلى الرسم الأيمن.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "right",
+     "icon": "question",
+     "label": "now the other chart"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "Margin is down three. Which product did that?",
+   "ar": "الهامش منخفض ثلاثة. أي منتج فعل ذلك؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "down",
+     "icon": "price_gap",
+     "label": "margin −3%",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Cement. Volumes rose nineteen per cent.",
+   "ar": "الإسمنت. ارتفعت الكميات تسعة عشر بالمئة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "rose",
+     "icon": "cement",
+     "label": "cement volumes +19%",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "And steel?",
+   "ar": "والحديد؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "steel",
+     "icon": "steel",
+     "label": "and steel?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Steel stayed flat. It carries three times the margin of cement.",
+   "ar": "بقي الحديد ثابتاً. وهو يحمل ثلاثة أضعاف هامش الإسمنت.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "flat",
+     "icon": "net_balance",
+     "label": "steel stayed FLAT",
+     "tone": "key",
+     "term": true
+    },
+    {
+     "at": "three",
+     "icon": "scale_fair",
+     "label": "3× the margin",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "So we sold more of the cheap one. Who decided that?",
+   "ar": "إذاً بعنا أكثر من الرخيص. من قرر ذلك؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "decided",
+     "icon": "question",
+     "label": "who decided?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Nobody. There was no decision anywhere in the year.",
+   "ar": "لا أحد. لم يكن هناك قرار في العام كله.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Nobody",
+     "icon": "no_name",
+     "label": "no decision anywhere",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "Then how did it happen?",
+   "ar": "إذاً كيف حدث؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "how",
+     "icon": "question",
+     "label": "then how?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "One order at a time. Cement is the easy sale, so it is the one people make.",
+   "ar": "طلبية تلو الأخرى. فالإسمنت هو البيع السهل، ولذلك هو ما يبيعه الناس.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "easy",
+     "icon": "shop",
+     "label": "the easy sale wins by default",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "Which month did the gap open?",
+   "ar": "في أي شهر انفتحت الفجوة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "month",
+     "icon": "calendar2",
+     "label": "which month?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "March. It widened slightly every month after that.",
+   "ar": "آذار. واتسعت قليلاً كل شهر بعده.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "slightly",
+     "icon": "variance",
+     "label": "slightly, every month",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "Did anybody raise it in March?",
+   "ar": "هل أثارها أحد في آذار؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "raise",
+     "icon": "question",
+     "label": "did anybody raise it?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Nobody could. The two figures were on different reports.",
+   "ar": "لم يستطع أحد. فالرقمان كانا على تقريرين مختلفين.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "different",
+     "icon": "two_docs",
+     "label": "two figures, two reports",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "And now?",
+   "ar": "والآن؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "now",
+     "icon": "question",
+     "label": "and now?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "One report, two columns, side by side. From this month.",
+   "ar": "تقرير واحد وعمودان جنباً إلى جنب، من هذا الشهر.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "columns",
+     "icon": "ledger",
+     "label": "one report, two columns",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "What will that change?",
+   "ar": "وماذا سيغيّر ذلك؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "change",
+     "icon": "question",
+     "label": "what will it change?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Nothing on its own. It will stop people being able to not notice, and that is usually enough.",
+   "ar": "لا شيء بذاته. لكنه سيمنع الناس من القدرة على عدم الملاحظة، وهذا كافٍ عادةً.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "notice",
+     "icon": "inspect",
+     "label": "it removes the option of not noticing",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Nobody chose the bad year. It was chosen one easy order at a time, because the two numbers that mattered were never on the same page.",
+  "ar": "لم يختر أحد العام السيئ، بل اختير طلبية سهلة تلو الأخرى، لأن الرقمين المهمين لم يجتمعا في صفحة واحدة قط.",
+  "icon": "ledger"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What happened to sales, and what happened to margin?",
+    "ar": "ماذا حدث للمبيعات وماذا حدث للهامش؟"
+   },
+   {
+    "en": "Which product rose, and by how much?",
+    "ar": "أي منتج ارتفع وبكم؟"
+   },
+   {
+    "en": "What did steel do, and why does that matter?",
+    "ar": "ماذا فعل الحديد ولماذا يهم ذلك؟"
+   },
+   {
+    "en": "Who decided to sell more cement?",
+    "ar": "من قرر بيع إسمنت أكثر؟"
+   },
+   {
+    "en": "What is changing from this month, and what will it change?",
+    "ar": "ما الذي يتغير من هذا الشهر، وماذا سيغيّر؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Lina says the new column will stop people being able to not notice. Is that enough on its own, or does something else have to change?",
+  "ar": "تقول لينا إن العمود الجديد سيمنع الناس من القدرة على عدم الملاحظة. فهل يكفي ذلك وحده أم يجب أن يتغير شيء آخر؟"
+ },
+ "visual": "set",
+ "id": "c2u10a1"
+}

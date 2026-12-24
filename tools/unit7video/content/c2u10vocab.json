@@ -1,0 +1,376 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 10",
+ "number": "Vocabulary practice",
+ "title": "Figures, trends and proposals",
+ "titleAr": "الأرقام والاتجاهات والاقتراحات",
+ "setting": "Lesson 1 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الأول من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Turnover and margin, and which one answers the question",
+    "ar": "العوائد والهامش وأيهما يجيب السؤال",
+    "icon": "cashflow"
+   },
+   {
+    "en": "Trends, and why one month is not one",
+    "ar": "الاتجاهات ولماذا الشهر الواحد ليس اتجاهاً",
+    "icon": "growth_arrow"
+   },
+   {
+    "en": "A forecast that is net, not gross",
+    "ar": "توقع صافٍ لا إجمالي",
+    "icon": "swap"
+   },
+   {
+    "en": "The three numbers of a proposal",
+    "ar": "أرقام الاقتراح الثلاثة",
+    "icon": "contract"
+   }
+  ],
+  "teaser": {
+   "en": "The last vocabulary of the course is the vocabulary of a board room: figures, trends, and what it costs to do nothing.",
+   "ar": "آخر مفردات المنهج هي مفردات قاعة مجلس الإدارة: الأرقام والاتجاهات وكلفة اللافعل."
+  }
+ },
+ "vocab": {
+  "headline": "Eight words you will practise",
+  "headlineAr": "ثماني كلمات ستتدرّب عليها",
+  "items": [
+   {
+    "term": "a trend",
+    "def": "the direction something has been moving in",
+    "ar": "اتجاه",
+    "arDef": "الوجهة التي يتحرك فيها الشيء",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "to rise",
+    "def": "to go up",
+    "ar": "يرتفع",
+    "arDef": "يصعد",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "to fall",
+    "def": "to go down",
+    "ar": "ينخفض",
+    "arDef": "يهبط",
+    "icon": "profit_loss"
+   },
+   {
+    "term": "a forecast",
+    "def": "what we expect the figures to be",
+    "ar": "توقع",
+    "arDef": "ما نتوقع أن تكون عليه الأرقام",
+    "icon": "calendar_q"
+   },
+   {
+    "term": "a proposal",
+    "def": "a written argument for doing something new",
+    "ar": "اقتراح",
+    "arDef": "حجة مكتوبة لفعل شيء جديد",
+    "icon": "contract"
+   },
+   {
+    "term": "turnover",
+    "def": "the total value of everything we sold",
+    "ar": "عوائد",
+    "arDef": "القيمة الإجمالية لكل ما بعناه",
+    "icon": "cashflow"
+   },
+   {
+    "term": "a margin",
+    "def": "what is left between cost and price",
+    "ar": "هامش",
+    "arDef": "ما يتبقى بين الكلفة والسعر",
+    "icon": "price_gap"
+   },
+   {
+    "term": "a branch",
+    "def": "a new shop, depot or office",
+    "ar": "فرع",
+    "arDef": "متجر أو مستودع أو مكتب جديد",
+    "icon": "shop"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "TURNOVER is the total value of everything we sold. A MARGIN is what is left between cost and price.",
+    "ar": "العوائد هي القيمة الإجمالية لكل ما بعناه، والهامش ما يتبقى بين الكلفة والسعر.",
+    "icon": "cashflow",
+    "note": "47 million turnover · 8.40 margin a tonne",
+    "noteAr": "٤٧ مليوناً عوائد · ٨٫٤٠ هامش للطن"
+   },
+   "q": "Which number tells you whether the year was good?",
+   "qAr": "أي رقم يخبرك هل كان العام جيداً؟",
+   "options": [
+    "turnover",
+    "margin"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Turnover tells you how busy you were. Margin tells you whether it was worth it.",
+   "whyAr": "العوائد تخبرك كم كنت مشغولاً، والهامش يخبرك هل استحق الأمر.",
+   "icon": "price_gap",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A TREND is the direction something has been moving in. One month is not a trend.",
+    "ar": "الاتجاه هو الوجهة التي يتحرك فيها الشيء، وشهر واحد ليس اتجاهاً.",
+    "icon": "growth_arrow",
+    "note": "it widened slightly every month after March",
+    "noteAr": "اتسعت قليلاً كل شهر بعد آذار"
+   },
+   "q": "Margin fell a little in March, and a little every month after. That is…",
+   "qAr": "انخفض الهامش قليلاً في آذار وقليلاً كل شهر بعده. هذا…",
+   "options": [
+    "noise",
+    "a trend"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Nine months in the same direction is a trend, however small each step was.",
+   "whyAr": "تسعة أشهر في الاتجاه نفسه اتجاه، مهما كانت كل خطوة صغيرة.",
+   "icon": "variance",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A FORECAST is what we expect the figures to be. It is not a promise, and it must be net.",
+    "ar": "التوقع ما نتوقع أن تكون عليه الأرقام، وليس وعداً، ويجب أن يكون صافياً.",
+    "icon": "calendar_q",
+    "note": "9,000 tonnes, net of the 40 per cent that moves from Homs",
+    "noteAr": "٩٠٠٠ طن، صافية بعد حسم ٤٠٪ تنتقل من حمص"
+   },
+   "q": "A new depot would sell 9,000 tonnes, but 40 per cent of them would have been sold anyway. The honest forecast is…",
+   "qAr": "مستودع جديد سيبيع ٩٠٠٠ طن، لكن ٤٠٪ منها كانت ستُباع على أي حال. التوقع الصادق هو…",
+   "options": [
+    "9,000 tonnes",
+    "5,400 tonnes of new business"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Business that simply moves between your own branches is not new.",
+   "whyAr": "ما ينتقل بين فروعك أنت ليس جديداً.",
+   "icon": "swap",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A PROPOSAL is a written argument for doing something new. It answers three numbers.",
+    "ar": "الاقتراح حجة مكتوبة لفعل شيء جديد، ويجيب ثلاثة أرقام.",
+    "icon": "contract",
+    "note": "what it costs · what it earns · what doing nothing costs",
+    "noteAr": "ماذا يكلّف · ماذا يُدرّ · وماذا يكلّف اللافعل"
+   },
+   "q": "Which number is most often missing from a proposal?",
+   "qAr": "أي رقم يغيب غالباً عن الاقتراح؟",
+   "options": [
+    "what it costs",
+    "what happens if we do nothing"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "And it is the one that wins the argument.",
+   "whyAr": "وهو من يكسب الجدال.",
+   "icon": "write_off",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To RECOMMEND is to say what you think should be done. Say it in one sentence, at the end.",
+    "ar": "to recommend أن تقول ما ترى أنه ينبغي فعله، وقله في جملة واحدة في النهاية.",
+    "icon": "approve",
+    "note": "Approve the depot on a smaller forecast, with a review after four quarters.",
+    "noteAr": "أقرّوا المستودع بتوقع أصغر، مع مراجعة بعد أربعة أرباع."
+   },
+   "q": "Which recommendation is easiest to approve?",
+   "qAr": "أي توصية أسهل إقراراً؟",
+   "options": [
+    "We recommend the board considers a depot at Hama.",
+    "Approve the depot on a smaller forecast, with a review after four quarters."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The second tells the board exactly what to say yes to.",
+   "whyAr": "الثانية تخبر المجلس بالضبط بماذا يقول نعم.",
+   "icon": "handshake",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A BRANCH here is a new shop, depot or office. Each one costs money in year one and less after that.",
+    "ar": "الفرع هنا متجر أو مستودع أو مكتب جديد، ويكلّف كل منها مالاً في العام الأول وأقل بعده.",
+    "icon": "shop",
+    "note": "118,000 in year one, 74,000 a year after",
+    "noteAr": "١١٨٠٠٠ في العام الأول و٧٤٠٠٠ سنوياً بعده"
+   },
+   "q": "Why give both figures?",
+   "qAr": "لماذا تعطي الرقمين؟",
+   "options": [
+    "Because the first year is not what the branch really costs.",
+    "To make the total look smaller."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Fitting-out happens once. The board needs to see the ongoing number too.",
+   "whyAr": "التجهيز يحدث مرة واحدة، والمجلس يحتاج رؤية الرقم المستمر أيضاً.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To COMPARE is to put two things side by side. That is the whole method of this unit.",
+    "ar": "to compare وضع شيئين جنباً إلى جنب، وهذه طريقة هذه الوحدة كلها.",
+    "icon": "match_docs",
+    "note": "sales beside margin, in one report",
+    "noteAr": "المبيعات إلى جانب الهامش في تقرير واحد"
+   },
+   "q": "Why were the two figures invisible last year?",
+   "qAr": "لماذا كان الرقمان غير مرئيين العام الماضي؟",
+   "options": [
+    "Because nobody was looking.",
+    "Because they were printed on two different reports."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "People were looking. They were looking at one page each.",
+   "whyAr": "كان الناس ينظرون، لكن كل واحد ينظر إلى صفحة.",
+   "icon": "two_docs",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "SHARP, SLIGHT and STEADY describe how a figure moved.",
+    "ar": "sharp و slight و steady تصف كيف تحرك الرقم.",
+    "icon": "variance",
+    "note": "sharp = fast and big · slight = small · steady = same speed",
+    "noteAr": "حاد = سريع وكبير · طفيف = صغير · مطّرد = بالسرعة نفسها"
+   },
+   "q": "Which fall is hardest to notice?",
+   "qAr": "أي هبوط أصعب ملاحظة؟",
+   "options": [
+    "a sharp fall",
+    "a slight, steady fall"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Nobody notices eighty cents a tonne until the year is counted.",
+   "whyAr": "لا أحد يلاحظ ثمانين سنتاً للطن حتى يُحسب العام.",
+   "icon": "clock_late",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A QUARTER is three months of a financial year. Four quarters make a review.",
+    "ar": "الربع ثلاثة أشهر من السنة المالية، وأربعة أرباع تصنع مراجعة.",
+    "icon": "calendar_q",
+    "note": "flat for four quarters · review after four quarters",
+    "noteAr": "ثابت أربعة أرباع · مراجعة بعد أربعة أرباع"
+   },
+   "q": "Why attach a review to an approval?",
+   "qAr": "لماذا تُرفق المراجعة بالإقرار؟",
+   "options": [
+    "Because it lets the board say yes to something reversible.",
+    "Because it is traditional."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "A decision you can unmake in a year is far easier to make today.",
+   "whyAr": "القرار الذي يمكن نقضه بعد عام أسهل اتخاذاً اليوم بكثير.",
+   "icon": "restart",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Volumes and margin can move in opposite directions, and usually do.",
+    "ar": "الكميات والهامش قد يتحركان في اتجاهين متعاكسين، وغالباً يفعلان.",
+    "icon": "profit_loss",
+    "note": "cement +19% · margin −3%",
+    "noteAr": "إسمنت +١٩٪ · هامش −٣٪"
+   },
+   "q": "Sales up fourteen and profit down three. The cause is…",
+   "qAr": "المبيعات +١٤ والربح −٣. السبب…",
+   "options": [
+    "prices fell",
+    "we sold more of the cheaper product"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The mix moved. Nobody decided it; everybody made the easy sale.",
+   "whyAr": "تغيّر المزيج. لم يقرره أحد، بل باع الجميع البيع السهل.",
+   "icon": "cement",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "What would have caught it in March?",
+   "qAr": "ما الذي كان سيكشفها في آذار؟",
+   "options": [
+    "a stricter target",
+    "the two figures on one report"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "One report, two columns. It decides nothing and changes everything.",
+   "whyAr": "تقرير واحد وعمودان: لا يقرر شيئاً ويغيّر كل شيء.",
+   "icon": "ledger",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The last word of the course: doing nothing is not standing still.",
+    "ar": "آخر كلمة في المنهج: عدم الفعل ليس وقوفاً في المكان.",
+    "icon": "write_off",
+    "note": "two competitors opened · 1,400 tonnes lost",
+    "noteAr": "افتتح منافسان · وخُسر ١٤٠٠ طن"
+   },
+   "q": "What does that sentence mean for a proposal?",
+   "qAr": "ماذا تعني تلك الجملة للاقتراح؟",
+   "options": [
+    "That refusing costs money too, and the figure can be named.",
+    "That every proposal should be approved."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Name the cost of refusing, and the board is choosing between two numbers instead of one.",
+   "whyAr": "سمِّ كلفة الرفض، فيصير المجلس يختار بين رقمين لا رقم واحد.",
+   "icon": "scale_fair",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Turnover says how busy you were; margin says whether it was worth it. Forecast net, not gross. And always name what doing nothing costs, because that is the number that decides.",
+  "ar": "العوائد تقول كم كنت مشغولاً، والهامش يقول هل استحق الأمر. وتوقّع صافياً لا إجمالياً. وسمِّ دائماً كلفة اللافعل، فهو الرقم الذي يحسم.",
+  "icon": "scale_fair"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Take one thing your company has not done this year. Put a number on what not doing it has cost so far.",
+  "ar": "خذ أمراً لم تفعله شركتك هذا العام. وضع رقماً لما كلّفه عدم فعله حتى الآن."
+ },
+ "id": "c2u10vocab"
+}

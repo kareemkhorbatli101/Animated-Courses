@@ -1,0 +1,234 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "unit": "Companion · Unit 10",
+ "number": "Listening 3 · Audio 3",
+ "narrator": {
+  "voice": "en-US-JennyNeural",
+  "rate": "+0%",
+  "look": "lina"
+ },
+ "title": "One more column",
+ "titleAr": "عمود واحد إضافي",
+ "setting": "the Altintash sales office · the smallest change in the whole course",
+ "settingAr": "مكتب مبيعات ألتنتاش · أصغر تغيير في المنهج كله",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What the new column says, and where it sits",
+    "ar": "ماذا يقول العمود الجديد وأين يقع",
+    "icon": "ledger"
+   },
+   {
+    "en": "What Lina is NOT asking for",
+    "ar": "ما لا تطلبه لينا",
+    "icon": "no_stamp"
+   },
+   {
+    "en": "The one thing the column actually does",
+    "ar": "الشيء الوحيد الذي يفعله العمود فعلاً",
+    "icon": "inspect"
+   },
+   {
+    "en": "The last sentence, and what it means",
+    "ar": "الجملة الأخيرة ومعناها",
+    "icon": "profit_loss"
+   }
+  ],
+  "teaser": {
+   "en": "No target, no instruction, no telling off. One column, and a last sentence that explains the whole year.",
+   "ar": "لا هدف ولا تعليمة ولا توبيخ. عمود واحد وجملة أخيرة تفسّر العام كله."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a column",
+    "def": "one vertical line of figures on a report",
+    "ar": "عمود",
+    "arDef": "خط رأسي من الأرقام في تقرير",
+    "icon": "ledger"
+   },
+   {
+    "term": "a target",
+    "def": "a number somebody must reach",
+    "ar": "هدف",
+    "arDef": "رقم يجب أن يبلغه أحدهم",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "a margin",
+    "def": "what is left between cost and price",
+    "ar": "هامش",
+    "arDef": "ما يتبقى بين الكلفة والسعر",
+    "icon": "price_gap"
+   },
+   {
+    "term": "to notice",
+    "def": "to see something you were not looking for",
+    "ar": "يلاحظ",
+    "arDef": "يرى ما لم يكن يبحث عنه",
+    "icon": "inspect"
+   },
+   {
+    "term": "the Group",
+    "def": "all the companies together",
+    "ar": "المجموعة",
+    "arDef": "كل الشركات مجتمعة",
+    "icon": "partnership"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "One more column",
+   "chapterAr": "عمود واحد إضافي",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "From this month there is one more column on your report.",
+     "ar": "من هذا الشهر هناك عمود واحد إضافي في تقريركم.",
+     "cues": [
+      {
+       "at": "column",
+       "icon": "ledger",
+       "label": "one more column",
+       "tone": "key"
+      }
+     ]
+    },
+    {
+     "en": "It says margin, and it sits beside sales.",
+     "ar": "يقول «هامش»، ويقع إلى جانب المبيعات.",
+     "cues": [
+      {
+       "at": "margin",
+       "icon": "price_gap",
+       "label": "margin, beside sales",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What it is not",
+   "chapterAr": "ما ليس هو",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "I am not telling anybody to sell less cement. I am not setting a target on it.",
+     "ar": "لا أطلب من أحد أن يبيع إسمنتاً أقل. ولا أضع هدفاً عليه.",
+     "cues": [
+      {
+       "at": "target",
+       "icon": "no_stamp",
+       "label": "no target, no instruction",
+       "tone": "key"
+      }
+     ]
+    },
+    {
+     "en": "The column does not decide anything.",
+     "ar": "العمود لا يقرر شيئاً.",
+     "cues": [
+      {
+       "at": "decide",
+       "icon": "no_name",
+       "label": "it decides nothing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What it does",
+   "chapterAr": "ما يفعله",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "It only means that from now on you cannot not notice.",
+     "ar": "إنه يعني فقط أنكم من الآن لا تستطيعون عدم الملاحظة.",
+     "cues": [
+      {
+       "at": "notice",
+       "icon": "inspect",
+       "label": "you cannot NOT notice",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Last year",
+   "chapterAr": "العام الماضي",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Last year every one of you had a good year, and the Group had a bad year.",
+     "ar": "العام الماضي كان لكل واحد منكم عام جيد، وكان للمجموعة عام سيئ.",
+     "cues": [
+      {
+       "at": "Group",
+       "icon": "profit_loss",
+       "label": "good years, a bad year",
+       "tone": "bad"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Every salesman had a good year and the Group had a bad one. That is what happens when the numbers people are measured on are not the numbers the business lives on.",
+  "ar": "كان لكل بائع عام جيد وللمجموعة عام سيئ. وهذا ما يحدث حين تختلف الأرقام التي يُقاس بها الناس عن الأرقام التي تعيش عليها الشركة.",
+  "icon": "scale_fair"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What does the new column say, and where is it?",
+    "ar": "ماذا يقول العمود الجديد وأين هو؟"
+   },
+   {
+    "en": "What is Lina NOT asking the team to do?",
+    "ar": "ما الذي لا تطلبه لينا من الفريق؟"
+   },
+   {
+    "en": "What does the column decide?",
+    "ar": "ماذا يقرر العمود؟"
+   },
+   {
+    "en": "What does it actually change?",
+    "ar": "ماذا يغيّر فعلاً؟"
+   },
+   {
+    "en": "What does her last sentence mean?",
+    "ar": "ماذا تعني جملتها الأخيرة؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Everyone had a good year and the Group had a bad one. How is that possible, and could it be happening where you work?",
+  "ar": "كان للجميع عام جيد وللمجموعة عام سيئ. كيف يكون ذلك ممكناً، وهل قد يحدث حيث تعمل؟"
+ },
+ "id": "c2u10a3"
+}

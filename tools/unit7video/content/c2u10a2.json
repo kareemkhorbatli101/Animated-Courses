@@ -1,0 +1,388 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 10",
+ "number": "Listening 2 · Audio 2",
+ "mode": "meeting",
+ "title": "A year in four minutes",
+ "titleAr": "عام في أربع دقائق",
+ "setting": "the board room · three figures up, two down, one decision",
+ "settingAr": "قاعة مجلس الإدارة · ثلاثة أرقام صاعدة واثنان هابطان وقرار واحد",
+ "speakers": {
+  "tarek": {
+   "name": "Mr. Tarek",
+   "role": "General Manager, Al-Hasan Holding Group",
+   "roleAr": "المدير العام، مجموعة الحسن القابضة",
+   "place": "the board room",
+   "placeAr": "قاعة مجلس الإدارة",
+   "backdrop": "staff_room",
+   "side": "left",
+   "look": "tarek",
+   "color": "#2bb3a3",
+   "voice": "en-GB-RyanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "member": {
+   "name": "The board member",
+   "role": "Al-Hasan Holding Group",
+   "roleAr": "مجموعة الحسن القابضة",
+   "place": "the board room",
+   "placeAr": "قاعة مجلس الإدارة",
+   "backdrop": "staff_room",
+   "side": "right",
+   "look": "mansour",
+   "color": "#8a8f9c",
+   "voice": "en-US-RogerNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Turnover: the two ends, not the change",
+    "ar": "العوائد: الطرفان لا التغيّر",
+    "icon": "growth_arrow"
+   },
+   {
+    "en": "Margin per tonne, in dollars and cents",
+    "ar": "الهامش للطن الواحد بالدولار والسنت",
+    "icon": "price_gap"
+   },
+   {
+    "en": "Why slight and steady is worse than sharp",
+    "ar": "لماذا الطفيف المطّرد أسوأ من الحاد",
+    "icon": "clock_late"
+   },
+   {
+    "en": "The one decision, and why it is small",
+    "ar": "القرار الواحد ولماذا هو صغير",
+    "icon": "ledger"
+   }
+  ],
+  "teaser": {
+   "en": "A whole year in four minutes: three figures up, two down, and one column added to a report.",
+   "ar": "عام كامل في أربع دقائق: ثلاثة أرقام صاعدة واثنان هابطان وعمود واحد يُضاف إلى تقرير."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "turnover",
+    "def": "the total value of everything we sold",
+    "ar": "عوائد",
+    "arDef": "القيمة الإجمالية لكل ما بعناه",
+    "icon": "cashflow"
+   },
+   {
+    "term": "a quarter",
+    "def": "three months of a financial year",
+    "ar": "ربع سنة",
+    "arDef": "ثلاثة أشهر من السنة المالية",
+    "icon": "calendar_q"
+   },
+   {
+    "term": "sharply",
+    "def": "quickly and by a lot",
+    "ar": "بحدة",
+    "arDef": "بسرعة وبمقدار كبير",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "slightly",
+    "def": "by only a little",
+    "ar": "قليلاً",
+    "arDef": "بمقدار ضئيل",
+    "icon": "variance"
+   },
+   {
+    "term": "steady",
+    "def": "going on at the same speed",
+    "ar": "مطّرد",
+    "arDef": "مستمر بالسرعة نفسها",
+    "icon": "clock_late"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "tarek",
+   "en": "Four minutes. Three figures up, two down, one decision.",
+   "ar": "أربع دقائق: ثلاثة أرقام صاعدة واثنان هابطان وقرار واحد.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Four",
+     "icon": "countdown",
+     "label": "4 minutes · 3 up · 2 down · 1 decision",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "member",
+   "en": "Start with the good news.",
+   "ar": "ابدأ بالأخبار الجيدة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "good",
+     "icon": "question",
+     "label": "the good news first"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Turnover rose fourteen per cent, from 41 million to 47.",
+   "ar": "ارتفعت العوائد أربعة عشر بالمئة، من واحد وأربعين مليوناً إلى سبعة وأربعين.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "from",
+     "icon": "growth_arrow",
+     "label": "FROM 41 TO 47 · the two ends",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "member",
+   "en": "And volumes?",
+   "ar": "والكميات؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "volumes",
+     "icon": "crate",
+     "label": "and volumes?"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Cement volumes rose sharply, by nineteen per cent. New trade customers rose from 60 to 74.",
+   "ar": "ارتفعت كميات الإسمنت بحدة، بنسبة تسعة عشر بالمئة. وارتفع الزبائن التجاريون الجدد من ستين إلى أربعة وسبعين.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "sharply",
+     "icon": "cement",
+     "label": "rose SHARPLY · BY 19%",
+     "tone": "key"
+    },
+    {
+     "at": "customers",
+     "icon": "users_group",
+     "label": "60 → 74 customers",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "member",
+   "en": "That is three. Now the two down.",
+   "ar": "هذه ثلاثة. والآن الهابطان.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "two",
+     "icon": "question",
+     "label": "now the two down"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Profit fell by three per cent. Margin per tonne fell from nine dollars twenty to eight dollars forty.",
+   "ar": "انخفض الربح ثلاثة بالمئة. وانخفض الهامش للطن الواحد من تسعة دولارات وعشرين سنتاً إلى ثمانية دولارات وأربعين.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "fell",
+     "icon": "profit_loss",
+     "label": "profit fell BY 3%",
+     "tone": "bad"
+    },
+    {
+     "at": "margin",
+     "icon": "price_gap",
+     "label": "9.20 → 8.40 a tonne",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "member",
+   "en": "A slight fall or a sharp one?",
+   "ar": "هبوط طفيف أم حاد؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "slight",
+     "icon": "question",
+     "label": "slight or sharp?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Slight, and steady. That is worse than sharp, because nobody notices a slight fall.",
+   "ar": "طفيف ومطّرد. وذلك أسوأ من الحاد، لأن أحداً لا يلاحظ هبوطاً طفيفاً.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "steady",
+     "icon": "clock_late",
+     "label": "slight + steady = invisible",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "member",
+   "en": "And steel?",
+   "ar": "والحديد؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "steel",
+     "icon": "steel",
+     "label": "and steel?"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Flat. Not down, not up. Flat for four quarters.",
+   "ar": "ثابت. لا هابط ولا صاعد. ثابت أربعة أرباع.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Flat",
+     "icon": "net_balance",
+     "label": "flat for four quarters",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "member",
+   "en": "So the decision?",
+   "ar": "والقرار إذاً؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "decision",
+     "icon": "question",
+     "label": "so the decision?"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Margin goes on the monthly report, beside sales, from this month. One column.",
+   "ar": "ينتقل الهامش إلى التقرير الشهري إلى جانب المبيعات، من هذا الشهر. عمود واحد.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "column",
+     "icon": "ledger",
+     "label": "one column, from this month",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "member",
+   "en": "That is a small decision for a bad year.",
+   "ar": "هذا قرار صغير لعام سيئ.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "small",
+     "icon": "variance",
+     "label": "a small decision?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "It is. The bad year was made of small things that nobody could see.",
+   "ar": "صحيح. فالعام السيئ تكوّن من أمور صغيرة لم يستطع أحد رؤيتها.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "small",
+     "icon": "inspect",
+     "label": "small things, unseen",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A sharp fall gets a meeting. A slight, steady fall gets a whole year, because nobody notices it until the year is over.",
+  "ar": "الهبوط الحاد يحصل على اجتماع، أما الهبوط الطفيف المطّرد فيحصل على عام كامل، لأن أحداً لا يلاحظه حتى ينتهي العام.",
+  "icon": "clock_late"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What were the three figures that rose?",
+    "ar": "ما الأرقام الثلاثة التي ارتفعت؟"
+   },
+   {
+    "en": "What were the two that fell, and by how much?",
+    "ar": "ما الرقمان اللذان انخفضا وبكم؟"
+   },
+   {
+    "en": "Why is a slight, steady fall worse than a sharp one?",
+    "ar": "لماذا الهبوط الطفيف المطّرد أسوأ من الحاد؟"
+   },
+   {
+    "en": "What did steel do for four quarters?",
+    "ar": "ماذا فعل الحديد طوال أربعة أرباع؟"
+   },
+   {
+    "en": "What is the one decision?",
+    "ar": "ما القرار الواحد؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The board member calls it a small decision for a bad year. Was he right, or is a reporting change the biggest thing they could have done?",
+  "ar": "يسمّيه عضو المجلس قراراً صغيراً لعام سيئ. فهل كان محقاً، أم إن تغيير التقرير أكبر ما كان يمكنهم فعله؟"
+ },
+ "visual": "set",
+ "id": "c2u10a2"
+}

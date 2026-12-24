@@ -1,0 +1,334 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 10",
+ "number": "Listening 4 · Audio 4",
+ "mode": "inPerson",
+ "title": "Two pages or one",
+ "titleAr": "صفحتان أم واحدة",
+ "setting": "head office · a proposal sent back, and approved smaller",
+ "settingAr": "الإدارة العامة · اقتراح يُعاد ويُقرّ أصغر",
+ "speakers": {
+  "adnan": {
+   "name": "Mr. Adnan",
+   "role": "Board, Al-Hasan Holding Group",
+   "roleAr": "مجلس الإدارة، مجموعة الحسن",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "practice_office",
+   "side": "left",
+   "look": "delgado",
+   "color": "#8fa5c9",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "mgr": {
+   "name": "The Altintash manager",
+   "role": "Altintash, Damascus",
+   "roleAr": "ألتنتاش، دمشق",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "practice_office",
+   "side": "right",
+   "look": "fadi",
+   "color": "#5f8f6f",
+   "voice": "en-US-SteffanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "The three numbers every proposal must answer",
+    "ar": "الأرقام الثلاثة التي يجب أن يجيبها كل اقتراح",
+    "icon": "agenda"
+   },
+   {
+    "en": "Why the second number was wrong",
+    "ar": "لماذا كان الرقم الثاني خاطئاً",
+    "icon": "swap"
+   },
+   {
+    "en": "The missing number that would have won it",
+    "ar": "الرقم المفقود الذي كان سيكسبها",
+    "icon": "flag_alert"
+   },
+   {
+    "en": "What was finally approved",
+    "ar": "ما الذي أُقرّ في النهاية",
+    "icon": "calendar_q"
+   }
+  ],
+  "teaser": {
+   "en": "The proposal was two pages long and still missing the one argument that would have carried it.",
+   "ar": "كان الاقتراح في صفحتين وكان ينقصه مع ذلك الحجة الوحيدة التي كانت ستحمله."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a proposal",
+    "def": "a written argument for doing something new",
+    "ar": "اقتراح",
+    "arDef": "حجة مكتوبة لفعل شيء جديد",
+    "icon": "contract"
+   },
+   {
+    "term": "a forecast",
+    "def": "what we expect the figures to be",
+    "ar": "توقع",
+    "arDef": "ما نتوقع أن تكون عليه الأرقام",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "a competitor",
+    "def": "another company selling the same thing",
+    "ar": "منافس",
+    "arDef": "شركة أخرى تبيع الشيء نفسه",
+    "icon": "flag_alert"
+   },
+   {
+    "term": "net of",
+    "def": "after taking something away",
+    "ar": "صافياً بعد",
+    "arDef": "بعد حسم شيء",
+    "icon": "deduct"
+   },
+   {
+    "term": "to approve",
+    "def": "to agree officially",
+    "ar": "يقرّ",
+    "arDef": "يوافق رسمياً",
+    "icon": "approve"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "adnan",
+   "en": "Two pages. Make it one, and answer three numbers.",
+   "ar": "صفحتان. اجعلها واحدة وأجب عن ثلاثة أرقام.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "three",
+     "icon": "agenda",
+     "label": "one page, three numbers",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "mgr",
+   "en": "Which three?",
+   "ar": "أي ثلاثة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Which",
+     "icon": "question",
+     "label": "which three?"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "What it costs. What it earns. What happens if we do nothing.",
+   "ar": "ماذا يكلّف. وماذا يُدرّ. وماذا يحدث إن لم نفعل شيئاً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "costs",
+     "icon": "money_ready",
+     "label": "1 · what it costs",
+     "tone": "key"
+    },
+    {
+     "at": "earns",
+     "icon": "growth_arrow",
+     "label": "2 · what it earns",
+     "tone": "key"
+    },
+    {
+     "at": "nothing",
+     "icon": "freeze",
+     "label": "3 · what if we do nothing",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "mgr",
+   "en": "The first two are in here already.",
+   "ar": "الأولان موجودان هنا أصلاً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "already",
+     "icon": "approve",
+     "label": "two of three, he says"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "The second one is not. Forty per cent of your forecast moves from Homs.",
+   "ar": "الثاني ليس موجوداً. فأربعون بالمئة من توقعك تنتقل من حمص.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "forty",
+     "icon": "swap",
+     "label": "40% just moves from Homs",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "mgr",
+   "en": "That is fair. And the third?",
+   "ar": "هذا منصف. والثالث؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "third",
+     "icon": "question",
+     "label": "and the third?"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "The third is missing, and it is the one that would have won it. Two competitors opened in Hama this year.",
+   "ar": "الثالث مفقود، وهو الذي كان سيكسبها. فقد افتتح منافسان في حماة هذا العام.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "competitors",
+     "icon": "flag_alert",
+     "label": "two competitors in Hama",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "mgr",
+   "en": "We lost fourteen hundred tonnes there.",
+   "ar": "خسرنا ألفاً وأربعمئة طن هناك.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "lost",
+     "icon": "variance",
+     "label": "−1,400 tonnes",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "Then put that on the page. Doing nothing is not standing still.",
+   "ar": "إذاً ضع ذلك في الصفحة. فعدم الفعل ليس وقوفاً في المكان.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "nothing",
+     "icon": "write_off",
+     "label": "doing nothing is not standing still",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "mgr",
+   "en": "One page, smaller forecast.",
+   "ar": "صفحة واحدة وتوقع أصغر.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "smaller",
+     "icon": "scale_fair",
+     "label": "one page · a smaller forecast",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "adnan",
+   "en": "Approved, with a review after four quarters.",
+   "ar": "موافَق عليه، مع مراجعة بعد أربعة أرباع.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "review",
+     "icon": "calendar_q",
+     "label": "approved · review in 4 quarters",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A proposal answers three numbers: what it costs, what it truly earns net of what simply moves, and what it costs to do nothing. The third is the one that wins.",
+  "ar": "الاقتراح يجيب ثلاثة أرقام: ماذا يكلّف، وماذا يُدرّ فعلاً بعد حسم ما ينتقل فحسب، وماذا تكلّف اللافعل. والثالث هو من يكسب.",
+  "icon": "agenda"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What are the three numbers Mr. Adnan asks for?",
+    "ar": "ما الأرقام الثلاثة التي يطلبها السيد عدنان؟"
+   },
+   {
+    "en": "Why was the second number wrong?",
+    "ar": "لماذا كان الرقم الثاني خاطئاً؟"
+   },
+   {
+    "en": "What is happening in Hama?",
+    "ar": "ماذا يحدث في حماة؟"
+   },
+   {
+    "en": "How many tonnes were lost there?",
+    "ar": "كم طناً خُسر هناك؟"
+   },
+   {
+    "en": "What was approved, and with what condition?",
+    "ar": "ما الذي أُقرّ وبأي شرط؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Mr. Adnan says doing nothing is not standing still. Name one place at your work where doing nothing is already costing something.",
+  "ar": "يقول السيد عدنان إن عدم الفعل ليس وقوفاً في المكان. اذكر موضعاً في عملك يكلّف فيه عدم الفعل شيئاً أصلاً."
+ },
+ "visual": "set",
+ "id": "c2u10a4"
+}

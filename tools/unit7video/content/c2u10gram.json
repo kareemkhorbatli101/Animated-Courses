@@ -1,0 +1,337 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 10",
+ "number": "Grammar",
+ "title": "Describing figures — and the whole course",
+ "titleAr": "وصف الأرقام — والمنهج كله",
+ "setting": "Lesson 3 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الثالث من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "ROSE, FELL and STAYED FLAT",
+    "ar": "rose و fell و stayed flat",
+    "icon": "growth_arrow"
+   },
+   {
+    "en": "BY for the change, FROM and TO for the ends",
+    "ar": "by للتغيّر و from و to للطرفين",
+    "icon": "exchange"
+   },
+   {
+    "en": "Sharp, slight and steady — and which is worst",
+    "ar": "الحاد والطفيف والمطّرد وأيها الأسوأ",
+    "icon": "variance"
+   },
+   {
+    "en": "RAISE and RISE, and the whole course in one page",
+    "ar": "raise و rise والمنهج كله في صفحة",
+    "icon": "agenda"
+   }
+  ],
+  "teaser": {
+   "en": "The last grammar of the course is the simplest, and it is the one that gets written in front of a board.",
+   "ar": "آخر قواعد المنهج أبسطها، وهي التي تُكتب أمام مجلس إدارة."
+  }
+ },
+ "vocab": {
+  "headline": "The words of this grammar",
+  "headlineAr": "مصطلحات هذه القواعد",
+  "items": [
+   {
+    "term": "a trend",
+    "def": "the direction something has been moving in",
+    "ar": "اتجاه",
+    "arDef": "الاتجاه الذي يتحرك فيه الشيء",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "to rise",
+    "def": "to go up",
+    "ar": "يرتفع",
+    "arDef": "يصعد",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "to fall",
+    "def": "to go down",
+    "ar": "ينخفض",
+    "arDef": "يهبط",
+    "icon": "profit_loss"
+   },
+   {
+    "term": "a figure",
+    "def": "a number in a report",
+    "ar": "رقم",
+    "arDef": "عدد في تقرير",
+    "icon": "ledger"
+   },
+   {
+    "term": "to compare",
+    "def": "to put two things side by side",
+    "ar": "يقارن",
+    "arDef": "يضع شيئين جنباً إلى جنب",
+    "icon": "match_docs"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "ROSE and FELL are the plain words for figures. Use the past simple for a finished year.",
+    "ar": "rose و fell هما الكلمتان البسيطتان للأرقام، واستخدم الماضي البسيط لعام منتهٍ.",
+    "icon": "growth_arrow",
+    "note": "Turnover rose. Profit fell. Steel stayed flat.",
+    "noteAr": "ارتفعت العوائد. وانخفض الربح. وبقي الحديد ثابتاً."
+   },
+   "q": "Which is right for a year that has ended?",
+   "qAr": "أيها صحيح لعام انتهى؟",
+   "options": [
+    "Turnover has risen fourteen per cent.",
+    "Turnover rose fourteen per cent."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A finished year takes the past simple.",
+   "whyAr": "العام المنتهي يأخذ الماضي البسيط.",
+   "icon": "calendar_q",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "BY gives the SIZE of the change. FROM and TO give the TWO ENDS.",
+    "ar": "by تعطي مقدار التغيّر، و from و to تعطيان الطرفين.",
+    "icon": "exchange",
+    "note": "rose by 14 per cent · rose from 41 million to 47",
+    "noteAr": "ارتفعت بـ١٤٪ · ارتفعت من ٤١ مليوناً إلى ٤٧"
+   },
+   "q": "Find the mistake.",
+   "qAr": "جد الخطأ.",
+   "options": [
+    "It rose from 41 million to 47 million.",
+    "It rose by 41 million to 47 million."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Never mix BY with FROM and TO. One or the other.",
+   "whyAr": "لا تخلط by مع from و to أبداً. إحداهما لا كلتاهما.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Complete: “Margin per tonne fell ____ 9.20 ____ 8.40.”",
+   "qAr": "أكمل: «انخفض الهامش للطن ____ ٩٫٢٠ ____ ٨٫٤٠.»",
+   "options": [
+    "by / by",
+    "from / to"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Two ends, so FROM and TO.",
+   "whyAr": "طرفان، إذاً from و to.",
+   "icon": "price_gap",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A SHARP rise is big and quick. A SLIGHT fall is small. A STEADY rise keeps the same speed.",
+    "ar": "الارتفاع الحاد كبير وسريع، والهبوط الطفيف صغير، والارتفاع المطّرد يحافظ على السرعة نفسها.",
+    "icon": "variance",
+    "note": "a sharp rise · it rose sharply",
+    "noteAr": "ارتفاع حاد · ارتفع بحدة"
+   },
+   "q": "Which pair is correct?",
+   "qAr": "أي زوج صحيح؟",
+   "options": [
+    "a sharply rise / it rose sharp",
+    "a sharp rise / it rose sharply"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The adjective goes before the noun; the adverb goes after the verb.",
+   "whyAr": "الصفة قبل الاسم، والحال بعد الفعل.",
+   "icon": "match_docs",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which fall is the most dangerous for a business?",
+   "qAr": "أي هبوط هو الأخطر على شركة؟",
+   "options": [
+    "a sharp fall in one month",
+    "a slight, steady fall every month"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A sharp fall gets a meeting. A slight one gets a whole year.",
+   "whyAr": "الهبوط الحاد يحصل على اجتماع، والطفيف يحصل على عام كامل.",
+   "icon": "clock_late",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "STAYED FLAT and LEVELLED OFF mean no change. Flat is not the same as safe.",
+    "ar": "stayed flat و levelled off تعنيان لا تغيير، والثبات ليس كالأمان.",
+    "icon": "net_balance",
+    "note": "Steel stayed flat for four quarters.",
+    "noteAr": "بقي الحديد ثابتاً أربعة أرباع."
+   },
+   "q": "Steel stayed flat while cement rose nineteen per cent. What does that mean for margin?",
+   "qAr": "بقي الحديد ثابتاً بينما ارتفع الإسمنت تسعة عشر بالمئة. ماذا يعني ذلك للهامش؟",
+   "options": [
+    "Nothing; flat is neutral.",
+    "Margin falls, because the mix moved to the cheaper product."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Flat in a growing year means losing share of your own sales.",
+   "whyAr": "الثبات في عام نامٍ يعني خسارة حصة من مبيعاتك أنت.",
+   "icon": "price_gap",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "RAISE takes an object. RISE does not. This is the mistake everybody makes.",
+    "ar": "raise تأخذ مفعولاً به، و rise لا تأخذ. وهذا الخطأ الذي يقع فيه الجميع.",
+    "icon": "no_edit",
+    "note": "We raised the price. · The price rose.",
+    "noteAr": "رفعنا السعر. · ارتفع السعر."
+   },
+   "q": "Which is right?",
+   "qAr": "أيها صحيح؟",
+   "options": [
+    "The price raised in March.",
+    "The price rose in March."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "RISE never takes an object. Somebody must RAISE something.",
+   "whyAr": "rise لا تأخذ مفعولاً أبداً، وراء raise لا بد من فاعل يرفع شيئاً.",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And: “Did anybody ____ it in March?”",
+   "qAr": "و: «هل ____ أحد الأمر في آذار؟»",
+   "options": [
+    "rise",
+    "raise"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "RAISE a matter: there is an object, so it is raise.",
+   "whyAr": "raise a matter: هناك مفعول، إذاً raise.",
+   "icon": "question",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the course in one line. Each unit gave you one tool.",
+    "ar": "والآن المنهج في سطر واحد: كل وحدة أعطتك أداة.",
+    "icon": "agenda",
+    "note": "present perfect · must · if · will · passive · who/which · reported · should · past continuous · figures",
+    "noteAr": "مضارع تام · must · if · will · مجهول · who/which · منقول · should · ماضٍ مستمر · أرقام"
+   },
+   "q": "Which unit gave you the passive?",
+   "qAr": "أي وحدة أعطتك المبني للمجهول؟",
+   "options": [
+    "Unit 5",
+    "Unit 7"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Unit 5, with the container that was stopped at the gate.",
+   "whyAr": "الوحدة الخامسة، مع الحاوية التي أُوقفت عند البوابة.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And which gave you say, tell and ask?",
+   "qAr": "وأيها أعطتك say و tell و ask؟",
+   "options": [
+    "Unit 6",
+    "Unit 7"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Unit 7, with four messages at a shop counter.",
+   "whyAr": "الوحدة السابعة، مع أربع رسائل عند شباك متجر.",
+   "icon": "reminder",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One habit from all ten units: put the two numbers that matter on the same page.",
+    "ar": "عادة واحدة من الوحدات العشر: ضع الرقمين المهمين في الصفحة نفسها.",
+    "icon": "ledger",
+    "note": "sales and margin · ordered and received · sent and cleared",
+    "noteAr": "المبيعات والهامش · المطلوب والمستلم · المُرسل والمُحصَّل"
+   },
+   "q": "Why does putting two figures side by side change behaviour?",
+   "qAr": "لماذا يغيّر وضع رقمين جنباً إلى جنب السلوك؟",
+   "options": [
+    "Because it removes the option of not noticing.",
+    "Because it saves paper."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Nobody chose the bad year. They simply could not see it.",
+   "whyAr": "لم يختر أحد العام السيئ، بل لم يستطيعوا رؤيته فحسب.",
+   "icon": "inspect",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Last question of the course.",
+    "ar": "آخر سؤال في المنهج.",
+    "icon": "thanks",
+    "note": "costs · earns · what happens if we do nothing",
+    "noteAr": "الكلفة · العائد · وماذا يحدث إن لم نفعل شيئاً"
+   },
+   "q": "Which of the three proposal numbers is most often missing?",
+   "qAr": "أي من أرقام الاقتراح الثلاثة يغيب غالباً؟",
+   "options": [
+    "what it costs",
+    "what happens if we do nothing"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "And it is the one that wins the argument. Doing nothing is not standing still.",
+   "whyAr": "وهو من يكسب الجدال. فعدم الفعل ليس وقوفاً في المكان.",
+   "icon": "write_off",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "BY for the size, FROM and TO for the ends, and never both. RAISE takes an object, RISE does not. And a slight, steady fall is the most expensive shape a chart can have.",
+  "ar": "by للمقدار، و from و to للطرفين، ولا تجمع بينهما. و raise تأخذ مفعولاً و rise لا. والهبوط الطفيف المطّرد أغلى شكل يمكن أن يأخذه رسم بياني.",
+  "icon": "ledger"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Describe last year at your own work in four sentences: one rise, one fall, one thing that stayed flat, and one decision.",
+  "ar": "صف العام الماضي في عملك بأربع جمل: ارتفاع وانخفاض وأمر بقي ثابتاً وقرار واحد."
+ },
+ "id": "c2u10gram"
+}
