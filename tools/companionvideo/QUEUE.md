@@ -17,3 +17,24 @@ Batches are sized to finish inside a two-hour window on four cores
 
 c2u1a1 is in B3 because its first build gave Mr. Haitham the wrong face in
 the extras strip; the content is fixed and the old file was deleted.
+
+## If the container is replaced
+
+`tools/unit7video/out/` is gitignored, so a new container starts with no
+rendered files and no voice tracks. Two things must be put back by hand before
+`render.sh` will work:
+
+1. `pip install edge_tts`
+2. Teach edge-tts to trust the session's HTTPS proxy. It pins
+   `certifi.where()` and so ignores `SSL_CERT_FILE`, which every other tool
+   here reads; without this, every render dies at the first utterance with
+   `CERTIFICATE_VERIFY_FAILED ... self-signed certificate in certificate chain`:
+
+   ```
+   CERT=$(python3 -c "import certifi;print(certifi.where())")
+   cp --update=none "$CERT" "$CERT.orig"
+   printf '\n# ccr-agent-proxy-appended\n' >> "$CERT"
+   cat /root/.ccr/ca-bundle.crt >> "$CERT"
+   ```
+
+Then rebuild the outstanding list by existence check and rerun `render.sh`.
