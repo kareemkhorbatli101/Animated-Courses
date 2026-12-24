@@ -1,0 +1,338 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 5",
+ "number": "Writing",
+ "title": "Building a clearance update",
+ "titleAr": "بناء تحديث تخليص",
+ "setting": "Lesson 6 of the unit · the model update assembled one paragraph at a time",
+ "settingAr": "الدرس السادس من الوحدة · بناء التحديث النموذجي فقرة فقرة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "History in dates, in the passive",
+    "ar": "التاريخ بالتواريخ وبالمبني للمجهول",
+    "icon": "history_good"
+   },
+   {
+    "en": "Why what has NOT happened is the headline",
+    "ar": "لماذا ما لم يحدث هو الخبر",
+    "icon": "no_stamp"
+   },
+   {
+    "en": "The present now, and the conditional future",
+    "ar": "الحاضر الآن والمستقبل الشرطي",
+    "icon": "split"
+   },
+   {
+    "en": "The one sentence you are allowed to promise",
+    "ar": "الجملة الوحيدة التي يُسمح لك بالوعد بها",
+    "icon": "phone_call"
+   }
+  ],
+  "teaser": {
+   "en": "Your reader is imagining a container being emptied onto a floor. One sentence stops that, and it is the one about what has not happened.",
+   "ar": "قارئك يتخيّل حاوية تُفرَّغ على الأرض. جملة واحدة توقف ذلك، وهي الجملة عمّا لم يحدث."
+  }
+ },
+ "vocab": {
+  "headline": "Five words for writing",
+  "headlineAr": "خمس كلمات للكتابة",
+  "items": [
+   {
+    "term": "the position",
+    "def": "how things stand at one moment",
+    "ar": "الوضع",
+    "arDef": "كيف تقف الأمور في لحظة",
+    "icon": "log_list"
+   },
+   {
+    "term": "close of business",
+    "def": "the end of the working day",
+    "ar": "إغلاق العمل",
+    "arDef": "نهاية يوم العمل",
+    "icon": "clock_late"
+   },
+   {
+    "term": "an amendment",
+    "def": "a correction filed to change a paper",
+    "ar": "تعديل",
+    "arDef": "تصحيح يُقدَّم لتغيير ورقة",
+    "icon": "no_edit"
+   },
+   {
+    "term": "a reference",
+    "def": "the number that identifies a filing",
+    "ar": "مرجع",
+    "arDef": "الرقم الذي يُعرّف الإيداع",
+    "icon": "ref_line"
+   },
+   {
+    "term": "to be accepted",
+    "def": "to be agreed by the office",
+    "ar": "يُقبل",
+    "arDef": "توافق عليه الدائرة",
+    "icon": "approve"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "An update is not a story. It is a position at a moment, and it says which moment.",
+    "ar": "التحديث ليس حكاية، بل وضع في لحظة، ويقول أي لحظة.",
+    "icon": "log_list",
+    "note": "the position at close of business today",
+    "noteAr": "الوضع عند إغلاق العمل اليوم"
+   },
+   "q": "How does a clearance update open?",
+   "qAr": "كيف يُفتتح تحديث التخليص؟",
+   "options": [
+    "By apologising for the delay.",
+    "By naming the container and the moment the report describes."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The reader must know which container and how fresh the facts are.",
+   "whyAr": "على القارئ أن يعرف أي حاوية وكم المعلومات حديثة.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 1 is the history, in dates, in the passive. One line per event.",
+    "ar": "الفقرة الأولى هي التاريخ بالتواريخ وبالمبني للمجهول، سطر لكل حدث.",
+    "icon": "history_good",
+    "note": "submitted 14 May · held 16 May · moved 17 May",
+    "noteAr": "قُدِّمت ١٤ أيار · حُجزت ١٦ أيار · نُقلت ١٧ أيار"
+   },
+   "q": "Which is right for the history?",
+   "qAr": "أيها صحيح للتاريخ؟",
+   "options": [
+    "The agent submitted the papers and then somebody held the file.",
+    "The papers were submitted on 14 May. The file was held on 16 May."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Nobody is named because naming nobody is honest: a system held it.",
+   "whyAr": "لا يُذكر اسم لأن عدم ذكر الاسم صادق: النظام هو من حجزها.",
+   "icon": "no_name",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Add the reason, in one sentence. Which belongs?",
+   "qAr": "أضف السبب في جملة واحدة. أيها يناسب؟",
+   "options": [
+    "because the description on the declaration does not match the bill of lading",
+    "because of a problem with the paperwork"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Name the mismatch. A problem with the paperwork tells the reader nothing he can act on.",
+   "whyAr": "سمِّ عدم التطابق. أما «مشكلة في الأوراق» فلا تعطي القارئ ما يتصرف بناءً عليه.",
+   "icon": "match_docs",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "State what has NOT happened, as plainly as what has. This is the line readers look for.",
+    "ar": "اذكر ما لم يحدث بوضوح ما حدث. فهذا هو السطر الذي يبحث عنه القارئ.",
+    "icon": "no_stamp",
+    "note": "It has not been opened.",
+    "noteAr": "لم تُفتح."
+   },
+   "q": "Why say “It has not been opened”?",
+   "qAr": "لماذا تقول «لم تُفتح»؟",
+   "options": [
+    "To fill the paragraph.",
+    "Because the reader is imagining the worst, and that sentence stops him."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "An inspection is the expensive outcome. Saying it has not happened is news.",
+   "whyAr": "التفتيش هو النتيجة المكلفة، فالقول إنه لم يحدث خبر.",
+   "icon": "shield",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 2 is now. Use the passive continuous for what is happening as you write.",
+    "ar": "الفقرة الثانية عن الآن: استخدم المبني للمجهول المستمر لما يجري وأنت تكتب.",
+    "icon": "clock_fast",
+    "note": "An amendment is being reviewed now.",
+    "noteAr": "يُراجَع تعديل الآن."
+   },
+   "q": "Which is right for work in progress?",
+   "qAr": "أيها صحيح للعمل الجاري؟",
+   "options": [
+    "An amendment is reviewed now.",
+    "An amendment is being reviewed now."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Is being reviewed: it started and has not finished.",
+   "whyAr": "is being reviewed: بدأ ولم ينتهِ.",
+   "icon": "inspect",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Add the thing that makes it checkable. What is it?",
+   "qAr": "أضف ما يجعله قابلاً للتحقق. ما هو؟",
+   "options": [
+    "the reference number of the amendment",
+    "how annoying the delay is"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "A reference turns a claim into something the reader can verify himself.",
+   "whyAr": "المرجع يحوّل الادعاء إلى ما يستطيع القارئ التحقق منه بنفسه.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 3 is the future, and it must be conditional. You do not control the office.",
+    "ar": "الفقرة الثالثة عن المستقبل، ويجب أن تكون شرطية، فأنت لا تتحكم بالدائرة.",
+    "icon": "split",
+    "note": "The container will be released on Thursday if the amendment is accepted.",
+    "noteAr": "يُفرج عن الحاوية الخميس إن قُبل التعديل."
+   },
+   "q": "Which is honest?",
+   "qAr": "أيهما صادق؟",
+   "options": [
+    "The container will be released on Thursday.",
+    "The container will be released on Thursday if the amendment is accepted."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The second promises only what you can promise.",
+   "whyAr": "الثانية لا تعد إلا بما تستطيع الوعد به.",
+   "icon": "scale_fair",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which tense goes in the IF half?",
+   "qAr": "أي زمن يقع في نصف if؟",
+   "options": [
+    "if the amendment will be accepted",
+    "if the amendment is accepted"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Present simple after IF — here, present simple passive.",
+   "whyAr": "مضارع بسيط بعد if — وهنا مبني للمجهول بالمضارع البسيط.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "End with what YOU will do, and how fast. That is the only part you control.",
+    "ar": "اختم بما ستفعله أنت وبأي سرعة، فهذا وحده ما تتحكم به.",
+    "icon": "phone_call",
+    "note": "I will telephone you the same hour.",
+    "noteAr": "سأتصل بك في الساعة نفسها."
+   },
+   "q": "Which closing is strongest?",
+   "qAr": "أي خاتمة أقوى؟",
+   "options": [
+    "I will keep you informed.",
+    "I will telephone you the same hour."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A named speed. Keeping somebody informed is what everybody says and nobody measures.",
+   "whyAr": "سرعة محددة. أما «سأبقيك على اطلاع» فيقولها الجميع ولا يقيسها أحد.",
+   "icon": "rush",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Check the voice. A clearance update is almost entirely passive, and that is correct.",
+    "ar": "تحقق من الصيغة: تحديث التخليص مبني للمجهول كله تقريباً، وهذا صحيح.",
+    "icon": "no_name",
+    "note": "submitted · held · moved · reviewed · released",
+    "noteAr": "قُدِّمت · حُجزت · نُقلت · يُراجَع · يُفرج"
+   },
+   "q": "Which sentence should NOT be passive?",
+   "qAr": "أي جملة ينبغي ألا تكون مبنية للمجهول؟",
+   "options": [
+    "The papers were submitted on 14 May.",
+    "You will be telephoned by me the same hour."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "When the person is you, name yourself: I will telephone you.",
+   "whyAr": "حين يكون الفاعل أنت، فسمِّ نفسك: سأتصل بك.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Find the mistake: “The file was hold on 16 May.”",
+   "qAr": "جد الخطأ: «The file was hold on 16 May».",
+   "options": [
+    "The file was held on 16 May.",
+    "The file was holding on 16 May."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Hold → held. The past participle, not the bare verb.",
+   "whyAr": "hold ← held. التصريف الثالث لا الفعل المجرد.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six checks before you send.",
+    "ar": "ست مراجعات قبل الإرسال.",
+    "icon": "approve",
+    "note": "the container number · the moment · dates in order · what has not happened · a reference · what you will do",
+    "noteAr": "رقم الحاوية · اللحظة · التواريخ بالترتيب · ما لم يحدث · مرجع · ما ستفعله"
+   },
+   "q": "Which check does the printed lesson NOT ask for?",
+   "qAr": "أي مراجعة لا يطلبها الدرس المطبوع؟",
+   "options": [
+    "I gave the container number.",
+    "I said what has not happened.",
+    "I explained whose fault the delay is."
+   ],
+   "answer": 2,
+   "pause": 5,
+   "why": "An update reports a position. Fault is a different letter, and usually a later one.",
+   "whyAr": "التحديث يبلّغ عن وضع. أما اللوم فرسالة أخرى، وغالباً لاحقة.",
+   "icon": "shield",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Dates for what happened, the passive continuous for what is happening, a conditional for what might, and one plain promise in your own name at the end.",
+  "ar": "تواريخ لما حدث، ومبني للمجهول مستمر لما يجري، وشرطية لما قد يحدث، ووعد صريح باسمك في النهاية.",
+  "icon": "log_list"
+ },
+ "discussion": {
+  "headline": "Now write it",
+  "headlineAr": "اكتبه الآن",
+  "en": "Write the update for something your company is waiting on. Then cross out every sentence that does not have a date, a reference or a named next step in it.",
+  "ar": "اكتب تحديثاً لشيء تنتظره شركتك. ثم اشطب كل جملة ليس فيها تاريخ أو مرجع أو خطوة تالية محددة."
+ },
+ "id": "c2u5write"
+}

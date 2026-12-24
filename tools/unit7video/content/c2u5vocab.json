@@ -1,0 +1,372 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 5",
+ "number": "Vocabulary practice",
+ "title": "The words of shipping and customs",
+ "titleAr": "مفردات الشحن والجمارك",
+ "setting": "Lesson 1 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الأول من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Which paper says what, and who writes it",
+    "ar": "أي ورقة تقول ماذا، ومن يكتبها",
+    "icon": "bill_lading"
+   },
+   {
+    "en": "Clearance, duty, inspection and discharge",
+    "ar": "التخليص والرسم والتفتيش والتفريغ",
+    "icon": "stamp_ok"
+   },
+   {
+    "en": "When demurrage starts, and who charges it",
+    "ar": "متى تبدأ غرامة التأخير ومن يحتسبها",
+    "icon": "cash_tight"
+   },
+   {
+    "en": "The five steps, and the one thing that is not a step",
+    "ar": "الخطوات الخمس وما ليس خطوة منها",
+    "icon": "agenda"
+   }
+  ],
+  "teaser": {
+   "en": "A container is never simply late. It is always on one named step, or held between two of them.",
+   "ar": "الحاوية ليست متأخرة ببساطة أبداً، بل هي دائماً على خطوة محددة أو محجوزة بين خطوتين."
+  }
+ },
+ "vocab": {
+  "headline": "Eight words you will practise",
+  "headlineAr": "ثماني كلمات ستتدرّب عليها",
+  "items": [
+   {
+    "term": "a bill of lading",
+    "def": "the shipping company's document of what it carries",
+    "ar": "بوليصة شحن",
+    "arDef": "وثيقة شركة الشحن بما تحمله",
+    "icon": "bill_lading"
+   },
+   {
+    "term": "a packing list",
+    "def": "a list of what is inside, carton by carton",
+    "ar": "قائمة تعبئة",
+    "arDef": "قائمة بما في الداخل صندوقاً صندوقاً",
+    "icon": "log_list"
+   },
+   {
+    "term": "clearance",
+    "def": "getting goods through customs",
+    "ar": "تخليص",
+    "arDef": "إخراج البضاعة من الجمارك",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "a duty",
+    "def": "the tax paid when goods enter a country",
+    "ar": "رسم جمركي",
+    "arDef": "ضريبة تُدفع عند دخول البضاعة",
+    "icon": "money_ready"
+   },
+   {
+    "term": "an inspection",
+    "def": "an official opening and checking",
+    "ar": "تفتيش",
+    "arDef": "فتح وفحص رسمي",
+    "icon": "inspect"
+   },
+   {
+    "term": "a consignment",
+    "def": "one batch of goods travelling together",
+    "ar": "إرسالية",
+    "arDef": "دفعة بضاعة تسافر معاً",
+    "icon": "crate"
+   },
+   {
+    "term": "to discharge",
+    "def": "to take goods off a ship",
+    "ar": "يفرّغ",
+    "arDef": "ينزل البضاعة من السفينة",
+    "icon": "crane"
+   },
+   {
+    "term": "demurrage",
+    "def": "the daily charge for holding a container too long",
+    "ar": "غرامة تأخير",
+    "arDef": "رسم يومي لبقاء الحاوية مدة أطول",
+    "icon": "cash_tight"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "A BILL OF LADING is the shipping company's document of what it carries. A PACKING LIST says what is inside, carton by carton.",
+    "ar": "بوليصة الشحن وثيقة شركة الشحن بما تحمله، وقائمة التعبئة تقول ما في الداخل صندوقاً صندوقاً.",
+    "icon": "bill_lading",
+    "note": "the ship's paper · the box's paper",
+    "noteAr": "ورقة السفينة · ورقة الصندوق"
+   },
+   "q": "Which paper tells you what is in carton 7?",
+   "qAr": "أي ورقة تخبرك بما في الصندوق السابع؟",
+   "options": [
+    "the bill of lading",
+    "the packing list"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The packing list. The bill of lading describes the whole shipment.",
+   "whyAr": "قائمة التعبئة. أما بوليصة الشحن فتصف الإرسالية كلها.",
+   "icon": "log_list",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "CLEARANCE is getting goods through customs. A DUTY is the tax paid when they enter.",
+    "ar": "التخليص إخراج البضاعة من الجمارك، والرسم ضريبة تُدفع عند دخولها.",
+    "icon": "stamp_ok",
+    "note": "clearance is the process · duty is the money",
+    "noteAr": "التخليص عملية · والرسم مال"
+   },
+   "q": "Which one is money?",
+   "qAr": "أيهما مال؟",
+   "options": [
+    "clearance",
+    "a duty"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The duty. Clearance is the whole journey through the office.",
+   "whyAr": "الرسم. أما التخليص فهو الرحلة كاملة عبر الدائرة.",
+   "icon": "money_ready",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "An INSPECTION is an official opening and checking. It costs days, not only money.",
+    "ar": "التفتيش فتح وفحص رسمي، ويكلّف أياماً لا مالاً فقط.",
+    "icon": "inspect",
+    "note": "moved to the inspection bay",
+    "noteAr": "نُقلت إلى ساحة التفتيش"
+   },
+   "q": "The container was moved to the inspection bay. Does that mean it was opened?",
+   "qAr": "نُقلت الحاوية إلى ساحة التفتيش. هل يعني ذلك أنها فُتحت؟",
+   "options": [
+    "Yes, that is what the bay is for.",
+    "No. It is waiting to be opened."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Moved and opened are two different events, and days apart.",
+   "whyAr": "النقل والفتح حدثان مختلفان، وبينهما أيام.",
+   "icon": "crane",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A CONSIGNMENT is one batch of goods travelling together. To DISCHARGE is to take goods off a ship.",
+    "ar": "الإرسالية دفعة بضاعة تسافر معاً، و to discharge تفريغ البضاعة من السفينة.",
+    "icon": "cargo_ship",
+    "note": "discharged at Lattakia, cleared in Damascus",
+    "noteAr": "تُفرَّغ في اللاذقية وتُخلَّص في دمشق"
+   },
+   "q": "The ship arrives and the boxes come off. That is…",
+   "qAr": "تصل السفينة وتنزل الصناديق. هذه…",
+   "options": [
+    "clearance",
+    "discharge"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Discharge. Clearance happens on paper, afterwards.",
+   "whyAr": "تفريغ. أما التخليص فيجري على الورق بعد ذلك.",
+   "icon": "crane",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "DEMURRAGE is the daily charge for holding a container too long. It starts when the free days end.",
+    "ar": "غرامة التأخير رسم يومي لبقاء الحاوية مدة أطول، ويبدأ بانتهاء أيام السماح.",
+    "icon": "cash_tight",
+    "note": "free days end → demurrage begins",
+    "noteAr": "تنتهي أيام السماح ← تبدأ الغرامة"
+   },
+   "q": "The free days ended yesterday. Demurrage is charged from…",
+   "qAr": "انتهت أيام السماح أمس. تُحتسب الغرامة من…",
+   "options": [
+    "today",
+    "next week"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "From today, and every day after it, whether anything moves or not.",
+   "whyAr": "من اليوم وكل يوم بعده، سواء تحرك شيء أم لا.",
+   "icon": "clock_late",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To SUBMIT is to hand in officially. To RELEASE is to let goods go. They are the first and fourth steps.",
+    "ar": "to submit التسليم الرسمي، و to release الإفراج عن البضاعة. وهما الخطوتان الأولى والرابعة.",
+    "icon": "agenda",
+    "note": "submit → check → duty → release → gate",
+    "noteAr": "تقديم ← تدقيق ← رسم ← إفراج ← بوابة"
+   },
+   "q": "Which step comes third?",
+   "qAr": "ما الخطوة الثالثة؟",
+   "options": [
+    "the release",
+    "the duty",
+    "the gate"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The duty is calculated and paid. Nothing moves before it is paid.",
+   "whyAr": "يُحتسب الرسم ويُدفع، ولا يتحرك شيء قبل دفعه.",
+   "icon": "money_ready",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And what is the last step?",
+   "qAr": "وما الخطوة الأخيرة؟",
+   "options": [
+    "the release note",
+    "the gate, where goods are counted"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The gate. The count is recorded there, and that record is what you claim against later.",
+   "whyAr": "البوابة. يُسجَّل العدد هناك، وذلك السجل هو ما تطالب بناءً عليه لاحقاً.",
+   "icon": "inspect",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six fields must match between the declaration and the bill of lading. One mismatch holds the file.",
+    "ar": "يجب تطابق ستة حقول بين البيان وبوليصة الشحن، وعدم تطابق واحد يحجز الملف.",
+    "icon": "match_docs",
+    "note": "industrial valves ≠ brass fittings",
+    "noteAr": "صمامات صناعية ≠ وصلات نحاسية"
+   },
+   "q": "Both descriptions were honest. Why was the file held?",
+   "qAr": "كلا الوصفين كان صادقاً. فلماذا حُجز الملف؟",
+   "options": [
+    "Because somebody lied.",
+    "Because they are not the same words."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A system compares words, not meanings.",
+   "whyAr": "النظام يقارن الكلمات لا المعاني.",
+   "icon": "robot",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A STAMP is a company; a SIGNATURE is a person. A gate checks the stamp.",
+    "ar": "الختم شركة والتوقيع شخص، والبوابة تفحص الختم.",
+    "icon": "stamp_ok",
+    "note": "no stamp → the file is held, and nobody telephones",
+    "noteAr": "لا ختم ← يُحجز الملف، ولا يتصل أحد"
+   },
+   "q": "A paper is signed but not stamped. At the gate it is…",
+   "qAr": "ورقة موقّعة بلا ختم. عند البوابة هي…",
+   "options": [
+    "accepted, because a person signed it",
+    "held"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Held. Nobody at a gate may decide whether a person speaks for a company.",
+   "whyAr": "تُحجز. فلا أحد عند البوابة يقرر هل يتكلم شخص باسم شركة.",
+   "icon": "freeze",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A PROCESS is steps in a fixed order. Learn the order and you can always say where a container is.",
+    "ar": "العملية خطوات بترتيب ثابت. احفظ الترتيب تستطع دائماً تحديد أين الحاوية.",
+    "icon": "agenda",
+    "note": "which step is it on, and what is the next one?",
+    "noteAr": "في أي خطوة هي، وما التالية؟"
+   },
+   "q": "A customer asks where his goods are. The best answer names…",
+   "qAr": "يسأل زبون أين بضاعته. أفضل جواب يذكر…",
+   "options": [
+    "a day",
+    "which step it is on, and the next one"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A step and a next step can be checked. A day is a guess.",
+   "whyAr": "الخطوة والخطوة التالية يمكن التحقق منهما. أما اليوم فتخمين.",
+   "icon": "log_list",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which of these is NOT one of the five steps?",
+   "qAr": "أي من هذه ليست إحدى الخطوات الخمس؟",
+   "options": [
+    "the file is held",
+    "the duty is paid",
+    "the goods are counted"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Being held is outside the five steps. It is what happens when step two fails.",
+   "whyAr": "الحجز خارج الخطوات الخمس، وهو ما يحدث حين تفشل الخطوة الثانية.",
+   "icon": "freeze",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Last one: who charges what. Two bills arrive for the same waiting container.",
+    "ar": "الأخيرة: من يحتسب ماذا. فاتورتان تصلان عن حاوية واحدة منتظرة.",
+    "icon": "two_docs",
+    "note": "demurrage: the line · the bay: the port",
+    "noteAr": "غرامة التأخير: الخط · الساحة: الميناء"
+   },
+   "q": "Who charges demurrage?",
+   "qAr": "من يحتسب غرامة التأخير؟",
+   "options": [
+    "the port",
+    "the shipping line"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The line charges demurrage; the port charges separately for the bay.",
+   "whyAr": "الخط يحتسب الغرامة، والميناء يحتسب أجر الساحة منفصلاً.",
+   "icon": "cargo_ship",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Never say a container is late. Say which of the five steps it is on, or which two it is held between — and then there is something to do about it.",
+  "ar": "لا تقل إن الحاوية متأخرة أبداً. قل على أي الخطوات الخمس هي، أو بين أي خطوتين حُجزت — عندئذ يصبح هناك ما يمكن فعله.",
+  "icon": "agenda"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Take one shipment your company is waiting for now. Say which step it is on. If nobody in the room knows, that is the finding.",
+  "ar": "خذ إرسالية تنتظرها شركتك الآن. قل على أي خطوة هي. وإن لم يعرف أحد في القاعة، فتلك هي النتيجة."
+ },
+ "id": "c2u5vocab"
+}

@@ -1,0 +1,349 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 5",
+ "number": "Grammar",
+ "title": "The passive, and by + agent",
+ "titleAr": "المبني للمجهول و by + الفاعل",
+ "setting": "Lesson 3 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الثالث من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "The form, present and past",
+    "ar": "الصيغة في الحاضر والماضي",
+    "icon": "match_docs"
+   },
+   {
+    "en": "When to name the agent, and when not to",
+    "ar": "متى تذكر الفاعل ومتى لا",
+    "icon": "robot"
+   },
+   {
+    "en": "Questions and negatives",
+    "ar": "الأسئلة والنفي",
+    "icon": "question"
+   },
+   {
+    "en": "Why procedures are written this way",
+    "ar": "لماذا تُكتب الإجراءات بهذه الطريقة",
+    "icon": "shield"
+   }
+  ],
+  "teaser": {
+   "en": "The passive is not a way of sounding formal. It is how you write something that must still work after everybody has left.",
+   "ar": "المبني للمجهول ليس وسيلة للرسمية، بل طريقة كتابة ما يجب أن يظل يعمل بعد أن يغادر الجميع."
+  }
+ },
+ "vocab": {
+  "headline": "The words of this grammar",
+  "headlineAr": "مصطلحات هذه القواعد",
+  "items": [
+   {
+    "term": "the past participle",
+    "def": "the third form: held, moved, submitted",
+    "ar": "التصريف الثالث",
+    "arDef": "الشكل الثالث: held، moved، submitted",
+    "icon": "three_docs"
+   },
+   {
+    "term": "an agent",
+    "def": "the person or thing that did it",
+    "ar": "الفاعل",
+    "arDef": "الشخص أو الشيء الذي فعل",
+    "icon": "role_card"
+   },
+   {
+    "term": "a process",
+    "def": "steps that happen in a fixed order",
+    "ar": "عملية",
+    "arDef": "خطوات تجري بترتيب ثابت",
+    "icon": "agenda"
+   },
+   {
+    "term": "to submit",
+    "def": "to hand in officially",
+    "ar": "يقدّم",
+    "arDef": "يسلّم رسمياً",
+    "icon": "email_doc"
+   },
+   {
+    "term": "to release",
+    "def": "to let goods go",
+    "ar": "يفرج",
+    "arDef": "يسمح للبضاعة بالمغادرة",
+    "icon": "padlock_open"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "In the PASSIVE we put the THING first and we do not say who did it.",
+    "ar": "في المبني للمجهول نضع الشيء أولاً ولا نذكر من فعله.",
+    "icon": "no_name",
+    "note": "The container is inspected.  ·  The papers are submitted.",
+    "noteAr": "تُفتَّش الحاوية. · تُقدَّم الأوراق."
+   },
+   "q": "Which sentence is passive?",
+   "qAr": "أي جملة مبنية للمجهول؟",
+   "options": [
+    "An officer inspects the container.",
+    "The container is inspected."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The thing comes first and nobody is named.",
+   "whyAr": "الشيء يأتي أولاً ولا يُذكر فاعل.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The form is am / is / are + past participle. The verb agrees with the THING, not with anybody else.",
+    "ar": "الصيغة am / is / are مع التصريف الثالث. والفعل يطابق الشيء لا أحداً آخر.",
+    "icon": "match_docs",
+    "note": "The duty is calculated.  ·  The goods are counted.",
+    "noteAr": "يُحتسب الرسم. · تُعدّ البضاعة."
+   },
+   "q": "Complete: The goods ____ counted at the gate.",
+   "qAr": "أكمل: البضاعة ____ عند البوابة.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Goods is plural, so ARE. The verb follows the thing.",
+   "whyAr": "goods جمع، إذاً are. الفعل يتبع الشيء.",
+   "icon": "inspect",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The past is was / were + past participle. Only BE changes.",
+    "ar": "الماضي was / were مع التصريف الثالث، ولا يتغير إلا be.",
+    "icon": "history_good",
+    "note": "The container was stopped.  ·  The bags were counted.",
+    "noteAr": "أُوقفت الحاوية. · عُدّت الأكياس."
+   },
+   "q": "Complete: The container ____ stopped at the gate on Tuesday.",
+   "qAr": "أكمل: الحاوية ____ عند البوابة يوم الثلاثاء.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "One container, and it is past. WAS stopped.",
+   "whyAr": "حاوية واحدة، والزمن ماضٍ. was stopped.",
+   "icon": "block_rule",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The past participle is NOT the past simple. Stop → stopped is easy; see → seen is not.",
+    "ar": "التصريف الثالث ليس الماضي البسيط. stop ← stopped سهلة، أما see ← seen فلا.",
+    "icon": "no_edit",
+    "note": "Not: it was stop.  Say: it was stopped.",
+    "noteAr": "خطأ: it was stop. والصواب: it was stopped."
+   },
+   "q": "Find the mistake.",
+   "qAr": "جد الخطأ.",
+   "options": [
+    "The file was held for two days.",
+    "The file was hold for two days."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Hold → held. The past participle, never the bare verb.",
+   "whyAr": "hold ← held. التصريف الثالث لا الفعل المجرد.",
+   "icon": "freeze",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "BY + AGENT names who did it, but only when it is worth naming.",
+    "ar": "by + الفاعل تذكر من فعل، لكن فقط حين يستحق الذكر.",
+    "icon": "robot",
+    "note": "It was flagged by the system, not by an officer.",
+    "noteAr": "رفعها النظام لا موظف."
+   },
+   "q": "Why does the agent say “by the system, not by an officer”?",
+   "qAr": "لماذا يقول المخلّص «رفعها النظام لا موظف»؟",
+   "options": [
+    "To be precise about who to argue with.",
+    "Because the agent adds nothing."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Here it matters: you cannot persuade a system, so there is nobody to telephone.",
+   "whyAr": "هنا يهم: لا تستطيع إقناع نظام، فلا أحد تتصل به.",
+   "icon": "robot",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which sentence should LOSE its agent?",
+   "qAr": "أي جملة ينبغي أن تفقد فاعلها؟",
+   "options": [
+    "Demurrage is charged by the line.",
+    "The papers are submitted by a person."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Of course by a person. The agent adds nothing, so leave it out.",
+   "whyAr": "بالطبع من شخص. الفاعل لا يضيف شيئاً، فاحذفه.",
+   "icon": "scissors",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Questions: put BE first. Was it opened? Has it been opened?",
+    "ar": "الأسئلة: ضع be أولاً. Was it opened؟ Has it been opened؟",
+    "icon": "question",
+    "note": "Was the container opened?",
+    "noteAr": "هل فُتحت الحاوية؟"
+   },
+   "q": "Which question is right?",
+   "qAr": "أي سؤال صحيح؟",
+   "options": [
+    "Did the container opened?",
+    "Was the container opened?"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The passive question starts with BE, not with DID.",
+   "whyAr": "سؤال المبني للمجهول يبدأ بـ be لا بـ did.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Negatives: is not inspected, were not counted, has not been opened.",
+    "ar": "النفي: is not inspected و were not counted و has not been opened.",
+    "icon": "no_stamp",
+    "note": "It has not been opened yet.",
+    "noteAr": "لم تُفتح بعد."
+   },
+   "q": "Complete: The amendment ____ been accepted.",
+   "qAr": "أكمل: التعديل ____ يُقبل.",
+   "options": [
+    "has not",
+    "was not"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "The time is still open — it may yet be accepted. Present perfect passive.",
+   "whyAr": "الزمن ما زال مفتوحاً، فقد يُقبل بعد. مضارع تام مبني للمجهول.",
+   "icon": "clock_late",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The passive continuous: is being + past participle. Something is happening now.",
+    "ar": "المبني للمجهول المستمر: is being مع التصريف الثالث، أي يحدث الآن.",
+    "icon": "clock_fast",
+    "note": "Demurrage is being charged from today.",
+    "noteAr": "تُحتسب غرامة التأخير من اليوم."
+   },
+   "q": "What is the difference between these two?",
+   "qAr": "ما الفرق بين هاتين؟",
+   "options": [
+    "is charged / is being charged — none",
+    "is charged = always · is being charged = right now"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The second says the meter is running as you speak.",
+   "whyAr": "الثانية تقول إن العدّاد يدور وأنت تتكلم.",
+   "icon": "cash_tight",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now why it matters. A process written in the passive survives the people who run it.",
+    "ar": "والآن لماذا يهم: العملية المكتوبة بالمبني للمجهول تنجو ممن ينفّذونها.",
+    "icon": "shield",
+    "note": "The steps do not care who is working today.",
+    "noteAr": "الخطوات لا تهتم بمن يداوم اليوم."
+   },
+   "q": "Why are all five customs steps in the passive?",
+   "qAr": "لماذا جاءت خطوات الجمارك الخمس كلها بالمبني للمجهول؟",
+   "options": [
+    "Because customs officers are shy.",
+    "Because the steps must work whoever is on duty."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Name a person in a procedure and the procedure leaves when he does.",
+   "whyAr": "سمِّ شخصاً في إجراء، يغادر الإجراء حين يغادر هو.",
+   "icon": "shield",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Rewrite in the passive: “Somebody moved the container on Wednesday.”",
+   "qAr": "حوّل إلى المبني للمجهول: «نقل أحدهم الحاوية يوم الأربعاء».",
+   "options": [
+    "The container was moved on Wednesday.",
+    "The container moved on Wednesday."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Without BE it means the container moved itself.",
+   "whyAr": "بدون be تعني أن الحاوية تحركت من تلقاء نفسها.",
+   "icon": "crane",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One last warning. The passive hides the person, and sometimes that is exactly the problem.",
+    "ar": "تحذير أخير: المبني للمجهول يخفي الشخص، وأحياناً تكون تلك هي المشكلة بعينها.",
+    "icon": "no_name",
+    "note": "The customer was not telephoned.  (by whom?)",
+    "noteAr": "لم يُتصل بالزبون. (من قبل من؟)"
+   },
+   "q": "“The customer was not telephoned.” What is missing?",
+   "qAr": "«لم يُتصل بالزبون.» ما الناقص؟",
+   "options": [
+    "the date",
+    "whose job it was to telephone him"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Unit 9 is built on this sentence. The passive is honest about the fact and silent about the owner.",
+   "whyAr": "الوحدة التاسعة مبنية على هذه الجملة: المبني للمجهول صادق في الواقعة وصامت عن المسؤول.",
+   "icon": "phone_off",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Use the passive when the person does not matter, is not known, or is already obvious. Add BY only when knowing who changes what you would do next.",
+  "ar": "استخدم المبني للمجهول حين لا يهم الفاعل أو لا يُعرف أو يكون بديهياً. وأضف by فقط حين تغيّر معرفة الفاعل ما ستفعله تالياً.",
+  "icon": "no_name"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Describe one process at your work in five passive sentences, with no names in any of them. Then ask whether it would still run if you were away.",
+  "ar": "صف عملية في عملك بخمس جمل مبنية للمجهول بلا أسماء. ثم اسأل: هل تستمر لو غبت أنت؟"
+ },
+ "id": "c2u5gram"
+}

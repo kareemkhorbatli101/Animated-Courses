@@ -1,0 +1,376 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 5",
+ "number": "Listening 2 · Audio 2",
+ "mode": "inPerson",
+ "title": "How a container is cleared",
+ "titleAr": "كيف تُخلَّص الحاوية",
+ "setting": "the customs hall at Lattakia · five steps, taught on a first week",
+ "settingAr": "صالة الجمارك في اللاذقية · خمس خطوات تُعلَّم في أسبوع أول",
+ "speakers": {
+  "officer": {
+   "name": "The officer",
+   "role": "Customs hall, Lattakia",
+   "roleAr": "صالة الجمارك، اللاذقية",
+   "place": "the customs hall",
+   "placeAr": "صالة الجمارك",
+   "backdrop": "reception",
+   "side": "left",
+   "look": "delgado",
+   "color": "#8fa5c9",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "colleague": {
+   "name": "The new colleague",
+   "role": "First week on the desk",
+   "roleAr": "الأسبوع الأول",
+   "place": "the customs hall",
+   "placeAr": "صالة الجمارك",
+   "backdrop": "reception",
+   "side": "right",
+   "look": "fadi",
+   "color": "#6fbf73",
+   "voice": "en-US-SteffanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "The five steps, in order",
+    "ar": "الخطوات الخمس بالترتيب",
+    "icon": "agenda"
+   },
+   {
+    "en": "How many fields must match, and between which papers",
+    "ar": "كم حقلاً يجب أن يتطابق، وبين أي ورقتين",
+    "icon": "match_docs"
+   },
+   {
+    "en": "Why being held is not one of the steps",
+    "ar": "لماذا الحجز ليس إحدى الخطوات",
+    "icon": "freeze"
+   },
+   {
+    "en": "What all five steps have in common",
+    "ar": "ما يجمع الخطوات الخمس",
+    "icon": "no_name"
+   }
+  ],
+  "teaser": {
+   "en": "Five steps, and not one of them names a person. That is not an accident of grammar — it is the design.",
+   "ar": "خمس خطوات، ولا واحدة منها تذكر شخصاً. وهذا ليس مصادفة نحوية، بل تصميم."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "clearance",
+    "def": "getting goods through customs",
+    "ar": "تخليص",
+    "arDef": "إخراج البضاعة من الجمارك",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "a duty",
+    "def": "the tax paid when goods enter a country",
+    "ar": "رسم جمركي",
+    "arDef": "ضريبة تُدفع عند دخول البضاعة البلد",
+    "icon": "money_ready"
+   },
+   {
+    "term": "to submit",
+    "def": "to hand in officially",
+    "ar": "يقدّم",
+    "arDef": "يسلّم رسمياً",
+    "icon": "three_docs"
+   },
+   {
+    "term": "a release note",
+    "def": "the paper that lets the container go",
+    "ar": "إشعار إفراج",
+    "arDef": "الورقة التي تسمح للحاوية بالمغادرة",
+    "icon": "padlock_open"
+   },
+   {
+    "term": "a process",
+    "def": "steps that happen in a fixed order",
+    "ar": "عملية",
+    "arDef": "خطوات تجري بترتيب ثابت",
+    "icon": "agenda"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "officer",
+   "en": "Five steps. Learn them in order and you will never be lost.",
+   "ar": "خمس خطوات. احفظها بالترتيب فلن تضيع أبداً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Five",
+     "icon": "agenda",
+     "label": "five steps, in order",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "colleague",
+   "en": "What is step one?",
+   "ar": "ما الخطوة الأولى؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "one",
+     "icon": "question",
+     "label": "step one?"
+    }
+   ]
+  },
+  {
+   "sp": "officer",
+   "en": "The papers are submitted. Usually by the clearing agent, sometimes by the importer.",
+   "ar": "تُقدَّم الأوراق. عادةً من المخلّص، وأحياناً من المستورد.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "submitted",
+     "icon": "three_docs",
+     "label": "1 · papers are submitted",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "colleague",
+   "en": "And step two?",
+   "ar": "والخطوة الثانية؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "two",
+     "icon": "question",
+     "label": "step two?"
+    }
+   ]
+  },
+  {
+   "sp": "officer",
+   "en": "The declaration is checked against the bill of lading. Six fields must match.",
+   "ar": "يُقابَل البيان الجمركي ببوليصة الشحن. ويجب تطابق ستة حقول.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "checked",
+     "icon": "match_docs",
+     "label": "2 · six fields must match",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "colleague",
+   "en": "What happens if one does not?",
+   "ar": "ماذا يحدث إن لم يتطابق أحدها؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "not",
+     "icon": "flag_alert",
+     "label": "and if one does not?"
+    }
+   ]
+  },
+  {
+   "sp": "officer",
+   "en": "The file is held. That is not step three. That is outside the five steps.",
+   "ar": "يُحجز الملف. وهذه ليست الخطوة الثالثة، بل خارج الخطوات الخمس.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "held",
+     "icon": "freeze",
+     "label": "held · outside the five",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "colleague",
+   "en": "So step three is for the ones that match.",
+   "ar": "إذاً الخطوة الثالثة لما يتطابق.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "match",
+     "icon": "approve",
+     "label": "three is for the matching ones"
+    }
+   ]
+  },
+  {
+   "sp": "officer",
+   "en": "Step three is the duty. It is calculated and it is paid. Nothing moves before it is paid.",
+   "ar": "الخطوة الثالثة هي الرسم الجمركي: يُحتسب ويُدفع. ولا شيء يتحرك قبل دفعه.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "duty",
+     "icon": "money_ready",
+     "label": "3 · duty calculated and paid",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "colleague",
+   "en": "Step four?",
+   "ar": "والخطوة الرابعة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "four",
+     "icon": "question",
+     "label": "step four?"
+    }
+   ]
+  },
+  {
+   "sp": "officer",
+   "en": "The container is released and a release note is issued.",
+   "ar": "يُفرج عن الحاوية ويصدر إشعار إفراج.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "released",
+     "icon": "padlock_open",
+     "label": "4 · released, note issued",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "colleague",
+   "en": "And step five is the truck.",
+   "ar": "والخطوة الخامسة هي الشاحنة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "truck",
+     "icon": "lorry",
+     "label": "step five = the truck?"
+    }
+   ]
+  },
+  {
+   "sp": "officer",
+   "en": "Step five is the gate. The goods are counted and the count is recorded. Notice something about all five steps.",
+   "ar": "الخطوة الخامسة هي البوابة: تُعدّ البضاعة ويُسجَّل العدد. ولاحظ شيئاً في الخطوات الخمس كلها.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "counted",
+     "icon": "inspect",
+     "label": "5 · counted and recorded",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "colleague",
+   "en": "Nobody is named in any of them.",
+   "ar": "لا يُذكر اسم أحد في أي منها.",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "named",
+     "icon": "no_name",
+     "label": "no names anywhere",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "officer",
+   "en": "Good. That is the whole idea. The steps do not care who is working today.",
+   "ar": "جيد. هذه هي الفكرة كلها. الخطوات لا تهتم بمن يداوم اليوم.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "care",
+     "icon": "shield",
+     "label": "the steps outlive the people",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A procedure written without names outlives the people who run it. That is why the passive is the natural voice of customs, and of every process that must survive a change of staff.",
+  "ar": "الإجراء المكتوب بلا أسماء يعيش أطول ممن ينفّذونه. ولهذا كان المبني للمجهول صوت الجمارك الطبيعي، وصوت كل عملية يجب أن تنجو من تغيّر الموظفين.",
+  "icon": "shield"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What are the five steps?",
+    "ar": "ما الخطوات الخمس؟"
+   },
+   {
+    "en": "How many fields must match, and between which two documents?",
+    "ar": "كم حقلاً يجب أن يتطابق، وبين أي وثيقتين؟"
+   },
+   {
+    "en": "Why does the officer say being held is outside the five steps?",
+    "ar": "لماذا يقول الموظف إن الحجز خارج الخطوات الخمس؟"
+   },
+   {
+    "en": "What must happen before anything moves?",
+    "ar": "ماذا يجب أن يحدث قبل أن يتحرك أي شيء؟"
+   },
+   {
+    "en": "What does the new colleague notice about all five steps?",
+    "ar": "ماذا يلاحظ الزميل الجديد على الخطوات الخمس؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The officer says the steps do not care who is working today. Is there anything in your own job that only works because of who you are?",
+  "ar": "يقول الموظف إن الخطوات لا تهتم بمن يداوم اليوم. هل في عملك ما لا ينجح إلا لأنك أنت من يؤديه؟"
+ },
+ "visual": "set",
+ "id": "c2u5a2"
+}

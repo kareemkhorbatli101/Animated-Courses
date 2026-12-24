@@ -1,0 +1,313 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 5",
+ "number": "Listening 4 · Audio 4",
+ "mode": "phone",
+ "title": "Will it reach us this week?",
+ "titleAr": "هل تصلنا هذا الأسبوع؟",
+ "setting": "a telephone call · the depot wants a date, and clearance will not give one",
+ "settingAr": "مكالمة هاتفية · المستودع يريد تاريخاً، والتخليص لا يعطيه",
+ "speakers": {
+  "dana": {
+   "name": "Ms. Dana",
+   "role": "Goods In, the depot",
+   "roleAr": "استلام البضائع، المستودع",
+   "place": "the depot, Damascus",
+   "placeAr": "المستودع، دمشق",
+   "backdrop": "plant",
+   "side": "left",
+   "look": "chen",
+   "color": "#58b8c8",
+   "voice": "en-US-MichelleNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "samir": {
+   "name": "Mr. Samir",
+   "role": "Customs and Clearance",
+   "roleAr": "الجمارك والتخليص",
+   "place": "Komosh, Damascus",
+   "placeAr": "كوموش، دمشق",
+   "backdrop": "damascus",
+   "side": "right",
+   "look": "mansour",
+   "color": "#e4a04c",
+   "voice": "en-US-RogerNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Two things that have NOT happened yet",
+    "ar": "أمران لم يحدثا بعد",
+    "icon": "no_stamp"
+   },
+   {
+    "en": "What is being done today, and why",
+    "ar": "ما الذي يجري اليوم، ولماذا",
+    "icon": "freeze"
+   },
+   {
+    "en": "What happens if the amendment is accepted",
+    "ar": "ماذا يحدث إن قُبل التعديل",
+    "icon": "padlock_open"
+   },
+   {
+    "en": "Why Ms. Dana books the truck anyway",
+    "ar": "لماذا تحجز السيدة دانا الشاحنة رغم ذلك",
+    "icon": "lorry"
+   }
+  ],
+  "teaser": {
+   "en": "He will not promise a date. She books the truck anyway, and the reason she can is the last line of the call.",
+   "ar": "لا يَعِد بتاريخ. وهي تحجز الشاحنة رغم ذلك، وسبب قدرتها على ذلك هو آخر سطر في المكالمة."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "an inspection bay",
+    "def": "where a container waits to be opened",
+    "ar": "ساحة تفتيش",
+    "arDef": "حيث تنتظر الحاوية لتُفتح",
+    "icon": "crane"
+   },
+   {
+    "term": "an amendment",
+    "def": "a correction filed to change a paper",
+    "ar": "تعديل",
+    "arDef": "تصحيح يُقدَّم لتغيير ورقة",
+    "icon": "no_edit"
+   },
+   {
+    "term": "to be accepted",
+    "def": "to be agreed by the office",
+    "ar": "يُقبل",
+    "arDef": "توافق عليه الدائرة",
+    "icon": "approve"
+   },
+   {
+    "term": "a release note",
+    "def": "the paper that lets the container go",
+    "ar": "إشعار إفراج",
+    "arDef": "الورقة التي تسمح للحاوية بالمغادرة",
+    "icon": "padlock_open"
+   },
+   {
+    "term": "to cancel",
+    "def": "to stop something you booked",
+    "ar": "يلغي",
+    "arDef": "يوقف أمراً حجزته",
+    "icon": "no_stamp"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "dana",
+   "en": "Will the valves reach us this week?",
+   "ar": "هل تصلنا الصمامات هذا الأسبوع؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "valves",
+     "icon": "valve",
+     "label": "will they arrive?",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "I cannot promise. The container was moved to the inspection bay on Wednesday.",
+   "ar": "لا أستطيع الوعد. نُقلت الحاوية إلى ساحة التفتيش يوم الأربعاء.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "moved",
+     "icon": "crane",
+     "label": "was moved · passive",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Has it been opened?",
+   "ar": "هل فُتحت؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "opened",
+     "icon": "question",
+     "label": "passive question",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "It has not. The amendment has not been accepted either.",
+   "ar": "لم تُفتح. ولم يُقبل التعديل أيضاً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "accepted",
+     "icon": "no_stamp",
+     "label": "not opened · not accepted",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "What is being done today?",
+   "ar": "ما الذي يجري اليوم؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "being",
+     "icon": "question",
+     "label": "what is being done?",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "Nothing. Nothing is reviewed at the weekend.",
+   "ar": "لا شيء. لا يُراجَع شيء في عطلة الأسبوع.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Nothing",
+     "icon": "freeze",
+     "label": "nothing at the weekend",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "And tomorrow?",
+   "ar": "وغداً؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "tomorrow",
+     "icon": "calendar2",
+     "label": "and tomorrow?"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "The amendment will be reviewed. If it is accepted, the release note is issued the same day.",
+   "ar": "سيُراجَع التعديل. وإن قُبل، يصدر إشعار الإفراج في اليوم نفسه.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "reviewed",
+     "icon": "inspect",
+     "label": "will be reviewed"
+    },
+    {
+     "at": "issued",
+     "icon": "padlock_open",
+     "label": "accepted → note the same day",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Then I will book the truck for Thursday.",
+   "ar": "إذاً سأحجز الشاحنة ليوم الخميس.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "book",
+     "icon": "lorry",
+     "label": "book the truck · Thursday"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "Book it. If I am wrong, you can cancel it for nothing.",
+   "ar": "احجزيها. وإن أخطأت، تستطيعين إلغاءها دون كلفة.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "cancel",
+     "icon": "approve",
+     "label": "cancelling costs nothing",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "He cannot promise, so he tells her exactly what is true and what is not. She can then make a booking that costs nothing if he is wrong, which is the whole value of an honest answer.",
+  "ar": "لا يستطيع الوعد، فيخبرها بدقة بما هو صحيح وما ليس كذلك. فتستطيع هي حجزاً لا يكلّف شيئاً إن أخطأ، وهذه هي قيمة الجواب الصادق كلها.",
+  "icon": "scale_fair"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Where was the container moved, and when?",
+    "ar": "إلى أين نُقلت الحاوية، ومتى؟"
+   },
+   {
+    "en": "Name two things that have not happened yet.",
+    "ar": "اذكر أمرين لم يحدثا بعد."
+   },
+   {
+    "en": "What is being done today, and why?",
+    "ar": "ما الذي يجري اليوم، ولماذا؟"
+   },
+   {
+    "en": "What will happen tomorrow if the amendment is accepted?",
+    "ar": "ماذا يحدث غداً إن قُبل التعديل؟"
+   },
+   {
+    "en": "Why does Ms. Dana book the truck anyway?",
+    "ar": "لماذا تحجز السيدة دانا الشاحنة رغم ذلك؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Mr. Samir refuses to promise a date. Is that unhelpful, or is it the most useful thing he says in the call?",
+  "ar": "يرفض السيد سمير الوعد بتاريخ. هل هذا تقصير، أم هو أنفع ما قاله في المكالمة؟"
+ },
+ "id": "c2u5a4"
+}

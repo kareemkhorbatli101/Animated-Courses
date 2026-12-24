@@ -1,0 +1,428 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 5",
+ "number": "Listening 1 · Audio 1",
+ "mode": "phone",
+ "title": "It was stopped at the gate",
+ "titleAr": "أُوقفت عند البوابة",
+ "setting": "a telephone call · the clearance desk in Damascus and the agent at Lattakia",
+ "settingAr": "مكالمة هاتفية · مكتب التخليص في دمشق والمخلّص في اللاذقية",
+ "speakers": {
+  "samir": {
+   "name": "Mr. Samir",
+   "role": "Customs and Clearance",
+   "roleAr": "الجمارك والتخليص",
+   "place": "Komosh, Damascus",
+   "placeAr": "كوموش، دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "mansour",
+   "color": "#e4a04c",
+   "voice": "en-US-RogerNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "agent": {
+   "name": "The agent",
+   "role": "Clearing agent, Lattakia",
+   "roleAr": "مخلّص جمركي، اللاذقية",
+   "place": "Lattakia",
+   "placeAr": "اللاذقية",
+   "backdrop": "port",
+   "side": "right",
+   "look": "kamau",
+   "color": "#2f5d68",
+   "voice": "en-US-RogerNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Who stopped the container, and who did not",
+    "ar": "من أوقف الحاوية، ومن لم يوقفها",
+    "icon": "robot"
+   },
+   {
+    "en": "The two different words for the same goods",
+    "ar": "الكلمتان المختلفتان للبضاعة نفسها",
+    "icon": "two_docs"
+   },
+   {
+    "en": "Whether the container has been opened",
+    "ar": "هل فُتحت الحاوية",
+    "icon": "crate"
+   },
+   {
+    "en": "Who charges demurrage, and from when",
+    "ar": "من يحتسب غرامة التأخير، ومن أي يوم",
+    "icon": "cash_tight"
+   }
+  ],
+  "teaser": {
+   "en": "Nobody did anything wrong and nobody is named. The container is stopped all the same, and it is costing money by the day.",
+   "ar": "لم يخطئ أحد ولم يُذكر اسم أحد. ومع ذلك الحاوية موقوفة، وتكلّف مالاً كل يوم."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a bill of lading",
+    "def": "the shipping company's document of what it carries",
+    "ar": "بوليصة شحن",
+    "arDef": "وثيقة شركة الشحن بما تحمله",
+    "icon": "bill_lading"
+   },
+   {
+    "term": "a declaration",
+    "def": "what you tell customs is in the box",
+    "ar": "بيان جمركي",
+    "arDef": "ما تخبر الجمارك أنه في الصندوق",
+    "icon": "two_docs"
+   },
+   {
+    "term": "an amendment",
+    "def": "a correction filed to change a paper",
+    "ar": "تعديل",
+    "arDef": "تصحيح يُقدَّم لتغيير ورقة",
+    "icon": "no_edit"
+   },
+   {
+    "term": "free days",
+    "def": "days a container may stay without a charge",
+    "ar": "أيام سماح",
+    "arDef": "أيام تبقى فيها الحاوية بلا رسم",
+    "icon": "calendar2"
+   },
+   {
+    "term": "demurrage",
+    "def": "the daily charge for holding a container too long",
+    "ar": "غرامة تأخير",
+    "arDef": "رسم يومي لبقاء الحاوية مدة أطول",
+    "icon": "cash_tight"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "samir",
+   "en": "Good morning. I am calling about container TGHU 4471930.",
+   "ar": "صباح الخير. أتصل بخصوص الحاوية TGHU 4471930.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "container",
+     "icon": "crate",
+     "label": "one container number",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "agent",
+   "en": "One moment. Yes. It was stopped at the gate on Tuesday.",
+   "ar": "لحظة. نعم. أُوقفت عند البوابة يوم الثلاثاء.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "stopped",
+     "icon": "block_rule",
+     "label": "was stopped · passive",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "Stopped for what reason?",
+   "ar": "أُوقفت لأي سبب؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "reason",
+     "icon": "question",
+     "label": "what reason?"
+    }
+   ]
+  },
+  {
+   "sp": "agent",
+   "en": "The description does not match. It was flagged by the system, not by an officer.",
+   "ar": "الوصف غير مطابق. رفعها النظام لا موظف.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "flagged",
+     "icon": "robot",
+     "label": "by the system, not a person",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "Which description?",
+   "ar": "أي وصف؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Which",
+     "icon": "two_docs",
+     "label": "which document?"
+    }
+   ]
+  },
+  {
+   "sp": "agent",
+   "en": "The one on the declaration. It says industrial valves.",
+   "ar": "الوصف في البيان الجمركي. يقول صمامات صناعية.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "valves",
+     "icon": "valve",
+     "label": "declaration: industrial valves"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "And on the bill of lading?",
+   "ar": "وفي بوليصة الشحن؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "lading",
+     "icon": "bill_lading",
+     "label": "and the bill of lading?"
+    }
+   ]
+  },
+  {
+   "sp": "agent",
+   "en": "Brass fittings. They are not the same words, so the file was held.",
+   "ar": "وصلات نحاسية. ليستا العبارة نفسها، فحُجز الملف.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "held",
+     "icon": "freeze",
+     "label": "two names, one box",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "Was the container opened?",
+   "ar": "هل فُتحت الحاوية؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "opened",
+     "icon": "question",
+     "label": "passive question",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "agent",
+   "en": "It was moved to the inspection bay on Wednesday. It has not been opened yet.",
+   "ar": "نُقلت إلى ساحة التفتيش يوم الأربعاء. ولم تُفتح بعد.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "moved",
+     "icon": "crane",
+     "label": "moved Wednesday · not opened"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "Can it be corrected without an inspection?",
+   "ar": "هل يمكن تصحيحها دون تفتيش؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "corrected",
+     "icon": "no_edit",
+     "label": "can it be corrected?"
+    }
+   ]
+  },
+  {
+   "sp": "agent",
+   "en": "An amendment can be submitted. It is reviewed in about two days.",
+   "ar": "يمكن تقديم تعديل. ويُراجَع خلال يومين تقريباً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "amendment",
+     "icon": "email_doc",
+     "label": "an amendment · 2 days"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "Two working days, or two days?",
+   "ar": "يوما عمل أم يومان؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "working",
+     "icon": "calendar2",
+     "label": "working days?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "agent",
+   "en": "Working days. Nothing is reviewed at the weekend.",
+   "ar": "يوما عمل. لا يُراجَع شيء في عطلة الأسبوع.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "weekend",
+     "icon": "freeze",
+     "label": "nothing at the weekend",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "And the free days?",
+   "ar": "وأيام السماح؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "free",
+     "icon": "clock_late",
+     "label": "the free days"
+    }
+   ]
+  },
+  {
+   "sp": "agent",
+   "en": "They ended yesterday. Demurrage is being charged from today.",
+   "ar": "انتهت أمس. وتُحتسب غرامة التأخير من اليوم.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Demurrage",
+     "icon": "cash_tight",
+     "label": "demurrage from today",
+     "tone": "bad",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "By the line, or by the port?",
+   "ar": "من الخط الملاحي أم من الميناء؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "line",
+     "icon": "cargo_ship",
+     "label": "by the line or the port?"
+    }
+   ]
+  },
+  {
+   "sp": "agent",
+   "en": "By the line. The port charges separately for the bay.",
+   "ar": "من الخط. والميناء يحتسب أجر الساحة منفصلاً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "separately",
+     "icon": "two_docs",
+     "label": "two charges, two bills",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "samir",
+   "en": "Submit the amendment this morning. Send me the reference when it is filed.",
+   "ar": "قدّم التعديل هذا الصباح. وأرسل لي المرجع حين يُودَع.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "reference",
+     "icon": "ref_line",
+     "label": "send the reference",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "It was stopped. It was flagged by the system. It was moved. Not one sentence names a person, and that is exactly why nobody telephoned to warn you.",
+  "ar": "أُوقفت. ورفعها النظام. ونُقلت. ولا جملة واحدة تذكر شخصاً، ولهذا بالذات لم يتصل أحد ليحذرك.",
+  "icon": "no_name"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "When and why was the container stopped?",
+    "ar": "متى أُوقفت الحاوية ولماذا؟"
+   },
+   {
+    "en": "What does the declaration say, and what does the bill of lading say?",
+    "ar": "ماذا يقول البيان الجمركي، وماذا تقول بوليصة الشحن؟"
+   },
+   {
+    "en": "Has the container been opened?",
+    "ar": "هل فُتحت الحاوية؟"
+   },
+   {
+    "en": "How long does an amendment take to review?",
+    "ar": "كم يستغرق مراجعة التعديل؟"
+   },
+   {
+    "en": "Who is charging demurrage, and from which day?",
+    "ar": "من يحتسب غرامة التأخير، ومن أي يوم؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The same goods had two honest names on two documents. Whose job is it to make sure the words match before the box sails?",
+  "ar": "البضاعة نفسها حملت اسمين صادقين في وثيقتين. من مسؤول عن تطابق الكلمات قبل أن يبحر الصندوق؟"
+ },
+ "id": "c2u5a1"
+}

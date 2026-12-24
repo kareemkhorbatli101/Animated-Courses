@@ -1,0 +1,235 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "unit": "Companion · Unit 5",
+ "number": "Listening 3 · Audio 3",
+ "narrator": {
+  "voice": "en-US-RogerNeural",
+  "rate": "+0%",
+  "look": "mansour"
+ },
+ "title": "Mr. Samir explains the stamp",
+ "titleAr": "السيد سمير يشرح الختم",
+ "setting": "the Komosh office · why a signature is not enough at a gate",
+ "settingAr": "مكتب كوموش · لماذا لا يكفي التوقيع عند البوابة",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "The difference between a signature and a stamp",
+    "ar": "الفرق بين التوقيع والختم",
+    "icon": "stamp_ok"
+   },
+   {
+    "en": "What nobody at the gate is allowed to do",
+    "ar": "ما لا يُسمح لأحد عند البوابة بفعله",
+    "icon": "no_name"
+   },
+   {
+    "en": "What happens when the stamp is missing",
+    "ar": "ماذا يحدث حين يغيب الختم",
+    "icon": "freeze"
+   },
+   {
+    "en": "How you will find out",
+    "ar": "كيف ستكتشف الأمر",
+    "icon": "phone_off"
+   }
+  ],
+  "teaser": {
+   "en": "Nobody will telephone to tell you the stamp is missing. You find out because a container does not move.",
+   "ar": "لن يتصل بك أحد ليخبرك أن الختم ناقص. ستعرف لأن حاوية لم تتحرك."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a signature",
+    "def": "a name written by one person",
+    "ar": "توقيع",
+    "arDef": "اسم يكتبه شخص واحد",
+    "icon": "handwritten"
+   },
+   {
+    "term": "a stamp",
+    "def": "the mark of a company on a paper",
+    "ar": "ختم",
+    "arDef": "علامة الشركة على الورقة",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "to be held",
+    "def": "to be kept and not allowed through",
+    "ar": "يُحجز",
+    "arDef": "يُبقى ولا يُسمح بمروره",
+    "icon": "freeze"
+   },
+   {
+    "term": "a file",
+    "def": "all the papers of one consignment",
+    "ar": "ملف",
+    "arDef": "كل أوراق إرسالية واحدة",
+    "icon": "three_docs"
+   },
+   {
+    "term": "to authorise",
+    "def": "to give official permission",
+    "ar": "يفوّض",
+    "arDef": "يمنح إذناً رسمياً",
+    "icon": "approve"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Two different things",
+   "chapterAr": "شيئان مختلفان",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "A signature is a person. A stamp is a company.",
+     "ar": "التوقيع شخص. والختم شركة.",
+     "cues": [
+      {
+       "at": "stamp",
+       "icon": "stamp_ok",
+       "label": "signature = person · stamp = company",
+       "tone": "key",
+       "term": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why the gate cannot decide",
+   "chapterAr": "لماذا لا تقرر البوابة",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "At the gate, nobody is allowed to decide whether a person speaks for a company.",
+     "ar": "عند البوابة، لا يُسمح لأحد أن يقرر هل يتكلم شخص باسم شركة.",
+     "cues": [
+      {
+       "at": "allowed",
+       "icon": "no_name",
+       "label": "nobody decides at the gate",
+       "tone": "key"
+      }
+     ]
+    },
+    {
+     "en": "The stamp is checked, and that is all.",
+     "ar": "يُفحص الختم، وهذا كل شيء.",
+     "cues": [
+      {
+       "at": "checked",
+       "icon": "inspect",
+       "label": "the stamp is checked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What happens without it",
+   "chapterAr": "ماذا يحدث بدونه",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "If it is not there, the file is held.",
+     "ar": "إن لم يكن موجوداً، يُحجز الملف.",
+     "cues": [
+      {
+       "at": "held",
+       "icon": "freeze",
+       "label": "no stamp → file held",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "en": "You will not be telephoned about it. You will find out when the container does not move.",
+     "ar": "ولن يتصل بك أحد بشأنه. ستعرف حين لا تتحرك الحاوية.",
+     "cues": [
+      {
+       "at": "telephoned",
+       "icon": "phone_off",
+       "label": "nobody telephones",
+       "tone": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The rule",
+   "chapterAr": "القاعدة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "So check it before it leaves the office.",
+     "ar": "لذلك افحصه قبل أن تغادر الورقة المكتب.",
+     "cues": [
+      {
+       "at": "before",
+       "icon": "approve",
+       "label": "check before it leaves",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A gate cannot judge people, so it judges marks. Check the stamp while the paper is still on your desk, because afterwards nobody will tell you.",
+  "ar": "البوابة لا تستطيع الحكم على الأشخاص، فتحكم على العلامات. افحص الختم والورقة ما زالت على مكتبك، فبعد ذلك لن يخبرك أحد.",
+  "icon": "stamp_ok"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What is the difference between a signature and a stamp?",
+    "ar": "ما الفرق بين التوقيع والختم؟"
+   },
+   {
+    "en": "What is nobody at the gate allowed to decide?",
+    "ar": "ما الذي لا يُسمح لأحد عند البوابة أن يقرره؟"
+   },
+   {
+    "en": "What happens if the stamp is not there?",
+    "ar": "ماذا يحدث إن لم يكن الختم موجوداً؟"
+   },
+   {
+    "en": "How will you find out that it is missing?",
+    "ar": "كيف ستعرف أنه ناقص؟"
+   },
+   {
+    "en": "What does Mr. Samir tell the clerk to do?",
+    "ar": "ماذا يطلب السيد سمير من الموظف أن يفعل؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "A rule that nobody will warn you about is a rule you must check yourself. What else at your work is like that?",
+  "ar": "القاعدة التي لا ينبّهك إليها أحد هي قاعدة عليك فحصها بنفسك. ما الذي يشبه ذلك في عملك؟"
+ },
+ "id": "c2u5a3"
+}
