@@ -1,0 +1,235 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "unit": "Companion · Unit 7",
+ "number": "Listening 3 · Audio 3",
+ "narrator": {
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "look": "maya"
+ },
+ "title": "Ms. Maya explains the read-back",
+ "titleAr": "السيدة مايا تشرح إعادة القراءة",
+ "setting": "the shop counter · the smallest habit in the unit, and the most valuable",
+ "settingAr": "شباك المتجر · أصغر عادة في الوحدة وأثمنها",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "When to do it",
+    "ar": "متى تفعلها",
+    "icon": "shop"
+   },
+   {
+    "en": "The three details, and their order",
+    "ar": "التفاصيل الثلاثة وترتيبها",
+    "icon": "agenda"
+   },
+   {
+    "en": "Why you must not ask if it is right",
+    "ar": "لماذا يجب ألا تسأل إن كان صحيحاً",
+    "icon": "inspect"
+   },
+   {
+    "en": "What thirty seconds buys you",
+    "ar": "ماذا تشتري لك ثلاثون ثانية",
+    "icon": "clock_fast"
+   }
+  ],
+  "teaser": {
+   "en": "The difference between reading an order back and asking whether it is right is the difference between finding a mistake and being told there isn't one.",
+   "ar": "الفرق بين قراءة الطلبية والسؤال إن كانت صحيحة هو الفرق بين اكتشاف خطأ وأن يُقال لك إنه لا خطأ."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a read-back",
+    "def": "repeating an order out loud to check it",
+    "ar": "إعادة قراءة",
+    "arDef": "تكرار الطلبية بصوت عالٍ للتحقق",
+    "icon": "log_list"
+   },
+   {
+    "term": "a detail",
+    "def": "one small, exact piece of information",
+    "ar": "تفصيل",
+    "arDef": "معلومة صغيرة دقيقة",
+    "icon": "ref_line"
+   },
+   {
+    "term": "to correct",
+    "def": "to change something that was wrong",
+    "ar": "يصحح",
+    "arDef": "يغيّر ما كان خاطئاً",
+    "icon": "no_edit"
+   },
+   {
+    "term": "to nod",
+    "def": "to move your head to mean yes",
+    "ar": "يومئ",
+    "arDef": "يحرك رأسه بمعنى نعم",
+    "icon": "approve"
+   },
+   {
+    "term": "out loud",
+    "def": "so that other people can hear",
+    "ar": "بصوت مسموع",
+    "arDef": "بحيث يسمعه الآخرون",
+    "icon": "broadcast"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Before he leaves",
+   "chapterAr": "قبل أن يغادر",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Read it back before he leaves the shop.",
+     "ar": "اقرأ ما سجّلت قبل أن يغادر المتجر.",
+     "cues": [
+      {
+       "at": "back",
+       "icon": "log_list",
+       "label": "read it back, in the shop",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Three things, in one order",
+   "chapterAr": "ثلاثة أمور بترتيب واحد",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Size, quantity, date, in that order, out loud.",
+     "ar": "القياس والكمية والتاريخ، بهذا الترتيب، بصوت مسموع.",
+     "cues": [
+      {
+       "at": "order",
+       "icon": "agenda",
+       "label": "size · quantity · date",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Do not ask. Read.",
+   "chapterAr": "لا تسأل. اقرأ.",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Do not ask him if it is right. Just read it, and watch his face.",
+     "ar": "لا تسأله إن كان صحيحاً. اقرأه فحسب، وراقب وجهه.",
+     "cues": [
+      {
+       "at": "watch",
+       "icon": "inspect",
+       "label": "read it · watch his face",
+       "tone": "key"
+      }
+     ]
+    },
+    {
+     "en": "If he nods at all three, you are finished.",
+     "ar": "إن أومأ للثلاثة جميعاً فقد انتهيت.",
+     "cues": [
+      {
+       "at": "nods",
+       "icon": "approve",
+       "label": "three nods = finished",
+       "tone": "good"
+      }
+     ]
+    },
+    {
+     "en": "If he corrects one, it was never finished.",
+     "ar": "وإن صحّح واحداً فلم تكن قد انتهيت أصلاً.",
+     "cues": [
+      {
+       "at": "corrects",
+       "icon": "variance",
+       "label": "one correction = not finished",
+       "tone": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What it costs",
+   "chapterAr": "ما كلفته",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "It takes thirty seconds. The lorry takes a whole day.",
+     "ar": "يستغرق ثلاثين ثانية. أما الشاحنة فتستغرق يوماً كاملاً.",
+     "cues": [
+      {
+       "at": "seconds",
+       "icon": "clock_fast",
+       "label": "30 seconds vs a whole day",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Do not ask whether the order is right — people say yes to that without listening. Read the three details out loud instead, and let the customer hear his own mistake.",
+  "ar": "لا تسأل إن كانت الطلبية صحيحة، فالناس يقولون نعم دون أن يسمعوا. اقرأ التفاصيل الثلاثة بصوت مسموع، ودع الزبون يسمع خطأه بنفسه.",
+  "icon": "log_list"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "When must the read-back happen?",
+    "ar": "متى يجب أن تجري إعادة القراءة؟"
+   },
+   {
+    "en": "Which three details, and in what order?",
+    "ar": "أي ثلاثة تفاصيل وبأي ترتيب؟"
+   },
+   {
+    "en": "Why must you not ask whether it is right?",
+    "ar": "لماذا يجب ألا تسأل إن كان صحيحاً؟"
+   },
+   {
+    "en": "How do you know you have finished?",
+    "ar": "كيف تعرف أنك انتهيت؟"
+   },
+   {
+    "en": "How long does it take, and what does it save?",
+    "ar": "كم يستغرق، وماذا يوفّر؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Ms. Maya says to watch his face, not to wait for an answer. What does a face tell you that a yes does not?",
+  "ar": "تقول السيدة مايا راقب وجهه ولا تنتظر جواباً. فماذا يخبرك الوجه ولا تخبرك به كلمة نعم؟"
+ },
+ "id": "c2u7a3"
+}

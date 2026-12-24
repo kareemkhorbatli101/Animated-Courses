@@ -1,0 +1,433 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 7",
+ "number": "Listening 1 · Audio 1",
+ "mode": "inPerson",
+ "title": "Let me read that back to you",
+ "titleAr": "دعني أقرأ عليك ما سجّلت",
+ "setting": "the Alten IL shop counter · thirty seconds that save a lorry",
+ "settingAr": "شباك متجر ألتن إيل · ثلاثون ثانية تنقذ شاحنة",
+ "speakers": {
+  "maya": {
+   "name": "Ms. Maya",
+   "role": "Sales",
+   "roleAr": "المبيعات",
+   "place": "the Alten IL counter",
+   "placeAr": "شباك ألتن إيل، دمشق",
+   "backdrop": "counter",
+   "side": "left",
+   "look": "maya",
+   "color": "#c678dd",
+   "voice": "en-US-AriaNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "cust": {
+   "name": "The customer",
+   "role": "A builder from Jaramana",
+   "roleAr": "بنّاء من جرمانا",
+   "place": "the Alten IL counter",
+   "placeAr": "شباك ألتن إيل",
+   "backdrop": "counter",
+   "side": "right",
+   "look": "delgado",
+   "color": "#c08a4a",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What the customer asks for the first time",
+    "ar": "ما يطلبه الزبون أول مرة",
+    "icon": "steel"
+   },
+   {
+    "en": "The order Ms. Maya reads back",
+    "ar": "الترتيب الذي تقرأ به السيدة مايا",
+    "icon": "log_list"
+   },
+   {
+    "en": "The two things the customer corrects",
+    "ar": "الأمران اللذان يصححهما الزبون",
+    "icon": "variance"
+   },
+   {
+    "en": "What Ms. Maya says about fault",
+    "ar": "ماذا تقول السيدة مايا عن الذنب",
+    "icon": "shield"
+   }
+  ],
+  "teaser": {
+   "en": "He asks for five-millimetre bar and sixty bags. Neither number is right, and he does not know it until she reads it back.",
+   "ar": "يطلب حديد خمسة ملم وستين كيساً. ولا رقم منهما صحيح، ولا يعرف ذلك حتى تقرأ عليه ما سجّلت."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a read-back",
+    "def": "repeating an order out loud to check it",
+    "ar": "إعادة قراءة",
+    "arDef": "تكرار الطلبية بصوت عالٍ للتحقق",
+    "icon": "log_list"
+   },
+   {
+    "term": "a length",
+    "def": "one piece of steel bar",
+    "ar": "قضيب",
+    "arDef": "قطعة واحدة من حديد التسليح",
+    "icon": "steel"
+   },
+   {
+    "term": "a site",
+    "def": "the place where building is happening",
+    "ar": "ورشة",
+    "arDef": "المكان الذي يجري فيه البناء",
+    "icon": "city"
+   },
+   {
+    "term": "a pin",
+    "def": "a map location sent on a telephone",
+    "ar": "موقع مرسل",
+    "arDef": "موقع على الخريطة يُرسل بالهاتف",
+    "icon": "globe_scan"
+   },
+   {
+    "term": "accurate",
+    "def": "exactly right, with nothing changed",
+    "ar": "دقيق",
+    "arDef": "صحيح تماماً دون تغيير",
+    "icon": "match_docs"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "maya",
+   "en": "Good morning. What can I get you?",
+   "ar": "صباح الخير. ماذا أقدّم لك؟",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "morning",
+     "icon": "shop",
+     "label": "at the counter"
+    }
+   ]
+  },
+  {
+   "sp": "cust",
+   "en": "I need bar. Five millimetre, forty lengths.",
+   "ar": "أحتاج حديد تسليح. خمسة ملم، أربعين قضيباً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "millimetre",
+     "icon": "steel",
+     "label": "5 mm · 40 lengths",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Five millimetre, forty lengths. When do you need it?",
+   "ar": "خمسة ملم، أربعون قضيباً. متى تحتاجه؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "When",
+     "icon": "calendar2",
+     "label": "she repeats as she writes"
+    }
+   ]
+  },
+  {
+   "sp": "cust",
+   "en": "Thursday. The site starts on Thursday.",
+   "ar": "الخميس. الورشة تبدأ يوم الخميس.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Thursday",
+     "icon": "due_date",
+     "label": "Thursday · the site starts"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "And where is the site?",
+   "ar": "وأين الورشة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "where",
+     "icon": "question",
+     "label": "where?"
+    }
+   ]
+  },
+  {
+   "sp": "cust",
+   "en": "Jaramana. Off the main road, I will send the pin.",
+   "ar": "جرمانا. بعيداً عن الطريق الرئيسي، سأرسل الموقع.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Jaramana",
+     "icon": "globe_scan",
+     "label": "Jaramana · pin to follow"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Is there anything else?",
+   "ar": "هل من شيء آخر؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "else",
+     "icon": "question",
+     "label": "anything else?"
+    }
+   ]
+  },
+  {
+   "sp": "cust",
+   "en": "Sixty bags of cement. Same delivery, if you can.",
+   "ar": "ستون كيس إسمنت. مع التسليمة نفسها إن أمكن.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "cement",
+     "icon": "cement",
+     "label": "60 bags · same delivery"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Let me read that back to you. Forty lengths of bar, five millimetre.",
+   "ar": "دعني أقرأ عليك ما سجّلت. أربعون قضيباً، خمسة ملم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "read",
+     "icon": "log_list",
+     "label": "the read-back begins",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "cust",
+   "en": "Yes.",
+   "ar": "نعم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Yes",
+     "icon": "approve",
+     "label": "he nods"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Sixty bags of cement. Both to Jaramana, on Thursday.",
+   "ar": "ستون كيس إسمنت. كلاهما إلى جرمانا يوم الخميس.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Both",
+     "icon": "lorry",
+     "label": "both items, one delivery"
+    }
+   ]
+  },
+  {
+   "sp": "cust",
+   "en": "Yes. Sorry, fifty bags of cement. I said sixty, but it is fifty.",
+   "ar": "نعم. عفواً، خمسون كيس إسمنت. قلت ستين لكنها خمسون.",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "fifty",
+     "icon": "variance",
+     "label": "60 → 50",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Fifty. Good that you said so now.",
+   "ar": "خمسون. حسناً أنك قلت ذلك الآن.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "now",
+     "icon": "clock_fast",
+     "label": "caught at the counter",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "cust",
+   "en": "And the bar is six millimetre, not five. I always say five.",
+   "ar": "والحديد ستة ملم لا خمسة. أنا أقول خمسة دائماً.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "six",
+     "icon": "steel",
+     "label": "5 mm → 6 mm",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Six millimetre. That is the one I would have got wrong.",
+   "ar": "ستة ملم. هذه هي التي كنت سأخطئ فيها.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "wrong",
+     "icon": "flag_alert",
+     "label": "the one she would have got wrong",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "cust",
+   "en": "My own fault.",
+   "ar": "خطئي أنا.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "fault",
+     "icon": "question",
+     "label": "whose fault?"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "It is nobody's fault if we catch it at the counter. Forty lengths, six millimetre, fifty bags of cement, Jaramana, Thursday.",
+   "ar": "لا ذنب لأحد إن أمسكناه عند الشباك. أربعون قضيباً، ستة ملم، خمسون كيس إسمنت، جرمانا، الخميس.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "nobody",
+     "icon": "shield",
+     "label": "caught early = nobody's fault",
+     "tone": "good"
+    },
+    {
+     "at": "Forty",
+     "icon": "match_docs",
+     "label": "the corrected order, read again",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "cust",
+   "en": "That is it.",
+   "ar": "هذا كل شيء.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "That",
+     "icon": "approve",
+     "label": "confirmed",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "I will put the price on the pad and telephone you by two o'clock.",
+   "ar": "سأدوّن السعر على الدفتر وأتصل بك قبل الثانية.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "telephone",
+     "icon": "phone_call",
+     "label": "a price, by two o'clock",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Read it back: size, quantity, date. Thirty seconds at the counter costs nothing. The same mistake found at a building site costs a whole day and a lorry.",
+  "ar": "اقرأ ما سجّلت: القياس والكمية والتاريخ. ثلاثون ثانية عند الشباك لا تكلف شيئاً، والخطأ نفسه إن اكتُشف في الورشة كلّف يوماً كاملاً وشاحنة.",
+  "icon": "clock_fast"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What does the customer ask for at first?",
+    "ar": "ماذا يطلب الزبون في البداية؟"
+   },
+   {
+    "en": "In which order does Ms. Maya read the order back?",
+    "ar": "بأي ترتيب تقرأ السيدة مايا الطلبية؟"
+   },
+   {
+    "en": "Which two details does the customer correct?",
+    "ar": "أي تفصيلين يصححهما الزبون؟"
+   },
+   {
+    "en": "Why does Ms. Maya say it is nobody's fault?",
+    "ar": "لماذا تقول السيدة مايا إنه لا ذنب لأحد؟"
+   },
+   {
+    "en": "What will she do by two o'clock?",
+    "ar": "ماذا ستفعل قبل الثانية؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The customer says he always says five when he means six. How many customers at your counter have a habit like that?",
+  "ar": "يقول الزبون إنه يقول خمسة دائماً وهو يقصد ستة. كم زبوناً عند شباكك لديه عادة كهذه؟"
+ },
+ "visual": "set",
+ "id": "c2u7a1"
+}

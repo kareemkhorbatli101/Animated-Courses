@@ -1,0 +1,332 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 7",
+ "number": "Writing",
+ "title": "Building a quotation that answers",
+ "titleAr": "بناء عرض سعر يجيب",
+ "setting": "Lesson 6 of the unit · the model quotation assembled one paragraph at a time",
+ "settingAr": "الدرس السادس من الوحدة · بناء عرض السعر النموذجي فقرة فقرة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "The read-back, moved onto paper",
+    "ar": "إعادة القراءة منقولة إلى الورق",
+    "icon": "log_list"
+   },
+   {
+    "en": "A rate and a total, and why you need both",
+    "ar": "سعر ومجموع ولماذا تحتاج كليهما",
+    "icon": "price_tag"
+   },
+   {
+    "en": "What is included, and the line about what is not",
+    "ar": "ما هو مشمول والسطر عمّا ليس مشمولاً",
+    "icon": "approve"
+   },
+   {
+    "en": "Confirmation in writing, and the day the clock starts",
+    "ar": "التأكيد كتابةً واليوم الذي يبدأ منه العدّ",
+    "icon": "calendar2"
+   }
+  ],
+  "teaser": {
+   "en": "A quotation is not a price. It is an answer to every question he asked, with a price inside it.",
+   "ar": "عرض السعر ليس سعراً، بل جواب على كل سؤال طرحه، وفي داخله سعر."
+  }
+ },
+ "vocab": {
+  "headline": "Five words for writing",
+  "headlineAr": "خمس كلمات للكتابة",
+  "items": [
+   {
+    "term": "a quotation",
+    "def": "a written price for a named quantity",
+    "ar": "عرض سعر",
+    "arDef": "سعر خطي لكمية محددة",
+    "icon": "price_tag"
+   },
+   {
+    "term": "a rate",
+    "def": "the price of one unit",
+    "ar": "سعر إفرادي",
+    "arDef": "سعر الوحدة الواحدة",
+    "icon": "money_part"
+   },
+   {
+    "term": "valid until",
+    "def": "the last day this price stands",
+    "ar": "صالح حتى",
+    "arDef": "آخر يوم يصمد فيه هذا السعر",
+    "icon": "due_date"
+   },
+   {
+    "term": "to confirm",
+    "def": "to say in writing that it is agreed",
+    "ar": "يؤكد",
+    "arDef": "يقول كتابةً إنه متفق عليه",
+    "icon": "email_confirm"
+   },
+   {
+    "term": "unloading",
+    "def": "taking the goods off the lorry",
+    "ar": "تفريغ",
+    "arDef": "إنزال البضاعة عن الشاحنة",
+    "icon": "crane"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "A quotation answers questions. Open by repeating what was asked, in reported speech.",
+    "ar": "عرض السعر يجيب أسئلة. افتتح بتكرار ما سُئل بالكلام المنقول.",
+    "icon": "agenda",
+    "note": "You asked for 40 lengths… You also asked whether…",
+    "noteAr": "طلبتم أربعين قضيباً… وسألتم أيضاً إن كان…"
+   },
+   "q": "Why repeat the customer's own request back to him?",
+   "qAr": "لماذا تكرر طلب الزبون عليه؟",
+   "options": [
+    "To fill the first paragraph.",
+    "Because it is a read-back in writing — he can see at once if you misheard."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The same habit as the counter, moved onto paper.",
+   "whyAr": "العادة نفسها التي عند الشباك، منقولة إلى الورق.",
+   "icon": "log_list",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Use reported speech for the asking, not quotation marks.",
+    "ar": "استخدم الكلام المنقول للسؤال لا علامات الاقتباس.",
+    "icon": "two_clocks",
+    "note": "You asked whether delivery was included and how long the price would hold.",
+    "noteAr": "سألتم إن كان التسليم مشمولاً وكم يصمد السعر."
+   },
+   "q": "Which is right?",
+   "qAr": "أيها صحيح؟",
+   "options": [
+    "You asked whether delivery was included.",
+    "You asked “is delivery included?”"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "WHETHER, the verb stepped back, and no question mark.",
+   "whyAr": "whether والفعل متراجع وبلا علامة استفهام.",
+   "icon": "question",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And the second question: “How long will the price hold?”",
+   "qAr": "والسؤال الثاني: «كم سيصمد السعر؟»",
+   "options": [
+    "You asked how long the price would hold.",
+    "You asked how long will the price hold."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "WILL becomes WOULD, and the word order becomes a statement.",
+   "whyAr": "will تصير would، ويصير ترتيب الكلمات ترتيب جملة خبرية.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 2 is the price: a rate for each item, and then the total.",
+    "ar": "الفقرة الثانية هي السعر: سعر لكل صنف ثم المجموع.",
+    "icon": "price_tag",
+    "note": "11.40 a length · 4.65 a bag · 688.50 in all",
+    "noteAr": "١١٫٤٠ للقضيب · ٤٫٦٥ للكيس · ٦٨٨٫٥٠ إجمالاً"
+   },
+   "q": "Why give the rate as well as the total?",
+   "qAr": "لماذا تعطي السعر الإفرادي مع المجموع؟",
+   "options": [
+    "Because he will change the quantity, and then he can do the sum himself.",
+    "Because totals look large."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Customers always change the quantity. A rate survives that; a total does not.",
+   "whyAr": "الزبائن يغيّرون الكمية دائماً. السعر الإفرادي ينجو من ذلك، والمجموع لا.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Give the quotation a number. Why?",
+   "qAr": "أعطِ عرض السعر رقماً. لماذا؟",
+   "options": [
+    "So both of you can name this exact price later.",
+    "So it looks official."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "QT-3318 is how he confirms, and how you find it in three weeks.",
+   "whyAr": "QT-3318 هي كيف يؤكد، وكيف تجده أنت بعد ثلاثة أسابيع.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 3 answers the two questions directly, and names what is NOT included.",
+    "ar": "الفقرة الثالثة تجيب السؤالين مباشرة وتسمّي ما ليس مشمولاً.",
+    "icon": "approve",
+    "note": "Delivery is included. Unloading is not. Valid until 31 May.",
+    "noteAr": "التسليم مشمول. والتفريغ ليس مشمولاً. صالح حتى ٣١ أيار."
+   },
+   "q": "Which line prevents an argument at the site?",
+   "qAr": "أي سطر يمنع الجدال في الورشة؟",
+   "options": [
+    "Delivery is included.",
+    "Unloading is not."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Nobody argues about what you promised. They argue about what you left out.",
+   "whyAr": "لا أحد يجادل فيما وعدت به، بل فيما أغفلته.",
+   "icon": "crane",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "How should the price limit be written?",
+   "qAr": "كيف يُكتب حد صلاحية السعر؟",
+   "options": [
+    "The price is valid until 31 May.",
+    "The price is valid for a short period."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "A date. A short period is a quarrel waiting for a calendar.",
+   "whyAr": "تاريخ. أما «فترة قصيرة» فخصام ينتظر رزنامة.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 4 says what happens next, and what you need from him.",
+    "ar": "الفقرة الرابعة تقول ماذا يحدث تالياً وما تحتاجه منه.",
+    "icon": "handshake",
+    "note": "Please confirm in writing and we will deliver two working days later.",
+    "noteAr": "أرجو التأكيد كتابةً وسنسلّم بعد يومي عمل."
+   },
+   "q": "Why ask for confirmation IN WRITING?",
+   "qAr": "لماذا تطلب التأكيد كتابةً؟",
+   "options": [
+    "Because a telephone yes cannot be found again in June.",
+    "Because it is the rule."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "The lead time starts from a document, not from a conversation.",
+   "whyAr": "مهلة التوريد تبدأ من وثيقة لا من محادثة.",
+   "icon": "email_confirm",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "From which day do the two working days count?",
+   "qAr": "من أي يوم يُعدّ يوما العمل؟",
+   "options": [
+    "from today",
+    "from his written confirmation"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "From the confirmation. Say so, or he will count from the enquiry.",
+   "whyAr": "من التأكيد. قل ذلك، وإلا عدّ هو من الاستفسار.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Check it against his questions, one by one, before you send.",
+    "ar": "راجعه أمام أسئلته واحداً واحداً قبل الإرسال.",
+    "icon": "match_docs",
+    "note": "three questions asked → three answers found",
+    "noteAr": "ثلاثة أسئلة طُرحت ← ثلاثة أجوبة وُجدت"
+   },
+   "q": "He asked three questions and you answered two. What do you do?",
+   "qAr": "طرح ثلاثة أسئلة وأجبت اثنين. ماذا تفعل؟",
+   "options": [
+    "Send it; he will ask again.",
+    "Find the third question and answer it before you send."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The salesman in Audio 4 lost an order over exactly this.",
+   "whyAr": "خسر البائع في التسجيل الرابع طلبية بسبب هذا بالضبط.",
+   "icon": "agenda",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Find the mistake: “You asked me where is the site.”",
+   "qAr": "جد الخطأ: «You asked me where is the site».",
+   "options": [
+    "You asked me where the site was.",
+    "You asked me where was the site."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "No inversion in a reported question.",
+   "whyAr": "لا قلب في السؤال المنقول.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six checks before you send.",
+    "ar": "ست مراجعات قبل الإرسال.",
+    "icon": "approve",
+    "note": "his request repeated · a quotation number · a rate and a total · what is included · what is not · a valid-until date",
+    "noteAr": "طلبه مكرراً · رقم عرض · سعر ومجموع · ما هو مشمول · وما ليس · وتاريخ الصلاحية"
+   },
+   "q": "Which check does the printed lesson NOT ask for?",
+   "qAr": "أي مراجعة لا يطلبها الدرس المطبوع؟",
+   "options": [
+    "I answered every question he asked.",
+    "I named what is not included.",
+    "I said we are the cheapest in Damascus."
+   ],
+   "answer": 2,
+   "pause": 5,
+   "why": "Audio 4 settles that one: the dearer quotation won.",
+   "whyAr": "التسجيل الرابع يحسم ذلك: العرض الأغلى هو من فاز.",
+   "icon": "price_gap",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Repeat what he asked, give a rate and a total, name what is included and what is not, put a date on the price, and ask for written confirmation. Then count his questions against your answers.",
+  "ar": "كرر ما سأل، وأعطِ سعراً إفرادياً ومجموعاً، وسمِّ ما هو مشمول وما ليس، وضع تاريخاً على السعر، واطلب تأكيداً كتابياً. ثم عُدّ أسئلته مقابل أجوبتك.",
+  "icon": "match_docs"
+ },
+ "discussion": {
+  "headline": "Now write it",
+  "headlineAr": "اكتبه الآن",
+  "en": "Write the quotation for the last enquiry you took. Then count: how many questions did he ask, and how many did you answer?",
+  "ar": "اكتب عرض السعر لآخر استفسار تلقيته. ثم عُدّ: كم سؤالاً طرح، وكم أجبت؟"
+ },
+ "id": "c2u7write"
+}

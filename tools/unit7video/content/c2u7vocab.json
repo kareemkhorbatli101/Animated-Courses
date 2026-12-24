@@ -1,0 +1,370 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 7",
+ "number": "Vocabulary practice",
+ "title": "Selling, quoting and messages",
+ "titleAr": "البيع وعروض الأسعار والرسائل",
+ "setting": "Lesson 1 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الأول من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Trade and retail, enquiry and quotation",
+    "ar": "التجارة والتجزئة والاستفسار وعرض السعر",
+    "icon": "buyer"
+   },
+   {
+    "en": "Included, and the thing nobody names",
+    "ar": "المشمول وما لا يسمّيه أحد",
+    "icon": "approve"
+   },
+   {
+    "en": "Lead time, in stock, and which day you count from",
+    "ar": "مهلة التوريد والتوفر ومن أي يوم تعدّ",
+    "icon": "clock_fast"
+   },
+   {
+    "en": "What makes a message worth passing on",
+    "ar": "ما يجعل الرسالة تستحق النقل",
+    "icon": "reminder"
+   }
+  ],
+  "teaser": {
+   "en": "Every word here is one you will use at a counter, with somebody standing in front of you and a lorry leaving at six.",
+   "ar": "كل كلمة هنا ستستعملها عند شباك، وأمامك شخص واقف وشاحنة تغادر في السادسة."
+  }
+ },
+ "vocab": {
+  "headline": "Eight words you will practise",
+  "headlineAr": "ثماني كلمات ستتدرّب عليها",
+  "items": [
+   {
+    "term": "a trade customer",
+    "def": "a business that buys to build or to sell on",
+    "ar": "زبون تجارة",
+    "arDef": "شركة تشتري لتبني أو لتبيع",
+    "icon": "buyer"
+   },
+   {
+    "term": "retail",
+    "def": "selling in small amounts, to ordinary people",
+    "ar": "تجزئة",
+    "arDef": "بيع بكميات صغيرة لعامة الناس",
+    "icon": "shop"
+   },
+   {
+    "term": "a quotation",
+    "def": "a written price for a named quantity",
+    "ar": "عرض سعر",
+    "arDef": "سعر خطي لكمية محددة",
+    "icon": "price_tag"
+   },
+   {
+    "term": "included",
+    "def": "in the price, with nothing extra to pay",
+    "ar": "مشمول",
+    "arDef": "داخل السعر بلا إضافة",
+    "icon": "approve"
+   },
+   {
+    "term": "a lead time",
+    "def": "the days between the order and the delivery",
+    "ar": "مهلة توريد",
+    "arDef": "الأيام بين الطلب والتسليم",
+    "icon": "clock_fast"
+   },
+   {
+    "term": "in stock",
+    "def": "here now, ready to go",
+    "ar": "متوفر",
+    "arDef": "موجود الآن جاهزاً",
+    "icon": "crate"
+   },
+   {
+    "term": "an enquiry",
+    "def": "a question from somebody who may buy",
+    "ar": "استفسار",
+    "arDef": "سؤال ممن قد يشتري",
+    "icon": "question"
+   },
+   {
+    "term": "a branch",
+    "def": "one of a company's shops or offices",
+    "ar": "فرع",
+    "arDef": "أحد متاجر الشركة أو مكاتبها",
+    "icon": "city"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "A TRADE CUSTOMER buys to build or to sell on. RETAIL is selling in small amounts, to ordinary people.",
+    "ar": "زبون التجارة يشتري ليبني أو ليبيع، والتجزئة بيع بكميات صغيرة لعامة الناس.",
+    "icon": "buyer",
+    "note": "forty lengths → trade · two lengths → retail",
+    "noteAr": "أربعون قضيباً ← تجارة · قضيبان ← تجزئة"
+   },
+   "q": "A builder orders forty lengths for a site. He is…",
+   "qAr": "بنّاء يطلب أربعين قضيباً لورشة. هو…",
+   "options": [
+    "a retail customer",
+    "a trade customer"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "He buys to build. That is a trade customer.",
+   "whyAr": "يشتري ليبني، وهذا زبون تجارة.",
+   "icon": "city",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A QUOTATION is a written price for a NAMED QUANTITY. Without the quantity it is not a quotation.",
+    "ar": "عرض السعر سعر خطي لكمية محددة، وبدون الكمية ليس عرض سعر.",
+    "icon": "price_tag",
+    "note": "a price without a quantity is a guess",
+    "noteAr": "السعر بلا كمية تخمين"
+   },
+   "q": "A man asks what 16-millimetre bar costs, and gives no quantity. You…",
+   "qAr": "يسأل رجل عن سعر حديد ١٦ ملم ولا يعطي كمية. أنت…",
+   "options": [
+    "send a price per length",
+    "telephone him and ask the quantity"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Price depends on quantity. Guessing it loses either the order or the margin.",
+   "whyAr": "السعر يتبع الكمية، وتخمينها يضيّع الطلبية أو الهامش.",
+   "icon": "phone_call",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "INCLUDED means in the price, with nothing extra to pay. Say what is included AND what is not.",
+    "ar": "«مشمول» يعني داخل السعر بلا إضافة، فقل ما هو مشمول وما ليس مشمولاً.",
+    "icon": "approve",
+    "note": "Delivery is included. Unloading is not.",
+    "noteAr": "التسليم مشمول. والتفريغ ليس مشمولاً."
+   },
+   "q": "Why name what is NOT included?",
+   "qAr": "لماذا تسمّي ما ليس مشمولاً؟",
+   "options": [
+    "To look honest.",
+    "Because the argument always happens over the thing nobody named."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Unloading is the classic one. Name it and there is no argument at the gate.",
+   "whyAr": "التفريغ هو المثال الكلاسيكي. سمِّه فلا جدال عند البوابة.",
+   "icon": "crane",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A LEAD TIME is the days between the order and the delivery. IN STOCK means here now, ready to go.",
+    "ar": "مهلة التوريد هي الأيام بين الطلب والتسليم، و«متوفر» تعني موجود الآن جاهزاً.",
+    "icon": "clock_fast",
+    "note": "in stock → two working days · not in stock → ask first",
+    "noteAr": "متوفر ← يوما عمل · غير متوفر ← اسأل أولاً"
+   },
+   "q": "“We will deliver two working days after your confirmation.” That names the…",
+   "qAr": "«سنسلّم بعد يومي عمل من تأكيدكم.» هذا يسمّي…",
+   "options": [
+    "price",
+    "lead time"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The lead time, counted from the confirmation, not from the enquiry.",
+   "whyAr": "مهلة التوريد، محسوبة من التأكيد لا من الاستفسار.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "An ENQUIRY is a question from somebody who MAY buy. It is not yet an order.",
+    "ar": "الاستفسار سؤال ممن قد يشتري، وليس طلبية بعد.",
+    "icon": "question",
+    "note": "enquiry → quotation → confirmation → order",
+    "noteAr": "استفسار ← عرض سعر ← تأكيد ← طلبية"
+   },
+   "q": "What comes straight after an enquiry?",
+   "qAr": "ما الذي يأتي مباشرة بعد الاستفسار؟",
+   "options": [
+    "the order",
+    "the quotation"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "You quote, he confirms, and only then is it an order.",
+   "whyAr": "تعرض السعر فيؤكد، وعندئذ فقط تصير طلبية.",
+   "icon": "contract",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To FORWARD is to pass a message on. A DETAIL is one small, exact piece of information.",
+    "ar": "to forward نقل الرسالة، والتفصيل معلومة صغيرة دقيقة.",
+    "icon": "invoice_send",
+    "note": "forward the message, with every detail in it",
+    "noteAr": "حوّل الرسالة بكل تفاصيلها"
+   },
+   "q": "Which message is worth forwarding?",
+   "qAr": "أي رسالة تستحق التحويل؟",
+   "options": [
+    "Somebody rang about the cement.",
+    "The builder said the cement had arrived and asked whether we could take two bags back."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A fact and a request. The first one makes somebody telephone back to find out.",
+   "whyAr": "واقعة وطلب. أما الأولى فتجعل أحدهم يعاود الاتصال ليعرف.",
+   "icon": "reminder",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "ACCURATE means exactly right, with nothing changed. A read-back is how you make a message accurate.",
+    "ar": "«دقيق» يعني صحيح تماماً بلا تغيير، وإعادة القراءة هي كيف تجعل الرسالة دقيقة.",
+    "icon": "match_docs",
+    "note": "size, quantity, date — out loud, in that order",
+    "noteAr": "القياس والكمية والتاريخ — بصوت مسموع بهذا الترتيب"
+   },
+   "q": "What is the right order to read back?",
+   "qAr": "ما الترتيب الصحيح لإعادة القراءة؟",
+   "options": [
+    "date, quantity, size",
+    "size, quantity, date"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Size first, because that is the one that cannot be fixed on the lorry.",
+   "whyAr": "القياس أولاً لأنه الذي لا يمكن إصلاحه على الشاحنة.",
+   "icon": "log_list",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Why not simply ask “Is that right?”",
+   "qAr": "لماذا لا نسأل ببساطة «هل هذا صحيح؟»",
+   "options": [
+    "Because it is rude.",
+    "Because people say yes to that without listening."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Read the details instead, and let him hear his own mistake.",
+   "whyAr": "اقرأ التفاصيل بدلاً من ذلك، ودعه يسمع خطأه بنفسه.",
+   "icon": "inspect",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A BRANCH is one of a company's shops or offices. Say which branch, always.",
+    "ar": "الفرع أحد متاجر الشركة أو مكاتبها، فقل أي فرع دائماً.",
+    "icon": "shop",
+    "note": "the Jaramana site, the Damascus counter, the depot",
+    "noteAr": "ورشة جرمانا، شباك دمشق، المستودع"
+   },
+   "q": "Why name the branch in a quotation?",
+   "qAr": "لماذا تسمّي الفرع في عرض السعر؟",
+   "options": [
+    "Because prices and stock differ between them.",
+    "Because it looks professional."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Stock sits in one place. A price that ignores the place ignores the lorry.",
+   "whyAr": "المخزون في مكان واحد، والسعر الذي يتجاهل المكان يتجاهل الشاحنة.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the lesson of Audio 4: answer every question, in the customer's own order.",
+    "ar": "والآن درس التسجيل الرابع: أجب كل سؤال بترتيب الزبون نفسه.",
+    "icon": "agenda",
+    "note": "three questions asked, three answered, in the first email",
+    "noteAr": "ثلاثة أسئلة طُرحت وثلاثة أُجيبت، في الرسالة الأولى"
+   },
+   "q": "Why did the customer pay two per cent more?",
+   "qAr": "لماذا دفع الزبون اثنين بالمئة أكثر؟",
+   "options": [
+    "Because the other steel was better.",
+    "Because the other quotation answered all three questions."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "He paid to stop asking. That is what a complete answer is worth.",
+   "whyAr": "دفع ليتوقف عن السؤال. هذه قيمة الجواب الكامل.",
+   "icon": "price_gap",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Where should the customer's questions go on your page?",
+   "qAr": "أين ينبغي أن تقع أسئلة الزبون في صفحتك؟",
+   "options": [
+    "at the bottom, after the price",
+    "at the top, before you write"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Write them first, then answer them in order. Nothing gets missed.",
+   "whyAr": "اكتبها أولاً ثم أجبها بالترتيب، فلا يفوت شيء.",
+   "icon": "agenda",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One last habit: never answer NO on its own.",
+    "ar": "عادة أخيرة: لا تجب بـ«لا» وحدها أبداً.",
+    "icon": "loyalty",
+    "note": "We do not sell paint. Hamdi on the corner does.",
+    "noteAr": "لا نبيع دهاناً. لكن حمدي في الزاوية يبيع."
+   },
+   "q": "A woman asks whether you sell paint. You do not. You say…",
+   "qAr": "تسأل امرأة إن كنت تبيع دهاناً. أنت لا تبيع. فتقول…",
+   "options": [
+    "no",
+    "no, and who does"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The answer no is worth nothing on its own, and costs nothing to improve.",
+   "whyAr": "كلمة «لا» وحدها لا تساوي شيئاً، وتحسينها لا يكلف شيئاً.",
+   "icon": "handshake",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Never quote without a quantity, never leave unloading unnamed, and never answer no on its own. Each of those costs nothing, and each one wins orders.",
+  "ar": "لا تعرض سعراً بلا كمية، ولا تترك التفريغ بلا ذكر، ولا تجب بـ«لا» وحدها. كل واحدة لا تكلف شيئاً، وكل واحدة تكسب طلبيات.",
+  "icon": "handshake"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Take the last quotation your branch sent. Count how many of the customer's questions it answered, and how many it left for a telephone call.",
+  "ar": "خذ آخر عرض سعر أرسله فرعك. عُدّ كم سؤالاً من أسئلة الزبون أجاب، وكم ترك لمكالمة هاتفية."
+ },
+ "id": "c2u7vocab"
+}

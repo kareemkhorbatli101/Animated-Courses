@@ -1,0 +1,294 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 7",
+ "number": "Listening 4 · Audio 4",
+ "mode": "inPerson",
+ "title": "Two answers out of three",
+ "titleAr": "جوابان من ثلاثة",
+ "setting": "the Altintash office · two quotations, one lost sale",
+ "settingAr": "مكتب ألتنتاش · عرضا سعر وصفقة ضائعة",
+ "speakers": {
+  "maya": {
+   "name": "Ms. Maya",
+   "role": "Sales",
+   "roleAr": "المبيعات",
+   "place": "the Altintash office",
+   "placeAr": "مكتب ألتنتاش",
+   "backdrop": "practice_office",
+   "side": "left",
+   "look": "maya",
+   "color": "#c678dd",
+   "voice": "en-US-AriaNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "sales": {
+   "name": "The salesman",
+   "role": "Altintash, Damascus",
+   "roleAr": "ألتنتاش، دمشق",
+   "place": "the Altintash office",
+   "placeAr": "مكتب ألتنتاش",
+   "backdrop": "practice_office",
+   "side": "right",
+   "look": "fadi",
+   "color": "#5f8f6f",
+   "voice": "en-US-SteffanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "How many questions the customer asked",
+    "ar": "كم سؤالاً طرح الزبون",
+    "icon": "question"
+   },
+   {
+    "en": "How many each quotation answered",
+    "ar": "كم أجاب كل عرض",
+    "icon": "match_docs"
+   },
+   {
+    "en": "Which price was higher",
+    "ar": "أي سعر كان أعلى",
+    "icon": "price_gap"
+   },
+   {
+    "en": "The rule Ms. Maya gives at the end",
+    "ar": "القاعدة التي تعطيها السيدة مايا في النهاية",
+    "icon": "agenda"
+   }
+  ],
+  "teaser": {
+   "en": "He lost the order with the lower price. The whole reason fits in one sentence, and the salesman works it out himself.",
+   "ar": "خسر الطلبية وسعره أقل. والسبب كله يتسع لجملة واحدة، والبائع يستنتجه بنفسه."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a quotation",
+    "def": "a written price for a named quantity",
+    "ar": "عرض سعر",
+    "arDef": "سعر خطي لكمية محددة",
+    "icon": "price_tag"
+   },
+   {
+    "term": "an enquiry",
+    "def": "a question from somebody who may buy",
+    "ar": "استفسار",
+    "arDef": "سؤال ممن قد يشتري",
+    "icon": "question"
+   },
+   {
+    "term": "in order",
+    "def": "one after another, as they came",
+    "ar": "بالترتيب",
+    "arDef": "واحداً تلو الآخر كما وردت",
+    "icon": "agenda"
+   },
+   {
+    "term": "per cent",
+    "def": "in each hundred",
+    "ar": "بالمئة",
+    "arDef": "في كل مئة",
+    "icon": "price_gap"
+   },
+   {
+    "term": "to lose an order",
+    "def": "to have the customer buy elsewhere",
+    "ar": "يخسر طلبية",
+    "arDef": "أن يشتري الزبون من مكان آخر",
+    "icon": "empty_account"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "maya",
+   "en": "Read these two side by side. Yours, and theirs.",
+   "ar": "اقرأ هاتين جنباً إلى جنب: رسالتك ورسالتهم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "side",
+     "icon": "two_docs",
+     "label": "two quotations, side by side",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "sales",
+   "en": "Mine has the price.",
+   "ar": "رسالتي فيها السعر.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "price",
+     "icon": "price_tag",
+     "label": "mine has the price"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "He asked three questions. How many did you answer?",
+   "ar": "طرح ثلاثة أسئلة. فكم أجبت منها؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "three",
+     "icon": "question",
+     "label": "three questions asked",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "sales",
+   "en": "One.",
+   "ar": "واحداً.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "One",
+     "icon": "variance",
+     "label": "one of three",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "And theirs?",
+   "ar": "وهم؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "theirs",
+     "icon": "question",
+     "label": "and theirs?"
+    }
+   ]
+  },
+  {
+   "sp": "sales",
+   "en": "All three. In the first email.",
+   "ar": "الثلاثة كلها، في الرسالة الأولى.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "All",
+     "icon": "match_docs",
+     "label": "all three · first email",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Their price was two per cent higher than yours.",
+   "ar": "وسعرهم كان أعلى من سعرك بنسبة اثنين بالمئة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "higher",
+     "icon": "price_gap",
+     "label": "2% higher",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "sales",
+   "en": "So he paid more to stop asking.",
+   "ar": "إذاً دفع أكثر ليتوقف عن السؤال.",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "asking",
+     "icon": "clock_late",
+     "label": "he paid to stop asking",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Exactly. From now on, write his questions at the top of the page, and answer them in order.",
+   "ar": "بالضبط. من الآن فصاعداً، اكتب أسئلته في رأس الصفحة وأجبها بالترتيب.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "order",
+     "icon": "agenda",
+     "label": "his questions at the top, answered in order",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Answering two per cent cheaper is worth less than answering every question. Write the customer's questions at the top of the page, and answer them in his order, not yours.",
+  "ar": "أن تكون أرخص باثنين بالمئة أقل قيمة من أن تجيب كل سؤال. اكتب أسئلة الزبون في رأس الصفحة وأجبها بترتيبه لا بترتيبك.",
+  "icon": "agenda"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "How many questions did the customer ask?",
+    "ar": "كم سؤالاً طرح الزبون؟"
+   },
+   {
+    "en": "How many did each quotation answer?",
+    "ar": "كم أجاب كل عرض سعر؟"
+   },
+   {
+    "en": "Whose price was higher, and by how much?",
+    "ar": "سعر من كان أعلى، وبكم؟"
+   },
+   {
+    "en": "Why did the customer pay more?",
+    "ar": "لماذا دفع الزبون أكثر؟"
+   },
+   {
+    "en": "What must the salesman do from now on?",
+    "ar": "ماذا على البائع أن يفعل من الآن فصاعداً؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The customer paid two per cent more to stop asking. What is answering a question worth, in your own trade?",
+  "ar": "دفع الزبون اثنين بالمئة أكثر ليتوقف عن السؤال. فكم تساوي إجابة سؤال في تجارتك أنت؟"
+ },
+ "visual": "set",
+ "id": "c2u7a4"
+}

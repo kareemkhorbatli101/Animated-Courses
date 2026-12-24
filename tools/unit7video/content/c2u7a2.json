@@ -1,0 +1,397 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 7",
+ "number": "Listening 2 · Audio 2",
+ "mode": "inPerson",
+ "title": "He said he would call back",
+ "titleAr": "قال إنه سيعاود الاتصال",
+ "setting": "the Alten IL shop · four messages, reported one by one",
+ "settingAr": "متجر ألتن إيل · أربع رسائل تُنقل واحدة واحدة",
+ "speakers": {
+  "asst": {
+   "name": "The assistant",
+   "role": "Alten IL, Damascus",
+   "roleAr": "ألتن إيل، دمشق",
+   "place": "the shop",
+   "placeAr": "المتجر",
+   "backdrop": "counter",
+   "side": "left",
+   "look": "huda",
+   "color": "#c47a9c",
+   "voice": "en-GB-LibbyNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "maya": {
+   "name": "Ms. Maya",
+   "role": "Sales",
+   "roleAr": "المبيعات",
+   "place": "the shop",
+   "placeAr": "المتجر",
+   "backdrop": "counter",
+   "side": "right",
+   "look": "maya",
+   "color": "#c678dd",
+   "voice": "en-US-AriaNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "How WILL becomes WOULD in a reported message",
+    "ar": "كيف تصير will إلى would في الرسالة المنقولة",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "The word that carries a yes-or-no question",
+    "ar": "الكلمة التي تحمل سؤال نعم أو لا",
+    "icon": "question"
+   },
+   {
+    "en": "Why a price without a quantity is useless",
+    "ar": "لماذا السعر بلا كمية عديم الفائدة",
+    "icon": "price_gap"
+   },
+   {
+    "en": "What should always follow the answer no",
+    "ar": "ما الذي يجب أن يتبع كلمة لا دائماً",
+    "icon": "loyalty"
+   }
+  ],
+  "teaser": {
+   "en": "Four messages, and three of them need something done today. The fourth is the one Ms. Maya cares most about.",
+   "ar": "أربع رسائل، ثلاث منها تحتاج إجراءً اليوم. والرابعة هي التي تهتم بها السيدة مايا أكثر."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "to report",
+    "def": "to tell somebody what another person said",
+    "ar": "ينقل",
+    "arDef": "يخبر أحداً بما قاله شخص آخر",
+    "icon": "broadcast"
+   },
+   {
+    "term": "whether",
+    "def": "the word that carries a yes-or-no question",
+    "ar": "إن كان",
+    "arDef": "الكلمة التي تحمل سؤال نعم أو لا",
+    "icon": "question"
+   },
+   {
+    "term": "a quantity",
+    "def": "how many or how much",
+    "ar": "كمية",
+    "arDef": "كم عدداً أو كم مقداراً",
+    "icon": "log_list"
+   },
+   {
+    "term": "acceptable",
+    "def": "good enough to agree to",
+    "ar": "مقبول",
+    "arDef": "جيد بما يكفي للموافقة",
+    "icon": "approve"
+   },
+   {
+    "term": "to forward",
+    "def": "to pass a message on to somebody else",
+    "ar": "يحوّل",
+    "arDef": "ينقل الرسالة إلى شخص آخر",
+    "icon": "invoice_send"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "asst",
+   "en": "Four messages while you were out.",
+   "ar": "أربع رسائل في غيابك.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Four",
+     "icon": "reminder",
+     "label": "four messages",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Go on.",
+   "ar": "تابعي.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Go",
+     "icon": "question",
+     "label": "go on"
+    }
+   ]
+  },
+  {
+   "sp": "asst",
+   "en": "The builder from Jaramana telephoned. He said he would call back at four.",
+   "ar": "اتصل البنّاء من جرمانا. قال إنه سيعاود الاتصال في الرابعة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "would",
+     "icon": "phone_call",
+     "label": "“I will call back” → he said he WOULD",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Did he say what about?",
+   "ar": "هل قال بأي شأن؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "about",
+     "icon": "question",
+     "label": "what about?"
+    }
+   ]
+  },
+  {
+   "sp": "asst",
+   "en": "He said the cement had arrived. He asked whether we could take two bags back.",
+   "ar": "قال إن الإسمنت قد وصل. وسأل إن كنا نستطيع استرجاع كيسين.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "whether",
+     "icon": "two_docs",
+     "label": "he ASKED WHETHER · no question mark",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Two out of fifty. Fine. Next?",
+   "ar": "اثنان من خمسين. لا بأس. التالي؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Fine",
+     "icon": "approve",
+     "label": "two of fifty · fine"
+    }
+   ]
+  },
+  {
+   "sp": "asst",
+   "en": "A man from Homs asked how much 16-millimetre bar was. He did not give a quantity.",
+   "ar": "سأل رجل من حمص عن سعر حديد ١٦ ملم. ولم يعطِ كمية.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "how",
+     "icon": "price_tag",
+     "label": "asked HOW MUCH it WAS",
+     "tone": "key"
+    },
+    {
+     "at": "quantity",
+     "icon": "flag_alert",
+     "label": "no quantity",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Then telephone him and ask. A price without a quantity is a guess.",
+   "ar": "إذاً اتصلي به واسأليه. فالسعر بلا كمية تخمين.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "guess",
+     "icon": "price_gap",
+     "label": "price without quantity = a guess",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "asst",
+   "en": "Third, the depot. Mr. Haitham said the Thursday lorry was full.",
+   "ar": "ثالثاً المستودع. قال السيد هيثم إن شاحنة الخميس ممتلئة.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "was",
+     "icon": "lorry",
+     "label": "“is full” → he said it WAS full",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Did he say what he would do about it?",
+   "ar": "هل قال ماذا سيفعل بشأنها؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "would",
+     "icon": "question",
+     "label": "what he WOULD do"
+    }
+   ]
+  },
+  {
+   "sp": "asst",
+   "en": "He said he would put our delivery on the Sunday one. He asked whether that was acceptable.",
+   "ar": "قال إنه سيضع تسليمتنا على شاحنة الأحد. وسأل إن كان ذلك مقبولاً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Sunday",
+     "icon": "calendar2",
+     "label": "Thursday → Sunday",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "It is not. Tell him I will telephone him myself.",
+   "ar": "ليس مقبولاً. قولي له إنني سأتصل به بنفسي.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Tell",
+     "icon": "role_card",
+     "label": "TELL him · tell takes a person",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "asst",
+   "en": "And a woman asked whether we sell paint.",
+   "ar": "وسألت امرأة إن كنا نبيع دهاناً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "paint",
+     "icon": "question",
+     "label": "do we sell paint?"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "We do not. Did you tell her who does?",
+   "ar": "لا نبيع. هل أخبرتها من يبيع؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "who",
+     "icon": "globe_scan",
+     "label": "did you tell her who does?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "asst",
+   "en": "I did not think of it.",
+   "ar": "لم أفكر في ذلك.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "think",
+     "icon": "no_edit",
+     "label": "she did not think of it"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Always do. The answer no is worth nothing on its own.",
+   "ar": "افعلي ذلك دائماً. فكلمة «لا» وحدها لا تساوي شيئاً.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "nothing",
+     "icon": "loyalty",
+     "label": "no, on its own, is worth nothing",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Reported speech steps one tense back: will becomes would, is becomes was. And a message is only finished when it carries what the person wanted done, not only what they said.",
+  "ar": "الكلام المنقول يتراجع زمناً واحداً: will تصير would، و is تصير was. والرسالة لا تكتمل إلا إذا حملت ما أراده المتكلم أن يُفعل، لا ما قاله فحسب.",
+  "icon": "two_clocks"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What did the builder from Jaramana say and ask?",
+    "ar": "ماذا قال البنّاء من جرمانا وماذا سأل؟"
+   },
+   {
+    "en": "Why can the man from Homs not be given a price?",
+    "ar": "لماذا لا يمكن إعطاء الرجل من حمص سعراً؟"
+   },
+   {
+    "en": "What did Mr. Haitham say about the Thursday lorry?",
+    "ar": "ماذا قال السيد هيثم عن شاحنة الخميس؟"
+   },
+   {
+    "en": "What does Ms. Maya decide to do about it?",
+    "ar": "ماذا تقرر السيدة مايا بشأنها؟"
+   },
+   {
+    "en": "What should the assistant have told the woman?",
+    "ar": "ماذا كان على المساعِدة أن تقوله للمرأة؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Ms. Maya says the answer no is worth nothing on its own. What should follow it, and who at your work already does that?",
+  "ar": "تقول السيدة مايا إن كلمة «لا» وحدها لا تساوي شيئاً. فماذا ينبغي أن يتبعها، ومن في عملك يفعل ذلك أصلاً؟"
+ },
+ "visual": "set",
+ "id": "c2u7a2"
+}

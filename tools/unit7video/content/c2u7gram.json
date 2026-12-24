@@ -1,0 +1,337 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 7",
+ "number": "Grammar",
+ "title": "say, tell, ask and reported speech",
+ "titleAr": "say و tell و ask والكلام المنقول",
+ "setting": "Lesson 3 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الثالث من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Which verb takes a person and which does not",
+    "ar": "أي فعل يأخذ شخصاً وأيها لا",
+    "icon": "role_card"
+   },
+   {
+    "en": "The one-step-back rule, and its one exception",
+    "ar": "قاعدة التراجع خطوة واستثناؤها الوحيد",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "WHETHER, and reported questions without question marks",
+    "ar": "whether والأسئلة المنقولة بلا علامات استفهام",
+    "icon": "question"
+   },
+   {
+    "en": "What makes a message worth passing on",
+    "ar": "ما يجعل الرسالة تستحق النقل",
+    "icon": "reminder"
+   }
+  ],
+  "teaser": {
+   "en": "Half the mistakes in this lesson are about one word: whether you may put a person after say. You may not.",
+   "ar": "نصف أخطاء هذه الحصة عن كلمة واحدة: هل يجوز وضع شخص بعد say. لا يجوز."
+  }
+ },
+ "vocab": {
+  "headline": "The words of this grammar",
+  "headlineAr": "مصطلحات هذه القواعد",
+  "items": [
+   {
+    "term": "to report",
+    "def": "to tell somebody what another person said",
+    "ar": "ينقل",
+    "arDef": "يخبر أحداً بما قاله شخص آخر",
+    "icon": "broadcast"
+   },
+   {
+    "term": "whether",
+    "def": "the word that carries a yes-or-no question",
+    "ar": "إن كان",
+    "arDef": "الكلمة التي تحمل سؤال نعم أو لا",
+    "icon": "question"
+   },
+   {
+    "term": "inversion",
+    "def": "putting the verb before the subject",
+    "ar": "القلب",
+    "arDef": "وضع الفعل قبل الفاعل",
+    "icon": "swap"
+   },
+   {
+    "term": "a tense",
+    "def": "the time a verb is in",
+    "ar": "زمن",
+    "arDef": "الزمن الذي يقع فيه الفعل",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "a message",
+    "def": "what one person leaves for another",
+    "ar": "رسالة",
+    "arDef": "ما يتركه شخص لآخر",
+    "icon": "reminder"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "TELL needs a person straight after it. SAY does not take one at all.",
+    "ar": "tell تحتاج شخصاً مباشرة بعدها، و say لا تأخذ شخصاً أبداً.",
+    "icon": "role_card",
+    "note": "He told her that… · He said that… · Not: he said her",
+    "noteAr": "He told her that… · He said that… · وخطأ: he said her"
+   },
+   "q": "Which is right?",
+   "qAr": "أيها صحيح؟",
+   "options": [
+    "He said her that the cement had arrived.",
+    "He told her that the cement had arrived."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "TELL takes the person. SAY never does.",
+   "whyAr": "tell تأخذ الشخص، و say لا تأخذه أبداً.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And the other way round: “He ____ that the lorry was full.”",
+   "qAr": "وبالعكس: «He ____ that the lorry was full».",
+   "options": [
+    "told",
+    "said"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "No person here, so SAY. TOLD would need somebody after it.",
+   "whyAr": "لا شخص هنا، إذاً say. أما told فتحتاج شخصاً بعدها.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The verb steps back one tense. Present becomes past, WILL becomes WOULD, CAN becomes COULD.",
+    "ar": "يتراجع الفعل زمناً واحداً: المضارع يصير ماضياً، و will تصير would، و can تصير could.",
+    "icon": "two_clocks",
+    "note": "I need bar → He said he needed bar",
+    "noteAr": "I need bar ← He said he needed bar"
+   },
+   "q": "Report: “I will call back at four.”",
+   "qAr": "انقل: «سأعاود الاتصال في الرابعة».",
+   "options": [
+    "He said he will call back at four.",
+    "He said he would call back at four."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "WILL becomes WOULD. One step back, every time.",
+   "whyAr": "will تصير would. خطوة واحدة إلى الوراء في كل مرة.",
+   "icon": "phone_call",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Report: “The Thursday lorry is full.”",
+   "qAr": "انقل: «شاحنة الخميس ممتلئة».",
+   "options": [
+    "He said the Thursday lorry is full.",
+    "He said the Thursday lorry was full."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "IS becomes WAS. The lorry may still be full; the grammar steps back anyway.",
+   "whyAr": "is تصير was. وقد تظل الشاحنة ممتلئة، لكن القاعدة تتراجع على أي حال.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One exception: if the fact is still true now, you may leave the tense alone.",
+    "ar": "استثناء واحد: إن كانت الحقيقة ما زالت صحيحة الآن، يجوز إبقاء الزمن.",
+    "icon": "history_good",
+    "note": "He said the depot closes at five. (both forms correct)",
+    "noteAr": "He said the depot closes at five. (كلتا الصيغتين صحيحة)"
+   },
+   "q": "“He said the depot closes at five.” Is that correct?",
+   "qAr": "«He said the depot closes at five». هل هذا صحيح؟",
+   "options": [
+    "No, it must be closed.",
+    "Yes, because it still closes at five."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Both forms are correct here. Choose the one that sounds right to you.",
+   "whyAr": "كلتا الصيغتين صحيحة هنا. اختر ما يبدو صحيحاً لك.",
+   "icon": "clock_late",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "ASK carries questions. Use WHETHER or IF for yes-or-no.",
+    "ar": "ask تحمل الأسئلة. واستخدم whether أو if لأسئلة نعم أو لا.",
+    "icon": "question",
+    "note": "He asked whether delivery was included.",
+    "noteAr": "سأل إن كان التسليم مشمولاً."
+   },
+   "q": "Report: “Is delivery included?”",
+   "qAr": "انقل: «هل التسليم مشمول؟»",
+   "options": [
+    "He asked was delivery included.",
+    "He asked whether delivery was included."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "WHETHER, and then an ordinary sentence. No inversion.",
+   "whyAr": "whether ثم جملة عادية، بلا قلب.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "In a reported question there is no DO, no DID, no inversion and no question mark.",
+    "ar": "في السؤال المنقول لا do ولا did ولا قلب ولا علامة استفهام.",
+    "icon": "no_edit",
+    "note": "Not: He asked me where is the site.",
+    "noteAr": "خطأ: He asked me where is the site."
+   },
+   "q": "Find the mistake.",
+   "qAr": "جد الخطأ.",
+   "options": [
+    "He asked me where the site was.",
+    "He asked me where is the site."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The question word stays; the word order becomes a statement.",
+   "whyAr": "تبقى أداة الاستفهام ويصير ترتيب الكلمات ترتيب جملة خبرية.",
+   "icon": "globe_scan",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Report: “How much is 16-millimetre bar?”",
+   "qAr": "انقل: «كم سعر حديد ١٦ ملم؟»",
+   "options": [
+    "He asked how much 16-millimetre bar was.",
+    "He asked how much was 16-millimetre bar?"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "No inversion and no question mark, even though a question was asked.",
+   "whyAr": "لا قلب ولا علامة استفهام، وإن كان السؤال قد طُرح.",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "ASK also needs the person when you name one: he asked me, she asked him.",
+    "ar": "ask تحتاج الشخص أيضاً إن سمّيته: he asked me، she asked him.",
+    "icon": "users_group",
+    "note": "He asked whether… · He asked me whether…",
+    "noteAr": "He asked whether… · He asked me whether…"
+   },
+   "q": "Which is wrong?",
+   "qAr": "أيها خاطئ؟",
+   "options": [
+    "He asked whether we could take two bags back.",
+    "He asked to me whether we could take two bags back."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "No TO. Ask takes the person directly, like tell.",
+   "whyAr": "بلا to. فـ ask تأخذ الشخص مباشرة مثل tell.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the business use. A reported message must carry what the person wanted DONE.",
+    "ar": "والآن الاستعمال العملي: الرسالة المنقولة يجب أن تحمل ما أراد المتكلم أن يُفعل.",
+    "icon": "agenda",
+    "note": "He said the lorry was full. He asked whether Sunday was acceptable.",
+    "noteAr": "قال إن الشاحنة ممتلئة. وسأل إن كان الأحد مقبولاً."
+   },
+   "q": "Which message can be acted on?",
+   "qAr": "أي رسالة يمكن التصرف بناءً عليها؟",
+   "options": [
+    "Mr. Haitham telephoned about the lorry.",
+    "Mr. Haitham said the Thursday lorry was full and asked whether Sunday was acceptable."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The second contains a fact and a question. The first contains a name.",
+   "whyAr": "الثانية فيها واقعة وسؤال. أما الأولى ففيها اسم.",
+   "icon": "reminder",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which detail did the Homs message lack?",
+   "qAr": "أي تفصيل افتقرت إليه رسالة حمص؟",
+   "options": [
+    "the price",
+    "the quantity"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A price without a quantity is a guess, so the message cannot be answered.",
+   "whyAr": "السعر بلا كمية تخمين، فلا يمكن الرد على الرسالة.",
+   "icon": "price_gap",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Last one. Reported speech is how a business remembers what it was told.",
+    "ar": "الأخيرة: الكلام المنقول هو كيف تتذكر الشركة ما قيل لها.",
+    "icon": "ledger",
+    "note": "He said · she asked · they told us — all of it, in writing",
+    "noteAr": "قال · سألت · أخبرونا — كل ذلك كتابةً"
+   },
+   "q": "Why write messages down in reported speech instead of quoting?",
+   "qAr": "لماذا تُكتب الرسائل بالكلام المنقول بدل الاقتباس؟",
+   "options": [
+    "Because it is more polite.",
+    "Because it records who said it, and what they wanted, in one sentence."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Quotation marks need the exact words. Reported speech needs only the facts, and keeps the owner.",
+   "whyAr": "الاقتباس يحتاج الكلمات الحرفية. أما الكلام المنقول فيحتاج الوقائع فقط، ويحفظ صاحبها.",
+   "icon": "role_card",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "SAY takes no person, TELL needs one, ASK carries questions with WHETHER and no question mark. Step the verb back one tense — and always write down what the person wanted done.",
+  "ar": "say لا تأخذ شخصاً، و tell تحتاج شخصاً، و ask تحمل الأسئلة بـ whether وبلا علامة استفهام. تراجع بالفعل زمناً واحداً — واكتب دائماً ما أراد المتكلم أن يُفعل.",
+  "icon": "two_clocks"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Report the last three messages somebody left for you, out loud, each in one sentence that names what they wanted done.",
+  "ar": "انقل آخر ثلاث رسائل تركها لك أحدهم، بصوت مسموع، كل منها في جملة تسمّي ما أراده."
+ },
+ "id": "c2u7gram"
+}
