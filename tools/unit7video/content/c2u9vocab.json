@@ -1,0 +1,370 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 9",
+ "number": "Vocabulary practice",
+ "title": "Delays, causes and action plans",
+ "titleAr": "التأخير والأسباب وخطط العمل",
+ "setting": "Lesson 1 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الأول من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Delay, breakdown and root cause",
+    "ar": "التأخير والعطل والسبب الجذري",
+    "icon": "audit_trail"
+   },
+   {
+    "en": "Consequence: the customer's day, not yours",
+    "ar": "النتيجة: يوم الزبون لا يومك",
+    "icon": "cement"
+   },
+   {
+    "en": "What an action plan must contain",
+    "ar": "ما يجب أن تحتويه خطة العمل",
+    "icon": "log_list"
+   },
+   {
+    "en": "Prevention and resolution, and the difference",
+    "ar": "الوقاية والتسوية والفرق بينهما",
+    "icon": "shield"
+   }
+  ],
+  "teaser": {
+   "en": "A delay is a sentence. A root cause is a shelf. An action plan is a name, and a date beside it.",
+   "ar": "التأخير جملة، والسبب الجذري رفّ، وخطة العمل اسم وإلى جانبه تاريخ."
+  }
+ },
+ "vocab": {
+  "headline": "Eight words you will practise",
+  "headlineAr": "ثماني كلمات ستتدرّب عليها",
+  "items": [
+   {
+    "term": "a delay",
+    "def": "time lost against the plan",
+    "ar": "تأخير",
+    "arDef": "وقت ضائع مقابل الخطة",
+    "icon": "clock_late"
+   },
+   {
+    "term": "a breakdown",
+    "def": "a machine or a vehicle that stops working",
+    "ar": "عطل",
+    "arDef": "آلة أو مركبة تتوقف عن العمل",
+    "icon": "freeze"
+   },
+   {
+    "term": "a shortage",
+    "def": "not enough of something",
+    "ar": "نقص",
+    "arDef": "عدم كفاية شيء",
+    "icon": "empty_account"
+   },
+   {
+    "term": "to apologise",
+    "def": "to say you are sorry, once",
+    "ar": "يعتذر",
+    "arDef": "يقول إنه آسف مرة واحدة",
+    "icon": "handshake"
+   },
+   {
+    "term": "an action plan",
+    "def": "what will be done, by whom, by when",
+    "ar": "خطة عمل",
+    "arDef": "ما سيُنجز ومن يُنجزه ومتى",
+    "icon": "log_list"
+   },
+   {
+    "term": "to prevent",
+    "def": "to stop something happening at all",
+    "ar": "يمنع",
+    "arDef": "يحول دون حدوثه أصلاً",
+    "icon": "shield"
+   },
+   {
+    "term": "a root cause",
+    "def": "the thing underneath, not the thing on top",
+    "ar": "سبب جذري",
+    "arDef": "ما تحت لا ما فوق",
+    "icon": "audit_trail"
+   },
+   {
+    "term": "a report",
+    "def": "a written account of what happened",
+    "ar": "تقرير",
+    "arDef": "سرد مكتوب لما حدث",
+    "icon": "handwritten"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "A DELAY is time lost against the plan. A BREAKDOWN is a machine that stops working. One causes the other; they are not the same.",
+    "ar": "التأخير وقت ضائع مقابل الخطة، والعطل آلة تتوقف عن العمل. أحدهما يسبب الآخر وليسا سواء.",
+    "icon": "clock_late",
+    "note": "the breakdown lasted 36 hours · the delay is four days",
+    "noteAr": "العطل استمر ٣٦ ساعة · والتأخير أربعة أيام"
+   },
+   "q": "The line was down for a day and a half. The customer's order is four days late. The four days are…",
+   "qAr": "توقف الخط يوماً ونصفاً، وطلبية الزبون متأخرة أربعة أيام. الأيام الأربعة هي…",
+   "options": [
+    "the breakdown",
+    "the delay"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A delay is always longer than the breakdown that caused it.",
+   "whyAr": "التأخير أطول دائماً من العطل الذي سببه.",
+   "icon": "variance",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A ROOT CAUSE is the thing underneath, not the thing on top.",
+    "ar": "السبب الجذري هو ما تحت لا ما فوق.",
+    "icon": "audit_trail",
+    "note": "on top: the generator · underneath: the empty shelf",
+    "noteAr": "فوق: المولّد · تحت: الرف الفارغ"
+   },
+   "q": "The generator failed and the spare was in Aleppo. The root cause is…",
+   "qAr": "تعطّل المولّد وكانت القطعة في حلب. السبب الجذري هو…",
+   "options": [
+    "the generator",
+    "nobody replaced the spares"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Generators fail. Shelves are only empty because somebody did not fill them.",
+   "whyAr": "المولّدات تتعطل، أما الرفوف فلا تفرغ إلا لأن أحداً لم يملأها.",
+   "icon": "patch",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To INVESTIGATE is to find out what really happened. A REPORT is the written account of it.",
+    "ar": "to investigate اكتشاف ما حدث حقاً، والتقرير سرده المكتوب.",
+    "icon": "inspect",
+    "note": "investigate the scene, report both halves",
+    "noteAr": "حقّق في المشهد وأبلغ عن النصفين"
+   },
+   "q": "Which question starts a real investigation?",
+   "qAr": "أي سؤال يبدأ تحقيقاً حقيقياً؟",
+   "options": [
+    "What happened?",
+    "What was happening before it happened?"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The second finds the engineer on leave. The first finds a generator.",
+   "whyAr": "الثاني يجد المهندس في إجازة، والأول يجد مولّداً.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A CONSEQUENCE is what follows from something — for the customer, not for you.",
+    "ar": "النتيجة ما يترتب على أمر — بالنسبة للزبون لا لك.",
+    "icon": "growth_arrow",
+    "note": "his pour was planned for Friday",
+    "noteAr": "كان صبّه مقرراً ليوم الجمعة"
+   },
+   "q": "Which sentence names the consequence?",
+   "qAr": "أي جملة تسمّي النتيجة؟",
+   "options": [
+    "Our line was down for a day and a half.",
+    "Your pour cannot happen on Friday now."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "He does not care about your line. He cares about his Friday.",
+   "whyAr": "لا يهمه خطك، بل يهمه يوم جمعته.",
+   "icon": "cement",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To APOLOGISE is to say you are sorry — once, properly.",
+    "ar": "to apologise أن تقول إنك آسف — مرة واحدة كما ينبغي.",
+    "icon": "handshake",
+    "note": "one clear apology, not three weak ones",
+    "noteAr": "اعتذار واحد واضح لا ثلاثة ضعيفة"
+   },
+   "q": "How many times should an apology appear in a letter?",
+   "qAr": "كم مرة ينبغي أن يظهر الاعتذار في رسالة؟",
+   "options": [
+    "once",
+    "in every paragraph"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Repeating it makes the reader doubt the first one.",
+   "whyAr": "تكراره يجعل القارئ يشك في أوله.",
+   "icon": "approve",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "An ACTION PLAN says what will be done, BY WHOM, by when. Three parts, never two.",
+    "ar": "خطة العمل تقول ماذا سيُنجز ومن يُنجزه ومتى. ثلاثة أجزاء لا اثنان.",
+    "icon": "log_list",
+    "note": "120 tonnes · tomorrow · Rami",
+    "noteAr": "١٢٠ طناً · غداً · رامي"
+   },
+   "q": "Which is an action plan?",
+   "qAr": "أيها خطة عمل؟",
+   "options": [
+    "We will improve our spare parts process.",
+    "Eng. Bilal will put two generator spares on the shelf by 30 May."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A name, a thing and a date. The other sentence cannot be checked by anybody.",
+   "whyAr": "اسم وأمر وتاريخ. أما الجملة الأخرى فلا يستطيع أحد التحقق منها.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "What is missing from “We will telephone customers faster”?",
+   "qAr": "ما الناقص في «سنتصل بالزبائن أسرع»؟",
+   "options": [
+    "a name and a deadline",
+    "a reason"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "One name, two hours, no exceptions — that is the version that works.",
+   "whyAr": "اسم واحد وساعتان ولا استثناءات — تلك هي الصيغة الناجعة.",
+   "icon": "block_rule",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To PREVENT is to stop something happening at all. To RESOLVE is to settle a problem and close it.",
+    "ar": "to prevent الحيلولة دون الحدوث أصلاً، و to resolve تسوية المشكلة وإغلاقها.",
+    "icon": "shield",
+    "note": "resolve this one · prevent the next one",
+    "noteAr": "سوِّ هذه · وامنع التالية"
+   },
+   "q": "Two lorries on Monday, one at our cost. That is…",
+   "qAr": "شاحنتان يوم الاثنين إحداهما على حسابنا. هذا…",
+   "options": [
+    "prevention",
+    "resolution"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "It settles this order. Prevention is the spare on the shelf.",
+   "whyAr": "تسوّي هذه الطلبية. أما الوقاية فهي الاحتياطي على الرف.",
+   "icon": "handshake",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And putting a name beside the customer call is…",
+   "qAr": "ووضع اسم إلى جانب مكالمة الزبون هو…",
+   "options": [
+    "prevention",
+    "resolution"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "It stops the next delay from arriving as a surprise.",
+   "whyAr": "يمنع التأخير التالي من أن يصل مفاجأة.",
+   "icon": "phone_early",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A SHORTAGE here means not enough of something — hours, parts or people.",
+    "ar": "النقص هنا يعني عدم كفاية شيء: ساعات أو قطع أو أشخاص.",
+    "icon": "empty_account",
+    "note": "no spare, no engineer, no owner for the call",
+    "noteAr": "لا احتياطي ولا مهندس ولا صاحب للمكالمة"
+   },
+   "q": "Three shortages were in the room that night. Which was the most expensive?",
+   "qAr": "ثلاثة أوجه نقص كانت في الغرفة تلك الليلة. أيها الأغلى؟",
+   "options": [
+    "the missing spare",
+    "the missing telephone call"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The spare cost a day and a half. The silence cost the customer's trust.",
+   "whyAr": "القطعة كلّفت يوماً ونصفاً، أما الصمت فكلّف ثقة الزبون.",
+   "icon": "phone_off",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Who telephones first decides how the whole story is told.",
+    "ar": "من يتصل أولاً يقرر كيف تُروى الحكاية كلها.",
+    "icon": "phone_early",
+    "note": "he telephoned before the customer found out",
+    "noteAr": "اتصل قبل أن يكتشف الزبون"
+   },
+   "q": "Why does Rami telephone before the customer discovers the delay?",
+   "qAr": "لماذا يتصل رامي قبل أن يكتشف الزبون التأخير؟",
+   "options": [
+    "Because it is polite.",
+    "Because the first person to speak chooses what the conversation is about."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Go second and the conversation is about why nobody told him.",
+   "whyAr": "تأخّر فيصير الحوار عن سبب عدم إخباره.",
+   "icon": "broadcast",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Last one: the sentence that belongs in every report.",
+    "ar": "الأخيرة: الجملة التي تنتمي إلى كل تقرير.",
+    "icon": "handwritten",
+    "note": "Nobody was telephoning the customer.",
+    "noteAr": "لم يكن أحد يتصل بالزبون."
+   },
+   "q": "Why is that sentence the finding?",
+   "qAr": "لماذا كانت تلك الجملة هي النتيجة؟",
+   "options": [
+    "Because it is the only part anybody could have changed that night.",
+    "Because it is the shortest."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Everything else was a machine. That one was a decision nobody made.",
+   "whyAr": "كل ما عداها كان آلة، أما هي فقرار لم يتخذه أحد.",
+   "icon": "role_card",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Report the scene, not only the blow. Name the consequence for the customer. Then give an action plan with a name and a date in it, because anything without those two is a wish.",
+  "ar": "أبلغ عن المشهد لا الضربة وحدها. وسمِّ النتيجة على الزبون. ثم أعطِ خطة عمل فيها اسم وتاريخ، فما خلا منهما أمنية.",
+  "icon": "log_list"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Take the last delay your company caused. Say who telephoned the customer, and how many hours after you knew.",
+  "ar": "خذ آخر تأخير سببته شركتك. قل من اتصل بالزبون، وبعد كم ساعة من معرفتكم."
+ },
+ "id": "c2u9vocab"
+}

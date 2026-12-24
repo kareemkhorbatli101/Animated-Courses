@@ -1,0 +1,334 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 9",
+ "number": "Listening 4 · Audio 4",
+ "mode": "meeting",
+ "title": "Who was supposed to telephone?",
+ "titleAr": "من كان من المفترض أن يتصل؟",
+ "setting": "a meeting room · three people, and a question with no owner",
+ "settingAr": "قاعة اجتماعات · ثلاثة أشخاص وسؤال بلا صاحب",
+ "speakers": {
+  "tarek": {
+   "name": "Mr. Tarek",
+   "role": "General Manager, Al-Hasan Holding Group",
+   "roleAr": "المدير العام، مجموعة الحسن القابضة",
+   "place": "the meeting room",
+   "placeAr": "قاعة الاجتماعات",
+   "backdrop": "staff_room",
+   "side": "left",
+   "look": "tarek",
+   "color": "#2bb3a3",
+   "voice": "en-GB-RyanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "bilal": {
+   "name": "Eng. Bilal",
+   "role": "Production, Khalifa factory",
+   "roleAr": "الإنتاج، معمل خليفة",
+   "place": "the meeting room",
+   "placeAr": "قاعة الاجتماعات",
+   "backdrop": "staff_room",
+   "side": "right",
+   "look": "bilal",
+   "color": "#7fb069",
+   "voice": "en-US-EricNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "haitham": {
+   "name": "Mr. Haitham",
+   "role": "Logistics Manager",
+   "roleAr": "مدير اللوجستيات",
+   "place": "the meeting room",
+   "placeAr": "قاعة الاجتماعات",
+   "backdrop": "staff_room",
+   "side": "right",
+   "look": "kamau",
+   "color": "#9b7ede",
+   "voice": "en-US-ChristopherNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "extras": [
+  {
+   "name": "Mr. Haitham · the depot",
+   "look": "kamau",
+   "sp": "haitham"
+  }
+ ],
+ "extrasCap": "also in the room",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What each man thought somebody else was doing",
+    "ar": "ماذا ظن كل منهم أن غيره يفعله",
+    "icon": "no_name"
+   },
+   {
+    "en": "How many people knew by midday",
+    "ar": "كم شخصاً كان يعرف بحلول الظهر",
+    "icon": "users_group"
+   },
+   {
+    "en": "How many times the customer telephoned",
+    "ar": "كم مرة اتصل الزبون",
+    "icon": "phone_call"
+   },
+   {
+    "en": "The rule that goes into the plan",
+    "ar": "القاعدة التي تدخل الخطة",
+    "icon": "block_rule"
+   }
+  ],
+  "teaser": {
+   "en": "Four people knew and nobody telephoned. Not one of them did anything wrong, which is exactly the problem.",
+   "ar": "أربعة كانوا يعرفون ولم يتصل أحد. ولم يخطئ أحد منهم، وهذه هي المشكلة بالضبط."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "supposed to",
+    "def": "expected to, as the plan says",
+    "ar": "من المفترض أن",
+    "arDef": "متوقع منه بحسب الخطة",
+    "icon": "agenda"
+   },
+   {
+    "term": "an owner",
+    "def": "the one person responsible for a task",
+    "ar": "صاحب مهمة",
+    "arDef": "الشخص الواحد المسؤول عن المهمة",
+    "icon": "role_card"
+   },
+   {
+    "term": "an action plan",
+    "def": "what will be done, by whom, by when",
+    "ar": "خطة عمل",
+    "arDef": "ما سيُنجز ومن يُنجزه ومتى",
+    "icon": "log_list"
+   },
+   {
+    "term": "an exception",
+    "def": "a case where the rule does not apply",
+    "ar": "استثناء",
+    "arDef": "حالة لا تنطبق عليها القاعدة",
+    "icon": "split"
+   },
+   {
+    "term": "a consequence",
+    "def": "what follows from something",
+    "ar": "نتيجة",
+    "arDef": "ما يترتب على أمر",
+    "icon": "growth_arrow"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "tarek",
+   "en": "Monday afternoon. Who was supposed to telephone the customer?",
+   "ar": "بعد ظهر الاثنين. من كان من المفترض أن يتصل بالزبون؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "supposed",
+     "icon": "question",
+     "label": "who WAS SUPPOSED to?",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "I thought the depot was doing it.",
+   "ar": "ظننت أن المستودع يتولى ذلك.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "thought",
+     "icon": "no_name",
+     "label": "“I thought…”",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "The depot thought Rami was doing it.",
+   "ar": "والمستودع ظن أن رامي يتولى ذلك.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "thought",
+     "icon": "no_name",
+     "label": "“they thought…”",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "How many people knew about the breakdown by midday?",
+   "ar": "كم شخصاً كان يعرف بالعطل بحلول الظهر؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "knew",
+     "icon": "users_group",
+     "label": "how many knew?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "Four.",
+   "ar": "أربعة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Four",
+     "icon": "variance",
+     "label": "four people knew",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Four people knew, and the customer telephoned us twice.",
+   "ar": "أربعة كانوا يعرفون، والزبون اتصل بنا مرتين.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "twice",
+     "icon": "phone_call",
+     "label": "he called us · twice",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Nobody was hiding it.",
+   "ar": "لم يكن أحد يخفيه.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "hiding",
+     "icon": "shield",
+     "label": "nobody was hiding it"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "I know. The question had no owner, so it had no answer.",
+   "ar": "أعرف. لم يكن للسؤال صاحب، فلم يكن له جواب.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "owner",
+     "icon": "role_card",
+     "label": "no owner → no answer",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "Then we give it one.",
+   "ar": "إذاً نعطيه صاحباً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "give",
+     "icon": "approve",
+     "label": "give it an owner",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "One name, two hours, no exceptions. Put it in the plan.",
+   "ar": "اسم واحد، وساعتان، ولا استثناءات. ضعها في الخطة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "name",
+     "icon": "block_rule",
+     "label": "one name · two hours · no exceptions",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A task shared between four people belongs to none of them. One name, one deadline, no exceptions — written into the plan, not agreed in a room.",
+  "ar": "المهمة الموزعة على أربعة ليست لأحدهم. اسم واحد وموعد واحد ولا استثناءات — مكتوبة في الخطة لا متفق عليها في غرفة.",
+  "icon": "role_card"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What did Mr. Haitham think was happening?",
+    "ar": "ماذا ظن السيد هيثم أنه يحدث؟"
+   },
+   {
+    "en": "What did the depot think?",
+    "ar": "وماذا ظن المستودع؟"
+   },
+   {
+    "en": "How many people knew by midday?",
+    "ar": "كم شخصاً كان يعرف بحلول الظهر؟"
+   },
+   {
+    "en": "What does Mr. Tarek say about the question?",
+    "ar": "ماذا يقول السيد طارق عن السؤال؟"
+   },
+   {
+    "en": "What exactly goes into the plan?",
+    "ar": "ما الذي يدخل الخطة بالضبط؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Mr. Tarek says nobody was hiding anything — the question simply had no owner. Which questions at your work have no owner today?",
+  "ar": "يقول السيد طارق إن أحداً لم يخفِ شيئاً، بل إن السؤال لم يكن له صاحب. فأي أسئلة في عملك بلا صاحب اليوم؟"
+ },
+ "visual": "set",
+ "id": "c2u9a4"
+}

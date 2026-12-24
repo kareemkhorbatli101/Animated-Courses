@@ -1,0 +1,343 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 9",
+ "number": "Grammar",
+ "title": "The past continuous, because, so, although",
+ "titleAr": "الماضي المستمر و because و so و although",
+ "setting": "Lesson 3 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الثالث من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "The scene and the blow, and which tense each takes",
+    "ar": "المشهد والضربة وأي زمن لكل منهما",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "BECAUSE and BECAUSE OF, and what follows each",
+    "ar": "because و because of وما يتبع كلاً منهما",
+    "icon": "split"
+   },
+   {
+    "en": "SO for a result, ALTHOUGH for what worked against it",
+    "ar": "so للنتيجة و although لما عاكسها",
+    "icon": "hold_back"
+   },
+   {
+    "en": "Why the scene is where prevention lives",
+    "ar": "لماذا المشهد هو حيث تسكن الوقاية",
+    "icon": "shield"
+   }
+  ],
+  "teaser": {
+   "en": "These are the words a report is built from. Get them right and the report finds its own cause.",
+   "ar": "هذه هي الكلمات التي يُبنى منها التقرير. أتقنها فيجد التقرير سببه بنفسه."
+  }
+ },
+ "vocab": {
+  "headline": "The words of this grammar",
+  "headlineAr": "مصطلحات هذه القواعد",
+  "items": [
+   {
+    "term": "a scene",
+    "def": "everything that was already happening",
+    "ar": "مشهد",
+    "arDef": "كل ما كان يحدث أصلاً",
+    "icon": "city"
+   },
+   {
+    "term": "a cause",
+    "def": "the thing that made it happen",
+    "ar": "سبب",
+    "arDef": "ما جعله يحدث",
+    "icon": "audit_trail"
+   },
+   {
+    "term": "a result",
+    "def": "what followed from it",
+    "ar": "نتيجة",
+    "arDef": "ما ترتب عليه",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "a contrast",
+    "def": "something that works the other way",
+    "ar": "تضاد",
+    "arDef": "ما يعمل في الاتجاه المعاكس",
+    "icon": "hold_back"
+   },
+   {
+    "term": "to prevent",
+    "def": "to stop something happening at all",
+    "ar": "يمنع",
+    "arDef": "يحول دون حدوثه أصلاً",
+    "icon": "shield"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "The PAST CONTINUOUS describes what was already happening. It has no end point in it.",
+    "ar": "الماضي المستمر يصف ما كان يحدث أصلاً، ولا نهاية فيه.",
+    "icon": "two_clocks",
+    "note": "The line was running. The yard was loading.",
+    "noteAr": "كان الخط ينتج. وكانت الساحة تحمّل."
+   },
+   "q": "Which sentence sets the scene?",
+   "qAr": "أي جملة ترسم المشهد؟",
+   "options": [
+    "The generator stopped.",
+    "The line was running a 300-tonne batch."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "WAS RUNNING is the scene. STOPPED is the blow.",
+   "whyAr": "was running هي المشهد، و stopped هي الضربة.",
+   "icon": "factory",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The PAST SIMPLE is the thing that struck. One finished action, at one moment.",
+    "ar": "الماضي البسيط هو ما وقع: فعل واحد منتهٍ في لحظة واحدة.",
+    "icon": "freeze",
+    "note": "The generator stopped at twenty past eleven.",
+    "noteAr": "توقف المولّد في الحادية عشرة وعشرين دقيقة."
+   },
+   "q": "Put them together: “The line ____ when the generator ____.”",
+   "qAr": "اجمعهما: «كان الخط ____ حين ____ المولّد.»",
+   "options": [
+    "was running / stopped",
+    "ran / was stopping"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "The long thing takes the continuous; the sudden thing takes the simple.",
+   "whyAr": "الطويل يأخذ المستمر، والمفاجئ يأخذ البسيط.",
+   "icon": "split",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "WHEN and WHILE join the two. WHILE usually goes with the long half.",
+    "ar": "when و while تربطان بينهما، و while عادةً مع النصف الطويل.",
+    "icon": "exchange",
+    "note": "while the line was running · when the generator stopped",
+    "noteAr": "بينما كان الخط ينتج · حين توقف المولّد"
+   },
+   "q": "Which is right?",
+   "qAr": "أيها صحيح؟",
+   "options": [
+    "The generator failed while the line was running.",
+    "The generator was failing while the line ran."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "The failing was sudden; the running was long.",
+   "whyAr": "العطل كان مفاجئاً، والإنتاج كان طويلاً.",
+   "icon": "factory",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "BECAUSE OF is followed by a NOUN. BECAUSE is followed by a whole clause.",
+    "ar": "because of يتبعها اسم، و because تتبعها جملة كاملة.",
+    "icon": "split",
+    "note": "because of the breakdown · because the lorry broke down",
+    "noteAr": "بسبب العطل · لأن الشاحنة تعطّلت"
+   },
+   "q": "Find the mistake.",
+   "qAr": "جد الخطأ.",
+   "options": [
+    "Because of the breakdown, the site lost a day.",
+    "Because of the lorry broke down, the site lost a day."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "After BECAUSE OF you need a noun, not a sentence.",
+   "whyAr": "بعد because of تحتاج اسماً لا جملة.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Complete: “____ a missing spare part, the line was down until Thursday.”",
+   "qAr": "أكمل: «____ قطعة غيار مفقودة، توقف الخط حتى الخميس.»",
+   "options": [
+    "Because",
+    "Because of"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A missing spare part is a noun phrase, so BECAUSE OF.",
+   "whyAr": "«قطعة غيار مفقودة» عبارة اسمية، إذاً because of.",
+   "icon": "patch",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "SO introduces a RESULT. It comes after the cause.",
+    "ar": "so تقدّم نتيجة، وتأتي بعد السبب.",
+    "icon": "growth_arrow",
+    "note": "The part was in Aleppo, so the line was down for a day.",
+    "noteAr": "كانت القطعة في حلب، فتوقف الخط يوماً."
+   },
+   "q": "Which half is the result?",
+   "qAr": "أي نصف هو النتيجة؟",
+   "options": [
+    "the part was in Aleppo",
+    "the line was down for a day"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The result follows SO. The cause comes before it.",
+   "whyAr": "النتيجة تتبع so، والسبب يسبقها.",
+   "icon": "freeze",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "ALTHOUGH introduces something that works AGAINST the result.",
+    "ar": "although تقدّم ما يعمل ضد النتيجة.",
+    "icon": "hold_back",
+    "note": "Although the yard worked through Wednesday, the order went out late.",
+    "noteAr": "مع أن الساحة عملت طوال الأربعاء، خرجت الطلبية متأخرة."
+   },
+   "q": "Why ALTHOUGH and not SO here?",
+   "qAr": "لماذا although لا so هنا؟",
+   "options": [
+    "Because working through Wednesday should have prevented the delay.",
+    "Because it sounds better."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "ALTHOUGH marks the effort that did not save you. It is how you give credit and still report a failure.",
+   "whyAr": "although تشير إلى الجهد الذي لم ينقذك، وهي كيف تنصف وتبلّغ عن إخفاق في آن.",
+   "icon": "crane",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Complete: “____ we had two spares last year, we used both of them.”",
+   "qAr": "أكمل: «____ كان لدينا احتياطيان العام الماضي، استعملناهما كليهما.»",
+   "options": [
+    "So",
+    "Although"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Having two spares should have helped. It did not, so ALTHOUGH.",
+   "whyAr": "وجود احتياطيين كان ينبغي أن يفيد، ولم يفد، إذاً although.",
+   "icon": "patch",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Do NOT use BUT and ALTHOUGH in the same sentence. One of them is enough.",
+    "ar": "لا تستخدم but و although في الجملة نفسها، فإحداهما تكفي.",
+    "icon": "scissors",
+    "note": "Not: although it rained, but we worked.",
+    "noteAr": "خطأ: although it rained, but we worked."
+   },
+   "q": "Find the mistake.",
+   "qAr": "جد الخطأ.",
+   "options": [
+    "Although the yard worked late, the order went out late.",
+    "Although the yard worked late, but the order went out late."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "One contrast word per sentence.",
+   "whyAr": "كلمة تضاد واحدة لكل جملة.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the business use. The scene is where the prevention lives.",
+    "ar": "والآن الاستعمال العملي: المشهد هو حيث تسكن الوقاية.",
+    "icon": "shield",
+    "note": "the engineer was on leave · the shelf was empty · nobody was telephoning",
+    "noteAr": "كان المهندس في إجازة · وكان الرف فارغاً · ولم يكن أحد يتصل"
+   },
+   "q": "Which sentence could have been prevented?",
+   "qAr": "أي جملة كان يمكن منعها؟",
+   "options": [
+    "The generator stopped at twenty past eleven.",
+    "Nobody was telephoning the customer."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "You cannot stop a generator failing. You can put a name beside the call.",
+   "whyAr": "لا تستطيع منع عطل مولّد، لكنك تستطيع وضع اسم إلى جانب المكالمة.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Why does Mr. Tarek call it a scene and not an accident?",
+   "qAr": "لماذا يسمّيه السيد طارق مشهداً لا حادثاً؟",
+   "options": [
+    "Because nothing was decided in a second.",
+    "Because several things were already wrong before it happened."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "An accident is one moment. A scene is everything standing round it.",
+   "whyAr": "الحادث لحظة واحدة، والمشهد كل ما يحيط بها.",
+   "icon": "city",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Last one: how to count the scene in a report you have already written.",
+    "ar": "الأخيرة: كيف تعدّ المشهد في تقرير كتبته أصلاً.",
+    "icon": "log_list",
+    "note": "count the sentences with WAS or WERE in them",
+    "noteAr": "عُدّ الجمل التي فيها was أو were"
+   },
+   "q": "A report has no WAS or WERE sentences at all. That means…",
+   "qAr": "تقرير لا يحوي جملة بـ was أو were إطلاقاً. هذا يعني…",
+   "options": [
+    "it is short and clear",
+    "it has only half a story in it"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Half a report: the blow, without the room it landed in.",
+   "whyAr": "نصف تقرير: الضربة بلا الغرفة التي وقعت فيها.",
+   "icon": "two_clocks",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Long things take WAS and WERE; sudden things take the past simple. BECAUSE OF takes a noun, BECAUSE takes a clause, SO gives the result and ALTHOUGH gives the effort that did not save you.",
+  "ar": "الأمور الطويلة تأخذ was و were، والمفاجئة تأخذ الماضي البسيط. و because of تأخذ اسماً، و because تأخذ جملة، و so تعطي النتيجة، و although تعطي الجهد الذي لم ينقذك.",
+  "icon": "two_clocks"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Describe the last thing that went wrong at your work in five sentences — four of them with WAS or WERE, and only one with the past simple.",
+  "ar": "صف آخر ما ساء في عملك بخمس جمل، أربع منها بـ was أو were وواحدة فقط بالماضي البسيط."
+ },
+ "id": "c2u9gram"
+}

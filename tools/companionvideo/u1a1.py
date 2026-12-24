@@ -15,7 +15,7 @@ SPK = {
                           "right", placeAr="باشاك، مكتب الاستيراد"),
 }
 
-EXTRAS = [{"name": "Mr. Haitham · the depot", "look": "mansour",
+EXTRAS = [{"name": "Mr. Haitham · the depot", "look": "kamau",
            "sp": "haitham"}]
 
 SPK["haitham"] = common.person("haitham", "the depot", "plant", "right",

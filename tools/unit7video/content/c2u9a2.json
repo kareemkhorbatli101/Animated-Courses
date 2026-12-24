@@ -1,0 +1,373 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 9",
+ "number": "Listening 2 · Audio 2",
+ "mode": "phone",
+ "title": "Telling the customer",
+ "titleAr": "إبلاغ الزبون",
+ "setting": "a telephone call · bad news delivered before it is discovered",
+ "settingAr": "مكالمة هاتفية · خبر سيئ يُبلَّغ قبل أن يُكتشف",
+ "speakers": {
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager",
+   "roleAr": "مدير الاستيراد",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "omar",
+   "color": "#5ea9f0",
+   "voice": "en-GB-ThomasNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "hamdan": {
+   "name": "Mr. Hamdan",
+   "role": "A trade customer in Homs",
+   "roleAr": "زبون تجاري في حمص",
+   "place": "his office in Homs",
+   "placeAr": "مكتبه في حمص",
+   "backdrop": "boardroom",
+   "side": "right",
+   "look": "delgado",
+   "color": "#7d6fa8",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "How many days, and which two days are named",
+    "ar": "كم يوماً، وأي يومين يُذكران",
+    "icon": "clock_late"
+   },
+   {
+    "en": "What Rami says about the customer's own plan",
+    "ar": "ماذا يقول رامي عن خطة الزبون نفسه",
+    "icon": "cement"
+   },
+   {
+    "en": "The two things being done, and who pays",
+    "ar": "الأمران الجاريان ومن يدفع",
+    "icon": "money_part"
+   },
+   {
+    "en": "The promise about Saturday",
+    "ar": "الوعد بشأن السبت",
+    "icon": "reminder"
+   }
+  ],
+  "teaser": {
+   "en": "He telephones before the customer finds out. Everything that follows — the numbers, the lorries, the Saturday call — is only possible because he went first.",
+   "ar": "يتصل قبل أن يكتشف الزبون. وكل ما يتبع — الأرقام والشاحنات ومكالمة السبت — ممكن فقط لأنه بادر."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a delay",
+    "def": "time lost against the plan",
+    "ar": "تأخير",
+    "arDef": "وقت ضائع مقابل الخطة",
+    "icon": "clock_late"
+   },
+   {
+    "term": "a pour",
+    "def": "the day concrete is poured on a site",
+    "ar": "صبّ",
+    "arDef": "يوم صبّ الخرسانة في الورشة",
+    "icon": "cement"
+   },
+   {
+    "term": "to slip",
+    "def": "to move later than planned",
+    "ar": "ينزلق",
+    "arDef": "يتأخر عما خُطط له",
+    "icon": "calendar2"
+   },
+   {
+    "term": "at our cost",
+    "def": "we pay for it, not you",
+    "ar": "على حسابنا",
+    "arDef": "نحن ندفع لا أنتم",
+    "icon": "money_part"
+   },
+   {
+    "term": "to apologise",
+    "def": "to say you are sorry, once",
+    "ar": "يعتذر",
+    "arDef": "يقول إنه آسف، مرة واحدة",
+    "icon": "handshake"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "rami",
+   "en": "Mr. Hamdan, this is Rami at Al-Hasan. I have bad news and I would rather give it to you myself.",
+   "ar": "سيد حمدان، معك رامي من الحسن. لديّ خبر سيئ وأفضّل أن أبلغك إياه بنفسي.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "myself",
+     "icon": "phone_call",
+     "label": "he calls first, himself",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "hamdan",
+   "en": "Go on.",
+   "ar": "تفضّل.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Go",
+     "icon": "question",
+     "label": "go on"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Your 300 tonnes will be four days late. It is now leaving on Monday, not Thursday.",
+   "ar": "ستتأخر طلبيتكم البالغة ثلاثمئة طن أربعة أيام. ستغادر الاثنين لا الخميس.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "late",
+     "icon": "clock_late",
+     "label": "four days · Monday, not Thursday",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "hamdan",
+   "en": "Four days. What happened?",
+   "ar": "أربعة أيام. ماذا حدث؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "happened",
+     "icon": "question",
+     "label": "what happened?"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Our generator failed on Tuesday night and the line was down for a day and a half. The spare part came from Aleppo.",
+   "ar": "تعطّل مولّدنا ليلة الثلاثاء وتوقف الخط يوماً ونصفاً. وجاءت قطعة الغيار من حلب.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "failed",
+     "icon": "freeze",
+     "label": "the cause, in two sentences",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "hamdan",
+   "en": "And what does that mean for my site?",
+   "ar": "وماذا يعني ذلك لورشتي؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "site",
+     "icon": "city",
+     "label": "what does it mean for ME?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Your pour was planned for Friday. It cannot happen on Friday now.",
+   "ar": "كان صبّكم مقرراً ليوم الجمعة. ولا يمكن أن يحدث الجمعة الآن.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "pour",
+     "icon": "cement",
+     "label": "he names the customer's own plan",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "hamdan",
+   "en": "No, it cannot.",
+   "ar": "لا، لا يمكن.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "cannot",
+     "icon": "no_stamp",
+     "label": "agreed, and painful"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Here is what we are doing. The first 120 tonnes are already made and they go out tomorrow.",
+   "ar": "وإليك ما نفعله: أول مئة وعشرين طناً جاهزة وتخرج غداً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "tomorrow",
+     "icon": "lorry",
+     "label": "120 tonnes · tomorrow",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "hamdan",
+   "en": "Tomorrow. That is something.",
+   "ar": "غداً. هذا شيء.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "something",
+     "icon": "approve",
+     "label": "something to work with"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "The rest follows on Monday, in two lorries, at our cost for the second one.",
+   "ar": "والباقي يتبع الاثنين في شاحنتين، والثانية على حسابنا.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "cost",
+     "icon": "money_part",
+     "label": "two lorries · we pay for one",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "hamdan",
+   "en": "And if Monday slips?",
+   "ar": "وإن تأخر الاثنين؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "slips",
+     "icon": "question",
+     "label": "and if Monday slips?"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "It should not. I will telephone you on Saturday morning either way, whether there is news or not.",
+   "ar": "لا ينبغي. وسأتصل بك صباح السبت في الحالتين، سواء كان هناك خبر أم لا.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "either",
+     "icon": "reminder",
+     "label": "Saturday, news or no news",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "hamdan",
+   "en": "Saturday. I will expect the call.",
+   "ar": "السبت. سأنتظر المكالمة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "expect",
+     "icon": "calendar2",
+     "label": "he will expect it"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "You will get it. I am sorry about Friday. I am not going to apologise twice, so let me say it once properly.",
+   "ar": "ستصلك. وأنا آسف بشأن الجمعة. ولن أعتذر مرتين، فدعني أقولها مرة واحدة كما ينبغي.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "apologise",
+     "icon": "handshake",
+     "label": "once, properly",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Telephone before he does. Name what it costs HIM, not what went wrong with you. Then give two dates, say who pays, and promise one call whether there is news or not.",
+  "ar": "اتصل قبل أن يتصل هو. وسمِّ ما يكلفه الأمر هو، لا ما ساء عندك. ثم أعطِ تاريخين، وقل من يدفع، وعِد بمكالمة واحدة سواء كان هناك خبر أم لا.",
+  "icon": "phone_early"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "How late is the order, and which two days are named?",
+    "ar": "كم تأخرت الطلبية، وأي يومين ذُكرا؟"
+   },
+   {
+    "en": "What caused the delay?",
+    "ar": "ما سبب التأخير؟"
+   },
+   {
+    "en": "What does it mean for Mr. Hamdan's site?",
+    "ar": "ماذا يعني ذلك لورشة السيد حمدان؟"
+   },
+   {
+    "en": "What two things is Al-Hasan doing, and who pays for the second lorry?",
+    "ar": "ما الأمران اللذان تفعلهما الحسن، ومن يدفع ثمن الشاحنة الثانية؟"
+   },
+   {
+    "en": "What exactly does Rami promise about Saturday?",
+    "ar": "بماذا يعد رامي بالضبط بشأن السبت؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Rami says he will not apologise twice. Why is one proper apology worth more than three weak ones?",
+  "ar": "يقول رامي إنه لن يعتذر مرتين. فلماذا يساوي اعتذار واحد صحيح أكثر من ثلاثة ضعيفة؟"
+ },
+ "id": "c2u9a2"
+}

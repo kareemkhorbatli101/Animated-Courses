@@ -1,0 +1,332 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 9",
+ "number": "Writing",
+ "title": "Building a letter about a delay",
+ "titleAr": "بناء رسالة عن تأخير",
+ "setting": "Lesson 6 of the unit · the model letter assembled one paragraph at a time",
+ "settingAr": "الدرس السادس من الوحدة · بناء الرسالة النموذجية فقرة فقرة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "How to apologise once and be believed",
+    "ar": "كيف تعتذر مرة وتُصدَّق",
+    "icon": "handshake"
+   },
+   {
+    "en": "Writing the cause as a scene, not an excuse",
+    "ar": "كتابة السبب مشهداً لا عذراً",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "Quantities and dates he can plan against",
+    "ar": "كميات وتواريخ يخطط بناءً عليها",
+    "icon": "lorry"
+   },
+   {
+    "en": "The one promise that is safe to make",
+    "ar": "الوعد الوحيد الآمن",
+    "icon": "reminder"
+   }
+  ],
+  "teaser": {
+   "en": "This letter has to do two jobs at once: tell the truth about a failure, and leave the customer willing to order again.",
+   "ar": "على هذه الرسالة أن تؤدي عملين معاً: أن تقول الحقيقة عن إخفاق، وأن تترك الزبون راغباً في الطلب ثانية."
+  }
+ },
+ "vocab": {
+  "headline": "Five words for writing",
+  "headlineAr": "خمس كلمات للكتابة",
+  "items": [
+   {
+    "term": "a delay",
+    "def": "time lost against the plan",
+    "ar": "تأخير",
+    "arDef": "وقت ضائع مقابل الخطة",
+    "icon": "clock_late"
+   },
+   {
+    "term": "to pretend",
+    "def": "to say something you know is not so",
+    "ar": "يتظاهر",
+    "arDef": "يقول ما يعرف أنه غير صحيح",
+    "icon": "no_name"
+   },
+   {
+    "term": "at our cost",
+    "def": "we pay for it, not you",
+    "ar": "على حسابنا",
+    "arDef": "نحن ندفع لا أنتم",
+    "icon": "money_part"
+   },
+   {
+    "term": "the remainder",
+    "def": "what is left of the order",
+    "ar": "الباقي",
+    "arDef": "ما تبقى من الطلبية",
+    "icon": "money_part"
+   },
+   {
+    "term": "with or without news",
+    "def": "whether or not anything has changed",
+    "ar": "بخبر أو بلا خبر",
+    "arDef": "سواء تغيّر شيء أم لا",
+    "icon": "reminder"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "Open with the apology and the ownership. Once, in two sentences.",
+    "ar": "افتتح بالاعتذار وتحمّل المسؤولية، مرة واحدة في جملتين.",
+    "icon": "handshake",
+    "note": "I am sorry that your order will reach you four days late. The delay is our fault.",
+    "noteAr": "آسف لأن طلبيتكم ستصلكم متأخرة أربعة أيام. والتأخير خطؤنا."
+   },
+   "q": "Which opening is right?",
+   "qAr": "أي افتتاح صحيح؟",
+   "options": [
+    "Due to circumstances beyond our control, there has been a delay.",
+    "I am sorry that your order will reach you four days late. The delay is our fault and I will not pretend otherwise."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Own it in the first two lines, and the rest of the letter is believed.",
+   "whyAr": "تحمّلها في أول سطرين، فيُصدَّق باقي الرسالة.",
+   "icon": "approve",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "How many times should you apologise in the whole letter?",
+   "qAr": "كم مرة ينبغي أن تعتذر في الرسالة كلها؟",
+   "options": [
+    "once",
+    "at the start and at the end"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Twice makes the first one sound like a formula.",
+   "whyAr": "مرتان تجعلان الأولى تبدو صيغة جاهزة.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 2 is the cause, written as a scene. Past continuous for what was happening.",
+    "ar": "الفقرة الثانية هي السبب مكتوباً مشهداً، بالماضي المستمر لما كان يحدث.",
+    "icon": "two_clocks",
+    "note": "Our generator failed on Tuesday night while the line was running your batch.",
+    "noteAr": "تعطّل مولّدنا ليلة الثلاثاء بينما كان الخط ينتج دفعتكم."
+   },
+   "q": "Which version tells him the most?",
+   "qAr": "أي صيغة تخبره أكثر؟",
+   "options": [
+    "Our generator failed on Tuesday night.",
+    "Our generator failed on Tuesday night while the line was running your batch."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "WHILE THE LINE WAS RUNNING YOUR BATCH says it was his order on the machine.",
+   "whyAr": "«بينما كان الخط ينتج دفعتكم» تقول إن طلبيته كانت على الآلة.",
+   "icon": "factory",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Add the reason the line stayed down. Which?",
+   "qAr": "أضف سبب بقاء الخط متوقفاً. أيها؟",
+   "options": [
+    "Because of a missing spare part, the line was down until Thursday.",
+    "Because of the spare part was missing, the line was down until Thursday."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "BECAUSE OF takes a noun phrase: a missing spare part.",
+   "whyAr": "because of تأخذ عبارة اسمية: «قطعة غيار مفقودة».",
+   "icon": "patch",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Give credit where it is due, with ALTHOUGH — and still report the loss.",
+    "ar": "أنصف من يستحق بـ although — وأبلغ عن الخسارة رغم ذلك.",
+    "icon": "hold_back",
+    "note": "Although the yard worked through Wednesday, we lost a day and a half.",
+    "noteAr": "مع أن الساحة عملت طوال الأربعاء، خسرنا يوماً ونصفاً."
+   },
+   "q": "Why put that sentence in a letter to a customer?",
+   "qAr": "لماذا تضع تلك الجملة في رسالة إلى زبون؟",
+   "options": [
+    "To make an excuse.",
+    "Because it shows the loss was measured, not estimated."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A day and a half is a number somebody counted. It makes the four days believable.",
+   "whyAr": "يوم ونصف رقم عدّه أحدهم، وهو ما يجعل الأيام الأربعة قابلة للتصديق.",
+   "icon": "ledger",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 3 is the action plan: what, how much, which day.",
+    "ar": "الفقرة الثالثة خطة العمل: ماذا وكم وأي يوم.",
+    "icon": "log_list",
+    "note": "120 tonnes leave tomorrow · 180 on Monday · two lorries",
+    "noteAr": "١٢٠ طناً تغادر غداً · و١٨٠ الاثنين · في شاحنتين"
+   },
+   "q": "Which version can he plan against?",
+   "qAr": "أي صيغة يستطيع التخطيط بناءً عليها؟",
+   "options": [
+    "We are doing everything we can to catch up.",
+    "The 120 tonnes already made leave tomorrow, Friday 16 May."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A quantity and a dated day. He can telephone his own foreman with that.",
+   "whyAr": "كمية ويوم بتاريخه. يستطيع أن يتصل برئيس عماله بذلك.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Say who pays for the second lorry. Why does it matter?",
+   "qAr": "قل من يدفع ثمن الشاحنة الثانية. ولماذا يهم؟",
+   "options": [
+    "Because the cost is the only apology he can bank.",
+    "Because it is a small amount."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "An apology with a number in it is worth more than a paragraph of regret.",
+   "whyAr": "الاعتذار الذي فيه رقم أثمن من فقرة من الأسف.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 4 is the one promise you can keep: the next call.",
+    "ar": "الفقرة الرابعة هي الوعد الوحيد الذي تستطيع الوفاء به: المكالمة التالية.",
+    "icon": "reminder",
+    "note": "I will telephone you on Saturday morning with or without news.",
+    "noteAr": "سأتصل بكم صباح السبت سواء كان هناك خبر أم لا."
+   },
+   "q": "Why “with or without news”?",
+   "qAr": "لماذا «سواء كان هناك خبر أم لا»؟",
+   "options": [
+    "Because silence is what he is really afraid of.",
+    "To fill the sentence."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "He is not afraid of Monday. He is afraid of hearing nothing until Tuesday.",
+   "whyAr": "لا يخاف الاثنين، بل يخاف ألا يسمع شيئاً حتى الثلاثاء.",
+   "icon": "phone_off",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which promise is safe to make?",
+   "qAr": "أي وعد آمن؟",
+   "options": [
+    "Monday will not slip.",
+    "I will telephone on Saturday either way."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Promise only what is entirely in your own hands.",
+   "whyAr": "لا تعد إلا بما هو بيدك وحدك.",
+   "icon": "shield",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Never put BUT and ALTHOUGH in the same sentence, and never blame a supplier in a customer's letter.",
+    "ar": "لا تضع but و although في الجملة نفسها أبداً، ولا تلم مورّداً في رسالة إلى زبون.",
+    "icon": "scissors",
+    "note": "his contract is with you, not with Aleppo",
+    "noteAr": "عقده معك لا مع حلب"
+   },
+   "q": "Which sentence does not belong in this letter?",
+   "qAr": "أي جملة لا تنتمي إلى هذه الرسالة؟",
+   "options": [
+    "The spare part came from Aleppo.",
+    "Our supplier in Aleppo let us down badly."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Where the part came from is a fact. Whose fault it was is your problem, not his.",
+   "whyAr": "من أين جاءت القطعة واقعة، أما خطأ من فمشكلتك لا مشكلته.",
+   "icon": "shield",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Find the mistake: “Although the yard worked late, but we lost a day.”",
+   "qAr": "جد الخطأ: «Although the yard worked late, but we lost a day».",
+   "options": [
+    "Although the yard worked late, we lost a day.",
+    "Although the yard worked late, so we lost a day."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "One contrast word per sentence. ALTHOUGH is enough.",
+   "whyAr": "كلمة تضاد واحدة لكل جملة، و although تكفي.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six checks before you send.",
+    "ar": "ست مراجعات قبل الإرسال.",
+    "icon": "approve",
+    "note": "one apology · the scene in the past continuous · the consequence for him · quantities and dates · who pays · the next call",
+    "noteAr": "اعتذار واحد · المشهد بالماضي المستمر · النتيجة عليه · الكميات والتواريخ · من يدفع · المكالمة التالية"
+   },
+   "q": "Which check does the printed lesson NOT ask for?",
+   "qAr": "أي مراجعة لا يطلبها الدرس المطبوع؟",
+   "options": [
+    "I apologised once.",
+    "I said who pays for the extra lorry.",
+    "I explained which member of staff was responsible."
+   ],
+   "answer": 2,
+   "pause": 5,
+   "why": "Names belong in the internal report, never in the customer's letter.",
+   "whyAr": "الأسماء مكانها التقرير الداخلي لا رسالة الزبون أبداً.",
+   "icon": "shield",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Apologise once and own it. Write the cause as a scene. Give quantities, dates and who pays. Then promise one telephone call you can certainly make, and nothing else.",
+  "ar": "اعتذر مرة وتحمّلها. واكتب السبب مشهداً. وأعطِ كميات وتواريخ ومن يدفع. ثم عِد بمكالمة واحدة تستطيع الوفاء بها قطعاً، ولا شيء سواها.",
+  "icon": "handshake"
+ },
+ "discussion": {
+  "headline": "Now write it",
+  "headlineAr": "اكتبها الآن",
+  "en": "Write the letter for the last delay your company caused. Then read it once and cross out every sentence that is about you rather than about the customer's week.",
+  "ar": "اكتب رسالة آخر تأخير سببته شركتك. ثم اقرأها مرة واشطب كل جملة تتكلم عنك لا عن أسبوع الزبون."
+ },
+ "id": "c2u9write"
+}

@@ -1,0 +1,442 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 9",
+ "number": "Listening 1 · Audio 1",
+ "mode": "inPerson",
+ "title": "What was happening when it stopped?",
+ "titleAr": "ماذا كان يحدث حين توقف؟",
+ "setting": "head office, the morning after · one question asked four different ways",
+ "settingAr": "الإدارة العامة في صباح اليوم التالي · سؤال واحد بأربع صيغ",
+ "speakers": {
+  "tarek": {
+   "name": "Mr. Tarek",
+   "role": "General Manager, Al-Hasan Holding Group",
+   "roleAr": "المدير العام، مجموعة الحسن القابضة",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "practice_office",
+   "side": "left",
+   "look": "tarek",
+   "color": "#2bb3a3",
+   "voice": "en-GB-RyanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "bilal": {
+   "name": "Eng. Bilal",
+   "role": "Production, Khalifa factory",
+   "roleAr": "الإنتاج، معمل خليفة",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "practice_office",
+   "side": "right",
+   "look": "bilal",
+   "color": "#7fb069",
+   "voice": "en-US-EricNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "The difference between what happened and what was happening",
+    "ar": "الفرق بين ما حدث وما كان يحدث",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "Four things that were already in motion",
+    "ar": "أربعة أمور كانت متحركة أصلاً",
+    "icon": "factory"
+   },
+   {
+    "en": "Where the spare part was, and why",
+    "ar": "أين كانت قطعة الغيار ولماذا",
+    "icon": "split"
+   },
+   {
+    "en": "The one sentence Mr. Tarek calls the finding",
+    "ar": "الجملة التي يسمّيها السيد طارق النتيجة",
+    "icon": "handwritten"
+   }
+  ],
+  "teaser": {
+   "en": "He came to report a generator. He leaves having reported an engineer on leave, a missing spare and a customer nobody telephoned.",
+   "ar": "جاء ليبلّغ عن مولّد، ويغادر وقد أبلغ عن مهندس في إجازة وقطعة غيار مفقودة وزبون لم يتصل به أحد."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a breakdown",
+    "def": "a machine or a vehicle that stops working",
+    "ar": "عطل",
+    "arDef": "آلة أو مركبة تتوقف عن العمل",
+    "icon": "freeze"
+   },
+   {
+    "term": "a shift",
+    "def": "the hours one team works",
+    "ar": "وردية",
+    "arDef": "الساعات التي يعمل فيها فريق",
+    "icon": "clock_fast"
+   },
+   {
+    "term": "a spare",
+    "def": "a part kept ready in case one fails",
+    "ar": "قطعة احتياطية",
+    "arDef": "قطعة تُحفظ جاهزة تحسباً للعطل",
+    "icon": "patch"
+   },
+   {
+    "term": "a scene",
+    "def": "everything that was already happening",
+    "ar": "مشهد",
+    "arDef": "كل ما كان يحدث أصلاً",
+    "icon": "city"
+   },
+   {
+    "term": "a finding",
+    "def": "the thing an investigation discovers",
+    "ar": "نتيجة",
+    "arDef": "ما يكتشفه التحقيق",
+    "icon": "inspect"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "tarek",
+   "en": "Sit down. Tell me what happened on Tuesday night.",
+   "ar": "اجلس. قل لي ماذا حدث ليلة الثلاثاء.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "happened",
+     "icon": "question",
+     "label": "what happened?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "The generator stopped at twenty past eleven.",
+   "ar": "توقف المولّد في الحادية عشرة وعشرين دقيقة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "stopped",
+     "icon": "freeze",
+     "label": "past simple · the blow",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "That is what happened. What was happening before it stopped?",
+   "ar": "هذا ما حدث. فماذا كان يحدث قبل أن يتوقف؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "was",
+     "icon": "two_clocks",
+     "label": "what WAS HAPPENING?",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "Nothing unusual. It was a normal shift.",
+   "ar": "لا شيء غير معتاد. كانت وردية عادية.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "normal",
+     "icon": "question",
+     "label": "“a normal shift”",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Describe the normal shift. At eleven o'clock, what was moving?",
+   "ar": "صف الوردية العادية. في الحادية عشرة، ما الذي كان يتحرك؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "moving",
+     "icon": "factory",
+     "label": "what was moving at eleven?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "The line was running a 300-tonne batch. The yard was loading.",
+   "ar": "كان الخط ينتج دفعة ثلاثمئة طن. وكانت الساحة تحمّل.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "running",
+     "icon": "factory",
+     "label": "the line WAS RUNNING",
+     "tone": "key"
+    },
+    {
+     "at": "loading",
+     "icon": "crane",
+     "label": "the yard WAS LOADING"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Good. What else?",
+   "ar": "جيد. وماذا أيضاً؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "else",
+     "icon": "question",
+     "label": "what else?"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "Two lorries were waiting at the gate for the morning run.",
+   "ar": "كانت شاحنتان تنتظران عند البوابة لرحلة الصباح.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "waiting",
+     "icon": "lorry",
+     "label": "two lorries WERE WAITING",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "And where was the engineer?",
+   "ar": "وأين كان المهندس؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "where",
+     "icon": "question",
+     "label": "where was the engineer?"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "He was on leave. In Tartous, until Saturday.",
+   "ar": "كان في إجازة، في طرطوس حتى السبت.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "leave",
+     "icon": "empty_account",
+     "label": "the engineer was away",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "You see what you are telling me now?",
+   "ar": "أترى ماذا تخبرني الآن؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "see",
+     "icon": "inspect",
+     "label": "do you see it now?"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "That the generator was not the only problem.",
+   "ar": "أن المولّد لم يكن المشكلة الوحيدة.",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "only",
+     "icon": "flag_alert",
+     "label": "not the only problem",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "The generator was the smallest problem. Where was the part?",
+   "ar": "كان المولّد أصغر المشاكل. فأين كانت القطعة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "smallest",
+     "icon": "variance",
+     "label": "the smallest problem",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "In Aleppo. Although we had two spares last year, we used both of them.",
+   "ar": "في حلب. ومع أنه كان لدينا احتياطيان العام الماضي، استعملناهما كليهما.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Although",
+     "icon": "split",
+     "label": "ALTHOUGH · the surprise half",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "So nobody replaced them. That is a scene, not an accident.",
+   "ar": "إذاً لم يستبدلهما أحد. هذا مشهد لا حادث.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "scene",
+     "icon": "city",
+     "label": "a scene, not an accident",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "I understand. I was reporting the event and not the scene.",
+   "ar": "فهمت. كنت أبلّغ عن الحدث لا عن المشهد.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "reporting",
+     "icon": "log_list",
+     "label": "the event, not the scene",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Everybody does. Now the customer. Who was telephoning him?",
+   "ar": "الجميع يفعل ذلك. والآن الزبون: من كان يتصل به؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "telephoning",
+     "icon": "phone_call",
+     "label": "who WAS TELEPHONING him?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "Nobody was. We were all working on the generator.",
+   "ar": "لا أحد. كنا جميعاً نعمل على المولّد.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Nobody",
+     "icon": "phone_off",
+     "label": "nobody was",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Write that sentence in the report, exactly as you said it. That is the finding.",
+   "ar": "اكتب تلك الجملة في التقرير كما قلتها تماماً. فتلك هي النتيجة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "finding",
+     "icon": "handwritten",
+     "label": "that sentence IS the finding",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Anybody can report what happened. Reporting what was already happening is what finds the engineer on leave, the empty shelf and the telephone call nobody made.",
+  "ar": "أي أحد يستطيع الإبلاغ عما حدث. أما الإبلاغ عما كان يحدث أصلاً فهو ما يكشف المهندس في إجازة والرف الفارغ والمكالمة التي لم يجرها أحد.",
+  "icon": "two_clocks"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What happened at twenty past eleven?",
+    "ar": "ماذا حدث في الحادية عشرة وعشرين دقيقة؟"
+   },
+   {
+    "en": "Name three things that were already happening.",
+    "ar": "اذكر ثلاثة أمور كانت تحدث أصلاً."
+   },
+   {
+    "en": "Where was the engineer, and until when?",
+    "ar": "أين كان المهندس وحتى متى؟"
+   },
+   {
+    "en": "Why was the spare part in Aleppo?",
+    "ar": "لماذا كانت قطعة الغيار في حلب؟"
+   },
+   {
+    "en": "Which sentence does Mr. Tarek call the finding?",
+    "ar": "أي جملة يسمّيها السيد طارق النتيجة؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Mr. Tarek says the generator was the smallest problem. Do you agree — and what was the largest?",
+  "ar": "يقول السيد طارق إن المولّد كان أصغر المشاكل. هل توافق — وما كانت أكبرها؟"
+ },
+ "visual": "set",
+ "id": "c2u9a1"
+}

@@ -1,0 +1,247 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "unit": "Companion · Unit 9",
+ "number": "Listening 3 · Audio 3",
+ "narrator": {
+  "voice": "en-US-EricNeural",
+  "rate": "+0%",
+  "look": "bilal"
+ },
+ "title": "The two halves of a report",
+ "titleAr": "نصفا التقرير",
+ "setting": "the Khalifa factory · why half of every report is missing",
+ "settingAr": "مصنع الخليفة · لماذا يغيب نصف كل تقرير",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What the two halves are",
+    "ar": "ما هما النصفان",
+    "icon": "split"
+   },
+   {
+    "en": "Which one everybody writes",
+    "ar": "أيهما يكتبه الجميع",
+    "icon": "no_edit"
+   },
+   {
+    "en": "Where prevention lives",
+    "ar": "أين تسكن الوقاية",
+    "icon": "shield"
+   },
+   {
+    "en": "The test you can run on your own last report",
+    "ar": "الاختبار الذي تجريه على تقريرك الأخير",
+    "icon": "log_list"
+   }
+  ],
+  "teaser": {
+   "en": "You cannot prevent the thing that struck. You can prevent almost everything that was already in the room when it did.",
+   "ar": "لا تستطيع منع ما وقع، لكنك تستطيع منع كل ما كان في الغرفة حين وقع تقريباً."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a report",
+    "def": "a written account of what happened",
+    "ar": "تقرير",
+    "arDef": "سرد مكتوب لما حدث",
+    "icon": "log_list"
+   },
+   {
+    "term": "to prevent",
+    "def": "to stop something happening at all",
+    "ar": "يمنع",
+    "arDef": "يحول دون حدوث الأمر أصلاً",
+    "icon": "shield"
+   },
+   {
+    "term": "a shelf",
+    "def": "where a spare part waits",
+    "ar": "رف",
+    "arDef": "حيث تنتظر قطعة الغيار",
+    "icon": "patch"
+   },
+   {
+    "term": "to investigate",
+    "def": "to find out what really happened",
+    "ar": "يحقق",
+    "arDef": "يكتشف ما حدث حقاً",
+    "icon": "inspect"
+   },
+   {
+    "term": "a root cause",
+    "def": "the thing underneath, not the thing on top",
+    "ar": "سبب جذري",
+    "arDef": "ما تحت لا ما فوق",
+    "icon": "audit_trail"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Two halves",
+   "chapterAr": "نصفان",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "There are two halves to every report.",
+     "ar": "لكل تقرير نصفان.",
+     "cues": [
+      {
+       "at": "halves",
+       "icon": "split",
+       "label": "two halves",
+       "tone": "key"
+      }
+     ]
+    },
+    {
+     "en": "The first is what was happening. The second is what happened.",
+     "ar": "الأول ما كان يحدث، والثاني ما حدث.",
+     "cues": [
+      {
+       "at": "happening",
+       "icon": "two_clocks",
+       "label": "was happening · happened",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why one half is missing",
+   "chapterAr": "لماذا يغيب نصف",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "Everybody writes the second half, because it is the easy one. Nobody writes the first.",
+     "ar": "الجميع يكتب النصف الثاني لأنه الأسهل، ولا أحد يكتب الأول.",
+     "cues": [
+      {
+       "at": "easy",
+       "icon": "no_edit",
+       "label": "the easy half gets written",
+       "tone": "warn"
+      }
+     ]
+    },
+    {
+     "en": "And the first half is where the prevention lives.",
+     "ar": "والنصف الأول هو حيث تسكن الوقاية.",
+     "cues": [
+      {
+       "at": "prevention",
+       "icon": "shield",
+       "label": "prevention lives in half one",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What I can and cannot do",
+   "chapterAr": "ما أستطيع وما لا أستطيع",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "I cannot stop a generator failing. I can keep a spare part on a shelf.",
+     "ar": "لا أستطيع منع مولّد من العطل. لكني أستطيع إبقاء قطعة غيار على رف.",
+     "cues": [
+      {
+       "at": "shelf",
+       "icon": "patch",
+       "label": "a spare on a shelf",
+       "tone": "good"
+      }
+     ]
+    },
+    {
+     "en": "I can put a name beside the customer call.",
+     "ar": "وأستطيع وضع اسم إلى جانب مكالمة الزبون.",
+     "cues": [
+      {
+       "at": "name",
+       "icon": "role_card",
+       "label": "a name beside the call",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Your homework",
+   "chapterAr": "واجبك",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "Look at your last report. Count the sentences with was or were in them.",
+     "ar": "انظر إلى تقريرك الأخير. وعُدّ الجمل التي فيها was أو were.",
+     "cues": [
+      {
+       "at": "Count",
+       "icon": "log_list",
+       "label": "count the was and were",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Count the WAS and WERE in your last report. If there are none, you wrote down an accident and left out the scene that made it expensive.",
+  "ar": "عُدّ was و were في تقريرك الأخير. فإن لم تجد واحدة، فقد دوّنت حادثاً وأغفلت المشهد الذي جعله مكلفاً.",
+  "icon": "two_clocks"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What are the two halves of a report?",
+    "ar": "ما نصفا التقرير؟"
+   },
+   {
+    "en": "Which half does everybody write, and why?",
+    "ar": "أي نصف يكتبه الجميع ولماذا؟"
+   },
+   {
+    "en": "Where does prevention live?",
+    "ar": "أين تسكن الوقاية؟"
+   },
+   {
+    "en": "Name two things Eng. Bilal says he CAN do.",
+    "ar": "اذكر أمرين يقول المهندس بلال إنه يستطيع فعلهما."
+   },
+   {
+    "en": "What does he tell the supervisor to count?",
+    "ar": "ماذا يطلب من المشرف أن يعدّه؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Eng. Bilal cannot stop a generator failing but can keep a spare on a shelf. Name one thing at your work that is the same shape.",
+  "ar": "لا يستطيع المهندس بلال منع عطل المولّد لكنه يستطيع إبقاء احتياطي على رف. اذكر أمراً في عملك على الشكل نفسه."
+ },
+ "id": "c2u9a3"
+}
