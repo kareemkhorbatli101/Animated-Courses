@@ -140,6 +140,12 @@ svg.scene, svg.cover-art { width: 100%; height: auto; display: block; }
 .bank .w b { display: block; }
 .bank .w .ar-inline { color: var(--ink2); }
 
+/* The 'Talk about it' panel: a question with no right answer, so it must
+   not look like the questions above it, which have one. */
+.panel.talk { border-left: 4px solid var(--accent); background: var(--accent-soft); }
+.panel.talk p { font-size: 1.1rem; font-weight: 600; margin: 0; }
+.panel.talk .ar { margin-top: 8px; }
+
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .chip { border: 1px solid var(--line); border-radius: 999px;
         padding: 3px 11px; font-size: 14px; background: var(--bg); }
