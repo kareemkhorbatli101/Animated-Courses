@@ -1,0 +1,382 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 6",
+ "number": "Listening 2 · Audio 2",
+ "mode": "inPerson",
+ "title": "A stock check",
+ "titleAr": "جرد المخزون",
+ "setting": "the depot floor · four bays read out against a screen",
+ "settingAr": "أرض المستودع · أربعة ممرات تُقرأ أمام شاشة",
+ "speakers": {
+  "haitham": {
+   "name": "Mr. Haitham",
+   "role": "Logistics Manager",
+   "roleAr": "مدير اللوجستيات",
+   "place": "the depot floor",
+   "placeAr": "أرض المستودع",
+   "backdrop": "shopfloor",
+   "side": "left",
+   "look": "kamau",
+   "color": "#9b7ede",
+   "voice": "en-US-ChristopherNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "rana": {
+   "name": "Rana",
+   "role": "Office Administrator",
+   "roleAr": "مسؤولة المكتب",
+   "place": "the depot floor",
+   "placeAr": "أرض المستودع",
+   "backdrop": "shopfloor",
+   "side": "right",
+   "look": "rana",
+   "color": "#e0a040",
+   "voice": "en-GB-SoniaNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Four bays, and which one does not match",
+    "ar": "أربعة ممرات، وأيها لا يتطابق",
+    "icon": "crate"
+   },
+   {
+    "en": "Two possible explanations for six bags",
+    "ar": "تفسيران محتملان لستة أكياس",
+    "icon": "question"
+   },
+   {
+    "en": "Why one of them is far more likely",
+    "ar": "لماذا أحدهما أرجح بكثير",
+    "icon": "role_card"
+   },
+   {
+    "en": "The difference between a difference and a loss",
+    "ar": "الفرق بين الفرق والخسارة",
+    "icon": "ledger"
+   }
+  ],
+  "teaser": {
+   "en": "Three bays agree and one does not. The last line of the conversation is a definition you will use for the rest of your working life.",
+   "ar": "ثلاثة ممرات تتطابق وواحد لا. والسطر الأخير من الحوار تعريف ستستعمله طوال حياتك العملية."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "stock",
+    "def": "the goods a company is holding",
+    "ar": "مخزون",
+    "arDef": "البضاعة التي تحتفظ بها الشركة",
+    "icon": "crate"
+   },
+   {
+    "term": "a bay",
+    "def": "one numbered area of a depot",
+    "ar": "ممر",
+    "arDef": "منطقة مرقّمة في المستودع",
+    "icon": "shop"
+   },
+   {
+    "term": "a quantity",
+    "def": "how many or how much",
+    "ar": "كمية",
+    "arDef": "كم عدداً أو كم مقداراً",
+    "icon": "log_list"
+   },
+   {
+    "term": "a difference",
+    "def": "a number that does not agree, yet",
+    "ar": "فرق",
+    "arDef": "رقم لا يتطابق، بعد",
+    "icon": "variance"
+   },
+   {
+    "term": "to record",
+    "def": "to write down so it can be found again",
+    "ar": "يسجّل",
+    "arDef": "يكتب ليُعثر عليه لاحقاً",
+    "icon": "ledger"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "haitham",
+   "en": "Bay one. Twelve-millimetre bar, batch H-2219, 240 lengths.",
+   "ar": "الممر الأول: حديد ١٢ ملم، دفعة H-2219، مئتان وأربعون قضيباً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Bay",
+     "icon": "crate",
+     "label": "bay 1 · 12 mm · H-2219 · 240",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "The system says 240 as well.",
+   "ar": "النظام يقول ٢٤٠ أيضاً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "system",
+     "icon": "ledger",
+     "label": "the system agrees",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Good. Bay two. Sixteen millimetre, two batches, 180 lengths.",
+   "ar": "جيد. الممر الثاني: ١٦ ملم، دفعتان، مئة وثمانون قضيباً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "batches",
+     "icon": "steel",
+     "label": "bay 2 · two batches · 180"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "The system says 180.",
+   "ar": "النظام يقول ١٨٠.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "180",
+     "icon": "approve",
+     "label": "agrees again",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Bay three is cement. Four hundred bags, all one batch.",
+   "ar": "الممر الثالث إسمنت: أربعمئة كيس، كلها دفعة واحدة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "cement",
+     "icon": "cement",
+     "label": "bay 3 · 400 bags"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "The system says 406.",
+   "ar": "النظام يقول ٤٠٦.",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "406",
+     "icon": "variance",
+     "label": "406 against 400",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Then the system is wrong, or six bags are somewhere else.",
+   "ar": "إذاً النظام مخطئ، أو ستة أكياس في مكان آخر.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "somewhere",
+     "icon": "question",
+     "label": "two possible explanations",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Which is more likely?",
+   "ar": "أيهما أرجح؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "likely",
+     "icon": "scale_fair",
+     "label": "which is more likely?"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Six bags are somewhere else. The system does not lose things; people move them.",
+   "ar": "ستة أكياس في مكان آخر. النظام لا يفقد الأشياء، بل الناس ينقلونها.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "move",
+     "icon": "role_card",
+     "label": "systems don't move · people do",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Bay four?",
+   "ar": "والممر الرابع؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "four",
+     "icon": "question",
+     "label": "bay four?"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Packing bags. Three hundred, and the system says three hundred.",
+   "ar": "أكياس تعبئة: ثلاثمئة، والنظام يقول ثلاثمئة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "hundred",
+     "icon": "pouch",
+     "label": "bay 4 · 300 · agrees",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "So one item out of four does not match.",
+   "ar": "إذاً صنف واحد من أربعة لا يتطابق.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "match",
+     "icon": "variance",
+     "label": "1 of 4 does not match",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "One out of four, and it is always the one that is sold in small amounts. Write it down as a difference, not as a loss.",
+   "ar": "واحد من أربعة، ودائماً هو الصنف الذي يُباع بكميات صغيرة. سجّليه فرقاً لا خسارة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "that",
+     "icon": "price_gap",
+     "label": "the one THAT is sold in small amounts",
+     "tone": "key"
+    },
+    {
+     "at": "difference",
+     "icon": "ledger",
+     "label": "a difference, not a loss",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "What is the difference between those two words?",
+   "ar": "ما الفرق بين هاتين الكلمتين؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "words",
+     "icon": "question",
+     "label": "difference vs loss?"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "A loss is a thing you have stopped looking for.",
+   "ar": "الخسارة شيء توقفت عن البحث عنه.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "looking",
+     "icon": "write_off",
+     "label": "a loss = you stopped looking",
+     "tone": "key"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A system does not lose things; people move them. Write every mismatch down as a difference, because the moment you call it a loss you have stopped looking.",
+  "ar": "النظام لا يفقد الأشياء، بل الناس ينقلونها. سجّل كل عدم تطابق فرقاً، فلحظة تسميه خسارة تكون قد توقفت عن البحث.",
+  "icon": "ledger"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What is in each of the four bays?",
+    "ar": "ماذا في كل ممر من الممرات الأربعة؟"
+   },
+   {
+    "en": "Which bay does not match, and by how much?",
+    "ar": "أي ممر لا يتطابق، وبكم؟"
+   },
+   {
+    "en": "What are the two possible explanations?",
+    "ar": "ما التفسيران المحتملان؟"
+   },
+   {
+    "en": "Why does Mr. Haitham prefer one of them?",
+    "ar": "لماذا يرجّح السيد هيثم أحدهما؟"
+   },
+   {
+    "en": "What, according to him, is a loss?",
+    "ar": "ما هي الخسارة في رأيه؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The item that did not match is the one sold in small amounts. Why would that be true in almost any depot?",
+  "ar": "الصنف الذي لم يتطابق هو الذي يُباع بكميات صغيرة. لماذا يصحّ هذا في أي مستودع تقريباً؟"
+ },
+ "visual": "set",
+ "id": "c2u6a2"
+}

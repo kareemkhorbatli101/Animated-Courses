@@ -1,0 +1,295 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 6",
+ "number": "Listening 4 · Audio 4",
+ "mode": "inPerson",
+ "title": "Nine times bar, once sixteen",
+ "titleAr": "تسع مرات حديد، ومرة واحدة ستة عشر",
+ "setting": "head office · an investigation that took three papers and a pencil",
+ "settingAr": "الإدارة العامة · تحقيق استغرق ثلاث أوراق وقلماً",
+ "speakers": {
+  "tarek": {
+   "name": "Mr. Tarek",
+   "role": "General Manager, Al-Hasan Holding Group",
+   "roleAr": "المدير العام، مجموعة الحسن القابضة",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "practice_office",
+   "side": "left",
+   "look": "tarek",
+   "color": "#2bb3a3",
+   "voice": "en-GB-RyanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "bilal": {
+   "name": "Eng. Bilal",
+   "role": "Production, Khalifa factory",
+   "roleAr": "الإنتاج، معمل خليفة",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "practice_office",
+   "side": "right",
+   "look": "bilal",
+   "color": "#7fb069",
+   "voice": "en-US-EricNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "The three papers Eng. Bilal read",
+    "ar": "الأوراق الثلاث التي قرأها المهندس بلال",
+    "icon": "three_docs"
+   },
+   {
+    "en": "How many times each word appears",
+    "ar": "كم مرة ترد كل كلمة",
+    "icon": "log_list"
+   },
+   {
+    "en": "Why the picker is not blamed",
+    "ar": "لماذا لا يُلام المجهّز",
+    "icon": "no_name"
+   },
+   {
+    "en": "The rule that comes out of it",
+    "ar": "القاعدة التي تخرج من ذلك",
+    "icon": "block_rule"
+   }
+  ],
+  "teaser": {
+   "en": "Nobody lied and nobody was lazy. A word appeared nine times and a number appeared once, and that was enough to send the wrong steel to a building site.",
+   "ar": "لم يكذب أحد ولم يتكاسل أحد. كلمة وردت تسع مرات ورقم ورد مرة، وكفى ذلك لإرسال الحديد الخطأ إلى ورشة بناء."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a picking slip",
+    "def": "the paper that tells the store man what to collect",
+    "ar": "قسيمة تجهيز",
+    "arDef": "الورقة التي تخبر أمين المستودع بما يجمعه",
+    "icon": "log_list"
+   },
+   {
+    "term": "a specification",
+    "def": "the exact description of what we want",
+    "ar": "مواصفة",
+    "arDef": "الوصف الدقيق لما نريده",
+    "icon": "match_docs"
+   },
+   {
+    "term": "to appear",
+    "def": "to be found written there",
+    "ar": "يرد",
+    "arDef": "يوجد مكتوباً هناك",
+    "icon": "ref_line"
+   },
+   {
+    "term": "a noun",
+    "def": "the word that names the thing",
+    "ar": "الاسم",
+    "arDef": "الكلمة التي تسمّي الشيء",
+    "icon": "suffix_tag"
+   },
+   {
+    "term": "a rule",
+    "def": "something everybody must follow",
+    "ar": "قاعدة",
+    "arDef": "أمر يجب أن يتبعه الجميع",
+    "icon": "block_rule"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "tarek",
+   "en": "How did 80 lengths of the wrong size leave the depot?",
+   "ar": "كيف غادر ثمانون قضيباً من القياس الخطأ المستودع؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "wrong",
+     "icon": "variance",
+     "label": "80 lengths, wrong size",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "I read three papers. The order, the note and the picking slip.",
+   "ar": "قرأت ثلاث أوراق: الطلبية وإشعار التسليم وقسيمة التجهيز.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "three",
+     "icon": "three_docs",
+     "label": "order · note · picking slip",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "And?",
+   "ar": "و؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "And",
+     "icon": "question",
+     "label": "and?"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "The word bar appears nine times across the three.",
+   "ar": "كلمة «حديد تسليح» ترد تسع مرات في الثلاث.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "nine",
+     "icon": "log_list",
+     "label": "“bar” × 9",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "And the sixteen?",
+   "ar": "والستة عشر؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "sixteen",
+     "icon": "steel",
+     "label": "and the size?"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "Once. On the order, and nowhere else.",
+   "ar": "مرة واحدة. على الطلبية، ولا مكان آخر.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Once",
+     "icon": "flag_alert",
+     "label": "“16” × 1",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "So the picker was never told.",
+   "ar": "إذاً المجهّز لم يُخبَر أبداً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "told",
+     "icon": "no_name",
+     "label": "he was never told",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "bilal",
+   "en": "He was told bar. He picked bar. He picked the nearest pallet, which is what anybody does.",
+   "ar": "قيل له حديد تسليح، فجهّز حديد تسليح. أخذ أقرب منصة، وهذا ما يفعله أي أحد.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "which",
+     "icon": "role_card",
+     "label": "the nearest pallet, WHICH is what anybody does",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Then write the rule about the noun. No paper says bar again.",
+   "ar": "إذاً اكتب القاعدة عن الاسم. لا ورقة تقول «حديد تسليح» بعد اليوم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "rule",
+     "icon": "block_rule",
+     "label": "the rule about the noun",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "If the size appears once on the first paper and never again, the size will not arrive. Make the noun carry the specification on every paper it travels on.",
+  "ar": "إن ورد القياس مرة على الورقة الأولى ولم يرد بعدها، فالقياس لن يصل. اجعل الاسم يحمل المواصفة على كل ورقة يسافر عليها.",
+  "icon": "suffix_tag"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Which three papers did Eng. Bilal read?",
+    "ar": "ما الأوراق الثلاث التي قرأها المهندس بلال؟"
+   },
+   {
+    "en": "How many times does the word bar appear?",
+    "ar": "كم مرة ترد كلمة «حديد تسليح»؟"
+   },
+   {
+    "en": "Where does the number sixteen appear?",
+    "ar": "أين يرد الرقم ستة عشر؟"
+   },
+   {
+    "en": "Why did the picker take the nearest pallet?",
+    "ar": "لماذا أخذ المجهّز أقرب منصة؟"
+   },
+   {
+    "en": "What does Mr. Tarek ask Eng. Bilal to write?",
+    "ar": "ماذا يطلب السيد طارق من المهندس بلال أن يكتب؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Eng. Bilal found the cause by counting words on three papers. What could you find in your own job by counting words that way?",
+  "ar": "وجد المهندس بلال السبب بعدّ الكلمات في ثلاث أوراق. ماذا يمكن أن تجد في عملك بالطريقة نفسها؟"
+ },
+ "visual": "set",
+ "id": "c2u6a4"
+}

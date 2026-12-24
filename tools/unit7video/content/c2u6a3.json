@@ -1,0 +1,234 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "unit": "Companion · Unit 6",
+ "number": "Listening 3 · Audio 3",
+ "narrator": {
+  "voice": "en-US-MichelleNeural",
+  "rate": "+0%",
+  "look": "chen"
+ },
+ "title": "The two claims",
+ "titleAr": "المطالبتان",
+ "setting": "the depot office · two letters, and the one difference between them",
+ "settingAr": "مكتب المستودع · رسالتان، والفرق الوحيد بينهما",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What the first claim says about the steel",
+    "ar": "ماذا تقول المطالبة الأولى عن الحديد",
+    "icon": "invoice_bad"
+   },
+   {
+    "en": "The four things the second one names",
+    "ar": "الأمور الأربعة التي تسمّيها الثانية",
+    "icon": "match_docs"
+   },
+   {
+    "en": "The test Ms. Dana applies",
+    "ar": "الاختبار الذي تطبقه السيدة دانا",
+    "icon": "inspect"
+   },
+   {
+    "en": "How long each one took to settle",
+    "ar": "كم استغرقت تسوية كل منهما",
+    "icon": "clock_late"
+   }
+  ],
+  "teaser": {
+   "en": "Both claims were honest and both were about the same delivery. One took two months and the other took a week.",
+   "ar": "كلتا المطالبتين صادقة وكلتاهما عن التسليمة نفسها. استغرقت إحداهما شهرين والأخرى أسبوعاً."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a claim",
+    "def": "a written demand for what is missing or wrong",
+    "ar": "مطالبة",
+    "arDef": "طلب خطي بما ينقص أو بما هو خاطئ",
+    "icon": "credit_note"
+   },
+   {
+    "term": "damaged",
+    "def": "broken, bent or torn",
+    "ar": "تالف",
+    "arDef": "مكسور أو مثني أو ممزق",
+    "icon": "invoice_bad"
+   },
+   {
+    "term": "to check",
+    "def": "to look and find out whether it is true",
+    "ar": "يتحقق",
+    "arDef": "ينظر ليعرف هل هو صحيح",
+    "icon": "inspect"
+   },
+   {
+    "term": "to settle",
+    "def": "to agree and finish",
+    "ar": "يسوّي",
+    "arDef": "يتفق وينهي",
+    "icon": "handshake"
+   },
+   {
+    "term": "to argue",
+    "def": "to disagree in writing or in talk",
+    "ar": "يجادل",
+    "arDef": "يختلف كتابةً أو كلاماً",
+    "icon": "price_gap"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "Two letters on the desk",
+   "chapterAr": "رسالتان على المكتب",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "Read them both. Do not ask me which one was paid.",
+     "ar": "اقرأهما كلتيهما. ولا تسألني أيهما دُفعت.",
+     "cues": [
+      {
+       "at": "both",
+       "icon": "two_docs",
+       "label": "two claims, one desk",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What each one says",
+   "chapterAr": "ماذا تقول كل منهما",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "One of them says some of the steel was damaged.",
+     "ar": "إحداهما تقول إن بعض الحديد كان تالفاً.",
+     "cues": [
+      {
+       "at": "damaged",
+       "icon": "invoice_bad",
+       "label": "“some of the steel”",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "en": "The other names the size, the pallet, the batch and the count.",
+     "ar": "والأخرى تسمّي القياس والمنصة والدفعة والعدد.",
+     "cues": [
+      {
+       "at": "names",
+       "icon": "match_docs",
+       "label": "size · pallet · batch · count",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The only question that matters",
+   "chapterAr": "السؤال الوحيد المهم",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "Now tell me which one a supplier can check.",
+     "ar": "والآن قل لي أيهما يستطيع المورّد التحقق منها.",
+     "cues": [
+      {
+       "at": "check",
+       "icon": "inspect",
+       "label": "which one can be checked?",
+       "tone": "key"
+      }
+     ]
+    },
+    {
+     "en": "That is the whole lesson, and it took you one minute.",
+     "ar": "هذا هو الدرس كله، وقد استغرق منك دقيقة واحدة.",
+     "cues": [
+      {
+       "at": "lesson",
+       "icon": "approve",
+       "label": "one minute"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What it cost",
+   "chapterAr": "ما كلفته",
+   "scene": "plant",
+   "lines": [
+    {
+     "en": "The first claim was argued about for two months. The second was paid in a week.",
+     "ar": "المطالبة الأولى جرى الجدال حولها شهرين. والثانية دُفعت في أسبوع.",
+     "cues": [
+      {
+       "at": "months",
+       "icon": "clock_late",
+       "label": "2 months vs 1 week",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A claim is not strong because it is angry. It is strong because the person reading it can go and check every number in it without telephoning you.",
+  "ar": "المطالبة ليست قوية لأنها غاضبة، بل لأن قارئها يستطيع التحقق من كل رقم فيها دون أن يتصل بك.",
+  "icon": "match_docs"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What does the first claim say?",
+    "ar": "ماذا تقول المطالبة الأولى؟"
+   },
+   {
+    "en": "What four things does the second one name?",
+    "ar": "ما الأمور الأربعة التي تسمّيها الثانية؟"
+   },
+   {
+    "en": "What question does Ms. Dana ask the clerk?",
+    "ar": "ما السؤال الذي تطرحه السيدة دانا على الموظف؟"
+   },
+   {
+    "en": "How long did each claim take?",
+    "ar": "كم استغرقت كل مطالبة؟"
+   },
+   {
+    "en": "Why can a supplier not check the first one?",
+    "ar": "لماذا لا يستطيع المورّد التحقق من الأولى؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Ms. Dana does not say which claim was right. Why does she think that is not the interesting question?",
+  "ar": "لا تقول السيدة دانا أي المطالبتين كانت محقة. لماذا ترى أن هذا ليس السؤال المهم؟"
+ },
+ "id": "c2u6a3"
+}

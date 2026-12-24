@@ -1,0 +1,376 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 6",
+ "number": "Vocabulary practice",
+ "title": "Goods, counts and claims",
+ "titleAr": "البضاعة والعدّ والمطالبات",
+ "setting": "Lesson 1 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الأول من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Delivery notes, batches and specifications",
+    "ar": "إشعارات التسليم والدفعات والمواصفات",
+    "icon": "invoice"
+   },
+   {
+    "en": "Shortage, damage and rejection — three different letters",
+    "ar": "النقص والتلف والرفض: ثلاث رسائل مختلفة",
+    "icon": "variance"
+   },
+   {
+    "en": "Difference and loss, and why the word matters",
+    "ar": "الفرق والخسارة ولماذا تهم الكلمة",
+    "icon": "ledger"
+   },
+   {
+    "en": "What makes a claim get paid in a week",
+    "ar": "ما يجعل المطالبة تُدفع في أسبوع",
+    "icon": "match_docs"
+   }
+  ],
+  "teaser": {
+   "en": "Every word in this lesson is something you write on a paper at a gate, with a driver waiting and an engine running.",
+   "ar": "كل كلمة في هذه الحصة شيء تكتبه على ورقة عند بوابة، وسائق ينتظر ومحرك يدور."
+  }
+ },
+ "vocab": {
+  "headline": "Eight words you will practise",
+  "headlineAr": "ثماني كلمات ستتدرّب عليها",
+  "items": [
+   {
+    "term": "a delivery note",
+    "def": "the paper the driver brings, and wants signed",
+    "ar": "إشعار تسليم",
+    "arDef": "الورقة التي يحضرها السائق ويريد توقيعها",
+    "icon": "invoice"
+   },
+   {
+    "term": "a batch",
+    "def": "all the goods made at one time, with one number",
+    "ar": "دفعة",
+    "arDef": "كل البضاعة المصنوعة في وقت واحد برقم واحد",
+    "icon": "suffix_tag"
+   },
+   {
+    "term": "a specification",
+    "def": "the exact description of what we want",
+    "ar": "مواصفة",
+    "arDef": "الوصف الدقيق لما نريده",
+    "icon": "match_docs"
+   },
+   {
+    "term": "a shortage",
+    "def": "fewer goods than the paper says",
+    "ar": "نقص",
+    "arDef": "بضاعة أقل مما تقوله الورقة",
+    "icon": "variance"
+   },
+   {
+    "term": "damaged",
+    "def": "broken, bent or torn",
+    "ar": "تالف",
+    "arDef": "مكسور أو مثني أو ممزق",
+    "icon": "invoice_bad"
+   },
+   {
+    "term": "to reject",
+    "def": "to refuse goods and send them back",
+    "ar": "يرفض",
+    "arDef": "يرفض البضاعة ويعيدها",
+    "icon": "hold_back"
+   },
+   {
+    "term": "a claim",
+    "def": "a written demand for what is missing or wrong",
+    "ar": "مطالبة",
+    "arDef": "طلب خطي بما ينقص أو بما هو خاطئ",
+    "icon": "credit_note"
+   },
+   {
+    "term": "stock",
+    "def": "the goods a company is holding",
+    "ar": "مخزون",
+    "arDef": "البضاعة التي تحتفظ بها الشركة",
+    "icon": "crate"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "A DELIVERY NOTE is the paper the driver brings, and wants signed. Your signature is the whole point of his visit.",
+    "ar": "إشعار التسليم ورقة يحضرها السائق ويريد توقيعها، وتوقيعك هو غاية زيارته كلها.",
+    "icon": "invoice",
+    "note": "sign it and the count becomes agreed",
+    "noteAr": "وقّعه فيصبح العدد متفقاً عليه"
+   },
+   "q": "What does your signature on a delivery note mean?",
+   "qAr": "ماذا يعني توقيعك على إشعار التسليم؟",
+   "options": [
+    "that the lorry arrived",
+    "that you agree the count written on it"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "You are agreeing the number, which is why the number must be yours.",
+   "whyAr": "أنت توافق على الرقم، ولهذا يجب أن يكون الرقم رقمك أنت.",
+   "icon": "handwritten",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A BATCH is all the goods made at one time, with one number. It is the only thing that truly identifies steel.",
+    "ar": "الدفعة كل البضاعة المصنوعة في وقت واحد برقم واحد، وهي الشيء الوحيد الذي يعرّف الحديد حقاً.",
+    "icon": "suffix_tag",
+    "note": "H-2219 and H-2220 look identical and are not",
+    "noteAr": "H-2219 و H-2220 تبدوان متطابقتين وليستا كذلك"
+   },
+   "q": "Two pallets of bar look the same. How do you tell them apart?",
+   "qAr": "منصتا حديد تبدوان متطابقتين. كيف تميّزهما؟",
+   "options": [
+    "by looking carefully",
+    "by the batch number on the label"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Steel does not announce its size. The label does.",
+   "whyAr": "الحديد لا يعلن قياسه، بل البطاقة.",
+   "icon": "steel",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A SPECIFICATION is the exact description of what we want. A noun alone is not a specification.",
+    "ar": "المواصفة هي الوصف الدقيق لما نريد، والاسم وحده ليس مواصفة.",
+    "icon": "match_docs",
+    "note": "bar → 16-millimetre bar, batch H-2220",
+    "noteAr": "حديد ← حديد ١٦ ملم، دفعة H-2220"
+   },
+   "q": "Which of these is a specification?",
+   "qAr": "أي من هذه مواصفة؟",
+   "options": [
+    "steel bar",
+    "16-millimetre bar, batch H-2220"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A size and a batch. The first one describes half a depot.",
+   "whyAr": "قياس ودفعة. أما الأولى فتصف نصف المستودع.",
+   "icon": "steel",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A SHORTAGE is fewer goods than the paper says. DAMAGED is broken, bent or torn. They are different claims.",
+    "ar": "النقص بضاعة أقل مما تقوله الورقة، والتالف هو المكسور أو المثني أو الممزق، وهما مطالبتان مختلفتان.",
+    "icon": "variance",
+    "note": "38 instead of 40 → shortage · bent bar → damaged",
+    "noteAr": "٣٨ بدل ٤٠ ← نقص · حديد مثني ← تالف"
+   },
+   "q": "Forty were ordered and thirty-eight arrived, all in good condition. That is…",
+   "qAr": "طُلب أربعون ووصل ثمانية وثلاثون، كلها سليمة. هذا…",
+   "options": [
+    "damage",
+    "a shortage"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A shortage. Nothing is broken; two are simply not there.",
+   "whyAr": "نقص. لا شيء مكسور، بل اثنان غير موجودين ببساطة.",
+   "icon": "variance",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To REJECT is to refuse goods and send them back. It is not the same as making a claim.",
+    "ar": "to reject أن ترفض البضاعة وتعيدها، وليس هذا كتقديم مطالبة.",
+    "icon": "hold_back",
+    "note": "reject at the gate · claim afterwards",
+    "noteAr": "الرفض عند البوابة · والمطالبة بعد ذلك"
+   },
+   "q": "Wrong size, and the lorry is still at the gate. The strongest action is…",
+   "qAr": "القياس خطأ والشاحنة ما زالت عند البوابة. أقوى إجراء هو…",
+   "options": [
+    "sign it and claim later",
+    "reject it now"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Once you sign and unload, you are arguing. While the lorry is there, you are deciding.",
+   "whyAr": "ما إن توقّع وتفرّغ حتى تصير تجادل. وما دامت الشاحنة هناك فأنت تقرر.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A DIFFERENCE is a number that does not agree, yet. A LOSS is a thing you have stopped looking for.",
+    "ar": "الفرق رقم لا يتطابق بعد، والخسارة شيء توقفت عن البحث عنه.",
+    "icon": "ledger",
+    "note": "six bags: a difference on Monday, a loss in June",
+    "noteAr": "ستة أكياس: فرق يوم الاثنين، وخسارة في حزيران"
+   },
+   "q": "Six bags of cement are unaccounted for today. Record it as…",
+   "qAr": "ستة أكياس إسمنت غير محسوبة اليوم. سجّلها…",
+   "options": [
+    "a loss",
+    "a difference"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A difference. Calling it a loss closes the search.",
+   "whyAr": "فرقاً. فتسميتها خسارة تغلق البحث.",
+   "icon": "variance",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To INSPECT is to look at carefully and officially. To RECORD is to write down so it can be found again.",
+    "ar": "to inspect الفحص الدقيق الرسمي، و to record الكتابة ليُعثر على الأمر لاحقاً.",
+    "icon": "inspect",
+    "note": "an inspection nobody recorded did not happen",
+    "noteAr": "تفتيش لم يسجّله أحد لم يحدث"
+   },
+   "q": "You counted carefully but wrote nothing. In three weeks you have…",
+   "qAr": "عددت بدقة ولم تكتب شيئاً. بعد ثلاثة أسابيع لديك…",
+   "options": [
+    "a strong claim",
+    "a memory"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A memory, against a paper. The paper wins.",
+   "whyAr": "ذكرى في مواجهة ورقة. والورقة تفوز.",
+   "icon": "ledger",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "STOCK is the goods a company is holding. A QUANTITY is how many or how much.",
+    "ar": "المخزون هو البضاعة التي تحتفظ بها الشركة، والكمية هي كم عدداً أو كم مقداراً.",
+    "icon": "crate",
+    "note": "stock on the floor · quantity on the screen",
+    "noteAr": "المخزون على الأرض · والكمية على الشاشة"
+   },
+   "q": "The screen says 406 and the floor says 400. Which is the stock?",
+   "qAr": "الشاشة تقول ٤٠٦ والأرض تقول ٤٠٠. أيهما المخزون؟",
+   "options": [
+    "406, because the system knows",
+    "400, because that is what is there"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Stock is what you can touch. The other number is a claim about it.",
+   "whyAr": "المخزون ما تستطيع لمسه. أما الرقم الآخر فادعاء عنه.",
+   "icon": "ledger",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the claim itself. A CLAIM is a written demand for what is missing or wrong.",
+    "ar": "والآن المطالبة نفسها: طلب خطي بما ينقص أو بما هو خاطئ.",
+    "icon": "credit_note",
+    "note": "the size, the pallet, the batch, the count, the signature",
+    "noteAr": "القياس والمنصة والدفعة والعدد والتوقيع"
+   },
+   "q": "Which claim gets paid faster?",
+   "qAr": "أي مطالبة تُدفع أسرع؟",
+   "options": [
+    "Some of the steel was damaged.",
+    "The 16-millimetre bar on pallets 3 and 4, batch H-2220: 38 received against 40 ordered."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Five facts a supplier can check without telephoning you.",
+   "whyAr": "خمس حقائق يستطيع المورّد التحقق منها دون أن يتصل بك.",
+   "icon": "match_docs",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "How long did the vague claim take to settle?",
+   "qAr": "كم استغرقت تسوية المطالبة الغامضة؟",
+   "options": [
+    "one week",
+    "two months"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Two months of argument, against one week for the precise one.",
+   "whyAr": "شهران من الجدال، مقابل أسبوع للمطالبة الدقيقة.",
+   "icon": "clock_late",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A PICKING SLIP tells the store man what to collect. If the size is not on it, the size will not arrive.",
+    "ar": "قسيمة التجهيز تخبر أمين المستودع بما يجمعه. وإن لم يكن القياس عليها فلن يصل القياس.",
+    "icon": "log_list",
+    "note": "order → picking slip → delivery note: the size must be on all three",
+    "noteAr": "طلبية ← قسيمة تجهيز ← إشعار تسليم: القياس على الثلاث"
+   },
+   "q": "The size is on the order only. What will the picker take?",
+   "qAr": "القياس على الطلبية وحدها. ماذا سيأخذ المجهّز؟",
+   "options": [
+    "the right pallet",
+    "the nearest pallet"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The nearest, which is what anybody does when nobody told him otherwise.",
+   "whyAr": "الأقرب، وهو ما يفعله أي أحد حين لا يخبره أحد بغير ذلك.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One rule to take away: make the noun carry the specification.",
+    "ar": "قاعدة واحدة تأخذها معك: اجعل الاسم يحمل المواصفة.",
+    "icon": "suffix_tag",
+    "note": "never write bar · always write 16 mm bar, batch H-2220",
+    "noteAr": "لا تكتب «حديد» أبداً · اكتب دائماً حديد ١٦ ملم، دفعة H-2220"
+   },
+   "q": "Where should the specification appear?",
+   "qAr": "أين ينبغي أن تظهر المواصفة؟",
+   "options": [
+    "on the order, because that is where it is decided",
+    "on every paper the goods travel on"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Nine times bar and once sixteen is how 80 wrong lengths leave a depot.",
+   "whyAr": "تسع مرات «حديد» ومرة «ستة عشر» هي كيف يغادر ثمانون قضيباً خاطئاً مستودعاً.",
+   "icon": "three_docs",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Never write a bare noun on a paper that goods travel on. Size, batch, pallet and count, on every sheet, and your claims get paid in a week instead of two months.",
+  "ar": "لا تكتب اسماً مجرداً أبداً على ورقة تسافر عليها البضاعة. القياس والدفعة والمنصة والعدد على كل ورقة، فتُدفع مطالباتك في أسبوع بدل شهرين.",
+  "icon": "suffix_tag"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Find a delivery note signed at your depot last week. Count how many times the bare noun appears on it, and how many times the specification does.",
+  "ar": "جد إشعار تسليم وُقّع في مستودعك الأسبوع الماضي. عُدّ كم مرة يرد فيه الاسم المجرد وكم مرة ترد المواصفة."
+ },
+ "id": "c2u6vocab"
+}

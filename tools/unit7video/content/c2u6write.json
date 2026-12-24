@@ -1,0 +1,338 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 6",
+ "number": "Writing",
+ "title": "Building a claim for a shortage",
+ "titleAr": "بناء مطالبة بنقص",
+ "setting": "Lesson 6 of the unit · the model claim assembled one paragraph at a time",
+ "settingAr": "الدرس السادس من الوحدة · بناء المطالبة النموذجية فقرة فقرة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "How to name the paper and the order together",
+    "ar": "كيف تسمّي الورقة والطلبية معاً",
+    "icon": "two_docs"
+   },
+   {
+    "en": "Identifying the item so it can be walked to",
+    "ar": "تعريف الصنف بحيث يمكن المشي إليه",
+    "icon": "suffix_tag"
+   },
+   {
+    "en": "The sentence about who counted and signed",
+    "ar": "الجملة عمّن عدّ ووقّع",
+    "icon": "handwritten"
+   },
+   {
+    "en": "Why you offer two remedies, not one",
+    "ar": "لماذا تعرض حلّين لا حلاً واحداً",
+    "icon": "split"
+   }
+  ],
+  "teaser": {
+   "en": "This is the claim Ms. Dana said was paid in a week. Here is every sentence of it, and why each one is there.",
+   "ar": "هذه هي المطالبة التي قالت السيدة دانا إنها دُفعت في أسبوع. وإليك كل جملة فيها ولماذا هي هناك."
+  }
+ },
+ "vocab": {
+  "headline": "Five words for writing",
+  "headlineAr": "خمس كلمات للكتابة",
+  "items": [
+   {
+    "term": "to claim for",
+    "def": "to demand payment or replacement for",
+    "ar": "يطالب بـ",
+    "arDef": "يطلب دفعاً أو استبدالاً عن",
+    "icon": "credit_note"
+   },
+   {
+    "term": "a remedy",
+    "def": "what you want done about it",
+    "ar": "حل",
+    "arDef": "ما تريد فعله بشأنه",
+    "icon": "approve"
+   },
+   {
+    "term": "to credit",
+    "def": "to put money back on the account",
+    "ar": "يقيّد لصالح",
+    "arDef": "يعيد المال إلى الحساب",
+    "icon": "credit_note"
+   },
+   {
+    "term": "to receive",
+    "def": "to take delivery of",
+    "ar": "يستلم",
+    "arDef": "يتسلّم البضاعة",
+    "icon": "crate"
+   },
+   {
+    "term": "against",
+    "def": "matched to, in the sense of under",
+    "ar": "مقابل",
+    "arDef": "مقابلاً لـ، بمعنى بموجب",
+    "icon": "match_docs"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "A claim is a demand, not a complaint. Open by naming what you are claiming for and on which paper.",
+    "ar": "المطالبة طلب لا شكوى. افتتح بتسمية ما تطالب به وعلى أي ورقة.",
+    "icon": "credit_note",
+    "note": "We are claiming for a shortage on delivery note DN-7730.",
+    "noteAr": "نطالب بنقص على إشعار التسليم DN-7730."
+   },
+   "q": "Which opening is right?",
+   "qAr": "أي افتتاح صحيح؟",
+   "options": [
+    "We were disappointed with your last delivery.",
+    "We are claiming for a shortage on delivery note DN-7730."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Name the claim and the document. Disappointment is not a claim.",
+   "whyAr": "سمِّ المطالبة والوثيقة. أما خيبة الأمل فليست مطالبة.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Attach the note to the order with a relative clause.",
+    "ar": "اربط الإشعار بالطلبية بجملة موصولة.",
+    "icon": "match_docs",
+    "note": "DN-7730, which reached our depot on 14 May against order AL-2291",
+    "noteAr": "DN-7730 الذي وصل مستودعنا في ١٤ أيار مقابل الطلبية AL-2291"
+   },
+   "q": "Which version lets the supplier find both papers?",
+   "qAr": "أي صيغة تمكّن المورّد من إيجاد الورقتين؟",
+   "options": [
+    "note DN-7730, which reached our depot on 14 May against order AL-2291",
+    "your delivery note from last month"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Two references and a date. He can pull both files before he reads paragraph two.",
+   "whyAr": "مرجعان وتاريخ. يستطيع سحب الملفين قبل أن يقرأ الفقرة الثانية.",
+   "icon": "two_docs",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 2 identifies the item. Size, pallet, batch — one clause each.",
+    "ar": "الفقرة الثانية تعرّف الصنف: القياس والمنصة والدفعة، جملة لكل منها.",
+    "icon": "steel",
+    "note": "the 16-millimetre bar which came on pallets 3 and 4, batch H-2220",
+    "noteAr": "حديد ١٦ ملم الذي جاء على المنصتين ٣ و٤، دفعة H-2220"
+   },
+   "q": "Which identifies the item?",
+   "qAr": "أيها يعرّف الصنف؟",
+   "options": [
+    "some of the bar",
+    "the 16-millimetre bar which came on pallets 3 and 4, batch H-2220"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "He can walk to pallet 3 and read the label. That is the test.",
+   "whyAr": "يستطيع المشي إلى المنصة ٣ وقراءة البطاقة. هذا هو الاختبار.",
+   "icon": "suffix_tag",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Then the two numbers, in two short sentences.",
+    "ar": "ثم الرقمان في جملتين قصيرتين.",
+    "icon": "variance",
+    "note": "Forty lengths were ordered. Thirty-eight were received.",
+    "noteAr": "طُلب أربعون قضيباً. واستُلم ثمانية وثلاثون."
+   },
+   "q": "Which is clearer?",
+   "qAr": "أيهما أوضح؟",
+   "options": [
+    "There is a difference of two lengths between what we ordered and what came.",
+    "Forty lengths were ordered. Thirty-eight were received."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Two short sentences, and the reader does the subtraction himself.",
+   "whyAr": "جملتان قصيرتان، والقارئ يطرح بنفسه.",
+   "icon": "ledger",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which voice do those two sentences use?",
+   "qAr": "أي صيغة تستخدمها هاتان الجملتان؟",
+   "options": [
+    "the active",
+    "the passive"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Were ordered, were received. Nobody needs naming — Unit 5's lesson, used here.",
+   "whyAr": "were ordered و were received. لا حاجة لتسمية أحد — درس الوحدة الخامسة مستعملاً هنا.",
+   "icon": "no_name",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the strongest sentence in the letter: who counted, and who signed.",
+    "ar": "والآن أقوى جملة في الرسالة: من عدّ ومن وقّع.",
+    "icon": "handwritten",
+    "note": "counted at the gate, by the person who signed",
+    "noteAr": "عُدّت عند البوابة، ممن وقّع"
+   },
+   "q": "Why does it matter that the counter and the signer are the same person?",
+   "qAr": "لماذا يهم أن يكون العادّ والموقّع الشخص نفسه؟",
+   "options": [
+    "Because it saves time.",
+    "Because then nobody can say the count was somebody else's word."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "One person saw it and signed it. There is no gap to argue in.",
+   "whyAr": "شخص واحد رآه ووقّعه، فلا فجوة للجدال فيها.",
+   "icon": "shield",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Add the driver. Which is right?",
+   "qAr": "أضف السائق. أيها صحيح؟",
+   "options": [
+    "Your driver, which counted with us, signed the note at 38.",
+    "Your driver, who counted with us, signed the note at 38."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A person takes WHO, and the commas are right because there is one driver.",
+   "whyAr": "الشخص يأخذ who، والفاصلتان صحيحتان لأن السائق واحد.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 3 is the remedy, and you offer two.",
+    "ar": "الفقرة الثالثة هي الحل، وتعرض اثنين.",
+    "icon": "split",
+    "note": "send the two missing lengths · or credit us for two",
+    "noteAr": "أرسلوا القضيبين الناقصين · أو قيّدوا لنا قيمتهما"
+   },
+   "q": "Why offer two remedies?",
+   "qAr": "لماذا تعرض حلّين؟",
+   "options": [
+    "To seem reasonable.",
+    "Because either one closes the file, and he will choose the easier."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A claim with one demand invites a negotiation. A claim with two invites a decision.",
+   "whyAr": "المطالبة بطلب واحد تدعو إلى تفاوض، وبطلبين تدعو إلى قرار.",
+   "icon": "handshake",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Attach the remedy to a date. Which?",
+   "qAr": "اربط الحل بتاريخ. أيهما؟",
+   "options": [
+    "with your next delivery, which we expect on 28 May",
+    "as soon as you can"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "A named delivery he already has in his diary.",
+   "whyAr": "تسليمة محددة موجودة في مفكرته أصلاً.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Never mix a shortage with damage. Two claims, two letters.",
+    "ar": "لا تخلط النقص بالتلف أبداً: مطالبتان ورسالتان.",
+    "icon": "split",
+    "note": "38 instead of 40 is a shortage · a bent bar is damage",
+    "noteAr": "٣٨ بدل ٤٠ نقص · والحديد المثني تلف"
+   },
+   "q": "Two lengths short and one bent. How many letters?",
+   "qAr": "قضيبان ناقصان وواحد مثني. كم رسالة؟",
+   "options": [
+    "one, to save time",
+    "two, because they are settled differently"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A shortage is counted; damage is inspected. Mixing them delays both.",
+   "whyAr": "النقص يُعدّ والتلف يُفحص، وخلطهما يؤخر كليهما.",
+   "icon": "two_docs",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Find the mistake: “the pallets where say H-2220”",
+   "qAr": "جد الخطأ: «the pallets where say H-2220»",
+   "options": [
+    "the pallets that say H-2220",
+    "the pallets who say H-2220"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "WHERE is only for places, and pallets are things.",
+   "whyAr": "where للأماكن فقط، والمنصات أشياء.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six checks before you send.",
+    "ar": "ست مراجعات قبل الإرسال.",
+    "icon": "approve",
+    "note": "the note number · the order number · size and batch · both counts · who signed · the remedy and its date",
+    "noteAr": "رقم الإشعار · رقم الطلبية · القياس والدفعة · العددان · من وقّع · الحل وتاريخه"
+   },
+   "q": "Which check does the printed lesson NOT ask for?",
+   "qAr": "أي مراجعة لا يطلبها الدرس المطبوع؟",
+   "options": [
+    "I named the batch.",
+    "I said who counted and signed.",
+    "I said how long we have been a customer."
+   ],
+   "answer": 2,
+   "pause": 5,
+   "why": "Loyalty is not evidence. Numbers are.",
+   "whyAr": "الولاء ليس دليلاً، بل الأرقام.",
+   "icon": "shield",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Reference, item, two numbers, the person who counted, and two ways to close it. Five parts, under a hundred words, paid in a week.",
+  "ar": "مرجع وصنف ورقمان ومن عدّ وطريقتان لإغلاقها. خمسة أجزاء في أقل من مئة كلمة، تُدفع في أسبوع.",
+  "icon": "match_docs"
+ },
+ "discussion": {
+  "headline": "Now write it",
+  "headlineAr": "اكتبها الآن",
+  "en": "Write the claim for the last shortage at your depot. Then ask one question of it: could the supplier check every number without telephoning you?",
+  "ar": "اكتب مطالبة آخر نقص في مستودعك. ثم اسألها سؤالاً واحداً: هل يستطيع المورّد التحقق من كل رقم دون أن يتصل بك؟"
+ },
+ "id": "c2u6write"
+}

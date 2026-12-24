@@ -1,0 +1,433 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 6",
+ "number": "Listening 1 · Audio 1",
+ "mode": "inPerson",
+ "title": "Which steel, exactly?",
+ "titleAr": "أي حديد بالضبط؟",
+ "setting": "the depot gate outside Damascus · a signature, and what has to happen before it",
+ "settingAr": "بوابة المستودع قرب دمشق · توقيع، وما يجب أن يسبقه",
+ "speakers": {
+  "dana": {
+   "name": "Ms. Dana",
+   "role": "Goods In, the depot",
+   "roleAr": "استلام البضائع، المستودع",
+   "place": "the depot gate",
+   "placeAr": "بوابة المستودع",
+   "backdrop": "shopfloor",
+   "side": "left",
+   "look": "chen",
+   "color": "#58b8c8",
+   "voice": "en-US-MichelleNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "driver": {
+   "name": "The driver",
+   "role": "Delivering for the supplier",
+   "roleAr": "يوصّل للمورّد",
+   "place": "the depot gate",
+   "placeAr": "بوابة المستودع",
+   "backdrop": "shopfloor",
+   "side": "right",
+   "look": "mansour",
+   "color": "#9a7b52",
+   "voice": "en-US-RogerNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What the delivery note says, and what it does not",
+    "ar": "ماذا يقول إشعار التسليم وماذا لا يقول",
+    "icon": "invoice"
+   },
+   {
+    "en": "Where the only real identification is",
+    "ar": "أين التعريف الحقيقي الوحيد",
+    "icon": "suffix_tag"
+   },
+   {
+    "en": "The difference between counting and remembering",
+    "ar": "الفرق بين العدّ والتذكّر",
+    "icon": "inspect"
+   },
+   {
+    "en": "What gets written on the note in the end",
+    "ar": "ما الذي يُكتب على الإشعار في النهاية",
+    "icon": "handwritten"
+   }
+  ],
+  "teaser": {
+   "en": "He counted this morning and he is sure. Two minutes of counting again changes the number by two, and the claim by everything.",
+   "ar": "عدّ هذا الصباح وهو واثق. دقيقتان من إعادة العدّ تغيّران الرقم اثنين، والمطالبة كلها."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a delivery note",
+    "def": "the paper the driver brings, and wants signed",
+    "ar": "إشعار تسليم",
+    "arDef": "الورقة التي يحضرها السائق ويريد توقيعها",
+    "icon": "invoice"
+   },
+   {
+    "term": "a batch",
+    "def": "all the goods made at one time, with one number",
+    "ar": "دفعة",
+    "arDef": "كل البضاعة المصنوعة في وقت واحد برقم واحد",
+    "icon": "suffix_tag"
+   },
+   {
+    "term": "a pallet",
+    "def": "a wooden base goods are stacked on",
+    "ar": "منصة",
+    "arDef": "قاعدة خشبية تُرصّ عليها البضاعة",
+    "icon": "crate"
+   },
+   {
+    "term": "a length",
+    "def": "one piece of steel bar",
+    "ar": "قضيب",
+    "arDef": "قطعة واحدة من حديد التسليح",
+    "icon": "steel"
+   },
+   {
+    "term": "a shortage",
+    "def": "fewer goods than the paper says",
+    "ar": "نقص",
+    "arDef": "بضاعة أقل مما تقوله الورقة",
+    "icon": "variance"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "dana",
+   "en": "Good afternoon. Before I sign, I need three things.",
+   "ar": "مساء الخير. قبل أن أوقّع، أحتاج ثلاثة أمور.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "sign",
+     "icon": "handwritten",
+     "label": "before I sign",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "driver",
+   "en": "I have another delivery at six.",
+   "ar": "عندي توصيلة أخرى في السادسة.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "delivery",
+     "icon": "lorry",
+     "label": "he is in a hurry"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Then we should start. Which pallet is the 16 millimetre?",
+   "ar": "إذاً لنبدأ. أي منصة هي قياس ١٦ ملم؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "millimetre",
+     "icon": "steel",
+     "label": "which pallet is the 16?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "driver",
+   "en": "They are all bar.",
+   "ar": "كلها حديد تسليح.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "bar",
+     "icon": "steel",
+     "label": "“all bar” · no size",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "They are all bar. Which one is the 16?",
+   "ar": "كلها حديد تسليح. أيها قياس ١٦؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Which",
+     "icon": "question",
+     "label": "she asks again"
+    }
+   ]
+  },
+  {
+   "sp": "driver",
+   "en": "The two at the back, I think.",
+   "ar": "الاثنتان في الخلف، على ما أظن.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "think",
+     "icon": "flag_alert",
+     "label": "“I think” is not a record",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "You think. Is there a batch number on the label?",
+   "ar": "تظن. هل على البطاقة رقم دفعة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "batch",
+     "icon": "suffix_tag",
+     "label": "a batch number",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "driver",
+   "en": "H-2219 on this one. The other says H-2220.",
+   "ar": "H-2219 على هذه، والأخرى تقول H-2220.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "H-2219",
+     "icon": "ref_line",
+     "label": "H-2219 · H-2220",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Good. And the note says which batches?",
+   "ar": "جيد. وأي دفعات يذكر إشعار التسليم؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "note",
+     "icon": "invoice",
+     "label": "what does the note say?"
+    }
+   ]
+  },
+  {
+   "sp": "driver",
+   "en": "It says bar, 80 lengths.",
+   "ar": "يقول حديد تسليح، ثمانون قضيباً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "lengths",
+     "icon": "log_list",
+     "label": "“bar, 80 lengths”",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "That is the problem. A note which says bar tells me nothing.",
+   "ar": "هنا المشكلة. إشعار يقول «حديد تسليح» لا يخبرني بشيء.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "which",
+     "icon": "no_name",
+     "label": "a note WHICH says bar",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "driver",
+   "en": "It has always said bar.",
+   "ar": "لطالما قال حديد تسليح.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "always",
+     "icon": "history_good",
+     "label": "always, and always wrong"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "I know. Help me count the two pallets that say H-2220.",
+   "ar": "أعرف. ساعدني بعدّ المنصتين اللتين تحملان H-2220.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "count",
+     "icon": "inspect",
+     "label": "count the H-2220 pallets",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "driver",
+   "en": "Forty lengths. I counted them this morning.",
+   "ar": "أربعون قضيباً. عددتها هذا الصباح.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Forty",
+     "icon": "crate",
+     "label": "he says 40"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Then counting them again will take two minutes.",
+   "ar": "إذاً عدّها مرة أخرى يستغرق دقيقتين.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "again",
+     "icon": "clock_fast",
+     "label": "two minutes",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "driver",
+   "en": "Thirty-eight. Two are missing.",
+   "ar": "ثمانية وثلاثون. اثنان ناقصان.",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "Thirty-eight",
+     "icon": "variance",
+     "label": "38, not 40",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Thirty-eight. I will write 38 on the note, and we both sign that.",
+   "ar": "ثمانية وثلاثون. سأكتب ٣٨ على الإشعار، ونوقّع عليه كلانا.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "sign",
+     "icon": "handshake",
+     "label": "both sign the real number",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "driver",
+   "en": "My office will ask me why.",
+   "ar": "سيسألني مكتبي عن السبب.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "why",
+     "icon": "question",
+     "label": "he will be asked"
+    }
+   ]
+  },
+  {
+   "sp": "dana",
+   "en": "Tell them a woman who counted found 38. That is the whole reason.",
+   "ar": "قل لهم إن امرأة عدّت فوجدت ٣٨. هذا هو السبب كله.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "who",
+     "icon": "role_card",
+     "label": "a woman WHO counted",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A note which says bar tells you nothing. A note which says 16 millimetre, batch H-2220, 38 lengths, signed by the man who counted, is a claim that gets paid.",
+  "ar": "إشعار يقول «حديد تسليح» لا يخبرك بشيء. أما إشعار يقول ١٦ ملم، دفعة H-2220، ٣٨ قضيباً، موقّع ممن عدّ، فمطالبة تُدفع.",
+  "icon": "match_docs"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What three things does Ms. Dana want before she signs?",
+    "ar": "ما الأمور الثلاثة التي تريدها السيدة دانا قبل التوقيع؟"
+   },
+   {
+    "en": "What exactly does the delivery note say?",
+    "ar": "ماذا يقول إشعار التسليم بالضبط؟"
+   },
+   {
+    "en": "Where did they find the real identification?",
+    "ar": "أين وجدا التعريف الحقيقي؟"
+   },
+   {
+    "en": "How many lengths were counted, and how many were expected?",
+    "ar": "كم قضيباً عُدّ، وكم كان متوقعاً؟"
+   },
+   {
+    "en": "What reason does Ms. Dana give the driver for his office?",
+    "ar": "ما السبب الذي تعطيه السيدة دانا للسائق ليقوله لمكتبه؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The driver had counted and was certain. Why did counting again give a different number, and whose fault is that?",
+  "ar": "السائق كان قد عدّ وكان واثقاً. فلماذا أعطت إعادة العدّ رقماً مختلفاً، ومن المسؤول؟"
+ },
+ "visual": "set",
+ "id": "c2u6a1"
+}

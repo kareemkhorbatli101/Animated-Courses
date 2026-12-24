@@ -1,0 +1,344 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 6",
+ "number": "Grammar",
+ "title": "who, which, that, where",
+ "titleAr": "who و which و that و where",
+ "setting": "Lesson 3 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الثالث من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "WHO for people, WHICH for things",
+    "ar": "who للأشخاص و which للأشياء",
+    "icon": "role_card"
+   },
+   {
+    "en": "THAT, which replaces either",
+    "ar": "that التي تحل محل أي منهما",
+    "icon": "exchange"
+   },
+   {
+    "en": "WHERE, and the one thing it may never do",
+    "ar": "where وما لا يجوز لها أبداً",
+    "icon": "shop"
+   },
+   {
+    "en": "How a clause turns a claim into a payable one",
+    "ar": "كيف تحوّل الجملة المطالبة إلى مطالبة تُدفع",
+    "icon": "match_docs"
+   }
+  ],
+  "teaser": {
+   "en": "A relative clause is not decoration. It is the difference between some of the steel and a pallet a supplier can walk to.",
+   "ar": "الجملة الموصولة ليست زينة، بل الفرق بين «بعض الحديد» ومنصة يستطيع المورّد المشي إليها."
+  }
+ },
+ "vocab": {
+  "headline": "The words of this grammar",
+  "headlineAr": "مصطلحات هذه القواعد",
+  "items": [
+   {
+    "term": "a clause",
+    "def": "a group of words with a verb in it",
+    "ar": "جملة فرعية",
+    "arDef": "مجموعة كلمات فيها فعل",
+    "icon": "log_list"
+   },
+   {
+    "term": "to define",
+    "def": "to say exactly which one",
+    "ar": "يعرّف",
+    "arDef": "يحدد أيها بالضبط",
+    "icon": "match_docs"
+   },
+   {
+    "term": "a noun",
+    "def": "the word that names the thing",
+    "ar": "اسم",
+    "arDef": "الكلمة التي تسمّي الشيء",
+    "icon": "suffix_tag"
+   },
+   {
+    "term": "to identify",
+    "def": "to show which one you mean",
+    "ar": "يحدد هوية",
+    "arDef": "يبيّن أيها تقصد",
+    "icon": "role_card"
+   },
+   {
+    "term": "to omit",
+    "def": "to leave out",
+    "ar": "يحذف",
+    "arDef": "يترك خارجاً",
+    "icon": "scissors"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "WHO joins a person to the thing that identifies him.",
+    "ar": "who تربط الشخص بما يعرّفه.",
+    "icon": "role_card",
+    "note": "The man who signs is the man who counted.",
+    "noteAr": "الرجل الذي يوقّع هو الرجل الذي عدّ."
+   },
+   "q": "Which sentence identifies the man?",
+   "qAr": "أي جملة تعرّف الرجل؟",
+   "options": [
+    "The man signed the note.",
+    "The man who counted signed the note."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Without the WHO half you have a man. With it, you have THAT man.",
+   "whyAr": "بدون نصف who لديك رجل. ومعه لديك ذلك الرجل بعينه.",
+   "icon": "handwritten",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "WHICH does the same work for things.",
+    "ar": "which تؤدي العمل نفسه للأشياء.",
+    "icon": "crate",
+    "note": "The bar which came on pallet 4.",
+    "noteAr": "الحديد الذي جاء على المنصة الرابعة."
+   },
+   "q": "Complete: A note ____ says bar tells me nothing.",
+   "qAr": "أكمل: إشعار ____ يقول «حديد تسليح» لا يخبرني بشيء.",
+   "options": [
+    "who",
+    "which"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A note is a thing, so WHICH.",
+   "whyAr": "الإشعار شيء، إذاً which.",
+   "icon": "invoice",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "THAT can replace who or which in a defining clause, and most people say it.",
+    "ar": "that تحل محل who أو which في الجملة المعرِّفة، ومعظم الناس يقولونها.",
+    "icon": "exchange",
+    "note": "The man that signed · the bar that came on pallet 4",
+    "noteAr": "الرجل الذي وقّع · الحديد الذي جاء على المنصة الرابعة"
+   },
+   "q": "Which of these is wrong?",
+   "qAr": "أي من هذه خاطئ؟",
+   "options": [
+    "the pallets that say H-2220",
+    "the pallets which say H-2220",
+    "the pallets where say H-2220"
+   ],
+   "answer": 2,
+   "pause": 5,
+   "why": "WHERE is only for places. The other two are both correct.",
+   "whyAr": "where للأماكن فقط. أما الاثنتان الأخريان فصحيحتان.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "WHERE joins a place to what happens there. Never use it for a thing or a person.",
+    "ar": "where تربط المكان بما يحدث فيه، ولا تُستعمل أبداً لشيء أو شخص.",
+    "icon": "shop",
+    "note": "The bay where the cement is stored.",
+    "noteAr": "الممر الذي يُخزَّن فيه الإسمنت."
+   },
+   "q": "Complete: The depot ____ we counted them is outside Damascus.",
+   "qAr": "أكمل: المستودع ____ عددناها فيه خارج دمشق.",
+   "options": [
+    "which",
+    "where"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A depot is a place, and the clause says what happened there.",
+   "whyAr": "المستودع مكان، والجملة تقول ما حدث فيه.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The clause comes straight after the noun, with no comma.",
+    "ar": "تأتي الجملة مباشرة بعد الاسم بلا فاصلة.",
+    "icon": "match_docs",
+    "note": "the two pallets that say H-2220",
+    "noteAr": "المنصتان اللتان تقولان H-2220"
+   },
+   "q": "Where does the clause go?",
+   "qAr": "أين تقع الجملة؟",
+   "options": [
+    "Count the two pallets, that say H-2220, with me.",
+    "Count the two pallets that say H-2220."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Straight after the noun it identifies, and no comma in a defining clause.",
+   "whyAr": "مباشرة بعد الاسم الذي تعرّفه، وبلا فاصلة في الجملة المعرِّفة.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Do NOT repeat the noun inside the clause.",
+    "ar": "لا تكرر الاسم داخل الجملة.",
+    "icon": "duplicate",
+    "note": "Not: the bar which IT came on pallet 4.",
+    "noteAr": "خطأ: the bar which it came on pallet 4."
+   },
+   "q": "Find the mistake.",
+   "qAr": "جد الخطأ.",
+   "options": [
+    "the delivery which reached us on 14 May",
+    "the delivery which it reached us on 14 May"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "WHICH is already the subject. The IT is one word too many.",
+   "whyAr": "which هي الفاعل أصلاً، و it كلمة زائدة.",
+   "icon": "scissors",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the business use. A relative clause turns a vague noun into a checkable one.",
+    "ar": "والآن الاستعمال العملي: الجملة الموصولة تحوّل اسماً غامضاً إلى اسم قابل للتحقق.",
+    "icon": "inspect",
+    "note": "the steel → the 16-millimetre bar which came on pallets 3 and 4",
+    "noteAr": "الحديد ← حديد ١٦ ملم الذي جاء على المنصتين ٣ و٤"
+   },
+   "q": "Which noun can a supplier go and check?",
+   "qAr": "أي اسم يستطيع المورّد الذهاب والتحقق منه؟",
+   "options": [
+    "some of the steel",
+    "the 16-millimetre bar which came on pallets 3 and 4"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "He can walk to pallet 3. He cannot walk to some of the steel.",
+   "whyAr": "يستطيع المشي إلى المنصة الثالثة، ولا يستطيع المشي إلى «بعض الحديد».",
+   "icon": "match_docs",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Join these: “The driver signed the note. He counted with us.”",
+   "qAr": "اربط: «السائق وقّع الإشعار. هو عدّ معنا».",
+   "options": [
+    "The driver, who counted with us, signed the note.",
+    "The driver which counted with us signed the note."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "A person takes WHO. Here the commas are right, because there is only one driver.",
+   "whyAr": "الشخص يأخذ who. والفاصلتان هنا صحيحتان لأن السائق واحد لا غير.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two clauses can sit in one sentence, each after its own noun.",
+    "ar": "يمكن أن تجتمع جملتان في عبارة واحدة، كل منهما بعد اسمها.",
+    "icon": "split",
+    "note": "the bar which came on pallet 4, counted by the man who signed",
+    "noteAr": "الحديد الذي جاء على المنصة ٤، وعدّه الرجل الذي وقّع"
+   },
+   "q": "How many nouns are identified in that sentence?",
+   "qAr": "كم اسماً عُرِّف في تلك الجملة؟",
+   "options": [
+    "one",
+    "two"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The bar, by WHICH; the man, by WHO.",
+   "whyAr": "الحديد بـ which، والرجل بـ who.",
+   "icon": "match_docs",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Complete: the delivery note ____ reached our depot on 14 May",
+   "qAr": "أكمل: إشعار التسليم ____ وصل مستودعنا في ١٤ أيار",
+   "options": [
+    "who",
+    "which"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A note is a thing. WHICH, or THAT.",
+   "whyAr": "الإشعار شيء، إذاً which أو that.",
+   "icon": "invoice",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Complete: the bay ____ the cement is stored",
+   "qAr": "أكمل: الممر ____ يُخزَّن فيه الإسمنت",
+   "options": [
+    "which",
+    "where"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A bay is a place, and we are saying what happens in it.",
+   "whyAr": "الممر مكان، ونحن نقول ما يحدث فيه.",
+   "icon": "cement",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One last test. If you take the clause away and the sentence still names the right thing, you did not need it.",
+    "ar": "اختبار أخير: إن حذفت الجملة وظلت العبارة تسمّي الشيء الصحيح، فلم تكن بحاجة إليها.",
+    "icon": "scissors",
+    "note": "the man who signed  ·  Mr. Tarek, who signed",
+    "noteAr": "الرجل الذي وقّع · السيد طارق الذي وقّع"
+   },
+   "q": "Which clause is NOT needed to identify the person?",
+   "qAr": "أي جملة ليست ضرورية لتعريف الشخص؟",
+   "options": [
+    "the man who signed",
+    "Mr. Tarek, who signed"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A name already identifies him, so that clause only adds information — and takes commas.",
+   "whyAr": "الاسم يعرّفه أصلاً، فتلك الجملة تضيف معلومة فقط — وتأخذ فاصلتين.",
+   "icon": "role_card",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "WHO for a person, WHICH for a thing, THAT for either, WHERE for a place and nothing else. Put it straight after the noun, and never repeat the noun inside it.",
+  "ar": "who للشخص، و which للشيء، و that لأيهما، و where للمكان لا غير. ضعها مباشرة بعد الاسم، ولا تكرر الاسم داخلها أبداً.",
+  "icon": "match_docs"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Take one vague noun from a paper on your desk — the goods, the delivery, the problem — and add a clause that makes it checkable.",
+  "ar": "خذ اسماً غامضاً من ورقة على مكتبك — البضاعة، التسليمة، المشكلة — وأضف جملة تجعله قابلاً للتحقق."
+ },
+ "id": "c2u6gram"
+}
