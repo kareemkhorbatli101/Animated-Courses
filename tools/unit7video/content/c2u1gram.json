@@ -1,0 +1,334 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 1",
+ "number": "Grammar",
+ "title": "Present perfect, past simple",
+ "titleAr": "المضارع التام والماضي البسيط",
+ "setting": "Lesson 3 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الثالث من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "When to use the present perfect, and when not to",
+    "ar": "متى تستخدم المضارع التام، ومتى لا",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "FOR with a length, SINCE with a point",
+    "ar": "for مع المدة، و since مع النقطة",
+    "icon": "calendar2"
+   },
+   {
+    "en": "Where already, yet and just sit in the sentence",
+    "ar": "أين تقع already و yet و just في الجملة",
+    "icon": "rush"
+   },
+   {
+    "en": "The one question that decides the tense",
+    "ar": "السؤال الوحيد الذي يحدد الزمن",
+    "icon": "split"
+   }
+  ],
+  "teaser": {
+   "en": "Stop asking which tense sounds right. There is one question, and it is about the time word, not the verb.",
+   "ar": "كفّ عن السؤال أي زمن يبدو صحيحاً. هناك سؤال واحد، وهو عن الكلمة الزمنية لا عن الفعل."
+  }
+ },
+ "vocab": {
+  "headline": "The words of this grammar",
+  "headlineAr": "مصطلحات هذه القواعد",
+  "items": [
+   {
+    "term": "the past participle",
+    "def": "the third form: gone, seen, ordered",
+    "ar": "التصريف الثالث",
+    "arDef": "الشكل الثالث: gone، seen، ordered",
+    "icon": "three_docs"
+   },
+   {
+    "term": "a finished time",
+    "def": "last year, in May, two days ago",
+    "ar": "زمن منتهٍ",
+    "arDef": "العام الماضي، في أيار، قبل يومين",
+    "icon": "history_good"
+   },
+   {
+    "term": "an open time",
+    "def": "this year, this month, so far",
+    "ar": "زمن مفتوح",
+    "arDef": "هذا العام، هذا الشهر، حتى الآن",
+    "icon": "clock_fast"
+   },
+   {
+    "term": "a length of time",
+    "def": "nine years, three weeks — takes FOR",
+    "ar": "مدة زمنية",
+    "arDef": "تسع سنوات، ثلاثة أسابيع — تأخذ for",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "a point in time",
+    "def": "March, 2019, Sunday — takes SINCE",
+    "ar": "نقطة زمنية",
+    "arDef": "آذار، ٢٠١٩، الأحد — تأخذ since",
+    "icon": "calendar2"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "The PRESENT PERFECT is for a past action when we do not say exactly when it happened — or when it is still true now.",
+    "ar": "المضارع التام لفعل ماضٍ لا نذكر متى حدث بالضبط، أو ما زال صحيحاً الآن.",
+    "icon": "two_clocks",
+    "note": "have / has + past participle",
+    "noteAr": "have / has + التصريف الثالث"
+   },
+   "q": "Which sentence does NOT say exactly when?",
+   "qAr": "أي جملة لا تذكر الزمن بالضبط؟",
+   "options": [
+    "We opened two accounts in May.",
+    "We have opened two new accounts."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "No time is given, so the action still belongs to now — present perfect.",
+   "whyAr": "لا يُذكر زمن، فالفعل ما زال ينتمي إلى الآن — المضارع التام.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "FOR goes with a LENGTH of time. SINCE goes with a POINT in time.",
+    "ar": "for مع مدة زمنية، و since مع نقطة زمنية.",
+    "icon": "calendar2",
+    "note": "for nine years · since 2019",
+    "noteAr": "for تسع سنوات · since عام ٢٠١٩"
+   },
+   "q": "Mr. Tarek has worked here ____ nine years.",
+   "qAr": "السيد طارق يعمل هنا ____ تسع سنوات.",
+   "options": [
+    "for",
+    "since"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Nine years is a length of time, so it takes FOR.",
+   "whyAr": "تسع سنوات مدة زمنية، لذلك تأخذ for.",
+   "icon": "clock_fast",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Rana has been with us ____ three weeks.",
+   "qAr": "رنا معنا ____ ثلاثة أسابيع.",
+   "options": [
+    "for",
+    "since"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Three weeks is a length, not a point. FOR again.",
+   "whyAr": "ثلاثة أسابيع مدة لا نقطة، فنستخدم for مجدداً.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Nobody has ordered the bags ____ March.",
+   "qAr": "لم يطلب أحد الأكياس ____ آذار.",
+   "options": [
+    "for",
+    "since"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "March is a point in time, so it takes SINCE.",
+   "whyAr": "آذار نقطة زمنية، لذلك تأخذ since.",
+   "icon": "history_good",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "ALREADY means earlier than we expected. It goes BEFORE the main verb.",
+    "ar": "already تعني أبكر مما توقّعنا، وتأتي قبل الفعل الرئيسي.",
+    "icon": "rush",
+    "note": "We have already run out.",
+    "noteAr": "لقد نفدت لدينا فعلاً."
+   },
+   "q": "Where does ALREADY go?",
+   "qAr": "أين تأتي already؟",
+   "options": [
+    "We have already run out.",
+    "We have run out already not."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Already sits between HAVE and the past participle.",
+   "whyAr": "already تقع بين have والتصريف الثالث.",
+   "icon": "approve",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "YET means not until now. It goes at the END, in negatives and questions.",
+    "ar": "yet تعني «ليس حتى الآن»، وتأتي في النهاية في النفي والسؤال.",
+    "icon": "clock_late",
+    "note": "I have not checked Aleppo yet.",
+    "noteAr": "لم أتحقق من حلب بعد."
+   },
+   "q": "Complete: I have not checked Aleppo ____ .",
+   "qAr": "أكمل: لم أتحقق من حلب ____ .",
+   "options": [
+    "already",
+    "yet"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The sentence is negative, so YET, and it goes at the end.",
+   "whyAr": "الجملة منفية، فنستخدم yet وتأتي في النهاية.",
+   "icon": "clock_late",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "JUST means a very short time ago. It also goes before the main verb.",
+    "ar": "just تعني «قبل قليل جداً»، وتأتي أيضاً قبل الفعل الرئيسي.",
+    "icon": "clock_fast",
+    "note": "She has just joined head office.",
+    "noteAr": "انضمّت للتو إلى المكتب الرئيسي."
+   },
+   "q": "Which one means a very short time ago?",
+   "qAr": "أي كلمة تعني «قبل قليل جداً»؟",
+   "options": [
+    "yet",
+    "just",
+    "since"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "JUST. It goes between has and the past participle, like already.",
+   "whyAr": "just، وتقع بين has والتصريف الثالث مثل already.",
+   "icon": "clock_fast",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Use the PAST SIMPLE when the time is OVER: last year, in May, two days ago. The time word decides, not the action.",
+    "ar": "استخدم الماضي البسيط حين ينتهي الزمن: العام الماضي، في أيار، قبل يومين. الكلمة الزمنية هي التي تقرر، لا الفعل.",
+    "icon": "split",
+    "note": "We stopped in March.  ·  We have stopped.",
+    "noteAr": "توقفنا في آذار. · لقد توقفنا."
+   },
+   "q": "We ____ the supplier in May.",
+   "qAr": "____ المورّد في أيار.",
+   "options": [
+    "have changed",
+    "changed"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "In May is a finished time, so the past simple.",
+   "whyAr": "«في أيار» زمن منتهٍ، لذلك الماضي البسيط.",
+   "icon": "history_good",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The depot ____ them. Not once, not ever.",
+   "qAr": "المستودع ____ يطلبها. ولا مرة واحدة أبداً.",
+   "options": [
+    "has never ordered",
+    "never ordered"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Not ever means the time is still open — present perfect with NEVER.",
+   "whyAr": "«أبداً» تعني أن الزمن ما زال مفتوحاً — مضارع تام مع never.",
+   "icon": "no_stamp",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two facts can both be true and still leave a hole. That is what happened to the bags.",
+    "ar": "قد تكون حقيقتان صحيحتين معاً وتتركان ثغرة. هذا ما حدث مع الأكياس.",
+    "icon": "variance",
+    "note": "We have never ordered them.  +  We stopped in March.",
+    "noteAr": "لم نطلبها قط. + توقفنا في آذار."
+   },
+   "q": "So who has ordered the bags since March?",
+   "qAr": "إذاً من طلب الأكياس منذ آذار؟",
+   "options": [
+    "the depot",
+    "Bashak",
+    "nobody"
+   ],
+   "answer": 2,
+   "pause": 5,
+   "why": "Nobody. Each company was describing itself correctly, and between them the order fell out.",
+   "whyAr": "لا أحد. كل شركة كانت تصف نفسها بدقة، وبينهما سقطت الطلبية.",
+   "icon": "variance",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Choose: “How long ____ you been with us?”",
+   "qAr": "اختر: «كم مضى على ____ معنا؟»",
+   "options": [
+    "did",
+    "have"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The time is still open — she is still here — so HAVE.",
+   "whyAr": "الزمن ما زال مفتوحاً، فهي ما زالت هنا، لذلك have.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Correct the mistake: “I have seen him last week.”",
+   "qAr": "صحّح الخطأ: «I have seen him last week».",
+   "options": [
+    "I have seen him last week is correct.",
+    "I saw him last week.",
+    "I have seen him since last week."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Last week is a finished time, so it cannot take the present perfect.",
+   "whyAr": "«الأسبوع الماضي» زمن منتهٍ، فلا يصح معه المضارع التام.",
+   "icon": "no_edit",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Do not ask which tense sounds right. Ask one question: is the time finished? If it is, past simple. If it is not, present perfect.",
+  "ar": "لا تسأل أي زمن يبدو صحيحاً. اسأل سؤالاً واحداً: هل انتهى الزمن؟ إن انتهى فالماضي البسيط، وإن لم ينتهِ فالمضارع التام.",
+  "icon": "split"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Report your own year in two sentences: one with “I have … since …” and one with “Last year I …”.",
+  "ar": "اعرض عامك في جملتين: واحدة بـ «I have … since …» وأخرى بـ «Last year I …»."
+ },
+ "id": "c2u1gram"
+}

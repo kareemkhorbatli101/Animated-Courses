@@ -95,8 +95,12 @@ def check_content(cid, icons, problems):
     c = json.load(open(path, encoding="utf-8"))
     say = lambda m: problems.append(f"{cid}: {m}")
 
-    if c.get("speechScale") != 0.8:
-        say(f"speechScale is {c.get('speechScale')!r}, expected 0.8")
+    # 0.8 is the house rate for the main sets; 0.64 is the deliberately slow
+    # simplified edition; 0.9 is the Book 2 Companion set, which the user
+    # asked for at 90% of normal. Anything else is a typo.
+    if c.get("speechScale") not in (0.8, 0.64, 0.9):
+        say(f"speechScale is {c.get('speechScale')!r}, expected one of "
+            "0.8, 0.64 or 0.9")
 
     for who, v in voices_used(c):
         if v not in VOICES:

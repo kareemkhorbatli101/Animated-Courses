@@ -1,0 +1,367 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 2",
+ "number": "Vocabulary practice",
+ "title": "The words of finding a supplier",
+ "titleAr": "مفردات البحث عن مورّد",
+ "setting": "Lesson 1 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الأول من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Enquiry and quotation, and which comes first",
+    "ar": "طلب العرض وعرض السعر، وأيهما أولاً",
+    "icon": "email_doc"
+   },
+   {
+    "en": "Sample and trial order, and the difference in money",
+    "ar": "العيّنة والطلبية التجريبية، والفرق في المال",
+    "icon": "crate"
+   },
+   {
+    "en": "Certificate, reference, lead time and terms",
+    "ar": "الشهادة والمرجع ومدة التوريد والشروط",
+    "icon": "match_docs"
+   },
+   {
+    "en": "The five checks, in order",
+    "ar": "التدقيقات الخمسة بالترتيب",
+    "icon": "agenda"
+   }
+  ],
+  "teaser": {
+   "en": "Every one of these words is a step, and the steps only work in one order.",
+   "ar": "كل كلمة من هذه خطوة، والخطوات لا تعمل إلا بترتيب واحد."
+  }
+ },
+ "vocab": {
+  "headline": "Eight words you will practise",
+  "headlineAr": "ثماني كلمات ستتدرّب عليها",
+  "items": [
+   {
+    "term": "an enquiry",
+    "def": "a letter asking what a company can supply",
+    "ar": "طلب عرض",
+    "arDef": "رسالة تسأل عمّا تستطيع الشركة توريده",
+    "icon": "email_doc"
+   },
+   {
+    "term": "a quotation",
+    "def": "a written offer of goods at a price",
+    "ar": "عرض سعر",
+    "arDef": "عرض مكتوب ببضاعة وسعر",
+    "icon": "price_tag"
+   },
+   {
+    "term": "a sample",
+    "def": "one of something, sent so you can see it",
+    "ar": "عيّنة",
+    "arDef": "قطعة تُرسل كي تراها",
+    "icon": "crate"
+   },
+   {
+    "term": "a certificate",
+    "def": "a paper that shows goods meet a standard",
+    "ar": "شهادة",
+    "arDef": "ورقة تثبت مطابقة البضاعة للمواصفة",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "a lead time",
+    "def": "the days between the order and the delivery",
+    "ar": "مدة التوريد",
+    "arDef": "الأيام بين الطلب والتسليم",
+    "icon": "clock_fast"
+   },
+   {
+    "term": "a reference",
+    "def": "another customer who will talk about them",
+    "ar": "مرجع",
+    "arDef": "زبون آخر يتحدث عنهم",
+    "icon": "role_card"
+   },
+   {
+    "term": "terms",
+    "def": "the rules of a deal: when and how we pay",
+    "ar": "شروط",
+    "arDef": "قواعد الصفقة: متى وكيف ندفع",
+    "icon": "contract"
+   },
+   {
+    "term": "a trial order",
+    "def": "a small first order, to see what happens",
+    "ar": "طلبية تجريبية",
+    "arDef": "طلبية أولى صغيرة لمعرفة ما سيحدث",
+    "icon": "po"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "An ENQUIRY asks what a company can supply. A QUOTATION is the written answer, with a price.",
+    "ar": "enquiry تسأل عمّا تستطيع الشركة توريده، و quotation هي الجواب المكتوب مع السعر.",
+    "icon": "email_doc",
+    "note": "enquiry → quotation → order",
+    "noteAr": "طلب عرض ← عرض سعر ← طلبية"
+   },
+   "q": "You write first, to ask what they can supply. That letter is…",
+   "qAr": "تكتب أولاً لتسأل عمّا يستطيعون توريده. تلك الرسالة هي…",
+   "options": [
+    "a quotation",
+    "an enquiry"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "An enquiry. The quotation is what comes back.",
+   "whyAr": "طلب عرض. أما عرض السعر فهو ما يعود إليك.",
+   "icon": "email_doc",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "They write back with goods and a price. That letter is…",
+   "qAr": "يردّون ببضاعة وسعر. تلك الرسالة هي…",
+   "options": [
+    "a quotation",
+    "an enquiry"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "A quotation: a written offer of goods at a price.",
+   "whyAr": "عرض سعر: عرض مكتوب ببضاعة وسعر.",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A SAMPLE is one of something, sent so you can see it. A TRIAL ORDER is a small first order, to see what happens.",
+    "ar": "العيّنة قطعة تُرسل كي تراها. والطلبية التجريبية طلبية أولى صغيرة لمعرفة ما سيحدث.",
+    "icon": "crate",
+    "note": "one bag → 200 bags → 4,000 bags",
+    "noteAr": "كيس واحد ← مئتا كيس ← أربعة آلاف كيس"
+   },
+   "q": "Delta sends ONE bag for Rami to look at. That is…",
+   "qAr": "ترسل دلتا كيساً واحداً لينظر إليه رامي. هذه…",
+   "options": [
+    "a trial order",
+    "a sample"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A sample. Nobody pays for it and nobody delivers it to a site.",
+   "whyAr": "عيّنة. لا أحد يدفع ثمنها ولا تُسلَّم إلى موقع.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Bashak then buys 200 bags, not 4,000. That is…",
+   "qAr": "ثم تشتري باشاك مئتي كيس لا أربعة آلاف. هذه…",
+   "options": [
+    "a trial order",
+    "a sample"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "A trial order: real money, real delivery, small size.",
+   "whyAr": "طلبية تجريبية: مال حقيقي وتسليم حقيقي بحجم صغير.",
+   "icon": "po",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A CERTIFICATE shows that goods meet a standard. A REFERENCE is another customer who will talk about the supplier.",
+    "ar": "الشهادة تثبت مطابقة البضاعة للمواصفة. والمرجع زبون آخر يتحدث عن المورّد.",
+    "icon": "stamp_ok",
+    "note": "paper about the goods · a person about the company",
+    "noteAr": "ورقة عن البضاعة · شخص عن الشركة"
+   },
+   "q": "Which one is a person, not a paper?",
+   "qAr": "أيهما شخص لا ورقة؟",
+   "options": [
+    "a certificate",
+    "a reference"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A reference. You telephone them and ask one question.",
+   "whyAr": "المرجع. تتصل به وتسأله سؤالاً واحداً.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "LEAD TIME is the number of days between the order and the delivery. It is not how long the goods take to make.",
+    "ar": "lead time عدد الأيام بين الطلب والتسليم، وليست مدة تصنيع البضاعة.",
+    "icon": "clock_fast",
+    "note": "18 days from order to delivery",
+    "noteAr": "ثمانية عشر يوماً من الطلب إلى التسليم"
+   },
+   "q": "You order on 1 March and the goods arrive on 19 March. The lead time is…",
+   "qAr": "تطلب في الأول من آذار وتصل البضاعة في التاسع عشر منه. مدة التوريد هي…",
+   "options": [
+    "18 days",
+    "19 days",
+    "1 day"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Eighteen days, counted from the order to the delivery.",
+   "whyAr": "ثمانية عشر يوماً، تُحسب من الطلب إلى التسليم.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "TERMS are the rules of a deal: when and how we pay. They are agreed before the first order, not after it.",
+    "ar": "terms هي شروط الصفقة: متى وكيف ندفع. يُتفق عليها قبل الطلبية الأولى لا بعدها.",
+    "icon": "contract",
+    "note": "30 days from the invoice",
+    "noteAr": "ثلاثون يوماً من تاريخ الفاتورة"
+   },
+   "q": "“Thirty days from the invoice” is an example of…",
+   "qAr": "«ثلاثون يوماً من تاريخ الفاتورة» مثال على…",
+   "options": [
+    "a lead time",
+    "terms"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Terms: they are about paying, not about delivering.",
+   "whyAr": "شروط. فهي عن الدفع لا عن التسليم.",
+   "icon": "contract",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To APPROVE is to say officially that something may happen. A CONDITION is something that must be true first.",
+    "ar": "to approve أن تقول رسمياً إن الأمر مسموح. و condition أمر يجب أن يتحقق أولاً.",
+    "icon": "approve",
+    "note": "approved, on condition that the certificate arrives",
+    "noteAr": "مُعتمد، شريطة وصول الشهادة"
+   },
+   "q": "“We will order, if the certificate comes first.” The certificate is…",
+   "qAr": "«سنطلب، إن وصلت الشهادة أولاً.» الشهادة هنا…",
+   "options": [
+    "a condition",
+    "a reference"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "A condition: it must be true before the rest can happen.",
+   "whyAr": "شرط: يجب أن يتحقق قبل أن يحدث الباقي.",
+   "icon": "block_rule",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A STANDARD is the level goods must reach. A certificate is the paper that proves it.",
+    "ar": "المواصفة هي المستوى الذي يجب أن تبلغه البضاعة، والشهادة هي الورقة التي تثبت ذلك.",
+    "icon": "shield",
+    "note": "the standard is the level · the certificate is the proof",
+    "noteAr": "المواصفة مستوى · والشهادة إثبات"
+   },
+   "q": "Which is the proof, and which is the level?",
+   "qAr": "أيهما الإثبات وأيهما المستوى؟",
+   "options": [
+    "standard = proof, certificate = level",
+    "certificate = proof, standard = level"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The standard is what must be reached; the certificate says it was.",
+   "whyAr": "المواصفة ما يجب بلوغه، والشهادة تقول إنه بُلغ.",
+   "icon": "stamp_ok",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the five checks, in the order Rami asks for them.",
+    "ar": "والآن التدقيقات الخمسة بالترتيب الذي يطلبه رامي.",
+    "icon": "match_docs",
+    "note": "sample · certificate · lead time · reference · terms",
+    "noteAr": "عيّنة · شهادة · مدة توريد · مرجع · شروط"
+   },
+   "q": "Which of the five did Delta already send before the call?",
+   "qAr": "أي من الخمسة أرسلته دلتا قبل المكالمة؟",
+   "options": [
+    "the certificate",
+    "the sample",
+    "the reference"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The sample. It arrived the week before, which is why the call happened at all.",
+   "whyAr": "العيّنة. وصلت في الأسبوع السابق، ولهذا جرت المكالمة أصلاً.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And which one was Rami still waiting for at the end of the unit?",
+   "qAr": "وأي واحد كان رامي ما زال ينتظره في نهاية الوحدة؟",
+   "options": [
+    "the reference",
+    "the lead time",
+    "the sample"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "The reference. Qasioun Mills never called back.",
+   "whyAr": "المرجع. مطاحن قاسيون لم تعاود الاتصال أبداً.",
+   "icon": "phone_off",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Put the whole process in order. This is the shape of the unit.",
+    "ar": "رتّب العملية كاملة. هذا هو شكل الوحدة.",
+    "icon": "exchange",
+    "note": "enquiry → sample → checks → trial order → full order",
+    "noteAr": "طلب عرض ← عيّنة ← تدقيقات ← طلبية تجريبية ← طلبية كاملة"
+   },
+   "q": "Which order is right?",
+   "qAr": "أي ترتيب صحيح؟",
+   "options": [
+    "sample → enquiry → trial order",
+    "enquiry → sample → trial order"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "You ask first, then they send one, then you buy a few.",
+   "whyAr": "تسأل أولاً، ثم يرسلون واحدة، ثم تشتري القليل.",
+   "icon": "exchange",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "A certificate is about the goods. A reference is about the company. A trial order is about neither — it is about whether they will telephone you when something goes wrong.",
+  "ar": "الشهادة عن البضاعة، والمرجع عن الشركة، والطلبية التجريبية ليست عن أيّهما: هي عن هل سيتصلون بك حين يحدث خطأ.",
+  "icon": "match_docs"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Which of the five checks does your own company do? Which does it skip, and what happened the last time it did?",
+  "ar": "أي التدقيقات الخمسة تجريه شركتك؟ وأيها تتجاوزه، وماذا حدث في آخر مرة تجاوزته؟"
+ },
+ "id": "c2u2vocab"
+}

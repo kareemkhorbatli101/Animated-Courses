@@ -1,0 +1,345 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 2",
+ "number": "Writing",
+ "title": "Building a first enquiry",
+ "titleAr": "بناء طلب عرض أول",
+ "setting": "Lesson 6 of the unit · the model enquiry assembled one paragraph at a time",
+ "settingAr": "الدرس السادس من الوحدة · بناء طلب العرض النموذجي فقرة فقرة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "The five parts of an enquiry, in order",
+    "ar": "أجزاء طلب العرض الخمسة بالترتيب",
+    "icon": "agenda"
+   },
+   {
+    "en": "Where MUST belongs, and where DON'T HAVE TO does",
+    "ar": "أين تقع must وأين don’t have to",
+    "icon": "block_rule"
+   },
+   {
+    "en": "Why a deadline needs a reason beside it",
+    "ar": "لماذا يحتاج الموعد إلى سبب بجانبه",
+    "icon": "due_date"
+   },
+   {
+    "en": "What to cut when the draft runs long",
+    "ar": "ماذا تحذف حين تطول المسودة",
+    "icon": "scissors"
+   }
+  ],
+  "teaser": {
+   "en": "The sentence most enquiries leave out is the one that says what the supplier does not have to send.",
+   "ar": "الجملة التي تغيب عن معظم طلبات العرض هي التي تقول ما لا يلزم المورّد إرساله."
+  }
+ },
+ "vocab": {
+  "headline": "Five words for writing",
+  "headlineAr": "خمس كلمات للكتابة",
+  "items": [
+   {
+    "term": "an enquiry",
+    "def": "a letter asking what a company can supply",
+    "ar": "طلب عرض",
+    "arDef": "رسالة تسأل عمّا تستطيع الشركة توريده",
+    "icon": "email_doc"
+   },
+   {
+    "term": "a quantity",
+    "def": "how much or how many",
+    "ar": "كمية",
+    "arDef": "كم المقدار أو العدد",
+    "icon": "crate"
+   },
+   {
+    "term": "a requirement",
+    "def": "something you must provide",
+    "ar": "متطلّب",
+    "arDef": "أمر يجب أن تقدّمه",
+    "icon": "block_rule"
+   },
+   {
+    "term": "a deadline",
+    "def": "the day by which it must be done",
+    "ar": "موعد نهائي",
+    "arDef": "اليوم الذي يجب أن يتم فيه",
+    "icon": "due_date"
+   },
+   {
+    "term": "a draft",
+    "def": "a first version, before you check it",
+    "ar": "مسودة",
+    "arDef": "نسخة أولى قبل المراجعة",
+    "icon": "handwritten"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "An enquiry has five parts and fits on half a page. Decide the five before you write a word.",
+    "ar": "طلب العرض خمسة أجزاء يتسع لها نصف صفحة. حدّدها قبل أن تكتب كلمة.",
+    "icon": "agenda",
+    "note": "what you want · how much · what to send · what not to send · by when",
+    "noteAr": "ما تريد · الكمية · ما يُرسل · ما لا يُرسل · الموعد"
+   },
+   "q": "Which comes FIRST in an enquiry?",
+   "qAr": "ما الذي يأتي أولاً في طلب العرض؟",
+   "options": [
+    "The date you need it by",
+    "What you are looking for"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Say what you want before anything else. The reader is deciding whether to keep reading.",
+   "whyAr": "قل ما تريد قبل أي شيء، فالقارئ يقرر هل يتابع القراءة.",
+   "icon": "po",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 1: what you want, and how much. A quantity turns a letter into a real enquiry.",
+    "ar": "الفقرة الأولى: ما تريد وكميته. الكمية تحوّل الرسالة إلى طلب حقيقي.",
+    "icon": "crate",
+    "note": "50 kg packing bags · about 4,000 a month",
+    "noteAr": "أكياس تغليف ٥٠ كغ · نحو أربعة آلاف شهرياً"
+   },
+   "q": "Which opening is better?",
+   "qAr": "أي افتتاح أفضل؟",
+   "options": [
+    "We are looking for a new supplier of packing bags.",
+    "We are looking for a new supplier of 50 kg packing bags. We buy about 4,000 bags a month."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The second gives a size and a weight. The supplier can price it without writing back.",
+   "whyAr": "الثانية تعطي حجماً ووزناً، فيستطيع المورّد التسعير دون أن يكتب إليك.",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 2: what they must send. This is where the modal verbs of the unit do their work.",
+    "ar": "الفقرة الثانية: ما يجب أن يرسلوه. وهنا تعمل أفعال الوحدة الناقصة.",
+    "icon": "block_rule",
+    "note": "you must send the certificate and your lead time",
+    "noteAr": "يجب أن ترسلوا الشهادة ومدة التوريد"
+   },
+   "q": "Which is right for something that is NOT optional?",
+   "qAr": "أيها يصلح لأمر ليس اختيارياً؟",
+   "options": [
+    "You could send the certificate.",
+    "You must send the certificate."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A rule is not a suggestion. MUST, in writing, on the first letter.",
+   "whyAr": "القاعدة ليست اقتراحاً. must، كتابةً، في الرسالة الأولى.",
+   "icon": "block_rule",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Name the two things the model enquiry calls necessary.",
+   "qAr": "اذكر الأمرين اللذين يصفهما النموذج بأنهما ضروريان.",
+   "options": [
+    "the sample and the price list",
+    "the certificate for the material and the lead time in days"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The certificate and the lead time. Those two are the rule.",
+   "whyAr": "الشهادة ومدة التوريد. هذان هما القاعدة.",
+   "icon": "match_docs",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 3: what they do NOT have to send. Saying this saves them a day and saves you a letter.",
+    "ar": "الفقرة الثالثة: ما لا يلزمهم إرساله. قول هذا يوفّر عليهم يوماً وعليك رسالة.",
+    "icon": "approve",
+    "note": "You do not have to send a price list yet.",
+    "noteAr": "لا يلزمكم إرسال قائمة أسعار بعد."
+   },
+   "q": "Why tell a supplier what he does NOT have to send?",
+   "qAr": "لماذا تخبر المورّد بما لا يلزمه إرساله؟",
+   "options": [
+    "To be polite.",
+    "So that he does not wait, collecting papers you never wanted."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "An enquiry that lists only requirements makes a careful supplier slow.",
+   "whyAr": "طلب العرض الذي يذكر المطلوب فقط يجعل المورّد الحريص بطيئاً.",
+   "icon": "clock_fast",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which sentence says “allowed, but not needed”?",
+   "qAr": "أي جملة تقول «مسموح لكنه غير مطلوب»؟",
+   "options": [
+    "You mustn't send a price list yet.",
+    "You do not have to send a price list yet."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "MUSTN'T would forbid it. DON'T HAVE TO simply releases him.",
+   "whyAr": "mustn’t تمنعه، أما don’t have to فتعفيه فحسب.",
+   "icon": "padlock_open",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 4: the date, and the reason for the date. A deadline with a reason is kept; one without is negotiated.",
+    "ar": "الفقرة الرابعة: الموعد وسببه. الموعد المعلّل يُحترم، وغير المعلّل يُساوَم عليه.",
+    "icon": "due_date",
+    "note": "before 30 March · our next order goes out in April",
+    "noteAr": "قبل ٣٠ آذار · طلبيتنا التالية تخرج في نيسان"
+   },
+   "q": "Which ending is stronger?",
+   "qAr": "أي خاتمة أقوى؟",
+   "options": [
+    "Can you send everything before 30 March? Our next order goes out in April.",
+    "Please send everything as soon as possible."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "A date and a reason. As soon as possible is not a date.",
+   "whyAr": "تاريخ وسبب. أما «بأسرع وقت» فليس تاريخاً.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "CAN YOU …? is the normal way to ask in a business letter. It is a request, not a test of ability.",
+    "ar": "Can you…? هي الطريقة المعتادة للطلب في الرسائل التجارية، وهي طلب لا اختبار للقدرة.",
+    "icon": "handshake",
+    "note": "Can you send everything before 30 March?",
+    "noteAr": "هل يمكنكم إرسال كل شيء قبل ٣٠ آذار؟"
+   },
+   "q": "Which is right for a first letter to a stranger?",
+   "qAr": "أيها يصلح لرسالة أولى إلى غريب؟",
+   "options": [
+    "Send everything before 30 March.",
+    "Can you send everything before 30 March?"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The question form. The order form is for a supplier you already use.",
+   "whyAr": "صيغة السؤال. أما صيغة الأمر فللمورّد الذي تتعامل معه أصلاً.",
+   "icon": "email_confirm",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Sign with your job and your company, as in Unit 1. A supplier needs to know whether he is talking to the buyer.",
+    "ar": "وقّع بعملك وشركتك كما في الوحدة الأولى، فالمورّد يحتاج أن يعرف هل يخاطب المشتري.",
+    "icon": "role_card",
+    "note": "Rami · Import Manager, Bashak · Al-Hasan Holding Group",
+    "noteAr": "رامي · مدير الاستيراد، باشاك · مجموعة الحسن القابضة"
+   },
+   "q": "What does the signature tell the supplier that the letter does not?",
+   "qAr": "ماذا يخبر التوقيعُ المورّدَ مما لا تخبره به الرسالة؟",
+   "options": [
+    "where the company is",
+    "whether this person can actually buy"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "That he is writing to the import manager, not to an assistant collecting prices.",
+   "whyAr": "أنه يكتب إلى مدير الاستيراد لا إلى مساعد يجمع الأسعار.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Check the length before you send. Seventy to a hundred words is the whole enquiry.",
+    "ar": "تحقق من الطول قبل الإرسال: من سبعين إلى مئة كلمة هي الطلب كله.",
+    "icon": "scissors",
+    "note": "70–100 words",
+    "noteAr": "٧٠–١٠٠ كلمة"
+   },
+   "q": "Your draft runs to 150 words. What goes first?",
+   "qAr": "بلغت مسودتك ١٥٠ كلمة. ما الذي يُحذف أولاً؟",
+   "options": [
+    "the quantity you buy each month",
+    "two sentences explaining how large Al-Hasan is",
+    "the date you need everything by"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Nobody chooses a supplier by telling him how big you are. The quantity already said it.",
+   "whyAr": "لا أحد يختار مورّداً بإخباره كم أنت كبير. الكمية قالت ذلك أصلاً.",
+   "icon": "scissors",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Find the mistake: “You must to send the certificate.”",
+   "qAr": "جد الخطأ: «You must to send the certificate».",
+   "options": [
+    "You must send the certificate.",
+    "You must sending the certificate."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "MUST takes the bare verb: must send.",
+   "whyAr": "must تأخذ الفعل مجرداً: must send.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six checks before you send. Run them in order, every time.",
+    "ar": "ست مراجعات قبل الإرسال، نفّذها بالترتيب في كل مرة.",
+    "icon": "approve",
+    "note": "quantity · must × 2 · don't have to × 1 · a date with a reason · job under your name",
+    "noteAr": "كمية · must مرتين · don’t have to مرة · تاريخ معلّل · عملك تحت اسمك"
+   },
+   "q": "Which check does the printed lesson NOT ask for?",
+   "qAr": "أي مراجعة لا يطلبها الدرس المطبوع؟",
+   "options": [
+    "I gave a quantity.",
+    "I said what they do not have to send.",
+    "I offered them a price."
+   ],
+   "answer": 2,
+   "pause": 5,
+   "why": "You are asking, not offering. Price comes back in the quotation.",
+   "whyAr": "أنت تسأل لا تعرض. السعر يعود في عرض السعر.",
+   "icon": "price_gap",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Say what you want, say what is necessary, say what is not, and give a date with a reason. The sentence that saves the most time is “you do not have to”.",
+  "ar": "قل ما تريد، وقل ما هو ضروري، وقل ما ليس ضرورياً، وأعطِ تاريخاً معلّلاً. والجملة التي توفّر أكبر وقت هي «لا يلزمكم».",
+  "icon": "approve"
+ },
+ "discussion": {
+  "headline": "Now write it",
+  "headlineAr": "اكتبه الآن",
+  "en": "Write your own enquiry for something your company really buys. Then show it to a partner and ask: what would you have sent me that I did not ask for?",
+  "ar": "اكتب طلب عرض لشيء تشتريه شركتك فعلاً. ثم أعطه لزميل واسأله: ما الذي كنت سترسله لي ولم أطلبه؟"
+ },
+ "id": "c2u2write"
+}

@@ -1,0 +1,341 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 1",
+ "number": "Writing",
+ "title": "Building an email to a new colleague",
+ "titleAr": "بناء رسالة إلى زميل جديد",
+ "setting": "Lesson 6 of the unit · the model email assembled one paragraph at a time",
+ "settingAr": "الدرس السادس من الوحدة · بناء الرسالة النموذجية فقرة فقرة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "The four paragraphs, and why they are in that order",
+    "ar": "الفقرات الأربع، ولماذا جاءت بهذا الترتيب",
+    "icon": "agenda"
+   },
+   {
+    "en": "Where the present perfect does real work",
+    "ar": "أين يعمل المضارع التام عملاً حقيقياً",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "How to close with an offer the reader will use",
+    "ar": "كيف تختم بعرض يستخدمه القارئ",
+    "icon": "email_confirm"
+   },
+   {
+    "en": "What to cut when the draft runs long",
+    "ar": "ماذا تحذف حين تطول المسودة",
+    "icon": "scissors"
+   }
+  ],
+  "teaser": {
+   "en": "You are not writing an email. You are filling four boxes, in order, and then checking six things.",
+   "ar": "أنت لا تكتب رسالة، بل تملأ أربع خانات بالترتيب ثم تتحقق من ستة أمور."
+  }
+ },
+ "vocab": {
+  "headline": "Five words for writing",
+  "headlineAr": "خمس كلمات للكتابة",
+  "items": [
+   {
+    "term": "a draft",
+    "def": "a first version, before you check it",
+    "ar": "مسودة",
+    "arDef": "نسخة أولى قبل المراجعة",
+    "icon": "handwritten"
+   },
+   {
+    "term": "a paragraph",
+    "def": "a short block of sentences about one thing",
+    "ar": "فقرة",
+    "arDef": "كتلة قصيرة من الجمل عن أمر واحد",
+    "icon": "two_docs"
+   },
+   {
+    "term": "to introduce yourself",
+    "def": "to say who you are to somebody new",
+    "ar": "يعرّف بنفسه",
+    "arDef": "يقول من هو لشخص جديد",
+    "icon": "role_card"
+   },
+   {
+    "term": "a checklist",
+    "def": "a short list you run before you send",
+    "ar": "قائمة تحقق",
+    "arDef": "قائمة قصيرة تراجعها قبل الإرسال",
+    "icon": "approve"
+   },
+   {
+    "term": "to cut",
+    "def": "to take words out to make it shorter",
+    "ar": "يحذف",
+    "arDef": "يُخرج كلمات ليصبح النص أقصر",
+    "icon": "scissors"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "An introduction email has four short paragraphs and nothing else. Decide the four before you write a word.",
+    "ar": "رسالة التعريف أربع فقرات قصيرة لا غير. حدّدها قبل أن تكتب كلمة.",
+    "icon": "agenda",
+    "note": "who you are · what the company does · the history · the offer",
+    "noteAr": "من أنت · ماذا تفعل الشركة · التاريخ المشترك · العرض"
+   },
+   "q": "Which paragraph comes FIRST?",
+   "qAr": "أي فقرة تأتي أولاً؟",
+   "options": [
+    "What the company does",
+    "Who you are and when you started"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The reader needs to know who is writing before anything else.",
+   "whyAr": "يحتاج القارئ أن يعرف من يكتب إليه قبل أي شيء آخر.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 1 answers three things in two sentences: your name, your job, and when you started.",
+    "ar": "الفقرة الأولى تجيب عن ثلاثة أمور في جملتين: اسمك، وعملك، ومتى بدأت.",
+    "icon": "clerk",
+    "note": "My name is Rana. I have joined head office as an assistant.",
+    "noteAr": "اسمي رنا. انضممت إلى المكتب الرئيسي مساعدةً."
+   },
+   "q": "Which sentence belongs in paragraph 1?",
+   "qAr": "أي جملة تنتمي إلى الفقرة الأولى؟",
+   "options": [
+    "Bashak imports our steel and fuel.",
+    "I started three weeks ago, and I now look after questions about orders."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "It gives the date of starting and the job — both belong to you, not to the company.",
+   "whyAr": "تعطي تاريخ البدء والمهمة، وكلاهما يخصّك أنت لا الشركة.",
+   "icon": "clerk",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 2 is the company, in two sentences at most. Name the jobs, then name one or two companies.",
+    "ar": "الفقرة الثانية عن الشركة، في جملتين على الأكثر: اذكر الوظائف ثم شركة أو شركتين.",
+    "icon": "split",
+    "note": "We buy, move, sell and make.",
+    "noteAr": "نحن نشتري وننقل ونبيع ونصنع."
+   },
+   "q": "Which is the better second paragraph?",
+   "qAr": "أيهما فقرة ثانية أفضل؟",
+   "options": [
+    "Al-Hasan Holding Group has twelve companies. We buy, move, sell and make.",
+    "Al-Hasan Holding Group has twelve companies, which are Bashak, Komosh, Chemco, Chemac, Alten IL, Maham and Altintash."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Four jobs are easier to hold in the head than twelve names.",
+   "whyAr": "أربع وظائف أسهل على الذاكرة من اثني عشر اسماً.",
+   "icon": "split",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Add ONE example sentence after it. Which one?",
+   "qAr": "أضف جملة مثال واحدة بعدها. أيها؟",
+   "options": [
+    "Bashak imports our steel and fuel, and Chemac makes cement in Aleppo.",
+    "Bashak is a very important company for all of us at Al-Hasan."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "An example names what is bought and what is made. The other sentence says nothing the reader can use.",
+   "whyAr": "المثال يذكر ما يُشترى وما يُصنع. أما الجملة الأخرى فلا تعطي القارئ شيئاً.",
+   "icon": "factory",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 3 is the history between you. This is where the grammar of the unit does real work.",
+    "ar": "الفقرة الثالثة عن التاريخ المشترك بينكما، وهنا تعمل قواعد الوحدة عملاً حقيقياً.",
+    "icon": "two_clocks",
+    "note": "We have worked with NorthBridge since last year.",
+    "noteAr": "نعمل مع نورثبريدج منذ العام الماضي."
+   },
+   "q": "The relationship is still going on. Which tense?",
+   "qAr": "العلاقة ما زالت قائمة. أي زمن؟",
+   "options": [
+    "We worked with NorthBridge since last year.",
+    "We have worked with NorthBridge since last year."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Still going on, and SINCE a point in time — present perfect.",
+   "whyAr": "ما زالت قائمة، و since مع نقطة زمنية — المضارع التام.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Now one finished event in the same paragraph. Which is right?",
+   "qAr": "والآن حدث منتهٍ في الفقرة نفسها. أيهما صحيح؟",
+   "options": [
+    "Last April you have visited Damascus.",
+    "Last April you visited Damascus."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Last April is a finished time, so the past simple. Never the present perfect with a finished time.",
+   "whyAr": "«نيسان الماضي» زمن منتهٍ، فالماضي البسيط. ولا يصح المضارع التام مع زمن منتهٍ أبداً.",
+   "icon": "history_good",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 4 is one line. Offer something specific, not everything.",
+    "ar": "الفقرة الرابعة سطر واحد: اعرض شيئاً محدداً لا كل شيء.",
+    "icon": "thanks",
+    "note": "If you need anything about an order, please write to me.",
+    "noteAr": "إن احتجت شيئاً يخص الطلبيات فاكتب إليّ."
+   },
+   "q": "Which closing line is better?",
+   "qAr": "أي سطر ختامي أفضل؟",
+   "options": [
+    "If you need anything at all, I am always here for everything.",
+    "If you need anything about an order, please write to me."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A narrow offer is believed and used. A wide one is not.",
+   "whyAr": "العرض المحدد يُصدَّق ويُستخدم، أما الواسع فلا.",
+   "icon": "email_confirm",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Sign with your job and your company under your name. The reader may never have heard of you.",
+    "ar": "وقّع باسمك ثم عملك وشركتك تحته، فقد لا يكون القارئ سمع بك من قبل.",
+    "icon": "role_card",
+    "note": "Rana · Assistant, Head Office · Al-Hasan Holding Group",
+    "noteAr": "رنا · مساعدة، المكتب الرئيسي · مجموعة الحسن القابضة"
+   },
+   "q": "What is missing here?  “Kind regards, Rana”",
+   "qAr": "ما الناقص هنا؟ «مع التحية، رنا»",
+   "options": [
+    "the date",
+    "her job and her company",
+    "a telephone number"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Her job and her company. Without them the reader does not know who to send the next question to.",
+   "whyAr": "عملها وشركتها. بدونهما لا يعرف القارئ إلى من يرسل السؤال التالي.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now check the length. Seventy to a hundred words is four short paragraphs, and no more.",
+    "ar": "تحقق الآن من الطول: من سبعين إلى مئة كلمة، أي أربع فقرات قصيرة لا أكثر.",
+    "icon": "agenda",
+    "note": "70–100 words",
+    "noteAr": "٧٠–١٠٠ كلمة"
+   },
+   "q": "Your draft is 160 words. What do you cut first?",
+   "qAr": "مسودتك ١٦٠ كلمة. ماذا تحذف أولاً؟",
+   "options": [
+    "the list of all twelve company names",
+    "the sentence saying when you started",
+    "your job under your name"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "The twelve names. Nobody reads a list in an introduction, and the four jobs already said it.",
+   "whyAr": "الأسماء الاثنا عشر. لا أحد يقرأ قائمة في رسالة تعريف، والوظائف الأربع قالتها أصلاً.",
+   "icon": "scissors",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Check the grammar rule of this unit. Which line fails it?",
+   "qAr": "تحقق من قاعدة الوحدة. أي سطر يخالفها؟",
+   "options": [
+    "I have joined head office in Damascus.",
+    "I have started three weeks ago.",
+    "We have worked with you since last year."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Three weeks ago is a finished time, so it must be “I started three weeks ago.”",
+   "whyAr": "«قبل ثلاثة أسابيع» زمن منتهٍ، فالصواب «I started three weeks ago».",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "FOR or SINCE?  “I have worked here ____ three weeks.”",
+   "qAr": "for أم since؟ «أعمل هنا ____ ثلاثة أسابيع».",
+   "options": [
+    "for",
+    "since"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Three weeks is a length of time, so FOR.",
+   "whyAr": "ثلاثة أسابيع مدة زمنية، إذاً for.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six checks before you send. Run them in order, every time.",
+    "ar": "ست مراجعات قبل الإرسال، نفّذها بالترتيب في كل مرة.",
+    "icon": "approve",
+    "note": "present perfect once · past simple once · for/since · 70–100 words · job under your name",
+    "noteAr": "مضارع تام مرة · ماضٍ بسيط مرة · for/since · ٧٠–١٠٠ كلمة · عملك تحت اسمك"
+   },
+   "q": "Which check does the printed lesson NOT ask for?",
+   "qAr": "أي مراجعة لا يطلبها الدرس المطبوع؟",
+   "options": [
+    "I used the present perfect at least once.",
+    "I used three different tenses.",
+    "My email is between 70 and 100 words."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Two tenses, used correctly, is the whole task. Three is not asked for and usually goes wrong.",
+   "whyAr": "زمنان مستخدمان بدقة هما المطلوب كله. أما ثلاثة فلم تُطلب وغالباً ما تُخطئ.",
+   "icon": "approve",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Four paragraphs, two tenses and one narrow offer. The hard part of writing is not the English — it is deciding what does not go in.",
+  "ar": "أربع فقرات، وزمنان، وعرض واحد محدد. الصعب في الكتابة ليس الإنكليزية، بل تقرير ما لا يدخل فيها.",
+  "icon": "agenda"
+ },
+ "discussion": {
+  "headline": "Now write it",
+  "headlineAr": "اكتبها الآن",
+  "en": "Write your own four paragraphs now. Then give them to the person beside you and ask them one question: what did you want to know that I did not say?",
+  "ar": "اكتب فقراتك الأربع الآن، ثم أعطها لمن بجانبك واسأله سؤالاً واحداً: ما الذي أردت معرفته ولم أقله؟"
+ },
+ "id": "c2u1write"
+}

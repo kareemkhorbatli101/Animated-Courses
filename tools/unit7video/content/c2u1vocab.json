@@ -1,0 +1,358 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 1",
+ "number": "Vocabulary practice",
+ "title": "The words of a group of companies",
+ "titleAr": "مفردات مجموعة شركات",
+ "setting": "Lesson 1 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الأول من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Import and export, by direction not by guess",
+    "ar": "الاستيراد والتصدير بالاتجاه لا بالتخمين",
+    "icon": "cargo_ship"
+   },
+   {
+    "en": "Supplier and customer, from where you stand",
+    "ar": "المورّد والزبون من موقعك أنت",
+    "icon": "handshake"
+   },
+   {
+    "en": "Wholesale and retail, by amount and by buyer",
+    "ar": "الجملة والمفرّق بالكمية وبالمشتري",
+    "icon": "shop"
+   },
+   {
+    "en": "The four jobs every company in the Group does",
+    "ar": "الوظائف الأربع التي تؤديها شركات المجموعة",
+    "icon": "split"
+   }
+  ],
+  "teaser": {
+   "en": "Twelve company names are hard to remember. Four jobs are not, and every name fits one of them.",
+   "ar": "من الصعب حفظ اثني عشر اسم شركة. أما أربع وظائف فسهلة، وكل اسم ينتمي إلى واحدة منها."
+  }
+ },
+ "vocab": {
+  "headline": "Eight words you will practise",
+  "headlineAr": "ثماني كلمات ستتدرّب عليها",
+  "items": [
+   {
+    "term": "to import",
+    "def": "to bring goods into a country",
+    "ar": "يستورد",
+    "arDef": "يُدخل بضاعة إلى بلد",
+    "icon": "cargo_ship"
+   },
+   {
+    "term": "to export",
+    "def": "to send goods out of a country",
+    "ar": "يصدّر",
+    "arDef": "يُرسل بضاعة خارج البلد",
+    "icon": "globe_scan"
+   },
+   {
+    "term": "a supplier",
+    "def": "a company that sells to us",
+    "ar": "مورّد",
+    "arDef": "شركة تبيع لنا",
+    "icon": "handshake"
+   },
+   {
+    "term": "a customer",
+    "def": "a person or company that buys from us",
+    "ar": "زبون",
+    "arDef": "شخص أو شركة تشتري منا",
+    "icon": "buyer"
+   },
+   {
+    "term": "wholesale",
+    "def": "selling in large amounts, to other businesses",
+    "ar": "بيع بالجملة",
+    "arDef": "البيع بكميات كبيرة للشركات",
+    "icon": "partnership"
+   },
+   {
+    "term": "retail",
+    "def": "selling in small amounts, in a shop",
+    "ar": "بيع بالمفرّق",
+    "arDef": "البيع بكميات صغيرة في متجر",
+    "icon": "shop"
+   },
+   {
+    "term": "a depot",
+    "def": "a building where we keep goods",
+    "ar": "مستودع",
+    "arDef": "مبنى نحفظ فيه البضاعة",
+    "icon": "crate"
+   },
+   {
+    "term": "a subsidiary",
+    "def": "a company inside a bigger company",
+    "ar": "شركة تابعة",
+    "arDef": "شركة داخل شركة أكبر",
+    "icon": "factory"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "IMPORT brings goods IN. EXPORT sends goods OUT. The direction is the whole difference.",
+    "ar": "import تُدخل البضاعة، و export تُخرجها. الاتجاه هو كل الفرق.",
+    "icon": "cargo_ship",
+    "note": "Bashak imports steel and fuel.",
+    "noteAr": "باشاك تستورد الحديد والوقود."
+   },
+   "q": "Bashak brings steel into Syria. Bashak ____ steel.",
+   "qAr": "باشاك تُدخل الحديد إلى سورية. باشاك ____ الحديد.",
+   "options": [
+    "exports",
+    "imports"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The goods come IN, so it is import.",
+   "whyAr": "البضاعة تدخل، إذاً هي استيراد.",
+   "icon": "cargo_ship",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A SUPPLIER sells to us. A CUSTOMER buys from us. Stand in your own company and look outwards.",
+    "ar": "المورّد يبيع لنا، والزبون يشتري منا. قف في شركتك وانظر إلى الخارج.",
+    "icon": "handshake",
+    "note": "supplier → us → customer",
+    "noteAr": "المورّد ← نحن ← الزبون"
+   },
+   "q": "A company that sells goods to us is…",
+   "qAr": "الشركة التي تبيع لنا البضاعة هي…",
+   "options": [
+    "a customer",
+    "a supplier"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "It sells TO us, so it is our supplier.",
+   "whyAr": "هي تبيع لنا، إذاً هي مورّدنا.",
+   "icon": "handshake",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "A shop that buys cement from Al-Hasan is…",
+   "qAr": "متجر يشتري الإسمنت من الحسن هو…",
+   "options": [
+    "a customer",
+    "a supplier"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "It buys FROM us, so it is our customer.",
+   "whyAr": "هو يشتري منا، إذاً هو زبوننا.",
+   "icon": "shop",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "WHOLESALE is selling in large amounts to other businesses. RETAIL is selling in small amounts in a shop.",
+    "ar": "wholesale بيع بكميات كبيرة للشركات، و retail بيع بكميات صغيرة في متجر.",
+    "icon": "shop",
+    "note": "Altintash: wholesale · Alten IL: retail",
+    "noteAr": "ألتنتاش: جملة · ألتن إي إل: مفرّق"
+   },
+   "q": "Alten IL sells to ordinary people in three shops. That is…",
+   "qAr": "ألتن إي إل تبيع للأفراد في ثلاثة متاجر. هذا…",
+   "options": [
+    "wholesale",
+    "retail"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Small amounts, to ordinary people, in a shop — retail.",
+   "whyAr": "كميات صغيرة، لأفراد، في متجر — بيع مفرّق.",
+   "icon": "shop",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Altintash sells in large amounts to other businesses. That is…",
+   "qAr": "ألتنتاش تبيع بكميات كبيرة للشركات. هذا…",
+   "options": [
+    "wholesale",
+    "retail"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Large amounts, business to business — wholesale.",
+   "whyAr": "كميات كبيرة، من شركة إلى شركة — بيع جملة.",
+   "icon": "partnership",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A DEPOT is a building where goods are kept. A SUBSIDIARY is a company inside a bigger company.",
+    "ar": "المستودع مبنى تُحفظ فيه البضاعة، والشركة التابعة شركة داخل شركة أكبر.",
+    "icon": "crate",
+    "note": "twelve subsidiaries, one group",
+    "noteAr": "اثنتا عشرة شركة تابعة، ومجموعة واحدة"
+   },
+   "q": "Chemac is a company inside Al-Hasan Holding Group. Chemac is…",
+   "qAr": "شيماك شركة داخل مجموعة الحسن القابضة. شيماك هي…",
+   "options": [
+    "a depot",
+    "a subsidiary"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A company inside a bigger company is a subsidiary.",
+   "whyAr": "شركة داخل شركة أكبر تُسمى شركة تابعة.",
+   "icon": "partnership",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "The building at the edge of the city where stock is kept is…",
+   "qAr": "المبنى في طرف المدينة حيث يُحفظ المخزون هو…",
+   "options": [
+    "the depot",
+    "the subsidiary"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "The depot. Goods, not companies.",
+   "whyAr": "المستودع. بضاعة لا شركات.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The four jobs of the Group: BUY, MOVE, SELL, MAKE. Every one of the twelve companies does one of them.",
+    "ar": "وظائف المجموعة الأربع: الشراء، النقل، البيع، الصناعة. كل شركة من الاثنتي عشرة تؤدي واحدة.",
+    "icon": "split",
+    "note": "Bashak buys · Komosh moves · Altintash sells · Chemac makes",
+    "noteAr": "باشاك تشتري · كوموش تنقل · ألتنتاش تبيع · شيماك تصنع"
+   },
+   "q": "Komosh clears customs and books the trucks. Which job?",
+   "qAr": "كوموش تخلّص الجمارك وتحجز الشاحنات. أي وظيفة؟",
+   "options": [
+    "buy",
+    "move",
+    "sell",
+    "make"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Customs and trucks: Komosh moves.",
+   "whyAr": "الجمارك والشاحنات: كوموش تنقل.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Chemac makes cement in Aleppo. Which job?",
+   "qAr": "شيماك تصنع الإسمنت في حلب. أي وظيفة؟",
+   "options": [
+    "buy",
+    "move",
+    "sell",
+    "make"
+   ],
+   "answer": 3,
+   "pause": 5,
+   "why": "Making. It is also the job that earns the most.",
+   "whyAr": "الصناعة. وهي أيضاً الوظيفة الأكثر ربحاً.",
+   "icon": "factory",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Three words from the language of reports: a STRUCTURE is how the parts fit together, a TARGET is the number you want to reach, ANNUAL means once a year.",
+    "ar": "ثلاث كلمات من لغة التقارير: structure كيف تتركّب الأجزاء، و target الرقم المنشود، و annual سنوي.",
+    "icon": "agenda",
+    "note": "the annual review · this year's target",
+    "noteAr": "المراجعة السنوية · هدف هذا العام"
+   },
+   "q": "“Happening once a year” is…",
+   "qAr": "«يحدث مرة في السنة» هو…",
+   "options": [
+    "a target",
+    "annual",
+    "a structure"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Annual. From the Latin for year.",
+   "whyAr": "annual، من الأصل اللاتيني لكلمة «سنة».",
+   "icon": "calendar_q",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“The number we want to reach” is…",
+   "qAr": "«الرقم الذي نريد بلوغه» هو…",
+   "options": [
+    "a target",
+    "a structure",
+    "a depot"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "A target. A structure is the shape, not the number.",
+   "whyAr": "هدف. أما structure فهي الشكل لا الرقم.",
+   "icon": "growth_arrow",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now put the whole chain in order. This is the sentence the unit is built on.",
+    "ar": "والآن رتّب السلسلة كاملة. هذه هي الجملة التي بُنيت عليها الوحدة.",
+    "icon": "exchange",
+    "note": "supplier → import → depot → wholesale or retail → customer",
+    "noteAr": "مورّد ← استيراد ← مستودع ← جملة أو مفرّق ← زبون"
+   },
+   "q": "Which order is right?",
+   "qAr": "أي ترتيب صحيح؟",
+   "options": [
+    "customer → depot → supplier",
+    "supplier → depot → customer"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Goods start at a supplier, rest in a depot and end at a customer.",
+   "whyAr": "تبدأ البضاعة عند مورّد، وتستقر في مستودع، وتنتهي عند زبون.",
+   "icon": "exchange",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Supplier or customer is not a property of a company. It depends on which way the goods are moving, and on where you are standing when you ask.",
+  "ar": "كون الشركة مورّداً أو زبوناً ليس صفة ثابتة فيها. يعتمد ذلك على اتجاه حركة البضاعة، وعلى موقعك أنت حين تسأل.",
+  "icon": "exchange"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Name one supplier and one customer of your own company. Then say which of the four jobs — buy, move, sell, make — your own work is.",
+  "ar": "اذكر مورّداً واحداً وزبوناً واحداً لشركتك. ثم قل أيّ الوظائف الأربع — الشراء أو النقل أو البيع أو الصناعة — يقع فيها عملك أنت."
+ },
+ "id": "c2u1vocab"
+}

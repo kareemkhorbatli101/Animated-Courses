@@ -1,0 +1,353 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 1",
+ "number": "Listening 2 · Audio 2",
+ "mode": "meeting",
+ "title": "Mr. Tarek explains the Group",
+ "titleAr": "السيد طارق يشرح المجموعة",
+ "setting": "head office, Damascus · a visitor from a bank asks what twelve companies actually do",
+ "settingAr": "المكتب الرئيسي، دمشق · زائر من مصرف يسأل عمّا تفعله اثنتا عشرة شركة فعلاً",
+ "speakers": {
+  "visitor": {
+   "name": "The visitor",
+   "role": "Relationship Manager, a bank",
+   "roleAr": "مدير علاقات في مصرف",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "practice_office",
+   "side": "left",
+   "look": "delgado",
+   "color": "#8fa5c9",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "tarek": {
+   "name": "Mr. Tarek",
+   "role": "General Manager, Al-Hasan Holding Group",
+   "roleAr": "المدير العام، مجموعة الحسن القابضة",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "practice_office",
+   "side": "right",
+   "look": "tarek",
+   "color": "#2bb3a3",
+   "voice": "en-GB-RyanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "How many companies, and how many jobs",
+    "ar": "كم شركة، وكم وظيفة",
+    "icon": "split"
+   },
+   {
+    "en": "The four jobs, in the order he says them",
+    "ar": "الوظائف الأربع بالترتيب الذي يذكره",
+    "icon": "agenda"
+   },
+   {
+    "en": "One company named for each job",
+    "ar": "شركة واحدة لكل وظيفة",
+    "icon": "partnership"
+   },
+   {
+    "en": "Which job earns most, and which is biggest",
+    "ar": "أي وظيفة تربح أكثر، وأيها الأكبر",
+    "icon": "variance"
+   }
+  ],
+  "teaser": {
+   "en": "Twelve companies sound complicated until somebody tells you there are only four jobs in the whole group.",
+   "ar": "تبدو اثنتا عشرة شركة أمراً معقداً، حتى يخبرك أحدهم أن المجموعة كلها فيها أربع وظائف لا غير."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a holding group",
+    "def": "a parent company that owns other companies",
+    "ar": "مجموعة قابضة",
+    "arDef": "شركة أم تملك شركات أخرى",
+    "icon": "partnership"
+   },
+   {
+    "term": "to import",
+    "def": "to bring goods in from another country",
+    "ar": "يستورد",
+    "arDef": "يجلب بضاعة من بلد آخر",
+    "icon": "cargo_ship"
+   },
+   {
+    "term": "to clear customs",
+    "def": "to get official permission to bring goods in",
+    "ar": "يخلّص الجمارك",
+    "arDef": "يحصل على إذن رسمي بإدخال البضاعة",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "a trade customer",
+    "def": "a business that buys to sell again",
+    "ar": "زبون تجاري",
+    "arDef": "شركة تشتري لتبيع من جديد",
+    "icon": "shop"
+   },
+   {
+    "term": "the margin",
+    "def": "what is left between cost and price",
+    "ar": "الهامش",
+    "arDef": "ما يتبقى بين التكلفة والسعر",
+    "icon": "profit_loss"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "visitor",
+   "en": "Mr. Tarek, how many companies are there in the Group?",
+   "ar": "سيد طارق، كم شركة في المجموعة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "many",
+     "icon": "question",
+     "label": "how many companies?"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Twelve. But there are only four jobs.",
+   "ar": "اثنتا عشرة. لكن هناك أربع وظائف فقط.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "four",
+     "icon": "split",
+     "label": "12 companies · 4 jobs",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "visitor",
+   "en": "Only four?",
+   "ar": "أربع فقط؟",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "four",
+     "icon": "flag_alert",
+     "label": "only four?"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Four. Buy, move, sell, make. Every company does one.",
+   "ar": "أربع: يشتري، ينقل، يبيع، يصنع. كل شركة تؤدي واحدة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Buy",
+     "icon": "po",
+     "label": "buy · move · sell · make",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "visitor",
+   "en": "Give me one of each.",
+   "ar": "أعطني مثالاً عن كل واحدة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "each",
+     "icon": "agenda",
+     "label": "one example each"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Bashak buys. It imports steel and fuel. Komosh moves: it clears customs and books the trucks.",
+   "ar": "باشاك تشتري: تستورد الحديد والوقود. وكوموش تنقل: تخلّص الجمارك وتحجز الشاحنات.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Bashak",
+     "icon": "steel",
+     "label": "Bashak · buys"
+    },
+    {
+     "at": "Komosh",
+     "icon": "lorry",
+     "label": "Komosh · moves"
+    }
+   ]
+  },
+  {
+   "sp": "visitor",
+   "en": "And selling?",
+   "ar": "والبيع؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "selling",
+     "icon": "shop",
+     "label": "who sells?"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Alten IL sells to ordinary people, in three shops. Altintash sells to businesses.",
+   "ar": "ألتن إي إل تبيع للأفراد في ثلاثة متاجر. وألتنتاش تبيع للشركات.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "ordinary",
+     "icon": "users_group",
+     "label": "Alten IL · to people"
+    },
+    {
+     "at": "businesses",
+     "icon": "partnership",
+     "label": "Altintash · to businesses"
+    }
+   ]
+  },
+  {
+   "sp": "visitor",
+   "en": "So what do you make?",
+   "ar": "إذاً ماذا تصنعون؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "make",
+     "icon": "factory",
+     "label": "and making?"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Cement, in Aleppo, at Chemac. And two Khalifa factories.",
+   "ar": "الإسمنت، في حلب، في شيماك. ومعملا خليفة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Cement",
+     "icon": "cement",
+     "label": "Chemac · cement, Aleppo"
+    }
+   ]
+  },
+  {
+   "sp": "visitor",
+   "en": "Which job earns the most?",
+   "ar": "أي وظيفة تحقق الربح الأكبر؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "earns",
+     "icon": "profit_loss",
+     "label": "which earns most?"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Making. Which job is the biggest? Buying. That is our problem, and we have known it for a year.",
+   "ar": "الصناعة. وأي وظيفة هي الأكبر؟ الشراء. تلك مشكلتنا، ونعرفها منذ عام.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Making",
+     "icon": "growth_arrow",
+     "label": "earns most: making",
+     "tone": "good"
+    },
+    {
+     "at": "Buying",
+     "icon": "variance",
+     "label": "biggest: buying",
+     "tone": "bad"
+    },
+    {
+     "at": "known",
+     "icon": "two_clocks",
+     "label": "have known · for a year",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Twelve names, four jobs. Ask of any company only this: does it buy, move, sell or make? The last answer is the one that pays, and it is the smallest part of the Group.",
+  "ar": "اثنا عشر اسماً، وأربع وظائف. اسأل عن أي شركة سؤالاً واحداً: هل تشتري أم تنقل أم تبيع أم تصنع؟ الإجابة الأخيرة هي التي تربح، وهي أصغر جزء في المجموعة.",
+  "icon": "split"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "How many companies are in the Group, and how many jobs?",
+    "ar": "كم شركة في المجموعة، وكم وظيفة؟"
+   },
+   {
+    "en": "What are the four jobs?",
+    "ar": "ما الوظائف الأربع؟"
+   },
+   {
+    "en": "Which company clears customs and books the trucks?",
+    "ar": "أي شركة تخلّص الجمارك وتحجز الشاحنات؟"
+   },
+   {
+    "en": "What is the difference between Alten IL and Altintash?",
+    "ar": "ما الفرق بين ألتن إي إل وألتنتاش؟"
+   },
+   {
+    "en": "Which job earns the most, and which job is the biggest?",
+    "ar": "أي وظيفة تربح أكثر، وأي وظيفة هي الأكبر؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Mr. Tarek says the Group has known its problem for a year. Why would a company know a problem for a whole year and not fix it?",
+  "ar": "يقول السيد طارق إن المجموعة تعرف مشكلتها منذ عام. لماذا تعرف شركة مشكلتها عاماً كاملاً ولا تعالجها؟"
+ },
+ "visual": "set",
+ "id": "c2u1a2"
+}

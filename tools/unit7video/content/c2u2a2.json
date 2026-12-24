@@ -1,0 +1,345 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 2",
+ "number": "Listening 2 · Audio 2",
+ "mode": "inPerson",
+ "title": "Why the rules are written down",
+ "titleAr": "لماذا تُكتب القواعد",
+ "setting": "head office, Damascus · the newest member of staff asks the question everybody thinks and nobody asks",
+ "settingAr": "المكتب الرئيسي، دمشق · أحدث الموظفين تسأل السؤال الذي يفكر فيه الجميع ولا يسأله أحد",
+ "speakers": {
+  "rana": {
+   "name": "Rana",
+   "role": "Office Administrator",
+   "roleAr": "مسؤولة المكتب",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "practice_office",
+   "side": "left",
+   "look": "rana",
+   "color": "#e0a040",
+   "voice": "en-GB-SoniaNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "lina": {
+   "name": "Lina",
+   "role": "Accounts",
+   "roleAr": "الحسابات",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "practice_office",
+   "side": "right",
+   "look": "lina",
+   "color": "#ef8aa8",
+   "voice": "en-US-JennyNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Rana's question, and why it is a fair one",
+    "ar": "سؤال رنا، ولماذا هو سؤال عادل",
+    "icon": "question"
+   },
+   {
+    "en": "Two reasons a known rule still gets written",
+    "ar": "سببان لكتابة قاعدة معروفة أصلاً",
+    "icon": "living_doc"
+   },
+   {
+    "en": "The picture of the bad afternoon",
+    "ar": "صورة بعد الظهر السيّئ",
+    "icon": "cash_tight"
+   },
+   {
+    "en": "How many times a rule has been skipped in four years",
+    "ar": "كم مرة جرى تجاوز قاعدة في أربع سنوات",
+    "icon": "variance"
+   }
+  ],
+  "teaser": {
+   "en": "A rule is not there for the day you are sensible. It is there for the afternoon when you are not.",
+   "ar": "القاعدة ليست لليوم الذي تكون فيه عاقلاً، بل لبعد الظهر الذي لا تكون فيه كذلك."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a rule",
+    "def": "something everybody must do, every time",
+    "ar": "قاعدة",
+    "arDef": "أمر يلتزم به الجميع في كل مرة",
+    "icon": "block_rule"
+   },
+   {
+    "term": "tempted",
+    "def": "wanting to do the easy wrong thing",
+    "ar": "مُغرى",
+    "arDef": "يرغب في الأمر الخاطئ السهل",
+    "icon": "rush"
+   },
+   {
+    "term": "to skip a check",
+    "def": "to leave a step out",
+    "ar": "يتجاوز تدقيقاً",
+    "arDef": "يترك خطوة دون تنفيذ",
+    "icon": "no_edit"
+   },
+   {
+    "term": "in writing",
+    "def": "written down, not only said",
+    "ar": "كتابةً",
+    "arDef": "مكتوب لا مقول فقط",
+    "icon": "handwritten"
+   },
+   {
+    "term": "to approve",
+    "def": "to say officially that something may happen",
+    "ar": "يعتمد",
+    "arDef": "يقول رسمياً إن الأمر مسموح",
+    "icon": "approve"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "rana",
+   "en": "Lina, can I ask you something about the supplier rules?",
+   "ar": "لينا، هل يمكنني أن أسألك عن قواعد الموردين؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "can",
+     "icon": "question",
+     "label": "Can I …? · permission",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Ask.",
+   "ar": "اسألي.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "Ask",
+     "icon": "approve",
+     "label": "permission given"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Why are they written down? Everybody here knows them.",
+   "ar": "لماذا تُكتب؟ الجميع هنا يعرفها.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "written",
+     "icon": "living_doc",
+     "label": "why write a known rule?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Everybody here knows them today. That is not the same thing.",
+   "ar": "الجميع هنا يعرفها اليوم. وهذا ليس الشيء نفسه.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "today",
+     "icon": "calendar2",
+     "label": "today ≠ always",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Because people leave?",
+   "ar": "لأن الناس يغادرون؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "leave",
+     "icon": "door_open",
+     "label": "people leave"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "People leave. And people get tired. A rule is a promise you make before you are tempted.",
+   "ar": "الناس يغادرون. ويتعبون أيضاً. القاعدة وعد تقطعه قبل أن تُغرى.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "promise",
+     "icon": "contract",
+     "label": "a promise made in advance",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Tempted by what?",
+   "ar": "تُغرى بماذا؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Tempted",
+     "icon": "question",
+     "label": "tempted by what?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "By a good price on a bad afternoon. The depot is empty, a site is waiting, and somebody offers you a box with no papers.",
+   "ar": "بسعر جيد في بعد ظهر سيّئ. المستودع فارغ، وموقع ينتظر، ويعرض عليك أحدهم صندوقاً بلا أوراق.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "empty",
+     "icon": "empty_account",
+     "label": "empty depot · waiting site",
+     "tone": "bad"
+    },
+    {
+     "at": "papers",
+     "icon": "no_stamp",
+     "label": "no papers",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "And the rule says no.",
+   "ar": "والقاعدة تقول لا.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "no",
+     "icon": "block_rule",
+     "label": "the rule says no"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "The rule says no, and the rule is not tired. That is its whole job.",
+   "ar": "القاعدة تقول لا، والقاعدة ليست متعبة. هذا هو عملها كله.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "tired",
+     "icon": "shield",
+     "label": "the rule is never tired",
+     "tone": "good",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Can a manager ever skip one?",
+   "ar": "هل يمكن لمدير أن يتجاوز قاعدة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Can",
+     "icon": "question",
+     "label": "can a manager skip it?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Mr. Tarek can agree in writing. He has agreed twice in four years, and we paid for it both times.",
+   "ar": "يستطيع السيد طارق أن يوافق كتابةً. وافق مرتين في أربع سنوات، ودفعنا ثمن ذلك في المرتين.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "writing",
+     "icon": "handwritten",
+     "label": "in writing only"
+    },
+    {
+     "at": "twice",
+     "icon": "variance",
+     "label": "2 times in 4 years · both cost us",
+     "tone": "bad"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Everybody knows the rules today. The writing is not for today. It is for the staff who are not here yet, and for the afternoon when the depot is empty.",
+  "ar": "الجميع يعرف القواعد اليوم. والكتابة ليست لليوم، بل للموظفين الذين لم يأتوا بعد، ولبعد الظهر الذي يكون فيه المستودع فارغاً.",
+  "icon": "shield"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What does Rana want to know?",
+    "ar": "ما الذي تريد رنا معرفته؟"
+   },
+   {
+    "en": "What two reasons does Lina give?",
+    "ar": "ما السببان اللذان تذكرهما لينا؟"
+   },
+   {
+    "en": "Describe the “bad afternoon” Lina talks about.",
+    "ar": "صف «بعد الظهر السيّئ» الذي تتحدث عنه لينا."
+   },
+   {
+    "en": "Who can agree to skip a rule, and how?",
+    "ar": "من يستطيع الموافقة على تجاوز قاعدة، وكيف؟"
+   },
+   {
+    "en": "How many times has it happened, and what was the result?",
+    "ar": "كم مرة حدث ذلك، وما النتيجة؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Mr. Tarek agreed twice in four years and the company paid both times. Should he be allowed to agree at all?",
+  "ar": "وافق السيد طارق مرتين في أربع سنوات ودفعت الشركة الثمن في المرتين. هل ينبغي السماح له بالموافقة أصلاً؟"
+ },
+ "visual": "set",
+ "id": "c2u2a2"
+}

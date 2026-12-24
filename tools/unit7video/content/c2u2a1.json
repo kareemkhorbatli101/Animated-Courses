@@ -1,0 +1,430 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 2",
+ "number": "Listening 1 · Audio 1",
+ "mode": "phone",
+ "title": "What do you need from us?",
+ "titleAr": "ماذا تحتاجون منا؟",
+ "setting": "a telephone call · Delta Packaging in Homs and the import desk in Damascus",
+ "settingAr": "مكالمة هاتفية · دلتا للتغليف في حمص ومكتب الاستيراد في دمشق",
+ "speakers": {
+  "fouad": {
+   "name": "Mr. Fouad",
+   "role": "Delta Packaging, Homs",
+   "roleAr": "دلتا للتغليف، حمص",
+   "place": "Homs",
+   "placeAr": "حمص",
+   "backdrop": "plant",
+   "side": "left",
+   "look": "mansour",
+   "color": "#c9a05e",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager",
+   "roleAr": "مدير الاستيراد",
+   "place": "Bashak, Damascus",
+   "placeAr": "باشاك، دمشق",
+   "backdrop": "port",
+   "side": "right",
+   "look": "omar",
+   "color": "#5ea9f0",
+   "voice": "en-GB-ThomasNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Why Rami says “not yet” to a first order",
+    "ar": "لماذا يقول رامي «ليس بعد» للطلبية الأولى",
+    "icon": "freeze"
+   },
+   {
+    "en": "The papers he asks for, one by one",
+    "ar": "الأوراق التي يطلبها، واحدة واحدة",
+    "icon": "three_docs"
+   },
+   {
+    "en": "The one thing Delta does NOT have to send",
+    "ar": "الشيء الوحيد الذي لا يلزم دلتا إرساله",
+    "icon": "approve"
+   },
+   {
+    "en": "The single question he will ask the reference",
+    "ar": "السؤال الوحيد الذي سيطرحه على المرجع",
+    "icon": "due_date"
+   }
+  ],
+  "teaser": {
+   "en": "A good bag at a good price, and the answer is still no — because four pieces of paper are missing.",
+   "ar": "كيس جيد بسعر جيد، ومع ذلك الجواب لا — لأن أربع أوراق ناقصة."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a sample",
+    "def": "one of something, sent so you can see it",
+    "ar": "عيّنة",
+    "arDef": "قطعة تُرسل كي تراها",
+    "icon": "crate"
+   },
+   {
+    "term": "a certificate",
+    "def": "a paper that shows goods meet a standard",
+    "ar": "شهادة",
+    "arDef": "ورقة تثبت أن البضاعة تطابق المواصفة",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "a lead time",
+    "def": "the days between the order and the delivery",
+    "ar": "مدة التوريد",
+    "arDef": "الأيام بين الطلب والتسليم",
+    "icon": "clock_fast"
+   },
+   {
+    "term": "a reference",
+    "def": "another customer who will talk about them",
+    "ar": "مرجع",
+    "arDef": "زبون آخر يتحدث عنهم",
+    "icon": "role_card"
+   },
+   {
+    "term": "optional",
+    "def": "you may do it, but you do not have to",
+    "ar": "اختياري",
+    "arDef": "يمكنك فعله لكنك غير مضطر",
+    "icon": "approve"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "fouad",
+   "en": "Good morning. Fouad Haddad, from Delta Packaging. Am I speaking to Mr. Rami?",
+   "ar": "صباح الخير. فؤاد حداد من دلتا للتغليف. هل أتحدث إلى السيد رامي؟",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "Delta",
+     "icon": "factory",
+     "label": "a new supplier calls"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Speaking. You sent us a sample last week.",
+   "ar": "نعم، معك. أرسلتم لنا عيّنة الأسبوع الماضي.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "sample",
+     "icon": "crate",
+     "label": "a sample came",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "fouad",
+   "en": "I did. May I ask what you thought of it?",
+   "ar": "نعم أرسلت. هل لي أن أسأل عن رأيكم فيها؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "May",
+     "icon": "question",
+     "label": "May I …? · polite permission",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "The bag is good. Your price is good too.",
+   "ar": "الكيس جيد. وسعركم جيد أيضاً.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "price",
+     "icon": "price_tag",
+     "label": "bag good · price good",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "fouad",
+   "en": "Then can we talk about a first order?",
+   "ar": "إذاً هل يمكننا الحديث عن طلبية أولى؟",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "can",
+     "icon": "question",
+     "label": "can we …? · asking"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Not yet. You have to send us some papers first.",
+   "ar": "ليس بعد. عليكم أن ترسلوا لنا بعض الأوراق أولاً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "have",
+     "icon": "block_rule",
+     "label": "have to · necessary",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "fouad",
+   "en": "Of course. Which ones?",
+   "ar": "بالطبع. أيها؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Which",
+     "icon": "three_docs",
+     "label": "which papers?"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "The certificate for the material. That one is not optional.",
+   "ar": "شهادة المادة. هذه ليست اختيارية.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "certificate",
+     "icon": "stamp_ok",
+     "label": "the certificate · not optional",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "fouad",
+   "en": "I can send it today. What else?",
+   "ar": "أستطيع إرسالها اليوم. وماذا أيضاً؟",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "can",
+     "icon": "approve",
+     "label": "can · ability"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Your lead time, in writing. Days from order to delivery.",
+   "ar": "مدة التوريد، كتابةً. الأيام من الطلب إلى التسليم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "lead",
+     "icon": "clock_fast",
+     "label": "lead time · in writing",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "fouad",
+   "en": "It is 18 days. Must I put that in an email?",
+   "ar": "ثمانية عشر يوماً. هل يجب أن أضعها في رسالة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Must",
+     "icon": "email_doc",
+     "label": "Must I …?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "You must. A number in a telephone call is not a number.",
+   "ar": "يجب. الرقم في مكالمة هاتفية ليس رقماً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "must",
+     "icon": "no_edit",
+     "label": "say it in writing",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "fouad",
+   "en": "Understood. And a reference?",
+   "ar": "مفهوم. وماذا عن المرجع؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "reference",
+     "icon": "role_card",
+     "label": "a reference"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "One customer, with a telephone number. We will call them.",
+   "ar": "زبون واحد، مع رقم هاتفه. سنتصل به.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "customer",
+     "icon": "phone_call",
+     "label": "one customer, one number"
+    }
+   ]
+  },
+  {
+   "sp": "fouad",
+   "en": "May I ask what you will ask them?",
+   "ar": "هل لي أن أسأل عما ستسألونهم عنه؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "May",
+     "icon": "question",
+     "label": "May I …? again"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "One question. Did you deliver on the day you promised?",
+   "ar": "سؤال واحد: هل سلّمتم في اليوم الذي وعدتم به؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "promised",
+     "icon": "due_date",
+     "label": "the only question",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "fouad",
+   "en": "That is a fair question. Do I have to send a price list?",
+   "ar": "سؤال عادل. هل عليّ إرسال قائمة أسعار؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "have",
+     "icon": "question",
+     "label": "Do I have to …?"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "You don't have to. The price is on the sample letter already.",
+   "ar": "لستم مضطرين. السعر موجود أصلاً في رسالة العيّنة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "don't",
+     "icon": "approve",
+     "label": "don't have to ≠ mustn't",
+     "tone": "good",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "fouad",
+   "en": "Then you will have everything this afternoon.",
+   "ar": "إذاً ستصلكم كل الأوراق بعد ظهر اليوم.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "everything",
+     "icon": "match_docs",
+     "label": "all five, today",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "You have to send the certificate. You don't have to send a price list. Those two sentences are not degrees of the same thing — one is a rule and the other is a free choice.",
+  "ar": "عليك إرسال الشهادة. ولست مضطراً لإرسال قائمة الأسعار. الجملتان ليستا درجتين من شيء واحد: الأولى قاعدة والثانية خيار حر.",
+  "icon": "split"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What did Delta send last week, and what did Rami think of it?",
+    "ar": "ماذا أرسلت دلتا الأسبوع الماضي، وما رأي رامي فيه؟"
+   },
+   {
+    "en": "Which paper does Rami call “not optional”?",
+    "ar": "أي ورقة يصفها رامي بأنها «ليست اختيارية»؟"
+   },
+   {
+    "en": "What is Delta's lead time, and why must it be in writing?",
+    "ar": "ما مدة التوريد لدى دلتا، ولماذا يجب أن تكون كتابةً؟"
+   },
+   {
+    "en": "What one question will Rami ask the reference?",
+    "ar": "ما السؤال الوحيد الذي سيطرحه رامي على المرجع؟"
+   },
+   {
+    "en": "What does Delta NOT have to send, and why not?",
+    "ar": "ما الذي لا يلزم دلتا إرساله، ولماذا؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Rami says a number in a telephone call is not a number. Is that fair to a supplier who is telling the truth?",
+  "ar": "يقول رامي إن الرقم في مكالمة هاتفية ليس رقماً. هل هذا منصف لمورّد يقول الحقيقة؟"
+ },
+ "id": "c2u2a1"
+}

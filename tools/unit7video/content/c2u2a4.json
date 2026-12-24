@@ -1,0 +1,293 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 2",
+ "number": "Listening 4 · Audio 4",
+ "mode": "inPerson",
+ "title": "Is the new supplier ready?",
+ "titleAr": "هل المورّد الجديد جاهز؟",
+ "setting": "head office · four checks done, one still open, and a week to use",
+ "settingAr": "المكتب الرئيسي · أربعة تدقيقات منجزة، وواحد مفتوح، وأسبوع يمكن استثماره",
+ "speakers": {
+  "tarek": {
+   "name": "Mr. Tarek",
+   "role": "General Manager, Al-Hasan Holding Group",
+   "roleAr": "المدير العام، مجموعة الحسن القابضة",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "practice_office",
+   "side": "left",
+   "look": "tarek",
+   "color": "#2bb3a3",
+   "voice": "en-GB-RyanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager",
+   "roleAr": "مدير الاستيراد",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "practice_office",
+   "side": "right",
+   "look": "omar",
+   "color": "#5ea9f0",
+   "voice": "en-GB-ThomasNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "How many checks are finished",
+    "ar": "كم تدقيقاً أُنجز",
+    "icon": "match_docs"
+   },
+   {
+    "en": "Which check is missing, and why",
+    "ar": "أي تدقيق ناقص، ولماذا",
+    "icon": "no_name"
+   },
+   {
+    "en": "What Rami can do with the waiting week",
+    "ar": "ماذا يمكن لرامي أن يفعل في أسبوع الانتظار",
+    "icon": "clock_fast"
+   },
+   {
+    "en": "What Mr. Tarek says silence means",
+    "ar": "ماذا يقول السيد طارق إن الصمت يعني",
+    "icon": "phone_off"
+   }
+  ],
+  "teaser": {
+   "en": "Four out of five is not four out of five. It is a no, until the fifth one answers.",
+   "ar": "أربعة من خمسة ليست أربعة من خمسة، بل هي «لا» حتى يجيب الخامس."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a check",
+    "def": "one step of making sure",
+    "ar": "تدقيق",
+    "arDef": "خطوة من خطوات التأكد",
+    "icon": "inspect"
+   },
+   {
+    "term": "an enquiry",
+    "def": "a letter asking what a company can supply",
+    "ar": "طلب عرض",
+    "arDef": "رسالة تسأل عمّا تستطيع الشركة توريده",
+    "icon": "email_doc"
+   },
+   {
+    "term": "to call back",
+    "def": "to telephone somebody who called you",
+    "ar": "يعاود الاتصال",
+    "arDef": "يتصل بمن اتصل بك",
+    "icon": "phone_call"
+   },
+   {
+    "term": "a condition",
+    "def": "something that must be true first",
+    "ar": "شرط",
+    "arDef": "أمر يجب أن يتحقق أولاً",
+    "icon": "block_rule"
+   },
+   {
+    "term": "to approve",
+    "def": "to say officially that something may happen",
+    "ar": "يعتمد",
+    "arDef": "يقول رسمياً إن الأمر مسموح",
+    "icon": "approve"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "tarek",
+   "en": "Rami, is Delta ready for a first order?",
+   "ar": "رامي، هل دلتا جاهزة لطلبية أولى؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "ready",
+     "icon": "question",
+     "label": "ready or not?"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Four of the five checks are finished.",
+   "ar": "أربعة من التدقيقات الخمسة أُنجزت.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Four",
+     "icon": "match_docs",
+     "label": "4 of 5 done",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Which one is missing?",
+   "ar": "أيها الناقص؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "missing",
+     "icon": "no_name",
+     "label": "which one?"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "The reference. I called Qasioun Mills twice. Nobody has called me back.",
+   "ar": "المرجع. اتصلت بمطاحن قاسيون مرتين. ولم يعاود أحد الاتصال بي.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "twice",
+     "icon": "phone_off",
+     "label": "called twice · no answer",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Then we wait. Can you use the week?",
+   "ar": "إذاً ننتظر. هل يمكنك الاستفادة من الأسبوع؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Can",
+     "icon": "question",
+     "label": "Can you …? · asking",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "I can send the enquiry for the next item.",
+   "ar": "أستطيع إرسال طلب العرض للصنف التالي.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "can",
+     "icon": "email_doc",
+     "label": "can · ability",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Do that. And call the reference once more on Thursday.",
+   "ar": "افعل ذلك. واتصل بالمرجع مرة أخرى يوم الخميس.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Thursday",
+     "icon": "calendar_fri",
+     "label": "one more call · Thursday"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "And if they never answer?",
+   "ar": "وإن لم يجيبوا أبداً؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "never",
+     "icon": "question",
+     "label": "and if nobody answers?"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Then ask Delta for a different customer. That is an answer too.",
+   "ar": "عندئذ اطلب من دلتا زبوناً آخر. هذا جواب أيضاً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "answer",
+     "icon": "approve",
+     "label": "silence is an answer",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A reference who never calls back has told you something. Mr. Tarek does not treat silence as a missing answer — he treats it as an answer he has already received.",
+  "ar": "المرجع الذي لا يعاود الاتصال قال لك شيئاً. السيد طارق لا يعدّ الصمت إجابة ناقصة، بل إجابة وصلته فعلاً.",
+  "icon": "phone_off"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "How many of the five checks are finished?",
+    "ar": "كم تدقيقاً من الخمسة أُنجز؟"
+   },
+   {
+    "en": "Which check is missing, and what has Rami already done about it?",
+    "ar": "أي تدقيق ناقص، وماذا فعل رامي بشأنه؟"
+   },
+   {
+    "en": "What will Rami do with the waiting week?",
+    "ar": "ماذا سيفعل رامي في أسبوع الانتظار؟"
+   },
+   {
+    "en": "When must he call the reference again?",
+    "ar": "متى يجب أن يتصل بالمرجع مرة أخرى؟"
+   },
+   {
+    "en": "What does Mr. Tarek say if the reference never answers?",
+    "ar": "ماذا يقول السيد طارق إن لم يجب المرجع أبداً؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "A customer who will not speak about a supplier may be busy, or may be being kind. How would you tell the difference?",
+  "ar": "الزبون الذي يرفض الحديث عن مورّد قد يكون مشغولاً وقد يكون مجاملاً. كيف تفرّق بين الأمرين؟"
+ },
+ "visual": "set",
+ "id": "c2u2a4"
+}

@@ -1,0 +1,338 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 2",
+ "number": "Grammar",
+ "title": "must, have to, mustn't, don't have to, can",
+ "titleAr": "must و have to و mustn’t و don’t have to و can",
+ "setting": "Lesson 3 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الثالث من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "must and have to, which are the same",
+    "ar": "must و have to وهما سواء",
+    "icon": "block_rule"
+   },
+   {
+    "en": "mustn't and don't have to, which are opposites",
+    "ar": "mustn’t و don’t have to وهما نقيضان",
+    "icon": "padlock"
+   },
+   {
+    "en": "can and may, for permission",
+    "ar": "can و may للإذن",
+    "icon": "handshake"
+   },
+   {
+    "en": "The two mistakes everybody makes",
+    "ar": "الخطآن اللذان يقع فيهما الجميع",
+    "icon": "no_edit"
+   }
+  ],
+  "teaser": {
+   "en": "Two of these five look alike and mean opposite things. Getting them the wrong way round closes a gate or opens one.",
+   "ar": "اثنتان من هذه الخمس تتشابهان وتعنيان نقيضين. وخلطهما يُغلق بوابة أو يفتحها."
+  }
+ },
+ "vocab": {
+  "headline": "The words of this grammar",
+  "headlineAr": "مصطلحات هذه القواعد",
+  "items": [
+   {
+    "term": "necessary",
+    "def": "it has to happen",
+    "ar": "ضروري",
+    "arDef": "لا بد أن يحدث",
+    "icon": "block_rule"
+   },
+   {
+    "term": "forbidden",
+    "def": "it is not allowed at all",
+    "ar": "ممنوع",
+    "arDef": "غير مسموح إطلاقاً",
+    "icon": "padlock"
+   },
+   {
+    "term": "optional",
+    "def": "you may, but you do not have to",
+    "ar": "اختياري",
+    "arDef": "يمكنك، لكنك غير مضطر",
+    "icon": "approve"
+   },
+   {
+    "term": "permission",
+    "def": "being allowed to do something",
+    "ar": "إذن",
+    "arDef": "أن يُسمح لك بفعل شيء",
+    "icon": "padlock_open"
+   },
+   {
+    "term": "a notice",
+    "def": "a written rule on a wall or a gate",
+    "ar": "لافتة",
+    "arDef": "قاعدة مكتوبة على حائط أو بوابة",
+    "icon": "log_list"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "MUST and HAVE TO both say a thing is necessary. At this level, treat them as the same.",
+    "ar": "must و have to كلتاهما تقول إن الأمر ضروري. في هذا المستوى عاملهما كشيء واحد.",
+    "icon": "block_rule",
+    "note": "You must send it.  ·  You have to send it.",
+    "noteAr": "يجب أن ترسلها. · عليك أن ترسلها."
+   },
+   "q": "Which is NOT the same as the other two?",
+   "qAr": "أيها لا يشبه الآخرين؟",
+   "options": [
+    "You must send the certificate.",
+    "You have to send the certificate.",
+    "You don't have to send the certificate."
+   ],
+   "answer": 2,
+   "pause": 4,
+   "why": "The first two are a rule. The third says you are free not to.",
+   "whyAr": "الأوليان قاعدة. والثالثة تقول إنك حرّ في ألا ترسلها.",
+   "icon": "split",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "MUST is more common in rules and notices. HAVE TO is more common when we speak.",
+    "ar": "must أكثر شيوعاً في القواعد واللوائح، و have to أكثر في الكلام.",
+    "icon": "log_list",
+    "note": "Notice: Visitors must report to reception.",
+    "noteAr": "لافتة: على الزوار المراجعة في الاستقبال."
+   },
+   "q": "Which would you expect on a notice at the gate?",
+   "qAr": "أيّها تتوقع أن تقرأ على لافتة عند البوابة؟",
+   "options": [
+    "All drivers must report to the office.",
+    "All drivers have to report to the office."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Both are correct. MUST is the one notices use.",
+   "whyAr": "كلتاهما صحيحة، لكن اللافتات تستخدم must.",
+   "icon": "block_rule",
+   "fromKey": false
+  },
+  {
+   "teach": {
+    "en": "MUSTN'T means it is FORBIDDEN. DON'T HAVE TO means it is NOT NECESSARY. They are opposites, not degrees.",
+    "ar": "mustn’t تعني ممنوع، و don’t have to تعني غير ضروري. هما نقيضان لا درجتان.",
+    "icon": "padlock",
+    "note": "You mustn't open it.  ≠  You don't have to open it.",
+    "noteAr": "ممنوع أن تفتحه. ≠ لست مضطراً لفتحه."
+   },
+   "q": "“You ____ send a price list” — it is allowed, but not needed.",
+   "qAr": "«____ إرسال قائمة أسعار» — مسموح لكنه غير مطلوب.",
+   "options": [
+    "mustn't",
+    "don't have to"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Not needed, but allowed — don't have to.",
+   "whyAr": "غير مطلوب لكنه مسموح — don’t have to.",
+   "icon": "approve",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“You ____ open the container before customs.” It is forbidden.",
+   "qAr": "«____ فتح الحاوية قبل الجمارك.» هذا ممنوع.",
+   "options": [
+    "mustn't",
+    "don't have to"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Forbidden — mustn't.",
+   "whyAr": "ممنوع — mustn’t.",
+   "icon": "padlock",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which pair means the SAME thing?",
+   "qAr": "أي زوج يحمل المعنى نفسه؟",
+   "options": [
+    "mustn't / don't have to",
+    "must / have to"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "must and have to. The other pair are opposites.",
+   "whyAr": "must و have to. أما الزوج الآخر فنقيضان.",
+   "icon": "match_docs",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "CAN asks for and gives permission, and also says what is possible.",
+    "ar": "can تطلب الإذن وتمنحه، وتقول أيضاً ما هو ممكن.",
+    "icon": "approve",
+    "note": "Can I ask you something?  ·  I can send it today.",
+    "noteAr": "هل يمكنني أن أسألك شيئاً؟ · أستطيع إرسالها اليوم."
+   },
+   "q": "“____ I ask you something about the rules?”",
+   "qAr": "«____ أن أسألك شيئاً عن القواعد؟»",
+   "options": [
+    "Must",
+    "Can"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "CAN. She is asking for permission, not stating a rule.",
+   "whyAr": "can. فهي تطلب الإذن لا تذكر قاعدة.",
+   "icon": "question",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "MAY is the polite form of CAN, used with customers and strangers.",
+    "ar": "may هي الصيغة المهذبة من can، تُستعمل مع الزبائن والغرباء.",
+    "icon": "handshake",
+    "note": "May I ask what you thought of it?",
+    "noteAr": "هل لي أن أسأل عن رأيكم فيها؟"
+   },
+   "q": "A new supplier telephones you. Which does he say?",
+   "qAr": "يتصل بك مورّد جديد. ماذا يقول؟",
+   "options": [
+    "Can I ask what you thought of it?",
+    "May I ask what you thought of it?"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Both are possible; MAY is what a stranger uses on a first call.",
+   "whyAr": "كلتاهما ممكنة، لكن الغريب يستخدم may في أول مكالمة.",
+   "icon": "phone_call",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Questions: Must I …? Do I have to …? Can I …? Note that HAVE TO needs DO, and MUST does not.",
+    "ar": "الأسئلة: Must I…? و Do I have to…? و Can I…? لاحظ أن have to تحتاج do أما must فلا.",
+    "icon": "question",
+    "note": "Must I put it in an email?  ·  Do I have to send a list?",
+    "noteAr": "هل يجب أن أضعها في رسالة؟ · هل عليّ إرسال قائمة؟"
+   },
+   "q": "Which question is correct?",
+   "qAr": "أي سؤال صحيح؟",
+   "options": [
+    "Do I must send a certificate?",
+    "Must I send a certificate?"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "MUST makes its own question. It never takes DO.",
+   "whyAr": "must تكوّن سؤالها بنفسها ولا تأخذ do أبداً.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Never say MUST TO. The verb after must has no to and no -s.",
+    "ar": "لا تقل must to أبداً. الفعل بعد must بلا to وبلا -s.",
+    "icon": "no_edit",
+    "note": "Not: You must to send it.  Say: You must send it.",
+    "noteAr": "خطأ: You must to send it. والصواب: You must send it."
+   },
+   "q": "Find the mistake.",
+   "qAr": "جد الخطأ.",
+   "options": [
+    "You must send the certificate today.",
+    "You must to send the certificate today."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "MUST takes the bare verb: must send.",
+   "whyAr": "must تأخذ الفعل مجرداً: must send.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And the third person: “He ____ send it.”",
+   "qAr": "والمفرد الغائب: «هو ____ يرسلها.»",
+   "options": [
+    "must",
+    "musts"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "MUST never changes. No -s, ever.",
+   "whyAr": "must لا تتغير أبداً، ولا تأخذ -s إطلاقاً.",
+   "icon": "shield",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "But HAVE TO does change. “He ____ send it.”",
+   "qAr": "أما have to فتتغير: «هو ____ يرسلها.»",
+   "options": [
+    "have to",
+    "has to"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "HAVE TO is an ordinary verb, so it takes has in the third person.",
+   "whyAr": "have to فعل عادي، فيأخذ has مع المفرد الغائب.",
+   "icon": "approve",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the sentence this unit turns on. Rami says both of these in one telephone call.",
+    "ar": "والآن الجملة التي تدور عليها الوحدة. يقول رامي كلتيهما في مكالمة واحدة.",
+    "icon": "split",
+    "note": "You have to send the certificate. You don't have to send a price list.",
+    "noteAr": "عليك إرسال الشهادة. ولست مضطراً لإرسال قائمة الأسعار."
+   },
+   "q": "What is the difference between those two sentences?",
+   "qAr": "ما الفرق بين هاتين الجملتين؟",
+   "options": [
+    "One is stronger than the other.",
+    "One is a rule; the other is a free choice."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "They are not degrees of the same thing. One is necessary and one is optional.",
+   "whyAr": "ليستا درجتين من شيء واحد: الأولى ضرورية والثانية اختيارية.",
+   "icon": "split",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Ask one question of every rule: is this forbidden, or merely not required? Mustn't and don't have to are not far apart on a scale — they are on opposite sides of the gate.",
+  "ar": "اسأل عن كل قاعدة سؤالاً واحداً: هل هذا ممنوع أم غير مطلوب فحسب؟ mustn’t و don’t have to ليستا متقاربتين على سلّم واحد، بل على طرفي البوابة.",
+  "icon": "padlock"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Name one thing you must do at work, one thing you mustn't do, and one thing you don't have to do but often do anyway.",
+  "ar": "اذكر أمراً يجب أن تفعله في عملك، وأمراً ممنوعاً عليك، وأمراً لست مضطراً إليه لكنك تفعله غالباً."
+ },
+ "id": "c2u2gram"
+}

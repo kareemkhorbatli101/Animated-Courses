@@ -1,0 +1,258 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "unit": "Companion · Unit 1",
+ "number": "Listening 3 · Audio 3",
+ "narrator": {
+  "voice": "en-US-SteffanNeural",
+  "rate": "+0%",
+  "look": "fadi"
+ },
+ "title": "Fadi explains the who-to-call list",
+ "titleAr": "فادي يشرح قائمة «بمن تتصل»",
+ "setting": "head office · Fadi shows the wall to a new member of staff",
+ "settingAr": "المكتب الرئيسي · فادي يُري الحائط لموظف جديد",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Who made the list, and when",
+    "ar": "من أعدّ القائمة، ومتى",
+    "icon": "clerk"
+   },
+   {
+    "en": "What is in the second and third columns",
+    "ar": "ما في العمودين الثاني والثالث",
+    "icon": "log_list"
+   },
+   {
+    "en": "Why the fourth column is the important one",
+    "ar": "لماذا العمود الرابع هو المهم",
+    "icon": "no_name"
+   },
+   {
+    "en": "How many people a question used to go round",
+    "ar": "على كم شخص كان يمرّ السؤال سابقاً",
+    "icon": "queue"
+   }
+  ],
+  "teaser": {
+   "en": "One sheet of paper on a wall stopped ten emails a week, and the column that did it is the one nobody likes.",
+   "ar": "ورقة واحدة على الحائط أوقفت عشر رسائل في الأسبوع، والعمود الذي فعل ذلك هو العمود الذي لا يحبه أحد."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a column",
+    "def": "a line of a table going down",
+    "ar": "عمود",
+    "arDef": "خانة رأسية في جدول",
+    "icon": "log_list"
+   },
+   {
+    "term": "a contact list",
+    "def": "the names and numbers you may need",
+    "ar": "قائمة جهات",
+    "arDef": "الأسماء والأرقام التي قد تحتاجها",
+    "icon": "role_card"
+   },
+   {
+    "term": "to be responsible for",
+    "def": "to be the person who answers for it",
+    "ar": "يكون مسؤولاً عن",
+    "arDef": "أن يكون هو من يجيب عنه",
+    "icon": "approve"
+   },
+   {
+    "term": "to save time",
+    "def": "to make something take less time",
+    "ar": "يوفّر الوقت",
+    "arDef": "يجعل الأمر يستغرق وقتاً أقل",
+    "icon": "clock_fast"
+   },
+   {
+    "term": "to go round",
+    "def": "to pass from person to person",
+    "ar": "يدور",
+    "arDef": "ينتقل من شخص إلى آخر",
+    "icon": "queue"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "What the list is",
+   "chapterAr": "ما هي القائمة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "This list has saved us a lot of time.",
+     "ar": "وفّرت علينا هذه القائمة وقتاً كثيراً.",
+     "cues": [
+      {
+       "at": "saved",
+       "icon": "history_good",
+       "label": "has saved us time",
+       "tone": "good",
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "Rana made it in her first week.",
+     "ar": "أعدّتها رنا في أسبوعها الأول.",
+     "cues": [
+      {
+       "at": "week",
+       "icon": "calendar2",
+       "label": "made in week one"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "How to read it",
+   "chapterAr": "كيف تُقرأ",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Read the second column first: that is the name.",
+     "ar": "اقرأ العمود الثاني أولاً: فيه الاسم.",
+     "cues": [
+      {
+       "at": "name",
+       "icon": "role_card",
+       "label": "column 2 · the name"
+      }
+     ]
+    },
+    {
+     "en": "The third column is what they know about.",
+     "ar": "العمود الثالث فيه ما يعرفونه.",
+     "cues": [
+      {
+       "at": "third",
+       "icon": "log_list",
+       "label": "column 3 · what they know"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The column nobody likes",
+   "chapterAr": "العمود الذي لا يحبه أحد",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "The fourth column is the important one. It says what they do not know.",
+     "ar": "العمود الرابع هو المهم: فيه ما لا يعرفونه.",
+     "cues": [
+      {
+       "at": "fourth",
+       "icon": "no_name",
+       "label": "column 4 · what they do NOT know",
+       "tone": "key",
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "Nobody likes that column. It has stopped about ten emails a week.",
+     "ar": "لا أحد يحب ذلك العمود. لقد أوقف نحو عشر رسائل في الأسبوع.",
+     "cues": [
+      {
+       "at": "stopped",
+       "icon": "email_doc",
+       "label": "about 10 emails a week",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What changed",
+   "chapterAr": "ما الذي تغيّر",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Before the list, a question went round three people before it found an answer.",
+     "ar": "قبل القائمة كان السؤال يمرّ على ثلاثة أشخاص قبل أن يجد جواباً.",
+     "cues": [
+      {
+       "at": "three",
+       "icon": "queue",
+       "label": "3 people per question",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "en": "Now it goes to one.",
+     "ar": "أما الآن فيذهب إلى شخص واحد.",
+     "cues": [
+      {
+       "at": "one",
+       "icon": "approve",
+       "label": "now: one",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A list of who knows things is useful. A list of who does not know them is what actually stops the questions, and that is why it is the column nobody wants to fill in.",
+  "ar": "قائمة بمن يعرف مفيدة. أما القائمة بمن لا يعرف فهي التي توقف الأسئلة فعلاً، ولهذا هي العمود الذي لا يرغب أحد في ملئه.",
+  "icon": "no_name"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Who made the list, and when?",
+    "ar": "من أعدّ القائمة، ومتى؟"
+   },
+   {
+    "en": "What is in the second column?",
+    "ar": "ما الذي في العمود الثاني؟"
+   },
+   {
+    "en": "What does the fourth column say?",
+    "ar": "ماذا يقول العمود الرابع؟"
+   },
+   {
+    "en": "How many emails a week has the list stopped?",
+    "ar": "كم رسالة في الأسبوع أوقفتها القائمة؟"
+   },
+   {
+    "en": "How many people did a question go round before the list?",
+    "ar": "على كم شخص كان يمرّ السؤال قبل القائمة؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Fadi says nobody likes the fourth column. Would you be willing to write down, in public, the things you are not responsible for?",
+  "ar": "يقول فادي إن لا أحد يحب العمود الرابع. هل تقبل أن تدوّن علناً الأمور التي لست مسؤولاً عنها؟"
+ },
+ "id": "c2u1a3"
+}

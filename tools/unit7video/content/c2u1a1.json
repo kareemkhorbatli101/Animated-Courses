@@ -1,0 +1,451 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 1",
+ "number": "Listening 1 · Audio 1",
+ "mode": "phone",
+ "title": "Who orders the bags?",
+ "titleAr": "من يطلب الأكياس؟",
+ "setting": "two telephone calls on one morning · head office, the depot and Bashak",
+ "settingAr": "مكالمتان هاتفيتان في صباح واحد · المكتب الرئيسي والمستودع وباشاك",
+ "speakers": {
+  "rana": {
+   "name": "Rana",
+   "role": "Office Administrator",
+   "roleAr": "مسؤولة المكتب",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "rana",
+   "color": "#e0a040",
+   "voice": "en-GB-SoniaNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager",
+   "roleAr": "مدير الاستيراد",
+   "place": "Bashak, the import desk",
+   "placeAr": "باشاك، مكتب الاستيراد",
+   "backdrop": "port",
+   "side": "right",
+   "look": "omar",
+   "color": "#5ea9f0",
+   "voice": "en-GB-ThomasNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "haitham": {
+   "name": "Mr. Haitham",
+   "role": "Logistics Manager",
+   "roleAr": "مدير اللوجستيات",
+   "place": "the depot",
+   "placeAr": "المستودع",
+   "backdrop": "plant",
+   "side": "right",
+   "look": "kamau",
+   "color": "#9b7ede",
+   "voice": "en-US-ChristopherNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "extras": [
+  {
+   "name": "Mr. Haitham · the depot",
+   "look": "mansour",
+   "sp": "haitham"
+  }
+ ],
+ "extrasCap": "also on the line",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Who Rana asks first, and what he says",
+    "ar": "من تسأل رنا أولاً، وماذا يجيب",
+    "icon": "phone_call"
+   },
+   {
+    "en": "The month Bashak stopped ordering",
+    "ar": "الشهر الذي توقفت فيه باشاك عن الطلب",
+    "icon": "calendar2"
+   },
+   {
+    "en": "Two numbers: how many are left, how many a month",
+    "ar": "رقمان: كم بقي، وكم يُستهلك شهرياً",
+    "icon": "variance"
+   },
+   {
+    "en": "The sentence with ALREADY at the end",
+    "ar": "الجملة التي تحوي already في النهاية",
+    "icon": "rush"
+   }
+  ],
+  "teaser": {
+   "en": "Two honest people give two different answers, and between the two answers a whole order disappeared for five months.",
+   "ar": "شخصان صادقان يعطيان إجابتين مختلفتين، وبين الإجابتين اختفت طلبية كاملة طوال خمسة أشهر."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "to order",
+    "def": "to ask a supplier to send goods",
+    "ar": "يطلب",
+    "arDef": "يطلب من المورّد إرسال بضاعة",
+    "icon": "po"
+   },
+   {
+    "term": "packing bags",
+    "def": "the bags goods are packed in",
+    "ar": "أكياس التغليف",
+    "arDef": "الأكياس التي تُعبّأ فيها البضاعة",
+    "icon": "pouch"
+   },
+   {
+    "term": "the depot",
+    "def": "the building where stock is kept",
+    "ar": "المستودع",
+    "arDef": "المبنى الذي يُخزَّن فيه المخزون",
+    "icon": "crate"
+   },
+   {
+    "term": "to run out",
+    "def": "to have none left",
+    "ar": "ينفد",
+    "arDef": "لا يبقى منه شيء",
+    "icon": "empty_account"
+   },
+   {
+    "term": "to sign",
+    "def": "to put your name on a form to approve it",
+    "ar": "يوقّع",
+    "arDef": "يضع اسمه على الطلب للموافقة عليه",
+    "icon": "handwritten"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "rana",
+   "en": "Good morning, Mr. Haitham. It's Rana, from head office.",
+   "ar": "صباح الخير سيد هيثم. معك رنا من المكتب الرئيسي.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "Rana",
+     "icon": "clerk",
+     "label": "a new administrator, week one"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Good morning, Rana. How is the first week?",
+   "ar": "صباح الخير رنا. كيف هو الأسبوع الأول؟",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "week",
+     "icon": "calendar2",
+     "label": "her first week"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Long. I have a small question. Who orders the packing bags?",
+   "ar": "طويل. عندي سؤال صغير. من يطلب أكياس التغليف؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "orders",
+     "icon": "question",
+     "label": "Who orders them?",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Not the depot. We have never ordered them.",
+   "ar": "ليس المستودع. نحن لم نطلبها قط.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "never",
+     "icon": "no_stamp",
+     "label": "have never ordered",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Never?",
+   "ar": "قط؟",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "Never",
+     "icon": "flag_alert",
+     "label": "Never?"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Never. Bashak has always ordered them, I think.",
+   "ar": "قط. أظن أن باشاك هي التي كانت تطلبها دائماً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "always",
+     "icon": "swap",
+     "label": "“Bashak does it”"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Thank you. I'll call Rami.",
+   "ar": "شكراً لك. سأتصل برامي.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "call",
+     "icon": "phone_call",
+     "label": "call two"
+    }
+   ]
+  },
+  {
+   "sp": "haitham",
+   "en": "Ask him about the blue ones too. We have 200 left.",
+   "ar": "اسأليه عن الزرقاء أيضاً. بقي لدينا مئتان.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "200",
+     "icon": "cash_tight",
+     "label": "200 left",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Mr. Rami? It's Rana. Does Bashak order the packing bags?",
+   "ar": "سيد رامي؟ معك رنا. هل تطلب باشاك أكياس التغليف؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Bashak",
+     "icon": "factory",
+     "label": "the same question, the other end"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "We did. We stopped in March.",
+   "ar": "كنا نطلبها. توقفنا في آذار.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "stopped",
+     "icon": "freeze",
+     "label": "stopped in March",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Why did you stop?",
+   "ar": "لماذا توقفتم؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Why",
+     "icon": "question",
+     "label": "past simple: a finished time"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "The depot asked us to. They wanted their own supplier.",
+   "ar": "المستودع طلب منا ذلك. أرادوا مورّدهم الخاص.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "supplier",
+     "icon": "handshake",
+     "label": "their own supplier"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Mr. Haitham says the depot has never ordered them.",
+   "ar": "السيد هيثم يقول إن المستودع لم يطلبها قط.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "never",
+     "icon": "variance",
+     "label": "two answers, both honest",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Then nobody has ordered them since March.",
+   "ar": "إذاً لم يطلبها أحد منذ آذار.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "since",
+     "icon": "clock_late",
+     "label": "nobody · since March",
+     "tone": "bad",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "And there are 200 left.",
+   "ar": "وبقي مئتان فقط.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "200",
+     "icon": "empty_account",
+     "label": "200 left"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "How many do we use in a month?",
+   "ar": "كم نستهلك في الشهر؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "month",
+     "icon": "calendar2",
+     "label": "how many a month?"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "About 300.",
+   "ar": "حوالي ثلاثمئة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "300",
+     "icon": "variance",
+     "label": "300 a month vs 200 left",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "So we have already run out. Order them today, Rana. I'll sign it.",
+   "ar": "إذاً نفدت لدينا فعلاً. اطلبيها اليوم يا رنا، وسأوقّع الطلب.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "already",
+     "icon": "rush",
+     "label": "have already run out",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "I'll put your name on the form. And I'll write this one down.",
+   "ar": "سأضع اسمك على الطلب. وسأدوّن هذه الحالة.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "write",
+     "icon": "living_doc",
+     "label": "write it down",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Nobody lied on either call. Mr. Haitham has never ordered the bags and Bashak stopped in March, so both sentences are true — and the bags ran out between them.",
+  "ar": "لم يكذب أحد في المكالمتين. السيد هيثم لم يطلب الأكياس قط، وباشاك توقفت في آذار، فالجملتان صحيحتان — ونفدت الأكياس بينهما.",
+  "icon": "variance"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Who does Rana telephone first, and what does he tell her?",
+    "ar": "بمن تتصل رنا أولاً، وماذا يقول لها؟"
+   },
+   {
+    "en": "When did Bashak stop ordering the bags, and why?",
+    "ar": "متى توقفت باشاك عن طلب الأكياس، ولماذا؟"
+   },
+   {
+    "en": "How many bags are left, and how many are used in a month?",
+    "ar": "كم كيساً بقي، وكم يُستهلك في الشهر؟"
+   },
+   {
+    "en": "Why does Rami say “we have already run out”?",
+    "ar": "لماذا يقول رامي «لقد نفدت لدينا فعلاً»؟"
+   },
+   {
+    "en": "What two things does Rana promise to do at the end?",
+    "ar": "ما الأمران اللذان تَعِد رنا بفعلهما في النهاية؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Both men answered honestly and the order still disappeared. What should a company write down so that this cannot happen again — and whose job is it to write it?",
+  "ar": "أجاب الرجلان بصدق ومع ذلك اختفت الطلبية. ما الذي ينبغي أن تدوّنه الشركة كي لا يتكرر هذا — ومن مسؤول عن تدوينه؟"
+ },
+ "id": "c2u1a1"
+}

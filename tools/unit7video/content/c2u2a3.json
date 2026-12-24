@@ -1,0 +1,240 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "unit": "Companion · Unit 2",
+ "number": "Listening 3 · Audio 3",
+ "narrator": {
+  "voice": "en-GB-ThomasNeural",
+  "rate": "+0%",
+  "look": "omar"
+ },
+ "title": "Rami explains the trial order",
+ "titleAr": "رامي يشرح الطلبية التجريبية",
+ "setting": "a telephone call to the depot · what a first order is really for",
+ "settingAr": "مكالمة إلى المستودع · ما الغرض الحقيقي من الطلبية الأولى",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "How many bags, against how many were wanted",
+    "ar": "كم كيساً، مقابل العدد المطلوب",
+    "icon": "crate"
+   },
+   {
+    "en": "The thing they do NOT have to be",
+    "ar": "الأمر الذي لا يلزم أن تكونه",
+    "icon": "approve"
+   },
+   {
+    "en": "What must happen the same day",
+    "ar": "ما يجب أن يحدث في اليوم نفسه",
+    "icon": "clock_fast"
+   },
+   {
+    "en": "What a trial order is really testing",
+    "ar": "ما الذي تختبره الطلبية التجريبية حقاً",
+    "icon": "inspect"
+   }
+  ],
+  "teaser": {
+   "en": "Two hundred bags are not a purchase. They are a question, and the answer is not about the bags at all.",
+   "ar": "مئتا كيس ليست عملية شراء، بل سؤال، والجواب لا يتعلق بالأكياس إطلاقاً."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a trial order",
+    "def": "a small first order, to see what happens",
+    "ar": "طلبية تجريبية",
+    "arDef": "طلبية أولى صغيرة لمعرفة ما سيحدث",
+    "icon": "crate"
+   },
+   {
+    "term": "damaged",
+    "def": "broken or spoiled",
+    "ar": "تالف",
+    "arDef": "مكسور أو فاسد",
+    "icon": "bottle_bad"
+   },
+   {
+    "term": "to count",
+    "def": "to find how many there are",
+    "ar": "يعدّ",
+    "arDef": "يعرف كم العدد",
+    "icon": "inspect"
+   },
+   {
+    "term": "the gate",
+    "def": "where goods come into the depot",
+    "ar": "البوابة",
+    "arDef": "حيث تدخل البضاعة إلى المستودع",
+    "icon": "door_open"
+   },
+   {
+    "term": "a standard",
+    "def": "the level that goods must reach",
+    "ar": "مواصفة",
+    "arDef": "المستوى الذي يجب أن تبلغه البضاعة",
+    "icon": "shield"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "The size of it",
+   "chapterAr": "حجمها",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "The trial order is 200 bags, not 4,000.",
+     "ar": "الطلبية التجريبية مئتا كيس، لا أربعة آلاف.",
+     "cues": [
+      {
+       "at": "200",
+       "icon": "crate",
+       "label": "200, not 4,000",
+       "tone": "key",
+       "term": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What it must do",
+   "chapterAr": "ما يجب أن تفعله",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "They don't have to be perfect. They do have to tell us if anything goes wrong.",
+     "ar": "ليس عليها أن تكون مثالية. لكن عليهم أن يخبرونا إن حدث خطأ ما.",
+     "cues": [
+      {
+       "at": "don't",
+       "icon": "approve",
+       "label": "don't have to be perfect"
+      },
+      {
+       "at": "do",
+       "icon": "block_rule",
+       "label": "do have to tell us",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "At the gate",
+   "chapterAr": "عند البوابة",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "Count them at the gate, please, all 200.",
+     "ar": "عدّوها عند البوابة من فضلكم، المئتين كلها.",
+     "cues": [
+      {
+       "at": "Count",
+       "icon": "inspect",
+       "label": "count at the gate"
+      }
+     ]
+    },
+    {
+     "en": "If 6 are damaged, I want to know on the same day.",
+     "ar": "إن تلفت ستة، أريد أن أعرف في اليوم نفسه.",
+     "cues": [
+      {
+       "at": "same",
+       "icon": "clock_fast",
+       "label": "same day",
+       "tone": "warn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The real test",
+   "chapterAr": "الاختبار الحقيقي",
+   "scene": "port",
+   "lines": [
+    {
+     "en": "A supplier who says nothing on a trial order will say nothing on a big order.",
+     "ar": "المورّد الذي يصمت في طلبية تجريبية سيصمت في طلبية كبيرة.",
+     "cues": [
+      {
+       "at": "nothing",
+       "icon": "phone_off",
+       "label": "silence now = silence later",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "en": "That is the real test.",
+     "ar": "هذا هو الاختبار الحقيقي.",
+     "cues": [
+      {
+       "at": "test",
+       "icon": "inspect",
+       "label": "the real test",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A trial order does not test the goods. It tests whether the supplier will telephone you on a bad day, and that is the only thing a big order needs.",
+  "ar": "الطلبية التجريبية لا تختبر البضاعة، بل تختبر هل سيتصل بك المورّد في يوم سيّئ، وهذا وحده ما تحتاجه الطلبية الكبيرة.",
+  "icon": "phone_call"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "How many bags are in the trial order?",
+    "ar": "كم كيساً في الطلبية التجريبية؟"
+   },
+   {
+    "en": "What do the bags NOT have to be?",
+    "ar": "ما الذي لا يلزم أن تكونه الأكياس؟"
+   },
+   {
+    "en": "What does Rami want to happen at the gate?",
+    "ar": "ماذا يريد رامي أن يحدث عند البوابة؟"
+   },
+   {
+    "en": "If six bags are damaged, when does he want to know?",
+    "ar": "إن تلفت ستة أكياس، متى يريد أن يعرف؟"
+   },
+   {
+    "en": "What is the real test of the trial order?",
+    "ar": "ما الاختبار الحقيقي للطلبية التجريبية؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Would you rather have a supplier whose goods are perfect and who never calls, or one whose goods are good and who calls at once?",
+  "ar": "أيّهما تفضّل: مورّد بضاعته مثالية ولا يتصل أبداً، أم مورّد بضاعته جيدة ويتصل فوراً؟"
+ },
+ "id": "c2u2a3"
+}
