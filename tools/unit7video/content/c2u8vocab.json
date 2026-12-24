@@ -1,0 +1,370 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 8",
+ "number": "Vocabulary practice",
+ "title": "Invoices, credit and chasing",
+ "titleAr": "الفواتير والائتمان والمتابعة",
+ "setting": "Lesson 1 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الأول من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Invoice, overdue, settled and balance",
+    "ar": "الفاتورة والتأخر والتسوية والرصيد",
+    "icon": "invoice_due"
+   },
+   {
+    "en": "Credit, terms and limits — and the rule about both",
+    "ar": "الائتمان والأجل والسقف وقاعدة كليهما",
+    "icon": "scale_fair"
+   },
+   {
+    "en": "How a statement ages a debt",
+    "ar": "كيف يقادم الكشف الدين",
+    "icon": "statement"
+   },
+   {
+    "en": "Why late is not the same as risky",
+    "ar": "لماذا التأخير ليس كالمخاطرة",
+    "icon": "cashflow"
+   }
+  ],
+  "teaser": {
+   "en": "The money is not lost when a customer is slow. It is lost when a line sits in the wrong column and nobody telephones.",
+   "ar": "لا يضيع المال حين يبطئ الزبون، بل حين يقبع سطر في العمود الخطأ ولا يتصل أحد."
+  }
+ },
+ "vocab": {
+  "headline": "Eight words you will practise",
+  "headlineAr": "ثماني كلمات ستتدرّب عليها",
+  "items": [
+   {
+    "term": "an invoice",
+    "def": "the bill we send after we deliver",
+    "ar": "فاتورة",
+    "arDef": "الحساب الذي نرسله بعد التسليم",
+    "icon": "invoice"
+   },
+   {
+    "term": "overdue",
+    "def": "not paid by the day it was due",
+    "ar": "متأخرة",
+    "arDef": "لم تُدفع في يوم استحقاقها",
+    "icon": "invoice_due"
+   },
+   {
+    "term": "credit",
+    "def": "goods now, money later",
+    "ar": "ائتمان",
+    "arDef": "بضاعة الآن ومال لاحقاً",
+    "icon": "credit_line"
+   },
+   {
+    "term": "a reminder",
+    "def": "a letter asking again, politely",
+    "ar": "تذكير",
+    "arDef": "رسالة تسأل ثانية بأدب",
+    "icon": "reminder"
+   },
+   {
+    "term": "a statement",
+    "def": "a list of everything a customer owes",
+    "ar": "كشف حساب",
+    "arDef": "قائمة بكل ما يدين به الزبون",
+    "icon": "statement"
+   },
+   {
+    "term": "a limit",
+    "def": "the most we will let one customer owe",
+    "ar": "سقف",
+    "arDef": "أقصى ما نسمح لزبون أن يدين به",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "to settle",
+    "def": "to pay in full and close the matter",
+    "ar": "يسوّي",
+    "arDef": "يدفع كاملاً ويغلق الأمر",
+    "icon": "handshake"
+   },
+   {
+    "term": "a term",
+    "def": "an agreed condition, such as 30 days",
+    "ar": "شرط أجل",
+    "arDef": "شرط متفق عليه، كثلاثين يوماً",
+    "icon": "calendar2"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "An INVOICE is the bill we send after we deliver. OVERDUE means not paid by the day it was due.",
+    "ar": "الفاتورة هي الحساب الذي نرسله بعد التسليم، و«متأخرة» تعني لم تُدفع في يوم استحقاقها.",
+    "icon": "invoice_due",
+    "note": "raised · sent · due · overdue",
+    "noteAr": "أُصدرت · أُرسلت · استُحقت · تأخرت"
+   },
+   "q": "An invoice was raised but never sent. Is it overdue?",
+   "qAr": "فاتورة أُصدرت ولم تُرسل قط. هل هي متأخرة؟",
+   "options": [
+    "Yes, the date has passed.",
+    "In our system yes — and that is why we telephone."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The system does not know it was never sent. Only a call finds that out.",
+   "whyAr": "النظام لا يعرف أنها لم تُرسل، ولا يكتشف ذلك إلا اتصال.",
+   "icon": "phone_call",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "CREDIT is goods now, money later. A TERM is the agreed condition, such as 30 days.",
+    "ar": "الائتمان بضاعة الآن ومال لاحقاً، وشرط الأجل هو الشرط المتفق عليه، كثلاثين يوماً.",
+    "icon": "credit_line",
+    "note": "30 days from the invoice, not from the delivery",
+    "noteAr": "ثلاثون يوماً من الفاتورة لا من التسليم"
+   },
+   "q": "Thirty-day terms. Thirty days from which day?",
+   "qAr": "أجل ثلاثين يوماً. ثلاثون يوماً من أي يوم؟",
+   "options": [
+    "from the delivery",
+    "from the invoice"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "From the invoice. Say so, or you will lose the days in between.",
+   "whyAr": "من الفاتورة. قل ذلك وإلا خسرت الأيام الواقعة بينهما.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A LIMIT is the most we will let one customer owe. It is not a target.",
+    "ar": "السقف أقصى ما نسمح لزبون أن يدين به، وليس هدفاً.",
+    "icon": "scale_fair",
+    "note": "4,800 owed against a 5,000 limit",
+    "noteAr": "٤٨٠٠ مستحقة مقابل سقف ٥٠٠٠"
+   },
+   "q": "A customer owes 4,800 of a 5,000 limit. His next order is 400. You…",
+   "qAr": "زبون يدين بـ٤٨٠٠ من سقف ٥٠٠٠، وطلبيته التالية ٤٠٠. أنت…",
+   "options": [
+    "send it; he is inside the limit",
+    "telephone him before you load anything"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Inside by 200 is not inside. One more invoice and the lorry stops itself.",
+   "whyAr": "داخل السقف بمئتين ليس داخلاً. فاتورة أخرى وتتوقف الشاحنة من تلقائها.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A STATEMENT is a list of everything a customer owes, sorted by age.",
+    "ar": "كشف الحساب قائمة بكل ما يدين به الزبون، مرتبة بحسب العمر.",
+    "icon": "statement",
+    "note": "current · 30 days · 60 days · 90+",
+    "noteAr": "جارٍ · ٣٠ يوماً · ٦٠ يوماً · ٩٠+"
+   },
+   "q": "Why does a statement sort debts by age?",
+   "qAr": "لماذا يرتب الكشف الديون بحسب العمر؟",
+   "options": [
+    "Because the oldest are the least likely to be paid.",
+    "Because it looks tidy."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Age is the warning. An old small debt matters more than a new large one.",
+   "whyAr": "العمر هو التحذير. فالدين القديم الصغير أهم من الجديد الكبير.",
+   "icon": "calendar10",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "An invoice dated 28 March sits in the 30-day column on 31 May. That is…",
+   "qAr": "فاتورة بتاريخ ٢٨ آذار تقبع في عمود الثلاثين يوماً في ٣١ أيار. هذا…",
+   "options": [
+    "a small amount, so no matter",
+    "an old debt hiding"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The column is everything. In the wrong column, nobody ever telephones.",
+   "whyAr": "العمود هو كل شيء. ففي العمود الخطأ لا يتصل أحد أبداً.",
+   "icon": "ledger",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A REMINDER is a letter asking again, politely. The first one offers an excuse.",
+    "ar": "التذكير رسالة تسأل ثانية بأدب، وأولها يقدّم عذراً.",
+    "icon": "reminder",
+    "note": "you may have sent it already",
+    "noteAr": "قد تكون أرسلتها أصلاً"
+   },
+   "q": "What should the first reminder contain?",
+   "qAr": "ماذا ينبغي أن يحتوي التذكير الأول؟",
+   "options": [
+    "a warning about the next order",
+    "a possible reason why it has not arrived"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Give him a way to answer that costs him nothing.",
+   "whyAr": "أعطه طريقة للرد لا تكلفه شيئاً.",
+   "icon": "handshake",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To SETTLE is to pay in full and close the matter. A BALANCE is what is still owed.",
+    "ar": "to settle الدفع كاملاً وإغلاق الأمر، والرصيد ما زال مستحقاً.",
+    "icon": "handshake",
+    "note": "settled = closed · a balance = still open",
+    "noteAr": "مسوّى = مغلق · رصيد = ما زال مفتوحاً"
+   },
+   "q": "He pays 500 of a 688 invoice. The invoice is…",
+   "qAr": "دفع ٥٠٠ من فاتورة ٦٨٨. الفاتورة…",
+   "options": [
+    "settled",
+    "still carrying a balance"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A part payment does not close anything. 188 stays on the statement.",
+   "whyAr": "الدفعة الجزئية لا تغلق شيئاً، فيبقى ١٨٨ على الكشف.",
+   "icon": "net_balance",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Never let a claim come off an invoice. Pay in full, claim separately.",
+    "ar": "لا تدع مطالبة تُحسم من فاتورة. ادفع كاملاً وطالب منفصلاً.",
+    "icon": "split",
+    "note": "one argument at a time",
+    "noteAr": "جدال واحد في كل مرة"
+   },
+   "q": "A customer deducts 310 for a damaged pallet. What does our system see?",
+   "qAr": "يحسم زبون ٣١٠ عن منصة تالفة. ماذا يرى نظامنا؟",
+   "options": [
+    "a customer with a claim",
+    "a late payer"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A late payer. Credit control has never heard of the pallet.",
+   "whyAr": "دافعاً متأخراً. فقسم الائتمان لم يسمع بالمنصة قط.",
+   "icon": "robot",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A RISK is the chance something goes wrong. Late is not automatically a risk.",
+    "ar": "المخاطرة احتمال أن يسوء شيء، والتأخير ليس مخاطرة تلقائياً.",
+    "icon": "flag_alert",
+    "note": "late six times, always paid = a habit",
+    "noteAr": "تأخر ست مرات ودفع دائماً = عادة"
+   },
+   "q": "Late six times this year, paid every time. That is…",
+   "qAr": "تأخر ست مرات هذا العام ودفع في كل مرة. هذا…",
+   "options": [
+    "a risk",
+    "a habit"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "A habit. The risk is when the money stops, not when it is slow.",
+   "whyAr": "عادة. فالمخاطرة حين يتوقف المال لا حين يبطئ.",
+   "icon": "cashflow",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To APPROVE is to agree officially. Approving credit means choosing the time OR the amount.",
+    "ar": "to approve الموافقة الرسمية، وإقرار الائتمان يعني اختيار الوقت أو المبلغ.",
+    "icon": "approve",
+    "note": "more time or more money, never both",
+    "noteAr": "وقت أطول أو مال أكثر، لا كلاهما"
+   },
+   "q": "A customer who never pays late wants ninety days. You…",
+   "qAr": "زبون لم يتأخر قط يريد تسعين يوماً. أنت…",
+   "options": [
+    "give ninety days and keep the limit",
+    "give ninety days and bring the limit down"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "One or the other. Ninety days at the same limit is twice the exposure.",
+   "whyAr": "أحدهما لا كلاهما. فتسعون يوماً بالسقف نفسه ضِعف التعرض.",
+   "icon": "scale_fair",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And a customer with no record at all?",
+   "qAr": "وزبون لا سجل له إطلاقاً؟",
+   "options": [
+    "refuse until he has one",
+    "thirty days on half, cash on the rest"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Three months later you have a record, and it cost almost nothing.",
+   "whyAr": "وبعد ثلاثة أشهر يصير لديك سجل، وقد كلّف لا شيء تقريباً.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One last habit: telephone about the oldest invoice first.",
+    "ar": "عادة أخيرة: اتصل عن أقدم فاتورة أولاً.",
+    "icon": "queue",
+    "note": "oldest first, every time",
+    "noteAr": "الأقدم أولاً في كل مرة"
+   },
+   "q": "Why the oldest first?",
+   "qAr": "لماذا الأقدم أولاً؟",
+   "options": [
+    "Because it is usually the largest.",
+    "Because every week it ages it becomes harder to collect."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Age, not size, is what kills a debt.",
+   "whyAr": "العمر لا الحجم هو ما يقتل الدين.",
+   "icon": "calendar10",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Chase by age, not by amount. Give more time or more money, never both. And keep claims off invoices, so that one argument never becomes two.",
+  "ar": "تابع بحسب العمر لا المبلغ. وامنح وقتاً أطول أو مالاً أكثر لا كليهما. وأبقِ المطالبات بعيدة عن الفواتير، فلا يصير الجدال الواحد اثنين.",
+  "icon": "queue"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Open your own statement for one customer. Find the oldest line on it, and say out loud why nobody has telephoned about it yet.",
+  "ar": "افتح كشف حساب زبون واحد. جد أقدم سطر فيه، وقل بصوت مسموع لماذا لم يتصل أحد بشأنه بعد."
+ },
+ "id": "c2u8vocab"
+}

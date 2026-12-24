@@ -1,0 +1,235 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "unit": "Companion · Unit 8",
+ "number": "Listening 3 · Audio 3",
+ "narrator": {
+  "voice": "en-US-JennyNeural",
+  "rate": "+0%",
+  "look": "lina"
+ },
+ "title": "Never mix two arguments",
+ "titleAr": "لا تخلط جدالين أبداً",
+ "setting": "head office · one rule, and the reason we are allowed to ask for it",
+ "settingAr": "الإدارة العامة · قاعدة واحدة وسبب حقنا في طلبها",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What a customer must never do with a claim",
+    "ar": "ما لا يجوز لزبون أن يفعله بمطالبة",
+    "icon": "split"
+   },
+   {
+    "en": "Why it gives him two problems",
+    "ar": "لماذا يمنحه ذلك مشكلتين",
+    "icon": "invoice_bad"
+   },
+   {
+    "en": "What the credit system actually sees",
+    "ar": "ماذا يرى نظام الائتمان فعلاً",
+    "icon": "robot"
+   },
+   {
+    "en": "The one thing that earns us the right to ask",
+    "ar": "الشيء الوحيد الذي يكسبنا حق الطلب",
+    "icon": "scale_fair"
+   }
+  ],
+  "teaser": {
+   "en": "A customer who deducts his claim thinks he has solved one problem. He has made two, and one of them is invisible to him.",
+   "ar": "الزبون الذي يحسم مطالبته يظن أنه حلّ مشكلة. وقد صنع اثنتين، وإحداهما غير مرئية له."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "to deduct",
+    "def": "to take an amount off a bill",
+    "ar": "يحسم",
+    "arDef": "يخصم مبلغاً من فاتورة",
+    "icon": "deduct"
+   },
+   {
+    "term": "in full",
+    "def": "the whole amount, nothing held back",
+    "ar": "كاملاً",
+    "arDef": "المبلغ كله دون حجز شيء",
+    "icon": "paid"
+   },
+   {
+    "term": "to settle",
+    "def": "to pay in full and close the matter",
+    "ar": "يسوّي",
+    "arDef": "يدفع كاملاً ويغلق الأمر",
+    "icon": "handshake"
+   },
+   {
+    "term": "a late payer",
+    "def": "a customer the system shows as overdue",
+    "ar": "دافع متأخر",
+    "arDef": "زبون يظهره النظام متأخراً",
+    "icon": "invoice_due"
+   },
+   {
+    "term": "credit control",
+    "def": "the people who watch what customers owe",
+    "ar": "مراقبة الائتمان",
+    "arDef": "من يراقبون ما يدين به الزبائن",
+    "icon": "ledger"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "The rule",
+   "chapterAr": "القاعدة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Never let a customer take a claim off an invoice.",
+     "ar": "لا تدع زبوناً يحسم مطالبة من فاتورة أبداً.",
+     "cues": [
+      {
+       "at": "claim",
+       "icon": "split",
+       "label": "a claim is not a discount",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What it costs him",
+   "chapterAr": "ماذا يكلفه ذلك",
+   "scene": "bank",
+   "lines": [
+    {
+     "en": "If he does, he has two problems instead of one.",
+     "ar": "إن فعل، صار لديه مشكلتان بدل واحدة.",
+     "cues": [
+      {
+       "at": "two",
+       "icon": "invoice_bad",
+       "label": "two problems, not one",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "en": "Our system sees a late payer, and nobody in credit has heard of his pallet.",
+     "ar": "يرى نظامنا دافعاً متأخراً، ولا أحد في قسم الائتمان سمع بمنصته.",
+     "cues": [
+      {
+       "at": "sees",
+       "icon": "robot",
+       "label": "the system sees late, not aggrieved",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What to tell him",
+   "chapterAr": "ماذا تقول له",
+   "scene": "bank",
+   "lines": [
+    {
+     "en": "Tell him to pay in full and claim separately.",
+     "ar": "قل له أن يدفع كاملاً ويطالب منفصلاً.",
+     "cues": [
+      {
+       "at": "separately",
+       "icon": "two_docs",
+       "label": "pay in full · claim separately",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Why we may ask it",
+   "chapterAr": "لماذا يحق لنا طلب ذلك",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "And we do the same ourselves, which is the only reason we can ask for it.",
+     "ar": "ونحن نفعل الأمر نفسه، وهذا وحده سبب حقنا في طلبه.",
+     "cues": [
+      {
+       "at": "same",
+       "icon": "scale_fair",
+       "label": "we do it too",
+       "tone": "key"
+      }
+     ]
+    },
+    {
+     "en": "Our last claim was settled in eleven days.",
+     "ar": "آخر مطالبة لنا سُوّيت في أحد عشر يوماً.",
+     "cues": [
+      {
+       "at": "eleven",
+       "icon": "clock_fast",
+       "label": "settled in 11 days",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Pay in full, claim separately — and be the kind of company that does it too. A rule you follow yourself is the only kind you can ask of anybody else.",
+  "ar": "ادفع كاملاً وطالب منفصلاً — وكن الشركة التي تفعل ذلك أيضاً. فالقاعدة التي تلتزم بها أنت هي وحدها ما يمكنك طلبه من غيرك.",
+  "icon": "scale_fair"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What must a customer never do?",
+    "ar": "ما الذي لا يجوز لزبون أن يفعله أبداً؟"
+   },
+   {
+    "en": "Why does deducting give him two problems?",
+    "ar": "لماذا يمنحه الحسم مشكلتين؟"
+   },
+   {
+    "en": "What does the credit system see?",
+    "ar": "ماذا يرى نظام الائتمان؟"
+   },
+   {
+    "en": "What should you tell him to do instead?",
+    "ar": "ماذا ينبغي أن تطلب منه أن يفعل بدلاً من ذلك؟"
+   },
+   {
+    "en": "Why may Al-Hasan ask this of its customers?",
+    "ar": "لماذا يحق للحسن أن تطلب هذا من زبائنها؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Lina says the rule only works because the company follows it too. Name one rule your own company asks of others but does not keep.",
+  "ar": "تقول لينا إن القاعدة لا تنجح إلا لأن الشركة تلتزم بها أيضاً. اذكر قاعدة تطلبها شركتك من غيرها ولا تلتزم بها."
+ },
+ "id": "c2u8a3"
+}

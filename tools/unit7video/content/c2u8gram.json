@@ -1,0 +1,344 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 8",
+ "number": "Grammar",
+ "title": "should, could, may and might",
+ "titleAr": "should و could و may و might",
+ "setting": "Lesson 3 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الثالث من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "SHOULD, for advice that leaves a choice",
+    "ar": "should لنصيحة تترك خياراً",
+    "icon": "approve"
+   },
+   {
+    "en": "COULD, for what is in our own hands",
+    "ar": "could لما هو بأيدينا",
+    "icon": "scale_fair"
+   },
+   {
+    "en": "MAY and MIGHT, for what is in nobody's",
+    "ar": "may و might لما ليس بيد أحد",
+    "icon": "question"
+   },
+   {
+    "en": "The past form, and the excuse you offer first",
+    "ar": "صيغة الماضي والعذر الذي تقدمه أولاً",
+    "icon": "history_good"
+   }
+  ],
+  "teaser": {
+   "en": "Four small words. Choose by one test: whose hands is the thing in?",
+   "ar": "أربع كلمات صغيرة. اختر باختبار واحد: بيد من يقع الأمر؟"
+  }
+ },
+ "vocab": {
+  "headline": "The words of this grammar",
+  "headlineAr": "مصطلحات هذه القواعد",
+  "items": [
+   {
+    "term": "advice",
+    "def": "what somebody thinks you ought to do",
+    "ar": "نصيحة",
+    "arDef": "ما يرى أحدهم أنه ينبغي لك فعله",
+    "icon": "approve"
+   },
+   {
+    "term": "a possibility",
+    "def": "something that may or may not be so",
+    "ar": "احتمال",
+    "arDef": "ما قد يكون وقد لا يكون",
+    "icon": "question"
+   },
+   {
+    "term": "polite",
+    "def": "careful not to offend",
+    "ar": "مهذّب",
+    "arDef": "حريص على عدم الإساءة",
+    "icon": "handshake"
+   },
+   {
+    "term": "a modal",
+    "def": "a helper verb like should or might",
+    "ar": "فعل ناقص",
+    "arDef": "فعل مساعد مثل should أو might",
+    "icon": "log_list"
+   },
+   {
+    "term": "to admit",
+    "def": "to agree that something is your fault",
+    "ar": "يعترف",
+    "arDef": "يوافق على أن الأمر خطؤه",
+    "icon": "no_name"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "SHOULD gives advice. It is softer than MUST: it says this is the right thing, not you have no choice.",
+    "ar": "should تعطي نصيحة، وهي ألطف من must: تقول إن هذا هو الصواب لا إنك مضطر.",
+    "icon": "approve",
+    "note": "You should send it this week.",
+    "noteAr": "ينبغي أن ترسلها هذا الأسبوع."
+   },
+   "q": "Which sentence gives advice rather than an order?",
+   "qAr": "أي جملة تعطي نصيحة لا أمراً؟",
+   "options": [
+    "You must send it this week.",
+    "You should send it this week."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "SHOULD leaves him his dignity, and he still knows what to do.",
+   "whyAr": "should تبقي له كرامته، ويظل يعرف ما عليه فعله.",
+   "icon": "handshake",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "COULD offers a possibility that is in OUR hands. It is also the politest way to ask.",
+    "ar": "could تعرض إمكانية بأيدينا نحن، وهي أيضاً أهذب طريقة للطلب.",
+    "icon": "scale_fair",
+    "note": "We could say yes if the limit comes down. · Could you check?",
+    "noteAr": "يمكننا الموافقة إن انخفض السقف. · هل يمكنك التحقق؟"
+   },
+   "q": "Which asks most politely?",
+   "qAr": "أيها يطلب بألطف صورة؟",
+   "options": [
+    "Check with your accounts office.",
+    "Could you check with your accounts office?"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "COULD turns an instruction into a request, at no cost.",
+   "whyAr": "could تحوّل التعليمة إلى طلب بلا كلفة.",
+   "icon": "phone_call",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "MAY and MIGHT are for things in nobody's control. At this level, treat them as the same word.",
+    "ar": "may و might لما ليس بيد أحد، وعاملهما في هذا المستوى ككلمة واحدة.",
+    "icon": "question",
+    "note": "It might be sitting with somebody on leave.",
+    "noteAr": "قد تكون عند شخص في إجازة."
+   },
+   "q": "Whose hands is this in: “The payment may already be on its way”?",
+   "qAr": "بيد من هذا: «قد تكون الدفعة في طريقها أصلاً»؟",
+   "options": [
+    "ours",
+    "nobody's"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Nobody's. That is exactly why MAY is the right word.",
+   "whyAr": "بيد لا أحد، ولهذا بالذات كانت may هي الكلمة الصحيحة.",
+   "icon": "swift",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Choose by whose hands the thing is in. That is the whole lesson.",
+    "ar": "اختر بحسب بيد من يقع الأمر، وهذا هو الدرس كله.",
+    "icon": "split",
+    "note": "you should pay — advice · we could extend — our choice · it may be on its way — nobody's",
+    "noteAr": "ينبغي أن تدفع — نصيحة · يمكننا التمديد — خيارنا · قد تكون في الطريق — بيد لا أحد"
+   },
+   "q": "“We ____ extend your terms.” Whose decision is that?",
+   "qAr": "«____ أن نمدد أجلك.» قرار من هذا؟",
+   "options": [
+    "may",
+    "could"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Ours, so COULD. MAY would make it sound like weather.",
+   "whyAr": "قرارنا، إذاً could. أما may فتجعله يبدو كالطقس.",
+   "icon": "scale_fair",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "None of them takes TO, and none of them changes for he, she or it.",
+    "ar": "لا واحدة منها تأخذ to، ولا واحدة تتغير مع he أو she أو it.",
+    "icon": "no_edit",
+    "note": "Not: he should to pay. Not: he mights.",
+    "noteAr": "خطأ: he should to pay. وخطأ: he mights."
+   },
+   "q": "Find the mistake.",
+   "qAr": "جد الخطأ.",
+   "options": [
+    "He should pay in full.",
+    "He should to pay in full."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "No TO after a modal, ever.",
+   "whyAr": "لا to بعد الفعل الناقص أبداً.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And this one: “She mights telephone on Wednesday.”",
+   "qAr": "وهذه: «She mights telephone on Wednesday».",
+   "options": [
+    "She might telephone on Wednesday.",
+    "She might telephones on Wednesday."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "A modal never takes an S, and the verb after it never does either.",
+   "whyAr": "الفعل الناقص لا يأخذ s أبداً، ولا الفعل الذي بعده.",
+   "icon": "phone_call",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "For the past, add HAVE. It may have been sent. It should have arrived.",
+    "ar": "للماضي أضف have: قد تكون أُرسلت، كان ينبغي أن تصل.",
+    "icon": "history_good",
+    "note": "It may have been raised and not sent.",
+    "noteAr": "قد تكون أُصدرت ولم تُرسل."
+   },
+   "q": "Report a possible past event:",
+   "qAr": "انقل حدثاً ماضياً محتملاً:",
+   "options": [
+    "It may was raised and not sent.",
+    "It may have been raised and not sent."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "MAY + HAVE + past participle. Three words, and no argument in any of them.",
+   "whyAr": "may + have + التصريف الثالث. ثلاث كلمات بلا تهمة في أي منها.",
+   "icon": "invoice_new",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the business use. Offer the excuse before you ask for one.",
+    "ar": "والآن الاستعمال العملي: قدّم العذر قبل أن تطلبه.",
+    "icon": "handshake",
+    "note": "You may have sent it already, and our two banks may simply have crossed.",
+    "noteAr": "قد تكون أرسلتها أصلاً، وقد يكون مصرفانا تقاطعا فحسب."
+   },
+   "q": "Why open a reminder with “You may have sent it already”?",
+   "qAr": "لماذا تفتتح التذكير بـ«قد تكون أرسلتها أصلاً»؟",
+   "options": [
+    "Because it is probably true.",
+    "Because it lets him answer without admitting anything."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A customer who need not defend himself answers the same day.",
+   "whyAr": "الزبون الذي لا يحتاج للدفاع عن نفسه يجيب في اليوم نفسه.",
+   "icon": "phone_call",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which reminder gets answered faster?",
+   "qAr": "أي تذكير يُجاب أسرع؟",
+   "options": [
+    "You have not paid invoice 4417.",
+    "You may have sent it already; if so, please send me the reference."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The second gives him something easy to do. The first gives him something to resent.",
+   "whyAr": "الثانية تعطيه ما يسهل فعله، والأولى تعطيه ما يستاء منه.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "SHOULDN'T advises against. It is not a refusal.",
+    "ar": "shouldn’t تنصح بالامتناع، وليست رفضاً.",
+    "icon": "hold_back",
+    "note": "We shouldn't hold his next order over this.",
+    "noteAr": "لا ينبغي أن نحجز طلبيته التالية بسبب هذا."
+   },
+   "q": "Which leaves the decision open?",
+   "qAr": "أيهما يبقي القرار مفتوحاً؟",
+   "options": [
+    "We will not hold his next order.",
+    "We shouldn't hold his next order."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "SHOULDN'T is a recommendation. The other is a commitment.",
+   "whyAr": "shouldn’t توصية، أما الأخرى فالتزام.",
+   "icon": "scale_fair",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Complete: “It ____ not hold up the invoice.”",
+   "qAr": "أكمل: «____ ألا يعطّل الفاتورة.»",
+   "options": [
+    "should",
+    "could"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "SHOULD: this is how it ought to work. COULD would mean it is able not to.",
+   "whyAr": "should: هكذا ينبغي أن يسير الأمر. أما could فتعني أنه قادر على ألا يعطّلها.",
+   "icon": "split",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Last one. These four words are how you chase money without making an enemy.",
+    "ar": "الأخيرة: هذه الكلمات الأربع هي كيف تتابع المال دون أن تصنع عدواً.",
+    "icon": "loyalty",
+    "note": "should · could · may · might",
+    "noteAr": "should · could · may · might"
+   },
+   "q": "Which sentence would you not send to a good customer?",
+   "qAr": "أي جملة لا ترسلها إلى زبون جيد؟",
+   "options": [
+    "Could you let me know by Thursday either way?",
+    "You may have sent it already.",
+    "You have ignored two reminders."
+   ],
+   "answer": 2,
+   "pause": 5,
+   "why": "The third one is true and useless. The file is not a place for scoring points.",
+   "whyAr": "الثالثة صحيحة وعديمة النفع. فالملف ليس مكاناً لتسجيل النقاط.",
+   "icon": "shield",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Ask whose hands it is in. Yours, so COULD. His, so SHOULD. Nobody's, so MAY. Add HAVE for the past, never TO after the modal, and never an S.",
+  "ar": "اسأل بيد من يقع الأمر: بيدك فـ could، وبيده فـ should، وبيد لا أحد فـ may. وأضف have للماضي، ولا to بعد الفعل الناقص أبداً، ولا s.",
+  "icon": "split"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Say three sentences about one overdue invoice at your work: one with SHOULD, one with COULD, and one with MAY. Notice which one is easiest to send.",
+  "ar": "قل ثلاث جمل عن فاتورة متأخرة في عملك: واحدة بـ should، وواحدة بـ could، وواحدة بـ may. ولاحظ أيها أسهل إرسالاً."
+ },
+ "id": "c2u8gram"
+}

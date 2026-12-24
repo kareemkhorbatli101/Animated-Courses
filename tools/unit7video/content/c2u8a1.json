@@ -1,0 +1,441 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 8",
+ "number": "Listening 1 · Audio 1",
+ "mode": "phone",
+ "title": "It is eleven days overdue",
+ "titleAr": "متأخرة أحد عشر يوماً",
+ "setting": "a telephone call · chasing a payment without losing a customer",
+ "settingAr": "مكالمة هاتفية · متابعة دفعة دون خسارة زبون",
+ "speakers": {
+  "huda": {
+   "name": "Huda",
+   "role": "Credit Control",
+   "roleAr": "متابعة التحصيل",
+   "place": "accounts, Damascus",
+   "placeAr": "المحاسبة، دمشق",
+   "backdrop": "bank",
+   "side": "left",
+   "look": "huda",
+   "color": "#d98a5e",
+   "voice": "en-GB-LibbyNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "nabil": {
+   "name": "Mr. Nabil",
+   "role": "A trade customer",
+   "roleAr": "زبون تجاري",
+   "place": "his own office",
+   "placeAr": "مكتبه",
+   "backdrop": "boardroom",
+   "side": "right",
+   "look": "delgado",
+   "color": "#7d6fa8",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "How Huda offers a reason before she asks for one",
+    "ar": "كيف تقدّم هدى عذراً قبل أن تطلبه",
+    "icon": "question"
+   },
+   {
+    "en": "Why she insists on a day, not a week",
+    "ar": "لماذا تصرّ على يوم لا أسبوع",
+    "icon": "due_date"
+   },
+   {
+    "en": "Who names the next telephone call",
+    "ar": "من يسمّي المكالمة التالية",
+    "icon": "reminder"
+   },
+   {
+    "en": "What she does with the damaged pallet",
+    "ar": "ماذا تفعل بالمنصة التالفة",
+    "icon": "split"
+   }
+  ],
+  "teaser": {
+   "en": "Not one sentence in this call accuses anybody, and the payment still gets a day on it.",
+   "ar": "لا جملة واحدة في هذه المكالمة تتهم أحداً، ومع ذلك تحصل الدفعة على يوم محدد."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "an invoice",
+    "def": "the bill we send after we deliver",
+    "ar": "فاتورة",
+    "arDef": "الفاتورة التي نرسلها بعد التسليم",
+    "icon": "invoice"
+   },
+   {
+    "term": "overdue",
+    "def": "not paid by the day it was due",
+    "ar": "متأخرة",
+    "arDef": "لم تُدفع في يوم استحقاقها",
+    "icon": "invoice_due"
+   },
+   {
+    "term": "to raise an invoice",
+    "def": "to make it in the system",
+    "ar": "يصدر فاتورة",
+    "arDef": "ينشئها في النظام",
+    "icon": "invoice_new"
+   },
+   {
+    "term": "on leave",
+    "def": "away from work for some days",
+    "ar": "في إجازة",
+    "arDef": "غائب عن العمل أياماً",
+    "icon": "freeze"
+   },
+   {
+    "term": "to chase",
+    "def": "to follow something up until it is done",
+    "ar": "يتابع",
+    "arDef": "يلاحق الأمر حتى يُنجز",
+    "icon": "reminder"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "huda",
+   "en": "Good morning, Mr. Nabil. Huda from Al-Hasan.",
+   "ar": "صباح الخير سيد نبيل. هدى من الحسن.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "Huda",
+     "icon": "phone_call",
+     "label": "she names herself first"
+    }
+   ]
+  },
+  {
+   "sp": "nabil",
+   "en": "Good morning. How can I help?",
+   "ar": "صباح الخير. كيف أساعد؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "help",
+     "icon": "question",
+     "label": "how can I help?"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "Invoice 4417. It is eleven days overdue.",
+   "ar": "الفاتورة ٤٤١٧. متأخرة أحد عشر يوماً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "overdue",
+     "icon": "invoice_due",
+     "label": "4417 · 11 days overdue",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "nabil",
+   "en": "Is it? I thought that one had gone out.",
+   "ar": "حقاً؟ ظننت أنها خرجت.",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "thought",
+     "icon": "question",
+     "label": "he thought it had gone"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "It may have been raised and not sent. Could you check with your accounts office?",
+   "ar": "قد تكون أُصدرت ولم تُرسل. هل يمكنك التحقق من قسم المحاسبة عندكم؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "may",
+     "icon": "question",
+     "label": "MAY have been raised · nobody's fault",
+     "tone": "key",
+     "term": true
+    },
+    {
+     "at": "Could",
+     "icon": "handshake",
+     "label": "COULD you · the polite ask",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "nabil",
+   "en": "I will ask this morning.",
+   "ar": "سأسأل هذا الصباح.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "ask",
+     "icon": "approve",
+     "label": "he will ask today",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "Thank you. Should I send you a copy of the invoice?",
+   "ar": "شكراً. هل أرسل لك نسخة من الفاتورة؟",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "Should",
+     "icon": "invoice_send",
+     "label": "SHOULD I · offering, not pushing",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "nabil",
+   "en": "Please do. It might be sitting with somebody on leave.",
+   "ar": "أرجو ذلك. قد تكون عند شخص في إجازة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "might",
+     "icon": "freeze",
+     "label": "MIGHT be with somebody on leave",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "I will send it in ten minutes. When might the payment go?",
+   "ar": "سأرسلها خلال عشر دقائق. متى قد تُرسل الدفعة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "might",
+     "icon": "calendar2",
+     "label": "when MIGHT it go?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "nabil",
+   "en": "This week, I should think.",
+   "ar": "هذا الأسبوع على ما أظن.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "week",
+     "icon": "clock_late",
+     "label": "“this week” · still vague",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "This week is good. Which day, so I can watch for it?",
+   "ar": "هذا الأسبوع جيد. أي يوم، لأتابعها؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Which",
+     "icon": "due_date",
+     "label": "she asks for a day",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "nabil",
+   "en": "Say Wednesday.",
+   "ar": "لنقل الأربعاء.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Wednesday",
+     "icon": "calendar2",
+     "label": "Wednesday",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "Wednesday. If it has not arrived by Thursday, I should telephone you again.",
+   "ar": "الأربعاء. وإن لم تصل بحلول الخميس، ينبغي أن أتصل بك ثانية.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "should",
+     "icon": "reminder",
+     "label": "she names the next step herself",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "nabil",
+   "en": "You should. I would rather you did.",
+   "ar": "ينبغي أن تفعلي. أفضّل ذلك.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "rather",
+     "icon": "handshake",
+     "label": "he prefers to be chased",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "There is one more thing on the file. A pallet was damaged in April.",
+   "ar": "هناك أمر آخر في الملف: منصة تلفت في نيسان.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "damaged",
+     "icon": "invoice_bad",
+     "label": "a second, separate matter",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "nabil",
+   "en": "There was. Nobody has answered me about it.",
+   "ar": "نعم كانت. ولم يجبني أحد بشأنها.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "answered",
+     "icon": "phone_off",
+     "label": "nobody answered him",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "That is a separate matter and I will chase it today. It should not hold up the invoice.",
+   "ar": "هذا أمر منفصل وسأتابعه اليوم. ولا ينبغي أن يعطّل الفاتورة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "separate",
+     "icon": "split",
+     "label": "two matters, never mixed",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "nabil",
+   "en": "Agreed. One at a time.",
+   "ar": "متفقان. واحد تلو الآخر.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "One",
+     "icon": "approve",
+     "label": "one at a time",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "huda",
+   "en": "Thank you. Wednesday for 4417, and I will call you about the pallet before Tuesday.",
+   "ar": "شكراً. الأربعاء للفاتورة ٤٤١٧، وسأتصل بك عن المنصة قبل الثلاثاء.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "Wednesday",
+     "icon": "match_docs",
+     "label": "two dates, two matters",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Offer the excuse yourself — it may have been raised and not sent — and then ask for a day, not a week. And never let a claim and an invoice travel in the same conversation.",
+  "ar": "قدّم العذر بنفسك — قد تكون أُصدرت ولم تُرسل — ثم اطلب يوماً لا أسبوعاً. ولا تدع مطالبة وفاتورة تسافران في محادثة واحدة أبداً.",
+  "icon": "split"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Which invoice is overdue, and by how many days?",
+    "ar": "أي فاتورة متأخرة، وبكم يوماً؟"
+   },
+   {
+    "en": "What two reasons does Huda offer for the delay?",
+    "ar": "ما العذران اللذان تقدمهما هدى للتأخير؟"
+   },
+   {
+    "en": "Why is “this week” not good enough for her?",
+    "ar": "لماذا لا يكفيها «هذا الأسبوع»؟"
+   },
+   {
+    "en": "What will she do if nothing arrives by Thursday?",
+    "ar": "ماذا ستفعل إن لم يصل شيء بحلول الخميس؟"
+   },
+   {
+    "en": "How does she handle the damaged pallet?",
+    "ar": "كيف تعالج المنصة التالفة؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Mr. Nabil says he would rather be telephoned again. Why would a customer prefer to be chased?",
+  "ar": "يقول السيد نبيل إنه يفضّل أن يُتصل به ثانية. لماذا يفضّل زبون أن يُتابَع؟"
+ },
+ "id": "c2u8a1"
+}

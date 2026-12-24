@@ -1,0 +1,379 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 8",
+ "number": "Listening 2 · Audio 2",
+ "mode": "inPerson",
+ "title": "Should we give them credit?",
+ "titleAr": "هل نمنحهم ائتماناً؟",
+ "setting": "head office, Sunday morning · three customers and three different answers",
+ "settingAr": "الإدارة العامة صباح الأحد · ثلاثة زبائن وثلاثة أجوبة مختلفة",
+ "speakers": {
+  "lina": {
+   "name": "Lina",
+   "role": "Accounts",
+   "roleAr": "الحسابات",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "practice_office",
+   "side": "left",
+   "look": "lina",
+   "color": "#ef8aa8",
+   "voice": "en-US-JennyNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "karim": {
+   "name": "Karim",
+   "role": "Finance",
+   "roleAr": "القسم المالي",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "practice_office",
+   "side": "right",
+   "look": "rami",
+   "color": "#6fbf73",
+   "voice": "en-US-GuyNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Why six late payments are not a risk",
+    "ar": "لماذا ست دفعات متأخرة ليست مخاطرة",
+    "icon": "clock_late"
+   },
+   {
+    "en": "The rule about time and amount",
+    "ar": "القاعدة عن الوقت والمبلغ",
+    "icon": "split"
+   },
+   {
+    "en": "What to offer a customer with no record",
+    "ar": "ماذا تعرض على زبون بلا سجل",
+    "icon": "money_part"
+   },
+   {
+    "en": "Why a refusal is worth having",
+    "ar": "لماذا يستحق الرفض أن يُسمع",
+    "icon": "shield"
+   }
+  ],
+  "teaser": {
+   "en": "Three decisions, and none of them is yes or no. Each one changes either the time or the amount, and never both.",
+   "ar": "ثلاثة قرارات، ولا واحد منها نعم أو لا. كل قرار يغيّر إما الوقت وإما المبلغ، ولا يغيّر كليهما."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "credit",
+    "def": "goods now, money later",
+    "ar": "ائتمان",
+    "arDef": "بضاعة الآن ومال لاحقاً",
+    "icon": "credit_line"
+   },
+   {
+    "term": "a limit",
+    "def": "the most we will let one customer owe",
+    "ar": "سقف",
+    "arDef": "أقصى ما نسمح لزبون أن يدين به",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "a term",
+    "def": "an agreed condition, such as 30 days",
+    "ar": "شرط أجل",
+    "arDef": "شرط متفق عليه، كثلاثين يوماً",
+    "icon": "calendar2"
+   },
+   {
+    "term": "a risk",
+    "def": "the chance that something goes wrong",
+    "ar": "مخاطرة",
+    "arDef": "احتمال أن يسوء شيء",
+    "icon": "flag_alert"
+   },
+   {
+    "term": "a record",
+    "def": "what a customer's past behaviour shows",
+    "ar": "سجل",
+    "arDef": "ما يبيّنه سلوك الزبون الماضي",
+    "icon": "history_good"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "lina",
+   "en": "Three names. Tell me what you think, and then I will tell you what I think.",
+   "ar": "ثلاثة أسماء. قل لي رأيك ثم أقول لك رأيي.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Three",
+     "icon": "users_group",
+     "label": "three customers to decide",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "The shop in Homs. Late six times this year.",
+   "ar": "المتجر في حمص: تأخر ست مرات هذا العام.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Late",
+     "icon": "clock_late",
+     "label": "Homs · late 6 times",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "How late?",
+   "ar": "كم تأخر؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "How",
+     "icon": "question",
+     "label": "how late?"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Between four and nine days. Always paid.",
+   "ar": "بين أربعة وتسعة أيام. ودفع دائماً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Always",
+     "icon": "paid",
+     "label": "4–9 days · always paid",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Then they should have what they ask for. That is a habit, not a risk.",
+   "ar": "إذاً ينبغي أن يأخذوا ما يطلبون. فتلك عادة لا مخاطرة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "should",
+     "icon": "approve",
+     "label": "a habit, not a risk",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Huda thinks we should refuse. Late is late.",
+   "ar": "ترى هدى أنه ينبغي أن نرفض. فالتأخير تأخير.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "refuse",
+     "icon": "hold_back",
+     "label": "Huda would refuse"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Late is late if the money stops coming. It has not.",
+   "ar": "التأخير تأخير إن توقف المال عن المجيء. وهو لم يتوقف.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "stops",
+     "icon": "cashflow",
+     "label": "late ≠ unpaid",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Second, the contractor. Never late, and he wants ninety days.",
+   "ar": "ثانياً المقاول: لم يتأخر قط، ويريد تسعين يوماً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "ninety",
+     "icon": "calendar10",
+     "label": "never late · wants 90 days",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Ninety is a lot. We could say yes if the limit comes down.",
+   "ar": "تسعون كثير. يمكننا الموافقة إن انخفض السقف.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "could",
+     "icon": "scale_fair",
+     "label": "COULD · in our hands",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "So he may have the time, but not the amount.",
+   "ar": "إذاً قد يأخذ الوقت لا المبلغ.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "may",
+     "icon": "split",
+     "label": "time OR amount, never both",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Exactly. One or the other, never both.",
+   "ar": "بالضبط. أحدهما لا كلاهما.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "both",
+     "icon": "block_rule",
+     "label": "the rule of the unit",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "And the new one. No record at all.",
+   "ar": "والزبون الجديد: لا سجل له إطلاقاً.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "record",
+     "icon": "empty_account",
+     "label": "no record at all",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "We might give thirty days on half, and cash on the rest. Then we will have a record in three months.",
+   "ar": "قد نمنح ثلاثين يوماً على النصف ونقداً على الباقي. فيكون لدينا سجل بعد ثلاثة أشهر.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "might",
+     "icon": "money_part",
+     "label": "half on terms, half cash",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "And if he refuses?",
+   "ar": "وإن رفض؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "refuses",
+     "icon": "question",
+     "label": "and if he refuses?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Then he has told us something, and it was cheap to find out.",
+   "ar": "عندئذ يكون قد أخبرنا شيئاً، وكان اكتشافه رخيصاً.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "cheap",
+     "icon": "shield",
+     "label": "a refusal is information",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Late is not the same as unpaid. Give a good payer either more time or more money, never both. And give a stranger half on terms, because three months of record is cheap at that price.",
+  "ar": "التأخير ليس كعدم الدفع. امنح الدافع الجيد وقتاً أطول أو مبلغاً أكبر، لا كليهما. وامنح الغريب نصفاً بالأجل، فثلاثة أشهر من السجل رخيصة بهذا الثمن.",
+  "icon": "scale_fair"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What is the record of the shop in Homs?",
+    "ar": "ما سجل المتجر في حمص؟"
+   },
+   {
+    "en": "Why does Lina call that a habit and not a risk?",
+    "ar": "لماذا تسمّيه لينا عادة لا مخاطرة؟"
+   },
+   {
+    "en": "What does the contractor want, and what does Lina offer?",
+    "ar": "ماذا يريد المقاول، وماذا تعرض لينا؟"
+   },
+   {
+    "en": "What is offered to the customer with no record?",
+    "ar": "ماذا يُعرض على الزبون الذي لا سجل له؟"
+   },
+   {
+    "en": "What does Lina say if he refuses?",
+    "ar": "ماذا تقول لينا إن رفض؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Lina says one or the other, never both. Why would giving a customer more time AND more money at once be dangerous?",
+  "ar": "تقول لينا أحدهما لا كلاهما. فلماذا يكون منح الزبون وقتاً أطول ومبلغاً أكبر معاً خطراً؟"
+ },
+ "visual": "set",
+ "id": "c2u8a2"
+}

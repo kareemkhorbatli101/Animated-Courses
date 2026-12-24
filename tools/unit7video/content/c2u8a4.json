@@ -1,0 +1,307 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 8",
+ "number": "Listening 4 · Audio 4",
+ "mode": "inPerson",
+ "title": "One line in the wrong column",
+ "titleAr": "سطر واحد في العمود الخطأ",
+ "setting": "head office · a statement, a date and three hundred and ten dollars",
+ "settingAr": "الإدارة العامة · كشف وتاريخ وثلاثمئة وعشرة دولارات",
+ "speakers": {
+  "karim": {
+   "name": "Karim",
+   "role": "Finance",
+   "roleAr": "القسم المالي",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "staff_room",
+   "side": "left",
+   "look": "rami",
+   "color": "#6fbf73",
+   "voice": "en-US-GuyNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "lina": {
+   "name": "Lina",
+   "role": "Accounts",
+   "roleAr": "الحسابات",
+   "place": "head office, Damascus",
+   "placeAr": "الإدارة العامة، دمشق",
+   "backdrop": "staff_room",
+   "side": "right",
+   "look": "lina",
+   "color": "#ef8aa8",
+   "voice": "en-US-JennyNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "The total, and the limit it sits under",
+    "ar": "المجموع والسقف الذي يقع تحته",
+    "icon": "scale_fair"
+   },
+   {
+    "en": "Which column invoice 4402 is in",
+    "ar": "في أي عمود تقع الفاتورة ٤٤٠٢",
+    "icon": "ledger"
+   },
+   {
+    "en": "How old it really is",
+    "ar": "كم عمرها في الحقيقة",
+    "icon": "calendar2"
+   },
+   {
+    "en": "Which invoice to telephone about first",
+    "ar": "عن أي فاتورة تتصل أولاً",
+    "icon": "queue"
+   }
+  ],
+  "teaser": {
+   "en": "Three hundred and ten dollars is not worth a telephone call. The column it is in is worth the whole afternoon.",
+   "ar": "ثلاثمئة وعشرة دولارات لا تستحق مكالمة. أما العمود الذي هي فيه فيستحق بعد الظهر كله."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a statement",
+    "def": "a list of everything a customer owes",
+    "ar": "كشف حساب",
+    "arDef": "قائمة بكل ما يدين به الزبون",
+    "icon": "statement"
+   },
+   {
+    "term": "a column",
+    "def": "one vertical line of figures",
+    "ar": "عمود",
+    "arDef": "خط رأسي واحد من الأرقام",
+    "icon": "ledger"
+   },
+   {
+    "term": "a balance",
+    "def": "the amount still owed",
+    "ar": "رصيد",
+    "arDef": "المبلغ الذي ما زال مستحقاً",
+    "icon": "net_balance"
+   },
+   {
+    "term": "ageing",
+    "def": "sorting debts by how old they are",
+    "ar": "تقادم",
+    "arDef": "ترتيب الديون بحسب عمرها",
+    "icon": "calendar10"
+   },
+   {
+    "term": "a limit",
+    "def": "the most we will let one customer owe",
+    "ar": "سقف",
+    "arDef": "أقصى ما نسمح لزبون أن يدين به",
+    "icon": "scale_fair"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "karim",
+   "en": "Look at the Hamdan statement.",
+   "ar": "انظري إلى كشف حمدان.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "statement",
+     "icon": "statement",
+     "label": "one customer statement",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Total four thousand eight hundred. Limit five thousand.",
+   "ar": "المجموع أربعة آلاف وثمانمئة. والسقف خمسة آلاف.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Limit",
+     "icon": "scale_fair",
+     "label": "4,800 against a 5,000 limit"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Now look at 4402. It is in the thirty-day column.",
+   "ar": "والآن انظري إلى ٤٤٠٢. إنها في عمود الثلاثين يوماً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "column",
+     "icon": "ledger",
+     "label": "4402 · the 30-day column",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "And the date?",
+   "ar": "والتاريخ؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "date",
+     "icon": "question",
+     "label": "and the date?"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Twenty-eighth of March. Today is the thirty-first of May.",
+   "ar": "الثامن والعشرون من آذار. واليوم الحادي والثلاثون من أيار.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "March",
+     "icon": "calendar2",
+     "label": "28 March · today 31 May",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "So it is over sixty days, sitting in the thirty-day column.",
+   "ar": "إذاً تجاوزت الستين يوماً وهي قابعة في عمود الثلاثين.",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "sixty",
+     "icon": "variance",
+     "label": "60+ days in the 30-day column",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Three hundred and ten dollars.",
+   "ar": "ثلاثمئة وعشرة دولارات.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "hundred",
+     "icon": "money_part",
+     "label": "only $310"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "The amount is nothing. The column is everything. That is how an old debt hides.",
+   "ar": "المبلغ لا شيء، والعمود كل شيء. هكذا يختبئ دين قديم.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "hides",
+     "icon": "no_name",
+     "label": "the column, not the amount",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Shall I correct it?",
+   "ar": "هل أصححها؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Shall",
+     "icon": "question",
+     "label": "shall I correct it?"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Correct it, and telephone about that one first. Before the newer ones.",
+   "ar": "صححها، واتصل بشأنها أولاً، قبل الأحدث.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "first",
+     "icon": "queue",
+     "label": "oldest first, always",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "A small amount in the wrong column is worse than a large one in the right column, because nobody will ever telephone about it. Fix the column, then call about the oldest first.",
+  "ar": "مبلغ صغير في العمود الخطأ أسوأ من مبلغ كبير في العمود الصحيح، لأن أحداً لن يتصل بشأنه أبداً. صحّح العمود ثم اتصل عن الأقدم أولاً.",
+  "icon": "ledger"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What is the total, and what is the limit?",
+    "ar": "ما المجموع وما السقف؟"
+   },
+   {
+    "en": "Which column is invoice 4402 in?",
+    "ar": "في أي عمود تقع الفاتورة ٤٤٠٢؟"
+   },
+   {
+    "en": "How old is it really?",
+    "ar": "كم عمرها في الحقيقة؟"
+   },
+   {
+    "en": "Why does Lina say the amount is nothing?",
+    "ar": "لماذا تقول لينا إن المبلغ لا شيء؟"
+   },
+   {
+    "en": "Which invoice should Karim telephone about first?",
+    "ar": "عن أي فاتورة ينبغي أن يتصل كريم أولاً؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "An old debt hid in a young column for two months. What else in your own records could be hiding in the wrong place?",
+  "ar": "اختبأ دين قديم في عمود حديث شهرين. فماذا غير ذلك قد يختبئ في المكان الخطأ في سجلاتك؟"
+ },
+ "visual": "set",
+ "id": "c2u8a4"
+}

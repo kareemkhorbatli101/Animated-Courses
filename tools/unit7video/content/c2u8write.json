@@ -1,0 +1,338 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 8",
+ "number": "Writing",
+ "title": "Building a second reminder",
+ "titleAr": "بناء تذكير ثانٍ",
+ "setting": "Lesson 6 of the unit · the model reminder assembled one paragraph at a time",
+ "settingAr": "الدرس السادس من الوحدة · بناء التذكير النموذجي فقرة فقرة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "How the first letter's date does the accusing",
+    "ar": "كيف يتولى تاريخ الرسالة الأولى الاتهام",
+    "icon": "ref_line"
+   },
+   {
+    "en": "The excuse you offer before he looks for one",
+    "ar": "العذر الذي تقدمه قبل أن يبحث عنه",
+    "icon": "question"
+   },
+   {
+    "en": "Naming the limit as a fact, not a threat",
+    "ar": "ذكر السقف واقعةً لا تهديداً",
+    "icon": "scale_fair"
+   },
+   {
+    "en": "Why you ask for an answer either way",
+    "ar": "لماذا تطلب جواباً في الحالتين",
+    "icon": "due_date"
+   }
+  ],
+  "teaser": {
+   "en": "A second reminder has to be firmer than the first and still keep the customer. Every sentence here does both.",
+   "ar": "التذكير الثاني يجب أن يكون أحزم من الأول وأن يبقي الزبون. وكل جملة هنا تفعل الأمرين."
+  }
+ },
+ "vocab": {
+  "headline": "Five words for writing",
+  "headlineAr": "خمس كلمات للكتابة",
+  "items": [
+   {
+    "term": "a reminder",
+    "def": "a letter asking again, politely",
+    "ar": "تذكير",
+    "arDef": "رسالة تسأل ثانية بأدب",
+    "icon": "reminder"
+   },
+   {
+    "term": "a transfer reference",
+    "def": "the number that proves money was sent",
+    "ar": "مرجع الحوالة",
+    "arDef": "الرقم الذي يثبت إرسال المال",
+    "icon": "ref_line"
+   },
+   {
+    "term": "to hold an order",
+    "def": "to stop it until the account is clear",
+    "ar": "يحجز طلبية",
+    "arDef": "يوقفها حتى يُسوّى الحساب",
+    "icon": "hold_back"
+   },
+   {
+    "term": "either way",
+    "def": "whether the answer is yes or no",
+    "ar": "في الحالتين",
+    "arDef": "سواء كان الجواب نعم أو لا",
+    "icon": "split"
+   },
+   {
+    "term": "a separate matter",
+    "def": "a different problem, in a different letter",
+    "ar": "أمر منفصل",
+    "arDef": "مشكلة أخرى في رسالة أخرى",
+    "icon": "two_docs"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "A second reminder opens with the first one. Date, invoice, amount, due date.",
+    "ar": "التذكير الثاني يفتتح بالأول: التاريخ والفاتورة والمبلغ وتاريخ الاستحقاق.",
+    "icon": "reminder",
+    "note": "I wrote to you on 2 June about invoice 4417, for 688.50, due on 14 May.",
+    "noteAr": "كتبت إليكم في ٢ حزيران بشأن الفاتورة ٤٤١٧ بمبلغ ٦٨٨٫٥٠، المستحقة في ١٤ أيار."
+   },
+   "q": "Why name the first letter?",
+   "qAr": "لماذا تسمّي الرسالة الأولى؟",
+   "options": [
+    "To make him feel guilty.",
+    "Because it shows this is the second time, without saying so."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A date does the accusing for you, and does it politely.",
+   "whyAr": "التاريخ يتولى الاتهام عنك، ويفعله بأدب.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Then one short sentence of fact, in the passive.",
+    "ar": "ثم جملة واقعية قصيرة بالمبني للمجهول.",
+    "icon": "no_name",
+    "note": "The payment has not reached us.",
+    "noteAr": "لم تصلنا الدفعة."
+   },
+   "q": "Which is better?",
+   "qAr": "أيهما أفضل؟",
+   "options": [
+    "You have not paid it.",
+    "The payment has not reached us."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The second states the same fact and accuses nobody.",
+   "whyAr": "الثانية تذكر الواقعة نفسها ولا تتهم أحداً.",
+   "icon": "empty_account",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 2 offers the excuse, with MAY. Give him a way out that costs him nothing.",
+    "ar": "الفقرة الثانية تقدّم العذر بـ may، وتعطيه مخرجاً لا يكلفه شيئاً.",
+    "icon": "question",
+    "note": "You may have sent it already, and our two banks may simply have crossed.",
+    "noteAr": "قد تكون أرسلتها أصلاً، وقد يكون مصرفانا تقاطعا فحسب."
+   },
+   "q": "Which sentence belongs in paragraph 2?",
+   "qAr": "أي جملة تنتمي إلى الفقرة الثانية؟",
+   "options": [
+    "You may have sent it already.",
+    "We have waited long enough for this."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "MAY have sent — nobody's fault, and he can answer in one line.",
+   "whyAr": "may have sent — لا ذنب لأحد، ويستطيع الرد بسطر واحد.",
+   "icon": "swift",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Then tell him exactly how to close it. Which?",
+   "qAr": "ثم قل له بالضبط كيف يُغلقها. أيها؟",
+   "options": [
+    "Please send me the transfer reference and I will close the matter today.",
+    "Please confirm the position."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "A reference is one line for him and an answer for you.",
+   "whyAr": "المرجع سطر واحد له وجواب لك.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 3 is the advice, with SHOULD, and one fact about the limit.",
+    "ar": "الفقرة الثالثة هي النصيحة بـ should، وواقعة واحدة عن السقف.",
+    "icon": "scale_fair",
+    "note": "If it has not gone, it should be sent this week.",
+    "noteAr": "إن لم تكن قد أُرسلت، فينبغي إرسالها هذا الأسبوع."
+   },
+   "q": "Which gives advice without an order?",
+   "qAr": "أيها ينصح بلا أمر؟",
+   "options": [
+    "It must be sent this week.",
+    "It should be sent this week."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "SHOULD keeps him a customer while it asks for the money.",
+   "whyAr": "should تبقيه زبوناً وهي تطلب المال.",
+   "icon": "handshake",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Name the limit as a fact, and the consequence as a preference.",
+    "ar": "اذكر السقف واقعةً والنتيجة تفضيلاً.",
+    "icon": "hold_back",
+    "note": "Your account is within 200 of its limit, and I would rather not hold your next order.",
+    "noteAr": "حسابكم ضمن مئتين من سقفه، وأفضّل ألا أحجز طلبيتكم التالية."
+   },
+   "q": "Which version is stronger?",
+   "qAr": "أي صيغة أقوى؟",
+   "options": [
+    "We will stop your next order.",
+    "I would rather not hold your next order."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A threat invites a fight. A preference invites a payment.",
+   "whyAr": "التهديد يدعو إلى عراك، والتفضيل يدعو إلى دفع.",
+   "icon": "lorry",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Why give the figure — within 200 — instead of saying near the limit?",
+   "qAr": "لماذا تعطي الرقم — ضمن مئتين — بدل قول «قرب السقف»؟",
+   "options": [
+    "Because he can do the arithmetic and see it himself.",
+    "Because figures look serious."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "He can work out that one more invoice stops the lorry. You never have to say it.",
+   "whyAr": "يستطيع أن يحسب أن فاتورة أخرى توقف الشاحنة، فلا تضطر أنت لقولها.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 4 asks for an answer by a named day, EITHER WAY.",
+    "ar": "الفقرة الرابعة تطلب جواباً في يوم محدد، في الحالتين.",
+    "icon": "due_date",
+    "note": "Could you let me know by Thursday either way?",
+    "noteAr": "هل يمكنكم إعلامي بحلول الخميس في الحالتين؟"
+   },
+   "q": "Why add “either way”?",
+   "qAr": "لماذا تضيف «في الحالتين»؟",
+   "options": [
+    "To be polite.",
+    "Because a no is also an answer, and silence is not."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "You are asking for information, not only for money.",
+   "whyAr": "أنت تطلب معلومة لا مالاً فحسب.",
+   "icon": "phone_call",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Close by separating the claim. One line, and it protects both files.",
+    "ar": "اختم بفصل المطالبة: سطر واحد يحمي الملفين.",
+    "icon": "split",
+    "note": "The damaged pallet is a separate matter and I am still chasing it.",
+    "noteAr": "المنصة التالفة أمر منفصل وما زلت أتابعه."
+   },
+   "q": "Why mention the pallet at all?",
+   "qAr": "لماذا تذكر المنصة أصلاً؟",
+   "options": [
+    "To show you have not forgotten it, and that it is not a reason to hold the invoice.",
+    "To fill the letter."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "If you leave it out, he will put it in — as a deduction.",
+   "whyAr": "إن أغفلتها وضعها هو — حسماً.",
+   "icon": "deduct",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Find the mistake: “It should to be sent this week.”",
+   "qAr": "جد الخطأ: «It should to be sent this week».",
+   "options": [
+    "It should be sent this week.",
+    "It should sent this week."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "No TO after a modal, and BE is needed for the passive.",
+   "whyAr": "لا to بعد الفعل الناقص، و be لازمة للمبني للمجهول.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And: “You may sent it already.”",
+   "qAr": "و: «You may sent it already».",
+   "options": [
+    "You may have sent it already.",
+    "You may sending it already."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "MAY + HAVE + past participle for the past.",
+   "whyAr": "may + have + التصريف الثالث للماضي.",
+   "icon": "history_good",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six checks before you send.",
+    "ar": "ست مراجعات قبل الإرسال.",
+    "icon": "approve",
+    "note": "the first letter's date · the invoice and amount · an excuse offered · one fact about the limit · a day for the answer · the claim kept separate",
+    "noteAr": "تاريخ الرسالة الأولى · الفاتورة والمبلغ · عذر مقدَّم · واقعة عن السقف · يوم للجواب · المطالبة منفصلة"
+   },
+   "q": "Which check does the printed lesson NOT ask for?",
+   "qAr": "أي مراجعة لا يطلبها الدرس المطبوع؟",
+   "options": [
+    "I offered a possible reason.",
+    "I asked for an answer by a named day.",
+    "I listed every late payment of the last two years."
+   ],
+   "answer": 2,
+   "pause": 5,
+   "why": "A history lesson is not a reminder. One invoice, one letter.",
+   "whyAr": "درس التاريخ ليس تذكيراً. فاتورة واحدة ورسالة واحدة.",
+   "icon": "shield",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Name the first letter, state the fact without blame, offer the excuse, give one figure about the limit, ask for an answer by a day — either way — and keep the claim in its own letter.",
+  "ar": "سمِّ الرسالة الأولى، واذكر الواقعة بلا لوم، وقدّم العذر، وأعطِ رقماً واحداً عن السقف، واطلب جواباً في يوم محدد — في الحالتين — وأبقِ المطالبة في رسالتها.",
+  "icon": "reminder"
+ },
+ "discussion": {
+  "headline": "Now write it",
+  "headlineAr": "اكتبه الآن",
+  "en": "Write the second reminder for the oldest line on your statement. Then read it and ask: does it still sound like a letter to somebody you want to keep selling to?",
+  "ar": "اكتب التذكير الثاني لأقدم سطر في كشفك. ثم اقرأه واسأل: هل ما زال يبدو رسالة إلى شخص تريد الاستمرار في البيع له؟"
+ },
+ "id": "c2u8write"
+}
