@@ -1,0 +1,240 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "unit": "Companion · Unit 4",
+ "number": "Listening 3 · Audio 3",
+ "narrator": {
+  "voice": "en-US-GuyNeural",
+  "rate": "+0%",
+  "look": "rami"
+ },
+ "title": "Karim counts backwards",
+ "titleAr": "كريم يعدّ إلى الوراء",
+ "setting": "head office · the only way to work out whether a date is possible",
+ "settingAr": "المكتب الرئيسي · الطريقة الوحيدة لمعرفة هل التاريخ ممكن",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "The direction he says never to count in",
+    "ar": "الاتجاه الذي يقول ألا تعدّ فيه أبداً",
+    "icon": "no_edit"
+   },
+   {
+    "en": "The four steps, and the days each one takes",
+    "ar": "الخطوات الأربع وأيام كل منها",
+    "icon": "agenda"
+   },
+   {
+    "en": "The total, in working days",
+    "ar": "المجموع بأيام العمل",
+    "icon": "calendar2"
+   },
+   {
+    "en": "The sentence that tells you to stop",
+    "ar": "الجملة التي تقول لك توقف",
+    "icon": "flag_alert"
+   }
+  ],
+  "teaser": {
+   "en": "Six working days, counted backwards from the date that matters. Count them forwards and you are not planning at all.",
+   "ar": "ستة أيام عمل تُعدّ إلى الوراء من التاريخ الذي يهم. وإن عددتها إلى الأمام فأنت لا تخطط أصلاً."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "clearance",
+    "def": "getting goods through customs",
+    "ar": "تخليص",
+    "arDef": "إخراج البضاعة من الجمارك",
+    "icon": "stamp_ok"
+   },
+   {
+    "term": "to release",
+    "def": "to let the goods go",
+    "ar": "يفرج",
+    "arDef": "يسمح للبضاعة بالمغادرة",
+    "icon": "padlock_open"
+   },
+   {
+    "term": "an approval",
+    "def": "official permission inside your own company",
+    "ar": "موافقة",
+    "arDef": "إذن رسمي داخل شركتك",
+    "icon": "approve"
+   },
+   {
+    "term": "a working day",
+    "def": "a day the offices are open",
+    "ar": "يوم عمل",
+    "arDef": "يوم تكون فيه المكاتب مفتوحة",
+    "icon": "calendar2"
+   },
+   {
+    "term": "a deadline",
+    "def": "the last day something can be done",
+    "ar": "موعد نهائي",
+    "arDef": "آخر يوم يمكن إنجاز الأمر فيه",
+    "icon": "due_date"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "The wrong direction",
+   "chapterAr": "الاتجاه الخاطئ",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Never count forwards from today.",
+     "ar": "لا تعُدّ إلى الأمام من اليوم أبداً.",
+     "cues": [
+      {
+       "at": "forwards",
+       "icon": "no_edit",
+       "label": "never count forwards",
+       "tone": "bad",
+       "term": true
+      }
+     ]
+    },
+    {
+     "en": "Start at the date that matters and walk back.",
+     "ar": "ابدأ من التاريخ الذي يهم وامشِ إلى الوراء.",
+     "cues": [
+      {
+       "at": "back",
+       "icon": "history_good",
+       "label": "start at the date, walk back",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The six days",
+   "chapterAr": "الأيام الستة",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Clearance is two days. The transfer is two more.",
+     "ar": "التخليص يومان. والحوالة يومان آخران.",
+     "cues": [
+      {
+       "at": "Clearance",
+       "icon": "stamp_ok",
+       "label": "clearance 2 + transfer 2"
+      }
+     ]
+    },
+    {
+     "en": "The supplier needs one day to release. The approval needs one, if somebody is in the building.",
+     "ar": "المورّد يحتاج يوماً للإفراج. والموافقة يوماً، إن كان أحد في المبنى.",
+     "cues": [
+      {
+       "at": "approval",
+       "icon": "approve",
+       "label": "release 1 + approval 1"
+      }
+     ]
+    },
+    {
+     "en": "That is six working days. Then look at the calendar.",
+     "ar": "هذه ستة أيام عمل. ثم انظر إلى الرزنامة.",
+     "cues": [
+      {
+       "at": "six",
+       "icon": "calendar2",
+       "label": "six working days",
+       "tone": "key"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The honest part",
+   "chapterAr": "الجزء الصادق",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "If it is already behind you, nothing you do will be enough.",
+     "ar": "إن كان التاريخ قد مضى، فلن يكفي أي شيء تفعله.",
+     "cues": [
+      {
+       "at": "behind",
+       "icon": "clock_late",
+       "label": "already behind you",
+       "tone": "bad"
+      }
+     ]
+    },
+    {
+     "en": "You are not planning. You are hoping.",
+     "ar": "أنت لا تخطط، بل تتمنى.",
+     "cues": [
+      {
+       "at": "hoping",
+       "icon": "flag_alert",
+       "label": "planning ≠ hoping",
+       "tone": "bad",
+       "term": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Counting forwards tells you when things might be ready. Counting backwards tells you whether to start at all — and sometimes the answer is that you should have started last week.",
+  "ar": "العدّ إلى الأمام يخبرك متى قد تجهز الأمور. أما العدّ إلى الوراء فيخبرك هل تبدأ أصلاً — وأحياناً يكون الجواب أنه كان عليك أن تبدأ الأسبوع الماضي.",
+  "icon": "history_good"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Which direction does Karim say never to count in?",
+    "ar": "في أي اتجاه يقول كريم ألا تعدّ أبداً؟"
+   },
+   {
+    "en": "How many days is clearance, and how many is the transfer?",
+    "ar": "كم يوماً التخليص، وكم الحوالة؟"
+   },
+   {
+    "en": "What two things take one day each?",
+    "ar": "ما الأمران اللذان يستغرق كل منهما يوماً؟"
+   },
+   {
+    "en": "How many working days is the whole thing?",
+    "ar": "كم يوم عمل في المجموع؟"
+   },
+   {
+    "en": "What does he say you are doing if the date has already passed?",
+    "ar": "ماذا يقول إنك تفعله إن كان التاريخ قد مضى؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Take a deadline you are working to now. Count backwards out loud, step by step. Is it still possible?",
+  "ar": "خذ موعداً تعمل من أجله الآن. عُدّ إلى الوراء بصوت مسموع خطوة خطوة. هل ما زال ممكناً؟"
+ },
+ "id": "c2u4a3"
+}

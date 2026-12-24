@@ -1,0 +1,346 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 4",
+ "number": "Listening 2 · Audio 2",
+ "mode": "inPerson",
+ "title": "A week of arrangements",
+ "titleAr": "أسبوع من الترتيبات",
+ "setting": "head office · next week's diary, read out loud, with two days left deliberately empty",
+ "settingAr": "المكتب الرئيسي · مفكرة الأسبوع القادم تُقرأ بصوت عالٍ، ويومان تُركا فارغين عن قصد",
+ "speakers": {
+  "fadi": {
+   "name": "Fadi",
+   "role": "Administration",
+   "roleAr": "الشؤون الإدارية",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "practice_office",
+   "side": "left",
+   "look": "fadi",
+   "color": "#4fb3d9",
+   "voice": "en-US-SteffanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "rana": {
+   "name": "Rana",
+   "role": "Office Administrator",
+   "roleAr": "مسؤولة المكتب",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "practice_office",
+   "side": "right",
+   "look": "rana",
+   "color": "#e0a040",
+   "voice": "en-GB-SoniaNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Where Mr. Tarek is flying, and at what time",
+    "ar": "إلى أين يسافر السيد طارق، وفي أي ساعة",
+    "icon": "schedule"
+   },
+   {
+    "en": "What is arriving on Monday, and from whom",
+    "ar": "ما الذي يصل يوم الاثنين، وممن",
+    "icon": "cargo_ship"
+   },
+   {
+    "en": "How long the auditor is staying",
+    "ar": "كم يبقى المدقق",
+    "icon": "auditor"
+   },
+   {
+    "en": "Why two days are empty",
+    "ar": "لماذا يومان فارغان",
+    "icon": "freeze"
+   }
+  ],
+  "teaser": {
+   "en": "Every line in this diary is in the present continuous, because every line is an arrangement somebody else is expecting.",
+   "ar": "كل سطر في هذه المفكرة بالمضارع المستمر، لأن كل سطر ترتيب ينتظره شخص آخر."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a diary",
+    "def": "the book of what is arranged, day by day",
+    "ar": "مفكرة",
+    "arDef": "دفتر ما هو مرتَّب يوماً بيوم",
+    "icon": "schedule"
+   },
+   {
+    "term": "an arrangement",
+    "def": "a plan with a time and another person",
+    "ar": "ترتيب",
+    "arDef": "خطة بوقت وشخص آخر",
+    "icon": "meeting_table"
+   },
+   {
+    "term": "an auditor",
+    "def": "somebody who checks the books",
+    "ar": "مدقق",
+    "arDef": "من يراجع الدفاتر",
+    "icon": "auditor"
+   },
+   {
+    "term": "to book a room",
+    "def": "to keep it for a time",
+    "ar": "يحجز قاعة",
+    "arDef": "يحتفظ بها لوقت معيّن",
+    "icon": "calendar2"
+   },
+   {
+    "term": "on purpose",
+    "def": "because somebody decided it",
+    "ar": "عن قصد",
+    "arDef": "لأن أحدهم قرر ذلك",
+    "icon": "shield"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "fadi",
+   "en": "This is next week. I will read it out, and please stop me.",
+   "ar": "هذا هو الأسبوع القادم. سأقرؤه، وأرجو أن توقفيني.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "will",
+     "icon": "agenda",
+     "label": "will · decided now",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Go ahead.",
+   "ar": "تفضّل.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "ahead",
+     "icon": "approve",
+     "label": "go ahead"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "Sunday. Mr. Tarek is flying to Aleppo at seven in the morning.",
+   "ar": "الأحد. السيد طارق يسافر جواً إلى حلب في السابعة صباحاً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "flying",
+     "icon": "schedule",
+     "label": "arrangement · a ticket exists",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Is he coming back the same day?",
+   "ar": "هل يعود في اليوم نفسه؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "coming",
+     "icon": "question",
+     "label": "present continuous question"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "He is. Monday, two containers are arriving at Lattakia.",
+   "ar": "نعم. الاثنين، تصل حاويتان إلى اللاذقية.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "arriving",
+     "icon": "cargo_ship",
+     "label": "2 containers · Lattakia"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Which supplier?",
+   "ar": "أي مورّد؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "supplier",
+     "icon": "question",
+     "label": "which supplier?"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "Delta. Tuesday, the auditor is coming at nine, and he is staying all day.",
+   "ar": "دلتا. الثلاثاء، يأتي المدقق في التاسعة، ويبقى طوال اليوم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "auditor",
+     "icon": "auditor",
+     "label": "auditor · 9:00 · all day",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "All day. Should I book the small meeting room?",
+   "ar": "طوال اليوم. هل أحجز قاعة الاجتماعات الصغيرة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "book",
+     "icon": "meeting_table",
+     "label": "book the room?"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "Please. Wednesday, Karim is going to the bank at eleven.",
+   "ar": "من فضلك. الأربعاء، كريم ذاهب إلى المصرف في الحادية عشرة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "going",
+     "icon": "bank_send",
+     "label": "Karim · bank · 11:00"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "And Thursday?",
+   "ar": "والخميس؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Thursday",
+     "icon": "calendar_fri",
+     "label": "and Thursday?"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "Nothing. Thursday is empty, and so is Friday.",
+   "ar": "لا شيء. الخميس فارغ، والجمعة كذلك.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "empty",
+     "icon": "freeze",
+     "label": "two empty days",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rana",
+   "en": "Two empty days in one week. That is unusual.",
+   "ar": "يومان فارغان في أسبوع واحد. هذا غير معتاد.",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "unusual",
+     "icon": "variance",
+     "label": "unusual?"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "It is not unusual. It is on purpose. The auditor always leaves work behind him.",
+   "ar": "ليس غير معتاد، بل مقصود. المدقق يترك وراءه عملاً دائماً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "purpose",
+     "icon": "shield",
+     "label": "empty on purpose",
+     "tone": "good",
+     "term": true
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "An empty day in a diary is not a day nobody wanted. In a good diary it is the day somebody kept for the work that is coming.",
+  "ar": "اليوم الفارغ في المفكرة ليس يوماً لم يرده أحد. في المفكرة الجيدة هو اليوم الذي حفظه أحدهم للعمل القادم.",
+  "icon": "freeze"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What is Mr. Tarek doing on Sunday?",
+    "ar": "ماذا يفعل السيد طارق يوم الأحد؟"
+   },
+   {
+    "en": "What is arriving on Monday, and where?",
+    "ar": "ما الذي يصل يوم الاثنين، وأين؟"
+   },
+   {
+    "en": "When is the auditor coming, and how long is he staying?",
+    "ar": "متى يأتي المدقق، وكم يبقى؟"
+   },
+   {
+    "en": "Where is Karim going on Wednesday, and at what time?",
+    "ar": "إلى أين يذهب كريم يوم الأربعاء، وفي أي ساعة؟"
+   },
+   {
+    "en": "Why are Thursday and Friday empty?",
+    "ar": "لماذا الخميس والجمعة فارغان؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Fadi keeps two days empty on purpose, after the auditor. What would you keep a day empty for?",
+  "ar": "يترك فادي يومين فارغين عن قصد بعد المدقق. ولأي شيء تترك أنت يوماً فارغاً؟"
+ },
+ "visual": "set",
+ "id": "c2u4a2"
+}

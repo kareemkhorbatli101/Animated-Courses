@@ -1,0 +1,293 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 4",
+ "number": "Listening 4 · Audio 4",
+ "mode": "inPerson",
+ "title": "Who signs this week?",
+ "titleAr": "من يوقّع هذا الأسبوع؟",
+ "setting": "head office · one signature missing, and a day with nobody in the building",
+ "settingAr": "المكتب الرئيسي · توقيع مفقود، ويوم لا أحد فيه في المبنى",
+ "speakers": {
+  "fadi": {
+   "name": "Fadi",
+   "role": "Administration",
+   "roleAr": "الشؤون الإدارية",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "practice_office",
+   "side": "left",
+   "look": "fadi",
+   "color": "#4fb3d9",
+   "voice": "en-US-SteffanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "tarek": {
+   "name": "Mr. Tarek",
+   "role": "General Manager, Al-Hasan Holding Group",
+   "roleAr": "المدير العام، مجموعة الحسن القابضة",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "practice_office",
+   "side": "right",
+   "look": "tarek",
+   "color": "#2bb3a3",
+   "voice": "en-GB-RyanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Who is away, and until when",
+    "ar": "من المسافر، وحتى متى",
+    "icon": "door_open"
+   },
+   {
+    "en": "How many forms are waiting, and for how much",
+    "ar": "كم استمارة منتظرة، وبكم",
+    "icon": "two_docs"
+   },
+   {
+    "en": "Why Mr. Tarek can sign them himself",
+    "ar": "لماذا يستطيع السيد طارق أن يوقّعها بنفسه",
+    "icon": "approve"
+   },
+   {
+    "en": "What he asks for, and when",
+    "ar": "ماذا يطلب، ومتى",
+    "icon": "rush"
+   }
+  ],
+  "teaser": {
+   "en": "Two people are away on different days, and between them there is one day when nothing at all can be signed.",
+   "ar": "شخصان مسافران في يومين مختلفين، وبينهما يوم واحد لا يمكن فيه توقيع شيء على الإطلاق."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "to authorise",
+    "def": "to give official permission",
+    "ar": "يفوّض",
+    "arDef": "يمنح إذناً رسمياً",
+    "icon": "approve"
+   },
+   {
+    "term": "a signature",
+    "def": "a name written to approve something",
+    "ar": "توقيع",
+    "arDef": "اسم يُكتب للموافقة",
+    "icon": "handwritten"
+   },
+   {
+    "term": "a limit",
+    "def": "the most one person may approve",
+    "ar": "سقف",
+    "arDef": "أقصى ما يوافق عليه شخص واحد",
+    "icon": "scale_fair"
+   },
+   {
+    "term": "a form",
+    "def": "a printed paper with boxes to fill",
+    "ar": "استمارة",
+    "arDef": "ورقة مطبوعة بخانات تُملأ",
+    "icon": "two_docs"
+   },
+   {
+    "term": "a tray",
+    "def": "where papers wait on a desk",
+    "ar": "درج الأوراق",
+    "arDef": "حيث تنتظر الأوراق على المكتب",
+    "icon": "queue"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "fadi",
+   "en": "Mr. Adnan is away until Thursday. Who signs?",
+   "ar": "السيد عدنان مسافر حتى الخميس. من يوقّع؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "signs",
+     "icon": "handwritten",
+     "label": "who signs?",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "How much is waiting?",
+   "ar": "كم المبلغ المنتظر؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "waiting",
+     "icon": "queue",
+     "label": "how much is waiting?"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "Two forms. Thirty-one thousand and nine thousand.",
+   "ar": "استمارتان. واحد وثلاثون ألفاً، وتسعة آلاف.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Two",
+     "icon": "two_docs",
+     "label": "$31,000 + $9,000"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Both are under fifty. I will sign them myself.",
+   "ar": "كلاهما دون الخمسين. سأوقّعهما بنفسي.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "will",
+     "icon": "approve",
+     "label": "decided now: will sign",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "You are travelling on Tuesday as well.",
+   "ar": "وأنت مسافر يوم الثلاثاء أيضاً.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "travelling",
+     "icon": "schedule",
+     "label": "arrangement: Tuesday"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "I am going to Lattakia, and I am back on Wednesday.",
+   "ar": "أنا ذاهب إلى اللاذقية، وأعود يوم الأربعاء.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "going",
+     "icon": "lorry",
+     "label": "Lattakia · back Wednesday"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "So Tuesday has nobody in the building.",
+   "ar": "إذاً الثلاثاء لا أحد في المبنى.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "nobody",
+     "icon": "no_name",
+     "label": "Tuesday: nobody",
+     "tone": "bad"
+    }
+   ]
+  },
+  {
+   "sp": "tarek",
+   "en": "Then bring me every form that is waiting, now. Not Tuesday. Now.",
+   "ar": "إذاً أحضر لي كل استمارة منتظرة، الآن. لا يوم الثلاثاء. الآن.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "now",
+     "icon": "rush",
+     "label": "now, not Tuesday",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "fadi",
+   "en": "I will bring the whole tray.",
+   "ar": "سأحضر الدرج كله.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "will",
+     "icon": "three_docs",
+     "label": "the whole tray",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Mr. Tarek does not solve Tuesday. He moves the work to today, because the only reliable thing about a day with nobody in it is that it will come.",
+  "ar": "لا يعالج السيد طارق يوم الثلاثاء، بل ينقل العمل إلى اليوم، لأن الشيء الوحيد المؤكد في يوم بلا أحد هو أنه سيأتي.",
+  "icon": "rush"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "Who is away, and until when?",
+    "ar": "من المسافر، وحتى متى؟"
+   },
+   {
+    "en": "How many forms are waiting, and for how much?",
+    "ar": "كم استمارة منتظرة، وبكم؟"
+   },
+   {
+    "en": "Why can Mr. Tarek sign them?",
+    "ar": "لماذا يستطيع السيد طارق توقيعها؟"
+   },
+   {
+    "en": "Where is he going on Tuesday, and when is he back?",
+    "ar": "إلى أين يذهب يوم الثلاثاء، ومتى يعود؟"
+   },
+   {
+    "en": "What does he tell Fadi to do, and when?",
+    "ar": "ماذا يطلب من فادي أن يفعل، ومتى؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Who signs at your company when the person who signs is away? If the answer is nobody, what happens to the work?",
+  "ar": "من يوقّع في شركتك حين يغيب من يوقّع؟ وإن كان الجواب «لا أحد»، فماذا يحدث للعمل؟"
+ },
+ "visual": "set",
+ "id": "c2u4a4"
+}

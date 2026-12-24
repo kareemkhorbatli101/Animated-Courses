@@ -1,0 +1,426 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 4",
+ "number": "Listening 1 · Audio 1",
+ "mode": "phone",
+ "title": "When will the money leave?",
+ "titleAr": "متى يغادر المال؟",
+ "setting": "a telephone call · head office and the transfers desk at the bank",
+ "settingAr": "مكالمة هاتفية · المكتب الرئيسي وقسم الحوالات في المصرف",
+ "speakers": {
+  "karim": {
+   "name": "Karim",
+   "role": "Finance",
+   "roleAr": "القسم المالي",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "rami",
+   "color": "#6fbf73",
+   "voice": "en-US-GuyNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "bank": {
+   "name": "The bank",
+   "role": "Transfers desk",
+   "roleAr": "قسم الحوالات",
+   "place": "the branch",
+   "placeAr": "الفرع",
+   "backdrop": "bank",
+   "side": "right",
+   "look": "chen",
+   "color": "#58b8c8",
+   "voice": "en-US-MichelleNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What Thursday evening always means",
+    "ar": "ماذا يعني مساء الخميس دائماً",
+    "icon": "calendar2"
+   },
+   {
+    "en": "Why Monday is nearly too late",
+    "ar": "لماذا يكاد الاثنين يكون متأخراً",
+    "icon": "crane"
+   },
+   {
+    "en": "The second transfer: how much, and when",
+    "ar": "الحوالة الثانية: كم ومتى",
+    "icon": "money_part"
+   },
+   {
+    "en": "Two things that change Karim's Wednesday",
+    "ar": "أمران يغيّران أربعاء كريم",
+    "icon": "clock_late"
+   }
+  ],
+  "teaser": {
+   "en": "Three different futures in one telephone call, and the speakers change between them without noticing.",
+   "ar": "ثلاثة أزمنة مستقبلية في مكالمة واحدة، والمتحدثان يتنقلان بينها دون أن ينتبها."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a transfer",
+    "def": "money sent from one bank to another",
+    "ar": "حوالة",
+    "arDef": "مال يُرسل من مصرف إلى آخر",
+    "icon": "bank_send"
+   },
+   {
+    "term": "a beneficiary",
+    "def": "the person or company that receives the money",
+    "ar": "مستفيد",
+    "arDef": "الشخص أو الشركة التي تستلم المال",
+    "icon": "role_card"
+   },
+   {
+    "term": "the balance",
+    "def": "the rest of the money",
+    "ar": "الرصيد",
+    "arDef": "بقية المبلغ",
+    "icon": "money_part"
+   },
+   {
+    "term": "to release",
+    "def": "to let the goods go",
+    "ar": "يفرج",
+    "arDef": "يسمح للبضاعة بالمغادرة",
+    "icon": "padlock_open"
+   },
+   {
+    "term": "to clear",
+    "def": "when money actually reaches the account",
+    "ar": "يُحصَّل",
+    "arDef": "حين يصل المال فعلاً إلى الحساب",
+    "icon": "paid"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "karim",
+   "en": "Good morning. I am calling about the transfer we sent on Thursday.",
+   "ar": "صباح الخير. أتصل بخصوص الحوالة التي أرسلناها يوم الخميس.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "transfer",
+     "icon": "bank_send",
+     "label": "a transfer, sent Thursday",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "bank",
+   "en": "I can see it. It left us the same evening.",
+   "ar": "أراها. غادرت عندنا في المساء نفسه.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "evening",
+     "icon": "clock_fast",
+     "label": "left Thursday evening"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "When will it reach the beneficiary?",
+   "ar": "متى تصل إلى المستفيد؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "beneficiary",
+     "icon": "role_card",
+     "label": "the beneficiary"
+    }
+   ]
+  },
+  {
+   "sp": "bank",
+   "en": "It is going to arrive on Monday. Thursday evening always means Monday.",
+   "ar": "ستصل يوم الاثنين. مساء الخميس يعني الاثنين دائماً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "going",
+     "icon": "calendar2",
+     "label": "going to · already known",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Monday is too late. The supplier is loading on Tuesday.",
+   "ar": "الاثنين متأخر. المورّد يحمّل يوم الثلاثاء.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "loading",
+     "icon": "crane",
+     "label": "loading Tuesday",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "bank",
+   "en": "Then Monday is fine. He will see it before he loads.",
+   "ar": "إذاً الاثنين مناسب. سيراها قبل أن يحمّل.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "will",
+     "icon": "approve",
+     "label": "will · deciding now"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Will he? Or will he see it on Tuesday morning?",
+   "ar": "أسيراها؟ أم سيراها صباح الثلاثاء؟",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Tuesday",
+     "icon": "question",
+     "label": "or Tuesday morning?"
+    }
+   ]
+  },
+  {
+   "sp": "bank",
+   "en": "He is going to see it on Monday. Our message reaches his bank before noon.",
+   "ar": "سيراها يوم الاثنين. رسالتنا تصل مصرفه قبل الظهر.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "noon",
+     "icon": "swift",
+     "label": "the message lands before noon"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "All right. I will telephone him on Monday to make sure.",
+   "ar": "حسناً. سأتصل به يوم الاثنين للتأكد.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "will",
+     "icon": "phone_call",
+     "label": "decided now: will",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "bank",
+   "en": "That is wise. Are you sending anything else this week?",
+   "ar": "هذا تصرف حكيم. هل سترسلون شيئاً آخر هذا الأسبوع؟",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "sending",
+     "icon": "question",
+     "label": "arrangement question"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Yes. I am sending a second transfer on Wednesday, for the balance.",
+   "ar": "نعم. أرسل حوالة ثانية يوم الأربعاء، لتسديد الرصيد.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "sending",
+     "icon": "calendar2",
+     "label": "arrangement: Wednesday",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "bank",
+   "en": "How much is it going to be?",
+   "ar": "كم ستكون؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "much",
+     "icon": "money_ready",
+     "label": "how much?"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Forty-two thousand. The deposit was thirty per cent.",
+   "ar": "اثنان وأربعون ألفاً. وكانت الدفعة ثلاثين بالمئة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Forty-two",
+     "icon": "money_part",
+     "label": "$42,000 balance · 30% paid"
+    }
+   ]
+  },
+  {
+   "sp": "bank",
+   "en": "Wednesday is good. Avoid Thursday if you can.",
+   "ar": "الأربعاء جيد. وتجنّب الخميس إن استطعت.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Avoid",
+     "icon": "flag_alert",
+     "label": "avoid Thursday",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "I know. I will bring the form in myself on Wednesday morning.",
+   "ar": "أعلم. سأحضر الاستمارة بنفسي صباح الأربعاء.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "bring",
+     "icon": "three_docs",
+     "label": "bringing it himself"
+    }
+   ]
+  },
+  {
+   "sp": "bank",
+   "en": "We are closing at one on Wednesday. There is a staff meeting.",
+   "ar": "نغلق عند الواحدة يوم الأربعاء. هناك اجتماع للموظفين.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "closing",
+     "icon": "clock_late",
+     "label": "closing at one",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Then I will come at eleven.",
+   "ar": "إذاً سآتي عند الحادية عشرة.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "will",
+     "icon": "approve",
+     "label": "decided on the spot"
+    }
+   ]
+  },
+  {
+   "sp": "bank",
+   "en": "I am not here at eleven. Ask for Nour.",
+   "ar": "لن أكون هنا عند الحادية عشرة. اسأل عن نور.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Nour",
+     "icon": "role_card",
+     "label": "ask for Nour"
+    }
+   ]
+  },
+  {
+   "sp": "karim",
+   "en": "Nour at eleven on Wednesday. I will write it down now.",
+   "ar": "نور، الحادية عشرة، الأربعاء. سأدوّنها الآن.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "write",
+     "icon": "living_doc",
+     "label": "write it down",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "The bank says it is going to arrive on Monday, because that is already decided. Karim says I will telephone him, because he decided it in that second. Both are the future.",
+  "ar": "يقول المصرف «ستصل يوم الاثنين» لأن ذلك محسوم سلفاً. ويقول كريم «سأتصل به» لأنه قرر ذلك في تلك اللحظة. وكلاهما مستقبل.",
+  "icon": "two_clocks"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "When did the transfer leave, and when will it arrive?",
+    "ar": "متى غادرت الحوالة، ومتى تصل؟"
+   },
+   {
+    "en": "Why is Karim worried about Monday?",
+    "ar": "لماذا يقلق كريم من يوم الاثنين؟"
+   },
+   {
+    "en": "How much is the second transfer, and when is he sending it?",
+    "ar": "كم الحوالة الثانية، ومتى يرسلها؟"
+   },
+   {
+    "en": "Why must he avoid Thursday?",
+    "ar": "لماذا عليه تجنّب الخميس؟"
+   },
+   {
+    "en": "Who will he ask for, and at what time?",
+    "ar": "عمّن سيسأل، وفي أي ساعة؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The clerk says Thursday evening always means Monday. What does your own company always have to wait for, and does everybody know it?",
+  "ar": "يقول الموظف إن مساء الخميس يعني الاثنين دائماً. ما الذي تنتظره شركتك دائماً، وهل يعرفه الجميع؟"
+ },
+ "id": "c2u4a1"
+}

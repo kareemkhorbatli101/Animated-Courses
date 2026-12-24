@@ -1,0 +1,371 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 4",
+ "number": "Vocabulary practice",
+ "title": "The words of ordering and paying",
+ "titleAr": "مفردات الطلب والدفع",
+ "setting": "Lesson 1 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الأول من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Order and proforma, and who writes which",
+    "ar": "الطلبية والفاتورة الأولية ومن يكتب كلاً منهما",
+    "icon": "po"
+   },
+   {
+    "en": "Deposit, balance and beneficiary",
+    "ar": "الدفعة والرصيد والمستفيد",
+    "icon": "money_part"
+   },
+   {
+    "en": "Why sent and cleared are different days",
+    "ar": "لماذا الإرسال والتحصيل يومان مختلفان",
+    "icon": "swift"
+   },
+   {
+    "en": "The six steps, in the only order that works",
+    "ar": "الخطوات الست بالترتيب الوحيد الذي ينجح",
+    "icon": "exchange"
+   }
+  ],
+  "teaser": {
+   "en": "Money moves first and goods move last. Every word in this lesson is one step of that journey.",
+   "ar": "المال يتحرك أولاً والبضاعة أخيراً. وكل كلمة في هذه الحصة خطوة من تلك الرحلة."
+  }
+ },
+ "vocab": {
+  "headline": "Eight words you will practise",
+  "headlineAr": "ثماني كلمات ستتدرّب عليها",
+  "items": [
+   {
+    "term": "an order",
+    "def": "the document that asks a supplier to send goods",
+    "ar": "طلبية",
+    "arDef": "الوثيقة التي تطلب من المورّد إرسال بضاعة",
+    "icon": "po"
+   },
+   {
+    "term": "a proforma",
+    "def": "the supplier's document: what he sells, on what terms",
+    "ar": "فاتورة أولية",
+    "arDef": "وثيقة المورّد: ما يبيعه وبأي شروط",
+    "icon": "contract"
+   },
+   {
+    "term": "a transfer",
+    "def": "money sent from one bank to another",
+    "ar": "حوالة",
+    "arDef": "مال يُرسل من مصرف إلى آخر",
+    "icon": "bank_send"
+   },
+   {
+    "term": "a deposit",
+    "def": "the first part of the money, paid before loading",
+    "ar": "دفعة مقدمة",
+    "arDef": "أول جزء من المال يُدفع قبل التحميل",
+    "icon": "money_part"
+   },
+   {
+    "term": "the balance",
+    "def": "the rest of the money",
+    "ar": "الرصيد",
+    "arDef": "بقية المبلغ",
+    "icon": "money_ready"
+   },
+   {
+    "term": "a beneficiary",
+    "def": "the person or company that receives the money",
+    "ar": "مستفيد",
+    "arDef": "من يستلم المال",
+    "icon": "role_card"
+   },
+   {
+    "term": "to release",
+    "def": "to let the goods go",
+    "ar": "يفرج",
+    "arDef": "يسمح للبضاعة بالمغادرة",
+    "icon": "padlock_open"
+   },
+   {
+    "term": "a deadline",
+    "def": "the last day something can be done",
+    "ar": "موعد نهائي",
+    "arDef": "آخر يوم يمكن إنجاز الأمر فيه",
+    "icon": "due_date"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "An ORDER is the document that asks a supplier to send goods. A PROFORMA is his document, saying what he will sell and on what terms.",
+    "ar": "الطلبية وثيقة تطلب من المورّد إرسال بضاعة، والفاتورة الأولية وثيقته هو، تبيّن ما سيبيعه وبأي شروط.",
+    "icon": "po",
+    "note": "ours: the order · theirs: the proforma",
+    "noteAr": "لنا: الطلبية · لهم: الفاتورة الأولية"
+   },
+   "q": "Which document does the SUPPLIER write?",
+   "qAr": "أي وثيقة يكتبها المورّد؟",
+   "options": [
+    "the order",
+    "the proforma"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The proforma. The order is ours.",
+   "whyAr": "الفاتورة الأولية. أما الطلبية فلنا.",
+   "icon": "contract",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A TRANSFER is money sent from one bank to another. The BENEFICIARY is who receives it.",
+    "ar": "الحوالة مال يُرسل من مصرف إلى آخر، والمستفيد هو من يستلمه.",
+    "icon": "bank_send",
+    "note": "we send · the beneficiary receives",
+    "noteAr": "نحن نرسل · والمستفيد يستلم"
+   },
+   "q": "On the form, the supplier's name goes in the box marked…",
+   "qAr": "في الاستمارة، يوضع اسم المورّد في خانة…",
+   "options": [
+    "sender",
+    "beneficiary"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Beneficiary: the one who benefits from the money arriving.",
+   "whyAr": "المستفيد: من يستفيد من وصول المال.",
+   "icon": "role_card",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The DEPOSIT is the first part, paid before loading. The BALANCE is the rest.",
+    "ar": "الدفعة المقدمة أول جزء يُدفع قبل التحميل، والرصيد هو الباقي.",
+    "icon": "money_part",
+    "note": "30% deposit · 70% balance",
+    "noteAr": "٣٠٪ دفعة · ٧٠٪ رصيد"
+   },
+   "q": "The order is 60,000 and the deposit was 30%. The balance is…",
+   "qAr": "الطلبية ستون ألفاً والدفعة ثلاثون بالمئة. الرصيد هو…",
+   "options": [
+    "18,000",
+    "42,000"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Forty-two thousand, which is exactly what Karim is transferring.",
+   "whyAr": "اثنان وأربعون ألفاً، وهو بالضبط ما يحوّله كريم.",
+   "icon": "money_ready",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To RELEASE is to let the goods go. It happens when the money arrives, not when it is sent.",
+    "ar": "to release أن تُطلق البضاعة، ويحدث ذلك حين يصل المال لا حين يُرسل.",
+    "icon": "padlock_open",
+    "note": "sent ≠ arrived ≠ cleared",
+    "noteAr": "أُرسل ≠ وصل ≠ حُصّل"
+   },
+   "q": "You sent the money on Thursday. When does the supplier release?",
+   "qAr": "أرسلت المال يوم الخميس. متى يفرج المورّد عن البضاعة؟",
+   "options": [
+    "On Thursday, when you sent it.",
+    "When it reaches his account."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Sending is your action. Releasing waits for his bank.",
+   "whyAr": "الإرسال فعلك أنت. أما الإفراج فينتظر مصرفه هو.",
+   "icon": "paid",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A DEADLINE is the last day something can be done. Count backwards to find out whether it is still possible.",
+    "ar": "الموعد النهائي آخر يوم يمكن إنجاز الأمر فيه. عُدّ إلى الوراء لتعرف هل ما زال ممكناً.",
+    "icon": "due_date",
+    "note": "six working days, counted back",
+    "noteAr": "ستة أيام عمل تُعدّ إلى الوراء"
+   },
+   "q": "Clearance 2, transfer 2, release 1, approval 1. The total is…",
+   "qAr": "التخليص ٢، والحوالة ٢، والإفراج ١، والموافقة ١. المجموع…",
+   "options": [
+    "four days",
+    "six working days"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Six working days, and weekends are not working days.",
+   "whyAr": "ستة أيام عمل، وعطلة الأسبوع ليست أيام عمل.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To CONFIRM is to say that something is certain. To AUTHORISE is to give official permission.",
+    "ar": "to confirm أن تقول إن الأمر مؤكد، و to authorise أن تمنح إذناً رسمياً.",
+    "icon": "approve",
+    "note": "confirm the price · authorise the payment",
+    "noteAr": "تؤكد السعر · وتفوّض بالدفع"
+   },
+   "q": "Mr. Tarek signs a form for 31,000 dollars. He is…",
+   "qAr": "يوقّع السيد طارق استمارة بواحد وثلاثين ألف دولار. هو…",
+   "options": [
+    "confirming it",
+    "authorising it"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Authorising. Confirming is saying a fact is true.",
+   "whyAr": "يفوّض. أما التأكيد فهو القول إن معلومة صحيحة.",
+   "icon": "handwritten",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A PROCEDURE is the steps a company follows every time. It does not change because today is busy.",
+    "ar": "الإجراء هو الخطوات التي تتبعها الشركة في كل مرة، ولا يتغير لأن اليوم مزدحم.",
+    "icon": "log_list",
+    "note": "the same six steps, every order",
+    "noteAr": "الخطوات الست نفسها في كل طلبية"
+   },
+   "q": "Which is a procedure?",
+   "qAr": "أيها إجراء؟",
+   "options": [
+    "Ask Rana if she has time today.",
+    "Every payment over 50,000 needs two signatures."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A rule that applies every time, to everybody.",
+   "whyAr": "قاعدة تنطبق في كل مرة وعلى الجميع.",
+   "icon": "block_rule",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now the order of events. Money moves before goods do.",
+    "ar": "والآن ترتيب الأحداث: المال يتحرك قبل البضاعة.",
+    "icon": "exchange",
+    "note": "order → proforma → deposit → loading → balance → release",
+    "noteAr": "طلبية ← فاتورة أولية ← دفعة ← تحميل ← رصيد ← إفراج"
+   },
+   "q": "What comes straight after the order?",
+   "qAr": "ما الذي يأتي مباشرة بعد الطلبية؟",
+   "options": [
+    "the deposit",
+    "the proforma",
+    "the loading"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "He answers with a proforma, and only then is there something to pay a deposit against.",
+   "whyAr": "يجيب بفاتورة أولية، وعندئذ فقط يصبح هناك ما تُدفع عليه دفعة.",
+   "icon": "contract",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And what is the last step of all?",
+   "qAr": "وما آخر الخطوات جميعاً؟",
+   "options": [
+    "the balance",
+    "the release"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Release. The goods move last, after the money is in.",
+   "whyAr": "الإفراج. فالبضاعة تتحرك أخيراً بعد وصول المال.",
+   "icon": "padlock_open",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Two words people confuse: SEND and CLEAR. A transfer is sent in a minute and clears in days.",
+    "ar": "كلمتان يخلط بينهما الناس: الإرسال والتحصيل. الحوالة تُرسل في دقيقة وتُحصَّل في أيام.",
+    "icon": "swift",
+    "note": "sent Thursday · clears Monday",
+    "noteAr": "أُرسلت الخميس · تُحصَّل الاثنين"
+   },
+   "q": "“We sent it on Thursday” tells the supplier…",
+   "qAr": "«أرسلناها يوم الخميس» تخبر المورّد…",
+   "options": [
+    "that he has the money",
+    "almost nothing useful"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "He cannot release against a sending. He releases against an arrival.",
+   "whyAr": "لا يفرج مقابل إرسال، بل مقابل وصول.",
+   "icon": "clock_late",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which sentence would actually move the goods?",
+   "qAr": "أي جملة تحرّك البضاعة فعلاً؟",
+   "options": [
+    "The transfer left us on Thursday evening.",
+    "The money is in your account — here is the reference."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "An arrival, with a reference he can check.",
+   "whyAr": "وصول مع مرجع يستطيع التحقق منه.",
+   "icon": "ref_line",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One last word: AVOID THURSDAY. Not grammar, but the most useful sentence in the unit.",
+    "ar": "كلمة أخيرة: تجنّب الخميس. ليست قاعدة نحوية، لكنها أنفع جملة في الوحدة.",
+    "icon": "flag_alert",
+    "note": "Thursday evening always means Monday",
+    "noteAr": "مساء الخميس يعني الاثنين دائماً"
+   },
+   "q": "Why does a Thursday transfer cost you days?",
+   "qAr": "لماذا تكلّفك حوالة الخميس أياماً؟",
+   "options": [
+    "Because banks charge more on Thursdays.",
+    "Because the weekend sits between the sending and the arrival."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Nothing is wrong with Thursday. The two days after it are the problem.",
+   "whyAr": "لا عيب في الخميس، بل المشكلة في اليومين اللذين يليانه.",
+   "icon": "calendar_fri",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Sent, arrived and cleared are three different days, and only the third one releases anything. Count backwards from the day the lorry loads.",
+  "ar": "الإرسال والوصول والتحصيل ثلاثة أيام مختلفة، والثالث وحده يُفرج عن شيء. عُدّ إلى الوراء من يوم تحميل الشاحنة.",
+  "icon": "swift"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Take one payment your company made this month. Say out loud which day it was sent and which day it cleared — and whether anybody knew the difference in advance.",
+  "ar": "خذ دفعة سدّدتها شركتك هذا الشهر. قل بصوت مسموع أي يوم أُرسلت وأي يوم حُصّلت — وهل كان أحد يعرف الفرق سلفاً."
+ },
+ "id": "c2u4vocab"
+}
