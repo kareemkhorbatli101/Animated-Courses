@@ -1,0 +1,347 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 3",
+ "number": "Listening 2 · Audio 2",
+ "mode": "inPerson",
+ "title": "Reading a price list",
+ "titleAr": "قراءة قائمة أسعار",
+ "setting": "the Alten IL office · a buyer in her first week is taught to read the page backwards",
+ "settingAr": "مكتب ألتن إي إل · مشترٍ في أسبوعه الأول يتعلم قراءة الصفحة بالعكس",
+ "speakers": {
+  "maya": {
+   "name": "Ms. Maya",
+   "role": "Sales",
+   "roleAr": "المبيعات",
+   "place": "the Alten IL office",
+   "placeAr": "مكتب ألتن إي إل",
+   "backdrop": "counter",
+   "side": "left",
+   "look": "maya",
+   "color": "#c678dd",
+   "voice": "en-US-AriaNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "buyer": {
+   "name": "The new buyer",
+   "role": "Purchasing, first week",
+   "roleAr": "المشتريات، الأسبوع الأول",
+   "place": "the Alten IL office",
+   "placeAr": "مكتب ألتن إي إل",
+   "backdrop": "counter",
+   "side": "right",
+   "look": "fadi",
+   "color": "#6fbf73",
+   "voice": "en-US-SteffanNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "The three quantity bands, and who buys in each",
+    "ar": "نطاقات الكمية الثلاثة، ومن يشتري من كل منها",
+    "icon": "log_list"
+   },
+   {
+    "en": "Why forty tonnes is the cheapest band",
+    "ar": "لماذا أربعون طناً أرخص نطاق",
+    "icon": "crate"
+   },
+   {
+    "en": "What the discount really pays for",
+    "ar": "ماذا يغطي الحسم في حقيقته",
+    "icon": "cargo_ship"
+   },
+   {
+    "en": "The most important thing on the whole page",
+    "ar": "أهم ما في الصفحة كلها",
+    "icon": "due_date"
+   }
+  ],
+  "teaser": {
+   "en": "A price list is not a list of prices. It is a list of quantities, and one date in the corner that decides whether any of it is true.",
+   "ar": "قائمة الأسعار ليست قائمة أسعار، بل قائمة كميات، وتاريخ واحد في الزاوية يقرر هل شيء منها صحيح."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a price list",
+    "def": "the prices a company publishes",
+    "ar": "قائمة أسعار",
+    "arDef": "الأسعار التي تنشرها الشركة",
+    "icon": "log_list"
+   },
+   {
+    "term": "a band",
+    "def": "one range of quantities with one price",
+    "ar": "نطاق",
+    "arDef": "مدى من الكميات بسعر واحد",
+    "icon": "price_tag"
+   },
+   {
+    "term": "a discount",
+    "def": "money taken off the price, for a reason",
+    "ar": "حسم",
+    "arDef": "مبلغ يُخصم من السعر لسبب",
+    "icon": "deduct"
+   },
+   {
+    "term": "freight",
+    "def": "what it costs to move the goods",
+    "ar": "أجور الشحن",
+    "arDef": "كلفة نقل البضاعة",
+    "icon": "cargo_ship"
+   },
+   {
+    "term": "valid",
+    "def": "still true, until a date",
+    "ar": "سارية",
+    "arDef": "ما زالت صحيحة حتى تاريخ",
+    "icon": "due_date"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "maya",
+   "en": "This is our price list. Start at the top row, not the bottom.",
+   "ar": "هذه قائمة أسعارنا. ابدأ من الصف الأعلى لا الأسفل.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "top",
+     "icon": "log_list",
+     "label": "start at the top",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "buyer",
+   "en": "The top row is the most expensive.",
+   "ar": "الصف الأعلى هو الأغلى.",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "expensive",
+     "icon": "price_tag",
+     "label": "top row = dearest"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "It is. One to nineteen tonnes. Almost nobody buys there.",
+   "ar": "نعم. من طن إلى تسعة عشر. ولا يكاد أحد يشتري منه.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "nineteen",
+     "icon": "variance",
+     "label": "1–19 t · almost nobody"
+    }
+   ]
+  },
+  {
+   "sp": "buyer",
+   "en": "And twenty to thirty-nine?",
+   "ar": "ومن عشرين إلى تسعة وثلاثين؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "twenty",
+     "icon": "question",
+     "label": "the middle band"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "That is where most of our customers live. Eight dollars less a tonne.",
+   "ar": "هنا يعيش معظم زبائننا. أقل بثمانية دولارات للطن.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Eight",
+     "icon": "price_gap",
+     "label": "−$8 a tonne",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "buyer",
+   "en": "Then forty and above is the cheapest.",
+   "ar": "إذاً أربعون فما فوق هي الأرخص.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "cheapest",
+     "icon": "money_ready",
+     "label": "40 t+ = cheapest"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Yes, and there is a reason. Forty tonnes fills a container.",
+   "ar": "نعم، ولذلك سبب: أربعون طناً تملأ حاوية.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "container",
+     "icon": "crate",
+     "label": "40 t fills a container",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "buyer",
+   "en": "So the discount is really the freight.",
+   "ar": "إذاً الحسم في حقيقته هو أجور الشحن.",
+   "mood": "surprised",
+   "cues": [
+    {
+     "at": "freight",
+     "icon": "cargo_ship",
+     "label": "the discount is freight",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "Now you are reading it properly. Look at the bottom right corner.",
+   "ar": "الآن أصبحت تقرؤها كما ينبغي. انظر إلى الزاوية السفلى اليمنى.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "corner",
+     "icon": "inspect",
+     "label": "bottom right corner"
+    }
+   ]
+  },
+  {
+   "sp": "buyer",
+   "en": "Valid until the thirty-first of March.",
+   "ar": "سارية حتى الحادي والثلاثين من آذار.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Valid",
+     "icon": "due_date",
+     "label": "valid until 31 March",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "That date is the most important thing on the page. After it, every number above it is only a story.",
+   "ar": "ذلك التاريخ أهم ما في الصفحة. وبعده تصبح كل الأرقام فوقه مجرد حكاية.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "story",
+     "icon": "freeze",
+     "label": "after the date: only a story",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "buyer",
+   "en": "What happens if a customer quotes an old list?",
+   "ar": "ماذا يحدث إن استشهد زبون بقائمة قديمة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "old",
+     "icon": "question",
+     "label": "and an old list?"
+    }
+   ]
+  },
+  {
+   "sp": "maya",
+   "en": "It happens every month. We are polite, and we send the new one. We do not sell at the old price.",
+   "ar": "يحدث ذلك كل شهر. نكون مهذبين ونرسل الجديدة. ولا نبيع بالسعر القديم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "polite",
+     "icon": "handshake",
+     "label": "polite, and firm",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "The cheapest band is not generosity. Forty tonnes fills a container, so the discount is the freight you are no longer wasting — and the date in the corner is what makes the page real.",
+  "ar": "النطاق الأرخص ليس كرماً: أربعون طناً تملأ حاوية، فالحسم هو أجور الشحن التي لم تعد تُهدر — والتاريخ في الزاوية هو ما يجعل الصفحة حقيقية.",
+  "icon": "cargo_ship"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What are the three bands on the list?",
+    "ar": "ما النطاقات الثلاثة في القائمة؟"
+   },
+   {
+    "en": "Which band do most customers buy in, and how much less is it?",
+    "ar": "من أي نطاق يشتري معظم الزبائن، وكم أقل سعره؟"
+   },
+   {
+    "en": "Why is forty tonnes the cheapest?",
+    "ar": "لماذا أربعون طناً هي الأرخص؟"
+   },
+   {
+    "en": "What is in the bottom right corner, and why does it matter?",
+    "ar": "ما الذي في الزاوية السفلى اليمنى، ولماذا يهم؟"
+   },
+   {
+    "en": "What does Alten IL do when a customer quotes an old list?",
+    "ar": "ماذا تفعل ألتن إي إل حين يستشهد زبون بقائمة قديمة؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Ms. Maya will not sell at an expired price, however polite she is. Is there any customer for whom you would break that rule?",
+  "ar": "لا تبيع السيدة مايا بسعر منتهٍ مهما كانت مهذبة. هل من زبون تخرق لأجله هذه القاعدة؟"
+ },
+ "visual": "set",
+ "id": "c2u3a2"
+}

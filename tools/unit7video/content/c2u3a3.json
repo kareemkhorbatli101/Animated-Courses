@@ -1,0 +1,227 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "reading",
+ "unit": "Companion · Unit 3",
+ "number": "Listening 3 · Audio 3",
+ "narrator": {
+  "voice": "en-US-JennyNeural",
+  "rate": "+0%",
+  "look": "lina"
+ },
+ "title": "Lina explains the margin",
+ "titleAr": "لينا تشرح الهامش",
+ "setting": "head office · what the margin actually pays for, before anybody calls it profit",
+ "settingAr": "المكتب الرئيسي · ماذا يغطي الهامش فعلاً قبل أن يسميه أحد ربحاً",
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "The thing the margin is NOT",
+    "ar": "ما ليس الهامش إياه",
+    "icon": "profit_loss"
+   },
+   {
+    "en": "Three things that come out of it",
+    "ar": "ثلاثة أمور تُدفع منه",
+    "icon": "ledger"
+   },
+   {
+    "en": "What a good tonne actually leaves",
+    "ar": "ما يتركه الطن الجيد فعلاً",
+    "icon": "net_balance"
+   },
+   {
+    "en": "Why Lina asks about margin, not price",
+    "ar": "لماذا تسأل لينا عن الهامش لا السعر",
+    "icon": "price_gap"
+   }
+  ],
+  "teaser": {
+   "en": "Everybody in the building is paid out of the margin, and what is left at the end of that is about nine dollars.",
+   "ar": "كل من في المبنى يُدفع له من الهامش، وما يتبقى في النهاية نحو تسعة دولارات."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "cost",
+    "def": "what we pay the supplier",
+    "ar": "الكلفة",
+    "arDef": "ما ندفعه للمورّد",
+    "icon": "deduct"
+   },
+   {
+    "term": "price",
+    "def": "what our customer pays us",
+    "ar": "السعر",
+    "arDef": "ما يدفعه لنا الزبون",
+    "icon": "price_tag"
+   },
+   {
+    "term": "margin",
+    "def": "what is left between the two, before salaries",
+    "ar": "الهامش",
+    "arDef": "ما يتبقى بينهما قبل الرواتب",
+    "icon": "profit_loss"
+   },
+   {
+    "term": "profit",
+    "def": "what is left after everything is paid",
+    "ar": "الربح",
+    "arDef": "ما يتبقى بعد دفع كل شيء",
+    "icon": "net_balance"
+   },
+   {
+    "term": "to borrow",
+    "def": "to take money from a bank and pay it back",
+    "ar": "يقترض",
+    "arDef": "يأخذ مالاً من المصرف ويعيده",
+    "icon": "bank_send"
+   }
+  ]
+ },
+ "paragraphs": [
+  {
+   "chapter": "What it is not",
+   "chapterAr": "ما ليست هي",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "People think the margin is profit. It is not.",
+     "ar": "يظن الناس أن الهامش هو الربح. وليس كذلك.",
+     "cues": [
+      {
+       "at": "margin",
+       "icon": "profit_loss",
+       "label": "margin ≠ profit",
+       "tone": "key",
+       "term": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What comes out of it",
+   "chapterAr": "ما يُدفع منه",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "Out of the margin we pay every salary in this building.",
+     "ar": "من الهامش ندفع كل راتب في هذا المبنى.",
+     "cues": [
+      {
+       "at": "salary",
+       "icon": "users_group",
+       "label": "every salary",
+       "tone": "warn"
+      }
+     ]
+    },
+    {
+     "en": "We pay the telephone bill and the accountant.",
+     "ar": "وندفع فاتورة الهاتف وأتعاب المحاسب.",
+     "cues": [
+      {
+       "at": "accountant",
+       "icon": "accountant_f",
+       "label": "bills and fees"
+      }
+     ]
+    },
+    {
+     "en": "We pay the bank when we borrow.",
+     "ar": "وندفع للمصرف حين نقترض.",
+     "cues": [
+      {
+       "at": "bank",
+       "icon": "bank_send",
+       "label": "and the bank"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "What is left",
+   "chapterAr": "ما يتبقى",
+   "scene": "damascus",
+   "lines": [
+    {
+     "en": "What is left after all of that is profit. On a good tonne it is about nine dollars.",
+     "ar": "ما يتبقى بعد ذلك كله هو الربح. وعلى الطن الجيد نحو تسعة دولارات.",
+     "cues": [
+      {
+       "at": "nine",
+       "icon": "net_balance",
+       "label": "≈ $9 a tonne",
+       "tone": "key"
+      }
+     ]
+    },
+    {
+     "en": "That is why I ask about the margin and not only the price.",
+     "ar": "لهذا أسأل عن الهامش لا عن السعر وحده.",
+     "cues": [
+      {
+       "at": "price",
+       "icon": "price_gap",
+       "label": "margin, not only price",
+       "tone": "good"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Price minus cost is the margin, not the profit. Every salary, every bill and every bank charge comes out of it first, and about nine dollars a tonne survives to the end.",
+  "ar": "السعر ناقص الكلفة هو الهامش لا الربح. كل راتب وكل فاتورة وكل فائدة تُدفع منه أولاً، وينجو إلى النهاية نحو تسعة دولارات للطن.",
+  "icon": "net_balance"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What do people wrongly think the margin is?",
+    "ar": "ما الذي يظنه الناس خطأً عن الهامش؟"
+   },
+   {
+    "en": "Name three things paid out of the margin.",
+    "ar": "اذكر ثلاثة أمور تُدفع من الهامش."
+   },
+   {
+    "en": "What is profit, in Lina's words?",
+    "ar": "ما الربح بكلمات لينا؟"
+   },
+   {
+    "en": "How much is left on a good tonne?",
+    "ar": "كم يتبقى من الطن الجيد؟"
+   },
+   {
+    "en": "Why does Lina ask about the margin and not only the price?",
+    "ar": "لماذا تسأل لينا عن الهامش لا عن السعر وحده؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "If a salesman is paid for the price he gets and not the margin he leaves, what will he sell? Unit 10 answers this question.",
+  "ar": "إن كان البائع يُكافأ على السعر الذي يحققه لا على الهامش الذي يتركه، فماذا سيبيع؟ الوحدة العاشرة تجيب عن هذا السؤال."
+ },
+ "id": "c2u3a3"
+}

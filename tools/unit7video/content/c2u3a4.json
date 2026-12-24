@@ -1,0 +1,293 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 3",
+ "number": "Listening 4 · Audio 4",
+ "mode": "phone",
+ "title": "Twenty-five tonnes",
+ "titleAr": "خمسة وعشرون طناً",
+ "setting": "a telephone call · a customer asks for a price he has not earned, and leaves with a bigger order",
+ "settingAr": "مكالمة هاتفية · زبون يطلب سعراً لم يستحقه، ويخرج بطلبية أكبر",
+ "speakers": {
+  "customer": {
+   "name": "The customer",
+   "role": "a trade customer, Homs",
+   "roleAr": "زبون تجاري، حمص",
+   "place": "Homs",
+   "placeAr": "حمص",
+   "backdrop": "boardroom",
+   "side": "left",
+   "look": "delgado",
+   "color": "#8fa5c9",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  },
+  "rami": {
+   "name": "Rami",
+   "role": "Import Manager",
+   "roleAr": "مدير الاستيراد",
+   "place": "Bashak, Damascus",
+   "placeAr": "باشاك، دمشق",
+   "backdrop": "port",
+   "side": "right",
+   "look": "omar",
+   "color": "#5ea9f0",
+   "voice": "en-GB-ThomasNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "What the customer asks for, and why he cannot have it",
+    "ar": "ماذا يطلب الزبون، ولماذا لا يناله",
+    "icon": "price_gap"
+   },
+   {
+    "en": "What Rami offers instead of the discount",
+    "ar": "ماذا يعرض رامي بدلاً من الحسم",
+    "icon": "lorry"
+   },
+   {
+    "en": "The one condition attached to it",
+    "ar": "الشرط الوحيد المرتبط به",
+    "icon": "due_date"
+   },
+   {
+    "en": "How the order grows by five tonnes",
+    "ar": "كيف تكبر الطلبية خمسة أطنان",
+    "icon": "growth_arrow"
+   }
+  ],
+  "teaser": {
+   "en": "He asked for a price. He was given something else, and the something else made the order bigger.",
+   "ar": "طلب سعراً. فأُعطي شيئاً آخر، وذلك الشيء الآخر كبّر الطلبية."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "a band",
+    "def": "one range of quantities with one price",
+    "ar": "نطاق",
+    "arDef": "مدى من الكميات بسعر واحد",
+    "icon": "price_tag"
+   },
+   {
+    "term": "to fill a container",
+    "def": "to have enough goods for one container",
+    "ar": "يملأ حاوية",
+    "arDef": "أن تكفي البضاعة لحاوية كاملة",
+    "icon": "crate"
+   },
+   {
+    "term": "free delivery",
+    "def": "the seller pays to bring it to you",
+    "ar": "تسليم مجاني",
+    "arDef": "البائع يدفع أجور إيصالها إليك",
+    "icon": "lorry"
+   },
+   {
+    "term": "a condition",
+    "def": "something that must be true first",
+    "ar": "شرط",
+    "arDef": "أمر يجب أن يتحقق أولاً",
+    "icon": "block_rule"
+   },
+   {
+    "term": "to expire",
+    "def": "to stop being valid on a date",
+    "ar": "ينتهي",
+    "arDef": "يتوقف عن السريان في تاريخ",
+    "icon": "due_date"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "customer",
+   "en": "I want 25 tonnes, and I want the 40-tonne price.",
+   "ar": "أريد خمسة وعشرين طناً، وأريد سعر الأربعين.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "25",
+     "icon": "price_gap",
+     "label": "25 t at the 40 t price",
+     "tone": "warn",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "I cannot give you that one. Twenty-five tonnes does not fill a container.",
+   "ar": "لا أستطيع أن أعطيك ذلك. خمسة وعشرون طناً لا تملأ حاوية.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "fill",
+     "icon": "crate",
+     "label": "25 t does not fill it"
+    }
+   ]
+  },
+  {
+   "sp": "customer",
+   "en": "So what can you give me?",
+   "ar": "إذاً ماذا تستطيع أن تعطيني؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "can",
+     "icon": "question",
+     "label": "what CAN you give?"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "The middle band, and I will deliver it free.",
+   "ar": "النطاق الأوسط، وسأسلّمها مجاناً.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "free",
+     "icon": "lorry",
+     "label": "middle band + free delivery",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "customer",
+   "en": "Free delivery is worth something. What is the condition?",
+   "ar": "التسليم المجاني له قيمة. ما الشرط؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "condition",
+     "icon": "block_rule",
+     "label": "what is the condition?"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Confirm before the list expires on the thirty-first.",
+   "ar": "أكّد قبل أن تنتهي القائمة في الحادي والثلاثين.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "before",
+     "icon": "due_date",
+     "label": "confirm before the 31st",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "customer",
+   "en": "And if I take thirty instead of twenty-five?",
+   "ar": "وإن أخذت ثلاثين بدل خمسة وعشرين؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "if",
+     "icon": "question",
+     "label": "and if thirty?",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "rami",
+   "en": "Then you are well inside the middle band, and the delivery is still free.",
+   "ar": "عندئذ تكون في صميم النطاق الأوسط، ويبقى التسليم مجانياً.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "still",
+     "icon": "approve",
+     "label": "still free",
+     "tone": "good"
+    }
+   ]
+  },
+  {
+   "sp": "customer",
+   "en": "Make it thirty.",
+   "ar": "اجعلها ثلاثين.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "thirty",
+     "icon": "handshake",
+     "label": "30 t agreed",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "He could not say yes to the price, so he said yes to something else. Free delivery cost less than the discount and bought five more tonnes.",
+  "ar": "لم يستطع أن يوافق على السعر، فوافق على شيء آخر. التسليم المجاني كلّف أقل من الحسم واشترى خمسة أطنان إضافية.",
+  "icon": "exchange"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What does the customer want, and why can't he have it?",
+    "ar": "ماذا يريد الزبون، ولماذا لا يناله؟"
+   },
+   {
+    "en": "What does Rami offer instead?",
+    "ar": "ماذا يعرض رامي بدلاً من ذلك؟"
+   },
+   {
+    "en": "What is the condition?",
+    "ar": "ما الشرط؟"
+   },
+   {
+    "en": "What happens if the customer takes thirty tonnes?",
+    "ar": "ماذا يحدث إن أخذ الزبون ثلاثين طناً؟"
+   },
+   {
+    "en": "How many tonnes does he order in the end?",
+    "ar": "كم طناً يطلب في النهاية؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "Rami never moved the price and still closed a bigger order. What could you offer a customer that costs you less than a discount?",
+  "ar": "لم يحرّك رامي السعر ومع ذلك أغلق طلبية أكبر. ما الذي يمكن أن تعرضه على زبون ويكلّفك أقل من الحسم؟"
+ },
+ "id": "c2u3a4"
+}

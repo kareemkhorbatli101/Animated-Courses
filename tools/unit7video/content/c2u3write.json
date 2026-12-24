@@ -1,0 +1,339 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 3",
+ "number": "Writing",
+ "title": "Building a counter-offer",
+ "titleAr": "بناء عرض مقابل",
+ "setting": "Lesson 6 of the unit · the model counter-offer assembled one paragraph at a time",
+ "settingAr": "الدرس السادس من الوحدة · بناء العرض المقابل النموذجي فقرة فقرة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "How to say no with a number instead of a feeling",
+    "ar": "كيف تقول لا برقم لا بشعور",
+    "icon": "price_gap"
+   },
+   {
+    "en": "The offer itself, as a first conditional",
+    "ar": "العرض نفسه كجملة شرط أول",
+    "icon": "split"
+   },
+   {
+    "en": "A deadline with UNLESS, and a consequence after it",
+    "ar": "موعد بـ unless وعاقبة بعده",
+    "icon": "due_date"
+   },
+   {
+    "en": "Why one ask beats four",
+    "ar": "لماذا طلب واحد خير من أربعة",
+    "icon": "scissors"
+   }
+  ],
+  "teaser": {
+   "en": "You are not asking for a favour. You are offering twenty more tonnes and thirty fewer days, and asking six dollars for them.",
+   "ar": "أنت لا تطلب معروفاً، بل تعرض عشرين طناً إضافية وثلاثين يوماً أقل، وتطلب ستة دولارات مقابلها."
+  }
+ },
+ "vocab": {
+  "headline": "Five words for writing",
+  "headlineAr": "خمس كلمات للكتابة",
+  "items": [
+   {
+    "term": "a counter-offer",
+    "def": "a different offer, in answer to one",
+    "ar": "عرض مقابل",
+    "arDef": "عرض مختلف رداً على عرض",
+    "icon": "exchange"
+   },
+   {
+    "term": "to hold a price",
+    "def": "to keep it the same until a date",
+    "ar": "يثبّت السعر",
+    "arDef": "يبقيه كما هو حتى تاريخ",
+    "icon": "freeze"
+   },
+   {
+    "term": "a deadline",
+    "def": "the day by which it must happen",
+    "ar": "موعد نهائي",
+    "arDef": "اليوم الذي يجب أن يتم فيه",
+    "icon": "due_date"
+   },
+   {
+    "term": "a consequence",
+    "def": "what follows if the deadline passes",
+    "ar": "عاقبة",
+    "arDef": "ما يحدث إن مضى الموعد",
+    "icon": "clock_late"
+   },
+   {
+    "term": "a quarter",
+    "def": "three months of the business year",
+    "ar": "ربع سنة",
+    "arDef": "ثلاثة أشهر من السنة المالية",
+    "icon": "calendar_q"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "A counter-offer is not a refusal. It is a different offer, and it has five parts.",
+    "ar": "العرض المقابل ليس رفضاً، بل عرض مختلف، وله خمسة أجزاء.",
+    "icon": "exchange",
+    "note": "thank · say what is wrong · offer · set a deadline · promise the deposit",
+    "noteAr": "اشكر · بيّن الخلل · اعرض · ضع موعداً · عِد بالدفعة"
+   },
+   "q": "How does a counter-offer open?",
+   "qAr": "كيف يُفتتح العرض المقابل؟",
+   "options": [
+    "By saying the price is too high.",
+    "By thanking them for the offer and giving its date."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Name the offer you are answering, by date. Then say what is wrong.",
+   "whyAr": "سمِّ العرض الذي تجيب عليه بتاريخه، ثم بيّن الخلل.",
+   "icon": "thanks",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 1: thank, name the date, and say the problem in one sentence. No argument.",
+    "ar": "الفقرة الأولى: اشكر، واذكر التاريخ، وقل المشكلة في جملة واحدة. بلا جدال.",
+    "icon": "email_doc",
+    "note": "Thank you for your offer of 14 March. 178 is higher than we can pay this quarter.",
+    "noteAr": "شكراً لعرضكم في ١٤ آذار. ١٧٨ أعلى مما نستطيع دفعه هذا الربع."
+   },
+   "q": "Which problem sentence is better?",
+   "qAr": "أي جملة تصف المشكلة أفضل؟",
+   "options": [
+    "Your price is too expensive and we are disappointed.",
+    "One hundred and seventy-eight dollars a tonne is higher than we can pay this quarter."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A number and a period. The other sentence is a feeling, and nobody can price a feeling.",
+   "whyAr": "رقم وفترة زمنية. أما الجملة الأخرى فشعور، ولا أحد يسعّر شعوراً.",
+   "icon": "price_gap",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 2 is the offer itself, and it is a first conditional. Give them something before you ask.",
+    "ar": "الفقرة الثانية هي العرض نفسه، وهي جملة شرط أول: أعطهم شيئاً قبل أن تطلب.",
+    "icon": "split",
+    "note": "If we take 40 instead of 20, can you hold 172?",
+    "noteAr": "إن أخذنا أربعين بدل عشرين، هل تثبّت ١٧٢؟"
+   },
+   "q": "Which is the right shape for the offer?",
+   "qAr": "ما الشكل الصحيح للعرض؟",
+   "options": [
+    "If we will take 40 tonnes, can you hold 172 dollars?",
+    "If we take 40 tonnes instead of 20, can you hold 172 dollars?"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Present simple after IF. And name what you are giving: twenty more tonnes.",
+   "whyAr": "مضارع بسيط بعد if. وسمِّ ما تعطيه: عشرون طناً إضافية.",
+   "icon": "handshake",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Add the second thing you are giving. Which belongs here?",
+   "qAr": "أضف الشيء الثاني الذي تعطيه. ما الذي يناسب هنا؟",
+   "options": [
+    "We will pay in 30 days, not 60.",
+    "We have been a customer for a long time."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Thirty days instead of sixty is worth real money to him. Loyalty is not a number.",
+   "whyAr": "ثلاثون يوماً بدل ستين تساوي مالاً حقيقياً عنده. أما الوفاء فليس رقماً.",
+   "icon": "money_ready",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 3 is the deadline, and UNLESS is the cleanest way to write one.",
+    "ar": "الفقرة الثالثة هي الموعد النهائي، و unless أنظف طريقة لكتابته.",
+    "icon": "due_date",
+    "note": "Unless the price is held until the end of March, we cannot order this quarter.",
+    "noteAr": "ما لم يُثبَّت السعر حتى نهاية آذار، لا نستطيع الطلب هذا الربع."
+   },
+   "q": "Which sentence sets a real deadline?",
+   "qAr": "أي جملة تضع موعداً نهائياً حقيقياً؟",
+   "options": [
+    "Please reply as soon as you can.",
+    "Unless the price is held until the end of March, we cannot order this quarter."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A date and a consequence. The other sentence can be ignored for a month.",
+   "whyAr": "تاريخ وعاقبة. أما الجملة الأخرى فيمكن تجاهلها شهراً.",
+   "icon": "clock_late",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Find the mistake in this deadline.",
+   "qAr": "جد الخطأ في هذا الموعد.",
+   "options": [
+    "Unless you don't confirm by Thursday, we cannot order.",
+    "Unless you confirm by Thursday, we cannot order."
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Unless already means if not. The extra negative reverses the sentence.",
+   "whyAr": "unless تعني «إن لم» أصلاً، والنفي الزائد يقلب الجملة.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now give them a reason to move fast: say what YOU will do as soon as they confirm.",
+    "ar": "والآن أعطهم سبباً للإسراع: قل ما ستفعله أنت حالما يؤكدون.",
+    "icon": "money_part",
+    "note": "As soon as you confirm, we will send the 30% deposit.",
+    "noteAr": "حالما تؤكدون، سنرسل دفعة ٣٠٪."
+   },
+   "q": "Which belongs in a counter-offer?",
+   "qAr": "ما الذي ينتمي إلى عرض مقابل؟",
+   "options": [
+    "As soon as you confirm, we will send the 30% deposit.",
+    "We hope you will think about our request."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Money moving is the strongest sentence in any letter. Hoping is the weakest.",
+   "whyAr": "تحرك المال أقوى جملة في أي رسالة، والرجاء أضعفها.",
+   "icon": "money_ready",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Check the tense in the time clause.",
+   "qAr": "تحقق من الزمن في جملة الزمن.",
+   "options": [
+    "As soon as you will confirm, we will send the deposit.",
+    "As soon as you confirm, we will send the deposit."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The time clause stays present simple. WILL goes in the other half only.",
+   "whyAr": "جملة الزمن تبقى بالمضارع البسيط، و will في النصف الآخر فقط.",
+   "icon": "two_clocks",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Paragraph 4: a reply date, with what happens after it. This is the sentence that gets answered.",
+    "ar": "الفقرة الرابعة: موعد للرد وما يحدث بعده. هذه هي الجملة التي يُجاب عليها.",
+    "icon": "calendar_fri",
+    "note": "Please reply before Thursday. After Thursday our next order goes to April.",
+    "noteAr": "أرجو الرد قبل الخميس. وبعده تذهب طلبيتنا التالية إلى نيسان."
+   },
+   "q": "Why add “After Thursday our next order goes to April”?",
+   "qAr": "لماذا تضيف «وبعد الخميس تذهب طلبيتنا التالية إلى نيسان»؟",
+   "options": [
+    "To be dramatic.",
+    "Because a deadline with no consequence is only a preference."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The consequence is what makes Thursday real for him.",
+   "whyAr": "العاقبة هي ما يجعل الخميس حقيقياً عنده.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Count what you asked for. One counter-offer should contain one ask, not four.",
+    "ar": "عُدّ ما طلبته: العرض المقابل الواحد يحمل طلباً واحداً لا أربعة.",
+    "icon": "scissors",
+    "note": "hold 172 — and nothing else",
+    "noteAr": "ثبّت ١٧٢ — ولا شيء غير ذلك"
+   },
+   "q": "Your draft asks for 172 dollars, free delivery, 45 days and a sample. What do you do?",
+   "qAr": "مسودتك تطلب ١٧٢ دولاراً وتسليماً مجانياً و٤٥ يوماً وعيّنة. ماذا تفعل؟",
+   "options": [
+    "Send it. He can choose.",
+    "Keep the one that matters and drop the other three."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Four asks invite four refusals, or one answer that gives you the cheapest of them.",
+   "whyAr": "أربعة طلبات تستدعي أربعة رفوض، أو جواباً واحداً يمنحك أرخصها.",
+   "icon": "scissors",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Check the length. The model counter-offer is about…",
+   "qAr": "تحقق من الطول. العرض المقابل النموذجي نحو…",
+   "options": [
+    "70–100 words",
+    "200 words",
+    "one line"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Seventy to a hundred. Five short paragraphs and nothing else.",
+   "whyAr": "من سبعين إلى مئة. خمس فقرات قصيرة لا غير.",
+   "icon": "agenda",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Six checks before you send.",
+    "ar": "ست مراجعات قبل الإرسال.",
+    "icon": "approve",
+    "note": "a number · one IF offer · one UNLESS deadline · a reply date · the deposit promised · 70–100 words",
+    "noteAr": "رقم · عرض بـ if · موعد بـ unless · تاريخ للرد · وعد بالدفعة · ٧٠–١٠٠ كلمة"
+   },
+   "q": "Which check does the printed lesson NOT ask for?",
+   "qAr": "أي مراجعة لا يطلبها الدرس المطبوع؟",
+   "options": [
+    "I used one first conditional.",
+    "I set a deadline with unless.",
+    "I apologised for asking."
+   ],
+   "answer": 2,
+   "pause": 5,
+   "why": "A counter-offer is ordinary business. Apologising for it weakens every sentence after it.",
+   "whyAr": "العرض المقابل عمل تجاري عادي، والاعتذار عنه يُضعف كل جملة بعده.",
+   "icon": "shield",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "Thank, name the number, offer something, set one deadline with a consequence, and promise the money. Ask for one thing only — four asks get you the cheapest of the four.",
+  "ar": "اشكر، واذكر الرقم، واعرض شيئاً، وضع موعداً واحداً بعاقبة، وعِد بالمال. واطلب أمراً واحداً فقط — أربعة طلبات تمنحك أرخصها.",
+  "icon": "exchange"
+ },
+ "discussion": {
+  "headline": "Now write it",
+  "headlineAr": "اكتبه الآن",
+  "en": "Take a real offer somebody has sent your company. Write the counter in five sentences, and make sure one of them is a date.",
+  "ar": "خذ عرضاً حقيقياً أرسله أحدهم إلى شركتك. اكتب العرض المقابل في خمس جمل، واحرص أن تكون إحداها تاريخاً."
+ },
+ "id": "c2u3write"
+}

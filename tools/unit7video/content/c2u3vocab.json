@@ -1,0 +1,369 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 3",
+ "number": "Vocabulary practice",
+ "title": "The words of price and margin",
+ "titleAr": "مفردات السعر والهامش",
+ "setting": "Lesson 1 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الأول من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Cost, price and margin, as three different numbers",
+    "ar": "الكلفة والسعر والهامش كثلاثة أرقام مختلفة",
+    "icon": "price_gap"
+   },
+   {
+    "en": "Why margin is not profit",
+    "ar": "لماذا الهامش ليس الربح",
+    "icon": "ledger"
+   },
+   {
+    "en": "What a discount is really paying for",
+    "ar": "ماذا يغطي الحسم في حقيقته",
+    "icon": "deduct"
+   },
+   {
+    "en": "How to counter instead of refusing",
+    "ar": "كيف تقابل العرض بدل أن ترفض",
+    "icon": "exchange"
+   }
+  ],
+  "teaser": {
+   "en": "Three numbers hold each other up, and the one everybody quotes is the one that matters least.",
+   "ar": "ثلاثة أرقام يسند بعضها بعضاً، والرقم الذي يذكره الجميع هو أقلها أهمية."
+  }
+ },
+ "vocab": {
+  "headline": "Eight words you will practise",
+  "headlineAr": "ثماني كلمات ستتدرّب عليها",
+  "items": [
+   {
+    "term": "cost",
+    "def": "what we pay the supplier",
+    "ar": "الكلفة",
+    "arDef": "ما ندفعه للمورّد",
+    "icon": "deduct"
+   },
+   {
+    "term": "price",
+    "def": "what our customer pays us",
+    "ar": "السعر",
+    "arDef": "ما يدفعه لنا الزبون",
+    "icon": "price_tag"
+   },
+   {
+    "term": "margin",
+    "def": "what is left between the two, before salaries",
+    "ar": "الهامش",
+    "arDef": "ما يتبقى بينهما قبل الرواتب",
+    "icon": "profit_loss"
+   },
+   {
+    "term": "a discount",
+    "def": "money taken off the price, for a reason",
+    "ar": "حسم",
+    "arDef": "مبلغ يُخصم من السعر لسبب",
+    "icon": "price_gap"
+   },
+   {
+    "term": "a quantity",
+    "def": "how much we buy or sell at one time",
+    "ar": "كمية",
+    "arDef": "كم نشتري أو نبيع في المرة الواحدة",
+    "icon": "crate"
+   },
+   {
+    "term": "a deposit",
+    "def": "part of the money, paid before the goods move",
+    "ar": "دفعة مقدمة",
+    "arDef": "جزء من المبلغ يُدفع قبل تحرك البضاعة",
+    "icon": "money_part"
+   },
+   {
+    "term": "valid",
+    "def": "still true, until a date",
+    "ar": "سارية",
+    "arDef": "ما زالت صحيحة حتى تاريخ",
+    "icon": "due_date"
+   },
+   {
+    "term": "to counter",
+    "def": "to answer an offer with a different offer",
+    "ar": "يقابل بعرض",
+    "arDef": "يجيب على عرض بعرض آخر",
+    "icon": "exchange"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "COST is what we pay the supplier. PRICE is what our customer pays us. MARGIN is what is left between them.",
+    "ar": "الكلفة ما ندفعه للمورّد، والسعر ما يدفعه لنا الزبون، والهامش ما يتبقى بينهما.",
+    "icon": "price_gap",
+    "note": "cost → margin → price",
+    "noteAr": "كلفة ← هامش ← سعر"
+   },
+   "q": "We buy at 172 and sell at 190. What is 172?",
+   "qAr": "نشتري بـ ١٧٢ ونبيع بـ ١٩٠. ما هو ١٧٢؟",
+   "options": [
+    "the price",
+    "the cost",
+    "the margin"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The cost: it is what we pay out.",
+   "whyAr": "الكلفة: هي ما ندفعه نحن.",
+   "icon": "deduct",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And what is the difference, 18 dollars?",
+   "qAr": "وما الفرق، ثمانية عشر دولاراً؟",
+   "options": [
+    "the margin",
+    "the profit"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "The margin. Salaries and bills still come out of it.",
+   "whyAr": "الهامش. فالرواتب والفواتير لم تُدفع منه بعد.",
+   "icon": "profit_loss",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "MARGIN is not PROFIT. Every salary and every bill is paid out of the margin first.",
+    "ar": "الهامش ليس الربح: كل راتب وكل فاتورة يُدفع من الهامش أولاً.",
+    "icon": "ledger",
+    "note": "margin − salaries − bills − bank = profit",
+    "noteAr": "هامش − رواتب − فواتير − مصرف = ربح"
+   },
+   "q": "The margin is 18 dollars a tonne. The profit is about…",
+   "qAr": "الهامش ثمانية عشر دولاراً للطن. والربح نحو…",
+   "options": [
+    "18 dollars",
+    "9 dollars"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "About nine. The other nine paid for the building and the people in it.",
+   "whyAr": "نحو تسعة. والتسعة الأخرى دفعت ثمن المبنى ومن فيه.",
+   "icon": "net_balance",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A DISCOUNT is money taken off the price, for a reason. There is always a reason, and it is usually the freight.",
+    "ar": "الحسم مبلغ يُخصم من السعر لسبب، وهناك سبب دائماً، وغالباً ما يكون أجور الشحن.",
+    "icon": "deduct",
+    "note": "40 tonnes fills a container",
+    "noteAr": "أربعون طناً تملأ حاوية"
+   },
+   "q": "Why is the 40-tonne band cheapest?",
+   "qAr": "لماذا نطاق الأربعين طناً هو الأرخص؟",
+   "options": [
+    "Because big customers deserve it.",
+    "Because forty tonnes fills a container."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The seller stops paying to move half-empty containers.",
+   "whyAr": "البائع يتوقف عن دفع أجور نقل حاويات نصف فارغة.",
+   "icon": "crate",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A QUANTITY is how much we buy at one time. A BAND is one range of quantities with one price.",
+    "ar": "الكمية كم نشتري في المرة الواحدة، والنطاق مدى من الكميات بسعر واحد.",
+    "icon": "log_list",
+    "note": "1–19 · 20–39 · 40+",
+    "noteAr": "١–١٩ · ٢٠–٣٩ · ٤٠ فأكثر"
+   },
+   "q": "A customer wants 25 tonnes. Which band is he in?",
+   "qAr": "زبون يريد خمسة وعشرين طناً. في أي نطاق هو؟",
+   "options": [
+    "1–19",
+    "20–39",
+    "40 and above"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The middle band. He is not close to filling a container.",
+   "whyAr": "النطاق الأوسط. فهو بعيد عن ملء حاوية.",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "A DEPOSIT is part of the money, paid before the goods move. It is not a discount and it is not a fee.",
+    "ar": "الدفعة المقدمة جزء من المبلغ يُدفع قبل تحرك البضاعة، وليست حسماً ولا أجراً.",
+    "icon": "money_part",
+    "note": "30% now, the rest at 30 days",
+    "noteAr": "٣٠٪ الآن، والباقي بعد ثلاثين يوماً"
+   },
+   "q": "The deposit is 30%. What is the other 70%?",
+   "qAr": "الدفعة ثلاثون بالمئة. فما السبعون الباقية؟",
+   "options": [
+    "a discount",
+    "the rest of the price, paid later"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The rest of the same price. A deposit changes when you pay, not how much.",
+   "whyAr": "بقية السعر نفسه. الدفعة تغيّر متى تدفع لا كم تدفع.",
+   "icon": "money_ready",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "VALID means still true, until a date. After that date the page is only a story.",
+    "ar": "valid تعني ما زالت سارية حتى تاريخ. وبعده تصبح الصفحة مجرد حكاية.",
+    "icon": "due_date",
+    "note": "valid until 31 March",
+    "noteAr": "سارية حتى ٣١ آذار"
+   },
+   "q": "A customer quotes a list that expired in January. You…",
+   "qAr": "زبون يستشهد بقائمة انتهت في كانون الثاني. أنت…",
+   "options": [
+    "sell at the old price, to be polite",
+    "send the new list, politely"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Polite and firm. The date is the most important thing on the page.",
+   "whyAr": "مهذب وحازم. التاريخ أهم ما في الصفحة.",
+   "icon": "email_confirm",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "To COUNTER is to answer an offer with a different offer — not with yes or no.",
+    "ar": "to counter أن تجيب على عرض بعرض مختلف، لا بنعم أو لا.",
+    "icon": "exchange",
+    "note": "not 178 for 20 — 172 for 40 at 30 days",
+    "noteAr": "ليس ١٧٨ لعشرين — بل ١٧٢ لأربعين بثلاثين يوماً"
+   },
+   "q": "Which of these is a counter-offer?",
+   "qAr": "أي من هذه عرض مقابل؟",
+   "options": [
+    "That price is too high for us.",
+    "If we take 40 at 30 days, can you hold 172?"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "A counter names a quantity, a price and a payment term. The other is only a complaint.",
+   "whyAr": "العرض المقابل يحدد كمية وسعراً وشرط سداد. أما الآخر فشكوى فقط.",
+   "icon": "handshake",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Three words from the language of figures: to CALCULATE, a RATE, and NET.",
+    "ar": "ثلاث كلمات من لغة الأرقام: to calculate و a rate و net.",
+    "icon": "accountant_f",
+    "note": "a rate per tonne · net of everything",
+    "noteAr": "سعر لكل طن · صافٍ بعد كل شيء"
+   },
+   "q": "“After everything is taken off” is…",
+   "qAr": "«بعد خصم كل شيء» هي…",
+   "options": [
+    "net",
+    "a rate",
+    "a discount"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "Net. A rate is a price for each one.",
+   "whyAr": "net. أما rate فهي سعر الوحدة.",
+   "icon": "net_balance",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "“One hundred and seventy-two dollars a tonne” is…",
+   "qAr": "«مئة واثنان وسبعون دولاراً للطن» هي…",
+   "options": [
+    "a rate",
+    "net",
+    "a deposit"
+   ],
+   "answer": 0,
+   "pause": 4,
+   "why": "A rate: a price for each tonne.",
+   "whyAr": "rate: سعر لكل طن.",
+   "icon": "price_tag",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now put the whole negotiation in order, as Lina had it.",
+    "ar": "والآن رتّب المفاوضة كاملة كما أجرتها لينا.",
+    "icon": "agenda",
+    "note": "offer → counter → hold → deposit → load",
+    "noteAr": "عرض ← عرض مقابل ← تثبيت ← دفعة ← تحميل"
+   },
+   "q": "Which comes straight after the counter-offer?",
+   "qAr": "ما الذي يأتي مباشرة بعد العرض المقابل؟",
+   "options": [
+    "the deposit",
+    "holding the price",
+    "loading"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "He holds the price first. Only then is a deposit worth sending.",
+   "whyAr": "يثبّت السعر أولاً. وعندئذ فقط يستحق إرسال الدفعة.",
+   "icon": "freeze",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "And what does Lina ask for before she sends any money?",
+   "qAr": "وماذا تطلب لينا قبل أن ترسل أي مال؟",
+   "options": [
+    "a discount",
+    "the price confirmed in writing"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "In writing. A number in a telephone call is not a number.",
+   "whyAr": "كتابةً. فالرقم في مكالمة هاتفية ليس رقماً.",
+   "icon": "email_confirm",
+   "fromKey": true
+  }
+ ],
+ "takeaway": {
+  "en": "A price is three numbers holding each other up: the cost, the margin and the days. Move any one of them and the other two move too.",
+  "ar": "السعر ثلاثة أرقام يسند بعضها بعضاً: الكلفة والهامش والأيام. حرّك واحداً منها تتحرك الاثنان الآخران.",
+  "icon": "exchange"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Take one product your company sells. Say its cost, its price and its margin out loud — and then say honestly which of the three you actually know.",
+  "ar": "خذ منتجاً تبيعه شركتك. قل كلفته وسعره وهامشه بصوت مسموع، ثم قل بصدق أي الثلاثة تعرفه فعلاً."
+ },
+ "id": "c2u3vocab"
+}

@@ -1,0 +1,332 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "quiz",
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 3",
+ "number": "Grammar",
+ "title": "First conditional, unless, time clauses",
+ "titleAr": "الشرط الأول و unless وجمل الزمن",
+ "setting": "Lesson 3 of the unit · twelve questions, with a pause before every answer",
+ "settingAr": "الدرس الثالث من الوحدة · اثنا عشر سؤالاً، مع وقفة قبل كل إجابة",
+ "preview": {
+  "headline": "What this lesson gives you",
+  "headlineAr": "ما تقدّمه هذه الحصة",
+  "lines": [
+   {
+    "en": "Where WILL goes, and where it must never go",
+    "ar": "أين تقع will وأين يُمنع وقوعها",
+    "icon": "split"
+   },
+   {
+    "en": "UNLESS, and the negative it already contains",
+    "ar": "unless والنفي الذي تحمله أصلاً",
+    "icon": "flag_alert"
+   },
+   {
+    "en": "Time clauses, which behave exactly like IF",
+    "ar": "جمل الزمن التي تتصرف تماماً مثل if",
+    "icon": "two_clocks"
+   },
+   {
+    "en": "How to turn all of it into an offer",
+    "ar": "كيف تحوّل ذلك كله إلى عرض",
+    "icon": "handshake"
+   }
+  ],
+  "teaser": {
+   "en": "Every price in this unit is a conditional sentence. Get the halves the wrong way round and you have promised something else.",
+   "ar": "كل سعر في هذه الوحدة جملة شرطية. اعكس النصفين وتكون قد وعدت بشيء آخر."
+  }
+ },
+ "vocab": {
+  "headline": "The words of this grammar",
+  "headlineAr": "مصطلحات هذه القواعد",
+  "items": [
+   {
+    "term": "a condition",
+    "def": "something that must be true first",
+    "ar": "شرط",
+    "arDef": "أمر يجب أن يتحقق أولاً",
+    "icon": "block_rule"
+   },
+   {
+    "term": "a result",
+    "def": "what follows if the condition is true",
+    "ar": "نتيجة",
+    "arDef": "ما يلي إن تحقق الشرط",
+    "icon": "growth_arrow"
+   },
+   {
+    "term": "a time clause",
+    "def": "a half beginning when, until, as soon as",
+    "ar": "جملة زمن",
+    "arDef": "نصف يبدأ بـ when أو until أو as soon as",
+    "icon": "two_clocks"
+   },
+   {
+    "term": "a deadline",
+    "def": "the day by which it must happen",
+    "ar": "موعد نهائي",
+    "arDef": "اليوم الذي يجب أن يتم فيه",
+    "icon": "due_date"
+   },
+   {
+    "term": "to counter",
+    "def": "to answer an offer with a different offer",
+    "ar": "يقابل العرض بعرض",
+    "arDef": "يجيب على عرض بعرض آخر",
+    "icon": "exchange"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "teach": {
+    "en": "The FIRST CONDITIONAL is for a real future. The IF half takes the present simple. The other half takes WILL.",
+    "ar": "الشرط الأول لمستقبل حقيقي: نصف if بالمضارع البسيط، والنصف الآخر بـ will.",
+    "icon": "split",
+    "note": "If you take forty tonnes, I will hold the price.",
+    "noteAr": "إن أخذتم أربعين طناً، سأثبّت السعر."
+   },
+   "q": "Which is correct?",
+   "qAr": "أيها صحيح؟",
+   "options": [
+    "If you will take forty, I will hold the price.",
+    "If you take forty, I will hold the price."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Never put WILL in the if half. The future lives in the other half.",
+   "whyAr": "لا تضع will في نصف if أبداً. المستقبل يسكن النصف الآخر.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Complete: If the deposit ____ this week, we will load on Sunday.",
+   "qAr": "أكمل: إن ____ الدفعة هذا الأسبوع، سنحمّل يوم الأحد.",
+   "options": [
+    "will arrive",
+    "arrives"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Present simple after IF, every time.",
+   "whyAr": "المضارع البسيط بعد if في كل مرة.",
+   "icon": "money_part",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Either half can come first. Use a comma only when the IF half comes first.",
+    "ar": "يمكن أن يتقدم أي من النصفين. وتُستخدم الفاصلة فقط حين يتقدم نصف if.",
+    "icon": "agenda",
+    "note": "If it arrives, we will load.  ·  We will load if it arrives.",
+    "noteAr": "إن وصلت، سنحمّل. · سنحمّل إن وصلت."
+   },
+   "q": "Which needs a comma?",
+   "qAr": "أيهما يحتاج فاصلة؟",
+   "options": [
+    "We will load on Sunday if the deposit arrives.",
+    "If the deposit arrives, we will load on Sunday."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The IF half comes first, so it takes a comma after it.",
+   "whyAr": "نصف if متقدم، فتأتي بعده فاصلة.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "UNLESS means IF NOT. It already contains the negative, so never put another one with it.",
+    "ar": "unless تعني «إن لم»، وهي تحمل النفي أصلاً، فلا تضع معها نفياً آخر.",
+    "icon": "flag_alert",
+    "note": "Unless fuel stays flat, my cost will move.",
+    "noteAr": "ما لم يبقَ الوقود ثابتاً، ستتحرك كلفتي."
+   },
+   "q": "“Unless fuel stays flat…” means the same as…",
+   "qAr": "«ما لم يبقَ الوقود ثابتاً…» تعادل…",
+   "options": [
+    "If fuel stays flat…",
+    "If fuel does not stay flat…"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Unless = if not. The condition is the failure, not the success.",
+   "whyAr": "unless = if not. الشرط هو عدم الحدوث لا حدوثه.",
+   "icon": "split",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Find the mistake.",
+   "qAr": "جد الخطأ.",
+   "options": [
+    "Unless you pay the deposit, we cannot load.",
+    "Unless you don't pay the deposit, we cannot load."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Unless already means if not. Two negatives cancel the sense.",
+   "whyAr": "unless تعني «إن لم» أصلاً، والنفيان يلغيان المعنى.",
+   "icon": "no_edit",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "TIME CLAUSES work the same way: when, as soon as, before, after, until take the present simple, never will.",
+    "ar": "جمل الزمن تعمل بالطريقة نفسها: when و as soon as و before و after و until تأخذ المضارع البسيط لا will.",
+    "icon": "two_clocks",
+    "note": "As soon as it arrives, the container is yours.",
+    "noteAr": "حالما تصل، تصبح الحاوية لكم."
+   },
+   "q": "Complete: We will wait until the money ____ .",
+   "qAr": "أكمل: سننتظر حتى ____ المبلغ.",
+   "options": [
+    "will clear",
+    "clears"
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "The future is already in WILL WAIT. The time clause stays present.",
+   "whyAr": "المستقبل موجود في will wait أصلاً، وتبقى جملة الزمن بالمضارع.",
+   "icon": "clock_fast",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which is right?",
+   "qAr": "أيها صحيح؟",
+   "options": [
+    "Before the list will expire, confirm the order.",
+    "Before the list expires, confirm the order."
+   ],
+   "answer": 1,
+   "pause": 4,
+   "why": "Before takes the present simple, like if.",
+   "whyAr": "before تأخذ المضارع البسيط مثل if.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "The present simple in these halves is not a present meaning. It is a future one, wearing present clothes.",
+    "ar": "المضارع البسيط في هذه الأنصاف ليس بمعنى الحاضر، بل مستقبل يرتدي ثوب الحاضر.",
+    "icon": "exchange",
+    "note": "If the deposit arrives on Thursday… (= it has not arrived yet)",
+    "noteAr": "إن وصلت الدفعة يوم الخميس… (أي لم تصل بعد)"
+   },
+   "q": "“If it arrives on Thursday” — has it arrived?",
+   "qAr": "«إن وصلت يوم الخميس» — هل وصلت؟",
+   "options": [
+    "Yes, on Thursday.",
+    "No, not yet. Thursday is still ahead."
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "The present simple here points forward. The tense and the time do not match, and that is normal.",
+   "whyAr": "المضارع هنا يشير إلى الأمام. الزمن النحوي والزمن الحقيقي لا يتطابقان، وهذا طبيعي.",
+   "icon": "calendar2",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "Now use it to negotiate. Every offer in Unit 3 is a first conditional.",
+    "ar": "والآن استخدمها في التفاوض، فكل عرض في الوحدة الثالثة شرط أول.",
+    "icon": "handshake",
+    "note": "If we take 40 at 30 days, will you hold 172?",
+    "noteAr": "إن أخذنا أربعين بثلاثين يوماً، هل تثبّت ١٧٢؟"
+   },
+   "q": "Make it a question. Which is right?",
+   "qAr": "اجعلها سؤالاً. أيها صحيح؟",
+   "options": [
+    "If we take forty, will you hold the price?",
+    "If we will take forty, do you hold the price?"
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "The question goes in the WILL half, and the if half stays present.",
+   "whyAr": "السؤال يقع في نصف will، ويبقى نصف if بالمضارع.",
+   "icon": "question",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Which sentence sets a deadline?",
+   "qAr": "أي جملة تضع موعداً نهائياً؟",
+   "options": [
+    "Unless the price is held until the end of March, we cannot order this quarter.",
+    "We would like a better price if that is possible."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Unless plus a date is a deadline. The other sentence asks for nothing in particular.",
+   "whyAr": "unless مع تاريخ تعني موعداً نهائياً. أما الجملة الأخرى فلا تطلب شيئاً محدداً.",
+   "icon": "due_date",
+   "fromKey": true
+  },
+  {
+   "teach": null,
+   "q": "Join these: the deposit arrives + we load on Sunday.  (as soon as)",
+   "qAr": "اربط: تصل الدفعة + نحمّل يوم الأحد.  (as soon as)",
+   "options": [
+    "As soon as the deposit arrives, we will load on Sunday.",
+    "As soon as the deposit will arrive, we load on Sunday."
+   ],
+   "answer": 0,
+   "pause": 5,
+   "why": "Present simple in the time clause, will in the other half.",
+   "whyAr": "مضارع بسيط في جملة الزمن، و will في النصف الآخر.",
+   "icon": "clock_fast",
+   "fromKey": true
+  },
+  {
+   "teach": {
+    "en": "One last check. Three words, three jobs: IF, UNLESS and UNTIL are not interchangeable.",
+    "ar": "تدقيق أخير: ثلاث كلمات بثلاث وظائف. if و unless و until لا تتبادل المواقع.",
+    "icon": "split",
+    "note": "if = this happens · unless = this does not · until = up to the moment it does",
+    "noteAr": "if = إن حدث · unless = إن لم يحدث · until = إلى لحظة حدوثه"
+   },
+   "q": "“We cannot load ____ the deposit arrives.” (We are waiting for it.)",
+   "qAr": "«لا نستطيع التحميل ____ تصل الدفعة.» (نحن ننتظرها.)",
+   "options": [
+    "unless",
+    "until",
+    "if"
+   ],
+   "answer": 1,
+   "pause": 5,
+   "why": "Until: we wait up to the moment it comes. Unless would also work, with a different feeling.",
+   "whyAr": "until: ننتظر إلى لحظة وصولها. و unless تصح أيضاً لكن بإحساس مختلف.",
+   "icon": "clock_late",
+   "fromKey": false
+  }
+ ],
+ "takeaway": {
+  "en": "WILL belongs in one half only. If, unless, when, before, after and until all take the present simple, however clearly they are talking about next month.",
+  "ar": "will تنتمي إلى نصف واحد فقط. أما if و unless و when و before و after و until فتأخذ المضارع البسيط مهما كان حديثها عن الشهر القادم واضحاً.",
+  "icon": "split"
+ },
+ "discussion": {
+  "headline": "Now use it",
+  "headlineAr": "استخدمها الآن",
+  "en": "Make your supplier an offer in one sentence, using IF. Then make the same offer with a deadline in it, using UNLESS.",
+  "ar": "قدّم لمورّدك عرضاً في جملة واحدة باستخدام if. ثم قدّم العرض نفسه بموعد نهائي باستخدام unless."
+ },
+ "id": "c2u3gram"
+}

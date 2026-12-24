@@ -1,0 +1,430 @@
+{
+ "level": "CEFR A2+/B1",
+ "course": "Al-Hasan International — Student Book 2 Companion  ·  Lower B1",
+ "accent": "cyber",
+ "speechScale": 0.9,
+ "badge": {
+  "avatar": "badge/avatar.png",
+  "label": "Created By:",
+  "name": "Mohamad Khorbatli",
+  "phone": "+963-955785033"
+ },
+ "kind": "dialogue",
+ "arabicAudio": false,
+ "narrator": {
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "look": "narrator_m"
+ },
+ "unit": "Companion · Unit 3",
+ "number": "Listening 1 · Audio 1",
+ "mode": "phone",
+ "title": "If you take forty, I'll hold the price",
+ "titleAr": "إن أخذتم أربعين، أثبّت السعر",
+ "setting": "a telephone call · head office in Damascus and a steel mill",
+ "settingAr": "مكالمة هاتفية · المكتب الرئيسي في دمشق ومصنع حديد",
+ "speakers": {
+  "lina": {
+   "name": "Lina",
+   "role": "Accounts",
+   "roleAr": "الحسابات",
+   "place": "head office, Damascus",
+   "placeAr": "المكتب الرئيسي، دمشق",
+   "backdrop": "damascus",
+   "side": "left",
+   "look": "lina",
+   "color": "#ef8aa8",
+   "voice": "en-US-JennyNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-ZariyahNeural",
+   "arRate": "+0%"
+  },
+  "supplier": {
+   "name": "The supplier",
+   "role": "Steel mill, sales desk",
+   "roleAr": "مصنع حديد، قسم المبيعات",
+   "place": "the mill",
+   "placeAr": "المصنع",
+   "backdrop": "plant",
+   "side": "right",
+   "look": "mansour",
+   "color": "#c9a05e",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+0%",
+   "arVoice": "ar-SA-HamedNeural",
+   "arRate": "+0%"
+  }
+ },
+ "preview": {
+  "headline": "Listen for these four things",
+  "headlineAr": "انتبه لهذه الأمور الأربعة",
+  "lines": [
+   {
+    "en": "Three prices, and what changes between them",
+    "ar": "ثلاثة أسعار، وما يتغير بينها",
+    "icon": "price_gap"
+   },
+   {
+    "en": "Which costs more: the quantity or the days",
+    "ar": "أيهما أغلى: الكمية أم الأيام",
+    "icon": "credit_line"
+   },
+   {
+    "en": "Why the price is only held until March",
+    "ar": "لماذا يُثبّت السعر حتى آذار فقط",
+    "icon": "calendar2"
+   },
+   {
+    "en": "What happens as soon as the deposit arrives",
+    "ar": "ماذا يحدث حالما تصل الدفعة",
+    "icon": "money_part"
+   }
+  ],
+  "teaser": {
+   "en": "The quantity moves the price by two dollars. The payment days move it by six — and almost nobody asks about the days.",
+   "ar": "الكمية تحرّك السعر دولارين، وأيام السداد تحرّكه ستة — ولا يكاد أحد يسأل عن الأيام."
+  }
+ },
+ "vocab": {
+  "headline": "Five words before you listen",
+  "headlineAr": "خمس كلمات قبل الاستماع",
+  "items": [
+   {
+    "term": "an offer",
+    "def": "a price somebody has put to you",
+    "ar": "عرض",
+    "arDef": "سعر قدّمه لك أحدهم",
+    "icon": "price_tag"
+   },
+   {
+    "term": "to hold a price",
+    "def": "to keep it the same until a date",
+    "ar": "يثبّت السعر",
+    "arDef": "يبقيه كما هو حتى تاريخ معيّن",
+    "icon": "freeze"
+   },
+   {
+    "term": "a deposit",
+    "def": "part of the money, paid before the goods move",
+    "ar": "دفعة مقدّمة",
+    "arDef": "جزء من المبلغ يُدفع قبل تحرك البضاعة",
+    "icon": "money_part"
+   },
+   {
+    "term": "to load",
+    "def": "to put goods onto a lorry or a ship",
+    "ar": "يحمّل",
+    "arDef": "يضع البضاعة في شاحنة أو سفينة",
+    "icon": "crane"
+   },
+   {
+    "term": "flat",
+    "def": "staying at the same level",
+    "ar": "ثابت",
+    "arDef": "يبقى عند المستوى نفسه",
+    "icon": "freeze"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "sp": "lina",
+   "en": "Good morning. I have your offer here. One hundred and seventy-eight dollars.",
+   "ar": "صباح الخير. عرضكم أمامي: مئة وثمانية وسبعون دولاراً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "offer",
+     "icon": "price_tag",
+     "label": "$178 a tonne",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "supplier",
+   "en": "That is for twenty tonnes at sixty days.",
+   "ar": "هذا لعشرين طناً بسداد ستين يوماً.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "sixty",
+     "icon": "calendar2",
+     "label": "20 t · 60 days"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "And if we take forty?",
+   "ar": "وإن أخذنا أربعين؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "if",
+     "icon": "question",
+     "label": "If we take forty…",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "sp": "supplier",
+   "en": "Forty at sixty days is still one hundred and seventy-six.",
+   "ar": "أربعون بستين يوماً تبقى بمئة وستة وسبعين.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "seventy-six",
+     "icon": "price_gap",
+     "label": "only $2 off",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "That is not much of a move.",
+   "ar": "هذه ليست حركة تُذكر.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "move",
+     "icon": "variance",
+     "label": "$2 is not a move"
+    }
+   ]
+  },
+  {
+   "sp": "supplier",
+   "en": "The sixty days is the expensive part, not the quantity.",
+   "ar": "الستون يوماً هي الجزء المكلف، لا الكمية.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "expensive",
+     "icon": "credit_line",
+     "label": "the days cost, not the tonnes",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "So if we pay in thirty, what happens?",
+   "ar": "إذاً إن دفعنا خلال ثلاثين، ماذا يحدث؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "if",
+     "icon": "money_ready",
+     "label": "if we pay in 30…"
+    }
+   ]
+  },
+  {
+   "sp": "supplier",
+   "en": "If you take forty at thirty days, I will hold one hundred and seventy-two.",
+   "ar": "إن أخذتم أربعين بثلاثين يوماً، سأثبّت مئة واثنين وسبعين.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "will",
+     "icon": "freeze",
+     "label": "40 t + 30 days → $172",
+     "tone": "good",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Hold it until when?",
+   "ar": "تثبّته حتى متى؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "until",
+     "icon": "due_date",
+     "label": "until when?"
+    }
+   ]
+  },
+  {
+   "sp": "supplier",
+   "en": "Until the end of March. After that I cannot promise anything.",
+   "ar": "حتى نهاية آذار. وبعدها لا أستطيع أن أعد بشيء.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "March",
+     "icon": "calendar2",
+     "label": "valid to 31 March",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Why the end of March?",
+   "ar": "لماذا نهاية آذار؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Why",
+     "icon": "question",
+     "label": "why that date?"
+    }
+   ]
+  },
+  {
+   "sp": "supplier",
+   "en": "Fuel. Unless fuel stays flat, my own cost moves in April.",
+   "ar": "الوقود. ما لم يبقَ سعر الوقود ثابتاً، تتحرك كلفتي في نيسان.",
+   "mood": "concerned",
+   "cues": [
+    {
+     "at": "Unless",
+     "icon": "flag_alert",
+     "label": "unless = if not",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "Then we will order before March ends.",
+   "ar": "إذاً سنطلب قبل أن ينتهي آذار.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "before",
+     "icon": "rush",
+     "label": "before March ends"
+    }
+   ]
+  },
+  {
+   "sp": "supplier",
+   "en": "Good. And if the deposit reaches me this week, I will start loading on Sunday.",
+   "ar": "جيد. وإن وصلتني الدفعة هذا الأسبوع، سأبدأ التحميل يوم الأحد.",
+   "mood": "warm",
+   "cues": [
+    {
+     "at": "deposit",
+     "icon": "money_part",
+     "label": "deposit → loading Sunday"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "How much deposit?",
+   "ar": "كم مقدار الدفعة؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "much",
+     "icon": "question",
+     "label": "how much?"
+    }
+   ]
+  },
+  {
+   "sp": "supplier",
+   "en": "Thirty per cent. As soon as it arrives, the container is yours.",
+   "ar": "ثلاثون بالمئة. وحالما تصل، تصبح الحاوية لكم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "soon",
+     "icon": "clock_fast",
+     "label": "as soon as it arrives",
+     "tone": "key",
+     "term": true
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "And if it arrives on Thursday instead?",
+   "ar": "وإن وصلت يوم الخميس بدلاً من ذلك؟",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "Thursday",
+     "icon": "calendar_fri",
+     "label": "and if Thursday?"
+    }
+   ]
+  },
+  {
+   "sp": "supplier",
+   "en": "Then we load on Monday. Nothing is lost, unless the ship sails without us.",
+   "ar": "عندئذ نحمّل يوم الاثنين. ولا شيء يضيع، ما لم تبحر السفينة بدوننا.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "unless",
+     "icon": "cargo_ship",
+     "label": "unless the ship sails",
+     "tone": "warn"
+    }
+   ]
+  },
+  {
+   "sp": "lina",
+   "en": "I will send it tomorrow. Please confirm the price in writing today.",
+   "ar": "سأرسلها غداً. أرجو تثبيت السعر كتابةً اليوم.",
+   "mood": "neutral",
+   "cues": [
+    {
+     "at": "writing",
+     "icon": "email_confirm",
+     "label": "confirm in writing",
+     "tone": "good"
+    }
+   ]
+  }
+ ],
+ "takeaway": {
+  "en": "Two tonnes of extra quantity are worth two dollars. Thirty days of earlier payment are worth six. Ask about the days before you ask about the tonnes.",
+  "ar": "عشرون طناً إضافية تساوي دولارين، وثلاثون يوماً أبكر في السداد تساوي ستة. اسأل عن الأيام قبل أن تسأل عن الأطنان.",
+  "icon": "credit_line"
+ },
+ "questions": {
+  "headline": "Answer in your own words",
+  "headlineAr": "أجب بكلماتك",
+  "items": [
+   {
+    "en": "What are the three prices, and what is different about each?",
+    "ar": "ما الأسعار الثلاثة، وما الذي يختلف في كل منها؟"
+   },
+   {
+    "en": "Which does the supplier say is the expensive part?",
+    "ar": "أي جزء يقول المورّد إنه المكلف؟"
+   },
+   {
+    "en": "Until when will he hold 172 dollars, and why that date?",
+    "ar": "حتى متى يثبّت ١٧٢ دولاراً، ولماذا هذا التاريخ؟"
+   },
+   {
+    "en": "How much is the deposit, and what happens when it arrives?",
+    "ar": "كم مقدار الدفعة، وماذا يحدث عند وصولها؟"
+   },
+   {
+    "en": "What does Lina ask for at the end, and why?",
+    "ar": "ماذا تطلب لينا في النهاية، ولماذا؟"
+   }
+  ]
+ },
+ "discussion": {
+  "headline": "Talk about it",
+  "headlineAr": "تحدّث عن ذلك",
+  "en": "The supplier will not promise past March because of fuel. Should a buyer accept a reason like that, or ask for the price to be held anyway?",
+  "ar": "لا يَعِد المورّد بما بعد آذار بسبب الوقود. هل يقبل المشتري بسبب كهذا، أم يطلب تثبيت السعر على أي حال؟"
+ },
+ "id": "c2u3a1"
+}
