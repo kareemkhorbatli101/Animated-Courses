@@ -87,6 +87,31 @@ def teach(en, ar, icon=None, prop=None, note=None, noteAr=None):
     return d
 
 
+def at90(obj):
+    """Re-time a lesson to exactly 90% of normal speaking rate.
+
+    The house setting for this set is speechScale 0.8 with a small trim on
+    each voice (-4% to -8%) for the ones that read fast. Ninety per cent is
+    not that minus a bit: it is 0.9 applied to every voice at its own
+    unmodified rate, which is how the Companion set is built. So the scale
+    moves and every per-voice trim is cleared.
+    """
+    obj["speechScale"] = 0.9
+
+    def walk(o):
+        if isinstance(o, dict):
+            if isinstance(o.get("rate"), str):
+                o["rate"] = "+0%"
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+
+    walk(obj)
+    return obj
+
+
 def write(obj, cid):
     obj["id"] = cid
     path = os.path.join(ROOT, "content", cid + ".json")

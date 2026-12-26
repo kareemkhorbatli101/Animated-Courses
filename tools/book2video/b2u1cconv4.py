@@ -160,4 +160,4 @@ LESSON = common.dialogue(
 )
 
 if __name__ == "__main__":
-    common.write(LESSON, "b2u1cconv4")
+    common.write(common.at90(LESSON), "b2u1cconv4")

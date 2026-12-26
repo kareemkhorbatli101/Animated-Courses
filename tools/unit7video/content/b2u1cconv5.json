@@ -2,7 +2,7 @@
  "level": "CEFR B1",
  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
  "accent": "cyber",
- "speechScale": 0.8,
+ "speechScale": 0.9,
  "badge": {
   "avatar": "badge/avatar.png",
   "label": "Created By:",
@@ -13,7 +13,7 @@
  "arabicAudio": false,
  "narrator": {
   "voice": "en-GB-RyanNeural",
-  "rate": "-6%",
+  "rate": "+0%",
   "look": "narrator_m"
  },
  "unit": "Book 2 · Unit 1",
@@ -35,7 +35,7 @@
    "look": "omar",
    "color": "#2bb3a3",
    "voice": "en-US-EricNeural",
-   "rate": "-6%",
+   "rate": "+0%",
    "arVoice": "ar-SY-LaithNeural",
    "arRate": "-4%"
   },
@@ -50,7 +50,7 @@
    "look": "rami",
    "color": "#6c8cff",
    "voice": "en-GB-ThomasNeural",
-   "rate": "-5%",
+   "rate": "+0%",
    "arVoice": "ar-SY-LaithNeural",
    "arRate": "-4%"
   }

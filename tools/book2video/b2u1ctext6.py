@@ -174,4 +174,4 @@ LESSON = common.reading(
 )
 
 if __name__ == "__main__":
-    common.write(LESSON, "b2u1ctext6")
+    common.write(common.at90(LESSON), "b2u1ctext6")

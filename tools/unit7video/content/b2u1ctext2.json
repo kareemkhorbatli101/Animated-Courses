@@ -2,7 +2,7 @@
  "level": "CEFR B1",
  "course": "Al-Hasan International — English for Trade, Industry & Global Partnerships",
  "accent": "cyber",
- "speechScale": 0.8,
+ "speechScale": 0.9,
  "badge": {
   "avatar": "badge/avatar.png",
   "label": "Created By:",
@@ -12,7 +12,7 @@
  "kind": "reading",
  "narrator": {
   "voice": "en-GB-RyanNeural",
-  "rate": "-6%",
+  "rate": "+0%",
   "look": "narrator_m"
  },
  "unit": "Book 2 · Unit 1",
