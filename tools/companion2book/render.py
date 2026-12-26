@@ -234,11 +234,9 @@ def letters(n):
     return [chr(65 + i) for i in range(n)]
 
 
-def build(mod, path):
-    """Render a unit module to `path`."""
+def unit_body(doc, mod):
+    """Render one unit into an existing document."""
     M = mod.META
-    doc = Document()
-    _style(doc)
     for s in doc.sections:
         s.top_margin = s.bottom_margin = Inches(0.85)
         s.left_margin = s.right_margin = Inches(0.9)
@@ -308,6 +306,17 @@ def build(mod, path):
             else:
                 para(doc, f"{label}  {k}", indent=0.1, after=3)
 
+    return sum(len(s["ex"]) for s in mod.SECTIONS)
+
+
+def build(mod, path):
+    """Render a unit module to `path`."""
+    doc = Document()
+    _style(doc)
+    for s in doc.sections:
+        s.top_margin = s.bottom_margin = Inches(0.85)
+        s.left_margin = s.right_margin = Inches(0.9)
+    n = unit_body(doc, mod)
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     doc.save(path)
 
