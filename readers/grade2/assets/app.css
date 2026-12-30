@@ -146,6 +146,35 @@ svg.scene, svg.cover-art { width: 100%; height: auto; display: block; }
 .panel.talk p { font-size: 1.1rem; font-weight: 600; margin: 0; }
 .panel.talk .ar { margin-top: 8px; }
 
+/* Book Four's 'true part': the fact the story was built on. It is not the
+   story, so it must not read like one - green, and set apart. */
+.panel.fact { border-left: 4px solid var(--good); background: var(--good-soft); }
+.panel.fact p { margin: 0; }
+.panel.fact .ar { margin-top: 8px; }
+
+/* Book Five's writing task. A thing to go and DO, so it gets the dashed
+   edge of a worksheet rather than the solid edge of something to read. */
+.panel.write { border-left: 4px dashed var(--ink2); }
+.panel.write p { margin: 0; }
+.panel.write .ar { margin-top: 8px; }
+
+/* Book Six divides a story into named parts, the way a chapter book does.
+   The heading has to be unmistakably a break in the story and not a new
+   page, so it carries a rule above it and its own small part number. */
+h2.part {
+  display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;
+  font-size: 20px; margin: 40px 0 14px; padding-top: 18px;
+  border-top: 2px solid var(--line);
+}
+h2.part .pn {
+  font-size: 12px; letter-spacing: .09em; text-transform: uppercase;
+  font-weight: 700; color: var(--accent);
+  border: 1px solid var(--accent); border-radius: 999px;
+  padding: 3px 10px; white-space: nowrap;
+}
+h2.part .ar-inline { font-size: 1.05rem; color: var(--ink2); font-weight: 500; }
+h2.part + .spread { margin-top: 0; }
+
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .chip { border: 1px solid var(--line); border-radius: 999px;
         padding: 3px 11px; font-size: 14px; background: var(--bg); }

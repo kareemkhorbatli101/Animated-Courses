@@ -1,0 +1,405 @@
+/* The pop-up reading: one spread at a time, acted out.
+ *
+ * The motion is CSS, not script, for three reasons.  Speed is then one
+ * custom property (--beat) that every duration is written in terms of, so a
+ * slider changes the whole scene at once and nothing drifts out of step.
+ * Pause is then one property (animation-play-state) on one element, and a
+ * paused animation holds its pose instead of snapping back.  And replay is
+ * then re-adding one class.  A JavaScript tween loop gives none of those
+ * three for free.
+ *
+ * Nothing in here is loaded by a story that does not carry the player, and
+ * none of these class names mean anything to app.css: the book reads exactly
+ * the same with this file absent.
+ */
+
+:root {
+  --beat: 1s;            /* one unit of story time; the slider scales it */
+  --stage: #10151c;
+}
+
+/* ------------------------------------------------------------- the opener */
+.playbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 18px 0 6px;
+}
+
+.playbar .hint {
+  color: #6b6257;
+  font-size: 14px;
+}
+
+button.bigplay {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font: inherit;
+  font-weight: 600;
+  font-size: 17px;
+  color: #fffdf8;
+  background: #b4543c;
+  cursor: pointer;
+}
+
+button.bigplay:hover { background: #8e3e2c; }
+button.bigplay:focus-visible { outline: 3px solid #2a2520; outline-offset: 3px; }
+button.bigplay .tri { font-size: 15px; }
+
+/* -------------------------------------------------------------- the stage */
+.player[hidden] { display: none; }
+
+.player {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: var(--stage);
+  display: flex;
+  flex-direction: column;
+  color: #fffdf8;
+}
+
+body.playing { overflow: hidden; }
+
+.player:focus { outline: none; }
+
+/* the picture, the words and the controls centre as one block: a frame that
+ * grows to fill a tall phone leaves the words stranded at the bottom of the
+ * screen, half a thumb's travel from the picture they belong to */
+.player { justify-content: center; }
+
+.player .frame {
+  flex: 0 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 10px 0;
+}
+
+.player .stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* `height: auto` and nothing else: an inline svg with a viewBox is a
+ * replaced element with an intrinsic ratio, so this is the one declaration
+ * that keeps the picture its own shape on every screen.  Pinning both
+ * dimensions to 100% gave a tall phone a 9:5 drawing marooned in the middle
+ * of a cream box twice its height. */
+.player .stage svg {
+  width: 100%;
+  height: auto;
+  max-width: calc(62vh * 1.8);
+  max-height: 62vh;
+  border-radius: 14px;
+  background: #fffdf8;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, .5);
+}
+
+/* the words under the picture */
+.player .lines {
+  padding: 12px 18px 4px;
+  text-align: center;
+  max-width: 980px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.player .lines .en p {
+  margin: 0 0 4px;
+  font-size: clamp(17px, 2.5vw, 25px);
+  line-height: 1.45;
+  font-weight: 600;
+  opacity: .25;
+  transition: opacity .25s linear;
+}
+
+.player .lines .en p.on { opacity: 1; }
+
+.player .lines .ar {
+  direction: rtl;
+  margin-top: 8px;
+  font-size: clamp(16px, 2.3vw, 23px);
+  line-height: 1.9;
+  color: #f0e4cf;
+}
+
+.player .lines .ar p { margin: 0 0 2px; }
+body.ar-off .player .lines .ar { display: none; }
+
+/* --------------------------------------------------------- the controls */
+.player .bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 10px 14px 16px;
+}
+
+.player .bar button,
+.player .bar .count {
+  border: 1px solid rgba(255, 253, 248, .35);
+  background: rgba(255, 253, 248, .07);
+  color: #fffdf8;
+  border-radius: 999px;
+  padding: 9px 15px;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  min-height: 42px;
+}
+
+.player .bar .count { cursor: default; min-width: 76px; text-align: center; }
+.player .bar button:hover { background: rgba(255, 253, 248, .18); }
+.player .bar button:focus-visible { outline: 3px solid #f6c249; outline-offset: 2px; }
+.player .bar button[disabled] { opacity: .35; cursor: default; }
+.player .bar .wide { font-weight: 600; }
+
+.player .speed {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 4px 14px 4px 15px;
+  border: 1px solid rgba(255, 253, 248, .35);
+  border-radius: 999px;
+  min-height: 42px;
+}
+
+/* an explicit height, because the box a range input makes for itself is
+ * about sixteen pixels tall and a seven-year-old is aiming with a thumb.
+ * The track stays where it was; only the part that can be grabbed grows. */
+.player .speed input {
+  width: 128px;
+  height: 40px;
+  accent-color: #f6c249;
+  cursor: pointer;
+}
+.player .speed output { min-width: 42px; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 620px) {
+  .player .speed input { width: 92px; }
+  .player .bar button, .player .bar .count { padding: 9px 12px; font-size: 14px; }
+}
+
+/* =========================================================================
+ * the motion
+ * =========================================================================
+ * Every animation is written in multiples of --beat and lives on a `.stage`
+ * that carries the spread's own beat tokens as classes.  `.stage.paused`
+ * stops all of it where it stands.
+ */
+.player .stage { animation-play-state: running; }
+.player .stage.paused,
+.player .stage.paused * { animation-play-state: paused !important; }
+
+/* --- the sky keeps moving whatever the spread is doing ------------------ */
+.player .stage .cloud {
+  animation: drift calc(var(--beat) * 26) linear infinite;
+}
+.player .stage .cloud:nth-of-type(even) {
+  animation-duration: calc(var(--beat) * 34);
+  animation-direction: reverse;
+}
+@keyframes drift {
+  from { transform: translateX(-14px); }
+  50%  { transform: translateX(14px); }
+  to   { transform: translateX(-14px); }
+}
+
+.player .stage .sun .rays {
+  animation: turn calc(var(--beat) * 40) linear infinite;
+  transform-origin: 0 0;
+}
+@keyframes turn { to { transform: rotate(360deg); } }
+
+/* --- everybody is alive: a slow breath, staggered so it is not a drill -- */
+.player .stage .fig {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: breathe calc(var(--beat) * 4) ease-in-out infinite;
+}
+.player .stage .fig:nth-of-type(2) { animation-delay: calc(var(--beat) * -1.3); }
+.player .stage .fig:nth-of-type(3) { animation-delay: calc(var(--beat) * -2.6); }
+@keyframes breathe {
+  0%, 100% { transform: scaleY(1); }
+  50%      { transform: scaleY(1.012); }
+}
+
+/* --- the entrance: each figure arrives, one after another -------------- */
+.player .stage.enter .fig {
+  animation: arrive calc(var(--beat) * 1.1) cubic-bezier(.22, 1, .36, 1) both,
+             breathe calc(var(--beat) * 4) ease-in-out calc(var(--beat) * 1.1) infinite;
+}
+.player .stage.enter .fig:nth-of-type(2) { animation-delay: calc(var(--beat) * .22), calc(var(--beat) * 1.32); }
+.player .stage.enter .fig:nth-of-type(3) { animation-delay: calc(var(--beat) * .44), calc(var(--beat) * 1.54); }
+@keyframes arrive {
+  from { transform: translateY(13px) scale(.93); opacity: 0; }
+  to   { transform: none; opacity: 1; }
+}
+
+/* --- what the pose is doing -------------------------------------------- */
+/* pointing: the whole body leans the way the arm goes, twice */
+.player .stage .fig.act-point {
+  animation: lean calc(var(--beat) * 2.6) ease-in-out calc(var(--beat) * 1.1) 2 both,
+             breathe calc(var(--beat) * 4) ease-in-out infinite;
+}
+@keyframes lean {
+  0%, 100% { transform: rotate(0deg); }
+  35%      { transform: rotate(3.2deg); }
+}
+.player .stage .fig.act-point.faces-left { animation-name: lean-left, breathe; }
+@keyframes lean-left {
+  0%, 100% { transform: rotate(0deg); }
+  35%      { transform: rotate(-3.2deg); }
+}
+
+/* reaching: up on tiptoe towards the wall */
+.player .stage .fig.act-reach {
+  animation: stretch calc(var(--beat) * 3) ease-in-out calc(var(--beat) * .9) infinite;
+}
+@keyframes stretch {
+  0%, 100% { transform: translateY(0) scaleY(1); }
+  45%      { transform: translateY(-5px) scaleY(1.035); }
+}
+
+/* walking and running cross the yard */
+.player .stage .fig.act-walk { animation: pace calc(var(--beat) * 5) ease-in-out infinite; }
+.player .stage .fig.act-run  { animation: pace calc(var(--beat) * 3) ease-in-out infinite; }
+@keyframes pace {
+  0%, 100% { transform: translateX(-9px); }
+  50%      { transform: translateX(9px); }
+}
+
+/* --- the thing in the hands -------------------------------------------- */
+.player .stage .held {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+
+/* read-aloud: the note comes up to be read, tips towards the reader, holds */
+.player .stage.read-aloud .held,
+.player .stage.read-twice .held {
+  animation: raise calc(var(--beat) * 2.4) cubic-bezier(.3, .9, .3, 1)
+             calc(var(--beat) * .8) both;
+}
+@keyframes raise {
+  from { transform: translateY(7px) rotate(0deg) scale(.9); }
+  60%  { transform: translateY(-5px) rotate(-5deg) scale(1.14); }
+  to   { transform: translateY(-3px) rotate(-2deg) scale(1.1); }
+}
+
+/* read-twice: and then the eyes go back to the top of it */
+.player .stage.read-twice .held {
+  animation: raise calc(var(--beat) * 2.4) cubic-bezier(.3, .9, .3, 1) calc(var(--beat) * .8) both,
+             reread calc(var(--beat) * 2.2) ease-in-out calc(var(--beat) * 3.2) 2 both;
+}
+@keyframes reread {
+  0%, 100% { filter: none; }
+  50%      { filter: drop-shadow(0 0 3px rgba(246, 194, 73, .95)); }
+}
+
+/* laugh-cry: she shakes, and then she is very still */
+.player .stage.laugh-cry .fig {
+  animation: laugh calc(var(--beat) * .5) ease-in-out calc(var(--beat) * .9) 6 both,
+             settle calc(var(--beat) * 2.4) ease-out calc(var(--beat) * 3.9) both;
+}
+@keyframes laugh {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-3px) rotate(1.4deg); }
+}
+@keyframes settle {
+  from { transform: none; }
+  to   { transform: translateY(1px); }
+}
+
+/* goes-quiet: the room stops, slowly */
+.player .stage.goes-quiet .fig {
+  animation: hush calc(var(--beat) * 5) ease-out calc(var(--beat) * .7) both;
+}
+@keyframes hush {
+  0%   { transform: translateY(-2px) scale(1.015); }
+  30%  { transform: translateY(0) scale(1); }
+  100% { transform: translateY(1px) scale(.995); }
+}
+
+/* --- the story's own things -------------------------------------------- */
+/* the stone comes out of the wall and lands in the yard.  The offsets are
+ * relative because the class sits on a group with no transform of its own:
+ * the stone's resting place is the picture's business, not this file's. */
+.player .stage.stone-fall .over-wall-stone {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: tumble calc(var(--beat) * 1.9) cubic-bezier(.5, 0, .9, .5)
+             calc(var(--beat) * .5) both;
+}
+@keyframes tumble {
+  0%   { transform: translate(-20px, -38px) rotate(0deg); }
+  70%  { transform: translate(0, 0) rotate(26deg); }
+  82%  { transform: translate(1px, -6px) rotate(30deg); }
+  100% { transform: translate(0, 0) rotate(32deg); }
+}
+
+/* and the hole it leaves goes dark */
+.player .stage.stone-fall .over-wall-gap {
+  animation: darken calc(var(--beat) * 1.6) ease-out calc(var(--beat) * .7) both;
+}
+@keyframes darken {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* The note comes out of the wall and arrives in the hands, which is the one
+ * moment the whole story turns on - and goes back in at the end.
+ *
+ * The offset is the figure's OWN +x, not a coordinate: the holder faces the
+ * wall in both spreads, and a mirrored figure mirrors it too, so the note
+ * travels wall-wards in each without this file knowing where any wall is.
+ * A keyframe written in picture coordinates would be wrong the first time
+ * anybody nudged a character along the ground. */
+.player .stage.note-out .held {
+  animation: outofwall calc(var(--beat) * 2.6) cubic-bezier(.25, .9, .3, 1)
+             calc(var(--beat) * .6) both;
+}
+@keyframes outofwall {
+  0%   { transform: translate(24px, -10px) scale(.38) rotate(-14deg); opacity: 0; }
+  20%  { opacity: 1; }
+  100% { transform: translate(0, 0) scale(1) rotate(0deg); opacity: 1; }
+}
+
+.player .stage.note-in .held {
+  animation: intowall calc(var(--beat) * 3) cubic-bezier(.4, 0, .6, 1)
+             calc(var(--beat) * 1.4) both;
+}
+@keyframes intowall {
+  0%   { transform: none; opacity: 1; }
+  55%  { transform: translate(10px, -14px) scale(.8) rotate(8deg); opacity: 1; }
+  100% { transform: translate(24px, -10px) scale(.38) rotate(14deg); opacity: .12; }
+}
+
+.player .stage.note-in .over-wall-gap {
+  animation: glow calc(var(--beat) * 3) ease-in-out calc(var(--beat) * 1.4) both;
+}
+@keyframes glow {
+  0%, 100% { opacity: 1; }
+  60%      { opacity: .55; }
+}
+
+/* A learner who has asked their system for less motion gets the pictures and
+ * the words and none of the movement - the story still works, because the
+ * words are the story. */
+@media (prefers-reduced-motion: reduce) {
+  .player .stage,
+  .player .stage * { animation: none !important; }
+  .player .lines .en p { opacity: 1; }
+}
