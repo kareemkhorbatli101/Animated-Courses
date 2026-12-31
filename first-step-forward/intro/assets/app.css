@@ -385,6 +385,64 @@ body.show-ar .rp-line-ar{display:block}
 /* practice-mode picker */
 .rp-modes{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:14px}
 @media (max-width:620px){.rp-modes{grid-template-columns:1fr}}
+
+/* ---------- acting mode: cue / instruction / the line ----------
+   The picture cue must never print a word of the learner's line, so
+   `.rp-line-ar` needs the guard below: it carries display:none with a
+   `body.show-ar .rp-line-ar{display:block}` override, and a display
+   rule under a body class beats the hidden ATTRIBUTE. With Arabic help
+   switched on, the learner's own line would have appeared in Arabic
+   underneath the picture - the one thing cue mode exists to withhold. */
+.rp-line[hidden],.rp-line-ar[hidden],body.show-ar .rp-line-ar[hidden]{display:none!important}
+
+.rp-acts{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:12px}
+@media (max-width:760px){.rp-acts{grid-template-columns:1fr}}
+.act-chip{text-align:start;border:1.5px solid #d6e4dc;background:#fff;border-radius:13px;
+  padding:11px 13px;cursor:pointer;font:inherit;color:var(--ink);display:block}
+.act-chip b{display:block;font-size:13.5px;margin-bottom:3px}
+.act-chip i{display:block;font-style:normal;font-size:11.5px;color:#6d7c83;line-height:1.45}
+.act-chip u{display:block;text-decoration:none;font-size:12px;color:var(--greenD);
+  line-height:1.7;margin-top:4px}
+.act-chip:hover{border-color:#a9cdbb}
+.act-chip.on{border-color:var(--green);background:#eef7f1;box-shadow:inset 0 0 0 1px var(--green)}
+
+.rp-secs{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px;
+  font-weight:700;color:#4a5e64;margin-bottom:16px}
+.rp-secs input{width:68px;height:36px;border:1.5px solid #c8d8ce;border-radius:10px;
+  padding:0 9px;font:inherit;font-size:15px;font-weight:800;text-align:center;color:var(--ink)}
+.rp-secs-hint{font-weight:600;color:#8b9a94;font-size:11.5px}
+.rp-secs-ar{font-weight:600;font-size:12.5px;color:var(--greenD);margin-inline-start:auto}
+
+/* the cue stage: the chips, the veil that replaces them when the time
+   is up, and the bar that drains while they are on screen */
+.rp-cue-wrap{position:relative;margin:10px 0 2px}
+.rp-cue{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-height:64px}
+.rp-cue.kind-line{display:none}
+.cue-chip{width:54px;height:54px;flex:none;display:block;background:#f7faf8;
+  border:1px solid #e3ebe6;border-radius:12px;padding:3px;box-sizing:border-box}
+.cue-chip svg{width:100%;height:100%;display:block;overflow:visible}
+.cue-chip.cue-bad{border-color:var(--bad);background:var(--badBg)}
+.cue-sep{width:2px;height:30px;flex:none;background:#cfdcd4;border-radius:1px;margin:0 3px}
+.rp-cue.kind-prompt{display:block;background:var(--warm);border:1px solid #f0dcb9;
+  border-radius:12px;padding:12px 14px}
+.cue-p{display:block;font-size:17px;font-weight:700;color:var(--warmInk);line-height:1.45}
+.cue-p-ar{display:block;font-size:14px;color:#8a7140;line-height:1.85;margin-top:6px}
+.rp-cue-veil{position:absolute;inset:0;display:none;align-items:center;justify-content:center;
+  gap:12px;flex-wrap:wrap;background:#eef2f0;border:1.5px dashed #c3d2cb;border-radius:12px;
+  font-size:13px;font-weight:800;color:#6b7d77}
+.rp-cue-veil span[lang="ar"]{font-weight:700;color:var(--greenD)}
+.rp-cue-wrap.is-hidden .rp-cue{visibility:hidden}
+.rp-cue-wrap.is-hidden .rp-cue-veil{display:flex}
+.rp-cue-timer{height:4px;background:#e3ebe6;border-radius:2px;overflow:hidden;margin-top:9px}
+.rp-cue-timer i{display:block;height:100%;width:100%;background:var(--green);border-radius:2px}
+.rp-cue-wrap.no-timer .rp-cue-timer,.rp-cue-wrap.is-hidden .rp-cue-timer{visibility:hidden}
+.rp-cue-note{margin:7px 0 0;font-size:11.5px;font-weight:700;color:var(--bad)}
+.rp-acttag{display:inline-block;font-style:normal;font-weight:800;margin-inline-start:8px;
+  padding-inline-start:8px;border-inline-start:1px solid #c3d2cb;opacity:.85}
+/* No reduced-motion override here on purpose. `transition:none` would
+   make the bar jump straight to empty while the cue is still on screen -
+   it would say the time was up when it was not. The engine checks the
+   preference itself and leaves the bar full instead. */
 .mode-chip{display:block;text-align:left;border:1.5px solid #d3dfda;background:#fff;
   border-radius:12px;padding:11px 13px;cursor:pointer;font-family:inherit;transition:border-color .15s,background .15s}
 .mode-chip:hover{border-color:#9cbeae}

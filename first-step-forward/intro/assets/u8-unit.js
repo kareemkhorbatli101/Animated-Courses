@@ -68,7 +68,17 @@ window.SCENES = (function () {
       tag(498, 316, 68, 'Adam', '#fff3d6') +
       tag(570, 316, 72, 'Marge', '#fff3d6') +
       tag(646, 316, 68, 'Paula', '#fff3d6') +
-      tag(722, 316, 68, 'Harry', '#fff3d6');
+      tag(722, 316, 68, 'Harry', '#fff3d6') +
+      /* The Nurse SPEAKS this conversation and was drawn nowhere, so the
+         ring that marks the speaker had nothing to land on and her half
+         of the mission lit up no one at all. She stands in the
+         foreground: person() centres the head on (x,y), so at s=0.70 she
+         spans y 279..368, which clears the sign-in board (it ends at 278)
+         without covering the row text the questions are answered from,
+         and still leaves floor under her feet. At 0.76 her body ended on
+         the canvas edge at 377 and read as cropped. */
+      person(390, 301, 0.70, { name: 'Nurse', g: 'f', skin: 1, shirt: 2, hair: 1 }) +
+      tag(420, 330, 76, 'Nurse', '#fff3d6');
   };
 
   /* ===== 02 body chart =====
@@ -205,7 +215,14 @@ window.SCENES = (function () {
       g +
       tag(104, 322, 300, 'Kara: Wednesday at 8:00', '#e7f3e8', P.grnD) +
       tag(420, 322, 248, 'Adam: Monday at 9:00', '#fff3d6') +
-      person(734, 170, 0.78, { name: 'Clerk', g: 'f', skin: 0, shirt: 2, hair: 1 });
+      person(734, 170, 0.78, { name: 'Clerk', g: 'f', skin: 0, shirt: 2, hair: 1 }) +
+      /* The Doctor asks every question in this conversation and was drawn
+         nowhere. Foreground right, below the Clerk: the book card ends at
+         x=668, so x 705..755 is clear of it. He ends at y=364 rather than
+         on the canvas edge - every other figure in this unit has its base
+         near the floor line at 296, and one standing lower with no floor
+         under it reads as cut off, not as nearer. */
+      person(730, 293, 0.74, { name: 'Doctor', g: 'm', skin: 2, shirt: 4, hair: 2 });
   };
 
   /* ===== 05 the medicine shelf =====
@@ -243,7 +260,16 @@ window.SCENES = (function () {
       txt(594, 154, '24 hours = one day', 15, 600, P.gryD) +
       person(664, 206, 0.84, { name: 'Nurse', g: 'f', skin: 1, shirt: 2, hair: 1 }) +
       cross(726, 196, 1.2) +
-      tag(610, 300, 108, 'Nurse', '#fff3d6');
+      tag(610, 300, 108, 'Nurse', '#fff3d6') +
+      /* Lucas is the learner's own part here and was drawn nowhere. He
+         stands in the gap between the end of the shelf (x=554) and the
+         Nurse's name tag (x=610), at x 557..606 / y 272..364. In front of
+         the shelf instead, the plank crossed his chin and he read as
+         sunk into it; above it he covered the "Take 1 tbs" label, which
+         is one of the doses the questions ask about. His name tag goes
+         beside him: below him there are only 16 units before the frame. */
+      patient(582, 295, 0.72, { name: 'Lucas', g: 'm', skin: 2, shirt: 2, hair: 1, sym: 'cough' }) +
+      tag(496, 332, 80, 'Lucas', '#fff3d6');
   };
 
   /* ===== 06 the sickness report =====
@@ -286,7 +312,13 @@ window.SCENES = (function () {
       '<rect x="2.2" y="4" width="11.6" height="21" rx="2" fill="#8fb9d4"/></g>' +
       tag(392, 240, 96, 'Allie', '#fff3d6') +
       ico('clock', 716, 36, 62) +
-      tag(708, 104, 78, '9:00', '#e7f3e8', P.grnD);
+      tag(708, 104, 78, '9:00', '#e7f3e8', P.grnD) +
+      /* Sami is at work asking where Allie is, and was drawn nowhere.
+         x 365..414 / y 272..364 sits between the phone (ends x=360) and
+         the desk (starts x=476), below Allie's name tag (ends y=266),
+         with floor left under him rather than ending on the frame. */
+      person(390, 295, 0.72, { name: 'Sami', g: 'm', skin: 3, shirt: 4, hair: 2 }) +
+      tag(424, 338, 80, 'Sami', '#fff3d6');
   };
 
   /* ===== 07 the examination room =====
@@ -369,7 +401,13 @@ window.SCENES = (function () {
       txt(672, 258, '10 a.m.', 18, 800, P.redD) +
       '<path d="M662 268h110" stroke="#d8c98a" stroke-width="2"/>' +
       tag(656, 296, 128, 'his appointment', '#fde8e4', P.redD) +
-      tag(398, 60, 180, 'He has a fever.', '#fde8e4', P.redD);
+      tag(398, 60, 180, 'He has a fever.', '#fde8e4', P.redD) +
+      /* Rana speaks first in this conversation and was drawn nowhere.
+         She stands beside the bed at x 301..359 / y 123..231: clear of
+         Lucas (he ends at x=245), of the fever tag (starts x=398) and of
+         the mattress top at y=236. */
+      person(330, 150, 0.84, { name: 'Rana', g: 'f', skin: 1, shirt: 5, hair: 1 }) +
+      tag(290, 240, 84, 'Rana', '#fff3d6');
   };
 
   function build(a) {
@@ -534,14 +572,38 @@ window.UNIT = {
       listenTitle: 'The nurse checks the board',
       listenTitleAr: 'الممرضة تراجع اللوحة',
       lines: [
-        ['Nurse', "Good morning. What's the matter?",        'صباح الخير. ما المشكلة؟'],
-        ['Adam',  'I have an earache.',                       'عندي ألم في الأذن.'],
-        ['Nurse', 'Does Marge have a cough?',                 'هل عند مارج سعال؟'],
-        ['Adam',  'Yes, she does.',                           'نعم، عندها سعال.'],
-        ['Nurse', 'Does Paula have a fever?',                 'هل عند باولا حمّى؟'],
-        ['Adam',  "No, she doesn't. She has a headache.",     'لا، ليس عندها حمّى. عندها صداع.'],
-        ['Nurse', 'Do you need the doctor now, Adam?',        'هل تحتاج إلى الطبيب الآن يا آدم؟'],
-        ['Adam',  'Yes, I do. Thank you.',                    'نعم، أحتاج إليه. شكرًا لكِ.']
+        ['Nurse', "Good morning. What's the matter?",        'صباح الخير. ما المشكلة؟',
+          { cue: 'hello morning . what hurt',
+            p: 'Greet, then ask what is wrong.',
+            pAr: 'إلقاء تحية الصباح والسؤال عن المشكلة.' }],
+        ['Adam',  'I have an earache.',                       'عندي ألم في الأذن.',
+          { cue: 'me have earache',
+            p: 'Say which part of you hurts.',
+            pAr: 'الإخبار بوجود ألم في الأذن.' }],
+        ['Nurse', 'Does Marge have a cough?',                 'هل عند مارج سعال؟',
+          { cue: 'face:Marge have cough ask',
+            p: 'Ask whether Marge is coughing.',
+            pAr: 'السؤال إن كان عند مارج سعال.' }],
+        ['Adam',  'Yes, she does.',                           'نعم، عندها سعال.',
+          { cue: 'yes . she have cough',
+            p: 'Answer yes.',
+            pAr: 'الإجابة بنعم.' }],
+        ['Nurse', 'Does Paula have a fever?',                 'هل عند باولا حمّى؟',
+          { cue: 'face:Paula have fever ask',
+            p: 'Ask whether Paula has a fever.',
+            pAr: 'السؤال إن كان عند باولا حمّى.' }],
+        ['Adam',  "No, she doesn't. She has a headache.",     'لا، ليس عندها حمّى. عندها صداع.',
+          { cue: 'no . she not have fever . she have headache',
+            p: 'Answer no, then say what Paula has instead.',
+            pAr: 'الإجابة بلا ثم ذكر ما تشكو منه باولا.' }],
+        ['Nurse', 'Do you need the doctor now, Adam?',        'هل تحتاج إلى الطبيب الآن يا آدم؟',
+          { cue: 'face:Adam you need doctor ask',
+            p: 'Ask Adam whether he needs the doctor now.',
+            pAr: 'سؤال آدم إن كان يحتاج إلى الطبيب الآن.' }],
+        ['Adam',  'Yes, I do. Thank you.',                    'نعم، أحتاج إليه. شكرًا لكِ.',
+          { cue: 'yes . thanks',
+            p: 'Answer yes, then thank her.',
+            pAr: 'الإجابة بنعم ثم الشكر.' }]
       ],
 
       preview: [
@@ -647,14 +709,38 @@ window.UNIT = {
       listenTitle: 'At the chart',
       listenTitleAr: 'عند اللوحة',
       lines: [
-        ['Sami', 'Point to your head, Noor.',        'أشيري إلى رأسك يا نور.'],
-        ['Noor', 'This is my head.',                 'هذا رأسي.'],
-        ['Sami', 'Now point to your foot.',          'الآن أشيري إلى قدمك.'],
-        ['Noor', 'I have two feet.',                 'لديّ قدمان.'],
-        ['Sami', 'Do you have two noses?',           'هل لديكِ أنفان؟'],
-        ['Noor', "No, I don't. I have one nose.",    'لا. لديّ أنف واحد.'],
-        ['Sami', 'How many ears do you have?',       'كم أذنًا لديكِ؟'],
-        ['Noor', 'I have two ears.',                 'لديّ أذنان.']
+        ['Sami', 'Point to your head, Noor.',        'أشيري إلى رأسك يا نور.',
+          { cue: 'face:Noor point head',
+            p: 'Name a part of the body for Noor to point at.',
+            pAr: 'الطلب من نور الإشارة إلى الرأس.' }],
+        ['Noor', 'This is my head.',                 'هذا رأسي.',
+          { cue: 'me head',
+            p: 'Point at it and name it.',
+            pAr: 'الإشارة إلى الرأس وتسميته.' }],
+        ['Sami', 'Now point to your foot.',          'الآن أشيري إلى قدمك.',
+          { cue: 'point foot',
+            p: 'Name the next part to point at.',
+            pAr: 'الطلب من نور الإشارة إلى القدم.' }],
+        ['Noor', 'I have two feet.',                 'لديّ قدمان.',
+          { cue: 'me have n:2 feet',
+            p: 'Say how many of them you have.',
+            pAr: 'ذكر عدد القدمين.' }],
+        ['Sami', 'Do you have two noses?',           'هل لديكِ أنفان؟',
+          { cue: 'you have n:2 noses ask',
+            p: 'Ask a question you both know is wrong.',
+            pAr: 'السؤال عن وجود أنفين.' }],
+        ['Noor', "No, I don't. I have one nose.",    'لا. لديّ أنف واحد.',
+          { cue: 'no . me have n:1 nose',
+            p: 'Answer no, then give the right number.',
+            pAr: 'الإجابة بلا ثم ذكر العدد الصحيح.' }],
+        ['Sami', 'How many ears do you have?',       'كم أذنًا لديكِ؟',
+          { cue: 'you have howmany ears',
+            p: 'Ask for a number this time.',
+            pAr: 'السؤال عن عدد الآذان.' }],
+        ['Noor', 'I have two ears.',                 'لديّ أذنان.',
+          { cue: 'me have n:2 ears',
+            p: 'Give the number.',
+            pAr: 'ذكر عدد الأذنين.' }]
       ],
 
       preview: [
@@ -753,14 +839,38 @@ window.UNIT = {
       listenTitle: 'The phone call',
       listenTitleAr: 'المكالمة',
       lines: [
-        ['Clerk', 'Hello, Downtown Clinic.',          'مرحبًا، عيادة وسط المدينة.'],
-        ['Kara',  'This is Kara Woods.',              'معك كارا وودز.'],
-        ['Kara',  'I need to see the doctor.',        'أحتاج إلى رؤية الطبيب.'],
-        ['Clerk', "What's the matter?",               'ما المشكلة؟'],
-        ['Kara',  'I have a stomachache.',            'عندي ألم في المعدة.'],
-        ['Clerk', 'Is 2:00 OK?',                      'هل الساعة الثانية مناسبة؟'],
-        ['Kara',  'Yes, thank you.',                  'نعم، شكرًا لكِ.'],
-        ['Clerk', 'See you at 2:00, Mrs. Woods.',     'أراكِ في الثانية يا سيدة وودز.']
+        ['Clerk', 'Hello, Downtown Clinic.',          'مرحبًا، عيادة وسط المدينة.',
+          { cue: 'hello clinic phone',
+            p: 'Answer the phone and name the clinic.',
+            pAr: 'الرد على الهاتف وذكر اسم العيادة.' }],
+        ['Kara',  'This is Kara Woods.',              'معك كارا وودز.',
+          { cue: 'me is face:Kara',
+            p: 'Say who is calling.',
+            pAr: 'التعريف بالنفس.' }],
+        ['Kara',  'I need to see the doctor.',        'أحتاج إلى رؤية الطبيب.',
+          { cue: 'me need see doctor',
+            p: 'Say what you are calling for.',
+            pAr: 'ذكر سبب الاتصال: الحاجة إلى رؤية الطبيب.' }],
+        ['Clerk', "What's the matter?",               'ما المشكلة؟',
+          { cue: 'what hurt',
+            p: 'Ask what is wrong.',
+            pAr: 'السؤال عن المشكلة.' }],
+        ['Kara',  'I have a stomachache.',            'عندي ألم في المعدة.',
+          { cue: 'me have stomachache',
+            p: 'Say which part of you hurts.',
+            pAr: 'الإخبار بوجود ألم في المعدة.' }],
+        ['Clerk', 'Is 2:00 OK?',                      'هل الساعة الثانية مناسبة؟',
+          { cue: 'time:200 ok ask',
+            p: 'Offer a time and ask whether it suits her.',
+            pAr: 'عرض موعد الساعة الثانية والسؤال إن كان مناسبًا.' }],
+        ['Kara',  'Yes, thank you.',                  'نعم، شكرًا لكِ.',
+          { cue: 'yes . thanks',
+            p: 'Accept, then thank her.',
+            pAr: 'القبول ثم الشكر.' }],
+        ['Clerk', 'See you at 2:00, Mrs. Woods.',     'أراكِ في الثانية يا سيدة وودز.',
+          { cue: 'see you time:200',
+            p: 'Close the call by repeating the time.',
+            pAr: 'إنهاء المكالمة بتكرار وقت الموعد.' }]
       ],
 
       preview: [
@@ -856,14 +966,38 @@ window.UNIT = {
       listenTitle: 'The doctor checks the book',
       listenTitleAr: 'الطبيب يراجع الدفتر',
       lines: [
-        ['Doctor', "When is Kara's appointment?",          'متى موعد كارا؟'],
-        ['Clerk',  "It's on Wednesday at 8:00.",           'موعدها يوم الأربعاء في الثامنة.'],
-        ['Doctor', 'Does Adam come on Monday?',            'هل يأتي آدم يوم الاثنين؟'],
-        ['Clerk',  'Yes, he does. At 9:00.',               'نعم، يأتي يوم الاثنين في التاسعة.'],
-        ['Doctor', 'Is Marge on Friday?',                  'هل موعد مارج يوم الجمعة؟'],
-        ['Clerk',  "No, she isn't. She's on Thursday.",    'لا. موعدها يوم الخميس.'],
-        ['Doctor', 'Thank you. You have a full week.',     'شكرًا لكِ. أسبوعكِ مزدحم.'],
-        ['Clerk',  'Four people need the doctor.',         'أربعة أشخاص يحتاجون إلى الطبيب.']
+        ['Doctor', "When is Kara's appointment?",          'متى موعد كارا؟',
+          { cue: 'when appointment',
+            p: 'Ask for the time of Kara\'s appointment.',
+            pAr: 'السؤال عن موعد كارا.' }],
+        ['Clerk',  "It's on Wednesday at 8:00.",           'موعدها يوم الأربعاء في الثامنة.',
+          { cue: 'dow:3 time:800',
+            p: 'Give the day and the time.',
+            pAr: 'ذكر اليوم والساعة.' }],
+        ['Doctor', 'Does Adam come on Monday?',            'هل يأتي آدم يوم الاثنين؟',
+          { cue: 'he come dow:1 ask',
+            p: 'Ask whether Adam comes on the first day of the week.',
+            pAr: 'السؤال إن كان آدم يأتي يوم الاثنين.' }],
+        ['Clerk',  'Yes, he does. At 9:00.',               'نعم، يأتي يوم الاثنين في التاسعة.',
+          { cue: 'yes . he come time:900',
+            p: 'Answer yes, then add the time.',
+            pAr: 'الإجابة بنعم ثم ذكر الساعة.' }],
+        ['Doctor', 'Is Marge on Friday?',                  'هل موعد مارج يوم الجمعة؟',
+          { cue: 'she is dow:5 ask',
+            p: 'Ask whether Marge is booked on Friday.',
+            pAr: 'السؤال إن كان موعد مارج يوم الجمعة.' }],
+        ['Clerk',  "No, she isn't. She's on Thursday.",    'لا. موعدها يوم الخميس.',
+          { cue: 'no . she not dow:5 . she dow:4',
+            p: 'Answer no, then give the right day.',
+            pAr: 'الإجابة بلا ثم ذكر اليوم الصحيح.' }],
+        ['Doctor', 'Thank you. You have a full week.',     'شكرًا لكِ. أسبوعكِ مزدحم.',
+          { cue: 'thanks . you have calendar full',
+            p: 'Thank her, then say the week has no room left.',
+            pAr: 'الشكر ثم قول إن الأسبوع ممتلئ.' }],
+        ['Clerk',  'Four people need the doctor.',         'أربعة أشخاص يحتاجون إلى الطبيب.',
+          { cue: 'n:4 people need doctor',
+            p: 'Say how many are booked in.',
+            pAr: 'ذكر عدد الأشخاص الذين يحتاجون إلى الطبيب.' }]
       ],
 
       preview: [
@@ -957,14 +1091,38 @@ window.UNIT = {
       listenTitle: 'The nurse explains',
       listenTitleAr: 'الممرضة تشرح',
       lines: [
-        ['Nurse', 'This medicine is for your cough.',      'هذا الدواء لسعالك.'],
-        ['Lucas', 'How much do I take?',                   'كم أتناول منه؟'],
-        ['Nurse', 'Take two tablespoons.',                 'تناول ملعقتين كبيرتين.'],
-        ['Lucas', 'How often do I take it?',               'كم مرة أتناوله؟'],
-        ['Nurse', 'Every six hours. Four times a day.',    'كل ست ساعات، أي أربع مرات في اليوم.'],
-        ['Lucas', 'Do I take it with water?',              'هل أتناوله مع الماء؟'],
-        ['Nurse', 'Yes, you do. Read the label again.',    'نعم. اقرأ الملصق مرة أخرى.'],
-        ['Lucas', 'A tablespoon is bigger than a teaspoon.', 'الملعقة الكبيرة أكبر من الملعقة الصغيرة.']
+        ['Nurse', 'This medicine is for your cough.',      'هذا الدواء لسعالك.',
+          { cue: 'medicine is cough',
+            p: 'Say what the medicine is for.',
+            pAr: 'ذكر الغرض من هذا الدواء.' }],
+        ['Lucas', 'How much do I take?',                   'كم أتناول منه؟',
+          { cue: 'me take howmany',
+            p: 'Ask for the amount.',
+            pAr: 'السؤال عن المقدار.' }],
+        ['Nurse', 'Take two tablespoons.',                 'تناول ملعقتين كبيرتين.',
+          { cue: 'take n:2 tablespoons',
+            p: 'Give the amount and the spoon.',
+            pAr: 'ذكر المقدار ونوع الملعقة.' }],
+        ['Lucas', 'How often do I take it?',               'كم مرة أتناوله؟',
+          { cue: 'me take howoften',
+            p: 'Ask how many times, not how much.',
+            pAr: 'السؤال عن عدد مرات تناوله.' }],
+        ['Nurse', 'Every six hours. Four times a day.',    'كل ست ساعات، أي أربع مرات في اليوم.',
+          { cue: 'every n:6 hours . n:4 per day',
+            p: 'Give the gap between doses, then the number a day.',
+            pAr: 'ذكر الفاصل الزمني بين الجرعات ثم عدد المرات في اليوم.' }],
+        ['Lucas', 'Do I take it with water?',              'هل أتناوله مع الماء؟',
+          { cue: 'me take and water ask',
+            p: 'Ask what to take it with.',
+            pAr: 'السؤال إن كان يؤخذ مع الماء.' }],
+        ['Nurse', 'Yes, you do. Read the label again.',    'نعم. اقرأ الملصق مرة أخرى.',
+          { cue: 'yes . see label again',
+            p: 'Answer yes, then send him back to the label.',
+            pAr: 'الإجابة بنعم ثم الطلب بقراءة الملصق مرة أخرى.' }],
+        ['Lucas', 'A tablespoon is bigger than a teaspoon.', 'الملعقة الكبيرة أكبر من الملعقة الصغيرة.',
+          { cue: 'tablespoon bigger teaspoon',
+            p: 'Compare the two spoons.',
+            pAr: 'المقارنة بين الملعقة الكبيرة والملعقة الصغيرة.' }]
       ],
 
       preview: [
@@ -1057,14 +1215,38 @@ window.UNIT = {
       listenTitle: 'The call to the manager',
       listenTitleAr: 'المكالمة مع المدير',
       lines: [
-        ['Sami',  'Good morning. Where is Allie?',           'صباح الخير. أين آلي؟'],
-        ['Allie', "I'm not going to work today.",            'لن أذهب إلى العمل اليوم.'],
-        ['Sami',  "What's the matter?",                      'ما المشكلة؟'],
-        ['Allie', 'My daughter is sick. She has a fever.',   'ابنتي مريضة. عندها حمّى.'],
-        ['Sami',  'Do you have an appointment?',             'هل لديكِ موعد؟'],
-        ['Allie', "Yes, I do. It's in the morning.",         'نعم، لديّ موعد في الصباح.'],
-        ['Sami',  'OK. Send the sickness report.',           'حسنًا. أرسلي تقرير المرض.'],
-        ['Allie', 'I have it on my phone.',                  'التقرير على هاتفي.']
+        ['Sami',  'Good morning. Where is Allie?',           'صباح الخير. أين آلي؟',
+          { cue: 'hello morning . where face:Allie',
+            p: 'Greet, then ask where Allie is.',
+            pAr: 'إلقاء تحية الصباح والسؤال عن مكان آلي.' }],
+        ['Allie', "I'm not going to work today.",            'لن أذهب إلى العمل اليوم.',
+          { cue: 'me not go work today',
+            p: 'Say you are staying away from work today.',
+            pAr: 'الإخبار بعدم الذهاب إلى العمل اليوم.' }],
+        ['Sami',  "What's the matter?",                      'ما المشكلة؟',
+          { cue: 'what hurt',
+            p: 'Ask what is wrong.',
+            pAr: 'السؤال عن المشكلة.' }],
+        ['Allie', 'My daughter is sick. She has a fever.',   'ابنتي مريضة. عندها حمّى.',
+          { cue: 'me daughter sick . she have fever',
+            p: 'Say who is ill, then what she has.',
+            pAr: 'ذكر أن الابنة مريضة ثم ذكر ما تشكو منه.' }],
+        ['Sami',  'Do you have an appointment?',             'هل لديكِ موعد؟',
+          { cue: 'you have appointment ask',
+            p: 'Ask whether she has booked a doctor.',
+            pAr: 'السؤال عن وجود موعد.' }],
+        ['Allie', "Yes, I do. It's in the morning.",         'نعم، لديّ موعد في الصباح.',
+          { cue: 'yes . morning',
+            p: 'Answer yes, then say which part of the day.',
+            pAr: 'الإجابة بنعم ثم ذكر أن الموعد في الصباح.' }],
+        ['Sami',  'OK. Send the sickness report.',           'حسنًا. أرسلي تقرير المرض.',
+          { cue: 'ok . you give form',
+            p: 'Agree, then ask for the form.',
+            pAr: 'الموافقة ثم الطلب بإرسال تقرير المرض.' }],
+        ['Allie', 'I have it on my phone.',                  'التقرير على هاتفي.',
+          { cue: 'me have form phone',
+            p: 'Say where the form is.',
+            pAr: 'ذكر مكان التقرير: على الهاتف.' }]
       ],
 
       preview: [
@@ -1160,14 +1342,38 @@ window.UNIT = {
       listenTitle: 'In the examination room',
       listenTitleAr: 'في غرفة الفحص',
       lines: [
-        ['Doctor', 'Do you have a sore throat?',            'هل عندكِ التهاب في الحلق؟'],
-        ['Eva',    'Yes, I do. It hurts.',                  'نعم، عندي التهاب في الحلق.'],
-        ['Doctor', 'Do you have a stomachache?',            'هل عندكِ ألم في المعدة؟'],
-        ['Eva',    "No, I don't.",                          'لا، ليس عندي ألم في المعدة.'],
-        ['Doctor', 'You have a fever. Take this medicine.',  'عندكِ حمّى. تناولي هذا الدواء.'],
-        ['Eva',    'Does my son have the flu?',             'هل عند ابني إنفلونزا؟'],
-        ['Doctor', "No, he doesn't. He has a cold.",        'لا، ليس عنده إنفلونزا. عنده زكام.'],
-        ['Eva',    'Thank you. We have many questions.',    'شكرًا لك. لدينا أسئلة كثيرة.']
+        ['Doctor', 'Do you have a sore throat?',            'هل عندكِ التهاب في الحلق؟',
+          { cue: 'you have sorethroat ask',
+            p: 'Ask about the throat.',
+            pAr: 'السؤال عن وجود ألم في الحلق.' }],
+        ['Eva',    'Yes, I do. It hurts.',                  'نعم، عندي التهاب في الحلق.',
+          { cue: 'yes . throat hurt',
+            p: 'Answer yes, then say it is painful.',
+            pAr: 'الإجابة بنعم ثم قول إنه مؤلم.' }],
+        ['Doctor', 'Do you have a stomachache?',            'هل عندكِ ألم في المعدة؟',
+          { cue: 'you have stomachache ask',
+            p: 'Ask about a different part.',
+            pAr: 'السؤال عن وجود ألم في المعدة.' }],
+        ['Eva',    "No, I don't.",                          'لا، ليس عندي ألم في المعدة.',
+          { cue: 'no . me not have stomachache',
+            p: 'Answer no.',
+            pAr: 'الإجابة بلا.' }],
+        ['Doctor', 'You have a fever. Take this medicine.',  'عندكِ حمّى. تناولي هذا الدواء.',
+          { cue: 'you have fever . take medicine',
+            p: 'Give the finding, then the instruction.',
+            pAr: 'الإخبار بوجود حمّى ثم الطلب بتناول هذا الدواء.' }],
+        ['Eva',    'Does my son have the flu?',             'هل عند ابني إنفلونزا؟',
+          { cue: 'me son have flu ask',
+            p: 'Ask about someone in your family.',
+            pAr: 'السؤال إن كان الابن مصابًا بالإنفلونزا.' }],
+        ['Doctor', "No, he doesn't. He has a cold.",        'لا، ليس عنده إنفلونزا. عنده زكام.',
+          { cue: 'no . he not have flu . he have cold',
+            p: 'Answer no, then say what he has instead.',
+            pAr: 'الإجابة بلا ثم ذكر ما يشكو منه بدلًا من ذلك.' }],
+        ['Eva',    'Thank you. We have many questions.',    'شكرًا لك. لدينا أسئلة كثيرة.',
+          { cue: 'thanks . we have many question',
+            p: 'Thank him, then say there is a lot to ask.',
+            pAr: 'الشكر ثم قول إن هناك أسئلة كثيرة.' }]
       ],
 
       preview: [
@@ -1262,14 +1468,38 @@ window.UNIT = {
       listenTitle: 'A friend calls',
       listenTitleAr: 'صديقة تتصل',
       lines: [
-        ['Rana',  'Good morning, Lucas. How are you?',      'صباح الخير يا لوكاس. كيف حالك؟'],
-        ['Lucas', "I'm sick. I have a fever.",              'أنا مريض. عندي حمّى.'],
-        ['Rana',  'Do you have medicine at home?',          'هل عندك دواء في البيت؟'],
-        ['Lucas', "Yes, I do. It's on the table.",          'نعم، الدواء على الطاولة.'],
-        ['Rana',  'Do you have an appointment today?',      'هل عندك موعد اليوم؟'],
-        ['Lucas', 'Yes. The doctor is at 10 a.m.',          'نعم. الطبيب في العاشرة صباحًا.'],
-        ['Rana',  "Stay home. Don't go to work.",           'ابقَ في البيت. لا تذهب إلى العمل.'],
-        ['Lucas', 'I take one tablet every four hours.',    'أتناول قرصًا واحدًا كل أربع ساعات.']
+        ['Rana',  'Good morning, Lucas. How are you?',      'صباح الخير يا لوكاس. كيف حالك؟',
+          { cue: 'hello morning face:Lucas . you ok ask',
+            p: 'Greet Lucas by name, then ask after him.',
+            pAr: 'تحية لوكاس والسؤال عن حاله.' }],
+        ['Lucas', "I'm sick. I have a fever.",              'أنا مريض. عندي حمّى.',
+          { cue: 'me sick . me have fever',
+            p: 'Say you are ill, then what you have.',
+            pAr: 'الإخبار بالمرض ثم ذكر وجود حمّى.' }],
+        ['Rana',  'Do you have medicine at home?',          'هل عندك دواء في البيت؟',
+          { cue: 'you have medicine in home ask',
+            p: 'Ask whether there is any medicine in the house.',
+            pAr: 'السؤال عن وجود دواء في البيت.' }],
+        ['Lucas', "Yes, I do. It's on the table.",          'نعم، الدواء على الطاولة.',
+          { cue: 'yes . medicine here',
+            p: 'Answer yes, then say where it is.',
+            pAr: 'الإجابة بنعم ثم ذكر مكان الدواء.' }],
+        ['Rana',  'Do you have an appointment today?',      'هل عندك موعد اليوم؟',
+          { cue: 'you have appointment today ask',
+            p: 'Ask about today.',
+            pAr: 'السؤال عن وجود موعد اليوم.' }],
+        ['Lucas', 'Yes. The doctor is at 10 a.m.',          'نعم. الطبيب في العاشرة صباحًا.',
+          { cue: 'yes . doctor time:1000 morning',
+            p: 'Answer yes, then give the hour.',
+            pAr: 'الإجابة بنعم ثم ذكر وقت الموعد.' }],
+        ['Rana',  "Stay home. Don't go to work.",           'ابقَ في البيت. لا تذهب إلى العمل.',
+          { cue: 'you in home . not go work',
+            p: 'Tell him where to be, and where not to go.',
+            pAr: 'الطلب بالبقاء في البيت وعدم الذهاب إلى العمل.' }],
+        ['Lucas', 'I take one tablet every four hours.',    'أتناول قرصًا واحدًا كل أربع ساعات.',
+          { cue: 'me take n:1 tablet every n:4 hours',
+            p: 'Say how many you take and how often.',
+            pAr: 'ذكر عدد الأقراص وكل كم ساعة تؤخذ.' }]
       ],
 
       preview: [

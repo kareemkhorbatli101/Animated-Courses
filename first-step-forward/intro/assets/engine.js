@@ -734,8 +734,22 @@
     rec: null, recObj: null, recState: 'idle',   /* idle | live | stopping */
     denied: 0,
     stream: null, actx: null, analyser: null, meterRAF: 0,
-    heard: '', turnOpen: false, results: {}, hideLine: false, guard: 0,
+    heard: '', turnOpen: false, results: {}, guard: 0,
     strict: false, tries: 0,
+    /* ---- acting mode ----
+       What the learner is shown when it is THEIR turn:
+         'cue'    a picture that carries the whole line and no words
+         'prompt' an instruction - "ask for the price"
+         'line'   the words themselves
+       `secs` is how long it stays on screen before it hides; 0 keeps it.
+       `revealed` is set when the learner presses "Show it again", or when
+       strict mode gives the line back after two failures - it lasts for
+       the current turn only and is cleared by rpStep.
+       The field this replaces, `hideLine`, was declared and read and
+       never once set to true: a flag for this feature, left half built.
+       It is gone rather than switched on, because "- your line is hidden -"
+       is the wrong thing to show somebody who has nothing else to go on. */
+    act: 'line', secs: 2, cueTimer: 0, cueT0: 0, hidden: false, revealed: false,
     holding: false, holdAt: 0, holdSeq: 0, finalText: '', heardAudio: false,
     blanks: 0, typing: false, line: null
   };
@@ -821,6 +835,46 @@
       '<u lang="ar" dir="rtl">حتى 100٪ — تكرار الجملة نفسها حتى تصبح كل الكلمات صحيحة.</u>' +
       '</button>' +
       '</div>' +
+
+      /* ---- acting mode: what you see on your own turn ----
+         Three ways to be given your line. The picture cue carries the
+         whole line and not one word of it; the instruction says what to
+         do; the line is the words. The seconds box applies to all
+         three, and 0 means it stays on screen.
+
+         OFFERED ONLY WHERE THE CONTENT EXISTS, and the test is the
+         content itself, not a flag. This engine is shared by six units
+         and only the ones whose lines carry cues can act them: a picker
+         shown everywhere would hand a learner in another unit an empty
+         box in place of their line, with no words and nothing to say -
+         a mode that looks built and teaches nothing. Asking the lines
+         cannot drift from the lines. */
+      (actable(a) ?
+      '<div class="rp-pick-label">ON YOUR TURN, SHOW ME · ' +
+      '<span lang="ar" dir="rtl">ما يظهر في دوري</span></div>' +
+      '<div class="rp-acts" id="rp-acts">' +
+      '<button class="act-chip" data-act="cue" type="button">' +
+      '<b>🖼 A picture cue</b>' +
+      '<i>No words at all — the picture carries the whole line.</i>' +
+      '<u lang="ar" dir="rtl">صورة فقط — تحمل الجملة كاملة بلا أي كلمة.</u>' +
+      '</button>' +
+      '<button class="act-chip" data-act="prompt" type="button">' +
+      '<b>💬 An instruction</b>' +
+      '<i>What to do — “ask for the price” — not how to say it.</i>' +
+      '<u lang="ar" dir="rtl">تعليمات بما يجب فعله، لا بالصياغة.</u>' +
+      '</button>' +
+      '<button class="act-chip" data-act="line" type="button">' +
+      '<b>📝 The line itself</b>' +
+      '<i>The words, to read and say.</i>' +
+      '<u lang="ar" dir="rtl">الجملة نفسها للقراءة والقول.</u>' +
+      '</button>' +
+      '</div>' +
+      '<label class="rp-secs">Show it for ' +
+      '<input id="rp-secs" type="number" min="0" max="60" step="1" value="2"> seconds ' +
+      '<span class="rp-secs-hint">0 = keep it on screen</span>' +
+      '<span class="rp-secs-ar" lang="ar" dir="rtl">مدة الظهور بالثواني · 0 تعني بقاءها</span>' +
+      '</label>' : '') +
+
       '<button class="rp-go" id="rp-go">Start the conversation</button>' +
       '<p class="note-line">' + esc(a.speaking.tip) + '</p>' +
       '</div>' +
@@ -831,6 +885,15 @@
       '<span class="rp-modetag" id="rp-modetag"></span></div>' +
       '<div class="rp-line" id="rp-line"></div>' +
       '<div class="rp-line-ar" id="rp-line-ar" lang="ar" dir="rtl"></div>' +
+      /* the cue or the instruction, with the countdown that drains
+         while it is on screen */
+      '<div class="rp-cue-wrap no-timer" id="rp-cue-wrap">' +
+      '<div class="rp-cue kind-line" id="rp-cue"></div>' +
+      '<div class="rp-cue-veil"><span>Say it now</span>' +
+      '<span lang="ar" dir="rtl">قُلها الآن</span></div>' +
+      '<div class="rp-cue-timer"><i id="rp-cue-bar"></i></div>' +
+      '</div>' +
+      '<p class="rp-cue-note" id="rp-cue-note" hidden></p>' +
       '<div class="rp-meter" id="rp-meter">' + '<i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>' + '</div>' +
       '<div class="rp-heard dim" id="rp-heard">—</div>' +
       '<textarea class="rp-type" id="rp-type" hidden placeholder="Type the line, then press Enter"></textarea>' +
@@ -847,6 +910,8 @@
       '<div class="rp-diff" id="rp-diff"></div>' +
       '<div class="rp-verdict" id="rp-verdict"></div>' +
       '<div class="rp-actions">' +
+      '<button class="control-btn" id="rp-reveal" hidden>👁 Show it again</button>' +
+      '<button class="control-btn" id="rp-words" hidden>📝 Give me the words</button>' +
       '<button class="control-btn" id="rp-hear">🔊 Hear the line</button>' +
       '<button class="control-btn primary" id="rp-send" hidden>Check my line</button>' +
       '<button class="control-btn" id="rp-swap" hidden>⌨️ Type it instead</button>' +
@@ -887,9 +952,18 @@
     $('rp-who-t').textContent = text;
     qs('#rp-who .dot').classList.toggle('live', !!live);
   }
-  function rpShowLine(text, ar, isMine) {
-    $('rp-line').textContent = (isMine && RP.hideLine) ? '— your line is hidden —' : text;
-    $('rp-line-ar').textContent = ar || '';
+  /* `meta` is the line's 4th element: { cue, p, pAr }. In cue and prompt
+     mode the words are not merely hidden, they are EMPTIED: `.rp-line-ar`
+     carries `display:none` with a `body.show-ar .rp-line-ar{display:block}`
+     override, and a display rule set under a body class beats the hidden
+     attribute outright. With Arabic help switched on, a cue mode that only
+     set `hidden` would have printed the learner's own line underneath the
+     picture in Arabic - the one thing cue mode exists to withhold. */
+  function rpShowLine(text, ar, isMine, meta) {
+    var showWords = (!isMine) || RP.revealed || RP.act === 'line';
+    $('rp-line').textContent = showWords ? text : '';
+    $('rp-line-ar').textContent = showWords ? (ar || '') : '';
+    cueRender(meta, isMine);
   }
   function rpBtn(id, show) { var b = $(id); if (b) b.hidden = !show; }
 
@@ -919,9 +993,175 @@
     var t = $('rp-modetag');
     if (!t) return;
     t.className = 'rp-modetag ' + (RP.strict ? 'strict' : 'flow');
-    t.innerHTML = RP.strict
+    t.innerHTML = (RP.strict
       ? '✓ Until 100% <span lang="ar" dir="rtl">حتى 100٪</span>'
-      : '▶ Keep going <span lang="ar" dir="rtl">المتابعة</span>';
+      : '▶ Keep going <span lang="ar" dir="rtl">المتابعة</span>') +
+      '<em class="rp-acttag">' + actLabel(RP.act) +
+      (RP.act !== 'line' && RP.secs ? ' · ' + RP.secs + 's' : '') + '</em>';
+  }
+
+  /* ============================================================
+     ACTING MODE - cue, prompt or the line itself
+     ============================================================
+     Both settings sit INSIDE the course namespace, next to the
+     practice mode. A setting beside the namespace rather than in it
+     gives the course two identities and only one of them is ever
+     checked; that already happened once here. */
+  var ACT_KEY = NS + 'act-mode', SECS_KEY = NS + 'cue-secs';
+  var ACTS = { cue: 1, prompt: 1, line: 1 };
+
+  function actLoad() {
+    try {
+      var v = localStorage.getItem(ACT_KEY);
+      return ACTS[v] ? v : 'line';
+    } catch (e) { return 'line'; }
+  }
+  function actSave(v) {
+    try { localStorage.setItem(ACT_KEY, v); } catch (e) { /* file:// may refuse */ }
+  }
+  function secsLoad() {
+    try {
+      var v = parseFloat(localStorage.getItem(SECS_KEY));
+      /* An unreadable or absent value is 2, the default asked for.
+         A stored 0 is meaningful - "keep it on screen" - so it must
+         survive, which `|| 2` would have quietly turned back into 2. */
+      return (isFinite(v) && v >= 0 && v <= 60) ? v : 2;
+    } catch (e) { return 2; }
+  }
+  function secsSave(v) {
+    try { localStorage.setItem(SECS_KEY, String(v)); } catch (e) { /* ignore */ }
+  }
+
+  /* A timer that outlives the turn it was counting for fires into the
+     next line. Every path that leaves a turn clears it: a new line, a
+     skip, a reveal, finishing, and any change to the mode or the role. */
+  function cueClear() {
+    if (RP.cueTimer) { clearTimeout(RP.cueTimer); RP.cueTimer = 0; }
+    var bar = $('rp-cue-bar');
+    if (bar) { bar.style.transition = 'none'; bar.style.width = '100%'; }
+  }
+
+  /* `head:Sara` is drawn with SARA'S OWN FACE, lifted out of the scene
+     on this page - not a generic girl. Two characters in this unit share
+     a face spec (Sara and Mina are both f/skin2/hair1) and they never
+     appear in the same mission, so a global face table would have had to
+     choose one of them and be wrong half the time. The scene the learner
+     has been watching is the only correct source, and cloning it cannot
+     drift from it.
+     If the speaker is not drawn in this scene the chip stays empty and
+     says so out loud, because a prop that is accepted and draws nothing
+     is the failure that looks like success. */
+  function cueFillHeads(root) {
+    var missing = [];
+    qsa('.cue-head', root).forEach(function (chip) {
+      var who = chip.getAttribute('data-head');
+      var head = qs('#scene .pr[data-speaker="' + who + '"] .pr-head');
+      if (!head) { chip.classList.add('cue-bad'); missing.push(who); return; }
+      chip.innerHTML = '<svg viewBox="-34 -36 68 68" aria-hidden="true">' +
+        head.innerHTML + '</svg>';
+    });
+    return missing;
+  }
+
+  function cueRender(meta, isMine) {
+    var box = $('rp-cue'), note = $('rp-cue-note');
+    if (!box) return;
+    var act = (RP.revealed || !isMine) ? 'line' : RP.act;
+    if (act === 'cue') {
+      box.className = 'rp-cue kind-cue';
+      box.innerHTML = FIG.CUE.html((meta && meta.cue) || '');
+      var missing = cueFillHeads(box);
+      note.textContent = missing.length
+        ? 'This cue wants ' + missing.join(', ') + ', who is not in the picture.'
+        : '';
+      note.hidden = !missing.length;
+    } else if (act === 'prompt') {
+      box.className = 'rp-cue kind-prompt';
+      box.innerHTML = '<span class="cue-p">' + esc((meta && meta.p) || '') + '</span>' +
+        '<span class="cue-p-ar" lang="ar" dir="rtl">' + esc((meta && meta.pAr) || '') + '</span>';
+      note.hidden = true;
+    } else {
+      box.className = 'rp-cue kind-line';
+      box.innerHTML = '';
+      note.hidden = true;
+    }
+    box.hidden = (act === 'line');
+    $('rp-line').hidden = (act !== 'line');
+    $('rp-line-ar').hidden = (act !== 'line');
+  }
+
+  /* Hiding is per TURN and never per page: the learner gets the cue for
+     `secs`, then says the line from memory, and `Show it again` costs
+     nothing. A cue that vanished with no warning read as a bug, so the
+     countdown is drawn. */
+  function cueStartTimer() {
+    cueClear();
+    RP.hidden = false;
+    var wrap = $('rp-cue-wrap'), bar = $('rp-cue-bar');
+    if (wrap) wrap.classList.remove('is-hidden');
+    rpBtn('rp-reveal', false);
+    if (!RP.secs || RP.act === 'line' || RP.revealed) {
+      if (wrap) wrap.classList.add('no-timer');
+      return;
+    }
+    if (wrap) wrap.classList.remove('no-timer');
+    if (bar) {
+      /* Under reduced motion the bar is left FULL rather than animated.
+         The tempting `transition:none` would snap it to empty at once,
+         which tells the learner the time is up while the cue is still on
+         screen - a worse lie than no countdown at all. Headless Chrome
+         reports reduced motion by default, so this is also the path the
+         gate sees, and the hiding itself is driven by the timeout below,
+         not by the bar. */
+      var still = window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      bar.style.transition = 'none';
+      bar.style.width = '100%';
+      if (!still) {
+        /* a reflow between the reset and the transition, or the browser
+           collapses the two writes and the bar never animates */
+        void bar.offsetWidth;
+        bar.style.transition = 'width ' + RP.secs + 's linear';
+        bar.style.width = '0%';
+      }
+    }
+    RP.cueTimer = setTimeout(function () {
+      RP.cueTimer = 0;
+      RP.hidden = true;
+      if (wrap) wrap.classList.add('is-hidden');
+      rpBtn('rp-reveal', true);
+    }, RP.secs * 1000);
+  }
+
+  function cueReveal(full) {
+    cueClear();
+    RP.hidden = false;
+    if (full) RP.revealed = true;
+    var wrap = $('rp-cue-wrap');
+    if (wrap) { wrap.classList.remove('is-hidden'); wrap.classList.add('no-timer'); }
+    rpBtn('rp-reveal', false);
+    if (RP.line) cueRender(RP.line[3], true);
+    if (full) {
+      $('rp-line').textContent = RP.line ? RP.line[1] : '';
+      $('rp-line-ar').textContent = RP.line ? RP.line[2] : '';
+    }
+  }
+
+  function actLabel(v) {
+    return v === 'cue' ? '🖼 Picture cue'
+      : v === 'prompt' ? '💬 Instruction' : '📝 The line';
+  }
+
+  /* Can this activity be acted from a cue?
+     EVERY line must carry one, not most of them. The learner chooses
+     which part to play, so a unit that cued only one side would strand
+     whoever picked the other; and a mission that cued seven lines of
+     eight would fail on the eighth with no warning, in the middle of a
+     conversation. All or nothing is the only honest test. */
+  function actable(a) {
+    return !!(a && a.lines && a.lines.length && a.lines.every(function (l) {
+      return l[3] && l[3].cue && l[3].p && l[3].pAr;
+    }));
   }
   function rpMeter(level, live) {
     var m = $('rp-meter'); if (!m) return;
@@ -983,6 +1223,8 @@
     if (RP.idx >= A.lines.length) { rpFinish(); return; }
     rpDots();
     RP.tries = 0;          /* a new line starts with a clean slate */
+    RP.revealed = false;   /* and so does the cue: a reveal lasts one turn */
+    cueClear();
     var line = A.lines[RP.idx];
     $('rp-diff').innerHTML = '';
     $('rp-verdict').className = 'rp-verdict';
@@ -991,11 +1233,12 @@
     /* someone else's line */
     RP.turnOpen = false;
     rpBtn('rp-send', false); rpBtn('rp-hold', false); rpBtn('rp-swap', false);
+    rpBtn('rp-reveal', false); rpBtn('rp-words', false);
     $('rp-type').hidden = true;
     $('rp-heard').className = 'rp-heard dim';
     $('rp-heard').textContent = '—';
     rpSetWho(line[0] + ' is speaking', false);
-    rpShowLine(line[1], line[2], false);
+    rpShowLine(line[1], line[2], false, line[3]);
     setSpeaker(line[0]);
     var my = ++RP.guard;
     VOICE.speak(line[1], {
@@ -1023,7 +1266,9 @@
     RP.heard = '';
     RP.line = line;
     rpSetWho('Your turn — ' + RP.me, true);
-    rpShowLine(line[1], line[2], true);
+    rpShowLine(line[1], line[2], true, line[3]);
+    cueStartTimer();
+    rpBtn('rp-words', RP.act !== 'line' && !RP.revealed);
     setSpeaker(RP.me);
     /* On a strict-mode retry the learner is about to say the SAME line again,
        so the crossed-out words must stay on screen - that marking is the
@@ -1343,6 +1588,18 @@
         enS = 'Try again — ' + pct + '%. Say only the line, nothing extra.';
         arS = 'إعادة المحاولة — ' + pct + '٪. قول الجملة وحدها دون كلمات زائدة.';
       }
+      /* "Until 100%" with the words withheld can strand a learner: the
+         mode will not move on and cue mode will not tell them what to
+         say. After two tries the line comes back and stays for the rest
+         of this turn - announced, in both languages, so it reads as a
+         promise rather than the page changing its mind. RP.revealed
+         survives here because a strict retry re-enters rpMyTurn
+         directly; only rpStep, which starts a NEW line, clears it. */
+      if (RP.tries >= 2 && RP.act !== 'line' && !RP.revealed) {
+        RP.revealed = true;
+        enS += ' Here is the line itself — say it as it is written.';
+        arS += ' هذه هي الجملة نفسها، وتُقال كما هي مكتوبة.';
+      }
       if (RP.tries >= 3) {
         enS += ' Still hard? “Skip this line” moves on without counting it.';
         arS += ' إذا استمرت الصعوبة، يمكن الضغط على «تخطي هذه الجملة» للانتقال دون احتسابها.';
@@ -1392,6 +1649,11 @@
   function rpFinish() {
     RP.running = false;
     RP.turnOpen = false;
+    /* Finishing mid-turn leaves a countdown running. It would fire after
+       the summary was already on screen and veil it. */
+    cueClear();
+    RP.revealed = false;
+    rpBtn('rp-reveal', false); rpBtn('rp-words', false);
     rpMeter(0, false);
     setSpeaker(null);
     VOICE.cancel();
@@ -1442,6 +1704,52 @@
         modeTag();
       };
     });
+
+    /* ---- acting mode ----
+       Where the content cannot be acted there is no picker, and the
+       stored preference must NOT leak in from another unit: the setting
+       lives under the course namespace, so a learner who chose cue mode
+       in Unit 7 would otherwise arrive in a unit with no cues already
+       set to a mode it cannot serve. */
+    RP.act = actable(a) ? actLoad() : 'line';
+    RP.secs = secsLoad();
+    var acts = qsa('#rp-acts .act-chip');
+    acts.forEach(function (chip) {
+      chip.classList.toggle('on', chip.getAttribute('data-act') === RP.act);
+      chip.onclick = function () {
+        acts.forEach(function (x) { x.classList.remove('on'); });
+        chip.classList.add('on');
+        RP.act = chip.getAttribute('data-act');
+        actSave(RP.act);
+        modeTag();
+        /* Changing the mode mid-conversation has to repaint the turn that
+           is already on screen, and cancel the countdown that belonged to
+           the old one - otherwise the old timer hides the new cue. */
+        cueClear();
+        RP.revealed = false;
+        if (RP.running && RP.line && RP.line[0] === RP.me) {
+          rpShowLine(RP.line[1], RP.line[2], true, RP.line[3]);
+          cueStartTimer();
+          rpBtn('rp-words', RP.act !== 'line');
+        }
+      };
+    });
+    var secBox = $('rp-secs');
+    if (secBox) {
+      secBox.value = String(RP.secs);
+      secBox.onchange = secBox.oninput = function () {
+        var v = parseFloat(secBox.value);
+        RP.secs = (isFinite(v) && v >= 0 && v <= 60) ? v : 2;
+        secsSave(RP.secs);
+      };
+    }
+    /* Two different reveals, and they are not the same thing: one puts
+       the cue back for another look and leaves the learner working from
+       the picture; the other gives up on the picture and hands over the
+       words. Collapsing them into one button would mean a learner who
+       just wanted a second look could never get the picture back. */
+    on($('rp-reveal'), 'click', function () { cueReveal(false); cueStartTimer(); });
+    on($('rp-words'), 'click', function () { cueReveal(true); });
 
     $('rp-go').onclick = function () {
       VOICE.warm();
