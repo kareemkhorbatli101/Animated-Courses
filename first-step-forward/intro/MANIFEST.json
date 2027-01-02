@@ -4,10 +4,11 @@
   "keyPrefix": "la.fsf.intro",
   "units": [
     "u7",
-    "u8"
+    "u8",
+    "u9"
   ],
-  "missions": 16,
-  "readings": 10,
+  "missions": 24,
+  "readings": 16,
   "files": [
     "assets/app.css",
     "assets/engine.js",
@@ -18,6 +19,8 @@
     "assets/u7-unit.js",
     "assets/u8-icons.js",
     "assets/u8-unit.js",
+    "assets/u9-icons.js",
+    "assets/u9-unit.js",
     "index.html",
     "u7/01-market-mixup.html",
     "u7/02-family-dinner.html",
@@ -46,6 +49,21 @@
     "u8/r3-calling-the-clinic.html",
     "u8/r4-days-and-times.html",
     "u8/r5-medicine-label.html",
-    "u8/r6-sick-day.html"
+    "u8/r6-sick-day.html",
+    "u9/01-shoe-rack.html",
+    "u9/02-three-months.html",
+    "u9/03-dress-code.html",
+    "u9/04-present-continuous.html",
+    "u9/05-in-the-park.html",
+    "u9/06-clothes-spot.html",
+    "u9/07-weather-this-week.html",
+    "u9/08-theatre-night.html",
+    "u9/index.html",
+    "u9/r1-the-nine-colors.html",
+    "u9/r2-clothes-and-the-seasons.html",
+    "u9/r3-clothes-for-work.html",
+    "u9/r4-what-people-are-wearing.html",
+    "u9/r5-sizes-and-prices.html",
+    "u9/r6-a-night-at-the-theater.html"
   ]
 }

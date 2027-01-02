@@ -371,9 +371,21 @@ window.FIG = (function () {
      engine fills it from the live scene - that way the gate can check
      a cue without a browser.  */
 
+  /* A cue glyph is SHARED: the same drawing in every unit. Anything it
+     takes from the unit's palette it takes on trust, and a palette is
+     per unit - unit8's has no `brn` at all. `fill="undefined"` is not a
+     paint value, so the browser drops the declaration and paints the
+     shape BLACK, which is a drawing that renders, looks deliberate and
+     is wrong. Four glyphs did exactly that in Unit 8 (bring, in,
+     school, snack), and Unit 8 ships `in` in two cues.
+     The wood pair is therefore declared HERE, at Unit 7's values - the
+     unit these four were drawn for, so Unit 7 is unchanged - and a
+     glyph below reaches for P only where every unit's palette has the
+     key (ink, red, yel, crm, gry, grnP have all been checked). */
   var CUEC = {
     ink: P.ink, good: '#2f8f5b', bad: P.redD, warm: P.orgD,
-    skin: '#d59b72', cloth: '#4b6f99', line: '#7f9199'
+    skin: '#d59b72', cloth: '#4b6f99', line: '#7f9199',
+    wood: '#a97444', woodD: '#7f5229'
   };
 
   /* a question mark, an equals, a plus: symbols, not words */
@@ -467,7 +479,7 @@ window.FIG = (function () {
   G.give   = '<path d="M8 30h26c3 0 5 2 5 5s-2 5-5 5H8c-3 0-5-2-5-5s2-5 5-5z" fill="' + CUEC.skin +
              '" stroke="' + CUEC.ink + '" stroke-width="2.4"/>' +
              arrow('M40 35h18M50 27l8 8-8 8', CUEC.good);
-  G.bring  = '<rect x="30" y="24" width="24" height="22" rx="4" fill="' + P.brn +
+  G.bring  = '<rect x="30" y="24" width="24" height="22" rx="4" fill="' + CUEC.wood +
              '" stroke="' + CUEC.ink + '" stroke-width="2.4"/>' +
              arrow('M24 35H6M14 27l-8 8 8 8', CUEC.good);
   G.buy    = '<circle cx="42" cy="22" r="12" fill="' + P.yel + '" stroke="' + P.yelD + '" stroke-width="3"/>' +
@@ -530,7 +542,7 @@ window.FIG = (function () {
              '" stroke="' + CUEC.ink + '" stroke-width="2.4" stroke-linejoin="round"/>' +
              '<circle cx="32" cy="27" r="6" fill="#fff"/>';
   G.where  = G.here + symAt('?', 50, 28, 30, CUEC.warm);
-  G["in"]  = '<path d="M12 28h40v26H12z" fill="' + P.brn + '" stroke="' + CUEC.ink + '" stroke-width="2.4"/>' +
+  G["in"]  = '<path d="M12 28h40v26H12z" fill="' + CUEC.wood + '" stroke="' + CUEC.ink + '" stroke-width="2.4"/>' +
              '<path d="M12 28l8-8h32l-8 8z" fill="' + P.crm + '" stroke="' + CUEC.ink + '" stroke-width="2.4"/>' +
              arrow('M32 2v18M26 13l6 7 6-7', CUEC.good);
   G.today  = '<rect x="8" y="14" width="48" height="42" rx="5" fill="#fff" stroke="' + CUEC.ink + '" stroke-width="3"/>' +
@@ -542,7 +554,7 @@ window.FIG = (function () {
              arrow('M32 6v8M32 50v8M6 32h8M50 32h8M14 14l6 6M44 44l6 6M50 14l-6 6M20 44l-6 6', P.yelD);
   G.school = '<path d="M32 6l24 12H8z" fill="' + P.red + '" stroke="' + CUEC.ink + '" stroke-width="2.4" stroke-linejoin="round"/>' +
              '<rect x="12" y="18" width="40" height="34" fill="' + P.crm + '" stroke="' + CUEC.ink + '" stroke-width="2.4"/>' +
-             '<rect x="27" y="34" width="10" height="18" fill="' + P.brn + '"/>' +
+             '<rect x="27" y="34" width="10" height="18" fill="' + CUEC.wood + '"/>' +
              '<rect x="17" y="24" width="8" height="8" fill="' + CUEC.cloth + '"/>' +
              '<rect x="39" y="24" width="8" height="8" fill="' + CUEC.cloth + '"/>';
   /* A paper lunch bag with its top folded over and an apple above the
@@ -550,11 +562,11 @@ window.FIG = (function () {
      as a takeaway coffee cup - the fold band looked like a cup sleeve.
      A bag widens towards the bottom; a cup narrows. */
   G.snack  = '<circle cx="32" cy="18" r="9" fill="' + P.red + '"/>' +
-             '<path d="M32 10v-4" stroke="' + P.brnD + '" stroke-width="2.6" stroke-linecap="round"/>' +
+             '<path d="M32 10v-4" stroke="' + CUEC.woodD + '" stroke-width="2.6" stroke-linecap="round"/>' +
              '<path d="M12 28h40l3 28c0 3-2 5-5 5H14c-3 0-5-2-5-5z" fill="' + P.crm +
              '" stroke="' + CUEC.ink + '" stroke-width="2.6" stroke-linejoin="round"/>' +
-             '<path d="M12 28h40v8H12z" fill="' + P.brn + '" stroke="' + CUEC.ink + '" stroke-width="2.6"/>' +
-             '<path d="M24 40v18M40 40v18" stroke="' + P.brnD + '" stroke-width="2" opacity=".45"/>';
+             '<path d="M12 28h40v8H12z" fill="' + CUEC.wood + '" stroke="' + CUEC.ink + '" stroke-width="2.6"/>' +
+             '<path d="M24 40v18M40 40v18" stroke="' + CUEC.woodD + '" stroke-width="2" opacity=".45"/>';
 
   /* ---- Unit 8: the clinic ----
      Unit 7 could lean on its nouns: a cue for "Where are the grapes?"
@@ -641,6 +653,68 @@ window.FIG = (function () {
              '<path d="M23 20c0 4 1 7 2 9l-2 3h4l1-6c-2-2-4-4-5-6z" fill="#4a3328"/>' +
              '<path d="M41 20c0 4-1 7-2 9l2 3h-4l-1-6c2-2 4-4 5-6z" fill="#4a3328"/>';
 
+  /* ---- Unit 9: clothes, colour and the sky ----
+     Unit 9's lines are about what a person has ON and what the sky is
+     doing. Its icon set draws the garments, but a garment is not the
+     whole line: `hanger` is a coat in a shop and "Wear a coat" is a
+     coat on a person, and the unit says both in the same conversation.
+     Added HERE rather than to unit9/icons.js because each of these is
+     a speech act or a question shape - the same work `ask`, `when` and
+     `howmany` do - and a later unit that asks a price inherits it. */
+
+  /* A garment ON a body. The head is deliberately plain: this is
+     "someone is wearing this", not a particular person - face:Name is
+     the token for that. */
+  G.wear   = '<circle cx="32" cy="13" r="8" fill="' + CUEC.skin + '"/>' +
+             '<path d="M13 35l7-8c3-3 7-4 12-4s9 1 12 4l7 8-8 7-3-3v19H24V39l-3 3z" fill="' +
+             CUEC.cloth + '" stroke="' + CUEC.ink + '" stroke-width="2.6" stroke-linejoin="round"/>';
+
+  /* Looking FOR something, not looking AT it. `see` is an open eye;
+     this is a lens with a question inside, which is the difference
+     between "I see a jacket" and "I'm looking for a jacket". */
+  G.lookfor = '<circle cx="27" cy="26" r="16" fill="#ffffff" stroke="' + CUEC.ink + '" stroke-width="4"/>' +
+             '<path d="M38 37l15 15" stroke="' + CUEC.ink + '" stroke-width="6.5" stroke-linecap="round"/>' +
+             symAt('?', 27, 35, 24, CUEC.warm);
+
+  /* How MUCH, not how many. `howmany` counts things and puts its ? over
+     three bars; a price is one coin and one question. */
+  G.howmuch = '<circle cx="25" cy="34" r="19" fill="' + P.yel + '" stroke="' + P.yelD + '" stroke-width="3.4"/>' +
+             numText('$', 25, 44, 26, CUEC.woodD) +
+             symAt('?', 52, 28, 28, CUEC.warm);
+
+  G.umbrella = '<path d="M5 35a27 27 0 0 1 54 0z" fill="' + P.red + '" stroke="' + CUEC.ink +
+             '" stroke-width="2.6" stroke-linejoin="round"/>' +
+             '<path d="M32 9V35" stroke="' + CUEC.ink + '" stroke-width="2.4"/>' +
+             '<path d="M32 35v16c0 4-3 7-7 7s-7-3-7-7" fill="none" stroke="' + CUEC.ink +
+             '" stroke-width="3.6" stroke-linecap="round"/>';
+
+  /* Four points and two small sparks. A single star read as a prize or
+     a rating at chip size; the sparks are what make it "new". */
+  G["new"] = '<path d="M30 6l5 15 15 5-15 5-5 15-5-15-15-5 15-5z" fill="' + P.yel +
+             '" stroke="' + P.yelD + '" stroke-width="2.4" stroke-linejoin="round"/>' +
+             '<path d="M50 38l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="' + P.yel +
+             '" stroke="' + P.yelD + '" stroke-width="1.8" stroke-linejoin="round"/>' +
+             '<circle cx="14" cy="50" r="3.4" fill="' + P.yel + '" stroke="' + P.yelD + '" stroke-width="1.6"/>';
+
+  /* The sky as a SUBJECT - "What's the weather?" - where the unit's own
+     sunny / cloudy / raining icons are each one answer to it. Sun and
+     cloud together belong to neither answer, which is the point. */
+  G.weather = '<circle cx="42" cy="21" r="11" fill="' + P.yel + '" stroke="' + P.yelD + '" stroke-width="2.6"/>' +
+             '<path d="M42 3v6M59 21h-6M54 9l-4 4M54 33l-4-4" stroke="' + P.yelD +
+             '" stroke-width="3" stroke-linecap="round"/>' +
+             '<path d="M17 52a11 11 0 0 1 2-21 14 14 0 0 1 25 4 9 9 0 0 1-3 17z" fill="#ffffff" ' +
+             'stroke="' + CUEC.line + '" stroke-width="3" stroke-linejoin="round"/>';
+
+  /* A door standing open, with the way in beside it. `go` is an arrow
+     away from a place and `come` an arrow into one; this is the door
+     itself, which is what opens at eight o'clock. */
+  G.open   = '<rect x="9" y="7" width="25" height="49" rx="2.5" fill="' + P.crm + '" stroke="' +
+             CUEC.ink + '" stroke-width="2.6"/>' +
+             '<path d="M34 7l8 5v39l-8 5z" fill="' + CUEC.wood + '" stroke="' + CUEC.ink +
+             '" stroke-width="2.4" stroke-linejoin="round"/>' +
+             '<circle cx="30" cy="32" r="2.6" fill="' + CUEC.ink + '"/>' +
+             arrow('M46 32h12M52 26l6 6-6 6', CUEC.good);
+
   /* ---- measures: a numeral with its unit ---- */
   function measure(n, kind) {
     if (kind === 'time') {
@@ -665,7 +739,7 @@ window.FIG = (function () {
     }
     if (kind === 'money') {
       return '<circle cx="32" cy="32" r="22" fill="' + P.yel + '" stroke="' + P.yelD + '" stroke-width="3.4"/>' +
-        numText(n, 26, 42, 28, P.brnD) + numText('$', 45, 30, 20, P.brnD);
+        numText(n, 26, 42, 28, CUEC.woodD) + numText('$', 45, 30, 20, CUEC.woodD);
     }
     if (kind === 'lb') {
       return '<path d="M14 22h36l4 32H10z" fill="' + P.gry +
